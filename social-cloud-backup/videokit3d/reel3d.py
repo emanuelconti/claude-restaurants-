@@ -282,6 +282,7 @@ def story_card(spec, item_id):
     if spec.startswith('card:'):
         c = next(c for c in json.loads((HERE / 'gms_cards.json').read_text())['cards'] if c['key'] == spec[5:])
         out = VK / 'assets' / item_id; out.mkdir(parents=True, exist_ok=True)
+        (out / 'card.jpg').unlink(missing_ok=True)   # never reuse a cached card from an earlier render of this item
         fetch(c['url'], out / 'card.jpg')
         return out / 'card.jpg', dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True)
     path, _, box = spec.partition(':')
