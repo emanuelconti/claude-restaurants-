@@ -251,21 +251,29 @@ STORY_PALETTES = {
 STORY_PICKS = [0, 0.5, 1.5, 3.5, 4.6, 6.3, 8.5, 9.8, 11.5, 13.8, 15.2, 17.5]
 
 
-def pick_card(h):
-    """Owner, 28 November 2026: a different real product in each Reel. The least used card of gms_cards.json
-    (counted over every reel.json in the queue) wins; ties go by the item hash."""
+def pick_card(h, date=None):
+    """Owner, 28 November 2026: a different real product in each Reel. Products already in another Reel of the
+    same day are skipped; then the least used card of gms_cards.json (counted by product and by photo over every
+    reel.json in the queue, whatever scene made it) wins; ties go by the item hash."""
     import glob
     cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
-    used = {c['key']: 0 for c in cards}
+    used, used_prod, today = {c['key']: 0 for c in cards}, {}, set()
     for f in glob.glob(str(ROOT / 'queue' / 'gms' / '*' / 'reel*' / 'reel.json')):
         try:
-            for ph in json.loads(Path(f).read_text()).get('photos', []):
-                for c in cards:
-                    if ph.get('url') == c['url'] or ph.get('card') == c['key']:
-                        used[c['key']] += 1
+            photos = json.loads(Path(f).read_text()).get('photos', [])
         except Exception:
             continue
-    return min(cards, key=lambda c: (used[c['key']], (h + cards.index(c) * 7919) % 97))
+        for ph in photos:
+            prod = ph.get('product') or next((c['product'] for c in cards if ph.get('url') == c['url'] or ph.get('card') == c['key']), None)
+            for c in cards:
+                if ph.get('url') == c['url'] or ph.get('card') == c['key']:
+                    used[c['key']] += 1
+            if prod:
+                used_prod[prod] = used_prod.get(prod, 0) + 1
+                if date and f'/{date}/' in f:
+                    today.add(prod)
+    pool = [c for c in cards if c['product'] not in today] or cards
+    return min(pool, key=lambda c: (used[c['key']] + used_prod.get(c['product'], 0), (h + cards.index(c) * 7919) % 97))
 
 
 def story_card(spec, item_id):
@@ -274,6 +282,7 @@ def story_card(spec, item_id):
     if spec.startswith('card:'):
         c = next(c for c in json.loads((HERE / 'gms_cards.json').read_text())['cards'] if c['key'] == spec[5:])
         out = VK / 'assets' / item_id; out.mkdir(parents=True, exist_ok=True)
+        (out / 'card.jpg').unlink(missing_ok=True)   # never reuse a cached card from an earlier render of this item
         fetch(c['url'], out / 'card.jpg')
         return out / 'card.jpg', dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True)
     path, _, box = spec.partition(':')
@@ -293,7 +302,7 @@ def story_lines(topic, message):
     lines = [dict(text=hook, a=0.0, b=slots[0][1], top=230, size=100 if len(hook) > 26 else 112)]
     for (a, b), text in zip(slots[1:], pick):
         lines.append(dict(text=text, a=a, b=b, top=240, size=94 if len(text) > 20 else 104 if len(text) > 16 else 112))
-    lines.append(dict(text=message, a=T['heart'] + 0.4, b=T['end'] - 0.1, top=1440, size=108, msg=True))
+    lines.append(dict(text=message, a=T['heart'] + 0.4, b=T['end'] - 0.1, top=1440, size=86 if len(message) > 18 else 100, msg=True))   # one line, never a lone last word
     return lines
 
 
@@ -307,7 +316,7 @@ def make_story(item_id, card, message, cta='Gift the message'):
     topic = topic_for(item)
     h = int(hashlib.sha256(item_id.encode()).hexdigest()[:8], 16)
     if not card:
-        c = pick_card(h); card, message = f"card:{c['key']}", message or c['message']
+        c = pick_card(h, item['date']); card, message = f"card:{c['key']}", message or c['message']
     card_path, card_src = story_card(card, item_id)
     pal_name = list(STORY_PALETTES)[h % len(STORY_PALETTES)]
     pal = dict(STORY_PALETTES[pal_name], accent=B['accent'])

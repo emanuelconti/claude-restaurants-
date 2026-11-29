@@ -57,7 +57,7 @@ Owner, 22 November 2026 (wins over the text-only line above, nothing else change
 ### Owner, 28 November 2026: Singapore AND Australia (wins over the Singapore-only lines below)
 - Audience on every GMS channel (Instagram, Facebook, YouTube Shorts, Threads, Pinterest when active): English-speaking women aged 18-38 in Singapore and in Australia. Organic brief only, no ad targeting claimed.
 - Cultural and seasonal references must work in both countries: December is summer in Australia, so no winter, snow or cold-weather themes as a general topic. British/Australian spelling (colour, favourite, organise).
-- Never write "ships to Singapore only". Do not write "shipping to Australia" in captions until the owner confirms the Australian market is live in Shopify (AUD, shipping, policies).
+- Never write "ships to Singapore only". Australia is live in the shop (checked on goodmessagestudio.com 29 November 2026: Australia shipping and local-currency prices): captions end with "Ships to Singapore & Australia." before the hashtags, as in publishers/gms/carousels.py.
 - Photos: never the same two images again and again. Rotate real product photos from goodmessagestudio.com (products.json, Shopify CDN) and the reviewed slides: a different product in each Reel and carousel. Never invented products, prices or reviews.
 - 3D Reels every day (videokit3d). Maximum care: everything checked before approval.
 - Publishing calendar, daily caps and the Asia/Singapore market day stay as they are.
