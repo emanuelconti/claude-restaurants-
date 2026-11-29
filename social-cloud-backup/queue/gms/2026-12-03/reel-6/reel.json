@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-03",
+ "title": "Words to write in a Christmas card for your bestie",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 19.6,
+ "caption": "Words to write in a Christmas card for your bestie\n\nThe card she keeps is the one you mean.\n\nThe card she keeps is the one you mean. Everyday friendship and thoughtful gifts. Discover message hoodies at https://goodmessagestudio.com/.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore & Australia.\n\n#GoodMessageStudio #Singapore #ChristmasCard #BestFriend #Friendship #Australia #Sydney #Melbourne",
+ "music": "videokit3d music3d.py gms style, seed 947 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d story3d-2.html (Three.js film-story: night bay city, lonely window, light message, hoodie card, city lights, heart; bloom, frame-by-frame), palette story2-teal",
+ "scene": "story3d-2",
+ "palette_name": "story2-teal",
+ "layout": "story3d-2",
+ "learning": "story3d-2 scene, first run: compared against story3d and reel3d by views per Reel",
+ "photos": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg?v=1795871017",
+   "card": "peace",
+   "product": "Peace Starts With Us Hoodie",
+   "product_photo": true
+  }
+ ],
+ "lines": [
+  "The card she keeps is the one you mean.",
+  "Thank you for this year",
+  "I'm proud of you",
+  "Here's to more of us",
+  "Peace starts with us.",
+  "Good Message Studio",
+  "Gift the message",
+  "goodmessagestudio.com"
+ ],
+ "scenes": [
+  "hook: lonely lit window",
+  "message of light crosses the bay",
+  "far window lights up",
+  "real hoodie rises as a card",
+  "city lights up",
+  "lights become a heart",
+  "end card"
+ ]
+}

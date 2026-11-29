@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-03",
+ "title": "Signs you have a friend for life",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 19.6,
+ "caption": "Signs you have a friend for life\n\nSome friends feel like home.\n\nSome friends feel like home. Everyday friendship and thoughtful gifts. Discover message hoodies at https://goodmessagestudio.com/.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore & Australia.\n\n#GoodMessageStudio #Singapore #Friendship #BestFriend #FriendsForLife #Australia #Sydney #Melbourne",
+ "music": "videokit3d music3d.py gms style, seed 815 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d story3d-2.html (Three.js film-story: night bay city, lonely window, light message, hoodie card, city lights, heart; bloom, frame-by-frame), palette story2-violet",
+ "scene": "story3d-2",
+ "palette_name": "story2-violet",
+ "layout": "story3d-2",
+ "learning": "story3d-2 scene, first run: compared against story3d and reel3d by views per Reel",
+ "photos": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg?v=1795871018",
+   "card": "bekind-pink",
+   "product": "Be Kind Rainbow Hoodie",
+   "product_photo": true
+  }
+ ],
+ "lines": [
+  "Some friends feel like home.",
+  "Silence is easy",
+  "You pick up where you left off",
+  "She tells you the truth",
+  "Be kind.",
+  "Good Message Studio",
+  "Gift the message",
+  "goodmessagestudio.com"
+ ],
+ "scenes": [
+  "hook: lonely lit window",
+  "message of light crosses the bay",
+  "far window lights up",
+  "real hoodie rises as a card",
+  "city lights up",
+  "lights become a heart",
+  "end card"
+ ]
+}
