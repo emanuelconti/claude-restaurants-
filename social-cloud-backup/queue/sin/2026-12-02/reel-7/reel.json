@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-02",
+ "title": "What to do when a deal slips to January",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "What to do when a deal slips to January\n\nA delayed deal is not a lost deal.\n\nHow founders can keep a delayed deal alive over the holidays. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 132 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout left",
+ "photos": [
+  {
+   "unsplash": "1501139083538-0139583c060f",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1488190211105-8b0e65b80b4e",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1519389950473-47ba0277781c",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1506784983877-45594efa4cbe",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1496181133206-80ce9b88a853",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1486312338219-ce68d2c6f44d",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Stay in touch",
+  "Ask what changed",
+  "Agree on a next date",
+  "Keep your pipeline full",
+  "Use the time",
+  "end card"
+ ]
+}

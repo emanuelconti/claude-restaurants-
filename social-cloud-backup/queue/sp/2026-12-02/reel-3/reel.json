@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-02",
+ "title": "Cómo quedar con amigos sin gastar de más en diciembre",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Cómo quedar con amigos sin gastar de más en diciembre\n\nDiciembre no tiene por qué vaciar la cartera.\n\nIdeas para seguir quedando con tus amigos en diciembre sin gastar de más.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Diciembre #Ahorro #Amigos #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 296 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout right",
+ "photos": [
+  {
+   "unsplash": "1544982560-63ad67a35c23",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1659690402718-ea07d943fd42",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1466978913421-dad2ebd01d17",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1510812431401-41d2bd2722f3",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1563013544-824ae1b704d3",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1529422643029-d4585747aaf2",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Elige un sitio de barrio",
+  "Comparte platos",
+  "Un vino en vez de cena",
+  "Paga cada uno lo suyo",
+  "Termina con un paseo",
+  "end card"
+ ]
+}
