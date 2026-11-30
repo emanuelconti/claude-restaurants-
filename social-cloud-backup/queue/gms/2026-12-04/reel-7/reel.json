@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-04",
+ "title": "Things to say to a friend who feels alone",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 19.6,
+ "caption": "Things to say to a friend who feels alone\n\nSometimes one message changes the whole night.\n\nSometimes one message changes the whole night. Everyday friendship and thoughtful gifts. Discover message hoodies at https://goodmessagestudio.com/.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore & Australia.\n\n#GoodMessageStudio #Singapore #Friendship #BeKind #YouMatter #Australia #Sydney #Melbourne",
+ "music": "videokit3d music3d.py gms style, seed 742 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d story3d-2.html (Three.js film-story: night bay city, lonely window, light message, hoodie card, city lights, heart; bloom, frame-by-frame), palette story2-teal",
+ "scene": "story3d-2",
+ "palette_name": "story2-teal",
+ "layout": "story3d-2",
+ "learning": "story3d-2 scene: compared against the other scenes by views per Reel",
+ "photos": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg?v=1795871044",
+   "card": "etlt-boat",
+   "product": "Enjoy The Little Things Hoodie",
+   "product_photo": true
+  }
+ ],
+ "lines": [
+  "Things to say to a friend who feels alone",
+  "I'm here",
+  "You're not too much",
+  "I'll come over",
+  "Enjoy the little things.",
+  "Good Message Studio",
+  "Gift the message",
+  "goodmessagestudio.com"
+ ],
+ "scenes": [
+  "hook: lonely lit window",
+  "message of light crosses the bay",
+  "far window lights up",
+  "real hoodie rises as a card",
+  "city lights up",
+  "lights become a heart",
+  "end card"
+ ]
+}
