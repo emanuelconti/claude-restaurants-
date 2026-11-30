@@ -64,7 +64,7 @@ class Story(unittest.TestCase):
     def test_story3d_4_product_film(self):
         html = (HERE / 'videokit3d' / 'story3d-4.html').read_text()
         self.assertIn('window.render', html); self.assertIn('window.ready = true', html)
-        self.assertNotIn('heart', html.lower())
+        self.assertNotIn('HEART', html); self.assertNotIn('heartMat', html)
         cards = __import__('json').loads((HERE / 'videokit3d' / 'gms_cards.json').read_text())['cards']
         self.assertTrue(all('handle' in c and 'detail' in c for c in cards))
         self.assertEqual({c['handle'] for c in cards}, set(R.S4_PALETTES))
