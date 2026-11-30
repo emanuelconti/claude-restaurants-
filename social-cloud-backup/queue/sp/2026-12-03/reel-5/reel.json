@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "title": "Cómo cuidarte en las semanas de mucho trabajo",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Cómo cuidarte en las semanas de mucho trabajo\n\nCuando la semana aprieta, lo pequeño ayuda.\n\nPequeños gestos para cuidarte cuando diciembre llena la agenda.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Bienestar #Autocuidado #Diciembre #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 719 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout zigzag",
+ "photos": [
+  {
+   "unsplash": "1540555700478-4be289fbecef",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1745327883290-1e9c6447b938",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1600334089648-b0d9d3028eb2",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1565252556328-92ee4a9a0983",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1506126613408-eca07ce68773",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1641924675896-b6a5aaf64861",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Respira antes de empezar",
+  "Reserva un masaje",
+  "Café con calma",
+  "Estira al mediodía",
+  "Desayuno sin prisa",
+  "end card"
+ ]
+}

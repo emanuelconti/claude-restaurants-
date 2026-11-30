@@ -18621,5 +18621,377 @@
     "audience": "English-speaking women aged 18-38 in Singapore and Australia; friendship, thoughtful gifting and real message hoodies",
     "video_qa": "Seven-slide Short (slow zoom, cross-fades) from carousel_reel.py, 29 November 2026",
     "audio_qa": "Original synthesized warm track from carousel_reel.py music(), AAC decoded and non-silent"
+  },
+  {
+    "id": "sp-2026-12-03-1",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 1,
+    "title": "Jueves: cómo preparar un buen fin de semana",
+    "folder": "queue/sp/2026-12-03/carousel-1",
+    "sha256": {
+      "carousel.json": "386c015b4ec2089e23156b5515633bbe8f2a9d6cfa092c303dfcf6efb0e73483",
+      "slide-01.jpg": "f1001d83963c7c542657644b4917b5d4c0deb3afda244889bc7b5f7e63f0e188",
+      "slide-02.jpg": "9638da9a2f92880b0956c24a2f4f2feb3c4d2d6aace926e76988297043143519",
+      "slide-03.jpg": "6f375d8963b3bdee1da82060551e896c49611993671c05af5f909c989888d09d",
+      "slide-04.jpg": "f9a996836fd577cbc70678c1ca0adb0b17f57c0bb306faa75f3fe20ce1a21a89",
+      "slide-05.jpg": "b88b900f35bba7f87519a0903c1060cf34ba7776c0ff4017f9d99b3c3668cbef",
+      "slide-06.jpg": "edf9c04f012b7469be2ae10526be72cdc5119ebc54586968a9df5d08acb18abe",
+      "slide-07.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "bba0de8e506c33a88ff013a5dde42cd40ef78f5fff4170eb338bd22fc43f4104",
+      "reel.json": "609965f087d14f9202f9129f3f170f7190f4ae28c35b9778490706db8daf7f9c",
+      "cover.jpg": "3af5c6573269fa0f05139c408580ec2c6de1d9337821704054dea1fe2638a7da"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -15.1 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-03-2",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 2,
+    "title": "Gimnasios: llenar las clases del mediodía con amigos de tus socios",
+    "folder": "queue/sp/2026-12-03/carousel-2",
+    "sha256": {
+      "carousel.json": "da0053e3ea1d60e4d2ca22a2f204969221118b5251e624c9d4cfc28d2a30e5e0",
+      "slide-01.jpg": "082a1ab4bccb311b78b899397782b0733516b67070d43be15c5575993c822708",
+      "slide-02.jpg": "a1feb70f779056bec43fb9a3823124dd996bcb3050e82bf6a45881addcf20bc2",
+      "slide-03.jpg": "4cc3e93239244e93fa69aa0cba2bc6070b0d70494765141efdd01d784337b252",
+      "slide-04.jpg": "fa612612bee74201d3f94dfc25e0d8ab6aba8620b45ea28b0e87badef74c5f68",
+      "slide-05.jpg": "7892ef1787c7d3e9f61d5699e7ff9b9f1a1727cf526307d3fd19e604ee9f297a",
+      "slide-06.jpg": "b2123e15fd29b93949bc28bf41fd401cf857f5e6426e4e555bd49141fc25590a",
+      "slide-07.jpg": "5866b8d4cb896e61ce2c51845344ecf99977f87ffeb50859d2c44ad416676110",
+      "slide-08.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026"
+  },
+  {
+    "id": "sp-2026-12-03-3",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 3,
+    "title": "Cinco planes para una noche de jueves",
+    "folder": "queue/sp/2026-12-03/carousel-3",
+    "sha256": {
+      "carousel.json": "12340f7251bbc67ab18329c277e3a44ad5d33b38b63be5ed152ffb3bf93fc7ff",
+      "slide-01.jpg": "21afbe80e4cb4b97427b794baafd81843372646d5015b69d08bf992bb02d549a",
+      "slide-02.jpg": "15a6a440f37c22b940c0fdd38b3b54601ce91ffc97c4781dd74413d94c44d844",
+      "slide-03.jpg": "542b1ae46ca854e0c35bd43c105c56fc46c38de526d4bed27c1c477c0d30dc06",
+      "slide-04.jpg": "1ea4e51f8d589c86a5792af5c26207962b95ee1a2e66511eee36b2e7ce024d9a",
+      "slide-05.jpg": "8fd7ea1adbefd7502e0c705aa1b7a7705620b371d57096bd6f5c088eb8d69d62",
+      "slide-06.jpg": "e5a7585eef931da935ecc0d9741c8837b7f4d0391e6dc8ad9fcb378d112ce332",
+      "slide-07.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "e95eaa44864288338bdfe56095775e2cd37fafc810b2398e373a14b00f58ac60",
+      "reel.json": "b10426235364ef1a8da343f72ae9a23461c7a66d752221ffcca21f09fb47088c",
+      "cover.jpg": "dbd56eca46120e178424429d7ba2c68a3c57f4a7bea537ae1a7e3275f2e3bff7"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -13.4 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-03-4",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 4,
+    "title": "Peluquerías: llenar los huecos de diciembre con clientas que recomiendan",
+    "folder": "queue/sp/2026-12-03/carousel-4",
+    "sha256": {
+      "carousel.json": "31da8649da63eea246f3e2d69d430994d9119066014c218327bf47d098eefaca",
+      "slide-01.jpg": "aa107acb900a4f1cb2f5f9f42595f50725073da5395545e5d9adf35d04125383",
+      "slide-02.jpg": "ccf9d44cf7d6217b467c02978780ebc9c0bf3601d701ef0997414b2e5852123c",
+      "slide-03.jpg": "76d511951967570404ecf771823076dfc256fdc1d5535deb04557d8c09edd088",
+      "slide-04.jpg": "e1baa12d1f4a3ee1d353fe499a07e35af1431d732391a9b61167c18617ab1d9b",
+      "slide-05.jpg": "50453affcecaec6f841725a1b62819b27a105562fdac06d80e4dd2179504b539",
+      "slide-06.jpg": "3f854128ac31c943b21b9eacb463dee939e5d4c205d5e65e5dab8950a2742c45",
+      "slide-07.jpg": "5866b8d4cb896e61ce2c51845344ecf99977f87ffeb50859d2c44ad416676110",
+      "slide-08.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026"
+  },
+  {
+    "id": "sp-2026-12-03-5",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 5,
+    "title": "Cómo cuidarte en las semanas de mucho trabajo",
+    "folder": "queue/sp/2026-12-03/carousel-5",
+    "sha256": {
+      "carousel.json": "b2fe4ac14966c7a60031e2690b6219c7cb6a7d1a00f2a87d0440241771c09801",
+      "slide-01.jpg": "7921144d68a4146972a4d9c5decfab2e2e16147690dd0e5ff6f7541952c83f1f",
+      "slide-02.jpg": "580384c93c8e8b5d0e8cc0972a5b8811abe8f8961f742b8ec9231a6b9ad8db36",
+      "slide-03.jpg": "a49ac1579ec579ea800c927ce0f78d5bd4c5c3473fecded9644967f8ce7b5c43",
+      "slide-04.jpg": "a39d36c31d8cd1f530b11376e53f6b10cf4683d856d9e866f26473bc877752e5",
+      "slide-05.jpg": "d29127f3189a56baa40dc27c428a2046c4aa1d704726631ef685c934d4fa63a6",
+      "slide-06.jpg": "5b890a8e6bd103f347a70a1ddd7572df7da9e7fa9497135f9e76a95ac404e2ef",
+      "slide-07.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "cbdb77d9b96c594003da4b98b9187e83987016d0e5b3c19d9cda654223c51c44",
+      "reel.json": "d417b9eda43985ef5d33162371afb2b3cea2bc62d75ee680f17e33641a37f493",
+      "cover.jpg": "17f2343d9b72d3ced4033c36e1047181f5bb7e0cc2e34ad2ce10d7f45553f003"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -13.6 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-03-6",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 6,
+    "title": "Pizzerías: llenar las noches de entre semana con grupos de amigos",
+    "folder": "queue/sp/2026-12-03/carousel-6",
+    "sha256": {
+      "carousel.json": "4e52e90534783c66dfa95db25f2e20f69e8841c02b0aa437c62d0f266c068dcf",
+      "slide-01.jpg": "b234a500e5edebe4444daa97504d41e93d4622fb92bed3ecbdd0cb94c8214f0f",
+      "slide-02.jpg": "4eb90af2c41e52b8113f780ebb8a1f371a83e6af8b1203046b1d90b5ae406969",
+      "slide-03.jpg": "40c2038389fbd953eff68bf8060ffbf97610e4d114fa5620acce632878d872b1",
+      "slide-04.jpg": "6158763d339663c25d4198b1ff2bdfe7e17a8ccc2d2302eb0f16a41850fb9ab1",
+      "slide-05.jpg": "c9f846e2b8ccb1f4efb283fbd7be9303859b19177f506d07c204b3f2c39244de",
+      "slide-06.jpg": "3c3111cba674f6acca31d8d89ae2b20263376dcced3e5aca928794c624d75aef",
+      "slide-07.jpg": "5866b8d4cb896e61ce2c51845344ecf99977f87ffeb50859d2c44ad416676110",
+      "slide-08.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026"
+  },
+  {
+    "id": "sp-2026-12-03-7",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 7,
+    "title": "Regalos de barrio para este diciembre",
+    "folder": "queue/sp/2026-12-03/carousel-7",
+    "sha256": {
+      "carousel.json": "b0a602871436c85d283716beb831df26397f831d1729ab41098694a541088a09",
+      "slide-01.jpg": "58c0885470b944ac7e1b164df7dfef7b51045b0ca171ce8aa1c8ae3f67178447",
+      "slide-02.jpg": "ae5fa49534ed4ae00a93941a097f2f748597b9a034daa69e002a268282f1d77e",
+      "slide-03.jpg": "ff226a8c3bf7beffbc9c87d088e5097f961d8a0e852d1f873bb160aa64fab34b",
+      "slide-04.jpg": "3bac766c96215004d14795000d83bf80b85154143526acfcdbf4e39f3dcc60fb",
+      "slide-05.jpg": "1cea14ba02447503e856b7a68fd77592868f9bc85f436114e2fcb158b953bedb",
+      "slide-06.jpg": "400620f390d7eeac3f3d172794facbcba885e24126a6823696de010c7d199c07",
+      "slide-07.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "47855a4a460b5b59a74d9d0c76c29b09f28e76a449d9f0cad2b8d40151c8b26c",
+      "reel.json": "564588c1b889ca34fbb21b2b2405d043ce7ff0b06ef8367ee4bfbad0acf76bb7",
+      "cover.jpg": "64877191731ee81f00e34454fbad1e33a882817816b0b033ff2f63f73e33e45d"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -13.1 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-03-8",
+    "brand": "sp",
+    "date": "2026-12-03",
+    "slot": 8,
+    "title": "Tiendas: llenar las tardes de diciembre con clientes que recomiendan",
+    "folder": "queue/sp/2026-12-03/carousel-8",
+    "sha256": {
+      "carousel.json": "3c21bfdb04b8768744f7796b2798b6f3b153d925e75015b9e42828570fe83e47",
+      "slide-01.jpg": "1bf6a8022045bdab8dd66d9c8507d0bb143749d5f0c841b802e062ded8a4d641",
+      "slide-02.jpg": "7cc5ab9fbb931c303e4ee1c23dd4a9568440ea8ac1df0c0a54b0be2b571dae63",
+      "slide-03.jpg": "bb19305cc03f651ed7b07e773469c2a59eb92faee776572c3c573a9cd8b9c4aa",
+      "slide-04.jpg": "3d6dc6094fb0abcd5ed92352d8b29e6031c41b7ba53d9f710ad2cd618bdfb9f0",
+      "slide-05.jpg": "a3bc404ac2f9f7d8f8be4c4f59b8a0bb5a78efa34aea58db90f4ad22d119be07",
+      "slide-06.jpg": "08e61cb3aa0123725d41a7f05cffe956f98bc71589e70933cac1363cc06c459b",
+      "slide-07.jpg": "5866b8d4cb896e61ce2c51845344ecf99977f87ffeb50859d2c44ad416676110",
+      "slide-08.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026"
+  },
+  {
+    "id": "sin-2026-12-03-1",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 1,
+    "title": "Thursday check-in: is your week on track?",
+    "folder": "queue/sin/2026-12-03/carousel-1",
+    "sha256": {
+      "carousel.json": "9b3844a9a247d2f9d1bd99684de8378679c3cf9c23098de0ffcbbed095b0a1fa",
+      "slide-01.jpg": "4ade7b7f60868190d88a5211cc2e298f7f34cbc0fd4b9e7f223369db3234c843",
+      "slide-02.jpg": "4d782d7fd2b0fb74349243bf2b4538434292c538e6224294c815232c083270ef",
+      "slide-03.jpg": "50db006edc448f8674ac506e04f293aa5a3eb1d8abd3908de5be7b8953e34736",
+      "slide-04.jpg": "83dec00f19d594dc1319b293920271db65be116702978a9bdfeb620384022ecc",
+      "slide-05.jpg": "3621894b35683536d05632c947901730d93ad89bc5ad57b6ef266e8a6f4e7439",
+      "slide-06.jpg": "665072fc8c8d317b6f34f76e939ff00bd542d0d51c1bd80d806a38fa33bd4efd",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "f6df43d8201f1589ee8fa8fbe64753a630f3bca0e667b55f3f836f66394517ba",
+      "reel.json": "64f0e9c4fb6bf55485f4c74b1f78eccb14912d15db0e9bc62c25610e1fc15d7e",
+      "cover.jpg": "1f147180f908a8605aaa3fc3507c254ad97241552dad26272c2a0bea89bc1a61"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -13.2 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-03-2",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 2,
+    "title": "How to write a follow-up email that gets answered",
+    "folder": "queue/sin/2026-12-03/carousel-2",
+    "sha256": {
+      "carousel.json": "28f66026d46edef5b1034e4314402e263c804e44c18740d805e43aad420ef37f",
+      "slide-01.jpg": "055554698d55712b971bce123e017b08bbd859402d4e653500dc68312280dd11",
+      "slide-02.jpg": "903d662816e2f5276e68392714794499964d7c2917d453e54f1407483110b62f",
+      "slide-03.jpg": "e32a9b864ae8d89e8f985101d631ac0672d4b1bdcca6524fab6d884183048c23",
+      "slide-04.jpg": "bced0837e16060c73897ae467323064ddd97cb1b7d8297b5ebe6848a7493af04",
+      "slide-05.jpg": "080de125df60f79c4f4866b091ab2b6c13687c2165f0c7bffa9e11b7ef3f43e4",
+      "slide-06.jpg": "8dbcf8e94dbad689fa0cb5e8f7b88bdb08e351ee3c06811f058af56dfc6f7f4c",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only"
+  },
+  {
+    "id": "sin-2026-12-03-3",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 3,
+    "title": "How to tell your story in one slide",
+    "folder": "queue/sin/2026-12-03/carousel-3",
+    "sha256": {
+      "carousel.json": "91af3f7de8390745d8a9bc5ede070132c70a2e28ce0a078fc676512aeb84e9fc",
+      "slide-01.jpg": "65a2d19fbeb07c4e825c0d5e4e900fd82a0ae399a5d3232a1e8a266f688fee77",
+      "slide-02.jpg": "9fa3f85fa0aeddc1e2f7f764e9d4e806617842f82a33b11619626e54c2df5c9e",
+      "slide-03.jpg": "db463f4bb15dc1f345e171505493889901bdae5bfd307a25b3c1b31f6ef470ab",
+      "slide-04.jpg": "e2bd7fde5632f2ae27eae186d9c392a3783ed1e650ba3ec26735df2435c89860",
+      "slide-05.jpg": "bb929fdc1bb844ec617c2e0ee3d2a5a82e8d0357159f8e2d6b5743de8d947fb4",
+      "slide-06.jpg": "dd9816017b9d1e2ff9cf7f2c69b53f5d26b177506a78c4a6e0bf8465fcf087e2",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "702771fccd5cdba493c8e0255eaf36f1ae0f7fdeddc7a27f2c07045ae1e251e1",
+      "reel.json": "49f0bcc435abf11e5e772b34349c0eb27e6fb3bbceb1e86c651bfe16e3b90142",
+      "cover.jpg": "b18992456adfccf7cdbc176caad293e7a40da0e9ae437f4554872b2489e23b4f"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -13.5 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-03-4",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 4,
+    "title": "Five free ways to meet other founders in your city",
+    "folder": "queue/sin/2026-12-03/carousel-4",
+    "sha256": {
+      "carousel.json": "b98063c4dc43f4c0e64625c412e75e29245ad83d48a9bffc6b2b972a8b378f12",
+      "slide-01.jpg": "42289a58e7b974bcb367815bb9a9497005cee68819dc1313f6ed73ba689796a9",
+      "slide-02.jpg": "b6b7b89c8e82a6812e5f1b9833a37906fa7fd73cd93dc32f6eebca4274a62c22",
+      "slide-03.jpg": "92a7f3cb1b7b09bf365b1506f6eb5d91263bf0aec4113dcf7f463829755a97ac",
+      "slide-04.jpg": "c733a813c79ff8c99285841d9e019308a3cdec4e1408ec33820f50446ee01aad",
+      "slide-05.jpg": "28c683913491f0cc834cbc23b73f68daada3a311118b3dff23490de16160f64b",
+      "slide-06.jpg": "beb88c8d9e65d67ae12dadf0cad3712ad3a83e5193259059f302465317d5abf5",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only"
+  },
+  {
+    "id": "sin-2026-12-03-5",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 5,
+    "title": "Turning down a feature request without losing the customer",
+    "folder": "queue/sin/2026-12-03/carousel-5",
+    "sha256": {
+      "carousel.json": "a336e6c0ef8b69fed19949b5ee01d78c91571a14f9056e64b382d64dadbd3c4f",
+      "slide-01.jpg": "9678cc735d950bd144d7289acb31093a45f952808fc092e5dd7cebd31705fd8e",
+      "slide-02.jpg": "8c11858fe4873e301d47c3f14d3b4eaf23496828fb77940428bcf23c563e53c5",
+      "slide-03.jpg": "e444dfa5edada186599e1c1aae37c575d21141b7feeb14eef510d070b5342394",
+      "slide-04.jpg": "fa05cb56e02f0e3d98947422ad3f84bc0ec4127da8facf9fe4d8f827638568fc",
+      "slide-05.jpg": "427fd7f7ddc496c80326ba9b7ae236ffe5e27524aa587c44fb599a9ff2538f28",
+      "slide-06.jpg": "e71c12099247e801fea711008df5f1151ffefef6c22ea06605104612e24595db",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "015c25c6112ad23ff7363c0d54e63482f51b1b1cdd525aceafc86cbea15309af",
+      "reel.json": "64652c250633e0940e9221c8f5dd62b1d53af763f5aa227f7e2f1316219e7e23",
+      "cover.jpg": "cfd544538d29874634cc8b3e9124b686c3278f85f95751983625eadd9a780968"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -13.4 dB peak 0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-03-6",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 6,
+    "title": "Simple bookkeeping before the year closes",
+    "folder": "queue/sin/2026-12-03/carousel-6",
+    "sha256": {
+      "carousel.json": "aaa671d8556dfb7016f027f50af2fe5ac7bf048aa22e0ce501cf431ca565d071",
+      "slide-01.jpg": "d8d53162b477f1c1dbc0f7de93c7352670829a4c940abbb682bbfc1b31d3f21b",
+      "slide-02.jpg": "c853a39971b2e82844695359a642fd565ab80102ea2a8b70371eac25bda8a2d8",
+      "slide-03.jpg": "8d75047c8ec1b88e2d5825eaf4cbfce3c555c88e0ad492cad60e121a615ab53b",
+      "slide-04.jpg": "35a02c9a1c9a24871a5cee6cb1fa75cee3756251763479f93e3382603bfd48e3",
+      "slide-05.jpg": "fe5e292211a299676cc3eab0b840468c95e92023728af1007a5549f9afa91107",
+      "slide-06.jpg": "de5dcda0dad2725e2eb4a3fab09507fcb4bce93888cc1f17c8c36473351d34d6",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only"
+  },
+  {
+    "id": "sin-2026-12-03-7",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 7,
+    "title": "How to recover after a hard week",
+    "folder": "queue/sin/2026-12-03/carousel-7",
+    "sha256": {
+      "carousel.json": "b8c09b347068e603b3f95fecfa57bd3d5333e3219fab55cb7ac9cb95407b8345",
+      "slide-01.jpg": "f9fd4710329ea01fd6a585abb6cd4fbbcfedf76c69193f9477e66a863df6539d",
+      "slide-02.jpg": "1b4ab72b1f5c9a8cdb39c64588fc649c3c887a8cc25a5de228a0fed6f5a6a643",
+      "slide-03.jpg": "9815a9917fff6c88975cec7b4d8a23baf9ad3829ea0dc758e6745bd1807d411f",
+      "slide-04.jpg": "01078f687e5dca582f5dc2aaddf68ade3e366c218f06847f246e460fe5e22efa",
+      "slide-05.jpg": "ed880e1ac5d41e41f3b3d5d81b6da39de80a10cefe7d192483155398f5327c44",
+      "slide-06.jpg": "8609cbaef70c18ff429934386101ba4f85591e0c1a22ca651bc59057ecf11d71",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "89e17c36cdf5167c77a248f3160e65bbec528bea218407f123b4e93b24474725",
+      "reel.json": "0d470956a19d1f503bad56f339d8ec30399d03cffd25ee96d50944e9d2636d08",
+      "cover.jpg": "2f2bf9402b3e9ee7bb900d3e4468c556b694b76566aa0d7493b8decf5450fa53"
+    },
+    "reel_qa": "Contact sheet of the videokit3d 3D Reel inspected 30 November 2026: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -13.3 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-03-8",
+    "brand": "sin",
+    "date": "2026-12-03",
+    "slot": 8,
+    "title": "What to delegate first in a small team",
+    "folder": "queue/sin/2026-12-03/carousel-8",
+    "sha256": {
+      "carousel.json": "548ee04e255fcce491333bc00ae94366de7df09b93e89d574c4c7e32c9e6e00f",
+      "slide-01.jpg": "57d227e0ce90274cb6ee28b63007d12d68c1b1f2529e7c686c0f5cc6d3861796",
+      "slide-02.jpg": "6a48673f582671bfef3584179ac0fe6d25200847f20559a46865b44cd698b594",
+      "slide-03.jpg": "1a4689c484e773b0598a006df8848b2275076dda7e89a6ae876738ad690d2b0f",
+      "slide-04.jpg": "224f36d2d0b731503eca15dadecf9dde51ed76b80639677338a60c336dee45fa",
+      "slide-05.jpg": "f62e9cbcf4dfd71266ca78dca9d28117d24276f1caa4b8e6407078bef8d8843a",
+      "slide-06.jpg": "cd50ed5e80bb0a583a1653710b1e5757e074c5d7e0becee932be87f3a14102f0",
+      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+    },
+    "qa": "Every slide of the eight carousels visually inspected on contact sheets, 30 November 2026; founder preparation, general guidance only"
   }
 ]

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "title": "How to recover after a hard week",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "How to recover after a hard week\n\nHard weeks happen. Recovery is a skill.\n\nSimple ways founders can recover after a hard week and start fresh. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 228 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#05070f', 'horizon': '#24305e', 'ground': '#04060c', 'glow': '#7fb4ff', 'frame': '#f1f4ff', 'particles': ['#9fc3ff', '#ffe3a3', '#c7b2ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout right",
+ "photos": [
+  {
+   "unsplash": "1506126613408-eca07ce68773",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1447752875215-b2761acb3c5d",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1470252649378-9c29740c9fa8",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1641924675896-b6a5aaf64861",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1509042239860-f550ce710b93",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1485965120184-e220f721d03e",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Move your body",
+  "See the light",
+  "Sleep in once",
+  "A slow breakfast",
+  "Write what you learned",
+  "end card"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "title": "Thursday check-in: is your week on track?",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Thursday check-in: is your week on track?\n\nThursday is the last good day to fix the week.\n\nA short Thursday check-in that helps founders finish the week well. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 207 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout right",
+ "photos": [
+  {
+   "unsplash": "1506784983877-45594efa4cbe",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1484480974693-6ca0a78fb36b",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1501139083538-0139583c060f",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1488190211105-8b0e65b80b4e",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1495364141860-b0d03eccd065",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1499209974431-9dddcece7f88",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Look at your three goals",
+  "Cut one task",
+  "Book Friday's big block",
+  "Check your deadlines",
+  "Leave on time",
+  "end card"
+ ]
+}

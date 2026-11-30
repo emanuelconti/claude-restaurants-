@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "title": "Cinco planes para una noche de jueves",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Cinco planes para una noche de jueves\n\nEl jueves es el nuevo viernes.\n\nCinco planes sencillos para disfrutar una noche de jueves en tu ciudad.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Jueves #Noche #Planes #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 820 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#05070f', 'horizon': '#24305e', 'ground': '#04060c', 'glow': '#7fb4ff', 'frame': '#f1f4ff', 'particles': ['#9fc3ff', '#ffe3a3', '#c7b2ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout right",
+ "photos": [
+  {
+   "unsplash": "1572116469696-31de0f17cc34",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1516997121675-4c2d1684aa3e",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1659690402718-ea07d943fd42",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1513104890138-7c749659a591",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1514933651103-005eec06c04b",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1484480974693-6ca0a78fb36b",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Una copa en la barra",
+  "Música en directo",
+  "Pizza para compartir",
+  "Tapas con amigos",
+  "Vuelta a casa pronto",
+  "end card"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "title": "Regalos de barrio para este diciembre",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Regalos de barrio para este diciembre\n\nLos mejores regalos están a la vuelta de la esquina.\n\nIdeas para comprar los regalos de diciembre en las tiendas de tu barrio.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Regalos #Diciembre #ComercioLocal #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 898 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout right",
+ "photos": [
+  {
+   "unsplash": "1445205170230-053b83016050",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1558769132-cb1aea458c5e",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1441986300917-64674bd600d8",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1472851294608-062f824d29cc",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1610701596007-11502861dcfa",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1732861612244-5704d12e9397",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Una prenda bonita",
+  "Algo hecho a mano",
+  "Un vale para una cena",
+  "Algo para la casa",
+  "Un tratamiento de belleza",
+  "end card"
+ ]
+}
