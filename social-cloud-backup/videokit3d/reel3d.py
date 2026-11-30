@@ -473,16 +473,20 @@ def make_story4(item_id, cta='Gift the message', learning=''):
         fetch(c['url'], assets / f"{c['key']}.jpg"); src[c['key']] = f"assets/{item_id}/{c['key']}.jpg"
     worn = [c for c in mine if not c.get('hero')] or mine
     hero = next((c for c in mine if c.get('hero')), mine[0])
-    seq = [worn[0], hero, worn[-1] if len(worn) > 1 else hero, hero]
+    # never the same photo twice in a row: the lead product (worn, then its print up close, then clean) alternates with
+    # other message hoodies; a product with a single photo still gets four different shots
+    alt = sorted(others, key=lambda c: (h + cards.index(c) * 31) % 97)
+    seq = [worn[0], hero, alt[0], worn[-1] if len(worn) > 1 and worn[-1] is not worn[0] else alt[1 % len(alt)]]
     photo = lambda c, detail=False: dict(src=src[c['key']], **(c['detail'] if detail else {}))
     pts = [p[0] for p in topic['points']]
     pick = [pts[i] for i in (0, 2, 3) if i < len(pts)]
     hook = topic['hook'] if len(topic.get('hook', '')) <= 44 else topic['title']
     size = lambda t, big, small: small if len(t) > 22 else big
-    mosaic = [photo(c) for c in ([o for o in others if o.get('hero')] + [o for o in others if not o.get('hero')])][:3] + [photo(worn[0])]
+    rest = [o for o in others if o is not seq[2] and o is not seq[3]] + [seq[2], seq[3]]
+    mosaic = [photo(c) for c in rest if c in others][:3] + [photo(hero)]
     scenes = [dict(at=0.0, kind='photo', photo=photo(seq[0]), line=dict(text=hook, top=170, size=size(hook, 104, 92))),
               dict(at=2.6, kind='photo', photo=photo(seq[1], True), line=dict(text=pick[0], num='01', top=160, size=size(pick[0], 108, 92))),
-              dict(at=5.2, kind='photo', photo=photo(seq[2], True), line=dict(text=pick[1], num='02', top=160, size=size(pick[1], 108, 92))),
+              dict(at=5.2, kind='photo', photo=photo(seq[2]), line=dict(text=pick[1], num='02', top=160, size=size(pick[1], 108, 92))),
               dict(at=7.8, kind='photo', photo=photo(seq[3]), line=dict(text=pick[2], num='03', top=160, size=size(pick[2], 108, 92))),
               dict(at=10.4, kind='mosaic', photos=mosaic, line=dict(text=lead['message'], top=1560, size=96, msg=True)),
               dict(at=13.0, kind='hero', photo=photo(hero))]
