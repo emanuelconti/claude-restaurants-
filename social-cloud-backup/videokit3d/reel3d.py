@@ -258,30 +258,37 @@ GIFT_PALETTES = {
 STORY_PICKS = [0, 0.5, 1.5, 3.5, 4.6, 6.3, 8.5, 9.8, 11.5, 13.8, 15.2, 17.5]
 
 
-def pick_card(h, date=None):
-    """Owner, 28 November 2026: a different real product in each Reel. Products already in another Reel of the
-    same day are skipped; then the least used card of gms_cards.json (counted by product and by photo over every
-    reel.json in the queue, whatever scene made it) wins; ties go by the item hash."""
+def pick_card(h, date=None, self_dir=None):
+    """Owner, 28-30 November 2026: a different real product in each Reel. The lead product of a Reel is its
+    reel.json lead_product (story3d-4) or its card photo (older scenes). Products already leading another Reel of
+    the same day are skipped (Reels being re-rendered now, VK_REDO, count only once redone); then the least used
+    lead product, then the least used photo; ties go by the item hash."""
     import glob
     cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
+    redo = {x.strip() for x in os.environ.get('VK_REDO', '').split(',') if x.strip()}
+    redo_dirs = {f"/{r.split('-', 1)[1][:10]}/reel-{r.rsplit('-', 1)[1]}/" for r in redo if r.count('-') >= 4}
     used, used_prod, today = {c['key']: 0 for c in cards}, {}, set()
     for f in glob.glob(str(ROOT / 'queue' / 'gms' / '*' / 'reel*' / 'reel.json')):
         try:
-            photos = json.loads(Path(f).read_text()).get('photos', [])
+            r = json.loads(Path(f).read_text())
         except Exception:
             continue
-        for ph in photos:
-            prod = ph.get('product') or next((c['product'] for c in cards if ph.get('url') == c['url'] or ph.get('card') == c['key']), None)
+        if self_dir and f'/{self_dir}/' in f:
+            continue   # the Reel being made now
+        if any(d in f for d in redo_dirs) and r.get('scene') != 'story3d-4':
+            continue   # an old Reel about to be replaced
+        photos = r.get('photos', [])
+        prod = r.get('lead_product') or next((ph.get('product') or next((c['product'] for c in cards if ph.get('url') == c['url'] or ph.get('card') == c['key']), None) for ph in photos), None)
+        for ph in photos[:1]:
             for c in cards:
                 if ph.get('url') == c['url'] or ph.get('card') == c['key']:
                     used[c['key']] += 1
-            if prod:
-                used_prod[prod] = used_prod.get(prod, 0) + 1
-                redo = {x.strip() for x in os.environ.get('VK_REDO', '').split(',') if x.strip()}   # Reels being re-rendered now
-                if date and f'/{date}/' in f and not any(f"/{r.split('-', 1)[1][:10]}/reel-{r.rsplit('-', 1)[1]}/" in f for r in redo if r.count('-') >= 4):
-                    today.add(prod)
+        if prod:
+            used_prod[prod] = used_prod.get(prod, 0) + 1
+            if date and f'/{date}/' in f:
+                today.add(prod)
     pool = [c for c in cards if c['product'] not in today] or cards
-    return min(pool, key=lambda c: (used[c['key']] + used_prod.get(c['product'], 0), (h + cards.index(c) * 7919) % 97))
+    return min(pool, key=lambda c: (used_prod.get(c['product'], 0), used[c['key']], (h + cards.index(c) * 7919) % 97))
 
 
 def story_card(spec, item_id):
@@ -455,7 +462,7 @@ def make_story4(item_id, cta='Gift the message', learning=''):
     topic = topic_for(item)
     h = int(hashlib.sha256(item_id.encode()).hexdigest()[:8], 16)
     cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
-    lead = pick_card(h, item['date'])
+    lead = pick_card(h, item['date'], f"{item['date']}/reel-{slot}")
     mine = [c for c in cards if c['product'] == lead['product']]
     others = [c for c in cards if c['product'] != lead['product']]
     name, price = shop_price(lead['handle'])
