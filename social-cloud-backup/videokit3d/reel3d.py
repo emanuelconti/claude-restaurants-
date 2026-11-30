@@ -124,7 +124,7 @@ def B_PALS(b):
 def prepare():
     """Copy the scene, the music and the brand fonts and marks into the videokit3d cache."""
     (VK / 'fonts').mkdir(parents=True, exist_ok=True); (VK / 'assets').mkdir(exist_ok=True)
-    for f in ('reel3d.html', 'story3d.html', 'story3d-2.html', 'music3d.py'):
+    for f in ('reel3d.html', 'story3d.html', 'story3d-2.html', 'story3d-3.html', 'music3d.py'):
         shutil.copy(HERE / f, VK / f)
     for f in (PUB / 'gms' / 'fonts').glob('*.ttf'):
         shutil.copy(f, VK / 'fonts' / f.name)
@@ -248,6 +248,13 @@ STORY_PALETTES = {
     'violet':  dict(top='#06030f', horizon='#3a1d55', fog='#120a26', wall='#140d26', warm='#ffd09a', cool='#d9c8ff', pink='#ff7fb0', water='#05030c', moon='#f1e6ff', orb='#ffd6e6'),
     'teal':    dict(top='#020a10', horizon='#163f4f', fog='#071a22', wall='#0a1a22', warm='#ffd38a', cool='#aef3ea', pink='#ff9cc4', water='#020a0e', moon='#e3fbff', orb='#fff0c2'),
 }
+# story3d-3 "a gift that flies" (30 November 2026): golden hour, a gift under balloons crosses the rooftops to a friend's balcony.
+GIFT_PALETTES = {
+    'rose':  dict(top='#4a6fb5', horizon='#ffc58f', duskTop='#1e1838', duskHorizon='#f08aa0', sun='#ffd29a', box='#e8508c', ribbon='#ffd27a',
+                  balloons=['#ff7fb0', '#fff4ea', '#ffcf6e'], wallA='#e9d6c8', wallB='#cdbbb0', wallC='#f2e3d3'),
+    'mint':  dict(top='#3f7fb8', horizon='#ffd6a0', duskTop='#1a2240', duskHorizon='#e98fb0', sun='#ffe0a8', box='#3fb8a0', ribbon='#ffffff',
+                  balloons=['#ffb3c8', '#bff0e4', '#ffe08a'], wallA='#efe2d6', wallB='#d6c8bc', wallC='#e9dccb'),
+}
 STORY_PICKS = [0, 0.5, 1.5, 3.5, 4.6, 6.3, 8.5, 9.8, 11.5, 13.8, 15.2, 17.5]
 
 
@@ -306,7 +313,7 @@ def story_lines(topic, message):
     return lines
 
 
-def make_story(item_id, card, message, cta='Gift the message'):
+def make_story(item_id, card, message, cta='Gift the message', scene='story3d-2'):
     queue = json.loads((ROOT / 'queue.json').read_text())
     item = next(x for x in queue if x['id'] == item_id)
     b, slot = item['brand'], item['slot']
@@ -325,6 +332,10 @@ def make_story(item_id, card, message, cta='Gift the message'):
                 farX=4 + (h >> 10) % 9, waveSpeed=14, bloom=0.55,
                cardW=4.6, cardDist=11.5, heartScale=1.0, times=STORY_TIMES, card=f'assets/{item_id}/card.jpg', lines=lines,
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
+    if scene == 'story3d-3':
+        gname = list(GIFT_PALETTES)[(h >> 3) % len(GIFT_PALETTES)]
+        cfg.update(gift=GIFT_PALETTES[gname], sunX=((h >> 6) % 50 - 25) / 100, farX=6 + (h >> 9) % 4, bloom=0.45, cardW=3.2, cardDist=8.5)
+        pal_name = f'gift-{gname}'
     (VK / 'cfg').mkdir(exist_ok=True)
     (VK / 'cfg' / f'{item_id}.json').write_text(json.dumps(cfg, ensure_ascii=False))
     frames = VK / 'frames' / item_id
@@ -332,7 +343,7 @@ def make_story(item_id, card, message, cta='Gift the message'):
     total = round(STORY_SECONDS * FPS)
     procs = int(os.environ.get('VK_PROCS', '4'))
     step = (total + procs - 1) // procs
-    ps = [subprocess.Popen(['node', 'render.js', f'story3d-2.html?cfg=cfg/{item_id}.json', str(STORY_SECONDS), '1080', '1920', str(a), str(min(a + step, total)), str(frames)], cwd=VK)
+    ps = [subprocess.Popen(['node', 'render.js', f'{scene}.html?cfg=cfg/{item_id}.json', str(STORY_SECONDS), '1080', '1920', str(a), str(min(a + step, total)), str(frames)], cwd=VK)
           for a in range(0, total, step)]
     if any(p.wait() for p in ps):
         raise SystemExit(f'{item_id}: frame render failed')
@@ -349,10 +360,10 @@ def make_story(item_id, card, message, cta='Gift the message'):
     meta = json.loads((ROOT / item['folder'] / 'carousel.json').read_text())
     reel = dict(date=item['date'], title=item['title'], video='reel.mp4', cover='cover.jpg', seconds=STORY_SECONDS, caption=meta['caption'],
                 music=f'videokit3d music3d.py {b} style, seed {h % 997} (original, tones written in code, rights-cleared)',
-                engine=f'videokit3d story3d-2.html (Three.js film-story: night bay city, lonely window, light message, hoodie card, city lights, heart; bloom, frame-by-frame), palette story2-{pal_name}',
-                scene='story3d-2', palette_name=f'story2-{pal_name}', layout='story3d-2', learning='story3d-2 scene, first run: compared against story3d and reel3d by views per Reel',
+                engine=(f'videokit3d {scene}.html (Three.js film-story: golden-hour balconies, a gift under balloons flies to a friend, the hoodie card rises from the box, dusk, confetti heart; bloom, frame-by-frame), palette {pal_name}' if scene == 'story3d-3' else f'videokit3d story3d-2.html (Three.js film-story: night bay city, lonely window, light message, hoodie card, city lights, heart; bloom, frame-by-frame), palette story2-{pal_name}'),
+                scene=scene, palette_name=(pal_name if scene == 'story3d-3' else f'story2-{pal_name}'), layout=scene, learning=f'{scene} scene: compared against the other scenes by views per Reel',
                 photos=[card_src], lines=[l['text'] for l in lines] + [B['name'], cta, B['cta']],
-                scenes=['hook: lonely lit window', 'message of light crosses the bay', 'far window lights up', 'real hoodie rises as a card', 'city lights up', 'lights become a heart', 'end card'])
+                scenes=(['hook: a wrapped gift on a balcony', 'the gift lifts off under balloons', 'it lands on a friend\'s balcony', 'the lid pops, the real hoodie rises as a card', 'dusk, windows light up', 'confetti becomes a heart', 'end card'] if scene == 'story3d-3' else ['hook: lonely lit window', 'message of light crosses the bay', 'far window lights up', 'real hoodie rises as a card', 'city lights up', 'lights become a heart', 'end card']))
     (folder / 'reel.json').write_text(json.dumps(reel, ensure_ascii=False, indent=1))
     picks = [min(round(x * FPS), total - 1) for x in STORY_PICKS]
     sheet = Image.new('RGB', (270 * 6, 480 * 2), 'white')
@@ -362,7 +373,7 @@ def make_story(item_id, card, message, cta='Gift the message'):
     sheet.save(VK / 'sheets' / f'{item_id}.jpg', quality=85)
     shutil.rmtree(frames)
     wav.unlink()
-    print(item_id, 'ok story3d-2', STORY_SECONDS, flush=True)
+    print(item_id, 'ok', scene, STORY_SECONDS, flush=True)
 
 
 
@@ -370,7 +381,7 @@ if __name__ == '__main__':
     import argparse, time
     ap = argparse.ArgumentParser()
     ap.add_argument('ids', nargs='+')
-    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
+    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2', 'story3d-3'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
     ap.add_argument('--card', help='story3d-2: omit to rotate the real products of gms_cards.json, or card:<key>, or a reviewed slide crop such as queue/gms/<date>/carousel-7/slide-05.jpg:0,490,1080,1350')
     ap.add_argument('--message', help="story3d-2: the hoodie's message as the last line, e.g. 'Enjoy the little things.'")
     ap.add_argument('--cta', default='Gift the message')
@@ -378,7 +389,7 @@ if __name__ == '__main__':
     prepare()
     time.sleep(1)
     for i in a.ids:
-        if a.scene == 'story3d-2':
-            make_story(i, a.card, a.message, a.cta)
+        if a.scene in ('story3d-2', 'story3d-3'):
+            make_story(i, a.card, a.message, a.cta, a.scene)
         else:
             make(i)

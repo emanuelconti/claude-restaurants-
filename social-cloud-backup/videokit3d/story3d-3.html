@@ -1,0 +1,345 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- story3d-3 ("a gift that flies"): a 3D film-story for Good Message Studio (30 November 2026).
+     Golden hour over a city of balconies. A wrapped gift on a balcony (the hook, frame one) lifts off under three
+     balloons, sails over the rooftops and lands on a friend's balcony across the street. The lid pops, the real
+     message hoodie rises out of the box as a glowing card, dusk falls and every window lights up, confetti flies
+     into a heart, brand end card. Same cfg and beats as story3d-2 (reel3d.py --scene story3d-3). -->
+<style>
+  @font-face { font-family: Tight; src: url(fonts/InterTight-latin.ttf); font-weight: 100 900; }
+  @font-face { font-family: Body; src: url(fonts/Inter-latin.ttf); font-weight: 100 900; }
+  @font-face { font-family: Serif; src: url(fonts/DMSerifDisplay-Regular.ttf); }
+  @font-face { font-family: SerifI; src: url(fonts/DMSerifDisplay-Italic.ttf); }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #gl { position: absolute; inset: 0; }
+  .line { position: absolute; left: 80px; right: 80px; text-align: center; color: #fff; visibility: hidden;
+          font-family: Serif; letter-spacing: -0.01em; line-height: 1.06;
+          text-shadow: 0 6px 40px rgba(0,0,0,.6), 0 2px 10px rgba(0,0,0,.5); }
+  .line.msg { font-family: SerifI; }
+  #shade { position: absolute; left: 0; right: 0; top: 0; height: 760px; background: linear-gradient(rgba(20,10,30,.45), rgba(20,10,30,.15) 55%, rgba(0,0,0,0)); }
+  #shadeb { position: absolute; left: 0; right: 0; bottom: 0; height: 700px; background: linear-gradient(rgba(0,0,0,0), rgba(10,6,20,.45)); visibility: hidden; }
+  #dim { position: absolute; inset: 0; background: rgba(14,8,26,.55); visibility: hidden; }
+  #end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; visibility: hidden; }
+  #end img { width: 260px; height: 260px; border-radius: 60px; box-shadow: 0 40px 90px -30px rgba(0,0,0,.7); }
+  #end .name { margin-top: 48px; color: #fff; font-family: Serif; font-size: 104px; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+  #end .cta { margin-top: 44px; padding: 30px 60px; border-radius: 999px; font-family: Body; font-weight: 800; font-size: 54px; }
+  #end .small { margin-top: 36px; color: rgba(255,255,255,.95); font-family: Body; font-weight: 700; font-size: 46px; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
+</style>
+</head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="shade"></div><div id="shadeb"></div><div id="dim"></div><div id="lines"></div>
+<div id="end"><img id="logo"><div class="name" id="ename"></div><div class="cta" id="ecta"></div><div class="small" id="esmall"></div></div>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from "three";
+import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
+import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
+import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+
+const cfg = await (await fetch(new URLSearchParams(location.search).get("cfg"))).json();
+const W = 1080, H = 1920;
+let seed = cfg.seed >>> 0;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const col = (c) => new THREE.Color(c);
+const T = cfg.times;   // depart = lift-off, arrive = landing, rise = lid pops, wave2 = dusk, heart = confetti, end
+const G = cfg.gift;    // gift palette: box, ribbon, balloons, dusk sky
+const ease = (x) => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("gl"), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.92;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(46, W / H, 0.1, 700);
+const duskAt = (t) => ease(clamp((t - T.wave2 + 0.6) / 2.4));
+
+// ---------- sky: golden hour that turns to dusk ----------
+const SUN = V(cfg.sunX, 0.12, -1).normalize();
+const skyMat = new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false,
+  uniforms: { d: { value: 0 }, top0: { value: col(G.top) }, hor0: { value: col(G.horizon) }, top1: { value: col(G.duskTop) }, hor1: { value: col(G.duskHorizon) }, sun: { value: SUN }, sc: { value: col(G.sun) } },
+  vertexShader: `varying vec3 v; void main(){ v = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+  fragmentShader: `uniform float d; uniform vec3 top0,hor0,top1,hor1,sun,sc; varying vec3 v;
+    void main(){ vec3 dir = normalize(v); float h = clamp(dir.y*1.4+0.05,0.,1.);
+      vec3 c = mix(mix(hor0,hor1,d), mix(top0,top1,d), pow(h,0.6));
+      float s = max(dot(dir, normalize(sun - vec3(0., d*0.14, 0.))),0.);
+      c += sc*(pow(s,400.)*2.0 + pow(s,12.)*0.35)*(1.-0.7*d);
+      // soft clouds
+      float cl = sin(dir.x*9.+dir.y*20.)*sin(dir.x*3.1-dir.y*13.+1.7); c += vec3(1.,.85,.8)*smoothstep(.55,1.,cl)*0.10*(1.-d)*smoothstep(0.05,0.35,dir.y);
+      gl_FragColor = vec4(c,1.); }` });
+scene.add(new THREE.Mesh(new THREE.SphereGeometry(500, 32, 16), skyMat));
+const stars = (() => {
+  const n = 900, p = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const a = rnd() * 6.283, y = 0.15 + rnd() * 0.85, r = Math.sqrt(1 - y * y); p.set([Math.cos(a) * r * 480, y * 480, Math.sin(a) * r * 480], i * 3); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(p, 3));
+  const m = new THREE.PointsMaterial({ color: 0xffffff, size: 2.2, sizeAttenuation: false, transparent: true, opacity: 0, depthWrite: false });
+  scene.add(new THREE.Points(g, m)); return m;
+})();
+
+// lights for the gift, the balloons and the balconies
+const hemi = new THREE.HemisphereLight(col(G.horizon), col("#3a2a35"), 1.3); scene.add(hemi);
+const sunL = new THREE.DirectionalLight(col(G.sun), 2.6); sunL.position.copy(SUN).multiplyScalar(80).add(V(0, 30, 0)); scene.add(sunL);
+const fill = new THREE.PointLight(col("#ffd9b0"), 0, 30); scene.add(fill);
+
+// ---------- the city: towers with balconies, warm sun on one side, windows that light up at dusk ----------
+const A = V(-6.5, 12, -6);        // the gift's balcony (sender)
+const B = V(cfg.farX, 14.5, -30); // the friend's balcony (receiver)
+const towers = [];
+const tower = (x, z, w, d, h, kind) => towers.push({ x, z, w, d, h, kind });
+tower(A.x - 1.2, A.z - 3.2, 6, 5, 34, 1);
+tower(B.x + 0.8, B.z - 3.4, 6, 5, 38, 2);
+for (let i = 0; i < 90; i++) {
+  const x = (rnd() - 0.5) * 120, z = -10 - rnd() * 110;
+  if (Math.abs(x - A.x) < 7 && Math.abs(z - A.z) < 7) continue;
+  if (Math.abs(x - B.x) < 7 && Math.abs(z - B.z) < 7) continue;
+  if (Math.abs(x - (A.x + B.x) / 2) < 6 && z > -36 && z < -8) continue;   // keep the flight path open
+  tower(x, z, 4 + rnd() * 6, 4 + rnd() * 6, 8 + rnd() * rnd() * 40, 0);
+}
+for (let i = 0; i < 26; i++) { const left = i % 2 === 0; tower(left ? -16 - rnd() * 30 : 16 + rnd() * 30, 2 - rnd() * 16, 4 + rnd() * 4, 4 + rnd() * 4, 6 + rnd() * 14, 0); }
+const N = towers.length;
+const box = new THREE.BoxGeometry(1, 1, 1); box.translate(0, 0.5, 0);
+const aSize = new Float32Array(N * 3), aSeed = new Float32Array(N), aTint = new Float32Array(N * 3);
+const tints = [col(G.wallA), col(G.wallB), col(G.wallC)];
+const towerMat = new THREE.ShaderMaterial({
+  uniforms: { t: { value: 0 }, d: { value: 0 }, sun: { value: SUN }, sc: { value: col(G.sun) }, sky: { value: col(G.horizon) }, warm: { value: col("#ffc874") }, fogc: { value: col(G.horizon) }, fogd: { value: col(G.duskHorizon) } },
+  vertexShader: `attribute vec3 aSize, aTint; attribute float aSeed; varying vec3 lp, n, wp, tint; varying float sd;
+    void main(){ lp = position*aSize; n = normal; tint = aTint; sd = aSeed; vec4 w = modelMatrix*instanceMatrix*vec4(position*aSize,1.); wp = w.xyz; gl_Position = projectionMatrix*viewMatrix*w; }`,
+  fragmentShader: `uniform float t, d; uniform vec3 sun, sc, sky, warm, fogc, fogd; varying vec3 lp, n, wp, tint; varying float sd;
+    float h1(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
+    void main(){
+      float lit = max(dot(n, normalize(vec3(sun.x, 0.55, sun.z))), 0.);
+      vec3 c = tint*(0.22 + 0.58*lit*(1.-0.8*d)) * mix(vec3(1.), vec3(0.35,0.3,0.45), d);
+      c += sc*0.10*lit*(1.-d);
+      if (n.y < 0.5) {
+        vec2 f = abs(n.x) > 0.5 ? vec2(lp.z, lp.y) : vec2(lp.x, lp.y);
+        vec2 cell = vec2(1.3, 1.7); vec2 id = floor(f/cell); vec2 q = fract(f/cell);
+        float win = step(0.18,q.x)*step(q.x,0.82)*step(0.2,q.y)*step(q.y,0.8)*step(1.,id.y);
+        float aa = clamp(max(fwidth(f.x/cell.x), fwidth(f.y/cell.y))*2.-0.4, 0., 1.); win = mix(win, 0.32, aa);
+        float h = h1(id + sd*71.3 + n.xz*9.);
+        vec3 glass = mix(sky*0.75 + vec3(0.05), vec3(0.08,0.09,0.14), d) * (0.7 + 0.3*h);
+        float on = smoothstep(0.15 + h*0.8, 0.25 + h*0.8, d) * step(0.25, h1(id*1.3+sd));
+        vec3 wc = mix(warm, vec3(1.,.82,.92), step(0.85,h));
+        c = mix(c, mix(glass, wc*1.25, on), win*0.85);
+        // balcony slabs every few floors: a light ledge line
+        float ledge = step(0.92, fract(lp.y/5.1)) * step(1.5, lp.y); c = mix(c, tint*1.25*(0.6+0.6*lit), ledge*0.7*(1.-d*0.6));
+      }
+      float dist = length(wp - cameraPosition);
+      c = mix(c, mix(fogc, fogd, d)*0.85, clamp((dist-60.)/320., 0., 0.5));
+      gl_FragColor = vec4(c,1.); }`
+});
+const city = new THREE.InstancedMesh(box, towerMat, N);
+const m4 = new THREE.Matrix4();
+towers.forEach((tw, i) => { m4.makeTranslation(tw.x, -0.3, tw.z); city.setMatrixAt(i, m4); aSize.set([tw.w, tw.h, tw.d], i * 3); aSeed[i] = rnd(); const c = tints[i % 3]; aTint.set([c.r, c.g, c.b], i * 3); });
+box.setAttribute("aSize", new THREE.InstancedBufferAttribute(aSize, 3)); box.setAttribute("aSeed", new THREE.InstancedBufferAttribute(aSeed, 1)); box.setAttribute("aTint", new THREE.InstancedBufferAttribute(aTint, 3));
+city.frustumCulled = false; scene.add(city);
+// street below
+const street = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: col("#3a3038"), roughness: 1 }));
+street.rotation.x = -Math.PI / 2; street.position.y = -0.3; scene.add(street);
+
+// the two balconies: a slab, a glass railing with a light rail, a warm wall light
+function balcony(p, flip) {
+  const g = new THREE.Group();
+  const slab = new THREE.Mesh(new THREE.BoxGeometry(4.2, 0.25, 2.2), new THREE.MeshStandardMaterial({ color: col("#efe4dc"), roughness: 0.8 }));
+  slab.position.set(0, -0.6, 0); g.add(slab);
+  const glass = new THREE.Mesh(new THREE.BoxGeometry(4.2, 1.1, 0.05), new THREE.MeshStandardMaterial({ color: col("#cfe6ff"), transparent: true, opacity: 0.25, roughness: 0.1 }));
+  glass.position.set(0, 0.05, 1.07); g.add(glass);
+  const rail = new THREE.Mesh(new THREE.BoxGeometry(4.25, 0.07, 0.12), new THREE.MeshStandardMaterial({ color: col("#d9c6b0"), metalness: 0.6, roughness: 0.3 }));
+  rail.position.set(0, 0.62, 1.07); g.add(rail);
+  const plant = new THREE.Mesh(new THREE.SphereGeometry(0.42, 16, 12), new THREE.MeshStandardMaterial({ color: col("#4f8a5b"), roughness: 0.9 }));
+  plant.position.set(flip ? 1.5 : -1.5, -0.1, 0.2); plant.scale.y = 1.3; g.add(plant);
+  const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.24, 0.45, 16), new THREE.MeshStandardMaterial({ color: col("#c9744f"), roughness: 0.8 }));
+  pot.position.set(flip ? 1.5 : -1.5, -0.3, 0.2); g.add(pot);
+  g.position.copy(p).add(V(0, 0, 1.1)); scene.add(g);
+  return g;
+}
+balcony(A, false); balcony(B, true);
+
+// ---------- the gift: a wrapped box with ribbon and bow, a lid that pops, three balloons ----------
+const gift = new THREE.Group();
+const S = 0.9;
+const paper = new THREE.MeshStandardMaterial({ color: col(G.box), roughness: 0.45, metalness: 0.05, emissive: col(G.box), emissiveIntensity: 0.18 });
+const ribbonM = new THREE.MeshStandardMaterial({ color: col(G.ribbon), roughness: 0.3, metalness: 0.35 });
+const body = new THREE.Mesh(new THREE.BoxGeometry(S, S * 0.8, S), paper); body.position.y = S * 0.4; gift.add(body);
+const rb1 = new THREE.Mesh(new THREE.BoxGeometry(S * 1.01, S * 0.81, S * 0.16), ribbonM); rb1.position.y = S * 0.4; gift.add(rb1);
+const rb2 = new THREE.Mesh(new THREE.BoxGeometry(S * 0.16, S * 0.81, S * 1.01), ribbonM); rb2.position.y = S * 0.4; gift.add(rb2);
+const lid = new THREE.Group();
+const lidBox = new THREE.Mesh(new THREE.BoxGeometry(S * 1.08, S * 0.2, S * 1.08), paper); lid.add(lidBox);
+const lr1 = new THREE.Mesh(new THREE.BoxGeometry(S * 1.09, S * 0.21, S * 0.16), ribbonM); lid.add(lr1);
+const lr2 = new THREE.Mesh(new THREE.BoxGeometry(S * 0.16, S * 0.21, S * 1.09), ribbonM); lid.add(lr2);
+for (const s of [-1, 1]) { const loop = new THREE.Mesh(new THREE.TorusGeometry(S * 0.17, S * 0.05, 10, 24), ribbonM); loop.position.set(s * S * 0.15, S * 0.2, 0); loop.rotation.set(0, 0, s * 0.6); lid.add(loop); }
+lid.position.y = S * 0.9; gift.add(lid);
+scene.add(gift);
+const balloons = [], strings = [];
+const bcols = G.balloons.map(col);
+for (let i = 0; i < 3; i++) {
+  const b = new THREE.Mesh(new THREE.SphereGeometry(0.62, 28, 20), new THREE.MeshStandardMaterial({ color: bcols[i], roughness: 0.18, metalness: 0.1, emissive: bcols[i], emissiveIntensity: 0.12 }));
+  b.scale.y = 1.18; scene.add(b); balloons.push(b);
+  const sg = new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), V(0, 1, 0)]);
+  const s = new THREE.Line(sg, new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.8 })); scene.add(s); strings.push(s);
+}
+const flight = new THREE.CatmullRomCurve3([V(A.x, A.y - 0.45, A.z + 1.2), V(A.x + 1, A.y + 3, A.z - 1), V((A.x + B.x) / 2, Math.max(A.y, B.y) + 7, (A.z + B.z) / 2), V(B.x - 1.5, B.y + 3.5, B.z + 4), V(B.x, B.y - 0.45, B.z + 1.2)]);
+const flyAt = (t) => ease(clamp((t - T.depart) / (T.arrive - T.depart)));
+
+// ---------- the real message hoodie rises out of the box as a glowing card ----------
+const tex = await new THREE.TextureLoader().loadAsync(cfg.card);
+tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+const CW = cfg.cardW, CH = CW * tex.image.height / tex.image.width;
+function rounded(w, h, r) {
+  const s = new THREE.Shape(); s.moveTo(-w / 2 + r, -h / 2); s.lineTo(w / 2 - r, -h / 2); s.quadraticCurveTo(w / 2, -h / 2, w / 2, -h / 2 + r);
+  s.lineTo(w / 2, h / 2 - r); s.quadraticCurveTo(w / 2, h / 2, w / 2 - r, h / 2); s.lineTo(-w / 2 + r, h / 2); s.quadraticCurveTo(-w / 2, h / 2, -w / 2, h / 2 - r);
+  s.lineTo(-w / 2, -h / 2 + r); s.quadraticCurveTo(-w / 2, -h / 2, -w / 2 + r, -h / 2); return new THREE.ShapeGeometry(s, 8);
+}
+const card = new THREE.Group();
+const halo = new THREE.Mesh(new THREE.PlaneGeometry(CW * 2.4, CH * 2.4), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  uniforms: { c: { value: col(G.balloons[0]) }, on: { value: 0 } },
+  vertexShader: `varying vec2 v; void main(){ v = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+  fragmentShader: `uniform vec3 c; uniform float on; varying vec2 v; void main(){ vec2 d = (v-.5)*2.; float a = exp(-dot(d,d)*2.6)*0.45*on; gl_FragColor = vec4(c*a, a); }` }));
+halo.position.z = -0.25;
+const border = new THREE.Mesh(rounded(CW + 0.22, CH + 0.22, 0.3), new THREE.MeshBasicMaterial({ color: col(G.box), toneMapped: false }));
+border.position.z = -0.02;
+const face = new THREE.Mesh(rounded(CW, CH, 0.2), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false, color: new THREE.Color(0.88, 0.88, 0.88) }));
+{ const uv = face.geometry.attributes.uv, p = face.geometry.attributes.position; for (let i = 0; i < uv.count; i++) uv.setXY(i, p.getX(i) / CW + 0.5, p.getY(i) / CH + 0.5); }
+card.add(halo, border, face); card.visible = false; scene.add(card);
+// sparkles around the opening box
+const SP = 260, spp = new Float32Array(SP * 3), spd = new Float32Array(SP * 3), sps = new Float32Array(SP);
+for (let i = 0; i < SP; i++) { const a = rnd() * 6.283, u = rnd() * 2 - 1, r = Math.sqrt(1 - u * u); spd.set([Math.cos(a) * r, Math.abs(u) * 1.4 + 0.3, Math.sin(a) * r], i * 3); sps[i] = 0.4 + rnd(); }
+const spg = new THREE.BufferGeometry(); spg.setAttribute("position", new THREE.BufferAttribute(spp, 3)); spg.setAttribute("s", new THREE.BufferAttribute(sps, 1));
+const spMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { a: { value: 0 }, c: { value: col("#ffe6b0") } },
+  vertexShader: `attribute float s; uniform float a; varying float k; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.); gl_PointSize = 30.*s/-mv.z*10.; k = a*s; gl_Position = projectionMatrix*mv; }`,
+  fragmentShader: `uniform vec3 c; varying float k; void main(){ vec2 d = gl_PointCoord-.5; float r = exp(-dot(d,d)*18.); gl_FragColor = vec4(c*r*k*1.5, r*k); }` });
+const sparks = new THREE.Points(spg, spMat); sparks.frustumCulled = false; scene.add(sparks);
+
+// ---------- confetti that flies into a heart ----------
+const HN = 900, hs = new Float32Array(HN * 3), he = new Float32Array(HN * 3), hc = new Float32Array(HN * 3), hd = new Float32Array(HN);
+const HEART = V(B.x - 16, 56, -95), HS = cfg.heartScale;
+const ccols = [col(G.balloons[0]), col(G.balloons[1]), col(G.balloons[2]), col(G.ribbon), col("#ffffff")];
+for (let i = 0; i < HN; i++) {
+  hs.set([B.x + (rnd() - 0.5) * 2, B.y + rnd(), B.z + 1.2 + (rnd() - 0.5) * 2], i * 3);
+  const a = rnd() * Math.PI * 2, fill = i % 3 === 0 ? Math.sqrt(rnd()) : 1;
+  const x = 16 * Math.pow(Math.sin(a), 3), y = 13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a);
+  he.set([HEART.x + x * HS * fill, HEART.y + y * HS * fill, HEART.z + (rnd() - 0.5) * 2], i * 3);
+  const c = ccols[i % ccols.length]; hc.set([c.r, c.g, c.b], i * 3); hd[i] = rnd();
+}
+const hg = new THREE.BufferGeometry();
+hg.setAttribute("position", new THREE.BufferAttribute(hs, 3)); hg.setAttribute("e", new THREE.BufferAttribute(he, 3));
+hg.setAttribute("color", new THREE.BufferAttribute(hc, 3)); hg.setAttribute("d", new THREE.BufferAttribute(hd, 1));
+const heartMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, vertexColors: true,
+  uniforms: { k: { value: 0 }, t: { value: 0 }, on: { value: 0 } },
+  vertexShader: `attribute vec3 e; attribute float d; uniform float k, t, on; varying vec3 vc; varying float a; varying float rot;
+    void main(){ float q = clamp((k - d*0.35)/0.65, 0., 1.); q = q<.5 ? 4.*q*q*q : 1.-pow(-2.*q+2.,3.)/2.;
+      vec3 p = mix(position, e, q); p.y += sin(q*3.14159)*14.*(0.4+d); p += vec3(sin(t*1.6+d*30.), cos(t*1.2+d*20.), 0.)*0.22*q;
+      vec4 mv = modelViewMatrix*vec4(p,1.); gl_PointSize = (44.+30.*d)/-mv.z*14.; vc = color; a = on; rot = t*3.+d*40.; gl_Position = projectionMatrix*mv; }`,
+  fragmentShader: `varying vec3 vc; varying float a; varying float rot;
+    void main(){ vec2 p = gl_PointCoord-.5; float c = cos(rot), s = sin(rot); p = mat2(c,-s,s,c)*p; float r = step(abs(p.x),0.32)*step(abs(p.y),0.16+0.12*abs(sin(rot)));
+      gl_FragColor = vec4(vc*r*a*1.2, r*a); }` });
+const heart = new THREE.Points(hg, heartMat); heart.frustumCulled = false; scene.add(heart);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), cfg.bloom, 0.5, 0.92));
+composer.addPass(new OutputPass());
+
+// ---------- camera keyframes ----------
+const GA = V(A.x, A.y - 0.45, A.z + 1.2), GB = V(B.x, B.y - 0.45, B.z + 1.2);
+const CY = GB.y + S * 0.6 + 1.9 + CH / 2;   // the card's centre once risen
+const shots = [
+  [0.0, V(GA.x - 2.6, GA.y + 0.9, GA.z + 3.4), V(GA.x + 1.2, GA.y + 1.4, GA.z - 2.2)],
+  [T.depart - 0.1, V(GA.x - 2.0, GA.y + 0.8, GA.z + 2.7), V(GA.x + 1.2, GA.y + 1.5, GA.z - 2.2)],
+  [T.depart + 1.4, V(GA.x - 3, GA.y + 4, GA.z + 12), V(GA.x + 4, GA.y + 6, GA.z - 8)],
+  [T.arrive - 0.6, V(GB.x - 7, GB.y + 5, GB.z + 13), V(GB.x - 1, GB.y + 2.5, GB.z + 2)],
+  [T.arrive + 0.6, V(GB.x - 2.5, GB.y + 1.6, GB.z + 6.5), V(GB.x, GB.y + 0.5, GB.z)],
+  [T.rise + 0.2, V(GB.x - 0.6, GB.y + 1.2, GB.z + 9.5), V(GB.x, CY - 0.9, GB.z)],
+  [T.rise + 1.8, V(GB.x, CY - 0.1, GB.z + cfg.cardDist), V(GB.x, CY - 0.45, GB.z)],
+  [T.wave2 - 0.2, V(GB.x, CY, GB.z + cfg.cardDist + 0.8), V(GB.x, CY - 0.45, GB.z)],
+  [T.wave2 + 2.2, V(GB.x - 6, GB.y + 9, GB.z + 30), V(GB.x * 0.5, GB.y + 6, GB.z - 30)],
+  [T.heart + 2.2, V(GB.x - 4, GB.y + 10, GB.z + 36), V(HEART.x, HEART.y - 8, HEART.z)],
+  [T.end + 4.5, V(GB.x - 3, GB.y + 10, GB.z + 42), V(HEART.x, HEART.y - 8, HEART.z)],
+];
+function shotAt(t) {
+  let i = 0; while (i < shots.length - 2 && t > shots[i + 1][0]) i++;
+  const [ta, pa, la] = shots[i], [tb, pb, lb] = shots[i + 1];
+  const k = ease(clamp((t - ta) / (tb - ta)));
+  return [pa.clone().lerp(pb, k), la.clone().lerp(lb, k)];
+}
+
+// ---------- words ----------
+const lines = document.getElementById("lines");
+const els = cfg.lines.map((l) => { const d = document.createElement("div"); d.className = "line" + (l.msg ? " msg" : ""); d.style.top = l.top + "px"; d.style.fontSize = l.size + "px"; d.textContent = l.text; lines.appendChild(d); return d; });
+document.getElementById("logo").src = cfg.end.logo;
+document.getElementById("ename").textContent = cfg.end.name;
+const ec = document.getElementById("ecta"); ec.textContent = cfg.end.cta; ec.style.background = cfg.palette.accent; ec.style.color = "#fff";
+document.getElementById("esmall").textContent = cfg.end.small;
+const end = document.getElementById("end"), dim = document.getElementById("dim"), shadeb = document.getElementById("shadeb");
+
+window.render = (t) => {
+  const d = duskAt(t);
+  skyMat.uniforms.d.value = d; towerMat.uniforms.d.value = d; towerMat.uniforms.t.value = t; heartMat.uniforms.t.value = t;
+  stars.opacity = 0.8 * clamp((d - 0.5) * 2);
+  sunL.intensity = 2.6 * (1 - 0.75 * d); hemi.intensity = 1.3 * (1 - 0.5 * d);
+  street.material.color.copy(col("#3a3038")).lerp(col("#191420"), d);
+  // the gift: wobbles on the ledge, lifts off under the balloons, lands, the lid pops
+  const kf = flyAt(t), flying = t > T.depart && t < T.arrive;
+  let gp;
+  if (t <= T.depart) { gp = GA.clone(); gift.rotation.z = Math.sin(t * 7) * 0.04 * (t > 1.2 ? 1 : 0.4); }
+  else if (t < T.arrive) { gp = flight.getPoint(kf); gift.rotation.z = Math.sin(t * 3) * 0.12; gift.rotation.y = kf * 1.4; }
+  else { gp = GB.clone(); const k = clamp((t - T.arrive) / 0.35); gp.y += Math.sin(k * Math.PI) * 0.12; gift.rotation.set(0, 1.4, 0); }
+  gift.position.copy(gp);
+  const kl = clamp((t - T.rise) / 0.5);
+  lid.position.set(0, S * 0.9 + easeOut(kl) * 1.6, -easeOut(kl) * 0.9); lid.rotation.x = -easeOut(kl) * 1.2;
+  lid.visible = !(kl >= 1 && t > T.rise + 1.6);
+  // balloons above the gift; after landing they let go and float up
+  const free = clamp((t - T.arrive - 0.3) / 3.0);
+  balloons.forEach((b, i) => {
+    const off = V((i - 1) * 0.75, 3.3 + (i === 1 ? 0.45 : 0), (i - 1) * 0.2);
+    const sway = V(Math.sin(t * 1.3 + i * 2) * 0.18, Math.sin(t * 1.7 + i) * 0.1, Math.cos(t * 1.1 + i) * 0.12);
+    const anchor = gp.clone().add(V(0, S * 1.05, 0));
+    const p = anchor.clone().add(off).add(sway).add(V(free * (i - 1) * 3, easeOut(free) * 26, -free * 4));
+    b.position.copy(p); b.visible = free < 0.98;
+    const pos = strings[i].geometry.attributes.position;
+    const from = free > 0 ? p.clone().add(V(0, -1.1, 0)).lerp(p, 0) : anchor;
+    pos.setXYZ(0, from.x, from.y, from.z); pos.setXYZ(1, p.x, p.y - 0.72, p.z); pos.needsUpdate = true;
+    strings[i].visible = free < 0.05;
+  });
+  // card rises out of the open box
+  const kc = clamp((t - T.rise - 0.25) / 1.4), up = kc < 1 ? easeOut(kc) : 1;
+  card.visible = t > T.rise + 0.25;
+  card.position.set(GB.x, GB.y + S * 0.6 + up * (1.9 + CH / 2) + Math.sin(t * 1.4) * 0.05 * (kc >= 1), GB.z + 0.1);
+  card.scale.setScalar(0.25 + 0.75 * up); card.rotation.y = (1 - up) * 1.2 + Math.sin(t * 0.8) * 0.04;
+  halo.material.uniforms.on.value = clamp((t - T.rise - 0.9) / 0.8);
+  fill.position.copy(GB).add(V(0, 2.5, 2)); fill.intensity = 14 * clamp((t - T.rise) / 0.6) * (1 - 0.3 * d);
+  // sparkles burst from the box
+  const ks = clamp((t - T.rise) / 2.2);
+  for (let i = 0; i < SP; i++) { const r = easeOut(ks) * 2.6 * sps[i]; spp.set([GB.x + spd[i * 3] * r, GB.y + S * 0.9 + spd[i * 3 + 1] * r - ks * ks * 0.8, GB.z + 0.2 + spd[i * 3 + 2] * r], i * 3); }
+  spg.attributes.position.needsUpdate = true; spMat.uniforms.a.value = t > T.rise ? Math.sin(ks * Math.PI) : 0;
+  // confetti heart
+  heartMat.uniforms.k.value = clamp((t - T.heart) / 2.4); heartMat.uniforms.on.value = clamp((t - T.heart) / 0.4);
+  // camera, with a quick push-in on the first frames and a soft handheld drift
+  let [pos, look] = shotAt(t);
+  const kh = ease(clamp(t / 0.7)); pos.z += (1 - kh) * 1.8; pos.y += (1 - kh) * 0.25;
+  pos.x += Math.sin(t * 0.9) * 0.06; pos.y += Math.sin(t * 1.3) * 0.05;
+  camera.position.copy(pos); camera.lookAt(look);
+  // words: one line at a time
+  cfg.lines.forEach((l, j) => {
+    const e = els[j], on = t >= l.a && t < l.b;
+    e.style.visibility = on ? "visible" : "hidden"; if (!on) return;
+    const k = j === 0 ? 1 : ease(clamp((t - l.a) / 0.35)), out = clamp((l.b - t) / 0.22);
+    e.style.opacity = Math.min(k, out);
+    e.style.transform = `translateY(${(1 - k) * 50}px) scale(${j === 0 ? 1 + 0.05 * (1 - ease(clamp(t / 0.5))) : 1})`;
+  });
+  shadeb.style.visibility = cfg.lines.some((l) => l.top > 1000 && t >= l.a && t < l.b) ? "visible" : "hidden";
+  const kd = ease(clamp((t - T.end) / 0.6)), ke = ease(clamp((t - T.end - 0.25) / 0.6));
+  dim.style.visibility = t >= T.end ? "visible" : "hidden"; dim.style.opacity = kd;
+  end.style.visibility = t >= T.end + 0.25 ? "visible" : "hidden"; end.style.opacity = ke; end.style.transform = `translateY(${(1 - ke) * 50}px)`;
+  composer.render();
+};
+await document.fonts.ready;
+window.render(0); window.ready = true;
+</script>
+</body>
+</html>

@@ -52,6 +52,15 @@ class Story(unittest.TestCase):
             self.assertNotEqual(R.pick_card(5)['key'], first['key'])
         R.ROOT = old
 
+    def test_gift_scene_story3d_3(self):
+        html = (HERE / 'videokit3d' / 'story3d-3.html').read_text()
+        self.assertIn('window.render', html); self.assertIn('window.ready = true', html)
+        for g in R.GIFT_PALETTES.values():
+            self.assertEqual(len(g['balloons']), 3)
+            for k in ('top', 'horizon', 'duskTop', 'duskHorizon', 'sun', 'box', 'ribbon', 'wallA', 'wallB', 'wallC'):
+                self.assertIn(k, g)
+        self.assertIn('story3d-3.html', (HERE / 'videokit3d' / 'reel3d.py').read_text())
+
     def test_story_layout_is_not_learned_as_a_reel3d_layout(self):
         self.assertNotIn('story3d-2', R.LAYOUTS)
 
