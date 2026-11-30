@@ -124,7 +124,7 @@ def B_PALS(b):
 def prepare():
     """Copy the scene, the music and the brand fonts and marks into the videokit3d cache."""
     (VK / 'fonts').mkdir(parents=True, exist_ok=True); (VK / 'assets').mkdir(exist_ok=True)
-    for f in ('reel3d.html', 'story3d.html', 'story3d-2.html', 'story3d-3.html', 'music3d.py'):
+    for f in ('reel3d.html', 'story3d.html', 'story3d-2.html', 'story3d-3.html', 'story3d-4.html', 'music3d.py'):
         shutil.copy(HERE / f, VK / f)
     for f in (PUB / 'gms' / 'fonts').glob('*.ttf'):
         shutil.copy(f, VK / 'fonts' / f.name)
@@ -277,7 +277,8 @@ def pick_card(h, date=None):
                     used[c['key']] += 1
             if prod:
                 used_prod[prod] = used_prod.get(prod, 0) + 1
-                if date and f'/{date}/' in f:
+                redo = {x.strip() for x in os.environ.get('VK_REDO', '').split(',') if x.strip()}   # Reels being re-rendered now
+                if date and f'/{date}/' in f and not any(f"/{r.split('-', 1)[1][:10]}/reel-{r.rsplit('-', 1)[1]}/" in f for r in redo if r.count('-') >= 4):
                     today.add(prod)
     pool = [c for c in cards if c['product'] not in today] or cards
     return min(pool, key=lambda c: (used[c['key']] + used_prod.get(c['product'], 0), (h + cards.index(c) * 7919) % 97))
@@ -377,11 +378,158 @@ def make_story(item_id, card, message, cta='Gift the message', scene='story3d-2'
 
 
 
+# ---------- story3d-4 "the message, up close" (owner, 1 December 2026: no hearts, more real photos, exceptional) ----------
+S4_PALETTES = {
+    'enjoy-the-little-things-hoodie': dict(bgA='#dfe9ff', bgB='#7f9fe0', bgC='#1f2f6b', accentText='#ffffff', ctaInk='#1f3a8a'),
+    'do-what-makes-you-happy-hoodie': dict(bgA='#ffe0ec', bgB='#f58fb3', bgC='#7a2c55', accentText='#ffffff', ctaInk='#c81a5c'),
+    'be-kind-rainbow-hoodie':         dict(bgA='#fde7d6', bgB='#e9a47a', bgC='#6b3a2a', accentText='#ffffff', ctaInk='#8a4a2a'),
+    'peace-starts-with-us-hoodie':    dict(bgA='#e6efe9', bgB='#93b8a2', bgC='#24453a', accentText='#ffffff', ctaInk='#24453a'),
+}
+SCENES_GMS = ['story3d-4', 'story3d-3', 'story3d-2']
+
+
+def shop_price(handle):
+    """The live price of a product from goodmessagestudio.com (never a remembered one): one products.json read per
+    hour, retried on 429, currency checked on the product page JSON only when that answers."""
+    import ssl, time
+    cache = VK / 'shop_products.json'
+    if not cache.exists() or time.time() - cache.stat().st_mtime > 3600:
+        for k in range(5):
+            try:
+                req = urllib.request.Request('https://goodmessagestudio.com/products.json?limit=250', headers={'User-Agent': 'Mozilla/5.0'})
+                cache.write_bytes(urllib.request.urlopen(req, context=ssl.create_default_context(cafile=CA), timeout=40).read()); break
+            except Exception:
+                if k == 4: raise
+                time.sleep(20 * (k + 1))
+    d = next(x for x in json.loads(cache.read_text())['products'] if x['handle'] == handle)
+    p = float(d['variants'][0]['price'])   # the shop's currency is SGD (checked 30 November 2026 on the product pages)
+    return d['title'], f"S${p:.0f}" if p == int(p) else f"S${p:.2f}"
+
+
+def choose_scene(b, h):
+    """Daily self-optimisation of the film itself: mean YouTube/Instagram views per scene (reel.json 'scene',
+    posts older than 48 h, at least 2 per scene and 6 in all). Two Reels in three take the best scene, the third
+    explores; with too little data story3d-4 leads two in three."""
+    import datetime as dt, glob
+    views = {}
+    try:
+        perf = json.loads((ROOT / 'performance' / f'{b}.json').read_text())
+        cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)
+        for ch in ('youtube', 'instagram', 'ig'):
+            for p in (perf.get('channels', {}).get(ch) or {}).get('posts', []):
+                try:
+                    v = float(p.get('views') if p.get('views') is not None else p.get('plays'))
+                    t = dt.datetime.fromisoformat(p['stamp'].replace('Z', '+00:00').replace('+0000', '+00:00'))
+                except Exception:
+                    continue
+                if t <= cutoff:
+                    views.setdefault(p.get('title', '').split(' | ')[0].strip().lower(), []).append(v)
+    except Exception:
+        pass
+    by = {}
+    for f in glob.glob(str(ROOT / 'queue' / b / '*' / 'reel*' / 'reel.json')):
+        try:
+            r = json.loads(Path(f).read_text())
+        except Exception:
+            continue
+        sc = r.get('scene') or ('story3d' if 'story3d.html' in r.get('engine', '') else None)
+        v = views.get(r.get('title', '').strip().lower())
+        if sc in SCENES_GMS and v:
+            by.setdefault(sc, []).append(sum(v) / len(v))
+    ok = {k: sum(x) / len(x) for k, x in by.items() if len(x) >= 2}
+    if h % 3 == 0:
+        return SCENES_GMS[(h // 3) % len(SCENES_GMS)], 'explore: one in three Reels tries another scene'
+    if sum(len(x) for x in by.values()) >= 6 and ok:
+        best = max(ok, key=ok.get)
+        return best, f'learned: {best} has the best mean views ({ok[best]:.1f}) over {sum(len(x) for x in by.values())} measured Reels'
+    return 'story3d-4', 'not enough measured Reels per scene yet: story3d-4 leads'
+
+
+def make_story4(item_id, cta='Gift the message', learning=''):
+    queue = json.loads((ROOT / 'queue.json').read_text())
+    item = next(x for x in queue if x['id'] == item_id)
+    b, slot = item['brand'], item['slot']
+    if b != 'gms':
+        raise SystemExit('story3d-4 is a Good Message Studio film')
+    B = BRANDS[b]
+    topic = topic_for(item)
+    h = int(hashlib.sha256(item_id.encode()).hexdigest()[:8], 16)
+    cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
+    lead = pick_card(h, item['date'])
+    mine = [c for c in cards if c['product'] == lead['product']]
+    others = [c for c in cards if c['product'] != lead['product']]
+    name, price = shop_price(lead['handle'])
+    assets = VK / 'assets' / item_id
+    shutil.rmtree(assets, ignore_errors=True); assets.mkdir(parents=True)
+    src = {}
+    for c in cards:
+        fetch(c['url'], assets / f"{c['key']}.jpg"); src[c['key']] = f"assets/{item_id}/{c['key']}.jpg"
+    worn = [c for c in mine if not c.get('hero')] or mine
+    hero = next((c for c in mine if c.get('hero')), mine[0])
+    seq = [worn[0], hero, worn[-1] if len(worn) > 1 else hero, hero]
+    photo = lambda c, detail=False: dict(src=src[c['key']], **(c['detail'] if detail else {}))
+    pts = [p[0] for p in topic['points']]
+    pick = [pts[i] for i in (0, 2, 3) if i < len(pts)]
+    hook = topic['hook'] if len(topic.get('hook', '')) <= 44 else topic['title']
+    size = lambda t, big, small: small if len(t) > 22 else big
+    mosaic = [photo(c) for c in ([o for o in others if o.get('hero')] + [o for o in others if not o.get('hero')])][:3] + [photo(worn[0])]
+    scenes = [dict(at=0.0, kind='photo', photo=photo(seq[0]), line=dict(text=hook, top=170, size=size(hook, 104, 92))),
+              dict(at=2.6, kind='photo', photo=photo(seq[1], True), line=dict(text=pick[0], num='01', top=160, size=size(pick[0], 108, 92))),
+              dict(at=5.2, kind='photo', photo=photo(seq[2], True), line=dict(text=pick[1], num='02', top=160, size=size(pick[1], 108, 92))),
+              dict(at=7.8, kind='photo', photo=photo(seq[3]), line=dict(text=pick[2], num='03', top=160, size=size(pick[2], 108, 92))),
+              dict(at=10.4, kind='mosaic', photos=mosaic, line=dict(text=lead['message'], top=1560, size=96, msg=True)),
+              dict(at=13.0, kind='hero', photo=photo(hero))]
+    cfg = dict(seed=h, bar=BEAT * 4, endAt=15.6, palette=S4_PALETTES[lead['handle']], images=sorted(set(src.values())), scenes=scenes,
+               product=dict(name=name, price=price, ship='Ships to Singapore & Australia'),
+               end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
+    (VK / 'cfg').mkdir(exist_ok=True)
+    (VK / 'cfg' / f'{item_id}.json').write_text(json.dumps(cfg, ensure_ascii=False))
+    frames = VK / 'frames' / item_id
+    shutil.rmtree(frames, ignore_errors=True)
+    total = round(STORY_SECONDS * FPS)
+    procs = int(os.environ.get('VK_PROCS', '4'))
+    step = (total + procs - 1) // procs
+    ps = [subprocess.Popen(['node', 'render.js', f'story3d-4.html?cfg=cfg/{item_id}.json', str(STORY_SECONDS), '1080', '1920', str(a), str(min(a + step, total)), str(frames)], cwd=VK)
+          for a in range(0, total, step)]
+    if any(p.wait() for p in ps):
+        raise SystemExit(f'{item_id}: frame render failed')
+    folder = ROOT / 'queue' / b / item['date'] / f'reel-{slot}'
+    folder.mkdir(parents=True, exist_ok=True)
+    wav = VK / 'frames' / f'{item_id}.wav'
+    subprocess.run([sys.executable, str(VK / 'music3d.py'), b, str(h % 997), str(STORY_SECONDS), str(BEAT), '15.6', str(wav)], check=True)
+    mp4 = folder / 'reel.mp4'
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', str(frames / 'f%05d.jpg'), '-i', str(wav),
+                    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
+                    '-g', '60', '-r', str(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-t', f'{STORY_SECONDS:.3f}',
+                    '-movflags', '+faststart', str(mp4)], check=True)
+    Image.open(frames / 'f00015.jpg').convert('RGB').save(folder / 'cover.jpg', quality=92)
+    meta = json.loads((ROOT / item['folder'] / 'carousel.json').read_text())
+    used = [seq[0], seq[1], seq[2], seq[3]] + [c for c in cards if src[c['key']] in [m['src'] for m in mosaic]]
+    reel = dict(date=item['date'], title=item['title'], video='reel.mp4', cover='cover.jpg', seconds=STORY_SECONDS, caption=meta['caption'],
+                music=f'videokit3d music3d.py {b} style, seed {h % 997} (original, tones written in code, rights-cleared)',
+                engine='videokit3d story3d-4.html (product film: real Shopify photos as 3D perspective cards, print close-ups, mosaic of every message hoodie, live SGD price, kinetic type on the beat; frame-by-frame)',
+                scene='story3d-4', palette_name=f"s4-{lead['handle']}", layout='story3d-4', learning=learning or 'story3d-4',
+                photos=[dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True) for c in {c['key']: c for c in used}.values()],
+                lead_product=lead['product'], price=price, price_checked='live goodmessagestudio.com product JSON at render time',
+                lines=[hook] + pick + [lead['message'], name, price, 'Ships to Singapore & Australia', B['name'], cta, B['cta']],
+                scenes=['hook: worn hero shot tilts in', 'print close-up', 'second shot', 'clean product shot', 'mosaic of every message hoodie', 'product, live price, shipping', 'end card'])
+    (folder / 'reel.json').write_text(json.dumps(reel, ensure_ascii=False, indent=1))
+    picks = [min(round(x * FPS), total - 1) for x in (0, 0.5, 2.9, 3.8, 5.6, 8.2, 9.6, 11.0, 12.2, 13.8, 15.0, 17.5)]
+    sheet = Image.new('RGB', (270 * 6, 480 * 2), 'white')
+    for k, p in enumerate(picks):
+        sheet.paste(Image.open(frames / f'f{p:05d}.jpg').resize((270, 480)), ((k % 6) * 270, (k // 6) * 480))
+    (VK / 'sheets').mkdir(exist_ok=True)
+    sheet.save(VK / 'sheets' / f'{item_id}.jpg', quality=85)
+    shutil.rmtree(frames)
+    wav.unlink()
+    print(item_id, 'ok story3d-4', lead['product'], price, flush=True)
+
+
 if __name__ == '__main__':
     import argparse, time
     ap = argparse.ArgumentParser()
     ap.add_argument('ids', nargs='+')
-    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2', 'story3d-3'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
+    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2', 'story3d-3', 'story3d-4'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
     ap.add_argument('--card', help='story3d-2: omit to rotate the real products of gms_cards.json, or card:<key>, or a reviewed slide crop such as queue/gms/<date>/carousel-7/slide-05.jpg:0,490,1080,1350')
     ap.add_argument('--message', help="story3d-2: the hoodie's message as the last line, e.g. 'Enjoy the little things.'")
     ap.add_argument('--cta', default='Gift the message')
@@ -389,7 +537,12 @@ if __name__ == '__main__':
     prepare()
     time.sleep(1)
     for i in a.ids:
-        if a.scene in ('story3d-2', 'story3d-3'):
-            make_story(i, a.card, a.message, a.cta, a.scene)
+        scene, why = a.scene, ''
+        if scene == 'auto' and i.startswith('gms-'):   # GMS: the film is chosen every day from measured views
+            scene, why = choose_scene('gms', int(hashlib.sha256(i.encode()).hexdigest()[:8], 16))
+        if scene == 'story3d-4':
+            make_story4(i, a.cta, why)
+        elif scene in ('story3d-2', 'story3d-3'):
+            make_story(i, a.card, a.message, a.cta, scene)
         else:
             make(i)

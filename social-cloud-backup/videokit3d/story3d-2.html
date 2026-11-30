@@ -10,12 +10,12 @@
 <style>
   @font-face { font-family: Tight; src: url(fonts/InterTight-latin.ttf); font-weight: 100 900; }
   @font-face { font-family: Body; src: url(fonts/Inter-latin.ttf); font-weight: 100 900; }
-  @font-face { font-family: Serif; src: url(fonts/DMSerifDisplay-Regular.ttf); }
+  @font-face { font-family: DMSerif; src: url(fonts/DMSerifDisplay-Regular.ttf); }
   @font-face { font-family: SerifI; src: url(fonts/DMSerifDisplay-Italic.ttf); }
   html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
   #gl { position: absolute; inset: 0; }
   .line { position: absolute; left: 80px; right: 80px; text-align: center; color: #fff; visibility: hidden;
-          font-family: Serif; letter-spacing: -0.01em; line-height: 1.06;
+          font-family: DMSerif; letter-spacing: -0.01em; line-height: 1.06;
           text-shadow: 0 6px 40px rgba(0,0,0,.7), 0 2px 10px rgba(0,0,0,.55); }
   .line.msg { font-family: SerifI; }
   #shade { position: absolute; left: 0; right: 0; top: 0; height: 760px; background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.18) 55%, rgba(0,0,0,0)); }
@@ -23,7 +23,7 @@
   #dim { position: absolute; inset: 0; background: rgba(4,6,18,.55); visibility: hidden; }
   #end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; visibility: hidden; }
   #end img { width: 260px; height: 260px; border-radius: 60px; box-shadow: 0 40px 90px -30px rgba(0,0,0,.7); }
-  #end .name { margin-top: 48px; color: #fff; font-family: Serif; font-size: 104px; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+  #end .name { margin-top: 48px; color: #fff; font-family: DMSerif; font-size: 104px; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
   #end .cta { margin-top: 44px; padding: 30px 60px; border-radius: 999px; font-family: Body; font-weight: 800; font-size: 54px; }
   #end .small { margin-top: 36px; color: rgba(255,255,255,.95); font-family: Body; font-weight: 700; font-size: 46px; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
 </style>
@@ -335,7 +335,7 @@ window.render = (t) => {
   cardRef.material.opacity = 0.12 * clamp(cy + 1);
   water.material.uniforms.card.value.set(card.position.x, card.visible ? cy : -99, card.position.z);
   // heart
-  heartMat.uniforms.k.value = clamp((t - T.heart) / 2.4); heartMat.uniforms.on.value = clamp((t - T.heart) / 0.5);
+  heartMat.uniforms.k.value = clamp((t - T.heart) / 2.4); heartMat.uniforms.on.value = 0;   // owner, 1 December 2026: no hearts
   // camera with a fast push-in on the very first frames (hook) and a tiny handheld drift
   let [pos, look] = shotAt(t);
   const kh = ease(clamp(t / 0.7)); pos.z += (1 - kh) * 2.4; pos.y += (1 - kh) * 0.3;

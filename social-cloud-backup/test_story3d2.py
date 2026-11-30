@@ -61,6 +61,37 @@ class Story(unittest.TestCase):
                 self.assertIn(k, g)
         self.assertIn('story3d-3.html', (HERE / 'videokit3d' / 'reel3d.py').read_text())
 
+    def test_story3d_4_product_film(self):
+        html = (HERE / 'videokit3d' / 'story3d-4.html').read_text()
+        self.assertIn('window.render', html); self.assertIn('window.ready = true', html)
+        self.assertNotIn('heart', html.lower())
+        cards = __import__('json').loads((HERE / 'videokit3d' / 'gms_cards.json').read_text())['cards']
+        self.assertTrue(all('handle' in c and 'detail' in c for c in cards))
+        self.assertEqual({c['handle'] for c in cards}, set(R.S4_PALETTES))
+
+    def test_no_heart_in_any_gms_film(self):
+        for f in ('story3d.html', 'story3d-2.html', 'story3d-3.html'):
+            self.assertIn('no hearts', (HERE / 'videokit3d' / f).read_text())
+
+    def test_font_family_is_not_the_generic_serif_keyword(self):
+        import re
+        for f in (HERE / 'videokit3d').glob('*.html'):
+            self.assertIsNone(re.search(r'font-family: Serif[;,]', f.read_text()), f.name)
+
+    def test_scene_choice_learns_and_explores(self):
+        import json as J, tempfile
+        old = R.ROOT
+        with tempfile.TemporaryDirectory() as d:
+            R.ROOT = Path(d); posts = []
+            for k, (sc, v) in enumerate([('story3d-3', 40)] * 3 + [('story3d-4', 5)] * 3):
+                f = Path(d) / 'queue' / 'gms' / f'2026-11-1{k}' / 'reel-1'; f.mkdir(parents=True)
+                (f / 'reel.json').write_text(J.dumps(dict(title=f'T{k}', scene=sc)))
+                posts.append(dict(title=f'T{k} | x', stamp='2026-11-01T00:00:00Z', views=v))
+            (Path(d) / 'performance').mkdir(); (Path(d) / 'performance' / 'gms.json').write_text(J.dumps(dict(channels=dict(youtube=dict(posts=posts)))))
+            self.assertEqual(R.choose_scene('gms', 1)[0], 'story3d-3')
+            self.assertIn('explore', R.choose_scene('gms', 3)[1])
+        R.ROOT = old
+
     def test_story_layout_is_not_learned_as_a_reel3d_layout(self):
         self.assertNotIn('story3d-2', R.LAYOUTS)
 

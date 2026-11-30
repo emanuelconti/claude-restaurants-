@@ -54,6 +54,10 @@ Owner, 22 November 2026 (wins over the text-only line above, nothing else change
 
 ## Good Message Studio
 
+### Owner, 30 November 2026: GMS videos must be exceptional, no hearts, more real photos, self-optimising
+- No heart endings in any GMS film. Default GMS Reel: videokit3d story3d-4 (real Shopify photos of the message hoodies as 3D cards, close-ups of the print, a mosaic of every message hoodie, the product with its live SGD price and "Ships to Singapore & Australia", kinetic type on the beat). Only photos where the message is visible; never gm-city, gm-studio, supplier photos or plain products.
+- Every day the film learns: reel3d.choose_scene() picks the scene with the best mean measured views two times in three and explores the third (reel.json records scene and learning). Fonts: never name a font family "Serif" (it is the generic keyword and falls back to Times).
+
 ### Owner, 28 November 2026: Singapore AND Australia (wins over the Singapore-only lines below)
 - Audience on every GMS channel (Instagram, Facebook, YouTube Shorts, Threads, Pinterest when active): English-speaking women aged 18-38 in Singapore and in Australia. Organic brief only, no ad targeting claimed.
 - Cultural and seasonal references must work in both countries: December is summer in Australia, so no winter, snow or cold-weather themes as a general topic. British/Australian spelling (colour, favourite, organise).
