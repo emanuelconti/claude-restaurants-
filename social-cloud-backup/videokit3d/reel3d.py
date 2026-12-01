@@ -331,8 +331,11 @@ def make_story(item_id, card, message, cta='Gift the message', scene='story3d-2'
     topic = topic_for(item)
     h = int(hashlib.sha256(item_id.encode()).hexdigest()[:8], 16)
     if not card:
-        c = pick_card(h, item['date']); card, message = f"card:{c['key']}", message or c['message']
+        c = pick_card(h, item['date'], f"{item['date']}/reel-{slot}"); card, message = f"card:{c['key']}", message or c['message']
     card_path, card_src = story_card(card, item_id)
+    if scene == 'story3d-2' and card_src.get('card'):   # product finale with the live price
+        c = next(c for c in json.loads((HERE / 'gms_cards.json').read_text())['cards'] if c['key'] == card_src['card'])
+        pname, pprice = shop_price(c['handle'])
     pal_name = list(STORY_PALETTES)[h % len(STORY_PALETTES)]
     pal = dict(STORY_PALETTES[pal_name], accent=B['accent'])
     lines = story_lines(topic, message)
@@ -340,6 +343,10 @@ def make_story(item_id, card, message, cta='Gift the message', scene='story3d-2'
                 farX=4 + (h >> 10) % 9, waveSpeed=14, bloom=0.55,
                cardW=4.6, cardDist=11.5, heartScale=1.0, times=STORY_TIMES, card=f'assets/{item_id}/card.jpg', lines=lines,
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
+    if scene == 'story3d-2' and card_src.get('card'):
+        cfg['product'] = dict(name=pname, price=pprice, ship='Ships to Singapore & Australia')
+        for l in cfg['lines']:
+            if l.get('msg'): l['top'] = 300   # the message sits above the product finale
     if scene == 'story3d-3':
         gname = list(GIFT_PALETTES)[(h >> 3) % len(GIFT_PALETTES)]
         cfg.update(gift=GIFT_PALETTES[gname], sunX=((h >> 6) % 50 - 25) / 100, farX=6 + (h >> 9) % 4, bloom=0.45, cardW=3.2, cardDist=8.5)
@@ -394,7 +401,7 @@ S4_PALETTES = {
 }
 # Owner, 30 November 2026: only films at the story3d-4 level go out. story3d-2/3 lost their heart ending and close on an
 # empty skyline, so they stay out of the rotation until they get a product finale; new scenes join this list when ready.
-SCENES_GMS = ['story3d-4']
+SCENES_GMS = ['story3d-4', 'story3d-2']   # 1 December: story3d-2 (65 views, the best Reel so far, n=1) is back with a product finale
 
 
 def shop_price(handle):

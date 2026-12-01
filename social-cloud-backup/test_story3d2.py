@@ -92,7 +92,7 @@ class Story(unittest.TestCase):
             self.assertEqual(R.choose_scene('gms', 1)[0], 'story3d-3')
             self.assertIn('explore', R.choose_scene('gms', 3)[1])
             R.SCENES_GMS = old_scenes
-            self.assertEqual(R.choose_scene('gms', 3)[0], 'story3d-4')
+            self.assertIn(R.choose_scene('gms', 3)[0], R.SCENES_GMS)
         R.ROOT = old
 
     def test_story_layout_is_not_learned_as_a_reel3d_layout(self):

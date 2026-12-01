@@ -6,78 +6,36 @@
  "seconds": 19.6,
  "caption": "Signs you have a friend for life\n\nSome friends feel like home.\n\nSome friends feel like home. Everyday friendship and thoughtful gifts. Discover message hoodies at https://goodmessagestudio.com/.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore & Australia.\n\n#GoodMessageStudio #Singapore #Friendship #BestFriend #FriendsForLife #Australia #Sydney #Melbourne",
  "music": "videokit3d music3d.py gms style, seed 620 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d story3d-4.html (product film: real Shopify photos as 3D perspective cards, print close-ups, mosaic of every message hoodie, live SGD price, kinetic type on the beat; frame-by-frame)",
- "scene": "story3d-4",
- "palette_name": "s4-be-kind-rainbow-hoodie",
- "layout": "story3d-4",
- "learning": "not enough measured Reels per scene yet: story3d-4 leads",
+ "engine": "videokit3d story3d-2.html (Three.js film-story: night bay city, lonely window, light message, hoodie card, city lights, heart; bloom, frame-by-frame), palette story2-teal",
+ "scene": "story3d-2",
+ "palette_name": "story2-teal",
+ "layout": "story3d-2",
+ "learning": "story3d-2 scene: compared against the other scenes by views per Reel",
  "photos": [
-  {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg?v=1795871018",
-   "card": "bekind-pink",
-   "product": "Be Kind Rainbow Hoodie",
-   "product_photo": true
-  },
   {
    "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg?v=1795871018",
    "card": "bekind-white",
    "product": "Be Kind Rainbow Hoodie",
    "product_photo": true
-  },
-  {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-back.jpg?v=1795871045",
-   "card": "etlt-flat",
-   "product": "Enjoy The Little Things Hoodie",
-   "product_photo": true
-  },
-  {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg?v=1795871019",
-   "card": "dwmyh-blue",
-   "product": "Do What Makes You Happy Hoodie",
-   "product_photo": true
-  },
-  {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg?v=1795871044",
-   "card": "etlt-boat",
-   "product": "Enjoy The Little Things Hoodie",
-   "product_photo": true
-  },
-  {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb.jpg?v=1795871019",
-   "card": "dwmyh-pink",
-   "product": "Do What Makes You Happy Hoodie",
-   "product_photo": true
-  },
-  {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg?v=1795871017",
-   "card": "peace",
-   "product": "Peace Starts With Us Hoodie",
-   "product_photo": true
   }
  ],
- "lead_product": "Be Kind Rainbow Hoodie",
- "price": "S$59",
- "price_checked": "live goodmessagestudio.com product JSON at render time",
  "lines": [
   "Some friends feel like home.",
   "Silence is easy",
   "You pick up where you left off",
   "She tells you the truth",
   "Be kind.",
-  "Be Kind Rainbow Hoodie",
-  "S$59",
-  "Ships to Singapore & Australia",
   "Good Message Studio",
   "Gift the message",
   "goodmessagestudio.com"
  ],
  "scenes": [
-  "hook: worn hero shot tilts in",
-  "print close-up",
-  "second shot",
-  "clean product shot",
-  "mosaic of every message hoodie",
-  "product, live price, shipping",
+  "hook: lonely lit window",
+  "message of light crosses the bay",
+  "far window lights up",
+  "real hoodie rises as a card",
+  "city lights up",
+  "lights become a heart",
   "end card"
  ]
 }

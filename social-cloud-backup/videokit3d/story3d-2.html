@@ -21,6 +21,11 @@
   #shade { position: absolute; left: 0; right: 0; top: 0; height: 760px; background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.18) 55%, rgba(0,0,0,0)); }
   #shadeb { position: absolute; left: 0; right: 0; bottom: 0; height: 700px; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.42)); visibility: hidden; }
   #dim { position: absolute; inset: 0; background: rgba(4,6,18,.55); visibility: hidden; }
+  #tag { position: absolute; left: 0; right: 0; top: 760px; display: flex; flex-direction: column; align-items: center; visibility: hidden; color: #fff; }
+  #tag img { width: 600px; height: 600px; object-fit: cover; border-radius: 40px; box-shadow: 0 50px 110px -30px rgba(0,0,0,.8), 0 0 0 8px rgba(255,255,255,.9); }
+  #tag .pname { margin-top: 44px; font-family: DMSerif; font-size: 78px; line-height: 1.05; text-align: center; padding: 0 60px; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+  #tag .price { margin-top: 24px; padding: 16px 40px; border-radius: 999px; background: #fff; color: #15161b; font-family: Body; font-weight: 800; font-size: 48px; }
+  #tag .ship { margin-top: 22px; font-family: Body; font-weight: 700; font-size: 38px; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
   #end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; visibility: hidden; }
   #end img { width: 260px; height: 260px; border-radius: 60px; box-shadow: 0 40px 90px -30px rgba(0,0,0,.7); }
   #end .name { margin-top: 48px; color: #fff; font-family: DMSerif; font-size: 104px; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
@@ -31,6 +36,7 @@
 <body>
 <canvas id="gl" width="1080" height="1920"></canvas>
 <div id="shade"></div><div id="shadeb"></div><div id="dim"></div><div id="lines"></div>
+<div id="tag"><img id="timg"><div class="pname" id="tname"></div><div class="price" id="tprice"></div><div class="ship" id="tship"></div></div>
 <div id="end"><img id="logo"><div class="name" id="ename"></div><div class="cta" id="ecta"></div><div class="small" id="esmall"></div></div>
 <script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
 <script type="module">
@@ -304,6 +310,10 @@ const els = cfg.lines.map((l) => {
   d.style.top = l.top + "px"; d.style.fontSize = l.size + "px"; d.textContent = l.text; lines.appendChild(d); return d;
 });
 const end = document.getElementById("end");
+// product finale (owner, 1 December 2026: the real hoodie, its live price and shipping instead of a heart)
+const tagEl = document.getElementById("tag");
+if (cfg.product) { document.getElementById("timg").src = cfg.card; document.getElementById("tname").textContent = cfg.product.name;
+  document.getElementById("tprice").textContent = cfg.product.price; document.getElementById("tship").textContent = cfg.product.ship; }
 document.getElementById("logo").src = cfg.end.logo;
 document.getElementById("ename").textContent = cfg.end.name;
 const ec = document.getElementById("ecta"); ec.textContent = cfg.end.cta; ec.style.background = P.accent; ec.style.color = "#fff";
@@ -352,6 +362,9 @@ window.render = (t) => {
   shadeb.style.visibility = cfg.lines.some((l) => l.top > 1000 && t >= l.a && t < l.b) ? "visible" : "hidden";
   const kd = ease(clamp((t - T.end) / 0.6)), ke = ease(clamp((t - T.end - 0.25) / 0.6));
   dim.style.visibility = t >= T.end ? "visible" : "hidden"; dim.style.opacity = kd;
+  if (cfg.product) { const kt = clamp((t - T.heart - 0.2) / 0.5), ko = clamp((T.end + 0.2 - t) / 0.3);
+    tagEl.style.visibility = t > T.heart + 0.2 && t < T.end + 0.2 ? "visible" : "hidden"; tagEl.style.opacity = Math.min(easeOut(kt), ko);
+    tagEl.style.transform = `translateY(${(1 - easeOut(kt)) * 60}px) scale(${0.94 + 0.06 * easeOut(kt)})`; }
   end.style.visibility = t >= T.end + 0.25 ? "visible" : "hidden"; end.style.opacity = ke; end.style.transform = `translateY(${(1 - ke) * 50}px)`;
   composer.render();
 };
