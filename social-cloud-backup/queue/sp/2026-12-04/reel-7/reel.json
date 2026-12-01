@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "title": "Cenas de viernes: cómo elegir sitio entre amigos sin discutir",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Cenas de viernes: cómo elegir sitio entre amigos sin discutir\n\nDiez mensajes después, seguís sin saber dónde cenar. Hay otra forma.\n\nTrucos sencillos para que el grupo de amigos elija restaurante el viernes sin una discusión eterna en el chat.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Cena #Amigos #Viernes #PlanesConAmigos",
+ "music": "videokit3d music3d.py sp style, seed 200 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout right",
+ "palette_name": "dusk",
+ "layout": "right",
+ "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
+ "photos": [
+  {
+   "unsplash": "1517248135467-4c7edcad34c4",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1516321318423-f06f85e504b3",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1550966871-3ed3cdb5ed0c",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1434030216411-0b793f4b4173",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1513104890138-7c749659a591",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1544982560-63ad67a35c23",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Uno propone, todos votan",
+  "Turnos para elegir",
+  "Pregunta por el presupuesto",
+  "El sitio que alguien recomienda",
+  "Lo importante es ir",
+  "end card"
+ ]
+}

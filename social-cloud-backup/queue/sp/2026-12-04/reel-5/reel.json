@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "title": "Cómo desconectar del trabajo un viernes por la tarde",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Cómo desconectar del trabajo un viernes por la tarde\n\nEl fin de semana empieza cuando cierras la cabeza, no el portátil.\n\nPequeños gestos para dejar el trabajo atrás el viernes y llegar al fin de semana con energía.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Viernes #Descanso #Bienestar #VidaReal",
+ "music": "videokit3d music3d.py sp style, seed 266 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout right",
+ "palette_name": "teal",
+ "layout": "right",
+ "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
+ "photos": [
+  {
+   "unsplash": "1499209974431-9dddcece7f88",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1484480974693-6ca0a78fb36b",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1496181133206-80ce9b88a853",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1506126613408-eca07ce68773",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1447752875215-b2761acb3c5d",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1509042239860-f550ce710b93",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Apunta lo pendiente",
+  "Silencia el correo",
+  "Muévete un poco",
+  "Cambia de escenario",
+  "Queda con alguien",
+  "end card"
+ ]
+}
