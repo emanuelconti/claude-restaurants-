@@ -392,7 +392,9 @@ S4_PALETTES = {
     'be-kind-rainbow-hoodie':         dict(bgA='#fde7d6', bgB='#e9a47a', bgC='#6b3a2a', accentText='#ffffff', ctaInk='#8a4a2a'),
     'peace-starts-with-us-hoodie':    dict(bgA='#e6efe9', bgB='#93b8a2', bgC='#24453a', accentText='#ffffff', ctaInk='#24453a'),
 }
-SCENES_GMS = ['story3d-4', 'story3d-3', 'story3d-2']
+# Owner, 30 November 2026: only films at the story3d-4 level go out. story3d-2/3 lost their heart ending and close on an
+# empty skyline, so they stay out of the rotation until they get a product finale; new scenes join this list when ready.
+SCENES_GMS = ['story3d-4']
 
 
 def shop_price(handle):
@@ -444,7 +446,7 @@ def choose_scene(b, h):
         if sc in SCENES_GMS and v:
             by.setdefault(sc, []).append(sum(v) / len(v))
     ok = {k: sum(x) / len(x) for k, x in by.items() if len(x) >= 2}
-    if h % 3 == 0:
+    if h % 3 == 0 and len(SCENES_GMS) > 1:
         return SCENES_GMS[(h // 3) % len(SCENES_GMS)], 'explore: one in three Reels tries another scene'
     if sum(len(x) for x in by.values()) >= 6 and ok:
         best = max(ok, key=ok.get)

@@ -88,8 +88,11 @@ class Story(unittest.TestCase):
                 (f / 'reel.json').write_text(J.dumps(dict(title=f'T{k}', scene=sc)))
                 posts.append(dict(title=f'T{k} | x', stamp='2026-11-01T00:00:00Z', views=v))
             (Path(d) / 'performance').mkdir(); (Path(d) / 'performance' / 'gms.json').write_text(J.dumps(dict(channels=dict(youtube=dict(posts=posts)))))
+            old_scenes = R.SCENES_GMS; R.SCENES_GMS = ['story3d-4', 'story3d-3']
             self.assertEqual(R.choose_scene('gms', 1)[0], 'story3d-3')
             self.assertIn('explore', R.choose_scene('gms', 3)[1])
+            R.SCENES_GMS = old_scenes
+            self.assertEqual(R.choose_scene('gms', 3)[0], 'story3d-4')
         R.ROOT = old
 
     def test_story_layout_is_not_learned_as_a_reel3d_layout(self):
