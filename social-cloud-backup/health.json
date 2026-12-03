@@ -4,7 +4,7 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-03",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 3,
       "coverage": [
         {
           "date": "2026-12-03",
@@ -16,7 +16,7 @@
         },
         {
           "date": "2026-12-05",
-          "approved_items": 0
+          "approved_items": 8
         },
         {
           "date": "2026-12-06",
@@ -40,7 +40,7 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-03",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 3,
       "coverage": [
         {
           "date": "2026-12-03",
@@ -52,7 +52,7 @@
         },
         {
           "date": "2026-12-05",
-          "approved_items": 0
+          "approved_items": 8
         },
         {
           "date": "2026-12-06",
