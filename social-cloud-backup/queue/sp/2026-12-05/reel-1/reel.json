@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-05",
+ "title": "Sábado de puente: cinco planes sin salir de la ciudad",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Sábado de puente: cinco planes sin salir de la ciudad\n\nPuente largo, ciudad tranquila. Aprovecha.\n\nCinco planes sencillos para disfrutar el puente de diciembre sin salir de tu ciudad.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Puente #Sabado #Planes #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 19 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout zigzag",
+ "photos": [
+  {
+   "unsplash": "1488190211105-8b0e65b80b4e",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1506784983877-45594efa4cbe",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1666282020483-6ebeb210b1c3",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1583422409516-2895a77efded",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1506126613408-eca07ce68773",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1445116572660-236099ec97a0",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Desayuna fuera",
+  "Pasea por el centro",
+  "Come con amigos",
+  "Una tarde para ti",
+  "Una copa tranquila",
+  "end card"
+ ]
+}

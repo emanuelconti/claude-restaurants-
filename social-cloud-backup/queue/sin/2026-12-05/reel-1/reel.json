@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-05",
+ "title": "Saturday reset: one hour to close the week",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Saturday reset: one hour to close the week\n\nOne calm hour on Saturday makes Monday easier.\n\nA short Saturday routine that helps founders close the week and rest properly. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 136 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout zigzag",
+ "photos": [
+  {
+   "unsplash": "1519389950473-47ba0277781c",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1520607162513-77705c0f0d4a",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1486312338219-ce68d2c6f44d",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1516321318423-f06f85e504b3",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1521017432531-fbd92d768814",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1610701596007-11502861dcfa",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Clear your inbox to zero",
+  "Write three wins",
+  "Note one lesson",
+  "Pick Monday's priority",
+  "Close the laptop",
+  "end card"
+ ]
+}
