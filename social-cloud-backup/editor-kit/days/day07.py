@@ -135,7 +135,7 @@ SIN_PH = [[3,5,9,11,2,4],[12,7,6,24,25,0],[20,21,22,23,19,35],[24,21,18,10,12,3]
 
 _U = 'https://cdn.shopify.com/s/files/1/1052/5442/0827/files/%s.jpg'
 GMS_PHOTOS = {
- 2: [_U % x for x in ('82d0a5e0-ec06-41e3-b31c-eb1db7daad59', '6d94166d-c7e3-4eef-8deb-fbfa30922c2b', '61615b0f-0df1-454b-afea-603c22eb05d3', '058d215f-cc78-4475-8077-6030888aec93', '137a856e-a55b-4fe3-8ee6-69b1c0123431')],
+ 2: [_U % x for x in ('d840d922-a6e7-4704-941e-c2c8a0a9b853', '6d94166d-c7e3-4eef-8deb-fbfa30922c2b', '61615b0f-0df1-454b-afea-603c22eb05d3', '058d215f-cc78-4475-8077-6030888aec93', '860b0865-6875-4f91-a1fe-8e74d247a89d')],
  3: [_U % x for x in ('6887c110-f77e-4495-8d92-8388b691cdc9', '233f3e19-9342-4b79-ad44-1b96de5c3357', '2cced787-5816-45b7-9e99-2d42ffde22f5', 'af85cbe9-8483-428d-80ec-3cdbe0157509', '37c6186c-c3a2-41b1-aef6-7f09b954ebe7')],
  5: [_U % x for x in ('16c397d0-cd67-4ae1-aaee-8a6c8f7f7535', '7c99e175-6513-4f30-91ca-89ce1f6c2ef9', '43f263a6-506a-4eb3-9314-2f693bc36dec', '31593041-358e-4da2-b9e1-eaa9fbef0d60', '58845606-2606-4c06-93d8-1c764eb8f6f0')],
 }

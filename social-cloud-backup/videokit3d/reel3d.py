@@ -43,6 +43,12 @@ STORY_BRANDS = {'gms'}
 
 
 def fetch(url, path):
+    # Cached by slot (p0.jpg...): after a topic's photos change, never reuse the old picture under the new
+    # URL. On 4 December an excluded hoodie survived two re-renders that way while reel.json listed clean URLs.
+    tag = path.with_suffix('.url')
+    if path.exists() and (not tag.exists() or tag.read_text() != url):
+        path.unlink()
+    tag.write_text(url)
     if not path.exists():
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         import ssl
