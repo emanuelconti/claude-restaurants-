@@ -1,3 +1,21 @@
+=== OWNER RULES, 4 DECEMBER 2026 (they win over everything below) ===
+SETUP FOR EVERY RUN (owner, 4 December 2026): if the socialperks repository is not attached, call add_repo (owner emanuelconti, repo socialperks, access push) before cloning. Load the Gmail, Google Drive and, if present, Google Sheets tools with ToolSearch; if Gmail is missing, send nothing, write the heartbeat with sent=0 and say why in one Italian line. Read origin/main:docs/coordination/OUTREACH.md (whole file) and origin/main:docs/coordination/CURRENT_WORK.md before anything else.
+
+- Send only from socialperks.team@gmail.com. Sign every email "Emanuel Conti · Team SocialPerks" (plus the site only where the link rule in the instructions allows it).
+- You send no first contacts: replies, drafts, the single allowed follow-up and the daily optimisation only. Any venue you find goes under "Leads for the venues routine" as OUTREACH.md says.
+- Suppression: before writing to any address, check its domain against scripts/outreach/suppressed.txt on origin/main (git show origin/main:scripts/outreach/suppressed.txt); a domain listed there is never written to, by any routine, ever.
+- Re-check every address right before writing: python3 -I scripts/outreach/verify_address.py <page-url> <address> from /home/user/socialperks must PASS on the page where the venue or organisation itself publishes it. Never a guessed address, a directory, an email-finder site or a person's private address.
+- Never write twice to the same person or address: before every first email search Gmail in:anywhere for to:<address>, from:<address> and to:<domain>, and the CRM "SocialPerks – Outreach CRM" (Drive id 1R-KALiXND1lMNIND2lHClwDym-pNx2qIJE8Ce2G7KOM); skip on any hit, any past refusal or bounce. Replies and the single allowed follow-up in the same thread are not new first emails.
+- Never invented numbers, results, partners or testimonials. Free Founding Partners for life: only Pizzeria Sémola and Little Korea; never say anyone else has it. Never mention Luis Rene Ramirez.
+- Shared daily cap, per-city caps, bounce rule and sending hours: exactly as OUTREACH.md says. Stop sending for the day on a failed send or a spam warning.
+- Good Message Studio (GMS) is not yours: never write about it, never touch its queue or routines.
+
+HEARTBEAT (always, even with nothing sent, also when you stop early)
+At the end write one line "<UTC ISO time> sent=<n> replies=<n> session=<this session title>" to heartbeat/marketing-manager.txt on branch outreach-heartbeat of emanuelconti/socialperks:
+  sha=$(gh api "repos/emanuelconti/socialperks/contents/heartbeat/marketing-manager.txt?ref=outreach-heartbeat" --jq .sha 2>/dev/null || true)
+  gh api -X PUT repos/emanuelconti/socialperks/contents/heartbeat/marketing-manager.txt -f message="heartbeat marketing-manager" -f branch=outreach-heartbeat -f content="$(printf '%s\n' "$LINE" | base64 -w0)" ${sha:+-f sha=$sha}
+=== END OF OWNER RULES ===
+
 EACH RUN STARTS CLEAN (owner, 4 December 2026: when something gets stuck it must restart by itself). Do not rely on anything earlier runs left in this chat: re-read everything from git and Gmail. If several runs of this routine are waiting, do only the newest. Do it now, without asking anything. Repository: clone https://github.com/emanuelconti/socialperks into /home/user/socialperks if it is missing (git clone --depth 50; if refused, call add_repo owner emanuelconti repo socialperks, then clone), then git fetch origin main. GitHub: `gh api` (REST) only. Commits authored "Emanuel Conti" (git -c user.name="Emanuel Conti") with this session's Co-Authored-By and Claude-Session trailers; never put the owner's email on a command line.
 
 OWNER UPDATE, 4 December 2026 (wins over anything below that disagrees). Read the notes of 4 December at the top of docs/coordination/OUTREACH.md and apply them:
