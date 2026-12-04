@@ -1,0 +1,34 @@
+name: Social token renewal (Threads GMS + Pinterest)
+# Owner, 4 December 2026: renew the Threads GMS long-lived token and the Pinterest tokens every week and save
+# the new values in the repository secrets, so nobody has to do it by hand. Logic and tests:
+# social-cloud-backup/publishers/gms/token_renew.py (branch codex/social-cloud-backup).
+on:
+  schedule:
+    - cron: '29 2 * * 1'   # Mondays 10:29 Singapore
+    - cron: '29 2 * * 4'   # and Thursdays, so one failed week never lets a token lapse
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: social-token-renewal
+  cancel-in-progress: false
+jobs:
+  renew:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/social-cloud-backup
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Renew tokens and save the new values
+        env:
+          SOCIAL_BACKUP_ENV: ${{ secrets.SOCIAL_BACKUP_ENV }}
+          PINTEREST_APP_ID_GMS: ${{ secrets.PINTEREST_APP_ID_GMS }}
+          PINTEREST_APP_SECRET_GMS: ${{ secrets.PINTEREST_APP_SECRET_GMS }}
+          PINTEREST_REFRESH_TOKEN_GMS: ${{ secrets.PINTEREST_REFRESH_TOKEN_GMS }}
+          # A fine-grained token with "Secrets: read and write" on this repository (the workflow token cannot write secrets).
+          GH_TOKEN: ${{ secrets.SECRETS_WRITE_TOKEN }}
+        run: python social-cloud-backup/publishers/gms/token_renew.py
