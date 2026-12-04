@@ -492,14 +492,33 @@ def make_story4(item_id, cta='Gift the message', learning=''):
     hook = topic['hook'] if len(topic.get('hook', '')) <= 44 else topic['title']
     size = lambda t, big, small: small if len(t) > 22 else big
     rest = [o for o in others if o is not seq[2] and o is not seq[3]] + [seq[2], seq[3]]
-    mosaic = [photo(c) for c in rest if c in others][:3] + [photo(hero)]
+    # Owner, 4 December 2026: never the same few photos. The mosaic shows 4 other real shop products (caps, tees,
+    # beanies, joggers, hoodies) from gms_catalog.json "everyday", none used in the last 12 GMS films, 4 different products.
+    import glob
+    cat = json.loads((HERE / 'gms_catalog.json').read_text())
+    recent_ev = []
+    for f in sorted(glob.glob(str(ROOT / 'queue' / 'gms' / '*' / 'reel*' / 'reel.json')))[-12:]:
+        try:
+            recent_ev += [ph.get('url') for ph in json.loads(Path(f).read_text()).get('photos', []) if ph.get('everyday')]
+        except Exception:
+            pass
+    ev_pool = [(pr, u) for pr in cat.get('everyday', []) for u in pr['images']]
+    ev_pool = sorted(ev_pool, key=lambda x: (x[1] in recent_ev, (h + ev_pool.index(x) * 7919) % 1009))
+    ev_pick, seen = [], set()
+    for pr, u in ev_pool:
+        if pr['title'] not in seen and len(ev_pick) < 4:
+            seen.add(pr['title']); ev_pick.append((pr, u))
+    ev_src = []
+    for k, (pr, u) in enumerate(ev_pick):
+        fetch(u, assets / f'ev{k}.jpg'); ev_src.append(dict(src=f'assets/{item_id}/ev{k}.jpg'))
+    mosaic = ev_src if len(ev_src) == 4 else [photo(c) for c in rest if c in others][:3] + [photo(hero)]
     scenes = [dict(at=0.0, kind='photo', photo=photo(seq[0]), line=dict(text=hook, top=170, size=size(hook, 104, 92))),
               dict(at=2.6, kind='photo', photo=photo(seq[1], True), line=dict(text=pick[0], num='01', top=160, size=size(pick[0], 108, 92))),
               dict(at=5.2, kind='photo', photo=photo(seq[2]), line=dict(text=pick[1], num='02', top=160, size=size(pick[1], 108, 92))),
               dict(at=7.8, kind='photo', photo=photo(seq[3]), line=dict(text=pick[2], num='03', top=160, size=size(pick[2], 108, 92))),
               dict(at=10.4, kind='mosaic', photos=mosaic, line=dict(text=lead['message'], top=1560, size=96, msg=True)),
               dict(at=13.0, kind='hero', photo=photo(hero))]
-    cfg = dict(seed=h, bar=BEAT * 4, endAt=15.6, palette=S4_PALETTES[lead['handle']], images=sorted(set(src.values())), scenes=scenes,
+    cfg = dict(seed=h, bar=BEAT * 4, endAt=15.6, palette=S4_PALETTES[lead['handle']], images=sorted(set(src.values()) | {m['src'] for m in ev_src}), scenes=scenes,
                product=dict(name=name, price=price, ship='Ships to Singapore & Australia'),
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
     (VK / 'cfg').mkdir(exist_ok=True)
@@ -527,12 +546,13 @@ def make_story4(item_id, cta='Gift the message', learning=''):
     used = [seq[0], seq[1], seq[2], seq[3]] + [c for c in cards if src[c['key']] in [m['src'] for m in mosaic]]
     reel = dict(date=item['date'], title=item['title'], video='reel.mp4', cover='cover.jpg', seconds=STORY_SECONDS, caption=meta['caption'],
                 music=f'videokit3d music3d.py {b} style, seed {h % 997} (original, tones written in code, rights-cleared)',
-                engine='videokit3d story3d-4.html (product film: real Shopify photos as 3D perspective cards, print close-ups, mosaic of every message hoodie, live SGD price, kinetic type on the beat; frame-by-frame)',
+                engine='videokit3d story3d-4.html (product film: real Shopify photos as 3D perspective cards, print close-ups, mosaic of 4 rotating real shop products, live SGD price, kinetic type on the beat; frame-by-frame)',
                 scene='story3d-4', palette_name=f"s4-{lead['handle']}", layout='story3d-4', learning=learning or 'story3d-4',
-                photos=[dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True) for c in {c['key']: c for c in used}.values()],
+                photos=[dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True) for c in {c['key']: c for c in used}.values()]
+                       + [dict(url=u, product=pr['title'], product_url=pr['url'], product_photo=True, everyday=True) for pr, u in ev_pick],
                 lead_product=lead['product'], price=price, price_checked='live goodmessagestudio.com product JSON at render time',
                 lines=[hook] + pick + [lead['message'], name, price, 'Ships to Singapore & Australia', B['name'], cta, B['cta']],
-                scenes=['hook: worn hero shot tilts in', 'print close-up', 'second shot', 'clean product shot', 'mosaic of every message hoodie', 'product, live price, shipping', 'end card'])
+                scenes=['hook: worn hero shot tilts in', 'print close-up', 'second shot', 'clean product shot', 'mosaic of 4 other real shop products, rotating', 'product, live price, shipping', 'end card'])
     (folder / 'reel.json').write_text(json.dumps(reel, ensure_ascii=False, indent=1))
     picks = [min(round(x * FPS), total - 1) for x in (0, 0.5, 2.9, 3.8, 5.6, 8.2, 9.6, 11.0, 12.2, 13.8, 15.0, 17.5)]
     sheet = Image.new('RGB', (270 * 6, 480 * 2), 'white')
