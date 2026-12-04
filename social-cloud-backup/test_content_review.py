@@ -1,4 +1,7 @@
 import json
+import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -6,6 +9,18 @@ from content_review import excluded_images,gms_review_issues
 
 
 class ContentReview(unittest.TestCase):
+    def test_fresh_editor_workspace_uses_the_canonical_renderer(self):
+        root=Path(__file__).resolve().parent
+        with tempfile.TemporaryDirectory() as td:
+            scratch=Path(td)
+            (scratch/'social').symlink_to(root.parent,target_is_directory=True)
+            cache=scratch/'vk3';cache.mkdir()
+            launcher=cache/'reel3d.py'
+            shutil.copyfile(root/'editor-kit/vk3/reel3d.py',launcher)
+            result=subprocess.run([sys.executable,str(launcher),'--help'],capture_output=True,text=True)
+            self.assertEqual(result.returncode,0,result.stderr)
+            self.assertIn('story3d-4-fast',result.stdout)
+
     def test_registry_uses_the_current_publishers_complete_exclusions(self):
         with tempfile.TemporaryDirectory() as td:
             root=Path(td);source=root/'publishers/gms/carousels.py';source.parent.mkdir(parents=True)
