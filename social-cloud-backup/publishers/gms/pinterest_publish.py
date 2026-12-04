@@ -92,6 +92,8 @@ def main():
     ap.add_argument("--slot", type=int, default=1)
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
     ap.add_argument("--publish", action="store_true", help="really publish (needs GMS_PINTEREST_ENABLED=1)")
+    ap.add_argument("--base-url", default=None,
+                    help="permanent public folder URL of the carousel (the controller passes the commit's raw GitHub folder)")
     args = ap.parse_args()
 
     folder = os.path.join(args.out, args.date, f"carousel-{args.slot}")
@@ -123,7 +125,12 @@ def main():
             return
         G.check_limits(stamps, "Pinterest")
         G.check_cross_channel()
-        urls = [G.public_url(os.path.join(folder, s)) for s in slides]
+        # Permanent URLs first: Pinterest fetches the images after the call returns, and the one-hour
+        # temporary hosts can expire or refuse before it does. Temporary hosts stay a manual-run fallback.
+        if args.base_url:
+            urls = [args.base_url.rstrip("/") + "/" + s for s in slides]
+        else:
+            urls = [G.public_url(os.path.join(folder, s)) for s in slides]
         source = ({"source_type": "image_url", "url": urls[0]} if len(urls) == 1 else
                   {"source_type": "multiple_image_urls", "items": [{"url": u, "title": title[:100], "link": SHOP} for u in urls]})
         pin = G.http("POST", f"{API}/pins", token, body={"board_id": board, "title": title, "description": description,

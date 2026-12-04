@@ -174,7 +174,7 @@ def process_channel(b,channel):
   elif channel=='facebook':
    script='fb_publish.py';args+=['--slot',str(item['slot']),'--format',facebook_format(item,state)]
   elif channel=='pinterest':
-   script='pinterest_publish.py';args+=['--slot',str(item['slot']),'--publish']
+   script='pinterest_publish.py';args+=['--slot',str(item['slot']),'--publish','--base-url',asset_base]
   else:
    script='threads_publish.py';args+=['--slot',str(item['slot']),'--base-url',asset_base]
   rc,out=run(b,script,*args)
