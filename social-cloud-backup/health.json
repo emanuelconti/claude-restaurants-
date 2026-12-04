@@ -89,14 +89,9 @@
     },
     "gms": {
       "timezone": "Asia/Singapore",
-      "market_date": "2026-12-04",
-      "days_covered_including_today": 3,
+      "market_date": "2026-12-05",
+      "days_covered_including_today": 2,
       "coverage": [
-        {
-          "date": "2026-12-04",
-          "approved_items": 8,
-          "complete": true
-        },
         {
           "date": "2026-12-05",
           "approved_items": 8,
@@ -124,6 +119,11 @@
         },
         {
           "date": "2026-12-10",
+          "approved_items": 0,
+          "complete": false
+        },
+        {
+          "date": "2026-12-11",
           "approved_items": 0,
           "complete": false
         }
