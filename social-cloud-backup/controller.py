@@ -51,7 +51,7 @@ if '--validate' in sys.argv:
   if x['brand']!='gms' or x['date']<'2026-12-05':continue
   for f in (R/x['folder']).rglob('*.json') if (R/x['folder']).is_dir() else []:
    low=f.read_text(errors='ignore').lower()
-   assert not any(w in low for w in ('you-matter-hoodie','you-are-enough-hoodie','you matter hoodie','you are enough hoodie')),('excluded product in',str(f))
+   assert not any(w in low for w in ('you-matter-hoodie','you-are-enough-hoodie','you matter hoodie','you are enough hoodie','its-okay-to-have-low-moments-hoodie',"it's okay to have low moments hoodie")),('excluded product in',str(f))
    assert not any(i in low for i in BANNED_IMAGES),('excluded product photo in',str(f))
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()

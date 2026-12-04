@@ -90,14 +90,15 @@ def message_hoodies(products: list) -> list:
     """
     messages = ("enjoy the little things", "peace starts with us", "be kind", "do what makes you happy",
                 # Owner, 4 December 2026: the four new support messages cleared for posts and ads.
-                "you are not alone", "imperfection is natural", "it's okay to have low moments", "everything will be okay")
+                "you are not alone", "imperfection is natural", "everything will be okay")
     return [product for product in products
             if product.get("images") and any(kind in product.get("title", "").lower() for kind in ("hoodie", "sweatshirt"))
             and any(message in product["title"].lower() for message in messages)
             # Owner, 4 December 2026: You Matter / You Are Enough never in posts or ads ("Dear/To the person
             # behind me" print of You Are Enough Co., IP report risk on Meta). They stay on the site.
             and not any(w in (product.get("handle", "") + " " + product.get("title", "")).lower()
-                        for w in ("you-matter-hoodie", "you-are-enough-hoodie", "you matter hoodie", "you are enough hoodie"))]
+                        for w in ("you-matter-hoodie", "you-are-enough-hoodie", "you matter hoodie", "you are enough hoodie",
+                                  "its-okay-to-have-low-moments-hoodie", "it's okay to have low moments hoodie"))]
     # 13 Nov 2026: Be Kind Rainbow Hoodie back in (owner: domain verified in Meta Business, product Eligible).
     # Facebook read and served its card image correctly on 13 November; a blank card would come from Meta's
     # external image cache for link cards (external-*.fbcdn.net), not the domain.

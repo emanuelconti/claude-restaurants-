@@ -398,9 +398,8 @@ S4_PALETTES = {
     'do-what-makes-you-happy-hoodie': dict(bgA='#ffe0ec', bgB='#f58fb3', bgC='#7a2c55', accentText='#ffffff', ctaInk='#c81a5c'),
     'be-kind-rainbow-hoodie':         dict(bgA='#fde7d6', bgB='#e9a47a', bgC='#6b3a2a', accentText='#ffffff', ctaInk='#8a4a2a'),
     'peace-starts-with-us-hoodie':    dict(bgA='#e6efe9', bgB='#93b8a2', bgC='#24453a', accentText='#ffffff', ctaInk='#24453a'),
-    # 4 December 2026: the new CJ message hoodies. You Matter and You Are Enough are excluded from every film
+    # 4 December 2026: the new CJ message hoodies. You Matter, You Are Enough and It's Okay To Have Low Moments are excluded from every film
     # (owner: 'Dear/To the person behind me' print of You Are Enough Co., IP report risk on Meta).
-    'its-okay-to-have-low-moments-hoodie': dict(bgA='#dff1f3', bgB='#7fb9c2', bgC='#1d4a55', accentText='#ffffff', ctaInk='#1d4a55'),
     'imperfection-is-natural-hoodie': dict(bgA='#fde4d4', bgB='#e8a07e', bgC='#2a2f55', accentText='#ffffff', ctaInk='#2a2f55'),
     'you-are-not-alone-hoodie':       dict(bgA='#e0f5ef', bgB='#86cdb9', bgC='#6b1f3a', accentText='#ffffff', ctaInk='#6b1f3a'),
     'everything-will-be-okay-sweatshirt': dict(bgA='#e3e8ff', bgB='#8ea0e8', bgC='#1b2552', accentText='#ffffff', ctaInk='#1b2552'),
