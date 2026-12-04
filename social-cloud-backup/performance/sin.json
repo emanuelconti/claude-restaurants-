@@ -6,6 +6,22 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
+      "title": "What to do with investor feedback you don't agree with",
+      "stamp": "2026-12-04T20:32:38+01:00",
+      "local_hour": 20,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgidmofBA9t/"
+    },
+    {
+      "title": "Friday review: three questions before you log off",
+      "stamp": "2026-12-04T12:57:17+01:00",
+      "local_hour": 12,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dghpf5pBV8n/"
+    },
+    {
       "title": "What to delegate first in a small team",
       "stamp": "2026-12-03T21:31:21+01:00",
       "local_hour": 21,
@@ -388,26 +404,10 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgRucFWvdkB/"
-    },
-    {
-      "title": "A Friday evening reset for founders",
-      "stamp": "2026-11-27T21:38:11+01:00",
-      "local_hour": 21,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgQjlneFo47/"
-    },
-    {
-      "title": "How to keep in touch with your network",
-      "stamp": "2026-11-27T20:44:44+01:00",
-      "local_hour": 20,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgQdccINBs8/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-04",
+  "market_date": "2026-12-05",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -416,8 +416,8 @@
     },
     {
       "local_hour": 9,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 10,
@@ -426,13 +426,13 @@
     },
     {
       "local_hour": 11,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 13,
@@ -441,8 +441,8 @@
     },
     {
       "local_hour": 14,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 15,
@@ -451,13 +451,18 @@
     },
     {
       "local_hour": 16,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 17,
       "posts": 4,
       "median_public_interactions": 0.0
+    },
+    {
+      "local_hour": 18,
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 19,
