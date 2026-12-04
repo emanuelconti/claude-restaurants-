@@ -1,0 +1,30 @@
+Tool probe, 2026-12-04
+
+ToolSearch "gmail send":
+mcp__fdfd75cf-63d4-4f76-925a-bd565bdb648e__send_message
+mcp__fdfd75cf-63d4-4f76-925a-bd565bdb648e__download_gmail_attachment
+SendMessage
+PushNotification
+ArtifactComments
+
+ToolSearch "google drive":
+mcp__87d76d22-e780-475f-9fe4-3033d5287969__get_shared_drive_metadata
+mcp__87d76d22-e780-475f-9fe4-3033d5287969__list_shared_drives
+mcp__87d76d22-e780-475f-9fe4-3033d5287969__copy_file
+mcp__87d76d22-e780-475f-9fe4-3033d5287969__create_file
+mcp__87d76d22-e780-475f-9fe4-3033d5287969__download_file_content
+
+ToolSearch "select:SendMessage,ListAgents":
+SendMessage
+ListAgents
+
+ToolSearch "get_session list_events":
+mcp__a9c5cf1f-bd8a-4f04-bf7a-4f6102edc4c9__list_events (Google Calendar, not session events)
+mcp__a9c5cf1f-bd8a-4f04-bf7a-4f6102edc4c9__search_events
+mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__get_session (already loaded)
+(no session list_events tool found)
+
+ListAgents rows:
+This session: claude-restaurants-e4 [8c807f]
+No reachable agents (no other Claude session listed).
+"SocialPerks" session: NOT present.
