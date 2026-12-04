@@ -25,10 +25,11 @@ class TwoPostRule(unittest.TestCase):
             for channel in ('ig','youtube','facebook'):
                 self.assertEqual(daily_cap(channel,due,'2026-12-05','gms'),due)
             self.assertEqual(daily_cap('pinterest',due,'2026-12-05','gms'),min(due,2))
-            self.assertEqual(daily_cap('threads',due,'2026-12-05','gms'),int(due==3))
+            self.assertEqual(daily_cap('threads',due,'2026-12-05','gms'),due)   # owner, 4 December: Threads every slot
         self.assertEqual(daily_cap('ig',99,'2026-12-05','gms'),3)
         self.assertEqual(daily_cap('ig',99,'2026-12-05','sp'),2)
-        self.assertEqual(daily_cap('threads',99,'2026-12-05','gms'),1)
+        self.assertEqual(daily_cap('threads',99,'2026-12-05','gms'),3)
+        self.assertEqual(daily_cap('threads',99,'2026-12-04','gms'),1)
 
     def test_three_item_compact_day(self):
         self.assertTrue(daily_inventory_complete([dict(slot=1,kind='reel'),dict(slot=2),dict(slot=3)],'2026-12-05'))

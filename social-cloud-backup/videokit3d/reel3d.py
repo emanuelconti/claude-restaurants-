@@ -408,7 +408,7 @@ S4_PALETTES = {
 }
 # Owner, 30 November 2026: only films at the story3d-4 level go out. story3d-2/3 lost their heart ending and close on an
 # empty skyline, so they stay out of the rotation until they get a product finale; new scenes join this list when ready.
-SCENES_GMS = ['story3d-4', 'story3d-2']   # 1 December: story3d-2 (65 views, the best Reel so far, n=1) is back with a product finale
+SCENES_GMS = ['story3d-4', 'story3d-4-fast', 'story3d-2']   # 4 December: story3d-4-fast, the viral quick-cut format   # 1 December: story3d-2 (65 views, the best Reel so far, n=1) is back with a product finale
 
 
 def shop_price(handle):
@@ -468,7 +468,7 @@ def choose_scene(b, h):
     return 'story3d-4', 'not enough measured Reels per scene yet: story3d-4 leads'
 
 
-def make_story4(item_id, cta='Gift the message', learning=''):
+def make_story4(item_id, cta='Gift the message', learning='', fast=False):
     queue = json.loads((ROOT / 'queue.json').read_text())
     item = next(x for x in queue if x['id'] == item_id)
     b, slot = item['brand'], item['slot']
@@ -525,7 +525,23 @@ def make_story4(item_id, cta='Gift the message', learning=''):
               dict(at=7.8, kind='photo', photo=photo(seq[3]), line=dict(text=pick[2], num='03', top=160, size=size(pick[2], 108, 92))),
               dict(at=10.4, kind='mosaic', photos=mosaic, line=dict(text=lead['message'], top=1560, size=96, msg=True)),
               dict(at=13.0, kind='hero', photo=photo(hero))]
-    cfg = dict(seed=h, bar=BEAT * 4, endAt=15.6, palette=S4_PALETTES[lead['handle']], images=sorted(set(src.values()) | {m['src'] for m in ev_src}), scenes=scenes,
+    if fast:
+        # story3d-4-fast (owner, 4 December 2026: "spettacolari, ispirati a quelli già virali"): the viral
+        # "dear person behind me" format. Hook, then a cut on every second beat through 7 different message
+        # hoodies (back print, every other one up close), each message as kinetic type, then mosaic and product.
+        byp = {}
+        for c in sorted(cards, key=lambda c: (h + cards.index(c) * 53) % 101):
+            byp.setdefault(c['product'], c)
+        run = [byp[lead['product']]] + [c for p_, c in byp.items() if p_ != lead['product']]
+        run = (run * 2)[:7]
+        scenes = [dict(at=0.0, kind='photo', photo=photo(worn[0]), line=dict(text=hook, top=170, size=size(hook, 104, 92)))]
+        for k, c in enumerate(run):
+            scenes.append(dict(at=round(BEAT * 3 + k * BEAT * 2, 2), kind='photo', photo=photo(c, k % 2 == 1),
+                               line=dict(text=c['message'], top=160, size=size(c['message'], 104, 88), msg=True)))
+        scenes += [dict(at=round(BEAT * 3 + 7 * BEAT * 2, 2), kind='mosaic', photos=mosaic, line=dict(text=lead['message'], top=1560, size=96, msg=True)),
+                   dict(at=13.0, kind='hero', photo=photo(hero))]
+        seq = seq + run
+    cfg = dict(seed=h, bar=BEAT * (2 if fast else 4), endAt=15.6, palette=S4_PALETTES[lead['handle']], images=sorted(set(src.values()) | {m['src'] for m in ev_src}), scenes=scenes,
                product=dict(name=name, price=price, ship='Ships to SG · AU · NZ · HK · MY'),
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
     (VK / 'cfg').mkdir(exist_ok=True)
@@ -550,11 +566,11 @@ def make_story4(item_id, cta='Gift the message', learning=''):
                     '-movflags', '+faststart', str(mp4)], check=True)
     Image.open(frames / 'f00015.jpg').convert('RGB').save(folder / 'cover.jpg', quality=92)
     meta = json.loads((ROOT / item['folder'] / 'carousel.json').read_text())
-    used = [seq[0], seq[1], seq[2], seq[3]] + [c for c in cards if src[c['key']] in [m['src'] for m in mosaic]]
+    used = list(seq) + [c for c in cards if src[c['key']] in [m['src'] for m in mosaic]]
     reel = dict(date=item['date'], title=item['title'], video='reel.mp4', cover='cover.jpg', seconds=STORY_SECONDS, caption=meta['caption'],
                 music=f'videokit3d music3d.py {b} style, seed {h % 997} (original, tones written in code, rights-cleared)',
                 engine='videokit3d story3d-4.html (product film: real Shopify photos as 3D perspective cards, print close-ups, mosaic of 4 rotating real shop products, live SGD price, kinetic type on the beat; frame-by-frame)',
-                scene='story3d-4', palette_name=f"s4-{lead['handle']}", layout='story3d-4', learning=learning or 'story3d-4',
+                scene='story3d-4-fast' if fast else 'story3d-4', palette_name=f"s4-{lead['handle']}", layout='story3d-4', learning=learning or 'story3d-4',
                 photos=[dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True) for c in {c['key']: c for c in used}.values()]
                        + [dict(url=u, product=pr['title'], product_url=pr['url'], product_photo=True, everyday=True) for pr, u in ev_pick],
                 lead_product=lead['product'], price=price, price_checked='live goodmessagestudio.com product JSON at render time',
@@ -576,7 +592,7 @@ if __name__ == '__main__':
     import argparse, time
     ap = argparse.ArgumentParser()
     ap.add_argument('ids', nargs='+')
-    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2', 'story3d-3', 'story3d-4'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
+    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2', 'story3d-3', 'story3d-4', 'story3d-4-fast'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
     ap.add_argument('--card', help='story3d-2: omit to rotate the real products of gms_cards.json, or card:<key>, or a reviewed slide crop such as queue/gms/<date>/carousel-7/slide-05.jpg:0,490,1080,1350')
     ap.add_argument('--message', help="story3d-2: the hoodie's message as the last line, e.g. 'Enjoy the little things.'")
     ap.add_argument('--cta', default='Gift the message')
@@ -587,8 +603,8 @@ if __name__ == '__main__':
         scene, why = a.scene, ''
         if scene == 'auto' and i.startswith('gms-'):   # GMS: the film is chosen every day from measured views
             scene, why = choose_scene('gms', int(hashlib.sha256(i.encode()).hexdigest()[:8], 16))
-        if scene == 'story3d-4':
-            make_story4(i, a.cta, why)
+        if scene in ('story3d-4', 'story3d-4-fast'):
+            make_story4(i, a.cta, why, fast=scene == 'story3d-4-fast')
         elif scene in ('story3d-2', 'story3d-3'):
             make_story(i, a.card, a.message, a.cta, scene)
         else:

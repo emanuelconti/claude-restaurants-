@@ -49,12 +49,28 @@ class ThreadsRule(unittest.TestCase):
         self.assertEqual(T.pick_mode('2026-12-02', few_text), 'TEXT')
         self.assertEqual(T.pick_mode('2026-12-02', [('IMAGE', None)] * 9), 'IMAGE')  # no insights: alternate
 
-    def test_text_only_no_slides(self):
+    def test_slides_only_from_5_december(self):
+        # Owner, 4 December 2026 replaces the 13 November text-only rule: carousels (max 3 slides) and videos
+        # from FULL_FROM; before that only text or one photo, never a link.
         src = open(T.__file__, encoding='utf-8').read()
         self.assertIn('"media_type": "TEXT"', src)
-        self.assertNotIn('"CAROUSEL"', src)
-        self.assertNotIn('is_carousel_item', src)
+        self.assertIn('[:3]', src)
+        for d in ('2026-11-29', '2026-12-01', '2026-12-04'):
+            self.assertIn(T.pick_mode(d), ('TEXT', 'IMAGE'))
 
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ThreadsFull(unittest.TestCase):
+    def test_full_threads_from_5_december(self):
+        self.assertEqual(T.FULL_FROM, '2026-12-05')
+        self.assertEqual(T.FULL_MAX_PER_DAY, 3)
+        self.assertGreaterEqual(T.FULL_GAP, 120)
+        os.environ['GMS_PUBLIC_VIDEO_URL'] = 'https://example.com/reel.mp4'
+        try:
+            mode, params = T.media_params('/x', {}, 'hi', None, 'u', 't')
+        finally:
+            os.environ.pop('GMS_PUBLIC_VIDEO_URL')
+        self.assertEqual((mode, params['media_type'], params['video_url']), ('VIDEO', 'VIDEO', 'https://example.com/reel.mp4'))

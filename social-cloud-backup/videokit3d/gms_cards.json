@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28: every photo inspected, the whole printed message visible; plain fronts and close-ups of the same products are excluded; 1 December 2026: handle, a close-up of the print (detail) and a clean hero shot per product for story3d-4; 4 December 2026: the 6 new CJ message hoodies (You Are Enough, Low Moments, Imperfection Is Natural, You Are Not Alone, You Matter, Everything Will Be Okay), two inspected photos each with the whole message visible",
+ "checked": "2026-11-28: every photo inspected, the whole printed message visible; plain fronts and close-ups of the same products are excluded; 1 December 2026: handle, a close-up of the print (detail) and a clean hero shot per product for story3d-4; 4 December 2026: the 6 new CJ message hoodies (You Are Enough, Low Moments, Imperfection Is Natural, You Are Not Alone, You Matter, Everything Will Be Okay), two inspected photos each with the whole message visible; 4 December 2026 (owner: \"molte più immagini\"): every clean photo of the 6 new hoodies",
  "cards": [
   {
    "key": "etlt-boat",
@@ -107,9 +107,9 @@
    "note": "flat, white, back print",
    "handle": "you-are-enough-hoodie",
    "detail": {
-    "zoom": 1.8,
+    "zoom": 1.5,
     "x": 72,
-    "y": 45
+    "y": 55
    },
    "hero": true
   },
@@ -121,9 +121,9 @@
    "note": "flat, black, back print",
    "handle": "you-are-enough-hoodie",
    "detail": {
-    "zoom": 1.8,
-    "x": 30,
-    "y": 45
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
    },
    "hero": false
   },
@@ -219,8 +219,8 @@
    "note": "flat, cream, back print",
    "handle": "you-matter-hoodie",
    "detail": {
-    "zoom": 1.8,
-    "x": 77,
+    "zoom": 1.5,
+    "x": 72,
     "y": 55
    },
    "hero": true
@@ -233,8 +233,8 @@
    "note": "flat, black, back print",
    "handle": "you-matter-hoodie",
    "detail": {
-    "zoom": 1.8,
-    "x": 77,
+    "zoom": 1.5,
+    "x": 72,
     "y": 55
    },
    "hero": false
@@ -264,6 +264,314 @@
     "zoom": 1.5,
     "x": 50,
     "y": 48
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-enough-0",
+   "product": "You Are Enough Hoodie",
+   "message": "You are enough.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/4f50ee88-7125-4f48-9711-82b5c5523efc.jpg?v=1796374155",
+   "note": "flat, back print",
+   "handle": "you-are-enough-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-enough-1",
+   "product": "You Are Enough Hoodie",
+   "message": "You are enough.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/e17aa905-a97c-4afd-a7ac-0501e1d2bfae.jpg?v=1796374155",
+   "note": "flat, back print",
+   "handle": "you-are-enough-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-enough-2",
+   "product": "You Are Enough Hoodie",
+   "message": "You are enough.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6065028b-8549-4a9b-8a6e-d980e6721ee0.jpg?v=1796374155",
+   "note": "flat, back print",
+   "handle": "you-are-enough-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-enough-5",
+   "product": "You Are Enough Hoodie",
+   "message": "You are enough.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fc435d88-3b99-43a2-8667-5ab31f642238.jpg?v=1796374155",
+   "note": "flat, back print",
+   "handle": "you-are-enough-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "its-okay-to-have-low-moments-0",
+   "product": "It's Okay To Have Low Moments Hoodie",
+   "message": "It's okay to have low moments.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/82d0a5e0-ec06-41e3-b31c-eb1db7daad59.jpg?v=1796374227",
+   "note": "worn, back print",
+   "handle": "its-okay-to-have-low-moments-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "its-okay-to-have-low-moments-1",
+   "product": "It's Okay To Have Low Moments Hoodie",
+   "message": "It's okay to have low moments.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/ee9eee4d-4644-4538-8fdc-bc991d1566df.jpg?v=1796374227",
+   "note": "worn, back print",
+   "handle": "its-okay-to-have-low-moments-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "its-okay-to-have-low-moments-2",
+   "product": "It's Okay To Have Low Moments Hoodie",
+   "message": "It's okay to have low moments.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/c7c87ab2-d2f0-4445-97e7-d12b786a284e.jpg?v=1796374227",
+   "note": "worn, back print",
+   "handle": "its-okay-to-have-low-moments-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "its-okay-to-have-low-moments-5",
+   "product": "It's Okay To Have Low Moments Hoodie",
+   "message": "It's okay to have low moments.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/b878e058-934e-4203-99f3-660d36c47869.jpg?v=1796374227",
+   "note": "worn, back print",
+   "handle": "its-okay-to-have-low-moments-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "imperfection-is-natural-0",
+   "product": "Imperfection Is Natural Hoodie",
+   "message": "Imperfection is natural.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/16c397d0-cd67-4ae1-aaee-8a6c8f7f7535.jpg?v=1796374279",
+   "note": "worn, back print",
+   "handle": "imperfection-is-natural-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "imperfection-is-natural-2",
+   "product": "Imperfection Is Natural Hoodie",
+   "message": "Imperfection is natural.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/7c99e175-6513-4f30-91ca-89ce1f6c2ef9.jpg?v=1796374279",
+   "note": "worn, back print",
+   "handle": "imperfection-is-natural-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "imperfection-is-natural-4",
+   "product": "Imperfection Is Natural Hoodie",
+   "message": "Imperfection is natural.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/43f263a6-506a-4eb3-9314-2f693bc36dec.jpg?v=1796374279",
+   "note": "worn, back print",
+   "handle": "imperfection-is-natural-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "imperfection-is-natural-5",
+   "product": "Imperfection Is Natural Hoodie",
+   "message": "Imperfection is natural.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg?v=1796374279",
+   "note": "worn, back print",
+   "handle": "imperfection-is-natural-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-not-alone-0",
+   "product": "You Are Not Alone Hoodie",
+   "message": "You are not alone.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6887c110-f77e-4495-8d92-8388b691cdc9.jpg?v=1796374340",
+   "note": "worn, back print",
+   "handle": "you-are-not-alone-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-not-alone-1",
+   "product": "You Are Not Alone Hoodie",
+   "message": "You are not alone.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/233f3e19-9342-4b79-ad44-1b96de5c3357.jpg?v=1796374340",
+   "note": "worn, back print",
+   "handle": "you-are-not-alone-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-not-alone-2",
+   "product": "You Are Not Alone Hoodie",
+   "message": "You are not alone.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/2cced787-5816-45b7-9e99-2d42ffde22f5.jpg?v=1796374340",
+   "note": "worn, back print",
+   "handle": "you-are-not-alone-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "you-are-not-alone-5",
+   "product": "You Are Not Alone Hoodie",
+   "message": "You are not alone.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/058d215f-cc78-4475-8077-6030888aec93.jpg?v=1796374340",
+   "note": "worn, back print",
+   "handle": "you-are-not-alone-hoodie",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "you-matter-1",
+   "product": "You Matter Hoodie",
+   "message": "You matter.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/4f66e590-efdb-4e04-9fd2-82ecff32bd32.jpg?v=1796374399",
+   "note": "flat, back print",
+   "handle": "you-matter-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "you-matter-3",
+   "product": "You Matter Hoodie",
+   "message": "You matter.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e787eb3-5ece-4985-aab3-4b4fc441d81c.jpg?v=1796374399",
+   "note": "flat, back print",
+   "handle": "you-matter-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "you-matter-4",
+   "product": "You Matter Hoodie",
+   "message": "You matter.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/a22e6420-bb9a-4d76-84b3-5e3524d496c2.jpg?v=1796374399",
+   "note": "flat, back print",
+   "handle": "you-matter-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "you-matter-5",
+   "product": "You Matter Hoodie",
+   "message": "You matter.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e3351ff-ae7e-45df-ae66-94a3c0c1244c.jpg?v=1796374399",
+   "note": "flat, back print",
+   "handle": "you-matter-hoodie",
+   "detail": {
+    "zoom": 1.5,
+    "x": 72,
+    "y": 55
+   },
+   "hero": false
+  },
+  {
+   "key": "everything-will-be-okay-1",
+   "product": "Everything Will Be Okay Sweatshirt",
+   "message": "Everything will be okay.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/860b0865-6875-4f91-a1fe-8e74d247a89d.jpg?v=1796374089",
+   "note": "worn, back print",
+   "handle": "everything-will-be-okay-sweatshirt",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
+   },
+   "hero": false
+  },
+  {
+   "key": "everything-will-be-okay-3",
+   "product": "Everything Will Be Okay Sweatshirt",
+   "message": "Everything will be okay.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/80b16322-bf30-43f4-bb61-4c9965872f0a.jpg?v=1796374089",
+   "note": "worn, back print",
+   "handle": "everything-will-be-okay-sweatshirt",
+   "detail": {
+    "zoom": 1.7,
+    "x": 50,
+    "y": 52
    },
    "hero": false
   }
