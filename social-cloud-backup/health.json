@@ -8,38 +8,52 @@
       "coverage": [
         {
           "date": "2026-12-04",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-05",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-06",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-07",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-08",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-09",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-10",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         }
       ],
       "paused_channels": []
@@ -51,38 +65,52 @@
       "coverage": [
         {
           "date": "2026-12-04",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-05",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-06",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-07",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-08",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-09",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-10",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         }
       ],
       "paused_channels": []
@@ -90,42 +118,59 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-05",
-      "days_covered_including_today": 3,
+      "days_covered_including_today": 2,
       "coverage": [
         {
           "date": "2026-12-05",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-06",
+          "queued_items": 8,
           "approved_items": 8,
-          "complete": true
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-07",
-          "approved_items": 8,
-          "complete": true
+          "queued_items": 8,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "gms-2026-12-07-1: excluded product reference in queue/gms/2026-12-07/reel-1/reel.json",
+            "gms-2026-12-07-7: excluded product reference in queue/gms/2026-12-07/reel-7/reel.json"
+          ]
         },
         {
           "date": "2026-12-08",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-09",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-10",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         },
         {
           "date": "2026-12-11",
+          "queued_items": 0,
           "approved_items": 0,
-          "complete": false
+          "complete": false,
+          "review_required": []
         }
       ],
       "paused_channels": []
