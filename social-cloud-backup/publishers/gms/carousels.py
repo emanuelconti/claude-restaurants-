@@ -496,9 +496,35 @@ CAPTION_SAVE = "Save it, and send it to someone who needs this message today."
 CAPTION_SHARE = "Wear the message: goodmessagestudio.com (link in bio)."
 # Facebook and Threads make links in the text clickable, so there the shop line is a real link.
 CAPTION_SHARE_LINK = "Shop now: https://goodmessagestudio.com"
-# Owner, 28 November 2026: the shop ships to Australia too; every caption says so before the hashtags.
-SHIPS_LINE = "Ships to Singapore & Australia."
-HASHTAGS = "#goodmessagestudio #singapore #australia #sgfashion #ausfashion #giftideasforher #bekind #selflove #oversizedhoodie"
+# Owner, 28 November 2026: Australia; 4 December 2026: New Zealand, Hong Kong and Malaysia too (shop policies
+# updated that day). Every caption names all five before the hashtags, and every post targets all five markets.
+SHIPS_LINE = "Ships to Singapore, Australia, New Zealand, Hong Kong & Malaysia."
+HASHTAGS = "#goodmessagestudio #singapore #australia #newzealand #hongkong #malaysia #giftideasforher #bekind #selflove #oversizedhoodie"
+MARKET_TAGS = ["#singapore", "#australia", "#newzealand", "#hongkong", "#malaysia"]
+# One local pair a day in rotation, so the five markets also get city and fashion tags without 30-tag walls.
+LOCAL_TAGS = [["#sgfashion", "#sydney"], ["#melbourne", "#nzfashion"], ["#hkfashion", "#kualalumpur"],
+              ["#auckland", "#sggifts"], ["#ausfashion", "#hkstyle"], ["#malaysiafashion", "#brisbane"]]
+NEVER_TAGS = {"#australianmade", "#madeinsingapore", "#nzmade", "#madeinmalaysia"}  # the products are not made there
+_OLD_SHIPS = re.compile(r"Ships to Singapore(?: & Australia| only)?\.")
+
+
+def market_caption(caption, day=None):
+    """Every GMS caption, on every channel: the five-market shipping line and the five country tags.
+    Idempotent; also fixes captions queued before 4 December 2026."""
+    caption = _OLD_SHIPS.sub(SHIPS_LINE, caption)
+    head, sep, tags = caption.rpartition("\n\n")
+    if not (sep and tags.lstrip().startswith("#")):
+        head, tags = caption, ""
+    if SHIPS_LINE not in head:
+        head = head.rstrip() + "\n\n" + SHIPS_LINE
+    words = [w for w in tags.split() if w.lower() not in NEVER_TAGS] or HASHTAGS.split()
+    low = {w.lower() for w in words}
+    n = (day.toordinal() if day else 0) % len(LOCAL_TAGS)
+    words += [t for t in MARKET_TAGS + LOCAL_TAGS[n] if t not in low]
+    keep = [w for w in words if w.lower() in MARKET_TAGS or w.lower() == "#goodmessagestudio"]
+    rest = [w for w in words if w not in keep]
+    words = [w for w in words if w in keep or w in rest[:max(0, 25 - len(keep))]]  # Instagram allows 30
+    return head + "\n\n" + " ".join(words)
 
 # The last slide, only for topics with "cta": what Sowld actually does.
 CTA = dict(
@@ -526,31 +552,43 @@ FOLLOW = dict(
 )
 
 # Product photos that open a carousel, in rotation (chosen 1 November 2026: the message reads at a glance,
-# aimed at women in Singapore and, since 28 November, Australia; 1 November: no AI-looking models, so gm-city and gm-studio are out). Never use the store's supplier ads, the balaclava photo or the "19" print.
+# aimed at women in Singapore, Australia (28 November), New Zealand, Hong Kong and Malaysia (4 December); 1 November: no AI-looking models, so gm-city and gm-studio are out). Never use the store's supplier ads, the balaclava photo or the "19" print.
 # 2 November 2026 (the owner: premium, never the plain front of a hoodie as an opener): only hero shots with the
 # printed message, alternating with typographic covers (TEXT:n = palette n). 12 distinct openers in a row.
 GMS_HEROES = [
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/gm-back.jpg",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/gm-boat-back.jpg",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/cca0712a-b748-49ee-abf9-976097c16398.jpg"
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-back.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/20abd769-09f4-48b4-80a8-8f9193fe2a95.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/137a856e-a55b-4fe3-8ee6-69b1c0123431.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/58845606-2606-4c06-93d8-1c764eb8f6f0.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/af85cbe9-8483-428d-80ec-3cdbe0157509.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8b5fb1e3-fb8c-4b93-b4cd-5ca6d34f5f42.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg"
 ]
 GMS_COVERS = [
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg",
     "TEXT:0",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/gm-back.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-back.jpg",
     "TEXT:1",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
     "TEXT:2",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/gm-boat-back.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg",
     "TEXT:3",
-    "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/cca0712a-b748-49ee-abf9-976097c16398.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg",
     "TEXT:4",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/20abd769-09f4-48b4-80a8-8f9193fe2a95.jpg",
     "TEXT:5",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/137a856e-a55b-4fe3-8ee6-69b1c0123431.jpg",
     "TEXT:6",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/58845606-2606-4c06-93d8-1c764eb8f6f0.jpg",
     "TEXT:7",
-    "TEXT:8"
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/af85cbe9-8483-428d-80ec-3cdbe0157509.jpg",
+    "TEXT:8",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8b5fb1e3-fb8c-4b93-b4cd-5ca6d34f5f42.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg"
 ]
 
 SLOTS = 10  # carousels a day (the owner, 2 November 2026: 10 a day, never in a burst: 60 minutes apart)
@@ -648,7 +686,7 @@ def carousel(date: _dt.date, slot: int = 1, topic: dict | None = None) -> dict:
     # The title opens the caption, so the next runs can see what was already posted.
     cta = bool(topic.get("cta")) and CTA_ENABLED
     tail = (CAPTION_SHARE if cta else CAPTION_SAVE) + "\n\n" + SHIPS_LINE
-    caption = f"{topic['title']}\n\n{topic['hook']}\n\n{(topic['caption'].strip() + chr(10) + chr(10)) if topic.get('caption') else ''}{tail}\n\n{topic.get('hashtags') or HASHTAGS}"
+    caption = market_caption(f"{topic['title']}\n\n{topic['hook']}\n\n{(topic['caption'].strip() + chr(10) + chr(10)) if topic.get('caption') else ''}{tail}\n\n{topic.get('hashtags') or HASHTAGS}", date)
     count = len(topic["points"])
     numbers = list(range(count, 0, -1)) if topic.get("countdown") else list(range(1, count + 1))
     return dict(date=date.isoformat(), slot=slot, title=topic["title"], points=topic["points"],
