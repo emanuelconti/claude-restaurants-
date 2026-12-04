@@ -71,4 +71,14 @@ class RecoveryControllerTests(unittest.TestCase):
    self.assertEqual(len(posts),cap,channel)
    self.assertEqual(ns['errors'],[],channel)
 
+ def test_compact_day_does_not_repeat_its_only_pinterest_carousel(self):
+  ns,posts=self.fixture('pinterest',at=dt.datetime(2026,12,4,20,17,tzinfo=SINGAPORE))
+  ns.update(PINTEREST_READY=True,recover_today=False,daily_inventory_complete=daily_inventory_complete)
+  ns['sys'].argv=['controller.py']
+  ns['manifest']=ns['manifest'][:2]
+  ns['manifest'][0]['kind']='reel'
+  for _ in range(4):ns['process_channel']('gms','pinterest')
+  self.assertEqual(len(posts),1)
+  self.assertEqual(ns['errors'],[])
+
 if __name__=='__main__':unittest.main()

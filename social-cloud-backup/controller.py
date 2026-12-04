@@ -138,7 +138,11 @@ def process_channel(b,channel):
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,60):
    print(tag+': Facebook 60-minute gap respected; skipped.');return False
   item=next_item([x for x in manifest if channel!='pinterest' or x.get('kind')!='reel'],b,channel,brand_now.date().isoformat(),state)
-  if item is None:raise RuntimeError('No unused approved item for today while below target')
+  if item is None:
+   daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
+   if channel=='pinterest' and len(daily)==2 and daily_inventory_complete(daily,brand_now.date().isoformat()):
+    print(tag+': The compact day has no other approved carousel; nothing repeated.');return False
+   raise RuntimeError('No unused approved item for today while below target')
   verify(item);key=item['id']+':'+channel
   # Second remote read immediately before publication reduces overlap with Claude.
   latest=history(b,channel)
