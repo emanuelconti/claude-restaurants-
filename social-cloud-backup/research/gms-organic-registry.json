@@ -1,0 +1,37 @@
+{
+  "updated": "2026-12-04",
+  "target_reviewed_brands": 200,
+  "reviewed_brands": 3,
+  "verified_organic_only_brands": 0,
+  "policy": "Original adaptations only; source case studies are not independent audits. Do not equate followers or campaign views with organic sales. No paid ads authorized.",
+  "entries": [
+    {
+      "brand": "Uncle Studios",
+      "source": "https://www.shopify.com/blog/uncle-studios-influencer-brand-makes-perfect-tshirt",
+      "classification": "organic_growth_reported_exclusivity_unverified",
+      "evidence": "Shopify founder story attributes growth to creator audience and community trust. Does not establish zero advertising spend.",
+      "experiment": "Draft a recurring real-life outfit story with a genuine product detail and one audience question; do not pretend GMS has the founder's existing audience."
+    },
+    {
+      "brand": "Madhappy",
+      "source": "https://www.madhappy.com/pages/about",
+      "classification": "brand_reference_not_growth_proof",
+      "evidence": "Brand site includes community, Local Optimist editorial and foundation sections. No organic-only sales evidence verified.",
+      "experiment": "Develop supportive everyday themes in original language; do not imply a charitable partnership, clinical benefit or donation."
+    },
+    {
+      "brand": "Bee Inspired",
+      "source": "https://ads.tiktok.com/business/en-US/inspiration/bee-inspired-tiktok-success-story?redirected=1",
+      "classification": "mixed_organic_and_paid",
+      "evidence": "TikTok case study describes street styling, styling advice, behind-the-scenes and serial content, followed by paid campaigns. Excluded from organic-only success count.",
+      "experiment": "Test a repeatable styling series with varied real GMS photos, keeping the printed message legible. Report paid case-study metrics separately."
+    }
+  ],
+  "next_actions": [
+    "Expand with primary-source founder interviews; retain mixed and unverified labels.",
+    "Compare experiments against GMS mature-post results with denominators before changing content mix.",
+    "New supportive hoodie ideas require verified print, variants, fulfillment and landed margin before publishing.",
+    "Pinterest PR19 merged; next scheduled successful Pin has not yet been verified.",
+    "Do not change current two-post cap or duplicate the cloud publisher."
+  ]
+}
