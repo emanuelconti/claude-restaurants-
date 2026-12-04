@@ -1,4 +1,4 @@
-# Good Message Studio — felpe nuove e Paesi nuovi (4 dicembre 2026)
+# Good Message Studio — felpe nuove e Paesi nuovi (aggiornato 4 dicembre 2026, sera)
 
 ## 1. Felpe nuove con messaggi di sostegno
 
@@ -60,3 +60,30 @@ Su richiesta del proprietario ("fai tutto"; solo Paesi con regole semplici come 
   - Malaysia: spedizione tracciata gratuita, 8–16 giorni lavorativi
 - **Prezzo di esempio** (Enjoy The Little Things, S$79): NZ$116, HK$487, RM261.
 - **Da fare a mano** (servono permessi che l'API non ha): aggiungere i tre Paesi nelle policy di spedizione e di rimborso.
+
+
+## 5. Stato al 4 dicembre, sera
+
+**Sito**
+- **Homepage nuova pubblicata** (tema `206271185243`): riga "New messages" sotto l'apertura, animazioni, testi con i 5 Paesi e correzione del margine su telefono.
+- **Controllati dal proprietario e a posto:** policy, pagamento Shopify da 1 € e costi di spedizione CJ.
+
+**Felpe nuove (6 sul sito, create da Codex in CJ)**
+- **Sul sito restano tutte e 6.**
+- **Mai in post, video, Pin o annunci:** You Matter e You Are Enough. La loro scritta è il design "Dear/To the person behind me" di You Are Enough Co.: rischio di segnalazione per proprietà intellettuale su Meta.
+- **Da usare nei social e negli annunci:** You Are Not Alone, Imperfection Is Natural, It's Okay To Have Low Moments, Everything Will Be Okay, più le 4 felpe originali.
+- **Blocchi automatici** (ramo `codex/social-cloud-backup`):
+  - le loro schede e foto (24 immagini) sono tolte da video, copertine e carousel, e `carousels.py` le filtra anche se qualcuno le rimette;
+  - le card prodotto di Facebook le rifiutano;
+  - `controller.py --validate` blocca qualsiasi giorno GMS dal 5 dicembre che le contenga.
+- **Da tenere d'occhio:** anche Imperfection Is Natural ("Dear stranger behind me…") e You Are Not Alone ("Dear fellow companion…") hanno una scritta a lettera nello stesso stile. Il proprietario le ha approvate. Se Meta le segnala, si tolgono allo stesso modo.
+
+**Social: coda sempre piena**
+- **Compito "Editor social"** (`trig_01L5bGKG8cJy3YopuHfwFmx9`):
+  - gira 2 volte al giorno (00:13 e 12:13 UTC);
+  - tiene sempre almeno 14 giorni di post pronti per GMS, SocialPerks e SincronIA, aggiungendo fino a 2 giorni a ogni giro;
+  - ogni giorno scrive prima `editorial/optimisation-<data>.md`: post migliori e peggiori, cosa fare di più e di meno, con i numeri reali.
+- **Controlli giornalieri** (12:31 e 12:37, ora di Roma): se restano meno di 7 giorni pronti o un compito si è fermato, lo fanno ripartire.
+- **Limite reale:** quando l'account Claude arriva al limite di utilizzo, i compiti di quel momento non partono. Ripartono al giro dopo, e i 14 giorni di scorta coprono la pausa.
+- **Post pronti:** fino al 6 dicembre. Il 7 dicembre è in preparazione in questa sessione; i giorni successivi li aggiunge il compito automatico.
+- **Ritmo:** GMS 3 post al giorno su ogni canale, Threads compreso; SocialPerks e SincronIA 2.
