@@ -39,12 +39,17 @@ the topics and the photo lists. Never reuse a title already in queue.json.
   36 39 40 41, gym 42-45 60, shops 46-49).
 - **SIN** (English, European founders, funding readiness, general guidance):
   8 topics, point sets `work life city`.
-- **GMS** (English, women 18-38 in Singapore AND Australia): 8 topics as
-  `(title, hook, hashtags, points)`; about half for both countries, the rest
-  alternate a Singapore moment and an Australian one (December is summer
-  there); 2 product showcases a day (message hoodies), the rest life first.
-  Hashtags start with #Singapore and/or #Australia (the kit adds
-  #GoodMessageStudio). Never "ships to Australia", AUD prices or delivery times.
+- **GMS** (English, women 18-38 in Singapore, Australia, New Zealand, Hong Kong
+  and Malaysia; owner, 4 December 2026): 8 topics as `(title, hook, hashtags, points)`;
+  about half work for every market (friendship, self-kindness, gifting), the rest
+  rotate one local moment (Singapore, Sydney/Melbourne, Auckland, Hong Kong,
+  Kuala Lumpur; December is summer in Australia and New Zealand); 2 product
+  showcases a day (message hoodies, including the 6 new ones of 4 December), the
+  rest life first. Hashtags: any topic tags you like; the publisher
+  (carousels.market_caption) always adds #singapore #australia #newzealand
+  #hongkong #malaysia plus a daily local pair, and the line "Ships to Singapore,
+  Australia, New Zealand, Hong Kong & Malaysia." Never prices in a currency or
+  delivery times the shop does not show, never #australianmade or "made in".
 - No em dashes. Only brands missing the day: `NOGMS=1` leaves GMS out.
 
 ```bash

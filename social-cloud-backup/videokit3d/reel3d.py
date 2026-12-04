@@ -178,7 +178,7 @@ def make(item_id):
         photos.append(fetch(u, assets / 'p0.jpg')); sources.append(dict(url=u, product_photo=True, product=prod['title'], product_url=prod['url']))
     elif b == 'gms':
         urls = [u for u in topic['photo_urls']]
-        hero = 'https://cdn.shopify.com/s/files/1/1038/5401/4799/files/gm-boat-back.jpg'
+        hero = 'https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg'
         urls = [urls[(h + k) % len(urls)] for k in range(len(urls))]
         urls = [hero if urls[0] != hero else urls[1]] + urls
         for k, u in enumerate(urls[:6]):
@@ -344,7 +344,7 @@ def make_story(item_id, card, message, cta='Gift the message', scene='story3d-2'
                cardW=4.6, cardDist=11.5, heartScale=1.0, times=STORY_TIMES, card=f'assets/{item_id}/card.jpg', lines=lines,
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
     if scene == 'story3d-2' and card_src.get('card'):
-        cfg['product'] = dict(name=pname, price=pprice, ship='Ships to Singapore & Australia')
+        cfg['product'] = dict(name=pname, price=pprice, ship='Ships to SG · AU · NZ · HK · MY')
         for l in cfg['lines']:
             if l.get('msg'): l['top'] = 300   # the message sits above the product finale
     if scene == 'story3d-3':
@@ -398,6 +398,13 @@ S4_PALETTES = {
     'do-what-makes-you-happy-hoodie': dict(bgA='#ffe0ec', bgB='#f58fb3', bgC='#7a2c55', accentText='#ffffff', ctaInk='#c81a5c'),
     'be-kind-rainbow-hoodie':         dict(bgA='#fde7d6', bgB='#e9a47a', bgC='#6b3a2a', accentText='#ffffff', ctaInk='#8a4a2a'),
     'peace-starts-with-us-hoodie':    dict(bgA='#e6efe9', bgB='#93b8a2', bgC='#24453a', accentText='#ffffff', ctaInk='#24453a'),
+    # 4 December 2026: the 6 new CJ message hoodies
+    'you-are-enough-hoodie':          dict(bgA='#f3eee6', bgB='#c9b8a0', bgC='#3d3428', accentText='#ffffff', ctaInk='#3d3428'),
+    'its-okay-to-have-low-moments-hoodie': dict(bgA='#dff1f3', bgB='#7fb9c2', bgC='#1d4a55', accentText='#ffffff', ctaInk='#1d4a55'),
+    'imperfection-is-natural-hoodie': dict(bgA='#fde4d4', bgB='#e8a07e', bgC='#2a2f55', accentText='#ffffff', ctaInk='#2a2f55'),
+    'you-are-not-alone-hoodie':       dict(bgA='#e0f5ef', bgB='#86cdb9', bgC='#6b1f3a', accentText='#ffffff', ctaInk='#6b1f3a'),
+    'you-matter-hoodie':              dict(bgA='#fff6dc', bgB='#f2c94c', bgC='#7a2a1e', accentText='#ffffff', ctaInk='#b0301e'),
+    'everything-will-be-okay-sweatshirt': dict(bgA='#e3e8ff', bgB='#8ea0e8', bgC='#1b2552', accentText='#ffffff', ctaInk='#1b2552'),
 }
 # Owner, 30 November 2026: only films at the story3d-4 level go out. story3d-2/3 lost their heart ending and close on an
 # empty skyline, so they stay out of the rotation until they get a product finale; new scenes join this list when ready.
@@ -519,7 +526,7 @@ def make_story4(item_id, cta='Gift the message', learning=''):
               dict(at=10.4, kind='mosaic', photos=mosaic, line=dict(text=lead['message'], top=1560, size=96, msg=True)),
               dict(at=13.0, kind='hero', photo=photo(hero))]
     cfg = dict(seed=h, bar=BEAT * 4, endAt=15.6, palette=S4_PALETTES[lead['handle']], images=sorted(set(src.values()) | {m['src'] for m in ev_src}), scenes=scenes,
-               product=dict(name=name, price=price, ship='Ships to Singapore & Australia'),
+               product=dict(name=name, price=price, ship='Ships to SG · AU · NZ · HK · MY'),
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=cta, small=B['cta']))
     (VK / 'cfg').mkdir(exist_ok=True)
     (VK / 'cfg' / f'{item_id}.json').write_text(json.dumps(cfg, ensure_ascii=False))
@@ -551,7 +558,7 @@ def make_story4(item_id, cta='Gift the message', learning=''):
                 photos=[dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True) for c in {c['key']: c for c in used}.values()]
                        + [dict(url=u, product=pr['title'], product_url=pr['url'], product_photo=True, everyday=True) for pr, u in ev_pick],
                 lead_product=lead['product'], price=price, price_checked='live goodmessagestudio.com product JSON at render time',
-                lines=[hook] + pick + [lead['message'], name, price, 'Ships to Singapore & Australia', B['name'], cta, B['cta']],
+                lines=[hook] + pick + [lead['message'], name, price, 'Ships to SG · AU · NZ · HK · MY', B['name'], cta, B['cta']],
                 scenes=['hook: worn hero shot tilts in', 'print close-up', 'second shot', 'clean product shot', 'mosaic of 4 other real shop products, rotating', 'product, live price, shipping', 'end card'])
     (folder / 'reel.json').write_text(json.dumps(reel, ensure_ascii=False, indent=1))
     picks = [min(round(x * FPS), total - 1) for x in (0, 0.5, 2.9, 3.8, 5.6, 8.2, 9.6, 11.0, 12.2, 13.8, 15.0, 17.5)]
