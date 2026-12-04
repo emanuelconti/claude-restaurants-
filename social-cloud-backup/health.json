@@ -4,7 +4,7 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-04",
-      "days_covered_including_today": 3,
+      "days_covered_including_today": 4,
       "coverage": [
         {
           "date": "2026-12-04",
@@ -23,8 +23,8 @@
         },
         {
           "date": "2026-12-07",
-          "approved_items": 0,
-          "complete": false
+          "approved_items": 8,
+          "complete": true
         },
         {
           "date": "2026-12-08",
@@ -47,7 +47,7 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-04",
-      "days_covered_including_today": 3,
+      "days_covered_including_today": 4,
       "coverage": [
         {
           "date": "2026-12-04",
@@ -66,8 +66,8 @@
         },
         {
           "date": "2026-12-07",
-          "approved_items": 0,
-          "complete": false
+          "approved_items": 8,
+          "complete": true
         },
         {
           "date": "2026-12-08",
@@ -90,7 +90,7 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-05",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 3,
       "coverage": [
         {
           "date": "2026-12-05",
@@ -104,8 +104,8 @@
         },
         {
           "date": "2026-12-07",
-          "approved_items": 0,
-          "complete": false
+          "approved_items": 8,
+          "complete": true
         },
         {
           "date": "2026-12-08",
