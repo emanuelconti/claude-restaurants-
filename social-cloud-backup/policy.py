@@ -92,6 +92,8 @@ def daily_cap(channel, slots_due, day=None, brand=None):
   slots = len(POST_HOURS.get(brand, (0, 0)))
   due = max(0, min(slots_due, slots))
   if channel == 'threads':
+   # Owner, 4 December: GMS Threads posts every slot from 5 December (videos and carousels, not just text).
+   if brand == 'gms' and day and day >= '2026-12-05': return due
    return int(due == slots)
   return min(due, 2) if channel == 'pinterest' else due
  if channel == 'threads':

@@ -48,6 +48,12 @@ MIN_GAP = 20 * 60  # minutes
 # Optimisation: the days alternate text / photo until each kind has MIN_EACH posts since PHOTO_FROM, then the
 # kind with more views per post (Threads insights) wins; without insights the days keep alternating.
 PHOTO_FROM = "2026-11-30"
+# Owner, 4 December 2026 ("Threads manda solo messaggi, risolvi"): from FULL_FROM Threads posts like the other GMS
+# channels: three a day (lunch, afternoon, evening, Singapore), Reels as videos and carousels as up to 3 slides,
+# never a link, at least FULL_GAP minutes apart; text only if the media host fails.
+FULL_FROM = "2026-12-05"
+FULL_MAX_PER_DAY = 3
+FULL_GAP = 150  # minutes
 MIN_EACH = 5
 STOP_WORDS = ("blocked", "limit", "spam", "restricted", "temporarily", "too soon")
 SINGAPORE = ZoneInfo("Asia/Singapore")
@@ -186,6 +192,33 @@ def history_since(user: str, token: str) -> list:
     return out
 
 
+def media_params(folder: str, meta: dict, text: str, base_url: str | None, user: str, token: str):
+    """A Reel goes out as its video, a carousel as its first 3 slides; text only if the host fails."""
+    video = os.environ.get("GMS_PUBLIC_VIDEO_URL", "").strip()
+    try:
+        if video:
+            return "VIDEO", {"media_type": "VIDEO", "video_url": video, "text": text}
+        slides = (meta.get("slides") or ["slide-01.jpg"])[:3]
+        urls = []
+        for name in slides:
+            url = (base_url.rstrip("/") + "/" + name) if base_url else IG.upload_temporary(os.path.join(folder, name))
+            IG.check_public(url)
+            urls.append(url)
+        if len(urls) == 1:
+            return "IMAGE", {"media_type": "IMAGE", "image_url": urls[0], "text": text}
+        kids = []
+        for url in urls:
+            kid = call("POST", f"{user}/threads", token, {"media_type": "IMAGE", "image_url": url, "is_carousel_item": "true"})
+            wait_ready(kid["id"], token)
+            kids.append(kid["id"])
+        return "CAROUSEL", {"media_type": "CAROUSEL", "children": ",".join(kids), "text": text}
+    except Stop:
+        raise
+    except Exception as error:  # the host failing never stops the post: it goes out as text
+        print(f"media failed ({type(error).__name__}), posting text only")
+        return "TEXT", {"media_type": "TEXT", "text": text}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--date")
@@ -223,11 +256,13 @@ def main():
             sys.exit("no human text left after removing links and hashtags: nothing published")
         stamps = [dt.datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z") for p in posts if p.get("timestamp")]
         today = sum(1 for s in stamps if s.astimezone(SINGAPORE).date() == now.astimezone(SINGAPORE).date())
-        if today >= MAX_PER_DAY:
+        full = args.date >= FULL_FROM
+        if today >= (FULL_MAX_PER_DAY if full else MAX_PER_DAY):
             print(f"daily cap: the profile already has {today} posts today, nothing published")
             return
-        if stamps and (now - max(stamps)).total_seconds() < MIN_GAP * 60:
-            sys.exit(f"too soon: the last post went out {int((now - max(stamps)).total_seconds() // 60)} min ago (minimum {MIN_GAP}), nothing published")
+        gap = FULL_GAP if full else MIN_GAP
+        if stamps and (now - max(stamps)).total_seconds() < gap * 60:
+            sys.exit(f"too soon: the last post went out {int((now - max(stamps)).total_seconds() // 60)} min ago (minimum {gap}), nothing published")
         if args.dry_run:
             print(f"dry run: a text-only post of {len(text)} characters would be posted; nothing published")
             return
@@ -242,8 +277,10 @@ def main():
             sys.exit(str(stop))
         # Text only until PHOTO_FROM (owner, 13 November); then text or ONE photo, the cover (owner, 22 November).
         # Never slides, never a link.
-        mode = pick_mode(args.date, history_since(user, token))
+        mode = "MEDIA" if full else pick_mode(args.date, history_since(user, token))
         params = {"media_type": "TEXT", "text": text}
+        if mode == "MEDIA":
+            mode, params = media_params(folder, meta, text, args.base_url, user, token)
         if mode == "IMAGE":
             cover = os.path.join(folder, (meta.get("slides") or ["slide-01.jpg"])[0])
             try:
@@ -254,7 +291,7 @@ def main():
                 print(f"photo host failed ({type(error).__name__}), posting text only")
                 mode = "TEXT"
         post = call("POST", f"{user}/threads", token, params)
-        wait_ready(post["id"], token)
+        wait_ready(post["id"], token, 300 if mode == "VIDEO" else 180)
         media = call("POST", f"{user}/threads_publish", token, {"creation_id": post["id"]})
         link = call("GET", media["id"], token, {"fields": "permalink"}).get("permalink")
     except Stop as stop:

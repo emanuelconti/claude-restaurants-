@@ -555,41 +555,113 @@ FOLLOW = dict(
 # aimed at women in Singapore, Australia (28 November), New Zealand, Hong Kong and Malaysia (4 December); 1 November: no AI-looking models, so gm-city and gm-studio are out). Never use the store's supplier ads, the balaclava photo or the "19" print.
 # 2 November 2026 (the owner: premium, never the plain front of a hoodie as an opener): only hero shots with the
 # printed message, alternating with typographic covers (TEXT:n = palette n). 12 distinct openers in a row.
+# Owner, 4 December 2026 ("molte più immagini, tutte di felpe, anche nuove"): every clean message-hoodie photo
+# of goodmessagestudio.com, the 6 new hoodies included; two photos for each typographic cover.
 GMS_HEROES = [
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-back.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg",
-    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/20abd769-09f4-48b4-80a8-8f9193fe2a95.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/137a856e-a55b-4fe3-8ee6-69b1c0123431.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/58845606-2606-4c06-93d8-1c764eb8f6f0.jpg",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/af85cbe9-8483-428d-80ec-3cdbe0157509.jpg",
-    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8b5fb1e3-fb8c-4b93-b4cd-5ca6d34f5f42.jpg",
-    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg"
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/848f17f0-f116-44f9-a9c6-29ab83c3de8e.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/31593041-358e-4da2-b9e1-eaa9fbef0d60.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/37c6186c-c3a2-41b1-aef6-7f09b954ebe7.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/d840d922-a6e7-4704-941e-c2c8a0a9b853.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/82d0a5e0-ec06-41e3-b31c-eb1db7daad59.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/ee9eee4d-4644-4538-8fdc-bc991d1566df.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/c7c87ab2-d2f0-4445-97e7-d12b786a284e.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/b878e058-934e-4203-99f3-660d36c47869.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/16c397d0-cd67-4ae1-aaee-8a6c8f7f7535.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/7c99e175-6513-4f30-91ca-89ce1f6c2ef9.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/43f263a6-506a-4eb3-9314-2f693bc36dec.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6887c110-f77e-4495-8d92-8388b691cdc9.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/233f3e19-9342-4b79-ad44-1b96de5c3357.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/2cced787-5816-45b7-9e99-2d42ffde22f5.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/058d215f-cc78-4475-8077-6030888aec93.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/860b0865-6875-4f91-a1fe-8e74d247a89d.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/80b16322-bf30-43f4-bb61-4c9965872f0a.jpg"
 ]
 GMS_COVERS = [
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg",
-    "TEXT:0",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-back.jpg",
-    "TEXT:1",
+    "TEXT:0",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
-    "TEXT:2",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg",
-    "TEXT:3",
+    "TEXT:1",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg",
-    "TEXT:4",
-    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/20abd769-09f4-48b4-80a8-8f9193fe2a95.jpg",
-    "TEXT:5",
+    "TEXT:2",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/137a856e-a55b-4fe3-8ee6-69b1c0123431.jpg",
-    "TEXT:6",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/58845606-2606-4c06-93d8-1c764eb8f6f0.jpg",
-    "TEXT:7",
+    "TEXT:3",
     "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/af85cbe9-8483-428d-80ec-3cdbe0157509.jpg",
+    "TEXT:4",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg",
+    "TEXT:5",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/fab40257-cce2-49d3-89a5-dabddcf67fdb.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg",
+    "TEXT:6",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/848f17f0-f116-44f9-a9c6-29ab83c3de8e.jpg",
+    "TEXT:7",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/31593041-358e-4da2-b9e1-eaa9fbef0d60.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/37c6186c-c3a2-41b1-aef6-7f09b954ebe7.jpg",
     "TEXT:8",
-    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8b5fb1e3-fb8c-4b93-b4cd-5ca6d34f5f42.jpg",
-    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg"
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/d840d922-a6e7-4704-941e-c2c8a0a9b853.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/82d0a5e0-ec06-41e3-b31c-eb1db7daad59.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/ee9eee4d-4644-4538-8fdc-bc991d1566df.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/c7c87ab2-d2f0-4445-97e7-d12b786a284e.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/b878e058-934e-4203-99f3-660d36c47869.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/16c397d0-cd67-4ae1-aaee-8a6c8f7f7535.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/7c99e175-6513-4f30-91ca-89ce1f6c2ef9.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/43f263a6-506a-4eb3-9314-2f693bc36dec.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6887c110-f77e-4495-8d92-8388b691cdc9.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/233f3e19-9342-4b79-ad44-1b96de5c3357.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/2cced787-5816-45b7-9e99-2d42ffde22f5.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/058d215f-cc78-4475-8077-6030888aec93.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/860b0865-6875-4f91-a1fe-8e74d247a89d.jpg",
+    "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/80b16322-bf30-43f4-bb61-4c9965872f0a.jpg"
 ]
+
+# Owner, 4 December 2026: You Matter and You Are Enough never appear in a post (their print is the
+# "Dear/To the person behind me" design of You Are Enough Co., IP report risk on Meta). Their photos are
+# listed here and filtered out even if someone adds them back to the lists above.
+GMS_EXCLUDED_IMAGES = (
+    "4f50ee88-7125-4f48-9711-82b5c5523efc",
+    "e17aa905-a97c-4afd-a7ac-0501e1d2bfae",
+    "6065028b-8549-4a9b-8a6e-d980e6721ee0",
+    "cbc04ea1-164d-437d-a63c-cdfdf2760088",
+    "20abd769-09f4-48b4-80a8-8f9193fe2a95",
+    "fc435d88-3b99-43a2-8667-5ab31f642238",
+    "0889ca8e-ac0e-4cfe-a05b-13fe55b0a2d5",
+    "11617711-bc69-4514-ab35-90cff9819edd",
+    "5d26cae8-cd39-4e4c-8db4-04994a6afbbb",
+    "a49dfbd5-4368-4b25-b977-effb198133b3",
+    "72ee1c9a-c122-45ed-9259-e6c1d84f6972",
+    "839160e7-3c69-42b2-9be7-53264a72e240",
+    "64fccd20-59a1-4a78-893e-f4e21654c47b",
+    "8b5fb1e3-fb8c-4b93-b4cd-5ca6d34f5f42",
+    "4f66e590-efdb-4e04-9fd2-82ecff32bd32",
+    "4e39c545-b516-4985-b1af-b67e8c870a44",
+    "8e787eb3-5ece-4985-aab3-4b4fc441d81c",
+    "a22e6420-bb9a-4d76-84b3-5e3524d496c2",
+    "8e3351ff-ae7e-45df-ae66-94a3c0c1244c",
+    "a84cf677-d080-46a2-9e33-a87d6808e8b6",
+    "21af5eea-e6bd-41dd-8708-e36950c838a0",
+    "a3ab258f-ff00-4ed3-aa50-331dc614d815",
+    "8430df8b-7d2a-4fba-af3e-167c55ab887d",
+    "5aa1f465-03d4-43f9-a710-21b1ddf6bfc4",
+)
+GMS_HEROES = [u for u in GMS_HEROES if not any(x in u for x in GMS_EXCLUDED_IMAGES)]
+GMS_COVERS = [u for u in GMS_COVERS if not any(x in u for x in GMS_EXCLUDED_IMAGES)]
 
 SLOTS = 10  # carousels a day (the owner, 2 November 2026: 10 a day, never in a burst: 60 minutes apart)
 
