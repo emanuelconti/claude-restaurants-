@@ -87,3 +87,7 @@ If state.json has fb_cards_paused, cards are off and slots 2/5/8 use the native 
 ## 12 November 2026: link cards retired everywhere
 
 Five Facebook link-card posts (6 to 8 November) came from the OLD source-branch fb_publish.py run by another routine, not from this publisher, and showed blank product pictures in the app (Be Kind Rainbow Hoodie) although the API reported a good image. They were deleted. The source-branch script now refuses to publish; Facebook goes out only from this publisher with Meta-hosted photos. Do not turn CARDS_ENABLED back on.
+
+## Token renewal (4 December 2026)
+- `.github/workflows/social-token-renewal.yml` (default branch) runs Mondays and Thursdays 02:29 UTC and on demand: `social-cloud-backup/publishers/gms/token_renew.py` refreshes THREADS_TOKEN_GMS (th_refresh_token) and the Pinterest tokens, and saves new values in the `SOCIAL_BACKUP_ENV` / `PINTEREST_REFRESH_TOKEN_GMS` secrets with `gh secret set`.
+- It needs the repository secret `SECRETS_WRITE_TOKEN`: a fine-grained GitHub token on this repository with "Secrets: Read and write". Without it the run is red and says so; the saved tokens keep their old expiry (Threads GMS about 27 Dec 2026).
