@@ -22,6 +22,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -31,6 +32,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import fb_publish as F  # noqa: E402
+import mp4info as M4  # noqa: E402
 
 RUPLOAD = "https://rupload.facebook.com/video-upload/v21.0/"
 
@@ -61,6 +63,11 @@ def merge_history(feed: list, reel_rows: list) -> list:
 
 
 def probe(path: str) -> dict:
+    if not shutil.which("ffprobe"):   # publish runners may not install ffmpeg: read the MP4 boxes instead
+        i = M4.info(path)
+        if (i["width"], i["height"]) != (1080, 1920) or not i["audio"] or not 3 <= i["seconds"] <= 90:
+            raise RuntimeError("reel is not a 1080x1920 video with audio between 3 and 90 seconds")
+        return dict(seconds=i["seconds"])
     out = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate",
                                               "-show_entries", "format=duration", "-of", "json", path], text=True))
     video = next(s for s in out["streams"] if s["codec_type"] == "video")

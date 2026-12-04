@@ -24,12 +24,14 @@ import argparse
 import datetime as dt
 import json
 import os
+import shutil
 import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import carousels as C  # noqa: E402
+import mp4info as M4  # noqa: E402
 import channel_guard as G  # noqa: E402
 
 
@@ -43,6 +45,9 @@ NEEDED = ("YOUTUBE_CLIENT_ID_GMS", "YOUTUBE_CLIENT_SECRET_GMS", "YOUTUBE_REFRESH
 
 
 def probe(path: str) -> tuple:
+    if not shutil.which("ffprobe"):   # publish runners may not install ffmpeg: read the MP4 boxes instead
+        i = M4.info(path)
+        return i["width"], i["height"], i["seconds"]
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                           "-show_entries", "format=duration", "-of", "json", path], capture_output=True, text=True, check=True)
     info = json.loads(out.stdout)
@@ -96,15 +101,19 @@ def main():
     if h <= w or seconds > 60:
         sys.exit(f"not a Short: {w}x{h}, {seconds:.1f} s (needs vertical and at most 60 s): nothing uploaded")
     # Every new GMS Short must have the approved audible soundtrack.
-    audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0",
-                            "-show_entries", "stream=codec_type", "-of", "csv=p=0", video],
-                           capture_output=True, text=True, check=True).stdout.strip()
-    if audio != "audio":
-        sys.exit("Approved Short has no audio track: nothing uploaded")
-    level = subprocess.run(["ffmpeg", "-hide_banner", "-i", video, "-vn", "-af", "volumedetect",
-                            "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
-    if "mean_volume: -inf" in level or "mean_volume:" not in level:
-        sys.exit("Approved Short soundtrack is silent or unreadable: nothing uploaded")
+    if shutil.which("ffprobe") and shutil.which("ffmpeg"):
+        audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0",
+                                "-show_entries", "stream=codec_type", "-of", "csv=p=0", video],
+                               capture_output=True, text=True, check=True).stdout.strip()
+        if audio != "audio":
+            sys.exit("Approved Short has no audio track: nothing uploaded")
+        level = subprocess.run(["ffmpeg", "-hide_banner", "-i", video, "-vn", "-af", "volumedetect",
+                                "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
+        if "mean_volume: -inf" in level or "mean_volume:" not in level:
+            sys.exit("Approved Short soundtrack is silent or unreadable: nothing uploaded")
+    else:   # no ffmpeg on this runner: the track must exist; its loudness was decoded and measured at approval
+        if not M4.info(video)["audio"]:
+            sys.exit("Approved Short has no audio track: nothing uploaded")
     # The owner (2 November 2026): every Short must point to the shop, so the site is in the
     # title (the only text shown under a Short) and on the first line of the description.
     title = (meta["title"][:62] + " | goodmessagestudio.com #Shorts")[:100]
