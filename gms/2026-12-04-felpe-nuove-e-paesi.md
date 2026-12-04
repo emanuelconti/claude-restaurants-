@@ -49,3 +49,14 @@ Regole per testi, schede prodotto e post:
 - **Pinterest:** ora usa i link fissi delle immagini nel repo, non più siti che le cancellano dopo un'ora.
 - **GMS:** 3 post al giorno su Instagram, Facebook e YouTube (12:17, 17:17 e 20:17, ora di Singapore). Threads resta a 1 al giorno (Meta aveva rimosso 9 post come spam il 6-7 novembre), Pinterest a 2. SocialPerks e Sincronia restano a 2.
 - **Threads:** alterna già un giorno testo e un giorno foto. Dopo 5 post per tipo tiene quello con più visualizzazioni. Il 30 novembre e il 2 dicembre sono usciti con foto.
+
+## 4. Paesi aperti il 4 dicembre (fatto)
+
+Su richiesta del proprietario ("fai tutto"; solo Paesi con regole semplici come Singapore e Australia):
+- **Markets attivi:** New Zealand (NZD), Hong Kong (HKD), Malaysia (MYR), con valuta locale e prezzi arrotondati.
+- **Zone di spedizione:** aggiunte al General profile solo come zone nuove. Le zone Singapore, Australia e Domestic non sono state toccate.
+  - New Zealand: spedizione tracciata gratuita, 10–20 giorni lavorativi
+  - Hong Kong: spedizione tracciata gratuita, 7–14 giorni lavorativi
+  - Malaysia: spedizione tracciata gratuita, 8–16 giorni lavorativi
+- **Prezzo di esempio** (Enjoy The Little Things, S$79): NZ$116, HK$487, RM261.
+- **Da fare a mano** (servono permessi che l'API non ha): aggiungere i tre Paesi nelle policy di spedizione e di rimborso.
