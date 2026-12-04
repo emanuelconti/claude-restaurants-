@@ -2,7 +2,7 @@
   "updated": "2026-12-04",
   "candidate_count": 200,
   "searches_completed": 200,
-  "deep_reviews_completed_in_this_file": 0,
+  "deep_reviews_completed_in_this_file": 20,
   "verified_organic_only_successes": 0,
   "scope": "Search screening, not proof of 200 successful organic-only ecommerce businesses. Search results may refer to a different entity and require manual relevance review. No sales or zero-ad-spend inference from rankings.",
   "markets": [
@@ -17,28 +17,79 @@
       "id": 1,
       "brand": "Uncle Studios",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.shopify.com/blog/uncle-studios-influencer-brand-makes-perfect-tshirt",
+        "https://www.glossy.co/?p=153333"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Canada",
+      "classification": "organic_growth_reported_exclusivity_unverified",
+      "growth_evidence": "Shopify: seven figures without paid ads, built on co-founder Allegra Shaw's decade-long YouTube audience; gifts to creators who really wear it.",
+      "channels": [
+        "YouTube",
+        "Instagram",
+        "events"
+      ],
+      "formats": [
+        "one hero product (the tee) explained in detail",
+        "community events"
+      ],
+      "price_offer": "one hero t-shirt",
+      "copy_for_gms": "Hero product focus: one hoodie per week explained in detail (fabric, print close-up, fit)."
     },
     {
       "id": 2,
       "brand": "Madhappy",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.shopify.com/blog/madhappy-raising-awareness",
+        "https://en.wikipedia.org/wiki/Madhappy"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "US (ships worldwide)",
+      "classification": "mostly_organic_reported_not_audited",
+      "growth_evidence": "Founders say community first: pop-ups, scarcity drops, SMS/email list; CEO says they did not pay influencers early on. Later raised venture capital (Wikipedia), so not organic-only.",
+      "channels": [
+        "Instagram",
+        "pop-up stores",
+        "SMS",
+        "email",
+        "Local Optimist editorial"
+      ],
+      "formats": [
+        "drop announcements",
+        "pop-up event photos",
+        "mental-health editorial posts"
+      ],
+      "price_offer": "premium hoodies; limited drops (price not verified today)",
+      "copy_for_gms": "Treat each message hoodie as a small named drop with a date, and post one short supportive editorial line per week (no clinical claims)."
     },
     {
       "id": 3,
       "brand": "Bee Inspired",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://ads.tiktok.com/business/en-US/inspiration/bee-inspired-tiktok-success-story?redirected=1"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "US",
+      "classification": "mixed_organic_and_paid",
+      "growth_evidence": "TikTok case study: street styling, behind-the-scenes and serial content, then paid campaigns. No second source found on 4 Dec.",
+      "channels": [
+        "TikTok"
+      ],
+      "formats": [
+        "serial styling videos",
+        "street styling"
+      ],
+      "price_offer": "boutique fashion",
+      "copy_for_gms": "A numbered series ('Message #1, #2...') so viewers come back for the next."
     },
     {
       "id": 4,
@@ -260,10 +311,28 @@
       "id": 28,
       "brand": "Lucy and Yak",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://lucyandyak.com/pages/our-story",
+        "https://www.whito.co.uk/stolen-with-pride/lucy-and-yak/",
+        "https://en.wikipedia.org/wiki/Lucy_%26_Yak"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "UK",
+      "classification": "organic_claim_unverified",
+      "growth_evidence": "Depop start, honest storytelling on Instagram; 'no paid ads' is only claimed by an agency page; Wikipedia: GBP 22.7M revenue in 2022.",
+      "channels": [
+        "Depop",
+        "Instagram"
+      ],
+      "formats": [
+        "behind-the-scenes",
+        "honest founder updates",
+        "colourful customer photos"
+      ],
+      "price_offer": "dungarees and colourful basics",
+      "copy_for_gms": "Behind-the-scenes posts: how a print is chosen, packing an order (only real GMS material)."
     },
     {
       "id": 29,
@@ -287,10 +356,27 @@
       "id": 31,
       "brand": "Life is Good",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.npr.org/2019/08/30/755877251",
+        "https://www.lifeisgood.com/our-story.html"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "US",
+      "classification": "organic_word_of_mouth_reported",
+      "growth_evidence": "NPR: grown without traditional advertising, through word of mouth, festivals and the optimism message; NPR reports about US$100M yearly revenue.",
+      "channels": [
+        "word of mouth",
+        "festivals",
+        "retail partners"
+      ],
+      "formats": [
+        "simple optimistic one-liners on tees",
+        "character art"
+      ],
+      "price_offer": "mid-price tees (not verified today)",
+      "copy_for_gms": "Keep one short optimistic line as the whole design and the whole hook; the line itself is the ad."
     },
     {
       "id": 32,
@@ -341,10 +427,30 @@
       "id": 37,
       "brand": "Princess Polly",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.shopify.com/case-studies/princess-polly",
+        "https://www.yotpo.com/case-studies/princess-polly-case-study-reviews/",
+        "https://ads.tiktok.com/business/en-AU/inspiration/princess-polly-smart+-catalog-ads"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Australia/US",
+      "classification": "mixed_paid_and_creator",
+      "growth_evidence": "Gold Coast store, online from 2010; large creator network and TikTok ads (TikTok case study). Not organic-only.",
+      "channels": [
+        "TikTok",
+        "Instagram",
+        "creators",
+        "reviews"
+      ],
+      "formats": [
+        "haul videos",
+        "try-ons",
+        "customer photos in reviews"
+      ],
+      "price_offer": "fast fashion, frequent promos",
+      "copy_for_gms": "Show customer photos and reviews on the product page and in posts when GMS gets them (none invented)."
     },
     {
       "id": 38,
@@ -368,19 +474,52 @@
       "id": 40,
       "brand": "Showpo",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.smartcompany.com.au/marketing/five-ways-to-lift-your-social-media-game-from-two-entrepreneurs-with-well-over-1-million-followers-combined/",
+        "https://www.modash.io/breakdowns/showpo-influencer-marketing-strategy"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Australia",
+      "classification": "mixed_organic_and_paid_influencers",
+      "growth_evidence": "SmartCompany: Showpo checks likes, engagement and revenue clicks per post and iterates; posted about 13 times a day, 75% original content, two shoots a week. Modash shows sponsored influencer content too.",
+      "channels": [
+        "Instagram",
+        "TikTok",
+        "influencers"
+      ],
+      "formats": [
+        "original photos",
+        "Reels"
+      ],
+      "price_offer": "fast fashion",
+      "copy_for_gms": "Score every post on clicks to the shop, not just views; keep what earns clicks (daily 21:13 review does this)."
     },
     {
       "id": 41,
       "brand": "Hello Molly",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.smartcompany.com.au/people-human-resources/on-trend-how-ena-hadziselimovic-grew-her-university-side-project-hello-molly-into-a-5-million-e-commerce-success-story/",
+        "https://www.qantas.com/travelinsider/en/lifestyle/business/hello-molly-business-tips.html"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Australia",
+      "classification": "influencer_led_paid_mix",
+      "growth_evidence": "Founded 2012 from personal savings; founders say influencers are key; affiliate commission programme reported. Sources disagree on the founder's name.",
+      "channels": [
+        "Instagram",
+        "influencers",
+        "affiliates"
+      ],
+      "formats": [
+        "influencer outfit posts"
+      ],
+      "price_offer": "party/occasion dresses",
+      "copy_for_gms": "Affiliate codes for micro-creators only when the owner approves; not organic, keep as option."
     },
     {
       "id": 42,
@@ -737,10 +876,27 @@
       "id": 81,
       "brand": "Love Bonito",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://reference.nlb.gov.sg/launch/stories/love-bonito/",
+        "https://vulcanpost.com/628312/"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Singapore",
+      "classification": "organic_blogshop_origin_later_funded",
+      "growth_evidence": "NLB: LiveJournal blogshop 2005/06, founders modelled the clothes, consistent Instagram look; first store 2017; later venture funding.",
+      "channels": [
+        "blogshop",
+        "Instagram",
+        "stores"
+      ],
+      "formats": [
+        "founder-modelled lookbooks",
+        "consistent visual theme"
+      ],
+      "price_offer": "women's workwear, SG prices",
+      "copy_for_gms": "One consistent visual signature on every post (same cover style and colour), Singapore-first."
     },
     {
       "id": 82,
@@ -845,10 +1001,25 @@
       "id": 93,
       "brand": "Our Second Nature",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://wiki.sg/p/Our_Second_Nature"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Singapore/Malaysia",
+      "classification": "online_first_no_social_figures",
+      "growth_evidence": "Founded by Velda Tan 2016/17, online first; first store in Kuala Lumpur Oct 2024. No social or ad figures found.",
+      "channels": [
+        "online store",
+        "Instagram",
+        "KL store"
+      ],
+      "formats": [
+        "lifestyle lookbooks"
+      ],
+      "price_offer": "women's basics",
+      "copy_for_gms": "Proof that SG online labels can sell into Malaysia: add KL-specific captions and tags (done via LOCAL_TAGS)."
     },
     {
       "id": 94,
@@ -863,10 +1034,27 @@
       "id": 95,
       "brand": "In Good Company Singapore",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.harpersbazaar.com.sg/fashion/news-trends/in-good-company-interview",
+        "https://elle.com.sg/fashion/in-good-company-10-years-ion-orchard-2025/",
+        "https://www.tatlerasia.com/power-purpose/business/how-im-making-it-in-good-company-founders"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Singapore",
+      "classification": "slow_growth_craft_reported",
+      "growth_evidence": "Harper's Bazaar SG: slow growth and real craft; four friends from Alldressedup; first flagship 2015 with cafe; ION Orchard 10 years in 2025.",
+      "channels": [
+        "stores",
+        "Instagram"
+      ],
+      "formats": [
+        "craft and fabric details",
+        "Singapore style"
+      ],
+      "price_offer": "elevated staples",
+      "copy_for_gms": "Close-ups of print and fabric quality in every Reel (story3d-4 already does print close-ups)."
     },
     {
       "id": 96,
@@ -899,10 +1087,26 @@
       "id": 99,
       "brand": "Happiness Project clothing",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://progressions.prsa.org/?p=12639",
+        "https://www.happinessproject.com/pages/about-us"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "US",
+      "classification": "organic_reported",
+      "growth_evidence": "PRSA piece: Instagram grew from about 10k to 80k (2021) with posts that sell nothing; later articles report 500k+; 15% of profits to NAMI.",
+      "channels": [
+        "Instagram",
+        "TikTok"
+      ],
+      "formats": [
+        "zero-selling supportive posts",
+        "community questions"
+      ],
+      "price_offer": "sweatshirts with uplifting text",
+      "copy_for_gms": "Most posts sell nothing in the first lines; product and link only at the end. Already the GMS caption order; now adds a question."
     },
     {
       "id": 100,
@@ -917,28 +1121,72 @@
       "id": 101,
       "brand": "Self Care Is For Everyone",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://fashionista.com/2020/09/self-care-is-for-everyone-instagram-mental-health",
+        "https://www.goodgoodgood.co/articles/mental-health-shirts"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Canada/US",
+      "classification": "instagram_first_organic_reported",
+      "growth_evidence": "Fashionista: started as an Instagram project in 2018, shareable supportive text posts, artist-submitted designs, made to order; about 900k+ followers then; 10% of net profits to mental-health causes.",
+      "channels": [
+        "Instagram"
+      ],
+      "formats": [
+        "text-only supportive posts designed to be shared",
+        "artist collabs"
+      ],
+      "price_offer": "made-to-order tees/hoodies",
+      "copy_for_gms": "Posts that are worth sharing even without the product: plain supportive line, then a share/tag ask. Applied 4 Dec (community question in every caption)."
     },
     {
       "id": 102,
       "brand": "You Are Enough Co",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.tapstitch.com/blog/post/you-are-enough-co"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "US",
+      "classification": "founder_story_only",
+      "growth_evidence": "Founder started it after losing a friend in 2021; brand says all profits go to mental-health causes. No growth or channel data found.",
+      "channels": [
+        "online store"
+      ],
+      "formats": [
+        "message apparel"
+      ],
+      "price_offer": "message hoodies",
+      "copy_for_gms": "Nothing new to copy beyond tone; GMS must not claim donations it does not make."
     },
     {
       "id": 103,
       "brand": "Boys Get Sad Too",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://boysgetsadtoo.com/pages/our-story",
+        "https://warmintro.substack.com/p/kyle-stanger-030"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "UK",
+      "classification": "organic_no_budget_start_reported",
+      "growth_evidence": "Founder started with no budget, samples shown on Facebook in 2018; 10% of profits to CALM.",
+      "channels": [
+        "Facebook",
+        "Instagram"
+      ],
+      "formats": [
+        "founder story posts",
+        "customer stories"
+      ],
+      "price_offer": "tees/hoodies with charity share",
+      "copy_for_gms": "Founder voice: a short honest note from the owner on why GMS exists, once a week."
     },
     {
       "id": 104,
@@ -962,19 +1210,53 @@
       "id": 106,
       "brand": "Always Do What You Should Do",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.complex.com/style/always-do-what-you-should-do-brand-to-watch",
+        "https://hypebeast.com/2022/10/t-shirt-drop-always-do-what-you-should-do"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "UK",
+      "classification": "street_sticker_organic_reported",
+      "growth_evidence": "Complex: founded by Nick Mason (New Zealander) in an East London bedroom; uplifting stickers ('tell your friends you love them') across London streets made it known; later stocked by Dover Street Market.",
+      "channels": [
+        "street stickers",
+        "Instagram",
+        "stockists"
+      ],
+      "formats": [
+        "kind one-liners as stickers",
+        "skate tees"
+      ],
+      "price_offer": "streetwear tees",
+      "copy_for_gms": "The kind line works offline too: printable GMS message cards/stickers in every order and as a post idea."
     },
     {
       "id": 107,
       "brand": "Peace Collective",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.shopify.com/blog/peace-collective-viral",
+        "https://dailyhive.com/toronto/yanal-dhailieh-peace-collective"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Canada",
+      "classification": "organic_viral_moment_reported",
+      "growth_evidence": "Shopify: viral Instagram moment when athletes wore 'Toronto Vs. Everybody'; giving-back promise (meals per item).",
+      "channels": [
+        "Instagram",
+        "local pride",
+        "retail"
+      ],
+      "formats": [
+        "city-pride slogans",
+        "real people wearing the piece"
+      ],
+      "price_offer": "tees and hoodies with a giving-back promise",
+      "copy_for_gms": "City-pride lines per market (Singapore, Sydney, Auckland, HK, KL) in captions and Reel hooks; show real people wearing the hoodie."
     },
     {
       "id": 108,
@@ -1088,10 +1370,27 @@
       "id": 120,
       "brand": "Afends",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://afends.com/pages/inside-afends",
+        "https://www.broadsheet.com.au/sydney/fashion/article/sustainable-fashion-label-afends-opens-first-sydney-stores-one-galeries-other-newtown"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Australia",
+      "classification": "organic_partnership_growth_reported",
+      "growth_evidence": "Started 2006 printing merch for punk bands in Byron Bay; brand says growth came from creative collaborations and retail partners.",
+      "channels": [
+        "collabs",
+        "stockists",
+        "Instagram"
+      ],
+      "formats": [
+        "artist collaborations",
+        "lifestyle"
+      ],
+      "price_offer": "surf/street, hemp",
+      "copy_for_gms": "Collab idea for later: a guest line written by a local creator per market (needs owner OK before any deal)."
     },
     {
       "id": 121,
@@ -1133,10 +1432,27 @@
       "id": 125,
       "brand": "Culture Kings",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://www.shopify.com/case-studies/culture-kings",
+        "https://en.wikipedia.org/wiki/Culture_Kings"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "Australia",
+      "classification": "bootstrapped_growth_channels_unverified",
+      "growth_evidence": "Started at a Gold Coast market, no outside funding; Shopify reports 40-60% yearly growth; sold in 2021 (A$600M valuation per press). No source on organic vs paid split.",
+      "channels": [
+        "stores as entertainment",
+        "Instagram",
+        "YouTube"
+      ],
+      "formats": [
+        "in-store events",
+        "streetwear drops"
+      ],
+      "price_offer": "streetwear multi-brand",
+      "copy_for_gms": "Make each Reel feel like an event (countdown, reveal), not a catalogue."
     },
     {
       "id": 126,
@@ -1259,10 +1575,28 @@
       "id": 139,
       "brand": "I Love Ugly",
       "checked": "2026-12-04",
-      "review_level": "search_screening_only",
+      "review_level": "deep_review_top20",
       "organic_only_verified": false,
-      "sources": [],
-      "identity_and_relevance": "pending_manual_review"
+      "sources": [
+        "https://thespinoff.co.nz/business/31-10-2019/the-highs-and-lows-of-running-fashion-label-i-love-ugly",
+        "https://iloveugly.co.nz/pages/about-us"
+      ],
+      "identity_and_relevance": "reviewed",
+      "market": "New Zealand",
+      "classification": "online_led_paid_mix_unknown",
+      "growth_evidence": "Founded 2008 in an Auckland bedroom; press credits online presence; dropped wholesale to stay direct-to-consumer; founder shares honest highs and lows on a podcast.",
+      "channels": [
+        "Instagram",
+        "Facebook",
+        "podcast",
+        "own stores"
+      ],
+      "formats": [
+        "honest founder talk",
+        "menswear lookbooks"
+      ],
+      "price_offer": "menswear, NZ prices",
+      "copy_for_gms": "NZ audience responds to plain honesty: no hype words in NZ-tagged posts."
     },
     {
       "id": 140,
@@ -1813,5 +2147,6 @@
       "sources": [],
       "identity_and_relevance": "pending_manual_review"
     }
-  ]
+  ],
+  "note": "organic_only_verified stays false unless a primary source states zero paid ads for the whole growth period; founder/case-study claims are labelled, not audited. Next: 20 per day by the 21:13 SGT routine, in id order of pending entries."
 }

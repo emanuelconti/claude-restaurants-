@@ -506,6 +506,22 @@ LOCAL_TAGS = [["#sgfashion", "#sydney"], ["#melbourne", "#nzfashion"], ["#hkfash
               ["#auckland", "#sggifts"], ["#ausfashion", "#hkstyle"], ["#malaysiafashion", "#brisbane"]]
 NEVER_TAGS = {"#australianmade", "#madeinsingapore", "#nzmade", "#madeinmalaysia"}  # the products are not made there
 _OLD_SHIPS = re.compile(r"Ships to Singapore(?: & Australia| only)?\.")
+# Copied 4 December 2026 from the brands in research/gms-organic-top20-2026-12-04.md (Happiness Project,
+# Self-Care Is For Everyone, Peace Collective): value first, then one question that invites the reader to
+# answer or name a friend. One question a day, in rotation, before the save line.
+COMMUNITY_ASKS = ["Who was the first friend you thought of? Tell them today, or tag them below.",
+                  "Which line would you send today? Tell us in the comments.",
+                  "Who needs to hear this today? Tag them, no reason needed."]
+
+
+def _dedupe_hook(head):
+    """'Hook.\n\nHook. More text' (a generator slip seen on 5-7 Dec) becomes 'Hook.\n\nMore text'."""
+    parts = head.split("\n\n")
+    for i in range(1, len(parts)):
+        prev = parts[i - 1].strip()
+        if prev and parts[i].startswith(prev + " "):
+            parts[i] = parts[i][len(prev) + 1:]
+    return "\n\n".join(parts)
 
 
 def market_caption(caption, day=None):
@@ -517,6 +533,11 @@ def market_caption(caption, day=None):
         head, tags = caption, ""
     if SHIPS_LINE not in head:
         head = head.rstrip() + "\n\n" + SHIPS_LINE
+    head = _dedupe_hook(head)
+    if not any(a in head for a in COMMUNITY_ASKS):
+        ask = COMMUNITY_ASKS[(day.toordinal() if day else 0) % len(COMMUNITY_ASKS)]
+        anchor = next((x for x in (CAPTION_SAVE, CAPTION_SHARE, SHIPS_LINE) if x in head), SHIPS_LINE)
+        head = head.replace(anchor, ask + "\n\n" + anchor, 1)
     words = [w for w in tags.split() if w.lower() not in NEVER_TAGS] or HASHTAGS.split()
     low = {w.lower() for w in words}
     n = (day.toordinal() if day else 0) % len(LOCAL_TAGS)

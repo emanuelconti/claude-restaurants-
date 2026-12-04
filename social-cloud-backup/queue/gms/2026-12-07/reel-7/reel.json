@@ -3,43 +3,133 @@
  "title": "Weekend plans in Kuala Lumpur with friends",
  "video": "reel.mp4",
  "cover": "cover.jpg",
- "seconds": 18.6,
- "caption": "Weekend plans in Kuala Lumpur with friends\n\nGood food and good friends make the best KL weekends.\n\nGood food and good friends make the best KL weekends. Everyday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #Malaysia #KualaLumpur #Weekend #Friendship #singapore #australia #newzealand #hongkong #melbourne #nzfashion",
+ "seconds": 19.6,
+ "caption": "Weekend plans in Kuala Lumpur with friends\n\nGood food and good friends make the best KL weekends.\n\nEveryday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/.\n\nWhich line would you send today? Tell us in the comments.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #Malaysia #KualaLumpur #Weekend #Friendship #singapore #australia #newzealand #hongkong #melbourne #nzfashion",
  "music": "videokit3d music3d.py gms style, seed 412 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#33366e', 'horizon': '#b06f86', 'ground': '#211a2e', 'glow': '#ffd0dc', 'frame': '#ffffff', 'particles': ['#ffffff', '#ffd6e4', '#e8dcff'], 'accent': '#c81a5c', 'accentInk': '#ffffff'}, layout right",
+ "engine": "videokit3d story3d-4.html (product film: real Shopify photos as 3D perspective cards, print close-ups, mosaic of 4 rotating real shop products, live SGD price, kinetic type on the beat; frame-by-frame)",
+ "scene": "story3d-4-fast",
+ "palette_name": "s4-everything-will-be-okay-sweatshirt",
+ "layout": "story3d-4",
+ "learning": "explore: one in three Reels tries another scene",
  "photos": [
   {
-   "url": "https://cdn.shopify.com/s/files/1/1038/5401/4799/files/gm-boat-back.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/d840d922-a6e7-4704-941e-c2c8a0a9b853.jpg?v=1796374089",
+   "card": "everything-will-be-okay-2",
+   "product": "Everything Will Be Okay Sweatshirt",
    "product_photo": true
   },
   {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/b878e058-934e-4203-99f3-660d36c47869.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/61615b0f-0df1-454b-afea-603c22eb05d3.jpg?v=1796374089",
+   "card": "everything-will-be-okay-5",
+   "product": "Everything Will Be Okay Sweatshirt",
    "product_photo": true
   },
   {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/16c397d0-cd67-4ae1-aaee-8a6c8f7f7535.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/233f3e19-9342-4b79-ad44-1b96de5c3357.jpg?v=1796374340",
+   "card": "you-are-not-alone-1",
+   "product": "You Are Not Alone Hoodie",
    "product_photo": true
   },
   {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/7c99e175-6513-4f30-91ca-89ce1f6c2ef9.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/80b16322-bf30-43f4-bb61-4c9965872f0a.jpg?v=1796374089",
+   "card": "everything-will-be-okay-3",
+   "product": "Everything Will Be Okay Sweatshirt",
    "product_photo": true
   },
   {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/ee9eee4d-4644-4538-8fdc-bc991d1566df.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/860b0865-6875-4f91-a1fe-8e74d247a89d.jpg?v=1796374089",
+   "card": "everything-will-be-okay-1",
+   "product": "Everything Will Be Okay Sweatshirt",
    "product_photo": true
   },
   {
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/c7c87ab2-d2f0-4445-97e7-d12b786a284e.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/2cced787-5816-45b7-9e99-2d42ffde22f5.jpg?v=1796374340",
+   "card": "you-are-not-alone-2",
+   "product": "You Are Not Alone Hoodie",
    "product_photo": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg?v=1795871044",
+   "card": "etlt-boat",
+   "product": "Enjoy The Little Things Hoodie",
+   "product_photo": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg?v=1795871019",
+   "card": "dwmyh-blue",
+   "product": "Do What Makes You Happy Hoodie",
+   "product_photo": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg?v=1795871018",
+   "card": "bekind-white",
+   "product": "Be Kind Rainbow Hoodie",
+   "product_photo": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg?v=1795871017",
+   "card": "peace",
+   "product": "Peace Starts With Us Hoodie",
+   "product_photo": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/31593041-358e-4da2-b9e1-eaa9fbef0d60.jpg?v=1796374279",
+   "card": "imperfection-is-natural-1",
+   "product": "Imperfection Is Natural Hoodie",
+   "product_photo": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/9cd5fd41-2ed6-40fe-aa03-f0ca9cbfec53.jpg",
+   "product": "Washed Crewneck Sweatshirt",
+   "product_url": "https://goodmessagestudio.com/products/retro-washed-distressed-crewneck-sweatshirt",
+   "product_photo": true,
+   "everyday": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/1398424723562.jpg",
+   "product": "Heartbeat Graphic Joggers",
+   "product_url": "https://goodmessagestudio.com/products/harajuku-loose-joggers-wide-leg-sweatpants-women-trousers",
+   "product_photo": true,
+   "everyday": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/85fb6c29-e607-4d0b-896d-8ae4284141c3.jpg",
+   "product": "Classic Heavy Cotton Tee",
+   "product_url": "https://goodmessagestudio.com/products/solid-color-blank-heavy-cotton-short-sleeve-t-shirt",
+   "product_photo": true,
+   "everyday": true
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/2bffb299-cfae-459f-bafb-62ce96b45ea7.jpg",
+   "product": "Oversized Pullover Hoodie",
+   "product_url": "https://goodmessagestudio.com/products/oversized-loose-heavy-weight-solid-pullover-sweater",
+   "product_photo": true,
+   "everyday": true
   }
  ],
- "scenes": [
-  "hook",
+ "lead_product": "Everything Will Be Okay Sweatshirt",
+ "price": "S$59",
+ "price_checked": "live goodmessagestudio.com product JSON at render time",
+ "lines": [
+  "Weekend plans in Kuala Lumpur with friends",
   "Breakfast at a kopitiam",
-  "A park walk",
   "A cafe hop",
   "Night market dinner",
-  "A movie to end the day",
+  "Everything will be okay.",
+  "Everything Will Be Okay Sweatshirt",
+  "S$59",
+  "Ships to SG · AU · NZ · HK · MY",
+  "Good Message Studio",
+  "Gift the message",
+  "goodmessagestudio.com"
+ ],
+ "scenes": [
+  "hook: worn hero shot tilts in",
+  "print close-up",
+  "second shot",
+  "clean product shot",
+  "mosaic of 4 other real shop products, rotating",
+  "product, live price, shipping",
   "end card"
  ]
 }
