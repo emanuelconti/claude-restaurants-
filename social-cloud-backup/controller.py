@@ -134,14 +134,15 @@ def process_channel(b,channel):
     held.remove(k);print(tag+': '+k+' verified absent after 2 hours; recorded as not published, not resent.',flush=True)
   save()
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
-  if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat())):return False
+  if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,60):
    print(tag+': Facebook 60-minute gap respected; skipped.');return False
   item=next_item([x for x in manifest if channel!='pinterest' or x.get('kind')!='reel'],b,channel,brand_now.date().isoformat(),state)
   if item is None:
    daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
-   if channel=='pinterest' and len(daily)==2 and daily_inventory_complete(daily,brand_now.date().isoformat()):
-    print(tag+': The compact day has no other approved carousel; nothing repeated.');return False
+   if len(daily)<8 and daily_inventory_complete(daily,brand_now.date().isoformat()):
+    # A compact day can hold fewer items than the cap (e.g. 2 approved, GMS cap 3): never repeat one.
+    print(tag+': every approved item of this compact day is used; nothing repeated.');return False
    raise RuntimeError('No unused approved item for today while below target')
   verify(item);key=item['id']+':'+channel
   # Second remote read immediately before publication reduces overlap with Claude.
@@ -149,7 +150,7 @@ def process_channel(b,channel):
   fresh_now=local_now(dt.datetime.now(dt.timezone.utc),b)
   if fresh_now.date()!=brand_now.date():
    print(tag+': local date changed while checking; skipped.');return False
-  if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat())):return False
+  if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   if seen(item,channel,latest):state[key]='confirmed remotely';save();return False
   if channel=='facebook' and not gap_ok(latest+receipt_stamps(tag),fresh_now,60):return False
   state[key]='held: publication attempt started at '+dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')+'; reconcile remotely before retry';save()

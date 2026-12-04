@@ -35,7 +35,7 @@ class QueuePolicyTests(unittest.TestCase):
    item=next_item(self.items,'sp','facebook',self.day,state)
    if item:
     state[item['id']+':facebook']='success';posts.append(dict(title=item['title'],stamp=now.isoformat()))
-  self.assertEqual(len(posts),2)   # owner, 4 December: 2 a day
+  self.assertEqual(len(posts),3)   # owner, 4 December: GMS 3 a day, other brands 2
  def test_empty_caption_still_counts_as_a_real_post(self):
   rows=parse_ig_history('2026-11-03T08:00:00+0000  \n2026-11-03T09:00:00+0000 A title\n')
   self.assertEqual(len(rows),2);self.assertEqual(rows[0]['title'],'');self.assertEqual(count_today(rows,self.now),2)
@@ -47,7 +47,7 @@ class SingaporeMarketTests(unittest.TestCase):
   self.assertEqual(target(now,'gms'),0)
   self.assertEqual(target(now,'sp'),0)
   self.assertEqual(target(now,'sin'),0)
-  self.assertEqual(target(now.replace(hour=15),'gms'),2)
+  self.assertEqual(target(now.replace(hour=15),'gms'),3)
  def test_one_instant_has_two_different_calendar_days(self):
   now=dt.datetime(2026,11,3,17,tzinfo=dt.timezone.utc)
   self.assertEqual(local_now(now,'sp').date().isoformat(),'2026-11-03')
@@ -62,7 +62,8 @@ class SingaporeMarketTests(unittest.TestCase):
   self.assertEqual(target(now,'gms'),0)
   self.assertEqual(target(now.replace(minute=17),'gms'),0)
   self.assertEqual(target(now.replace(hour=12,minute=17),'gms'),1)
-  self.assertEqual(target(now.replace(hour=21,minute=17),'gms'),2)
+  self.assertEqual(target(now.replace(hour=17,minute=17),'gms'),2)
+  self.assertEqual(target(now.replace(hour=21,minute=17),'gms'),3)
  def test_european_trigger_cannot_publish_gms(self):
   self.assertEqual(selected_brands(EU_CRON),('sp','sin'))
   self.assertEqual(selected_brands(GMS_CRON),('gms',))

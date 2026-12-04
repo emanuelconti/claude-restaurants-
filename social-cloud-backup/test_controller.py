@@ -63,7 +63,7 @@ class RecoveryControllerTests(unittest.TestCase):
   self.assertEqual(len(ns['state']),6)
 
  def test_two_post_schedule_admits_threads_and_pinterest_without_exceeding_caps(self):
-  for channel,cap in [('ig',2),('pinterest',2),('threads',1)]:
+  for channel,cap in [('ig',3),('pinterest',2),('threads',1)]:   # GMS: 3 a day (owner, 4 December)
    ns,posts=self.fixture(channel,at=dt.datetime(2026,12,4,20,17,tzinfo=SINGAPORE))
    ns['PINTEREST_READY']=True
    ns['recover_today']=False;ns['sys'].argv=['controller.py']

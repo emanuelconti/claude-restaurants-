@@ -6,7 +6,7 @@ SINGAPORE = ZoneInfo('Asia/Singapore')
 HOURS = (9, 11, 14, 16, 17, 18, 20, 22)
 SIN_HOURS = (8, 10, 12, 14, 16, 18, 20, 21)
 GMS_HOURS = (8, 10, 12, 14, 15, 18, 20, 21)
-POST_HOURS = {'sp': (14, 20), 'sin': (12, 20), 'gms': (12, 20)}   # owner, 4 December 2026: 2 a day
+POST_HOURS = {'sp': (14, 20), 'sin': (12, 20), 'gms': (12, 17, 20)}   # owner, 4 December 2026: 2 a day; GMS 3 (owner, 4 December: more on its own channels)
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
 SP_CRON = '47 9-23 * * *'  # 09:47-23:47 Madrid
 SIN_CRON = '23 8-23 * * *'  # 08:23-23:23 Paris
@@ -79,15 +79,21 @@ def channel_plan(brand, cron='', recover=False):
 
 THREADS_RESUME = '2026-11-16'
 
-def daily_cap(channel, slots_due, day=None):
+def daily_cap(channel, slots_due, day=None, brand=None):
  """Posts allowed so far today on one channel. Threads (owner, 7 and 13 November): Meta removed 9 posts
  as spam on 6-7 November, so Threads is paused until 16 November, then one post a day in the evening slot
  (about 24 hours apart, never the 20-hour minimum broken)."""
  # Owner, 4 December: target() now returns 0, 1 or 2. Old slot 7 would
  # disable Threads forever, and old Pinterest slots 2/5/8 skip lunch.
  if day is None or day >= '2026-12-04':
-  due = max(0, min(slots_due, 2))
-  return int(due == 2) if channel == 'threads' else due
+  # Owner, 4 December (later): GMS may post more on its own channels: three a day on Instagram, Facebook and
+  # YouTube (lunch, afternoon, evening, Singapore). Threads stays at one in the evening (spam removals of
+  # 6-7 November) and Pinterest at two. Other brands keep two.
+  slots = len(POST_HOURS.get(brand, (0, 0)))
+  due = max(0, min(slots_due, slots))
+  if channel == 'threads':
+   return int(due == slots)
+  return min(due, 2) if channel == 'pinterest' else due
  if channel == 'threads':
   if day and day < THREADS_RESUME: return 0
   return 1 if slots_due >= 7 else 0
@@ -96,11 +102,11 @@ def daily_cap(channel, slots_due, day=None):
  return min(slots_due, 8)
 
 def daily_inventory_complete(items, day):
- """Keep old approved days; a new compact day needs a Reel and a carousel."""
+ """Keep old approved days; a new compact day needs a Reel and a carousel (GMS days may add a third item)."""
  if len({x['slot'] for x in items}) != len(items):return False
  if len(items) == 8:return True
- return (day >= '2026-12-04' and len(items) == 2
-         and sum(x.get('kind') == 'reel' for x in items) == 1)
+ reels = sum(x.get('kind') == 'reel' for x in items)
+ return day >= '2026-12-04' and len(items) in (2, 3) and 1 <= reels < len(items)
 
 def attempt_limit(brand, channel, recover, now):
  # Explicit one-day exception requested by owner; Facebook never bypasses 60 minutes.
