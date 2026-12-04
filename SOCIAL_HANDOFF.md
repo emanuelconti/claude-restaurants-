@@ -36,6 +36,21 @@ Each folder's `STYLE.md` is the brief (strategy, "Professional and unattackable"
 
 ## Scheduled routines (claude.ai/code/routines, Default environment)
 
+**4 December 2026 (owner: "quando si blocca deve ripartire da solo"): every routine starts in a FRESH session each run.**
+From 30 November to 3 December the chat that hosted most routines stalled and 98 runs piled up undone. Routines bound to one
+chat die with it, so they now start a new session every time and take everything from git:
+- Social editor: `Editor social: tre mercati (ogni giorno, sessione nuova)`, 00:13 UTC. Its whole workspace is rebuilt from
+  `social-cloud-backup/editor-kit/` on codex/social-cloud-backup (`bootstrap.sh`, `README.md`; fonts and logos restored from
+  the branches that track them, never committed under publishers/). Target: 4 future days per brand.
+- New-venue alert (hourly, push), showcase of new Founding Partners (daily 19:13 Madrid), weekly Instagram report (Monday 9:41 Rome)
+  and a daily `Controllo routine giornaliero` (12:31 Rome) that re-fires any routine that failed or did not run and checks the
+  queue and the publisher.
+- The six email routines (Vienna, associations and creators, Paris venues, ambassador-city venues, investors, marketing manager)
+  need Gmail/Drive, which only the claude.ai routines UI can give to a fresh-session routine: ready-to-paste texts in
+  ROUTINE_EMAIL_DA_CREARE.md. Until the owner creates them, the old chat-bound ones stay on.
+- Gmail link rewriting (seen 9 November to 4 December): the Gmail connector turns every link and bare domain into a
+  google.com/url redirect. Email routines test it on themselves first and, while it happens, send no link at all.
+
 | Routine | When | What |
 |---|---|---|
 | Good Message Studio | 08:17, 10:17, 12:17 (reel), 15:17, 18:17, 21:17 Singapore | up to 2 posts per run, 60 min apart, to reach 10 a day: Instagram, then Facebook 20 min later (Threads when enabled) |
