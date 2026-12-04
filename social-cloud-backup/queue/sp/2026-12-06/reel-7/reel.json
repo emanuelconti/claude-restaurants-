@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-06",
+ "title": "Un paseo de domingo por las tiendas del barrio",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Un paseo de domingo por las tiendas del barrio\n\nEl domingo también se descubre la ciudad.\n\nIdeas para un paseo de domingo por las tiendas y cafés de tu barrio.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Domingo #ComercioLocal #Barrio #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 448 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout zigzag",
+ "photos": [
+  {
+   "unsplash": "1441986300917-64674bd600d8",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1445205170230-053b83016050",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1558769132-cb1aea458c5e",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1472851294608-062f824d29cc",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1442975631115-c4f7b05b8a2c",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1666282020483-6ebeb210b1c3",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Empieza temprano",
+  "Entra en una tienda nueva",
+  "Habla con quien la lleva",
+  "Para a tomar algo",
+  "Vuelve con amigos",
+  "end card"
+ ]
+}

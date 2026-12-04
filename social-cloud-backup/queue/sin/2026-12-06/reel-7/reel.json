@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-06",
+ "title": "Small rituals that keep a remote team close",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Small rituals that keep a remote team close\n\nDistance is easier with a few shared habits.\n\nSmall rituals that help small remote startup teams stay close. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 585 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#211638', 'horizon': '#b8613a', 'ground': '#140c18', 'glow': '#ffb870', 'frame': '#fffaf0', 'particles': ['#ffe2a8', '#ffc38a', '#fff1d6'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout zigzag",
+ "photos": [
+  {
+   "unsplash": "1501139083538-0139583c060f",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1488190211105-8b0e65b80b4e",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1519389950473-47ba0277781c",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1506784983877-45594efa4cbe",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1496181133206-80ce9b88a853",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1486312338219-ce68d2c6f44d",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "A Monday check-in",
+  "Share one win a week",
+  "A virtual coffee",
+  "Write things down",
+  "Meet in person",
+  "end card"
+ ]
+}

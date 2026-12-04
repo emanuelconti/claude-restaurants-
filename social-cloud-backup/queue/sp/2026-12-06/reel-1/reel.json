@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-06",
+ "title": "Domingo de puente: cómo disfrutarlo sin prisa",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Domingo de puente: cómo disfrutarlo sin prisa\n\nUn domingo largo es un regalo. Úsalo bien.\n\nIdeas sencillas para disfrutar el domingo del puente de diciembre sin correr.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Domingo #Puente #Planes #VidaLocal",
+ "music": "videokit3d music3d.py sp style, seed 332 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#05070f', 'horizon': '#24305e', 'ground': '#04060c', 'glow': '#7fb4ff', 'frame': '#f1f4ff', 'particles': ['#9fc3ff', '#ffe3a3', '#c7b2ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout left",
+ "photos": [
+  {
+   "unsplash": "1488190211105-8b0e65b80b4e",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1506784983877-45594efa4cbe",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1445116572660-236099ec97a0",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1583422409516-2895a77efded",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1506126613408-eca07ce68773",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1641924675896-b6a5aaf64861",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Desayuno tranquilo",
+  "Mira qué hay cerca",
+  "Un café con alguien",
+  "Pasea por tu ciudad",
+  "Un rato para ti",
+  "end card"
+ ]
+}
