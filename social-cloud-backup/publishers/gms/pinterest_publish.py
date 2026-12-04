@@ -25,6 +25,8 @@ import datetime as dt
 import json
 import os
 import sys
+import re
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -56,6 +58,16 @@ def pick_slides(slides: list) -> list:
     if len(slides) <= 5:
         return slides
     return [slides[0]] + slides[1:4] + [slides[-2]]
+
+
+def slide_urls(slides: list, base: str) -> list:
+    """Use reviewed, commit-pinned cloud assets; never upload to expiring hosts."""
+    base = base.strip().rstrip("/")
+    if not re.fullmatch(r"https://raw\.githubusercontent\.com/emanuelconti/claude-restaurants-/[0-9a-f]{40}/social-cloud-backup/queue/gms/\d{4}-\d{2}-\d{2}/carousel-\d+", base):
+        raise RuntimeError("a commit-pinned GMS_PUBLIC_ASSET_BASE is required; nothing published")
+    if not slides or any(not isinstance(s, str) or not s or s in (".", "..") or "/" in s or "\\" in s for s in slides):
+        raise RuntimeError("invalid carousel image filenames; nothing published")
+    return [base + "/" + urllib.parse.quote(s, safe="") for s in slides]
 
 
 def pin_text(meta: dict) -> tuple:
@@ -130,7 +142,7 @@ def main():
         if args.base_url:
             urls = [args.base_url.rstrip("/") + "/" + s for s in slides]
         else:
-            urls = [G.public_url(os.path.join(folder, s)) for s in slides]
+            urls = slide_urls(slides, os.environ.get("GMS_PUBLIC_ASSET_BASE", ""))
         source = ({"source_type": "image_url", "url": urls[0]} if len(urls) == 1 else
                   {"source_type": "multiple_image_urls", "items": [{"url": u, "title": title[:100], "link": SHOP} for u in urls]})
         pin = G.http("POST", f"{API}/pins", token, body={"board_id": board, "title": title, "description": description,
