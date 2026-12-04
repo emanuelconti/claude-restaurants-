@@ -83,12 +83,24 @@ def daily_cap(channel, slots_due, day=None):
  """Posts allowed so far today on one channel. Threads (owner, 7 and 13 November): Meta removed 9 posts
  as spam on 6-7 November, so Threads is paused until 16 November, then one post a day in the evening slot
  (about 24 hours apart, never the 20-hour minimum broken)."""
+ # Owner, 4 December: target() now returns 0, 1 or 2. Old slot 7 would
+ # disable Threads forever, and old Pinterest slots 2/5/8 skip lunch.
+ if day is None or day >= '2026-12-04':
+  due = max(0, min(slots_due, 2))
+  return int(due == 2) if channel == 'threads' else due
  if channel == 'threads':
   if day and day < THREADS_RESUME: return 0
   return 1 if slots_due >= 7 else 0
  # Pinterest (owner, 9 November, Standard access approved): three Pins a day, morning, afternoon, evening.
  if channel == 'pinterest': return sum(slots_due >= k for k in (2, 5, 8))
  return min(slots_due, 8)
+
+def daily_inventory_complete(items, day):
+ """Keep old approved days; a new compact day needs a Reel and a carousel."""
+ if len({x['slot'] for x in items}) != len(items):return False
+ if len(items) == 8:return True
+ return (day >= '2026-12-04' and len(items) == 2
+         and sum(x.get('kind') == 'reel' for x in items) == 1)
 
 def attempt_limit(brand, channel, recover, now):
  # Explicit one-day exception requested by owner; Facebook never bypasses 60 minutes.

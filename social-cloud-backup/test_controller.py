@@ -62,4 +62,13 @@ class RecoveryControllerTests(unittest.TestCase):
   self.assertEqual(len(posts),8)
   self.assertEqual(len(ns['state']),6)
 
+ def test_two_post_schedule_admits_threads_and_pinterest_without_exceeding_caps(self):
+  for channel,cap in [('ig',2),('pinterest',2),('threads',1)]:
+   ns,posts=self.fixture(channel,at=dt.datetime(2026,12,4,20,17,tzinfo=SINGAPORE))
+   ns['PINTEREST_READY']=True
+   ns['recover_today']=False;ns['sys'].argv=['controller.py']
+   for _ in range(4):ns['process_channel']('gms',channel)
+   self.assertEqual(len(posts),cap,channel)
+   self.assertEqual(ns['errors'],[],channel)
+
 if __name__=='__main__':unittest.main()

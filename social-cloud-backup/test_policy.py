@@ -85,8 +85,11 @@ class SingaporeMarketTests(unittest.TestCase):
   items=json.loads((Path(__file__).parent/'queue.json').read_text())
   for day in sorted({x['date'] for x in items if x['brand']=='gms'}):
    ordered=sorted([x for x in items if x['brand']=='gms' and x['date']==day],key=lambda x:x['publish_order'])
-   self.assertEqual([x['publish_order'] for x in ordered],list(range(1,9)))
-   self.assertEqual(ordered[2].get('kind'),'reel')
+   self.assertEqual([x['publish_order'] for x in ordered],list(range(1,len(ordered)+1)))
+   if len(ordered)==8:self.assertEqual(ordered[2].get('kind'),'reel')
+   else:
+    self.assertEqual(len(ordered),2)
+    self.assertEqual(sum(x.get('kind')=='reel' for x in ordered),1)
    self.assertTrue(all(x['market_timezone']=='Asia/Singapore' for x in ordered))
  def test_all_gms_inner_guards_use_singapore(self):
   from pathlib import Path
@@ -156,7 +159,7 @@ class ThreadsCapTests(unittest.TestCase):
   from policy import daily_cap
   self.assertEqual([daily_cap('threads', t, '2026-11-15') for t in range(9)], [0] * 9)
   self.assertEqual([daily_cap('threads', t, '2026-11-16') for t in range(9)], [0, 0, 0, 0, 0, 0, 0, 1, 1])
-  self.assertEqual(daily_cap('ig', 8), 8)
+  self.assertEqual(daily_cap('ig', 8), 2)
 
  def test_held_age(self):
   from policy import held_age_hours

@@ -2,7 +2,7 @@
 import datetime as dt,hashlib,json,os,re,subprocess,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours
+from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
 # Owner, 3 November: keep the cloud publisher running after the Claude quota reset.
@@ -43,8 +43,8 @@ if '--validate' in sys.argv:
  assert len({(x['brand'],x['title']) for x in manifest})==len(manifest),'Repeated brand/topic title'
  for b,day in {(x['brand'],x['date']) for x in manifest}:
   daily=[x for x in manifest if x['brand']==b and x['date']==day]
-  assert len(daily)==8 and len({x['slot'] for x in daily})==8,(b,day)
- print(f'PASS: {len(manifest)} reviewed queue items, eight per brand/day; asset hashes match. No credentials loaded or publications attempted.')
+  assert daily_inventory_complete(daily,day),(b,day)
+ print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()
 cfg=json.loads(os.environ['SOCIAL_BACKUP_ENV'])
 # Pinterest has its own repository secrets (owner, 9 November), so the main JSON secret is never rewritten.

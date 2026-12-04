@@ -2,6 +2,10 @@
 
 Owner-authorized standing arrangement, 3 November 2026. Read SOCIAL_MARKET_RULES.md first. No paid calls, purchases or new social permissions. Enabled channels remain SP Instagram, Sincronia Instagram and GMS Instagram/Facebook/Threads/YouTube. Pinterest, TikTok and Stories are off.
 
+## Current policy, 4 December 2026
+
+The newer owner rules in SOCIAL_MARKET_RULES.md override the historical channel and eight-item instructions below. At most two posts per account and market day, lunch and evening; Threads keeps its stricter one-post evening limit and 20-hour spacing. Pinterest GMS is authorized. New editorial days contain one reviewed Reel and one reviewed carousel. Validation and health accept this two-item format, with distinct slots and one Reel, while preserving already approved eight-item days. Those older days still publish within the new two-post ceiling. The seven-future-day inventory target remains; extra items on one date do not create extra days of coverage.
+
 ## Sources and roles
 
 Repository: emanuelconti/claude-restaurants-. Workflow `.github/workflows/social-cloud-backup.yml` lives on default `claude/coao-8jloui` and checks out `codex/social-cloud-backup`. All reviewed inventory and receipts live on that execution branch. Publishing is deterministic on GitHub-hosted runners, not on a Mac or a Claude conversation. The normal Chrome Claude account prepares/optimises content; Safari's Claude account is backup editor only. Routine quotas may stop editors; they do not stop a runner from consuming inventory already prepared.

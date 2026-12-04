@@ -4,7 +4,7 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import median
 from zoneinfo import ZoneInfo
-from policy import timezone_for
+from policy import timezone_for,daily_inventory_complete
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(dt.timezone.utc)
 repo='emanuelconti/claude-restaurants-'
@@ -69,10 +69,10 @@ for brand,variable,handle in [('sp','INSTAGRAM_ACCESS_TOKEN','socialperks.es'),(
  for offset in range(7):
   date=(day+dt.timedelta(days=offset)).isoformat()
   items=[x for x in manifest if x['brand']==brand and x['date']==date]
-  coverage.append({'date':date,'approved_items':len(items)})
+  coverage.append({'date':date,'approved_items':len(items),'complete':daily_inventory_complete(items,date)})
  contiguous=0
  for d in coverage:
-  if d['approved_items']!=8:break
+  if not d['complete']:break
   contiguous+=1
  health['brands'][brand]={'timezone':str(zone),'market_date':key,'days_covered_including_today':contiguous,'coverage':coverage,'paused_channels':[k.split(':',2)[2] for k,v in platform_state.items() if k.startswith('platform_block:'+brand+':') and v]}
 (R/'health.json').write_text(json.dumps(health,indent=2)+'\n')
