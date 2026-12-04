@@ -13,7 +13,7 @@ KIT="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$KIT/../.." && pwd)"
 mkdir -p "$SCR"/{spgen,cache/sp,cache/sin,cache/gms,cache/rk}
 ln -sfn "$REPO" "$SCR/social"
-cp "$KIT"/*.py "$KIT"/*.txt "$KIT"/days/*.py "$SCR/spgen/"
+cp "$KIT"/*.py "$KIT"/*.txt "$KIT"/*.json "$KIT"/days/*.py "$SCR/spgen/"
 cp "$KIT/publish.sh" "$SCR/spgen/"
 # Fonts and logos the renderers read (kept out of this branch; restored from
 # the branches that track them, byte for byte).

@@ -11,7 +11,7 @@ from pathlib import Path
 SCR = Path(__file__).resolve().parent.parent
 ROOT = SCR / 'social' / 'social-cloud-backup'
 PY = str(SCR / 'pyenv' / 'bin' / 'python')
-GMS_TAIL = " Everyday friendship and thoughtful gifts in Singapore and Australia. Discover message hoodies at https://goodmessagestudio.com/."
+GMS_TAIL = " Everyday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/."
 SIN_TAIL = " Practical preparation for European founders. General guidance, not a promise of funding."
 
 
@@ -59,10 +59,20 @@ def build(m):
         if t.get('hashtags'):
             d['hashtags'] = t['hashtags']
         out['sin'].append(d)
+    # Owner, 4 December 2026: varied real photos of the shop every day, never the template's same five.
+    # The point photos rotate through carousels.GMS_HEROES (excluded products already filtered out there);
+    # a day file can pin a topic's photos with GMS_PHOTOS = {index: [url, ...]} (e.g. the product it names).
+    sys.path.insert(0, str(ROOT / 'publishers' / 'gms'))
+    import carousels as GC
+    heroes = list(GC.GMS_HEROES)
+    start = dt.date.fromisoformat(m.D).toordinal() * 11
+    pinned = getattr(m, 'GMS_PHOTOS', {})
     for i, (title, hook, tags, pts) in enumerate(m.GMS):
         t = dict(tpl_gms[i])
         t.update(title=title, hook=hook, points=[[h, [l], c] for h, l, c in pts], caption=hook + GMS_TAIL,
                  hashtags='#GoodMessageStudio ' + tags)
+        n = len(t.get('photo_urls') or []) or 5
+        t['photo_urls'] = list(pinned.get(i) or [heroes[(start + i * n + k) % len(heroes)] for k in range(n)])
         out['gms'].append(t)
     return out
 
