@@ -1,0 +1,105 @@
+{%- comment -%}
+  Good Message Studio - "New messages" row on the home page, right under the hero.
+  Shows the newest message hoodies (edit gmN_handles to change them); a product
+  that is missing or sold out is skipped. On hover the card swaps to the
+  product's second photo. Motion is opt-in by JS and switched off for visitors
+  who ask for reduced motion, so the row is always readable without it.
+{%- endcomment -%}
+{%- assign gmN_handles = 'you-matter-hoodie,you-are-not-alone-hoodie,its-okay-to-have-low-moments-hoodie,you-are-enough-hoodie,imperfection-is-natural-hoodie,everything-will-be-okay-sweatshirt' | split: ',' -%}
+<style>
+.gmN{--ink:#14161a;--muted:#5d626b;--line:#e3e5e9;--bone:#f5f3ee;font-family:var(--font-body--family),-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;overflow:hidden}
+.gmN *{box-sizing:border-box}
+.gmN-tick{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:13px 0}
+.gmN-tick-track{display:inline-flex;gap:0;animation:gmN-scroll 38s linear infinite;will-change:transform}
+.gmN-tick:hover .gmN-tick-track{animation-play-state:paused}
+.gmN-tick span{font-family:var(--font-heading--family),inherit;font-size:15px;font-weight:700;letter-spacing:.01em;padding:0 22px}
+.gmN-tick i{font-style:normal;opacity:.45}
+@keyframes gmN-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.gmN-in{max-width:1180px;margin:0 auto;padding:56px 24px 64px}
+.gmN-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:0 0 28px}
+.gmN-eye{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.gmN-dot{width:8px;height:8px;border-radius:50%;background:#7c5cff;box-shadow:0 0 0 0 rgba(124,92,255,.5);animation:gmN-pulse 2.2s ease-out infinite}
+@keyframes gmN-pulse{0%{box-shadow:0 0 0 0 rgba(124,92,255,.45)}70%{box-shadow:0 0 0 10px rgba(124,92,255,0)}100%{box-shadow:0 0 0 0 rgba(124,92,255,0)}}
+#MainContent .gmN h2.gmN-h{font-family:var(--font-heading--family),inherit;font-size:clamp(28px,3.4vw,44px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:0;color:var(--ink)}
+.gmN-sub{margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--muted);max-width:46ch}
+.gmN-all{flex:0 0 auto;font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:3px;transition:opacity .2s}
+.gmN-all:hover{opacity:.6}
+.gmN-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.gmN-card{display:block;color:inherit;text-decoration:none;min-width:0}
+.gmN-ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--bone);border-radius:4px;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+.gmN-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .5s ease}
+.gmN-ph img.gmN-alt{opacity:0}
+.gmN-tag{position:absolute;left:12px;top:12px;z-index:2;background:#fff;color:var(--ink);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:2px}
+.gmN-cta{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;background:var(--ink);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:13px 10px;border-radius:2px;opacity:0;transform:translateY(10px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){
+  .gmN-card:hover .gmN-ph{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(20,22,26,.45)}
+  .gmN-card:hover .gmN-ph img{transform:scale(1.045)}
+  .gmN-card:hover .gmN-ph img.gmN-alt{opacity:1}
+  .gmN-card:hover .gmN-cta{opacity:1;transform:none}
+}
+.gmN-t{display:block;margin-top:13px;font-size:15.5px;font-weight:650;line-height:1.3;letter-spacing:-.012em}
+.gmN-p{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.gmN-js .gmN-rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.gmN-js .gmN-rv.is-in{opacity:1;transform:none}
+@media(max-width:749px){
+  .gmN-in{padding:40px 0 46px}
+  .gmN-head{padding:0 20px;flex-direction:column;align-items:flex-start;gap:14px}
+  .gmN-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 20px}
+  .gmN-grid::-webkit-scrollbar{display:none}
+  .gmN-card{flex:0 0 68%;scroll-snap-align:start}
+  .gmN-tick span{font-size:13.5px;padding:0 16px}
+}
+@media(prefers-reduced-motion:reduce){
+  .gmN-tick-track,.gmN-dot{animation:none}
+  .gmN-js .gmN-rv{opacity:1;transform:none;transition:none}
+  .gmN-ph,.gmN-ph img,.gmN-cta{transition:none}
+}
+</style>
+{%- capture gmN_cards -%}
+  {%- assign gmN_i = 0 -%}
+  {%- for h in gmN_handles -%}
+    {%- assign p = all_products[h] -%}
+    {%- if p != blank and p.available and p.featured_image != blank -%}
+      {%- assign gmN_name = p.title | remove: ' Hoodie' | remove: ' Sweatshirt' -%}
+      <a class="gmN-card gmN-rv" style="--d:{{ gmN_i | times: 0.08 }}s" href="{{ p.url }}">
+        <div class="gmN-ph">
+          <span class="gmN-tag">New</span>
+          {{ p.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360,520,720,900', sizes: '(max-width:749px) 68vw, 33vw', alt: p.title }}
+          {%- assign gmN_second = p.images[1] -%}
+          {%- if gmN_second != blank -%}
+            {{ gmN_second | image_url: width: 900 | image_tag: loading: 'lazy', class: 'gmN-alt', widths: '360,520,720,900', sizes: '(max-width:749px) 68vw, 33vw', alt: '' }}
+          {%- endif -%}
+          <span class="gmN-cta" aria-hidden="true">View the hoodie</span>
+        </div>
+        <span class="gmN-t">{{ gmN_name }}</span>
+        <span class="gmN-p">{{ p.price | money_with_currency }}</span>
+      </a>
+      {%- assign gmN_i = gmN_i | plus: 1 -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if gmN_cards != blank -%}
+<section class="gmN" aria-labelledby="gmN-heading">
+  <div class="gmN-tick" aria-hidden="true">
+    <div class="gmN-tick-track">
+      {%- for round in (1..2) -%}
+        {%- for h in gmN_handles -%}
+          {%- assign p = all_products[h] -%}
+          {%- if p != blank -%}<span>{{ p.title | remove: ' Hoodie' | remove: ' Sweatshirt' }}</span><span><i>&#10022;</i></span>{%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    </div>
+  </div>
+  <div class="gmN-in">
+    <div class="gmN-head gmN-rv">
+      <div>
+        <p class="gmN-eye"><span class="gmN-dot"></span>Just in</p>
+        <h2 class="gmN-h" id="gmN-heading">New messages.<br>For the days you need them.</h2>
+        <p class="gmN-sub">Gentle words on the back, for you or for someone you love. Same free tracked delivery, same published measurements.</p>
+      </div>
+      <a class="gmN-all" href="/collections/hoodies">See all hoodies &rarr;</a>
+    </div>
+    <div class="gmN-grid">{{ gmN_cards }}</div>
+  </div>
+</section>
+{%- endif -%}
