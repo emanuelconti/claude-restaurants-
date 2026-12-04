@@ -3,6 +3,7 @@ import datetime as dt,hashlib,json,os,re,subprocess,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete
+from content_review import gms_review_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
 # Owner, 3 November: keep the cloud publisher running after the Claude quota reset.
@@ -44,15 +45,8 @@ if '--validate' in sys.argv:
  for b,day in {(x['brand'],x['date']) for x in manifest}:
   daily=[x for x in manifest if x['brand']==b and x['date']==day]
   assert daily_inventory_complete(daily,day),(b,day)
- # Owner, 4 December 2026: You Matter / You Are Enough never appear in a new GMS post (IP report risk).
- sys.path.insert(0,str(R/'publishers'/'gms'))
- from carousels import GMS_EXCLUDED_IMAGES as BANNED_IMAGES
- for x in manifest:
-  if x['brand']!='gms' or x['date']<'2026-12-05':continue
-  for f in (R/x['folder']).rglob('*.json') if (R/x['folder']).is_dir() else []:
-   low=f.read_text(errors='ignore').lower()
-   assert not any(w in low for w in ('you-matter-hoodie','you-are-enough-hoodie','you matter hoodie','you are enough hoodie','its-okay-to-have-low-moments-hoodie',"it's okay to have low moments hoodie")),('excluded product in',str(f))
-   assert not any(i in low for i in BANNED_IMAGES),('excluded product photo in',str(f))
+ issues=gms_review_issues(R,manifest)
+ assert not issues,'Editorial review required: '+'; '.join(issues[:5])
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()
 cfg=json.loads(os.environ['SOCIAL_BACKUP_ENV'])
@@ -118,8 +112,12 @@ def process_channel(b,channel):
   print(tag+': paused after a platform restriction; no API retry until verified operator clearance.',flush=True)
   return False
  try:
-  posts=history(b,channel)
   brand_now=local_now(dt.datetime.now(dt.timezone.utc),b)
+  if '--check' not in sys.argv and b=='gms':
+   daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
+   issues=gms_review_issues(R,daily)
+   if issues:raise RuntimeError('Editorial review hold for '+brand_now.date().isoformat()+': '+issues[0])
+  posts=history(b,channel)
   if '--check' not in sys.argv and not any(x['brand']==b and x['date']==brand_now.date().isoformat() for x in manifest):
    raise RuntimeError('Reviewed queue has no content for this market date; replenish it, never invent or repost')
   count=count_known_posts(posts,brand_now,b,channel,manifest,state)

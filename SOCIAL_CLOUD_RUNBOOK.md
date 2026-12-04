@@ -8,6 +8,8 @@ The newer owner rules in SOCIAL_MARKET_RULES.md override the historical channel 
 
 ## Sources and roles
 
+If health coverage has `review_required`, queued files for that date are not approved coverage. Repair and inspect that date before preparing later dates. The exclusion check reads both carousel metadata and separate Reel folders; a failure blocks only that GMS market day before API calls, without clearing or fabricating platform holds. Do not remove the review failure by editing provenance or rehashing unreviewed media. Rebuild with the canonical `videokit3d/reel3d.py`, review every slide, video scene and soundtrack, then bind actual reviewed hashes. The editor-kit launcher delegates to this canonical renderer so stale copied photo lists cannot bypass current exclusions.
+
 Repository: emanuelconti/claude-restaurants-. Workflow `.github/workflows/social-cloud-backup.yml` lives on default `claude/coao-8jloui` and checks out `codex/social-cloud-backup`. All reviewed inventory and receipts live on that execution branch. Publishing is deterministic on GitHub-hosted runners, not on a Mac or a Claude conversation. The normal Chrome Claude account prepares/optimises content; Safari's Claude account is backup editor only. Routine quotas may stop editors; they do not stop a runner from consuming inventory already prepared.
 
 GMS primary: trig_01JyRzzAfbsqvYfv1TBWZP6R, one daily 07:13 Asia/Singapore. European primary: trig_018CzvbW5QE7qNpfvmjE7WMs, one daily 07:13 Europe/Madrid, with separate SP/Sin briefs. Backup: trig_01SGVvDtrZHjbECD8UZexYQz, one routine at 07:43 and 15:43 Singapore; first check GMS, second check European inventory. Do not create additional publication routines or use run_daily.py --catch-up.
