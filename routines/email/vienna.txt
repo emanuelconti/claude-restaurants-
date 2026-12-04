@@ -1,0 +1,37 @@
+EACH RUN STARTS CLEAN (owner, 4 December 2026: when something gets stuck it must restart by itself). Do not rely on anything earlier runs left in this chat: re-read everything from git and Gmail. If several runs of this routine are waiting, do only the newest. Do it now, without asking anything. Repository: clone https://github.com/emanuelconti/socialperks into /home/user/socialperks if it is missing (git clone --depth 50; if refused, call add_repo owner emanuelconti repo socialperks, then clone), then git fetch origin main. GitHub: `gh api` (REST) only. Commits authored "Emanuel Conti" (git -c user.name="Emanuel Conti") with this session's Co-Authored-By and Claude-Session trailers; never put the owner's email on a command line.
+
+LINK RULE (4 December 2026): the Gmail connector has been rewriting every link and every bare domain in a sent email into a google.com/url?q=... redirect, which recipients see and which looks like spam. Before the first send of this run, send one test email to socialperks.team@gmail.com (subject "link test <date> <routine>", body "https://www.socialperkses.com/start?lang=es"), read it back with get_thread (FULL_CONTENT) and trash it. If the link came back unchanged, links are fine: write emails as described below. If it came back as google.com/url: write every email with NO URL and NO domain name at all (also not in the signature: sign "Emanuel Conti · SocialPerks"), and where the email would give a link say instead, in the email's language, that they can find SocialPerks on Google or simply reply and you will send the link. Never send an email that contains a google.com/url redirect.
+
+Daily Vienna outreach run (scheduled task).
+
+READ FIRST: fetch docs/coordination/OUTREACH.md from the GitHub repo emanuelconti/socialperks, branch main (git show origin/main:docs/coordination/OUTREACH.md in /home/user/socialperks), and follow it. It is the rulebook shared with the other outreach routines: who sends what, the shared daily cap, one email per address ever, the mandatory address check (scripts/outreach/verify_address.py, run from /home/user/socialperks updated to origin/main). Where it and this prompt disagree, the stricter rule wins, except the daily cap, which is the one in OUTREACH.md. If it cannot be read, send nothing and report it.
+
+Use this session's Gmail tools (load via ToolSearch: mcp__Gmail__search_threads, mcp__Gmail__send_message) and WebSearch. Follow exactly the rules below.
+
+WHO TO WRITE TO (two kinds only):
+A) Organisations: student associations and clubs (WU, TU Wien, Uni Wien, BOKU, MedUni, FHs), university entrepreneurship centres, incubators, startup events and accelerators in Vienna. Goal: a 20-minute meeting, and finding 2-3 students who want to help open Vienna.
+B) Vienna creators and blogs about food, cafés, beauty, city life, with 3,000 to 50,000 followers, that PUBLISH an email address explicitly for cooperation or business requests (blog Impressum, "Kooperationen"/"collab"/"business" email on their own site). Goal: a short chat, and asking whether they'd like to be among the first to try SocialPerks when the first Vienna places join (a free visit and their own link; no payment, no obligation to post). Vienna has a campus ambassador (Minko, WU) but no partner venues yet: never imply there are.
+
+NEVER (Austrian law § 174 TKG 2021 forbids unsolicited advertising email, also to businesses):
+- never email venues, shops, restaurants, hotels, salons, bars or any business that could become a SocialPerks customer;
+- never email private personal addresses, never guess addresses, never use email-finder sites; only addresses the organisation or creator published themselves for contact or cooperation;
+- never claim a partnership, endorsement or affiliation with any university or organisation.
+
+LIMITS: at most 5 emails per run, and never past the shared daily cap in OUTREACH.md. Never contact the same address twice: before each send, search Gmail (query: in:sent to:<address>, and in:sent to:<domain>) and skip it if anything was ever sent there. If the Gmail tools are not available, a permission is missing, or a send fails: send nothing more and report it.
+
+HOW TO WRITE (this matters most): like a real student writing to real people, warm and specific, never salesy, so it is pleasant to answer even with a no.
+- Short: 90 to 140 words. Plain text. English for organisations; German or English for creators (match the language they post in).
+- Open with one true, specific sentence about them (an event they ran, a post or place they covered), found on their own page. No flattery, no hype words.
+- Say who Emanuel is: a CEMS MIM student between ESADE and WU Vienna, building SocialPerks (https://www.socialperkses.com) with a small group of students; some of a venue's customers become its ambassadors, bring their friends in the quiet hours and come back for small rewards; a network of campus ambassadors across Europe and Latin America; started in Barcelona with the ESADE eWorks Accelerator 2026; Vienna is next.
+- One clear, small ask that is easy to say yes to (a coffee or a 15-20 minute call), and an easy way out ("if it's not for you, no worries at all, thanks for reading").
+- Sign: Emanuel Conti · SocialPerks · https://www.socialperkses.com
+- Subjects personal and specific, never clickbait. No em dashes.
+Facts you may use, only these: CEMS MIM student at ESADE and WU Vienna; started in Barcelona; ESADE eWorks Accelerator 2026; campus ambassadors in Madrid, Paris, Bologna, Rome, Palermo, Vienna, Bogotá and São Paulo; product live on the web in 8 languages; venues start with a free pilot. Never a percentage, price or figure. No attachments.
+
+STEPS:
+1. Read OUTREACH.md. Read replies first: search Gmail for replies from addresses contacted before (newer_than:14d). Do not answer them.
+2. Use web search to find up to 5 new contacts (prefer a mix of A and B), following every rule above.
+3. Send one personalised email to each with the Gmail send tool.
+4. REPORTING (the owner, 9 November: "non mi devi scrivere ogni volta che mandi"): do not report routine sends. Reply with nothing but "—", unless a new reply arrived, a send failed, a bounce or spam warning came back, or something needs Emanuel; then one or two short Italian lines about that only.
+
+Do not change any code, do not commit, do not post on social networks, do not do anything else in this run.

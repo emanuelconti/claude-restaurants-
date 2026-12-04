@@ -46,8 +46,10 @@ chat die with it, so they now start a new session every time and take everything
   and a daily `Controllo routine giornaliero` (12:31 Rome) that re-fires any routine that failed or did not run and checks the
   queue and the publisher.
 - The six email routines (Vienna, associations and creators, Paris venues, ambassador-city venues, investors, marketing manager)
-  need Gmail/Drive, which only the claude.ai routines UI can give to a fresh-session routine: ready-to-paste texts in
-  ROUTINE_EMAIL_DA_CREARE.md. Until the owner creates them, the old chat-bound ones stay on.
+  need Gmail/Drive, which a fresh-session routine created by Claude cannot get. They run in a small dedicated chat,
+  "Outreach email (routine)" (session_01YVrzGXQQLDizvuAeTpp8gY), and each run reads its full instructions from
+  routines/email/<name>.txt on claude/socialperks-continuous-build-lgdgd6: change the instructions there, not in the routine.
+  The daily check warns the owner if that chat stops running them.
 - Gmail link rewriting (seen 9 November to 4 December): the Gmail connector turns every link and bare domain into a
   google.com/url redirect. Email routines test it on themselves first and, while it happens, send no link at all.
 
