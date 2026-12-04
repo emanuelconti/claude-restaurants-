@@ -100,34 +100,6 @@
    "hero": true
   },
   {
-   "key": "you-are-enough-4",
-   "product": "You Are Enough Hoodie",
-   "message": "You are enough.",
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/20abd769-09f4-48b4-80a8-8f9193fe2a95.jpg?v=1796374155",
-   "note": "flat, white, back print",
-   "handle": "you-are-enough-hoodie",
-   "detail": {
-    "zoom": 1.8,
-    "x": 72,
-    "y": 45
-   },
-   "hero": true
-  },
-  {
-   "key": "you-are-enough-3",
-   "product": "You Are Enough Hoodie",
-   "message": "You are enough.",
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cbc04ea1-164d-437d-a63c-cdfdf2760088.jpg?v=1796374155",
-   "note": "flat, black, back print",
-   "handle": "you-are-enough-hoodie",
-   "detail": {
-    "zoom": 1.8,
-    "x": 30,
-    "y": 45
-   },
-   "hero": false
-  },
-  {
    "key": "its-okay-to-have-low-moments-3",
    "product": "It's Okay To Have Low Moments Hoodie",
    "message": "It's okay to have low moments.",
@@ -212,34 +184,6 @@
    "hero": false
   },
   {
-   "key": "you-matter-0",
-   "product": "You Matter Hoodie",
-   "message": "You matter.",
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/8b5fb1e3-fb8c-4b93-b4cd-5ca6d34f5f42.jpg?v=1796374399",
-   "note": "flat, cream, back print",
-   "handle": "you-matter-hoodie",
-   "detail": {
-    "zoom": 1.8,
-    "x": 77,
-    "y": 55
-   },
-   "hero": true
-  },
-  {
-   "key": "you-matter-2",
-   "product": "You Matter Hoodie",
-   "message": "You matter.",
-   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/4e39c545-b516-4985-b1af-b67e8c870a44.jpg?v=1796374399",
-   "note": "flat, black, back print",
-   "handle": "you-matter-hoodie",
-   "detail": {
-    "zoom": 1.8,
-    "x": 77,
-    "y": 55
-   },
-   "hero": false
-  },
-  {
    "key": "everything-will-be-okay-5",
    "product": "Everything Will Be Okay Sweatshirt",
    "message": "Everything will be okay.",
@@ -267,5 +211,6 @@
    },
    "hero": false
   }
- ]
+ ],
+ "excluded_products": "Owner, 4 December 2026: You Matter and You Are Enough are excluded from every post, Reel and ad (their back print is the 'Dear/To the person behind me' design of You Are Enough Co.: IP report risk on Meta). They stay on the site. Use You Are Not Alone, Imperfection Is Natural, It's Okay To Have Low Moments, Everything Will Be Okay."
 }

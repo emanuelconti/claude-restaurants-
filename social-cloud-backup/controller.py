@@ -44,6 +44,12 @@ if '--validate' in sys.argv:
  for b,day in {(x['brand'],x['date']) for x in manifest}:
   daily=[x for x in manifest if x['brand']==b and x['date']==day]
   assert daily_inventory_complete(daily,day),(b,day)
+ # Owner, 4 December 2026: You Matter / You Are Enough never appear in a new GMS post (IP report risk).
+ for x in manifest:
+  if x['brand']!='gms' or x['date']<'2026-12-05':continue
+  for f in (R/x['folder']).rglob('*.json') if (R/x['folder']).is_dir() else []:
+   low=f.read_text(errors='ignore').lower()
+   assert not any(w in low for w in ('you-matter-hoodie','you-are-enough-hoodie','you matter hoodie','you are enough hoodie')),('excluded product in',str(f))
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()
 cfg=json.loads(os.environ['SOCIAL_BACKUP_ENV'])
