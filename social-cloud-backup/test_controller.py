@@ -34,7 +34,7 @@ class RecoveryControllerTests(unittest.TestCase):
   self.assertEqual(calls,[('gms','ig')])
   self.assertEqual(len(ns['errors']),1)
  def test_standing_publication_continues_after_old_temporary_expiry(self):
-  ns,posts=self.fixture('ig',at=dt.datetime(2026,11,7,8,41,tzinfo=SINGAPORE))
+  ns,posts=self.fixture('ig',at=dt.datetime(2026,11,7,12,41,tzinfo=SINGAPORE))
   ns['recover_today']=False;ns['sys'].argv=['controller.py']
   self.assertTrue(ns['process_channel']('gms','ig'))
   self.assertFalse(ns['process_channel']('gms','ig'))

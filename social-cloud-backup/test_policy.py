@@ -21,7 +21,7 @@ class QueuePolicyTests(unittest.TestCase):
   self.assertTrue(seen(item,'youtube',[dict(title=youtube_title(item['title']))]))
   self.assertFalse(seen(item,'youtube',[dict(title='A long original title with a different ending')]))
  def test_targets_stop_at_eight(self):
-  self.assertEqual([target(self.now.replace(hour=h)) for h in [6,7,8,9,13,14,15,19,20,23]],[0,0,0,1,2,3,3,6,7,8])
+  self.assertEqual([target(self.now.replace(hour=h)) for h in [6,7,8,9,13,14,15,19,20,23]],[0,0,0,0,0,1,1,1,2,2])
  def test_eight_posts_can_advance_without_republishing_first(self):
   state={};chosen=[]
   for _ in range(8):
@@ -35,7 +35,7 @@ class QueuePolicyTests(unittest.TestCase):
    item=next_item(self.items,'sp','facebook',self.day,state)
    if item:
     state[item['id']+':facebook']='success';posts.append(dict(title=item['title'],stamp=now.isoformat()))
-  self.assertEqual(len(posts),8)
+  self.assertEqual(len(posts),2)   # owner, 4 December: 2 a day
  def test_empty_caption_still_counts_as_a_real_post(self):
   rows=parse_ig_history('2026-11-03T08:00:00+0000  \n2026-11-03T09:00:00+0000 A title\n')
   self.assertEqual(len(rows),2);self.assertEqual(rows[0]['title'],'');self.assertEqual(count_today(rows,self.now),2)
@@ -44,10 +44,10 @@ class SingaporeMarketTests(unittest.TestCase):
   from policy import WATCHDOG_CRON
   self.assertEqual(selected_brands(WATCHDOG_CRON),('sp','sin','gms'))
   now=dt.datetime(2026,11,4,0,41,tzinfo=dt.timezone.utc)
-  self.assertEqual(target(now,'gms'),1)
+  self.assertEqual(target(now,'gms'),0)
   self.assertEqual(target(now,'sp'),0)
   self.assertEqual(target(now,'sin'),0)
-  self.assertEqual(target(now.replace(hour=15),'gms'),8)
+  self.assertEqual(target(now.replace(hour=15),'gms'),2)
  def test_one_instant_has_two_different_calendar_days(self):
   now=dt.datetime(2026,11,3,17,tzinfo=dt.timezone.utc)
   self.assertEqual(local_now(now,'sp').date().isoformat(),'2026-11-03')
@@ -60,9 +60,9 @@ class SingaporeMarketTests(unittest.TestCase):
  def test_gms_uses_singapore_slots_with_minutes(self):
   now=dt.datetime(2026,11,4,8,16,tzinfo=SINGAPORE)
   self.assertEqual(target(now,'gms'),0)
-  self.assertEqual(target(now.replace(minute=17),'gms'),1)
-  self.assertEqual(target(now.replace(hour=12,minute=17),'gms'),3)
-  self.assertEqual(target(now.replace(hour=21,minute=17),'gms'),8)
+  self.assertEqual(target(now.replace(minute=17),'gms'),0)
+  self.assertEqual(target(now.replace(hour=12,minute=17),'gms'),1)
+  self.assertEqual(target(now.replace(hour=21,minute=17),'gms'),2)
  def test_european_trigger_cannot_publish_gms(self):
   self.assertEqual(selected_brands(EU_CRON),('sp','sin'))
   self.assertEqual(selected_brands(GMS_CRON),('gms',))
@@ -73,7 +73,7 @@ class SingaporeMarketTests(unittest.TestCase):
  def test_singapore_morning_runs_during_owners_night(self):
   singapore=dt.datetime(2026,11,4,8,17,tzinfo=SINGAPORE)
   self.assertEqual(singapore.astimezone(TZ).strftime('%H:%M'),'01:17')
-  self.assertEqual(target(singapore,'gms'),1)
+  self.assertEqual(target(singapore,'gms'),0)   # owner, 4 December: first slot 12:17
   self.assertEqual(target(singapore,'sp'),0)
  def test_facebook_spacing_uses_actual_elapsed_time_in_singapore(self):
   now=dt.datetime(2026,11,4,15,17,tzinfo=SINGAPORE)
@@ -142,8 +142,8 @@ class DurableCounterTests(unittest.TestCase):
   items=[dict(id='gms-0',brand='gms',date='2026-11-03',title='Topic')]
   self.assertEqual(count_known_posts([],now,'gms','youtube',items,{'gms-0:youtube':'success: public'}),0)
  def test_dst_changes_europe_but_never_singapore_clock(self):
-  for month,paris_hour in ((1,1),(7,2)):
-   local=dt.datetime(2027,month,4,8,17,tzinfo=SINGAPORE)
+  for month,paris_hour in ((1,5),(7,6)):
+   local=dt.datetime(2027,month,4,12,17,tzinfo=SINGAPORE)
    self.assertEqual(local.astimezone(TZ).hour,paris_hour)
    self.assertEqual(target(local,'gms'),1)
 

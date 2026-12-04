@@ -6,6 +6,7 @@ SINGAPORE = ZoneInfo('Asia/Singapore')
 HOURS = (9, 11, 14, 16, 17, 18, 20, 22)
 SIN_HOURS = (8, 10, 12, 14, 16, 18, 20, 21)
 GMS_HOURS = (8, 10, 12, 14, 15, 18, 20, 21)
+POST_HOURS = {'sp': (14, 20), 'sin': (12, 20), 'gms': (12, 20)}   # owner, 4 December 2026: 2 a day
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
 SP_CRON = '47 9-23 * * *'  # 09:47-23:47 Madrid
 SIN_CRON = '23 8-23 * * *'  # 08:23-23:23 Paris
@@ -27,6 +28,9 @@ def target(now, brand='sp'):
  local = local_now(now, brand)
  minute = {'gms':17,'sp':47,'sin':23}[brand]
  hours = {'gms':GMS_HOURS,'sp':HOURS,'sin':SIN_HOURS}[brand]
+ # Owner, 4 December 2026: at most 2 posts a day per account, the best ones, optimised daily: one at lunch, one in
+ # the evening (each market's own clock). Reels go first (next_item), so a day publishes its two best items.
+ hours = POST_HOURS[brand]
  return sum((local.hour, local.minute) >= (hour, minute) for hour in hours)
 
 def selected_brands(cron='', requested='all'):
@@ -50,7 +54,7 @@ def count_today(posts, now, brand='sp'):
  zone = timezone_for(brand)
  return sum(dt.datetime.fromisoformat(p['stamp'].replace('Z','+00:00')).astimezone(zone).date() == day for p in posts if p.get('stamp'))
 def next_item(items, brand, channel, day, state):
- ordered = sorted(items, key=lambda x: x.get('publish_order', x.get('slot', 0)))
+ ordered = sorted(items, key=lambda x: (x.get('kind') != 'reel', x.get('publish_order', x.get('slot', 0))))   # reels first (owner, 4 December)
  return next((x for x in ordered if x['brand'] == brand and x['date'] == day and not state.get(x['id']+':'+channel)), None)
 def gap_ok(posts, now, minutes):
  stamps = [dt.datetime.fromisoformat(p['stamp'].replace('Z','+00:00')) for p in posts if p.get('stamp')]
