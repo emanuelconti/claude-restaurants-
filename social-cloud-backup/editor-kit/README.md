@@ -27,8 +27,12 @@ the topics and the photo lists. Never reuse a title already in queue.json.
 
 - **SP** (Spanish, Spain): 8 topics, alternating life (`False`) and venue
   business (`True`, with the https://www.socialperkses.com/ link in the
-  caption). Business niches: padel and sports, gyms, salons, barbers, tattoo
-  studios, spas, hotels, cafés, bars. Each point's last field is its photo
+  caption). Business niches, in this order (owner, 4 December 2026): independent
+  salons (nails, lashes and brows, barbers, hairdressers) and tattoo studios, then
+  gyms and boutique studios, padel for empty weekday hours; hotels, restaurants
+  and cafés rarely. The business message: the venue pays only for customers who
+  are really new, checked against its own client list, so never a regular; B2B
+  and discreet ("<Venue> by SocialPerks"). No numbers or results invented. Each point's last field is its photo
   set (`life cafe city wellness restaurant beauty gym shop`). `SP_PH` picks
   photo numbers; match them to the topic (cafés 0 8 10 59 65 67 70, city 74,
   drinks 25, restaurants 11 13 15 17 21 22 23 24 26, beauty 27-34, wellness
