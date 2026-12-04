@@ -68,7 +68,8 @@ def renew_threads(cfg: dict, log: list, errors: list, get=http_json) -> bool:
         errors.append("THREADS_TOKEN_GMS: refresh answered without a token")
         return False
     mask(new)
-    log.append(f"THREADS_TOKEN_GMS: renewed, valid until about {until(out.get('expires_in'))}")
+    log.append(f"THREADS_TOKEN_GMS: renewed, valid until about {until(out.get('expires_in'))}"
+               + ("" if new != token else " (same value, extended in place: nothing to save)"))
     if new != token:
         cfg["THREADS_TOKEN_GMS"] = new
         return True
@@ -113,6 +114,7 @@ def renew_pinterest(cfg: dict, log: list, errors: list, call=None) -> tuple[bool
     log.append(f"Pinterest: access token renewed (about {until(out.get('expires_in'))})"
                + (f"; refresh token valid until about {until(exp)}" if exp else ""))
     if new_refresh and new_refresh != refresh:
+        log.append("Pinterest: a new refresh token was issued and must be saved")
         if not os.environ.get("PINTEREST_REFRESH_TOKEN_GMS") and cfg.get("PINTEREST_REFRESH_TOKEN_GMS"):
             cfg["PINTEREST_REFRESH_TOKEN_GMS"] = new_refresh
             return True, None
