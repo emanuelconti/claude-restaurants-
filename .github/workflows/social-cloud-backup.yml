@@ -104,6 +104,8 @@ jobs:
             git config user.email social-backup-bot@users.noreply.github.com
             git add social-cloud-backup/state.json
             git add social-cloud-backup/performance/ social-cloud-backup/health.json 2>/dev/null || true
+            # Self-renewed Threads/Pinterest tokens, encrypted (token_store.py): must reach the branch with the receipts.
+            git add social-cloud-backup/tokens.enc.json 2>/dev/null || true
             git diff --cached --quiet || git commit -m "Record cloud publishing receipts"
             # Other writers push to this branch too: a rejected push must not lose the receipts
             # (lost receipts mean posts published twice), so rebase on the branch and try again.
