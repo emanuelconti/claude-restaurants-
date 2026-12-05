@@ -20,7 +20,9 @@ PUB = ROOT / 'publishers'
 FPS, BEAT = 30, 0.65
 STARTS = [round(BEAT * 4 * k, 2) for k in range(7)]   # hook + 5 points, end card at STARTS[6]
 SECONDS = STARTS[6] + 3.0
-CA = '/root/.ccr/ca-bundle.crt'
+# Use the cloud's custom trust bundle when present; otherwise retain verified
+# platform/SSL_CERT_FILE defaults on an available local renderer host.
+CA = '/root/.ccr/ca-bundle.crt' if Path('/root/.ccr/ca-bundle.crt').is_file() else None
 
 PALETTES = {
     'dusk':   dict(top='#120d33', horizon='#a8506a', ground='#0c0819', glow='#ff9f62', frame='#fff6ec', particles=['#ffd29a', '#ff9fb0', '#b9a8ff']),
@@ -264,13 +266,28 @@ GIFT_PALETTES = {
 STORY_PICKS = [0, 0.5, 1.5, 3.5, 4.6, 6.3, 8.5, 9.8, 11.5, 13.8, 15.2, 17.5]
 
 
-def pick_card(h, date=None, self_dir=None):
+def reviewed_card_pool(keys=None, lead_key=None):
+    """An editor may narrow a film to exact, reviewed registry entries only."""
+    cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
+    if keys is not None:
+        if len(set(keys)) != len(keys) or len(keys) < 4:
+            raise ValueError('A reviewed film pool needs at least four distinct photo keys')
+        known = {c['key'] for c in cards}
+        if set(keys) - known:
+            raise ValueError('Unknown photo in reviewed film pool')
+        cards = [c for c in cards if c['key'] in keys]
+    if lead_key is not None and lead_key not in {c['key'] for c in cards}:
+        raise ValueError('Lead photo is outside the reviewed film pool')
+    return cards
+
+
+def pick_card(h, date=None, self_dir=None, cards=None):
     """Owner, 28-30 November 2026: a different real product in each Reel. The lead product of a Reel is its
     reel.json lead_product (story3d-4) or its card photo (older scenes). Products already leading another Reel of
     the same day are skipped (Reels being re-rendered now, VK_REDO, count only once redone); then the least used
     lead product, then the least used photo; ties go by the item hash."""
     import glob
-    cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
+    cards = reviewed_card_pool() if cards is None else cards
     redo = {x.strip() for x in os.environ.get('VK_REDO', '').split(',') if x.strip()}
     redo_dirs = {f"/{r.split('-', 1)[1][:10]}/reel-{r.rsplit('-', 1)[1]}/" for r in redo if r.count('-') >= 4}
     used, used_prod, today = {c['key']: 0 for c in cards}, {}, set()
@@ -472,7 +489,7 @@ def choose_scene(b, h):
     return 'story3d-4', 'not enough measured Reels per scene yet: story3d-4 leads'
 
 
-def make_story4(item_id, cta='Gift the message', learning='', fast=False):
+def make_story4(item_id, cta='Gift the message', learning='', fast=False, card_keys=None, lead_key=None):
     queue = json.loads((ROOT / 'queue.json').read_text())
     item = next(x for x in queue if x['id'] == item_id)
     b, slot = item['brand'], item['slot']
@@ -481,8 +498,9 @@ def make_story4(item_id, cta='Gift the message', learning='', fast=False):
     B = BRANDS[b]
     topic = topic_for(item)
     h = int(hashlib.sha256(item_id.encode()).hexdigest()[:8], 16)
-    cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
-    lead = pick_card(h, item['date'], f"{item['date']}/reel-{slot}")
+    cards = reviewed_card_pool(card_keys, lead_key)
+    lead = (next(c for c in cards if c['key'] == lead_key) if lead_key else
+            pick_card(h, item['date'], f"{item['date']}/reel-{slot}", cards))
     mine = [c for c in cards if c['product'] == lead['product']]
     others = [c for c in cards if c['product'] != lead['product']]
     name, price = shop_price(lead['handle'])
@@ -513,7 +531,9 @@ def make_story4(item_id, cta='Gift the message', learning='', fast=False):
             recent_ev += [ph.get('url') for ph in json.loads(Path(f).read_text()).get('photos', []) if ph.get('everyday')]
         except Exception:
             pass
-    ev_pool = [(pr, u) for pr in cat.get('everyday', []) for u in pr['images']]
+    # An explicit reviewed pool covers every scene, including the mosaic.
+    # Do not silently add an unselected catalogue image to that film.
+    ev_pool = [] if card_keys is not None else [(pr, u) for pr in cat.get('everyday', []) for u in pr['images']]
     ev_pool = sorted(ev_pool, key=lambda x: (x[1] in recent_ev, (h + ev_pool.index(x) * 7919) % 1009))
     ev_pick, seen = [], set()
     for pr, u in ev_pool:
@@ -600,6 +620,8 @@ if __name__ == '__main__':
     ap.add_argument('--card', help='story3d-2: omit to rotate the real products of gms_cards.json, or card:<key>, or a reviewed slide crop such as queue/gms/<date>/carousel-7/slide-05.jpg:0,490,1080,1350')
     ap.add_argument('--message', help="story3d-2: the hoodie's message as the last line, e.g. 'Enjoy the little things.'")
     ap.add_argument('--cta', default='Gift the message')
+    ap.add_argument('--card-keys', help='story3d-4: comma-separated reviewed registry keys for every scene')
+    ap.add_argument('--lead-card', help='story3d-4: lead key within the reviewed pool')
     a = ap.parse_args()
     prepare()
     time.sleep(1)
@@ -608,7 +630,8 @@ if __name__ == '__main__':
         if scene == 'auto' and i.startswith('gms-'):   # GMS: the film is chosen every day from measured views
             scene, why = choose_scene('gms', int(hashlib.sha256(i.encode()).hexdigest()[:8], 16))
         if scene in ('story3d-4', 'story3d-4-fast'):
-            make_story4(i, a.cta, why, fast=scene == 'story3d-4-fast')
+            make_story4(i, a.cta, why, fast=scene == 'story3d-4-fast',
+                        card_keys=a.card_keys.split(',') if a.card_keys else None, lead_key=a.lead_card)
         elif scene in ('story3d-2', 'story3d-3'):
             make_story(i, a.card, a.message, a.cta, scene)
         else:

@@ -6,6 +6,23 @@ Everything it needs is in git: this folder, `videokit3d/`, `reelkit/`, the
 publishers, and the fonts and logos listed in `assets.manifest` (restored from
 the branches that track them).
 
+## Current compact days, owner rules of 4 December
+
+From the first missing date, prepare only two items for SocialPerks, two for
+Sincronia and up to three for GMS, with a reviewed Reel and carousel mix.
+The eight-topic commands and day files below are historical examples; do not
+run their hard-coded eight-item loops unchanged for a new compact day. The
+8 December editorial JSON blocks and queue entries are the current compact
+examples. Render them with the same publisher carousel functions and bind
+only actually inspected media. No automatic QA text is evidence of review.
+
+For `story3d-4`, `--card-keys` and `--lead-card` can constrain **every** scene
+to exact previously reviewed registry photos; an unselected catalogue image
+cannot enter the mosaic. Check source photos against prior three-date media,
+including visual duplicates with different file names. Registered photo
+aliases are not new pictures. Keep current product-page price/currency
+evidence and genuine scene/audio review before approval.
+
 ## 0. Workspace (2-4 minutes)
 
 ```bash

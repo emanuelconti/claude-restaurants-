@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08",
+  "title": "Everything Will Be Okay, in everyday life",
+  "video": "tiktok.mp4",
+  "cover": "short-cover.jpg",
+  "seconds": 19.6,
+  "caption": "Everything Will Be Okay, in everyday life\n\nA small reminder for the everyday.\n\nEveryday friendship and thoughtful message hoodies for Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover the current shop details at https://goodmessagestudio.com/.\n\nWho needs to hear this today? Tag them, no reason needed.\n\nWear the message: goodmessagestudio.com (link in bio).\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#goodmessagestudio #friendship #kindwords #messagehoodie #singapore #australia #newzealand #hongkong #malaysia #hkfashion #kualalumpur",
+  "music": "videokit3d music3d.py gms style, seed 307 (original, tones written in code, rights-cleared)",
+  "engine": "videokit3d story3d-2.html, Three.js night bay, moving light and real shop photo; no heart ending; readable backed product/SGD-price/five-market finale.",
+  "scene": "story3d-2",
+  "palette_name": "story2-teal",
+  "layout": "story3d-2",
+  "learning": "Exploratory concrete-hook and scene-contrast test after reading sparse measured public engagement; no winning scene or measured gain claimed.",
+  "photos": [
+    {
+      "url": "https://goodmessagestudio.com/cdn/shop/files/7a5904fa-7a63-42c8-9ade-ebd32aef8de4.jpg",
+      "card": "reviewed-dec05-15",
+      "product": "Everything Will Be Okay Sweatshirt",
+      "product_photo": true
+    }
+  ],
+  "lines": [
+    "A small reminder for the everyday.",
+    "A message you can wear",
+    "Let the words do the talking",
+    "Choose the colour they like",
+    "Everything will be okay.",
+    "Good Message Studio",
+    "See the message",
+    "goodmessagestudio.com"
+  ],
+  "scenes": [
+    "hook: lit window",
+    "message of light crosses the bay",
+    "far window lights up",
+    "real shop garment card",
+    "city lights up",
+    "real product name, SGD price and five-market line on dark panel",
+    "brand end card"
+  ],
+  "price_checked": "Official product HTML: exact H1, og:price:amount and og:price:currency=SGD, verified before rendering; aggregate products.json was unavailable (429).",
+  "price_evidence": {
+    "handle": "everything-will-be-okay-sweatshirt",
+    "title": "Everything Will Be Okay Sweatshirt",
+    "variants": [
+      {
+        "price": "59.00"
+      }
+    ],
+    "currency": "SGD",
+    "source": "https://goodmessagestudio.com/products/everything-will-be-okay-sweatshirt?currency=SGD",
+    "verified_at_utc": "2026-12-05T19:03:00.554358+00:00"
+  },
+  "review": "12 sampled frames inspected 5 December 2026, covering hook, all scenes and end card. Original code music source inspected; complete native-stereo AAC decoded, all samples finite, zero full-scale clipped samples and half-second loudness windows checked. No subjective listening claim."
+}

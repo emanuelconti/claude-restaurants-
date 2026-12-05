@@ -89,7 +89,7 @@ class SingaporeMarketTests(unittest.TestCase):
    self.assertEqual([x['publish_order'] for x in ordered],list(range(1,len(ordered)+1)))
    if len(ordered)==8:self.assertEqual(ordered[2].get('kind'),'reel')
    else:
-    self.assertEqual(len(ordered),2)
+    self.assertIn(len(ordered),(2,3))  # latest owner rule: GMS may have three, SP/Sin stay two
     self.assertEqual(sum(x.get('kind')=='reel' for x in ordered),1)
    self.assertTrue(all(x['market_timezone']=='Asia/Singapore' for x in ordered))
  def test_all_gms_inner_guards_use_singapore(self):

@@ -21590,5 +21590,89 @@
     },
     "qa": "Every one of 7 slides visually inspected 5 December 2026; correct language, readable complete text, relevant photos from the existing approved Unsplash catalogue. Calendar and handover photo mismatches corrected and re-inspected before approval.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "gms-2026-12-08-1",
+    "brand": "gms",
+    "date": "2026-12-08",
+    "slot": 1,
+    "title": "A small message, right on time",
+    "folder": "queue/gms/2026-12-08/carousel-1",
+    "sha256": {
+      "carousel.json": "2680daece3996463e96a5819dbc52e67680214807e5b6bd020610469bf01e83c",
+      "slide-01.jpg": "a9c5beae05a44ae16a580bf4b4ae939e33748ba028c63fac847dfadc614ccec1",
+      "slide-02.jpg": "11f59e26f6fc35f50bdca3cc01d94a3605467dfc2cc092f5d2d14fd41362ebeb",
+      "slide-03.jpg": "3eb396bee1a3378c2af34359cd380e596f086229f531755fe794fed7d562bc1c",
+      "slide-04.jpg": "cedcdba730c72e915402db68f7850faff61aa41f78d169293aae11a7cae31e5b",
+      "slide-05.jpg": "cbd1638c7f54ba4e7ff2fd639ba940a92fd031fde493152c58f623beaa4c83fa",
+      "slide-06.jpg": "263f7ee0f8b96336fef0281519673f6b4d939326e0d53e9879193557fbabd16c",
+      "slide-07.jpg": "7d0447a8f44b60a2b0e4b979cf0d43c436ce4a865a60391c7d27ad0f1c083283",
+      "slide-08.jpg": "d8703cca9d872c61a840191e36d08a02e7b3dbcea07aeb60683076a4dc630a83"
+    },
+    "qa": "All 8 slides visually inspected 5 December 2026; English, complete readable text, cleared current-shop message photos. Slot3 white garment re-framed to preserve the entire printed message and re-inspected. No excluded design or invented customer/price/result.",
+    "market_timezone": "Asia/Singapore",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "4e767816eaf0566502a628fb74977d15c464efe7baeb5a7ff14760b5d19ded7b",
+      "reel.json": "7e4078c42bc7c880d6e449a1f90c66bc27290259d685f00b563a3ed79c32964a",
+      "cover.jpg": "5d944e7bb25d129c18c78f840e346827f3c10349f2408b2b8103cd4b56362a35"
+    },
+    "reel_qa": "Twelve-frame canonical film contact sheet inspected 5 December 2026: first hook, all photo/close-up/mosaic scenes, exact cleared product, verified SGD price, five-market shipping line and brand end card; original code-music source and complete native-stereo audio reviewed through decoding/finite/clipping/loudness checks, no subjective listening claim; 19.6 s 1080x1920 30 fps; original music (videokit3d music3d.py gms style), decoded AAC mean -13.7 dB peak -0.9 dB; 5 scene photos, selected current-shop scene photos inspected independently from the underlying slides; exact five-photo pool recorded in editorial/review-gms-2026-12-08.md",
+    "publish_order": 1
+  },
+  {
+    "id": "gms-2026-12-08-3",
+    "brand": "gms",
+    "date": "2026-12-08",
+    "slot": 3,
+    "title": "Everything Will Be Okay, in everyday life",
+    "folder": "queue/gms/2026-12-08/carousel-3",
+    "sha256": {
+      "carousel.json": "9c51ff061ad3020cca5edf253e0161dfcbf6145f995b62ab6226cc866afa04a1",
+      "short-cover.jpg": "d639852b3910c66add6f27ea4d4b8de47981e107c74e749d6a6ddb19461915ee",
+      "short-video.json": "0506b3156b6cfc7fd3fdca3a97c6363617c368d8823bebe20fa2337786d77f6d",
+      "slide-01.jpg": "97d3f2354cc8ae6eb09e53615102019a95a96c55b88ca7050a5c2b7c6773e49d",
+      "slide-02.jpg": "dccae527d3729255dc907157235625873bd4956ef39c024fb5d7afc7b28ad150",
+      "slide-03.jpg": "c32a3b318b475962cf5b91107b32a964562c7dd8fa9a2f7c7ccd58e6fd588933",
+      "slide-04.jpg": "7fa650c889095654a3b3f0a7595d4470adbd2754f5120ac36b3a0c7d3ca69f4b",
+      "slide-05.jpg": "c713aee71a2ee2a6c55bcd502e483b91533b958386600be5dc4269a3e1e9c8a7",
+      "slide-06.jpg": "9d64a4dd828389e5812ae4f92675b92e99b3bbea5f26522700cce96074dd2603",
+      "slide-07.jpg": "7d0447a8f44b60a2b0e4b979cf0d43c436ce4a865a60391c7d27ad0f1c083283",
+      "slide-08.jpg": "d8703cca9d872c61a840191e36d08a02e7b3dbcea07aeb60683076a4dc630a83",
+      "tiktok.mp4": "5fae8d0bf41c9ebe1895aae41ca9735e903fcd6c5b5f9368b3038acebce45645"
+    },
+    "qa": "All 8 slides visually inspected 5 December 2026; English, complete readable text, cleared current-shop message photos. Slot3 white garment re-framed to preserve the entire printed message and re-inspected. No excluded design or invented customer/price/result.",
+    "market_timezone": "Asia/Singapore",
+    "video_qa": "12 sampled frames inspected 5 December 2026, covering hook, all scenes and end card. Original code music source inspected; complete native-stereo AAC decoded, all samples finite, zero full-scale clipped samples and half-second loudness windows checked. No subjective listening claim.",
+    "audio_qa": "Original canonical music3d.py; decoded AAC mean -13.7 dB, peak -0.9 dB. Full-track evidence in editorial/qa-reels-2026-12-08/audio-gms.json.",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-08-4",
+    "brand": "gms",
+    "date": "2026-12-08",
+    "slot": 4,
+    "title": "Leave a little room in your evening",
+    "folder": "queue/gms/2026-12-08/carousel-4",
+    "sha256": {
+      "carousel.json": "0d405517c98cdf850527586a2fbc886d31a796a5fee464ce4d41288d71f0fabd",
+      "short-cover.jpg": "946d64c645ad090b5d713db587611af4645f0a7892afe21e32168eb06e4d6960",
+      "short-video.json": "88f893869029e42c0dcea5612083994bdc15fa33ae084319856caaef17548ee1",
+      "slide-01.jpg": "944c07e1b774dd0246a912ce021b0ed23701902441a8870aef9e44844dae73c4",
+      "slide-02.jpg": "6426cf49b1ddee0233c8c3e6158a96f66c937cfad0394bb5a35f3e2eb8508c8a",
+      "slide-03.jpg": "67e697b38868bb3eda2b394a89c9a33340d4d48243383a70786a1fbd08f12730",
+      "slide-04.jpg": "eb0d2494988064afc5651e52f620d784589e84623e12873d9b878a7094c5d586",
+      "slide-05.jpg": "99dd7ceab2c66ffe183eebcebf394793ea93e37dd57df4c28be9d326682cea9a",
+      "slide-06.jpg": "6928b2c27370439bf4554862a0464dfff4954dc0a19bf9b488c87ef623bcfb80",
+      "slide-07.jpg": "7d0447a8f44b60a2b0e4b979cf0d43c436ce4a865a60391c7d27ad0f1c083283",
+      "slide-08.jpg": "d8703cca9d872c61a840191e36d08a02e7b3dbcea07aeb60683076a4dc630a83",
+      "tiktok.mp4": "c84de7e7a101450fd93f0340ba820e3399b2aa06e3ee62025ba4524a67cad9a4"
+    },
+    "qa": "All 8 slides visually inspected 5 December 2026; English, complete readable text, cleared current-shop message photos. Slot3 white garment re-framed to preserve the entire printed message and re-inspected. No excluded design or invented customer/price/result.",
+    "market_timezone": "Asia/Singapore",
+    "video_qa": "12 sampled frames inspected 5 December 2026, covering hook, all scenes and end card. Original code music source inspected; complete native-stereo AAC decoded, all samples finite, zero full-scale clipped samples and half-second loudness windows checked. No subjective listening claim.",
+    "audio_qa": "Original canonical music3d.py; decoded AAC mean -13.2 dB, peak -0.9 dB. Full-track evidence in editorial/qa-reels-2026-12-08/audio-gms.json.",
+    "publish_order": 3
   }
 ]

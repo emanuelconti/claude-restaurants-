@@ -42,7 +42,11 @@ class Story(unittest.TestCase):
         import json as J, tempfile
         cards = J.loads((HERE / 'videokit3d' / 'gms_cards.json').read_text())['cards']
         self.assertGreaterEqual(len({c['product'] for c in cards}), 4)
-        self.assertTrue(all(c['url'].startswith('https://cdn.shopify.com/') for c in cards))
+        # Shopify exposes current-store photos on both its CDN and the shop's
+        # own /cdn/shop path. Keep the known store/domain boundary explicit.
+        allowed = ('https://cdn.shopify.com/s/files/1/1052/5442/0827/',
+                   'https://goodmessagestudio.com/cdn/shop/files/')
+        self.assertTrue(all(c['url'].startswith(allowed) for c in cards))
         old = R.ROOT
         with tempfile.TemporaryDirectory() as d:
             R.ROOT = Path(d)
