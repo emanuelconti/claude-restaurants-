@@ -1,0 +1,247 @@
+sp {
+  "title": "Ponle hora a ese plan",
+  "hook": "Un mensaje concreto vale más que otro «a ver si quedamos».",
+  "caption": "Ideas sencillas para pasar del grupo de amigos a un plan de verdad. Una hora, un sitio cercano y ganas de verse.",
+  "points": [
+    [
+      "Propón una hora",
+      [
+        "Mejor «a las seis» que «cuando podamos»."
+      ],
+      "Concreto."
+    ],
+    [
+      "Elige un sitio cercano",
+      [
+        "Que llegar no sea otro plan."
+      ],
+      "Fácil."
+    ],
+    [
+      "Deja hueco para hablar",
+      [
+        "Un café y tiempo para ponerse al día."
+      ],
+      "Sin prisa."
+    ],
+    [
+      "Un plan sencillo vale",
+      [
+        "No hace falta organizar una gran cena."
+      ],
+      "Compañía."
+    ],
+    [
+      "Confirma y sal de casa",
+      [
+        "Un último mensaje antes de salir."
+      ],
+      "Nos vemos."
+    ]
+  ],
+  "photos": "life",
+  "photo_ids": [
+    "1445116572660-236099ec97a0",
+    "1501139083538-0139583c060f",
+    "1521017432531-fbd92d768814",
+    "1509042239860-f550ce710b93",
+    "1466978913421-dad2ebd01d17",
+    "1583422409516-2895a77efded"
+  ],
+  "cover_photo_id": "1445116572660-236099ec97a0",
+  "point_sets": [
+    "life",
+    "cafe",
+    "cafe",
+    "restaurant",
+    "city"
+  ],
+  "cta": true,
+  "hashtags": "#socialperks #negociolocal #barcelona #amigos #planes #vidalocal"
+}
+
+sp {
+  "title": "La recomendación empieza en tu barbería",
+  "hook": "Que quien recomienda tu trabajo tenga un enlace que compartir.",
+  "caption": "Una idea para barberías en España: convertir las recomendaciones en visitas comprobadas. Solo clientes realmente nuevos, contrastados con tu propia lista. Conoce el sistema en https://www.socialperkses.com/.",
+  "points": [
+    [
+      "Elige tus horas tranquilas",
+      [
+        "Empieza por los huecos de tu agenda."
+      ],
+      "Tu horario."
+    ],
+    [
+      "Comparte tu enlace propio",
+      [
+        "Para quien pregunta dónde te cortas el pelo."
+      ],
+      "Tu barbería."
+    ],
+    [
+      "Recibe a gente nueva",
+      [
+        "Contrasta la visita con tu lista de clientes."
+      ],
+      "Sin habituales."
+    ],
+    [
+      "Comprueba la visita",
+      [
+        "Cuenta a quien viene, no solo el clic."
+      ],
+      "En el local."
+    ],
+    [
+      "Agradece la recomendación",
+      [
+        "Con un detalle que encaje en tu negocio."
+      ],
+      "A tu medida."
+    ]
+  ],
+  "photos": "life",
+  "photo_ids": [
+    "1788985375145-81da8cc731a2",
+    "1560066984-138dadb4c035",
+    "1486312338219-ce68d2c6f44d",
+    "1633681926022-84c23e8cb2d6",
+    "1484480974693-6ca0a78fb36b",
+    "1434030216411-0b793f4b4173"
+  ],
+  "cover_photo_id": "1788985375145-81da8cc731a2",
+  "point_sets": [
+    "beauty",
+    "life",
+    "beauty",
+    "life",
+    "life"
+  ],
+  "cta": "business",
+  "hashtags": "#socialperks #negociolocal #barcelona #amigos #planes #vidalocal"
+}
+
+sin {
+  "title": "A clear folder beats five open tabs",
+  "hook": "Give your next funding application one place to live.",
+  "caption": "A practical funding-readiness habit for European founders: keep the official call, draft and supporting evidence together. Check the call for its exact requirements. General guidance, not a promise of funding.",
+  "points": [
+    [
+      "Keep the official call",
+      [
+        "Save the link and the current guidance."
+      ],
+      "Start here."
+    ],
+    [
+      "Save the current draft",
+      [
+        "Make the version easy to recognise."
+      ],
+      "One place."
+    ],
+    [
+      "Label supporting evidence",
+      [
+        "Use filenames a teammate can understand."
+      ],
+      "Find it."
+    ],
+    [
+      "Record what is missing",
+      [
+        "An honest list is better than a hidden gap."
+      ],
+      "Be clear."
+    ],
+    [
+      "Leave one clear next step",
+      [
+        "Name the action before closing the folder."
+      ],
+      "Keep moving."
+    ]
+  ],
+  "photos": "work",
+  "photo_ids": [
+    "1516321318423-f06f85e504b3",
+    "1499750310107-5fef28a66643",
+    "1486312338219-ce68d2c6f44d",
+    "1554224155-6726b3ff858f",
+    "1484480974693-6ca0a78fb36b",
+    "1517842645767-c639042777db"
+  ],
+  "cover_photo_id": "1516321318423-f06f85e504b3",
+  "point_sets": [
+    "work",
+    "work",
+    "work",
+    "work",
+    "work"
+  ],
+  "cta": false,
+  "hashtags": "#startupfunding #founders #europeanstartups #publicfunding #startuplife #fundingreadiness"
+}
+
+sin {
+  "title": "A useful funding-call handover",
+  "hook": "Your teammate should not have to rebuild the whole story.",
+  "caption": "A simple handover for European founders reviewing a funding opportunity. Start from the official call and verify its current details. General preparation only: requirements differ and eligibility is never assumed.",
+  "points": [
+    [
+      "Share the official call link",
+      [
+        "Let the next person read the source."
+      ],
+      "No guessing."
+    ],
+    [
+      "Record the closing time",
+      [
+        "Copy the date and time zone from the call."
+      ],
+      "Check it."
+    ],
+    [
+      "List the required attachments",
+      [
+        "Use the call, not an old checklist."
+      ],
+      "Current."
+    ],
+    [
+      "Name one clear owner",
+      [
+        "Say who follows up on each open question."
+      ],
+      "Accountable."
+    ],
+    [
+      "Schedule a short handover",
+      [
+        "Leave room for the questions that remain."
+      ],
+      "Talk it through."
+    ]
+  ],
+  "photos": "work",
+  "photo_ids": [
+    "1519389950473-47ba0277781c",
+    "1496181133206-80ce9b88a853",
+    "1501139083538-0139583c060f",
+    "1434030216411-0b793f4b4173",
+    "1520607162513-77705c0f0d4a",
+    "1524758631624-e2822e304c36"
+  ],
+  "cover_photo_id": "1519389950473-47ba0277781c",
+  "point_sets": [
+    "work",
+    "work",
+    "work",
+    "work",
+    "work"
+  ],
+  "cta": false,
+  "hashtags": "#startupfunding #founders #europeanstartups #publicfunding #startuplife #fundingreadiness"
+}

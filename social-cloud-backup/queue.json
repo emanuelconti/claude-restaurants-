@@ -21492,5 +21492,103 @@
     "audience": "English-speaking women aged 18-38 in Singapore and Australia; friendship, thoughtful gifting and real message hoodies",
     "video_qa": "Seven-slide Short (slow zoom, cross-fades), one decoded frame per slide visually inspected against the reviewed slides, 27 November 2026",
     "audio_qa": "Original synthesized warm track from carousel_reel.py music(), AAC decoded and non-silent"
+  },
+  {
+    "id": "sp-2026-12-08-1",
+    "brand": "sp",
+    "date": "2026-12-08",
+    "slot": 1,
+    "title": "Ponle hora a ese plan",
+    "folder": "queue/sp/2026-12-08/carousel-1",
+    "sha256": {
+      "slide-08.jpg": "46ebd3e7168d4a0e7dd3fcb9bc9c34638989bb4b23cd5d5ad4f14fd191d6c3d6",
+      "slide-03.jpg": "22ddd320c470cf92024b83ae39940b48e748714c0b21debb321ee03abc1623f7",
+      "slide-02.jpg": "10721480b88f765ea5dd9e0ac5ac862135b81cefc56e085a11a8593973179931",
+      "carousel.json": "0f0721330f9e176f0185ef5ad53adb435a3f945cdf25d666fd2a5e1d8ef991b2",
+      "slide-01.jpg": "a7e435aa0b18e4ba6b434286f5b34b4eb2b8e16e7c9e0de462a4f9805c2470b9",
+      "slide-05.jpg": "68a11251639869456470ac3c4ad4a0fedb6a61df0f551950dd25d8c1e3bacba0",
+      "slide-04.jpg": "231eb378499031cca6d39e77f7d8809ade10076bfe85c845ce67e094fb4e1531",
+      "slide-06.jpg": "7bd3accf25aaddf83c12f3bf539970cd4cad27407bff1154ef81ba927f39dc45",
+      "slide-07.jpg": "654ce0dddbcad4f716306c34bf96a2eb75a5a1b5c14057a1a4240558d53e6b3e"
+    },
+    "qa": "Every one of 8 slides visually inspected 5 December 2026; correct language, readable complete text, relevant photos from the existing approved Unsplash catalogue. Calendar and handover photo mismatches corrected and re-inspected before approval.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "9b14fdaa4b633a059b816720e111bfbea68aed8af4a249d75fc4bda41f9869a2",
+      "reel.json": "c141b577cb4e96300ddc8e36a19efba9af599c6f0f1f32f7c2f1f9a949003ed3",
+      "cover.jpg": "af2b5b355593467e7717aa6fc7a45847e3cc4c31810f923b731a5b3927e6eacf"
+    },
+    "reel_qa": "Twelve-frame canonical contact sheet inspected 5 December 2026: frame-zero hook, all point scenes and complete brand end card readable; every source photo matches its reviewed slide. Full native-stereo audio and tone-only synthesiser source inspected programmatically; no subjective listening claimed. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -13.2 dB peak -0.9 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-08-2",
+    "brand": "sp",
+    "date": "2026-12-08",
+    "slot": 2,
+    "title": "La recomendación empieza en tu barbería",
+    "folder": "queue/sp/2026-12-08/carousel-2",
+    "sha256": {
+      "slide-08.jpg": "46ebd3e7168d4a0e7dd3fcb9bc9c34638989bb4b23cd5d5ad4f14fd191d6c3d6",
+      "slide-03.jpg": "e2e27e61c7436c1449452e85706c09db0e81ab3e18147519dcee34427709e0ea",
+      "slide-02.jpg": "a37602a8ce784aceaa5b9a9c8dba0eb34a1983f9ff65886bcdf5fb66e89b09e5",
+      "carousel.json": "0ff5cc5c282b062e6d6e6da82fbb29d21ae85cb85370ca07b6e89a93e76a817a",
+      "slide-01.jpg": "3fd482400d0b33af34e0fea8f9d2f515bc3fde4429dc2ffec96cacc1225d1a80",
+      "slide-05.jpg": "eb7f156036062013e6614af98ebd0818929354ee04378707434423ba99a4ecc8",
+      "slide-04.jpg": "ffba68b45a06160b9b0cdcfd8ea4fb83f9ff157738e25b84306e8340f905d1e7",
+      "slide-06.jpg": "7021abe0651ca9ebfc9fb24c3fe45387e3f2867e0a2393368e8dd094b5cd70ff",
+      "slide-07.jpg": "11668ce66e6496838997945f4a646ec96e84773eace52f81b45d52a6fd8302b8"
+    },
+    "qa": "Every one of 8 slides visually inspected 5 December 2026; correct language, readable complete text, relevant photos from the existing approved Unsplash catalogue. Calendar and handover photo mismatches corrected and re-inspected before approval.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-08-1",
+    "brand": "sin",
+    "date": "2026-12-08",
+    "slot": 1,
+    "title": "A clear folder beats five open tabs",
+    "folder": "queue/sin/2026-12-08/carousel-1",
+    "sha256": {
+      "slide-03.jpg": "9c543addbb6fa77077234afb25ed6d7108eca776814282b1ddce2ba9e7b5627c",
+      "slide-02.jpg": "d233d8d9a58015d069f94c85760435ac50b551f979d4c3cf02a75f4efa4d0e2b",
+      "carousel.json": "ff8a6c5bd237126b436b2572587f46bedf71a4a0d9ae2574dc13a0146f4eea07",
+      "slide-01.jpg": "5b2638b35f49d10dc15dfa2a8afb1b87f4b01a88d613ad3133f65bcebcb164ed",
+      "slide-05.jpg": "1216ccf50dc0ecd3ec9f267820e7fca1f40eb5ce84c6a9be493250dabcf8928c",
+      "slide-04.jpg": "209b8f3271908daa402d2ee09eb4d69ff36487b644c33fa2aaa54e9e4bb8937d",
+      "slide-06.jpg": "5decb907bba0fcb37d6b17fd589b2aef73416f9ec47a017f7764c2dc659015b7",
+      "slide-07.jpg": "39d0c086b52b5c05ef50998d53a5c8dd790198fb1a1b00b8b7409ad2efc4f486"
+    },
+    "qa": "Every one of 7 slides visually inspected 5 December 2026; correct language, readable complete text, relevant photos from the existing approved Unsplash catalogue. Calendar and handover photo mismatches corrected and re-inspected before approval.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "96c68e320c82d1b9b50b3e70054cad09e327df362b968f7f2d24dd4fed4679ad",
+      "reel.json": "28d89ffadd31c5f5fd0cca4decac6499c35c7d17ab97a65b86e5ec9ae7fe25bd",
+      "cover.jpg": "bcef6d956a536e4599d30e9ef1425469fa4ba5e0435d065d105c359f70e3254a"
+    },
+    "reel_qa": "Twelve-frame canonical contact sheet inspected 5 December 2026: frame-zero hook, all point scenes and complete brand end card readable; every source photo matches its reviewed slide. Full native-stereo audio and tone-only synthesiser source inspected programmatically; no subjective listening claimed. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -13.6 dB peak -0.9 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-08-2",
+    "brand": "sin",
+    "date": "2026-12-08",
+    "slot": 2,
+    "title": "A useful funding-call handover",
+    "folder": "queue/sin/2026-12-08/carousel-2",
+    "sha256": {
+      "slide-03.jpg": "d102075e7c558fc711e75a7ac3a2dca6ced658a0c70f68e7c111ceafad5293c6",
+      "slide-02.jpg": "df547347dd70916eb670a8500f9bed965eb909d84e21f02be30cb04a79e9ce82",
+      "carousel.json": "aa522ab65d0614ea44a3b634393bbc6edae07c2a851843ee54914d80a8d63666",
+      "slide-01.jpg": "9b46b10608a9c51677fb2a3bf15d95e20f465d8524c76744da27e0bcb2a2f90f",
+      "slide-05.jpg": "0caf4dfc4462de322fec7adea4f54f4d2710adab6984e4299394ecd4a6865ea6",
+      "slide-04.jpg": "5e9bf975f2ea746e00b56d4f19b1e08963519a2b7a54332b80d2374e2ce5f6cc",
+      "slide-06.jpg": "9ac21be923e59ea948ef822574c66e2de2d4989cddda0ad00939b5d92181b6e1",
+      "slide-07.jpg": "39d0c086b52b5c05ef50998d53a5c8dd790198fb1a1b00b8b7409ad2efc4f486"
+    },
+    "qa": "Every one of 7 slides visually inspected 5 December 2026; correct language, readable complete text, relevant photos from the existing approved Unsplash catalogue. Calendar and handover photo mismatches corrected and re-inspected before approval.",
+    "market_timezone": "Europe/Paris"
   }
 ]

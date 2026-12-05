@@ -161,7 +161,10 @@ class Cards(unittest.TestCase):
 class Media(unittest.TestCase):
     def make(self, root, seconds, audio):
         path = Path(root) / 'v.mp4'
-        src = 'sine=frequency=440' if audio else 'anullsrc=r=48000:cl=stereo'
+        # FFmpeg's default sine peaks near -18 dBFS, below our -15 dB
+        # preflight threshold. Make the audible fixture unambiguously audible;
+        # silence and the production loudness guard remain unchanged.
+        src = 'sine=frequency=440,volume=2' if audio else 'anullsrc=r=48000:cl=stereo'
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', f'color=c=blue:s=1080x1920:r=30:d={seconds}',
                         '-f', 'lavfi', '-i', f'{src}', '-t', str(seconds), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', str(path)], check=True)
         return path
