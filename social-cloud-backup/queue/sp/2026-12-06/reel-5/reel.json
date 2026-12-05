@@ -6,7 +6,10 @@
  "seconds": 18.6,
  "caption": "Cómo preparar la semana un domingo por la tarde\n\nMedia hora el domingo ahorra un lunes de estrés.\n\nPasos sencillos para dejar lista la semana en una tarde de domingo.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #Domingo #Organizacion #Bienestar #VidaLocal",
  "music": "videokit3d music3d.py sp style, seed 450 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout zigzag",
+ "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout film-dark",
+ "palette_name": "teal",
+ "layout": "film-dark",
+ "learning": "explore: one in three Reels tries something new",
  "photos": [
   {
    "unsplash": "1506784983877-45594efa4cbe",

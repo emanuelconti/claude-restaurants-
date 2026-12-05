@@ -4,8 +4,10 @@
     bash social-cloud-backup/videokit3d/setup.sh /tmp/vk3
     python social-cloud-backup/videokit3d/reel3d.py <item-id> [<item-id> ...]      # VK3=/tmp/vk3 by default
 
-A golden or moonlit sea, the topic's reviewed photos as floating framed panels, a camera that flies from one
-to the next on the beat, one short line on screen at a time, bloom, and a brand end card. Palette, layout,
+Default style "film" (owner, 5 December 2026; film9x16.html): a white open with an iridescent sphere and the
+topic's photos spiralling round it under the title, then one point at a time, alternately on black over a vortex
+of the topic's photos with a small monospace label, or on white under one photo as a clean card, and a white
+brand end card. VK_STYLE=sea renders the older look (reel3d.html: a golden or moonlit sea, floating panels, bloom). Palette, layout,
 camera orbit and music change with every item. The topic (with its photo_ids or photo_urls) comes from the
 day's editorial file. Writes queue/<brand>/<date>/reel-<slot>/{reel.mp4, reel.json, cover.jpg} and a contact
 sheet in $VK3/sheets to inspect before reelkit/approve.py. About 3 minutes per Reel on 4 cores."""
@@ -49,9 +51,14 @@ BRANDS = {
     'gms': dict(palettes=['dawn', 'dusk', 'golden', 'dawn'], accent='#c81a5c', accentInk='#ffffff', serif=True, logo='gms-logo.png',
                 name='Good Message Studio', cta='goodmessagestudio.com', small='Link in bio'),
 }
-LAYOUTS = ['zigzag', 'left', 'zigzag', 'right']
+LAYOUTS = ['zigzag', 'left', 'zigzag', 'right']          # the older "sea" style, VK_STYLE=sea
 # Owner, 27 November 2026: GMS gets story films (story3d.html: night city, a message of light, the real hoodie, a heart of lights), not photo panels.
 STORY_BRANDS = {'gms'}
+# Owner, 5 December 2026: every Reel of every brand in the style of the SocialPerks product film (white,
+# iridescent sphere, black photo vortex, monospace labels, clean photo cards), each brand on its own topics.
+# film-dark opens the points on black, film-light on a white photo card; learning picks between them.
+FILM_LAYOUTS = ['film-dark', 'film-light']
+STYLE = os.environ.get('VK_STYLE', 'film')
 
 
 def fetch(url, path):
@@ -117,7 +124,7 @@ def learned(b, h):
         if not v:
             continue
         pal = r.get('palette_name') or next((n for n, d in PALETTES.items() if d['horizon'] in r.get('engine', '')), None)
-        lay = r.get('layout') or next((l for l in set(LAYOUTS) if f"layout {l}" in r.get('engine', '')), None)
+        lay = r.get('layout') or next((l for l in sorted(set(LAYOUTS + FILM_LAYOUTS), key=len, reverse=True) if f"layout {l}" in r.get('engine', '')), None)
         m = sum(v) / len(v)
         if pal in B_PALS(b): by_pal.setdefault(pal, []).append(m)
         if lay in LAYOUTS: by_lay.setdefault(lay, []).append(m)
@@ -142,8 +149,10 @@ def B_PALS(b):
 def prepare():
     """Copy the scene, the music and the brand fonts and marks into the videokit3d cache."""
     (VK / 'fonts').mkdir(parents=True, exist_ok=True); (VK / 'assets').mkdir(exist_ok=True)
-    for f in ('reel3d.html', 'story3d.html', 'story3d-2.html', 'story3d-3.html', 'story3d-4.html', 'music3d.py'):
+    for f in ('reel3d.html', 'film9x16.html', 'story3d.html', 'story3d-2.html', 'story3d-3.html', 'story3d-4.html', 'music3d.py'):
         shutil.copy(HERE / f, VK / f)
+    for f in (HERE / 'fonts').glob('*'):
+        shutil.copy(f, VK / 'fonts' / f.name)
     for f in (PUB / 'gms' / 'fonts').glob('*.ttf'):
         shutil.copy(f, VK / 'fonts' / f.name)
     # Brand marks live with the brand publishers; a cache already holding them (copied by the editor) is fine.
@@ -210,7 +219,13 @@ def make(item_id):
     pal = dict(PALETTES[pal_name], accent=B['accent'], accentInk=B['accentInk'])
     lines = [dict(text=topic['title'])] + [dict(text=p[0], num=f'0{k + 1}') for k, p in enumerate(topic['points'])]
     long_hook = len(topic['title']) > 34
-    cfg = dict(seed=h, palette=pal, sunX=((h >> 4) % 100 - 50) / 160, layout=ll or LAYOUTS[(h >> 8) % 4], gap=13 + (h >> 12) % 5,
+    if scene == 'reel3d.html' and STYLE == 'film' and not os.environ.get('VK_SCENE'):
+        scene = 'film9x16.html'          # owner, 5 December 2026: the film look is the default (GMS story films keep their own path)
+    if scene.startswith('film'):
+        layout = ll if ll in FILM_LAYOUTS else FILM_LAYOUTS[(h >> 8) % 2]
+    else:
+        layout = ll if ll in LAYOUTS else LAYOUTS[(h >> 8) % 4]
+    cfg = dict(seed=h, palette=pal, sunX=((h >> 4) % 100 - 50) / 160, layout=layout, gap=13 + (h >> 12) % 5,
                orbit=0.35 + ((h >> 16) % 30) / 100, bloom=0.35 if b == 'gms' else 0.5,
                photos=[f'assets/{item_id}/{p.name}' for p in photos], lines=lines, serif=B['serif'],
                hookTop=250, hookSize=96 if long_hook else 116, lineTop=280, lineSize=104 if not B['serif'] else 110,
@@ -237,11 +252,11 @@ def make(item_id):
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
                     '-g', '60', '-r', str(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-t', f'{SECONDS:.3f}',
                     '-movflags', '+faststart', str(mp4)], check=True)
-    Image.open(frames / 'f00015.jpg').convert('RGB').save(folder / 'cover.jpg', quality=92)
+    Image.open(frames / ('f00045.jpg' if scene.startswith('film') else 'f00015.jpg')).convert('RGB').save(folder / 'cover.jpg', quality=92)
     meta = json.loads((ROOT / item['folder'] / 'carousel.json').read_text())
     reel = dict(date=item['date'], title=item['title'], video='reel.mp4', cover='cover.jpg', seconds=round(SECONDS, 2), caption=meta['caption'],
                 music=f'videokit3d music3d.py {b} style, seed {h % 997} (original, tones written in code, rights-cleared)',
-                engine=f'videokit3d {scene} (Three.js, bloom, frame-by-frame), palette {pal}, layout {cfg["layout"]}',
+                engine=f'videokit3d {scene} (Three.js, {"no bloom" if scene.startswith("film") else "bloom"}, frame-by-frame), palette {pal}, layout {cfg["layout"]}',
                 palette_name=pal_name, layout=cfg['layout'], learning=learn_note,
                 photos=sources, scenes=['hook'] + [p[0] for p in topic['points']] + ['end card'])
     (folder / 'reel.json').write_text(json.dumps(reel, ensure_ascii=False, indent=1))

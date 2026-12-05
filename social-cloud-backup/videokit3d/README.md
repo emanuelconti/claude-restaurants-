@@ -16,6 +16,18 @@ It installs three.js into the cache, links or installs Playwright, checks ffmpeg
 ## How a scene works
 The page defines `window.render(t)` that draws the instant t (seconds) and sets `window.ready = true`. Everything is a function of t, so any frame can be rendered by any process. Three.js for 3D (with UnrealBloomPass for glow), HTML on top for words and real screenshots, a seeded random so every process builds the same world.
 
+## Default style since 5 December 2026: "film" (film9x16.html)
+
+Owner: the daily Reels must look as modern as the SocialPerks product film (socialperks repo, `docs/marketing/video/v6`), on each brand's own topics. `reel3d.py` now renders every SocialPerks and Sincronia Reel with `film9x16.html`, same cfg, same command, about 45 seconds per Reel on 4 cores:
+
+- **0-2.6 s, hook:** white, the brand name as a small monospace label, an iridescent sphere (lilac tinted by the palette) with the topic's reviewed photos spiralling round it, the title readable from frame one.
+- **5 points, 2.6 s each:** alternately black (a vortex of the topic's photos, `01 / 05` in monospace, one big white sentence) and white (one photo as a clean rounded card, the sentence under it). `layout` is `film-dark` or `film-light` (which comes first); `reel3d.learned()` picks the one with more views.
+- **End card:** white, small sphere, logo, name, the call to action as a chip in the brand accent, the small line.
+- No bloom, no purple gradients, no paragraphs. Music stays `music3d.py` (tones only).
+- Fonts: Inter Tight, Inter, DM Serif (restored by `editor-kit/bootstrap.sh`) and Geist Mono (`videokit3d/fonts`, OFL).
+- `VK_STYLE=sea` renders the older look; `VK_SCENE=film9x16.html` forces the film for a brand on another path (GMS story films).
+- Restart the 8765 server if it was started from another cache folder (`pkill -f "http.server 8765"`): it serves whatever folder it started in.
+
 ## Daily Reels in one command (27 November 2026)
 `reel3d.py` turns any reviewed queue item into a 3D Reel: the topic's own reviewed photos float as framed panels over a golden, moonlit or pastel sea, the camera flies from one to the next on the beat, one short line at a time (the title as the hook from frame one, then the five points), bloom, and a brand end card (SocialPerks, Sincronia, Good Message Studio). Palette, panel layout, camera orbit and music (`music3d.py`, tones only) change with every item, so no two Reels look the same.
 

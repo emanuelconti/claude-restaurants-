@@ -99,7 +99,8 @@ contact sheets in `vk3/sheets/` (one combined image per brand), then bind:
 cd ../social && B=social-cloud-backup
 mkdir -p $B/editorial/qa-reels-DAY && cp /tmp/edk/vk3/sheets/*-DAY-*.jpg $B/editorial/qa-reels-DAY/
 ../pyenv/bin/python $B/reelkit/approve.py --ids gms-DAY-1,gms-DAY-5,gms-DAY-6,gms-DAY-7 --qa "Contact sheet of the videokit3d 3D Reel inspected <today>: hook readable from the first frame, real message-hoodie photos only, one short line per scene, shop end card correct;"
-../pyenv/bin/python $B/reelkit/approve.py --ids sp-DAY-1,sp-DAY-3,sp-DAY-5,sp-DAY-7,sin-DAY-1,sin-DAY-3,sin-DAY-5,sin-DAY-7 --qa "Contact sheet of the videokit3d 3D Reel inspected <today>: hook readable from the first frame, one short line per scene, every panel is the photo of its reviewed slide, brand end card correct;"
+../pyenv/bin/python $B/reelkit/approve.py --ids sp-DAY-1,sp-DAY-3,sp-DAY-5,sp-DAY-7,sin-DAY-1,sin-DAY-3,sin-DAY-5,sin-DAY-7 --qa "Contact sheet of the videokit3d film-style Reel inspected <today>: hook readable from the first frame, one short line per scene, every photo is from its reviewed slides, brand end card correct;"
+# Since 5 December 2026 reel3d.py renders SocialPerks and Sincronia in the film style (film9x16.html); see VIDEO_FILM_TASKS.md.
 ../pyenv/bin/python -m unittest discover -s $B -p 'test_*.py'
 ```
 

@@ -1,5 +1,7 @@
 # Shared social market rules
 
+> **Owner, 5 December 2026: every Reel of every brand looks like the SocialPerks product film, each on its own topics.** White and black, one iridescent sphere, the topic's real photos (as a spiral, a vortex, one clean card at a time), small monospace labels, one big sentence per scene, one accent colour per brand, a white end card. `videokit3d/reel3d.py` now renders this style by default (`film9x16.html`); the older 3D sea stays only behind `VK_STYLE=sea`. The work is split in `social-cloud-backup/VIDEO_FILM_TASKS.md`: every Claude and Codex editor takes the rows of its brand, never another brand's queue folder.
+
 > **Owner, 4 December 2026: at most 2 posts a day per account (SocialPerks, Sincronia, Good Message Studio, every channel), the best ones, optimised every day.** The publisher (policy.py POST_HOURS) posts one at lunch and one in the evening in each market's own clock (SP 14:47 and 20:47 Madrid, Sincronia 12:23 and 20:23 Paris, GMS 12:17 and 20:17 Singapore), Reels first. Editors prepare only 2 items a day per brand from now on: the strongest Reel plus one strong carousel, each beating the last on measured likes, comments, saves and shares (PERFORMANCE.md). Every older "8 a day" line below is superseded.
 
 Owner correction: 3 November 2026. Read this before SOCIAL_HANDOFF.md, STYLE.md, any publishing routine or older chat instructions. This is shared across all three brand branches and applies to every Claude and Codex account. Never merge their audiences or calendars.

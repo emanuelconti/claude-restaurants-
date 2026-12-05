@@ -6,9 +6,9 @@
  "seconds": 18.6,
  "caption": "Ponle hora a ese plan\n\nUn mensaje concreto vale más que otro «a ver si quedamos».\n\nIdeas sencillas para pasar del grupo de amigos a un plan de verdad. Una hora, un sitio cercano y ganas de verse.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n¿Tienes un sitio favorito? Llévate a un amigo: socialperkses.com\n\n#socialperks #negociolocal #barcelona #amigos #planes #vidalocal",
  "music": "videokit3d music3d.py sp style, seed 335 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d reel3d.html (Three.js, bloom, frame-by-frame), palette {'top': '#211638', 'horizon': '#b8613a', 'ground': '#140c18', 'glow': '#ffb870', 'frame': '#fffaf0', 'particles': ['#ffe2a8', '#ffc38a', '#fff1d6'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout left",
+ "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#211638', 'horizon': '#b8613a', 'ground': '#140c18', 'glow': '#ffb870', 'frame': '#fffaf0', 'particles': ['#ffe2a8', '#ffc38a', '#fff1d6'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout film-light",
  "palette_name": "golden",
- "layout": "left",
+ "layout": "film-light",
  "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
  "photos": [
   {
