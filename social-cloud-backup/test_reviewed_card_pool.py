@@ -17,6 +17,14 @@ class StopBeforeRendering(Exception):
 
 
 class ReviewedFilmPool(unittest.TestCase):
+    def test_inaccessible_cloud_trust_path_keeps_verified_system_defaults(self):
+        with patch.object(renderer.Path, 'is_file', side_effect=PermissionError('root directory')):
+            self.assertIsNone(renderer.default_ca_bundle())
+        with patch.object(renderer.Path, 'is_file', return_value=False):
+            self.assertIsNone(renderer.default_ca_bundle())
+        with patch.object(renderer.Path, 'is_file', return_value=True):
+            self.assertEqual(renderer.default_ca_bundle(), '/root/.ccr/ca-bundle.crt')
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)

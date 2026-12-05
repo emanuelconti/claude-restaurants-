@@ -22,7 +22,17 @@ STARTS = [round(BEAT * 4 * k, 2) for k in range(7)]   # hook + 5 points, end car
 SECONDS = STARTS[6] + 3.0
 # Use the cloud's custom trust bundle when present; otherwise retain verified
 # platform/SSL_CERT_FILE defaults on an available local renderer host.
-CA = '/root/.ccr/ca-bundle.crt' if Path('/root/.ccr/ca-bundle.crt').is_file() else None
+def default_ca_bundle():
+    candidate = '/root/.ccr/ca-bundle.crt'
+    try:
+        return candidate if Path(candidate).is_file() else None
+    except OSError:
+        # A non-root hosted runner cannot stat /root. Importing the editor
+        # still works, with the verified system/SSL_CERT_FILE trust defaults.
+        return None
+
+
+CA = default_ca_bundle()
 
 PALETTES = {
     'dusk':   dict(top='#120d33', horizon='#a8506a', ground='#0c0819', glow='#ff9f62', frame='#fff6ec', particles=['#ffd29a', '#ff9fb0', '#b9a8ff']),
