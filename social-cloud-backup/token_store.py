@@ -146,9 +146,10 @@ def renew(cfg: dict, path: Path, now: float | None = None, get=_get, pin_call=_p
     # ---- Pinterest GMS
     secret = str(cfg.get("PINTEREST_REFRESH_TOKEN_GMS") or "").strip()
     if secret and cfg.get("PINTEREST_APP_SECRET_GMS"):
-        os.environ.setdefault("PINTEREST_APP_SECRET_GMS", str(cfg["PINTEREST_APP_SECRET_GMS"]))
-        if cfg.get("PINTEREST_APP_ID_GMS"):
-            os.environ.setdefault("PINTEREST_APP_ID_GMS", str(cfg["PINTEREST_APP_ID_GMS"]))
+        # the workflow sets these names to "" when the separate secrets are absent: fill them from the JSON secret
+        for k in ("PINTEREST_APP_SECRET_GMS", "PINTEREST_APP_ID_GMS"):
+            if cfg.get(k) and not os.environ.get(k, "").strip():
+                os.environ[k] = str(cfg[k])
         p = store.get("pinterest") or {}
         if p.get("base") != _h(secret.encode()):
             p = {"base": _h(secret.encode()), "refresh": secret, "access": "", "access_exp": 0, "refresh_exp": 0}
@@ -169,7 +170,7 @@ def renew(cfg: dict, path: Path, now: float | None = None, get=_get, pin_call=_p
                 log.append(f"Pinterest GMS: tokens renewed; access until about {when(p['access_exp'])}"
                            + (f", refresh until about {when(p['refresh_exp'])}" if p.get("refresh_exp") else ""))
             except (urllib.error.URLError, RuntimeError, ValueError) as e:
-                log.append(f"Pinterest GMS: renewal failed ({type(e).__name__}); the publisher refreshes on its own")
+                log.append(f"Pinterest GMS: renewal failed ({type(e).__name__}: {str(e)[:60]}); the saved tokens are used")
         if p.get("access") and p.get("access_exp", 0) > now:
             cfg["PINTEREST_TOKEN_GMS"] = p["access"]
             cfg.pop("PINTEREST_REFRESH_TOKEN_GMS", None)   # the publisher must not rotate it behind the store
