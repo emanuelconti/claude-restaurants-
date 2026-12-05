@@ -54,6 +54,11 @@ cfg=json.loads(os.environ['SOCIAL_BACKUP_ENV'])
 cfg.update({k:os.environ[k] for k in ('PINTEREST_APP_ID_GMS','PINTEREST_APP_SECRET_GMS','PINTEREST_REFRESH_TOKEN_GMS','PINTEREST_BOARD_GMS','YOUTUBE_REFRESH_TOKEN_GMS','YOUTUBE_CLIENT_ID_GMS','YOUTUBE_CLIENT_SECRET_GMS') if os.environ.get(k)})
 for v in cfg.values():
  if len(str(v))>15 and os.environ.get('GITHUB_ACTIONS'):print('::add-mask::'+str(v))
+# Owner, 5 December 2026: Threads GMS and Pinterest renew themselves, no new secret (token_store.py).
+try:
+ import token_store
+ for _l in token_store.renew(cfg,R/'tokens.enc.json'):print(_l,flush=True)
+except Exception as _e:print('token store skipped:',type(_e).__name__,flush=True)
 # Pinterest goes live only when its credentials are in SOCIAL_BACKUP_ENV (owner, 9 November: Standard access approved).
 PINTEREST_READY=bool(cfg.get('PINTEREST_BOARD_GMS') and (cfg.get('PINTEREST_TOKEN_GMS') or (cfg.get('PINTEREST_REFRESH_TOKEN_GMS') and cfg.get('PINTEREST_APP_SECRET_GMS'))))
 # YouTube and Threads are approved channels (SOCIAL_MARKET_RULES.md): switched on here, not by a flag in the secret.

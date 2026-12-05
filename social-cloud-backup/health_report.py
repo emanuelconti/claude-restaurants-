@@ -13,6 +13,11 @@ config=json.loads(os.environ['SOCIAL_BACKUP_ENV'])
 config.update({k:os.environ[k] for k in ('PINTEREST_APP_ID_GMS','PINTEREST_APP_SECRET_GMS','PINTEREST_REFRESH_TOKEN_GMS','PINTEREST_BOARD_GMS','YOUTUBE_REFRESH_TOKEN_GMS','YOUTUBE_CLIENT_ID_GMS','YOUTUBE_CLIENT_SECRET_GMS') if os.environ.get(k)})
 for v in config.values():
  if len(str(v))>15 and os.environ.get('GITHUB_ACTIONS'):print('::add-mask::'+str(v))
+# Owner, 5 December 2026: Threads GMS and Pinterest renew themselves, no new secret (token_store.py).
+try:
+ import token_store
+ for _l in token_store.renew(config,R/'tokens.enc.json'):print(_l,flush=True)
+except Exception as _e:print('token store skipped:',type(_e).__name__,flush=True)
 (R/'private').mkdir(exist_ok=True)
 p=R/'private/environment.json';p.write_text(json.dumps(config));p.chmod(0o600)
 manifest=json.loads((R/'queue.json').read_text())
