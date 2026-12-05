@@ -267,6 +267,9 @@ class InstagramReelAllBrands(unittest.TestCase):
             self.assertIn(token, source)
 
     def test_future_days_carry_the_reels_per_brand(self):
+        # Owner, 4 December: compact days replace the old eight-topic format.
+        # They retain a Reel and a carousel within the current brand cap;
+        # historical eight-topic days retain their original format checks.
         # Owner, 5 November: two Reels a day (3, 7). Owner, 6 November: at least three or four
         # Reels a day on every Instagram profile, so from 7 November four of the eight topics are
         # Reels: SocialPerks and Sincronia 1, 3, 5, 7; GMS 1, 3, 6, 7 (Facebook keeps its product
@@ -277,9 +280,16 @@ class InstagramReelAllBrands(unittest.TestCase):
             days = sorted({x['date'] for x in items if x['brand'] == brand and x.get('reel_dir', 'reel') != 'reel' and x.get('kind') == 'reel'})
             self.assertTrue(days, brand)
             for day in days:
-                reels = [x for x in items if x['brand'] == brand and x['date'] == day and x.get('kind') == 'reel']
+                daily = [x for x in items if x['brand'] == brand and x['date'] == day]
+                reels = [x for x in daily if x.get('kind') == 'reel']
                 orders = sorted(x.get('publish_order', x['slot']) for x in reels)
-                if day >= '2026-11-07':
+                if day >= '2026-12-04' and len(daily) < 8:
+                    self.assertGreaterEqual(len(daily), 2, (brand, day))
+                    self.assertLessEqual(len(daily), 3 if brand == 'gms' else 2, (brand, day))
+                    self.assertGreaterEqual(len(reels), 1, (brand, day))
+                    self.assertLess(len(reels), len(daily), (brand, day))
+                    self.assertEqual(len({x['slot'] for x in daily}), len(daily), (brand, day))
+                elif day >= '2026-11-07':
                     self.assertEqual(orders, four[brand], (brand, day))
                 elif (brand, day) == ('sp', '2026-11-06'):
                     self.assertEqual(orders, [3, 5, 7], (brand, day))
