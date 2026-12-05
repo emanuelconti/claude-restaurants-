@@ -203,6 +203,22 @@ def make(item_id):
             or [(pr, u) for pr in group for u in pr['images'] if u not in skip]
         prod, u = pool[(h >> 3) % len(pool)]
         photos.append(fetch(u, assets / 'p0.jpg')); sources.append(dict(url=u, product_photo=True, product=prod['title'], product_url=prod['url']))
+    elif b == 'gms' and scene.startswith('film'):
+        # Owner, 5 December 2026 (VIDEO_FILM_TASKS.md row 5): the film look for GMS, with the owner-cleared message
+        # hoodies of gms_cards.json only: the day's lead product first (a different one in each Reel), then other products.
+        cards = reviewed_card_pool()
+        lead = pick_card(h, item['date'], f"{item['date']}/reel-{slot}", cards=cards)
+        mine = [c for c in cards if c['product'] == lead['product']]
+        rest = sorted([c for c in cards if c['product'] != lead['product']], key=lambda c: (h + cards.index(c) * 31) % 97)
+        seen, chosen = set(), []
+        for c in [lead] + rest:
+            if c['product'] not in seen:
+                seen.add(c['product']); chosen.append(c)
+        chosen = (chosen[:1] + [c for c in mine if c is not lead][:1] + chosen[1:])[:6]
+        for k, c in enumerate(chosen):
+            photos.append(fetch(c['url'], assets / f'p{k}.jpg'))
+            sources.append(dict(url=c['url'], card=c['key'], product=c['product'], product_photo=True))
+        lead_product = lead['product']
     elif b == 'gms':
         urls = [u for u in topic['photo_urls']]
         hero = 'https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-boat-back.jpg'
@@ -259,6 +275,8 @@ def make(item_id):
                 engine=f'videokit3d {scene} (Three.js, {"no bloom" if scene.startswith("film") else "bloom"}, frame-by-frame), palette {pal}, layout {cfg["layout"]}',
                 palette_name=pal_name, layout=cfg['layout'], learning=learn_note,
                 photos=sources, scenes=['hook'] + [p[0] for p in topic['points']] + ['end card'])
+    if b == 'gms' and scene.startswith('film'):
+        reel.update(scene='film', lead_product=lead_product)
     (folder / 'reel.json').write_text(json.dumps(reel, ensure_ascii=False, indent=1))
     picks = [0, 15, 45] + [round((STARTS[k] + 0.9) * FPS) for k in range(1, 6)] + [round((STARTS[k] + 2.2) * FPS) for k in (1, 3)] + [round((STARTS[6] + 0.4) * FPS), total - 5]
     ims = [Image.open(frames / f'f{p:05d}.jpg').resize((270, 480)) for p in picks]
@@ -454,7 +472,7 @@ S4_PALETTES = {
 }
 # Owner, 30 November 2026: only films at the story3d-4 level go out. story3d-2/3 lost their heart ending and close on an
 # empty skyline, so they stay out of the rotation until they get a product finale; new scenes join this list when ready.
-SCENES_GMS = ['story3d-4', 'story3d-4-fast', 'story3d-2']   # 4 December: story3d-4-fast, the viral quick-cut format   # 1 December: story3d-2 (65 views, the best Reel so far, n=1) is back with a product finale
+SCENES_GMS = ['story3d-4', 'film', 'story3d-4-fast', 'story3d-2']   # 5 December: 'film' (film9x16.html, VIDEO_FILM_TASKS row 5) alternates with the story films   # 4 December: story3d-4-fast, the viral quick-cut format   # 1 December: story3d-2 (65 views, the best Reel so far, n=1) is back with a product finale
 
 
 def shop_price(handle):
@@ -511,6 +529,9 @@ def choose_scene(b, h):
     if sum(len(x) for x in by.values()) >= 6 and ok:
         best = max(ok, key=ok.get)
         return best, f'learned: {best} has the best mean views ({ok[best]:.1f}) over {sum(len(x) for x in by.values())} measured Reels'
+    if 'film' not in ok:   # owner, 5 December 2026: alternate the story films with the film look until it is measured
+        return ('film', 'alternation: the film look until it has 2 measured Reels') if (h >> 1) % 2 else \
+               ('story3d-4', 'alternation: story3d-4 until the film look has 2 measured Reels')
     return 'story3d-4', 'not enough measured Reels per scene yet: story3d-4 leads'
 
 
@@ -641,7 +662,7 @@ if __name__ == '__main__':
     import argparse, time
     ap = argparse.ArgumentParser()
     ap.add_argument('ids', nargs='+')
-    ap.add_argument('--scene', default='auto', choices=['auto', 'story3d-2', 'story3d-3', 'story3d-4', 'story3d-4-fast'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
+    ap.add_argument('--scene', default='auto', choices=['auto', 'film', 'story3d-2', 'story3d-3', 'story3d-4', 'story3d-4-fast'], help='auto: story3d for GMS, reel3d for the others (VK_SCENE overrides)')
     ap.add_argument('--card', help='story3d-2: omit to rotate the real products of gms_cards.json, or card:<key>, or a reviewed slide crop such as queue/gms/<date>/carousel-7/slide-05.jpg:0,490,1080,1350')
     ap.add_argument('--message', help="story3d-2: the hoodie's message as the last line, e.g. 'Enjoy the little things.'")
     ap.add_argument('--cta', default='Gift the message')
@@ -659,5 +680,11 @@ if __name__ == '__main__':
                         card_keys=a.card_keys.split(',') if a.card_keys else None, lead_key=a.lead_card)
         elif scene in ('story3d-2', 'story3d-3'):
             make_story(i, a.card, a.message, a.cta, scene)
+        elif scene == 'film':
+            os.environ['VK_SCENE'] = 'film9x16.html'
+            try:
+                make(i)
+            finally:
+                os.environ.pop('VK_SCENE', None)
         else:
             make(i)
