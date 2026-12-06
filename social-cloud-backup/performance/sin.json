@@ -6,6 +6,22 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
+      "title": "What to do in the last weeks before a holiday break",
+      "stamp": "2026-12-06T20:56:05+01:00",
+      "local_hour": 20,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dgnp4R_RBSv/"
+    },
+    {
+      "title": "Sunday planning in thirty minutes",
+      "stamp": "2026-12-06T12:33:37+01:00",
+      "local_hour": 12,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgmwYS7gaXL/"
+    },
+    {
       "title": "Picking one book for the weekend as a founder",
       "stamp": "2026-12-05T21:33:18+01:00",
       "local_hour": 21,
@@ -105,7 +121,7 @@
       "title": "Why a team dinner matters in December",
       "stamp": "2026-12-02T22:34:16+01:00",
       "local_hour": 22,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dgdh-NyGxBY/"
     },
@@ -388,26 +404,10 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgSp7PFgIbB/"
-    },
-    {
-      "title": "Grants or equity: questions to ask first",
-      "stamp": "2026-11-28T14:33:40+01:00",
-      "local_hour": 14,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgSXw7RF7Y1/"
-    },
-    {
-      "title": "How to write a one page funding plan",
-      "stamp": "2026-11-28T12:48:52+01:00",
-      "local_hour": 12,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgSLwwXhScS/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-06",
+  "market_date": "2026-12-07",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -416,13 +416,13 @@
     },
     {
       "local_hour": 9,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 10,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 11,
@@ -431,13 +431,13 @@
     },
     {
       "local_hour": 12,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 5,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 13,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,
@@ -446,13 +446,13 @@
     },
     {
       "local_hour": 15,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 16,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 17,
@@ -466,8 +466,8 @@
     },
     {
       "local_hour": 19,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 20,
@@ -481,8 +481,8 @@
     },
     {
       "local_hour": 22,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.5
     }
   ],
   "view_cohorts": [],

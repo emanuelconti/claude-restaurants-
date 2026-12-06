@@ -1,11 +1,41 @@
 {
   "schema_version": 4,
-  "insights_error": "GET 17970585669227877/insights: (#10) Application does not have permission for this action",
+  "insights_error": "GET 18116897234463814/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "socialperks.es",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "18116897234463814",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "Comida de domingo: ideas para una mesa larga",
+      "stamp": "2026-12-06T20:55:15+01:00",
+      "local_hour": 20,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgnpyNiuFov/"
+    },
+    {
+      "media_id": "18172008865486504",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "Domingo de puente: c\u00f3mo disfrutarlo sin prisa",
+      "stamp": "2026-12-06T14:56:10+01:00",
+      "local_hour": 14,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgnAsqmlxw0/"
+    },
     {
       "media_id": "17970585669227877",
       "format": "REELS",
@@ -725,40 +755,10 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgSp37WDlW8/"
-    },
-    {
-      "media_id": "18113065772338133",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Despu\u00e9s del Black Friday: lo que de verdad vale la pena",
-      "stamp": "2026-11-28T15:27:59+01:00",
-      "local_hour": 15,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgSd-FXgELY/"
-    },
-    {
-      "media_id": "18083735978740741",
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Planes de s\u00e1bado que casi no cuestan nada",
-      "stamp": "2026-11-28T11:56:41+01:00",
-      "local_hour": 11,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgSF1STjlON/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
-  "market_date": "2026-12-06",
+  "market_date": "2026-12-07",
   "mature_hour_summary": [
     {
       "local_hour": 9,
@@ -767,8 +767,8 @@
     },
     {
       "local_hour": 10,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 11,
@@ -777,8 +777,8 @@
     },
     {
       "local_hour": 12,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,
@@ -802,13 +802,13 @@
     },
     {
       "local_hour": 18,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 19,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 20,
@@ -817,13 +817,13 @@
     },
     {
       "local_hour": 21,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 22,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 23,
