@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-11",
+ "title": "Thursday: ask one customer for honest feedback",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Thursday: ask one customer for honest feedback\n\nOne honest customer call can save a month of guessing.\n\nHow founders can ask a customer for honest feedback in a short, respectful conversation. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 772 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout film-dark",
+ "palette_name": "teal",
+ "layout": "film-dark",
+ "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
+ "photos": [
+  {
+   "unsplash": "1554118811-1e0d58224f24",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1442975631115-c4f7b05b8a2c",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1495364141860-b0d03eccd065",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1517842645767-c639042777db",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1484480974693-6ca0a78fb36b",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1509042239860-f550ce710b93",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Pick a real customer",
+  "Ask for fifteen minutes",
+  "Ask what almost stopped them",
+  "Don't defend the product",
+  "Share one change later",
+  "end card"
+ ]
+}

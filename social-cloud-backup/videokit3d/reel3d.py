@@ -247,7 +247,8 @@ def make(item_id):
                hookTop=250, hookSize=96 if long_hook else 116, lineTop=280, lineSize=104 if not B['serif'] else 110,
                starts=STARTS, seconds=SECONDS,
                end=dict(logo=f'assets/{B["logo"]}', name=B['name'], cta=B['cta'], small=B['small']),
-               particles=pal['particles'], beat=BEAT)
+               particles=pal['particles'], beat=BEAT,
+               cardOffset=0 if b == 'gms' else 1)   # SP/Sin: photos[0] is the cover, point k uses photos[k] like its slide
     (VK / 'cfg').mkdir(exist_ok=True)
     (VK / 'cfg' / f'{item_id}.json').write_text(json.dumps(cfg, ensure_ascii=False))
     frames = VK / 'frames' / item_id

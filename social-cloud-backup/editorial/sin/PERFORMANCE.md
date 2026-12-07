@@ -9,3 +9,13 @@ ONE editorial optimisation: a concrete document-management action in the first f
 Trend watch, 5 December: no timely theme adopted. Evergreen content was selected; no grant deadline, holiday opening hour or seasonal business result is asserted. The Spain calendar and current European Commission application-process guidance were checked only as background/source checks. This entry does not claim a viral trend was found.
 
 Review: two distinct topics, one Reel and one carousel for this single market day. All slides and all scenes were visually checked. Audio was inspected through the canonical synthesiser source, full native-stereo decoding, all-sample finite/clipping checks and loudness windows; no subjective listening claim. Detailed evidence: [review record](../review-europe-2026-12-08.md).
+
+## 7 December 2026, backup preparation for 9, 10 and 11 December
+
+Read the [sin measured snapshot](../../performance/sin.md): public likes+comments at median 0 in almost every hour; insights unavailable. No winner can be named.
+
+ONE editorial change: the weekday Reels open with a single concrete action for that day ("prepare one investor conversation", "drop from your to-do list", "ask one customer"), the carousels stay practical checklists. Exploratory only.
+
+Trend watch, 7 December: no timely theme adopted. The grant budget carousel is general guidance and tells founders to follow each call's own rules; no programme, deadline, amount or eligibility is claimed.
+
+Review: every slide checked on the contact sheets in ../qa-slides-2026-12-09, -10, -11. Cover photos differ from the last twelve Sincronia covers.
