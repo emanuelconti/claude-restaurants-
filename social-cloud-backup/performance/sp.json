@@ -1,11 +1,41 @@
 {
   "schema_version": 4,
-  "insights_error": "GET 18116897234463814/insights: (#10) Application does not have permission for this action",
+  "insights_error": "GET 17940015780416332/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "socialperks.es",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "17940015780416332",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "Ideas para una cena de lunes que apetezca",
+      "stamp": "2026-12-07T21:34:57+01:00",
+      "local_hour": 21,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgqTH79vEN_/"
+    },
+    {
+      "media_id": "18117270680149374",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "Lunes con calma: c\u00f3mo empezar la semana sin agobio",
+      "stamp": "2026-12-07T15:36:03+01:00",
+      "local_hour": 15,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgpqDSMBAwe/"
+    },
     {
       "media_id": "18116897234463814",
       "format": "REELS",
@@ -725,40 +755,10 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgS3fSQoLB-/"
-    },
-    {
-      "media_id": "18060796976574377",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Peque\u00f1as alegr\u00edas de un s\u00e1bado de noviembre",
-      "stamp": "2026-11-28T18:18:43+01:00",
-      "local_hour": 18,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgSxgjEox1u/"
-    },
-    {
-      "media_id": "18162324760509839",
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Por qu\u00e9 las mejores conversaciones pasan en una mesa",
-      "stamp": "2026-11-28T17:11:36+01:00",
-      "local_hour": 17,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgSp37WDlW8/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
-  "market_date": "2026-12-07",
+  "market_date": "2026-12-08",
   "mature_hour_summary": [
     {
       "local_hour": 9,
@@ -767,8 +767,8 @@
     },
     {
       "local_hour": 10,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.5
     },
     {
       "local_hour": 11,
@@ -777,18 +777,18 @@
     },
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 14,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 15,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 16,
@@ -797,18 +797,18 @@
     },
     {
       "local_hour": 17,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 18,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 19,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 20,
@@ -822,8 +822,8 @@
     },
     {
       "local_hour": 22,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 23,
@@ -832,5 +832,5 @@
     }
   ],
   "view_cohorts": [],
-  "timing_status": "editor review required before changing schedule"
+  "timing_status": "insufficient comparable samples"
 }
