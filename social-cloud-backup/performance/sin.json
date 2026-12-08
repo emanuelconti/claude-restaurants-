@@ -6,10 +6,26 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
+      "title": "A useful funding-call handover",
+      "stamp": "2026-12-08T20:36:43+01:00",
+      "local_hour": 20,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DgsxSoxIPC0/"
+    },
+    {
+      "title": "A clear folder beats five open tabs",
+      "stamp": "2026-12-08T12:47:13+01:00",
+      "local_hour": 12,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dgr7hgdRWRq/"
+    },
+    {
       "title": "What to measure in the first year",
       "stamp": "2026-12-07T20:42:10+01:00",
       "local_hour": 20,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgqNF5tp2gb/"
     },
@@ -388,39 +404,18 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgUY8dvPRVw/"
-    },
-    {
-      "title": "How to review your month in twenty minutes",
-      "stamp": "2026-11-28T22:01:14+01:00",
-      "local_hour": 22,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgTLAvnEkq5/"
-    },
-    {
-      "title": "Small weekend habits that help founders",
-      "stamp": "2026-11-28T21:08:00+01:00",
-      "local_hour": 21,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgTE49dBJkc/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-08",
+  "market_date": "2026-12-09",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 2,
-      "median_public_interactions": 0.0
-    },
-    {
-      "local_hour": 9,
       "posts": 1,
       "median_public_interactions": 0
     },
     {
-      "local_hour": 10,
+      "local_hour": 9,
       "posts": 1,
       "median_public_interactions": 0
     },
@@ -445,19 +440,14 @@
       "median_public_interactions": 0.0
     },
     {
-      "local_hour": 15,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
       "local_hour": 16,
       "posts": 1,
       "median_public_interactions": 0
     },
     {
       "local_hour": 17,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 18,
@@ -466,25 +456,25 @@
     },
     {
       "local_hour": 19,
-      "posts": 2,
-      "median_public_interactions": 0.0
-    },
-    {
-      "local_hour": 20,
-      "posts": 3,
+      "posts": 1,
       "median_public_interactions": 0
     },
     {
-      "local_hour": 21,
+      "local_hour": 20,
       "posts": 4,
       "median_public_interactions": 0.0
     },
     {
+      "local_hour": 21,
+      "posts": 3,
+      "median_public_interactions": 0
+    },
+    {
       "local_hour": 22,
-      "posts": 2,
-      "median_public_interactions": 0.5
+      "posts": 1,
+      "median_public_interactions": 1
     }
   ],
   "view_cohorts": [],
-  "timing_status": "editor review required before changing schedule"
+  "timing_status": "insufficient comparable samples"
 }
