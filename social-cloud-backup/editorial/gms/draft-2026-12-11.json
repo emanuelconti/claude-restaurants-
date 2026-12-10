@@ -1,0 +1,65 @@
+{
+  "brand": "gms",
+  "market_date": "2026-12-11",
+  "timezone": "Asia/Singapore",
+  "status": "draft_only_no_media_no_qa_not_in_queue",
+  "reason": "Earliest future day with all three normal slots still ahead. New cleared full-message product photos are required before rendering/approval; preserve last-12-film photo rotation and last-three-lead-product guard.",
+  "source_rights": "Use only real current-shop product photos or owner-cleared real-photo composites; no invented product, print, customer or image alias counted as new.",
+  "shipping_line": "Ships to Singapore, Australia, New Zealand, Hong Kong & Malaysia.",
+  "items": [
+    {
+      "slot": 1,
+      "publish_order": 1,
+      "kind": "reel",
+      "title": "Kindness can start with one small errand",
+      "hook": "One small offer of help can make an ordinary day easier.",
+      "points": [
+        "Notice one small thing",
+        "Offer a specific hand",
+        "Leave room for a no",
+        "Follow through quietly",
+        "Let kindness feel ordinary"
+      ],
+      "proposed_lead": "Be Kind Rainbow Hoodie",
+      "price_SGD_verified": 59,
+      "product_url": "https://goodmessagestudio.com/products/be-kind-rainbow-hoodie",
+      "photo_status": "new full-message source required"
+    },
+    {
+      "slot": 3,
+      "publish_order": 2,
+      "kind": "carousel_with_canonical_video",
+      "title": "Peace Starts With Us, a thoughtful everyday gift",
+      "hook": "A simple message for someone you want to think of.",
+      "points": [
+        "Start with the message",
+        "Think of their everyday moments",
+        "Keep your note personal",
+        "Check the product options",
+        "Give it without an occasion"
+      ],
+      "proposed_lead": "Peace Starts With Us Hoodie",
+      "price_SGD_verified": 69,
+      "product_url": "https://goodmessagestudio.com/products/peace-starts-with-us-hoodie",
+      "photo_status": "new full-message source required; native Facebook showcase retains verified price and link"
+    },
+    {
+      "slot": 4,
+      "publish_order": 3,
+      "kind": "carousel_with_canonical_video",
+      "title": "Give your Friday evening a softer landing",
+      "hook": "Your evening does not need another achievement.",
+      "points": [
+        "Finish one small thing",
+        "Put tomorrow on a short list",
+        "Send one warm message",
+        "Choose an easy plan",
+        "Leave room to enjoy it"
+      ],
+      "proposed_lead": "Do What Makes You Happy Hoodie",
+      "price_SGD_verified": 59,
+      "product_url": "https://goodmessagestudio.com/products/do-what-makes-you-happy-hoodie",
+      "photo_status": "new full-message source required; two discovered aliases rejected as byte- and pixel-identical"
+    }
+  ]
+}
