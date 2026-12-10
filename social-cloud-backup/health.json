@@ -117,16 +117,9 @@
     },
     "gms": {
       "timezone": "Asia/Singapore",
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-11",
       "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-10",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": []
-        },
         {
           "date": "2026-12-11",
           "queued_items": 0,
@@ -164,6 +157,13 @@
         },
         {
           "date": "2026-12-16",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-17",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
