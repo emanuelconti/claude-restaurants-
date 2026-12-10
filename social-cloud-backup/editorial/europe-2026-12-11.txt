@@ -1,6 +1,6 @@
 sp {
-  "title": "Jueves: haz hoy algo que tu viernes te agradezca",
-  "hook": "El viernes empieza el jueves por la tarde.",
+  "title": "Haz hoy algo que tu sábado te agradezca",
+  "hook": "El fin de semana empieza con un paso pequeño.",
   "photos": "life",
   "point_sets": [
     "life",
@@ -10,8 +10,8 @@ sp {
     "wellness"
   ],
   "cta": false,
-  "hashtags": "#SocialPerks #Jueves #Habitos #Planes #VidaLocal",
-  "caption": "Pequeñas acciones de jueves para llegar al fin de semana con calma y con planes.",
+  "hashtags": "#SocialPerks #FinDeSemana #Habitos #Planes #VidaLocal",
+  "caption": "Pequeñas acciones para llegar al fin de semana con calma y con planes.",
   "points": [
     [
       "Cierra una tarea pendiente",
@@ -23,7 +23,7 @@ sp {
     [
       "Reserva el plan del sábado",
       [
-        "Hoy, no el viernes."
+        "Resérvalo con tiempo."
       ],
       "Hecho."
     ],
@@ -53,10 +53,10 @@ sp {
   "photo_ids": [
     "1470252649378-9c29740c9fa8",
     "1484480974693-6ca0a78fb36b",
-    "1554118811-1e0d58224f24",
     "1516997121675-4c2d1684aa3e",
+    "1434030216411-0b793f4b4173",
     "1447752875215-b2761acb3c5d",
-    "1641924675896-b6a5aaf64861"
+    "1514933651103-005eec06c04b"
   ]
 }
 
@@ -123,7 +123,7 @@ sp {
 }
 
 sin {
-  "title": "Thursday: ask one customer for honest feedback",
+  "title": "Ask one customer for honest feedback",
   "hook": "One honest customer call can save a month of guessing.",
   "photos": "work",
   "point_sets": [

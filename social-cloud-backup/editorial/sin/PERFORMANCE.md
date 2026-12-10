@@ -1,5 +1,15 @@
 # sin: editorial performance journal
 
+## 10 December 2026, preparation for 12 December and calendar repair
+
+Read the 10 December measured snapshot: 50 observed Instagram posts; mature public likes/comments are mostly zero, with insufficient comparable timing samples. Private views, reach, saves and shares remain unavailable, never zero by inference.
+
+ONE exploratory optimisation: end the founder-work Reel with a named next action and owner, rather than a general productivity slogan. The reason is weak measured public engagement and the need for a saveable practical action; this is a test, not a measured improvement. Keep Paris hours and the two-post cap.
+
+Trend watch, 10 December: checked the European Commission application-process guidance (https://commission.europa.eu/funding-and-tenders/how-apply/application-process_en) and the official submission manual (https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/OM/pages/1867927/Submit%2Ba%2Bproposal%2B%E2%80%94%2BElectronic%2BSubmission%2BSystem). No timely funding call or deadline adopted. The annex carousel is general document preparation and points to each call's own requirements; no eligibility, amounts or funding outcome asserted.
+
+Removed the incorrect Thursday reference from the still-unpublished 11 December Reel and re-rendered/reviewed its slides and all scenes. Separately, ordinary publisher runs failed the Sincronia Instagram account check; this is not repaired by preparing content and no authorization or identity guard was changed.
+
 ## 5 December 2026, preparation for 8 December
 
 Read the current [sin measured snapshot](../../performance/sin.md), market date 5 December, 50 observed Instagram posts. Mature public likes/comments are mostly zero across the reported hours, with small groups. Views, reach, saves and shares are unavailable where the current grant does not provide them. No conversion, demographic or causal best-time claim.

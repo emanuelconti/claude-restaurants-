@@ -1,5 +1,15 @@
 # sp: editorial performance journal
 
+## 10 December 2026, preparation for 12 December and calendar repair
+
+Read the 10 December measured snapshot: 50 Instagram posts, mostly zero public likes/comments in small mature-hour groups. Views, reach, saves and shares are unavailable under the current grant. There is no comparable sample that establishes a winning time or scene.
+
+ONE exploratory optimisation: make the opening an actionable invitation, then pair the people-first Reel with a clear Story flow at a participating salon. This follows the owner's 7 December brief and tests a concrete action against weak observed engagement; no measured improvement is claimed. Owner-approved hours and the two-post cap stay fixed. No AI model images or partner claims.
+
+Trend watch, 10 December: Spain's official tourism site was checked for December context (https://www.spain.info/en/discover-spain/12-months-12-plans-spain/). No event, holiday opening hour or viral theme adopted. Evergreen friendship and weekend planning fit the new date without an unverifiable timely claim.
+
+Calendar repair: 11 December is Friday. Removed the incorrect Thursday reference and the contradictory "today, not Friday" line, replaced café/calendar photos, and reviewed the rebuilt slides and film. The separate 10 December repair was discarded after a fresh cloud receipt showed the original had already published; its queue entry and receipt stay unchanged, with no replay.
+
 ## 5 December 2026, preparation for 8 December
 
 Read the current [sp measured snapshot](../../performance/sp.md), market date 5 December, 50 observed Instagram posts. Mature public likes/comments are mostly zero across the reported hours, with small groups. Views, reach, saves and shares are unavailable where the current grant does not provide them. No conversion, demographic or causal best-time claim.

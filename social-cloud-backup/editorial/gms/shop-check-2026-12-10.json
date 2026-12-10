@@ -1,0 +1,19 @@
+{
+  "observed_date": "2026-12-10",
+  "method": "normal public product-page reads, requested SGD",
+  "results": [
+    {
+      "url": "https://goodmessagestudio.com/products/enjoy-the-little-things-hoodie?currency=SGD",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://goodmessagestudio.com/products/peace-starts-with-us-hoodie?currency=SGD",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://goodmessagestudio.com/products/do-what-makes-you-happy-hoodie?currency=SGD",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "decision": "No GMS product facts or new media approved. Stopped after HTTP 429; no alternate storefront or repeated rapid retries."
+}

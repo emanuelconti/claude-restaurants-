@@ -1,10 +1,10 @@
 D = '2026-12-11'
 TEMPLATE = '2026-11-23'
 SP = [
-("Jueves: haz hoy algo que tu viernes te agradezca", "El viernes empieza el jueves por la tarde.", "Pequeñas acciones de jueves para llegar al fin de semana con calma y con planes.", False,
- "#SocialPerks #Jueves #Habitos #Planes #VidaLocal",
+("Haz hoy algo que tu sábado te agradezca", "El fin de semana empieza con un paso pequeño.", "Pequeñas acciones para llegar al fin de semana con calma y con planes.", False,
+ "#SocialPerks #FinDeSemana #Habitos #Planes #VidaLocal",
  [("Cierra una tarea pendiente", "La que más pesa.", "Ligero.", "life"),
-  ("Reserva el plan del sábado", "Hoy, no el viernes.", "Hecho.", "restaurant"),
+  ("Reserva el plan del sábado", "Resérvalo con tiempo.", "Hecho.", "restaurant"),
   ("Avisa a tus amigos", "Hora y sitio.", "Claro.", "life"),
   ("Un rato para ti", "Un paseo sin móvil.", "Aire.", "city"),
   ("Cena temprano", "Y a dormir bien.", "Descanso.", "wellness")]),
@@ -17,7 +17,7 @@ SP = [
   ("Premia a quien invita", "En su próxima compra.", "Gracias.", "shop")]),
 ]
 SIN = [
-("Thursday: ask one customer for honest feedback", "One honest customer call can save a month of guessing.", "How founders can ask a customer for honest feedback in a short, respectful conversation.",
+("Ask one customer for honest feedback", "One honest customer call can save a month of guessing.", "How founders can ask a customer for honest feedback in a short, respectful conversation.",
  [("Pick a real customer", "Not a friend.", "Real.", "work"),
   ("Ask for fifteen minutes", "And keep to it.", "Respect.", "work"),
   ("Ask what almost stopped them", "Then listen.", "Learn.", "work"),
@@ -31,5 +31,5 @@ SIN = [
   ("Ask someone to check it", "Fresh eyes help.", "Review.", "work")]),
 ]
 GMS = []
-SP_PH = [[56,57,7,26,55,10],[48,46,47,49,50,67]]
+SP_PH = [[56,57,26,54,55,15],[48,46,47,49,50,67]]
 SIN_PH = [[31,18,6,12,3,15],[25,4,9,24,10,22]]

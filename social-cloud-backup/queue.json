@@ -21874,28 +21874,28 @@
     "brand": "sp",
     "date": "2026-12-11",
     "slot": 1,
-    "title": "Jueves: haz hoy algo que tu viernes te agradezca",
+    "title": "Haz hoy algo que tu sábado te agradezca",
     "folder": "queue/sp/2026-12-11/carousel-1",
     "sha256": {
-      "carousel.json": "1b09c39d4d6a33942cc9a6be8d52e19ab956de1250f4590a926e614b76348996",
-      "slide-01.jpg": "54dd77b0255e6a742991b53bb6f177c4d768566c1d904165ca224a77885b4b74",
-      "slide-02.jpg": "f71b0ababf30fda1bbf63d60ccafa8b6b809cf759913f37e9c85ef362dd24711",
-      "slide-03.jpg": "7dc0c2bbe616bdad79f9e02c4738a3d6ff64d1ab1b96ed5e3f81ad5eddedf0e4",
-      "slide-04.jpg": "17d190e68f32b9c2aa51ce6edd8964343d8dfce8d541e862461dc91622bd809f",
-      "slide-05.jpg": "2c38719b7701ec01bf39bb5ec1bd8acfc45e31b46a3047abf71ed4387860a835",
-      "slide-06.jpg": "b33a6667aa7a8569d7ce2ca4c4b70e56928799893ae5a906756fa047f453edca",
-      "slide-07.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+      "carousel.json": "58eb5ae5cfaf976d0415716509e414f5f9eb56dd36d3d5eb582f4e1d4ff03aa1",
+      "slide-01.jpg": "da7756c1068dcf8d903f45941601be1f06c712503627b2e8b1358480e2b839be",
+      "slide-02.jpg": "0196b2b8fe34f162c10daab71c8e14782c060ba6e61b948ad0d3843b09eb1fd3",
+      "slide-03.jpg": "e1ade18572187fd353e00e03d0382298b82aa53771cb664a97a15b4de47b788b",
+      "slide-04.jpg": "d491ad04b08473de259344a837c8ac33c10979c9c63764e5f59a42edbd902cab",
+      "slide-05.jpg": "487a5f8a6da86402d7967fb9ac7f4d92724f23eafc1d08cd96f853dcae849829",
+      "slide-06.jpg": "ebc93651019a999aa86af412a338eca5d170b6574d812ab6d3f9e8a8772f9a53",
+      "slide-07.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
     },
-    "qa": "Every slide of the two carousels visually inspected on contact sheets, 7 December 2026; photos matched to each line, no prices or results claimed",
+    "qa": "Every slide re-rendered and visually inspected 10 December 2026 after removing the wrong weekday; SP Friday wording and off-brief café/calendar photos corrected. Existing ID retained, no receipt cleared or replay.",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "9d3fdc9164b01925957fb834079533db50137b0a0a8338b0d37f2deb609ed369",
-      "reel.json": "3413a87a1f91da54323dea7084617a10f534a0ef97544b0b42bb6cdd77637922",
-      "cover.jpg": "3470eab0cdc5f0688cd7c3ff533c4653bbe41c830ddd683a4a12dd3763e260fc"
+      "reel.mp4": "5c33188c36b6c94347c95f1f764f3333abe145331762faff6be2d1cd10c04e8a",
+      "reel.json": "09f7f09f48475714b6a71c3528e786eb6496064e4aef5d330e8df67c055311d1",
+      "cover.jpg": "804762935a083cfc5991fafcabfcba1dbb506ba51ea664292e8fbbe7243deb58"
     },
-    "reel_qa": "Contact sheet of the videokit3d film-style Reel inspected 7 December 2026: hook readable from the first frame, one short line per scene, every card photo is the photo of its own reviewed slide (cardOffset fix), brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -13.3 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+    "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 10 December 2026 after removing incorrect weekday references. All source carousel slides and SP Friday wording reviewed. Canonical original tones-only score with -6 dB before AAC, complete stereo sample and half-second RMS checks passed with zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -19.3 dB peak -4.0 dB; 6 scene photos, all identical to the reviewed slides"
   },
   {
     "id": "sp-2026-12-11-2",
@@ -21923,28 +21923,28 @@
     "brand": "sin",
     "date": "2026-12-11",
     "slot": 1,
-    "title": "Thursday: ask one customer for honest feedback",
+    "title": "Ask one customer for honest feedback",
     "folder": "queue/sin/2026-12-11/carousel-1",
     "sha256": {
-      "carousel.json": "325b118bf16453eceee5372254c5c764562841bb80cff67c8af63163ac61b340",
-      "slide-01.jpg": "bfa6855318bacda9a8ca947a7582a13a29175f47ccf689621effcc07d6e0a355",
-      "slide-02.jpg": "e45d084c74d5c8985c052e5e2584a8900c1a815952087ac2fd4d62cf47696c3c",
-      "slide-03.jpg": "8375d7c1c655e447eaa6f614c958dd19b050371ba6e795bd95158ffec51f9f64",
-      "slide-04.jpg": "064374b577efb92d951c21edf88b53d9e54f6bbd2a24be356a05136907f14636",
-      "slide-05.jpg": "5ba085b4d5e2459b099c63f278ad4629a4f56904a553408ddebeae96069af731",
-      "slide-06.jpg": "4e5eb792b177cf6b7177eb55694765ee9666739c0738eb29db021273d62cf3dd",
-      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+      "carousel.json": "67c575e965d20650fd26d099bab7544e8484b6a84a9519719cad9f0973830d55",
+      "slide-01.jpg": "1fd6764bec4ae57459ba370c8fa25afe000a5d30a506b842205180470312df4e",
+      "slide-02.jpg": "8314392d76b662b6f44cee4913c8271454c94986fa681aeaa5945750debfa3bd",
+      "slide-03.jpg": "33231dcbd24ffd57579ecfeae92a1a17899546158f96643852c2d741550b7d3a",
+      "slide-04.jpg": "98dfa0849e89469807eca09914d856b88a352fbb1bc0fa8df4c786bfef2e6b98",
+      "slide-05.jpg": "0bfb5b09dc9d57be31c0b03f7b5d99ae8b7a14f9af6d8cb5e8890747b511303a",
+      "slide-06.jpg": "e1d1664c5e41ddcc94a7e0dbd7207bc0f67046d0350c21513b3f848dbc0f9fd9",
+      "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
     },
-    "qa": "Every slide of the two carousels visually inspected on contact sheets, 7 December 2026; founder preparation, general guidance only",
+    "qa": "Every slide re-rendered and visually inspected 10 December 2026 after removing the wrong weekday; SP Friday wording and off-brief café/calendar photos corrected. Existing ID retained, no receipt cleared or replay.",
     "market_timezone": "Europe/Paris",
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "499b57146ac315b9bb3723b38ad5f9144e08c160212402f0bfda3ca4a4b3beb2",
-      "reel.json": "3ff781986faed5ba3bcce2e631c681eaf88893eb4e53fe95c9801632fe43609a",
-      "cover.jpg": "8eee6505d326e1daf931ab38465c6467b63962726c29040106bd78bfd0ede4dd"
+      "reel.mp4": "3d8e00e24bc4e10b37165c20f92106830310d8a60e93e8686c708d275363bcba",
+      "reel.json": "c4d3d4f9bde2e08fc711093653d253f3e66053774576ca5c51fbea7a5dc7e7e1",
+      "cover.jpg": "cbbcc2f32ee75577da21675433e61166d1f1a9e19f4d5581809e2222d4e7f2c4"
     },
-    "reel_qa": "Contact sheet of the videokit3d film-style Reel inspected 7 December 2026: hook readable from the first frame, one short line per scene, every card photo is the photo of its own reviewed slide (cardOffset fix), brand end card correct; 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -13.8 dB peak -0.0 dB; 6 scene photos, all identical to the reviewed slides"
+    "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 10 December 2026 after removing incorrect weekday references. All source carousel slides and SP Friday wording reviewed. Canonical original tones-only score with -6 dB before AAC, complete stereo sample and half-second RMS checks passed with zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -19.8 dB peak -3.4 dB; 6 scene photos, all identical to the reviewed slides"
   },
   {
     "id": "sin-2026-12-11-2",
@@ -21964,6 +21964,104 @@
       "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
     },
     "qa": "Every slide of the two carousels visually inspected on contact sheets, 7 December 2026; founder preparation, general guidance only",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-12-1",
+    "brand": "sp",
+    "date": "2026-12-12",
+    "slot": 1,
+    "title": "Quedamos sin esperar al plan perfecto",
+    "folder": "queue/sp/2026-12-12/carousel-1",
+    "sha256": {
+      "carousel.json": "eb7a87e11dcef9f82969ea192e5f797886676cd02fcf8e2252d23c13aa03b3cb",
+      "slide-01.jpg": "78c4615a15b3236aef0c780a3ef8b9fff6c18acdc258aaee3a302dfc452bfd98",
+      "slide-02.jpg": "6a41e242ee7937b1e13369803f7a665305d853238972873244d9373475b222d2",
+      "slide-03.jpg": "e9b1b329909e91560a062ceab1945bd00cd7bb90770a3abdd6ceefb9208629a8",
+      "slide-04.jpg": "63e62598b4a319051a7c471c4b10b6442482335451e706c321007b36ec7de620",
+      "slide-05.jpg": "8099e60f37bbd36eea0af92222b609322d9c84f0ea0697246420707271f84296",
+      "slide-06.jpg": "4c56a489a423d3efee313fa87fb7b645b7b56a8c0a58069ae187fe1aa11d21c9",
+      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
+      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+    },
+    "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "e7a80ba2831aae3bd2ce1b4d3fb7587960008c9df65a3f0869671b734ba4db12",
+      "reel.json": "26f6b79fa771af467051ab0c23a50bc301579b9303bd374518681c7a74874147",
+      "cover.jpg": "b1d72062f0f00689b8ffd21617845047449cb271ce3b2615051a63596ee69ec0"
+    },
+    "reel_qa": "Film style: all 12 extracted stills visually inspected 10 December 2026, hook and all scenes plus end card, readable one-line text and reviewed source photos. Original tones-only score regenerated from the canonical item seed with -6 dB before AAC, full stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -20.0 dB peak -5.3 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-12-2",
+    "brand": "sp",
+    "date": "2026-12-12",
+    "slot": 2,
+    "title": "Tu próxima Story puede empezar en tu salón",
+    "folder": "queue/sp/2026-12-12/carousel-2",
+    "sha256": {
+      "carousel.json": "1c227b7bd9a89bee9d4f06314ff658218f9361080bb91916331200d71ae49aed",
+      "slide-01.jpg": "d91a7d993a0472fbb87b5f552e1ef0210442518fd6f255618b4aaf9adadf8258",
+      "slide-02.jpg": "207304a3c53381521648d5c54fb53614e00573bb2a024c38d719f883c33a2b7d",
+      "slide-03.jpg": "b33553deb0daf33dd9f64bfa55aa2a7d96a003b5ede4e61be6f1c9a1598fcdc3",
+      "slide-04.jpg": "236d698246dcd656765fe520b079be8a1953535f123f1a6f6f8a76190720689b",
+      "slide-05.jpg": "fcbfec99713a6238318ac92cd73226b52e22cb52b1e8e6cac3b95059221ba9d0",
+      "slide-06.jpg": "0d70295de85c9d7e148db503c68753709fbbf2e9caa4f34804eb0958bec3f975",
+      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
+      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+    },
+    "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-12-1",
+    "brand": "sin",
+    "date": "2026-12-12",
+    "slot": 1,
+    "title": "Close the laptop with a useful next step",
+    "folder": "queue/sin/2026-12-12/carousel-1",
+    "sha256": {
+      "carousel.json": "d5f8f530df81a35c023eaf8ba03fc2d0fd0b0e5d8ec174c54866269f5c457657",
+      "slide-01.jpg": "98fd2e91c0aec713f83fdef525d50b494dc6d08d33abdfe1b54995ddb7afc672",
+      "slide-02.jpg": "b6fab82ee62611f4cee6de3e20445cacae550895eec2ecc2ba687474fea5637a",
+      "slide-03.jpg": "0ff5e233bedc10763a50740c155a4be7cb904d8e87e454fa344b5faf9b63c600",
+      "slide-04.jpg": "bddc22583b5dd2af8a44e9afae5a8b7f3b50be6f985ca701e9b6ebd2d2e6d6aa",
+      "slide-05.jpg": "920ce90a0d21ab3120665ba5f9d1acaf5d17962775500474aafa33d381dc851c",
+      "slide-06.jpg": "852ce4e2837b1591b0d999230c5d3b01e0c5dbca4d7905282b87a5823324c346",
+      "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
+    },
+    "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "4075b9d5cb10647361dca7d051faea1c921b2c8170686b5e392b3eb571fc0914",
+      "reel.json": "826926ef37fb9dfca6bce8f537210217c90902372a7cf33349bef4b791954dc8",
+      "cover.jpg": "62d9be312f7fc32de5ee49819ae9af10524af52c2ef0eabb4396992a057017bb"
+    },
+    "reel_qa": "Film style: all 12 extracted stills visually inspected 10 December 2026, hook and all scenes plus end card, readable one-line text and reviewed source photos. Original tones-only score regenerated from the canonical item seed with -6 dB before AAC, full stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -19.9 dB peak -4.2 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-12-2",
+    "brand": "sin",
+    "date": "2026-12-12",
+    "slot": 2,
+    "title": "Find the annex before you write the answer",
+    "folder": "queue/sin/2026-12-12/carousel-2",
+    "sha256": {
+      "carousel.json": "524f9a501756b48dfefe1e72803eb4d31a627b42a52ddf916d4d7773b5c60544",
+      "slide-01.jpg": "52d617bb0920048f55a891c9577bd7c2b750b227b4689d3dee1145762af430fa",
+      "slide-02.jpg": "2fb1d7d9cbb342c7f108dbf8222bb778220cde7355021b6e01fdef23cda3a7b1",
+      "slide-03.jpg": "63a73288d9ed85679939a802c328f490476aeb35459845664b3f49af1c3cc1ed",
+      "slide-04.jpg": "bc7fb085d103c7071b67801ff59afefe09ec1fbab7f4f762674eb458708ace14",
+      "slide-05.jpg": "bfddb80a2d09797f3d803bc97d23c482e93d44700370cfe474d4d96dc9699504",
+      "slide-06.jpg": "586380ff58971f54658531b32ff1c875ce9fbf821223d87b19ab2bf8ee07f42b",
+      "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
+    },
+    "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
     "market_timezone": "Europe/Paris"
   }
 ]

@@ -1,0 +1,13 @@
+# European compact day, prepared 10 December 2026
+
+Added exactly one missing day per European brand, 12 December: two Spanish SocialPerks topics and two English Sincronia topics, each with one film-style Reel and one carousel. The 7 December SocialPerks brief supersedes older sector/copy rules. No other brand's media or publisher changed.
+
+All 30 new slides were visually inspected on the committed contact sheets. Off-topic café photos, visible retail branding, a barber photo and a tax-form photo were rejected and replaced, then the regenerated slides were inspected again. Stock photos are illustrative, not partner venues or product screenshots. The source photo IDs, captions and reproducible day file are preserved in editorial/europe-2026-12-12.txt and editor-kit/days/day12.py. The new covers differ from the previous twelve covers for their own brand.
+
+Both new canonical videokit3d film videos were inspected in twelve extracted stills each, covering the first frame, settled hook, every point scene, transitions and end card. The same topic's approved photos are used. White/black, sphere, monospace labels, one sentence per scene and the brand end card retain the established film renderer. No new renderer style or measured winner is claimed.
+
+Audio: inspected the complete canonical music3d.py source (tones only, no samples or third-party music). Initial AAC decoding exposed intersample overshoot. Regenerated the original score from each same item seed and applied -6 dB before a single AAC encode, with video copied unchanged. Complete native-stereo float decoding, all-sample finite/full-scale checks and half-second RMS windows then passed for both files. See audio-reviewed-sp-2026-12-12-1.json. No subjective listening claim.
+
+Existing future content repaired separately: sp-2026-12-11-1 and sin-2026-12-11-1 had incorrect weekday wording. All fourteen rebuilt slides and twelve stills for each rebuilt film were inspected; SP's contradictory Friday line and off-brief café/calendar photos were corrected. The same audio checks passed with original seeded music, see audio-reviewed-sp-2026-12-11-1.json. IDs remain unchanged; only these still-unpublished media/captions/titles are replaced. Reproducible day11.py and editorial text were updated. The 10 December SP repair was excluded after remote publication was observed; no replay or receipt edit.
+
+Test and validation results must be recorded from actual subsequent runs, not inferred from this review. A full seven-future-day inventory has not been achieved. GMS has no new approved day in this change because current shop facts were rate limited. Codex film tasks 6 and 8 remain open; this inventory work does not claim those renderer changes.

@@ -1,10 +1,10 @@
 {
  "date": "2026-12-11",
- "title": "Thursday: ask one customer for honest feedback",
+ "title": "Ask one customer for honest feedback",
  "video": "reel.mp4",
  "cover": "cover.jpg",
  "seconds": 18.6,
- "caption": "Thursday: ask one customer for honest feedback\n\nOne honest customer call can save a month of guessing.\n\nHow founders can ask a customer for honest feedback in a short, respectful conversation. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "caption": "Ask one customer for honest feedback\n\nOne honest customer call can save a month of guessing.\n\nHow founders can ask a customer for honest feedback in a short, respectful conversation. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
  "music": "videokit3d music3d.py sin style, seed 772 (original, tones written in code, rights-cleared)",
  "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#071c26', 'horizon': '#2f8f9a', 'ground': '#06141b', 'glow': '#9ff3e8', 'frame': '#effffd', 'particles': ['#b9fff4', '#ffe7b0', '#a8d8ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout film-dark",
  "palette_name": "teal",
@@ -44,5 +44,7 @@
   "Don't defend the product",
   "Share one change later",
   "end card"
- ]
+ ],
+ "audio_gain_db": -6,
+ "audio_note": "Original canonical tones-only score regenerated from the same item seed; -6 dB headroom before a single AAC encode."
 }
