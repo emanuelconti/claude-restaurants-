@@ -78,8 +78,9 @@ def history(b,channel):
  if channel=='ig':
   token,handle=brands[b]
   rc,out=run(b,'ig_publish.py','--token-env',token,'--check-token',quiet=True)
-  identity = '(17841404632479565)' if b=='sin' else '@'+handle
-  if rc or 'token ok:' not in out or identity not in out:raise RuntimeError('Instagram account check failed')
+  # Sin's publisher verifies the pinned numeric identity itself. run.py masks
+  # configured IDs in stdout, so the parent must not compare the redacted ID.
+  if rc or 'token ok:' not in out or (b!='sin' and '@'+handle not in out):raise RuntimeError('Instagram account check failed')
   rc,out=run(b,'ig_publish.py','--token-env',token,'--recent','50',quiet=True)
   if rc:raise RuntimeError('Instagram history unavailable')
   return parse_ig_history(out)
