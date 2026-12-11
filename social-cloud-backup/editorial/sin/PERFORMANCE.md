@@ -39,3 +39,5 @@ ONE editorial change: the weekday Reels open with a single concrete action for t
 Trend watch, 7 December: no timely theme adopted. The grant budget carousel is general guidance and tells founders to follow each call's own rules; no programme, deadline, amount or eligibility is claimed.
 
 Review: every slide checked on the contact sheets in ../qa-slides-2026-12-09, -10, -11. Cover photos differ from the last twelve Sincronia covers.
+
+Final handoff update, 11 December: concurrent primary commit 2c31cb6 records the account rename from Sincronia to Sowld and pins the same numeric identity. These two newly prepared Sincronia items still carry the old name/handle in captions and end cards. They have therefore been preserved only as drafts outside queue/, not delivered as approved inventory. The current public handle and brand presentation must be verified before re-rendering and re-approval. This is an editorial hold on this new draft, not an API restriction or a change to any receipt. The older source STYLE.md still says Sincronia/@sincronia.live, so it is insufficient to resolve the rename. Existing remote queue items remain untouched.
