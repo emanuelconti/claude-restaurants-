@@ -11,5 +11,18 @@
   "previous_lock": "Platform restriction: operator verification required before clearing this lock.",
   "disposition": "skipped expired content after verified local preflight; never replay",
   "scope": "Only this proven pre-upload attempt and its false lock. Other holds and receipts remain unchanged. No token, permission, cap or live social API was changed by this audit.",
-  "tests": "133 local unit tests passed, including 8 new preflight and non-regression cases; cloud full validation pending."
+  "tests": "133 local and133 cloud unit tests passed, including8new preflight/non-regression tests.",
+  "cloud_validation": {
+    "run_id": 48860894328,
+    "conclusion": "success",
+    "tested_commit": "7ac069b5de47054a345337b4ad2480e3dcd123e2",
+    "mp4_files": 674,
+    "queue_items": 871,
+    "result": "All real MP4 format/non-silent audio checks and exact asset hashes passed; no credentials loaded or publication attempted during validate. Historical3November silent exemptions explicit.",
+    "post_run_commit": "f94861c",
+    "health": "SP3days11-13; Sowld2days11-12; GMS2structuraldays12-13. No paused channels. Effective GMS unused inventory limitation is recorded separately, not repaired by validation.",
+    "watchdog_run": 48861729123,
+    "watchdog_status": "waiting45minutes; prior48855658018superseded normally",
+    "publication_recovery": "No new Threads publication after the repair is claimed."
+  }
 }
