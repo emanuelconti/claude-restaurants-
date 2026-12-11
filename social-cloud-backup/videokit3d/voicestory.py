@@ -79,7 +79,7 @@ def main(spec_path, out):
         shutil.copy(spec['logo'], f'{tmp}/logo' + os.path.splitext(spec['logo'])[1]); cfg['logo'] = f'vs_{name}/logo' + os.path.splitext(spec['logo'])[1]
     json.dump(cfg, open(f'{tmp}/cfg.json', 'w'))
     shutil.copy(os.path.join(HERE, 'voicestory3d.html'), CACHE)
-    if not os.path.isdir(os.path.join(CACHE, 'fonts')):
+    if not os.path.isfile(os.path.join(CACHE, 'fonts', 'InterTight-latin.ttf')):  # a cache made by other scenes may lack these
         shutil.copytree(os.path.join(HERE, 'fonts'), os.path.join(CACHE, 'fonts'), dirs_exist_ok=True)
     if os.environ.get('VS_PREVIEW'):
         ts = [round((b['t0'] + b['t1']) / 2, 2) for b in beats] + [round(total - 0.5, 2)]

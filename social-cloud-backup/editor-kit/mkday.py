@@ -89,8 +89,10 @@ def cmd_topics(day):
     bad = 0
     if os.environ.get('NOGMS'):
         out.pop('gms')
+    for b in [b for b, t in out.items() if not t]:
+        out.pop(b)  # a day file may cover one brand only (owner, 11 Dec: GMS gap days)
     for b, topics in out.items():
-        assert len(topics) in (2, 8), (b, len(topics))
+        assert len(topics) in ((2, 3, 8) if b == 'gms' else (2, 8)), (b, len(topics))
         for t in topics:
             if (b, t['title'].strip().lower()) in seen:
                 print('DUPLICATE', b, t['title']); bad += 1
@@ -112,8 +114,8 @@ sys.exit(bad)'''], cwd=ROOT / 'publishers' / b, capture_output=True, text=True)
         bad += r.returncode
     if bad:
         sys.exit(1)
-    eu = '\n\n'.join(f'{b} ' + json.dumps(t, ensure_ascii=False, indent=2) for b in ('sp', 'sin') for t in out[b]) + '\n'
-    (ROOT / 'editorial' / f'europe-{m.D}.txt').write_text(eu)
+    eu = '\n\n'.join(f'{b} ' + json.dumps(t, ensure_ascii=False, indent=2) for b in ('sp', 'sin') for t in out.get(b, [])) + '\n'
+    if out.get('sp') or out.get('sin'): (ROOT / 'editorial' / f'europe-{m.D}.txt').write_text(eu)
     if 'gms' in out: (ROOT / 'editorial' / f'gms-{m.D}.txt').write_text('\n\n'.join(json.dumps(t, ensure_ascii=False, indent=2) for t in out['gms']) + '\n')
     print('topics ok', m.D)
 

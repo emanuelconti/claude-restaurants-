@@ -1,0 +1,10 @@
+{"voice": "em_alex", "lang": "es", "locale": "es-ES", "speed": 1.0, "accent": "#3a2be0", "accent2": "#8b80ff", "music": "sp", "seed": 37,
+ "endLine": "Tus clientes traen clientes nuevos.", "endChip": "@socialperks.es",
+ "beats": [
+  {"kind": "alone", "say": "Así un cliente trae a otro.", "caps": ["Así un cliente trae a otro."], "accent": ["Así un cliente trae a otro."]},
+  {"kind": "number", "say": "Cada cliente tiene su enlace.", "caps": ["Cada cliente tiene su enlace."], "big": "1"},
+  {"kind": "number", "say": "Se lo pasa a un amigo.", "caps": ["Se lo pasa a un amigo."], "big": "2"},
+  {"kind": "number", "say": "El amigo llega y recibe su regalo.", "caps": ["El amigo llega: regalo."], "big": "3"},
+  {"kind": "number", "say": "Un código en caja confirma la visita.", "caps": ["Un código en caja lo confirma."], "big": "4"},
+  {"kind": "pass", "say": "Y quien invitó gana el suyo.", "caps": ["Quien invitó gana el suyo."], "accent": ["Quien invitó gana el suyo."]}
+ ]}

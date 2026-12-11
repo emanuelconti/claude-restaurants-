@@ -15,5 +15,19 @@ if ! node -e "require('playwright')" 2>/dev/null; then
 fi
 command -v ffmpeg >/dev/null || (apt-get install -y ffmpeg >/dev/null 2>&1 || pip install -q imageio-ffmpeg)
 python3 -c "import numpy" 2>/dev/null || pip install -q numpy
-mkdir -p assets
+# The voice of every voiced Reel (owner, 11 December 2026): Kokoro, free, no account. Installed for every
+# Claude and Codex session that runs this script; the two model files go to ~/.cache/kokoro once.
+python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || pip install -q kokoro-onnx soundfile
+KD="${KOKORO_DIR:-$HOME/.cache/kokoro}"; mkdir -p "$KD"
+for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+  if [ ! -s "$KD/$f" ]; then
+    curl -sSfL -o "$KD/$f.part" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f" && mv -f "$KD/$f.part" "$KD/$f" || echo "kokoro $f not downloaded"
+  fi
+done
+cp "$HERE"/voicestory3d.html "$HERE"/voicestory.py "$CACHE"/ 2>/dev/null || true
+mkdir -p assets fonts
+# voicestory3d needs Inter; a cache made by other scenes may lack it (captions then fall back to a serif).
+for f in Inter-latin.ttf InterTight-latin.ttf; do
+  [ -s "fonts/$f" ] || cp "$(ls "$HERE"/../publishers/*/fonts/$f 2>/dev/null | head -1)" fonts/ 2>/dev/null || echo "font $f missing: run editor-kit/bootstrap.sh first"
+done
 echo "videokit3d ready in $CACHE"

@@ -1,0 +1,12 @@
+{"voice": "af_heart", "lang": "en-us", "speed": 1.0, "accent": "#c81a5c", "accent2": "#f29bb8", "music": "gms", "seed": 29,
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endLine": "Two minutes. One message.", "endChip": "@goodmessage_studio",
+ "sources": ["Holt-Lunstad, J., Smith, T. B. and Layton, J. B. (2010), 'Social Relationships and Mortality Risk: A Meta-analytic Review', PLoS Medicine 7(7): e1000316: 148 studies, 308,849 people; stronger social relationships meant a 50% higher likelihood of survival, an effect comparable to quitting smoking."],
+ "beats": [
+  {"kind": "alone", "say": "Scientists looked at one hundred forty eight studies, and more than three hundred thousand people.", "caps": ["148 studies.", "300,000+", "people."]},
+  {"kind": "turn", "say": "They asked one question. Do friends keep you alive?", "caps": ["Do friends", "keep you", "alive?"], "accent": ["alive?"]},
+  {"kind": "number", "say": "People with strong relationships had a fifty percent higher chance of survival.", "caps": ["Strong friendships:", "50% higher", "chance of survival."], "big": "+50%", "accent": ["50% higher"]},
+  {"kind": "two", "say": "About as strong as quitting smoking.", "caps": ["As strong as", "quitting", "smoking."]},
+  {"kind": "pass", "say": "And a friendship stays alive with small things.", "caps": ["Friendship lives", "on small", "things."]},
+  {"kind": "end", "say": "So take two minutes today. Send her one message.", "caps": ["Take two minutes.", "Send her", "one message."], "accent": ["one message."]}
+ ]}

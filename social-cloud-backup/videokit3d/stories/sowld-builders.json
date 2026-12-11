@@ -1,0 +1,14 @@
+{"voice": "am_michael", "lang": "en-us", "speed": 1.0, "accent": "#4f46e5", "accent2": "#a5b4fc", "music": "sin", "seed": 43,
+ "endLine": "Machines that discover physical reality.", "endChip": "@sowld_robotics",
+ "sources": ["Lipson, H. and Pollack, J. B. (2000), 'Automatic design and manufacture of robotic lifeforms', Nature 406, 974-978: a computer evolved robot bodies and controllers in simulation, then they were 3D printed.",
+  "Zykov, V., Mytilinaios, E., Adams, B. and Lipson, H. (2005), 'Self-reproducing machines', Nature 435, 163-164: a robot made of cubes built a copy of itself.",
+  "Jones, R. et al. (2011), 'RepRap: the replicating rapid prototyper', Robotica 29(1), 177-191: an open 3D printer, started in 2005, that prints many of its own parts.",
+  "Kriegman, S., Blackiston, D., Levin, M. and Bongard, J. (2021), 'Kinematic self-replication in reconfigurable organisms', PNAS 118(49): AI-designed cell clusters that gather loose cells into copies of themselves."],
+ "beats": [
+  {"kind": "alone", "say": "Robots that build robots. It already started.", "caps": ["Robots that build robots."], "accent": ["Robots that build robots."]},
+  {"kind": "number", "say": "In two thousand, a computer designed robot bodies, and a printer built them.", "caps": ["A computer designed the body."], "big": "2000"},
+  {"kind": "number", "say": "In two thousand five, a robot made of cubes built a copy of itself.", "caps": ["A cube robot built its copy."], "big": "2005"},
+  {"kind": "two", "say": "The same year, a 3D printer started printing its own parts.", "caps": ["A printer printed its own parts."]},
+  {"kind": "number", "say": "In twenty twenty one, AI designed tiny cell machines that make copies of themselves.", "caps": ["AI-designed cells made copies."], "big": "2021"},
+  {"kind": "turn", "say": "Next: machines that test the physical world on their own.", "caps": ["Next: machines that test the world."], "accent": ["Next: machines that test the world."]}
+ ]}

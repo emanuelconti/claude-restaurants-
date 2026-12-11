@@ -1,50 +1,17 @@
 {
- "date": "2026-12-12",
- "title": "Quedamos sin esperar al plan perfecto",
- "video": "reel.mp4",
- "cover": "cover.jpg",
- "seconds": 18.6,
- "caption": "Quedamos sin esperar al plan perfecto\n\nEse mensaje pendiente también puede ser un plan.\n\nUn plan sencillo con amigos en España: una hora, un lugar y ganas de verse. En los sitios con SocialPerks, puedes invitar con tu enlace y consultar el regalo y sus condiciones. Guarda esta idea para el fin de semana.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n¿Tienes un sitio favorito? Llévate a un amigo: socialperkses.com\n\n#SocialPerks #Amigos #Planes #VidaLocal #FinDeSemana",
- "music": "videokit3d music3d.py sp style, seed 198 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout film-light",
- "palette_name": "dusk",
- "layout": "film-light",
- "learning": "explore: one in three Reels tries something new",
- "photos": [
-  {
-   "unsplash": "1583422409516-2895a77efded",
-   "slide": "slide-01.jpg"
-  },
-  {
-   "unsplash": "1447752875215-b2761acb3c5d",
-   "slide": "slide-02.jpg"
-  },
-  {
-   "unsplash": "1517836357463-d25dfeac3438",
-   "slide": "slide-03.jpg"
-  },
-  {
-   "unsplash": "1516997121675-4c2d1684aa3e",
-   "slide": "slide-04.jpg"
-  },
-  {
-   "unsplash": "1470252649378-9c29740c9fa8",
-   "slide": "slide-05.jpg"
-  },
-  {
-   "unsplash": "1511527661048-7fe73d85e9a4",
-   "slide": "slide-06.jpg"
-  }
- ],
- "scenes": [
-  "hook",
-  "Propón algo cerca",
-  "Invita a una persona",
-  "Elige una hora concreta",
-  "Deja espacio para conversar",
-  "Haz sitio para el siguiente",
-  "end card"
- ],
- "audio_gain_db": -6,
- "audio_note": "Original canonical tones-only score regenerated from the same item seed; -6 dB headroom before a single AAC encode."
+  "date": "2026-12-12",
+  "title": "Tu mejor anuncio ya está en tu local",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 21.3,
+  "caption": "Tu mejor anuncio ya está en tu local\n\nEl 83% confía en lo que le recomiendan amigos y familia, más que en cualquier anuncio (Nielsen, Global Trust in Advertising, 2015: más de 30.000 personas en 60 países).\n\nTu mejor anuncio ya está sentado en tu local: haz que traiga a un amigo. Así funciona SocialPerks: https://www.socialperkses.com/\n\n#SocialPerks #Restaurantes #Marketing #BocaABoca #Hosteleria",
+  "music": "videokit3d music3d.py (original, tones written in code)",
+  "engine": "videokit3d voicestory.py + voicestory3d.html, Kokoro voice",
+  "scene": "voicestory3d",
+  "layout": "voicestory3d",
+  "voiced": true,
+  "sources": [
+    "Nielsen (September 2015), Global Trust in Advertising: survey of more than 30,000 online respondents in 60 countries; 83% say they completely or somewhat trust recommendations from friends and family, the most trusted form of advertising."
+  ],
+  "learning": "First voiced Reel on this account (owner, 11 December 2026); compare views and follows with the film Reels."
 }
