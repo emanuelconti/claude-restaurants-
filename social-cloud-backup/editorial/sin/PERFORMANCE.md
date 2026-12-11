@@ -2,7 +2,9 @@
 
 ## 11 December 2026, preparation for 13 December
 
-Read the latest usable snapshot, still labelled 10 December: 50 observed Instagram posts with mostly zero mature public likes/comments and no comparable timing sample. The continuing account-check failure does not provide fresh engagement, views, reach, saves or shares; missing data is not zero. No winner or improvement is inferred.
+Final status: these new items are drafts, not approved inventory. The recovered primary snapshot now identifies @sowld_robotics on 11 December with 50 posts. Owner clarification of its editorial brief is pending; no new audience is inferred. The earlier exploration below is preserved as draft work only.
+
+At preparation time, the latest usable snapshot was labelled 10 December: 50 observed Instagram posts with mostly zero mature public likes/comments and no comparable timing sample. At that point the account-check failure provided no fresh engagement, views, reach, saves or shares; missing data is not zero. No winner or improvement is inferred.
 
 ONE exploratory change: ask the founder to define the decision before a customer conversation, rather than starting with a productivity slogan. Weak measured public engagement is the reason to test a specific research action; the companion carousel gives a source/date/uncertainty trail for claims, without promising funding or eligibility. Paris hours and the two-post cap stay fixed.
 
