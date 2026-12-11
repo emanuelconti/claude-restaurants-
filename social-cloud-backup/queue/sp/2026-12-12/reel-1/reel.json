@@ -6,12 +6,12 @@
   "seconds": 21.3,
   "caption": "Tu mejor anuncio ya está en tu local\n\nEl 83% confía en lo que le recomiendan amigos y familia, más que en cualquier anuncio (Nielsen, Global Trust in Advertising, 2015: más de 30.000 personas en 60 países).\n\nTu mejor anuncio ya está sentado en tu local: haz que traiga a un amigo. Así funciona SocialPerks: https://www.socialperkses.com/\n\n#SocialPerks #Restaurantes #Marketing #BocaABoca #Hosteleria",
   "music": "videokit3d music3d.py (original, tones written in code)",
-  "engine": "videokit3d voicestory.py + voicestory3d.html, Kokoro voice",
+  "engine": "videokit3d voicestory.py + voicestory3d.html, on-screen text and music only (no synthetic voice)",
   "scene": "voicestory3d",
   "layout": "voicestory3d",
-  "voiced": true,
+  "voiced": false,
   "sources": [
     "Nielsen (September 2015), Global Trust in Advertising: survey of more than 30,000 online respondents in 60 countries; 83% say they completely or somewhat trust recommendations from friends and family, the most trusted form of advertising."
   ],
-  "learning": "First voiced Reel on this account (owner, 11 December 2026); compare views and follows with the film Reels."
+  "learning": "Owner, 11 December 2026: the synthetic voice sounded robotic; text and music only."
 }
