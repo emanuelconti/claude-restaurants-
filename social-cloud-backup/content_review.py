@@ -9,6 +9,10 @@ PRODUCTS = ('you-matter-hoodie', 'you-are-enough-hoodie',
             'its-okay-to-have-low-moments-hoodie', "it's okay to have low moments hoodie")
 
 
+class EditorialReviewRequired(RuntimeError):
+    """A human/content stop, never evidence of a platform restriction."""
+
+
 def editorial_hold_issues(root, items):
     """Explicit item review stops; never platform restrictions or hash approvals.
 
