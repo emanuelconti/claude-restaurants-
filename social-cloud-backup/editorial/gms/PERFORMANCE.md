@@ -1,5 +1,13 @@
 # GMS editorial performance journal
 
+## 11 December 2026, 19:33 UTC monitor and owner correction
+
+Health lists 12-13 December (two Singapore days). This is structural coverage: the durable receipts already mark two of the three 12 December Instagram/YouTube titles confirmed from 11 December. Only one of those three items remains unused there. Never replay the used topics. The primary 12 December preparation supersedes the earlier local gap drafts. The false Threads lock came from a local 150-minute pre-upload refusal, not Meta; see ../threads-preflight-review-2026-12-11.json. No subsequent post is claimed.
+
+Owner correction recorded in872918c and PR30 rejects synthetic voice: canonical on-screen text and original music now take precedence over older voiced-slot prose below. No previously rendered voiced draft is re-approved by metadata.
+
+Read the current public-result snapshot: mature likes/comments are mostly zero in small groups; same-format, equal-age views/retention/follows do not establish a winner. Missing private metrics remain unavailable, not zero. No measured optimisation is invented and no new topic approved. Earlier comparator access attempts are recorded in ../research-access-2026-12-11.json; empty/inaccessible results are not a ranking. Trend watch, 11 December evening: no newly verified timely theme adopted. Existing times, caps and original source rights remain fixed.
+
 ## 11 December 2026, later owner brief: useful or surprising stories
 
 The later owner brief retires soft everyday filler in favour of useful or surprising money/work/psychology/growth stories, with the message-hoodie link only where it fits. Own public metrics remain too weak/sparse to name a winner; private retention/saves/shares/follows remain unavailable where not provided. No new 3-5-account current-week comparison has been verified here, so no new optimisation, topic, viral claim or QA is invented. Trend watch, 11 December later check: no newly verified timely theme adopted.

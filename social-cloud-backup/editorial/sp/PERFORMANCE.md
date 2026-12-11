@@ -1,5 +1,13 @@
 # sp: editorial performance journal
 
+## 11 December 2026, 19:33 UTC monitor and owner correction
+
+Primary reviewed inventory is 11-13 December (three market days including today). Do not duplicate it.
+
+Owner correction recorded in872918c and PR30 rejects synthetic voice: canonical on-screen text and original music now take precedence over older voiced-slot prose below. No previously rendered voiced draft is re-approved by metadata.
+
+Read the current public-result snapshot: mature likes/comments are mostly zero in small groups; same-format, equal-age views/retention/follows do not establish a winner. Missing private metrics remain unavailable, not zero. No measured optimisation is invented and no new topic approved. Earlier comparator access attempts are recorded in ../research-access-2026-12-11.json; empty/inaccessible results are not a ranking. Trend watch, 11 December evening: no newly verified timely theme adopted. Existing times, caps and original source rights remain fixed.
+
 ## 11 December 2026, later owner brief: old inventory requires editorial review
 
 The new owner rule requires a verified 3-5-account niche check, own-account evidence and a clear save/share/comment reason before a topic is made. Today's measured snapshot still has insufficient comparable views/retention/follows and explicitly missing private metrics. No current-week competitor ranking or new performance winner has been verified here, so no new topic or optimisation is claimed. Existing exploratory hooks below remain historical, not proof that the new preflight passed. Music-only films do not fill the newly required voiced slots; REEL CON VOCE owns those slots. No new voiced render or duplicate task was started by this monitor.

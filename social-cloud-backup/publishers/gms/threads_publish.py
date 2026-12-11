@@ -258,11 +258,14 @@ def main():
         today = sum(1 for s in stamps if s.astimezone(SINGAPORE).date() == now.astimezone(SINGAPORE).date())
         full = args.date >= FULL_FROM
         if today >= (FULL_MAX_PER_DAY if full else MAX_PER_DAY):
+            print('preflight skipped before upload: threads daily-cap')
             print(f"daily cap: the profile already has {today} posts today, nothing published")
             return
         gap = FULL_GAP if full else MIN_GAP
         if stamps and (now - max(stamps)).total_seconds() < gap * 60:
-            sys.exit(f"too soon: the last post went out {int((now - max(stamps)).total_seconds() // 60)} min ago (minimum {gap}), nothing published")
+            print('preflight skipped before upload: threads minimum-gap')
+            print(f"too soon: the last post went out {int((now - max(stamps)).total_seconds() // 60)} min ago (minimum {gap}), nothing published")
+            return
         if args.dry_run:
             print(f"dry run: a text-only post of {len(text)} characters would be posted; nothing published")
             return

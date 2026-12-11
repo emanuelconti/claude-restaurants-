@@ -1,5 +1,13 @@
 # sin: editorial performance journal
 
+## 11 December 2026, 19:33 UTC monitor and owner correction
+
+Primary current identity is @sowld_robotics. Approved inventory is 11-12 December; 13 December remains missing. Two source-led story drafts were prepared locally, but the mandatory current-week comparable-account results were not obtained, so neither new item is approved.
+
+Owner correction recorded in872918c and PR30 rejects synthetic voice: canonical on-screen text and original music now take precedence over older voiced-slot prose below. No previously rendered voiced draft is re-approved by metadata.
+
+Read the current public-result snapshot: mature likes/comments are mostly zero in small groups; same-format, equal-age views/retention/follows do not establish a winner. Missing private metrics remain unavailable, not zero. No measured optimisation is invented and no new topic approved. Earlier comparator access attempts are recorded in ../research-access-2026-12-11.json; empty/inaccessible results are not a ranking. Trend watch, 11 December evening: no newly verified timely theme adopted. Existing times, caps and original source rights remain fixed.
+
 ## 11 December 2026, owner confirms Sowld Robotics
 
 The later owner rule resolves the pending editorial question: @sowld_robotics is a robotics venture, in English, with the thesis of robots running physical experiments to generate physical-intelligence data. The old funding-readiness brief is retired. No raise, investor, customer, revenue or working robot is claimed, and Sowld X1 can be described only as a concept. The 50-post measured snapshot contains the previous account's content; it is not evidence that a robotics topic won. Views/retention/saves/shares/follows remain missing where unavailable. No new robotics optimisation or competitor winner is invented.

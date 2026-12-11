@@ -154,6 +154,8 @@ def process_channel(b,channel):
   if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,60):
    print(tag+': Facebook 60-minute gap respected; skipped.');return False
+  if channel=='threads' and not gap_ok(posts+receipt_stamps(tag),brand_now,150 if brand_now.date().isoformat()>='2026-12-05' else 1200):
+   print(tag+': Threads minimum gap respected; skipped before an attempt.');return False
   item=next_item([x for x in manifest if channel!='pinterest' or x.get('kind')!='reel'],b,channel,brand_now.date().isoformat(),state)
   if item is None:
    daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
@@ -170,6 +172,7 @@ def process_channel(b,channel):
   if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   if seen(item,channel,latest):state[key]='confirmed remotely';save();return False
   if channel=='facebook' and not gap_ok(latest+receipt_stamps(tag),fresh_now,60):return False
+  if channel=='threads' and not gap_ok(latest+receipt_stamps(tag),fresh_now,150 if fresh_now.date().isoformat()>='2026-12-05' else 1200):return False
   state[key]='held: publication attempt started at '+dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')+'; reconcile remotely before retry';save()
   args=['--date',item['date'],'--out',str(R/'queue'/b)]
   reel=item.get('kind')=='reel'
@@ -202,13 +205,20 @@ def process_channel(b,channel):
      # Fail safe: stop trying the card format until an operator reviews the evidence.
      state['fb_cards_paused']=marker+' '+out.split(marker,1)[1].split('\n',1)[0].strip()[:300];save()
   success=any(x in out for x in ['published:','published (public):','already published:'])
+  if channel=='threads' and rc==0 and any(line in ('preflight skipped before upload: threads minimum-gap','preflight skipped before upload: threads daily-cap') for line in out.splitlines()):
+   # These two local exits precede every media/container/publish POST. A
+   # fresh history may have changed since our last read. No ambiguous API
+   # response or platform restriction can use this protocol.
+   del state[key];save()
+   print(tag+': local preflight skipped without upload; no hold or platform lock.',flush=True)
+   return False
   if rc or not success:
    if any(word in out.lower() for word in STOP_SIGNALS):
     state[block_key]='Platform restriction: operator verification required before clearing this lock.';save()
    # All errors retain a hold. A later remote read can reconcile a successful-but-uncertain request.
    raise RuntimeError('Publisher stopped or response was ambiguous. No automatic retry.')
   state[key]='success: '+out.strip()
-  if channel=='facebook':state['last_publish_utc:'+tag]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+  if channel in ('facebook','threads'):state['last_publish_utc:'+tag]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
   save()
   return True
   # A YouTube public request must actually produce a public video; publisher verifies status.

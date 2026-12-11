@@ -1,5 +1,13 @@
 # Social cloud operations: primary editor, backup editor, one publisher
 
+## Local Threads preflight, 11 December 2026
+
+The 150-minute guard (20 hours before 5 December) is a local scheduling skip, not a platform restriction. Check it against remote history and durable publication times before recording an attempt, then repeat against the second history. The child publisher emits an explicit successful pre-upload skip for its own gap/cap checks; only those exact local exits may remove the freshly created attempt. Unknown responses, failed uploads and actual restriction signals remain held/locked. Never infer no upload from a generic error.
+
+Run48816628112 at15:46:59UTC exited at the local gap check (41 minutes elapsed) in execution commit5f126ee, before every media/container/publish POST. The resulting false lock was reviewed against that exact source and masked log; only gms-2026-12-11-2:threads was reconciled as skipped expired content, never replayed. Evidence: social-cloud-backup/editorial/threads-preflight-review-2026-12-11.json. This does not clear any separate ambiguous hold or prove a subsequent publication succeeded.
+
+The later owner correction recorded in872918c and PR30 rejects synthetic voice. Current Reels use canonical text/3D scenes plus original music. The voice requirements in older sections are historical.
+
 ## Editorial transition stops, 11 December 2026
 
 The latest owner brief makes the former Sincronia account Sowld Robotics and requires the new niche/own-account/hook research before topics are approved. Voiced Reels belong to the existing REEL CON VOCE task; never publish an old music-only film to fill its slot.

@@ -1,0 +1,15 @@
+{
+  "reviewed_at_utc": "2026-12-11T19:40:21.082227+00:00",
+  "run_id": 48816628112,
+  "execution_commit": "5f126ee50e604266a0f42d6d6e1227a0e3088afd",
+  "observed_at_utc": "2026-12-11T15:46:59.8640373Z",
+  "exact_local_output": "too soon: the last post went out 41 min ago (minimum 150), nothing published",
+  "log_sha256": "2991f613bd753b36992aee6fbf8b06f098f41c7ce9a32fd602211bd90ce39b63",
+  "proof": "In the exact executed threads_publish.py main(), the local minimum-gap sys.exit is before channel_guard, media_params, temporary upload, container POST and threads_publish POST. Only identity and history GETs occurred. The controller matched too soon in STOP_SIGNALS, creating a false platform lock. Neither this item nor the lock existed at the executed starting commit.",
+  "reconciled_key": "gms-2026-12-11-2:threads",
+  "previous_receipt": "held: publication attempt started at 2026-12-11T15:46:59+00:00; reconcile remotely before retry",
+  "previous_lock": "Platform restriction: operator verification required before clearing this lock.",
+  "disposition": "skipped expired content after verified local preflight; never replay",
+  "scope": "Only this proven pre-upload attempt and its false lock. Other holds and receipts remain unchanged. No token, permission, cap or live social API was changed by this audit.",
+  "tests": "133 local unit tests passed, including 8 new preflight and non-regression cases; cloud full validation pending."
+}
