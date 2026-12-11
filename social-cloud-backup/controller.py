@@ -36,7 +36,8 @@ if '--validate' in sys.argv or '--check' in sys.argv:
   assert all(x['brand']=='gms' or reel for x,_,reel in expected),'Only GMS has prebuilt Shorts'
   assert len([1 for x in manifest if x['brand']=='gms' and 'tiktok.mp4' not in x['sha256'] and x.get('kind')!='reel'])==0,'One reviewed video per GMS topic'
   for x,video,reel in expected:
-   M.check_video(video,new_reel=reel and x.get('reel_dir','reel')!='reel',legacy_silent_ok=x['date']<'2026-11-04')
+   voiced=reel and (reel_folder(x)/'reel.json').exists() and json.loads((reel_folder(x)/'reel.json').read_text()).get('voiced') is True
+   M.check_video(video,new_reel=reel and x.get('reel_dir','reel')!='reel',legacy_silent_ok=x['date']<'2026-11-04',voiced=voiced)
    if reel:M.check_reel_folder(reel_folder(x),x['title'])
   print(f'PASS: {len(expected)} actual MP4 files are 1080x1920 H.264 with decoded non-silent AAC audio (3 November legacy Shorts exempt); new reels are 30 fps, 15-30 s, with matching covers and captions.')
 if '--validate' in sys.argv:

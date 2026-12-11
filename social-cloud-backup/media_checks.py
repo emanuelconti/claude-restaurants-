@@ -28,8 +28,9 @@ def loudness(video: Path) -> tuple:
     return float(mean.group(1)), float(peak.group(1))
 
 
-def check_video(video: Path, new_reel: bool = False, legacy_silent_ok: bool = False) -> dict:
-    """legacy_silent_ok only for already-published 3 November Shorts made before the audio rule."""
+def check_video(video: Path, new_reel: bool = False, legacy_silent_ok: bool = False, voiced: bool = False) -> dict:
+    """legacy_silent_ok only for already-published 3 November Shorts made before the audio rule.
+    voiced: a narrated story Reel (reel.json "voiced": true, owner 11 December 2026) may last up to 45 s."""
     info = probe(video)
     v = [s for s in info['streams'] if s['codec_type'] == 'video']
     a = [s for s in info['streams'] if s['codec_type'] == 'audio']
@@ -40,7 +41,7 @@ def check_video(video: Path, new_reel: bool = False, legacy_silent_ok: bool = Fa
         return dict(seconds=float(info['format']['duration']), mean_db=None, peak_db=None, legacy=True)
     assert len(a) == 1 and a[0]['codec_name'] == 'aac', f'{video}: no AAC audio track'
     seconds = float(info['format']['duration'])
-    assert (15 <= seconds <= 30.5) if new_reel else (0 < seconds <= 60), f'{video}: duration {seconds}'
+    assert (15 <= seconds <= (45.5 if voiced else 30.5)) if new_reel else (0 < seconds <= 60), f'{video}: duration {seconds}'
     mean, peak = loudness(video)
     assert mean > -35 and peak > -15, f'{video}: audio is silent or nearly silent ({mean} dB mean, {peak} dB peak)'
     return dict(seconds=seconds, mean_db=mean, peak_db=peak)
