@@ -2,7 +2,7 @@
   "schema_version": 2,
   "channels": {},
   "brand": "sin",
-  "account": "sincronia.live",
+  "account": "sowld_robotics",
   "timezone": "Europe/Paris",
   "posts": [
     {
@@ -407,42 +407,17 @@
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-10",
+  "market_date": "2026-12-11",
   "mature_hour_summary": [
     {
-      "local_hour": 9,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 11,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
       "local_hour": 12,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 13,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 14,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 16,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 18,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 20,
@@ -451,8 +426,8 @@
     },
     {
       "local_hour": 21,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     }
   ],
   "view_cohorts": [],
