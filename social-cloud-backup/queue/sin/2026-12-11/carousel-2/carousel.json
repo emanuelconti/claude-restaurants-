@@ -1,15 +1,19 @@
 {
- "date": "2026-12-11",
- "slot": 2,
- "title": "How to prepare a simple grant budget",
- "slides": [
-  "slide-01.jpg",
-  "slide-02.jpg",
-  "slide-03.jpg",
-  "slide-04.jpg",
-  "slide-05.jpg",
-  "slide-06.jpg",
-  "slide-07.jpg"
- ],
- "caption": "How to prepare a simple grant budget\n\nA clear budget makes a grant application easier to read.\n\nGeneral steps early founders can follow to prepare a simple, honest budget for a grant application. Always follow the call's own rules. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia"
+  "date": "2026-12-11",
+  "slot": 2,
+  "title": "Google put 14 robot arms in one room",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "Google put 14 robot arms in one room\n\nNobody programmed how to grab. Up to 14 robot arms made more than 800,000 grasp attempts, and the grasping skill came from the attempts themselves: hits, misses, and what the camera saw (Levine et al., International Journal of Robotics Research, 2018).\n\nExperiments, not instructions. That is how robots will learn the physical world.\n\nSave this and follow @sowld_robotics.\n\n#robotics #AI #robots #embodiedAI #deeptech",
+  "sources": [
+    "Levine, S., Pastor, P., Krizhevsky, A., Ibarz, J. and Quillen, D. (2018), 'Learning hand-eye coordination for robotic grasping with deep learning and large-scale data collection', International Journal of Robotics Research 37(4-5) (arXiv 2016): up to 14 robot arms collected over 800,000 grasp attempts; the grasping skill was learned from the attempts, not hand-programmed."
+  ],
+  "engine": "videokit3d voicestory3d.html stills, 1080x1350"
 }

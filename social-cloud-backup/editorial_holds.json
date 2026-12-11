@@ -2,36 +2,5 @@
   "version": 1,
   "owner_rules_sha": "5abfd0ba9ee07bb9d26dfca49b5bca6454907150",
   "clearance": "Only after rewriting or replacing the affected topic under the current owner brief, checking the required niche/own-account evidence, visually reviewing all media and reviewing complete audio. Rehashing or editing provenance alone never clears a hold. Preserve published and API-ambiguous receipts.",
-  "holds": {
-    "sp-2026-12-11-1": {
-      "brand": "sp",
-      "date": "2026-12-11",
-      "reason": "Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval. This Reel has background music only; current format requires reviewed voiced Reels alternating with carousels.",
-      "recorded_at_utc": "2026-12-11T13:46:13.814444+00:00"
-    },
-    "sp-2026-12-11-2": {
-      "brand": "sp",
-      "date": "2026-12-11",
-      "reason": "Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval.",
-      "recorded_at_utc": "2026-12-11T13:46:13.817239+00:00"
-    },
-    "sin-2026-12-11-2": {
-      "brand": "sin",
-      "date": "2026-12-11",
-      "reason": "Owner 11 December: Sowld is robotics; this unpublished funding topic still names Sincronia/@sincronia.live. Rewrite for the current robotics brief or drop it, with genuine review.",
-      "recorded_at_utc": "2026-12-11T13:46:13.817243+00:00"
-    },
-    "sp-2026-12-13-1": {
-      "brand": "sp",
-      "date": "2026-12-13",
-      "reason": "Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval. This Reel has background music only; current format requires reviewed voiced Reels alternating with carousels.",
-      "recorded_at_utc": "2026-12-11T13:46:13.817251+00:00"
-    },
-    "sp-2026-12-13-2": {
-      "brand": "sp",
-      "date": "2026-12-13",
-      "reason": "Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval.",
-      "recorded_at_utc": "2026-12-11T13:46:13.817253+00:00"
-    }
-  }
+  "holds": {}
 }

@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "lang": "es",
+ "locale": "es-ES",
+ "speed": 1.0,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "endLine": "Tus clientes traen clientes nuevos.",
+ "endChip": "@socialperks.es",
+ "seed": 61,
+ "sources": [
+  "Schmitt, P., Skiera, B. and Van den Bulte, C. (2011), 'Referral Programs and Customer Value', Journal of Marketing 75(1), 46-59: customers of a German bank acquired through a referral program were at least 16% more valuable than other customers and more likely to stay."
+ ],
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "Un estudio siguió a los clientes de un banco.",
+   "caps": [
+    "Un estudio siguió a los clientes de un banco."
+   ]
+  },
+  {
+   "kind": "turn",
+   "say": "¿Vale más quien llega por un amigo?",
+   "caps": [
+    "¿Vale más quien llega por un amigo?"
+   ],
+   "accent": [
+    "¿Vale más quien llega por un amigo?"
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Al menos un 16% más.",
+   "caps": [
+    "Al menos un 16% más."
+   ],
+   "big": "+16%"
+  },
+  {
+   "kind": "two",
+   "say": "Y se queda más tiempo.",
+   "caps": [
+    "Y se queda más tiempo."
+   ]
+  },
+  {
+   "kind": "alone",
+   "say": "El amigo trae a alguien como él.",
+   "caps": [
+    "El amigo trae a alguien como él."
+   ]
+  },
+  {
+   "kind": "pass",
+   "say": "Por eso premia a quien invita.",
+   "caps": [
+    "Por eso premia a quien invita."
+   ],
+   "accent": [
+    "Por eso premia a quien invita."
+   ]
+  }
+ ]
+}

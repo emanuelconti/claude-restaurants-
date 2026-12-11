@@ -1,50 +1,17 @@
 {
- "date": "2026-12-11",
- "title": "Haz hoy algo que tu sábado te agradezca",
- "video": "reel.mp4",
- "cover": "cover.jpg",
- "seconds": 18.6,
- "caption": "Haz hoy algo que tu sábado te agradezca\n\nEl fin de semana empieza con un paso pequeño.\n\nPequeñas acciones para llegar al fin de semana con calma y con planes.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n#SocialPerks #FinDeSemana #Habitos #Planes #VidaLocal",
- "music": "videokit3d music3d.py sp style, seed 181 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout film-light",
- "palette_name": "dusk",
- "layout": "film-light",
- "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
- "photos": [
-  {
-   "unsplash": "1470252649378-9c29740c9fa8",
-   "slide": "slide-01.jpg"
-  },
-  {
-   "unsplash": "1484480974693-6ca0a78fb36b",
-   "slide": "slide-02.jpg"
-  },
-  {
-   "unsplash": "1516997121675-4c2d1684aa3e",
-   "slide": "slide-03.jpg"
-  },
-  {
-   "unsplash": "1434030216411-0b793f4b4173",
-   "slide": "slide-04.jpg"
-  },
-  {
-   "unsplash": "1447752875215-b2761acb3c5d",
-   "slide": "slide-05.jpg"
-  },
-  {
-   "unsplash": "1514933651103-005eec06c04b",
-   "slide": "slide-06.jpg"
-  }
- ],
- "scenes": [
-  "hook",
-  "Cierra una tarea pendiente",
-  "Reserva el plan del sábado",
-  "Avisa a tus amigos",
-  "Un rato para ti",
-  "Cena temprano",
-  "end card"
- ],
- "audio_gain_db": -6,
- "audio_note": "Original canonical tones-only score regenerated from the same item seed; -6 dB headroom before a single AAC encode."
+  "date": "2026-12-11",
+  "title": "Una estrella más vale hasta un 9%",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.1,
+  "caption": "Una estrella más vale hasta un 9%\n\nUn estudio de Harvard sobre los restaurantes de Seattle: para un restaurante independiente, una estrella más en Yelp significa entre un 5 y un 9% más de ingresos.\n\nY las reseñas las escriben tus clientes. Cuida al que ya viene: él traerá al siguiente.\n\nFuente: Luca, M. (2011), Reviews, Reputation, and Revenue: The Case of Yelp.com, Harvard Business School Working Paper 12-016.\n\n#restaurantes #hosteleria #marketinglocal #reseñas #socialperks",
+  "music": "videokit3d music3d.py (original, tones written in code)",
+  "engine": "videokit3d voicestory.py + voicestory3d.html, Kokoro voice",
+  "scene": "voicestory3d",
+  "layout": "voicestory3d",
+  "voiced": true,
+  "sources": [
+    "Luca, M. (2011, revised 2016), Reviews, Reputation, and Revenue: The Case of Yelp.com, Harvard Business School Working Paper 12-016: a one-star increase in Yelp rating leads to a 5-9% increase in revenue for independent restaurants."
+  ],
+  "learning": "First voiced Reel on this account (owner, 11 December 2026); compare views and follows with the film Reels."
 }
