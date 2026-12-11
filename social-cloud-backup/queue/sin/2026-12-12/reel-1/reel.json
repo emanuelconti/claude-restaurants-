@@ -1,50 +1,19 @@
 {
- "date": "2026-12-12",
- "title": "Close the laptop with a useful next step",
- "video": "reel.mp4",
- "cover": "cover.jpg",
- "seconds": 18.6,
- "caption": "Close the laptop with a useful next step\n\nLeave Monday one clear place to start.\n\nA short end-of-week reset for European founders: record one decision, give the next action an owner and leave a clear starting point. Save it for your next team wrap-up. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
- "music": "videokit3d music3d.py sin style, seed 172 (original, tones written in code, rights-cleared)",
- "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#05070f', 'horizon': '#24305e', 'ground': '#04060c', 'glow': '#7fb4ff', 'frame': '#f1f4ff', 'particles': ['#9fc3ff', '#ffe3a3', '#c7b2ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout film-light",
- "palette_name": "night",
- "layout": "film-light",
- "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
- "photos": [
-  {
-   "unsplash": "1434030216411-0b793f4b4173",
-   "slide": "slide-01.jpg"
-  },
-  {
-   "unsplash": "1442975631115-c4f7b05b8a2c",
-   "slide": "slide-02.jpg"
-  },
-  {
-   "unsplash": "1524758631624-e2822e304c36",
-   "slide": "slide-03.jpg"
-  },
-  {
-   "unsplash": "1519389950473-47ba0277781c",
-   "slide": "slide-04.jpg"
-  },
-  {
-   "unsplash": "1484480974693-6ca0a78fb36b",
-   "slide": "slide-05.jpg"
-  },
-  {
-   "unsplash": "1447752875215-b2761acb3c5d",
-   "slide": "slide-06.jpg"
-  }
- ],
- "scenes": [
-  "hook",
-  "Write the decision down",
-  "Choose the next action",
-  "Name its owner",
-  "Link the right document",
-  "Finish for the day",
-  "end card"
- ],
- "audio_gain_db": -6,
- "audio_note": "Original canonical tones-only score regenerated from the same item seed; -6 dB headroom before a single AAC encode."
+  "date": "2026-12-12",
+  "title": "A robot needed 25 minutes to fold a towel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 43.2,
+  "caption": "A robot needed 25 minutes to fold a towel\n\nIn 1997 a computer beat the world chess champion. Thirteen years later, one of the best robots in the world needed about 25 minutes to fold one towel.\n\nThat gap has a name: Moravec's paradox. Thinking is cheap for machines. Touching, grasping and moving through the real world is hard.\n\nSowld is about machines that learn the physical world by running experiments in it. Follow @sowld_robotics.\n\nSources: IBM, Deep Blue (1997). Maitin-Shepard et al., ICRA 2010. Moravec, Mind Children (1988).\n\n#robotics #AI #robots #embodiedAI #deeptech",
+  "music": "videokit3d music3d.py (original, tones written in code)",
+  "engine": "videokit3d voicestory.py + voicestory3d.html, Kokoro voice",
+  "scene": "voicestory3d",
+  "layout": "voicestory3d",
+  "voiced": true,
+  "sources": [
+    "IBM Deep Blue defeated world chess champion Garry Kasparov in May 1997 (IBM history, 'Deep Blue').",
+    "Maitin-Shepard, Cusumano-Towner, Lei, Abbeel (2010), 'Cloth Grasp Point Detection based on Multiple-View Geometric Cues with Application to Robotic Towel Folding', ICRA 2010: the PR2 robot folded a towel in about 25 minutes on average.",
+    "Hans Moravec (1988), Mind Children: high-level reasoning needs little computation, sensorimotor skills need enormous resources (Moravec's paradox)."
+  ],
+  "learning": "First voiced Reel on this account (owner, 11 December 2026); compare views and follows with the film Reels."
 }

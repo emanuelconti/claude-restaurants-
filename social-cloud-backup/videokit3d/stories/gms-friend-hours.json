@@ -1,0 +1,14 @@
+{"voice": "af_heart", "lang": "en-us", "speed": 1.0, "accent": "#c81a5c", "accent2": "#f29bb8", "music": "gms", "seed": 23,
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endLine": "Say it today. Or wear it.", "endChip": "@goodmessage_studio",
+ "sources": ["Hall, J. A. (2019). How many hours does it take to make a friend? Journal of Social and Personal Relationships 36(4), 1278-1296: about 50 hours from acquaintance to casual friend, about 90 hours to friend, more than 200 hours to good friend."],
+ "beats": [
+  {"kind": "alone", "say": "A scientist measured how long it takes to make a real friend.", "caps": ["How long", "does it take", "to make a friend?"]},
+  {"kind": "number", "say": "About fifty hours, to go from stranger to casual friend.", "caps": ["50 hours", "stranger", "to casual friend."], "big": "50 h"},
+  {"kind": "number", "say": "About ninety hours, to become friends.", "caps": ["90 hours", "to become", "friends."], "big": "90 h"},
+  {"kind": "number", "say": "And more than two hundred hours, to become close friends.", "caps": ["200+ hours", "to become", "close friends."], "big": "200+ h", "accent": ["close friends."]},
+  {"kind": "two", "say": "Dinners. Long walks. Late night texts.", "caps": ["Dinners.", "Long walks.", "Late texts."]},
+  {"kind": "turn", "say": "That's why a close friend is so rare.", "caps": ["That's why", "a close friend", "is so rare."], "accent": ["is so rare."]},
+  {"kind": "pass", "say": "So when you find one, don't let her drift away.", "caps": ["When you find one,", "don't let her", "drift away."]},
+  {"kind": "end", "say": "Tell her what she means to you. Today.", "caps": ["Tell her", "what she means", "to you."]}
+ ]}

@@ -1,15 +1,21 @@
 {
- "date": "2026-12-12",
- "slot": 1,
- "title": "Close the laptop with a useful next step",
- "slides": [
-  "slide-01.jpg",
-  "slide-02.jpg",
-  "slide-03.jpg",
-  "slide-04.jpg",
-  "slide-05.jpg",
-  "slide-06.jpg",
-  "slide-07.jpg"
- ],
- "caption": "Close the laptop with a useful next step\n\nLeave Monday one clear place to start.\n\nA short end-of-week reset for European founders: record one decision, give the next action an owner and leave a clear starting point. Save it for your next team wrap-up. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia"
+  "date": "2026-12-12",
+  "slot": 1,
+  "title": "A robot needed 25 minutes to fold a towel",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "A robot needed 25 minutes to fold a towel\n\nIn 1997 a computer beat the world chess champion (IBM Deep Blue). In 2010 one of the best research robots folded a towel in about 25 minutes on average (Maitin-Shepard et al., ICRA 2010).\n\nMoravec's paradox: reasoning is cheap for machines, moving and touching is hard (Moravec, Mind Children, 1988). Robots have to learn the physical world by doing.\n\nSave this and follow @sowld_robotics.\n\n#robotics #AI #robots #embodiedAI #deeptech",
+  "sources": [
+    "IBM Deep Blue defeated world chess champion Garry Kasparov in May 1997 (IBM history, 'Deep Blue').",
+    "Maitin-Shepard, Cusumano-Towner, Lei, Abbeel (2010), 'Cloth Grasp Point Detection based on Multiple-View Geometric Cues with Application to Robotic Towel Folding', ICRA 2010: the PR2 robot folded a towel in about 25 minutes on average.",
+    "Hans Moravec (1988), Mind Children: high-level reasoning needs little computation, sensorimotor skills need enormous resources (Moravec's paradox)."
+  ],
+  "engine": "videokit3d voicestory3d.html stills, 1080x1350"
 }

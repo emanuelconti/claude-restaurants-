@@ -1,15 +1,22 @@
 {
- "date": "2026-12-12",
- "slot": 2,
- "title": "Find the annex before you write the answer",
- "slides": [
-  "slide-01.jpg",
-  "slide-02.jpg",
-  "slide-03.jpg",
-  "slide-04.jpg",
-  "slide-05.jpg",
-  "slide-06.jpg",
-  "slide-07.jpg"
- ],
- "caption": "Find the annex before you write the answer\n\nThe call guidelines decide which documents belong in your application.\n\nA practical document check for European founders preparing a funding application. Read the chosen call and its official templates before drafting. Requirements differ by call; this is general preparation, not eligibility or funding advice. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia"
+  "date": "2026-12-12",
+  "slot": 2,
+  "title": "Robots that build robots",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "Robots that build robots\n\nIt already started.\n\n2000: a computer evolved robot bodies in simulation, then a 3D printer built them (Lipson and Pollack, Nature).\n2005: a robot made of cubes built a copy of itself (Zykov et al., Nature).\n2005: RepRap, an open 3D printer that prints many of its own parts (Jones et al., Robotica 2011).\n2021: AI-designed clusters of cells that gather loose cells into copies of themselves (Kriegman et al., PNAS).\n\nNext: machines that test the physical world on their own. Save this and follow @sowld_robotics.\n\n#robotics #AI #robots #deeptech #selfreplication",
+  "sources": [
+    "Lipson, H. and Pollack, J. B. (2000), 'Automatic design and manufacture of robotic lifeforms', Nature 406, 974-978: a computer evolved robot bodies and controllers in simulation, then they were 3D printed.",
+    "Zykov, V., Mytilinaios, E., Adams, B. and Lipson, H. (2005), 'Self-reproducing machines', Nature 435, 163-164: a robot made of cubes built a copy of itself.",
+    "Jones, R. et al. (2011), 'RepRap: the replicating rapid prototyper', Robotica 29(1), 177-191: an open 3D printer, started in 2005, that prints many of its own parts.",
+    "Kriegman, S., Blackiston, D., Levin, M. and Bongard, J. (2021), 'Kinematic self-replication in reconfigurable organisms', PNAS 118(49): AI-designed cell clusters that gather loose cells into copies of themselves."
+  ],
+  "engine": "videokit3d voicestory3d.html stills, 1080x1350"
 }
