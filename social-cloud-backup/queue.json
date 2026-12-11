@@ -22035,11 +22035,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "ea19b458de928b3ebc51a4becab00d10244f4ca955db657951d2a899dac3f625",
-      "reel.json": "e416a85cd044c2de81aea1a19feb4938915456d6a96b78b17fa7458849e980f8",
-      "cover.jpg": "9005109b997b0b11735884080530f3c1e9d9c983271ccd6c975e4d98f2ca43dc"
+      "reel.mp4": "81fba1bc30d690a9b3dfe07dbcaec5ca0c90b933449e82ddb584227c6dc739b1",
+      "reel.json": "75ba056e91eb93c618b719fe1f2bd800114ed0a587b3c83d62aa138d5289d1e5",
+      "cover.jpg": "7355b137ecce2a17cb4245e12b896f1cb4429bc64c4bc3fd7020e944f876cf50"
     },
-    "reel_qa": "Voiced story (Kokoro am_michael): 12 stills on a contact sheet visually inspected 11 December 2026, every caption readable and synced, end card @sowld_robotics. 43.2 s 1080x1920 30 fps AAC, loudness mean -16.3 dB peak -1.1 dB. Every figure sourced (IBM Deep Blue 1997; Maitin-Shepard et al. ICRA 2010; Moravec 1988); no raise or working robot claimed."
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 29.6 s 1080x1920 30 fps, AAC mean -19.0 dB, peak -2.8 dB."
   },
   {
     "id": "sin-2026-12-12-2",
@@ -22083,11 +22083,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "705920f860a0c4667f3696d74cea254c4f4d26fcc518c17a71e552f3b4c8d1cc",
-      "reel.json": "5a05050707221e63f0759d68ad07170837f847bdad47d5b44ae61c5e69e35540",
+      "reel.mp4": "a705371e8b3a9144e69e092086667e007b27548cc417d30c1ce43d70856ebb8f",
+      "reel.json": "2f634afb9d1f24937c25cede93be1ba8957f1c3274a4e9991c9fae83b711645d",
       "cover.jpg": "5678eecb9741191efeda5713da1bbd8e54b153a1a412ee4742e746a8c9242323"
     },
-    "reel_qa": "Voiced Reel (Kokoro em_alex, Spanish), 12 stills inspected on a contact sheet 11 December 2026: every caption readable, end card correct. 18.9 s 1080x1920; decoded AAC mean -19.1 dB, peak -3.7 dB after limiter. Figure 16% matches the cited paper."
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 18.9 s 1080x1920 30 fps, AAC mean -16.4 dB, peak -3.9 dB."
   },
   {
     "id": "sp-2026-12-13-2",
@@ -22206,10 +22206,10 @@
     "publish_order": 1,
     "kind": "reel",
     "reel_dir": "reel-1",
-    "reel_qa": "Voiced story (Kokoro af_heart): 12 stills on a contact sheet visually inspected 11 December 2026, captions readable and synced, end card with logo and @goodmessage_studio. 24.0 s 1080x1920 30 fps AAC, mean -17.2 dB peak -1.9 dB after a -1.5 dB trim and a limiter. Every figure from Holt-Lunstad, Smith and Layton (2010), PLoS Medicine.",
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 24.0 s 1080x1920 30 fps, AAC mean -16.7 dB, peak -2.6 dB.",
     "reel_sha256": {
-      "reel.mp4": "bef04dfdf114aba9ab18eb4f042baa2b2b6770520b2a996b3f71913720d2f418",
-      "reel.json": "c74b76487ca01288a712e962c2b797d5d896208efa3131a5d6f84dec33350330",
+      "reel.mp4": "3481ea365a5d8e45ea646cc859f30cdb17a39638f660e9c3396eae23e787ccdb",
+      "reel.json": "8db350d455a97fc553c299472224be166a69009651edb9ae1bdc1b09644f07c7",
       "cover.jpg": "3c82434f382e5567b54c3b84cbfdaef23b8f818d1e07fd55817fe24ce19a3949"
     }
   },
