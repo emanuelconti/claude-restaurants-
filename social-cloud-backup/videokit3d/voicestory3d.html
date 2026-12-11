@@ -15,7 +15,7 @@
   #cap { position: absolute; left: 60px; right: 60px; top: 1180px; text-align: center; font-family: Tight; font-weight: 850;
          font-size: 112px; line-height: 1.0; letter-spacing: -0.04em; color: #fff;
          text-shadow: 0 6px 30px rgba(0,0,0,.7), 0 0 2px rgba(0,0,0,.8); will-change: transform, opacity; }
-  #cap .a { color: var(--accent); }
+  #cap .a { color: #fff; background: var(--glow); padding: 0 .14em .04em; border-radius: .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; text-shadow: none; }
   #big { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font-family: Tight; font-weight: 900;
          font-size: 250px; letter-spacing: -0.06em; color: #fff; opacity: 0; text-shadow: 0 0 60px var(--glow); }
   #end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; background: #07070a; }
@@ -201,7 +201,7 @@ function caption(t) {
   let c = null; for (const b of cfg.beats) for (const k of b.caps) if (t >= k.t0 && t < k.t1) c = k;
   if (!c) { capEl.style.opacity = 0; return; }
   const u = t - c.t0; const s = 0.86 + 0.14 * eo(u / 0.12);
-  capEl.innerHTML = c.text.split(' ').map((w) => (c.accent || /[0-9$%€+]/.test(w)) ? `<span class="a">${esc(w)}</span>` : esc(w)).join(' ');
+  capEl.innerHTML = c.accent ? `<span class="a">${esc(c.text)}</span>` : c.text.split(' ').map((w) => /[0-9$%€+]/.test(w) ? `<span class="a">${esc(w)}</span>` : esc(w)).join(' ');
   capEl.style.opacity = clamp(u / 0.06); capEl.style.transform = `scale(${s}) translateY(${(1 - eo(u / 0.15)) * 24}px)`;
 }
 
