@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish a Sincronia carousel on Instagram, as one post with all its slides.
+"""Publish a Sowld (formerly Sincronia) carousel on Instagram, as one post with all its slides.
 
     python3 ig_publish.py --check-token --token-env INSTAGRAM_TOKEN_SINCRONIA --ig-id <id>
     python3 ig_publish.py --date 2026-10-31 --slot 1 --upload --token-env INSTAGRAM_TOKEN_SINCRONIA --ig-id <id>
@@ -8,12 +8,10 @@ Instagram fetches every image from a public URL, so the slides go to a
 temporary host for an hour; they are about to be public on Instagram anyway.
 Two hosts, so one being down never stops a post.
 
-The account id: Meta's dashboard shows it, and the tokens here carry only
-instagram_basic and instagram_content_publish, which expose no way to list
-the account. So the id is taken, in order, from --ig-id, SINCRONIA_IG_ID, or
-ig_id.txt next to this file, and whatever works is cached in ig_id.txt. A run
-that cannot resolve it leaves the rendered slides in place and exits 2, so a
-later run publishes them unchanged.
+The numeric account ID is pinned to the previously verified account. Its
+username may change during the Sowld rebrand; a stale flag, environment or
+cache must never redirect publishing to another account. API authentication
+and platform errors are preserved instead of reported as a missing ID.
 
 Before posting it looks at the account's last posts and stops if one already
 has this carousel's caption, so running it twice never posts twice.
@@ -25,6 +23,7 @@ import argparse
 import datetime as dt
 import json
 import os
+from pathlib import Path
 import sys
 import time
 import urllib.error
@@ -69,26 +68,19 @@ def call(method: str, path: str, token: str, params: dict | None = None) -> dict
 
 
 def resolve_id(token: str, given: str | None) -> str | None:
-    """The account id, from the flag, the environment, the cache, or the API if it ever allows it."""
-    # The known id last (1 November 2026: the SINCRONIA_IG_ID in the environment had a wrong value and the
-    # cache file is not in the repository, so a fresh run had no working id). Only @sincronia.live is accepted.
-    for candidate in (given, os.environ.get("SINCRONIA_IG_ID", "").strip(),
-                      (open(ID_FILE).read().strip() if os.path.exists(ID_FILE) else ""), SINCRONIA_KNOWN_ID):
-        if candidate:
-            try:
-                if call("GET", candidate, token, {"fields": "username"}).get("username") == "sincronia.live":
-                    return candidate
-            except ApiError:
-                continue
-    # The scopes here do not usually allow this, but it costs one call and
-    # would make every later run self-sufficient.
-    try:
-        pages = call("GET", "me/accounts", token, {"fields": "instagram_business_account{id,username}"}).get("data", [])
-        linked = [p["instagram_business_account"] for p in pages if p.get("instagram_business_account")]
-        if linked:
-            return linked[0]["id"]
-    except ApiError:
-        pass
+    """Resolve the same account after a rename, pinned to its verified numeric ID."""
+    # A handle can change. Never accept another account just because a stale
+    # environment/cache entry or me/accounts happens to return it first.
+    candidates = (given, os.environ.get("SINCRONIA_IG_ID", "").strip(),
+                  (Path(ID_FILE).read_text().strip() if os.path.exists(ID_FILE) else ""),
+                  SINCRONIA_KNOWN_ID)
+    for candidate in dict.fromkeys(str(x) for x in candidates if x):
+        if candidate != SINCRONIA_KNOWN_ID:
+            continue
+        result = call("GET", candidate, token, {"fields": "id,username"})
+        if str(result.get("id")) != SINCRONIA_KNOWN_ID or not result.get("username"):
+            raise ApiError("Instagram account identity mismatch: nothing published")
+        return candidate
     return None
 
 
@@ -103,8 +95,7 @@ def remember_id(user: str) -> None:
 def account(token: str, given: str | None) -> tuple:
     user = resolve_id(token, given)
     if not user:
-        raise ApiError("no Instagram account id: pass --ig-id, or set SINCRONIA_IG_ID "
-                       "(Meta dashboard, Instagram account id for @sincronia.live)")
+        raise ApiError("Instagram account identity unavailable for Sowld (formerly Sincronia)")
     username = call("GET", user, token, {"fields": "username"}).get("username", "?")
     remember_id(user)
     return user, username

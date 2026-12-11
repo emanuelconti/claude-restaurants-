@@ -30,7 +30,7 @@ def main():
         IG.API = "https://graph.instagram.com/v21.0"
     try:
         user, username = IG.account(token, None)
-        if username != "sincronia.live":
+        if str(user) != IG.SINCRONIA_KNOWN_ID:
             sys.exit("wrong Instagram account: nothing published")
         RC.publish(IG, user, username, token, os.path.join(args.out, args.date, args.reel_dir), "Europe/Paris", IG.DAILY_CAP)
     except IG.ApiError as error:
