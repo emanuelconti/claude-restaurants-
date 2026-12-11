@@ -1,0 +1,44 @@
+{
+  "checked_at_utc": "2026-12-11T13:56:17.832404+00:00",
+  "owner_rule_sha": "5abfd0ba9ee07bb9d26dfca49b5bca6454907150",
+  "required_preflight": "Current-week top Reels/carousels from 3-5 comparable accounts, own-account results, clear hook/audience/save-share-comment reason before making each topic",
+  "status": "not completed; no new topic made or approved",
+  "metricool": {
+    "accessible_brands": [
+      {
+        "brand_id": "8284349",
+        "account": "goodmessage_studio",
+        "network": "instagram"
+      }
+    ],
+    "from": "2026-12-07T00:00:00+01:00",
+    "to": "2026-12-11T13:50:00+00:00",
+    "competitor_reels_rows": 0,
+    "competitor_feed_posts_rows": 0,
+    "interpretation": "No comparison rows returned, not zero competitor engagement or proof competitors published nothing. No new competitor connection or permissions added."
+  },
+  "public_web": {
+    "current_week_searches": "Four dated queries and four robotics-profile queries returned no results.",
+    "profile_urls": [
+      "https://www.instagram.com/bostondynamics/",
+      "https://www.instagram.com/figure_robotics/",
+      "https://www.instagram.com/happinessproject/",
+      "https://www.instagram.com/selfcareisforeveryone/"
+    ],
+    "open_result": "All four URLs inaccessible through the web tool; not proof the accounts do not exist."
+  },
+  "browser": {
+    "session": "existing Chrome, read only",
+    "profile_attempt": "https://www.instagram.com/bostondynamics/",
+    "visible_result": "Page not found / Sorry, this page is not available.",
+    "next_action": "Used the visible Search link, which navigated to instagram.com/explore/ and showed the same unavailable-page message.",
+    "outcome": "No competitor metrics or current-week ranking observed. Temporary research tab closed; no login, account edit, post, reaction or permission change."
+  },
+  "claims_not_made": [
+    "No competitor winner",
+    "No inferred zero engagement",
+    "No new topic preflight passed",
+    "No new media/audio QA",
+    "No new permission or paid service"
+  ]
+}
