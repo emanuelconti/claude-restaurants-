@@ -1,0 +1,125 @@
+{
+ "voice": "em_alex",
+ "lang": "es",
+ "speed": 1.05,
+ "accent": "#7c3aed",
+ "accent2": "#e11d8f",
+ "music": "sp",
+ "seed": 23,
+ "logo": "/home/user/socialperks/public/icons/icon-512.png",
+ "endLine": "Tu próximo cliente es amigo del último.",
+ "endChip": "Sigue a @socialperks.es",
+ "sources": [
+  "Dropbox growth 100,000 (Sep 2008) to 4,000,000 users (Jan 2010), +3900% in 15 months: Sean Ellis / GrowthHackers case study 'Dropbox referral program'",
+  "Paid search cost per acquisition $233-$388 for a $99 product: Drew Houston, Startup Lessons Learned 2010 talk",
+  "Referral reward: free extra space for both inviter and friend (250 MB, later 500 MB): Dropbox help centre"
+ ],
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "En dos mil ocho, Dropbox tenía un problema.",
+   "caps": [
+    "En 2008,",
+    "Dropbox",
+    "tenía un problema."
+   ]
+  },
+  {
+   "kind": "coins",
+   "say": "Cada cliente nuevo les costaba casi cuatrocientos dólares en anuncios.",
+   "caps": [
+    "Cada cliente nuevo",
+    "les costaba",
+    "$400",
+    "en anuncios."
+   ]
+  },
+  {
+   "kind": "bill",
+   "say": "Y los anuncios, simplemente, no funcionaban.",
+   "caps": [
+    "Y los anuncios",
+    "no funcionaban."
+   ]
+  },
+  {
+   "kind": "turn",
+   "say": "Así que probaron algo casi demasiado simple.",
+   "caps": [
+    "Así que probaron",
+    "algo",
+    "demasiado simple."
+   ],
+   "accent": [
+    "demasiado simple."
+   ]
+  },
+  {
+   "kind": "pass",
+   "say": "Invita a un amigo. Los dos ganáis espacio gratis.",
+   "caps": [
+    "Invita a un amigo.",
+    "Los dos",
+    "ganáis espacio gratis."
+   ],
+   "accent": [
+    "Invita a un amigo."
+   ]
+  },
+  {
+   "kind": "chain",
+   "say": "Un amigo se lo dijo a otro. Y a otro. Y a otro.",
+   "caps": [
+    "Un amigo",
+    "se lo dijo a otro.",
+    "Y a otro.",
+    "Y a otro."
+   ]
+  },
+  {
+   "kind": "crowd",
+   "say": "Quince meses después, pasaron de cien mil usuarios, a cuatro millones.",
+   "caps": [
+    "15 meses después",
+    "100.000 usuarios",
+    "a 4.000.000."
+   ],
+   "count": [
+    100000,
+    4000000
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Un tres mil novecientos por ciento más. Gracias a personas que invitan a personas.",
+   "caps": [
+    "+3.900%",
+    "personas",
+    "que invitan a personas."
+   ],
+   "big": "+3.900%"
+  },
+  {
+   "kind": "two",
+   "say": "Porque ignoramos los anuncios. Pero confiamos en nuestros amigos.",
+   "caps": [
+    "Ignoramos los anuncios.",
+    "Confiamos",
+    "en nuestros amigos."
+   ],
+   "accent": [
+    "en nuestros amigos."
+   ]
+  },
+  {
+   "kind": "end",
+   "say": "Tu próximo cliente ya es amigo del último.",
+   "caps": [
+    "Tu próximo cliente",
+    "ya es amigo",
+    "del último."
+   ]
+  }
+ ],
+ "locale": "es-ES"
+}

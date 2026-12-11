@@ -1,0 +1,16 @@
+{"voice": "am_michael", "lang": "en-us", "speed": 1.02, "accent": "#7c3aed", "accent2": "#e11d8f", "music": "sp", "seed": 11,
+ "logo": "/home/user/socialperks/public/icons/icon-512.png",
+ "endLine": "Your next customer is a friend of your last one.", "endChip": "Follow @socialperks",
+ "sources": ["Dropbox growth 100,000 (Sep 2008) to 4,000,000 users (Jan 2010), +3900% in 15 months: Sean Ellis / GrowthHackers case study 'Dropbox referral program'", "Paid search cost per acquisition $233-$388 for a $99 product: Drew Houston, Startup Lessons Learned 2010 talk", "Referral reward: free extra space for both inviter and friend (250 MB, later 500 MB): Dropbox help centre"],
+ "beats": [
+  {"kind": "alone", "say": "In two thousand eight, Dropbox had a problem.", "caps": ["In 2008,", "Dropbox", "had a problem."]},
+  {"kind": "coins", "say": "Every new customer was costing them almost four hundred dollars in ads.", "caps": ["Every new customer", "cost them", "$400", "in ads."]},
+  {"kind": "bill", "say": "And the ads just weren't working.", "caps": ["And the ads", "weren't working."]},
+  {"kind": "turn", "say": "So they tried something almost too simple.", "caps": ["So they tried", "something", "too simple."], "accent": ["too simple."]},
+  {"kind": "pass", "say": "Invite a friend. You both get free space.", "caps": ["Invite a friend.", "You both", "get free space."], "accent": ["Invite a friend."]},
+  {"kind": "chain", "say": "One friend told another. Then another. Then another.", "caps": ["One friend", "told another.", "Then another.", "Then another."]},
+  {"kind": "crowd", "say": "Fifteen months later, they went from one hundred thousand users, to four million.", "caps": ["15 months later", "100,000 users", "to 4,000,000."], "count": [100000, 4000000]},
+  {"kind": "number", "say": "That's thirty nine hundred percent. Driven by people inviting people.", "caps": ["+3,900%", "people", "inviting people."], "big": "+3,900%"},
+  {"kind": "two", "say": "Because we ignore ads. But we trust our friends.", "caps": ["We ignore ads.", "We trust", "our friends."], "accent": ["our friends."]},
+  {"kind": "end", "say": "Your next customer is already a friend of your last one.", "caps": ["Your next customer", "is a friend", "of your last one."]}
+ ]}

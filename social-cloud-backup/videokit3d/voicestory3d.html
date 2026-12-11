@@ -1,0 +1,271 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- voicestory3d: voiced story Reels (owner, 11 December 2026: "like @connectoagent, stories that win likes,
+     exceptional"). A dark cinematic studio with faceless matte mannequins, one hero in the brand accent, a new
+     set for every sentence of the voice-over, and 1-3 word captions synced to the voice. Everything is a function
+     of t (window.render(t)), driven by the cfg that voicestory.py writes. Sets: alone, coins, billboards, turn,
+     pass, chain, crowd, number, two, end. -->
+<style>
+  @font-face { font-family: Tight; src: url(fonts/InterTight-latin.ttf); font-weight: 100 900; }
+  @font-face { font-family: Body; src: url(fonts/Inter-latin.ttf); font-weight: 100 900; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #07070a; }
+  canvas { position: absolute; inset: 0; }
+  #cap { position: absolute; left: 60px; right: 60px; top: 1180px; text-align: center; font-family: Tight; font-weight: 850;
+         font-size: 112px; line-height: 1.0; letter-spacing: -0.04em; color: #fff;
+         text-shadow: 0 6px 30px rgba(0,0,0,.7), 0 0 2px rgba(0,0,0,.8); will-change: transform, opacity; }
+  #cap .a { color: var(--accent); }
+  #big { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font-family: Tight; font-weight: 900;
+         font-size: 250px; letter-spacing: -0.06em; color: #fff; opacity: 0; text-shadow: 0 0 60px var(--glow); }
+  #end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; background: #07070a; }
+  #end img { width: 210px; height: 210px; border-radius: 50px; }
+  #end .h { margin-top: 46px; color: #fff; font-family: Tight; font-weight: 850; font-size: 84px; letter-spacing: -0.04em; text-align: center; line-height: 1.02; padding: 0 80px; }
+  #end .s { margin-top: 36px; padding: 24px 52px; border-radius: 999px; background: var(--accent); color: #fff; font-family: Body; font-weight: 800; font-size: 46px; }
+  #fade { position: absolute; inset: 0; background: #000; opacity: 0; }
+  #grain { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay; }
+</style>
+</head>
+<body>
+<div id="gl"></div>
+<div id="big"></div>
+<div id="cap"></div>
+<div id="end"><img id="logo"><div class="h" id="eh"></div><div class="s" id="es"></div></div>
+<canvas id="grain" width="540" height="960"></canvas>
+<div id="fade"></div>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const cfg = await (await fetch(new URLSearchParams(location.search).get('cfg') || 'cfg.json')).json();
+const W = 1080, H = 1920, ACC = new THREE.Color(cfg.accent || '#3a2be0'), ACC2 = new THREE.Color(cfg.accent2 || '#8b80ff');
+document.documentElement.style.setProperty('--accent', cfg.accentText || cfg.accent2 || '#8b80ff');
+document.documentElement.style.setProperty('--glow', cfg.accent || '#3a2be0');
+let seed = (cfg.seed || 7) >>> 0;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const lerp = (a, b, k) => a + (b - a) * k;
+
+// renderer
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.getElementById('gl').appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#07070a');
+scene.fog = new THREE.FogExp2('#07070a', 0.055);
+const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 200);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.75, 0.5, 0.9);
+composer.addPass(bloom); composer.addPass(new OutputPass());
+
+// light rig
+const hemi = new THREE.HemisphereLight('#8a90b0', '#0a0a10', 0.35); scene.add(hemi);
+const key = new THREE.SpotLight('#fff3e6', 260, 30, 0.42, 0.55, 1.6);
+key.position.set(1.5, 9, 3); key.castShadow = true; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -0.0004;
+scene.add(key); scene.add(key.target);
+const rim = new THREE.DirectionalLight(ACC2, 1.4); rim.position.set(-4, 3, -6); scene.add(rim);
+const fill = new THREE.PointLight('#ffffff', 6, 12, 1.5); fill.position.set(0, 2, 5); scene.add(fill);
+
+// floor: dark satin
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshStandardMaterial({ color: '#121218', roughness: 0.42, metalness: 0.2 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+
+// mannequin geometry (one merged mesh, faceless, matte)
+function tube(r0, r1, len, x, y0, rz = 0) {   // tapered limb hanging down from (x, y0)
+  const g = new THREE.CylinderGeometry(r0, r1, len, 14, 1); g.translate(0, -len / 2, 0); g.rotateZ(rz); g.translate(x, y0, 0); return g;
+}
+function ball(r, x, y, z = 0, sx = 1, sy = 1, sz = 1) { const g = new THREE.SphereGeometry(r, 16, 12); g.scale(sx, sy, sz); g.translate(x, y, z); return g; }
+function body() {
+  const prof = [[0.0, 0.88], [0.12, 0.9], [0.165, 0.96], [0.17, 1.02], [0.148, 1.1], [0.132, 1.17], [0.15, 1.27], [0.172, 1.37], [0.168, 1.43], [0.12, 1.475], [0.05, 1.5], [0.0, 1.505]]
+    .map(([r, y]) => new THREE.Vector2(r, y));
+  const torso = new THREE.LatheGeometry(prof, 28); torso.scale(1, 1, 0.64);
+  const parts = [torso,
+    ball(0.1, 0, 1.675, 0.008, 0.9, 1.2, 1.0),                 // head, egg shaped
+    tube(0.04, 0.047, 0.13, 0, 1.585),                         // neck
+    ball(0.058, -0.19, 1.415), ball(0.058, 0.19, 1.415),       // shoulders
+  ];
+  for (const sd of [-1, 1]) {
+    const ax = sd * 0.2, ra = sd * 0.06;
+    parts.push(tube(0.05, 0.04, 0.3, ax, 1.42, ra));
+    const ex = ax + Math.sin(ra) * 0.3, ey = 1.42 - Math.cos(ra) * 0.3;
+    parts.push(ball(0.04, ex, ey));
+    parts.push(tube(0.04, 0.031, 0.27, ex, ey, ra * 0.4));
+    const hx = ex + Math.sin(ra * 0.4) * 0.27, hy = ey - 0.27;
+    parts.push(ball(0.034, hx, hy - 0.05, 0, 0.8, 1.9, 0.62));   // hand
+    const lx = sd * 0.088;
+    parts.push(tube(0.082, 0.056, 0.43, lx, 0.92));             // thigh
+    parts.push(ball(0.055, lx, 0.49));                          // knee
+    parts.push(tube(0.054, 0.036, 0.42, lx, 0.49));             // shin
+    parts.push(ball(0.045, lx, 0.04, 0.045, 0.95, 0.65, 2.3));  // foot
+  }
+  return mergeGeometries(parts.map((p) => p.index ? p.toNonIndexed() : p));
+}
+const BODY = body();
+const matWhite = () => new THREE.MeshPhysicalMaterial({ color: '#dedbd5', roughness: 0.5, clearcoat: 0.35, clearcoatRoughness: 0.4 });
+const matHero = new THREE.MeshPhysicalMaterial({ color: ACC, roughness: 0.32, clearcoat: 0.6, clearcoatRoughness: 0.25, emissive: ACC, emissiveIntensity: 0.1 });
+function person(mat) { const m = new THREE.Mesh(BODY, mat); m.castShadow = true; m.receiveShadow = true; return m; }
+
+// dust in the light
+const dustG = new THREE.BufferGeometry(); const dp = new Float32Array(900 * 3);
+for (let i = 0; i < 900; i++) { dp[i * 3] = (rnd() - .5) * 8; dp[i * 3 + 1] = rnd() * 6; dp[i * 3 + 2] = (rnd() - .5) * 8; }
+dustG.setAttribute('position', new THREE.BufferAttribute(dp, 3));
+const dust = new THREE.Points(dustG, new THREE.PointsMaterial({ color: '#ffffff', size: 0.018, transparent: true, opacity: 0.55, depthWrite: false }));
+scene.add(dust);
+
+// ---- sets ----------------------------------------------------------------
+const sets = {};
+function set(name) { const g = new THREE.Group(); g.visible = false; scene.add(g); sets[name] = g; return g; }
+
+// alone / turn / number / two: hero on a lit disc
+const sHero = set('hero');
+const disc = new THREE.Mesh(new THREE.CircleGeometry(1.3, 64), new THREE.MeshStandardMaterial({ color: '#1d1d26', roughness: 0.3, metalness: 0.4 }));
+disc.rotation.x = -Math.PI / 2; disc.position.y = 0.002; disc.receiveShadow = true; sHero.add(disc);
+const hero = person(matHero); sHero.add(hero);
+const friendMat = matWhite(); const friend = person(friendMat); friend.position.set(0.75, 0, 0.1); sHero.add(friend);
+const ring = new THREE.Mesh(new THREE.TorusGeometry(1.3, 0.008, 8, 128), new THREE.MeshBasicMaterial({ color: ACC2 }));
+ring.rotation.x = Math.PI / 2; ring.position.y = 0.01; sHero.add(ring);
+
+// coins
+const sCoins = set('coins');
+const coinGeo = new THREE.CylinderGeometry(0.16, 0.16, 0.025, 28);
+const coinMat = new THREE.MeshStandardMaterial({ color: '#f0c25a', metalness: 1.0, roughness: 0.28, emissive: '#3a2600', emissiveIntensity: 0.4 });
+const NC = 260, coins = new THREE.InstancedMesh(coinGeo, coinMat, NC); coins.castShadow = true; sCoins.add(coins);
+const coinData = Array.from({ length: NC }, () => ({ x: (rnd() - .5) * 5, z: (rnd() - .5) * 4 - 1, d: rnd() * 2.6, s: 3 + rnd() * 3, rx: rnd() * 6, ry: rnd() * 6, w: 2 + rnd() * 6 }));
+const heroC = person(matHero); sCoins.add(heroC);
+const pit = new THREE.Mesh(new THREE.CircleGeometry(2.6, 64), new THREE.MeshBasicMaterial({ color: '#000' }));
+pit.rotation.x = -Math.PI / 2; pit.position.set(0, 0.003, -1.6); sCoins.add(pit);
+
+// billboards corridor
+const sBill = set('bill');
+const words = cfg.adWords || ['SALE', 'BUY NOW', '-50%', 'NEW', 'LIMITED', 'CLICK', 'OFFER', 'ADS'];
+const boards = [];
+for (let i = 0; i < 10; i++) {
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 300; const c = cv.getContext('2d');
+  const hue = (i * 47) % 360; c.fillStyle = `hsl(${hue},80%,55%)`; c.fillRect(0, 0, 512, 300);
+  c.fillStyle = '#fff'; c.font = '900 96px Tight, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(words[i % words.length], 256, 150);
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.MeshStandardMaterial({ color: '#000', emissive: '#fff', emissiveMap: tex, emissiveIntensity: 1.6 });
+  const b = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.4), m);
+  const side = i % 2 ? 1 : -1; b.position.set(side * 2.1, 2.2, -i * 2.2); b.rotation.y = -side * 0.9; sBill.add(b);
+  const post = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.5, 0.08), new THREE.MeshStandardMaterial({ color: '#222' })); post.position.set(side * 2.1, 0.75, -i * 2.2); sBill.add(post);
+  boards.push(m);
+}
+const walkers = []; for (let i = 0; i < 9; i++) { const p = person(matWhite()); p.position.set((rnd() - .5) * 2, 0, -rnd() * 18); p.userData = { v: 0.7 + rnd() * 0.5, z0: p.position.z }; sBill.add(p); walkers.push(p); }
+
+// orb (pass)
+const orb = new THREE.Mesh(new THREE.SphereGeometry(0.07, 24, 16), new THREE.MeshBasicMaterial({ color: '#ffffff' }));
+const orbLight = new THREE.PointLight(ACC2, 0, 4, 1.5); orb.add(orbLight); sHero.add(orb);
+
+// chain: a binary tree of people lighting up generation by generation
+const sChain = set('chain');
+const chain = []; const chainLines = [];
+(function build() {
+  const gens = 6; let prev = [{ x: 0, z: 0, g: 0 }];
+  chain.push(prev[0]);
+  for (let g = 1; g < gens; g++) {
+    const next = [];
+    prev.forEach((p, i) => { for (let k = 0; k < 2; k++) {
+      const ang = (i * 2 + k + 0.5) / (Math.pow(2, g)) * Math.PI * 2 + g * 0.3;
+      const r = g * 1.15; const n = { x: Math.cos(ang) * r, z: Math.sin(ang) * r, g, parent: p }; next.push(n); chain.push(n); } });
+    prev = next;
+  }
+})();
+chain.forEach((n) => { const m = matWhite(); n.mat = m; n.mesh = person(m); n.mesh.position.set(n.x, 0, n.z); n.mesh.lookAt(0, 0, 0); n.mesh.castShadow = false; sChain.add(n.mesh);
+  if (n.parent) { const a = new THREE.Vector3(n.parent.x, 0.03, n.parent.z), b = new THREE.Vector3(n.x, 0.03, n.z);
+    const geo = new THREE.BufferGeometry().setFromPoints([a, b]); const l = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: ACC2, transparent: true, opacity: 0 })); sChain.add(l); n.line = l; geo.setDrawRange(0, 2); } });
+
+// crowd: thousands, lighting up in a wave from the centre
+const sCrowd = set('crowd');
+const NCR = 1800, crowd = new THREE.InstancedMesh(BODY, new THREE.MeshStandardMaterial({ roughness: 0.55 }), NCR);
+const crowdPos = []; const tmp = new THREE.Object3D(); const white = new THREE.Color('#bdbab4'), lit = ACC.clone().lerp(ACC2, 0.35);
+for (let i = 0; i < NCR; i++) { const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()) * 26; const x = Math.cos(a) * r, z = Math.sin(a) * r;
+  crowdPos.push({ x, z, d: r + rnd() * 1.5 }); tmp.position.set(x, 0, z); tmp.rotation.y = rnd() * 6.28; tmp.scale.setScalar(0.92 + rnd() * 0.16); tmp.updateMatrix(); crowd.setMatrixAt(i, tmp.matrix); crowd.setColorAt(i, white); }
+sCrowd.add(crowd);
+
+// ---- captions & overlays -------------------------------------------------
+const capEl = document.getElementById('cap'), bigEl = document.getElementById('big'), endEl = document.getElementById('end'), fadeEl = document.getElementById('fade');
+if (cfg.logo) document.getElementById('logo').src = cfg.logo; else document.getElementById('logo').style.display = 'none';
+document.getElementById('eh').textContent = cfg.endLine || ''; document.getElementById('es').textContent = cfg.endChip || '';
+const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+function caption(t) {
+  let c = null; for (const b of cfg.beats) for (const k of b.caps) if (t >= k.t0 && t < k.t1) c = k;
+  if (!c) { capEl.style.opacity = 0; return; }
+  const u = t - c.t0; const s = 0.86 + 0.14 * eo(u / 0.12);
+  capEl.innerHTML = c.text.split(' ').map((w) => (c.accent || /[0-9$%€+]/.test(w)) ? `<span class="a">${esc(w)}</span>` : esc(w)).join(' ');
+  capEl.style.opacity = clamp(u / 0.06); capEl.style.transform = `scale(${s}) translateY(${(1 - eo(u / 0.15)) * 24}px)`;
+}
+
+// film grain
+const gc = document.getElementById('grain').getContext('2d'); const gimg = gc.createImageData(540, 960);
+function grain(f) { let s = (f * 9301 + 49297) >>> 0; for (let i = 0; i < gimg.data.length; i += 4) { s = (s * 1664525 + 1013904223) >>> 0; const v = s >>> 24; gimg.data[i] = gimg.data[i + 1] = gimg.data[i + 2] = v; gimg.data[i + 3] = 255; } gc.putImageData(gimg, 0, 0); }
+
+// ---- per-beat direction ----------------------------------------------------
+function show(name) { fill.intensity = 6; for (const k in sets) sets[k].visible = k === name; }
+function cam(px, py, pz, tx, ty, tz) { camera.position.set(px, py, pz); camera.lookAt(tx, ty, tz); }
+function spot(x, z, inten = 260, ang = 0.42) { key.position.set(x + 1.5, 9, z + 3); key.target.position.set(x, 0, z); key.intensity = inten; key.angle = ang; }
+function resetHero() { matHero.emissiveIntensity = 0.1; hero.position.set(0, 0, 0); hero.rotation.set(0, 0, 0); friend.visible = false; orb.visible = false; orbLight.intensity = 0; friendMat.color.set('#d9d6d0'); friendMat.emissive.set('#000'); ring.visible = true; }
+
+const D = {
+  alone(u, t) { show('hero'); resetHero(); spot(0, 0, 300, 0.32); hemi.intensity = 0.15;
+    const a = 0.5 - u * 0.35; cam(Math.sin(a) * lerp(7.5, 3.6, ease(u)), lerp(2.6, 1.7, ease(u)), Math.cos(a) * lerp(7.5, 3.6, ease(u)), 0, 1.15, 0); },
+  coins(u, t) { show('coins'); spot(0, -1, 220, 0.6); hemi.intensity = 0.25; heroC.position.set(0, 0, 1.2); heroC.rotation.y = Math.PI * 0.1;
+    for (let i = 0; i < NC; i++) { const c = coinData[i]; const tt = u * 3.2 - c.d; const y = 7 - (tt > 0 ? 0.5 * 9.8 * tt * tt * 0.35 + c.s * tt * 0.4 : -9);
+      tmp.position.set(c.x, tt > 0 ? y : 50, c.z); tmp.rotation.set(c.rx + t * c.w, c.ry, t * c.w * .5); tmp.scale.setScalar(1); tmp.updateMatrix(); coins.setMatrixAt(i, tmp.matrix); }
+    coins.instanceMatrix.needsUpdate = true;
+    cam(lerp(-1.2, 0.6, u), 0.55, 4.8 - u * 0.8, 0, 2.2, -0.5); },
+  bill(u, t) { show('bill'); spot(0, -6, 160, 0.9); hemi.intensity = 0.3;
+    boards.forEach((m, i) => { const off = u * 1.25 * boards.length - i * 0.9 - 2; m.emissiveIntensity = off > 0 ? Math.max(0, 1.6 - off * 3) * (0.6 + 0.4 * (Math.sin(t * 40 + i) > 0)) : 1.6; });
+    walkers.forEach((p) => { p.position.z = p.userData.z0 + t * p.userData.v; p.position.y = Math.abs(Math.sin(t * 7 * p.userData.v)) * 0.03; p.rotation.y = 0; });
+    cam(0.6, 1.5, 2.2 - u * 7, -0.3, 1.9, -10 - u * 7); },
+  turn(u, t) { show('hero'); resetHero(); spot(0, 0, 320, 0.3); hemi.intensity = 0.12;
+    hero.rotation.y = lerp(Math.PI, 0, ease(clamp(u * 1.4 - 0.1))); matHero.emissiveIntensity = 0.1 + 0.3 * ease(u);
+    cam(0.15, 1.62, lerp(3.4, 2.3, ease(u)), 0, 1.5, 0); },
+  pass(u, t) { show('hero'); resetHero(); spot(0.4, 0, 300, 0.4); hemi.intensity = 0.15; friend.visible = true; friend.position.set(1.05, 0, 0); friend.rotation.y = -Math.PI / 2; hero.rotation.y = Math.PI / 2;
+    orb.visible = true; const k = ease(clamp((u - 0.15) / 0.55)); orb.position.set(lerp(0.25, 0.8, k), 1.05 + Math.sin(k * Math.PI) * 0.45, 0); orbLight.intensity = 2.5;
+    orb.scale.setScalar(1 + 0.3 * Math.sin(t * 9));
+    const lit = ease(clamp((u - 0.68) / 0.25)); friendMat.color.copy(new THREE.Color('#d9d6d0').lerp(ACC, lit)); friendMat.emissive.copy(ACC).multiplyScalar(lit * 0.15);
+    cam(lerp(0.2, 0.85, u), 1.3, lerp(5.4, 4.6, u), 0.52, 1.0, 0); },
+  chain(u, t) { show('chain'); spot(0, 0, 110, 0.75); hemi.intensity = 0.3; fill.intensity = 2;
+    const g = u * 6.2; chain.forEach((n) => { const k = clamp(g - n.g); n.mat.color.copy(new THREE.Color('#d9d6d0').lerp(ACC, k)); n.mat.emissive.copy(ACC).multiplyScalar(k * 0.2); if (n.line) n.line.material.opacity = clamp(g - n.g + 0.4); });
+    const r = lerp(3.5, 9.5, ease(u)); cam(Math.sin(0.6 + u * 0.8) * r, lerp(2.2, 8.5, ease(u)), Math.cos(0.6 + u * 0.8) * r, 0, 0.6, 0); },
+  crowd(u, t) { show('crowd'); spot(0, 0, 160, 1.0); hemi.intensity = 0.4;
+    const front = u * 30; for (let i = 0; i < NCR; i++) { const k = clamp((front - crowdPos[i].d) / 2.5); crowd.setColorAt(i, white.clone().lerp(lit, k)); }
+    crowd.instanceColor.needsUpdate = true; crowd.material.emissive = ACC; crowd.material.emissiveIntensity = 0.0;
+    cam(Math.sin(u * 0.6) * 4, lerp(2.0, 30, ease(u)), lerp(14, 6, ease(u)), 0, 0, -2); },
+  number(u, t) { D.crowd(1, t); const a = u * 0.5; cam(Math.sin(a) * 18, 22, Math.cos(a) * 18, 0, 0, 0); },
+  two(u, t) { show('hero'); resetHero(); ring.visible = false; spot(0.35, 0, 280, 0.36); hemi.intensity = 0.12; friend.visible = true; friend.position.set(0.52, 0, 0.05);
+    friendMat.color.copy(ACC2); friendMat.emissive.copy(ACC2).multiplyScalar(0.08); hero.rotation.y = 0.25; friend.rotation.y = -0.25;
+    const a = -0.4 + u * 0.5; cam(0.26 + Math.sin(a) * 3.2, 1.25, Math.cos(a) * 3.2, 0.26, 1.15, 0); },
+  end(u, t) { D.chain(1, t); const r = 11 + u * 3; cam(Math.sin(1.4 + u * 0.4) * r, 10 + u * 3, Math.cos(1.4 + u * 0.4) * r, 0, 0, 0); },
+};
+
+window.render = (t) => {
+  const f = Math.round(t * 30);
+  let b = cfg.beats[0]; for (const x of cfg.beats) if (t >= x.t0) b = x;
+  const u = clamp((t - b.t0) / Math.max(0.1, b.t1 - b.t0));
+  bigEl.style.opacity = 0;
+  (D[b.kind] || D.alone)(u, t);
+  if (b.big) { const k = clamp((t - b.t0 - (b.bigAt || 0)) / 0.25); bigEl.textContent = b.bigText ? b.bigText(u) : b.big; bigEl.style.opacity = k; bigEl.style.transform = `scale(${0.8 + 0.2 * eo(k)})`; }
+  if (b.count) { const [a, z] = b.count; const k = ease(clamp((u - 0.2) / 0.7)); bigEl.textContent = Math.round(lerp(a, z, k)).toLocaleString(cfg.locale || 'en-US'); bigEl.style.fontSize = '190px'; bigEl.style.opacity = clamp(u / 0.1); }
+  dust.position.y = -((t * 0.05) % 1); dust.rotation.y = t * 0.02;
+  // short dip to black on every cut, longer into the end card
+  const since = t - b.t0, until = b.t1 - t; fadeEl.style.opacity = Math.max(clamp(1 - since / 0.12), b.kind === 'end' ? 0 : clamp(1 - until / 0.06)) * 0.85;
+  if (t < 0.05) fadeEl.style.opacity = 0;
+  const eS = cfg.endStart; endEl.style.opacity = t >= eS ? clamp((t - eS) / 0.35) : 0;
+  caption(t); grain(f);
+  composer.render();
+};
+window.ready = true;
+</script>
+</body>
+</html>
