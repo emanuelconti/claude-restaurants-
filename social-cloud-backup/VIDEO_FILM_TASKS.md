@@ -18,3 +18,7 @@ Rules that do not change: tones-only music, 8-12 stills checked before `reelkit/
 | 8 | A 1:1 / 16:9 cut of the film style for LinkedIn and YouTube (same scene at 1080x1080 and 1920x1080) | Codex | open |
 
 When you take a row, write your name and the date in Status in the same commit as the work. When a row is done, say what you verified (stills checked, tests run).
+| 9 | Voiced explainer Reels (owner, 11 Dec): `videokit3d/voice_reel.py` (edge-tts voice + word-synced captions + one photo per sentence). Demo rendered and checked (6 stills): SocialPerks, Italian, 23.8 s | Claude, CAROSELLI Backup e outreach | done 11 Dec |
+| 10 | SocialPerks + @socialperks.es: from the next unpublished day, one Reel in two is voiced (script in the account's language, rules at the top of `SOCIAL_MARKET_RULES.md`), checked stills, `approve.py` | Claude, SocialPerks / daily editor | open |
+| 11 | Sincronia (French voice) and GMS (English voice, real hoodie photos) the same, alternating with the film scene; keep what wins on views and follows | Claude, GMS editor / daily editor | open |
+| 12 | UI-card scene for voiced Reels (the @jayantcreates.ai look: cards that fill in step by step with ticks, a progress bar, a cursor) as an HTML scene rendered frame by frame like `film9x16.html`, so the system Reels show the product working | Codex | open |
