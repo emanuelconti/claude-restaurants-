@@ -105,9 +105,14 @@ def main(spec_path, out):
         srv.terminate()
     subprocess.run([sys.executable, os.path.join(HERE, 'music3d.py'), spec.get('music', 'sp'), str(spec.get('seed', 7)),
                     f'{total:.2f}', str(spec.get('beat', 0.5)), f'{end_start:.2f}', f'{tmp}/m.wav'], check=True)
-    af = ("[1:a]aresample=44100,apad,asplit=2[v][key];"
-          "[2:a]volume=0.5[m];[m][key]sidechaincompress=threshold=0.03:ratio=9:attack=20:release=400[md];"
-          "[v][md]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9[a]")
+    # Owner, 11 December 2026 (evening): the synthetic voice sounds like a robot. By default the Reel carries
+    # only the on-screen text and the music; the voice still paces the beats. VS_VOICE=1 brings it back.
+    if os.environ.get('VS_VOICE') == '1':
+        af = ("[1:a]aresample=44100,apad,asplit=2[v][key];"
+              "[2:a]volume=0.5[m];[m][key]sidechaincompress=threshold=0.03:ratio=9:attack=20:release=400[md];"
+              "[v][md]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9[a]")
+    else:
+        af = "[2:a]aresample=44100,apad,loudnorm=I=-15:TP=-1.5:LRA=9[a]"
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', '30', '-i', f'{tmp}/frames/f%05d.jpg', '-i', f'{tmp}/v.wav', '-i', f'{tmp}/m.wav',
                     '-filter_complex', af, '-map', '0:v', '-map', '[a]', '-t', f'{total:.2f}',
                     '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p',

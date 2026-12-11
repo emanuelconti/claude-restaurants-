@@ -21987,11 +21987,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "890388eb36db77125eb5c24332353763d120afa287786dcc6d36083104935ed9",
-      "reel.json": "f8bdf1537d70adda2c70d66b2aacaa52c684ad6d79d2ade621b78ea276ad7cb0",
+      "reel.mp4": "f6ba8b1dd7c0c64f82bcbc6b9389590bc7ea37d6122844eb0525c0f706f2239a",
+      "reel.json": "37e16e8f919c7b291cd3ea7a8e21897b167bc752c3be87cd5e0a05248dae8959",
       "cover.jpg": "0a56a5556d8927e80cb681666a19ec6d1c915217a3d18af7f43a7849210e8367"
     },
-    "reel_qa": "Voiced story (Kokoro em_alex, Spanish): 12 stills on a contact sheet visually inspected 11 December 2026, captions readable and synced, end card with logo and @socialperks.es. 21.3 s 1080x1920 30 fps AAC, mean -16.5 dB peak -1.2 dB. Figures from Nielsen Global Trust in Advertising 2015."
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 21.3 s 1080x1920 30 fps, AAC mean -16.3 dB, peak -3.0 dB."
   },
   {
     "id": "sp-2026-12-12-2",
@@ -22035,11 +22035,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "ea19b458de928b3ebc51a4becab00d10244f4ca955db657951d2a899dac3f625",
-      "reel.json": "e416a85cd044c2de81aea1a19feb4938915456d6a96b78b17fa7458849e980f8",
-      "cover.jpg": "9005109b997b0b11735884080530f3c1e9d9c983271ccd6c975e4d98f2ca43dc"
+      "reel.mp4": "81fba1bc30d690a9b3dfe07dbcaec5ca0c90b933449e82ddb584227c6dc739b1",
+      "reel.json": "75ba056e91eb93c618b719fe1f2bd800114ed0a587b3c83d62aa138d5289d1e5",
+      "cover.jpg": "7355b137ecce2a17cb4245e12b896f1cb4429bc64c4bc3fd7020e944f876cf50"
     },
-    "reel_qa": "Voiced story (Kokoro am_michael): 12 stills on a contact sheet visually inspected 11 December 2026, every caption readable and synced, end card @sowld_robotics. 43.2 s 1080x1920 30 fps AAC, loudness mean -16.3 dB peak -1.1 dB. Every figure sourced (IBM Deep Blue 1997; Maitin-Shepard et al. ICRA 2010; Moravec 1988); no raise or working robot claimed."
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 29.6 s 1080x1920 30 fps, AAC mean -19.0 dB, peak -2.8 dB."
   },
   {
     "id": "sin-2026-12-12-2",
@@ -22083,11 +22083,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "705920f860a0c4667f3696d74cea254c4f4d26fcc518c17a71e552f3b4c8d1cc",
-      "reel.json": "5a05050707221e63f0759d68ad07170837f847bdad47d5b44ae61c5e69e35540",
+      "reel.mp4": "a705371e8b3a9144e69e092086667e007b27548cc417d30c1ce43d70856ebb8f",
+      "reel.json": "2f634afb9d1f24937c25cede93be1ba8957f1c3274a4e9991c9fae83b711645d",
       "cover.jpg": "5678eecb9741191efeda5713da1bbd8e54b153a1a412ee4742e746a8c9242323"
     },
-    "reel_qa": "Voiced Reel (Kokoro em_alex, Spanish), 12 stills inspected on a contact sheet 11 December 2026: every caption readable, end card correct. 18.9 s 1080x1920; decoded AAC mean -19.1 dB, peak -3.7 dB after limiter. Figure 16% matches the cited paper."
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 18.9 s 1080x1920 30 fps, AAC mean -16.4 dB, peak -3.9 dB."
   },
   {
     "id": "sp-2026-12-13-2",
@@ -22112,11 +22112,11 @@
   {
     "brand": "gms",
     "market_timezone": "Asia/Singapore",
-    "id": "gms-2026-12-11-1",
-    "date": "2026-12-11",
+    "id": "gms-2026-12-12-1",
+    "date": "2026-12-12",
     "slot": 1,
     "title": "Texts that bring a friend back",
-    "folder": "queue/gms/2026-12-11/carousel-1",
+    "folder": "queue/gms/2026-12-12/carousel-1",
     "sha256": {
       "carousel.json": "2c07444c960581710eee9e8e97fc6e03a265bd1e67afc230525b225b8309cfa9",
       "slide-01.jpg": "ff0d7f041da224f52f861cc03ecf8047b74422ed138f79d8beb20d710e7acedb",
@@ -22128,25 +22128,25 @@
       "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
       "tiktok.mp4": "754d4e225098b22718fc31295d0edac8fe3192273191adfa07718e9882e202bb"
     },
-    "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result. Moved from 12 to 11 December 2026 (owner, 11 December: a video on every channel today); files unchanged.",
+    "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result. Back on 12 December 2026: the 11 December run was stopped to remove the synthetic voice before anything was published; files unchanged.",
     "publish_order": 1,
     "kind": "reel",
     "reel_dir": "reel-1",
-    "reel_qa": "Voiced Reel (Kokoro af_heart) inspected 11 December 2026 on a 12-frame contact sheet: hook question readable in the first second, numbers 50 h / 90 h / 200+ h match the cited study, captions in sync, brand end card @goodmessage_studio correct; 25.3 s 1080x1920 30 fps, AAC stereo, mean -16.2 dB, peak -1.2 dB; no product, price or customer claimed.",
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 25.3 s 1080x1920 30 fps, AAC mean -16.2 dB, peak -3.0 dB.",
     "reel_sha256": {
-      "reel.mp4": "962f2f32ebd3a708c34490a58ceb1254fb35b14bf89fdad6dadc1d54c40f5f81",
-      "reel.json": "7ae6ed216c90828cce064f11ec33edb6d70e9d13d3dd6d131d79c65a9faabf14",
-      "cover.jpg": "d555d41629086a1e192ce7de43df9c77545d6241494191f4d5490424951f26ef"
+      "reel.mp4": "76a4c99cb751c454445b9fa43c6b4d1260d5f3214224ed5f8966a093240337be",
+      "reel.json": "2c750d3f7752584a06ed1069f05ccd0267de4bd2e5d1b760a07595f6aee0aa75",
+      "cover.jpg": "c447d1bb2b65d43910cbe8b104c1c85b35ad59b7b990aa74d254cf72713df7aa"
     }
   },
   {
     "brand": "gms",
     "market_timezone": "Asia/Singapore",
-    "id": "gms-2026-12-11-2",
-    "date": "2026-12-11",
+    "id": "gms-2026-12-12-2",
+    "date": "2026-12-12",
     "slot": 2,
     "title": "Stop apologising for these",
-    "folder": "queue/gms/2026-12-11/carousel-2",
+    "folder": "queue/gms/2026-12-12/carousel-2",
     "sha256": {
       "carousel.json": "8408ff3136a9d17fafa08dc41974fb5809966a727a10ebf3cc3f905650f23dde",
       "slide-01.jpg": "0d54134edc809d4cee9dc78100085e10e7463d98dba436d1b7364846b5009b07",
@@ -22158,17 +22158,17 @@
       "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
       "tiktok.mp4": "ba6a36539a6e78687836cce165fe7a3902ea862b7120b8dd154eae802a66fb3e"
     },
-    "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result. Moved from 12 to 11 December 2026 (owner, 11 December: a video on every channel today); files unchanged.",
+    "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result. Back on 12 December 2026: the 11 December run was stopped to remove the synthetic voice before anything was published; files unchanged.",
     "publish_order": 2
   },
   {
     "brand": "gms",
     "market_timezone": "Asia/Singapore",
-    "id": "gms-2026-12-11-3",
-    "date": "2026-12-11",
+    "id": "gms-2026-12-12-3",
+    "date": "2026-12-12",
     "slot": 3,
     "title": "Wear the words a friend needs",
-    "folder": "queue/gms/2026-12-11/carousel-3",
+    "folder": "queue/gms/2026-12-12/carousel-3",
     "sha256": {
       "carousel.json": "a0aba0af4263d950e2ce774cc9b070a32499988c6c82d87cfc95671a251b5611",
       "slide-01.jpg": "aa273a14de9c5eb173b925e812f686c7cdf76473966a84f7e53393ff6cb4550e",
@@ -22180,7 +22180,7 @@
       "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
       "tiktok.mp4": "5f21f8c8a020e5aaae8dca9384cc4c9d1dff52128af3e743194138cec727a61b"
     },
-    "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result. Moved from 12 to 11 December 2026 (owner, 11 December: a video on every channel today); files unchanged.",
+    "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result. Back on 12 December 2026: the 11 December run was stopped to remove the synthetic voice before anything was published; files unchanged.",
     "publish_order": 3
   },
   {
@@ -22206,10 +22206,10 @@
     "publish_order": 1,
     "kind": "reel",
     "reel_dir": "reel-1",
-    "reel_qa": "Voiced story (Kokoro af_heart): 12 stills on a contact sheet visually inspected 11 December 2026, captions readable and synced, end card with logo and @goodmessage_studio. 24.0 s 1080x1920 30 fps AAC, mean -17.2 dB peak -1.9 dB after a -1.5 dB trim and a limiter. Every figure from Holt-Lunstad, Smith and Layton (2010), PLoS Medicine.",
+    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 24.0 s 1080x1920 30 fps, AAC mean -16.7 dB, peak -2.6 dB.",
     "reel_sha256": {
-      "reel.mp4": "bef04dfdf114aba9ab18eb4f042baa2b2b6770520b2a996b3f71913720d2f418",
-      "reel.json": "c74b76487ca01288a712e962c2b797d5d896208efa3131a5d6f84dec33350330",
+      "reel.mp4": "3481ea365a5d8e45ea646cc859f30cdb17a39638f660e9c3396eae23e787ccdb",
+      "reel.json": "8db350d455a97fc553c299472224be166a69009651edb9ae1bdc1b09644f07c7",
       "cover.jpg": "3c82434f382e5567b54c3b84cbfdaef23b8f818d1e07fd55817fe24ce19a3949"
     }
   },

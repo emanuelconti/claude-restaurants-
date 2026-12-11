@@ -6,12 +6,12 @@
   "seconds": 24.0,
   "caption": "The two-minute rule for heavy days\n\nDo friends keep you alive?\n\nScientists combined 148 studies with more than 300,000 people. Those with strong relationships had a 50% higher chance of survival, about as strong as quitting smoking (Holt-Lunstad, Smith and Layton, PLoS Medicine, 2010).\n\nFriendship lives on small things. Take two minutes today and send her one message.\n\nSave this for the friend you've been meaning to text. Message hoodies at https://goodmessagestudio.com/\n\n#friendship #bestfriend #friends #wellbeing #goodmessagestudio",
   "music": "videokit3d music3d.py (original, tones written in code)",
-  "engine": "videokit3d voicestory.py + voicestory3d.html, Kokoro voice",
+  "engine": "videokit3d voicestory.py + voicestory3d.html, on-screen text and music only (no synthetic voice)",
   "scene": "voicestory3d",
   "layout": "voicestory3d",
-  "voiced": true,
+  "voiced": false,
   "sources": [
     "Holt-Lunstad, J., Smith, T. B. and Layton, J. B. (2010), 'Social Relationships and Mortality Risk: A Meta-analytic Review', PLoS Medicine 7(7): e1000316: 148 studies, 308,849 people; stronger social relationships meant a 50% higher likelihood of survival, an effect comparable to quitting smoking."
   ],
-  "learning": "First voiced Reel on this account (owner, 11 December 2026); compare views and follows with the film Reels."
+  "learning": "Owner, 11 December 2026: the synthetic voice sounded robotic; text and music only."
 }

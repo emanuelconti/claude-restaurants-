@@ -3,17 +3,17 @@
   "title": "A robot needed 25 minutes to fold a towel",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 43.2,
+  "seconds": 29.6,
   "caption": "A robot needed 25 minutes to fold a towel\n\nIn 1997 a computer beat the world chess champion. Thirteen years later, one of the best robots in the world needed about 25 minutes to fold one towel.\n\nThat gap has a name: Moravec's paradox. Thinking is cheap for machines. Touching, grasping and moving through the real world is hard.\n\nSowld is about machines that learn the physical world by running experiments in it. Follow @sowld_robotics.\n\nSources: IBM, Deep Blue (1997). Maitin-Shepard et al., ICRA 2010. Moravec, Mind Children (1988).\n\n#robotics #AI #robots #embodiedAI #deeptech",
   "music": "videokit3d music3d.py (original, tones written in code)",
-  "engine": "videokit3d voicestory.py + voicestory3d.html, Kokoro voice",
+  "engine": "videokit3d voicestory.py + voicestory3d.html, on-screen text and music only (no synthetic voice)",
   "scene": "voicestory3d",
   "layout": "voicestory3d",
-  "voiced": true,
+  "voiced": false,
   "sources": [
     "IBM Deep Blue defeated world chess champion Garry Kasparov in May 1997 (IBM history, 'Deep Blue').",
     "Maitin-Shepard, Cusumano-Towner, Lei, Abbeel (2010), 'Cloth Grasp Point Detection based on Multiple-View Geometric Cues with Application to Robotic Towel Folding', ICRA 2010: the PR2 robot folded a towel in about 25 minutes on average.",
     "Hans Moravec (1988), Mind Children: high-level reasoning needs little computation, sensorimotor skills need enormous resources (Moravec's paradox)."
   ],
-  "learning": "First voiced Reel on this account (owner, 11 December 2026); compare views and follows with the film Reels."
+  "learning": "Owner, 11 December 2026: the synthetic voice sounded robotic; text and music only."
 }
