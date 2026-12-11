@@ -21971,49 +21971,47 @@
     "brand": "sp",
     "date": "2026-12-12",
     "slot": 1,
-    "title": "Quedamos sin esperar al plan perfecto",
+    "title": "Tu mejor anuncio ya está en tu local",
     "folder": "queue/sp/2026-12-12/carousel-1",
     "sha256": {
-      "carousel.json": "eb7a87e11dcef9f82969ea192e5f797886676cd02fcf8e2252d23c13aa03b3cb",
-      "slide-01.jpg": "78c4615a15b3236aef0c780a3ef8b9fff6c18acdc258aaee3a302dfc452bfd98",
-      "slide-02.jpg": "6a41e242ee7937b1e13369803f7a665305d853238972873244d9373475b222d2",
-      "slide-03.jpg": "e9b1b329909e91560a062ceab1945bd00cd7bb90770a3abdd6ceefb9208629a8",
-      "slide-04.jpg": "63e62598b4a319051a7c471c4b10b6442482335451e706c321007b36ec7de620",
-      "slide-05.jpg": "8099e60f37bbd36eea0af92222b609322d9c84f0ea0697246420707271f84296",
-      "slide-06.jpg": "4c56a489a423d3efee313fa87fb7b645b7b56a8c0a58069ae187fe1aa11d21c9",
-      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
-      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+      "carousel.json": "cc0309099d74f9d922b3d7bf100d6583a12dd13d04c0d15a0a373701174bacfa",
+      "slide-01.jpg": "60956bef5ae3bd70e93d275f0cbdc6611c5eaeb4e4c551a05a4af5f28f8577aa",
+      "slide-02.jpg": "989a0a3fd3dda8dab9ee72548eed169c92f3160bfb483d776371a469a3f85a72",
+      "slide-03.jpg": "98e14357e74a976886f4a71c13cb98655e50ba341d0f8d226940383bc32fa519",
+      "slide-04.jpg": "a863224dcf9c2d5cc674198123b47f250aa25ef90c6129670e89af8c6f28ecab",
+      "slide-05.jpg": "9d5c9e2c99b43c43ef4a659b667272d0bc7504ffc81ca02e3a441ab8c5b30d3a",
+      "slide-06.jpg": "941a035d6930f61cd2cec5248548a7bed4cf6cff28db49462cf59239413635c0",
+      "slide-07.jpg": "f8bc71e138ed0126b4fea35d360f0a6360e0886356d307c120e0bc68238c60e2"
     },
-    "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
+    "qa": "Owner brief 11 December 2026: replaced, not rehashed. 7 slides rendered from voicestory3d and inspected on a contact sheet 11 December 2026; the 83% and 30,000/60 countries figures from Nielsen 2015, in carousel.json sources.",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "e7a80ba2831aae3bd2ce1b4d3fb7587960008c9df65a3f0869671b734ba4db12",
-      "reel.json": "26f6b79fa771af467051ab0c23a50bc301579b9303bd374518681c7a74874147",
-      "cover.jpg": "b1d72062f0f00689b8ffd21617845047449cb271ce3b2615051a63596ee69ec0"
+      "reel.mp4": "890388eb36db77125eb5c24332353763d120afa287786dcc6d36083104935ed9",
+      "reel.json": "f8bdf1537d70adda2c70d66b2aacaa52c684ad6d79d2ade621b78ea276ad7cb0",
+      "cover.jpg": "0a56a5556d8927e80cb681666a19ec6d1c915217a3d18af7f43a7849210e8367"
     },
-    "reel_qa": "Film style: all 12 extracted stills visually inspected 10 December 2026, hook and all scenes plus end card, readable one-line text and reviewed source photos. Original tones-only score regenerated from the canonical item seed with -6 dB before AAC, full stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -20.0 dB peak -5.3 dB; 6 scene photos, all identical to the reviewed slides"
+    "reel_qa": "Voiced story (Kokoro em_alex, Spanish): 12 stills on a contact sheet visually inspected 11 December 2026, captions readable and synced, end card with logo and @socialperks.es. 21.3 s 1080x1920 30 fps AAC, mean -16.5 dB peak -1.2 dB. Figures from Nielsen Global Trust in Advertising 2015."
   },
   {
     "id": "sp-2026-12-12-2",
     "brand": "sp",
     "date": "2026-12-12",
     "slot": 2,
-    "title": "Tu próxima Story puede empezar en tu salón",
+    "title": "Así un cliente trae a otro",
     "folder": "queue/sp/2026-12-12/carousel-2",
     "sha256": {
-      "carousel.json": "1c227b7bd9a89bee9d4f06314ff658218f9361080bb91916331200d71ae49aed",
-      "slide-01.jpg": "d91a7d993a0472fbb87b5f552e1ef0210442518fd6f255618b4aaf9adadf8258",
-      "slide-02.jpg": "207304a3c53381521648d5c54fb53614e00573bb2a024c38d719f883c33a2b7d",
-      "slide-03.jpg": "b33553deb0daf33dd9f64bfa55aa2a7d96a003b5ede4e61be6f1c9a1598fcdc3",
-      "slide-04.jpg": "236d698246dcd656765fe520b079be8a1953535f123f1a6f6f8a76190720689b",
-      "slide-05.jpg": "fcbfec99713a6238318ac92cd73226b52e22cb52b1e8e6cac3b95059221ba9d0",
-      "slide-06.jpg": "0d70295de85c9d7e148db503c68753709fbbf2e9caa4f34804eb0958bec3f975",
-      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
-      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+      "carousel.json": "d22f3fd2c1132ce2960a8cca66f748d15ab9c9cf7b28df6848d77718e3abf144",
+      "slide-01.jpg": "43443c3ab37741b5a0df6b54c6aeba5f72caaaa2143180ed1d82f64c08bbb694",
+      "slide-02.jpg": "3ab0c02b999c4d870d985c7de255253529dcfe44c21cffcf024a7774b641056e",
+      "slide-03.jpg": "ca12b5eda6200139a27b5d5aa451591a85d5bfd8583daec14d0b5f06a0269752",
+      "slide-04.jpg": "72c0c811d8dcc139e7a4a246ebdc72c3561d152b3cdd0df14a0149c95a048d94",
+      "slide-05.jpg": "9016d7c23c466f2ec48ae272026c5b28ef86f0da022bbe2ffeb36d0af65b788d",
+      "slide-06.jpg": "7b239e9cbdfe8c1df56acab8ac689bc078471e12372b5af43231857b257edc2a",
+      "slide-07.jpg": "cc3d9e49af2b50f27a1798e12c520f2f8f0b6442607ff27373e4bb8bde76d23b"
     },
-    "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
+    "qa": "Owner brief 11 December 2026: replaced, not rehashed. 7 slides rendered from voicestory3d and inspected on a contact sheet 11 December 2026; mechanism as on the SocialPerks site (link, friend's gift, one-time counter code, inviter's gift); no figures.",
     "market_timezone": "Europe/Madrid"
   },
   {

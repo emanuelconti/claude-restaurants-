@@ -1,0 +1,67 @@
+{
+ "voice": "em_alex",
+ "lang": "es",
+ "locale": "es-ES",
+ "speed": 1.0,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 33,
+ "endLine": "Tus clientes traen clientes nuevos.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Nielsen (September 2015), Global Trust in Advertising: survey of more than 30,000 online respondents in 60 countries; 83% say they completely or somewhat trust recommendations from friends and family, the most trusted form of advertising."
+ ],
+ "beats": [
+  {
+   "kind": "number",
+   "say": "Nielsen preguntó a treinta mil personas.",
+   "caps": [
+    "Nielsen preguntó en 60 países."
+   ],
+   "big": "30.000"
+  },
+  {
+   "kind": "turn",
+   "say": "¿En qué confías antes de comprar?",
+   "caps": [
+    "¿En qué confías al comprar?"
+   ],
+   "accent": [
+    "¿En qué confías al comprar?"
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "El ochenta y tres por ciento, en sus amigos.",
+   "caps": [
+    "Confía en sus amigos."
+   ],
+   "big": "83%"
+  },
+  {
+   "kind": "two",
+   "say": "Ningún anuncio les gana.",
+   "caps": [
+    "Ningún anuncio les gana."
+   ]
+  },
+  {
+   "kind": "alone",
+   "say": "Tu mejor anuncio ya está en tu local.",
+   "caps": [
+    "Tu mejor anuncio está en tu local."
+   ]
+  },
+  {
+   "kind": "pass",
+   "say": "Haz que traiga a un amigo.",
+   "caps": [
+    "Haz que traiga a un amigo."
+   ],
+   "accent": [
+    "Haz que traiga a un amigo."
+   ]
+  }
+ ]
+}
