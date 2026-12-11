@@ -6,6 +6,22 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
+      "title": "Google put 14 robot arms in one room",
+      "stamp": "2026-12-11T21:42:26+01:00",
+      "local_hour": 21,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/Dg0nMqrjGbb/"
+    },
+    {
+      "title": "Ask one customer for honest feedback",
+      "stamp": "2026-12-11T13:04:05+01:00",
+      "local_hour": 13,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dgzr11BhPjP/"
+    },
+    {
       "title": "How to collect customer evidence before you pitch",
       "stamp": "2026-12-09T20:54:18+01:00",
       "local_hour": 20,
@@ -388,31 +404,15 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgVMZ_6twT8/"
-    },
-    {
-      "title": "How to explain your startup to a stranger",
-      "stamp": "2026-11-29T15:03:26+01:00",
-      "local_hour": 15,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgU__97Dlit/"
-    },
-    {
-      "title": "Sunday habits of calm founders",
-      "stamp": "2026-11-29T13:12:42+01:00",
-      "local_hour": 13,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgUzSQygK52/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-11",
+  "market_date": "2026-12-12",
   "mature_hour_summary": [
     {
       "local_hour": 12,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 13,
@@ -421,8 +421,8 @@
     },
     {
       "local_hour": 20,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 21,
