@@ -1,5 +1,11 @@
 # Social cloud operations: primary editor, backup editor, one publisher
 
+## Editorial transition stops, 11 December 2026
+
+The latest owner brief makes the former Sincronia account Sowld Robotics and requires the new niche/own-account/hook research before topics are approved. Voiced Reels belong to the existing REEL CON VOCE task; never publish an old music-only film to fill its slot.
+
+`social-cloud-backup/editorial_holds.json` records explicit review stops for affected unpublished item IDs. These are editorial stops, not platform restrictions: normal publication stops before the channel API, health reports `review_required` and zero approved coverage for the affected day, and full `--validate` refuses to approve that queue. Explicit `--check` can still read identities/history without publishing. A successful media/hash check alone does not clear a stop. Preserve the old assets and all receipts; never rehash or edit provenance to claim review. Clear an item only after a genuine rewrite/replacement under the current owner brief, the required research, complete slide/scene/audio review and normal approval, or remove the unpublished item and its media from the active queue without replaying it. Already-published and API-ambiguous items are not registered as new editorial drafts.
+
 Owner-authorized standing arrangement, 3 November 2026. Read SOCIAL_MARKET_RULES.md first. No paid calls, purchases or new social permissions. Enabled channels remain SP Instagram, Sincronia Instagram and GMS Instagram/Facebook/Threads/YouTube. Pinterest, TikTok and Stories are off.
 
 ## Current policy, 4 December 2026

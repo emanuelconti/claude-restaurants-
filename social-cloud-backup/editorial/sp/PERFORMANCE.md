@@ -1,5 +1,11 @@
 # sp: editorial performance journal
 
+## 11 December 2026, later owner brief: old inventory requires editorial review
+
+The new owner rule requires a verified 3-5-account niche check, own-account evidence and a clear save/share/comment reason before a topic is made. Today's measured snapshot still has insufficient comparable views/retention/follows and explicitly missing private metrics. No current-week competitor ranking or new performance winner has been verified here, so no new topic or optimisation is claimed. Existing exploratory hooks below remain historical, not proof that the new preflight passed. Music-only films do not fill the newly required voiced slots; REEL CON VOCE owns those slots. No new voiced render or duplicate task was started by this monitor.
+
+Six still-unpublished SP items for 11-13 December are explicitly stopped in editorial_holds.json until genuine topic/media review or replacement. Assets and hashes are preserved, not re-approved by metadata. Trend watch, 11 December later check: no newly verified timely theme adopted. No invented source, trend, metric or QA. The earlier 13 December delivery/validation predates this owner override and is not current approved coverage.
+
 ## 11 December 2026, preparation for 13 December
 
 Read the current 50-post snapshot for 11 December: public likes/comments medians are zero in the reported mature-hour groups, with too few comparable samples to choose a time or format winner. Instagram views, reach, saves and shares are unavailable under the current grant. No conversion, demographic or causal improvement claim.

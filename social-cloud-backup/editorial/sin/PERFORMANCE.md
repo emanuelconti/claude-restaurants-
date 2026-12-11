@@ -1,5 +1,11 @@
 # sin: editorial performance journal
 
+## 11 December 2026, owner confirms Sowld Robotics
+
+The later owner rule resolves the pending editorial question: @sowld_robotics is a robotics venture, in English, with the thesis of robots running physical experiments to generate physical-intelligence data. The old funding-readiness brief is retired. No raise, investor, customer, revenue or working robot is claimed, and Sowld X1 can be described only as a concept. The 50-post measured snapshot contains the previous account's content; it is not evidence that a robotics topic won. Views/retention/saves/shares/follows remain missing where unavailable. No new robotics optimisation or competitor winner is invented.
+
+The already-published sin-2026-12-11-1 and its confirmed receipt stay unchanged. Three unpublished old funding/Sincronia items are editorially stopped, distinct from an API restriction. The two 13 December drafts outside the queue are dropped as obsolete under the new brief; historical QA is not approval for Sowld. No old brand name/handle is to appear in future published captions or end cards. New topics require the owner's 3-5-comparable-account/current-week check, own results and one clear hook reason before rendering. Trend watch, 11 December later check: no verified timely robotics theme adopted and no new topic made without that preflight. Existing REEL CON VOCE assignments remain intact.
+
 ## 11 December 2026, preparation for 13 December
 
 Final status: these new items are drafts, not approved inventory. The recovered primary snapshot now identifies @sowld_robotics on 11 December with 50 posts. Owner clarification of its editorial brief is pending; no new audience is inferred. The earlier exploration below is preserved as draft work only.

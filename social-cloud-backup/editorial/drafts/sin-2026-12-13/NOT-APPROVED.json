@@ -1,5 +1,5 @@
 {
-  "status": "draft, absent from approved queue",
+  "status": "obsolete draft, dropped from editorial planning and never approved for Sowld",
   "reason": "Concurrent primary commit 2c31cb6 records the Sincronia account rename to Sowld. Prepared captions and end cards still say Sincronia and @sincronia.live; do not approve new stale branding while current handle and brand assets remain unverified. Preserve media and genuine historical QA, without treating it as current branding approval.",
   "prepared_items": [
     {
@@ -52,5 +52,6 @@
     }
   ],
   "verified_current_account": "sowld_robotics",
-  "identity_evidence": "Cloud performance/sin.json market_date 2026-12-11, 50 posts, blob 08144b88b43e907e4263fa46bdb2c1d69362c97b. Same numeric ID pinned by primary code. This verifies the current username, not a new editorial audience or approved assets."
+  "identity_evidence": "Cloud performance/sin.json market_date 2026-12-11, 50 posts, blob 08144b88b43e907e4263fa46bdb2c1d69362c97b. Same numeric ID pinned by primary code. This verifies the current username, not a new editorial audience or approved assets.",
+  "resolution": "Owner rule 5abfd0ba9ee07bb9d26dfca49b5bca6454907150 explicitly confirms Sowld Robotics, English. The prior funding topic is obsolete, not merely awaiting a name change. Preserve this archive as history; rewrite a genuinely new robotics topic only after the required preflight and full review."
 }

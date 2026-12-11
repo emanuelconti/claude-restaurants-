@@ -3,7 +3,7 @@ import datetime as dt,hashlib,json,os,re,subprocess,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete
-from content_review import gms_review_issues
+from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
 # Owner, 3 November: keep the cloud publisher running after the Claude quota reset.
@@ -46,7 +46,7 @@ if '--validate' in sys.argv:
  for b,day in {(x['brand'],x['date']) for x in manifest}:
   daily=[x for x in manifest if x['brand']==b and x['date']==day]
   assert daily_inventory_complete(daily,day),(b,day)
- issues=gms_review_issues(R,manifest)
+ issues=gms_review_issues(R,manifest)+editorial_hold_issues(R,manifest)
  assert not issues,'Editorial review required: '+'; '.join(issues[:5])
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()
@@ -121,10 +121,12 @@ def process_channel(b,channel):
   return False
  try:
   brand_now=local_now(dt.datetime.now(dt.timezone.utc),b)
+  daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
+  review=editorial_hold_issues(R,daily)
+  if '--check' not in sys.argv and review:raise EditorialReviewRequired('Editorial review hold for '+brand_now.date().isoformat()+': '+review[0])
   if '--check' not in sys.argv and b=='gms':
-   daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
    issues=gms_review_issues(R,daily)
-   if issues:raise RuntimeError('Editorial review hold for '+brand_now.date().isoformat()+': '+issues[0])
+   if issues:raise EditorialReviewRequired('Editorial review hold for '+brand_now.date().isoformat()+': '+issues[0])
   posts=history(b,channel)
   if '--check' not in sys.argv and not any(x['brand']==b and x['date']==brand_now.date().isoformat() for x in manifest):
    raise RuntimeError('Reviewed queue has no content for this market date; replenish it, never invent or repost')
@@ -211,7 +213,7 @@ def process_channel(b,channel):
   return True
   # A YouTube public request must actually produce a public video; publisher verifies status.
  except Exception as e:
-  if any(word in str(e).lower() for word in STOP_SIGNALS):
+  if not isinstance(e,EditorialReviewRequired) and any(word in str(e).lower() for word in STOP_SIGNALS):
    state[block_key]='Platform restriction: operator verification required before clearing this lock.';save()
   errors.append(tag+': '+str(e));print('ERROR '+errors[-1],flush=True);return False
 if owner_test:
