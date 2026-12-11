@@ -170,7 +170,9 @@
           "review_required": []
         }
       ],
-      "paused_channels": []
+      "paused_channels": [
+        "threads"
+      ]
     }
   }
 }
