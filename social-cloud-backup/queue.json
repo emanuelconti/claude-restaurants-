@@ -22063,5 +22063,103 @@
     },
     "qa": "Every slide visually inspected 10 December 2026 on full carousel contact sheets; off-topic, excluded-sector and branded photos corrected and re-inspected; source photos are illustrative, no venue affiliation or results asserted.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-13-1",
+    "brand": "sp",
+    "date": "2026-12-13",
+    "slot": 1,
+    "title": "Invita a quien acaba de llegar",
+    "folder": "queue/sp/2026-12-13/carousel-1",
+    "sha256": {
+      "carousel.json": "7692b9f8f576290d28a023ba0c8b7017df241b963166d05e57356dec25f56fff",
+      "slide-01.jpg": "346bff9e5320bcf13f94cd8023d8f08647fa5ec9e1064fa0914e3708f7fe42e5",
+      "slide-02.jpg": "7cf5eed4a5f33e075bdcebaf7b941419d38d5ea68cbdc424a462ae32fe769238",
+      "slide-03.jpg": "1c144587076dfbcde894c7c06d4622f0a4a00ab22691f79fd67a8814893cae1f",
+      "slide-04.jpg": "4111a2c1e9fa1672ce59995c57e7185ff3dd2d9255658280392ae36e9e813da2",
+      "slide-05.jpg": "79846dfdf88a057b28238d1b50cb26225e11f1d301d21551dc4724763978ba92",
+      "slide-06.jpg": "5a35a22388fdbd77dc7907622b70652257d805192076a39dbf64b0a3085a20ab",
+      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
+      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+    },
+    "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "c55caae2c7fa161ce766bead33d2f1cb6332a83c16357ed6e06a32bb56555454",
+      "reel.json": "d733ef4ffcd7cb70500d8e63a7f9361c6240fd87535cdd77b6eae5e1f1ed25dd",
+      "cover.jpg": "ad5cb4369d27eec654484213a373c1404eabbdac29f1e3b6ba8eb9dbff19fa1f"
+    },
+    "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 11 December 2026, first frame, settled hook, every scene and end card. Original canonical tones-only score regenerated from the same item seed with -6 dB before AAC; complete native-stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -19.5 dB peak -4.1 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-13-2",
+    "brand": "sp",
+    "date": "2026-12-13",
+    "slot": 2,
+    "title": "De cliente a Ambassador",
+    "folder": "queue/sp/2026-12-13/carousel-2",
+    "sha256": {
+      "carousel.json": "c0db56263e9f3b340ab53b3cc0192c81aba696d31f71efc34dcb2339ffd7c61d",
+      "slide-01.jpg": "6e9354b854a73bcd25b8f6d9df57ba604c2467e8c996957ddda91fa97b672604",
+      "slide-02.jpg": "28fc38bba885a4d279cc30ce174fea82fda4f8f343795f609a379e4c39f49b17",
+      "slide-03.jpg": "ba0ff47ba7d7e5755bac86e8b5a644ff9e80fc5452fb726c33059f4f2f5c0281",
+      "slide-04.jpg": "a6d776f545471bc00810e6ece8237e7e5e5099219e0761ac11cde59796b90654",
+      "slide-05.jpg": "1402b86a692269fdef6c57ddaa8f66b6c054adc4db5e1f9b7ec69414f57f53a2",
+      "slide-06.jpg": "616bf604c302b93d12605820ea41ccde51967ed63c1e21b867c15b17cdb7a5cb",
+      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
+      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+    },
+    "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-13-1",
+    "brand": "sin",
+    "date": "2026-12-13",
+    "slot": 1,
+    "title": "Write the test before the result",
+    "folder": "queue/sin/2026-12-13/carousel-1",
+    "sha256": {
+      "carousel.json": "1f470d0c3e265e33421cf293884388a611458c3d3f6ddbe052ef5bb19f7e3f50",
+      "slide-01.jpg": "85ae7db95405f8f93caf568ba9bd8e9990b780a3d34d936d62082abd6647cdf6",
+      "slide-02.jpg": "524e87b5462d6216a95b4407841f0fca6604c9fdd0b5dc6a1491d9821ee25140",
+      "slide-03.jpg": "b76b5838c5e587b81b19bc5657ac56ee3c74d7308ba8ab107b3825fff982e130",
+      "slide-04.jpg": "164f4c40919990da0514d2435b3b780b86c9f42b75d778e152d1d0becf8a664d",
+      "slide-05.jpg": "0ced96552c82be14cb83534f97fff5e921a7fdd6070bf47464fa218eb2b6af31",
+      "slide-06.jpg": "065bd1527b0feb3fbbe43441b68796cd94242a348349bfd265b14b703b0cd0d3",
+      "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
+    },
+    "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "95acb2d700a2f9f512999a16d7c8e5f497f8c31742cb34b5d512553c111d380a",
+      "reel.json": "f30b30d7868e2a136dcb7f9fc9fdee30a4e5da79fe0a3ef7e8bafdbcaf3b797f",
+      "cover.jpg": "97e0777d64783b1c1d39990bb829a93340c63b167cc560ed94090ece47635253"
+    },
+    "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 11 December 2026, first frame, settled hook, every scene and end card. Original canonical tones-only score regenerated from the same item seed with -6 dB before AAC; complete native-stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -19.5 dB peak -4.4 dB; 6 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-13-2",
+    "brand": "sin",
+    "date": "2026-12-13",
+    "slot": 2,
+    "title": "Keep the source beside the claim",
+    "folder": "queue/sin/2026-12-13/carousel-2",
+    "sha256": {
+      "carousel.json": "21495b4199db9fcc29ecb57b62d55fb1953ad36d40949d3080fbd0acf4ffbc6b",
+      "slide-01.jpg": "2ee12ec691ee20574fabe24bfd21908c4e5c175974e6c5f546095a4fe03480e9",
+      "slide-02.jpg": "9b4a7abc71f901948b6ce3091d1c3947e5ecd3aec1943ab2a2c99c38d2f7d12d",
+      "slide-03.jpg": "fd04b1edb436b2df3914da046002090aa23ef2abede37f0598c59af54e36ae0b",
+      "slide-04.jpg": "446d4e84bed4fa9051e12557dfe19ca9747c72675fa5e1c934cb49b79cbd199b",
+      "slide-05.jpg": "2dd7a480cd3011f89e521801b0c05ce9bd89bad7272c2d1d05d5ee0ae312d93e",
+      "slide-06.jpg": "caf19e3be9662a78d8915bb3e365d1c7dbe36be4edd34b3cc721ad0a97c1eb2e",
+      "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
+    },
+    "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+    "market_timezone": "Europe/Paris"
   }
 ]

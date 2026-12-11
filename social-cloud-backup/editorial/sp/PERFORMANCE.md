@@ -1,5 +1,15 @@
 # sp: editorial performance journal
 
+## 11 December 2026, preparation for 13 December
+
+Read the current 50-post snapshot for 11 December: public likes/comments medians are zero in the reported mature-hour groups, with too few comparable samples to choose a time or format winner. Instagram views, reach, saves and shares are unavailable under the current grant. No conversion, demographic or causal improvement claim.
+
+ONE exploratory change: an explicit inclusion action as the Reel hook, paired with a separate, plain explanation of the Ambassador flow in the owner's 7 December brief. This changes the invitation context from an existing friend group to welcoming someone new; the reason is weak measured public engagement and the need for a specific action a reader can try. No measured improvement is claimed, and Madrid hours and the two-post cap remain unchanged.
+
+Trend watch, checked 10 December evening and recorded for this preparation: reviewed Spain's official cultural agenda (https://agendacultural.cultura.gob.es/listado.html?desde=07%2F12%2F2026&hasta=13%2F12%2F2026&next=week). No timely theme adopted. No event, opening hour, partner venue or holiday result is asserted in the posts. No viral-volume claim.
+
+All sixteen slides were inspected; the English Notes photo was replaced in the Spanish carousel and the corrected slide inspected again. Both covers differ from the prior twelve covers, and the Reel's six source photos do not occur in the previous two Reels. All twelve film stills were inspected on 11 December. Original canonical music is preserved with the same seeded score and -6 dB before AAC, full-track stereo decoding and finite/full-scale/RMS checks; no subjective listening claim.
+
 ## 10 December 2026, preparation for 12 December and calendar repair
 
 Read the 10 December measured snapshot: 50 Instagram posts, mostly zero public likes/comments in small mature-hour groups. Views, reach, saves and shares are unavailable under the current grant. There is no comparable sample that establishes a winning time or scene.

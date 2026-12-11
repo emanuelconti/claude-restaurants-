@@ -1,5 +1,15 @@
 # sin: editorial performance journal
 
+## 11 December 2026, preparation for 13 December
+
+Read the latest usable snapshot, still labelled 10 December: 50 observed Instagram posts with mostly zero mature public likes/comments and no comparable timing sample. The continuing account-check failure does not provide fresh engagement, views, reach, saves or shares; missing data is not zero. No winner or improvement is inferred.
+
+ONE exploratory change: ask the founder to define the decision before a customer conversation, rather than starting with a productivity slogan. Weak measured public engagement is the reason to test a specific research action; the companion carousel gives a source/date/uncertainty trail for claims, without promising funding or eligibility. Paris hours and the two-post cap stay fixed.
+
+Trend watch, checked 10 December evening: reviewed the Commission's startup strategy page (https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/jobs-and-economy/eu-startup-and-scaleup-strategy_en) and the EIC newsroom (https://ec.europa.eu/newsroom/eic_community/items/970402/en). No timely funding theme adopted; no programme amount, selection figure, deadline or eligibility assertion enters these posts. General preparation only.
+
+All fourteen slides and twelve extracted film stills were visually inspected. Covers differ from the prior twelve covers, and the Reel's six source photos do not occur in the previous two Reels. Original seeded code music has -6 dB headroom before AAC; complete native-stereo decoding, all-sample finite/full-scale checks and half-second RMS windows pass. No subjective listening claim or access repair is attributed to editorial work.
+
 ## 10 December 2026, preparation for 12 December and calendar repair
 
 Read the 10 December measured snapshot: 50 observed Instagram posts; mature public likes/comments are mostly zero, with insufficient comparable timing samples. Private views, reach, saves and shares remain unavailable, never zero by inference.
