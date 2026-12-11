@@ -5,7 +5,7 @@ from pathlib import Path
 from statistics import median
 from zoneinfo import ZoneInfo
 from policy import timezone_for,daily_inventory_complete
-from content_review import gms_review_issues
+from content_review import gms_review_issues,editorial_hold_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(dt.timezone.utc)
 repo='emanuelconti/claude-restaurants-'
@@ -75,7 +75,7 @@ for brand,variable,handle in [('sp','INSTAGRAM_ACCESS_TOKEN','socialperks.es'),(
  for offset in range(7):
   date=(day+dt.timedelta(days=offset)).isoformat()
   items=[x for x in manifest if x['brand']==brand and x['date']==date]
-  review=gms_review_issues(R,items)
+  review=gms_review_issues(R,items)+editorial_hold_issues(R,items)
   coverage.append({'date':date,'queued_items':len(items),'approved_items':0 if review else len(items),
                    'complete':daily_inventory_complete(items,date) and not review,'review_required':review})
  contiguous=0

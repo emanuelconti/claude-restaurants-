@@ -18,7 +18,7 @@ class RecoveryControllerTests(unittest.TestCase):
    slot=int(args[args.index('--slot')+1]);item=items[slot-1]
    posts.append(dict(title=item['title'],stamp=now.isoformat()))
    return 0,'published: https://example.com/'+item['id']
-  ns=dict(gms_review_issues=lambda root,items:[],CARDS_ENABLED=False,receipt_stamps=lambda tag:[],facebook_format=lambda item,state:'editorial',reel_folder=lambda item:Path('/reviewed'),dt=types.SimpleNamespace(datetime=Clock,timezone=dt.timezone),local_now=local_now,count_today=count_today,count_known_posts=count_known_posts,seen=seen,next_item=next_item,gap_ok=gap_ok,target=target,daily_cap=daily_cap,QUEUE_DAYS=QUEUE_DAYS,STOP_SIGNALS=STOP_SIGNALS,
+  ns=dict(editorial_hold_issues=lambda root,items:[],gms_review_issues=lambda root,items:[],CARDS_ENABLED=False,receipt_stamps=lambda tag:[],facebook_format=lambda item,state:'editorial',reel_folder=lambda item:Path('/reviewed'),dt=types.SimpleNamespace(datetime=Clock,timezone=dt.timezone),local_now=local_now,count_today=count_today,count_known_posts=count_known_posts,seen=seen,next_item=next_item,gap_ok=gap_ok,target=target,daily_cap=daily_cap,QUEUE_DAYS=QUEUE_DAYS,STOP_SIGNALS=STOP_SIGNALS,
    history=lambda b,c:list(posts),manifest=items,state={},save=lambda:None,errors=[],sys=types.SimpleNamespace(argv=['controller.py','--recover-gms']),recover_today=True,
    verify=lambda item:None,R=Path('/reviewed'),subprocess=types.SimpleNamespace(check_output=lambda *a,**kw:'reviewedcommit'),os=types.SimpleNamespace(environ={}),brands={'gms':('TOKEN_NAME','goodmessage_studio')},run=run)
   exec(compile(ast.Module(body=[fn],type_ignores=[]),'controller.py','exec'),ns)
@@ -33,6 +33,27 @@ class RecoveryControllerTests(unittest.TestCase):
   self.assertFalse(ns['process_channel']('gms','ig'))
   self.assertEqual(calls,[('gms','ig')])
   self.assertEqual(len(ns['errors']),1)
+ def test_editorial_hold_stops_european_publication_before_api_without_receipt_changes(self):
+  for brand in ('sp','sin'):
+   ns,posts=self.fixture('ig',at=dt.datetime(2026,12,11,12,17,tzinfo=SINGAPORE))
+   ns['sys'].argv=['controller.py'];ns['recover_today']=False
+   for item in ns['manifest']:item['brand']=brand
+   ns['state']={'older:ig':'confirmed remotely: existing post'}
+   ns['editorial_hold_issues']=lambda root,items:['Owner changed the editorial brief']
+   calls=[];ns['history']=lambda *args:calls.append(args) or []
+   self.assertFalse(ns['process_channel'](brand,'ig'))
+   self.assertEqual(calls,[])
+   self.assertEqual(ns['state'],{'older:ig':'confirmed remotely: existing post'})
+   self.assertIn('Editorial review hold',ns['errors'][0])
+ def test_editorial_hold_still_allows_explicit_read_only_account_check(self):
+  ns,posts=self.fixture('ig',at=dt.datetime(2026,12,11,12,17,tzinfo=SINGAPORE))
+  ns['sys'].argv=['controller.py','--check'];ns['recover_today']=False
+  ns['editorial_hold_issues']=lambda root,items:['Owner changed the editorial brief']
+  calls=[];ns['history']=lambda *args:calls.append(args) or []
+  self.assertFalse(ns['process_channel']('gms','ig'))
+  self.assertEqual(calls,[('gms','ig')])
+  self.assertEqual(ns['state'],{})
+  self.assertEqual(ns['errors'],[])
  def test_standing_publication_continues_after_old_temporary_expiry(self):
   ns,posts=self.fixture('ig',at=dt.datetime(2026,11,7,12,41,tzinfo=SINGAPORE))
   ns['recover_today']=False;ns['sys'].argv=['controller.py']

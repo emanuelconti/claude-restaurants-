@@ -1,5 +1,11 @@
 # GMS editorial performance journal
 
+## 11 December 2026, later owner brief: useful or surprising stories
+
+The later owner brief retires soft everyday filler in favour of useful or surprising money/work/psychology/growth stories, with the message-hoodie link only where it fits. Own public metrics remain too weak/sparse to name a winner; private retention/saves/shares/follows remain unavailable where not provided. No new 3-5-account current-week comparison has been verified here, so no new optimisation, topic, viral claim or QA is invented. Trend watch, 11 December later check: no newly verified timely theme adopted.
+
+The recorded real-product photo rotation constraint remains relevant whenever product photographs are used. It is not asserted as a blanket blocker for all future code-built voiced stories under the newer owner brief. Those voiced slots belong to the existing REEL CON VOCE task; this monitor neither renders a future week nor duplicates that task. No new GMS media or approval was added; inventory remains zero. All product exclusions, source rights and actual shop-fact verification remain mandatory.
+
 ## 11 December 2026, daily audit without another draft or approval
 
 Read the current 11 December snapshot: 50 Instagram posts, 30 YouTube posts and 20 Threads posts observed; Facebook history is available but engagement is unavailable under the current grant. Public engagement is weak and the sample does not establish a scene or timing winner. Private metrics remain explicitly unavailable. No new optimisation is applied while approved inventory is empty.

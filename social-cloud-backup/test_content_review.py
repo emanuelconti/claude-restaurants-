@@ -5,10 +5,35 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from content_review import excluded_images,gms_review_issues
+from content_review import excluded_images,gms_review_issues,editorial_hold_issues
 
 
 class ContentReview(unittest.TestCase):
+    def test_explicit_editorial_stop_does_not_clear_when_assets_are_rehashed(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td)
+            item=dict(id='sin-2026-12-11-2',brand='sin',date='2026-12-11',sha256={'slide.jpg':'old'})
+            (root/'editorial_holds.json').write_text(json.dumps({'version':1,'holds':{item['id']:{'brand':'sin','date':'2026-12-11','reason':'Old brand on unpublished funding content'}}}))
+            before=dict(item,sha256=dict(item['sha256']))
+            self.assertTrue(editorial_hold_issues(root,[item]))
+            self.assertEqual(item,before)
+            item['sha256']['slide.jpg']='new-unreviewed-hash'
+            self.assertTrue(editorial_hold_issues(root,[item]))
+            self.assertEqual(editorial_hold_issues(root,[dict(item,id='sp-new',brand='sp')]),[])
+
+    def test_missing_editorial_registry_is_backwards_compatible_but_malformed_registry_stops(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);item=dict(id='sp-topic',brand='sp',date='2026-12-11')
+            self.assertEqual(editorial_hold_issues(root,[item]),[])
+            (root/'editorial_holds.json').write_text('{broken')
+            self.assertIn('registry invalid',editorial_hold_issues(root,[item])[0])
+
+    def test_editorial_registry_cannot_silently_change_a_held_items_brand_or_date(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);item=dict(id='sp-topic',brand='sp',date='2026-12-11')
+            (root/'editorial_holds.json').write_text(json.dumps({'version':1,'holds':{'sp-topic':{'brand':'sin','date':'2026-12-12','reason':'Review required'}}}))
+            self.assertIn('registry invalid',editorial_hold_issues(root,[item])[0])
+
     def test_fresh_editor_workspace_uses_the_canonical_renderer(self):
         root=Path(__file__).resolve().parent
         with tempfile.TemporaryDirectory() as td:

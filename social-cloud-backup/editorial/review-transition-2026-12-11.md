@@ -1,0 +1,9 @@
+# Owner brief transition, 11 December 2026
+
+The latest shared owner rule (blob 5abfd0ba9ee07bb9d26dfca49b5bca6454907150) explicitly makes Sowld a robotics venture, retires Sincronia funding content, requires useful/surprising topics with verified current-week niche/own-account/hook evidence, and alternates carousels with voiced Reels. No clarification is still needed about Sowld's sector. The previous approved inventory predates this override.
+
+Nine still-unpublished SP/Sin queue items are registered in editorial_holds.json for genuine review/rewrite or removal. The already confirmed sin-2026-12-11-1 is excluded from that registry and its assets/receipt are preserved. No queue entry, media hash, encrypted token, platform block or durable receipt is changed. The new Sin13 drafts outside the active queue are marked obsolete; no historic QA is repurposed as current approval.
+
+Normal publication checks the explicit review stop before any channel API or upload. Health uses the same registry and reports review_required with zero approved coverage for the affected day. Explicit --check remains read-only and can verify identity/history. Full --validate is expected to reject the unresolved editorial stops after checking media/hashes; that is a content stop, not an OAuth or platform failure. Changing hashes cannot clear a registered stop.
+
+All 125 local tests passed without skips, including genuine control-flow tests for both European brands stopping before history/API without receipt mutation, explicit read-only checks still allowed, malformed/mismatched registries stopping safely, and rehashing an item failing to clear its hold. No new slide, film, voice/audio review, competitor ranking or measured optimisation is claimed by this transition. Existing REEL CON VOCE owns today's voiced stories; no duplicate or future-week render was started. Cloud validation evidence remains pending until the actual run.
