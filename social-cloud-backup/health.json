@@ -4,37 +4,28 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-11",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 3,
       "coverage": [
         {
           "date": "2026-12-11",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-11-1: Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval. This Reel has background music only; current format requires reviewed voiced Reels alternating with carousels.",
-            "sp-2026-12-11-2: Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-12",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-12-1: Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval. This Reel has background music only; current format requires reviewed voiced Reels alternating with carousels.",
-            "sp-2026-12-12-2: Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-13",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-13-1: Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval. This Reel has background music only; current format requires reviewed voiced Reels alternating with carousels.",
-            "sp-2026-12-13-2: Owner 11 December: this topic needs the new comparable-account, own-performance and save/share-hook preflight before approval."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-14",
@@ -70,26 +61,21 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-11",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 2,
       "coverage": [
         {
           "date": "2026-12-11",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-11-2: Owner 11 December: Sowld is robotics; this unpublished funding topic still names Sincronia/@sincronia.live. Rewrite for the current robotics brief or drop it, with genuine review."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-12",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-12-1: Owner 11 December: Sowld is robotics; this unpublished funding topic still names Sincronia/@sincronia.live. Rewrite for the current robotics brief or drop it, with genuine review.",
-            "sin-2026-12-12-2: Owner 11 December: Sowld is robotics; this unpublished funding topic still names Sincronia/@sincronia.live. Rewrite for the current robotics brief or drop it, with genuine review."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-13",
@@ -143,16 +129,16 @@
         },
         {
           "date": "2026-12-12",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 3,
+          "approved_items": 3,
+          "complete": true,
           "review_required": []
         },
         {
           "date": "2026-12-13",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 3,
+          "approved_items": 3,
+          "complete": true,
           "review_required": []
         },
         {
