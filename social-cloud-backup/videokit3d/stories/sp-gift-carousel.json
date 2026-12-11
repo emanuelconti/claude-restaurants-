@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "lang": "es",
+ "locale": "es-ES",
+ "speed": 1.0,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "endLine": "Tus clientes traen clientes nuevos.",
+ "endChip": "@socialperks.es",
+ "seed": 57,
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "Cómo elegir el regalo que trae amigos.",
+   "caps": [
+    "Cómo elegir el regalo que trae amigos."
+   ],
+   "accent": [
+    "Cómo elegir el regalo que trae amigos."
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Algo que se prueba aquí.",
+   "caps": [
+    "Algo que se prueba aquí."
+   ],
+   "big": "1"
+  },
+  {
+   "kind": "number",
+   "say": "Que cueste poco y luzca mucho.",
+   "caps": [
+    "Que cueste poco y luzca mucho."
+   ],
+   "big": "2"
+  },
+  {
+   "kind": "number",
+   "say": "Para tus horas vacías.",
+   "caps": [
+    "Para tus horas vacías."
+   ],
+   "big": "3"
+  },
+  {
+   "kind": "number",
+   "say": "Con fecha límite.",
+   "caps": [
+    "Con fecha límite."
+   ],
+   "big": "4"
+  },
+  {
+   "kind": "pass",
+   "say": "Igual para todos, sin letra pequeña.",
+   "caps": [
+    "Igual para todos, sin letra pequeña."
+   ],
+   "accent": [
+    "Igual para todos, sin letra pequeña."
+   ]
+  }
+ ]
+}

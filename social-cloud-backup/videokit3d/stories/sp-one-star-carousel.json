@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "lang": "es",
+ "locale": "es-ES",
+ "speed": 1.0,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "endLine": "Tus clientes traen clientes nuevos.",
+ "endChip": "@socialperks.es",
+ "seed": 53,
+ "sources": [
+  "Luca, M. (2011, revised 2016), 'Reviews, Reputation, and Revenue: The Case of Yelp.com', Harvard Business School Working Paper 12-016: a one-star increase in Yelp rating leads to a 5-9% increase in revenue for independent restaurants."
+ ],
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "Harvard estudió restaurantes de Seattle.",
+   "caps": [
+    "Harvard estudió restaurantes de Seattle."
+   ]
+  },
+  {
+   "kind": "turn",
+   "say": "¿Cuánto vale una estrella más?",
+   "caps": [
+    "¿Cuánto vale una estrella más?"
+   ],
+   "accent": [
+    "¿Cuánto vale una estrella más?"
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Hasta un 9% más de ingresos.",
+   "caps": [
+    "Hasta un 9% más de ingresos."
+   ],
+   "big": "+9%"
+  },
+  {
+   "kind": "two",
+   "say": "Las reseñas las escriben tus clientes.",
+   "caps": [
+    "Las reseñas las escriben tus clientes."
+   ]
+  },
+  {
+   "kind": "alone",
+   "say": "Cuida al que ya viene.",
+   "caps": [
+    "Cuida al que ya viene."
+   ]
+  },
+  {
+   "kind": "pass",
+   "say": "Él traerá al siguiente.",
+   "caps": [
+    "Él traerá al siguiente."
+   ],
+   "accent": [
+    "Él traerá al siguiente."
+   ]
+  }
+ ]
+}

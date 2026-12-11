@@ -21874,48 +21874,47 @@
     "brand": "sp",
     "date": "2026-12-11",
     "slot": 1,
-    "title": "Haz hoy algo que tu sábado te agradezca",
+    "title": "Una estrella más vale hasta un 9%",
     "folder": "queue/sp/2026-12-11/carousel-1",
     "sha256": {
-      "carousel.json": "58eb5ae5cfaf976d0415716509e414f5f9eb56dd36d3d5eb582f4e1d4ff03aa1",
-      "slide-01.jpg": "da7756c1068dcf8d903f45941601be1f06c712503627b2e8b1358480e2b839be",
-      "slide-02.jpg": "0196b2b8fe34f162c10daab71c8e14782c060ba6e61b948ad0d3843b09eb1fd3",
-      "slide-03.jpg": "e1ade18572187fd353e00e03d0382298b82aa53771cb664a97a15b4de47b788b",
-      "slide-04.jpg": "d491ad04b08473de259344a837c8ac33c10979c9c63764e5f59a42edbd902cab",
-      "slide-05.jpg": "487a5f8a6da86402d7967fb9ac7f4d92724f23eafc1d08cd96f853dcae849829",
-      "slide-06.jpg": "ebc93651019a999aa86af412a338eca5d170b6574d812ab6d3f9e8a8772f9a53",
-      "slide-07.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+      "carousel.json": "8517081f18674f1e4a01245cfc2f1bfe2a38227cf6f16efcc4760c37f46c099f",
+      "slide-01.jpg": "69e1c46f3162ead84bd79b21b9e0750c7d5ae2187e0a8a514be2a8734059f340",
+      "slide-02.jpg": "6674f673f7ee1b7cc93ac03fd44963ffe88d7ea4c89b6d021c829e9e4784d67f",
+      "slide-03.jpg": "3bc7cfb0a4d2a90b68e847ada9aab0034a67203d0650de2ad425c2d662804a15",
+      "slide-04.jpg": "94acf946a8a38bbe5f0cf4323d79b0236279fdf95f100d77c05390823f500b83",
+      "slide-05.jpg": "590f1257791cf414fbc8a114fc181e3da5074c62702d0f6e6a2b9aace7f31a52",
+      "slide-06.jpg": "7fc89f952cd2137ce43725c85cccc97fbc9dd45e23944f37fb32bc9c385e263f",
+      "slide-07.jpg": "8e7015359f9a441bf7bc0d3e22361bceebd81942cda505e35a4c9161bdbc5d0f"
     },
-    "qa": "Every slide re-rendered and visually inspected 10 December 2026 after removing the wrong weekday; SP Friday wording and off-brief café/calendar photos corrected. Existing ID retained, no receipt cleared or replay.",
+    "qa": "Owner brief 11 December 2026 (sblocca tutto): replaced with a sourced study, voicestory3d stills, 7 slides inspected on a contact sheet 11 December 2026. No partner or result claims.",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "5c33188c36b6c94347c95f1f764f3333abe145331762faff6be2d1cd10c04e8a",
-      "reel.json": "09f7f09f48475714b6a71c3528e786eb6496064e4aef5d330e8df67c055311d1",
-      "cover.jpg": "804762935a083cfc5991fafcabfcba1dbb506ba51ea664292e8fbbe7243deb58"
+      "reel.mp4": "0f7f6fd691c1e41ec2d86f8e52d47ffccd354d4178dc962f2eabfbd9e9deef64",
+      "reel.json": "1296a0e88de0ec1fb3e7fecd9ccfd0e9ec4110670cdd0c51f3d2fa78bc697bf3",
+      "cover.jpg": "29b79bfeb1574ff00c6685340d4912195a71aea8bd7dcb53135af0bd708cef60"
     },
-    "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 10 December 2026 after removing incorrect weekday references. All source carousel slides and SP Friday wording reviewed. Canonical original tones-only score with -6 dB before AAC, complete stereo sample and half-second RMS checks passed with zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -19.3 dB peak -4.0 dB; 6 scene photos, all identical to the reviewed slides"
+    "reel_qa": "Voiced Reel (Kokoro em_alex, Spanish), 12 stills inspected on a contact sheet 11 December 2026: every caption readable, end card correct. 23.1 s 1080x1920; decoded AAC mean -19.0 dB, peak -1.6 dB after limiter. Figure 5-9% matches the cited paper."
   },
   {
     "id": "sp-2026-12-11-2",
     "brand": "sp",
     "date": "2026-12-11",
     "slot": 2,
-    "title": "Tiendas de barrio: clientes nuevos que llegan con un amigo",
+    "title": "Cómo elegir el regalo que trae amigos",
     "folder": "queue/sp/2026-12-11/carousel-2",
     "sha256": {
-      "carousel.json": "dbb0bf0e29d12cce5aacb0e8d6338a73d40ca31aa987fe466e570185cc25741f",
-      "slide-01.jpg": "d27adf74b7b4f77417546840eae21e351c78ec7e2aba08f370c6b166a9f9b2ec",
-      "slide-02.jpg": "f50bd04e889f23c0b2965bb54ac728f8c600cebdd32237ea2c8eb20cf414e917",
-      "slide-03.jpg": "b486843d1026d3455101a3d0b1f38d93a496463041eb1cc1d7c34efd54487494",
-      "slide-04.jpg": "492fc320ea558317ff37c2bcfc37f88925b0037e52950b06532af80038d21f98",
-      "slide-05.jpg": "aa82e9ed4184340efab0e5b5b186969cbaa5e6ec2b3f41f7bb40808f3264341f",
-      "slide-06.jpg": "e1503e8d601609e214b0b1b3ea8926deea5cd443e00b4153a2e77cba4aee20d3",
-      "slide-07.jpg": "5866b8d4cb896e61ce2c51845344ecf99977f87ffeb50859d2c44ad416676110",
-      "slide-08.jpg": "ccfb4fd34dcd84cd95a13cf7604a9a7096742b7c2145dbaab3036f11df4c32f3"
+      "carousel.json": "4e4877d0afa738d156fa5266f47cd6fb4d752d2e9a1bc77c34403d9ee717b068",
+      "slide-01.jpg": "a0840b8ead7dc4a8eb3c405035ceef2b7a13e3f92264efa6aaaad007359992b7",
+      "slide-02.jpg": "9509597521783d5f65eb95a57e8662203777c62daf55ad3aa3cb67cf8f8c4eb7",
+      "slide-03.jpg": "db8c82b24949817d2886c006d64f02fd1f1912c0cbc7d2477e650c09b5eea93c",
+      "slide-04.jpg": "d6f20c9a5eaf1766c25eacff9df6bffd1acd51851d388da417b6a092c6d6fc3d",
+      "slide-05.jpg": "e2e8b387f277f06c3b41517067cfa084fbb4806292eed0fd46a10966cb39a590",
+      "slide-06.jpg": "4617dc2376ad1e7c9bf7179a8b25d934fc75415e3ba34e76029a29422929b017",
+      "slide-07.jpg": "62c9ef55b29dded63347a81c19f1f2a6e571ef14eaa7f6a526b6463dceb5ff3a"
     },
-    "qa": "Every slide of the two carousels visually inspected on contact sheets, 7 December 2026; photos matched to each line, no prices or results claimed",
+    "qa": "Owner brief 11 December 2026: replaced, not rehashed; practical advice, no figures. 7 slides rendered from voicestory3d and inspected on a contact sheet 11 December 2026.",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -21951,19 +21950,19 @@
     "brand": "sin",
     "date": "2026-12-11",
     "slot": 2,
-    "title": "How to prepare a simple grant budget",
+    "title": "Google put 14 robot arms in one room",
     "folder": "queue/sin/2026-12-11/carousel-2",
     "sha256": {
-      "carousel.json": "b189ebc90cdd30ded05832401c138250b5408a72566c7b6b183ff9d97f5ac672",
-      "slide-01.jpg": "3bc5e75c4c1a382d9a0fc7da462ba49a6d6986ff286259f1161d7185e889a2ae",
-      "slide-02.jpg": "7674e23c43d947fe747d7a10a79039407e9f43d60e122bcd368f0b49ca3fdd37",
-      "slide-03.jpg": "befbc118e90ac0ed609ee90bf08f3b76163db4486998d59b959153b64bcd3a80",
-      "slide-04.jpg": "45e25c28942c53670ac07281b7c6100678fd0332e8c18d5a5558894c33108700",
-      "slide-05.jpg": "40045f584c9bccd9c959798f12f518c981bc2a33cd4cfd7a1a903c6927349e08",
-      "slide-06.jpg": "2800ad43beec5084ffe6b26ece67f600abb1592465da32e5c1b5a9a123e53bed",
-      "slide-07.jpg": "dab3a7174095029fac89f40ebc2c8aba2f5da9e57e271250ff593deb0044ad66"
+      "carousel.json": "a2d84265a69b57e99752867fd76b5e7dabb1157f8e28f18c7bb3d52228d083a1",
+      "slide-01.jpg": "e5bfff567655d0c131b1f43f5d719c836ae6380e188672348f534c19d00e0bde",
+      "slide-02.jpg": "051d35e97910b0ac5edf7507e27c18b070e263d996fca2be0a398f010091251b",
+      "slide-03.jpg": "612b09c9c4976b084d7c9364069634861b6c01aa09df84de836dac1552946c3e",
+      "slide-04.jpg": "24f589fbb9483e940151fd51618ad05f033b6f9274f7ed575af8afef8bf6528b",
+      "slide-05.jpg": "fe9b704a0326415edae2c464ef68e3b065570f39cf4cdb27cfec273965ad4a7c",
+      "slide-06.jpg": "3580b5793e8733b5691c75ab5757181ef153e3b32d18d5450f49c6a24c5407a8",
+      "slide-07.jpg": "412e808d8ce0b696d68a46a32d1697d2bba072d974861c4fcc2148469c5eff8c"
     },
-    "qa": "Every slide of the two carousels visually inspected on contact sheets, 7 December 2026; founder preparation, general guidance only",
+    "qa": "Sowld brief (owner, 11 December 2026): replaced, not rehashed. 7 slides rendered from voicestory3d and inspected on a contact sheet 11 December 2026; figures from Levine et al. 2018, in carousel.json sources; no raise or working robot claimed.",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -22067,49 +22066,47 @@
     "brand": "sp",
     "date": "2026-12-13",
     "slot": 1,
-    "title": "Invita a quien acaba de llegar",
+    "title": "Quien llega por un amigo vale un 16% más",
     "folder": "queue/sp/2026-12-13/carousel-1",
     "sha256": {
-      "carousel.json": "7692b9f8f576290d28a023ba0c8b7017df241b963166d05e57356dec25f56fff",
-      "slide-01.jpg": "346bff9e5320bcf13f94cd8023d8f08647fa5ec9e1064fa0914e3708f7fe42e5",
-      "slide-02.jpg": "7cf5eed4a5f33e075bdcebaf7b941419d38d5ea68cbdc424a462ae32fe769238",
-      "slide-03.jpg": "1c144587076dfbcde894c7c06d4622f0a4a00ab22691f79fd67a8814893cae1f",
-      "slide-04.jpg": "4111a2c1e9fa1672ce59995c57e7185ff3dd2d9255658280392ae36e9e813da2",
-      "slide-05.jpg": "79846dfdf88a057b28238d1b50cb26225e11f1d301d21551dc4724763978ba92",
-      "slide-06.jpg": "5a35a22388fdbd77dc7907622b70652257d805192076a39dbf64b0a3085a20ab",
-      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
-      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+      "carousel.json": "fe23c1d9d6f03a9a52754940ac7ed28baad374f0b50c0dafe4fe664ec858088b",
+      "slide-01.jpg": "290de687d50b13013a8a432d59913541db3b4f533c72e0d9d58bcb28b5535adb",
+      "slide-02.jpg": "1b2123aa09be3d2ee265284c3c55752dc27f77ccf0b9d1ed6cb6606bcbcacabb",
+      "slide-03.jpg": "83e56100fa5dd18a42ac91116c35365cb999c60ea29ac194a26ca75e8a82f097",
+      "slide-04.jpg": "e11221cfc62140d5034c1aeb3999526a2ee290bfb58f64b2d1024d2a67d25b5e",
+      "slide-05.jpg": "45f560cf0f72c1a5cec2aa6c4aa183f3687a8e69902254d3596009626b100539",
+      "slide-06.jpg": "e129dd5d02668b454e8f6cccafd5b413b5cc8b71c852c92e202568b731b2a4d2",
+      "slide-07.jpg": "934ea3d8d766cf08de9cccce1d31c2c6c68c1fe41834a982ef29540a4a8fb91f"
     },
-    "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+    "qa": "Owner brief 11 December 2026 (sblocca tutto): replaced with a sourced study, voicestory3d stills, 7 slides inspected on a contact sheet 11 December 2026. No partner or result claims.",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "c55caae2c7fa161ce766bead33d2f1cb6332a83c16357ed6e06a32bb56555454",
-      "reel.json": "d733ef4ffcd7cb70500d8e63a7f9361c6240fd87535cdd77b6eae5e1f1ed25dd",
-      "cover.jpg": "ad5cb4369d27eec654484213a373c1404eabbdac29f1e3b6ba8eb9dbff19fa1f"
+      "reel.mp4": "705920f860a0c4667f3696d74cea254c4f4d26fcc518c17a71e552f3b4c8d1cc",
+      "reel.json": "5a05050707221e63f0759d68ad07170837f847bdad47d5b44ae61c5e69e35540",
+      "cover.jpg": "5678eecb9741191efeda5713da1bbd8e54b153a1a412ee4742e746a8c9242323"
     },
-    "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 11 December 2026, first frame, settled hook, every scene and end card. Original canonical tones-only score regenerated from the same item seed with -6 dB before AAC; complete native-stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sp style), decoded AAC mean -19.5 dB peak -4.1 dB; 6 scene photos, all identical to the reviewed slides"
+    "reel_qa": "Voiced Reel (Kokoro em_alex, Spanish), 12 stills inspected on a contact sheet 11 December 2026: every caption readable, end card correct. 18.9 s 1080x1920; decoded AAC mean -19.1 dB, peak -3.7 dB after limiter. Figure 16% matches the cited paper."
   },
   {
     "id": "sp-2026-12-13-2",
     "brand": "sp",
     "date": "2026-12-13",
     "slot": 2,
-    "title": "De cliente a Ambassador",
+    "title": "De cliente a Icon, amigo a amigo",
     "folder": "queue/sp/2026-12-13/carousel-2",
     "sha256": {
-      "carousel.json": "c0db56263e9f3b340ab53b3cc0192c81aba696d31f71efc34dcb2339ffd7c61d",
-      "slide-01.jpg": "6e9354b854a73bcd25b8f6d9df57ba604c2467e8c996957ddda91fa97b672604",
-      "slide-02.jpg": "28fc38bba885a4d279cc30ce174fea82fda4f8f343795f609a379e4c39f49b17",
-      "slide-03.jpg": "ba0ff47ba7d7e5755bac86e8b5a644ff9e80fc5452fb726c33059f4f2f5c0281",
-      "slide-04.jpg": "a6d776f545471bc00810e6ece8237e7e5e5099219e0761ac11cde59796b90654",
-      "slide-05.jpg": "1402b86a692269fdef6c57ddaa8f66b6c054adc4db5e1f9b7ec69414f57f53a2",
-      "slide-06.jpg": "616bf604c302b93d12605820ea41ccde51967ed63c1e21b867c15b17cdb7a5cb",
-      "slide-07.jpg": "09c5fa3d4fd0b1fba753007b4cffa41a21951b029dde4aca1b9e84e7a1f1195c",
-      "slide-08.jpg": "10fa919c9856e2d7366226767513caa926ee8b92d9ed507654bf29322a4ab709"
+      "carousel.json": "13a38a9ee3f053f75ecdf8736966118ab0a028ecadc24217ace723f266ed11f5",
+      "slide-01.jpg": "2acec64bf8b03903481e77eb87fc19a239bfa9a519a67d5c4c1fb4cbf0e35ccb",
+      "slide-02.jpg": "d7f92e61f1a161016f1581c9d7195d9e912c8139ba97ec4c4fae568d43f59cd1",
+      "slide-03.jpg": "e232cb96d614fa047da4c7d2ac8858291b83b664a0ba8eacc8532d411de49924",
+      "slide-04.jpg": "b9cfb55b521e1dd36738e7e2720c5502f5a9849d87328dd741211ad87524ce21",
+      "slide-05.jpg": "41c554313a25dedfa910c18c436e1bfdfb7d299e1695514486104293b40bea23",
+      "slide-06.jpg": "89b7c5cdcbd154ace6bbe0b55c26561f2a45e3287f17995478dcc9427739f5d0",
+      "slide-07.jpg": "21d6d84f52c50f6f19cd510580aa9699807fe3d0b8bed7770ff5728cbe320f09"
     },
-    "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+    "qa": "Owner brief 11 December 2026: replaced, not rehashed; levels as on the SocialPerks site (Fan 1, Host 3, Ambassador 5, Icon 10). 7 slides rendered from voicestory3d and inspected on a contact sheet 11 December 2026.",
     "market_timezone": "Europe/Madrid"
   },
   {

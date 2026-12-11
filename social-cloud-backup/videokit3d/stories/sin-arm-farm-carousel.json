@@ -1,0 +1,65 @@
+{
+ "voice": "am_michael",
+ "lang": "en-us",
+ "speed": 1.0,
+ "accent": "#4f46e5",
+ "accent2": "#a5b4fc",
+ "music": "sin",
+ "endLine": "Machines that discover physical reality.",
+ "endChip": "@sowld_robotics",
+ "seed": 59,
+ "sources": [
+  "Levine, S., Pastor, P., Krizhevsky, A., Ibarz, J. and Quillen, D. (2018), 'Learning hand-eye coordination for robotic grasping with deep learning and large-scale data collection', International Journal of Robotics Research 37(4-5) (arXiv 2016): up to 14 robot arms collected over 800,000 grasp attempts; the grasping skill was learned from the attempts, not hand-programmed."
+ ],
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "Google put 14 robot arms in one room.",
+   "caps": [
+    "Google put 14 robot arms in one room."
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "They tried to grab things.",
+   "caps": [
+    "They tried to grab things."
+   ],
+   "big": "800,000"
+  },
+  {
+   "kind": "two",
+   "say": "Nobody programmed the grasp.",
+   "caps": [
+    "Nobody programmed the grasp."
+   ]
+  },
+  {
+   "kind": "turn",
+   "say": "They learned from their own misses.",
+   "caps": [
+    "They learned from their own misses."
+   ],
+   "accent": [
+    "They learned from their own misses."
+   ]
+  },
+  {
+   "kind": "alone",
+   "say": "Experiments, not instructions.",
+   "caps": [
+    "Experiments, not instructions."
+   ]
+  },
+  {
+   "kind": "pass",
+   "say": "That is how robots will learn the world.",
+   "caps": [
+    "That is how robots will learn the world."
+   ],
+   "accent": [
+    "That is how robots will learn the world."
+   ]
+  }
+ ]
+}

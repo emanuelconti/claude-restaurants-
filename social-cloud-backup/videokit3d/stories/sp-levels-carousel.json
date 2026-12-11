@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "lang": "es",
+ "locale": "es-ES",
+ "speed": 1.0,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "endLine": "Tus clientes traen clientes nuevos.",
+ "endChip": "@socialperks.es",
+ "seed": 67,
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "De cliente a Icon, amigo a amigo.",
+   "caps": [
+    "De cliente a Icon, amigo a amigo."
+   ],
+   "accent": [
+    "De cliente a Icon, amigo a amigo."
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Fan: tu primer amigo.",
+   "caps": [
+    "Fan: tu primer amigo."
+   ],
+   "big": "1"
+  },
+  {
+   "kind": "number",
+   "say": "Host: tres amigos.",
+   "caps": [
+    "Host: tres amigos."
+   ],
+   "big": "3"
+  },
+  {
+   "kind": "number",
+   "say": "Ambassador: cinco amigos.",
+   "caps": [
+    "Ambassador: cinco amigos."
+   ],
+   "big": "5"
+  },
+  {
+   "kind": "number",
+   "say": "Icon: diez amigos.",
+   "caps": [
+    "Icon: diez amigos."
+   ],
+   "big": "10"
+  },
+  {
+   "kind": "pass",
+   "say": "Cada nivel, un regalo mayor.",
+   "caps": [
+    "Cada nivel, un regalo mayor."
+   ],
+   "accent": [
+    "Cada nivel, un regalo mayor."
+   ]
+  }
+ ]
+}
