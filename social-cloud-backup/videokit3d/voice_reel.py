@@ -4,10 +4,10 @@ in sync with the voice, the picture changes with every sentence. 1080x1920, 30 f
 
   python3 voice_reel.py script.json out.mp4
 
-script.json: {"voice": "it-IT-DiegoNeural", "rate": "+6%", "accent": ["SocialPerks", "gratis"],
+script.json: {"engine": "elevenlabs", "voice_id": "<ElevenLabs voice id>"  (or "voice": "en-US-AndrewMultilingualNeural" for free Edge TTS), "rate": "+6%", "accent": ["SocialPerks", "gratis"],
               "end": "socialperkses.com",
               "scenes": [{"text": "Ogni locale ha ore vuote.", "image": "/path/quiet.jpg"}, ...]}
-Free neural voice: Microsoft Edge TTS (edge-tts). Word timings drive the captions.
+Free neural voice: Microsoft Edge TTS (edge-tts). Most natural: en-US-AndrewMultilingualNeural / en-US-AvaMultilingualNeural (English), es-ES-XimenaNeural (Spanish). Never the old it-IT/es-ES 'Diego/Alvaro' voices (owner: horrible). Word timings drive the captions.
 """
 import asyncio, json, os, re, subprocess, sys, tempfile
 
@@ -29,6 +29,31 @@ async def tts(text, voice, rate, out):
                 f.write(ch['data'])
             elif ch['type'] == 'WordBoundary':
                 words.append(dict(t=ch['offset'] / 1e7, d=ch['duration'] / 1e7, w=ch['text']))
+    return words
+
+
+def eleven(text, voice_id, out, model='eleven_multilingual_v2'):
+    """ElevenLabs TTS with character timestamps -> word timings. Key: header xi-api-key (env ELEVENLABS_API_KEY,
+    or injected by the session proxy)."""
+    import base64, urllib.request, ssl
+    body = json.dumps(dict(text=text, model_id=model,
+                           voice_settings=dict(stability=0.45, similarity_boost=0.8, style=0.35, use_speaker_boost=True))).encode()
+    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128',
+                                 data=body, headers={'xi-api-key': os.environ.get('ELEVENLABS_API_KEY', 'proxy-injected'),
+                                                     'Content-Type': 'application/json'})
+    ca = '/root/.ccr/ca-bundle.crt'
+    ctx = ssl.create_default_context(cafile=ca) if os.path.exists(ca) else ssl.create_default_context()
+    d = json.load(urllib.request.urlopen(req, timeout=120, context=ctx))
+    open(out, 'wb').write(base64.b64decode(d['audio_base64']))
+    a = d.get('normalized_alignment') or d['alignment']
+    words, cur, t0 = [], '', None
+    for ch, st, en in zip(a['characters'], a['character_start_times_seconds'], a['character_end_times_seconds']):
+        if ch.isspace():
+            if cur: words.append(dict(t=t0, d=en - t0, w=cur)); cur = ''
+            continue
+        if not cur: t0 = st
+        cur += ch; last = en
+    if cur: words.append(dict(t=t0, d=last - t0, w=cur))
     return words
 
 
@@ -58,7 +83,10 @@ def main(spec_path, out):
     spec = json.load(open(spec_path))
     tmp = tempfile.mkdtemp(prefix='vreel-')
     text = ' '.join(s['text'] for s in spec['scenes'])
-    words = asyncio.run(tts(text, spec.get('voice', 'it-IT-DiegoNeural'), spec.get('rate', '+6%'), f'{tmp}/v.mp3'))
+    if spec.get('engine') == 'elevenlabs':
+        words = eleven(text, spec['voice_id'], f'{tmp}/v.mp3', spec.get('model', 'eleven_multilingual_v2'))
+    else:
+        words = asyncio.run(tts(text, spec.get('voice', 'en-US-AndrewMultilingualNeural'), spec.get('rate', '+0%'), f'{tmp}/v.mp3'))
     dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{tmp}/v.mp3']))
     end_card = 2.2
     total = dur + end_card
@@ -107,10 +135,17 @@ def main(spec_path, out):
         ass.append(f'Dialogue: 0,{ass_time(t0)},{ass_time(t1)},Cap,,0,0,0,,{body}')
     ass.append(f"Dialogue: 0,{ass_time(dur)},{ass_time(total)},End,,0,0,0,,{{\\fad(200,0)}}{spec.get('end', '')}")
     open(f'{tmp}/c.ass', 'w').write('\n'.join(ass))
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{tmp}/bg.mp4', '-i', f'{tmp}/v.mp3',
-                    '-vf', f"ass={tmp}/c.ass", '-af', 'apad', '-t', f'{total:.2f}',
+    # music bed under the voice (original tones from music3d.py), ducked while the voice speaks
+    here = os.path.dirname(os.path.abspath(__file__))
+    subprocess.run([sys.executable, os.path.join(here, 'music3d.py'), spec.get('music', 'sp'), str(spec.get('seed', 7)),
+                    f'{total:.2f}', str(spec.get('beat', 0.5)), f'{dur:.2f}', f'{tmp}/m.wav'], check=True)
+    af = ("[1:a]aresample=44100,apad,volume=1.0,asplit=2[v][key];"
+          "[2:a]volume=0.55[m];[m][key]sidechaincompress=threshold=0.03:ratio=9:attack=20:release=350[md];"
+          "[v][md]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]")
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{tmp}/bg.mp4', '-i', f'{tmp}/v.mp3', '-i', f'{tmp}/m.wav',
+                    '-vf', f"ass={tmp}/c.ass", '-filter_complex', af, '-map', '0:v', '-map', '[a]', '-t', f'{total:.2f}',
                     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True)
+                    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], check=True)
     print(json.dumps(dict(out=out, seconds=round(total, 1), words=len(words), scenes=len(parts))))
 
 
