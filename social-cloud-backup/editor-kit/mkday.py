@@ -90,7 +90,7 @@ def cmd_topics(day):
     if os.environ.get('NOGMS'):
         out.pop('gms')
     for b, topics in out.items():
-        assert len(topics) == 8, (b, len(topics))
+        assert len(topics) in (2, 8), (b, len(topics))
         for t in topics:
             if (b, t['title'].strip().lower()) in seen:
                 print('DUPLICATE', b, t['title']); bad += 1
@@ -148,7 +148,7 @@ def cmd_queue(day, brand, qa):
     model = {x['slot']: x for x in q if x['brand'] == brand and x['date'] == prev}
     have = {x['id'] for x in q}
     added = 0
-    for slot in range(1, 9):
+    for slot in range(1, 1 + len(json.loads((SCR / 'spgen' / f'{brand}-{m.D}.json').read_text()))):
         iid = f'{brand}-{m.D}-{slot}'
         folder = ROOT / 'queue' / brand / m.D / f'carousel-{slot}'
         meta = json.loads((folder / 'carousel.json').read_text())

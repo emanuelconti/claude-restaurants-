@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-10",
+ "title": "Midweek: what to drop from your to-do list",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Midweek: what to drop from your to-do list\n\nYour list is too long. That's normal. Cut it.\n\nA short midweek routine to help founders drop low-value tasks and protect the work that matters. Practical preparation for European founders. General guidance, not a promise of funding.\n\nFollow @sincronia.live for a push like this every day. Sincronia helps startups find the public funding they qualify for: link in bio.\n\n#Startup #Founders #Funding #Europe #Sincronia",
+ "music": "videokit3d music3d.py sin style, seed 23 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#120d33', 'horizon': '#a8506a', 'ground': '#0c0819', 'glow': '#ff9f62', 'frame': '#fff6ec', 'particles': ['#ffd29a', '#ff9fb0', '#b9a8ff'], 'accent': '#c8955a', 'accentInk': '#ffffff'}, layout film-light",
+ "palette_name": "dusk",
+ "layout": "film-light",
+ "learning": "learned from 0 measured Reels: palette no winner, layout no winner",
+ "photos": [
+  {
+   "unsplash": "1499750310107-5fef28a66643",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1484480974693-6ca0a78fb36b",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1517842645767-c639042777db",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1496181133206-80ce9b88a853",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1519389950473-47ba0277781c",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1447752875215-b2761acb3c5d",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Look at the whole list",
+  "Circle one priority",
+  "Drop what nobody asked for",
+  "Delegate one thing",
+  "Take a real break",
+  "end card"
+ ]
+}

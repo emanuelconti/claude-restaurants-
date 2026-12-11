@@ -1,0 +1,181 @@
+{
+  "checked_date": "2026-12-10",
+  "method": "last twelve canonical film metadata, including carousel Shorts, sorted by market date and publish_order; URL basenames normalized across the two current-shop CDN hosts",
+  "last_twelve": [
+    {
+      "date": "2026-12-05",
+      "publish_order": 7,
+      "path": "queue/gms/2026-12-05/reel-7/reel.json",
+      "lead_product": "Be Kind Rainbow Hoodie"
+    },
+    {
+      "date": "2026-12-06",
+      "publish_order": 1,
+      "path": "queue/gms/2026-12-06/reel-1/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-06",
+      "publish_order": 3,
+      "path": "queue/gms/2026-12-06/reel-5/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-06",
+      "publish_order": 6,
+      "path": "queue/gms/2026-12-06/reel-6/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-06",
+      "publish_order": 7,
+      "path": "queue/gms/2026-12-06/reel-7/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-07",
+      "publish_order": 1,
+      "path": "queue/gms/2026-12-07/reel-1/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-07",
+      "publish_order": 3,
+      "path": "queue/gms/2026-12-07/reel-5/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-07",
+      "publish_order": 6,
+      "path": "queue/gms/2026-12-07/reel-6/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-07",
+      "publish_order": 7,
+      "path": "queue/gms/2026-12-07/reel-7/reel.json",
+      "lead_product": "Enjoy The Little Things Hoodie"
+    },
+    {
+      "date": "2026-12-08",
+      "publish_order": 1,
+      "path": "queue/gms/2026-12-08/reel-1/reel.json",
+      "lead_product": "You Are Not Alone Hoodie"
+    },
+    {
+      "date": "2026-12-08",
+      "publish_order": 2,
+      "path": "queue/gms/2026-12-08/carousel-3/short-video.json",
+      "lead_product": "Everything Will Be Okay Sweatshirt"
+    },
+    {
+      "date": "2026-12-08",
+      "publish_order": 3,
+      "path": "queue/gms/2026-12-08/carousel-4/short-video.json",
+      "lead_product": "Imperfection Is Natural Hoodie"
+    }
+  ],
+  "last_three_leads": [
+    "You Are Not Alone Hoodie",
+    "Everything Will Be Okay Sweatshirt",
+    "Imperfection Is Natural Hoodie"
+  ],
+  "unused_registry_cards": [
+    {
+      "key": "you-are-not-alone-3",
+      "product": "You Are Not Alone Hoodie"
+    },
+    {
+      "key": "imperfection-is-natural-5",
+      "product": "Imperfection Is Natural Hoodie"
+    },
+    {
+      "key": "you-are-not-alone-0",
+      "product": "You Are Not Alone Hoodie"
+    }
+  ],
+  "gallery_sources": {
+    "be-kind-rainbow-hoodie": [
+      "https://goodmessagestudio.com/cdn/shop/files/cca0712a-b748-49ee-abf9-976097c16398.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg"
+    ],
+    "peace-starts-with-us-hoodie": [
+      "https://goodmessagestudio.com/cdn/shop/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg"
+    ],
+    "do-what-makes-you-happy-hoodie": [
+      "https://goodmessagestudio.com/cdn/shop/files/5946603d-16fa-459e-99e4-85ff7d8f3abf_551f99dc-6a06-4e3b-9fdd-7a2a9e44605b.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/fab40257-cce2-49d3-89a5-dabddcf67fdb.jpg"
+    ],
+    "enjoy-the-little-things-hoodie": [
+      "https://goodmessagestudio.com/cdn/shop/files/gm-back.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/gm-boat-back.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/gm-city.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/gm-cords.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/gm-cuff2.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/gm-front.jpg",
+      "https://goodmessagestudio.com/cdn/shop/files/gm-studio.jpg"
+    ]
+  },
+  "alias_pixel_checks": [
+    {
+      "original": "5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg",
+      "alias": "5946603d-16fa-459e-99e4-85ff7d8f3abf_551f99dc-6a06-4e3b-9fdd-7a2a9e44605b.jpg",
+      "original_size": [
+        500,
+        500
+      ],
+      "alias_size": [
+        500,
+        500
+      ],
+      "pixels_identical": true,
+      "original_sha256": "9ef6a7d25a1687826dac0df794aeccfb2c6fc4037ffc70019395cb1f42295462",
+      "alias_sha256": "9ef6a7d25a1687826dac0df794aeccfb2c6fc4037ffc70019395cb1f42295462"
+    },
+    {
+      "original": "fab40257-cce2-49d3-89a5-dabddcf67fdb.jpg",
+      "alias": "fab40257-cce2-49d3-89a5-dabddcf67fdb_2e90aa53-6348-4d44-a1dd-765b40adb32f.jpg",
+      "original_size": [
+        800,
+        800
+      ],
+      "alias_size": [
+        800,
+        800
+      ],
+      "pixels_identical": true,
+      "original_sha256": "706c3fededa20a78c8bb0bfa97f5fc8af2da052765cb61f3c8aba7e0728fba19",
+      "alias_sha256": "706c3fededa20a78c8bb0bfa97f5fc8af2da052765cb61f3c8aba7e0728fba19"
+    }
+  ],
+  "conclusion": "No new GMS day approved. Only three registry photo keys remain outside the last twelve films, on support products leading the last three films. Checked original-product galleries contain existing used photos or pixel-identical aliases; Enjoy extra images are owner-excluded city/studio, blank front or garment details without the whole message. Need genuinely new cleared full-message product photos to satisfy rotation; no renamed alias, invented product or QA exemption.",
+  "enjoy_extra_images_visually_inspected": [
+    {
+      "file": "gm-cords.jpg",
+      "size": [
+        1100,
+        1100
+      ],
+      "sha256": "c90c6411fb5b35b2e195be742c4a65c2ed2223746c4de1b12f8f32125e318538"
+    },
+    {
+      "file": "gm-cuff2.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "sha256": "2c9ab5d03915f71ca6302d0349ac2ed3bba265bf330e4570f9fa8b7538b16deb"
+    },
+    {
+      "file": "gm-front.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "sha256": "512d35dbb57859623d66a6f89e04a980a48f8ac596e0ea47e8401fa8bb558345"
+    }
+  ],
+  "enjoy_extra_visual_result": "gm-cords shows drawstrings, gm-cuff2 shows a cuff, gm-front shows a blank front. None shows the full message, so none was registered or approved."
+}

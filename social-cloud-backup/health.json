@@ -1,55 +1,55 @@
 {
-  "day_utc": "2026-12-05",
+  "day_utc": "2026-12-11",
   "brands": {
     "sp": {
       "timezone": "Europe/Madrid",
-      "market_date": "2026-12-05",
-      "days_covered_including_today": 4,
+      "market_date": "2026-12-11",
+      "days_covered_including_today": 3,
       "coverage": [
         {
-          "date": "2026-12-05",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-06",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-07",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "queued_items": 2,
           "approved_items": 2,
           "complete": true,
           "review_required": []
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-12",
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-13",
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-14",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
           "review_required": []
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-15",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
           "review_required": []
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-16",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-17",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
@@ -60,53 +60,53 @@
     },
     "sin": {
       "timezone": "Europe/Paris",
-      "market_date": "2026-12-05",
-      "days_covered_including_today": 4,
+      "market_date": "2026-12-11",
+      "days_covered_including_today": 2,
       "coverage": [
         {
-          "date": "2026-12-05",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-06",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-07",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "queued_items": 2,
           "approved_items": 2,
           "complete": true,
           "review_required": []
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-12",
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-13",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
           "review_required": []
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-14",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
           "review_required": []
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-15",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-16",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-17",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
@@ -117,44 +117,9 @@
     },
     "gms": {
       "timezone": "Asia/Singapore",
-      "market_date": "2026-12-06",
-      "days_covered_including_today": 3,
+      "market_date": "2026-12-11",
+      "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-06",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-07",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-08",
-          "queued_items": 3,
-          "approved_items": 3,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-09",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": []
-        },
-        {
-          "date": "2026-12-10",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": []
-        },
         {
           "date": "2026-12-11",
           "queued_items": 0,
@@ -164,6 +129,41 @@
         },
         {
           "date": "2026-12-12",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-13",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-14",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-15",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-16",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-17",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,

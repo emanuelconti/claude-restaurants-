@@ -1,0 +1,15 @@
+{
+  "checked_date": "2026-12-10",
+  "brand": "gms",
+  "status": "approved_inventory_empty",
+  "evidence": {
+    "health_blob": "d2d4839766d6123de735fdd1f447e47ad72f79af",
+    "queue_blob": "ee8c6fe476c3969a2b825adbb9c01b75097e8c43",
+    "last_queued_gms_date": "2026-12-08",
+    "gms_entries_from_today": 0,
+    "paused_channels_reported": []
+  },
+  "interpretation": "The execution branch has no approved GMS content from December 10 onward. This is an inventory gap, not evidence that social credentials are broken. Public platform history was not checked in this audit.",
+  "next_required_work": "Prepare new original GMS inventory with current five-market rules and product exclusions; render through canonical tools, visually inspect media, validate and approve before queueing. Do not copy old dates, forge QA, clear receipts, or create a competing publisher.",
+  "changes_made": "Coordination record only; no publication, paid ads or queue mutation."
+}

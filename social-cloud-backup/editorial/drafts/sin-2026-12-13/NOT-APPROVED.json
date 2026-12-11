@@ -1,0 +1,56 @@
+{
+  "status": "draft, absent from approved queue",
+  "reason": "Concurrent primary commit 2c31cb6 records the Sincronia account rename to Sowld. Prepared captions and end cards still say Sincronia and @sincronia.live; do not approve new stale branding while current handle and brand assets remain unverified. Preserve media and genuine historical QA, without treating it as current branding approval.",
+  "prepared_items": [
+    {
+      "id": "sin-2026-12-13-1",
+      "brand": "sin",
+      "date": "2026-12-13",
+      "slot": 1,
+      "title": "Write the test before the result",
+      "folder": "queue/sin/2026-12-13/carousel-1",
+      "sha256": {
+        "carousel.json": "1f470d0c3e265e33421cf293884388a611458c3d3f6ddbe052ef5bb19f7e3f50",
+        "slide-01.jpg": "85ae7db95405f8f93caf568ba9bd8e9990b780a3d34d936d62082abd6647cdf6",
+        "slide-02.jpg": "524e87b5462d6216a95b4407841f0fca6604c9fdd0b5dc6a1491d9821ee25140",
+        "slide-03.jpg": "b76b5838c5e587b81b19bc5657ac56ee3c74d7308ba8ab107b3825fff982e130",
+        "slide-04.jpg": "164f4c40919990da0514d2435b3b780b86c9f42b75d778e152d1d0becf8a664d",
+        "slide-05.jpg": "0ced96552c82be14cb83534f97fff5e921a7fdd6070bf47464fa218eb2b6af31",
+        "slide-06.jpg": "065bd1527b0feb3fbbe43441b68796cd94242a348349bfd265b14b703b0cd0d3",
+        "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
+      },
+      "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+      "market_timezone": "Europe/Paris",
+      "kind": "reel",
+      "reel_dir": "reel-1",
+      "reel_sha256": {
+        "reel.mp4": "95acb2d700a2f9f512999a16d7c8e5f497f8c31742cb34b5d512553c111d380a",
+        "reel.json": "f30b30d7868e2a136dcb7f9fc9fdee30a4e5da79fe0a3ef7e8bafdbcaf3b797f",
+        "cover.jpg": "97e0777d64783b1c1d39990bb829a93340c63b167cc560ed94090ece47635253"
+      },
+      "reel_qa": "Film style: all 12 extracted stills per Reel visually inspected 11 December 2026, first frame, settled hook, every scene and end card. Original canonical tones-only score regenerated from the same item seed with -6 dB before AAC; complete native-stereo sample and half-second RMS checks passed, zero full-scale samples; no subjective listening claim. 18.6 s 1080x1920 30 fps; original music (videokit3d music3d.py sin style), decoded AAC mean -19.5 dB peak -4.4 dB; 6 scene photos, all identical to the reviewed slides"
+    },
+    {
+      "id": "sin-2026-12-13-2",
+      "brand": "sin",
+      "date": "2026-12-13",
+      "slot": 2,
+      "title": "Keep the source beside the claim",
+      "folder": "queue/sin/2026-12-13/carousel-2",
+      "sha256": {
+        "carousel.json": "21495b4199db9fcc29ecb57b62d55fb1953ad36d40949d3080fbd0acf4ffbc6b",
+        "slide-01.jpg": "2ee12ec691ee20574fabe24bfd21908c4e5c175974e6c5f546095a4fe03480e9",
+        "slide-02.jpg": "9b4a7abc71f901948b6ce3091d1c3947e5ecd3aec1943ab2a2c99c38d2f7d12d",
+        "slide-03.jpg": "fd04b1edb436b2df3914da046002090aa23ef2abede37f0598c59af54e36ae0b",
+        "slide-04.jpg": "446d4e84bed4fa9051e12557dfe19ca9747c72675fa5e1c934cb49b79cbd199b",
+        "slide-05.jpg": "2dd7a480cd3011f89e521801b0c05ce9bd89bad7272c2d1d05d5ee0ae312d93e",
+        "slide-06.jpg": "caf19e3be9662a78d8915bb3e365d1c7dbe36be4edd34b3cc721ad0a97c1eb2e",
+        "slide-07.jpg": "dd0807e6ccc7bb67f068668795e73cd49c0d2c2d7c48761f03ba1f3f52bc3650"
+      },
+      "qa": "Every slide visually inspected on carousel contact sheets 10 December 2026; Spanish/English by market, complete readable text and source photos checked; English Notes photograph removed from Spanish post and corrected slide re-inspected. Illustrative stock photos, no partner or result claims.",
+      "market_timezone": "Europe/Paris"
+    }
+  ],
+  "verified_current_account": "sowld_robotics",
+  "identity_evidence": "Cloud performance/sin.json market_date 2026-12-11, 50 posts, blob 08144b88b43e907e4263fa46bdb2c1d69362c97b. Same numeric ID pinned by primary code. This verifies the current username, not a new editorial audience or approved assets."
+}

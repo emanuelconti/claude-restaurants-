@@ -2,17 +2,13 @@
 import datetime as dt,json,os,sys
 from zoneinfo import ZoneInfo
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"gms"))
 import ig_publish as IG
 brand,variable,expected,zone=sys.argv[1:]
+if brand != 'sin':raise SystemExit('Account mismatch')
 token=os.environ[variable]
-if token.startswith('EAA'):IG.API='https://graph.facebook.com/v21.0'
-identity={'gms':'INSTAGRAM_USER_ID_SOWLD','sin':'SINCRONIA_IG_ID','sp':'INSTAGRAM_USER_ID'}
-known=IG.KNOWN_IG_IDS.get(variable) or os.environ.get(identity[brand])
-if known:os.environ['INSTAGRAM_USER_ID']=known
-os.environ['IG_STRICT_ACCOUNT']='1'
-user,handle=IG.resolve(token,expected)
-if handle!=expected:raise SystemExit('Account mismatch')
+if not token.startswith('EAA'):IG.API='https://graph.instagram.com/v21.0'
+user,handle=IG.account(token,None)
+if str(user)!=IG.SINCRONIA_KNOWN_ID:raise SystemExit('Account mismatch')
 posts=IG.call('GET',str(user)+'/media',token,{'fields':'caption,timestamp,like_count,comments_count,permalink','limit':50}).get('data',[])
 rows=[]
 for p in posts:

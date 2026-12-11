@@ -1,0 +1,56 @@
+{
+  "observed_date": "2026-12-10",
+  "method": "normal public product-page reads, requested SGD",
+  "results": [
+    {
+      "url": "https://goodmessagestudio.com/products/enjoy-the-little-things-hoodie?currency=SGD",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://goodmessagestudio.com/products/peace-starts-with-us-hoodie?currency=SGD",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://goodmessagestudio.com/products/do-what-makes-you-happy-hoodie?currency=SGD",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "decision": "Shop reads recovered; no GMS media approved because the source-photo rotation audit cannot provide an eligible new film pool. Morning HTTP429 is historical, not presented as the current blocker.",
+  "afternoon_recovery": {
+    "checked_at_utc": "2026-12-10T14:57:06Z",
+    "tls": "verified defaults from the established renderer environment",
+    "result": "normal public product pages now return HTTP 200; no bypass or alternate storefront",
+    "verified_product_facts": [
+      {
+        "url": "https://goodmessagestudio.com/products/be-kind-rainbow-hoodie?currency=SGD",
+        "status": 200,
+        "meta": {
+          "og:title": "Be Kind Rainbow Hoodie | Good Message Studio Singapore",
+          "og:image": "http://goodmessagestudio.com/cdn/shop/files/0326d32f-3a56-4329-bc0e-de51267574a9.jpg?v=1795871018",
+          "og:price:amount": "59.00",
+          "og:price:currency": "SGD"
+        }
+      },
+      {
+        "url": "https://goodmessagestudio.com/products/peace-starts-with-us-hoodie?currency=SGD",
+        "status": 200,
+        "meta": {
+          "og:title": "Peace Starts With Us Hoodie, White | Good Message Studio",
+          "og:image": "http://goodmessagestudio.com/cdn/shop/files/8e6a039c-9d89-44e8-9ee5-560d62af7d10_Picturetext_White.jpg?v=1795871017",
+          "og:price:amount": "69.00",
+          "og:price:currency": "SGD"
+        }
+      },
+      {
+        "url": "https://goodmessagestudio.com/products/do-what-makes-you-happy-hoodie?currency=SGD",
+        "status": 200,
+        "meta": {
+          "og:title": "Do What Makes You Happy Hoodie | Good Message Studio Singapore",
+          "og:image": "http://goodmessagestudio.com/cdn/shop/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg?v=1795871019",
+          "og:price:amount": "59.00",
+          "og:price:currency": "SGD"
+        }
+      }
+    ]
+  }
+}

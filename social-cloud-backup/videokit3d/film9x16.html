@@ -172,7 +172,7 @@ window.render = (t) => {
       label.style.color = "#a3a3a3"; show(label, eout(lin(l, 0.1, 0.5)) * out); label.style.top = "800px";
       say.style.color = "#fff"; show(say, out); say.style.top = "870px"; reveal(say, l, 0.25);
     } else {
-      const img = photos[(k - 1) % photos.length]; if (cardImg.src !== img.src) cardImg.src = img.src;
+      const img = photos[(k - 1 + (cfg.cardOffset || 0)) % photos.length]; if (cardImg.src !== img.src) cardImg.src = img.src;  // cardOffset 1 (SP/Sin): point k shows its own slide photo, not the cover
       const ck = eout(lin(l, 0, 0.6));
       Object.assign(card.style, { left: "150px", top: "300px", width: "780px", height: "975px" });
       show(card, ck * out); card.style.transform = `translateY(${(1 - ck) * 80}px) scale(${mix(0.95, 1.0, ck) * (1 + 0.025 * l)}) rotate(${mix(-1.5, 0, ck)}deg)`;

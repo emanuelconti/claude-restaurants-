@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-13",
+ "title": "Invita a quien acaba de llegar",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 18.6,
+ "caption": "Invita a quien acaba de llegar\n\nSer nuevo en un grupo pesa menos cuando alguien te incluye.\n\nUna idea para tus planes en España: incluye a esa persona que acaba de llegar al grupo, al trabajo o a una clase. Un lugar conocido y una presentación sencilla bastan para empezar. Guarda la idea para tu próximo plan.\n\nSíguenos (@socialperks.es): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite.\n\n¿Tienes un sitio favorito? Llévate a un amigo: socialperkses.com\n\n#SocialPerks #Amigos #Planes #NuevosComienzos #Espana",
+ "music": "videokit3d music3d.py sp style, seed 387 (original, tones written in code, rights-cleared)",
+ "engine": "videokit3d film9x16.html (Three.js, no bloom, frame-by-frame), palette {'top': '#05070f', 'horizon': '#24305e', 'ground': '#04060c', 'glow': '#7fb4ff', 'frame': '#f1f4ff', 'particles': ['#9fc3ff', '#ffe3a3', '#c7b2ff'], 'accent': '#ffd24a', 'accentInk': '#15161b'}, layout film-dark",
+ "palette_name": "night",
+ "layout": "film-dark",
+ "learning": "explore: one in three Reels tries something new",
+ "photos": [
+  {
+   "unsplash": "1534438327276-14e5300c3a48",
+   "slide": "slide-01.jpg"
+  },
+  {
+   "unsplash": "1524758631624-e2822e304c36",
+   "slide": "slide-02.jpg"
+  },
+  {
+   "unsplash": "1560066984-138dadb4c035",
+   "slide": "slide-03.jpg"
+  },
+  {
+   "unsplash": "1551882547-ff40c63fe5fa",
+   "slide": "slide-04.jpg"
+  },
+  {
+   "unsplash": "1659690402718-ea07d943fd42",
+   "slide": "slide-05.jpg"
+  },
+  {
+   "unsplash": "1486312338219-ce68d2c6f44d",
+   "slide": "slide-06.jpg"
+  }
+ ],
+ "scenes": [
+  "hook",
+  "Abre el plan a alguien nuevo",
+  "Elige un sitio que conozcas",
+  "Cuenta por qué te gusta",
+  "Presenta a una persona más",
+  "Deja abierto el próximo plan",
+  "end card"
+ ],
+ "audio_gain_db": -6,
+ "audio_note": "Original canonical tones-only score regenerated from the same item seed; -6 dB headroom before a single AAC encode."
+}

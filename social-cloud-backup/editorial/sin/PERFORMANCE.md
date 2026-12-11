@@ -1,5 +1,27 @@
 # sin: editorial performance journal
 
+## 11 December 2026, preparation for 13 December
+
+Final status: these new items are drafts, not approved inventory. The recovered primary snapshot now identifies @sowld_robotics on 11 December with 50 posts. Owner clarification of its editorial brief is pending; no new audience is inferred. The earlier exploration below is preserved as draft work only.
+
+At preparation time, the latest usable snapshot was labelled 10 December: 50 observed Instagram posts with mostly zero mature public likes/comments and no comparable timing sample. At that point the account-check failure provided no fresh engagement, views, reach, saves or shares; missing data is not zero. No winner or improvement is inferred.
+
+ONE exploratory change: ask the founder to define the decision before a customer conversation, rather than starting with a productivity slogan. Weak measured public engagement is the reason to test a specific research action; the companion carousel gives a source/date/uncertainty trail for claims, without promising funding or eligibility. Paris hours and the two-post cap stay fixed.
+
+Trend watch, checked 10 December evening: reviewed the Commission's startup strategy page (https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/jobs-and-economy/eu-startup-and-scaleup-strategy_en) and the EIC newsroom (https://ec.europa.eu/newsroom/eic_community/items/970402/en). No timely funding theme adopted; no programme amount, selection figure, deadline or eligibility assertion enters these posts. General preparation only.
+
+All fourteen slides and twelve extracted film stills were visually inspected. Covers differ from the prior twelve covers, and the Reel's six source photos do not occur in the previous two Reels. Original seeded code music has -6 dB headroom before AAC; complete native-stereo decoding, all-sample finite/full-scale checks and half-second RMS windows pass. No subjective listening claim or access repair is attributed to editorial work.
+
+## 10 December 2026, preparation for 12 December and calendar repair
+
+Read the 10 December measured snapshot: 50 observed Instagram posts; mature public likes/comments are mostly zero, with insufficient comparable timing samples. Private views, reach, saves and shares remain unavailable, never zero by inference.
+
+ONE exploratory optimisation: end the founder-work Reel with a named next action and owner, rather than a general productivity slogan. The reason is weak measured public engagement and the need for a saveable practical action; this is a test, not a measured improvement. Keep Paris hours and the two-post cap.
+
+Trend watch, 10 December: checked the European Commission application-process guidance (https://commission.europa.eu/funding-and-tenders/how-apply/application-process_en) and the official submission manual (https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/OM/pages/1867927/Submit%2Ba%2Bproposal%2B%E2%80%94%2BElectronic%2BSubmission%2BSystem). No timely funding call or deadline adopted. The annex carousel is general document preparation and points to each call's own requirements; no eligibility, amounts or funding outcome asserted.
+
+Removed the incorrect Thursday reference from the still-unpublished 11 December Reel and re-rendered/reviewed its slides and all scenes. Separately, ordinary publisher runs failed the Sincronia Instagram account check; this is not repaired by preparing content and no authorization or identity guard was changed.
+
 ## 5 December 2026, preparation for 8 December
 
 Read the current [sin measured snapshot](../../performance/sin.md), market date 5 December, 50 observed Instagram posts. Mature public likes/comments are mostly zero across the reported hours, with small groups. Views, reach, saves and shares are unavailable where the current grant does not provide them. No conversion, demographic or causal best-time claim.
@@ -9,3 +31,17 @@ ONE editorial optimisation: a concrete document-management action in the first f
 Trend watch, 5 December: no timely theme adopted. Evergreen content was selected; no grant deadline, holiday opening hour or seasonal business result is asserted. The Spain calendar and current European Commission application-process guidance were checked only as background/source checks. This entry does not claim a viral trend was found.
 
 Review: two distinct topics, one Reel and one carousel for this single market day. All slides and all scenes were visually checked. Audio was inspected through the canonical synthesiser source, full native-stereo decoding, all-sample finite/clipping checks and loudness windows; no subjective listening claim. Detailed evidence: [review record](../review-europe-2026-12-08.md).
+
+## 7 December 2026, backup preparation for 9, 10 and 11 December
+
+Read the [sin measured snapshot](../../performance/sin.md): public likes+comments at median 0 in almost every hour; insights unavailable. No winner can be named.
+
+ONE editorial change: the weekday Reels open with a single concrete action for that day ("prepare one investor conversation", "drop from your to-do list", "ask one customer"), the carousels stay practical checklists. Exploratory only.
+
+Trend watch, 7 December: no timely theme adopted. The grant budget carousel is general guidance and tells founders to follow each call's own rules; no programme, deadline, amount or eligibility is claimed.
+
+Review: every slide checked on the contact sheets in ../qa-slides-2026-12-09, -10, -11. Cover photos differ from the last twelve Sincronia covers.
+
+Final handoff update, 11 December: concurrent primary commit 2c31cb6 records the account rename from Sincronia to Sowld and pins the same numeric identity. These two newly prepared Sincronia items still carry the old name/handle in captions and end cards. They have therefore been preserved only as drafts outside queue/, not delivered as approved inventory. The current public handle and brand presentation must be verified before re-rendering and re-approval. This is an editorial hold on this new draft, not an API restriction or a change to any receipt. The older source STYLE.md still says Sincronia/@sincronia.live, so it is insufficient to resolve the rename. Existing remote queue items remain untouched.
+
+Fresh primary health snapshot after the identity change: account sowld_robotics, market date 11 December, 50 posts (performance/sin.json blob 08144b88b43e907e4263fa46bdb2c1d69362c97b). Current public identity is verified by that read, but the older Sincronia funding STYLE.md does not establish a new Sowld Robotics editorial brief or visual identity. Owner clarification requested; no audience inferred from the username alone.

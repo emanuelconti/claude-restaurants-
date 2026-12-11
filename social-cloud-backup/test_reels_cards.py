@@ -177,6 +177,9 @@ class Media(unittest.TestCase):
             self.assertGreater(M.check_video(self.make(root, 16, True), new_reel=True)['mean_db'], -35)
             with self.assertRaisesRegex(AssertionError, 'duration'):
                 M.check_video(self.make(root, 10, True), new_reel=True)
+            self.assertGreater(M.check_video(self.make(root, 40, True), new_reel=True, voiced=True)['seconds'], 30)
+            with self.assertRaises(AssertionError):
+                M.check_video(self.make(root, 40, True), new_reel=True)
 
 
 class FacebookReel(unittest.TestCase):

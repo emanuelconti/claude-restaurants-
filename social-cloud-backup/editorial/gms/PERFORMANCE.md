@@ -1,5 +1,25 @@
 # GMS editorial performance journal
 
+## 11 December 2026, daily audit without another draft or approval
+
+Read the current 11 December snapshot: 50 Instagram posts, 30 YouTube posts and 20 Threads posts observed; Facebook history is available but engagement is unavailable under the current grant. Public engagement is weak and the sample does not establish a scene or timing winner. Private metrics remain explicitly unavailable. No new optimisation is applied while approved inventory is empty.
+
+A single normal public products.json read returned HTTP 200 on 11 December (25 products). The original four message-hoodie galleries still contain the same used photos, the two aliases already proven pixel-identical, and the owner's excluded/blank/detail images. The reviewed registry remains d33f185791a0051a986d9c2b4c6d37acb1ffade7. The last-twelve-film and last-three-lead constraint remains unresolved; no QA exemption, renamed photo, new unreviewed date or duplicate draft was added. The existing 11 December draft remains unapproved and issue #24 stays the single inventory issue. This image check does not claim that yesterday's product-page prices were newly verified in SGD today.
+
+Trend watch, 11 December Singapore date: the 10 December evening source screening included the event organiser (https://worldchristmasmarket.org/). No timely theme adopted, no new event facts or general five-market seasonal claim used. No shipping deadline, trending sound, audience metric or viral finding invented.
+
+## 10 December 2026, inventory audit without new approval
+
+Read the current 50-post Instagram snapshot, plus available YouTube and Threads results. Small public engagement samples and missing private metrics do not establish a scene winner or justify changing hours. Facebook engagement remains unavailable under the current grant.
+
+No new optimisation was applied or approved: the queue is empty after 8 December, and normal product-page reads during this check returned HTTP 429. Price/currency and new-photo checks were not declared complete. Requests were stopped; no alternative storefront, invented price, old-date replay, paid service or weakened guard was used. The existing inventory issue #24 remains the single shortage record.
+
+Trend watch, 10 December: no verified timely theme adopted. Search did not establish current shop facts or a useful cross-market trend; no viral finding, seasonal shipping promise or measured winner claimed. A new original day still requires verified shop facts and complete media review through the canonical tools.
+
+Afternoon recovery: normal product-page reads now return HTTP 200 with verified SGD prices: Be Kind Rainbow 59, Peace Starts With Us 69, Do What Makes You Happy 59. The earlier HTTP 429 is not the current blocker. Inspected the original-product galleries and compared two renamed image pairs: both are byte- and pixel-identical to their older photographs. In the actual last twelve canonical films, including carousel Shorts sorted by publish_order, only three registry photo keys remain unused; they belong to the support products leading the last three films. No qualifying new original-product hero was found: the remaining Enjoy images are excluded city/studio, blank front or details without the whole print. See photo-rotation-audit-2026-12-10.json.
+
+Prepared three distinct, original topics for the next future Singapore day in draft-2026-12-11.json, explicitly without media, QA flags or queue entries. Proposed optimisation is a specific small action as the hook, in response to weak public engagement; it has not been applied or measured. Need genuinely new cleared full-message source photos before the canonical film/story rotation can be rendered without reusing the last twelve films. No rotation exemption, changed permissions, copied date or invented approval.
+
 ## 5 December 2026, preparation for 8 December
 
 Read the current performance/gms.md and JSON, Singapore market date 6 December: 50 Instagram posts, 30 YouTube posts and 20 Threads posts observed; Facebook history is available but engagement is unavailable with the current grant. Public Instagram likes/comments are mostly zero; the small 19:00 and 22:00 groups have median 0.5. This does not justify changing the owner-approved schedule. Instagram views, reach, saves and shares are missing where unavailable; no conversion, demographic or causal claim.
