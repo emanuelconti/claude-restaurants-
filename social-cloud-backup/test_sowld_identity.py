@@ -1,3 +1,4 @@
+import ast
 import importlib.util
 import os
 import tempfile
@@ -40,6 +41,30 @@ class IdentityTests(unittest.TestCase):
             with self.assertRaisesRegex(IG.ApiError, 'temporarily restricted'):
                 IG.resolve_id('test', None)
             self.assertEqual(call.call_count, 1)
+
+class ControllerIdentityTests(unittest.TestCase):
+    def history(self, brand, output, rc=0):
+        source = (Path(__file__).parent / 'controller.py').read_text()
+        function = next(n for n in ast.parse(source).body
+                        if isinstance(n, ast.FunctionDef) and n.name == 'history')
+        scope = {
+            'brands': {'sin': ('TOKEN', 'sincronia.live'), 'sp': ('TOKEN', 'socialperks.es')},
+            'run': unittest.mock.Mock(side_effect=[(rc, output), (0, 'history')]),
+            'parse_ig_history': lambda value: value,
+        }
+        exec(compile(ast.Module(body=[function], type_ignores=[]), '<controller history>', 'exec'), scope)
+        return scope['history'](brand, 'ig')
+
+    def test_pinned_sowld_account_survives_runner_id_redaction(self):
+        self.assertEqual(self.history('sin', 'token ok: @renamed_sowld ([REDACTED]), 1 recent post read'), 'history')
+
+    def test_other_brands_still_require_their_expected_handle(self):
+        with self.assertRaisesRegex(RuntimeError, 'account check failed'):
+            self.history('sp', 'token ok: @wrong_account (123), 1 recent post read')
+
+    def test_sowld_failed_identity_check_stops_before_history(self):
+        with self.assertRaisesRegex(RuntimeError, 'account check failed'):
+            self.history('sin', 'Instagram account identity mismatch', rc=2)
 
 if __name__ == '__main__':
     unittest.main()
