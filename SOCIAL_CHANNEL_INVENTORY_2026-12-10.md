@@ -34,4 +34,12 @@ Nessun post, bio, avatar di profilo, collegamento o CTA pubblicato/modificato du
 
 ## Richiesta urgente aggiunta: mappa ambassador
 
-Il proprietario ha fornito i ritratti e gli annunci di Nicky Lai (UCL, Londra) e Arttu Raunio (NHH, Bergen), chiedendo aggiunta immediata alla mappa. PR https://github.com/emanuelconti/socialperks/pull/698. Foto originali conservate; inquadratura solo CSS, biografie brevi nelle otto lingue. Nessun codice referral o condizione commerciale creati. Verifica locale a 1440/390 px: ritratti caricati e selezione delle due città funzionante. PR integrata nel commit 71d5349996959f7a82fc06daf60f907fa5c87a18; deployment pubblico ancora da confermare.
+Il proprietario ha fornito i ritratti e gli annunci di Nicky Lai (UCL, Londra) e Arttu Raunio (NHH, Bergen), chiedendo aggiunta immediata alla mappa. PR https://github.com/emanuelconti/socialperks/pull/698. Foto originali conservate; inquadratura solo CSS, biografie brevi nelle otto lingue. Nessun codice referral o condizione commerciale creati. Verifica locale a 1440/390 px: ritratti caricati e selezione delle due città funzionante. PR integrata nel commit 71d5349996959f7a82fc06daf60f907fa5c87a18; deployment pubblico confermato l’11 dicembre: Vercel success, nomi presenti nell’HTML pubblico, entrambe le immagini originali HTTP 200. CI web e mobile superata.
+
+## Verifica aggiornata, 11 dicembre 2026
+
+- Mappa ambassador: pubblicata e verificata come sopra. Il controllo responsive resta quello locale a 1440/390 px; non equivale a prova su un iPhone fisico.
+- GitHub Actions social, run 48725431982 (06:04 UTC, 07:04 Europe/Paris): fallito. SocialPerks supera il controllo identità, con zero post registrati oggi in quel momento; non è una conferma di invio successivo. Sincronia fallisce `Instagram account check failed`. Tutti e cinque i canali GMS falliscono perché la coda approvata non contiene contenuti per la data del mercato.
+- health.json dell’11 dicembre: SocialPerks e Sincronia hanno due giorni di inventario, GMS zero. Inventario disponibile non significa pubblicazione riuscita.
+- Coordinamento Claude: heartbeat marketing-manager aggiornato alle 06:02 UTC dell’11 dicembre, dichiara controlli soltanto e zero invii. Il riferimento a ripartenza come responsabile invii non dimostra invii odierni: l’heartbeat ripartenza letto è del 7 dicembre. Altri heartbeat letti risultano del 1–7 dicembre. Non è stato eseguito un secondo publisher né duplicato outreach.
+- Restano da verificare gli invii email odierni nella posta inviata e gli esiti di consegna. Nessun numero di invii o consegne dell’11 dicembre viene dichiarato sulla base dei soli heartbeat.
