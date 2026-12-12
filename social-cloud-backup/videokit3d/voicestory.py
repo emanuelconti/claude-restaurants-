@@ -11,6 +11,10 @@ story.json: {"voice": "am_michael", "lang": "en-us", "speed": 1.0, "accent": "#3
              "caps": ["1-3 words", "on screen", ...], "big": "+3,900%", "count": [100000, 4000000]}]}
 Kinds are the sets in voicestory3d.html. Write numbers as words in "say" and as digits in "caps".
 Voices: am_michael, af_heart (EN), em_alex, ef_dora (ES), ff_siwis (FR), im_nicola, if_sara (IT).
+Owner, 12 December 2026: Reels without a voice were "un disastro"; the voice is ON by default again, with the
+Microsoft neural voices (engine "edge", needs speech.platform.bing.com): "voice": "en-US-AndrewMultilingualNeural"
+(SocialPerks, Sowld) or "en-US-AvaMultilingualNeural" (GMS). Captions follow the spoken word timings. Kokoro stays
+as "engine": "kokoro". VS_VOICE=0 makes a music-only cut (never for publishing).
 """
 import json, os, shutil, subprocess, sys, urllib.request
 import numpy as np
@@ -35,26 +39,100 @@ def kokoro():
     return Kokoro(os.path.join(KDIR, 'kokoro-v1.0.onnx'), os.path.join(KDIR, 'voices-v1.0.bin'))
 
 
+EDGE_DEFAULT = {'en': 'en-US-AndrewMultilingualNeural', 'es': 'en-US-AndrewMultilingualNeural',
+                'fr': 'fr-FR-VivienneMultilingualNeural', 'it': 'it-IT-GiuseppeMultilingualNeural'}
+
+
+def _norm(w):
+    import unicodedata
+    w = unicodedata.normalize('NFKD', w.lower())
+    return ''.join(c for c in w if c.isalnum())
+
+
+def align_caps(caps, words, d, start):
+    """Times for on-screen captions from the spoken words of one beat.
+
+    caps: the 1-3 word captions in order; words: [(t, w)] spoken word starts relative to the clip; d: clip length;
+    start: absolute time of the clip. A caption starts on the spoken word it begins with (looked for a few words
+    ahead), else at its share of the spoken words. Returns [(t0, t1)] absolute, monotonic, covering the clip."""
+    n = max(1, len(words))
+    toks = [max(1, len(c.split())) for c in caps]
+    tot = sum(toks); acc = 0; i = 0; starts = []
+    for c, k in zip(caps, toks):
+        guess = min(n - 1, round(acc / tot * n)) if words else 0
+        first = _norm(c.split()[0]) if c.split() else ''
+        hit = None
+        for j in range(i, min(len(words), max(i, guess) + 4)):
+            sw = _norm(words[j][1])
+            if first and sw and (sw == first or (len(first) >= 4 and (sw.startswith(first[:4]) or first.startswith(sw[:4])))):
+                hit = j; break
+        j = hit if hit is not None else max(i, guess)
+        t = words[j][0] if words and j < len(words) else d * acc / tot
+        if starts and t <= starts[-1]:
+            t = starts[-1] + 0.05
+        starts.append(min(t, max(0.0, d - 0.15)))
+        i = j + k if words else i; acc += k  # skip the words this caption shows
+    starts[0] = 0.0
+    ends = starts[1:] + [d]
+    return [(round(start + a, 3), round(start + b + 0.12, 3)) for a, b in zip(starts, ends)]
+
+
+def edge_say(text, voice, rate, tries=4):
+    """Microsoft neural TTS: (float32 mono at SR, [(t, word)]). Retries: the service sometimes sends no audio."""
+    import asyncio, tempfile, time
+    import certifi
+    if os.path.exists('/root/.ccr/ca-bundle.crt'):
+        certifi.where = lambda: '/root/.ccr/ca-bundle.crt'
+    import edge_tts
+
+    async def run(path):
+        c = edge_tts.Communicate(text, voice, rate=rate, boundary='WordBoundary', proxy=os.environ.get('HTTPS_PROXY'))
+        ws = []
+        with open(path, 'wb') as f:
+            async for ch in c.stream():
+                if ch['type'] == 'audio':
+                    f.write(ch['data'])
+                elif ch['type'] == 'WordBoundary':
+                    ws.append((ch['offset'] / 1e7, ch['text']))
+        return ws
+    err = None
+    for k in range(tries):
+        with tempfile.TemporaryDirectory() as td:
+            try:
+                ws = asyncio.run(run(f'{td}/a.mp3'))
+                subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{td}/a.mp3', '-ac', '1', '-ar', str(SR), f'{td}/a.wav'], check=True)
+                a, _ = sf.read(f'{td}/a.wav', dtype='float32')
+                return a, ws
+            except Exception as e:  # noqa: BLE001 - the service is flaky; try again
+                err = e; time.sleep(2 + 2 * k)
+    raise RuntimeError(f'edge-tts failed for {voice}: {err}')
+
+
 def main(spec_path, out):
     spec = json.load(open(spec_path))
-    k = kokoro()
+    engine = spec.get('engine', 'edge')
+    k = kokoro() if engine == 'kokoro' else None
+    evoice = spec.get('voice') if engine == 'edge' and '-' in str(spec.get('voice', '')) else \
+        EDGE_DEFAULT.get(str(spec.get('lang', 'en'))[:2], EDGE_DEFAULT['en'])
     lead = 0.35
     audio = [np.zeros(int(SR * lead), dtype=np.float32)]
     t = lead
     beats = []
     for b in spec['beats']:
-        a, sr = k.create(b['say'], voice=spec.get('voice', 'am_michael'), speed=spec.get('speed', 1.0), lang=spec.get('lang', 'en-us'))
+        if engine == 'kokoro':
+            a, sr = k.create(b['say'], voice=spec.get('voice', 'am_michael'), speed=spec.get('speed', 1.0), lang=spec.get('lang', 'en-us'))
+            ws = []
+        else:
+            a, ws = edge_say(b['say'], evoice, spec.get('rate', '+4%'))
         # trim leading/trailing silence so captions sit on the words
         nz = np.where(np.abs(a) > 0.01)[0]
-        a = a[max(0, nz[0] - 600): nz[-1] + 1200] if len(nz) else a
+        cut = max(0, nz[0] - 600) if len(nz) else 0
+        a = a[cut: nz[-1] + 1200] if len(nz) else a
+        ws = [(max(0.0, wt - cut / SR), w) for wt, w in ws]
         d = len(a) / SR
         caps = b.get('caps') or [b['say']]
-        w = [max(3, len(c)) for c in caps]
-        tot = sum(w); c0 = t; cl = []
-        for c, wi in zip(caps, w):
-            c1 = c0 + d * wi / tot
-            cl.append(dict(text=c, t0=round(c0, 3), t1=round(c1 + 0.12, 3), accent=c in b.get('accent', [])))
-            c0 = c1
+        cl = [dict(text=c, t0=c0, t1=c1, accent=c in b.get('accent', []))
+              for c, (c0, c1) in zip(caps, align_caps(caps, ws, d, t))]
         beat = dict(kind=b['kind'], t0=round(t - (0.0 if not beats else GAP / 2), 3), caps=cl)
         for key in ('big', 'bigAt', 'count'):
             if key in b: beat[key] = b[key]
@@ -105,9 +183,8 @@ def main(spec_path, out):
         srv.terminate()
     subprocess.run([sys.executable, os.path.join(HERE, 'music3d.py'), spec.get('music', 'sp'), str(spec.get('seed', 7)),
                     f'{total:.2f}', str(spec.get('beat', 0.5)), f'{end_start:.2f}', f'{tmp}/m.wav'], check=True)
-    # Owner, 11 December 2026 (evening): the synthetic voice sounds like a robot. By default the Reel carries
-    # only the on-screen text and the music; the voice still paces the beats. VS_VOICE=1 brings it back.
-    if os.environ.get('VS_VOICE') == '1':
+    # Owner, 12 December 2026: a Reel without a voice is a disaster. The voice is on unless VS_VOICE=0.
+    if os.environ.get('VS_VOICE', '1') != '0':
         af = ("[1:a]aresample=44100,apad,asplit=2[v][key];"
               "[2:a]volume=0.5[m];[m][key]sidechaincompress=threshold=0.03:ratio=9:attack=20:release=400[md];"
               "[v][md]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9[a]")

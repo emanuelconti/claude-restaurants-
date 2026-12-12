@@ -46,6 +46,11 @@ if '--validate' in sys.argv:
  for b,day in {(x['brand'],x['date']) for x in manifest}:
   daily=[x for x in manifest if x['brand']==b and x['date']==day]
   assert daily_inventory_complete(daily,day),(b,day)
+ # Owner, 12 December 2026 (evening): every Reel has a voice; a voiceless Reel never enters the queue again.
+ for x in manifest:
+  if x.get('kind')=='reel' and x['date']>='2026-12-13':
+   rj=reel_folder(x)/'reel.json'
+   assert rj.exists() and json.loads(rj.read_text()).get('voiced') is True,('Reel without a voice',x['id'])
  issues=gms_review_issues(R,manifest)+editorial_hold_issues(R,manifest)
  assert not issues,'Editorial review required: '+'; '.join(issues[:5])
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
