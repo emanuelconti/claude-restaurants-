@@ -1,0 +1,43 @@
+{
+  "id": "sp-2026-12-13-2",
+  "date": "2026-12-13",
+  "brand": "sp",
+  "label": "SOCIALPERKS",
+  "handle": "@socialperks.es",
+  "accent": "#3a2be0",
+  "title": "From customer to Ambassador",
+  "original_title": "De cliente a Icon, amigo a amigo",
+  "layout": "level-ledger",
+  "sources": [
+    "https://www.socialperkses.com/"
+  ],
+  "status": "draft_pending_weekly_comparator_research",
+  "approved": false,
+  "proposed_language": "English",
+  "renderer": "Original PIL editorial typography using canonical Inter/InterTight fonts",
+  "rights": "Original coded typography/flat editorial diagrams. No third-party photos, research figures, robot renders or Reel stills copied.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "facts_checked_at": "2026-12-12",
+  "review": "All7slides visually inspected on contact sheet12December2026. Corrected missing arrow glyph and English role/level wording; all changed slides re-inspected. Readable, no clipping/3D/mannequin/Reel frames. This is draft visual review, not publication approval.",
+  "topic_preflight": "Own metrics insufficient and current-week3-5-account comparison unavailable. Not approved; do not clear editorial hold.",
+  "sha256": {
+    "slide-01.jpg": "61ed7b7d2b190208da63ad13fb697f8ef27b4ca18c17a24d897b359f01bd4688",
+    "slide-02.jpg": "12740e7ae83d42b4a42f481b0969e4d02b0e9aeeb8d04167aaf395f10530b2ef",
+    "slide-03.jpg": "a686aa038071ef2e484991a6a5648044034f501fa80eae178988bb06846c92d2",
+    "slide-04.jpg": "69107e1ce8789e5e1b3f50e69828dbf4637bc240eca776c2f44e4365289a5e4b",
+    "slide-05.jpg": "3a2698539d1faecf1455ff19508f1ea1a79dccedca5b9438731570b9bb958629",
+    "slide-06.jpg": "eefb45ba8af0d920f7c9105e8e1c678f81f02125e58f69b7447fcb4e391c1e24",
+    "slide-07.jpg": "a7f5b6c117b4753d9a74367ed1012906b1b0bad5331ebe3ada685dc04b3c724d"
+  },
+  "caption": "From customer to Ambassador\n\nOne friend can be the first step. SocialPerks shows four levels: Fan at 1 friend, Host at 3, Ambassador at 5 and Icon at 10. Only friends who actually visit count; each visit is confirmed at the counter. Each venue chooses the gifts and conditions.\n\nStart with one friend. Save this for your next plan.\n\nhttps://www.socialperkses.com/\n\n#SocialPerks #Ambassador #BringAFriend",
+  "image_uniqueness": "Every drafted JPEG differs from every active-queue JPEG29November-12December. Original typography only; no reused source photograph. SP12andSP13cover layouts differ.",
+  "publication_gate": "Still not approved: current-week3-5-account comparison missing. Do not copy into queue, bind active hashes, change exact titles or clear holds until that review is completed."
+}

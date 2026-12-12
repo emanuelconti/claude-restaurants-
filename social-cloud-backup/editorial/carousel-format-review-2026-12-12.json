@@ -165,7 +165,29 @@
     }
   ],
   "clearance": "Genuine normal-carousel replacement using cleared non-repeated images/current sources, mandatory topic evidence, every slide inspection and normal hash approval. No current-week competitor comparison invented.",
-  "status": "Explicit editorial stops, not platform restrictions; local tests and full cloud validate pending.",
+  "status": "Five explicit editorial stops remain. Three normal typographic carousel alternatives rendered/reviewed outside queue; none approved. Mandatory current-week niche research still missing.",
   "new_owner_rules": "From13December primary CADENCE_FROM: SP/GMS up to6items, Sowld up to3, Threads3/Pinterest2 unchanged; only today and tomorrow, Codex normal carousels / Claude Reels, urgent backup below2days. SP EN/ES with occasional IT. No synthetic voice.",
-  "local_tests": "137 local tests passed; actual log count is recorded in final validation evidence."
+  "local_tests": "137 local tests passed without skips.",
+  "cloud_validation": {
+    "run_id": 48987348550,
+    "commit": "4f1011e6deee7a52cdb93d7d069c139a4f3fbe8f",
+    "tests": 137,
+    "actual_mp4_checks": 674,
+    "conclusion": "Expected explicit refusal: Editorial review required for the five registered IDs. Not a complete queue approval and not an API/OAuth failure.",
+    "credentials_and_publication": "No credentials loaded or publication attempted by the validate phase. Subsequent existing health/persistence/rearm steps succeeded.",
+    "health": "SP0approved days, Sowld0, GMS1; no paused channels. This is complete-day approval coverage, not a claim that no Reel was published today.",
+    "watchdog_run": 48987721514,
+    "watchdog_status": "waiting45minutes; prior48984333223normally superseded"
+  },
+  "normal_draft_review": {
+    "path": "editorial/drafts/normal-carousels-2026-12-12",
+    "items": [
+      "sp-2026-12-12-2",
+      "sp-2026-12-13-2",
+      "sin-2026-12-12-2"
+    ],
+    "slides": 21,
+    "review": "All21slides actually inspected on three contact sheets; corrected missing glyph and English role/level wording, then re-inspected changed slides. Original typography with canonical Inter fonts,1080x1350, no copied third-party figures/photos, no3D/mannequins/Reel stills. Exact hashes checked against actual files and prior14dayqueue JPGs.",
+    "publication_gate": "Drafts stay outside queue with approved=false. Missing mandatory current-week comparable-account evidence is not waived; no hold cleared or active media/hash replaced."
+  }
 }

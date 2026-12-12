@@ -1,0 +1,43 @@
+{
+  "id": "sp-2026-12-12-2",
+  "date": "2026-12-12",
+  "brand": "sp",
+  "label": "SOCIALPERKS",
+  "handle": "@socialperks.es",
+  "accent": "#3a2be0",
+  "title": "Bring a friend. Get rewarded.",
+  "original_title": "Así un cliente trae a otro",
+  "layout": "invitation-notes",
+  "sources": [
+    "https://www.socialperkses.com/"
+  ],
+  "status": "draft_pending_weekly_comparator_research",
+  "approved": false,
+  "proposed_language": "English",
+  "renderer": "Original PIL editorial typography using canonical Inter/InterTight fonts",
+  "rights": "Original coded typography/flat editorial diagrams. No third-party photos, research figures, robot renders or Reel stills copied.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "facts_checked_at": "2026-12-12",
+  "review": "All7slides visually inspected on contact sheet12December2026. Corrected missing arrow glyph and English role/level wording; all changed slides re-inspected. Readable, no clipping/3D/mannequin/Reel frames. This is draft visual review, not publication approval.",
+  "topic_preflight": "Own metrics insufficient and current-week3-5-account comparison unavailable. Not approved; do not clear editorial hold.",
+  "sha256": {
+    "slide-01.jpg": "43c11a721126728a9e52297c949c5ee099a2ca64485b4aa6b091705821bbb1da",
+    "slide-02.jpg": "080d12f121361b2bf758f25610bceb4cb86b06b60fe20089485fe7a8440d90fe",
+    "slide-03.jpg": "cb20aae983bf3bc4a204faeaf7c382a3b3349628440b63470e6f785029a61450",
+    "slide-04.jpg": "5fb18cbdb4938e71a9172ee85af514c8c901f0987b1dfddfd61e2537809e9c76",
+    "slide-05.jpg": "f51b43fe36918cca16a1f2799f2092ed6055555faae97a939b3fcd11225bf095",
+    "slide-06.jpg": "11852e77ab1d8b23d8251dc65c544f09f1f45abb79b980be0ddb8fc418ebf449",
+    "slide-07.jpg": "74de15916cbd5b2f8cfe672e19630f97e7f09a83d9d8cf69eb33bd0c62ef2b5a"
+  },
+  "caption": "Bring a friend. Get rewarded.\n\nSend your invitation, make a plan and visit during the hours the venue chooses. Your friend gets a welcome gift after the visit is checked at the counter. You earn a reward for your next visit. The venue sets the gifts and conditions.\n\nWho would you bring? Save this for your next plan together.\n\nhttps://www.socialperkses.com/\n\n#SocialPerks #BringAFriend #PlansWithFriends",
+  "image_uniqueness": "Every drafted JPEG differs from every active-queue JPEG29November-12December. Original typography only; no reused source photograph. SP12andSP13cover layouts differ.",
+  "publication_gate": "Still not approved: current-week3-5-account comparison missing. Do not copy into queue, bind active hashes, change exact titles or clear holds until that review is completed."
+}
