@@ -23,6 +23,12 @@ def verify(item):
   p=reel_folder(item)/name
   assert Path(name).name==name and hashlib.sha256(p.read_bytes()).hexdigest()==digest
 for item in manifest:verify(item)
+# Owner, 12 December 2026 (evening): a held item waits for its replacement and is never published, but the rest
+# of the day still goes out (a hold on one carousel had silenced a whole brand). Validate still reports holds.
+if '--validate' not in sys.argv and '--check' not in sys.argv:
+ _receipts=json.loads((R/'state.json').read_text()) if (R/'state.json').exists() else {}
+ _held={i.split(':',1)[0] for i in editorial_hold_issues(R,manifest)}
+ manifest=[x for x in manifest if x['id'] not in _held or any(k.startswith(x['id']+':') for k in _receipts)]
 if '--validate' in sys.argv or '--check' in sys.argv:
  import shutil
  if shutil.which('ffprobe'):
