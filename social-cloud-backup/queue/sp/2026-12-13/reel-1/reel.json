@@ -1,17 +1,18 @@
 {
   "date": "2026-12-13",
-  "title": "Quien llega por un amigo vale un 16% más",
+  "title": "Customers sent by a friend are worth 16% more",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 18.9,
-  "caption": "Quien llega por un amigo vale un 16% más\n\nUn estudio siguió a miles de clientes de un banco alemán: los que llegaron recomendados por un amigo valían al menos un 16% más y se quedaban más tiempo.\n\nEl amigo trae a alguien como él. Por eso premia a quien invita.\n\nFuente: Schmitt, Skiera y Van den Bulte (2011), Referral Programs and Customer Value, Journal of Marketing 75(1).\n\n#restaurantes #hosteleria #marketinglocal #recomendaciones #socialperks",
+  "seconds": 17.8,
+  "caption": "Customers sent by a friend are worth 16% more\n\nThree researchers followed thousands of customers of a German bank. The ones a friend sent were worth at least 16% more, and they stayed longer.\n\nA friend brings someone like them. So reward the customer who brings a friend.\n\nSource: Schmitt, Skiera and Van den Bulte (2011), Referral Programs and Customer Value, Journal of Marketing 75(1).\n\n#smallbusiness #localmarketing #wordofmouth #referral #socialperks",
   "music": "videokit3d music3d.py (original, tones written in code)",
-  "engine": "videokit3d voicestory.py + voicestory3d.html, on-screen text and music only (no synthetic voice)",
+  "engine": "videokit3d voicestory.py (engine edge, Microsoft neural voice, captions on the spoken words) + voicestory3d.html",
   "scene": "voicestory3d",
   "layout": "voicestory3d",
-  "voiced": false,
+  "voiced": true,
   "sources": [
     "Schmitt, P., Skiera, B. and Van den Bulte, C. (2011), Referral Programs and Customer Value, Journal of Marketing 75(1), 46-59: customers of a German bank acquired through a referral program were at least 16% more valuable than other customers and more likely to stay."
   ],
-  "learning": "Owner, 11 December 2026: the synthetic voice sounded robotic; text and music only."
+  "learning": "Owner, 12 December 2026 (evening): every Reel has a voice. Story: videokit3d/stories/sp-friend-value-en.json.",
+  "voice": "en-US-AndrewMultilingualNeural"
 }

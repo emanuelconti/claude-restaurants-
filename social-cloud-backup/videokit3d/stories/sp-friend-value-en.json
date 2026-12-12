@@ -1,0 +1,82 @@
+{
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 63,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "Your customers bring new customers.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Schmitt, P., Skiera, B. and Van den Bulte, C. (2011), Referral Programs and Customer Value, Journal of Marketing 75(1), 46-59: customers of a German bank acquired through a referral program were at least 16% more valuable than other customers and more likely to stay."
+ ],
+ "beats": [
+  {
+   "kind": "alone",
+   "say": "Thousands of customers of a German bank, followed for years.",
+   "caps": [
+    "Thousands of customers",
+    "of a German bank,",
+    "followed for years."
+   ]
+  },
+  {
+   "kind": "turn",
+   "say": "Some came on their own. Some came through a friend.",
+   "caps": [
+    "Some came on their own.",
+    "Some came",
+    "through a friend."
+   ],
+   "accent": [
+    "through a friend."
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Those sent by a friend were worth sixteen percent more.",
+   "caps": [
+    "Those sent by a friend",
+    "were worth",
+    "16% more."
+   ],
+   "big": "+16%",
+   "accent": [
+    "16% more."
+   ]
+  },
+  {
+   "kind": "chain",
+   "say": "And they stayed longer.",
+   "caps": [
+    "And they",
+    "stayed longer."
+   ]
+  },
+  {
+   "kind": "pass",
+   "say": "A friend brings someone like them.",
+   "caps": [
+    "A friend brings",
+    "someone",
+    "like them."
+   ]
+  },
+  {
+   "kind": "end",
+   "say": "So reward the customer who brings a friend.",
+   "caps": [
+    "So reward",
+    "the customer",
+    "who brings a friend."
+   ],
+   "accent": [
+    "who brings a friend."
+   ]
+  }
+ ]
+}

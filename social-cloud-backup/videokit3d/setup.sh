@@ -18,6 +18,8 @@ python3 -c "import numpy" 2>/dev/null || pip install -q numpy
 # The voice of every voiced Reel (owner, 11 December 2026): Kokoro, free, no account. Installed for every
 # Claude and Codex session that runs this script; the two model files go to ~/.cache/kokoro once.
 python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || pip install -q kokoro-onnx soundfile
+# Owner, 12 December 2026: the published voice is Microsoft neural (edge-tts, host speech.platform.bing.com).
+python3 -c "import edge_tts, certifi" 2>/dev/null || pip install -q edge-tts certifi
 KD="${KOKORO_DIR:-$HOME/.cache/kokoro}"; mkdir -p "$KD"
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   if [ ! -s "$KD/$f" ]; then

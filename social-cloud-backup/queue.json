@@ -22066,7 +22066,7 @@
     "brand": "sp",
     "date": "2026-12-13",
     "slot": 1,
-    "title": "Quien llega por un amigo vale un 16% más",
+    "title": "Customers sent by a friend are worth 16% more",
     "folder": "queue/sp/2026-12-13/carousel-1",
     "sha256": {
       "carousel.json": "fe23c1d9d6f03a9a52754940ac7ed28baad374f0b50c0dafe4fe664ec858088b",
@@ -22083,11 +22083,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "a705371e8b3a9144e69e092086667e007b27548cc417d30c1ce43d70856ebb8f",
-      "reel.json": "2f634afb9d1f24937c25cede93be1ba8957f1c3274a4e9991c9fae83b711645d",
-      "cover.jpg": "5678eecb9741191efeda5713da1bbd8e54b153a1a412ee4742e746a8c9242323"
+      "reel.mp4": "7783bc18b9ec39a3e504f6e2b2aeae908862aadb75a04a7a736c4edbbf6d25ad",
+      "reel.json": "c308e6e667cc6ca7332f751d4485c08890a2a824a03d32b3ef122813c611a450",
+      "cover.jpg": "0271a64825e1a400d3ac799d7c26258f1e1470c12ff92645d0cb7353b87a6e1a"
     },
-    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 18.9 s 1080x1920 30 fps, AAC mean -16.4 dB, peak -3.9 dB."
+    "reel_qa": "Re-rendered with the Microsoft neural voice en-US-AndrewMultilingualNeural (owner, 12 December 2026 evening: every Reel has a voice); captions are the spoken words, aligned to word timings; preview stills inspected; 17.8 s, mean -16.2 dB."
   },
   {
     "id": "sp-2026-12-13-2",
@@ -22206,11 +22206,11 @@
     "publish_order": 1,
     "kind": "reel",
     "reel_dir": "reel-1",
-    "reel_qa": "Re-rendered without the synthetic voice (owner, 11 December 2026): on-screen text and original music only. 12-frame contact sheet inspected 11 December 2026: every caption readable, end card correct. 24.0 s 1080x1920 30 fps, AAC mean -16.7 dB, peak -2.6 dB.",
+    "reel_qa": "Re-rendered with the Microsoft neural voice en-US-AvaMultilingualNeural (owner, 12 December 2026 evening: every Reel has a voice); captions are the spoken words, aligned to word timings; preview stills inspected; 22.766667 s, mean -16.7 dB.",
     "reel_sha256": {
-      "reel.mp4": "3481ea365a5d8e45ea646cc859f30cdb17a39638f660e9c3396eae23e787ccdb",
-      "reel.json": "8db350d455a97fc553c299472224be166a69009651edb9ae1bdc1b09644f07c7",
-      "cover.jpg": "3c82434f382e5567b54c3b84cbfdaef23b8f818d1e07fd55817fe24ce19a3949"
+      "reel.mp4": "604b3dd4daed849c9b3fe061dafa30a32326f7ba44888a6aa3b027b116ff37a4",
+      "reel.json": "a848d6f7617e100c43629b3a7ae192df4aad276021321013df7df4f6977b7df5",
+      "cover.jpg": "4a6011335c02477b6cadd35277bf24b3206230d8615680d43638aeb129decee9"
     }
   },
   {
