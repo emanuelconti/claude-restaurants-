@@ -1,6 +1,35 @@
 {
   "version": 1,
-  "owner_rules_sha": "5abfd0ba9ee07bb9d26dfca49b5bca6454907150",
+  "owner_rules_sha": "1ec192b53466e777e9aea8c5dbe078c45fb3353f",
   "clearance": "Only after rewriting or replacing the affected topic under the current owner brief, checking the required niche/own-account evidence, visually reviewing all media and reviewing complete audio. Rehashing or editing provenance alone never clears a hold. Preserve published and API-ambiguous receipts.",
-  "holds": {}
+  "holds": {
+    "sp-2026-12-12-2": {
+      "brand": "sp",
+      "date": "2026-12-12",
+      "reason": "Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance.",
+      "registered_at_utc": "2026-12-12T14:43:21.864517+00:00"
+    },
+    "sin-2026-12-12-2": {
+      "brand": "sin",
+      "date": "2026-12-12",
+      "reason": "Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance.",
+      "registered_at_utc": "2026-12-12T14:43:21.864955+00:00"
+    },
+    "sp-2026-12-13-2": {
+      "brand": "sp",
+      "date": "2026-12-13",
+      "reason": "Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance.",
+      "registered_at_utc": "2026-12-12T14:43:21.865213+00:00"
+    },
+    "gms-2026-12-13-2": {
+      "brand": "gms",
+      "date": "2026-12-13",
+      "reason": "Owner12December: no account image reused within14days. Shopify source photographs in this unpublished carousel already occur in actually-used prior items; replace and review, no metadata-only clearance."
+    },
+    "gms-2026-12-13-3": {
+      "brand": "gms",
+      "date": "2026-12-13",
+      "reason": "Owner12December: no account image reused within14days. Shopify source photographs in this unpublished carousel already occur in actually-used prior items; replace and review, no metadata-only clearance."
+    }
+  }
 }

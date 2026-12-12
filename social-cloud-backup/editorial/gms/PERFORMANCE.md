@@ -1,5 +1,13 @@
 # GMS editorial performance journal
 
+##12December2026, current owner carousel and cadence correction
+
+Starting mix2Reels+2carousels, allowed2-5Reels/1-2carousels/total6; Threads3andPinterest2unchanged. Unpublished13-2/3have exact Shopify source photographs already in used-item provenance within14days and are stopped. Today's used items/receipts are preserved; no replay.
+
+ONE required editorial change: normal varied-image/source/typographic carousels replace Reel stills, with14day image separation and a different cover layout on consecutive days. This is an owner-mandated format correction, not a measured improvement. Cadence changes only from13December as already implemented by primary policy.py; only today/tomorrow are prepared. Codex owns carousels, Claude Reels, either backs up below2approved days.
+
+Current performance snapshot remains insufficient to establish equal-age format/language winners; private metrics remain unavailable where not granted. No fabricated views, saves, shares, follows, competitor comparison or three-loss conclusion. Mandatory current-week niche evidence remains missing, so no new topic/day is approved by this safety repair. Trend watch12December: no timely theme adopted or new news screening claimed during this format audit. Detailed stop evidence in ../carousel-format-review-2026-12-12.json. No media rehash/replacement, full-slide approval or audio review is attributed to the stop.
+
 ## 11 December 2026, 19:33 UTC monitor and owner correction
 
 Health lists 12-13 December (two Singapore days). This is structural coverage: the durable receipts already mark two of the three 12 December Instagram/YouTube titles confirmed from 11 December. Only one of those three items remains unused there. Never replay the used topics. The primary 12 December preparation supersedes the earlier local gap drafts. The false Threads lock came from a local 150-minute pre-upload refusal, not Meta; see ../threads-preflight-review-2026-12-11.json. No subsequent post is claimed.
