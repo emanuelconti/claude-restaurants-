@@ -7,6 +7,15 @@ HOURS = (9, 11, 14, 16, 17, 18, 20, 22)
 SIN_HOURS = (8, 10, 12, 14, 16, 18, 20, 21)
 GMS_HOURS = (8, 10, 12, 14, 15, 18, 20, 21)
 POST_HOURS = {'sp': (14, 20), 'sin': (12, 20), 'gms': (12, 17, 20)}   # owner, 4 December 2026: 2 a day; GMS 3 (owner, 4 December: more on its own channels)
+# Owner, 12 December 2026: more Reels every day, set from the numbers (SOCIAL_MARKET_RULES.md, top block). From
+# CADENCE_FROM each account has room for its daily maximum; the day's queue decides how many actually go out
+# (a slot with nothing left to publish does nothing). SocialPerks and GMS up to 6, Sowld up to 3.
+CADENCE_FROM = '2026-12-13'
+CADENCE_HOURS = {'sp': (10, 12, 14, 17, 20, 22), 'sin': (12, 17, 20), 'gms': (9, 12, 15, 17, 20, 22)}
+
+def post_hours(brand, day=None):
+ """The publishing hours of one account on one market day."""
+ return CADENCE_HOURS[brand] if day and day >= CADENCE_FROM else POST_HOURS[brand]
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
 SP_CRON = '47 9-23 * * *'  # 09:47-23:47 Madrid
 SIN_CRON = '23 8-23 * * *'  # 08:23-23:23 Paris
@@ -30,7 +39,7 @@ def target(now, brand='sp'):
  hours = {'gms':GMS_HOURS,'sp':HOURS,'sin':SIN_HOURS}[brand]
  # Owner, 4 December 2026: at most 2 posts a day per account, the best ones, optimised daily: one at lunch, one in
  # the evening (each market's own clock). Reels go first (next_item), so a day publishes its two best items.
- hours = POST_HOURS[brand]
+ hours = post_hours(brand, local.date().isoformat())
  return sum((local.hour, local.minute) >= (hour, minute) for hour in hours)
 
 def selected_brands(cron='', requested='all'):
@@ -55,6 +64,16 @@ def count_today(posts, now, brand='sp'):
  return sum(dt.datetime.fromisoformat(p['stamp'].replace('Z','+00:00')).astimezone(zone).date() == day for p in posts if p.get('stamp'))
 def next_item(items, brand, channel, day, state):
  ordered = sorted(items, key=lambda x: (x.get('kind') != 'reel', x.get('publish_order', x.get('slot', 0))))   # reels first (owner, 4 December)
+ if day and day >= CADENCE_FROM:
+  # Owner, 12 December: Reels and carousels alternate through the day, a Reel first (R, C, R, C, R, R...).
+  mine = [x for x in items if x['brand'] == brand and x['date'] == day]
+  order = lambda x: x.get('publish_order', x.get('slot', 0))
+  reels = sorted((x for x in mine if x.get('kind') == 'reel'), key=order)
+  others = sorted((x for x in mine if x.get('kind') != 'reel'), key=order)
+  ordered = []
+  while reels or others:
+   if reels: ordered.append(reels.pop(0))
+   if others: ordered.append(others.pop(0))
  return next((x for x in ordered if x['brand'] == brand and x['date'] == day and not state.get(x['id']+':'+channel)), None)
 def gap_ok(posts, now, minutes):
  stamps = [dt.datetime.fromisoformat(p['stamp'].replace('Z','+00:00')) for p in posts if p.get('stamp')]
@@ -89,11 +108,12 @@ def daily_cap(channel, slots_due, day=None, brand=None):
   # Owner, 4 December (later): GMS may post more on its own channels: three a day on Instagram, Facebook and
   # YouTube (lunch, afternoon, evening, Singapore). Threads stays at one in the evening (spam removals of
   # 6-7 November) and Pinterest at two. Other brands keep two.
-  slots = len(POST_HOURS.get(brand, (0, 0)))
+  slots = len(post_hours(brand, day)) if brand in POST_HOURS else 2
   due = max(0, min(slots_due, slots))
   if channel == 'threads':
    # Owner, 4 December: GMS Threads posts every slot from 5 December (videos and carousels, not just text).
-   if brand == 'gms' and day and day >= '2026-12-05': return due
+   # Owner, 12 December: more slots for Reels, never more Threads: three a day at most (spam removals of November).
+   if brand == 'gms' and day and day >= '2026-12-05': return min(due, 3)
    return int(due == slots)
   return min(due, 2) if channel == 'pinterest' else due
  if channel == 'threads':
@@ -108,6 +128,8 @@ def daily_inventory_complete(items, day):
  if len({x['slot'] for x in items}) != len(items):return False
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)
+ # Owner, 12 December: from CADENCE_FROM a day holds 2 to 6 items, at least one Reel and one carousel.
+ if day >= CADENCE_FROM: return 2 <= len(items) <= 6 and 1 <= reels < len(items)
  return day >= '2026-12-04' and len(items) in (2, 3) and 1 <= reels < len(items)
 
 def attempt_limit(brand, channel, recover, now):
