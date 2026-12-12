@@ -1,5 +1,11 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-12: evening evidence review
+
+Failed: the11December Reel "Una estrella más vale hasta un 9%" and carousel "Cómo elegir el regalo que trae amigos" each have0public likes and0comments in the12December snapshot. Both tie; views, retention, follows, saves and shares are unavailable. These unequal-age counts do not identify a weakest format or justify a cadence increase. Cause: the owner's12December observation is that music-only isolated words were incoherent; this is a qualitative hypothesis, not a causal result from the counters. Change: primary has replaced the13December Reel with Microsoft voice; Codex's normal-carousel replacement remains a reviewed visual draft outside queue pending mandatory niche evidence. No second batch or metadata approval. Result of yesterday's change: not measurable from the available equal-age metrics; no improvement claimed.
+
+The observed seven-local-day public likes+comments median is 0.0 (n=14); this mixes ages and formats and cannot replace the missing views/interactions-per-view or saves/shares comparison. Evidence and limits: ../empty-slot-review-2026-12-12.json. Current-week3-5-account comparable results are still unavailable; no new topic/preflight approval. Trend watch12December evening: no newly verified timely theme adopted. Editorial holds and all source rights remain in force.
+
 ##12December2026, current owner carousel and cadence correction
 
 Starting mix3Reels+1carousel, allowed2-5Reels/1-2carousels/total6. English and Spanish alternate; occasional Italian, never Spanish synthetic voice. The unpublished12-2and13-2are stopped because they are3DReel frames. Existing Reel receipts stay intact.

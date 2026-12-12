@@ -1,5 +1,13 @@
 # Social cloud operations: primary editor, backup editor, one publisher
 
+## 12 December evening: voice, item holds and empty slots
+
+The newest owner blocks in SOCIAL_MARKET_RULES.md supersede the voice-off and whole-day-stop prose below. Every new Reel uses Microsoft neural voice through canonical videokit3d/voicestory.py, engine edge: AndrewMultilingualNeural for SP/Sowld, AvaMultilingualNeural for GMS. Never Kokoro or Spanish voice. Captions follow the actual spoken words and align_caps timings; retain original audible music, readable contrast and brand-specific scenes. Listen to the complete Reel before approval. From13December validate requires voiced=true; never obtain approval by flipping that field on old media.
+
+An editorial hold skips its item, not other eligible items that day. If only a safe Reel remains, publish it within the existing guards; a later empty slot skips without an error, a repeated upload or a Reel-as-Pin fallback. A wholly missing market day still reports missing inventory. Full validate still refuses unresolved editorial holds. The five registered carousel holds and the unapproved replacement drafts remain unchanged; this controller correction is not media approval.
+
+Every run reads yesterday's actual per-account results before preparation and records failed/cause/change/result in PERFORMANCE.md. Missing views, retention, saves, shares or follows are unavailable, never zero or proof of a winning format. No new batch or invented optimisation substitutes for the mandatory topic research.
+
 ##12December2026 owner correction and carousel stops
 
 Read the newest two blocks of SOCIAL_MARKET_RULES.md: normal1080x1350carousels, no3D/mannequin/Reel frames, image not reused by the account in14days, changing cover layouts. Codex owns carousels/Claude Reels; either covers an urgent brand below2approved days, only today/tomorrow. SP EN/ES with occasional IT. Primary CADENCE_FROM=13December allows SP/GMS up to6items and Sowld up to3, alternating formats; Threads3/Pinterest2andFacebook60minutes remain unchanged. The older schedules and seven-day rendering instructions below are historical where they conflict.

@@ -1,5 +1,11 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-12: evening evidence review
+
+Failed: the12December "Wear the words a friend needs" has0Instagram likes/0comments and its public YouTube Short has0views/0likes/0comments in the current snapshot; it is still young. Instagram views, retention, follows, saves and shares are unavailable; Facebook engagement is unavailable. Cause: a weak product-first hook is only a hypothesis, not proven by a young zero-count post. Change: primary's13December Reel opens with a specific two-minute action and Microsoft voice; no duplicate Reel or new photo batch is prepared by Codex. Both held carousels still need genuinely cleared non-repeated product photos and full review. Result of yesterday's change: no comparable equal-age result yet; no winner or causal conversion claimed.
+
+The observed seven-local-day public likes+comments median is 0.0 (n=12); this mixes ages and formats and cannot replace the missing views/interactions-per-view or saves/shares comparison. Evidence and limits: ../empty-slot-review-2026-12-12.json. Current-week3-5-account comparable results are still unavailable; no new topic/preflight approval. Trend watch12December evening: no newly verified timely theme adopted. Editorial holds and all source rights remain in force.
+
 ##12December2026, current owner carousel and cadence correction
 
 Starting mix2Reels+2carousels, allowed2-5Reels/1-2carousels/total6; Threads3andPinterest2unchanged. Unpublished13-2/3have exact Shopify source photographs already in used-item provenance within14days and are stopped. Today's used items/receipts are preserved; no replay.

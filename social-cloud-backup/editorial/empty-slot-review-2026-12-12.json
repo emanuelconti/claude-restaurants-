@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-12",
+  "base_execution_commit": "5563a66",
+  "reproduced_before_fix": {
+    "tests": 4,
+    "failures": 3,
+    "message": "No unused approved item for today while below target"
+  },
+  "after_fix": {
+    "targeted_tests": 4,
+    "full_local_tests": 144,
+    "failures": 0,
+    "skipped": 0
+  },
+  "guards_preserved": [
+    "missing market-date inventory error",
+    "per-item editorial stops",
+    "remote history and durable receipts",
+    "caps and gaps",
+    "no Reel as Pinterest fallback",
+    "API ambiguity holds"
+  ],
+  "queue_media_state_tokens_changed": false,
+  "full_cloud_validation": "pending one run after this meaningful controller change",
+  "own_metrics": {
+    "sp": {
+      "snapshot_market_date": "2026-12-12",
+      "yesterday_market_date": "2026-12-11",
+      "posts": [
+        {
+          "title": "C\u00f3mo elegir el regalo que trae amigos",
+          "url": "https://www.instagram.com/p/Dg0nHS_jE6I/",
+          "format": "FEED",
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        },
+        {
+          "title": "Una estrella m\u00e1s vale hasta un 9%",
+          "url": "https://www.instagram.com/reel/Dgz-HCjhM8y/",
+          "format": "REELS",
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_n": 14,
+      "seven_day_public_interactions_median": 0.0,
+      "limits": "Unequal-age public counters; no views/retention/follows/saves/shares comparison or winner established."
+    },
+    "sin": {
+      "snapshot_market_date": "2026-12-12",
+      "yesterday_market_date": "2026-12-11",
+      "posts": [
+        {
+          "title": "Google put 14 robot arms in one room",
+          "url": "https://www.instagram.com/p/Dg0nMqrjGbb/",
+          "format": null,
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        },
+        {
+          "title": "Ask one customer for honest feedback",
+          "url": "https://www.instagram.com/reel/Dgzr11BhPjP/",
+          "format": null,
+          "views": null,
+          "likes": 1,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_n": 12,
+      "seven_day_public_interactions_median": 0.0,
+      "limits": "Unequal-age public counters; no views/retention/follows/saves/shares comparison or winner established."
+    },
+    "gms": {
+      "snapshot_market_date": "2026-12-13",
+      "yesterday_market_date": "2026-12-12",
+      "posts": [
+        {
+          "title": "Wear the words a friend needs",
+          "url": "https://www.instagram.com/p/Dg2UWPdDeM1/",
+          "format": null,
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_n": 12,
+      "seven_day_public_interactions_median": 0.0,
+      "limits": "Unequal-age public counters; no views/retention/follows/saves/shares comparison or winner established."
+    }
+  }
+}

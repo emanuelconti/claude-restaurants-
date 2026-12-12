@@ -1,5 +1,11 @@
 # sin: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-12: evening evidence review
+
+Failed: the11December "Google put 14 robot arms in one room" carousel has0likes/0comments; "Ask one customer for honest feedback" has1like/0comments. Views, retention, follows, saves and shares are unavailable; old funding and new robotics topics are not comparable evidence of a winning format. Cause: an untested mismatch between the old funding content and the new robotics audience; the owner also reported unreadable12December text. Change: retain the new robotics brief and the already-rendered normal typographic carousel draft, with readable contrast and true research dates, outside queue until required niche review. No new batch or invented voice/audio approval. Result of yesterday's change: unavailable; one like does not establish a trend or three consecutive losses.
+
+The observed seven-local-day public likes+comments median is 0.0 (n=12); this mixes ages and formats and cannot replace the missing views/interactions-per-view or saves/shares comparison. Evidence and limits: ../empty-slot-review-2026-12-12.json. Current-week3-5-account comparable results are still unavailable; no new topic/preflight approval. Trend watch12December evening: no newly verified timely theme adopted. Editorial holds and all source rights remain in force.
+
 ##12December2026, current owner carousel and cadence correction
 
 Starting mix1Reel+2carousels, allowed1-2Reels/1-2carousels/total3. Current language English and @sowld_robotics. The unpublished12-2is stopped for3DReel frames;13December still missing.

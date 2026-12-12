@@ -169,11 +169,11 @@ def process_channel(b,channel):
    print(tag+': Threads minimum gap respected; skipped before an attempt.');return False
   item=next_item([x for x in manifest if channel!='pinterest' or x.get('kind')!='reel'],b,channel,brand_now.date().isoformat(),state)
   if item is None:
-   daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
-   if len(daily)<8 and daily_inventory_complete(daily,brand_now.date().isoformat()):
-    # A compact day can hold fewer items than the cap (e.g. 2 approved, GMS cap 3): never repeat one.
-    print(tag+': every approved item of this compact day is used; nothing repeated.');return False
-   raise RuntimeError('No unused approved item for today while below target')
+   # Owner,12December evening: holds skip one item, not the rest of the
+   # day. Filtering held carousels may leave only one safe Reel. An empty
+   # later slot is not a failed upload or permission to replay that Reel.
+   # A wholly missing market day was already reported before this point.
+   print(tag+': no unused eligible reviewed item; empty slot skipped, nothing repeated.');return False
   verify(item);key=item['id']+':'+channel
   # Second remote read immediately before publication reduces overlap with Claude.
   latest=history(b,channel)
