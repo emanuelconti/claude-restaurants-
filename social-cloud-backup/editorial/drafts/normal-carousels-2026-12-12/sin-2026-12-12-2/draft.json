@@ -1,0 +1,46 @@
+{
+  "id": "sin-2026-12-12-2",
+  "date": "2026-12-12",
+  "brand": "sin",
+  "label": "SOWLD ROBOTICS",
+  "handle": "@sowld_robotics",
+  "accent": "#4f46e5",
+  "title": "Robots that build robots",
+  "original_title": "Robots that build robots",
+  "layout": "research-timeline",
+  "sources": [
+    "https://www.nature.com/articles/35023115",
+    "https://www.nature.com/articles/435163a",
+    "https://www.cambridge.org/core/journals/robotica/article/reprap-the-replicating-rapid-prototyper/5979FD7B0C066CBCE43EEAD869E871AA",
+    "https://www.pnas.org/doi/10.1073/pnas.2112672118"
+  ],
+  "status": "draft_pending_weekly_comparator_research",
+  "approved": false,
+  "proposed_language": "English",
+  "renderer": "Original PIL editorial typography using canonical Inter/InterTight fonts",
+  "rights": "Original coded typography/flat editorial diagrams. No third-party photos, research figures, robot renders or Reel stills copied.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "facts_checked_at": "2026-12-12",
+  "review": "All7slides visually inspected on contact sheet12December2026. Corrected missing arrow glyph and English role/level wording; all changed slides re-inspected. Readable, no clipping/3D/mannequin/Reel frames. This is draft visual review, not publication approval.",
+  "topic_preflight": "Own metrics insufficient and current-week3-5-account comparison unavailable. Not approved; do not clear editorial hold.",
+  "sha256": {
+    "slide-01.jpg": "9309efd7369204cee9c37e17be83457b7b7a402e064118130cea4bd048567467",
+    "slide-02.jpg": "20f414f8b6e2c4284bd64a2f6995a74826e9c0e0d6c494e84b75fb7c9c8a67db",
+    "slide-03.jpg": "022872de73774eb66c0f9509520a93a8aa98c72aea473e906d8dd4ba6bef26c6",
+    "slide-04.jpg": "e90287441cdb8b69db66417fe5ca1b899b74a8796b8c533b60d9708b8f95c40d",
+    "slide-05.jpg": "019ceee8c73b339933558a4ee9f44c2e825c9cc64c308c00882330433c72f662",
+    "slide-06.jpg": "58123cde49a96fe0400e8ed63127a2621e6576c69de81db8967c23aa4f5a9f4a",
+    "slide-07.jpg": "38e65af3fa064f17dda080651ab330b320f33341027f51b4bb48fef5c78457cb"
+  },
+  "caption": "Robots that build robots\n\nFour research milestones, with different meanings of building and replication:\n\n2000: simulated evolution and rapid manufacturing produced simple moving machines.\n2005: modular machines assembled copies from supplied spare modules.\n2011: the RepRap paper described an open printer producing many of its own plastic parts.\n2021: AI-designed shapes helped living cell clusters assemble new moving clusters under laboratory conditions.\n\nSowld’s physical-experiment direction remains a research thesis. These studies are not a finished Sowld robot demo. Save the papers:\n\nhttps://www.nature.com/articles/35023115\nhttps://www.nature.com/articles/435163a\nhttps://doi.org/10.1017/S026357471000069X\nhttps://www.pnas.org/doi/10.1073/pnas.2112672118\n\n#SowldRobotics #RoboticsResearch #PhysicalAI",
+  "image_uniqueness": "Every drafted JPEG differs from every active-queue JPEG29November-12December. Original typography only; no reused source photograph. SP12andSP13cover layouts differ.",
+  "publication_gate": "Still not approved: current-week3-5-account comparison missing. Do not copy into queue, bind active hashes, change exact titles or clear holds until that review is completed."
+}

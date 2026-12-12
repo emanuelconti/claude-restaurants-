@@ -1,5 +1,11 @@
 # Social cloud operations: primary editor, backup editor, one publisher
 
+##12December2026 owner correction and carousel stops
+
+Read the newest two blocks of SOCIAL_MARKET_RULES.md: normal1080x1350carousels, no3D/mannequin/Reel frames, image not reused by the account in14days, changing cover layouts. Codex owns carousels/Claude Reels; either covers an urgent brand below2approved days, only today/tomorrow. SP EN/ES with occasional IT. Primary CADENCE_FROM=13December allows SP/GMS up to6items and Sowld up to3, alternating formats; Threads3/Pinterest2andFacebook60minutes remain unchanged. The older schedules and seven-day rendering instructions below are historical where they conflict.
+
+Five unused carousel items are explicitly stopped after this audit: SP12-2/SP13-2/Sowld12-2use3DReel frames; GMS13-2/3reuse exact Shopify source images from used items within14days. No published item, media/hash or receipt was altered. See social-cloud-backup/editorial/carousel-format-review-2026-12-12.json. Clear only after genuine normal-carousel replacement, required source/niche checks and every-slide review, never a metadata rehash. A full validate refusal for these stops is expected and is not an API failure.
+
 ## Local Threads preflight, 11 December 2026
 
 The 150-minute guard (20 hours before 5 December) is a local scheduling skip, not a platform restriction. Check it against remote history and durable publication times before recording an attempt, then repeat against the second history. The child publisher emits an explicit successful pre-upload skip for its own gap/cap checks; only those exact local exits may remove the freshly created attempt. Unknown responses, failed uploads and actual restriction signals remain held/locked. Never infer no upload from a generic error.

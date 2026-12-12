@@ -4,21 +4,25 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-12",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 0,
       "coverage": [
         {
           "date": "2026-12-12",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sp-2026-12-12-2: Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance."
+          ]
         },
         {
           "date": "2026-12-13",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sp-2026-12-13-2: Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance."
+          ]
         },
         {
           "date": "2026-12-14",
@@ -61,14 +65,16 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-12",
-      "days_covered_including_today": 1,
+      "days_covered_including_today": 0,
       "coverage": [
         {
           "date": "2026-12-12",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sin-2026-12-12-2: Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance."
+          ]
         },
         {
           "date": "2026-12-13",
@@ -118,7 +124,7 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-12",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 1,
       "coverage": [
         {
           "date": "2026-12-12",
@@ -130,9 +136,12 @@
         {
           "date": "2026-12-13",
           "queued_items": 3,
-          "approved_items": 3,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "gms-2026-12-13-2: Owner12December: no account image reused within14days. Shopify source photographs in this unpublished carousel already occur in actually-used prior items; replace and review, no metadata-only clearance.",
+            "gms-2026-12-13-3: Owner12December: no account image reused within14days. Shopify source photographs in this unpublished carousel already occur in actually-used prior items; replace and review, no metadata-only clearance."
+          ]
         },
         {
           "date": "2026-12-14",

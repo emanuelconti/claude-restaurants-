@@ -1,5 +1,13 @@
 # sin: editorial performance journal
 
+##12December2026, current owner carousel and cadence correction
+
+Starting mix1Reel+2carousels, allowed1-2Reels/1-2carousels/total3. Current language English and @sowld_robotics. The unpublished12-2is stopped for3DReel frames;13December still missing.
+
+ONE required editorial change: normal varied-image/source/typographic carousels replace Reel stills, with14day image separation and a different cover layout on consecutive days. This is an owner-mandated format correction, not a measured improvement. Cadence changes only from13December as already implemented by primary policy.py; only today/tomorrow are prepared. Codex owns carousels, Claude Reels, either backs up below2approved days.
+
+Current performance snapshot remains insufficient to establish equal-age format/language winners; private metrics remain unavailable where not granted. No fabricated views, saves, shares, follows, competitor comparison or three-loss conclusion. Mandatory current-week niche evidence remains missing, so no new topic/day is approved by this safety repair. Trend watch12December: no timely theme adopted or new news screening claimed during this format audit. Detailed stop evidence in ../carousel-format-review-2026-12-12.json. No media rehash/replacement, full-slide approval or audio review is attributed to the stop.
+
 ## 11 December 2026, 19:33 UTC monitor and owner correction
 
 Primary current identity is @sowld_robotics. Approved inventory is 11-12 December; 13 December remains missing. Two source-led story drafts were prepared locally, but the mandatory current-week comparable-account results were not obtained, so neither new item is approved.

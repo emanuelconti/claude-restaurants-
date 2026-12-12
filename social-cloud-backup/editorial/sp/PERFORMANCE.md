@@ -1,5 +1,13 @@
 # sp: editorial performance journal
 
+##12December2026, current owner carousel and cadence correction
+
+Starting mix3Reels+1carousel, allowed2-5Reels/1-2carousels/total6. English and Spanish alternate; occasional Italian, never Spanish synthetic voice. The unpublished12-2and13-2are stopped because they are3DReel frames. Existing Reel receipts stay intact.
+
+ONE required editorial change: normal varied-image/source/typographic carousels replace Reel stills, with14day image separation and a different cover layout on consecutive days. This is an owner-mandated format correction, not a measured improvement. Cadence changes only from13December as already implemented by primary policy.py; only today/tomorrow are prepared. Codex owns carousels, Claude Reels, either backs up below2approved days.
+
+Current performance snapshot remains insufficient to establish equal-age format/language winners; private metrics remain unavailable where not granted. No fabricated views, saves, shares, follows, competitor comparison or three-loss conclusion. Mandatory current-week niche evidence remains missing, so no new topic/day is approved by this safety repair. Trend watch12December: no timely theme adopted or new news screening claimed during this format audit. Detailed stop evidence in ../carousel-format-review-2026-12-12.json. No media rehash/replacement, full-slide approval or audio review is attributed to the stop.
+
 ## 11 December 2026, 19:33 UTC monitor and owner correction
 
 Primary reviewed inventory is 11-13 December (three market days including today). Do not duplicate it.
