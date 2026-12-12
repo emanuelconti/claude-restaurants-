@@ -149,7 +149,7 @@ class DurableCounterTests(unittest.TestCase):
   for month,paris_hour in ((1,5),(7,6)):
    local=dt.datetime(2027,month,4,12,17,tzinfo=SINGAPORE)
    self.assertEqual(local.astimezone(TZ).hour,paris_hour)
-   self.assertEqual(target(local,'gms'),1)
+   self.assertEqual(target(local,'gms'),2)   # 09:17 and 12:17 (owner, 12 December cadence)
 
 if __name__=='__main__':unittest.main()
 
