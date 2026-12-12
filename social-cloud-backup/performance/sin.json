@@ -6,6 +6,14 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
+      "title": "A robot needed 25 minutes to fold a towel",
+      "stamp": "2026-12-12T12:46:47+01:00",
+      "local_hour": 12,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dg2Op-iN_RF/"
+    },
+    {
       "title": "Google put 14 robot arms in one room",
       "stamp": "2026-12-11T21:42:26+01:00",
       "local_hour": 21,
@@ -396,28 +404,20 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgVcXYADU_P/"
-    },
-    {
-      "title": "Five questions to ask before taking investor money",
-      "stamp": "2026-11-29T16:52:10+01:00",
-      "local_hour": 16,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgVMZ_6twT8/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-12",
+  "market_date": "2026-12-13",
   "mature_hour_summary": [
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 13,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 20,
