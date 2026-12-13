@@ -1,5 +1,13 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-14: Singapore market-day review
+
+Failed: yesterday13December's "The two-minute rule for heavy days" has0public Instagram likes/0comments; its public YouTube Short has1view/0likes/0comments, Threads0likes/replies/reposts/quotes in the14December snapshot. Facebook engagement is unavailable. Instagram views, watch-through, follows, saves and shares are unavailable, never zero. Seven-local-day public likes+comments median0(n=10), mixed ages/formats. These tiny groups do not establish a weakest layout, interaction-rate winner or a three-loss family.
+
+Cause: an action-first hook reaching too few people is an untested hypothesis; the data cannot separate exposure from content response. Planned single change: one paper-layout Reel alongside3Dfrom14December, with a named subject, one clear storyline and literal visuals, under the owner's format/story instruction. This is a mandated test plan, not an already rendered/approved batch or evidence-based volume increase. Claude second account owns GMS Reels; Codex supplies normal carousels and urgent backup only after mandatory niche checks. Result of yesterday's voice/action change: publication verified, comparable engagement improvement unmeasurable.
+
+No14December inventory is approved here. Current-week3-5-account evidence is still missing, prior photo holds remain and no expired draft is relabelled. Trend watch14December: no new timely theme adopted. Do not mix SP's new paper posts into a GMS layout winner or fabricate conversions/demographics. Evidence: ../editorial-ownership-review-2026-12-13.json.
+
 ## OTTIMIZZAZIONE 2026-12-13: yesterday and current queue
 
 Failed: the12December "Wear the words a friend needs" has0public Instagram likes/0comments in the available snapshot; its YouTube view count was0. Cause: a product-first hook is an untested hypothesis, not a causal conclusion from a young post. Change: primary13December uses the specific two-minute action plus Microsoft voice; the existing cloud publisher actually delivered it on IG/Threads/public YouTube/Facebook in49050707039. Result: publication is verified, not engagement improvement. No equal-age result or format winner yet; no synthetic new metrics, second batch or held-photo approval.

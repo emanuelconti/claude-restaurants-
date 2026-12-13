@@ -1,5 +1,9 @@
 # Social cloud operations: primary editor, backup editor, one publisher
 
+##13December later: clear stories and current editorial ownership
+
+Read the newest owner block in SOCIAL_MARKET_RULES.md before preparation. Claude main prepares SP Reels, Claude second account GMS Reels, Codex Sowld Reels plus normal carousels for every brand. Other available sessions fill urgent gaps; claim before an actual item starts and never duplicate a claimed render. One clear storyline, short spoken sentences and exact visual meaning; brand connection only where natural. Never a venue how-to teaching our method. The owner judged the Tupperware paper story unclear; the new reference is sp-2026-12-13-4, not permission to copy its title/media. Topic research, image rotation, source rights and full scene/complete-audio review are still required. Pending Sowld comparable evidence remains pending; do not fabricate it or republish expired drafts.
+
 ## 12 December evening: voice, item holds and empty slots
 
 The newest owner blocks in SOCIAL_MARKET_RULES.md supersede the voice-off and whole-day-stop prose below. Every new Reel uses Microsoft neural voice through canonical videokit3d/voicestory.py, engine edge: AndrewMultilingualNeural for SP/Sowld, AvaMultilingualNeural for GMS. Never Kokoro or Spanish voice. Captions follow the actual spoken words and align_caps timings; retain original audible music, readable contrast and brand-specific scenes. Listen to the complete Reel before approval. From13December validate requires voiced=true; never obtain approval by flipping that field on old media.

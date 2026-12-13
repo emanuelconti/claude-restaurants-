@@ -1,0 +1,30 @@
+{
+  "execution_base": "ce16fc71d5af558701789adf959e1bcff2b91d19",
+  "owner_rules_blob": "861c821e3eff28fd2cf2e34c91113dd1fd7f8194",
+  "latest_run": 49132915644,
+  "latest_run_result": "tests and channel history succeed; only known Sowld13 and newly rolled GMS14 inventory dates absent, no API restriction",
+  "watchdog": 49133330404,
+  "watchdog_state": "waiting45minutes",
+  "queue_items": 873,
+  "complete_days": {
+    "sp": 0,
+    "sin": 0,
+    "gms": 0
+  },
+  "market_dates": {
+    "sp": "2026-12-13",
+    "sin": "2026-12-13",
+    "gms": "2026-12-14"
+  },
+  "primary_progress": "SP13has3remotely confirmed Reels, including latest paper13-4; no review/approval by monitor claimed",
+  "new_split": {
+    "claude_main": "SP Reels",
+    "claude_second": "GMS Reels",
+    "codex": "Sowld Reels and normal carousels all brands"
+  },
+  "story_guard": "One named subject/storyline, literal visuals, brand only naturally at end; never venue how-to giving away the method",
+  "coordination_fix": "Duplicate row20: keep existing cadence-test row20; renumber newer ownership row21 without changing owner/status",
+  "research_input": "Existing Sowld owner question remains unanswered; no newly qualifying evidence; no new question or same missed-slot alert",
+  "full_cloud_validation": "pending one run because primary added new873rd item and actual MP4, not revalidating unchanged media",
+  "no_media_queue_receipt_or_hold_change_by_this_review": true
+}
