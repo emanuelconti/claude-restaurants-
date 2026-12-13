@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "title": "Why a brilliant product barely sold in stores",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 30.4,
+  "caption": "Why a brilliant product barely sold in stores\n\nIn 1946 a brilliant new food box hit American stores and barely sold: on the shelf, nobody knew how the lid worked. Then women started showing it at home, to their friends, and their friends bought it. In 1951 the company pulled it from stores: parties only.\n\nPeople trust a friend more than a shelf. Pick a quiet hour, choose a small gift and let your regulars invite friends.\n\nWhat would your regulars show their friends first?\n\nSource: PBS American Experience, \"Tupperware!\" (2004).\n\n#smallbusiness #wordofmouth #localmarketing #restaurantmarketing #salonowner #referral #socialperks",
+  "music": "videokit3d music3d.py (original, tones written in code)",
+  "engine": "videokit3d voicestory.py (engine edge, Microsoft neural voice, captions on the spoken words) + voicepaper.html",
+  "scene": "voicepaper",
+  "layout": "paper",
+  "voiced": true,
+  "sources": [
+    "PBS American Experience, \"Tupperware!\" (2004): Earl Tupper's containers, launched in 1946, sold poorly in hardware and department stores because shoppers did not understand the seal; home parties, led by Brownie Wise, made them sell; in 1951 Tupperware withdrew the product from stores and sold it only through home parties."
+  ],
+  "photos": [],
+  "learning": "Owner, 13 December 2026: more animated Reels with the voice, the paper layout (tutorial reference). Story: videokit3d/stories/sp-tupperware-paper.json. Compare with voicestory3d on views, watch-through and follows.",
+  "voice": "en-US-AndrewMultilingualNeural"
+}

@@ -22110,6 +22110,33 @@
     "market_timezone": "Europe/Madrid"
   },
   {
+    "id": "sp-2026-12-13-3",
+    "brand": "sp",
+    "date": "2026-12-13",
+    "slot": 3,
+    "title": "Why a brilliant product barely sold in stores",
+    "folder": "queue/sp/2026-12-13/carousel-3",
+    "sha256": {
+      "carousel.json": "a9c4656327316d44710c0364719b3e47f8e724f8bb22a9d3126e62ef9aab07fd",
+      "slide-01.jpg": "4c7316fa66e78ac000ab936535a02c9d8ac01e396d5aeb423b252eda1e65e0f2",
+      "slide-02.jpg": "a02551c569b0b3e8285e2154d5b8a0ba28ad1b5a2e694841c270dc29c895cb7a",
+      "slide-03.jpg": "5bf8e199bfffc970c04c60616d28e45ac034e5355c10c0598b91498fa347b312",
+      "slide-04.jpg": "b295cca4b4b61a2343154835a31f0b2f94cd247c8b4fb4d43b13c4316d03b10d",
+      "slide-05.jpg": "cc0ee4fcfc62a54af01b7f507e1fc26680ada953ffe00c7944fd438f884f49bc",
+      "slide-06.jpg": "6d8edfada6e49ab473fb3c7bfc6388840dd72e8d9939ab16a74cd40216be90d9"
+    },
+    "qa": "Owner 13 December 2026 (\"mettilo tu in coda, non aspettare\"): normal typographic carousel, 6 slides inspected on a contact sheet 13 December; every fact from the PBS source in carousel.json.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "f2e17db874e71f8f0d8ea1bf1c2ec95918f7ad8793c7c82c8dec384b7ea541fe",
+      "reel.json": "55c1bc4a8ea3528cc0b5b66666570a0a47c1421ef40639dea1b5a8e8be68a555",
+      "cover.jpg": "1e5586eae777337e36982d9a5321d588bd1698a7d1b30cea4078534c36c8214c"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; every beat and the end card inspected on stills 13 December; first frame shows the hook; 30.4 s 1080x1920 30 fps, decoded AAC mean -16.1 dB peak -1.2 dB."
+  },
+  {
     "brand": "gms",
     "market_timezone": "Asia/Singapore",
     "id": "gms-2026-12-12-1",
