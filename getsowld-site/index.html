@@ -259,7 +259,7 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
 /* ---------- contact: real form + chat agent, both send to sowld.team@gmail.com ---------- */
 (function(){
   var TEAM='sowld.team@gmail.com';
-  var FORM_URL='https://formsubmit.co/ajax/'+TEAM;
+  var FORM_URL='https://formsubmit.co/ajax/dcf186b320d73ed6a4684dc1868f6227';
   var meta=document.querySelector('meta[name="sowld-agent"]');
   var AGENT=meta?meta.getAttribute('content'):'';
   var EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -313,12 +313,17 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
   function el(tag,cls,txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
 
   /* send to the Sowld inbox (FormSubmit, no backend needed) */
+  /* Web3Forms when an access key is set in <meta name="sowld-web3forms">, otherwise FormSubmit (hashed address) */
+  var W3K=(document.querySelector('meta[name="sowld-web3forms"]')||{}).content||'';
   function sendToSowld(d){
-    var body={ name:d.name, email:d.email, company:d.company||'', topic:d.topic||'General', message:d.message,
-      source:d.source||'Contact form', page:location.href,
-      _subject:'Sowld website · '+(d.topic||'General')+' · '+d.name, _template:'table', _captcha:'false', _honey:d.honey||'' };
-    var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){ if(ctl) ctl.abort(); },20000);
-    return fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
+    var subj='Sowld website · '+(d.topic||'General')+' · '+d.name, body, url;
+    if(W3K){ url='https://api.web3forms.com/submit';
+      body={ access_key:W3K, subject:subj, from_name:'Sowld website', name:d.name, email:d.email, replyto:d.email, company:d.company||'', topic:d.topic||'General', message:d.message, source:d.source||'Contact form', page:location.href, botcheck:d.honey?true:'' }; }
+    else { url=FORM_URL;
+      body={ name:d.name, email:d.email, company:d.company||'', topic:d.topic||'General', message:d.message, source:d.source||'Contact form', page:location.href, _replyto:d.email,
+        _subject:subj, _template:'table', _captcha:'false', _honey:d.honey||'' }; }
+    var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){ if(ctl) ctl.abort(); },W3K?25000:90000);
+    return fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
       .then(function(r){ clearTimeout(t); return r.json().catch(function(){ return {}; }).then(function(j){ if(r.ok && String(j.success)==='true') return j; var e=new Error(j.message||('HTTP '+r.status)); e.server=j.message; throw e; }); },
             function(e){ clearTimeout(t); throw e; });
   }
@@ -368,7 +373,8 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
       var d={name:n.value.trim(),email:m.value.trim(),company:f.querySelector('#sw-c').value.trim(),topic:sel.value,message:msg.value.trim(),honey:f.querySelector('#sw-h').value,source:'Contact form'};
       var btn=f.querySelector('button[type="submit"]'), st=f.querySelector('.sw-status');
       btn.disabled=true; btn.innerHTML='<span class="sw-spin" aria-hidden="true"></span>Sending…'; st.innerHTML='';
-      sendToSowld(d).then(function(){
+      var slow=setTimeout(function(){ st.textContent='Still sending, this can take up to a minute. Please keep this window open.'; },8000);
+      sendToSowld(d).finally(function(){ clearTimeout(slow); st.textContent=''; }).then(function(){
         dlg.querySelector('.sw-sub').remove(); f.remove(); dlg.querySelector('#sw-t').remove();
         var done=el('div','sw-done'); done.innerHTML='<div class="sw-ok" aria-hidden="true">✓</div><h2 id="sw-t" style="margin:0 0 8px">Message sent</h2><p class="sw-sub" style="margin:0 auto 18px;max-width:360px"></p><button type="button" class="sw-btn sw-ghost">Close</button>';
         done.querySelector('.sw-sub').textContent='Thank you, '+d.name.split(' ')[0]+'. The Sowld team will reply to '+d.email+'.';
@@ -554,7 +560,8 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
       var convo=history.map(function(h){ return (h.role==='user'?'Visitor: ':'Sowld: ')+h.content; }).join('\n');
       var plain=d.message; d.message=d.message+'\n\n— Chat transcript —\n'+convo.slice(-4000);
       b.disabled=true; b.innerHTML='<span class="sw-spin" aria-hidden="true"></span>Sending…';
-      sendToSowld(d).then(function(){ box.remove(); var m=l.sent.replace('{e}',d.email); bubble('sw-a',m); history.push({role:'assistant',content:m}); },
+      var slow=setTimeout(function(){ b.innerHTML='<span class="sw-spin" aria-hidden="true"></span>Still sending…'; },8000);
+      sendToSowld(d).finally(function(){ clearTimeout(slow); }).then(function(){ box.remove(); var m=l.sent.replace('{e}',d.email); bubble('sw-a',m); history.push({role:'assistant',content:m}); },
         function(){ b.disabled=false; b.textContent='Try again'; var p=bubble('sw-a',''); p.innerHTML=''; p.appendChild(document.createTextNode(l.fail.replace(TEAM+'.',''))); var a=el('a',null,TEAM); a.href=mailtoLink({topic:d.topic,name:d.name,company:d.company,message:plain}); p.appendChild(a); p.appendChild(document.createTextNode('.')); });
     });
   }
