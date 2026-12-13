@@ -1,5 +1,11 @@
 # sin: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-13: yesterday and current queue
+
+Failed: the12December "A robot needed 25 minutes to fold a towel" has0public likes/0comments. Views, watch-through, follows, saves and shares are unavailable. Cause: the owner specifically reported the dark25min text was unreadable; that observation is distinct from a measured explanation for engagement. Change required for the next genuinely reviewed replacement: bright legible numbers and a normal, sourced carousel. No13December item has been approved; the12December draft is expired and will not be relabelled. Result: no new creative change deployed or improvement claimed while mandatory niche evidence is missing.
+
+Seven-local-day public likes+comments median 0 (n=11), ages/formats mixed. It does not replace missing views/interactions-per-view or saves/shares. Evidence: ../monitor-followup-2026-12-13.json. No current-week3-5-account ranking obtained; no new topic approved. Trend watch13December: no new timely theme adopted. Existing caps, source rights and editorial/API holds retained.
+
 ## OTTIMIZZAZIONE 2026-12-12: evening evidence review
 
 Failed: the11December "Google put 14 robot arms in one room" carousel has0likes/0comments; "Ask one customer for honest feedback" has1like/0comments. Views, retention, follows, saves and shares are unavailable; old funding and new robotics topics are not comparable evidence of a winning format. Cause: an untested mismatch between the old funding content and the new robotics audience; the owner also reported unreadable12December text. Change: retain the new robotics brief and the already-rendered normal typographic carousel draft, with readable contrast and true research dates, outside queue until required niche review. No new batch or invented voice/audio approval. Result of yesterday's change: unavailable; one like does not establish a trend or three consecutive losses.

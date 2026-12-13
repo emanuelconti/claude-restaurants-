@@ -1,5 +1,11 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-13: yesterday and current queue
+
+Failed: the12December Reel "Tu mejor anuncio ya está en tu local" has0public likes/0comments. Views, watch-through, follows, saves and shares are unavailable. Cause: the owner reported isolated words without voice; this is qualitative evidence, not a causal counter result. Change: primary has rebuilt13December with Microsoft voice and aligned captions; do not duplicate or reapprove it here. The normal-carousel draft stays outside queue pending mandatory niche evidence. Result: no equal-age measured improvement yet, no format/language winner or cadence increase justified.
+
+Seven-local-day public likes+comments median 0 (n=13), ages/formats mixed. It does not replace missing views/interactions-per-view or saves/shares. Evidence: ../monitor-followup-2026-12-13.json. No current-week3-5-account ranking obtained; no new topic approved. Trend watch13December: no new timely theme adopted. Existing caps, source rights and editorial/API holds retained.
+
 ## OTTIMIZZAZIONE 2026-12-12: evening evidence review
 
 Failed: the11December Reel "Una estrella más vale hasta un 9%" and carousel "Cómo elegir el regalo que trae amigos" each have0public likes and0comments in the12December snapshot. Both tie; views, retention, follows, saves and shares are unavailable. These unequal-age counts do not identify a weakest format or justify a cadence increase. Cause: the owner's12December observation is that music-only isolated words were incoherent; this is a qualitative hypothesis, not a causal result from the counters. Change: primary has replaced the13December Reel with Microsoft voice; Codex's normal-carousel replacement remains a reviewed visual draft outside queue pending mandatory niche evidence. No second batch or metadata approval. Result of yesterday's change: not measurable from the available equal-age metrics; no improvement claimed.

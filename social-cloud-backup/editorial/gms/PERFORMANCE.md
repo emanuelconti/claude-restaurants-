@@ -1,5 +1,11 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-13: yesterday and current queue
+
+Failed: the12December "Wear the words a friend needs" has0public Instagram likes/0comments in the available snapshot; its YouTube view count was0. Cause: a product-first hook is an untested hypothesis, not a causal conclusion from a young post. Change: primary13December uses the specific two-minute action plus Microsoft voice; the existing cloud publisher actually delivered it on IG/Threads/public YouTube/Facebook in49050707039. Result: publication is verified, not engagement improvement. No equal-age result or format winner yet; no synthetic new metrics, second batch or held-photo approval.
+
+Seven-local-day public likes+comments median 0.0 (n=12), ages/formats mixed. It does not replace missing views/interactions-per-view or saves/shares. Evidence: ../monitor-followup-2026-12-13.json. No current-week3-5-account ranking obtained; no new topic approved. Trend watch13December: no new timely theme adopted. Existing caps, source rights and editorial/API holds retained.
+
 ## OTTIMIZZAZIONE 2026-12-12: evening evidence review
 
 Failed: the12December "Wear the words a friend needs" has0Instagram likes/0comments and its public YouTube Short has0views/0likes/0comments in the current snapshot; it is still young. Instagram views, retention, follows, saves and shares are unavailable; Facebook engagement is unavailable. Cause: a weak product-first hook is only a hypothesis, not proven by a young zero-count post. Change: primary's13December Reel opens with a specific two-minute action and Microsoft voice; no duplicate Reel or new photo batch is prepared by Codex. Both held carousels still need genuinely cleared non-repeated product photos and full review. Result of yesterday's change: no comparable equal-age result yet; no winner or causal conversion claimed.
