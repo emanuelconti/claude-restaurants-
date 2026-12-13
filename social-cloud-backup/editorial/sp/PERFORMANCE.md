@@ -73,3 +73,6 @@ ONE editorial change: the business carousels follow the owner's 5 December niche
 Trend watch, 7 December: no timely theme adopted (evergreen weekday topics; no holiday opening hours or events asserted).
 
 Review: two items per day (slot 1 Reel and carousel, slot 2 carousel). Every slide checked on the contact sheets in ../qa-slides-2026-12-09, -10, -11; photos re-picked once (a November calendar, a massage gun and an alarm clock did not fit their lines). Cover photos differ from the last twelve SP covers.
+
+
+13December12:25UTC follow-up: the owner-queued paper Reel sp-2026-12-13-3 actually published through the existing guarded workflow49108830002: https://www.instagram.com/reel/Dg43zQsBBuC/. This proves delivery after the test repair, not a layout/engagement winner. No comparable equal-age views, watch-through or follows are available yet. Primary media, source rights and QA are not re-approved by the monitor.

@@ -1,0 +1,52 @@
+{
+  "trigger_utc": "2026-12-13T12:31:49.551Z",
+  "execution_head": "6312ee1696ea0e7142535c6d73c477de511196d9",
+  "rules_blob": "8632323c1ba0937c16e30f0d8a16613983da7c6a",
+  "brand": "sin / Sowld Robotics",
+  "market_date": "2026-12-13",
+  "missed_first_window": "12:23 Europe/Paris =11:23UTC",
+  "recovery_evidence": [
+    {
+      "run": 49104326071,
+      "at_utc": "2026-12-13T11:35:36.8719856Z",
+      "result": "Reviewed queue has no content for this market date; replenish it, never invent or repost"
+    },
+    {
+      "run": 49108830002,
+      "at_utc": "2026-12-13T12:25:03.9881142Z",
+      "result": "Reviewed queue has no content for this market date; replenish it, never invent or repost"
+    }
+  ],
+  "queue_items": 872,
+  "complete_approved_days": {
+    "sp": 0,
+    "sin": 0,
+    "gms": 0
+  },
+  "new_platform_or_ambiguous_holds": false,
+  "repaired_tests_still_pass_in_ordinary_runs": true,
+  "latest_watchdog": {
+    "run": 49109256519,
+    "status": "waiting45minutes"
+  },
+  "new_research_attempt": {
+    "accounts": [
+      "bostondynamicsofficial",
+      "figure_robot",
+      "1x.technologies"
+    ],
+    "public_profile_open": "All3inaccessible via web tool; no bypass attempted",
+    "indexed_queries": "3December2026-specific queries, no results",
+    "current_week_3_to_5_account_preflight_passed": false,
+    "repository_evidence": "No current-week Sowld comparable results in current execution tree; only older access audits and4December GMS research."
+  },
+  "owner_input_requested": "3-5current-week7-13December robotics comparable Reel/carousel links, one per account, dates and visible metrics; async question requested once. No new permission, purchase or generic approval requested.",
+  "no_unreviewed_content_or_expired_draft_replay": true,
+  "other_account_progress": {
+    "sp_paper": "sp-2026-12-13-3 published12:25:01UTC by existing workflow",
+    "url": "https://www.instagram.com/reel/Dg43zQsBBuC/",
+    "not_a_measured_engagement_improvement": true
+  },
+  "notification_fingerprint": "sowld:2026-12-13:first-window-missed-after-recoveries",
+  "suppress_repeated_same_inventory_or_input_alert": true
+}
