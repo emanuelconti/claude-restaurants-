@@ -1,0 +1,27 @@
+{
+  "failed_run": 49172210336,
+  "job": 151265398213,
+  "failed_step": "Install rendering dependencies",
+  "failure_time_utc": "2026-12-13T22:27:13Z",
+  "failure": "Microsoft optional Ubuntu26.04resolute repository InRelease HTTP403; apt update fails twice before tests/social APIs",
+  "previous_run": 49166913051,
+  "previous_install_step": "success; its operational failure was known inventory only",
+  "existing_workflow_branch_base": "8a3d5e8fd103c82b1b108b76f9db14d0af41e65f",
+  "repair": "Canonical install-media-tools.sh reuses verified ffmpeg+ffprobe; otherwise selects the existing Ubuntu Deb822 source plus an empty temporary sourceparts directory for update AND install. Default apt remains only for legacy images without that file. Two bounded attempts, then both executable/version checks mandatory.",
+  "security": "No source/key/credential change; no insecure/unauthenticated or TLS bypass flags. Ubuntu Signed-By configuration is preserved. No new publisher, permissions, caps, scheduling, media, receipts or hold changes.",
+  "tests": {
+    "targeted": 5,
+    "full_local": 152,
+    "failures": 0,
+    "skipped": 0,
+    "bash_syntax": "pass",
+    "workflow_yaml": "Ruby YAML parse and existing job/dependency-step assertions pass"
+  },
+  "full_cloud_validation": "pending same existing validate/all after ordered rollout: helper first, workflow invocation second",
+  "technical_sources": [
+    "https://ubuntu.com/os/docs/latest/how-to/software/packages/package-management/",
+    "https://manpages.debian.org/unstable/apt/apt.conf.5.en.html",
+    "https://documentation.ubuntu.com/security/software-integrity/archive-verification/"
+  ],
+  "positioning_read_for_future_sowld_work": "Default-branch AGENTS and docs/sowld/POSITIONING.md read at8a3d5e8; positioning supplies no current-week comparable metrics and does not clear existing research input requirement."
+}

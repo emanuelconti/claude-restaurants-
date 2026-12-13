@@ -1,5 +1,9 @@
 # Social cloud operations: primary editor, backup editor, one publisher
 
+## Runner media dependencies,13December night
+
+The22:24publisher run49172210336 failed before tests/APIs when the runner's optional Microsoft Ubuntu26.04repository returned403 during apt update. The canonical social-cloud-backup/install-media-tools.sh preserves existing ffmpeg/ffprobe when usable, otherwise installs ffmpeg using the runner's existing Ubuntu Deb822 source and its Signed-By configuration, with an empty temporary sourceparts directory for both update and install. No sources/key files or signature/TLS checks are changed. Legacy images without the Ubuntu source keep their existing apt configuration. Two bounded attempts and both executable/version checks remain mandatory before social APIs. The scheduler workflow calls this helper after its existing Python dependencies; it is not another publisher. Full cloud outcome is recorded in editorial/runner-apt-review-2026-12-13.json.
+
 ##13December later: clear stories and current editorial ownership
 
 Read the newest owner block in SOCIAL_MARKET_RULES.md before preparation. Claude main prepares SP Reels, Claude second account GMS Reels, Codex Sowld Reels plus normal carousels for every brand. Other available sessions fill urgent gaps; claim before an actual item starts and never duplicate a claimed render. One clear storyline, short spoken sentences and exact visual meaning; brand connection only where natural. Never a venue how-to teaching our method. The owner judged the Tupperware paper story unclear; the new reference is sp-2026-12-13-4, not permission to copy its title/media. Topic research, image rotation, source rights and full scene/complete-audio review are still required. Pending Sowld comparable evidence remains pending; do not fabricate it or republish expired drafts.
