@@ -15,7 +15,31 @@
     "failures": 0,
     "skipped": 0
   },
-  "full_cloud_validation": "pending one run of this meaningful test-contract repair",
+  "full_cloud_validation": {
+    "run": 49099681222,
+    "execution_commit": "0c97534b99c2216a5f59291d4ba50ae5edd11b83",
+    "unit_tests": 147,
+    "failures": 0,
+    "skipped": 3,
+    "skip_reason": "voicestory runtime dependencies absent on runner; all147tests ran locally without skips",
+    "actual_mp4_checks_passed": 675,
+    "asset_hash_checks": "completed before media pass",
+    "queue_items": 872,
+    "queue_approved": false,
+    "reason": "Exactly five existing editorial holds, no test failure",
+    "persistence": "success",
+    "rearm": "success",
+    "new_watchdog": 49100138510
+  },
   "prior_validation_run": 49099338509,
-  "media_review_limit": "No full audio listening or visual review/approval of the primary paper Reel is claimed by this monitor. Sparse local checkout omits its MP4; real complete media validation belongs to the existing full cloud validator."
+  "media_review_limit": "No full audio listening or visual review/approval of the primary paper Reel is claimed by this monitor. Sparse local checkout omits its MP4; real complete media validation belongs to the existing full cloud validator.",
+  "repair_commit": "730ec2e",
+  "prior_validation_result": {
+    "run": 49099338509,
+    "execution_commit": "378a98cdbc4a56dc77b69214fd88ebc3fc0265b4",
+    "unit_tests": 147,
+    "failures": 1,
+    "skipped": 3,
+    "media_phase": "skipped after test failure"
+  }
 }
