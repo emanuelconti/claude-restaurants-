@@ -82,7 +82,7 @@ Panels and numbers shown on getsowld.com (exp_0142, slip at 4.1 N, etc.) are ill
 ## Contact
 
 - **sowld.team@gmail.com**. The old hello@getsowld.com is retired; never use it.
-- Site contact form and chat send through FormSubmit to sowld.team@gmail.com.
+- Site contact form and chat send through Web3Forms (form "getsowld.com contact", account sowld.team@gmail.com; public access key in the page code) to sowld.team@gmail.com. FormSubmit is no longer used.
 
 ## Files in this folder
 

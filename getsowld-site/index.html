@@ -259,7 +259,6 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
 /* ---------- contact: real form + chat agent, both send to sowld.team@gmail.com ---------- */
 (function(){
   var TEAM='sowld.team@gmail.com';
-  var FORM_URL='https://formsubmit.co/ajax/dcf186b320d73ed6a4684dc1868f6227';
   var meta=document.querySelector('meta[name="sowld-agent"]');
   var AGENT=meta?meta.getAttribute('content'):'';
   var EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -312,17 +311,13 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
 
   function el(tag,cls,txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
 
-  /* send to the Sowld inbox (FormSubmit, no backend needed) */
-  /* Web3Forms when an access key is set in <meta name="sowld-web3forms">, otherwise FormSubmit (hashed address) */
-  var W3K=(document.querySelector('meta[name="sowld-web3forms"]')||{}).content||'';
+  /* Web3Forms (public access key, meant for client-side use) */
+  var W3_URL='https://api.web3forms.com/submit', W3K='347064b7-85c5-488d-b550-bf6f76f47f99';
   function sendToSowld(d){
-    var subj='Sowld website · '+(d.topic||'General')+' · '+d.name, body, url;
-    if(W3K){ url='https://api.web3forms.com/submit';
-      body={ access_key:W3K, subject:subj, from_name:'Sowld website', name:d.name, email:d.email, replyto:d.email, company:d.company||'', topic:d.topic||'General', message:d.message, source:d.source||'Contact form', page:location.href, botcheck:d.honey?true:'' }; }
-    else { url=FORM_URL;
-      body={ name:d.name, email:d.email, company:d.company||'', topic:d.topic||'General', message:d.message, source:d.source||'Contact form', page:location.href, _replyto:d.email,
-        _subject:subj, _template:'table', _captcha:'false', _honey:d.honey||'' }; }
-    var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){ if(ctl) ctl.abort(); },W3K?25000:90000);
+    if(d.honey) return Promise.resolve({success:true}); /* honeypot ticked: a bot, drop silently */
+    var subj='Sowld website · '+(d.topic||'General')+' · '+d.name, url=W3_URL;
+    var body={ access_key:W3K, subject:subj, from_name:'Sowld website', name:d.name, email:d.email, replyto:d.email, company:d.company||'', topic:d.topic||'General', message:d.message, source:d.source||'Contact form', page:location.href, botcheck:!!d.honey };
+    var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){ if(ctl) ctl.abort(); },30000);
     return fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
       .then(function(r){ clearTimeout(t); return r.json().catch(function(){ return {}; }).then(function(j){ if(r.ok && String(j.success)==='true') return j; var e=new Error(j.message||('HTTP '+r.status)); e.server=j.message; throw e; }); },
             function(e){ clearTimeout(t); throw e; });
@@ -345,7 +340,7 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
       '<div class="sw-row"><div><label for="sw-c">Company <span>(optional)</span></label><input class="sw-in" id="sw-c" name="company" autocomplete="organization" maxlength="160"></div>'+
       '<div><label for="sw-s">Topic</label><select class="sw-in" id="sw-s" name="topic">'+TOPICS.map(function(x){return '<option>'+x+'</option>';}).join('')+'</select></div></div>'+
       '<div><label for="sw-m">Message</label><textarea class="sw-in" id="sw-m" name="message" maxlength="3000" required placeholder="The objects, what goes wrong, what you would like to measure. Or who you are, if you want to join."></textarea></div>'+
-      '<div class="sw-hp" aria-hidden="true"><label for="sw-h">Leave empty</label><input id="sw-h" name="_honey" tabindex="-1" autocomplete="off"></div>'+
+      '<div class="sw-hp" aria-hidden="true"><label for="sw-h">Leave empty</label><input id="sw-h" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>'+
       '<div class="sw-status" aria-live="polite"></div>'+
       '<div class="sw-actions"><button type="submit" class="sw-btn">Send message</button></div>'+
       '<p class="sw-note">Your message goes to the Sowld team at '+TEAM+'. We use your details only to reply.</p>'+
@@ -370,10 +365,10 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
       err(m, EMAIL.test(m.value.trim())?'':'Please write a valid email address.'); if(!EMAIL.test(m.value.trim())) bad=bad||m;
       err(msg, msg.value.trim().length>=5?'':'Please write a short message.'); if(msg.value.trim().length<5) bad=bad||msg;
       if(bad){ bad.focus(); return; }
-      var d={name:n.value.trim(),email:m.value.trim(),company:f.querySelector('#sw-c').value.trim(),topic:sel.value,message:msg.value.trim(),honey:f.querySelector('#sw-h').value,source:'Contact form'};
+      var d={name:n.value.trim(),email:m.value.trim(),company:f.querySelector('#sw-c').value.trim(),topic:sel.value,message:msg.value.trim(),honey:f.querySelector('#sw-h').checked,source:'Contact form'};
       var btn=f.querySelector('button[type="submit"]'), st=f.querySelector('.sw-status');
       btn.disabled=true; btn.innerHTML='<span class="sw-spin" aria-hidden="true"></span>Sending…'; st.innerHTML='';
-      var slow=setTimeout(function(){ st.textContent='Still sending, this can take up to a minute. Please keep this window open.'; },8000);
+      var slow=setTimeout(function(){ st.textContent='Still sending, one moment please.'; },8000);
       sendToSowld(d).finally(function(){ clearTimeout(slow); st.textContent=''; }).then(function(){
         dlg.querySelector('.sw-sub').remove(); f.remove(); dlg.querySelector('#sw-t').remove();
         var done=el('div','sw-done'); done.innerHTML='<div class="sw-ok" aria-hidden="true">✓</div><h2 id="sw-t" style="margin:0 0 8px">Message sent</h2><p class="sw-sub" style="margin:0 auto 18px;max-width:360px"></p><button type="button" class="sw-btn sw-ghost">Close</button>';
