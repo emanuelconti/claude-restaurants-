@@ -17,11 +17,33 @@
     "bash_syntax": "pass",
     "workflow_yaml": "Ruby YAML parse and existing job/dependency-step assertions pass"
   },
-  "full_cloud_validation": "pending same existing validate/all after ordered rollout: helper first, workflow invocation second",
+  "full_cloud_validation": {
+    "run": 49174340321,
+    "job": 151272258412,
+    "actual_workflow_commit": "d4d188664f8888a411c3c8943ba2f90d0c990e6c",
+    "actual_execution_commit": "200c17af1cca9df46847ecc4ef6ec89239f813a7",
+    "installation": "success; Setting up ffmpeg7:8.0.1-3ubuntu2, both/usr/bin/ffprobe and/usr/bin/ffmpeg verified",
+    "microsoft403_seen": false,
+    "tests_run": 152,
+    "test_failures": 0,
+    "skipped": 3,
+    "skip_reason": "Known voicestory runtime dependencies absent on runner; all152tests ran locally without skips",
+    "actual_mp4_checks_passed": 676,
+    "queue_items": 873,
+    "queue_approved": false,
+    "reason": "Exactly5existing editorial holds, no dependency/test/media failure",
+    "persistence": "success",
+    "rearm": "success",
+    "watchdog": 49175082219,
+    "watchdog_status": "waiting45minutes",
+    "no_publication_in_validate": true
+  },
   "technical_sources": [
     "https://ubuntu.com/os/docs/latest/how-to/software/packages/package-management/",
     "https://manpages.debian.org/unstable/apt/apt.conf.5.en.html",
     "https://documentation.ubuntu.com/security/software-integrity/archive-verification/"
   ],
-  "positioning_read_for_future_sowld_work": "Default-branch AGENTS and docs/sowld/POSITIONING.md read at8a3d5e8; positioning supplies no current-week comparable metrics and does not clear existing research input requirement."
+  "positioning_read_for_future_sowld_work": "Default-branch AGENTS and docs/sowld/POSITIONING.md read at8a3d5e8; positioning supplies no current-week comparable metrics and does not clear existing research input requirement.",
+  "helper_commit": "200c17af1cca9df46847ecc4ef6ec89239f813a7",
+  "workflow_commit": "d4d188664f8888a411c3c8943ba2f90d0c990e6c"
 }
