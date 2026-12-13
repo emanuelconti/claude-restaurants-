@@ -3,18 +3,9 @@
   "brands": {
     "sp": {
       "timezone": "Europe/Madrid",
-      "market_date": "2026-12-13",
+      "market_date": "2026-12-14",
       "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-13",
-          "queued_items": 4,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-13-2: Owner12December: normal carousels only, no Reel stills or rendered mannequins. Existing voicestory3d stills require genuine replacement and review; no rehash clearance."
-          ]
-        },
         {
           "date": "2026-12-14",
           "queued_items": 0,
@@ -52,6 +43,13 @@
         },
         {
           "date": "2026-12-19",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-20",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
@@ -62,16 +60,9 @@
     },
     "sin": {
       "timezone": "Europe/Paris",
-      "market_date": "2026-12-13",
+      "market_date": "2026-12-14",
       "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-13",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": []
-        },
         {
           "date": "2026-12-14",
           "queued_items": 0,
@@ -109,6 +100,13 @@
         },
         {
           "date": "2026-12-19",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-20",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
