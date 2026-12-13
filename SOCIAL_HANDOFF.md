@@ -8,6 +8,8 @@ For every Claude, Codex or person who works on @socialperks.es, Good Message Stu
 
 "Anche cose più animate e con voce così": the owner sent a tutorial Reel (kinetic words on a paper background, voice, cards popping in). Built as `videokit3d/voicepaper.html`, used by `voicestory.py` with `"layout": "paper"` (codex/social-cloud-backup, PR #38). First story `stories/sp-tupperware-paper.json` (SocialPerks, Andrew voice, 30 s), checked and sent to the owner; queueing it is row 19 of `social-cloud-backup/VIDEO_FILM_TASKS.md`. Rule at the top of SOCIAL_MARKET_RULES.md: at least one paper Reel a day per account from 14 December, the numbers decide the mix, daily optimisation as before.
 
+**Later on 13 December (owner):** Reels talk about everyday things people like and share, linked to the brand only at the end; never a how-to that teaches venues our method. Reels are split: Claude main account = SocialPerks (daily scheduled task "Reel con voce SocialPerks (stile carta)", 07:37 Madrid, fresh session), Claude second account = GMS, Codex = Sowld Reels and all carousels, anyone fills gaps from health.json. Model Reel: sp-2026-12-13-4 (why you pick the restaurant with the queue).
+
 ## Where things live
 
 | Account | Branch | Folder | Token variable (Default environment) |
