@@ -22137,6 +22137,33 @@
     "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; every beat and the end card inspected on stills 13 December; first frame shows the hook; 30.4 s 1080x1920 30 fps, decoded AAC mean -16.1 dB peak -1.2 dB."
   },
   {
+    "id": "sp-2026-12-13-4",
+    "brand": "sp",
+    "date": "2026-12-13",
+    "slot": 4,
+    "title": "Why you always pick the restaurant with the queue",
+    "folder": "queue/sp/2026-12-13/carousel-4",
+    "sha256": {
+      "carousel.json": "239c9f26e43a3ba79f054ec0bb5c2b705c172fb89ec2d35e9e7139a64cc73901",
+      "slide-01.jpg": "90f26630e266bbfbbefd5a95d66488f4982434d0262a83b17cf9c39fc418acef",
+      "slide-02.jpg": "7b63d9af76adfee6157633aa1aa465aad22c03681e8689de0f14c02d7a30cd8d",
+      "slide-03.jpg": "9a937069b195993d8a47df54de7359a72dc49e48ecf689e6134bd21ad13e69aa",
+      "slide-04.jpg": "14b3e0b76da5d8a61aaa1b91b1f2acf28e8eaacdc8c1247674df71420c6e571f",
+      "slide-05.jpg": "c807f7ddba661eb4ed55a80800c6ce53796457a72a7c040f22b1046a46477de3",
+      "slide-06.jpg": "f4ca706e56031f9575794e9dad10afbfda9302ebdeabcf93c59da5d02a3879b3"
+    },
+    "qa": "Owner 13 December 2026 (everyday topics, no how-to for venues): normal typographic carousel, 6 slides inspected on a contact sheet; Cialdini (1984) in carousel.json sources.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "ce18f4853925ce0813bf1a59e7298657f2b9f78f2b3c33de0bcbe4ef8eb091fd",
+      "reel.json": "587c129c7a7050c2345da278ffa1a2d3bfeb4a18763c1b6bf928f56afd9ed518",
+      "cover.jpg": "884a9aaa49dbe584cd06c0893468206789734981dffcea4f55c9bf1c4e033a69"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; every beat inspected on stills and 10 frames of the final cut 13 December; 23.7 s 1080x1920 30 fps, decoded AAC mean -16.1 dB peak -1.2 dB."
+  },
+  {
     "brand": "gms",
     "market_timezone": "Asia/Singapore",
     "id": "gms-2026-12-12-1",

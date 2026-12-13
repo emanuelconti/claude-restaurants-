@@ -142,7 +142,7 @@ def main(spec_path, out):
               for c, (c0, c1) in zip(caps, align_caps(caps, ws, d, t))]
         beat = dict(kind=b['kind'], t0=round(t - (0.0 if not beats else GAP / 2), 3), caps=cl,
                     words=[dict(t=round(t + wt, 3), w=w) for wt, w in ws])
-        for key in ('big', 'bigAt', 'count', 'sub', 'label', 'kindLabel', 'accentWords', 'notes', 'who', 'lines', 'title', 'items', 'step'):
+        for key in ('big', 'bigAt', 'count', 'sub', 'label', 'kindLabel', 'accentWords', 'notes', 'who', 'lines', 'title', 'items', 'step', 'values', 'pick'):
             if key in b: beat[key] = b[key]
         if b.get('imgs'):
             beat['imgs'] = b['imgs']
@@ -171,7 +171,7 @@ def main(spec_path, out):
     cfg = dict(accent=spec.get('accent', '#3a2be0'), accent2=spec.get('accent2', '#8b80ff'), seed=spec.get('seed', 7),
                endLine=spec.get('endLine', ''), endChip=spec.get('endChip', ''), endStart=round(end_start, 3), beats=beats,
                adWords=spec.get('adWords'), locale=spec.get('locale', 'en-US'),
-               endAccent=spec.get('endAccent'), comment=spec.get('comment'))
+               endAccent=spec.get('endAccent'), comment=spec.get('comment'), footer=spec.get('footer', True))
     if spec.get('logo'):
         shutil.copy(spec['logo'], f'{tmp}/logo' + os.path.splitext(spec['logo'])[1]); cfg['logo'] = f'vs_{name}/logo' + os.path.splitext(spec['logo'])[1]
     json.dump(cfg, open(f'{tmp}/cfg.json', 'w'))

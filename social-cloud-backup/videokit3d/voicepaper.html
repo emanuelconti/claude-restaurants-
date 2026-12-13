@@ -101,7 +101,7 @@ const CURSOR = `<svg class="cursor" viewBox="0 0 86 86"><path d="M14 8l56 30-24 
 function kindOf(b) {
   const k = b.kind;
   if (k === '_card') return 'end';
-  if (['stamp', 'number', 'photos', 'chat', 'list', 'steps', 'vs'].includes(k)) return k;
+  if (['stamp', 'number', 'photos', 'chat', 'list', 'steps', 'vs', 'bars'].includes(k)) return k;
   if (k === 'coins' || k === 'bill') return 'number';
   if (k === 'alone' && b.imgs && b.imgs.length) return 'photos';
   return 'stamp';
@@ -112,6 +112,8 @@ function build(b, i) {
   if (b.label !== '') el('div', 'label', s, esc(b.label || `// ${String(i + 1).padStart(2, '0')} · ${b.kindLabel || ''}`.replace(/ · $/, '')));
   if (C.logo) { const c = el('div', 'chip', s); el('img', '', c).src = C.logo; }
   const st = el('div', 'stage', s); parts.st = st;
+  const stepN = /^step\s+(\d+)/i.exec(b.label || '');
+  if (stepN) { parts.stepB = el('div', 'badge', s, stepN[1]); parts.stepB.style.cssText += 'left:850px;top:470px;width:150px;height:150px;border-radius:30px;font-size:110px'; }
   const k = parts.k;
   if (k === 'stamp') {
     const words = String(b.big || b.stamp || (b.caps && b.caps[b.caps.length - 1] && b.caps[b.caps.length - 1].text) || '').toUpperCase().split(/\s+/).filter(Boolean);
@@ -138,7 +140,7 @@ function build(b, i) {
     parts.cur = el('div', '', st, CURSOR); parts.ring = el('div', 'ring', st); parts.ring.style.borderColor = A;
   } else if (k === 'photos') {
     const imgs = (b.imgs || []).slice(0, 3), n = imgs.length || 1;
-    const lay = n === 1 ? [[220, 760, 640, 760, -3]] : n === 2 ? [[90, 760, 500, 620, -6], [490, 900, 500, 620, 5]] : [[60, 720, 440, 540, -7], [560, 760, 440, 540, 6], [300, 1060, 460, 560, -2]];
+    const lay = n === 1 ? [[220, 760, 640, 760, -3]] : n === 2 ? [[60, 700, 470, 600, -6], [550, 860, 470, 600, 5]] : [[60, 640, 430, 520, -7], [590, 680, 430, 520, 6], [320, 1190, 440, 500, -2]];
     parts.pols = imgs.map((src, j) => {
       const [x, y, w, h, r] = lay[j]; const p = el('div', 'pol', st); p.style.cssText += `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
       const ph = el('div', 'ph', p); const im = el('img', '', ph); im.src = src;
@@ -167,6 +169,18 @@ function build(b, i) {
     parts.head = head;
     parts.sqs = (b.items || []).slice(0, 6).map((it, j) => { const q = el('div', 'sq', st, `<b>${j + 1}</b><span>${esc(it)}</span>`);
       q.style.left = (j % 2 ? 550 : 80) + 'px'; q.style.top = (880 + Math.floor(j / 2) * 270) + 'px'; return q; });
+  } else if (k === 'bars') {
+    // a week or a day of a venue, one bar per hour or day; the quiet one lights up (b.values, b.items, b.pick, b.sub)
+    const card = el('div', 'card', st); card.style.cssText += 'left:100px;top:700px;width:880px;height:760px;padding:40px 44px';
+    if (b.title) el('div', '', card, esc(b.title)).style.cssText = 'font:28px Mono;color:#8a857c;letter-spacing:.04em;text-transform:uppercase';
+    const vals = b.values || [5, 7, 2, 6, 8, 9, 7], n = vals.length, mx = Math.max(...vals), pick = b.pick ?? vals.indexOf(Math.min(...vals));
+    const gap = 18, w = (792 - gap * (n - 1)) / n;
+    parts.bars = vals.map((v, j) => { const bar = el('div', '', card); bar.style.cssText = `position:absolute;left:${44 + j * (w + gap)}px;bottom:110px;width:${w}px;height:${Math.max(24, v / mx * 470)}px;border-radius:14px 14px 6px 6px;background:#d8d2c6;transform-origin:bottom`;
+      const lb = el('div', '', card, esc((b.items || [])[j] || '')); lb.style.cssText = `position:absolute;left:${44 + j * (w + gap)}px;bottom:50px;width:${w}px;text-align:center;font:30px Mono;color:#8a857c`; return bar; });
+    parts.pick = pick;
+    if (b.sub) { parts.tag = el('div', 'pill', card, esc(b.sub)); parts.tag.style.cssText += `left:${44 + pick * (w + gap) + w / 2}px;top:${760 - 110 - Math.max(24, vals[pick] / mx * 470) - 140}px;height:76px;font-size:34px;background:${A};color:#fff;padding:0 30px`; }
+    parts.cur = el('div', '', st, CURSOR); parts.ring = el('div', 'ring', st); parts.ring.style.borderColor = A;
+    parts.px = 100 + 44 + pick * (w + gap) + w / 2; parts.py = 700 + 760 - 110 - Math.max(24, vals[pick] / mx * 470) / 2;
   } else if (k === 'vs') {
     const [l, r] = b.items || ['', ''];
     parts.l = el('div', 'card', st, `<div class="stamp" style="font-size:120px;text-align:center">${esc(l)}</div>`); parts.l.style.cssText += 'left:50px;top:800px;width:470px;padding:150px 20px';
@@ -224,6 +238,7 @@ function drawScene(p, b, t) {
   const inK = (delay, dur = 0.5) => clamp((lt - delay) / dur);
   const drift = Math.sin(t * 1.3) * 6;
   const k = p.k;
+  if (p.stepB) { const q = eBack(clamp(lt / 0.4)); set(p.stepB, clamp(lt / 0.1) * out, 0, 0, 0.4 + 0.6 * q, (1 - q) * 25 + 4); }
   if (p.st) p.st.style.transform = `translateY(80px) scale(${1 + 0.04 * clamp(lt / Math.max(1, d))})`;
   if (k === 'stamp') {
     const inK = (delay, dur = 0.5) => clamp((lt - (p.at || 0) - delay) / dur);
@@ -258,6 +273,13 @@ function drawScene(p, b, t) {
   } else if (k === 'steps') {
     set(p.head, eOut(inK(0, 0.35)) * out, (1 - eOut(inK(0, 0.35))) * -80, 0);
     p.sqs.forEach((q, j) => { const a = eBack(inK(0.2 + j * 0.16, 0.45)); set(q, clamp(inK(0.2 + j * 0.16, 0.15)) * out, 0, (1 - a) * 80 + drift * (j % 2 ? 1 : -1), 0.7 + 0.3 * a, (j % 2 ? 2 : -2) * (1 - a)); });
+  } else if (k === 'bars') {
+    set(p.bars[0].parentNode, clamp(inK(0, 0.15)) * out, 0, (1 - eBack(inK(0, 0.45))) * 200 + drift, 1);
+    const lit = lt >= Math.min(1.2, d * 0.45);
+    p.bars.forEach((e, j) => { const g = eBack(inK(0.15 + j * 0.07, 0.4)); e.style.transform = `scaleY(${g})`;
+      e.style.background = j === p.pick && lit ? A : '#d8d2c6'; });
+    if (p.tag) { const q = eBack(clamp((lt - Math.min(1.2, d * 0.45)) / 0.4)); p.tag.style.opacity = clamp((lt - Math.min(1.2, d * 0.45)) / 0.1); p.tag.style.transform = `translateX(-50%) scale(${0.6 + 0.4 * q})`; }
+    pointer(p, lt, d, p.px, p.py, out);
   } else if (k === 'vs') {
     const a = eBack(inK(0, 0.5)), c = eBack(inK(0.25, 0.5)); set(p.l, clamp(inK(0, 0.15)) * out, (1 - a) * -300, drift, 1, -3); set(p.r, clamp(inK(0.25, 0.15)) * out, (1 - c) * 300, -drift, 1, 3);
     const x = spring(inK(Math.min(0.9, d * 0.4), 0.5)); set(p.x, clamp(inK(Math.min(0.9, d * 0.4), 0.08)) * out, 0, 0, 2.2 - 1.2 * x, -8);
@@ -306,6 +328,7 @@ window.render = (t) => {
   });
   halftone(t);
   // step k of n, as the reference's step labels
+  if (C.footer === false) { foot.style.display = 'none'; return; }
   const spoken = beats.filter((b) => b.kind !== '_card'), n = spoken.length;
   if (!footBars.length) { footBars = spoken.map(() => el('i', '', foot)); foot.appendChild(el('span', '', null)); }
   const cur = spoken.findIndex((b) => t >= b.t0 && t < b.t1);

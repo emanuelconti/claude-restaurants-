@@ -1,0 +1,36 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+8%",
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 97,
+ "footer": false,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "Your customers bring new customers.",
+ "endAccent": "new customers.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Cialdini, R. B. (1984), Influence: The Psychology of Persuasion, chapter on social proof: when people are uncertain, they look at what others do to decide what is right."
+ ],
+ "beats": [
+  {"kind": "stamp", "label": "", "say": "Two restaurants on the same street. One is empty. One has a queue. Which one do you pick?",
+   "caps": ["Two restaurants", "on the same street.", "One is empty.", "One has a queue.", "Which one do you pick?"], "big": "Empty or queue?", "accentWords": ["queue.", "pick?"]},
+  {"kind": "photos", "label": "", "say": "Be honest. Not the empty one.",
+   "caps": ["Be honest.", "Not the empty one."], "imgs": ["/tmp/vk3/assets/sp/restaurant.jpg"], "notes": ["the empty one"], "accentWords": ["honest."]},
+  {"kind": "list", "label": "", "say": "In your head, a queue is a review you didn't have to read.",
+   "caps": ["In your head,", "a queue is a review", "you didn't have to read."], "title": "what your brain hears",
+   "items": ["People are waiting", "So it must be good", "I'll wait too"], "accentWords": ["review"]},
+  {"kind": "stamp", "label": "", "say": "Psychologists call it social proof. When we're not sure, we copy what others do.",
+   "caps": ["Psychologists call it", "social proof.", "When we're not sure,", "we copy what others do."], "big": "Social proof", "accentWords": ["copy"]},
+  {"kind": "chat", "label": "", "say": "That's why one message from a friend can beat any ad.",
+   "caps": ["That's why one message", "from a friend", "can beat any ad."], "who": "Lucía", "accentWords": ["friend"],
+   "lines": [{"from": "them", "text": "You HAVE to try their pizza."}, {"from": "me", "text": "Address? Going Friday."}]},
+  {"kind": "photos", "label": "", "say": "So next time you join a queue, you'll know who sent you.",
+   "caps": ["So next time you join a queue,", "you'll know", "who sent you."], "imgs": ["/tmp/vk3/assets/sp/pizzeria.jpg", "/tmp/vk3/assets/sp/sharing.jpg"], "notes": ["worth the wait", "sent by a friend"], "accentWords": ["sent"]}
+ ]
+}
