@@ -1,63 +1,99 @@
 name: Keep SincronIA awake
 
-# sincronia.live runs on Render's free plan, which sleeps the service after
-# ~15 minutes without traffic; the next visitor then waits out a cold start of
-# 30-60 seconds. This pings its /health endpoint (a zero-work route: no DB, no
-# template) so the instance never idles out.
+# Render's free plan sleeps the service after ~15 minutes without traffic, and
+# waking it shows the visitor a "service waking up" screen for most of a minute.
+# So something has to knock on the door every few minutes.
 #
-# WHY THIS LIVES IN THIS REPO AND NOT IN emanuelconti/sowld
+# The first attempt leaned on a 10-minute cron. It fired once, when it was
+# dispatched by hand, and never again - the same thing that killed the earlier
+# copy of this workflow in the sowld repo. GitHub treats scheduled workflows as
+# best effort and drops them freely, so a cron cannot be the mechanism here.
 #
-# It was tried there first and removed on 2026-10-25 because it did not work:
-# GitHub does not honour a tight schedule on a low-activity PRIVATE repo, so a
-# 5-minute cron actually fired every 3-6 hours. By then the service was already
-# asleep, so the ping triggered the very cold start it was meant to prevent,
-# timed out, and emailed a failure. This repo is public and committed to
-# regularly, which is the condition GitHub's scheduling actually depends on,
-# and public repos get unrestricted Actions minutes, so the loop below is free.
+# One RUN is the mechanism instead: it pings every five minutes for five hours
+# and fifty minutes, just under GitHub's six-hour ceiling for a job, then
+# dispatches its own successor before exiting. That hand-off is the real clock.
+# The cron is only a net for a broken chain - a cancelled run, a GitHub outage,
+# a bad deploy - and thanks to the concurrency group a cron run cannot start a
+# second pinger: it waits, and takes over the moment the long run ends.
 #
-# Each run pings for ~10 minutes rather than once, so one firing covers a whole
-# window on its own. If GitHub still delays or drops a trigger, the gap shrinks
-# to whatever two consecutive runs leave uncovered instead of going to hours.
+# cancel-in-progress is deliberately false. Cancelling the live pinger to start
+# a fresh one would open a gap, and a gap is the one thing that can put the
+# service back to sleep.
 #
-# A single slow reply never fails the run: only a service that answers nothing
-# for the entire window does, which is a real outage worth an email.
-#
-# Scheduled workflows only run on a repository's DEFAULT branch, so this file
-# has to stay on claude/coao-8jloui to fire at all.
+# Scheduled workflows only run on the default branch, so this file must stay on
+# claude/coao-8jloui, and the successor is dispatched against that same ref.
+# The repo is public, so the minutes this burns are free.
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
+    inputs:
+      rounds:
+        description: Pings before handing over. Lower it only to test the chain; the successor always gets the full 70.
+        type: string
+        default: "70"
+  schedule:
+    # Net only, not the mechanism. Hourly: a tighter cron would just pile up
+    # queued runs behind the live one without waking the service any sooner.
+    - cron: "17 * * * *"
 
 permissions:
   contents: read
+  actions: write
+
+concurrency:
+  group: sincronia-keepalive
+  cancel-in-progress: false
 
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 355
     steps:
-      - name: Ping /health every minute for ten minutes
+      - name: Ping /health every five minutes for five hours and fifty minutes
         run: |
           URL="https://sincronia.live/health"
-          ok=0
-          for i in $(seq 1 10); do
-            # 90s is generous on purpose: if the service did drop off, the
-            # first ping has to sit through the cold start rather than give up
-            # and report the site as down.
-            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 90 "$URL" || echo 000)
+          # 70 x 5 min = 350 min = 5h50m. A cron or self-dispatched run passes
+          # no input, so it falls through to 70.
+          ROUNDS="${{ inputs.rounds || '70' }}"
+          ok=0; fail=0
+          for i in $(seq 1 "$ROUNDS"); do
+            # 120s is generous on purpose: if the service did drop off, the ping
+            # has to sit through the cold start rather than report a dead site.
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 120 "$URL" || echo 000)
             t=$(date -u +%H:%M:%S)
             if [ "$code" = "200" ]; then
               ok=$((ok + 1))
-              echo "$t  ping $i: $code"
+              # Log every sixth ping, so six hours of green fits on one screen.
+              [ $((i % 6)) -eq 1 ] && echo "$t  ping $i/$ROUNDS: 200"
             else
-              echo "$t  ping $i: $code (no answer)"
+              fail=$((fail + 1))
+              echo "$t  ping $i/$ROUNDS: $code - retrying once"
+              sleep 20
+              code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 120 "$URL" || echo 000)
+              echo "$t  ping $i/$ROUNDS retry: $code"
+              [ "$code" = "200" ] && ok=$((ok + 1))
             fi
-            [ "$i" -lt 10 ] && sleep 55
+            [ "$i" -lt "$ROUNDS" ] && sleep 280
           done
-          echo "answered $ok/10"
+          echo "answered $ok, failed on first try $fail, out of $ROUNDS"
           if [ "$ok" -eq 0 ]; then
-            echo "::error::sincronia.live answered nothing for ten minutes"
+            echo "::error::sincronia.live answered nothing for five hours"
             exit 1
           fi
+
+      - name: Hand over to the next run
+        # always(), because a failed or cancelled loop is exactly when the chain
+        # must not break. Without this the site sleeps until the cron happens to
+        # fire, which is the failure this workflow exists to prevent.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          state=$(gh api "repos/$GH_REPO/actions/workflows/sincronia_keepalive.yml" --jq .state)
+          if [ "$state" != active ]; then
+            echo "Workflow disabled by its owner. The chain stops here, as it should."
+            exit 0
+          fi
+          gh workflow run sincronia_keepalive.yml --repo "$GH_REPO" --ref claude/coao-8jloui
+          echo "Successor dispatched. It queues behind this run and starts as this one exits."
