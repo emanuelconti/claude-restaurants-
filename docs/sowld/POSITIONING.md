@@ -1,0 +1,91 @@
+# Sowld: official positioning (read this first)
+
+Source of truth: the Sowld LinkedIn page. Follow it to the letter in every site, deck, plan, post or message. Last updated December 2026.
+
+## In one line
+
+- **Tagline:** Engineering machines that discover physical reality.
+- **Banner:** Engineering physical intelligence.
+
+## Overview (verbatim, LinkedIn)
+
+> Sowld is developing autonomous robotic systems that learn through physical experimentation. Our approach combines robotic hardware, machine learning and multimodal sensing to understand how objects behave, interact and fail under real-world conditions. Our goal is to enable machines to acquire physical knowledge independently.
+
+## What Sowld is
+
+- Not a robot for one specific job: the **physical intelligence every robot needs**.
+- Machines that **discover physical reality by themselves**, through autonomous experiments: touch, sense, model, improve. Failures are data.
+- An experiment cell (robot arm, force and torque sensing, tactile fingertips, microphones, cameras) that runs its own experiments and builds models of how objects behave, interact and fail.
+- Four behaviour families to learn first: **slip, tip, deform, break**.
+- What each experiment produces (planned): multimodal recordings, force and tactile traces, failure labels, a model of the object, open test results.
+- Based in Barcelona. Founder and CEO: Emanuel Conti.
+
+## What Sowld is NOT (never write these)
+
+- No robots for kitchens, hotels, workshops, warehouses or any single job.
+- No "Sowld One", no two-arm workplace robot.
+- No monthly fee per robot, no robot rental.
+- Not a social platform: no phones, @handles, likes, followers or chat bubbles in the visual language. Sowld looks like a physical-intelligence lab.
+- Not SocialPerks and not SincronIA (separate projects, see Links).
+
+## Competitors and the difference
+
+| Company | What it builds | How its robots learn |
+|---|---|---|
+| Embodied AI | AIR, a general robot for workplaces | Learns tasks from people |
+| Verne Robotics | Ardan, a robot for real work | Learns tasks from people |
+| Flourish | Flourish One, a general robot | Learns tasks from people |
+| Physical Intelligence | Foundation models for robots | Teleoperated demonstrations |
+| Figure | Humanoid robots | Teleoperation and human video |
+| **Sowld** | **Machines that run their own experiments** | **Discovers physics, failures included** |
+
+Descriptions come from public sources and must be verified before external use.
+
+The difference: the others teach robots by **copying people** (demonstrations, teleoperation, human video). Sowld lets machines **discover physical reality on their own** with autonomous experiments. Others scale by recording more people; Sowld scales by running more experiments. Failure, which demonstrations never show, is the product. The others can be customers: their robots need the physics Sowld measures.
+
+## Stage and facts (what is real today)
+
+- In development. **No system, no customer, no revenue yet.** Nothing is on sale, there are no public prices, the website takes no payment.
+- Real: the thesis, the experiment cell design, the four behaviour families, the website getsowld.com, the LinkedIn page.
+- Never invent traction, customers, users, testimonials, funding, team members, results or statistics. Mark everything unconfirmed as a hypothesis or target.
+
+## Numbers that are hypotheses, targets or assumptions (not results)
+
+| Item | Value | Status |
+|---|---|---|
+| Seed round | €3,000,000, close mid 2027 | Target |
+| Angels and grants | €150,000, now to Q2 2027 | Target |
+| Series A | about €15M around month 18 | Planned |
+| Experiment cells end of year 1 / 2 / 3 | 1 / 3 / 8 | Plan |
+| Revenue year 1 / 2 / 3 | €0.1M / €0.9M / €3.5M | Plan (base case) |
+| Revenue year 3 by scenario | Prudent €1.8M, base €3.5M, ambitious €6.0M (cells 5 / 8 / 12) | Scenarios |
+| Revenue run rate end of year 3 (chart) | Prudent €3.0M, base €6.0M, ambitious €10M | Scenarios |
+| Research pilot | €60k, about 8 weeks | Assumption |
+| Data licence | €150k per partner per year | Assumption |
+| Cost of a v0 experiment cell | €120k | Plan |
+| Licence contribution after direct cost | 80% | Assumption |
+| Use of seed | engineering and hardware 38%, learning stack and compute 27%, sensing and cells 15%, partnerships, legal and IP 10%, buffer 10% | Plan |
+| First buyers (robot makers and AI labs, then packaging, materials, manufacturing, research) | – | Hypothesis |
+| Two research partners in Europe in the first six months | – | Target, not signed |
+
+Market figures with a source (verify before reuse): European robotics funding €1.6B in the first half of 2026 (press); teleoperation data price about $118 per hour (March 2026, one secondary source).
+
+Panels and numbers shown on getsowld.com (exp_0142, slip at 4.1 N, etc.) are illustrative, labelled as such on the site.
+
+## Links
+
+- Website: https://getsowld.com (Render static site "getsowld", built from `getsowld-site/` on branch `claude/ricerche-automatiche-performance-x5pstt`; auto-deploy on push).
+- Site chat agent: `sowld-agent/` (Node web service, to deploy on Render as `sowld-agent`, needs `ANTHROPIC_API_KEY`).
+- https://sincronia.live = the **old Sowld**, renamed SincronIA (Render service `sowld`, srv-d9k6jnnavr4c73aaidk0). Separate project: do not touch it from Sowld work.
+- LinkedIn: the Sowld company page (source of the positioning above).
+
+## Contact
+
+- **sowld.team@gmail.com**. The old hello@getsowld.com is retired; never use it.
+- Site contact form and chat send through FormSubmit to sowld.team@gmail.com.
+
+## Files in this folder
+
+- `Sowld_Business_Plan.pdf` and `BUSINESS_PLAN.md` (full text, 11 pages).
+- `Sowld_Deck.pdf` and `DECK.md` (full text, 15 slides, with speaker notes).
+- Editable versions live as claude.ai artifacts: deck https://claude.ai/artifact/59pCPg6fpQjbwV5LYPTZsF, business plan https://claude.ai/artifact/Ab9tUk5Vo33Az8Gi5ADQz4. When they change, regenerate the PDFs and the markdown here.
