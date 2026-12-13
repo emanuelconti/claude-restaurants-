@@ -1,0 +1,37 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 71,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "Your customers bring new customers.",
+ "endAccent": "new customers.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "PBS American Experience, \"Tupperware!\" (2004): Earl Tupper's containers, launched in 1946, sold poorly in hardware and department stores because shoppers did not understand the seal; home parties, led by Brownie Wise, made them sell; in 1951 Tupperware withdrew the product from stores and sold it only through home parties."
+ ],
+ "beats": [
+  {"kind": "stamp", "label": "// 01 · the hook", "say": "In nineteen forty six, a brilliant new food box hit American stores. It barely sold.",
+   "caps": ["In 1946,", "a brilliant new food box", "hit American stores.", "It barely sold."], "big": "Barely sold", "accentWords": ["barely", "sold."]},
+  {"kind": "list", "label": "// 02 · the problem", "say": "On the shelf, nobody knew how the lid worked.",
+   "caps": ["On the shelf,", "nobody knew", "how the lid worked."], "title": "in the store", "items": ["No one to show it", "No one to ask", "No reason to trust it"], "accentWords": ["lid"]},
+  {"kind": "chat", "label": "// 03 · the fix", "say": "Then women started showing it at home, to their friends.",
+   "caps": ["Then women started", "showing it at home,", "to their friends."], "who": "Ruth", "accentWords": ["friends."],
+   "lines": [{"from": "them", "text": "Come over Thursday? I want to show you something."}, {"from": "me", "text": "Who else is coming?"}, {"from": "them", "text": "Betty, June and the girls from church."}]},
+  {"kind": "stamp", "label": "// 04 · the party", "say": "A friend showed the lid. Her friends bought it.",
+   "caps": ["A friend showed the lid.", "Her friends", "bought it."], "big": "Friends bought it", "accentWords": ["bought"]},
+  {"kind": "number", "label": "// 05 · the bet", "say": "In nineteen fifty one, the company pulled it from stores. Parties only.",
+   "caps": ["In 1951,", "the company pulled it", "from stores.", "Parties only."], "big": "1951", "count": [1946, 1951], "sub": "Out of stores. Parties only.", "accentWords": ["only."]},
+  {"kind": "vs", "label": "// 06 · the lesson", "say": "People trust a friend more than a shelf.",
+   "caps": ["People trust a friend", "more than a shelf."], "items": ["Shelf", "Friend"], "accentWords": ["friend"]},
+  {"kind": "steps", "label": "// 07 · your place", "say": "Your place can do the same. Pick a quiet hour, choose a small gift, and let your regulars invite friends.",
+   "caps": ["Your place can do the same.", "Pick a quiet hour,", "choose a small gift,", "and let your regulars", "invite friends."], "title": "steps",
+   "items": ["Pick a quiet hour", "Choose a small gift", "Regulars invite friends"], "accentWords": ["same."]}
+ ]
+}
