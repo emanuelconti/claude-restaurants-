@@ -1,0 +1,21 @@
+{
+  "base": "378a98cdbc4a56dc77b69214fd88ebc3fc0265b4",
+  "new_primary_item": "sp-2026-12-13-3",
+  "queue_items": 872,
+  "before": {
+    "local_tests": 147,
+    "failures": 1,
+    "test": "InstagramReelAllBrands.test_future_days_carry_the_reels_per_brand",
+    "assertion": "3 not less than or equal to2 for SP13December",
+    "cause": "Integration test retained4December2/3day ceiling after owner-authorized13December cadence."
+  },
+  "repair": "Use len(post_hours(brand,market_date)) in the existing actual-manifest test, preserving Reel/carousel/unique-slot and legacy-eight checks. No publisher cap, timing, media, queue, receipts or hold changes.",
+  "after": {
+    "local_tests": 147,
+    "failures": 0,
+    "skipped": 0
+  },
+  "full_cloud_validation": "pending one run of this meaningful test-contract repair",
+  "prior_validation_run": 49099338509,
+  "media_review_limit": "No full audio listening or visual review/approval of the primary paper Reel is claimed by this monitor. Sparse local checkout omits its MP4; real complete media validation belongs to the existing full cloud validator."
+}

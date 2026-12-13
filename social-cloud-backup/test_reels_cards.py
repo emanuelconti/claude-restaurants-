@@ -270,9 +270,12 @@ class InstagramReelAllBrands(unittest.TestCase):
             self.assertIn(token, source)
 
     def test_future_days_carry_the_reels_per_brand(self):
+        from policy import post_hours
         # Owner, 4 December: compact days replace the old eight-topic format.
         # They retain a Reel and a carousel within the current brand cap;
         # historical eight-topic days retain their original format checks.
+        # Owner, 12 December: from13December SP/GMS have6slots, Sowld3.
+        # Use each market date's policy; the old2/3cap blocks the new paper item.
         # Owner, 5 November: two Reels a day (3, 7). Owner, 6 November: at least three or four
         # Reels a day on every Instagram profile, so from 7 November four of the eight topics are
         # Reels: SocialPerks and Sincronia 1, 3, 5, 7; GMS 1, 3, 6, 7 (Facebook keeps its product
@@ -288,7 +291,7 @@ class InstagramReelAllBrands(unittest.TestCase):
                 orders = sorted(x.get('publish_order', x['slot']) for x in reels)
                 if day >= '2026-12-04' and len(daily) < 8:
                     self.assertGreaterEqual(len(daily), 2, (brand, day))
-                    self.assertLessEqual(len(daily), 3 if brand == 'gms' else 2, (brand, day))
+                    self.assertLessEqual(len(daily), len(post_hours(brand, day)), (brand, day))
                     self.assertGreaterEqual(len(reels), 1, (brand, day))
                     self.assertLess(len(reels), len(daily), (brand, day))
                     self.assertEqual(len({x['slot'] for x in daily}), len(daily), (brand, day))
