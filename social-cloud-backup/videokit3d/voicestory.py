@@ -15,6 +15,13 @@ Owner, 12 December 2026: Reels without a voice were "un disastro"; the voice is 
 Microsoft neural voices (engine "edge", needs speech.platform.bing.com): "voice": "en-US-AndrewMultilingualNeural"
 (SocialPerks, Sowld) or "en-US-AvaMultilingualNeural" (GMS). Captions follow the spoken word timings. Kokoro stays
 as "engine": "kokoro". VS_VOICE=0 makes a music-only cut (never for publishing).
+Owner, 13 December 2026 ("più animate e con voce così"): "layout": "paper" renders voicepaper.html instead, the
+tutorial look he sent (paper background, the sentence building word by word with the voice, accent words in an
+italic serif, stamps, numbers, polaroids, chat, checklists, step cards, halftone wipes). Paper beat kinds and keys:
+stamp {big}, number {big, count, sub}, photos {imgs: [paths], notes}, chat {who, lines: [{from: them|me, text}]},
+list {title, items}, steps {title, items}, vs {items: [left, right]}; any beat may carry "label" ("// 02 · the hook")
+and "accentWords" (words drawn in the serif). Top level: "endAccent" (the end line's serif words), "comment" (a
+"Comment X" pill, only when we really send something). Example: stories/sp-tupperware-paper.json.
 """
 import json, os, shutil, subprocess, sys, urllib.request
 import numpy as np
@@ -133,9 +140,12 @@ def main(spec_path, out):
         caps = b.get('caps') or [b['say']]
         cl = [dict(text=c, t0=c0, t1=c1, accent=c in b.get('accent', []))
               for c, (c0, c1) in zip(caps, align_caps(caps, ws, d, t))]
-        beat = dict(kind=b['kind'], t0=round(t - (0.0 if not beats else GAP / 2), 3), caps=cl)
-        for key in ('big', 'bigAt', 'count'):
+        beat = dict(kind=b['kind'], t0=round(t - (0.0 if not beats else GAP / 2), 3), caps=cl,
+                    words=[dict(t=round(t + wt, 3), w=w) for wt, w in ws])
+        for key in ('big', 'bigAt', 'count', 'sub', 'label', 'kindLabel', 'accentWords', 'notes', 'who', 'lines', 'title', 'items', 'step'):
             if key in b: beat[key] = b[key]
+        if b.get('imgs'):
+            beat['imgs'] = b['imgs']
         beats.append(beat)
         audio += [a.astype(np.float32), np.zeros(int(SR * GAP), dtype=np.float32)]
         t += d + GAP
@@ -149,21 +159,30 @@ def main(spec_path, out):
     v = np.concatenate([v, np.zeros(int(SR * (total - len(v) / SR + 0.2)), dtype=np.float32)])
     name = os.path.splitext(os.path.basename(out))[0]
     tmp = os.path.join(CACHE, 'vs_' + name); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
+    page = 'voicepaper.html' if spec.get('layout') == 'paper' else 'voicestory3d.html'
+    for b in beats:  # photos of the paper layout travel with the cfg
+        if b.get('imgs'):
+            names = []
+            for j, src in enumerate(b['imgs']):
+                dst = f"img{len(os.listdir(tmp))}_{j}{os.path.splitext(src)[1]}"
+                shutil.copy(src, os.path.join(tmp, dst)); names.append(dst)
+            b['imgs'] = names
     sf.write(f'{tmp}/v.wav', v / max(1e-6, np.abs(v).max()) * 0.92, SR)
     cfg = dict(accent=spec.get('accent', '#3a2be0'), accent2=spec.get('accent2', '#8b80ff'), seed=spec.get('seed', 7),
                endLine=spec.get('endLine', ''), endChip=spec.get('endChip', ''), endStart=round(end_start, 3), beats=beats,
-               adWords=spec.get('adWords'), locale=spec.get('locale', 'en-US'))
+               adWords=spec.get('adWords'), locale=spec.get('locale', 'en-US'),
+               endAccent=spec.get('endAccent'), comment=spec.get('comment'))
     if spec.get('logo'):
         shutil.copy(spec['logo'], f'{tmp}/logo' + os.path.splitext(spec['logo'])[1]); cfg['logo'] = f'vs_{name}/logo' + os.path.splitext(spec['logo'])[1]
     json.dump(cfg, open(f'{tmp}/cfg.json', 'w'))
-    shutil.copy(os.path.join(HERE, 'voicestory3d.html'), CACHE)
-    if not os.path.isfile(os.path.join(CACHE, 'fonts', 'InterTight-latin.ttf')):  # a cache made by other scenes may lack these
-        shutil.copytree(os.path.join(HERE, 'fonts'), os.path.join(CACHE, 'fonts'), dirs_exist_ok=True)
+    shutil.copy(os.path.join(HERE, page), CACHE)
+    if not all(os.path.isfile(os.path.join(CACHE, 'fonts', f)) for f in ('InterTight-latin.ttf', 'InstrumentSerif-Italic.ttf', 'BigShoulders-Bold.ttf', 'GeistMono-Regular.ttf')):
+        shutil.copytree(os.path.join(HERE, 'fonts'), os.path.join(CACHE, 'fonts'), dirs_exist_ok=True)  # a cache made by other scenes may lack these
     if os.environ.get('VS_PREVIEW'):
         ts = [round((b['t0'] + b['t1']) / 2, 2) for b in beats] + [round(total - 0.5, 2)]
         js = ("const{chromium}=require('playwright');(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});"
               "const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()==='error')console.log('CONSOLE',m.text())});"
-              f"await p.goto('http://localhost:8765/voicestory3d.html?cfg=vs_{name}/cfg.json');await p.waitForFunction(()=>window.ready===true,null,{{timeout:90000}});"
+              f"await p.goto('http://localhost:8765/{page}?cfg=vs_{name}/cfg.json');await p.waitForFunction(()=>window.ready===true,null,{{timeout:90000}});"
               f"for(const t of {json.dumps(ts)}){{const s=Date.now();await p.evaluate(t=>window.render(t),t);await p.screenshot({{path:'{tmp}/prev_'+t+'.jpg',quality:80,type:'jpeg'}});console.log(t,Date.now()-s,'ms')}}await b.close()}})()")
         open(f'{CACHE}/prev.js', 'w').write(js)
         srv = subprocess.Popen([sys.executable, '-m', 'http.server', '8765'], cwd=CACHE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -176,7 +195,7 @@ def main(spec_path, out):
     try:
         import time; time.sleep(1)
         frames = int(round(total * 30)); P = os.cpu_count() or 4; step = (frames + P - 1) // P
-        procs = [subprocess.Popen(['node', 'render.js', f'voicestory3d.html?cfg=vs_{name}/cfg.json', f'{total:.3f}', '1080', '1920',
+        procs = [subprocess.Popen(['node', 'render.js', f'{page}?cfg=vs_{name}/cfg.json', f'{total:.3f}', '1080', '1920',
                                    str(i * step), str(min(frames, (i + 1) * step)), f'{tmp}/frames'], cwd=CACHE) for i in range(P)]
         for p in procs: p.wait()
     finally:

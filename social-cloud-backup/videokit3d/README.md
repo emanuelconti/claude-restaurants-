@@ -42,3 +42,13 @@ When the video shows the real product on phones (screens, taps, a code arriving)
 - Render in the cloud container with `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell --gl=swangle --timeout=240000 --concurrency=4`. No post-processing passes (DOF and bloom make a frame take 30 s); about 2.5 s per frame on 4 cores.
 - Mount a textured mesh only once its texture has loaded (otherwise it renders white). Inside a `<Sequence>`, frames are relative to the sequence start.
 - Reels for the queue: 1080x1920, 30 fps, 15-30 s (render a 30 fps composition, then cut with ffmpeg; `media_checks.check_video` enforces it), music at about -14 LUFS.
+
+## Paper layout: animated voiced Reels (owner, 13 December 2026)
+
+`voicestory.py story.json out.mp4` with `"layout": "paper"` renders `voicepaper.html` instead of the 3D studio:
+the tutorial look the owner sent (kinetic words on textured paper, accent words in Instrument Serif italic,
+stamps in Big Shoulders, labels in Geist Mono, all OFL and in `fonts/`). Beats: `stamp {big}`, `number {big,
+count, sub}`, `photos {imgs, notes}`, `chat {who, lines}`, `list {title, items}`, `steps {title, items}`,
+`vs {items}`, plus `label` and `accentWords` on any beat; `endAccent` and `comment` at the top. It is plain
+DOM, so a 30 s Reel renders in under a minute on 4 cores. `VS_PREVIEW=1` writes one still per beat.
+Example: `stories/sp-tupperware-paper.json`.
