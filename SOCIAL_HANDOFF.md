@@ -4,6 +4,10 @@
 
 For every Claude, Codex or person who works on @socialperks.es, Good Message Studio (@goodmessage_studio, formerly @sowld.ai, and its Facebook Page) or @sincronia.live. Last updated 2 November 2026 (10 a day). The owner is Emanuel; everything below is his decision unless marked otherwise. Keep this file current when something changes.
 
+## Animated voiced Reels, paper layout (owner, 13 December 2026)
+
+"Anche cose più animate e con voce così": the owner sent a tutorial Reel (kinetic words on a paper background, voice, cards popping in). Built as `videokit3d/voicepaper.html`, used by `voicestory.py` with `"layout": "paper"` (codex/social-cloud-backup, PR #38). First story `stories/sp-tupperware-paper.json` (SocialPerks, Andrew voice, 30 s), checked and sent to the owner; queueing it is row 19 of `social-cloud-backup/VIDEO_FILM_TASKS.md`. Rule at the top of SOCIAL_MARKET_RULES.md: at least one paper Reel a day per account from 14 December, the numbers decide the mix, daily optimisation as before.
+
 ## Where things live
 
 | Account | Branch | Folder | Token variable (Default environment) |
