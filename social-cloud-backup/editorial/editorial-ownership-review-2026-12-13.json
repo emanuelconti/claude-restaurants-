@@ -25,6 +25,23 @@
   "story_guard": "One named subject/storyline, literal visuals, brand only naturally at end; never venue how-to giving away the method",
   "coordination_fix": "Duplicate row20: keep existing cadence-test row20; renumber newer ownership row21 without changing owner/status",
   "research_input": "Existing Sowld owner question remains unanswered; no newly qualifying evidence; no new question or same missed-slot alert",
-  "full_cloud_validation": "pending one run because primary added new873rd item and actual MP4, not revalidating unchanged media",
+  "full_cloud_validation": {
+    "run": 49135080347,
+    "execution_commit": "4fc67a68b33637f3f91157bfe5cbc3310f9b34cc",
+    "tests_run": 147,
+    "failures": 0,
+    "skipped": 3,
+    "skip_reason": "voicestory runtime dependencies absent on runner, unchanged known skips",
+    "actual_mp4_checks_passed": 676,
+    "queue_items": 873,
+    "asset_hash_checks": "completed before MP4pass",
+    "queue_approved": false,
+    "reason": "Same5existing editorial holds, no new media/code failure",
+    "persistence": "success",
+    "rearm": "success",
+    "watchdog": 49135492571,
+    "watchdog_status": "waiting45minutes",
+    "no_publication_in_validate": true
+  },
   "no_media_queue_receipt_or_hold_change_by_this_review": true
 }
