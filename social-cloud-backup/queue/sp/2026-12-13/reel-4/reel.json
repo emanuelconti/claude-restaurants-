@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "title": "Why you always pick the restaurant with the queue",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.7,
+  "caption": "Why you always pick the restaurant with the queue\n\nTwo restaurants on the same street. One is empty, one has a queue. Be honest: you pick the queue.\n\nIn your head a queue is a review you didn't have to read. Psychologists call it social proof: when we're not sure, we copy what others do. That's why one message from a friend can beat any ad.\n\nWould you wait 20 minutes for a place a friend swears by? Send this to the friend who always picks the restaurant.\n\nSource: Robert Cialdini, Influence: The Psychology of Persuasion (1984).\n\n#foodie #restaurants #psychology #socialproof #wordofmouth #smallbusiness #socialperks",
+  "music": "videokit3d music3d.py (original, tones written in code)",
+  "engine": "videokit3d voicestory.py (engine edge, Microsoft neural voice, captions on the spoken words) + voicepaper.html",
+  "scene": "voicepaper",
+  "layout": "paper",
+  "voiced": true,
+  "sources": [
+    "Cialdini, R. B. (1984), Influence: The Psychology of Persuasion, chapter on social proof: when people are uncertain, they look at what others do to decide what is right."
+  ],
+  "photos": [],
+  "learning": "Owner, 13 December 2026: everyday topics that hook and get likes, linked to the business naturally; never a how-to that gives away our method to venues.",
+  "voice": "en-US-AndrewMultilingualNeural"
+}
