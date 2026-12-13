@@ -21,7 +21,17 @@
     "API ambiguity holds"
   ],
   "queue_media_state_tokens_changed": false,
-  "full_cloud_validation": "pending one run after this meaningful controller change",
+  "full_cloud_validation": {
+    "run_id": 49010912011,
+    "unit_tests_run": 144,
+    "unit_tests_skipped": 3,
+    "skip_reason": "voicestory dependencies unavailable on runner; all144local tests passed without skips",
+    "actual_mp4_checks_passed": 674,
+    "queue_approved": false,
+    "reason": "Five existing editorial holds; expected refusal",
+    "persistence": "success",
+    "rearm": "success"
+  },
   "own_metrics": {
     "sp": {
       "snapshot_market_date": "2026-12-12",
@@ -100,5 +110,15 @@
       "seven_day_public_interactions_median": 0.0,
       "limits": "Unequal-age public counters; no views/retention/follows/saves/shares comparison or winner established."
     }
-  }
+  },
+  "ordinary_successor": {
+    "run_id": 49020954773,
+    "result": "success",
+    "observed_utc": "2026-12-12T20:16:51Z and20:16:54Z",
+    "evidence": "SP/Sowld identity and one actual post each; no unused eligible reviewed item, empty slot skipped without replay",
+    "new_publication_claim": false,
+    "next_watchdog": 49021282378,
+    "watchdog_status": "waiting"
+  },
+  "final_documentation_sync": "Deferred documentation resumed on13December after normal approval review became available; code/media/receipts unchanged by this documentation commit."
 }

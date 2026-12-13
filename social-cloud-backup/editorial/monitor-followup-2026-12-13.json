@@ -1,0 +1,84 @@
+{
+  "execution_base": "19276891d5aa5968dd1022949917f5a2c922d29f",
+  "latest_run": 49093264559,
+  "run_result": "failure only for known Sowld13 missing inventory; other channels continue, no API restriction",
+  "watchdog": 49093568592,
+  "watchdog_state": "waiting45minutes",
+  "coverage_days": {
+    "sp": 0,
+    "sin": 0,
+    "gms": 0
+  },
+  "queued_items": 871,
+  "editorial_holds": 5,
+  "ambiguous_or_platform_holds": [],
+  "gms13_reel": {
+    "run": 49050707039,
+    "ig": "https://www.instagram.com/reel/Dg3saPuAg62/",
+    "threads": "https://www.threads.com/@goodmessage_studio/post/Dg3sfVWsEBJ",
+    "youtube_public": "https://www.youtube.com/shorts/BOPrz5-bO30",
+    "facebook": "https://www.facebook.com/reel/1350387060517442/",
+    "publisher": "existing cloud workflow only",
+    "not_a_new_manual_audio_or_scene_approval": true
+  },
+  "remaining_review": "Required current-week comparable-account evidence still missing; five editorial stops not cleared.12December SP/Sowld drafts expired; never relabel them to fill13December. No new batch or hashes approved.",
+  "own_metrics": {
+    "sp": {
+      "market_date": "2026-12-13",
+      "yesterday": "2026-12-12",
+      "posts": [
+        {
+          "title": "Tu mejor anuncio ya est\u00e1 en tu local",
+          "stamp": "2026-12-12T15:14:59+01:00",
+          "format": "REELS",
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_median": 0,
+      "seven_day_sample": 13,
+      "private_metrics": "views/watch-through/follows/saves/shares unavailable; format and equal-age comparison insufficient"
+    },
+    "sin": {
+      "market_date": "2026-12-13",
+      "yesterday": "2026-12-12",
+      "posts": [
+        {
+          "title": "A robot needed 25 minutes to fold a towel",
+          "stamp": "2026-12-12T12:46:47+01:00",
+          "format": null,
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_median": 0,
+      "seven_day_sample": 11,
+      "private_metrics": "views/watch-through/follows/saves/shares unavailable; format and equal-age comparison insufficient"
+    },
+    "gms": {
+      "market_date": "2026-12-13",
+      "yesterday": "2026-12-12",
+      "posts": [
+        {
+          "title": "Wear the words a friend needs",
+          "stamp": "2026-12-12T20:36:11+08:00",
+          "format": null,
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_median": 0.0,
+      "seven_day_sample": 12,
+      "private_metrics": "views/watch-through/follows/saves/shares unavailable; format and equal-age comparison insufficient"
+    }
+  }
+}
