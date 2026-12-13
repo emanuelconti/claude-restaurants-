@@ -1,0 +1,63 @@
+name: Keep SincronIA awake
+
+# sincronia.live runs on Render's free plan, which sleeps the service after
+# ~15 minutes without traffic; the next visitor then waits out a cold start of
+# 30-60 seconds. This pings its /health endpoint (a zero-work route: no DB, no
+# template) so the instance never idles out.
+#
+# WHY THIS LIVES IN THIS REPO AND NOT IN emanuelconti/sowld
+#
+# It was tried there first and removed on 2026-10-25 because it did not work:
+# GitHub does not honour a tight schedule on a low-activity PRIVATE repo, so a
+# 5-minute cron actually fired every 3-6 hours. By then the service was already
+# asleep, so the ping triggered the very cold start it was meant to prevent,
+# timed out, and emailed a failure. This repo is public and committed to
+# regularly, which is the condition GitHub's scheduling actually depends on,
+# and public repos get unrestricted Actions minutes, so the loop below is free.
+#
+# Each run pings for ~10 minutes rather than once, so one firing covers a whole
+# window on its own. If GitHub still delays or drops a trigger, the gap shrinks
+# to whatever two consecutive runs leave uncovered instead of going to hours.
+#
+# A single slow reply never fails the run: only a service that answers nothing
+# for the entire window does, which is a real outage worth an email.
+#
+# Scheduled workflows only run on a repository's DEFAULT branch, so this file
+# has to stay on claude/coao-8jloui to fire at all.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Ping /health every minute for ten minutes
+        run: |
+          URL="https://sincronia.live/health"
+          ok=0
+          for i in $(seq 1 10); do
+            # 90s is generous on purpose: if the service did drop off, the
+            # first ping has to sit through the cold start rather than give up
+            # and report the site as down.
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 90 "$URL" || echo 000)
+            t=$(date -u +%H:%M:%S)
+            if [ "$code" = "200" ]; then
+              ok=$((ok + 1))
+              echo "$t  ping $i: $code"
+            else
+              echo "$t  ping $i: $code (no answer)"
+            fi
+            [ "$i" -lt 10 ] && sleep 55
+          done
+          echo "answered $ok/10"
+          if [ "$ok" -eq 0 ]; then
+            echo "::error::sincronia.live answered nothing for ten minutes"
+            exit 1
+          fi
