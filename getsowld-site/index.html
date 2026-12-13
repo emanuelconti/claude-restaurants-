@@ -315,7 +315,7 @@ document.querySelectorAll('#faq [data-radix-collection-item]').forEach(function(
   var W3_URL='https://api.web3forms.com/submit', W3K='347064b7-85c5-488d-b550-bf6f76f47f99';
   function sendToSowld(d){
     if(d.honey) return Promise.resolve({success:true}); /* honeypot ticked: a bot, drop silently */
-    var subj='Sowld website · '+(d.topic||'General')+' · '+d.name, url=W3_URL;
+    var subj=/[?&]sowldtest\b/.test(location.search)?'TEST sito Sowld, ignorare':'Sowld website · '+(d.topic||'General')+' · '+d.name, url=W3_URL;
     var body={ access_key:W3K, subject:subj, from_name:'Sowld website', name:d.name, email:d.email, replyto:d.email, company:d.company||'', topic:d.topic||'General', message:d.message, source:d.source||'Contact form', page:location.href, botcheck:!!d.honey };
     var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){ if(ctl) ctl.abort(); },30000);
     return fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
