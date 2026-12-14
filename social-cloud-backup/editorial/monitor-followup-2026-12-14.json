@@ -1,0 +1,101 @@
+{
+  "execution_base": "81a9fff8f6a529d8838b11d087a7c017385de701",
+  "rules_blob": "861c821e3eff28fd2cf2e34c91113dd1fd7f8194",
+  "latest_run": 49183041773,
+  "dependency_repair": "Install step succeeds in ordinary successor after d4d1886/200c17a, no new apt403",
+  "run_result": "Tests/histories/persistence/rearm succeed; operational failure only known missing market-day inventory",
+  "watchdog": 49183419640,
+  "watchdog_state": "waiting45minutes",
+  "queue_items": 873,
+  "complete_days": {
+    "sp": 0,
+    "sin": 0,
+    "gms": 0
+  },
+  "market_dates": {
+    "sp": "2026-12-14",
+    "sin": "2026-12-14",
+    "gms": "2026-12-14"
+  },
+  "new_platform_or_ambiguous_holds": false,
+  "research_input": "Existing owner question unanswered, no new qualifying research in execution tree; do not repeat question or same known shortage alert",
+  "metricool": "Read-only brand check still exposes GMS8284349only; no new account/permission connected",
+  "own_metrics": {
+    "sp": {
+      "market_date": "2026-12-14",
+      "yesterday": "2026-12-13",
+      "posts": [
+        {
+          "title": "Why you always pick the restaurant with the queue",
+          "stamp": "2026-12-13T16:30:24+01:00",
+          "format": "REELS",
+          "views": null,
+          "likes": 1,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        },
+        {
+          "title": "Why a brilliant product barely sold in stores",
+          "stamp": "2026-12-13T13:24:53+01:00",
+          "format": "REELS",
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        },
+        {
+          "title": "Customers sent by a friend are worth 16% more",
+          "stamp": "2026-12-13T11:25:05+01:00",
+          "format": "REELS",
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_median": 0.0,
+      "seven_day_sample": 14,
+      "limits": "Mixed ages/formats, views/watch-through/follows/saves/shares unavailable; no layout/language winner or causal improvement established."
+    },
+    "sin": {
+      "market_date": "2026-12-14",
+      "yesterday": "2026-12-13",
+      "posts": [],
+      "seven_day_public_interactions_median": 0,
+      "seven_day_sample": 9,
+      "limits": "Mixed ages/formats, views/watch-through/follows/saves/shares unavailable; no layout/language winner or causal improvement established."
+    },
+    "gms": {
+      "market_date": "2026-12-14",
+      "yesterday": "2026-12-13",
+      "posts": [
+        {
+          "title": "The two-minute rule for heavy days",
+          "stamp": "2026-12-13T09:26:02+08:00",
+          "format": null,
+          "views": null,
+          "likes": 0,
+          "comments": 0,
+          "saves": null,
+          "shares": null
+        }
+      ],
+      "seven_day_public_interactions_median": 0.0,
+      "seven_day_sample": 10,
+      "limits": "Mixed ages/formats, views/watch-through/follows/saves/shares unavailable; no layout/language winner or causal improvement established."
+    }
+  },
+  "no_new_topic_media_hash_or_expired_draft_approval": true,
+  "no_extra_test_validate_or_publication_dispatch": true,
+  "latest_run_scope": "Scheduled SP-scoped run49183041773 reports missing14December SP inventory; no publications",
+  "previous_all_brand_run": {
+    "run": 49180587882,
+    "at_utc": "2026-12-13T23:48UTC",
+    "dependency_step": "success",
+    "history_reads": "succeeded for all connected channels before known missing-date errors",
+    "platform_or_ambiguous_holds": false
+  }
+}

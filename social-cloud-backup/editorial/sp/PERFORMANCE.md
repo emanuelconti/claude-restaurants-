@@ -1,5 +1,11 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-14: previous market-day results
+
+Failed: the13December 3DReel "Customers sent by a friend are worth 16% more" and first paper Reel "Why a brilliant product barely sold in stores" each have0public likes/0comments; the later paper story "Why you always pick the restaurant with the queue" has1like/0comments. Views, watch-through, follows, saves and shares are unavailable. With only3posts and different ages, one like is not a layout or language winner. Cause: the owner judged the Tupperware story unclear; that qualitative observation is separate from the counters. Planned single change: retain the clearer named-subject, one-storyline/literal-visual hook for the next paper item, with brand only naturally at the end and no venue how-to. This is a brief for Claude main, not a new rendered/approved batch; Codex normal-carousel preflight still requires real comparable evidence. Result of yesterday's clearer-story change: delivery and1public like observed, no measured causal improvement or cadence increase. EN/ES performance comparison remains unavailable.
+
+Seven-local-day public likes+comments median 0.0 (n=14), ages/formats mixed. Missing private metrics remain unavailable, never zero or proof of a winning schedule. Evidence: ../monitor-followup-2026-12-14.json. No current-week3-5-account preflight passed or new topic approved. Trend watch14December: no newly verified timely theme adopted. Existing source rights, media/caps/receipts/holds remain intact.
+
 ## OTTIMIZZAZIONE 2026-12-13: yesterday and current queue
 
 Failed: the12December Reel "Tu mejor anuncio ya está en tu local" has0public likes/0comments. Views, watch-through, follows, saves and shares are unavailable. Cause: the owner reported isolated words without voice; this is qualitative evidence, not a causal counter result. Change: primary has rebuilt13December with Microsoft voice and aligned captions; do not duplicate or reapprove it here. The normal-carousel draft stays outside queue pending mandatory niche evidence. Result: no equal-age measured improvement yet, no format/language winner or cadence increase justified.

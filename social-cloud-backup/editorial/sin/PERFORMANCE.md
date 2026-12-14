@@ -1,5 +1,11 @@
 # sin: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-14: previous market-day results
+
+Failed: no Sowld post was published on13December because that market date had no approved inventory; normal recovery checks confirmed the missing date after the first slot and the alert/input request already exists. This is missing content, not a measured zero-view Reel or a new API restriction. Cause: mandatory current-week comparable evidence remains inaccessible; no expired draft may be relabelled to manufacture a day. Planned single change once evidence is available: the owner-required narrated paper layout with one concrete sourced robotics/physical-experiment storyline, clear literal visuals and short sentences, in the physical-intelligence lab brief. Codex owns this preparation; no actual item/render is reserved or approved while the preflight is incomplete. Result of yesterday's infrastructure repair: dependencies and histories work in ordinary successors, but no new reviewed content was created. It is not a creative-performance improvement; no three-loss family or layout winner can be inferred.
+
+Seven-local-day public likes+comments median 0 (n=9), ages/formats mixed. Missing private metrics remain unavailable, never zero or proof of a winning schedule. Evidence: ../monitor-followup-2026-12-14.json. No current-week3-5-account preflight passed or new topic approved. Trend watch14December: no newly verified timely theme adopted. Existing source rights, media/caps/receipts/holds remain intact.
+
 ## OTTIMIZZAZIONE 2026-12-13: yesterday and current queue
 
 Failed: the12December "A robot needed 25 minutes to fold a towel" has0public likes/0comments. Views, watch-through, follows, saves and shares are unavailable. Cause: the owner specifically reported the dark25min text was unreadable; that observation is distinct from a measured explanation for engagement. Change required for the next genuinely reviewed replacement: bright legible numbers and a normal, sourced carousel. No13December item has been approved; the12December draft is expired and will not be relabelled. Result: no new creative change deployed or improvement claimed while mandatory niche evidence is missing.
