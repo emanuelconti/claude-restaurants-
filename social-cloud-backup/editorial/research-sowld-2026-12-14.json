@@ -1,0 +1,82 @@
+{
+  "checked_at_utc": "2026-12-14T06:43:30.608539+00:00",
+  "status": "observed public evidence; no equal-age performance winner or media approval",
+  "window": "2026-12-07 to2026-12-14 check: last seven days / most recently completed editorial week; not labelled a14December-only ranking",
+  "method": "Normal existing authenticated Chrome Instagram UI, no new login, API permission, security bypass, follow, like, comment, message or publication. Caption, visible likes and rendered time datetime attributes inspected. Pinned old posts excluded; next older chronological item checked. Third-party footage/images not downloaded or reused.",
+  "accounts": [
+    {
+      "account": "bostondynamicsofficial",
+      "weekly_reels": [
+        {
+          "url": "https://www.instagram.com/nflonprime/reel/DgygT2_pPle/",
+          "published_utc": "2026-12-11T01:08:18Z",
+          "visible_likes": "15.4K",
+          "hook": "Marshawn visits Boston Dynamics; reaction and concrete real robot capabilities"
+        },
+        {
+          "url": "https://www.instagram.com/nflonprime/reel/Dgyas4aJEd5/",
+          "published_utc": "2026-12-11T00:16:12Z",
+          "visible_likes": "42.9K",
+          "hook": "A human reaction to surprising robot behaviour"
+        }
+      ],
+      "boundary": "Next non-pinned item Dgc1lYwtgqQ dated2December, outside window. Both weekly items are collaborations on Boston Dynamics grid, originally nflonprime. More visible likes on second, not a causal ranking adjusted for reach."
+    },
+    {
+      "account": "figure_robot",
+      "weekly_reels": [
+        {
+          "url": "https://www.instagram.com/figure_robot/reel/DgvDjWMKShV/",
+          "published_utc": "2026-12-09T16:58:50Z",
+          "visible_likes": "504",
+          "hook": "Figure at F1 Las Vegas Grand Prix with T-Mobile"
+        }
+      ],
+      "boundary": "Next chronological item Dd6qjusqEri dated30September; one observed current-window post, no within-week winner test possible."
+    },
+    {
+      "account": "unitree__robotics",
+      "weekly_reels": [
+        {
+          "url": "https://www.instagram.com/unitree__robotics/reel/Dg0J-blRAiT/",
+          "published_utc": "2026-12-11T16:28:07Z",
+          "visible_likes": "58",
+          "hook": "Embodied Avatar Guardian, full-body remote operation and physical data collection"
+        }
+      ],
+      "boundary": "Next chronological item DgPgpGXwRZW dated27November; one observed current-window post. Do not copy the repeated caption or unverified technical claims."
+    }
+  ],
+  "excluded_account": {
+    "account": "1x.technologies",
+    "latest_non_pinned": "DavOVkjIRWt",
+    "date_label": "July13",
+    "reason": "Outside the current window, not counted as current-week performance."
+  },
+  "limitations": "Rounded likes are literal UI labels, not exact counts. Views, watch-through, saves, shares, follows and aggregate comments unavailable here. No current-window carousel appeared in these latest chronological samples. This is a three-account niche observation, no universal best format or engagement-rate claim. It does not resolve research for SP or GMS.",
+  "own_results": {
+    "market_date": "2026-12-14",
+    "yesterday_posts": 0,
+    "reason": "13December approved inventory missing, not a zero-view creative loss",
+    "seven_day_public_interaction_median": 0,
+    "sample_posts": 9,
+    "private_metrics": "unavailable"
+  },
+  "new_topics": [
+    {
+      "id": "sin-2026-12-14-1",
+      "title": "This robot learned to walk after part of a leg was removed",
+      "format": "paper narrated Reel with separate normal carousel companion",
+      "audience": "robotics-curious viewers and physical-AI builders",
+      "reason_to_share": "A named real experiment with a counterintuitive recovery, then the precise boundary: no limb regrowth. Uses the concrete surprise visible in current-window niche posts, not borrowed footage or a claimed viral forecast."
+    },
+    {
+      "id": "sin-2026-12-14-2",
+      "title": "A robot gripped objects with coffee grounds",
+      "format": "normal original typographic carousel",
+      "audience": "curious engineers and everyday science readers",
+      "reason_to_save": "A clear soft-to-rigid mechanism plus its failure case and original paper reference, distinct from the leg-recovery story."
+    }
+  ],
+  "approval": "Research only. Facts and media require separate review. No14December media or queue approval at this claim."
+}
