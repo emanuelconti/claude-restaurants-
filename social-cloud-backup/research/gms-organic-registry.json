@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-14",
   "target_reviewed_brands": 200,
-  "reviewed_brands": 20,
+  "reviewed_brands": 21,
   "verified_organic_only_brands": 0,
   "policy": "Original adaptations only; source case studies are not independent audits. Do not equate followers or campaign views with organic sales. No paid ads authorized.",
   "entries": [
@@ -224,6 +224,15 @@
       "classification": "influencer_led_paid_mix",
       "evidence": "Founded 2012 from personal savings; founders say influencers are key; affiliate commission programme reported. Sources disagree on the founder's name.",
       "experiment": "Affiliate codes for micro-creators only when the owner approves; not organic, keep as option."
+    },
+    {
+      "brand": "Fort Belvedere",
+      "source": "https://mywifequitherjob.com/episode410/",
+      "classification": "founder_interview_reports_no_paid_ads_not_independently_audited",
+      "checked": "2026-12-14",
+      "evidence": "The interview page reports growth through the founder's Gentleman’s Gazette blog and YouTube, with no paid ads. Content preceded the product business by years. The source also notes that readers did not automatically become buyers. This is a founder/interviewer account, not audited attribution or proof of the current advertising mix.",
+      "experiment": "Draft one useful answer to a genuine hoodie-buying question, using verified sizing or print-care facts. Measure qualified product-page visits and observed purchases separately from views; use tagged links only on channels that permit them. No claim that this experiment will match Fort Belvedere.",
+      "limitations": "Menswear accessories and a pre-existing editorial audience differ from GMS. Advice about platform algorithms is not treated as independently established fact."
     }
   ],
   "next_actions": [
