@@ -1,0 +1,516 @@
+{
+  "accent": "#4f46e5",
+  "accent2": "#a9a2ff",
+  "seed": 1423,
+  "endLine": "Failure can become data.",
+  "endChip": "SOWLD / physical intelligence",
+  "endStart": 21.795,
+  "beats": [
+    {
+      "kind": "stamp",
+      "t0": 0.35,
+      "caps": [
+        {
+          "text": "This robot lost",
+          "t0": 0.35,
+          "t1": 1.396,
+          "accent": false
+        },
+        {
+          "text": "part of a leg.",
+          "t0": 1.276,
+          "t1": 2.38,
+          "accent": false
+        },
+        {
+          "text": "It learned",
+          "t0": 2.26,
+          "t1": 2.657,
+          "accent": false
+        },
+        {
+          "text": "to walk again.",
+          "t0": 2.537,
+          "t1": 3.44,
+          "accent": false
+        }
+      ],
+      "words": [
+        {
+          "t": 0.35,
+          "w": "This"
+        },
+        {
+          "t": 0.477,
+          "w": "robot"
+        },
+        {
+          "t": 0.929,
+          "w": "lost"
+        },
+        {
+          "t": 1.276,
+          "w": "part"
+        },
+        {
+          "t": 1.438,
+          "w": "of"
+        },
+        {
+          "t": 1.484,
+          "w": "a"
+        },
+        {
+          "t": 1.53,
+          "w": "leg"
+        },
+        {
+          "t": 2.26,
+          "w": "It"
+        },
+        {
+          "t": 2.364,
+          "w": "learned"
+        },
+        {
+          "t": 2.537,
+          "w": "to"
+        },
+        {
+          "t": 2.607,
+          "w": "walk"
+        },
+        {
+          "t": 2.908,
+          "w": "again"
+        }
+      ],
+      "big": "WALK AGAIN",
+      "label": "A REAL EXPERIMENT / 2006",
+      "accentWords": [
+        "again."
+      ],
+      "t1": 3.43
+    },
+    {
+      "kind": "number",
+      "t0": 3.43,
+      "caps": [
+        {
+          "text": "In two thousand six,",
+          "t0": 3.54,
+          "t1": 5.045,
+          "accent": false
+        },
+        {
+          "text": "researchers tested",
+          "t0": 4.925,
+          "t1": 6.179,
+          "accent": false
+        },
+        {
+          "text": "a four-legged robot.",
+          "t0": 6.059,
+          "t1": 7.479,
+          "accent": false
+        }
+      ],
+      "words": [
+        {
+          "t": 3.54,
+          "w": "In"
+        },
+        {
+          "t": 3.606,
+          "w": "two"
+        },
+        {
+          "t": 3.791,
+          "w": "thousand"
+        },
+        {
+          "t": 4.15,
+          "w": "six"
+        },
+        {
+          "t": 4.925,
+          "w": "researchers"
+        },
+        {
+          "t": 5.515,
+          "w": "tested"
+        },
+        {
+          "t": 6.059,
+          "w": "a"
+        },
+        {
+          "t": 6.175,
+          "w": "four-legged"
+        },
+        {
+          "t": 6.812,
+          "w": "robot"
+        }
+      ],
+      "big": "2006",
+      "sub": "Bongard / Zykov / Lipson",
+      "label": "CORNELL / FOUR-LEGGED ROBOT",
+      "t1": 7.469
+    },
+    {
+      "kind": "steps",
+      "t0": 7.469,
+      "caps": [
+        {
+          "text": "It moved,",
+          "t0": 7.579,
+          "t1": 8.543,
+          "accent": false
+        },
+        {
+          "text": "sensed the result,",
+          "t0": 8.423,
+          "t1": 9.758,
+          "accent": false
+        },
+        {
+          "text": "and built a model",
+          "t0": 9.638,
+          "t1": 10.568,
+          "accent": false
+        },
+        {
+          "text": "of its own body.",
+          "t0": 10.448,
+          "t1": 11.367,
+          "accent": false
+        }
+      ],
+      "words": [
+        {
+          "t": 7.579,
+          "w": "It"
+        },
+        {
+          "t": 7.647,
+          "w": "moved"
+        },
+        {
+          "t": 8.423,
+          "w": "sensed"
+        },
+        {
+          "t": 8.712,
+          "w": "the"
+        },
+        {
+          "t": 8.782,
+          "w": "result"
+        },
+        {
+          "t": 9.638,
+          "w": "and"
+        },
+        {
+          "t": 9.719,
+          "w": "built"
+        },
+        {
+          "t": 9.904,
+          "w": "a"
+        },
+        {
+          "t": 9.939,
+          "w": "model"
+        },
+        {
+          "t": 10.448,
+          "w": "of"
+        },
+        {
+          "t": 10.518,
+          "w": "its"
+        },
+        {
+          "t": 10.645,
+          "w": "own"
+        },
+        {
+          "t": 10.795,
+          "w": "body"
+        }
+      ],
+      "label": "HOW IT LEARNED ITS BODY",
+      "title": "STEPS",
+      "items": [
+        "Move",
+        "Sense the result",
+        "Update its model"
+      ],
+      "t1": 11.357
+    },
+    {
+      "kind": "stamp",
+      "t0": 11.357,
+      "caps": [
+        {
+          "text": "Then they shortened",
+          "t0": 11.467,
+          "t1": 12.111,
+          "accent": false
+        },
+        {
+          "text": "one leg.",
+          "t0": 11.991,
+          "t1": 13.048,
+          "accent": false
+        },
+        {
+          "text": "Its old walking",
+          "t0": 12.928,
+          "t1": 13.778,
+          "accent": false
+        },
+        {
+          "text": "pattern failed.",
+          "t0": 13.658,
+          "t1": 14.596,
+          "accent": false
+        }
+      ],
+      "words": [
+        {
+          "t": 11.467,
+          "w": "Then"
+        },
+        {
+          "t": 11.516,
+          "w": "they"
+        },
+        {
+          "t": 11.574,
+          "w": "shortened"
+        },
+        {
+          "t": 11.991,
+          "w": "one"
+        },
+        {
+          "t": 12.211,
+          "w": "leg"
+        },
+        {
+          "t": 12.928,
+          "w": "Its"
+        },
+        {
+          "t": 13.056,
+          "w": "old"
+        },
+        {
+          "t": 13.287,
+          "w": "walking"
+        },
+        {
+          "t": 13.658,
+          "w": "pattern"
+        },
+        {
+          "t": 13.982,
+          "w": "failed"
+        }
+      ],
+      "big": "ONE LEG CHANGED",
+      "label": "THEN THE BODY CHANGED",
+      "accentWords": [
+        "failed."
+      ],
+      "t1": 14.586
+    },
+    {
+      "kind": "list",
+      "t0": 14.586,
+      "caps": [
+        {
+          "text": "More tests updated",
+          "t0": 14.696,
+          "t1": 15.854,
+          "accent": false
+        },
+        {
+          "text": "the model.",
+          "t0": 15.734,
+          "t1": 16.676,
+          "accent": false
+        },
+        {
+          "text": "The robot found",
+          "t0": 16.556,
+          "t1": 17.498,
+          "accent": false
+        },
+        {
+          "text": "a different way",
+          "t0": 17.378,
+          "t1": 17.984,
+          "accent": false
+        },
+        {
+          "text": "to move.",
+          "t0": 17.864,
+          "t1": 18.511,
+          "accent": false
+        }
+      ],
+      "words": [
+        {
+          "t": 14.696,
+          "w": "More"
+        },
+        {
+          "t": 14.832,
+          "w": "tests"
+        },
+        {
+          "t": 15.387,
+          "w": "updated"
+        },
+        {
+          "t": 15.734,
+          "w": "the"
+        },
+        {
+          "t": 15.781,
+          "w": "model"
+        },
+        {
+          "t": 16.556,
+          "w": "The"
+        },
+        {
+          "t": 16.602,
+          "w": "robot"
+        },
+        {
+          "t": 17.042,
+          "w": "found"
+        },
+        {
+          "t": 17.378,
+          "w": "a"
+        },
+        {
+          "t": 17.447,
+          "w": "different"
+        },
+        {
+          "t": 17.725,
+          "w": "way"
+        },
+        {
+          "t": 17.864,
+          "w": "to"
+        },
+        {
+          "t": 17.899,
+          "w": "move"
+        }
+      ],
+      "label": "TEST / UPDATE / ADAPT",
+      "title": "Updated model",
+      "items": [
+        "Test again",
+        "Update the model",
+        "Change the gait"
+      ],
+      "t1": 18.501
+    },
+    {
+      "kind": "vs",
+      "t0": 18.501,
+      "caps": [
+        {
+          "text": "It did not",
+          "t0": 18.611,
+          "t1": 19.093,
+          "accent": false
+        },
+        {
+          "text": "regrow a leg.",
+          "t0": 18.973,
+          "t1": 20.297,
+          "accent": false
+        },
+        {
+          "text": "It learned",
+          "t0": 20.177,
+          "t1": 20.528,
+          "accent": false
+        },
+        {
+          "text": "what changed.",
+          "t0": 20.408,
+          "t1": 21.295,
+          "accent": false
+        }
+      ],
+      "words": [
+        {
+          "t": 18.611,
+          "w": "It"
+        },
+        {
+          "t": 18.638,
+          "w": "did"
+        },
+        {
+          "t": 18.719,
+          "w": "not"
+        },
+        {
+          "t": 18.973,
+          "w": "regrow"
+        },
+        {
+          "t": 19.355,
+          "w": "a"
+        },
+        {
+          "t": 19.402,
+          "w": "leg"
+        },
+        {
+          "t": 20.177,
+          "w": "It"
+        },
+        {
+          "t": 20.246,
+          "w": "learned"
+        },
+        {
+          "t": 20.408,
+          "w": "what"
+        },
+        {
+          "t": 20.524,
+          "w": "changed"
+        }
+      ],
+      "label": "RECOVERY, NOT REPAIR",
+      "accentWords": [
+        "learned"
+      ],
+      "items": [
+        "Regrow a leg",
+        "Learn what changed"
+      ],
+      "t1": 21.794791666666665
+    }
+  ],
+  "adWords": null,
+  "locale": "en-US",
+  "endAccent": "data.",
+  "comment": null,
+  "footer": false
+}

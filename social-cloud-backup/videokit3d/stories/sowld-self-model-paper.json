@@ -1,0 +1,118 @@
+{
+  "layout": "paper",
+  "engine": "edge",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "lang": "en",
+  "locale": "en-US",
+  "rate": "+8%",
+  "accent": "#4f46e5",
+  "accent2": "#a9a2ff",
+  "music": "sin",
+  "seed": 1423,
+  "footer": false,
+  "endHold": 2.0,
+  "endLine": "Failure can become data.",
+  "endAccent": "data.",
+  "endChip": "SOWLD / physical intelligence",
+  "sources": [
+    "Bongard, Zykov and Lipson (2006), Science314:1118-1121. doi:10.1126/science.1133687. https://meclab.w3.uvm.edu/papers/2006_Science_Bongard.pdf",
+    "University of Vermont,17November2006: https://www.uvm.edu/cems/news/robot-heal-thyself-uvm-professor-airs-results-discovery-channel"
+  ],
+  "beats": [
+    {
+      "kind": "stamp",
+      "label": "A REAL EXPERIMENT / 2006",
+      "say": "This robot lost part of a leg. It learned to walk again.",
+      "caps": [
+        "This robot lost",
+        "part of a leg.",
+        "It learned",
+        "to walk again."
+      ],
+      "big": "WALK AGAIN",
+      "accentWords": [
+        "again."
+      ]
+    },
+    {
+      "kind": "number",
+      "label": "CORNELL / FOUR-LEGGED ROBOT",
+      "say": "In two thousand six, researchers tested a four-legged robot.",
+      "caps": [
+        "In two thousand six,",
+        "researchers tested",
+        "a four-legged robot."
+      ],
+      "big": "2006",
+      "sub": "Bongard / Zykov / Lipson"
+    },
+    {
+      "kind": "steps",
+      "label": "HOW IT LEARNED ITS BODY",
+      "say": "It moved, sensed the result, and built a model of its own body.",
+      "caps": [
+        "It moved,",
+        "sensed the result,",
+        "and built a model",
+        "of its own body."
+      ],
+      "title": "STEPS",
+      "items": [
+        "Move",
+        "Sense the result",
+        "Update its model"
+      ]
+    },
+    {
+      "kind": "stamp",
+      "label": "THEN THE BODY CHANGED",
+      "say": "Then they shortened one leg. Its old walking pattern failed.",
+      "caps": [
+        "Then they shortened",
+        "one leg.",
+        "Its old walking",
+        "pattern failed."
+      ],
+      "big": "ONE LEG CHANGED",
+      "accentWords": [
+        "failed."
+      ]
+    },
+    {
+      "kind": "list",
+      "label": "TEST / UPDATE / ADAPT",
+      "say": "More tests updated the model. The robot found a different way to move.",
+      "caps": [
+        "More tests updated",
+        "the model.",
+        "The robot found",
+        "a different way",
+        "to move."
+      ],
+      "title": "Updated model",
+      "items": [
+        "Test again",
+        "Update the model",
+        "Change the gait"
+      ]
+    },
+    {
+      "kind": "vs",
+      "label": "RECOVERY, NOT REPAIR",
+      "say": "It did not regrow a leg. It learned what changed.",
+      "caps": [
+        "It did not",
+        "regrow a leg.",
+        "It learned",
+        "what changed."
+      ],
+      "items": [
+        "Regrow a leg",
+        "Learn what changed"
+      ],
+      "accentWords": [
+        "learned"
+      ]
+    }
+  ]
+}

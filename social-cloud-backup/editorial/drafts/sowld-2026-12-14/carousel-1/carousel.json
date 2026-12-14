@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "slot": 1,
+  "title": "This robot learned to walk after part of a leg was removed",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "This robot learned to walk after part of a leg was removed\n\nIn a 2006 study, Bongard, Zykov and Lipson tested a four-legged robot that built a model from its own movements and sensor data. After part of a leg was removed, new modelling and experiments produced a different forward gait. It adapted; it did not regrow a limb.\n\nSource: Science314,1118-1121. doi:10.1126/science.1133687.\n\nSave the study. Sowld explores learning through physical experiments.\n\n#robotics #physicalAI #embodiedAI #research",
+  "sources": [
+    "https://meclab.w3.uvm.edu/papers/2006_Science_Bongard.pdf",
+    "https://www.uvm.edu/cems/news/robot-heal-thyself-uvm-professor-airs-results-discovery-channel"
+  ],
+  "engine": "Established normal-carousel PIL renderer, adapted for new original text and distinct covers",
+  "rights": "Original coded typography with canonical Inter/InterTight fonts. No copied source figure, photograph, research screenshot, Reel still or rendered robot."
+}

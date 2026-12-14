@@ -1,0 +1,110 @@
+{
+  "checked_at_utc": "2026-12-14T06:54:05.396104+00:00",
+  "status": "draft_only_pending_complete_actual_listening",
+  "approved": false,
+  "brand": "sin",
+  "market_date": "2026-12-14",
+  "proposed_item_ids": [
+    "sin-2026-12-14-1",
+    "sin-2026-12-14-2"
+  ],
+  "source_facts": "Primary2006Science self-modelling study and2010PNASgripper study read; exact dates, sources and limitations retained in brief/metadata. No paper figures/photos or competitor media reused.",
+  "visual_review": {
+    "normal_slides": 14,
+    "all_slides_viewed": true,
+    "video_initial_samples": 21,
+    "all_six_beats_and_end_card_viewed": true,
+    "corrected_samples": 9,
+    "correction": "Shortened overlaid steps heading to3STEPS, second steps scene changed to canonical list. Final corrected scenes re-inspected. First frame and end card included. No claim of watching every video frame."
+  },
+  "audio_review": {
+    "whole_actual_listening_completed": false,
+    "reason": "Active model cannot perceive audio input; Video Understanding returned audio explicitly omitted as unsupported. Never translate this into a heard/approved claim.",
+    "technical": {
+      "seconds": 23.8,
+      "h264_dimensions": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "codec": "AAC",
+      "mean_db": -16.2,
+      "peak_db": -1.2,
+      "complete_stereo_pcm_samples": 2099200,
+      "all_pcm_finite": true,
+      "peak_pcm": 0.8666673302650452,
+      "caption_words_match_script": true,
+      "source": "Canonical edge neural voice, unchanged speech and original seeded code music; no borrowed track."
+    }
+  },
+  "checks": {
+    "existing_local_tests": 152,
+    "failures": 0,
+    "skips": 0,
+    "new_titles_absent_from_existing_queue": true,
+    "all14_slide_hashes_absent_from_existing_queue_hashes": true,
+    "fresh_1080x1350_jpegs": true
+  },
+  "cloud_publisher_observation": {
+    "run": 49224415325,
+    "job": 151433275613,
+    "dependencies_and_tests": "success",
+    "operational_error": "Only all14Decembermarket dates missing reviewed inventory",
+    "persist_and_rearm": "success",
+    "newest_waiter": 49224972975,
+    "wait_minutes": 45,
+    "publisher_and_timer_active": true,
+    "queue_count": 873,
+    "approved_complete_days": {
+      "sp": 0,
+      "sin": 0,
+      "gms": 0
+    },
+    "api_or_ambiguous_holds": 0,
+    "existing_editorial_holds": 5
+  },
+  "active_queue_changed": false,
+  "state_receipts_changed": false,
+  "permissions_credentials_or_schedules_changed": false,
+  "publications_dispatched": false,
+  "full_queue_or_cloud_validate_dispatched": false,
+  "validation_limit": "No newly approved media or active manifest change. Do not repeat unchanged known five-hold full-queue refusal for unapproved drafts. Full required validation remains prerequisite after actual complete listening and approval.",
+  "remaining_action": "An authorized editor listens to final23.8secondReel, records real review or fixes, then normal approval/validation while date remains eligible. No owner competitor links needed for these observed Sowld examples. SP/GMS niche evidence remains separate.",
+  "draft_integrity_sha256": {
+    "README.md": "5045e0f64e93f9857e3b791b57d52ab80c5f8308350dd806b9fe58462e254033",
+    "render_normal_carousels.py": "b460e2a7513cb7da5014edbbd535e3a434c8b3fbf40cab806048e7a842e1a769",
+    "carousel-2/draft.json": "186467590cc3b93765b1d293c1f4ea8847f2883157a2579e9669f9256c947ec5",
+    "carousel-2/slide-03.jpg": "e72f608f8ed5361f1084494d863c3f122f22f2250461b7ddae1e4a3070908e7f",
+    "carousel-2/slide-02.jpg": "c5cff80c729169cda37cc226c669f2ed15927064a4cbbcf3afd33fa5ed48137a",
+    "carousel-2/carousel.json": "6aa529202693cabf680ea0eafdbca4efdac18ac7c527ebe73a2034a9695677ba",
+    "carousel-2/slide-01.jpg": "8a3e91d4566514fba82e98b50e6e6a4ccf1226c36d6a3189609e506ce3a902d6",
+    "carousel-2/slide-05.jpg": "7c507b26d5befbe490c918738040f7e3f6f3efc0ce40be5a0ca856ce54a201e8",
+    "carousel-2/slide-04.jpg": "6a0b54a72079d9c9cbcefad1856f63d4775c7d111ef53a8b4862ed29935df4ff",
+    "carousel-2/slide-06.jpg": "4665d6ef4f2466444eae02be238c1bb760bb7fbb1d2a765e86af89e90d012006",
+    "carousel-2/slide-07.jpg": "e9dfea861f4698d4fe02e987f06f37d627235afd29b2de69a825add6ab3938ea",
+    "carousel-2/contact-sheet.jpg": "eb987b615bff39b2cb131a12b07f54054988937f1fa5e5caa3c68619d9363a68",
+    "reel-1/reel.mp4": "890684c48a090e57b61f08f75aa7dcbdc736d61045b4a37e8fd6adfdf96d9f67",
+    "reel-1/reel.json": "ff8945ae03d807358f568447fe65af9dc114c62add20e6484f21462aa8b2e516",
+    "reel-1/story.json": "5918e8bf5d5a1ebfacae714af5c3b8f5fb7424bfa0f47c12bcc0ac6607d97242",
+    "reel-1/cover.jpg": "924b7bf61a5196189ce783a1604557f52e5048aa9b86cd3264271c246a22540f",
+    "reel-1/render-config.json": "b22bf0d0b81b3c1d8076a0f7bc213a59568371e875b152e2b26dac8972ed1056",
+    "qa/initial-all-scenes-1.jpg": "6e82bc3336a7643f380faedf73f51c49968cf813f61aa02468e602207827212c",
+    "qa/initial-all-scenes-3.jpg": "0b662f964353b0d097a4fa9cef541a923bbd41aec4435015388bb5f3294350f4",
+    "qa/initial-all-scenes-2.jpg": "b2d91ea7483014fd02015b5c828a0df9a039198e6544878b1e3576715d997b26",
+    "qa/final-steps.jpg": "87269f22db3c80ba997925475b085bf3d6fd5cd2a1cdcdf495fb0b9b03cf93f8",
+    "qa/corrected-scenes-before-final-title.jpg": "807daf7625e4a2eeda1a77e5f5d782a47844ddbab6dc80561b27ce8146ee52dc",
+    "qa/final-step-2.jpg": "e3ed2ceaa577632c333ae28bb344656b5b24bea14fc9620b5cc44b3ef0444431",
+    "qa/final-step-0.jpg": "359416addbce021ef6b994bf018e33045c697fc0afd9523c82799b4e1ee770bf",
+    "qa/final-step-1.jpg": "029040413ccb4f02d0b2c45e09d26377a1daa86eb68e9554056b21ac99d9b1fd",
+    "carousel-1/draft.json": "1dd6f23e243d2495518092c45e897e5291d8a118ed31afe21aa99339d33e5930",
+    "carousel-1/slide-03.jpg": "d311dfb9d0ef89ac58f1ba9e990ed0014ff8d3df09bd33dd34c97a9246ba27c0",
+    "carousel-1/slide-02.jpg": "9c12ea4044a3e621c7e7a8f5cdedc0f59c384bdcb4e905e5ba1fa3658ba7dbbc",
+    "carousel-1/carousel.json": "f665f60bb0c7db4109b253e36215b16b453ddab95e93799bbb4c0561c7b23fd4",
+    "carousel-1/slide-01.jpg": "59a28060340d29c07ee3798a693839dd245449febdfa6a86a156c4b3457f020e",
+    "carousel-1/slide-05.jpg": "b33101a5ace469884c952ff85e9beed7f170d4d09a4a914344dda146b03bf8d9",
+    "carousel-1/slide-04.jpg": "9cfc5ba29b78fe6036d302de4b5c7bc778e21f64a2941c32db38b84be0fc9c27",
+    "carousel-1/slide-06.jpg": "142e5359367d60901f1de64feb399058e0616c0e43720991b7e2348152901839",
+    "carousel-1/slide-07.jpg": "bc323bc3560a4e699e0f659832348d0e01d738a682d9a8919ad32d903491a6fe",
+    "carousel-1/contact-sheet.jpg": "6287ed3050231ac4d2e8c1a86f44374f0172620ef4b584fc48168ce0889e56a0"
+  }
+}

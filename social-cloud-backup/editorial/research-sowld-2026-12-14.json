@@ -78,5 +78,18 @@
       "reason_to_save": "A clear soft-to-rigid mechanism plus its failure case and original paper reference, distinct from the leg-recovery story."
     }
   ],
-  "approval": "Research only. Facts and media require separate review. No14December media or queue approval at this claim."
+  "approval": "Research only. Facts and media require separate review. No14December media or queue approval at this claim.",
+  "verified_fact_sources": {
+    "reel": {
+      "paper": "https://meclab.w3.uvm.edu/papers/2006_Science_Bongard.pdf",
+      "doi": "10.1126/science.1133687",
+      "university_release": "https://www.uvm.edu/cems/news/robot-heal-thyself-uvm-professor-airs-results-discovery-channel",
+      "facts": "2006four-legged machine inferred body structure from actuation/sensation; after lower part of a leg was removed, updated models generated a compensating forward gait. No limb regrowth or human-like consciousness claim. No source figure or paper screenshot reused."
+    },
+    "carousel": {
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2973877/",
+      "doi": "10.1073/pnas.1003250107",
+      "facts": "2010research used ground coffee in a rubber membrane. Contact shapes the soft bag; vacuum compacts/jams grains and holds an object. Friction, suction and geometric interlocking contribute. Thin flat disks and very soft cotton balls are explicit limitations. No universal-success, current-product or Sowld-hardware claim."
+    }
+  }
 }

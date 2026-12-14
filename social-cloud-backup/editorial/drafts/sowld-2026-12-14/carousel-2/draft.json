@@ -1,0 +1,27 @@
+{
+  "slot": 2,
+  "title": "A robot gripped objects with coffee grounds",
+  "year": "2010",
+  "layout": "coffee-mechanism",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2973877/"
+  ],
+  "date": "2026-12-14",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "rights": "Original coded typography with canonical Inter/InterTight fonts. No copied source figure, photograph, research screenshot, Reel still or rendered robot.",
+  "engine": "Established normal-carousel PIL renderer, adapted for new original text and distinct covers",
+  "approval": "Pending visual review; outside active queue",
+  "approved": false,
+  "status": "draft_outside_queue",
+  "slides_visually_reviewed": true,
+  "review": "All seven normal slides inspected on full two-column contact sheet14December; original typography, source facts checked, readable bounds/contrast, no source photo/research figure/Reel still copied. This is slide review, not full day or Reel listening approval.",
+  "caption": "A robot gripped objects with coffee grounds\n\nIn 2010, Brown and colleagues demonstrated a gripper made with ground coffee inside a flexible rubber bag. Contact shaped the bag around an object. A vacuum jammed the grains into a rigid grip.\n\nShape still mattered: thin flat disks and very soft cotton balls were difficult targets.\n\nSource: PNAS107,18809-18814. doi:10.1073/pnas.1003250107.\n\nSave this mechanism. Sowld explores physical intelligence.\n\n#robotics #softrobotics #physicalAI #engineering"
+}

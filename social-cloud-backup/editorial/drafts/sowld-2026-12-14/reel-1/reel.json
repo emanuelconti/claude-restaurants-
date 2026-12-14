@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "title": "This robot learned to walk after part of a leg was removed",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.8,
+  "caption": "This robot learned to walk after part of a leg was removed\n\nIn a 2006 study, Bongard, Zykov and Lipson tested a four-legged robot that built a model from its own movements and sensor data. After part of a leg was removed, new modelling and experiments produced a different forward gait. It adapted; it did not regrow a limb.\n\nSource: Science314,1118-1121. doi:10.1126/science.1133687.\n\nSave the study. Sowld explores learning through physical experiments.\n\n#robotics #physicalAI #embodiedAI #research",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "Canonical videokit3d/voicestory.py edge engine; final two scene types/titles rendered through the same canonical voicepaper.html/render.js using unchanged generated voice/music tracks",
+  "music": "videokit3d/music3d.py, original seeded sin track; no borrowed music",
+  "sources": [
+    "Bongard, Zykov and Lipson (2006), Science314:1118-1121. doi:10.1126/science.1133687. https://meclab.w3.uvm.edu/papers/2006_Science_Bongard.pdf",
+    "University of Vermont,17November2006: https://www.uvm.edu/cems/news/robot-heal-thyself-uvm-professor-airs-results-discovery-channel"
+  ],
+  "approved": false,
+  "review_status": "final_visual_and_technical_checks_complete; actual_whole_audio_listening_pending",
+  "audio_review": "NOT LISTENED: current model cannot perceive audio input from Video Understanding. A returned audio block was explicitly omitted as unsupported. Technical decode/loudness/word timing checks are not subjective listening."
+}
