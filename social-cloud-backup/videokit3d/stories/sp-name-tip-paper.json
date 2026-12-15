@@ -1,0 +1,131 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 171,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "People trust people.",
+ "endAccent": "people.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Garrity and Degelman (1990), Effect of Server Introduction on Restaurant Tipping, Journal of Applied Social Psychology 20(2): 168-172: 42 two-person dining parties randomly served with or without the server's name; average tips 23.4% with the introduction and 15.0% without."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "A REAL EXPERIMENT / 1990",
+   "say": "Same waitress. Same food. One sentence changed the tip.",
+   "caps": [
+    "Same waitress.",
+    "Same food.",
+    "One sentence",
+    "changed the tip."
+   ],
+   "big": "ONE LINE",
+   "accentWords": [
+    "sentence"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "THE SENTENCE / EXAMPLE NAME",
+   "say": "Hi, my name is Kim. I'll be your server tonight.",
+   "caps": [
+    "Hi, my name is Kim.",
+    "I'll be your server",
+    "tonight."
+   ],
+   "who": "Kim",
+   "lines": [
+    {
+     "from": "them",
+     "text": "Hi, my name is Kim."
+    },
+    {
+     "from": "them",
+     "text": "I'll be your server tonight."
+    }
+   ],
+   "accentWords": [
+    "Kim."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "42 TABLES",
+   "say": "Researchers split forty-two tables of two at random.",
+   "caps": [
+    "Researchers split",
+    "42 tables of two",
+    "at random."
+   ],
+   "big": "42",
+   "sub": "Garrity & Degelman"
+  },
+  {
+   "kind": "vs",
+   "label": "THE TIPS",
+   "say": "Without her name, tips averaged fifteen percent. With it, twenty-three point four.",
+   "caps": [
+    "Without her name,",
+    "tips averaged 15%.",
+    "With it,",
+    "23.4%."
+   ],
+   "items": [
+    "15.0%",
+    "23.4%"
+   ],
+   "accentWords": [
+    "23.4%."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "WHY",
+   "say": "A name turns a service into a person. And we treat people better.",
+   "caps": [
+    "A name turns",
+    "a service",
+    "into a person.",
+    "And we treat",
+    "people better."
+   ],
+   "big": "A PERSON",
+   "accentWords": [
+    "person."
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "NEXT WEEK",
+   "say": "It's also the name you give a friend when you send them there.",
+   "caps": [
+    "It's also the name",
+    "you give a friend",
+    "when you send them there."
+   ],
+   "who": "Ana",
+   "lines": [
+    {
+     "from": "them",
+     "text": "Where should we eat?"
+    },
+    {
+     "from": "me",
+     "text": "Go there and ask for Kim."
+    }
+   ],
+   "accentWords": [
+    "friend"
+   ]
+  }
+ ]
+}

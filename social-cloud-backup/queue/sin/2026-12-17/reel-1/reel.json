@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "title": "Elmer and Elsie, the robot tortoises of 1948",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 25.27,
+  "caption": "Elmer and Elsie, the robot tortoises of 1948\n\nBetween 1948 and 1949 the neuroscientist William Grey Walter built two small robots in Bristol. Each had a light sensor, a touch sensor and a brain of two vacuum tubes. They wandered toward light and went back to their hutch to recharge when the battery ran low. In 1951 they performed daily at the Festival of Britain.\n\nSources: IEEE Spectrum, Meet Roomba's Ancestor: The Cybernetic Tortoise; UWE, The Grey Walter Online Archive.\n\nSave the story. Sowld explores physical intelligence.\n\n#robotics #physicalAI #AIhistory #research",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sin track",
+  "story": "videokit3d/stories/sowld-tortoise-paper.json",
+  "sources": [
+    "IEEE Spectrum, Meet Roomba's Ancestor: The Cybernetic Tortoise.",
+    "University of the West of England, The Grey Walter Online Archive: Elmer and Elsie (Machina speculatrix), 1948-1949; light and touch sensors, two-valve brain, recharging hutch; Festival of Britain 1951."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 67 words heard for 72 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

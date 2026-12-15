@@ -1,0 +1,99 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 1711,
+ "endHold": 2.0,
+ "endLine": "Simple rules, lifelike behaviour.",
+ "endAccent": "lifelike behaviour.",
+ "endChip": "SOWLD / physical intelligence",
+ "sources": [
+  "IEEE Spectrum, Meet Roomba's Ancestor: The Cybernetic Tortoise; University of the West of England, The Grey Walter Online Archive: William Grey Walter built Elmer and Elsie (Machina speculatrix) in Bristol in 1948-1949; light-seeking, they went back to their hutch to recharge when the battery ran low; shown at the Festival of Britain in 1951."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "BRISTOL / 1948-1949",
+   "say": "Long before the robot vacuum, there were two robot tortoises.",
+   "caps": [
+    "Long before",
+    "the robot vacuum,",
+    "there were two",
+    "robot tortoises."
+   ],
+   "big": "TORTOISES",
+   "accentWords": [
+    "tortoises."
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "ELMER AND ELSIE",
+   "say": "Their names were Elmer and Elsie. A neuroscientist, William Grey Walter, built them.",
+   "caps": [
+    "Their names were",
+    "Elmer and Elsie.",
+    "A neuroscientist,",
+    "William Grey Walter,",
+    "built them."
+   ],
+   "title": "THE PAIR",
+   "items": [
+    "Elmer",
+    "Elsie"
+   ],
+   "accentWords": [
+    "Elsie."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "THE BRAIN",
+   "say": "Each had a light sensor, a touch sensor, and a brain made of two valves.",
+   "caps": [
+    "Each had a light sensor,",
+    "a touch sensor,",
+    "and a brain",
+    "made of two valves."
+   ],
+   "big": "2",
+   "sub": "vacuum tubes"
+  },
+  {
+   "kind": "stamp",
+   "label": "WHAT THEY DID",
+   "say": "They wandered toward light. And when the battery ran low, they went home to recharge.",
+   "caps": [
+    "They wandered",
+    "toward light.",
+    "And when the battery",
+    "ran low,",
+    "they went home",
+    "to recharge."
+   ],
+   "big": "GO HOME",
+   "accentWords": [
+    "recharge."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "FESTIVAL OF BRITAIN",
+   "say": "In nineteen fifty-one they performed every day for the public.",
+   "caps": [
+    "In 1951",
+    "they performed every day",
+    "for the public."
+   ],
+   "big": "1951",
+   "sub": "Festival of Britain"
+  }
+ ]
+}

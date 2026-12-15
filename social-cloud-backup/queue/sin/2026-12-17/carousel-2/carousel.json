@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-17",
+  "slot": 2,
+  "title": "The robot that took five hours to cross a room",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "The robot that took five hours to cross a room\n\nIn 1979 Hans Moravec's Stanford Cart crossed a room full of chairs with no human help. It took pictures, worked out where the obstacles were, planned, and moved about a metre every 10 to 15 minutes: roughly 20 metres in about five hours. See, map, plan, move: the same loop robots run today, many times a second.\n\nSources: Moravec, Obstacle Avoidance and Navigation in the Real World by a Seeing Robot Rover, Stanford PhD thesis, 1980; Stanford SAIL, The Stanford Cart; Computer History Museum.\n\nSave the story. Sowld explores physical intelligence.\n\n#robotics #autonomy #AIhistory #research",
+  "sources": [
+    "Moravec (1980), Stanford PhD thesis, and CMU report (1983): indoor runs of about 20 m took about five hours, moving one metre every ten to fifteen minutes.",
+    "Stanford SAIL, The Stanford Cart; Computer History Museum catalog 102723520: in 1979 the Cart crossed a chair-filled room without human intervention in about five hours."
+  ],
+  "engine": "Normal typographic carousel (Inter/InterTight), original text; no Reel still, no rendered robot, no copied figure"
+}

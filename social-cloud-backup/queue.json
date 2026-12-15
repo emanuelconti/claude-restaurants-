@@ -22576,5 +22576,101 @@
     },
     "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-17-1",
+    "brand": "sp",
+    "date": "2026-12-17",
+    "slot": 1,
+    "title": "One sentence that raised the tip",
+    "folder": "queue/sp/2026-12-17/carousel-1",
+    "sha256": {
+      "carousel.json": "7ad88d40e74cf34891b5c3d72550c065829f4cadeb208e39ec5417fedca3e1d1",
+      "slide-01.jpg": "2e4aa63d24c3662d11d4b539c44975354decfe7afd086cb56fbc256a46d361a5",
+      "slide-02.jpg": "61cbae438e84e1df32332fbb761fbff19a454e392740d62faecee539d0e4a8ba",
+      "slide-03.jpg": "6f8d8fe96aa038e4142ec087371be04b9e9f60a96b9e992e4f137bb7ef0cc65e",
+      "slide-04.jpg": "5ec5f5d5a71387c375a34d918e8b2a12d55531aadf0476ca147ce830ecfcfd3d",
+      "slide-05.jpg": "8e9f0ef978a96010536314764a2b9a1e4ffde14b1f134a7f877025f6ca0a6ed8",
+      "slide-06.jpg": "50a332f6444df5420655a44231137232c2b51011ad15882417fb413349c3025f",
+      "slide-07.jpg": "986dd840c619ef4263f1e2f9c53e665bfd31449d165a9d578d3a892f335fca18"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "6b83ba7e164e1a5f91be2dc5064b013a4be0228d83bdfccd7f8c6e39a52bf169",
+      "reel.json": "d43357b29aa8df2fce86b76cfa360022096265cd7135f6f191f5457b9ab5bcc6",
+      "cover.jpg": "9f9ab64b44bb0dc173564da160a24399c3dc734105033ea50241a7ea5eb17c66"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 25.44 s 1080x1920 30 fps, decoded AAC mean about -16 dB; machine listening: 65 of 74 words heard."
+  },
+  {
+    "id": "sp-2026-12-17-2",
+    "brand": "sp",
+    "date": "2026-12-17",
+    "slot": 2,
+    "title": "El caramelo que llega con la cuenta",
+    "folder": "queue/sp/2026-12-17/carousel-2",
+    "sha256": {
+      "carousel.json": "fbf70191fac1c2e98719dc17bcb2cdaaf494b2026a18b22cd7ff71b1e1d2f7d1",
+      "slide-01.jpg": "4c43c9dc939bc93f54edc37af3f3d257802df0938c625421a44dc7a390a6d06f",
+      "slide-02.jpg": "6be1563c2937190ee21267e62d55d69c974eee747c3eed7ce90359c7bfa366ae",
+      "slide-03.jpg": "994037d9a483176c1c80d00ca31e68da2aa46204e94d1d32cf162229410c5cd2",
+      "slide-04.jpg": "9ad9b1fc2bc4bdede986e4e209850a30f8af6eff5a162a307412ea74eeaee822",
+      "slide-05.jpg": "2d139c161fb6307ce64d866597767f39fe2ac1a820390b6c51a36191561c8b63",
+      "slide-06.jpg": "ccaa88ebf4b8bd3662bfa8922abffb971ed93b03f612202ef15773ea2a88f2d3",
+      "slide-07.jpg": "5e27e77c1cc2707707021fa3175e336133968f3594468508270d399660185259"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-17-1",
+    "brand": "sin",
+    "date": "2026-12-17",
+    "slot": 1,
+    "title": "Elmer and Elsie, the robot tortoises of 1948",
+    "folder": "queue/sin/2026-12-17/carousel-1",
+    "sha256": {
+      "carousel.json": "3d65a96e1a79a93fe3e9710cf806cacda2754f0d122058851f23c827b9e26b1c",
+      "slide-01.jpg": "21ca87d6823663e58295461bb4669160b41be4504aab9af3867d95cab282a5b4",
+      "slide-02.jpg": "605dfe7aebdef491613cc1ad74be657b818039471a6e130c92b320ea10ec0822",
+      "slide-03.jpg": "ae0c816cc9cd2c36df81c0a6f8ed74e2487480e7f4af901e8c53dd24351275b4",
+      "slide-04.jpg": "8c28fc00647280526b20e6eed2fe5a09a1f6ed4604317ca369eedeaa4a05cf7a",
+      "slide-05.jpg": "fd7ab3d3eb111070f1a6c0c7a356eb50c1c40679a3a5c07f2acddd1cea58c1c2",
+      "slide-06.jpg": "ae6388881635a5af91f68b5342c0e794f1f6f9247087519c289e4d6263aaa49a",
+      "slide-07.jpg": "d75617399a919f0351867046937559903f79b7945184c95cfa4762dea35d0579"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "0f8b96c3c3005d6e83ab7cac9f1ea61ec868cfa900e8f69de3f381185c8c393a",
+      "reel.json": "0a2c18d73036eb1442d1e7ae16507b4ec8c507adf700d32ff1aafceb6119325b",
+      "cover.jpg": "c69d7671a418a584ffa85f7911e37c4c79df314e5a77157fee473b375fcfb83e"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 25.27 s 1080x1920 30 fps, decoded AAC mean about -16 dB; machine listening: 67 of 72 words heard."
+  },
+  {
+    "id": "sin-2026-12-17-2",
+    "brand": "sin",
+    "date": "2026-12-17",
+    "slot": 2,
+    "title": "The robot that took five hours to cross a room",
+    "folder": "queue/sin/2026-12-17/carousel-2",
+    "sha256": {
+      "carousel.json": "a8a4233f36ad82ffd75ce109ed6f45899aa823ac7f4327658e9082bdf37e2386",
+      "slide-01.jpg": "478da229aeb6c02839542344af1e792f4116671942105b0a4868e1666f46c4fc",
+      "slide-02.jpg": "95b94fc201c15a076a0a3059b587c0cdaea5c39fa78627f16de1c7c5aad30d5a",
+      "slide-03.jpg": "65dd99962ebaa6e7078125f8213bfed16e410364f685806ef5a824baa3ed939c",
+      "slide-04.jpg": "d6db675af510291c4fa768c225e2fd621bfa4a5191ff8cdeb6e25741c0774c96",
+      "slide-05.jpg": "ef937ec7f47558bf40469dd38bcd625f601215e7f5a6671b349076dad5db0be7",
+      "slide-06.jpg": "6d4dd635e2bdb00d364b7e96895d049163c3a243921bc2eb7d3f0784191404d7",
+      "slide-07.jpg": "f8266bf28c6f5e32b69ddcdf09162fb64a4ad8d289101bd2bf373efbd65f60d2"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris"
   }
 ]

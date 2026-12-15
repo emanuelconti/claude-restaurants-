@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "title": "One sentence that raised the tip",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 25.44,
+  "caption": "One sentence that raised the tip\n\nIn a 1990 study, 42 tables of two were served by the same server. At random, she either introduced herself by name or did not. With her name, tips averaged 23.4%; without it, 15.0%.\n\nA name turns a service into a person. It is also the name you pass on when you send a friend there.\n\nSource: Garrity and Degelman, Effect of Server Introduction on Restaurant Tipping, Journal of Applied Social Psychology, 1990. (Kim is our example name.)\n\n#psychology #restaurants #hospitality #wordofmouth #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-name-tip-paper.json",
+  "sources": [
+    "Garrity and Degelman (1990), Effect of Server Introduction on Restaurant Tipping, Journal of Applied Social Psychology 20(2): 168-172: 42 two-person parties randomly assigned; average tips 23.4% with the server's name introduction and 15.0% without."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 65 words heard for 74 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}
