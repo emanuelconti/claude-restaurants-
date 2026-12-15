@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "title": "The robot so wobbly they named it Shakey",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 24.18,
+  "caption": "The robot so wobbly they named it Shakey\n\nFrom 1966 to 1972 SRI in California built Shakey: a camera, a range finder, bump sensors, and a computer that planned before it moved. To find its way around a room, Peter Hart, Nils Nilsson and Bertram Raphael published the A* search algorithm in 1968. In 1970 Life magazine called Shakey the first electronic person.\n\nSources: SRI International, Shakey the Robot; IEEE Milestone, SHAKEY: The World's First Mobile Intelligent Robot.\n\nSave the story. Sowld explores physical intelligence.\n\n#robotics #physicalAI #AIhistory #research",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sin track",
+  "story": "videokit3d/stories/sowld-shakey-paper.json",
+  "sources": [
+    "SRI International, Shakey the Robot (sri.com/hoi/shakey-the-robot): project 1966-1972; first mobile robot able to reason about its own actions; A* came out of the project (Hart, Nilsson and Raphael, 1968); Life magazine, 1970: the first electronic person.",
+    "Engineering and Technology History Wiki, IEEE Milestone: SHAKEY, The World's First Mobile Intelligent Robot, 1972."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 58 words heard for 76 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

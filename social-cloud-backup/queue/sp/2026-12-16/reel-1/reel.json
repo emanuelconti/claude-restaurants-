@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "title": "Why you remember how a night out ends",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.67,
+  "caption": "Why you remember how a night out ends\n\nIn 1993 Kahneman and colleagues asked volunteers to keep one hand in water at 14 °C for 60 seconds. In a second trial they did the same minute, plus 30 seconds while the water warmed slightly. Asked which trial to repeat, most chose the longer one.\n\nMemory keeps the worst moment and the last one, not the total. That is why the goodbye at the door is the part people tell their friends about.\n\nSource: Kahneman, Fredrickson, Schreiber and Redelmeier, When More Pain Is Preferred to Less: Adding a Better End, Psychological Science, 1993.\n\n#psychology #restaurants #hospitality #wordofmouth #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-peak-end-paper.json",
+  "sources": [
+    "Kahneman, Fredrickson, Schreiber and Redelmeier (1993), When More Pain Is Preferred to Less: Adding a Better End, Psychological Science 4(6): 60 s at 14 C versus the same 60 s plus 30 s of slightly warmer water; asked which trial to repeat, a significant majority chose the long one."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 65 words heard for 72 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

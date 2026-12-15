@@ -1,0 +1,121 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 161,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "People remember how it ends.",
+ "endAccent": "how it ends.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Kahneman, Fredrickson, Schreiber and Redelmeier (1993), When More Pain Is Preferred to Less: Adding a Better End, Psychological Science 4(6): a short trial of 60 s with one hand in water at 14 C, a long trial of the same 60 s plus 30 s while the water warmed slightly; asked which trial to repeat, a significant majority chose the long one."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "A REAL EXPERIMENT / 1993",
+   "say": "People chose more pain over less. On purpose.",
+   "caps": [
+    "People chose",
+    "more pain",
+    "over less.",
+    "On purpose."
+   ],
+   "big": "MORE PAIN?",
+   "accentWords": [
+    "purpose."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "THE COLD WATER TEST",
+   "say": "One hand in cold water for sixty seconds.",
+   "caps": [
+    "One hand",
+    "in cold water",
+    "for sixty seconds."
+   ],
+   "big": "60 s",
+   "sub": "14 °C / Kahneman et al."
+  },
+  {
+   "kind": "number",
+   "label": "THE SECOND TRIAL",
+   "say": "Then the same minute, plus thirty seconds while the water got a little warmer.",
+   "caps": [
+    "Then the same minute,",
+    "plus thirty seconds",
+    "while the water",
+    "got a little warmer."
+   ],
+   "big": "+30 s",
+   "sub": "slightly less cold"
+  },
+  {
+   "kind": "vs",
+   "label": "WHICH ONE AGAIN?",
+   "say": "Asked which one to repeat, most picked the longer one.",
+   "caps": [
+    "Asked which one",
+    "to repeat,",
+    "most picked",
+    "the longer one."
+   ],
+   "items": [
+    "60 seconds",
+    "90 seconds"
+   ],
+   "accentWords": [
+    "longer"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "THE PEAK-END RULE",
+   "say": "Memory keeps the worst moment and the last one. Not the total.",
+   "caps": [
+    "Memory keeps",
+    "the worst moment",
+    "and the last one.",
+    "Not the total."
+   ],
+   "big": "PEAK + END",
+   "accentWords": [
+    "last"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "AFTER DINNER",
+   "say": "That's why the last minute of a night out is the one you tell your friends about.",
+   "caps": [
+    "That's why",
+    "the last minute",
+    "of a night out",
+    "is the one you tell",
+    "your friends about."
+   ],
+   "who": "Leo",
+   "lines": [
+    {
+     "from": "them",
+     "text": "How was the place?"
+    },
+    {
+     "from": "me",
+     "text": "They walked us to the door. Going back."
+    }
+   ],
+   "accentWords": [
+    "friends"
+   ]
+  }
+ ]
+}

@@ -22480,5 +22480,101 @@
     },
     "qa": "All 7 slides visually inspected on the contact sheet 2026-12-15: English, readable text, real message-hoodie photos from the shop not used by the account in the last 14 days, the product slide shows the print it names, no price, customer or result invented.",
     "publish_order": 3
+  },
+  {
+    "id": "sp-2026-12-16-1",
+    "brand": "sp",
+    "date": "2026-12-16",
+    "slot": 1,
+    "title": "Why you remember how a night out ends",
+    "folder": "queue/sp/2026-12-16/carousel-1",
+    "sha256": {
+      "carousel.json": "1fb6f64444a17e39d9717d7cebd266907caaf200588f8510b16cda92193b64a5",
+      "slide-01.jpg": "b6c871106a59ec441cd3421b73b82deb5fa1c602ce86fd8c2120a236fd11b418",
+      "slide-02.jpg": "e79515fa0ec036ca1e34bec4a5bd5a8cd647a0da8cd8b76bdbf362bcc0b0fe8a",
+      "slide-03.jpg": "2996e60c18fdc6a9bd5bc68ac0f20f74e49b492e11e7d3d5851e6c53bb6ab0c8",
+      "slide-04.jpg": "f8a9f3e19599003c03828e0ff64bb499116efd24cfe896116fd634e2c59f4727",
+      "slide-05.jpg": "91cae181ea3099e4f99786279295c759d9cbeb125b6f01ac2d20a044783505bb",
+      "slide-06.jpg": "bf6f6960e7bfc6edf292fc2f64d53e62ea832cfcd023a6390f43d10b284e0890",
+      "slide-07.jpg": "fbd9421a3178753102a0e28f28e6d0a243c2095d9ce23176a6725511ba842db6"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "daf06d2a3cd937575f03c771a0094c39044b7a21d6059aebe9430635c112d175",
+      "reel.json": "ed538f23338b1fb2c2b5fa7cf3a2ec9017f8cb3502144651db01489860353706",
+      "cover.jpg": "1d004ec65161c2858a6a25b5181d85910e682d0573c636227bb9a979db8bf762"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 23.67 s 1080x1920 30 fps, decoded AAC mean -16.6 dB peak -1.2 dB; machine listening: 65 of 72 words heard."
+  },
+  {
+    "id": "sp-2026-12-16-2",
+    "brand": "sp",
+    "date": "2026-12-16",
+    "slot": 2,
+    "title": "Por qué quieres más lo que montas tú",
+    "folder": "queue/sp/2026-12-16/carousel-2",
+    "sha256": {
+      "carousel.json": "d9f7e1e6c24db51f96be4f8bdff3ac3cb55e1be8164aec741a4e64f8f6c22777",
+      "slide-01.jpg": "360d5d1438ac05217fc2214780b0ae855c311c58f993b4163816c3778fbe7af4",
+      "slide-02.jpg": "1a246a9900af7f5bc719d02d49f37fb5df2c032787fe61e8b575122307301e5d",
+      "slide-03.jpg": "e6f7aeee4430b2193041a28eb790a8b2af99ceecb69601b4a13de6f15fdd4b7e",
+      "slide-04.jpg": "b83d66c3b104429faf0c4c73fa7686baa87c6e391518ab41e8abdce80501c8ed",
+      "slide-05.jpg": "4bdcc16ef1a914d5240e55a84717bc9b42ca7b93f4145c64205f1a29d38ffcbc",
+      "slide-06.jpg": "f37e398ad28aa36fd4f17cea2cc4b7c4e627452926face4bde82321c462987ba",
+      "slide-07.jpg": "67568de137f063302fed2b7745f1b01cad4c93d53fce6262c59308fbe502b719"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-16-1",
+    "brand": "sin",
+    "date": "2026-12-16",
+    "slot": 1,
+    "title": "The robot so wobbly they named it Shakey",
+    "folder": "queue/sin/2026-12-16/carousel-1",
+    "sha256": {
+      "carousel.json": "17b732c15e20c7e49e40b54df7f72915c5b5b72dc8ef05b7b70ae5cc010ffdaf",
+      "slide-01.jpg": "dc6a4417fa590c7b707b67335fbd80ca5328a6854c3b29995f9197e12fa5d1e3",
+      "slide-02.jpg": "5a3b6997f7c67391b2baa58cb9e06d68dba5a2d795c7ff222edca5767e689c63",
+      "slide-03.jpg": "e50f0319cc4ab4893d86d3634f8399ba42651d78b168d365ff5042048108a79f",
+      "slide-04.jpg": "3e88c5943b32ca1e1627e5757bc5fe910fe98a7c5721490212194327d8342ada",
+      "slide-05.jpg": "502794395cd203f526c14abb00c4c6164d16994ac736ef42d5fd928fb30b380f",
+      "slide-06.jpg": "f27129575d54e77df8fa21bd7248b5441a88b4ee8183df350094668d1ad6d97c",
+      "slide-07.jpg": "c3366cf4089f372f50b1e21020dba98fb3c35ec15474b12205df5941a3d0676d"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "dc42fa897468a20353e3f5c448f1c17fd193b117499b679c55c12b29e6ea77eb",
+      "reel.json": "04bc4788aff3c625dd1118810df9097d69f6dee7c4249ccfe55d6d1c32e91607",
+      "cover.jpg": "ed30901556fe952bdb783ea39778cf6f62a9e49a266b457aced142ea324e6328"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 24.18 s 1080x1920 30 fps, decoded AAC mean -16.6 dB peak -1.2 dB; machine listening: 58 of 76 words heard."
+  },
+  {
+    "id": "sin-2026-12-16-2",
+    "brand": "sin",
+    "date": "2026-12-16",
+    "slot": 2,
+    "title": "Unimate, the robot that took the hottest job",
+    "folder": "queue/sin/2026-12-16/carousel-2",
+    "sha256": {
+      "carousel.json": "e6bac39a863303110c842edf2a92808787d5467ef3afb16c2742fcc8f2db7c0d",
+      "slide-01.jpg": "da13ae6d3f604fabb7857e17b4190326f605e65729dce0b79db8bc09b590dce6",
+      "slide-02.jpg": "3e815d9b9ac3e60f7bb8ce3c874bb39adf845bb9b681fed838c47199469294e8",
+      "slide-03.jpg": "97dae6b947e7598354d5886e1bdd981c3c42a8c4ccd7e7d3cb259c112fc3c049",
+      "slide-04.jpg": "4f93d42c74ab041ba9b8c97f2d7463cba116b6664a952332841d36a71e532297",
+      "slide-05.jpg": "83688bd80508838f7f783090ce2bcc537b5b35c242d317bb0de6e0fc58f1db8c",
+      "slide-06.jpg": "c29f29a918a46fa75a4177931f6e05dd020aa47fa945a3812685c17047016779",
+      "slide-07.jpg": "280758f728554905f329876ec31e40ed10d06cde8a472ec9afbe621e7bcfeb49"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris"
   }
 ]

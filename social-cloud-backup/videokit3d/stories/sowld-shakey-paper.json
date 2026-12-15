@@ -1,0 +1,115 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 1611,
+ "endHold": 2.0,
+ "endLine": "Thinking before moving.",
+ "endAccent": "moving.",
+ "endChip": "SOWLD / physical intelligence",
+ "sources": [
+  "SRI International, Shakey the Robot (sri.com/hoi/shakey-the-robot): Shakey project 1966-1972, the first mobile robot able to reason about its own actions; the A* search algorithm came out of the project (Hart, Nilsson and Raphael, 1968); Life magazine called it the first electronic person in 1970.",
+  "IEEE Milestone: SHAKEY, the world's first mobile intelligent robot, 1972 (ethw.org)."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "SRI / 1966-1972",
+   "say": "The robot was so wobbly they called it Shakey.",
+   "caps": [
+    "The robot",
+    "was so wobbly",
+    "they called it",
+    "Shakey."
+   ],
+   "big": "SHAKEY",
+   "accentWords": [
+    "Shakey."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "STANFORD RESEARCH INSTITUTE",
+   "say": "It was built in California from nineteen sixty-six.",
+   "caps": [
+    "It was built",
+    "in California",
+    "from 1966."
+   ],
+   "big": "1966",
+   "sub": "SRI, Menlo Park"
+  },
+  {
+   "kind": "list",
+   "label": "WHAT IT DID",
+   "say": "It had a camera, a range finder and bump sensors. And it planned before it moved.",
+   "caps": [
+    "It had a camera,",
+    "a range finder",
+    "and bump sensors.",
+    "And it planned",
+    "before it moved."
+   ],
+   "title": "ON BOARD",
+   "items": [
+    "TV camera",
+    "Range finder",
+    "Bump sensors"
+   ],
+   "accentWords": [
+    "planned"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "1968",
+   "say": "To find its way around a room, the team wrote a search method called A star.",
+   "caps": [
+    "To find its way",
+    "around a room,",
+    "the team wrote",
+    "a search method",
+    "called A*."
+   ],
+   "big": "A*",
+   "accentWords": [
+    "A*."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "STILL IN USE",
+   "say": "Map apps and video games still use A star today.",
+   "caps": [
+    "Map apps",
+    "and video games",
+    "still use A*",
+    "today."
+   ],
+   "big": "A*",
+   "sub": "Hart / Nilsson / Raphael"
+  },
+  {
+   "kind": "stamp",
+   "label": "LIFE MAGAZINE / 1970",
+   "say": "In nineteen seventy, Life magazine called it the first electronic person.",
+   "caps": [
+    "In 1970,",
+    "Life magazine called it",
+    "the first",
+    "electronic person."
+   ],
+   "big": "1970",
+   "accentWords": [
+    "person."
+   ]
+  }
+ ]
+}
