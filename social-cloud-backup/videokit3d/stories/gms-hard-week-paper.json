@@ -1,0 +1,115 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "seed": 1512,
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endLine": "You are not alone.",
+ "endAccent": "not alone.",
+ "endChip": "@goodmessage_studio",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 15 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Your friend is having a hard week. Here's what to text her.",
+   "caps": [
+    "Your friend",
+    "is having a hard week.",
+    "Here's what",
+    "to text her."
+   ],
+   "big": "Hard week?",
+   "accentWords": [
+    "hard",
+    "text"
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "Not, let me know if you need anything. That puts the work on her.",
+   "caps": [
+    "Not, let me know",
+    "if you need anything.",
+    "That puts the work",
+    "on her."
+   ],
+   "items": [
+    "Let me know",
+    "Dinner Thursday?"
+   ],
+   "accentWords": [
+    "work"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Send something she can say yes to. Can I bring dinner on Thursday?",
+   "caps": [
+    "Send something",
+    "she can say yes to.",
+    "Can I bring dinner",
+    "on Thursday?"
+   ],
+   "who": "Maya",
+   "accentWords": [
+    "yes"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "Can I bring dinner on Thursday?"
+    },
+    {
+     "from": "them",
+     "text": "Yes please. 7?"
+    }
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Then add this. No need to reply. I'm here.",
+   "caps": [
+    "Then add this.",
+    "No need to reply.",
+    "I'm here."
+   ],
+   "big": "No need to reply",
+   "accentWords": [
+    "here."
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "Small, specific, no pressure. That's what lands.",
+   "caps": [
+    "Small,",
+    "specific,",
+    "no pressure.",
+    "That's what lands."
+   ],
+   "title": "what lands",
+   "items": [
+    "Small",
+    "Specific",
+    "No pressure"
+   ],
+   "accentWords": [
+    "lands."
+   ]
+  }
+ ]
+}
