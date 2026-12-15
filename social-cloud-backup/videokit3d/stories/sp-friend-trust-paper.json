@@ -1,0 +1,124 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 151,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "Your customers bring new customers.",
+ "endAccent": "new customers.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Nielsen, Global Trust in Advertising (September 2015): 83% of online respondents in 60 countries say they trust recommendations from friends and family; the most trusted format in the survey."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "An ad tells you it's good. A friend tells you to go.",
+   "caps": [
+    "An ad tells you",
+    "it's good.",
+    "A friend tells you",
+    "to go."
+   ],
+   "big": "Ad or friend?",
+   "accentWords": [
+    "friend",
+    "go."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "Nielsen asked people in sixty countries who they trust.",
+   "caps": [
+    "Nielsen asked people",
+    "in sixty countries",
+    "who they trust."
+   ],
+   "big": "60",
+   "sub": "countries / Nielsen 2015"
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "Eighty-three percent trust recommendations from people they know.",
+   "caps": [
+    "83% trust",
+    "recommendations",
+    "from people they know."
+   ],
+   "big": "83%",
+   "sub": "friends and family",
+   "accentWords": [
+    "know."
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "It's one message. Not a campaign.",
+   "caps": [
+    "It's one message.",
+    "Not a campaign."
+   ],
+   "who": "Marta",
+   "accentWords": [
+    "message."
+   ],
+   "lines": [
+    {
+     "from": "them",
+     "text": "Dinner at the new place on Friday?"
+    },
+    {
+     "from": "me",
+     "text": "Yes. Book for four."
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "label": "",
+   "say": "So make it easy. A customer invites a friend. The friend comes. The visit is verified.",
+   "caps": [
+    "So make it easy.",
+    "A customer",
+    "invites a friend.",
+    "The friend comes.",
+    "The visit is verified."
+   ],
+   "title": "STEPS",
+   "items": [
+    "Invite a friend",
+    "The friend comes",
+    "Visit verified"
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "Stop paying strangers for reach. Reward the people who already love you.",
+   "caps": [
+    "Stop paying strangers",
+    "for reach.",
+    "Reward the people",
+    "who already love you."
+   ],
+   "items": [
+    "Pay for reach",
+    "Reward your regulars"
+   ],
+   "accentWords": [
+    "Reward"
+   ]
+  }
+ ]
+}

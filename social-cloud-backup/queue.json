@@ -22310,5 +22310,101 @@
     },
     "qa": "All 7 slides visually inspected on the contact sheet 11 December 2026: English, readable text, real message-hoodie photos from the shop, no product named on a slide whose photo shows another print, no invented price, customer or result.",
     "publish_order": 3
+  },
+  {
+    "id": "sp-2026-12-15-1",
+    "brand": "sp",
+    "date": "2026-12-15",
+    "slot": 1,
+    "title": "83% trust a friend's recommendation",
+    "folder": "queue/sp/2026-12-15/carousel-1",
+    "sha256": {
+      "carousel.json": "160195fea28e47fe9b22ed26e59824ffd19e085d20e570efa3d5c96fbd8b703b",
+      "slide-01.jpg": "e56a39342a44de9169a3c513ed0b29011f67d6b2151bd4f2f9a80e80d41a3fb7",
+      "slide-02.jpg": "dbc3019901d8ff07e73be4f9c9794e57533eff7a06d9c60d32d1029d0856681e",
+      "slide-03.jpg": "cc64779bbf3fccdfd8a026c96b5c6bd346ddeaa3f74fa212eb52bb171a502f9e",
+      "slide-04.jpg": "a7de247675d049bcb8167c46e075429e4f2d2e35bbf11efef739827b5fda65d5",
+      "slide-05.jpg": "36bb8016d636819ad8d113b2bb9614be47411b2de74c00956a72ab7aa248d8f4",
+      "slide-06.jpg": "85eb90db0429b87a4ece7f5fbf2d1f89c2fb884a74f976ed7769d766b05e1d32",
+      "slide-07.jpg": "49e1ed6ca2af1b0281f78f942b257a91177cdd4fa7cf6ef104b498a066356fe3"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "0734254b5cc457fd5f9848cd5011d310705cd7b0790429eff0a89b65292721f5",
+      "reel.json": "b085ccf9caf9772e2086a56b332fc9561a64332d167d2074e2be13315972b572",
+      "cover.jpg": "9c345e8a57aef9ed60613c40173c352d28406d40064df029266bd61e12b4b1af"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 2026-12-15; 25.1 s 1080x1920 30 fps, decoded AAC mean -16.3 dB peak -1.2 dB; machine listening: 69 of 64 words heard."
+  },
+  {
+    "id": "sp-2026-12-15-2",
+    "brand": "sp",
+    "date": "2026-12-15",
+    "slot": 2,
+    "title": "Tu cliente ya conoce a tu próximo cliente",
+    "folder": "queue/sp/2026-12-15/carousel-2",
+    "sha256": {
+      "carousel.json": "d37b975b73a22a453c209345a4eaf3057209e474872bd7bdb055548269395622",
+      "slide-01.jpg": "a44dfbb575045a277ff011bde16750cd376c4fba4f7108511563d8fcab52e504",
+      "slide-02.jpg": "94b44ace28c6a01c4b6126501692c4953bd9d5b313c56280eca7795ffb339831",
+      "slide-03.jpg": "664b0ba7c00b24e6369790aed88424440d29189a5afebaa885954486e7382549",
+      "slide-04.jpg": "f5907cdaa87f42cfbc3bbd6b82dd72bb60fa85ceff343fe324e8fcaefd6f48ab",
+      "slide-05.jpg": "2400df09caba1108f16a7fd0063695db648ffcab866651e1ccee11176e07a20f",
+      "slide-06.jpg": "60934af923dce221727cf7fe8f5a40f8f16434554ad4d90466f7e199e8495fc2",
+      "slide-07.jpg": "85506dfb605582a595a87afed9e6402ea945c880ab06b22747e42ce7756a02c9"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-15-1",
+    "brand": "sin",
+    "date": "2026-12-15",
+    "slot": 1,
+    "title": "A robot arm learned to flip a pancake",
+    "folder": "queue/sin/2026-12-15/carousel-1",
+    "sha256": {
+      "carousel.json": "045c1b753c95c17bc018d73fe7bab3f0ae30164d51b32c8d1c911264879371cb",
+      "slide-01.jpg": "4d497b9f009bd73d71e801a28e12716be71c73a1aa2c46b371a7a50e5290bbe7",
+      "slide-02.jpg": "e0950ba3af38e886415fe7e279b15850026e55e01151b123751f8c4a7781eea6",
+      "slide-03.jpg": "1778437492112b2e4a158c465bfe5cd45181ab5cba38ec636b8079942c61c874",
+      "slide-04.jpg": "126b2cd7084ff31abce2ac41045f49a915580321d3a6d037f211791d32b78b99",
+      "slide-05.jpg": "90e7483a92967cd4acb3bb13672fdc2bf35cddb7f04ac30d483b5547b41679b2",
+      "slide-06.jpg": "036ebd824f7085308a279cc413bb871846900ae3c93c6dbcf4f589736c7707f8",
+      "slide-07.jpg": "7cf08a1af9379d0028d8fe6e313b01cc8cf990ffdb86d1be2a087ce830b606af"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "1f9f4118c4e8d4e73d12e82d1fe55651c7e30b11a266d3f87565ca148a9a1992",
+      "reel.json": "afc11ece92f0756d6cb047c84a649ed16890682c78e770e21cf4915a48ae114c",
+      "cover.jpg": "72c1d808c3fa1dfbb5c6f0f329b4d495db32ac9d754580a40481bde3aef16d8a"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 2026-12-15; 20.1 s 1080x1920 30 fps, decoded AAC mean -16.4 dB peak -1.2 dB; machine listening: 46 of 54 words heard."
+  },
+  {
+    "id": "sin-2026-12-15-2",
+    "brand": "sin",
+    "date": "2026-12-15",
+    "slot": 2,
+    "title": "Why chess was easier for computers than folding a towel",
+    "folder": "queue/sin/2026-12-15/carousel-2",
+    "sha256": {
+      "carousel.json": "03370951556bdaffecba254dcef6bb54b2cf5084fd62d4250dfbb81c7b88c4d1",
+      "slide-01.jpg": "a82f96ab0284af68295aa96b8c9e6a609643c03b9a7838882e4c3c0392d9279e",
+      "slide-02.jpg": "2b8ddf985d77b7768a3319c5d74a8c3d1272b2d249437b84a94a52b2eeee717c",
+      "slide-03.jpg": "36adb06634b2b5e679e37f430be20a82ff70e5ecf6dd8bf318dd97bdabc28855",
+      "slide-04.jpg": "120359338ebe87bfdfd50b648356dc56ec28e15e95efa9864bf87da1d55dcf4a",
+      "slide-05.jpg": "81cec631c4ee09629cb61c7bd3f877c2ae06e53329fcd74b0496370ebfddcbb8",
+      "slide-06.jpg": "4021aacc61c4f8fafbc22c320bc048ac90651eaa1ed94f46a4b74bd9ea7543c5",
+      "slide-07.jpg": "b5266b11c61f424628014ffe4f9e1de57193e1bbc2ce6912b357b8d5dab35ef4"
+    },
+    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris"
   }
 ]

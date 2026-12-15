@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "slot": 1,
+  "title": "A robot arm learned to flip a pancake",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "A robot arm learned to flip a pancake\n\nIn 2010, researchers at the Italian Institute of Technology showed a robot arm the movement once, by hand. Then it practised: each throw was scored and the motion adjusted. After about fifty trials it flipped an artificial pancake and caught it. It learned to be stiff for the throw and soft for the catch.\n\nSource: Kormushev, Calinon and Caldwell, Robot Motor Skill Coordination with EM-based Reinforcement Learning, IROS 2010.\n\nSave the study. Sowld explores physical intelligence.\n\n#robotics #physicalAI #robotlearning #research",
+  "sources": [
+    "Kormushev, P., Calinon, S. and Caldwell, D. G. (2010), Robot Motor Skill Coordination with EM-based Reinforcement Learning, IEEE/RSJ IROS 2010."
+  ],
+  "engine": "Normal typographic carousel (Inter/InterTight), original text; no Reel still, no rendered robot, no copied figure"
+}

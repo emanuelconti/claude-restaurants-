@@ -84,7 +84,7 @@ def align_caps(caps, words, d, start):
     return [(round(start + a, 3), round(start + b + 0.12, 3)) for a, b in zip(starts, ends)]
 
 
-def edge_say(text, voice, rate, tries=4):
+def edge_say(text, voice, rate, tries=10):
     """Microsoft neural TTS: (float32 mono at SR, [(t, word)]). Retries: the service sometimes sends no audio."""
     import asyncio, tempfile, time
     import certifi
@@ -111,7 +111,7 @@ def edge_say(text, voice, rate, tries=4):
                 a, _ = sf.read(f'{td}/a.wav', dtype='float32')
                 return a, ws
             except Exception as e:  # noqa: BLE001 - the service is flaky; try again
-                err = e; time.sleep(2 + 2 * k)
+                err = e; time.sleep(min(30, 3 + 4 * k))
     raise RuntimeError(f'edge-tts failed for {voice}: {err}')
 
 
