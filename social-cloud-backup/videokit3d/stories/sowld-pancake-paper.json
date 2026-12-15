@@ -1,0 +1,100 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 1511,
+ "endHold": 2.0,
+ "endLine": "Practice is data.",
+ "endAccent": "data.",
+ "endChip": "SOWLD / physical intelligence",
+ "sources": [
+  "Kormushev, Calinon and Caldwell (2010), Robot Motor Skill Coordination with EM-based Reinforcement Learning, IEEE/RSJ IROS 2010, Italian Institute of Technology: a robot arm taught once by kinesthetic demonstration learned to flip an artificial pancake after 50 trials; it learned a stiff throw and a compliant catch."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "A REAL EXPERIMENT / 2010",
+   "say": "A robot arm learned to flip a pancake. It took about fifty tries.",
+   "caps": [
+    "A robot arm learned",
+    "to flip a pancake.",
+    "It took",
+    "about fifty tries."
+   ],
+   "big": "FLIP IT",
+   "accentWords": [
+    "fifty"
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "IIT / ROBOT ARM",
+   "say": "In two thousand ten, researchers showed it the move once, by hand.",
+   "caps": [
+    "In two thousand ten,",
+    "researchers showed it",
+    "the move once,",
+    "by hand."
+   ],
+   "big": "2010",
+   "sub": "Kormushev / Calinon / Caldwell"
+  },
+  {
+   "kind": "steps",
+   "label": "HOW IT PRACTISED",
+   "say": "Then it practised. Try, score the result, adjust.",
+   "caps": [
+    "Then it practised.",
+    "Try,",
+    "score the result,",
+    "adjust."
+   ],
+   "title": "STEPS",
+   "items": [
+    "Try",
+    "Score the result",
+    "Adjust"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "WHAT IT FOUND",
+   "say": "It learned to be stiff for the throw, and soft for the catch.",
+   "caps": [
+    "It learned",
+    "to be stiff",
+    "for the throw,",
+    "and soft",
+    "for the catch."
+   ],
+   "big": "STIFF, THEN SOFT",
+   "accentWords": [
+    "soft"
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "PRACTICE, NOT A SCRIPT",
+   "say": "Nobody wrote that rule. The trials found it.",
+   "caps": [
+    "Nobody wrote",
+    "that rule.",
+    "The trials found it."
+   ],
+   "items": [
+    "Write the rule",
+    "Let practice find it"
+   ],
+   "accentWords": [
+    "trials"
+   ]
+  }
+ ]
+}

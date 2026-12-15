@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "title": "83% trust a friend's recommendation",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 25.11,
+  "caption": "83% trust a friend's recommendation\n\nIn Nielsen's 2015 Global Trust in Advertising survey, online respondents in 60 countries rated the messages they trust. Recommendations from friends and family came first: 83% said they trust them completely or somewhat.\n\nSo the best ad for a venue is a regular who tells a friend. SocialPerks gives each customer a personal link and checks every new visit with a code at your place.\n\nSource: Nielsen, Global Trust in Advertising, September 2015.\n\n#restaurants #hospitality #localmarketing #wordofmouth #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-friend-trust-paper.json",
+  "sources": [
+    "Nielsen, Global Trust in Advertising (September 2015): 83% of online respondents in 60 countries say they trust recommendations from friends and family; the most trusted format in the survey."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 69 words heard for 64 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}
