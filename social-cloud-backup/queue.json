@@ -22406,5 +22406,79 @@
     },
     "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15; every fact sourced in carousel.json.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-15-1",
+    "date": "2026-12-15",
+    "slot": 1,
+    "title": "What to text a friend who's having a hard week",
+    "folder": "queue/gms/2026-12-15/carousel-1",
+    "sha256": {
+      "carousel.json": "cde00c68102511231b1e9f5f15d6cc7117b2c78b1022d5140481c696d4447320",
+      "slide-01.jpg": "1bfe673c6688fa13d172a78928a69f772d29b79f7f68e728c34ad8c2c1b9800c",
+      "slide-02.jpg": "f30c4fda23ddf19f1b88bf15920bb832568ae22a06c4413b466c5680ce37fe3e",
+      "slide-03.jpg": "91f4899ccbcf079c8b8f05ad100982e1e1f0c0dc775caabc38df20fc03377c8c",
+      "slide-04.jpg": "ae275d923cbaee27b0a601e904ffe6fa52096ef5700dfc242dac27e5741ef1cd",
+      "slide-05.jpg": "ce925373dd134e90e217143b8176d43d5f4bd58ed7d6a8c801407ff3c9e18ff0",
+      "slide-06.jpg": "976054d2e8597699e09ee514ec085a945b6ec07caffbfb84c6a7951ea9c05ab7",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "533acd359be3e3379070497acf9056a4f8404ea8baf96bb42f7b8f8c7d27ca2c"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 2026-12-15: English, readable text, real message-hoodie photos from the shop not used by the account in the last 14 days, the product slide shows the print it names, no price, customer or result invented.",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AvaMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 2026-12-15; 21.7 s 1080x1920 30 fps, decoded AAC mean -16.9 dB peak -1.6 dB; machine listening: 59 of 55 words heard, 0 silence gaps.",
+    "reel_sha256": {
+      "reel.mp4": "767a90ff78093836339b9a27645b355d2a3264317f452746af36ac8c00cfe933",
+      "reel.json": "cffa9149ec71fc3bfd431c6dac1bc5378bbf01c7eafebab12a23e79c1361d7c4",
+      "cover.jpg": "690fb9ed112d941d97e9f5c25da9c984136096ae8aa1436243f83bdebde8b2d4"
+    }
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-15-2",
+    "date": "2026-12-15",
+    "slot": 2,
+    "title": "For the friend who is too hard on herself",
+    "folder": "queue/gms/2026-12-15/carousel-2",
+    "sha256": {
+      "carousel.json": "8e72590e0ddcaee30057d5e8e23f45dc959112db42376759d323f0accec45d90",
+      "slide-01.jpg": "279bc41c0c0cbd0bc2d6ad3effb7e22d8ce7d6a96358b7e3f222cebda51a7914",
+      "slide-02.jpg": "7ec0dca50fa7ac0d69ea7409437fee457e1e8654325d25d8e17fead76241e8e9",
+      "slide-03.jpg": "2c2cd0cb7647cc2c4bc07428957c3c83ef72cb21ac99ebf2fdde965e20d95967",
+      "slide-04.jpg": "0445311cd472c6015ddef14441688151c37a1586ab016bdea39f306acc9f069b",
+      "slide-05.jpg": "5b83e1dcae9e9c0b876a003e8fb1ba8a79bdedbd112575524cf1754a8235d718",
+      "slide-06.jpg": "958c10b2d098f7f84c178f59db0d0429483ca5fd8f4af63c9160c46bf5cd1c32",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "cd7570ae0400467bd25e8ae75ac68b752d9ae96dc606945c35f78697c290c139"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 2026-12-15: English, readable text, real message-hoodie photos from the shop not used by the account in the last 14 days, the product slide shows the print it names, no price, customer or result invented.",
+    "publish_order": 2
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-15-3",
+    "date": "2026-12-15",
+    "slot": 3,
+    "title": "When she says she's fine, but she isn't",
+    "folder": "queue/gms/2026-12-15/carousel-3",
+    "sha256": {
+      "carousel.json": "6f927ed91e42f720723a838ca17be07839c494bd956edb9e2fe23d35feb7f1cc",
+      "slide-01.jpg": "dea880c66d76d4de41fcb7b992a62ae889fd13722a8a5b0d4700581abc582425",
+      "slide-02.jpg": "91e4e16c4487470221dff67e8583c04fc1a2580c2ef829cf7a2a9e529377c6d6",
+      "slide-03.jpg": "cab43b012980deb11fd5d8328bb1599082fb04d4640be47cfd9c4824552017b4",
+      "slide-04.jpg": "ba093d60013c3b7e39c4cd580e20c6ffff166210bf4b4476bfca36e8bdf7927f",
+      "slide-05.jpg": "dfbdec53656110e84f7d12a7fbe45b16b69a9b35c6cbf4f922973412093a606d",
+      "slide-06.jpg": "d676941a0c30641134c7c8c39eb5a3bef864b4046e52b6cde861409c2e1f275b",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "2da2897f326a31cbe899f0da712b8c4a581ec141fbf988529d1c56f701fcef5c"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 2026-12-15: English, readable text, real message-hoodie photos from the shop not used by the account in the last 14 days, the product slide shows the print it names, no price, customer or result invented.",
+    "publish_order": 3
   }
 ]
