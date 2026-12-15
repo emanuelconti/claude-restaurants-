@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "title": "French music played. French wine sold.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 28.0,
+  "caption": "French music played. French wine sold.\n\nIn a supermarket in England, French and German wines of similar price stood side by side. On accordion days, 40 French bottles sold and 8 German. On German brass band days, 22 German and 12 French. Asked afterwards, most shoppers said the music had made no difference.\n\nSource: North, Hargreaves and McKendrick, In-store music affects product choice, Nature, 1997.\n\n#psychology #music #wine #hospitality #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-wine-music-paper.json",
+  "sources": [
+    "North, Hargreaves and McKendrick (1997), In-store music affects product choice, Nature 390: 132: French and German wines of similar price and sweetness on one supermarket display in England; French accordion music and German Bierkeller music on alternate days; with French music 40 French vs 8 German bottles sold, with German music 22 German vs 12 French; most customers asked afterwards said the music had not influenced their choice."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 64 words heard for 64 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

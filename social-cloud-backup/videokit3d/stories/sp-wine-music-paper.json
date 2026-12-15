@@ -1,0 +1,120 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endChip": "@socialperks.es",
+ "seed": 191,
+ "endLine": "The room chooses with you.",
+ "endAccent": "with you.",
+ "sources": [
+  "North, Hargreaves and McKendrick (1997), In-store music affects product choice, Nature 390: 132: French and German wines of similar price and sweetness on one supermarket display in England; French accordion music and German Bierkeller music on alternate days; with French music 40 French vs 8 German bottles sold, with German music 22 German vs 12 French; most customers asked afterwards said the music had not influenced their choice."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "A REAL EXPERIMENT / 1997",
+   "say": "French music played. French wine sold.",
+   "caps": [
+    "French music played.",
+    "French wine sold."
+   ],
+   "big": "ACCORDION",
+   "accentWords": [
+    "sold."
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "THE SHELF",
+   "say": "In a supermarket in England, researchers put French and German wines side by side, at similar prices.",
+   "caps": [
+    "In a supermarket",
+    "in England,",
+    "French and German wines",
+    "side by side,",
+    "at similar prices."
+   ],
+   "title": "One display",
+   "items": [
+    "French wines",
+    "German wines",
+    "Similar prices"
+   ],
+   "accentWords": [
+    "similar"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "THE PLAYLIST",
+   "say": "On some days, accordion music. On others, a German beer-hall band.",
+   "caps": [
+    "On some days,",
+    "accordion music.",
+    "On others,",
+    "a German beer-hall band."
+   ],
+   "big": "PLAYLIST",
+   "accentWords": [
+    "band."
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "ACCORDION DAYS",
+   "say": "With the accordion, forty French bottles sold, and eight German.",
+   "caps": [
+    "With the accordion,",
+    "40 French bottles sold,",
+    "and 8 German."
+   ],
+   "items": [
+    "8 German",
+    "40 French"
+   ],
+   "accentWords": [
+    "40"
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "BRASS BAND DAYS",
+   "say": "With the brass band, twenty-two German bottles, and twelve French.",
+   "caps": [
+    "With the brass band,",
+    "22 German bottles,",
+    "and 12 French."
+   ],
+   "items": [
+    "12 French",
+    "22 German"
+   ],
+   "accentWords": [
+    "22"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "THE TWIST",
+   "say": "Asked afterwards, most shoppers said the music made no difference.",
+   "caps": [
+    "Asked afterwards,",
+    "most shoppers said",
+    "the music made",
+    "no difference."
+   ],
+   "big": "NO EFFECT?",
+   "accentWords": [
+    "difference."
+   ]
+  }
+ ]
+}

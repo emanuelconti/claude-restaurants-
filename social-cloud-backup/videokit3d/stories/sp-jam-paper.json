@@ -1,0 +1,118 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endChip": "@socialperks.es",
+ "seed": 181,
+ "endLine": "Fewer choices, more yes.",
+ "endAccent": "more yes.",
+ "sources": [
+  "Iyengar and Lepper (2000), When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?, Journal of Personality and Social Psychology 79(6): 995-1006, study 1: tasting display of 24 or 6 jams in a California supermarket; 60% of passers-by stopped at 24 jams, 40% at 6; of those who stopped, 3% bought with 24 jams and 30% with 6."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "A REAL EXPERIMENT / 2000",
+   "say": "Twenty-four jams on a table. Or just six. Which one sold more?",
+   "caps": [
+    "24 jams",
+    "on a table.",
+    "Or just six.",
+    "Which one sold more?"
+   ],
+   "big": "24 VS 6",
+   "accentWords": [
+    "more?"
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "THE BIG TABLE",
+   "say": "With twenty-four jams, sixty percent of shoppers stopped to taste.",
+   "caps": [
+    "With 24 jams,",
+    "60% of shoppers",
+    "stopped to taste."
+   ],
+   "big": "60%",
+   "sub": "Iyengar & Lepper"
+  },
+  {
+   "kind": "number",
+   "label": "THE SMALL TABLE",
+   "say": "With six jams, only forty percent stopped.",
+   "caps": [
+    "With 6 jams,",
+    "only 40%",
+    "stopped."
+   ],
+   "big": "40%",
+   "sub": "same supermarket"
+  },
+  {
+   "kind": "vs",
+   "label": "WHO BOUGHT",
+   "say": "But who bought? Three percent at the big table. Thirty percent at the small one.",
+   "caps": [
+    "But who bought?",
+    "3% at the big table.",
+    "30%",
+    "at the small one."
+   ],
+   "items": [
+    "3%",
+    "30%"
+   ],
+   "accentWords": [
+    "30%"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "WHY",
+   "say": "Too many choices, and we walk away with nothing.",
+   "caps": [
+    "Too many choices,",
+    "and we walk away",
+    "with nothing."
+   ],
+   "big": "TOO MUCH",
+   "accentWords": [
+    "nothing."
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "EXAMPLE",
+   "say": "That's why one friend's tip beats a list of fifty places.",
+   "caps": [
+    "That's why",
+    "one friend's tip",
+    "beats a list",
+    "of fifty places."
+   ],
+   "who": "Marta",
+   "lines": [
+    {
+     "from": "them",
+     "text": "Where should we eat tonight?"
+    },
+    {
+     "from": "me",
+     "text": "Go to the place on the corner. Get the croquetas."
+    }
+   ],
+   "accentWords": [
+    "friend's"
+   ]
+  }
+ ]
+}

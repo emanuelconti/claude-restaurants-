@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19",
+  "slot": 2,
+  "title": "A robot dog learned to walk in one hour",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "A robot dog learned to walk in one hour\n\nIn 2022 researchers at UC Berkeley let a Unitree A1 quadruped learn in the real world, with no simulator and no resets. With the Dreamer method it learned a model of the world and practised inside it. In about an hour it learned to roll over, stand up and walk; pushed, it adapted within 10 minutes.\n\nSource: Wu, Escontrela, Hafner, Goldberg and Abbeel, DayDreamer: World Models for Physical Robot Learning, CoRL 2022.\n\n#robotics #AI #robots #sowld",
+  "sources": [
+    "Wu, Escontrela, Hafner, Goldberg and Abbeel (2022), DayDreamer: World Models for Physical Robot Learning, CoRL 2022 (arXiv:2206.14176): Dreamer trains a Unitree A1 quadruped to roll off its back, stand up and walk from scratch, without simulators or resets, in about 1 hour; after pushes it adapts within 10 minutes."
+  ],
+  "engine": "Normal typographic carousel (Inter/InterTight, Instrument Serif accents), original text; no Reel still, no rendered robot, no copied figure"
+}

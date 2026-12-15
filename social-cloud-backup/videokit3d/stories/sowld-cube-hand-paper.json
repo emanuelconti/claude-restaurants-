@@ -1,0 +1,123 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "endHold": 2.0,
+ "endChip": "SOWLD / physical intelligence",
+ "seed": 1811,
+ "endLine": "Thinking was easy. Fingers were hard.",
+ "endAccent": "Fingers were hard.",
+ "sources": [
+  "OpenAI (15 October 2019), Solving Rubik's Cube with a Robot Hand (blog and paper, Akkaya et al., arXiv:1910.07113): a Shadow Dexterous Hand trained only in simulation with automatic domain randomization; the move sequence came from a standard solver (Kociemba); tested with a rubber glove, tied fingers, a blanket and a plush giraffe; solved the cube 60% of the time, 20% for maximally difficult scrambles."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "OPENAI / 2019",
+   "say": "A robot hand solved a Rubik's Cube. The hard part wasn't the puzzle.",
+   "caps": [
+    "A robot hand",
+    "solved a Rubik's Cube.",
+    "The hard part",
+    "wasn't the puzzle."
+   ],
+   "big": "ONE HAND",
+   "accentWords": [
+    "puzzle."
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "THE SPLIT",
+   "say": "The moves came from a classic solver. The hand had to do them, with five fingers.",
+   "caps": [
+    "The moves came",
+    "from a classic solver.",
+    "The hand had to do them,",
+    "with five fingers."
+   ],
+   "title": "Who did what",
+   "items": [
+    "Moves: a classic solver",
+    "Fingers: a neural network"
+   ],
+   "accentWords": [
+    "fingers."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "HOW IT LEARNED",
+   "say": "It learned only in simulation, in a world made a little different every time.",
+   "caps": [
+    "It learned only",
+    "in simulation,",
+    "in a world made",
+    "a little different",
+    "every time."
+   ],
+   "big": "SIMULATION",
+   "accentWords": [
+    "different"
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "THEN THEY TESTED IT",
+   "say": "Then they put a rubber glove on it, tied two fingers, and poked it with a plush giraffe.",
+   "caps": [
+    "Then they put",
+    "a rubber glove on it,",
+    "tied two fingers,",
+    "and poked it",
+    "with a plush giraffe."
+   ],
+   "title": "Real-world tests",
+   "items": [
+    "A rubber glove",
+    "Two fingers tied",
+    "A plush giraffe"
+   ],
+   "accentWords": [
+    "giraffe."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "THE RESULT",
+   "say": "It still solved the cube sixty percent of the time. Twenty percent on the hardest scrambles.",
+   "caps": [
+    "It still solved",
+    "the cube 60%",
+    "of the time.",
+    "20% on the",
+    "hardest scrambles."
+   ],
+   "big": "60%",
+   "sub": "20% on the hardest scrambles"
+  },
+  {
+   "kind": "stamp",
+   "label": "WHAT IT SHOWS",
+   "say": "For robots, thinking is the easy part. Fingers are the hard part.",
+   "caps": [
+    "For robots,",
+    "thinking is",
+    "the easy part.",
+    "Fingers are",
+    "the hard part."
+   ],
+   "big": "FINGERS",
+   "accentWords": [
+    "Fingers"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "slot": 1,
+  "title": "The robot hand that solved a Rubik's Cube",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "The robot hand that solved a Rubik's Cube\n\nIn 2019 OpenAI trained a robot hand to solve a Rubik's Cube. The moves came from a classic solver; the hard part was the fingers. The hand learned only in simulation, then worked with a rubber glove, two fingers tied and a plush giraffe poking it. It solved the cube 60% of the time, 20% on the hardest scrambles.\n\nSource: OpenAI, Solving Rubik's Cube with a Robot Hand, 2019 (Akkaya et al., arXiv:1910.07113).\n\n#robotics #physicalAI #robots #sowld",
+  "sources": [
+    "OpenAI (15 October 2019), Solving Rubik's Cube with a Robot Hand (blog and paper, Akkaya et al., arXiv:1910.07113): a Shadow Dexterous Hand trained only in simulation with automatic domain randomization; the move sequence came from a standard solver (Kociemba); tested with a rubber glove, tied fingers, a blanket and a plush giraffe; solved the cube 60% of the time, 20% for maximally difficult scrambles."
+  ],
+  "engine": "Normal typographic carousel (Inter/InterTight, Instrument Serif accents), original text; no Reel still, no rendered robot, no copied figure"
+}

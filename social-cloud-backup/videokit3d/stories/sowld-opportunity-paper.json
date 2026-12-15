@@ -1,0 +1,115 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "endHold": 2.0,
+ "endChip": "SOWLD / physical intelligence",
+ "seed": 1911,
+ "endLine": "Ninety days became fourteen years.",
+ "endAccent": "fourteen years.",
+ "sources": [
+  "NASA/JPL, Mars Exploration Rover Opportunity mission pages and NASA press release of 13 February 2019: landed at Meridiani Planum on 24 January 2004 (PST; 25 January UTC) for a planned 90-sol mission; last contact 10 June 2018 during a planet-wide dust storm; mission declared complete 13 February 2019; total distance 45.16 km (28.06 miles); passed marathon distance in March 2015; wind cleaned dust off the solar panels several times."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "MARS / 2004",
+   "say": "A robot built to last ninety days kept going for fourteen years.",
+   "caps": [
+    "A robot built",
+    "to last 90 days",
+    "kept going",
+    "for 14 years."
+   ],
+   "big": "90 DAYS",
+   "accentWords": [
+    "years."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "THE ROVER",
+   "say": "Its name was Opportunity. It landed on Mars in January two thousand four.",
+   "caps": [
+    "Its name was",
+    "Opportunity.",
+    "It landed on Mars",
+    "in January 2004."
+   ],
+   "big": "OPPORTUNITY",
+   "accentWords": [
+    "Opportunity."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "THE DISTANCE",
+   "say": "It drove forty-five kilometres. More than a marathon.",
+   "caps": [
+    "It drove",
+    "45 kilometres.",
+    "More than",
+    "a marathon."
+   ],
+   "big": "45 km",
+   "sub": "NASA / JPL"
+  },
+  {
+   "kind": "list",
+   "label": "WHY IT LASTED",
+   "say": "Martian wind kept blowing the dust off its solar panels. The team kept finding new places to drive.",
+   "caps": [
+    "Martian wind",
+    "kept blowing the dust",
+    "off its solar panels.",
+    "The team kept finding",
+    "new places to drive."
+   ],
+   "title": "Luck and work",
+   "items": [
+    "Wind cleaned the panels",
+    "New targets every year"
+   ],
+   "accentWords": [
+    "wind"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "2018",
+   "say": "In twenty eighteen, a dust storm covered the whole planet and blocked the sun.",
+   "caps": [
+    "In 2018,",
+    "a dust storm",
+    "covered the whole planet",
+    "and blocked the sun."
+   ],
+   "big": "DUST STORM",
+   "accentWords": [
+    "sun."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "THE END",
+   "say": "Its batteries ran down. NASA declared the mission complete in February twenty nineteen.",
+   "caps": [
+    "Its batteries ran down.",
+    "NASA declared",
+    "the mission complete",
+    "in February 2019."
+   ],
+   "big": "COMPLETE",
+   "accentWords": [
+    "complete"
+   ]
+  }
+ ]
+}

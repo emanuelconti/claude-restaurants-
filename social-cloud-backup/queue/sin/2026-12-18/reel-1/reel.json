@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18",
+  "title": "The robot hand that solved a Rubik's Cube",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 30.33,
+  "caption": "The robot hand that solved a Rubik's Cube\n\nIn 2019 OpenAI trained a robot hand to solve a Rubik's Cube. The moves came from a classic solver; the hard part was the fingers. The hand learned only in simulation, then worked with a rubber glove, two fingers tied and a plush giraffe poking it. It solved the cube 60% of the time, 20% on the hardest scrambles.\n\nSource: OpenAI, Solving Rubik's Cube with a Robot Hand, 2019 (Akkaya et al., arXiv:1910.07113).\n\n#robotics #physicalAI #robots #sowld",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sin track",
+  "story": "videokit3d/stories/sowld-cube-hand-paper.json",
+  "sources": [
+    "OpenAI (15 October 2019), Solving Rubik's Cube with a Robot Hand (blog and paper, Akkaya et al., arXiv:1910.07113): a Shadow Dexterous Hand trained only in simulation with automatic domain randomization; the move sequence came from a standard solver (Kociemba); tested with a rubber glove, tied fingers, a blanket and a plush giraffe; solved the cube 60% of the time, 20% for maximally difficult scrambles."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 82 words heard for 89 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "title": "The rover built for 90 days",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 31.68,
+  "caption": "The rover built for 90 days\n\nOpportunity landed on Mars in January 2004 for a 90-day mission. Wind kept cleaning its solar panels and it drove 45.16 km, more than a marathon. A planet-wide dust storm cut contact in June 2018; NASA declared the mission complete on 13 February 2019.\n\nSource: NASA/JPL, Mars Exploration Rover Opportunity mission pages and press release, 13 February 2019.\n\n#robotics #mars #nasa #sowld",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sin track",
+  "story": "videokit3d/stories/sowld-opportunity-paper.json",
+  "sources": [
+    "NASA/JPL, Mars Exploration Rover Opportunity mission pages and NASA press release of 13 February 2019: landed at Meridiani Planum on 24 January 2004 (PST; 25 January UTC) for a planned 90-sol mission; last contact 10 June 2018 during a planet-wide dust storm; mission declared complete 13 February 2019; total distance 45.16 km (28.06 miles); passed marathon distance in March 2015; wind cleaned dust off the solar panels several times."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 80 words heard for 78 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

@@ -22672,5 +22672,197 @@
     },
     "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-18-1",
+    "brand": "sp",
+    "date": "2026-12-18",
+    "slot": 1,
+    "title": "Why fewer choices sell more",
+    "folder": "queue/sp/2026-12-18/carousel-1",
+    "sha256": {
+      "carousel.json": "9a7deb657e6c1df32a20227469e330378ce27b01ec22be4b3f1f2de04b4faa18",
+      "slide-01.jpg": "582f50c2c51193b8ab88c793bde2183dbe6c83d55d4821e3b07ed0d0154b374c",
+      "slide-02.jpg": "e4a7453e3712554e1d2626fe2121cd54bc3c12c7f7cc91e2e8a013e02ad03573",
+      "slide-03.jpg": "a1156ba269aed812cedda567ac28cba20bd20f87d1032724215f81336e64a4b0",
+      "slide-04.jpg": "b935a53b2b6fe5d823506fb5898ec550b2a7e33a1539e780252c6855870f73c5",
+      "slide-05.jpg": "711501a5f740b217cbd452878beb4a6a855ac550f60fe77b060ee952722a675b",
+      "slide-06.jpg": "b95c65e4bab456652148cf5afcc043141f6dae0f8ec7447c27dff3c9c6eff4ce",
+      "slide-07.jpg": "09b5715c407fab2944c254311a0b5b0b0e92e1d873b17abbc7b5a5a85a5f9f65"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "eab0f2087a4c0e8ea5252f4e7268aad6ea6ff014cad6c255c68265029f795c45",
+      "reel.json": "b99cc4379351c5277033c07d63773475abe380db42014c71a7c1e6fc2955145f",
+      "cover.jpg": "034eeedbd5fe1120868e7abb42e9bb41ba98e5860942bdb543319057cbfab8a3"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 25.67 s 1080x1920 30 fps; machine listening: 63 words heard for 64 scripted."
+  },
+  {
+    "id": "sp-2026-12-18-2",
+    "brand": "sp",
+    "date": "2026-12-18",
+    "slot": 2,
+    "title": "La música lenta te deja más tiempo en la mesa",
+    "folder": "queue/sp/2026-12-18/carousel-2",
+    "sha256": {
+      "carousel.json": "ae7872954bf05b99403de35ece2ed150be94b9fa056781583e613c5b5f07be3e",
+      "slide-01.jpg": "5de97766cc057280f8c7838225a455c7ea71139d37640828df9d5b00aa682b74",
+      "slide-02.jpg": "2936d9a68d3b023820e8036fefe445be3dfc94cb419a949e79c5490a01e87c88",
+      "slide-03.jpg": "31f11c1e908e1bb6a0a67a3208a3e61bdb7e831f8b10a0e5c424c73b3841fd5c",
+      "slide-04.jpg": "8f3e1c7e6144ec316c1114e1f73617bed5dfcf132ddd960c1c09d21936f6c37a",
+      "slide-05.jpg": "88418ed1ace2511406dad53f8807b811c86acd7e94fbcca9724c8c3a43288305",
+      "slide-06.jpg": "1c438ca4c04ff11531cda8672b9e6a09776b0763b361cb51bcb65b4228a5aa83",
+      "slide-07.jpg": "a49f27b03d85cedd31480f47243aab9bc3c7b3febca16916c8e05d69b22a2246"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-18-1",
+    "brand": "sin",
+    "date": "2026-12-18",
+    "slot": 1,
+    "title": "The robot hand that solved a Rubik's Cube",
+    "folder": "queue/sin/2026-12-18/carousel-1",
+    "sha256": {
+      "carousel.json": "fb7755b91cb0f6d94b53df7a52b8b0293e4a099f22c31163aa4661bf2375fc6a",
+      "slide-01.jpg": "4e5e85246eadef6165c4afec7aecf8623f2b13318ac77624fb2b66138f4f96cd",
+      "slide-02.jpg": "a1005dc4a00bb6dadc83917d14e879dedea39b65525d49bdf28cc151453ef5ad",
+      "slide-03.jpg": "c76790354261f0886b537c641e59d5d89f3db579860ccfff0ac852a3674fc0cd",
+      "slide-04.jpg": "cffc2eb50657f2373f959853ccdf317ab6ba72771ffacac8bafd4981aa231c30",
+      "slide-05.jpg": "00d49441610f19b314951fd95c50b0eb2d1994a9cc68853d1476b4d6e74593dd",
+      "slide-06.jpg": "c8075d93ea77cf2a2dc798bba92406e0cac24aac92ac0953489b2d8c3620d0b0",
+      "slide-07.jpg": "990d36d47c10cfc47d6571412ff4d69510a8dc6e692d36789dfa03b43efef1f5"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "3db3a7a9dd264d702a749baf0f7bdb5b3c0457258d6beade38db1e9937c7b9dc",
+      "reel.json": "64d1345a60b25dc2043b37ba320e312829d2d846af07941195335d4febef3fff",
+      "cover.jpg": "40ea28d73f7c768df5fdb93bb8f107c5476b9047dde409a9494cdad9668c673d"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 30.33 s 1080x1920 30 fps; machine listening: 82 words heard for 89 scripted."
+  },
+  {
+    "id": "sin-2026-12-18-2",
+    "brand": "sin",
+    "date": "2026-12-18",
+    "slot": 2,
+    "title": "WABOT-1, the 1973 humanoid that walked and talked",
+    "folder": "queue/sin/2026-12-18/carousel-2",
+    "sha256": {
+      "carousel.json": "f6294c8b60080857e4fe30133ed5f56bbf56fb42c307f838d670402d164a7ae9",
+      "slide-01.jpg": "bda095b9d6d995fb33d20fd6ab97de9eca102bc21a1d1f6700ad8a4337eb0389",
+      "slide-02.jpg": "5e2fd61bf126f3fa5bfdb59289e2616d4fb6892e5685d7746e19b56c8fb4ce09",
+      "slide-03.jpg": "9286a6e217b5c350734a365b41886325fa561d71868e2646769fa0bd549af298",
+      "slide-04.jpg": "cc2f5b1263832ea2798d8cec48fbd477babefce2d590f31c2d6beea36239ed5e",
+      "slide-05.jpg": "5ccff5b600f7c76176441162e117edd62761eab9f589d0b25eb66234e692277e",
+      "slide-06.jpg": "c13abbaed093d078ef836af6dead3a1a2e6cd934d0d83cf820f1dcb1a0e3b4de",
+      "slide-07.jpg": "49f67b936599a56b5c55d041e0ee4be610e18b7481346cd9b75b9408dc7a6105"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-19-1",
+    "brand": "sp",
+    "date": "2026-12-19",
+    "slot": 1,
+    "title": "French music played. French wine sold.",
+    "folder": "queue/sp/2026-12-19/carousel-1",
+    "sha256": {
+      "carousel.json": "e7a6fce2c6d50a467f458f2040e1aeb79db0e2127fb0b665bc4cd3175867d086",
+      "slide-01.jpg": "4718b04202748befb0169b788a117d6c8f6c182c25088019ff16bcf0f3e16668",
+      "slide-02.jpg": "64ce8170561de184ae2892992309e6088784524793bf3bb8f472850477d8227b",
+      "slide-03.jpg": "8cc92fc73f4f5fa8a0889f8190d995573e98e1ff844f1e8a54b1155315c465b4",
+      "slide-04.jpg": "ca6defd71d13d03a8489f0dd02c31b057de4e56ba5925f332745f4a642a21fdf",
+      "slide-05.jpg": "5f8fdedb9f11cde81cfa5758e62f52555cbd8141397150e53aadeef5bf6678f7",
+      "slide-06.jpg": "17c53bf27c8952386e2cc0fb8b34d6324c4c7fe9b8db408246bbfb5424d8032d",
+      "slide-07.jpg": "14b85431581786e107aaa8dea585c680b0a2985256264a25608f8f6c114246f6"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "d494c8a1128968cabe96b5c4d02123ec5fb4d5cfa8e846b178d08b3bd96c55de",
+      "reel.json": "f8e9b1f6dccf134e67e710e6f26e3f7e6ce05fb622280656e78528da03bb9dc9",
+      "cover.jpg": "a7ae9e8dad8993c0845d3bfebe45c7112326e130dbb590c0ea37c86ec4b7fc7d"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 28.00 s 1080x1920 30 fps; machine listening: 64 words heard for 64 scripted."
+  },
+  {
+    "id": "sp-2026-12-19-2",
+    "brand": "sp",
+    "date": "2026-12-19",
+    "slot": 2,
+    "title": "La opción que nadie elige",
+    "folder": "queue/sp/2026-12-19/carousel-2",
+    "sha256": {
+      "carousel.json": "6a443a2e50c43e173eb90005de88d0a382dbb01257c522e096f4705290c61018",
+      "slide-01.jpg": "b03055dbb27469698cf5902a9cbc9158195e80428965241b70a19190e5dab6e3",
+      "slide-02.jpg": "59ce692b23ef791d8066c5c4ce01ddb820b6abbe3f2b74db8df023d358615897",
+      "slide-03.jpg": "23f65777ff8543b1a01a903af0d9ff961b1086e13644d27c9536775aec2f2fec",
+      "slide-04.jpg": "654a0429870744e6a2dc7653d76ad6885d679b82a6cf85e97ae1a7d0230b7733",
+      "slide-05.jpg": "30bf4b8d882988f8918138bc1280fc1a49c2c5c4c2c04f9e56f495daf0dd37e1",
+      "slide-06.jpg": "c14b5dfb526412087b9761a296db5967e4a4196ad8fd3aa8eb042b128ff13f09",
+      "slide-07.jpg": "fcf5a0e7824d19103558283b3ac892712ba5d48c0a5505feb3e00b2f0ffe57cd"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-19-1",
+    "brand": "sin",
+    "date": "2026-12-19",
+    "slot": 1,
+    "title": "The rover built for 90 days",
+    "folder": "queue/sin/2026-12-19/carousel-1",
+    "sha256": {
+      "carousel.json": "7d7c1dcea6cb368feffdbe763de62c4e2ed092876cdee734ae881aea3da41e95",
+      "slide-01.jpg": "e9f062df5e90a30ed49d9d58f56e1da7a995e658cafc2a5e18e908acfcbff0c7",
+      "slide-02.jpg": "6ceb771ad2ce3806e82f813838806891047583698e2a6ff6a0c13ed9afb71b66",
+      "slide-03.jpg": "28e536bd6f072d32187d2695d7e2cd45d107093258146edb045ac7b0d6645b97",
+      "slide-04.jpg": "f5d3243aae827f16718dc4237adf4de3211adbf586a610c038e924be96b9dbf3",
+      "slide-05.jpg": "0e8d757c0cb1768618364699867817bbbbe46a6708a9a4dacfdc202eb02d9f18",
+      "slide-06.jpg": "6a1b885addb4dd8f37a59c86b7e4143e288d1d297ed74e65f91787a559208fde",
+      "slide-07.jpg": "575e1045b66249c352251b3e1d694159b94bf25f92ed5c830aa4b8857b245d19"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "cca45fb29dc662828827535f5c3baf4154090561b04f3b356673ef479f5aa69e",
+      "reel.json": "afedd1104e94b512e8d81d7aa3d60e55a9cfcd4993ba7954d67b6b50b789f983",
+      "cover.jpg": "4a04a5c4c3fb2fd18b7ebba2c4e366914f3b8e8d06ec413302b3b04ad39350c5"
+    },
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words; stills every 2 s and the end card inspected 2026-12-15; 31.68 s 1080x1920 30 fps; machine listening: 80 words heard for 78 scripted."
+  },
+  {
+    "id": "sin-2026-12-19-2",
+    "brand": "sin",
+    "date": "2026-12-19",
+    "slot": 2,
+    "title": "A robot dog learned to walk in one hour",
+    "folder": "queue/sin/2026-12-19/carousel-2",
+    "sha256": {
+      "carousel.json": "f88d363083d243b26306918d00d04c17bf350c729b9f8077c1aae8096073016d",
+      "slide-01.jpg": "05879538075000926ababd8cb4c9771b1e310de74f58c01c480e7303ed15a4e8",
+      "slide-02.jpg": "7d4434e6eaeaaa26f6af9812eeade8fc228c42be08e8b32347efd58dbc6f9a5f",
+      "slide-03.jpg": "4c986a7e833f321cb0e7eb53a14a726fc85dbd8553b809723894b9eb30d639d1",
+      "slide-04.jpg": "743df79c4d9ecaae259d254fdc317d07dadae95b632a9306392e33d424e9efe1",
+      "slide-05.jpg": "2c362e2b8b4588960ae8fb7c7a04578bb3875e37e99eb46c7b60b784ee0c4b17",
+      "slide-06.jpg": "fde1e04076f2093cefd9b9e067af7984ca4d514f9d4998bdbbd2dff7587ac895",
+      "slide-07.jpg": "559d3428287a60ceb3474353e4c48334e971ee95e030545f367005e997c72cc5"
+    },
+    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "market_timezone": "Europe/Paris"
   }
 ]

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18",
+  "title": "Why fewer choices sell more",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 25.67,
+  "caption": "Why fewer choices sell more\n\nIn a California supermarket, a tasting stand showed either 24 jams or 6. With 24, 60% of shoppers stopped; with 6, 40%. But of those who stopped, 3% bought at the big table and 30% at the small one.\n\nToo many options and we walk away. One friend's tip makes the choice for us.\n\nSource: Iyengar and Lepper, When Choice Is Demotivating, Journal of Personality and Social Psychology, 2000.\n\n#psychology #restaurants #choice #wordofmouth #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-jam-paper.json",
+  "sources": [
+    "Iyengar and Lepper (2000), When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?, Journal of Personality and Social Psychology 79(6): 995-1006, study 1: tasting display of 24 or 6 jams in a California supermarket; 60% of passers-by stopped at 24 jams, 40% at 6; of those who stopped, 3% bought with 24 jams and 30% with 6."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 15 December 2026 (offline recognizer pocketsphinx en-us, full track): 63 words heard for 64 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}
