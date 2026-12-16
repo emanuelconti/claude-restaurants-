@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "title": "The three-word text that changes her day",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.866667,
+  "caption": "The three-word text that changes her day\n\nThinking of you. No reason needed, no reply expected.\n\nEveryday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/.\n\nWhich one would you send today? Tell us in the comments.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BestFriend #ThinkingOfYou #Friendship #Kindness #singapore #australia #newzealand #hongkong #malaysia #melbourne #nzfashion",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded gms track",
+  "story": "videokit3d/stories/gms-thinking-of-you-paper.json",
+  "sources": [],
+  "learning": "Paper layout with a chat card: friendship advice, first-second hook on the sticky note",
+  "approved": true,
+  "audio_review": "Machine listening 2026-12-16 (offline recognizer pocketsphinx en-us, full track): 37 words heard for 32 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

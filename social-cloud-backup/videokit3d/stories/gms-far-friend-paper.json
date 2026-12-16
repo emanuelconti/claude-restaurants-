@@ -1,0 +1,107 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 1712,
+ "endLine": "Close, even from afar.",
+ "endAccent": "afar.",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 16 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Your best friend lives far away. Here's how to stay close.",
+   "caps": [
+    "Your best friend",
+    "lives far away.",
+    "Here's how",
+    "to stay close."
+   ],
+   "big": "Far away?",
+   "accentWords": [
+    "close."
+   ]
+  },
+  {
+   "kind": "steps",
+   "label": "",
+   "say": "Pick a standing call. Same day, same time, every week.",
+   "caps": [
+    "Pick a standing call.",
+    "Same day,",
+    "same time,",
+    "every week."
+   ],
+   "title": "STEPS",
+   "items": [
+    "Same day",
+    "Same time",
+    "Every week"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Send the small stuff, not just the big news.",
+   "caps": [
+    "Send the small stuff,",
+    "not just the big news."
+   ],
+   "who": "Zoe",
+   "accentWords": [
+    "small"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "This coffee shop has your exact mug lol"
+    },
+    {
+     "from": "them",
+     "text": "STOP. I miss you."
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "Watch the same show. Read the same book. Plan the next visit.",
+   "caps": [
+    "Watch the same show.",
+    "Read the same book.",
+    "Plan the next visit."
+   ],
+   "title": "share something",
+   "items": [
+    "Same show",
+    "Same book",
+    "Next visit"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Distance is just a number. Silence is the real gap.",
+   "caps": [
+    "Distance is just a number.",
+    "Silence",
+    "is the real gap."
+   ],
+   "big": "Stay in touch",
+   "accentWords": [
+    "Silence"
+   ]
+  }
+ ]
+}
