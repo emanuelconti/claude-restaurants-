@@ -6,12 +6,20 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
-      "title": "Why chess was easier for computers than folding a towel",
-      "stamp": "2026-12-15T17:40:42+01:00",
+      "title": "Unimate, the robot that took the hottest job",
+      "stamp": "2026-12-16T17:53:07+01:00",
       "local_hour": 17,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.instagram.com/p/Dg-et6DjaPx/"
+      "url": "https://www.instagram.com/p/DhBE7FUj2Hm/"
+    },
+    {
+      "title": "The robot so wobbly they named it Shakey",
+      "stamp": "2026-12-16T12:34:40+01:00",
+      "local_hour": 12,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhAgcssBJXB/"
     },
     {
       "title": "A robot arm learned to flip a pancake",
@@ -396,33 +404,20 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgW77pqzQRD/"
-    },
-    {
-      "title": "How to prepare a calm Monday as a founder",
-      "stamp": "2026-11-29T22:00:48+01:00",
-      "local_hour": 22,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgVvw13kjpb/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "mature_hour_summary": [
     {
       "local_hour": 12,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 13,
-      "posts": 2,
-      "median_public_interactions": 0.5
-    },
-    {
-      "local_hour": 20,
       "posts": 1,
-      "median_public_interactions": 0
+      "median_public_interactions": 1
     },
     {
       "local_hour": 21,
