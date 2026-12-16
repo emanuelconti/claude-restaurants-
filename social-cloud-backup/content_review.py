@@ -73,3 +73,33 @@ def gms_review_issues(root, items, banned_images=None):
                 if any(p in text for p in PRODUCTS) or any(p in text for p in banned):
                     issues.append(item['id'] + ': excluded product reference in ' + str(path.relative_to(root)))
     return issues
+
+
+# Owner, 16 December 2026: "nessuno deve fare uscire caroselli cosi brutti". A carousel is photo-led like the
+# 8-10 December ones (queue/sin/2026-12-08): a real photo is the main element of the slides. Text-only slides
+# (a flat background with words) are allowed at most twice per carousel (e.g. the last call-to-action slide).
+PHOTO_LED_FROM = '2026-12-16'
+MAX_TEXT_ONLY_SLIDES = 2
+
+
+def slide_is_text_only(path):
+    """True when two colours cover most of the slide: a flat background with type, no photo."""
+    from PIL import Image
+    with Image.open(path) as im:
+        q = im.convert('RGB').resize((54, 68)).quantize(colors=256, method=Image.Quantize.MEDIANCUT)
+        hist = sorted(q.histogram(), reverse=True)
+    return (hist[0] + hist[1]) / sum(hist) >= 0.6
+
+
+def text_only_carousel_issues(root, items, since=PHOTO_LED_FROM):
+    held = {i.split(':', 1)[0] for i in editorial_hold_issues(root, items)}
+    issues = []
+    for item in items:
+        if item.get('kind') == 'reel' or item['date'] < since or item['id'] in held:
+            continue
+        folder = Path(root) / item['folder']
+        slides = sorted(folder.glob('slide-*.jpg'))
+        flat = [p.name for p in slides if slide_is_text_only(p)]
+        if len(flat) > MAX_TEXT_ONLY_SLIDES:
+            issues.append(f"{item['id']}: {len(flat)} of {len(slides)} slides are text-only; carousels must be photo-led (owner 16 December)")
+    return issues
