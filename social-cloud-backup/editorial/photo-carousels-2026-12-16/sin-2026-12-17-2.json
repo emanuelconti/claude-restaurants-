@@ -1,0 +1,47 @@
+{
+ "brand": "sowld",
+ "title": "The robot that took five hours to cross a room",
+ "cta": {
+  "title": "Save the story.",
+  "line": "Sowld explores physical intelligence: the robots that learn to see, plan and move.",
+  "pill": "@sowld_robotics"
+ },
+ "credits": "Photos: Unsplash, illustrative (not the original robot).",
+ "points": [
+  [
+   "1979, Stanford",
+   "Hans Moravec's Cart crossed a room full of chairs alone.",
+   "No human help."
+  ],
+  [
+   "First, pictures",
+   "It took pictures and worked out where the obstacles were.",
+   "See."
+  ],
+  [
+   "Then a plan",
+   "It planned a path before each short move.",
+   "Think."
+  ],
+  [
+   "About one metre",
+   "Every 10 to 15 minutes: about 20 metres in five hours.",
+   "Slow, but alone."
+  ],
+  [
+   "The same loop today",
+   "See, map, plan, move: now many times a second.",
+   "Same idea, faster."
+  ]
+ ],
+ "photos": [
+  "1555255707-c07966088b7b",
+  "1561557944-6e7860d1a7eb",
+  "1581092580497-e0d23cbdf1dc",
+  "1581092160562-40aa08e78837",
+  "1508614589041-895b88991e3e",
+  "1581094794329-c8112a89af12",
+  "1550751827-4bd374c3f58b"
+ ],
+ "caption": "The robot that took five hours to cross a room\n\nIn 1979 Hans Moravec's Stanford Cart crossed a room full of chairs with no human help. It took pictures, worked out where the obstacles were, planned, and moved about a metre every 10 to 15 minutes: roughly 20 metres in about five hours. See, map, plan, move: the same loop robots run today, many times a second.\n\nSources: Moravec, Obstacle Avoidance and Navigation in the Real World by a Seeing Robot Rover, Stanford PhD thesis, 1980; Stanford SAIL, The Stanford Cart; Computer History Museum.\n\nSave the story. Sowld explores physical intelligence.\n\nPhotos: Unsplash, illustrative (not the original robot).\n\n#robotics #autonomy #AIhistory #research"
+}

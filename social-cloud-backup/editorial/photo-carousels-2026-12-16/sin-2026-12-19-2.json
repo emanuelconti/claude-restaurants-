@@ -1,0 +1,47 @@
+{
+ "brand": "sowld",
+ "title": "A robot dog learned to walk in one hour",
+ "cta": {
+  "title": "Save the story.",
+  "line": "Sowld explores physical intelligence: the robots that learn to see, plan and move.",
+  "pill": "@sowld_robotics"
+ },
+ "credits": "Photos: Unsplash, illustrative (not the original robot).",
+ "points": [
+  [
+   "Berkeley, 2022",
+   "A Unitree A1 robot dog learned in the real world.",
+   "No simulator."
+  ],
+  [
+   "No resets",
+   "Nobody set it back on its feet between tries.",
+   "Real falls."
+  ],
+  [
+   "A model of the world",
+   "With Dreamer it learned how the world reacts, then practised inside it.",
+   "Imagine, then act."
+  ],
+  [
+   "About one hour",
+   "It learned to roll over, stand up and walk.",
+   "From zero."
+  ],
+  [
+   "Pushed? It adapted",
+   "Shoved by hand, it adjusted within 10 minutes.",
+   "Learning never stops."
+  ]
+ ],
+ "photos": [
+  "1581091226825-a6a2a5aee158",
+  "1625314887424-9f190599bd56",
+  "1518770660439-4636190af475",
+  "1581093588401-fbb62a02f120",
+  "1581094271901-8022df4466f9",
+  "1558346490-a72e53ae2d4f",
+  "1517077304055-6e89abbf09b0"
+ ],
+ "caption": "A robot dog learned to walk in one hour\n\nIn 2022 researchers at UC Berkeley let a Unitree A1 quadruped learn in the real world, with no simulator and no resets. With the Dreamer method it learned a model of the world and practised inside it. In about an hour it learned to roll over, stand up and walk; pushed, it adapted within 10 minutes.\n\nSource: Wu, Escontrela, Hafner, Goldberg and Abbeel, DayDreamer: World Models for Physical Robot Learning, CoRL 2022.\n\nPhotos: Unsplash, illustrative (not the original robot).\n\n#robotics #AI #robots #sowld"
+}

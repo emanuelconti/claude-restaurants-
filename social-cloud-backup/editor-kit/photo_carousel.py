@@ -1,0 +1,235 @@
+"""Photo-led carousels for every brand (owner, 16 December 2026: "nessuno deve fare uscire caroselli cosi brutti").
+
+The look of the carousels before 15 December (queue/sin/2026-12-08/carousel-1): a full-bleed photo cover with a big
+white title, then one point per slide, the words on paper at the top and a real photo filling the rest, and a last
+slide with the handle over a darkened photo. Every slide carries a photo, so content_review.text_only_carousel_issues
+always passes.
+
+    python3 photo_carousel.py spec.json out_folder
+
+spec.json: {"brand": "sowld|sp|gms", "title": "...", "points": [[heading, line, punch] x5],
+            "photos": [7 sources: Unsplash id "1544982560-63ad67a35c23" or an https URL or a local path],
+            "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "..."}
+"""
+import hashlib
+import json
+import math
+import os
+import sys
+import urllib.request
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+HERE = Path(__file__).resolve().parent
+PUB = HERE.parent / 'publishers'
+W, H = 1080, 1350
+CACHE = Path(os.environ.get('PHOTO_CACHE', '/tmp/photo-carousel-cache'))
+
+BRANDS = {
+    'sowld': dict(label='SOWLD', paper=(246, 246, 250), ink=(16, 17, 26), muted=(96, 98, 112), accent=(88, 86, 233),
+                  display=PUB / 'sin/fonts/InterTight-latin.ttf', body=PUB / 'sin/fonts/Inter-latin.ttf', serif=False,
+                  mark=None, upper=True),
+    'sp': dict(label='SOCIALPERKS', paper=(251, 250, 249), ink=(20, 20, 28), muted=(104, 100, 112), accent=(214, 31, 120),
+               display=PUB / 'sp/fonts/InterTight-latin.ttf', body=PUB / 'sp/fonts/Inter-latin.ttf', serif=False,
+               mark=Path('/home/user/socialperks/public/icons/icon-512.png'), upper=True),
+    'gms': dict(label='GOOD MESSAGE STUDIO', paper=(250, 246, 240), ink=(32, 28, 26), muted=(92, 86, 80), accent=(206, 28, 98),
+                display=PUB / 'gms/fonts/DMSerifDisplay-Regular.ttf', body=PUB / 'gms/fonts/Inter-latin.ttf', serif=True,
+                mark=PUB / 'gms/assets/gms-mark.png', upper=False),
+}
+
+_f = {}
+
+
+def font(path, size, weight=None):
+    k = (str(path), size, weight)
+    if k not in _f:
+        f = ImageFont.truetype(str(path), size)
+        if weight:
+            try:
+                f.set_variation_by_axes([weight])
+            except Exception:
+                pass
+        _f[k] = f
+    return _f[k]
+
+
+def photo(src):
+    CACHE.mkdir(parents=True, exist_ok=True)
+    if os.path.exists(src):
+        return Image.open(src).convert('RGB')
+    url = src if src.startswith('http') else f'https://images.unsplash.com/photo-{src}?w=1600&q=85&fit=max'
+    p = CACHE / (hashlib.sha1(url.encode()).hexdigest()[:16] + '.jpg')
+    if not p.exists():
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        p.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+    return Image.open(p).convert('RGB')
+
+
+def cover(img, w, h, fy=0.45):
+    r = max(w / img.width, h / img.height)
+    im = img.resize((math.ceil(img.width * r), math.ceil(img.height * r)), Image.LANCZOS)
+    x = (im.width - w) // 2
+    y = int(min(max(fy * im.height - h / 2, 0), im.height - h))
+    return im.crop((x, y, x + w, y + h))
+
+
+def wrap(text, f, max_w):
+    words, lines, cur = text.split(), [], ''
+    for w_ in words:
+        t = (cur + ' ' + w_).strip()
+        if f.getlength(t) <= max_w or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w_
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def fit(text, path, smax, smin, max_w, max_lines, weight=None):
+    for s in range(smax, smin - 1, -2):
+        f = font(path, s, weight)
+        ls = wrap(text, f, max_w)
+        if len(ls) <= max_lines:
+            return f, ls
+    f = font(path, smin, weight)
+    return f, wrap(text, f, max_w)
+
+
+def centred(d, lines, f, y, fill, lead=1.12):
+    for ln in lines:
+        d.text(((W - f.getlength(ln)) / 2, y), ln, font=f, fill=fill)
+        y += f.size * lead
+    return y
+
+
+def gradient(w, h, rgb, a0, a1):
+    g = Image.new('L', (1, h))
+    for y in range(h):
+        g.putpixel((0, y), int(a0 + (a1 - a0) * (y / max(1, h - 1)) ** 1.4))
+    layer = Image.new('RGBA', (w, h), rgb + (0,))
+    layer.putalpha(g.resize((w, h)))
+    return layer
+
+
+def mark_row(img, b, y, light):
+    d = ImageDraw.Draw(img)
+    col = (255, 255, 255) if light else b['ink']
+    f = font(b['body'], 26, 700)
+    label = b['label']
+    tw = f.getlength(label) + 6 * len(label)
+    x = (W - tw) / 2
+    d.line([(x - 120, y + 14), (x - 30, y + 14)], fill=col, width=2)
+    d.line([(x + tw + 30, y + 14), (x + tw + 120, y + 14)], fill=col, width=2)
+    for ch in label:
+        d.text((x, y), ch, font=f, fill=col)
+        x += f.getlength(ch) + 6
+
+
+def logo(b, size):
+    if b['mark'] and Path(b['mark']).exists():
+        m = Image.open(b['mark']).convert('RGBA').resize((size, size), Image.LANCZOS)
+    else:
+        m = Image.new('RGBA', (size, size), (0, 0, 0, 0))
+        d = ImageDraw.Draw(m)
+        d.rounded_rectangle([0, 0, size - 1, size - 1], radius=size // 4, fill=b['accent'] + (255,))
+        f = font(BRANDS['sowld']['display'], int(size * 0.68), 850)
+        d.text(((size - f.getlength('S')) / 2, size * 0.08), 'S', font=f, fill=(255, 255, 255))
+    mask = Image.new('L', (size, size), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, size - 1, size - 1], radius=size // 4, fill=255)
+    out = Image.new('RGBA', (size, size), (0, 0, 0, 0))
+    out.paste(m, (0, 0), mask)
+    return out
+
+
+def slide_cover(b, title, img):
+    if b['serif']:
+        # GMS: the hoodie print must stay readable, so the photo sits on top and the title on paper below it.
+        s = Image.new('RGB', (W, H), b['paper'])
+        ph = cover(img, W, 900, 0.4).convert('RGBA')
+        ph.alpha_composite(gradient(W, 160, b['paper'], 0, 255), (0, 900 - 160))
+        s.paste(ph.convert('RGB'), (0, 0))
+        mark_row(s, b, 870, False)
+        d = ImageDraw.Draw(s)
+        f, ls = fit(title, b['display'], 88, 56, W - 160, 3, None)
+        centred(d, ls, f, 930, b['ink'], 1.08)
+        fs = font(b['body'], 26, 500)
+        d.text(((W - fs.getlength('swipe  →')) / 2, H - 70), 'swipe  →', font=fs, fill=b['muted'])
+        return s
+    s = cover(img, W, H, 0.42).convert('RGBA')
+    s.alpha_composite(gradient(W, 800, (8, 8, 14), 0, 240), (0, H - 800))
+    f, ls = fit(title, b['display'], 92, 60, W - 150, 4, 800)
+    y = H - 130 - len(ls) * f.size * 1.06
+    mark_row(s, b, int(y - 70), True)
+    d = ImageDraw.Draw(s)
+    centred(d, ls, f, y, (255, 255, 255), 1.06)
+    fs = font(b['body'], 26, 500)
+    d.text(((W - fs.getlength('swipe  →')) / 2, H - 70), 'swipe  →', font=fs, fill=(235, 235, 240))
+    return s.convert('RGB')
+
+
+def slide_point(b, n, heading, line, punch, img):
+    s = Image.new('RGB', (W, H), b['paper'])
+    top = 470
+    ph = cover(img, W, H - top + 160, 0.5).convert('RGBA')
+    ph.alpha_composite(gradient(W, 200, b['paper'], 255, 0), (0, 0))
+    s.paste(ph.convert('RGB'), (0, top - 160))
+    d = ImageDraw.Draw(s)
+    lg = logo(b, 52)
+    s.paste(lg, ((W - 52) // 2, 44), lg)
+    d.line([((W - 52) / 2 - 110, 70), ((W - 52) / 2 - 24, 70)], fill=b['ink'], width=2)
+    d.line([((W + 52) / 2 + 24, 70), ((W + 52) / 2 + 110, 70)], fill=b['ink'], width=2)
+    head = f'{n}. ' + (heading.upper() if b['upper'] else heading)
+    f, ls = fit(head, b['display'], 64 if b['serif'] else 56, 40, W - 160, 2, 800)
+    y = centred(d, ls, f, 140, b['ink'], 1.08) + 10
+    fb, lb = fit(line, b['body'], 38, 28, W - 180, 2, 450)
+    y = centred(d, lb, fb, y, b['muted'], 1.25) + 8
+    fp = font(b['body'], 36, 750)
+    centred(d, [punch], fp, y, b['accent'])
+    return s
+
+
+def slide_cta(b, cta, img):
+    s = cover(img, W, H, 0.5).filter(ImageFilter.GaussianBlur(14)).convert('RGBA')
+    s.alpha_composite(Image.new('RGBA', (W, H), (8, 8, 14, 185)))
+    lg = logo(b, 150)
+    s.alpha_composite(lg, ((W - 150) // 2, 360))
+    d = ImageDraw.Draw(s)
+    f, ls = fit(cta['title'], b['display'], 76, 50, W - 180, 2, 800)
+    y = centred(d, ls, f, 570, (255, 255, 255), 1.08) + 16
+    fb, lb = fit(cta['line'], b['body'], 32, 26, W - 220, 3, 450)
+    y = centred(d, lb, fb, y, (232, 232, 238), 1.3) + 40
+    fp = font(b['body'], 36, 750)
+    tw = fp.getlength(cta['pill'])
+    d.rounded_rectangle([(W - tw) / 2 - 44, y, (W + tw) / 2 + 44, y + 78], radius=39, fill=b['accent'])
+    d.text(((W - tw) / 2, y + 18), cta['pill'], font=fp, fill=(255, 255, 255))
+    return s.convert('RGB')
+
+
+def render(spec, out):
+    b = BRANDS[spec['brand']]
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob('slide-*.jpg'):
+        old.unlink()
+    imgs = [photo(p) for p in spec['photos']]
+    assert len(imgs) == len(spec['points']) + 2, 'one photo per slide: cover, each point, the last slide'
+    slides = [slide_cover(b, spec['title'], imgs[0])]
+    slides += [slide_point(b, i, *pt, imgs[i]) for i, pt in enumerate(spec['points'], 1)]
+    slides.append(slide_cta(b, spec['cta'], imgs[-1]))
+    names = []
+    for i, s in enumerate(slides, 1):
+        n = f'slide-{i:02d}.jpg'
+        s.save(out / n, quality=90, optimize=True)
+        names.append(n)
+    meta = json.loads((out / 'carousel.json').read_text()) if (out / 'carousel.json').exists() else {}
+    meta.update(title=spec['title'], slides=names, caption=spec['caption'], photo_sources=spec['photos'],
+                photo_credits=spec.get('credits', ''), look='photo-led (owner 16 December 2026)')
+    (out / 'carousel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
+    return names
+
+
+if __name__ == '__main__':
+    print(render(json.load(open(sys.argv[1])), sys.argv[2]))

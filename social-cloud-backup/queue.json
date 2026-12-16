@@ -22517,16 +22517,16 @@
     "title": "Por qué quieres más lo que montas tú",
     "folder": "queue/sp/2026-12-16/carousel-2",
     "sha256": {
-      "carousel.json": "d9f7e1e6c24db51f96be4f8bdff3ac3cb55e1be8164aec741a4e64f8f6c22777",
-      "slide-01.jpg": "360d5d1438ac05217fc2214780b0ae855c311c58f993b4163816c3778fbe7af4",
-      "slide-02.jpg": "1a246a9900af7f5bc719d02d49f37fb5df2c032787fe61e8b575122307301e5d",
-      "slide-03.jpg": "e6f7aeee4430b2193041a28eb790a8b2af99ceecb69601b4a13de6f15fdd4b7e",
-      "slide-04.jpg": "b83d66c3b104429faf0c4c73fa7686baa87c6e391518ab41e8abdce80501c8ed",
-      "slide-05.jpg": "4bdcc16ef1a914d5240e55a84717bc9b42ca7b93f4145c64205f1a29d38ffcbc",
-      "slide-06.jpg": "f37e398ad28aa36fd4f17cea2cc4b7c4e627452926face4bde82321c462987ba",
-      "slide-07.jpg": "67568de137f063302fed2b7745f1b01cad4c93d53fce6262c59308fbe502b719"
+      "carousel.json": "8441681f045d5670e5e3d9772870b291a599611e0cf09dd44ce1eb695d6e268b",
+      "slide-01.jpg": "ba5aba434c8a54eb1c22ff3d72bdf5c0eb971ae5aa5686eb32859839d133da5f",
+      "slide-02.jpg": "9ea0c3961b24a026dd31f5008a71c40b6928b9db62734009651d52df4410ff04",
+      "slide-03.jpg": "6b93fa69d268c175efa5b601b2a603e75fed3ee55810d76fd78a3249535880c3",
+      "slide-04.jpg": "41e49db4c83e612b04aca7576472c4b28ea659e6d58182fd5f7a7f46655ea542",
+      "slide-05.jpg": "be7bbbc5a76c8a37ee99a678d1534e4d23dc0a5e56dea7d7bdc636116f746b5c",
+      "slide-06.jpg": "2a11af657df767be5bf2724c44c1483a5b83601e625d68c6beabd2467f50300e",
+      "slide-07.jpg": "fe6ec6f0c883d45bee0f5b07af4a50ac47a248d597dd58468b3820523a4eddd3"
     },
-    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sp-2026-12-16-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -22565,16 +22565,16 @@
     "title": "Unimate, the robot that took the hottest job",
     "folder": "queue/sin/2026-12-16/carousel-2",
     "sha256": {
-      "carousel.json": "e6bac39a863303110c842edf2a92808787d5467ef3afb16c2742fcc8f2db7c0d",
-      "slide-01.jpg": "da13ae6d3f604fabb7857e17b4190326f605e65729dce0b79db8bc09b590dce6",
-      "slide-02.jpg": "3e815d9b9ac3e60f7bb8ce3c874bb39adf845bb9b681fed838c47199469294e8",
-      "slide-03.jpg": "97dae6b947e7598354d5886e1bdd981c3c42a8c4ccd7e7d3cb259c112fc3c049",
-      "slide-04.jpg": "4f93d42c74ab041ba9b8c97f2d7463cba116b6664a952332841d36a71e532297",
-      "slide-05.jpg": "83688bd80508838f7f783090ce2bcc537b5b35c242d317bb0de6e0fc58f1db8c",
-      "slide-06.jpg": "c29f29a918a46fa75a4177931f6e05dd020aa47fa945a3812685c17047016779",
-      "slide-07.jpg": "280758f728554905f329876ec31e40ed10d06cde8a472ec9afbe621e7bcfeb49"
+      "carousel.json": "fd57b81e542afe02ca26420cd462368b9d007fc9996b7b9791faf04bd9f815bd",
+      "slide-01.jpg": "03ccef85c7b439034ce65b89317e0a129374b474cb22d3cecdc9fc58a84e5b48",
+      "slide-02.jpg": "5452739301c94a2d3bdaaa9944d6aee4dd0cd2e3cb64a85682703be09bf07ddf",
+      "slide-03.jpg": "6b7415829cbac765d220d47b15f34f73a8204da8fdf30070b6830f45b54f5966",
+      "slide-04.jpg": "823c38c01866b3988619991755b27c52f40757632e104efcb5f9a82aa32074d2",
+      "slide-05.jpg": "97e2d49bc43deccabbb8acd76010612d3d661efa95b3de8366ea1ad99ac74547",
+      "slide-06.jpg": "f2efd5cf04d12c8a1cccca3f2541d082091b0f1fc1222a6e804e737dd2f516fa",
+      "slide-07.jpg": "5cd5dbd720c0cf97d493cbf9daf8c287575dfafb2dd3024a3303ec6c6dbd5891"
     },
-    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sin-2026-12-16-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -22613,16 +22613,16 @@
     "title": "El caramelo que llega con la cuenta",
     "folder": "queue/sp/2026-12-17/carousel-2",
     "sha256": {
-      "carousel.json": "fbf70191fac1c2e98719dc17bcb2cdaaf494b2026a18b22cd7ff71b1e1d2f7d1",
-      "slide-01.jpg": "4c43c9dc939bc93f54edc37af3f3d257802df0938c625421a44dc7a390a6d06f",
-      "slide-02.jpg": "6be1563c2937190ee21267e62d55d69c974eee747c3eed7ce90359c7bfa366ae",
-      "slide-03.jpg": "994037d9a483176c1c80d00ca31e68da2aa46204e94d1d32cf162229410c5cd2",
-      "slide-04.jpg": "9ad9b1fc2bc4bdede986e4e209850a30f8af6eff5a162a307412ea74eeaee822",
-      "slide-05.jpg": "2d139c161fb6307ce64d866597767f39fe2ac1a820390b6c51a36191561c8b63",
-      "slide-06.jpg": "ccaa88ebf4b8bd3662bfa8922abffb971ed93b03f612202ef15773ea2a88f2d3",
-      "slide-07.jpg": "5e27e77c1cc2707707021fa3175e336133968f3594468508270d399660185259"
+      "carousel.json": "1f5c34dd32acef4178914da62a108b88c4f668e5bccced45f7ae6fdfd03e4220",
+      "slide-01.jpg": "248bb2ca6ad8dd0bf1e76f2383f6a900ded0a09e57e30ae7b28ca17e8b6aff76",
+      "slide-02.jpg": "bd19b9cbe962b47128586530d4eb94ced96889bd3e725302cd59bffae1019748",
+      "slide-03.jpg": "57637d02daef876d2d13295e9ffc49993e9489fdfe73b5faa93d91ef06ddcaab",
+      "slide-04.jpg": "a2849e7040ec63967bb80103da31eb334e61ce1b5d938cc39c5f212697e33da5",
+      "slide-05.jpg": "43a9916767033b5a9a9313fb99c04b1eb3d48fba79bf59ced967b11e181193a7",
+      "slide-06.jpg": "76306349703d721f3be1d9cd5a9c626941a77be2e6447e6f4623724ad8dd4b5c",
+      "slide-07.jpg": "31bed42b77a7a54afc4d3940bf37295715ea3d94a399bd6a528a33aa911a7076"
     },
-    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sp-2026-12-17-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -22661,16 +22661,16 @@
     "title": "The robot that took five hours to cross a room",
     "folder": "queue/sin/2026-12-17/carousel-2",
     "sha256": {
-      "carousel.json": "a8a4233f36ad82ffd75ce109ed6f45899aa823ac7f4327658e9082bdf37e2386",
-      "slide-01.jpg": "478da229aeb6c02839542344af1e792f4116671942105b0a4868e1666f46c4fc",
-      "slide-02.jpg": "95b94fc201c15a076a0a3059b587c0cdaea5c39fa78627f16de1c7c5aad30d5a",
-      "slide-03.jpg": "65dd99962ebaa6e7078125f8213bfed16e410364f685806ef5a824baa3ed939c",
-      "slide-04.jpg": "d6db675af510291c4fa768c225e2fd621bfa4a5191ff8cdeb6e25741c0774c96",
-      "slide-05.jpg": "ef937ec7f47558bf40469dd38bcd625f601215e7f5a6671b349076dad5db0be7",
-      "slide-06.jpg": "6d4dd635e2bdb00d364b7e96895d049163c3a243921bc2eb7d3f0784191404d7",
-      "slide-07.jpg": "f8266bf28c6f5e32b69ddcdf09162fb64a4ad8d289101bd2bf373efbd65f60d2"
+      "carousel.json": "d0f8757b91340867f32d5c38ce93d71d12a13c9ed0c000cbb722acf1a0133b2e",
+      "slide-01.jpg": "e7e7663ef970a8ed18b1d04ea52effed33237996f3e59b468c0a07fd26812e91",
+      "slide-02.jpg": "ed1c36311384eb1438032ac0ad6ae8597e095652fa186b34e9d3ce6389b14eb8",
+      "slide-03.jpg": "99d62fcd8e19e2ab622cda581da1d0200947a0095c71b3c6237b608e0da09ce6",
+      "slide-04.jpg": "dd80edb78a67ca55007e25fc83a3c4b977c774353c2781fb0bd057e365035f13",
+      "slide-05.jpg": "90ac6084d3d3969b299128238912ad1d79be403be43b3e4b9a3aa512f6f7fdc9",
+      "slide-06.jpg": "07b723fb26d56499c42becc60c725150bf95a4d4777824b8b4dcfa9a13f1a6cf",
+      "slide-07.jpg": "0fbd68577b29578068989c4c7466312847f6574d88dce0acd2602c0f9af42fdb"
     },
-    "qa": "Normal typographic carousel (original Inter type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sin-2026-12-17-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -22709,16 +22709,16 @@
     "title": "La música lenta te deja más tiempo en la mesa",
     "folder": "queue/sp/2026-12-18/carousel-2",
     "sha256": {
-      "carousel.json": "ae7872954bf05b99403de35ece2ed150be94b9fa056781583e613c5b5f07be3e",
-      "slide-01.jpg": "5de97766cc057280f8c7838225a455c7ea71139d37640828df9d5b00aa682b74",
-      "slide-02.jpg": "2936d9a68d3b023820e8036fefe445be3dfc94cb419a949e79c5490a01e87c88",
-      "slide-03.jpg": "31f11c1e908e1bb6a0a67a3208a3e61bdb7e831f8b10a0e5c424c73b3841fd5c",
-      "slide-04.jpg": "8f3e1c7e6144ec316c1114e1f73617bed5dfcf132ddd960c1c09d21936f6c37a",
-      "slide-05.jpg": "88418ed1ace2511406dad53f8807b811c86acd7e94fbcca9724c8c3a43288305",
-      "slide-06.jpg": "1c438ca4c04ff11531cda8672b9e6a09776b0763b361cb51bcb65b4228a5aa83",
-      "slide-07.jpg": "a49f27b03d85cedd31480f47243aab9bc3c7b3febca16916c8e05d69b22a2246"
+      "carousel.json": "7327fcab149daedd62b4197d905cdd666c623d05d685ebb8e90cb178f9e7aded",
+      "slide-01.jpg": "56137303bebbb53c39f7cde42c372c3f53b12f092dc2533e86dac3a775a57cff",
+      "slide-02.jpg": "802e27da5c66d9fa8e1bc8a1fb7fd7131d7d1d0e13d66976b5860ca224220e58",
+      "slide-03.jpg": "d87cf922825ff6216fd956e2118ef82d3b2593a854fb9dcce9ee6931c2220e86",
+      "slide-04.jpg": "d57ef7e007bf0c21d89ca805084311ba66e6bfbdaeffc8906650a1724970947f",
+      "slide-05.jpg": "774e4ac79df88f31d1f766c0f1f7a1970316c10a2343bb3c523c76fce44c070a",
+      "slide-06.jpg": "2ae09150f83335d26818c71d03c8925e1737cd83074e13115de19f735f7c9a2e",
+      "slide-07.jpg": "9f3e6e737f2b71b40f5ebfdf80840c1e92112943005c53f674951d20afdf7d09"
     },
-    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sp-2026-12-18-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -22757,16 +22757,16 @@
     "title": "WABOT-1, the 1973 humanoid that walked and talked",
     "folder": "queue/sin/2026-12-18/carousel-2",
     "sha256": {
-      "carousel.json": "f6294c8b60080857e4fe30133ed5f56bbf56fb42c307f838d670402d164a7ae9",
-      "slide-01.jpg": "bda095b9d6d995fb33d20fd6ab97de9eca102bc21a1d1f6700ad8a4337eb0389",
-      "slide-02.jpg": "5e2fd61bf126f3fa5bfdb59289e2616d4fb6892e5685d7746e19b56c8fb4ce09",
-      "slide-03.jpg": "9286a6e217b5c350734a365b41886325fa561d71868e2646769fa0bd549af298",
-      "slide-04.jpg": "cc2f5b1263832ea2798d8cec48fbd477babefce2d590f31c2d6beea36239ed5e",
-      "slide-05.jpg": "5ccff5b600f7c76176441162e117edd62761eab9f589d0b25eb66234e692277e",
-      "slide-06.jpg": "c13abbaed093d078ef836af6dead3a1a2e6cd934d0d83cf820f1dcb1a0e3b4de",
-      "slide-07.jpg": "49f67b936599a56b5c55d041e0ee4be610e18b7481346cd9b75b9408dc7a6105"
+      "carousel.json": "ea8358e15db924d389f4bd15093e2180ead931c8a2f395d74a165626bdda2a33",
+      "slide-01.jpg": "675945f73b22332e144c5ff2c80bed95378f16f8777a5992368a6ac00291439b",
+      "slide-02.jpg": "3f4462a084f58162828fcd02a6cd82ccbbbae3138c1f6dc9b454b9c20df578ab",
+      "slide-03.jpg": "d31ddacc4bb9408202992666bc64d3b6fec1f7e96101634c48bcc443fc284481",
+      "slide-04.jpg": "3e57135edcd6f49b10918d1e2ea45d1d14c681d139e4a74941c05cefdae3c84a",
+      "slide-05.jpg": "fc6ead05caebab65c8fdd4190d59583cd2f3f0674356c7219fc77a311d7ba031",
+      "slide-06.jpg": "33c4e042e508cad58102a07f733c1c011e667031caa1c6a4a2f595e7ed3ad6fd",
+      "slide-07.jpg": "fa6cce3ad1016b2bb5e3337952cb93a648a5c2106e1fb804ac58452b2250b703"
     },
-    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sin-2026-12-18-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -22805,16 +22805,16 @@
     "title": "La opción que nadie elige",
     "folder": "queue/sp/2026-12-19/carousel-2",
     "sha256": {
-      "carousel.json": "6a443a2e50c43e173eb90005de88d0a382dbb01257c522e096f4705290c61018",
-      "slide-01.jpg": "b03055dbb27469698cf5902a9cbc9158195e80428965241b70a19190e5dab6e3",
-      "slide-02.jpg": "59ce692b23ef791d8066c5c4ce01ddb820b6abbe3f2b74db8df023d358615897",
-      "slide-03.jpg": "23f65777ff8543b1a01a903af0d9ff961b1086e13644d27c9536775aec2f2fec",
-      "slide-04.jpg": "654a0429870744e6a2dc7653d76ad6885d679b82a6cf85e97ae1a7d0230b7733",
-      "slide-05.jpg": "30bf4b8d882988f8918138bc1280fc1a49c2c5c4c2c04f9e56f495daf0dd37e1",
-      "slide-06.jpg": "c14b5dfb526412087b9761a296db5967e4a4196ad8fd3aa8eb042b128ff13f09",
-      "slide-07.jpg": "fcf5a0e7824d19103558283b3ac892712ba5d48c0a5505feb3e00b2f0ffe57cd"
+      "carousel.json": "86c8c84ef02c4f86ee647a69edb473dfeae10c02f0609e0d11c2bd3ef010182b",
+      "slide-01.jpg": "b83f98759212be853ffc04fb5ce0563c83a884a14d9eabebe2f83c58de2e6e87",
+      "slide-02.jpg": "87243018392a454abfe28d68ef85fc6fc3ad19a9bb2fc054c7899350b35b46a2",
+      "slide-03.jpg": "4443957277c433914624547e223e7eeeba7dbbb28ec00e2b63bc1a792ec213fd",
+      "slide-04.jpg": "a9244c34352bb395ac5c7a36d0d7faa91d7570459332508cd8f0fd092c68395b",
+      "slide-05.jpg": "a478844ea62d99ab58144909ca482d7fb66e20d1fe65612771e55442d77609fd",
+      "slide-06.jpg": "025c98246866e6ecf868fa0bcd2a4c29d37c8c86bc3564ba4822c391c5e83dc7",
+      "slide-07.jpg": "7ee899fe7d51d6bb7db4c3febc791ac07f87d4b4d358b48326866a9f3f840410"
     },
-    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sp-2026-12-19-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -22853,16 +22853,16 @@
     "title": "A robot dog learned to walk in one hour",
     "folder": "queue/sin/2026-12-19/carousel-2",
     "sha256": {
-      "carousel.json": "f88d363083d243b26306918d00d04c17bf350c729b9f8077c1aae8096073016d",
-      "slide-01.jpg": "05879538075000926ababd8cb4c9771b1e310de74f58c01c480e7303ed15a4e8",
-      "slide-02.jpg": "7d4434e6eaeaaa26f6af9812eeade8fc228c42be08e8b32347efd58dbc6f9a5f",
-      "slide-03.jpg": "4c986a7e833f321cb0e7eb53a14a726fc85dbd8553b809723894b9eb30d639d1",
-      "slide-04.jpg": "743df79c4d9ecaae259d254fdc317d07dadae95b632a9306392e33d424e9efe1",
-      "slide-05.jpg": "2c362e2b8b4588960ae8fb7c7a04578bb3875e37e99eb46c7b60b784ee0c4b17",
-      "slide-06.jpg": "fde1e04076f2093cefd9b9e067af7984ca4d514f9d4998bdbbd2dff7587ac895",
-      "slide-07.jpg": "559d3428287a60ceb3474353e4c48334e971ee95e030545f367005e997c72cc5"
+      "carousel.json": "c7725a24e847a95a9d7b0f6b6274f242b4fb460365f79fdaef700cd8fc087b25",
+      "slide-01.jpg": "d177871356b8890cab7e7101ff12ea239a341f8efeb205f3edf2780efc066bda",
+      "slide-02.jpg": "ab9ec88f6256021f447b38e3a02a7111999627b8f98dd635398319ce4c9f1400",
+      "slide-03.jpg": "61cabac442ab24e80ec72641b3f6c8f2cd8049fb2db502005c6e76bc20539d47",
+      "slide-04.jpg": "0afccf73bbbc5cb40e261a3c3de7242cbc16cdbe6081aa2113b8000a13ab1fd6",
+      "slide-05.jpg": "1ed79d0c67b1bb120ee74b83dcc40ddbcfae36c865ea00ce4a47003af461d96f",
+      "slide-06.jpg": "f9064c94b1443f0c08371af652c0167af33186d6d770b00dcc8fe7f745314b82",
+      "slide-07.jpg": "b173d2619e21ca7edcc0aee2dcd6ba7a15d985ce51129aea49709f697ce9dd0d"
     },
-    "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/sin-2026-12-19-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -22904,18 +22904,19 @@
     "title": "How to write a Christmas card she'll keep",
     "folder": "queue/gms/2026-12-16/carousel-2",
     "sha256": {
-      "carousel.json": "75bd441fcc6995bf39ece9a82bc3c2bca15c46186e29295190c3796339bfddf0",
-      "slide-01.jpg": "24c553e4e2fbef89e63eec72d70cb2cb8edc315eff2aadf5c744b10685a9400e",
-      "slide-02.jpg": "cca9ad8c969d9443e8396508d24d4829ada295f6f42250eb5445bb868f3a5e4c",
-      "slide-03.jpg": "4d051240a62d396ebda853b9f6c03a5ef190b34a05eb7dda611550f424864b6d",
-      "slide-04.jpg": "e04c3d7ce36245b83ec941b048962d1523b58b4a49030d70a0559c43bc96ffa1",
-      "slide-05.jpg": "9213b7a4bb32f384e653d2126d059b68d85c6a3113ab562454a5aca3302d12dd",
-      "slide-06.jpg": "b8d5f3aedb5c4f80fcefd7e2fa0f9e7e6e42ec3cbd19f2b22fe93eef5bae5559",
-      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
-      "tiktok.mp4": "6e247fd5b46d9b30f691cc1db7921b285f725170e7e2b2d977a84b0ec73cffa0"
+      "carousel.json": "8c8288676d51cfbc63fbac5fda44bcdbc8a70e7bafcb36025bfeda8fd5cf981c",
+      "slide-01.jpg": "18802138bcad2da0e037615155d2c18fdb1dea9525fca833e42eb223f86ba638",
+      "slide-02.jpg": "a603b6d752ac15bf2027ee3f0f5a854c8275eebb449f688afebb9958a59df8b6",
+      "slide-03.jpg": "f7a1598b0049f636d898244eb49eecc5a9e35334a4b27fa653d8cc8d5999f17f",
+      "slide-04.jpg": "5ebf513a7a96e227875d37f82c66a2445e360479a0ea067601612e11786abcd4",
+      "slide-05.jpg": "f1f62cfed1f5dceafc5acc0de5ba0d71b5e99f5c77a2fb03f5be1b3fa6402ff1",
+      "slide-06.jpg": "948c91718d65b8dcdb72fdcb9cc323c1248c23199ae69dcd6de2418821bd8583",
+      "slide-07.jpg": "e575b345d166a1eb4b409b50184aef14366694683f189cf93ac7758c1f985795",
+      "tiktok.mp4": "a52052cb6cf5bb1ac739634cd89cb6965be508bd93ba78165e117912adb0be06"
     },
-    "qa": "All 7 slides visually inspected on the contact sheet 16 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
-    "publish_order": 2
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/gms-2026-12-16-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
+    "publish_order": 2,
+    "video_qa": "Owner 16 December 2026: Short rebuilt from the new photo-led slides (7 slides, 20 s, original code music), decoded and checked."
   },
   {
     "brand": "gms",
@@ -22956,17 +22957,18 @@
     "title": "Small habits of friends who stay close",
     "folder": "queue/gms/2026-12-17/carousel-2",
     "sha256": {
-      "carousel.json": "488cc2f7d89b13050cb31c389f59437566e481b0264e323093d77a7619dbbf4c",
-      "slide-01.jpg": "b2ba7ca5cb309a368302c644db73f961d0ad8163a39b702394434edffe8cfecb",
-      "slide-02.jpg": "b9d9113d794a72d1ca1f3ae1993600085537c346c9a7fe556100284cfc2503c3",
-      "slide-03.jpg": "d3d8d6b70fb9705ab70fda3190712290d3625a58d030d056cbdc80ca001963ee",
-      "slide-04.jpg": "e57131dccfc074178d20b4b90bf089e49eec76d60992f6d7ba3d0dfa9185f749",
-      "slide-05.jpg": "b14840325455d4dc716e882a72af835ff624065c47e73cacab7627031a892cb1",
-      "slide-06.jpg": "72347e65cc70968b7f2c3bd03ce287ada42b41125f397249990a3400d488a930",
-      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
-      "tiktok.mp4": "075584a7881542b7787cc6efed1528473adbe2428aa50b3bc7d1a2f2895fcecf"
+      "carousel.json": "3a0b70e4b83a915095056f8d6b6cf0a63d5625271c4fe26fa59424cd79b426b1",
+      "slide-01.jpg": "301ca809ff9829ce012ed1e50c82e7812b573750641a4ab9320cf8d30583c5ae",
+      "slide-02.jpg": "e8e013fe3796ef5edccb05107c8b9ad890a1fabc539978a1225cbe9d4c6e72ac",
+      "slide-03.jpg": "02d79595a6629acd57bfefa7fbbd446c2a969cddb1f4f88779f0fec934d24bf4",
+      "slide-04.jpg": "6a488f7acd52b70f0e887a25fb2acb119a32a7dd8a98559fdca1c55fc1bd70c5",
+      "slide-05.jpg": "8dbcd1434d6410716c478294e097323261c9e169eaad091377a776febe11a613",
+      "slide-06.jpg": "d497a679687fc0ba7c106e0f7fb92eaf1ce136c37b990f5508d345a3e7ee8e5f",
+      "slide-07.jpg": "9fc7fae836dbe7ed7b3d0652e7e664ef8a603e2be59aa6adb763392dd55064de",
+      "tiktok.mp4": "2949f4ef5959c673f96dd32314d9d5b73554ff73966f4f731683c9bbb7dba0b7"
     },
-    "qa": "All 7 slides visually inspected on the contact sheet 16 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
-    "publish_order": 2
+    "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/gms-2026-12-17-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
+    "publish_order": 2,
+    "video_qa": "Owner 16 December 2026: Short rebuilt from the new photo-led slides (7 slides, 20 s, original code music), decoded and checked."
   }
 ]
