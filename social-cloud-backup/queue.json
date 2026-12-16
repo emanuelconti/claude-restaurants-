@@ -22864,5 +22864,109 @@
     },
     "qa": "Normal typographic carousel (original type, no photo reuse, no Reel still, no rendered robot), 7 slides inspected on a contact sheet 2026-12-15 by the backup routine; every fact sourced in carousel.json.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-16-1",
+    "date": "2026-12-16",
+    "slot": 1,
+    "title": "The three-word text that changes her day",
+    "folder": "queue/gms/2026-12-16/carousel-1",
+    "sha256": {
+      "carousel.json": "fe80569e8b96ece5721331c10fbb6022f83d7b0069a16eaebfae5453207cc719",
+      "slide-01.jpg": "50f826d8f00d63619ac25e513a3185596de920c1f303643761427c93d44ea1d2",
+      "slide-02.jpg": "9fe4cf0765cf5a2ad70f388c6df20d02abd73c271f7e14d66cfff1f0b9836a67",
+      "slide-03.jpg": "a28f165a9f56b77eaf6b985320c9fdc00404b1a7053a008a1cd5db5f703593d5",
+      "slide-04.jpg": "9e401cb82be661e26f438a05fbc180b836eb32bd8709c136128834ecfdba9903",
+      "slide-05.jpg": "66416049c472d90d396dc67208d35f103c7ab2226a7a8bc16a630799a329984d",
+      "slide-06.jpg": "8f555125340763753fc36a55ce39136d20560c25dd4112fbc4f3f52f306932a3",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "99c0cb0c30ee72a93a6905b5ff1e73057877aa52a903288364aa5f7b701df929"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 16 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AvaMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 16 December 2026; 15.9 s 1080x1920 30 fps, decoded AAC mean -16.6 dB peak -1.2 dB; machine listening: 37 of 32 words heard, 0 silence gaps.",
+    "reel_sha256": {
+      "reel.mp4": "8a06a360aefde29e7b3d83e67e713c15bd172385ed2e062a3c62e2505bcdcdb7",
+      "reel.json": "fc1de64f48c28572ee2b5f3ec40195c3815f529804f309198a9e258fa73f03ae",
+      "cover.jpg": "83b8fd3c502c7f28d330666673f8d21f8eb5306df82ae5bb300c2ba777a3a30e"
+    }
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-16-2",
+    "date": "2026-12-16",
+    "slot": 2,
+    "title": "How to write a Christmas card she'll keep",
+    "folder": "queue/gms/2026-12-16/carousel-2",
+    "sha256": {
+      "carousel.json": "75bd441fcc6995bf39ece9a82bc3c2bca15c46186e29295190c3796339bfddf0",
+      "slide-01.jpg": "24c553e4e2fbef89e63eec72d70cb2cb8edc315eff2aadf5c744b10685a9400e",
+      "slide-02.jpg": "cca9ad8c969d9443e8396508d24d4829ada295f6f42250eb5445bb868f3a5e4c",
+      "slide-03.jpg": "4d051240a62d396ebda853b9f6c03a5ef190b34a05eb7dda611550f424864b6d",
+      "slide-04.jpg": "e04c3d7ce36245b83ec941b048962d1523b58b4a49030d70a0559c43bc96ffa1",
+      "slide-05.jpg": "9213b7a4bb32f384e653d2126d059b68d85c6a3113ab562454a5aca3302d12dd",
+      "slide-06.jpg": "b8d5f3aedb5c4f80fcefd7e2fa0f9e7e6e42ec3cbd19f2b22fe93eef5bae5559",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "6e247fd5b46d9b30f691cc1db7921b285f725170e7e2b2d977a84b0ec73cffa0"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 16 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
+    "publish_order": 2
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-17-1",
+    "date": "2026-12-17",
+    "slot": 1,
+    "title": "Long-distance best friend? Do this.",
+    "folder": "queue/gms/2026-12-17/carousel-1",
+    "sha256": {
+      "carousel.json": "43e3144c0566005dba46bab936413b95c5d6352a5cce40a300ad240c22f7dde8",
+      "slide-01.jpg": "58bde9db5b6b006b860b06d33ce4ff576f5b7b6ad334e20681eb6de4ef09550e",
+      "slide-02.jpg": "329aaeea476751f1b769b654067794e99243ab34bd41086e65c367a4529fa8e8",
+      "slide-03.jpg": "5fb87c2dd99d076c5153f2bd13c510188a5e818d3c80de9255c98771347fdaae",
+      "slide-04.jpg": "cf78592833a4ff5a35e6c0ca74181c528ef097ebcbe447229affecb88dbc8b25",
+      "slide-05.jpg": "091de0369d9d757d195cbd5eb348795dc958734219511dc6d1d42d5e5b63da41",
+      "slide-06.jpg": "ed8f2d342dc61fd4fdefffcdcd4fd3eeb24704fb94b7e93e954029346e3606c3",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "f878cb18b86dab2c0c108539712063855db2249f99fe569b6e9268df9c528032"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 16 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AvaMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 16 December 2026; 22.0 s 1080x1920 30 fps, decoded AAC mean -17.0 dB peak -1.2 dB; machine listening: 54 of 52 words heard, 0 silence gaps.",
+    "reel_sha256": {
+      "reel.mp4": "4ab8ac2830c4ef0e38a7cfebff6ba830b1cd7f6d515859cc5e08d5589b6ae07d",
+      "reel.json": "32ad21661e46edecc561c6bf05ba965cd21fb196b51699d694ba0cf984909a56",
+      "cover.jpg": "303bcfbfcfffc2965474aaf0777df12a7f9e3173ce205e6805d495bbfa8166e4"
+    }
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-17-2",
+    "date": "2026-12-17",
+    "slot": 2,
+    "title": "Small habits of friends who stay close",
+    "folder": "queue/gms/2026-12-17/carousel-2",
+    "sha256": {
+      "carousel.json": "488cc2f7d89b13050cb31c389f59437566e481b0264e323093d77a7619dbbf4c",
+      "slide-01.jpg": "b2ba7ca5cb309a368302c644db73f961d0ad8163a39b702394434edffe8cfecb",
+      "slide-02.jpg": "b9d9113d794a72d1ca1f3ae1993600085537c346c9a7fe556100284cfc2503c3",
+      "slide-03.jpg": "d3d8d6b70fb9705ab70fda3190712290d3625a58d030d056cbdc80ca001963ee",
+      "slide-04.jpg": "e57131dccfc074178d20b4b90bf089e49eec76d60992f6d7ba3d0dfa9185f749",
+      "slide-05.jpg": "b14840325455d4dc716e882a72af835ff624065c47e73cacab7627031a892cb1",
+      "slide-06.jpg": "72347e65cc70968b7f2c3bd03ce287ada42b41125f397249990a3400d488a930",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "075584a7881542b7787cc6efed1528473adbe2428aa50b3bc7d1a2f2895fcecf"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 16 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
+    "publish_order": 2
   }
 ]

@@ -1,0 +1,90 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 1612,
+ "endLine": "Send it today.",
+ "endAccent": "today.",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 16 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "The shortest message that changes a friend's day? Three words.",
+   "caps": [
+    "The shortest message",
+    "that changes",
+    "a friend's day?",
+    "Three words."
+   ],
+   "big": "Three words",
+   "accentWords": [
+    "Three"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Thinking of you. That's it.",
+   "caps": [
+    "Thinking of you.",
+    "That's it."
+   ],
+   "who": "Ella",
+   "accentWords": [
+    "you."
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "Thinking of you."
+    },
+    {
+     "from": "them",
+     "text": "You have no idea how much I needed this."
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "No question to answer. No plan to make. No pressure.",
+   "caps": [
+    "No question to answer.",
+    "No plan to make.",
+    "No pressure."
+   ],
+   "title": "why it works",
+   "items": [
+    "No question",
+    "No plan",
+    "No pressure"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Just proof that someone remembered her today.",
+   "caps": [
+    "Just proof",
+    "that someone remembered her",
+    "today."
+   ],
+   "big": "She was remembered",
+   "accentWords": [
+    "remembered"
+   ]
+  }
+ ]
+}
