@@ -82,10 +82,20 @@ Panels and numbers shown on getsowld.com (exp_0142, slip at 4.1 N, etc.) are ill
 ## Contact
 
 - **sowld.team@gmail.com**. The old hello@getsowld.com is retired; never use it.
-- Site contact form and chat send through FormSubmit to sowld.team@gmail.com.
+- Site contact form and chat send through Web3Forms (form "getsowld.com contact", account sowld.team@gmail.com; public access key in the page code) to sowld.team@gmail.com. FormSubmit is no longer used.
 
 ## Files in this folder
 
-- `Sowld_Business_Plan.pdf` and `BUSINESS_PLAN.md` (full text, 11 pages).
-- `Sowld_Deck.pdf` and `DECK.md` (full text, 15 slides, with speaker notes).
+- `Sowld_Business_Plan.pdf`: version of 15 December 2026, 12 pages A4. `BUSINESS_PLAN.md` holds the full text of the earlier 11-page version (13 December).
+- `Sowld_Deck.pdf`: version of 15 December 2026, 17 slides (720 × 405 pt). `DECK.md` holds the full text, with speaker notes, of the earlier 15-slide version (13 December).
+- The 13 December PDFs are in the git history.
 - Editable versions live as claude.ai artifacts: deck https://claude.ai/artifact/59pCPg6fpQjbwV5LYPTZsF, business plan https://claude.ai/artifact/Ab9tUk5Vo33Az8Gi5ADQz4. When they change, regenerate the PDFs and the markdown here.
+
+## Private notes
+
+- People (advisor, founding engineers, cofounder search) and reference files that must not be public are in the private repository `emanuelconti/sowld`, file `docs/sowld/PRIVATE.md`. Read it before any work on team, hiring, deck or plan. Never copy its names into this public repository or anywhere public.
+
+## Deck and business plan: provisional
+
+- Both are drafts. The real business plan and deck will be rewritten with the cofounders once the team is in place. Until then, do not polish them unless the owner asks; use them only as a reference for wording and numbers (always within the hypotheses table above).
+- Known layout problem, to fix in the rewrite: compared with the SocialPerks deck that served as the model (960 × 540 pt), everything in the Sowld deck is smaller. Measured on the 15 December PDF: text height is about 1.56% of the slide width against 1.80% in the SocialPerks deck (about 13% smaller), and many slides leave the bottom third empty (for example slides 8 and 10). The rewrite should use the SocialPerks type scale and let the content fill the slide.
