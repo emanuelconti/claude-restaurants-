@@ -22970,5 +22970,109 @@
     "qa": "Owner 16 December 2026: replaced the text-only dark carousel with a photo-led one (editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-16/gms-2026-12-17-2.json); all 7 slides inspected on contact sheets 16 December; facts unchanged from the reviewed caption and its sources.",
     "publish_order": 2,
     "video_qa": "Owner 16 December 2026: Short rebuilt from the new photo-led slides (7 slides, 20 s, original code music), decoded and checked."
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-18-1",
+    "date": "2026-12-18",
+    "slot": 1,
+    "title": "How to check on a quiet friend",
+    "folder": "queue/gms/2026-12-18/carousel-1",
+    "sha256": {
+      "carousel.json": "d550ad13ee343d31bae48c45e88350a620be0d906b533812fc641accfea233d8",
+      "slide-01.jpg": "967b9d7e9215375a85a67103b7e77754678b34424ddc2ecec7f29ad863559310",
+      "slide-02.jpg": "805b49f96da9d6866c338e6d2ef368e8e4a3c8d6050effbc4277e1256383a51f",
+      "slide-03.jpg": "ebd43eac0cd8df0959433f01e8f5a2dcf56482a494f6c524df02539ff4d6da45",
+      "slide-04.jpg": "9ddbab2f14e8f0e51f8f02b58bef03cc5605f24e455b9d10d7afdebda43dedfc",
+      "slide-05.jpg": "6741b60ee0d23526c9ce8dc258f169345005ac02fa33f89277da5b1c5f130a90",
+      "slide-06.jpg": "da86952df4b0aa96f0266fb65dd92a6a9dee0d052b9967f5c880f0227031a09f",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "c2988896770ed60b8c0370ed4d479dacf0ae55d2c0e0abf4a1fff2ac500b61a9"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 17 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AvaMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 17 December 2026; 21.6 s 1080x1920 30 fps, decoded AAC mean -16.9 dB peak -1.2 dB; machine listening: 60 of 58 words heard, 0 silence gaps.",
+    "reel_sha256": {
+      "reel.mp4": "26e792ab80de479b0fcb575afe5d44ac26692dea242ab56f502475ed01f3f5a4",
+      "reel.json": "52c025390f133ecdaabfb97d22b74b21998d4f2bac179bff00f910eab12b0bc0",
+      "cover.jpg": "1517b781b360ae4cb843a982e449e560e7f0f37a0235e46aa90ae26459ae5971"
+    }
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-18-2",
+    "date": "2026-12-18",
+    "slot": 2,
+    "title": "Five texts for the friend who's quiet this December",
+    "folder": "queue/gms/2026-12-18/carousel-2",
+    "sha256": {
+      "carousel.json": "ac45c531a484e8d692099387249fc89f41eae0c83fb8375be62b0da757217538",
+      "slide-01.jpg": "ef1f1fb91873ba46a7a2b48d23bd12498f31205cf7c9c4265ba5afa28ccbccdc",
+      "slide-02.jpg": "4cb91dd37440a467948b5230e9baaa7eff1c1b4c7a385f95abea43b85160e46d",
+      "slide-03.jpg": "2cc66c6a6fd7fe6f24a2096081862f2ab8ffac815b7a24da49f163eb9be2db15",
+      "slide-04.jpg": "4b910988bf82f36a21dbaac70419a98b81a7b04cf8108871ac4b89aa3ecf6c33",
+      "slide-05.jpg": "5961e9829c08cda17510f15197afc1cb11ca6fee6e7ddab449e6e08424dfd91b",
+      "slide-06.jpg": "860a6559e0ae6e2c70683427a31b79d0605861cf1d45b61fe957213d608fbe4e",
+      "slide-07.jpg": "b81c76e8cd044bf5c5c7962e25fbb876fc012dd93adc6eceda74ebe58747c1f4",
+      "tiktok.mp4": "484ca784f2f11fc51b36d434f2abaf1f8b7b0e5354fdca24a4e350c2bd5e45a3"
+    },
+    "qa": "Photo-led (owner 16 December 2026), rendered with editor-kit/photo_carousel.py: 7 real goodmessagestudio.com shop photos none used by the account since 4 December, all 7 slides inspected on the contact sheet 17 December 2026 (readable English text, cover print fully visible), no price, customer or result.",
+    "publish_order": 2
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-19-1",
+    "date": "2026-12-19",
+    "slot": 1,
+    "title": "Your friend always hosts? Do this.",
+    "folder": "queue/gms/2026-12-19/carousel-1",
+    "sha256": {
+      "carousel.json": "ff00d56612b325a7b75ee443e9cebf3bb8009520827855fc1411f78bb0b964fe",
+      "slide-01.jpg": "75b9bcc197a307c4d51aa808bc0228043e7dfcc75cf6f33b7c441c0db3c4b042",
+      "slide-02.jpg": "cc455f71e28e01b89cb579412f4dcc645ddb0ef29e40ae70d536eb8155f55378",
+      "slide-03.jpg": "b6102cb49a68ec8e77931340de68043186c7d70b53dca2dbde2d323b04995b68",
+      "slide-04.jpg": "7459ccf29be5d8332daa862bf91e523cd3e0d549753c10b04cc78f27eba8be8d",
+      "slide-05.jpg": "17fe674b86e54d1443c75bc58f6bab2a43d5dcac4822f979c545a2a65844d337",
+      "slide-06.jpg": "7f137ce0ba494d6564c6a902b952ef9376f4318fe4351a5da5d31f7482098a07",
+      "slide-07.jpg": "2af8d8f021cb979bde9ced0652383a62660cbfaf69f2d6780fba0cae450dacf3",
+      "tiktok.mp4": "e860cf5b621b0a4a7cb0a34df8439eed99c0e40f5a7cf10303f64a64e3e94cf5"
+    },
+    "qa": "All 7 slides visually inspected on the contact sheet 17 December 2026: English, readable text, typographic cover and text slides (every shop photo was used by the account in the last 14 days), no product photo, price, customer or result.",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AvaMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 17 December 2026; 21.9 s 1080x1920 30 fps, decoded AAC mean -17.1 dB peak -1.4 dB; machine listening: 62 of 54 words heard, 0 silence gaps.",
+    "reel_sha256": {
+      "reel.mp4": "e9cf45166fdf2dc7977923d1aeb4cd14b9d1e6c761621c4e1b473964caf829f3",
+      "reel.json": "36a236b1035d25058b95423a4384b42bb2bbde58138d9bc43e0d9787c7d5e16e",
+      "cover.jpg": "41820be3ddc36ee53b2a031bc5349cab38b9bc502ac928895bee4f9f44dc23ed"
+    }
+  },
+  {
+    "brand": "gms",
+    "market_timezone": "Asia/Singapore",
+    "id": "gms-2026-12-19-2",
+    "date": "2026-12-19",
+    "slot": 2,
+    "title": "What to write when you don't know what to say",
+    "folder": "queue/gms/2026-12-19/carousel-2",
+    "sha256": {
+      "carousel.json": "02265bed31a3227df94ffa47d1b9c64a4dd393eb6a1c687a97c7dde5bbd83e44",
+      "slide-01.jpg": "dbb7de098eaef30119b097606d8ffc272dcbcd5064888684fbdbe0452c129dcb",
+      "slide-02.jpg": "01cf2c5d36abd1982066bf3d0da27981b4eecf16fe8228d99df285af91dba99c",
+      "slide-03.jpg": "27549314874b73a34c4fbf3776d52601109cc27d037afc6ca19d28826708589a",
+      "slide-04.jpg": "2dfd95c90ab684dbb3810e30423433027bc9388e6bcc8b14f8497bad6b296976",
+      "slide-05.jpg": "c3aa7127847068fd6da20c59adf0a9728576ee1fb5d46ae28983cfb1fbced328",
+      "slide-06.jpg": "9238ef263e95b9b6f5defb08ab5670ab5f77e1c05288a2fe8e7574912e0914be",
+      "slide-07.jpg": "996c77f844e75b9cdf3c25e59dedfc6131dde335b0e2c2b70acb18efa3cf81a7",
+      "tiktok.mp4": "d6d8b14385fd34ca46eddd088839d93cd9eafd7e8b880c435c59f9b9f1b07550"
+    },
+    "qa": "Photo-led (owner 16 December 2026), rendered with editor-kit/photo_carousel.py: 7 real goodmessagestudio.com shop photos none used by the account since 4 December, all 7 slides inspected on the contact sheet 17 December 2026 (readable English text, cover print fully visible), no price, customer or result.",
+    "publish_order": 2
   }
 ]

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19",
+  "title": "Your friend always hosts? Do this.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 21.866667,
+  "caption": "Your friend always hosts? Do this.\n\nThe one who looks after everyone deserves a turn.\n\nEveryday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/.\n\nWhich one would you send today? Tell us in the comments.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #ChristmasHosting #BestFriend #Friendship #GiftForHer #singapore #australia #newzealand #hongkong #malaysia #melbourne #nzfashion",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded gms track",
+  "story": "videokit3d/stories/gms-host-the-host-paper.json",
+  "sources": [],
+  "learning": "Paper layout with a chat card: friendship advice, first-second hook on the sticky note",
+  "approved": true,
+  "audio_review": "Machine listening 2026-12-17 (offline recognizer pocketsphinx en-us, full track): 62 words heard for 54 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}
