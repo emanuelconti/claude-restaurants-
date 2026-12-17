@@ -91,6 +91,10 @@ Panels and numbers shown on getsowld.com (exp_0142, slip at 4.1 N, etc.) are ill
 - The 13 December PDFs are in the git history.
 - Editable versions live as claude.ai artifacts: deck https://claude.ai/artifact/59pCPg6fpQjbwV5LYPTZsF, business plan https://claude.ai/artifact/Ab9tUk5Vo33Az8Gi5ADQz4. When they change, regenerate the PDFs and the markdown here.
 
+## Private notes
+
+- People (advisor, founding engineers, cofounder search) and reference files that must not be public are in the private repository `emanuelconti/sowld`, file `docs/sowld/PRIVATE.md`. Read it before any work on team, hiring, deck or plan. Never copy its names into this public repository or anywhere public.
+
 ## Deck and business plan: provisional
 
 - Both are drafts. The real business plan and deck will be rewritten with the cofounders once the team is in place. Until then, do not polish them unless the owner asks; use them only as a reference for wording and numbers (always within the hypotheses table above).
