@@ -74,7 +74,7 @@ Panels and numbers shown on getsowld.com (exp_0142, slip at 4.1 N, etc.) are ill
 
 ## Links
 
-- Website: https://getsowld.com (Render static site "getsowld", built from `getsowld-site/` on branch `claude/ricerche-automatiche-performance-x5pstt`; auto-deploy on push).
+- Website: https://getsowld.com (Render static site "getsowld", built from `getsowld-site/` on branch `claude/ricerche-automatiche-performance-x5pstt`; auto-deploy on push). `getsowld-site/index.html` is generated: change the sources in `getsowld-src/` and rebuild, as `getsowld-src/README.md` explains (design rules, the instant-loading Earth, checks before pushing).
 - Site chat agent: `sowld-agent/` (Node web service, to deploy on Render as `sowld-agent`, needs `ANTHROPIC_API_KEY`).
 - https://sincronia.live = the **old Sowld**, renamed SincronIA (Render service `sowld`, srv-d9k6jnnavr4c73aaidk0). Separate project: do not touch it from Sowld work.
 - LinkedIn: the Sowld company page (source of the positioning above).

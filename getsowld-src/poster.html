@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Earth poster</title><style>html,body{margin:0;background:#04070d}#b{position:relative;width:var(--s);height:var(--s)}canvas{position:absolute;inset:0;width:100%;height:100%}</style></head>
+<body><div id="b"><canvas></canvas></div>
+<script src="earth.js"></script>
+<script>
+// Open through a server started at the repository root: /getsowld-src/poster.html?s=1400&big=1&t=0
+var q=new URLSearchParams(location.search), S=+q.get('s')||1400, big=q.get('big')!=='0', T=+(q.get('t')||0), I='../getsowld-site/img/';
+document.getElementById('b').style.setProperty('--s',S+'px');
+var E=sxEarth(document.getElementById('b'),{still:true,size:S,dpr:1,maxDpr:1});
+function load(src){ return new Promise(function(res,rej){ var i=new Image(); i.onload=function(){res(i)}; i.onerror=rej; i.src=src; }); }
+Promise.all([load(I+(big?'earth-day-4k.webp':'earth-day-2k.webp')),load(I+(big?'earth-night-4k.webp':'earth-night-2k.webp')),load(I+(big?'earth-clouds-2k.webp':'earth-clouds-1k.webp'))]).then(function(a){
+  E.tex(0,a[0]); E.tex(1,a[1]); E.tex(2,a[2]); E.cloudOn(1); E.draw(T); window.DONE=E.cv.toDataURL('image/png'); window.MARK=E.mark(0.36-2*Math.PI/260*T);
+}).catch(function(e){ window.DONE='ERR '+e; });
+</script></body></html>
