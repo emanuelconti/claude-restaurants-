@@ -1,0 +1,107 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 1812,
+ "endLine": "Check in. Keep it light.",
+ "endAccent": "light.",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 17 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Your friend has gone quiet. Here's how to check in without making it awkward.",
+   "caps": [
+    "Your friend has gone quiet.",
+    "Here's how to check in",
+    "without making it awkward."
+   ],
+   "big": "Gone quiet?",
+   "accentWords": [
+    "quiet."
+   ]
+  },
+  {
+   "kind": "steps",
+   "label": "",
+   "say": "Keep it short. No questions she has to answer.",
+   "caps": [
+    "Keep it short.",
+    "No questions",
+    "she has to answer."
+   ],
+   "title": "STEPS",
+   "items": [
+    "Short",
+    "No questions",
+    "No pressure"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Try this: no need to reply, just thinking of you.",
+   "caps": [
+    "Try this:",
+    "no need to reply,",
+    "just thinking of you."
+   ],
+   "who": "Maya",
+   "accentWords": [
+    "reply,"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "No need to reply. Just thinking of you"
+    },
+    {
+     "from": "them",
+     "text": "that actually made my day"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "Offer one small thing. A walk. A coffee. A movie on the couch.",
+   "caps": [
+    "Offer one small thing.",
+    "A walk. A coffee.",
+    "A movie on the couch."
+   ],
+   "title": "offer one thing",
+   "items": [
+    "A walk",
+    "A coffee",
+    "A movie"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "You don't need the perfect words. You just need to show up.",
+   "caps": [
+    "You don't need",
+    "the perfect words.",
+    "You just need",
+    "to show up."
+   ],
+   "big": "Show up",
+   "accentWords": [
+    "show"
+   ]
+  }
+ ]
+}

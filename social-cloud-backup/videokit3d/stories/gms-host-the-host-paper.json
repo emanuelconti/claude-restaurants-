@@ -1,0 +1,107 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 1912,
+ "endLine": "Host the host.",
+ "endAccent": "host.",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 17 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Your friend always hosts. This year, take care of her.",
+   "caps": [
+    "Your friend always hosts.",
+    "This year,",
+    "take care of her."
+   ],
+   "big": "Always hosting?",
+   "accentWords": [
+    "her."
+   ]
+  },
+  {
+   "kind": "steps",
+   "label": "",
+   "say": "Arrive early. Stay late. Do the dishes before she asks.",
+   "caps": [
+    "Arrive early.",
+    "Stay late.",
+    "Do the dishes",
+    "before she asks."
+   ],
+   "title": "STEPS",
+   "items": [
+    "Arrive early",
+    "Stay late",
+    "Do the dishes"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Send a thank you the next morning. Name one thing she did.",
+   "caps": [
+    "Send a thank you",
+    "the next morning.",
+    "Name one thing she did."
+   ],
+   "who": "Lena",
+   "accentWords": [
+    "thank"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "That soup last night?? Need the recipe. Thank you for having us"
+    },
+    {
+     "from": "them",
+     "text": "you're the only one who ever says that"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "Next time, invite her over. Let her be the guest.",
+   "caps": [
+    "Next time,",
+    "invite her over.",
+    "Let her be the guest."
+   ],
+   "title": "swap roles",
+   "items": [
+    "Invite her",
+    "Cook for her",
+    "She just relaxes"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "The one who looks after everyone deserves to be looked after too.",
+   "caps": [
+    "The one who looks after everyone",
+    "deserves to be",
+    "looked after too."
+   ],
+   "big": "Her turn",
+   "accentWords": [
+    "too."
+   ]
+  }
+ ]
+}
