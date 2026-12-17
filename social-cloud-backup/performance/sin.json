@@ -6,6 +6,22 @@
   "timezone": "Europe/Paris",
   "posts": [
     {
+      "title": "The robot that took five hours to cross a room",
+      "stamp": "2026-12-17T17:23:46+01:00",
+      "local_hour": 17,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhDmXhvnxKQ/"
+    },
+    {
+      "title": "Elmer and Elsie, the robot tortoises of 1948",
+      "stamp": "2026-12-17T13:02:42+01:00",
+      "local_hour": 13,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhDIc-TheJI/"
+    },
+    {
       "title": "Unimate, the robot that took the hottest job",
       "stamp": "2026-12-16T17:53:07+01:00",
       "local_hour": 17,
@@ -388,36 +404,25 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgXT_6HiNCx/"
-    },
-    {
-      "title": "December funding checklist for founders",
-      "stamp": "2026-11-30T11:06:55+01:00",
-      "local_hour": 11,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgXJuXEjb2X/"
-    },
-    {
-      "title": "How to start the week with one clear priority",
-      "stamp": "2026-11-30T09:06:48+01:00",
-      "local_hour": 9,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgW77pqzQRD/"
     }
   ],
   "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
-  "market_date": "2026-12-17",
+  "market_date": "2026-12-18",
   "mature_hour_summary": [
     {
       "local_hour": 12,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 13,
       "posts": 1,
       "median_public_interactions": 1
+    },
+    {
+      "local_hour": 17,
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 21,
