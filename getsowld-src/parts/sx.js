@@ -8,12 +8,12 @@ function onScrollRaf(fn){ var t=false; addEventListener('scroll',function(){ if(
 /* ---------- header: solid once you scroll, away on the way down, back on the way up ---------- */
 (function(){
   var hd=document.querySelector('.sx-hd'); if(!hd) return;
-  var lastY=scrollY;
+  var lastY=0; /* scrollY is read from the first frame on: reading it now would force a layout while the page is parsed */
   function menuOpen(){ var m=document.getElementById('sowld-menu'); return !!(m&&!m.hidden); }
   function upd(){ var y=scrollY; hd.classList.toggle('sx-solid',y>24||menuOpen());
     if(menuOpen()||y<420){ hd.classList.remove('sx-away'); lastY=y; return; }
     if(y>lastY+8){ hd.classList.add('sx-away'); lastY=y; } else if(y<lastY-8){ hd.classList.remove('sx-away'); lastY=y; } }
-  onScrollRaf(upd); upd();
+  onScrollRaf(upd); requestAnimationFrame(upd);
   hd.addEventListener('focusin',function(){ hd.classList.remove('sx-away'); });
 })();
 
@@ -48,34 +48,43 @@ document.addEventListener('click',function(e){
   addEventListener('resize',function(){ if(innerWidth>=1024) set(false); });
 })();
 
-/* ---------- hero: the Earth. The poster is the same frame at t = 0, so the swap is invisible ---------- */
+/* ---------- hero: the Earth. The poster is the same frame at t = 0, drawn at the same size: the swap is invisible ---------- */
 (function(){
   var box=document.querySelector('.sx-globe'); if(!box||!window.sxEarth||RM) return;
   var pin=box.querySelector('.sx-pin'), hero=box.closest('.sx-hero');
-  var E=null, ready=false, run=false, raf=0, T=0, prev=0, minDt=LITE?32:0, lastDraw=0, P0={x:.4266,y:.3382}, pinTx='';
-  function load(s){ return new Promise(function(res,rej){ var i=new Image(); i.decoding='async'; i.onload=function(){ if(i.decode) i.decode().then(function(){res(i);},function(){res(i);}); else res(i); }; i.onerror=rej; i.src=s; }); }
+  var E=null, ready=false, run=false, raf=0, T=0, prev=0, minDt=LITE?32:0, lastDraw=0, L0=0, P0={x:.4266,y:.3382}, pinTx='', visible=true;
+  /* B: the poster this screen shows (860 or 1400 px). The canvas never draws smaller than it, with the same dot scale */
+  var B=matchMedia('(max-width: 899px)').matches?860:1400, D=window.sxEarthDot[B], DPR=Math.min(window.devicePixelRatio||1,2);
+  function res(w){ return LITE?B:Math.max(B,Math.round(w*DPR)); }
+  function img(s){ return new Promise(function(ok,ko){ var i=new Image(); i.decoding='async'; i.onload=function(){ if(i.decode) i.decode().then(function(){ok(i);},function(){ok(i);}); else ok(i); }; i.onerror=ko; i.src=s; }); }
+  /* decoded off the main thread where the browser can, so the upload does not freeze the page */
+  function load(s){ if(!window.createImageBitmap||!window.fetch) return img(s);
+    return fetch(s).then(function(r){ if(!r.ok) throw r.status; return r.blob(); }).then(function(b){ return createImageBitmap(b); }).catch(function(){ return img(s); }); }
+  function idle(f){ if(window.requestIdleCallback) requestIdleCallback(f,{timeout:400}); else setTimeout(f,40); }
   function pinAt(lon){ if(!pin) return; var m=E.mark(lon), w=box.clientWidth;
     var tx='translate3d('+((m.x-P0.x)*w).toFixed(1)+'px,'+((m.y-P0.y)*w).toFixed(1)+'px,0)';
     if(tx!==pinTx){ pin.style.transform=tx; pinTx=tx; } pin.classList.toggle('sx-off',m.z<.2); }
   function frame(now){ raf=0; if(!run) return;
-    if(prev) T+=Math.min(now-prev,50)/1000; prev=now;
+    /* it holds still while it takes the poster's place, then starts to turn, gently */
+    var dt=prev?Math.min(now-prev,50)/1000:0; prev=now;
+    if(L0){ var k=cl((now-L0-900)/1600); T+=dt*k*k*(3-2*k); }
     if(!lastDraw||now-lastDraw>=minDt){ lastDraw=now; var lon=E.draw(T); pinAt(lon);
-      if(!box.classList.contains('sx-live')){ box.classList.add('sx-live','sx-ready'); setTimeout(function(){ box.classList.add('sx-done'); },900); } }
+      if(!L0){ L0=now; box.classList.add('sx-live','sx-ready'); setTimeout(function(){ box.classList.add('sx-done'); },900); } }
     raf=requestAnimationFrame(frame); }
   function start(){ if(run||!E||!ready||document.hidden) return; run=true; prev=0; lastDraw=0; raf=requestAnimationFrame(frame); }
   function stop(){ run=false; if(raf) cancelAnimationFrame(raf); raf=0; }
-  var visible=true;
   function boot(){
-    var w=box.clientWidth, dpr=Math.min(window.devicePixelRatio||1,LITE?1.5:2);
-    E=window.sxEarth(box,{dpr:dpr}); if(!E) return;
-    var big=!LITE&&E.big()&&w*dpr>1100;
-    var src=big?['img/earth-day-4k.webp','img/earth-night-4k.webp','img/earth-clouds-2k.webp']:['img/earth-day-2k.webp','img/earth-night-2k.webp','img/earth-clouds-1k.webp'];
-    Promise.all(src.map(load)).then(function(im){
-      var k=0; (function up(){ E.tex(k,im[k]); k++; if(k<3) requestAnimationFrame(up); else { E.cloudOn(1); ready=true; if(visible) start(); } })();
-    },function(){ /* the poster stays */ });
-    E.cv.addEventListener('webglcontextlost',function(e){ e.preventDefault(); stop(); E=null; ready=false; box.classList.remove('sx-live','sx-done'); },false);
-    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visible=es[0].isIntersecting; if(visible) start(); else stop(); }).observe(hero||box);
-    document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else if(visible) start(); });
+    window.sxEarth(box,{px:res,dot:function(px){ return D*px/B; }},function(e){
+      if(!e) return; E=e;
+      /* the same maps the poster was rendered with: 4k for the 1400 px poster, 2k for the 860 px one */
+      var src=B>1000&&E.big()?['img/earth-day-4k.webp','img/earth-night-4k.webp','img/earth-clouds-2k.webp']:['img/earth-day-2k.webp','img/earth-night-2k.webp','img/earth-clouds-1k.webp'];
+      Promise.all(src.map(load)).then(function(im){
+        var k=0; (function up(){ if(!E) return; E.tex(k,im[k]); if(im[k].close) im[k].close(); k++; if(k<3) idle(up); else { E.cloudOn(1); ready=true; if(visible) start(); } })();
+      },function(){ /* the poster stays */ });
+      E.cv.addEventListener('webglcontextlost',function(ev){ ev.preventDefault(); stop(); E=null; ready=false; box.classList.remove('sx-live','sx-done'); },false);
+      if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visible=es[0].isIntersecting; if(visible) start(); else stop(); }).observe(hero||box);
+      document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else if(visible) start(); });
+    });
   }
   function later(){ if(window.requestIdleCallback) requestIdleCallback(boot,{timeout:900}); else setTimeout(boot,120); }
   if(document.readyState==='complete') later(); else addEventListener('load',later);
@@ -94,9 +103,9 @@ document.addEventListener('click',function(e){
     Lc.style.transform='translate3d('+lx.toFixed(1)+'px,0,0)'; Rc.style.transform='translate3d('+(-lx).toFixed(1)+'px,0,0)';
     S.style.opacity=cl((p-.36)/.3).toFixed(3);
     var to=ease(cl((p-.5)/.22)); Tx.style.opacity=to.toFixed(3); Tx.style.transform='translate3d(0,calc(-50% + '+((1-to)*30).toFixed(1)+'px),0)'; }
-  measure(); addEventListener('resize',function(){ measure(); upd(); });
+  addEventListener('resize',function(){ measure(); upd(); });
   if(window.ResizeObserver) new ResizeObserver(function(){ measure(); upd(); }).observe(document.body);
-  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[0].isIntersecting; sec.classList.toggle('sx-anim',near); if(near){ measure(); upd(); } },{rootMargin:'50% 0px'}).observe(sec); else near=true;
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[0].isIntersecting; sec.classList.toggle('sx-anim',near); if(near){ measure(); upd(); } },{rootMargin:'50% 0px'}).observe(sec); else { near=true; measure(); }
   onScrollRaf(upd); upd();
 })();
 
@@ -118,8 +127,10 @@ document.addEventListener('click',function(e){
   function upd(){ if(!near) return; var r=box.getBoundingClientRect(), H=innerHeight; var p=cl((H*.82-r.top)/(r.height*.8));
     routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=(l*(1-p)).toFixed(1); });
     if(slip) slip.classList.toggle('sx-on',p>.98); }
-  routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=l; });
-  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[0].isIntersecting; if(near) upd(); },{rootMargin:'10% 0px'}).observe(fig); else near=true;
+  var armed=false; function arm(){ if(armed) return; armed=true; routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=l; }); }
+  if(window.requestIdleCallback) requestIdleCallback(arm,{timeout:3000}); else setTimeout(arm,1500);
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) arm(); },{rootMargin:'150% 0px'}).observe(fig);
+    new IntersectionObserver(function(es){ near=es[0].isIntersecting; if(near){ arm(); upd(); } },{rootMargin:'10% 0px'}).observe(fig); } else { near=true; arm(); }
   onScrollRaf(upd); addEventListener('resize',upd); upd();
 })();
 

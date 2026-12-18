@@ -1,0 +1,13 @@
+/* ---------- the opening: nothing jumps ----------
+   1. The 32 px preview (LQIP, from parts/lqip.txt) is in the first paint.
+   2. The poster fades in over it once decoded (sx-ready), then the preview fades out behind it.
+   3. Header and hero text wait for their fonts (sx-fl, set by parts/fonts.js, 1 s at most): they appear once, in
+      their final font, in the first frame the fonts are ready, with a short fade. No swap from a fallback font.
+   Keep the fades short: they start the moment things are ready, and a long one only makes the page feel slower. */
+.sx-globe:before{content:"";position:absolute;inset:0;background:url(LQIP) 0 0/100% 100% no-repeat;transition:opacity .4s linear .3s}
+.sx-globe.sx-ready:before{opacity:0}
+html.sx-js .sx-globe img{opacity:0;transition:opacity .35s var(--sx-ease)}
+html.sx-js .sx-globe.sx-ready img{opacity:1}
+.sx-hd-in,.sx-hero-in,.sx-giant{transition:opacity .35s var(--sx-ease)}
+html.sx-fl .sx-hd-in,html.sx-fl .sx-hero-in,html.sx-fl .sx-pin,html.sx-fl .sx-giant{opacity:0}
+html.sw-rm .sx-hd-in,html.sw-rm .sx-hero-in,html.sw-rm .sx-giant,html.sw-rm .sx-globe img,html.sw-rm .sx-globe:before{transition:none}

@@ -1,11 +1,19 @@
-/* ---------- hero: the Earth (WebGL). The poster in the page is this same frame at t = 0 ---------- */
-window.sxEarth=function(box,opt){
+/* ---------- hero: the Earth (WebGL). The poster in the page is this same frame at t = 0 ----------
+   sxEarth(box, opt)      returns the globe, or null without WebGL.
+   sxEarth(box, opt, cb)  calls cb(globe or null) once the shader is ready, compiling it off the main thread
+                          where the browser can (KHR_parallel_shader_compile), so the page never freezes for it.
+   opt.px(w) -> canvas size in device px for a globe w css px wide; opt.dot(px) -> scale of the Barcelona dot.
+   The posters and the live globe use the same values (sxEarthDot), so frame t = 0 is the poster, pixel for pixel. */
+window.sxEarthDot={860:2,1400:1.6};
+window.sxEarth=function(box,opt,cb){
   opt=opt||{};
-  var cv=box.querySelector('canvas'); if(!cv) return null;
+  var cv=box.querySelector('canvas'); if(!cv) return cb?cb(null):null;
   var gl=null; try{ gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:!!opt.still,powerPreference:'high-performance'}); }catch(e){}
-  if(!gl) return null;
+  if(!gl) return cb?cb(null):null;
   var deriv=gl.getExtension('OES_standard_derivatives');
   var aniso=gl.getExtension('EXT_texture_filter_anisotropic')||gl.getExtension('WEBKIT_EXT_texture_filter_anisotropic');
+  /* read once, now: a getParameter after an upload would make the page wait for the GPU */
+  var anisoN=aniso?Math.min(8,gl.getParameter(aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT)||1):1;
   var VS='attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}';
   var FS=(deriv?'#extension GL_OES_standard_derivatives : enable\n#define SX_D 1\n':'')+[
   '#ifdef GL_FRAGMENT_PRECISION_HIGH',
@@ -84,9 +92,16 @@ window.sxEarth=function(box,opt){
   ' o.rgb+=vec3(dn)*(1.5/255.)*step(.004,o.a)*(1.-a*.85);',
   ' gl_FragColor=clamp(o,0.,1.);',
   '}'].join('\n');
-  function sh(t,s){ var o=gl.createShader(t); gl.shaderSource(o,s); gl.compileShader(o); if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)){ if(window.console) console.warn('Sowld earth shader:',gl.getShaderInfoLog(o)); return null; } return o; }
-  var vs=sh(gl.VERTEX_SHADER,VS), fs=sh(gl.FRAGMENT_SHADER,FS); if(!vs||!fs) return null;
-  var pr=gl.createProgram(); gl.attachShader(pr,vs); gl.attachShader(pr,fs); gl.linkProgram(pr); if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) return null;
+  /* no status query until the link is done: asking earlier would wait for the compiler */
+  function sh(t,s){ var o=gl.createShader(t); gl.shaderSource(o,s); gl.compileShader(o); return o; }
+  var vs=sh(gl.VERTEX_SHADER,VS), fs=sh(gl.FRAGMENT_SHADER,FS);
+  var pr=gl.createProgram(); gl.attachShader(pr,vs); gl.attachShader(pr,fs); gl.linkProgram(pr);
+  var par=cb&&gl.getExtension('KHR_parallel_shader_compile');
+  if(!cb) return finish();
+  (function poll(){ if(gl.isContextLost()) return cb(null); if(!par||gl.getProgramParameter(pr,par.COMPLETION_STATUS_KHR)) cb(finish()); else setTimeout(poll,24); })();
+  return;
+  function finish(){
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){ if(window.console) console.warn('Sowld earth shader:',gl.getShaderInfoLog(fs)||gl.getShaderInfoLog(vs)||gl.getProgramInfoLog(pr)); return null; }
   gl.useProgram(pr);
   var buf=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buf); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
   var loc=gl.getAttribLocation(pr,'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
@@ -105,11 +120,11 @@ window.sxEarth=function(box,opt){
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
     if(deriv){ gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR); } else gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
-    if(aniso) gl.texParameterf(gl.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(8,gl.getParameter(aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
+    if(aniso) gl.texParameterf(gl.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,anisoN);
     return t; }
   var dpr=Math.min(opt.dpr||devicePixelRatio||1,opt.maxDpr||2), size=0, bw=box.clientWidth;
   if(window.ResizeObserver) new ResizeObserver(function(e){ bw=e[0].contentRect.width; }).observe(box);
-  function fit(){ var w=opt.size||bw||box.clientWidth||1; var px=Math.round(w*dpr); if(px!==size){ size=px; cv.width=px; cv.height=px; gl.viewport(0,0,px,px); gl.uniform1f(U.uRpx,px*.5*.84); gl.uniform1f(U.uDpr,dpr); } return w; }
+  function fit(){ var w=opt.size||bw||box.clientWidth||1; var px=opt.px?opt.px(w):Math.round(w*dpr); if(px!==size){ size=px; cv.width=px; cv.height=px; gl.viewport(0,0,px,px); gl.uniform1f(U.uRpx,px*.5*.84); gl.uniform1f(U.uDpr,opt.dot?opt.dot(px):dpr); } return w; }
   function draw(t){ fit(); var lon=LON0-SPIN*t; gl.uniform1f(U.uLon,lon); gl.uniform1f(U.uCloudLon,-DRIFT*t); gl.uniform1f(U.uPulse,(t%PULSE)/PULSE);
     gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLES,0,6); return lon; }
   /* where Barcelona is on screen, for the label */
@@ -119,4 +134,5 @@ window.sxEarth=function(box,opt){
     var cr=Math.cos(.17),sr=Math.sin(.17), x3=cr*x+sr*y2, y3=-sr*x+cr*y2;
     return {x:.5+x3*.42, y:.5-y3*.42, z:z2}; }
   return { gl:gl, cv:cv, tex:tex, draw:draw, mark:mark, cloudOn:function(k){ gl.uniform1f(U.uCloudOn,k); }, big:function(){ var m=gl.getParameter(gl.MAX_TEXTURE_SIZE)||0; return m>=4096; } };
+  }
 };

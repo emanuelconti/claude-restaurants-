@@ -85,6 +85,12 @@ def swap(block, old, new):
     assert block.count(old) == 1, (old, block.count(old))
     return block.replace(old, new)
 
+# B5: the rail reads its width after layout (ResizeObserver) and runs only on screen. Its old measure() forced a full
+# layout while the page was still being parsed, the longest freeze before the first paint on a phone.
+B5 = swap(B5, "drag=null, vis=true, hold=0,", "drag=null, vis=!('IntersectionObserver' in window), hold=0,")
+B5 = swap(B5, "  measure(); if(window.ResizeObserver) new ResizeObserver(measure).observe(track); else addEventListener('resize',measure);", "  if(window.ResizeObserver) new ResizeObserver(measure).observe(track); else { addEventListener('resize',measure); setTimeout(measure,0); }")
+B5 = swap(B5, "  put(); raf=requestAnimationFrame(step);\n})();", "  put(); if(vis) raf=requestAnimationFrame(step);\n})();")
+
 # B2 (customers): the chess photo now opens the triptych, the flower close-up opens the thesis
 B2 = swap(B2, 'object-cover object-[50%_30%]" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438923.webp"', 'object-cover object-[50%_30%]" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438990.webp"')
 B2 = swap(B2, 'src="img/8438966.webp"', 'src="img/8438945.webp"')
@@ -146,7 +152,7 @@ head = '''<!doctype html>
 %s
 %s
 %s
-</head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + '.sx-globe{background:url(%s) 0 0/100%% 100%% no-repeat}.sx-globe.sx-ready{background-image:none}' % P('lqip.txt').strip(), detect, lite_css, head_meta)
+</head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + mini(P('open.css')).replace('LQIP', P('lqip.txt').strip()), detect + '\n<script>' + P('fonts.js').strip() + '</script>', lite_css, head_meta)
 
 # ---------------------------------------------------------------- new header
 MARK = '<svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="currentColor"/><circle cx="15" cy="72.5" r="5.3" fill="currentColor"/></svg>'
@@ -156,7 +162,7 @@ header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" ar
 # ---------------------------------------------------------------- hero
 hero = '''<section class="sx-hero" id="top" aria-labelledby="sx-h1">
 <div class="sx-stars" aria-hidden="true"></div>
-<div class="sx-globe" aria-hidden="true"><picture><source media="(max-width: 899px)" srcset="img/earth-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/earth-860.webp" type="image/webp"><source srcset="img/earth-1400.avif" type="image/avif"><img src="img/earth-1400.webp" alt="" width="1400" height="1400" fetchpriority="high" decoding="async" onload="var i=this,g=i.parentNode.parentNode;(i.decode?i.decode():Promise.resolve()).catch(function(){}).then(function(){requestAnimationFrame(function(){requestAnimationFrame(function(){g.classList.add('sx-ready')})})})"></picture><canvas></canvas><span class="sx-pin" style="left:42.66%;top:33.82%"><span><em>Based in</em><b>BARCELONA</b></span></span></div>
+<div class="sx-globe" aria-hidden="true"><picture><source media="(max-width: 899px)" srcset="img/earth-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/earth-860.webp" type="image/webp"><source srcset="img/earth-1400.avif" type="image/avif"><img src="img/earth-1400.webp" alt="" width="1400" height="1400" fetchpriority="high" decoding="async" onload="var i=this,g=i.parentNode.parentNode;(i.decode?i.decode():Promise.resolve()).catch(function(){}).then(function(){g.classList.add('sx-ready')})"></picture><canvas></canvas><span class="sx-pin" style="left:42.66%;top:33.82%"><span><em>Based in</em><b>BARCELONA</b></span></span></div>
 <div class="sx-hero-in">
 <p class="sx-eyebrow">Engineering physical intelligence</p>
 <h1 class="sx-h1" id="sx-h1">Machines that discover <em>physical reality.</em></h1>
@@ -269,6 +275,10 @@ main_js = main_js.replace(old_links, "if(t){ e.preventDefault(); if(window.sxJum
 old_nav = "else { var s=document.querySelector(nav); if(s) s.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'}); }"
 assert main_js.count(old_nav) == 1
 main_js = main_js.replace(old_nav, "else { var s=document.querySelector(nav); if(s){ if(window.sxJump) sxJump(s); else s.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'}); } }")
+# 4d. canvas loops draw their first frame when the page is idle (they are far below the fold), not during the load
+old_first = "  requestAnimationFrame(function(n){ frame(n); start(); }); }"
+assert main_js.count(old_first) == 1
+main_js = main_js.replace(old_first, "  var first=function(){ if(!raf) frame(performance.now()); start(); };\n  if(window.requestIdleCallback) requestIdleCallback(first,{timeout:3000}); else setTimeout(first,700); }")
 # 5. the dialog and chat styles follow the palette
 print('js hex tokens:', sorted(set(m.group(0) for m in HEX.finditer(main_js))))
 main_js = remap_text(main_js)
@@ -279,6 +289,12 @@ assert main_js.startswith('<script>') and main_js.rstrip().endswith('</script>')
 scripts = data_js + '\n' + main_js + '\n<script>' + earth_js + '\n' + P('sx.js') + '</script>'
 
 html = head + '\n' + body + '\n' + scripts + '\n</body>\n</html>\n'
+# the old stylesheet keeps only the rules that can apply to this page (about 300 KB -> 67 KB): see purge.py
+import purge
+html = purge.purge_page(html)
+os.makedirs(os.path.join(B, 'qa-out'), exist_ok=True)
+json.dump(purge.DROPPED, open(os.path.join(B, 'qa-out', 'purged.json'), 'w'))
+print('css rules kept', purge.stats['kept'], 'dropped', purge.stats['dropped'])
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(B, '..', 'getsowld-site', 'index.html')
 open(out, 'w', encoding='utf-8').write(html)
 print('written', out, len(html))

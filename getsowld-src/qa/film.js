@@ -1,5 +1,6 @@
 // Films the first load the way LinkedIn's in-app browser sees it (iPhone, 4x slower CPU, 150 ms latency, 6 Mbps).
-// Every frame is saved: look for a blank frame, a dark disc or a jump between the poster and the live globe.
+// Every frame is saved: look for a white frame once the page shows, a dark disc, a jump between the poster and the
+// live globe, text in a fallback font or empty buttons. Header and hero text fade in once, when their fonts are ready.
 // SITE=http://localhost:8765/ OUT=getsowld-src/qa-out/film node getsowld-src/qa/film.js
 const {chromium,devices}=require('playwright'); const fs=require('fs');
 const SITE=process.env.SITE||'http://localhost:8765/'; const OUT=process.env.OUT||'getsowld-src/qa-out/film';

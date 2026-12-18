@@ -18,6 +18,8 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `parts/sx.js` | The live globe start, header and menu, word reveals, chart progress, and in-page links (`sxJump`). |
 | `earth.js` | The WebGL 1 Earth: day, night lights, clouds, ocean glint and atmosphere, all in one ray-traced sphere. |
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
+| `parts/open.css`, `parts/fonts.js` | The opening: the poster fades in over the preview, and header and hero text wait for their fonts, so nothing jumps. |
+| `purge.py` | Drops the rules of the old Tailwind stylesheet that can never apply to this page (about 300 KB down to 67 KB). `build.py` runs it. |
 | `chart.py` | Draws the experiment chart. Writes `parts/chart_l.svg` (landscape), `parts/chart_p.svg` (portrait) and `parts/chart_marks.json`. |
 | `topo.py` | Draws the contour lines behind the CTA. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
@@ -52,19 +54,23 @@ It must never look like SocialPerks again: no violet, no neon green, no pink glo
 - **Photos.** No photo appears twice on the page.
 - **Motion.** Keep the reveals and the globe. Everything respects `prefers-reduced-motion`.
 
-## The Earth: why it opens instantly
+## The opening: why nothing jumps
 
 This is what fixed the stutter when the site opens from LinkedIn. Keep every step.
 
-1. The 32 px preview from `parts/lqip.txt` is the background of `.sx-globe`, so it is in the first paint, already in the right colours.
-2. The poster `img/earth-860` or `img/earth-1400` is preloaded with high priority, AVIF first and WebP as fallback. When it has decoded, plus two frames, the globe gets `sx-ready`: the preview goes away and the pin fades in.
-3. The WebGL canvas starts only after all three textures are on the GPU (the `ready` flag in `sx.js`). Then it fades in over the poster (`sx-live`) and the poster is hidden (`sx-done`).
+1. **Nothing measures the page while it loads.** Scripts never read layout (`scrollY`, `offsetTop`, `clientWidth`, `scrollWidth`, `getBoundingClientRect`, `getTotalLength`) when they start: they read it from a `ResizeObserver`, an `IntersectionObserver`, a frame (`requestAnimationFrame`) or idle time. One such read in a script that runs while the page is parsed costs a full layout of the whole page before the first paint: about 200 ms on a mid-range phone.
+2. **Small stylesheet.** `purge.py` keeps only the old Tailwind rules that can apply here. `qa/purge.js` checks it.
+3. **The Earth is there at once.** The 32 px preview from `parts/lqip.txt` (lossless, so already in the right colours) is in the first paint (`.sx-globe:before`). The poster `img/earth-860` or `img/earth-1400` is preloaded with high priority, AVIF first and WebP as fallback. Once it has decoded, the globe gets `sx-ready`: the poster fades in over the preview, then the preview fades out and the pin appears.
+4. **Text appears once, in its final font.** `parts/fonts.js` keeps header and hero text hidden (`sx-fl`) until Libre Baskerville and Jost are ready, checked at every frame, for 1 s at most. Then it fades in. There is no frame in a fallback font, and no empty buttons.
+5. **The live globe replaces the poster without a seam.** The canvas draws at the poster's size (860 or 1400 px, never smaller) with the same dot scale (`sxEarthDot` in `earth.js`), so its first frame is the poster, pixel for pixel. It holds still while it fades in (`sx-live`) and the poster is hidden (`sx-done`), then starts to turn, gently.
+6. **No freeze when the globe starts.** It starts after the load event, in idle time. The shader compiles off the main thread where the browser can. The textures are decoded off the main thread (`createImageBitmap`) and sent to the GPU one per idle moment.
 
 Some rules follow from this:
 
-- The poster is frame t=0 of the live globe. If you change `earth.js` (light, glint, rotation, size), render the posters again, or the crossfade will jump.
+- Keep the fades short (about 0.35 s): they start the moment things are ready, and a longer one only makes the page feel slower.
+- The poster is frame t=0 of the live globe. If you change `earth.js` (light, glint, rotation, size, dot), render the posters again, or the crossfade will jump.
 - Textures must be power-of-two (4096×2048, 2048×1024, 1024×512): WebGL 1 cannot mipmap any other size.
-- The 4k day and night maps load only on desktops whose globe is wider than 1100 device pixels. Phones (up to 767 px), in-app browsers such as LinkedIn's, and slow touch devices get the 2k maps (`sw-lite` in the head script).
+- The globe uses the same maps as the poster it replaces: 4k day and night maps with the 1400 px poster (screens 900 px and wider), 2k with the 860 px one (phones).
 - Keep the credits in the footer: NASA Visible Earth, Blue Marble (day), and Solar System Scope, CC BY 4.0 (night lights and clouds).
 
 ## Commands
@@ -112,7 +118,8 @@ With the site served on port 8765, each check should give the result shown.
 | `node getsowld-src/qa/errors.js` | `errors: none`, on both desktop and phone. |
 | `node getsowld-src/qa/viewports.js` | `sw` equals `W` and `bad` is `[]` at every size, from 320 to 1920 px. Look at the screenshots in `getsowld-src/qa-out`. |
 | `node getsowld-src/qa/nav.js` | Every section lands between 0 and 128 px from the top. |
-| `node getsowld-src/qa/film.js` | No blank frame, no dark disc and no jump between poster and globe. Text is final from the first frame. Look at the frames in `getsowld-src/qa-out/film`. |
+| `node getsowld-src/qa/film.js` | No white frame once the page shows, no dark disc and no jump between poster and globe. Text appears once, already in its final font: never in a fallback font, never empty buttons. Look at the frames in `getsowld-src/qa-out/film`. |
+| `node getsowld-src/qa/purge.js` | `matching an element: 0` on desktop and phone: no rule removed by `purge.py` could ever apply. |
 
 Also check a phone by eye (390 px): open the menu, follow a link, and open and close the "Talk to Sowld" dialog.
 
