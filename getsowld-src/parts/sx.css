@@ -81,7 +81,7 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-logo svg{display:block;flex:none;width:26px;height:26px;opacity:.95}
 .sx-logo b{display:flex;flex-direction:column;line-height:1}
 .sx-logo b span:first-child{font-family:var(--sx-serif);font-weight:400;font-size:19px;letter-spacing:.14em}
-.sx-logo b span:last-child{margin-top:5px;font-family:var(--sx-sans);font-weight:500;font-size:7.5px;letter-spacing:.42em;color:rgba(242,240,232,.62)}
+.sx-logo b span+span{margin-top:5px;font-family:var(--sx-sans);font-weight:500;font-size:7.5px;letter-spacing:.42em;color:rgba(242,240,232,.62)}
 .sx-nav{display:none;align-items:center;gap:30px;margin-left:auto}
 .sx-nav a{font-size:12.5px;font-weight:400;letter-spacing:.04em;color:rgba(242,240,232,.74);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;transition:color .2s linear}
 .sx-nav a:hover{color:#fff}
@@ -102,8 +102,8 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-menu .sx-pill{margin-top:30px;align-self:flex-start}
 .sx-hd.sx-open{background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 @media (min-width:1024px){.sx-nav{display:flex}.sx-hd-cta{margin-left:10px}.sx-burger{display:none}}
-@media (max-width:430px){.sx-hd-in{gap:14px;padding:0 16px}.sx-logo b span:last-child{letter-spacing:.3em}.sx-hd .sx-pill{padding:0 12px;letter-spacing:.1em}}
-@media (max-width:350px){.sx-hd .sx-logo b span:last-child{display:none}}
+@media (max-width:430px){.sx-hd-in{gap:14px;padding:0 16px}.sx-logo b span+span{letter-spacing:.3em}.sx-hd .sx-pill{padding:0 12px;letter-spacing:.1em}}
+@media (max-width:350px){.sx-hd .sx-logo b span+span{display:none}}
 
 /* ---------- hero: the Earth at night ---------- */
 .sx-hero{position:relative;isolation:isolate;overflow:hidden;background:#04070d;color:#f2f0e8;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:110px 0 64px;
@@ -288,7 +288,7 @@ html.sx-jump .sp-cv-off{content-visibility:visible}
 @media (min-width:900px){.sx-ft-in{grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px}}
 .sx-ft .sx-logo{color:#0d0f12}
 .sx-ft .sx-logo svg{opacity:.9}
-.sx-ft .sx-logo b span:last-child{color:rgba(13,15,18,.6)}
+.sx-ft .sx-logo b span+span{color:rgba(13,15,18,.6)}
 .sx-ft h3{margin:0 0 16px;font-family:var(--sx-sans);font-size:10.5px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:rgba(13,15,18,.6)}
 .sx-ft ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .sx-ft li a,.sx-ft li span{display:inline-flex;align-items:center;min-height:32px;font-size:13.5px;color:#0d0f12;text-decoration:none}

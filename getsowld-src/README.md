@@ -17,11 +17,11 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `parts/sx.css` | The design system and every new style. It is not inside `@layer`, so it overrides the old Tailwind CSS. |
 | `parts/sx.js` | The live globe start, header and menu, word reveals, chart progress, and in-page links (`sxJump`). |
 | `earth.js` | The WebGL 1 Earth: day, night lights, clouds, ocean glint and atmosphere, all in one ray-traced sphere. |
-| `parts/lqip.txt` | 40 px Earth preview, inlined so the globe is there in the very first paint. |
+| `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
 | `chart.py` | Draws the experiment chart. Writes `parts/chart_l.svg` (landscape), `parts/chart_p.svg` (portrait) and `parts/chart_marks.json`. |
 | `topo.py` | Draws the contour lines behind the CTA. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
-| `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. |
+| `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. With `--lqip-only` it refreshes only the preview. |
 | `textures.py` | Rebuilds the six Earth textures in `getsowld-site/img`. Its output is byte-identical to what is online. |
 | `outline.py` | Prints the tag outline of `orig.html`, to find a block: `python3 outline.py 44 3`. |
 | `qa/` | The checks to run before pushing (below). |
@@ -56,7 +56,7 @@ It must never look like SocialPerks again: no violet, no neon green, no pink glo
 
 This is what fixed the stutter when the site opens from LinkedIn. Keep every step.
 
-1. The 40 px preview from `parts/lqip.txt` is the background of `.sx-globe`, so it is in the first paint.
+1. The 32 px preview from `parts/lqip.txt` is the background of `.sx-globe`, so it is in the first paint, already in the right colours.
 2. The poster `img/earth-860` or `img/earth-1400` is preloaded with high priority, AVIF first and WebP as fallback. When it has decoded, plus two frames, the globe gets `sx-ready`: the preview goes away and the pin fades in.
 3. The WebGL canvas starts only after all three textures are on the GPU (the `ready` flag in `sx.js`). Then it fades in over the poster (`sx-live`) and the poster is hidden (`sx-done`).
 
