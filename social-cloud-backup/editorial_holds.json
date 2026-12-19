@@ -30,6 +30,93 @@
       "brand": "gms",
       "date": "2026-12-13",
       "reason": "Owner12December: no account image reused within14days. Shopify source photographs in this unpublished carousel already occur in actually-used prior items; replace and review, no metadata-only clearance."
+    },
+    "sp-2026-12-20-1": {
+      "brand": "sp",
+      "date": "2026-12-20",
+      "reason": "Owner16December requires every carousel, including the Reel companion, to be photo-led with at most2text-only slides. Actual companion slides01-03 each visually verified text-only and confirmed by existing slide_is_text_only; current metadata describes7typographic/no-photo slides. Replace/review the companion under current rights/rotation rules, then normal approval. No media rehash-only clearance; video/receipts preserved. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-19 08:35:55 UTC",
+      "evidence": {
+        "reviewed_commit": "2110ca56c0af9f71b00a07d6c274bb795e6fa61b",
+        "carousel_metadata_sha": "bb50aed1bf8c2b19abf6f4a578c73f07989445a9",
+        "slides": [
+          {
+            "file": "slide-01.jpg",
+            "sha256": "74b6436838d1cd30935985d542dd1e8e02ec7c793f331b26b9145fbe6b517ef0",
+            "top_two_colour_fraction": 0.7421023965141612
+          },
+          {
+            "file": "slide-02.jpg",
+            "sha256": "e98fb0cc354ec39565e9b867c9bd63e189e7a760e971ffeab1077289ac9e2292",
+            "top_two_colour_fraction": 0.7799564270152506
+          },
+          {
+            "file": "slide-03.jpg",
+            "sha256": "55aa2f3804b604d98ca08e127b81fff390f275241d73647a22f5c5192b05d772",
+            "top_two_colour_fraction": 0.7943899782135077
+          }
+        ],
+        "visual_review": "All nine downloaded slides01-03perbrand viewed on first-three-per-brand.jpg; no photos on any. At least3text-only per carousel exceeds max2. Remaining4slides/video/audio NOT newly reviewed or approved.",
+        "validator_scope": "Existing text_only_carousel_issues skips kind=reel; ordinary health count alone did not establish companion compliance."
+      }
+    },
+    "sin-2026-12-20-1": {
+      "brand": "sin",
+      "date": "2026-12-20",
+      "reason": "Owner16December requires every carousel, including the Reel companion, to be photo-led with at most2text-only slides. Actual companion slides01-03 each visually verified text-only and confirmed by existing slide_is_text_only; current metadata describes7typographic/no-photo slides. Replace/review the companion under current rights/rotation rules, then normal approval. No media rehash-only clearance; video/receipts preserved. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-19 08:35:55 UTC",
+      "evidence": {
+        "reviewed_commit": "2110ca56c0af9f71b00a07d6c274bb795e6fa61b",
+        "carousel_metadata_sha": "470073380d7147c14ff2773b8ab66324f028eb37",
+        "slides": [
+          {
+            "file": "slide-01.jpg",
+            "sha256": "47521b52a18385acd4e00817be18dd7fd37565637e1e32886f4198055d22e500",
+            "top_two_colour_fraction": 0.6985294117647058
+          },
+          {
+            "file": "slide-02.jpg",
+            "sha256": "b6c8da446097c8943a83fe188b4c1b0853ca34853ea58c7cc785d011967dac8f",
+            "top_two_colour_fraction": 0.7799564270152506
+          },
+          {
+            "file": "slide-03.jpg",
+            "sha256": "43d05c653f39837fa279b3f32838cbde80a34b9c35463c7a1862870c193c385a",
+            "top_two_colour_fraction": 0.7636165577342048
+          }
+        ],
+        "visual_review": "All nine downloaded slides01-03perbrand viewed on first-three-per-brand.jpg; no photos on any. At least3text-only per carousel exceeds max2. Remaining4slides/video/audio NOT newly reviewed or approved.",
+        "validator_scope": "Existing text_only_carousel_issues skips kind=reel; ordinary health count alone did not establish companion compliance."
+      }
+    },
+    "gms-2026-12-20-1": {
+      "brand": "gms",
+      "date": "2026-12-20",
+      "reason": "Owner16December requires every carousel, including the Reel companion, to be photo-led with at most2text-only slides. Actual companion slides01-03 each visually verified text-only and confirmed by existing slide_is_text_only; current metadata describes7typographic/no-photo slides. Replace/review the companion under current rights/rotation rules, then normal approval. No media rehash-only clearance; video/receipts preserved. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-19 08:35:55 UTC",
+      "evidence": {
+        "reviewed_commit": "2110ca56c0af9f71b00a07d6c274bb795e6fa61b",
+        "carousel_metadata_sha": "50e9c16df8e57820b4d82ab57f8486184981a419",
+        "slides": [
+          {
+            "file": "slide-01.jpg",
+            "sha256": "eb5d94d641387a95a751bec888a2bb1d4c450c16b326c8daa79df3f535bdfedc",
+            "top_two_colour_fraction": 0.8025599128540305
+          },
+          {
+            "file": "slide-02.jpg",
+            "sha256": "0bc353e50ee1679caaac1616123e31438a6e3f4f3109d2c8c516ad71b25bc70b",
+            "top_two_colour_fraction": 0.8521241830065359
+          },
+          {
+            "file": "slide-03.jpg",
+            "sha256": "aada8d6e12a2f901b665d4f35a7a7291a92a1d1c17ec73c30fe602b3f5e8dce8",
+            "top_two_colour_fraction": 0.8518518518518519
+          }
+        ],
+        "visual_review": "All nine downloaded slides01-03perbrand viewed on first-three-per-brand.jpg; no photos on any. At least3text-only per carousel exceeds max2. Remaining4slides/video/audio NOT newly reviewed or approved.",
+        "validator_scope": "Existing text_only_carousel_issues skips kind=reel; ordinary health count alone did not establish companion compliance."
+      }
     }
   }
 }
