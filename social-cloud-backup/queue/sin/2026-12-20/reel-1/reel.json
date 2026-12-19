@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "title": "The day a computer beat the chess champion",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 22.78,
+  "caption": "The day a computer beat the chess champion\n\nIn May 1997, IBM's Deep Blue beat world champion Garry Kasparov 3.5 to 2.5 in a six-game match in New York. It searched about 200 million positions every second. It could not see the board or move a piece: a person did that for it.\n\nSource: IBM, Deep Blue (IBM history), match of May 1997.\n\nSave it. Sowld explores physical intelligence.\n\n#AI #chess #history #robotics #physicalAI",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sin track",
+  "story": "videokit3d/stories/sowld-deep-blue-paper.json",
+  "sources": [
+    "IBM Research and contemporary reports (May 1997): IBM's Deep Blue beat world chess champion Garry Kasparov 3.5 to 2.5 in a six-game rematch in New York, the first match win by a computer against a reigning world champion under standard tournament time controls; Deep Blue evaluated about 200 million positions per second."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 19 December 2026 (offline recognizer pocketsphinx en-us, full track): 57 words heard for 57 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

@@ -1,0 +1,106 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 2014,
+ "endLine": "Nobody spends it unseen.",
+ "endAccent": "unseen.",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 19 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Someone you love is spending Christmas alone. Here's what to send.",
+   "caps": [
+    "Someone you love",
+    "is spending Christmas alone.",
+    "Here's what to send."
+   ],
+   "big": "Alone this year?",
+   "accentWords": [
+    "send."
+   ]
+  },
+  {
+   "kind": "steps",
+   "label": "",
+   "say": "Text early. Keep it warm. Ask nothing back.",
+   "caps": [
+    "Text early.",
+    "Keep it warm.",
+    "Ask nothing back."
+   ],
+   "title": "STEPS",
+   "items": [
+    "Text early",
+    "Keep it warm",
+    "Ask nothing"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Try this: saving you a seat next year. Merry Christmas.",
+   "caps": [
+    "Try this:",
+    "saving you a seat next year.",
+    "Merry Christmas."
+   ],
+   "who": "Nina",
+   "accentWords": [
+    "seat"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "Saving you a seat next year. Merry Christmas x"
+    },
+    {
+     "from": "them",
+     "text": "ok now I'm crying (good crying)"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "Call for five minutes. Send a photo of the tree. Plan a day in January.",
+   "caps": [
+    "Call for five minutes.",
+    "Send a photo of the tree.",
+    "Plan a day in January."
+   ],
+   "title": "small gestures",
+   "items": [
+    "A short call",
+    "A photo",
+    "A January plan"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Being alone is fine. Feeling forgotten isn't.",
+   "caps": [
+    "Being alone is fine.",
+    "Feeling forgotten",
+    "isn't."
+   ],
+   "big": "Remember her",
+   "accentWords": [
+    "forgotten"
+   ]
+  }
+ ]
+}

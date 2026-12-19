@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "title": "A text for a friend spending Christmas alone",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.4,
+  "caption": "A text for a friend spending Christmas alone\n\nBeing alone is fine. Feeling forgotten isn't.\n\nEveryday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/.\n\nWhich one would you send today? Tell us in the comments.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #ChristmasAlone #BestFriend #ThinkingOfYou #Kindness #singapore #australia #newzealand #hongkong #malaysia #melbourne #nzfashion",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded gms track",
+  "story": "videokit3d/stories/gms-christmas-alone-paper.json",
+  "sources": [],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 19 December 2026 (offline recognizer pocketsphinx en-us, full track): 53 words heard for 51 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "title": "Repeat the order, get bigger tips",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.3,
+  "caption": "Repeat the order, get bigger tips\n\nIn a restaurant in the Netherlands, a waitress either repeated each order word for word or just said okay. When she repeated the order, she received significantly larger tips. People like people who sound like them.\n\nSource: van Baaren, Holland, Steenaert and van Knippenberg, Mimicry for money: behavioral consequences of imitation, Journal of Experimental Social Psychology 39, 2003.\n\n#restaurants #hospitality #psychology #service #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-repeat-order-paper.json",
+  "sources": [
+    "van Baaren, Holland, Steenaert and van Knippenberg (2003), Mimicry for money: behavioral consequences of imitation, Journal of Experimental Social Psychology 39: 393-398: in a restaurant in the Netherlands a waitress either repeated each order word for word or only acknowledged it; when she repeated the order, she received significantly larger tips."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 19 December 2026 (offline recognizer pocketsphinx en-us, full track): 51 words heard for 45 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}
