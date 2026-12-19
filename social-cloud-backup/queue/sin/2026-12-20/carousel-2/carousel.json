@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-20",
+  "slot": 2,
+  "title": "AlphaZero learned chess in four hours",
+  "caption": "AlphaZero learned chess in four hours\n\nIn 2017 DeepMind gave AlphaZero only the rules of chess. It learned by playing against itself. After about four hours of training it outperformed Stockfish, and in a 100-game match it won 28, drew 72 and lost none.\n\nA chessboard has perfect rules. Kitchens, streets and hands do not: that is why physical intelligence is harder.\n\nSource: Silver et al., Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm, DeepMind, 2017.\n\nPhotos: Open Images, Flickr CC BY 2.0: Manu Manohar, Emma Jane Hogbin Westby, Monrovia Public Library, Luis de Bethencourt, j bizzie, Casey Fleser, sophie & cie.\n\n#AI #chess #robotics #physicalAI #research",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "photo_sources": [
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/62d313c0ded6b3cf.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/4f20469dbaab0b31.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/fabb2c13742060b9.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/fea3b98db3173b91.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/a8b52a72aeee29d1.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/b19e7a5a6e3d2667.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/f0f442d2fdec4ad6.jpg"
+  ],
+  "photo_credits": "Open Images (Flickr, CC BY 2.0): Manu Manohar https://www.flickr.com/photos/memyselfmanu/3533767916; Emma Jane Hogbin Westby https://www.flickr.com/photos/emmajane/6817671955; Monrovia Public Library https://www.flickr.com/photos/monroviapubliclibrary/2459432583; Luis de Bethencourt https://www.flickr.com/photos/luisbg/2098435733; j bizzie https://www.flickr.com/photos/k9d/8025544179; Casey Fleser https://www.flickr.com/photos/somegeekintn/3994140895; sophie & cie https://www.flickr.com/photos/biscotte/3384839815",
+  "look": "photo-led (owner 16 December 2026)",
+  "photos": [
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/62d313c0ded6b3cf.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/4f20469dbaab0b31.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/fabb2c13742060b9.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/fea3b98db3173b91.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/a8b52a72aeee29d1.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/b19e7a5a6e3d2667.jpg",
+    "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi/ph/f0f442d2fdec4ad6.jpg"
+  ],
+  "points": [
+    [
+      "Only the rules",
+      "In 2017, DeepMind gave AlphaZero the rules of chess and nothing else.",
+      "No openings, no master games."
+    ],
+    [
+      "It played itself",
+      "Millions of games against its own copy, learning from every result.",
+      "Self-play."
+    ],
+    [
+      "Four hours",
+      "After about four hours of training it was stronger than Stockfish, a top chess engine.",
+      "Reported by DeepMind."
+    ],
+    [
+      "100 games",
+      "Against Stockfish: 28 wins, 72 draws, no losses.",
+      "Silver et al., 2017."
+    ],
+    [
+      "The boundary",
+      "A board has perfect rules. The physical world does not.",
+      "That is the hard part for robots."
+    ]
+  ],
+  "sources": [
+    "Silver et al., Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm, DeepMind, 2017."
+  ]
+}

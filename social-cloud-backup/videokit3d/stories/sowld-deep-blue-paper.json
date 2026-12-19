@@ -1,0 +1,94 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 2013,
+ "endHold": 2.0,
+ "endLine": "Search beats memory.",
+ "endAccent": "Search",
+ "endChip": "SOWLD / physical intelligence",
+ "sources": [
+  "IBM Research and contemporary reports (May 1997): IBM's Deep Blue beat world chess champion Garry Kasparov 3.5 to 2.5 in a six-game rematch in New York, the first match win by a computer against a reigning world champion under standard tournament time controls; Deep Blue evaluated about 200 million positions per second."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "A REAL MATCH / 1997",
+   "say": "In nineteen ninety seven, a computer beat the world chess champion.",
+   "caps": [
+    "In nineteen ninety seven,",
+    "a computer beat",
+    "the world chess champion."
+   ],
+   "big": "CHECKMATE",
+   "accentWords": [
+    "champion."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "IBM / DEEP BLUE",
+   "say": "IBM's Deep Blue played Garry Kasparov in New York. Six games.",
+   "caps": [
+    "IBM's Deep Blue",
+    "played Garry Kasparov",
+    "in New York.",
+    "Six games."
+   ],
+   "big": "6",
+   "sub": "games / New York, May 1997"
+  },
+  {
+   "kind": "number",
+   "label": "BRUTE FORCE",
+   "say": "It looked at about two hundred million positions every second.",
+   "caps": [
+    "It looked at about",
+    "two hundred million positions",
+    "every second."
+   ],
+   "big": "200",
+   "sub": "million positions per second"
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "Final score: three and a half to two and a half. The machine won.",
+   "caps": [
+    "Final score:",
+    "three and a half",
+    "to two and a half.",
+    "The machine won."
+   ],
+   "items": [
+    "Kasparov 2.5",
+    "Deep Blue 3.5"
+   ],
+   "accentWords": [
+    "won."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "It didn't think like a person. It searched faster than one.",
+   "caps": [
+    "It didn't think",
+    "like a person.",
+    "It searched",
+    "faster than one."
+   ],
+   "big": "SEARCH",
+   "accentWords": [
+    "faster"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 2012,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "Small habits, bigger tips.",
+ "endAccent": "bigger tips.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "van Baaren, Holland, Steenaert and van Knippenberg (2003), Mimicry for money: behavioral consequences of imitation, Journal of Experimental Social Psychology 39: 393-398: in a restaurant in the Netherlands a waitress either repeated each order word for word or only acknowledged it; when she repeated the order, she received significantly larger tips."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Want bigger tips? Repeat the order.",
+   "caps": [
+    "Want bigger tips?",
+    "Repeat the order."
+   ],
+   "big": "Say it back",
+   "accentWords": [
+    "tips?"
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "In two thousand three, researchers tested it in a Dutch restaurant.",
+   "caps": [
+    "In two thousand three,",
+    "researchers tested it",
+    "in a Dutch restaurant."
+   ],
+   "big": "2003",
+   "sub": "van Baaren et al. / Netherlands"
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Some tables heard the order repeated, word for word. Others just heard okay.",
+   "caps": [
+    "Some tables heard the order",
+    "repeated, word for word.",
+    "Others just heard okay."
+   ],
+   "who": "Table 4",
+   "accentWords": [
+    "word"
+   ],
+   "lines": [
+    {
+     "from": "them",
+     "text": "A flat white and the lemon tart"
+    },
+    {
+     "from": "me",
+     "text": "A flat white and the lemon tart."
+    }
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "Repeated orders got bigger tips.",
+   "caps": [
+    "Repeated orders",
+    "got bigger tips."
+   ],
+   "items": [
+    "Okay!",
+    "Word for word"
+   ],
+   "accentWords": [
+    "bigger"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "People like people who sound like them. It costs nothing.",
+   "caps": [
+    "People like people",
+    "who sound like them.",
+    "It costs nothing."
+   ],
+   "big": "Costs nothing",
+   "accentWords": [
+    "nothing."
+   ]
+  }
+ ]
+}
