@@ -13,8 +13,17 @@ POST_HOURS = {'sp': (14, 20), 'sin': (12, 20), 'gms': (12, 17, 20)}   # owner, 4
 CADENCE_FROM = '2026-12-13'
 CADENCE_HOURS = {'sp': (10, 12, 14, 17, 20, 22), 'sin': (12, 17, 20), 'gms': (9, 12, 15, 17, 20, 22)}
 
+# Owner, 20 December 2026: "postiamo 15/20 volte al giorno su GMS ... un po' meno su Threads, negli altri a manetta;
+# SocialPerks e Sowld rimangono uguali". From GMS_MAX_FROM Good Message Studio has a slot every hour from 08:17 to
+# 23:17 Singapore (16 a day) on Instagram and Facebook; Threads, Pinterest and YouTube keep lower caps (spam history,
+# API quota). The day's queue still decides how many go out.
+GMS_MAX_FROM = '2026-12-20'
+GMS_MAX_HOURS = tuple(range(8, 24))
+GMS_CHANNEL_CAPS = {'threads': 6, 'pinterest': 4, 'youtube': 6}
+
 def post_hours(brand, day=None):
  """The publishing hours of one account on one market day."""
+ if brand == 'gms' and day and day >= GMS_MAX_FROM: return GMS_MAX_HOURS
  return CADENCE_HOURS[brand] if day and day >= CADENCE_FROM else POST_HOURS[brand]
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
 SP_CRON = '47 9-23 * * *'  # 09:47-23:47 Madrid
@@ -110,6 +119,8 @@ def daily_cap(channel, slots_due, day=None, brand=None):
   # 6-7 November) and Pinterest at two. Other brands keep two.
   slots = len(post_hours(brand, day)) if brand in POST_HOURS else 2
   due = max(0, min(slots_due, slots))
+  if brand == 'gms' and day and day >= GMS_MAX_FROM:
+   return min(due, GMS_CHANNEL_CAPS.get(channel, due))
   if channel == 'threads':
    # Owner, 4 December: GMS Threads posts every slot from 5 December (videos and carousels, not just text).
    # Owner, 12 December: more slots for Reels, never more Threads: three a day at most (spam removals of November).
@@ -128,6 +139,9 @@ def daily_inventory_complete(items, day):
  if len({x['slot'] for x in items}) != len(items):return False
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)
+ # Owner, 20 December: a GMS day may hold up to 20 items (15-20 posts a day), still at least one Reel and one carousel.
+ if day >= GMS_MAX_FROM and items and all(x.get('brand') == 'gms' for x in items):
+  return 2 <= len(items) <= 20 and 1 <= reels < len(items)
  # Owner, 12 December: from CADENCE_FROM a day holds 2 to 6 items, at least one Reel and one carousel.
  if day >= CADENCE_FROM: return 2 <= len(items) <= 6 and 1 <= reels < len(items)
  return day >= '2026-12-04' and len(items) in (2, 3) and 1 <= reels < len(items)

@@ -149,9 +149,7 @@ class DurableCounterTests(unittest.TestCase):
   for month,paris_hour in ((1,5),(7,6)):
    local=dt.datetime(2027,month,4,12,17,tzinfo=SINGAPORE)
    self.assertEqual(local.astimezone(TZ).hour,paris_hour)
-   self.assertEqual(target(local,'gms'),2)   # 09:17 and 12:17 (owner, 12 December cadence)
-
-if __name__=='__main__':unittest.main()
+   self.assertEqual(target(local,'gms'),5)   # 08:17 to 12:17, every hour (owner, 20 December: GMS 15-20 a day)
 
 
 class ThreadsCapTests(unittest.TestCase):
@@ -167,3 +165,30 @@ class ThreadsCapTests(unittest.TestCase):
   now = dt.datetime(2026, 11, 13, 15, 0, tzinfo=dt.timezone.utc)
   self.assertAlmostEqual(held_age_hours('held: publication attempt started at 2026-11-13T12:30:00+00:00; reconcile remotely before retry', now), 2.5)
   self.assertIsNone(held_age_hours('held: publication attempt started; reconcile remotely before retry', now))
+
+
+class GmsEveryHour(unittest.TestCase):
+    """Owner, 20 December 2026: GMS 15-20 posts a day, fewer on Threads, Sowld and SocialPerks unchanged."""
+
+    def test_gms_has_sixteen_slots_and_lower_caps(self):
+        import policy as P
+        day = '2026-12-21'
+        self.assertEqual(len(P.post_hours('gms', day)), 16)
+        self.assertEqual(P.daily_cap('ig', 16, day, 'gms'), 16)
+        self.assertEqual(P.daily_cap('facebook', 16, day, 'gms'), 16)
+        self.assertEqual(P.daily_cap('threads', 16, day, 'gms'), 6)
+        self.assertEqual(P.daily_cap('pinterest', 16, day, 'gms'), 4)
+        self.assertEqual(P.daily_cap('youtube', 16, day, 'gms'), 6)
+
+    def test_other_brands_unchanged(self):
+        import policy as P
+        self.assertEqual(P.post_hours('sp', '2026-12-21'), P.CADENCE_HOURS['sp'])
+        self.assertEqual(P.post_hours('sin', '2026-12-21'), P.CADENCE_HOURS['sin'])
+
+    def test_gms_day_may_hold_twenty_items(self):
+        import policy as P
+        items = [dict(brand='gms', slot=i, kind='reel' if i % 2 else 'carousel') for i in range(1, 19)]
+        self.assertTrue(P.daily_inventory_complete(items, '2026-12-21'))
+        self.assertFalse(P.daily_inventory_complete([dict(x, brand='sp') for x in items], '2026-12-21'))
+
+if __name__=='__main__':unittest.main()

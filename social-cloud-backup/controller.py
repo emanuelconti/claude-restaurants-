@@ -163,8 +163,10 @@ def process_channel(b,channel):
   save()
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
   if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
-  if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,60):
-   print(tag+': Facebook 60-minute gap respected; skipped.');return False
+  # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.
+  fb_gap=50 if b=='gms' else 60
+  if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,fb_gap):
+   print(tag+f': Facebook {fb_gap}-minute gap respected; skipped.');return False
   if channel=='threads' and not gap_ok(posts+receipt_stamps(tag),brand_now,150 if brand_now.date().isoformat()>='2026-12-05' else 1200):
    print(tag+': Threads minimum gap respected; skipped before an attempt.');return False
   item=next_item([x for x in manifest if channel!='pinterest' or x.get('kind')!='reel'],b,channel,brand_now.date().isoformat(),state)
@@ -182,7 +184,7 @@ def process_channel(b,channel):
    print(tag+': local date changed while checking; skipped.');return False
   if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   if seen(item,channel,latest):state[key]='confirmed remotely';save();return False
-  if channel=='facebook' and not gap_ok(latest+receipt_stamps(tag),fresh_now,60):return False
+  if channel=='facebook' and not gap_ok(latest+receipt_stamps(tag),fresh_now,fb_gap):return False
   if channel=='threads' and not gap_ok(latest+receipt_stamps(tag),fresh_now,150 if fresh_now.date().isoformat()>='2026-12-05' else 1200):return False
   state[key]='held: publication attempt started at '+dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')+'; reconcile remotely before retry';save()
   args=['--date',item['date'],'--out',str(R/'queue'/b)]
