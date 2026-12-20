@@ -53,7 +53,7 @@ def main():
     try:
         user, username = IG.resolve(token, None)
         print(f"account: @{username}")
-        recent = IG.call("GET", f"{user}/media", token, {"fields": "caption,permalink,timestamp", "limit": 10}).get("data", [])
+        recent = IG.call("GET", f"{user}/media", token, {"fields": "caption,permalink,timestamp", "limit": 25}).get("data", [])  # a whole 16-post day
         first = meta["caption"].split("\n", 1)[0].strip()
         done = next((m for m in recent if (m.get("caption") or "").strip().startswith(first)), None)
         if done:
