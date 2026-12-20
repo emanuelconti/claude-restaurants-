@@ -1,0 +1,91 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 2016,
+ "endHold": 2.0,
+ "endLine": "Same desert. Smarter software.",
+ "endAccent": "Smarter software.",
+ "endChip": "SOWLD / physical intelligence",
+ "sources": [
+  "DARPA, The Grand Challenge (DARPA history): on 13 March 2004 no vehicle finished the 142-mile desert course from Barstow, California, and the farthest, Carnegie Mellon's Sandstorm, covered 7.32 miles; on 8 October 2005 five vehicles finished a 132-mile course and Stanford's Stanley won in 6 hours 53 minutes."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "In two thousand four, DARPA held a desert race for cars with no driver.",
+   "caps": [
+    "In two thousand four,",
+    "DARPA held a desert race",
+    "for cars with no driver."
+   ],
+   "big": "NO DRIVER",
+   "accentWords": [
+    "driver."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "The course was a hundred and forty two miles. The best car managed about seven.",
+   "caps": [
+    "The course was 142 miles.",
+    "The best car",
+    "managed about seven."
+   ],
+   "big": "7",
+   "sub": "miles of 142 / March 2004"
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "Nobody finished. A year and a half later, they ran it again.",
+   "caps": [
+    "Nobody finished.",
+    "A year and a half later,",
+    "they ran it again."
+   ],
+   "big": "0",
+   "sub": "finishers in 2004"
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "This time, five cars finished. Stanford's Stanley won in under seven hours.",
+   "caps": [
+    "This time, five cars finished.",
+    "Stanford's Stanley won",
+    "in under seven hours."
+   ],
+   "items": [
+    "2004: none finished",
+    "2005: five finished"
+   ],
+   "accentWords": [
+    "five"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Same desert. The software got better, fast.",
+   "caps": [
+    "Same desert.",
+    "The software got better,",
+    "fast."
+   ],
+   "big": "STANLEY",
+   "accentWords": [
+    "better,"
+   ]
+  }
+ ]
+}

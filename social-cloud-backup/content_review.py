@@ -80,6 +80,9 @@ def gms_review_issues(root, items, banned_images=None):
 # (a flat background with words) are allowed at most twice per carousel (e.g. the last call-to-action slide).
 PHOTO_LED_FROM = '2026-12-16'
 MAX_TEXT_ONLY_SLIDES = 2
+# Hold of 19 December 2026: the carousel that travels with a Reel is a carousel too. From the 20 December items on,
+# Reel companions are checked like every other carousel (16-19 December companions are published and left alone).
+REEL_COMPANIONS_FROM = '2026-12-20'
 
 
 def slide_is_text_only(path):
@@ -95,7 +98,9 @@ def text_only_carousel_issues(root, items, since=PHOTO_LED_FROM):
     held = {i.split(':', 1)[0] for i in editorial_hold_issues(root, items)}
     issues = []
     for item in items:
-        if item.get('kind') == 'reel' or item['date'] < since or item['id'] in held:
+        if item['date'] < since or item['id'] in held:
+            continue
+        if item.get('kind') == 'reel' and item['date'] < max(since, REEL_COMPANIONS_FROM):
             continue
         folder = Path(root) / item['folder']
         slides = sorted(folder.glob('slide-*.jpg'))

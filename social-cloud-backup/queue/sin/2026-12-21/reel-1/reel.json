@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "title": "The race nobody finished",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.0,
+  "caption": "The race nobody finished\n\nIn March 2004, DARPA's Grand Challenge sent cars with no driver across 142 miles of desert. None finished: the best, Carnegie Mellon's Sandstorm, managed 7.32 miles. In October 2005, on a new 132-mile course, five finished, and Stanford's Stanley won in 6 hours 53 minutes.\n\nSource: DARPA, The Grand Challenge (DARPA history).\n\nSave it. Sowld explores physical intelligence.\n\n#AI #robotics #selfdriving #history #physicalAI",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sin track",
+  "story": "videokit3d/stories/sowld-grand-challenge-paper.json",
+  "sources": [
+    "DARPA, The Grand Challenge (DARPA history): on 13 March 2004 no vehicle finished the 142-mile desert course from Barstow, California, and the farthest, Carnegie Mellon's Sandstorm, covered 7.32 miles; on 8 October 2005 five vehicles finished a 132-mile course and Stanford's Stanley won in 6 hours 53 minutes."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 62 words heard for 60 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

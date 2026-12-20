@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "title": "When your friend says no gifts this year",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 22.433333,
+  "caption": "When your friend says no gifts this year\n\nNo gifts doesn't mean no words.\n\nEveryday friendship and thoughtful gifts in Singapore, Australia, New Zealand, Hong Kong and Malaysia. Discover message hoodies at https://goodmessagestudio.com/.\n\nWhich one would you send today? Tell us in the comments.\n\nSave it, and send it to someone who needs this message today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #NoGifts #BestFriend #ChristmasMessage #Kindness #singapore #australia #newzealand #hongkong #malaysia #melbourne #nzfashion",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded gms track",
+  "story": "videokit3d/stories/gms-no-gifts-paper.json",
+  "sources": [],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 52 words heard for 51 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

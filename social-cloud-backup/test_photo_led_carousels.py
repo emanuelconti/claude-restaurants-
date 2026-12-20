@@ -35,6 +35,14 @@ class PhotoLed(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             self.assertEqual(C.text_only_carousel_issues(root, self.make(root, [True] * 6 + [False])), [])
 
+    def test_reel_companion_is_checked_from_20_december(self):
+        with tempfile.TemporaryDirectory() as root:
+            items = self.make(root, [False] * 7)
+            items[0].update(kind='reel', date='2026-12-20')
+            self.assertTrue(C.text_only_carousel_issues(root, items))
+            items[0].update(date='2026-12-19')
+            self.assertEqual(C.text_only_carousel_issues(root, items), [])
+
     def test_older_days_are_not_checked(self):
         with tempfile.TemporaryDirectory() as root:
             items = self.make(root, [False] * 7)
