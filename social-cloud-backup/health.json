@@ -3,18 +3,9 @@
   "brands": {
     "sp": {
       "timezone": "Europe/Madrid",
-      "market_date": "2026-12-20",
+      "market_date": "2026-12-21",
       "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-20",
-          "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-20-1: The companion's photo replacement does not establish actual full-track listening. Current reel.json approved=true cites only offline pocketsphinx word counts and silence detection. Owner12-13December requires actual complete listening and explicitly excludes decoder/transcript/machine recognition as a substitute. Keep this still-unpublished current-day Reel unchanged pending genuine full audio and normal review; other eligible carousel items continue. No metadata-only clearance. This is editorial, not an API restriction."
-          ]
-        },
         {
           "date": "2026-12-21",
           "queued_items": 2,
@@ -58,24 +49,22 @@
           "approved_items": 0,
           "complete": false,
           "review_required": []
+        },
+        {
+          "date": "2026-12-27",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
         }
       ],
       "paused_channels": []
     },
     "sin": {
       "timezone": "Europe/Paris",
-      "market_date": "2026-12-20",
+      "market_date": "2026-12-21",
       "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-20",
-          "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-20-1: The companion's photo replacement does not establish actual full-track listening. Current reel.json approved=true cites only offline pocketsphinx word counts and silence detection. Owner12-13December requires actual complete listening and explicitly excludes decoder/transcript/machine recognition as a substitute. Keep this still-unpublished current-day Reel unchanged pending genuine full audio and normal review; other eligible carousel items continue. No metadata-only clearance. This is editorial, not an API restriction."
-          ]
-        },
         {
           "date": "2026-12-21",
           "queued_items": 2,
@@ -115,6 +104,13 @@
         },
         {
           "date": "2026-12-26",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-27",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
