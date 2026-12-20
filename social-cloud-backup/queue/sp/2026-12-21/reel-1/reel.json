@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "title": "One more mint, bigger tips",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.133333,
+  "caption": "One more mint, bigger tips\n\nIn a restaurant study, servers gave diners no candy with the bill, one piece, two pieces, or one piece and then, turning back, a second. One piece barely changed tips. The second piece, offered as a surprise, raised tips by about 23%. A small gift that feels personal makes people want to give back.\n\nSource: Strohmetz, Rind, Fisher and Lynn, Sweetening the till: the use of candy to increase restaurant tipping, Journal of Applied Social Psychology 32, 2002.\n\n#restaurants #hospitality #psychology #service #socialperks",
+  "layout": "paper",
+  "scene": "voicepaper",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+  "music": "videokit3d/music3d.py, original seeded sp track",
+  "story": "videokit3d/stories/sp-second-mint-paper.json",
+  "sources": [
+    "Strohmetz, Rind, Fisher and Lynn (2002), Sweetening the till: the use of candy to increase restaurant tipping, Journal of Applied Social Psychology 32(2): 300-309: in a restaurant, servers who gave one piece of candy with the bill received slightly larger tips than with none, two pieces larger tips still, and one piece followed by turning back to offer a second piece about 23 percent larger tips than with none."
+  ],
+  "photos": [],
+  "approved": true,
+  "audio_review": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 61 words heard for 62 scripted; silence gaps over 0.6 s at -35 dB: 0."
+}

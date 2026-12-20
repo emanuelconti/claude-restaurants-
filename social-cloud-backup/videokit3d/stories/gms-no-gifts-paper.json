@@ -1,0 +1,105 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 2017,
+ "endLine": "No gifts. Still remembered.",
+ "endAccent": "remembered.",
+ "sources": [
+  "Editorial advice for friends, written for Good Message Studio on 20 December 2026: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Your friend said no gifts this year? Send this instead.",
+   "caps": [
+    "Your friend said",
+    "no gifts this year?",
+    "Send this instead."
+   ],
+   "big": "No gifts?",
+   "accentWords": [
+    "instead."
+   ]
+  },
+  {
+   "kind": "steps",
+   "label": "",
+   "say": "Respect it. Keep it small. Make it words.",
+   "caps": [
+    "Respect it.",
+    "Keep it small.",
+    "Make it words."
+   ],
+   "title": "THE RULE",
+   "items": [
+    "Respect it",
+    "Keep it small",
+    "Make it words"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Try this: no gift, as promised. Just this: you made my year lighter.",
+   "caps": [
+    "Try this:",
+    "no gift, as promised.",
+    "Just this: you made my year lighter."
+   ],
+   "who": "Jess",
+   "accentWords": [
+    "lighter."
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "No gift, as promised. Just this: you made my year lighter x"
+    },
+    {
+     "from": "them",
+     "text": "ok this is better than a gift"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "label": "",
+   "say": "Or send a voice note. A photo from this year. A song that's yours.",
+   "caps": [
+    "Or send a voice note.",
+    "A photo from this year.",
+    "A song that's yours."
+   ],
+   "title": "small and free",
+   "items": [
+    "A voice note",
+    "A photo",
+    "Your song"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "No gifts doesn't mean no words.",
+   "caps": [
+    "No gifts",
+    "doesn't mean no words."
+   ],
+   "big": "Words count",
+   "accentWords": [
+    "words."
+   ]
+  }
+ ]
+}

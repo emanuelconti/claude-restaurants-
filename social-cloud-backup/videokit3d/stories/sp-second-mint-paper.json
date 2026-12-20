@@ -1,0 +1,102 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 2015,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endLine": "Small gifts, bigger tips.",
+ "endAccent": "bigger tips.",
+ "endChip": "@socialperks.es",
+ "sources": [
+  "Strohmetz, Rind, Fisher and Lynn (2002), Sweetening the till: the use of candy to increase restaurant tipping, Journal of Applied Social Psychology 32(2): 300-309: in a restaurant, servers who gave one piece of candy with the bill received slightly larger tips than with none, two pieces larger tips still, and one piece followed by turning back to offer a second piece about 23 percent larger tips than with none."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Want bigger tips? Give a second mint.",
+   "caps": [
+    "Want bigger tips?",
+    "Give a second mint."
+   ],
+   "big": "One more mint",
+   "accentWords": [
+    "tips?"
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "In two thousand two, researchers tested mints with the bill in a restaurant.",
+   "caps": [
+    "In two thousand two,",
+    "researchers tested mints",
+    "with the bill in a restaurant."
+   ],
+   "big": "2002",
+   "sub": "Strohmetz et al. / USA"
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "One mint with the bill. Then the waiter turns back and offers one more.",
+   "caps": [
+    "One mint with the bill.",
+    "Then the waiter turns back",
+    "and offers one more."
+   ],
+   "who": "Table 7",
+   "accentWords": [
+    "back"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "Here's your bill, and a mint"
+    },
+    {
+     "from": "me",
+     "text": "Actually, have another one"
+    }
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "One mint barely moved tips. The second, offered as a surprise, raised them about twenty three percent.",
+   "caps": [
+    "One mint barely moved tips.",
+    "The second, as a surprise,",
+    "raised them about 23 percent."
+   ],
+   "items": [
+    "One mint",
+    "One more, by surprise"
+   ],
+   "accentWords": [
+    "23"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "It's not the mint. It's the feeling someone thought of you.",
+   "caps": [
+    "It's not the mint.",
+    "It's the feeling",
+    "someone thought of you."
+   ],
+   "big": "Feels personal",
+   "accentWords": [
+    "you."
+   ]
+  }
+ ]
+}
