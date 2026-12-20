@@ -311,8 +311,9 @@ STORY_PICKS = [0, 0.5, 1.5, 3.5, 4.6, 6.3, 8.5, 9.8, 11.5, 13.8, 15.2, 17.5]
 
 
 def reviewed_card_pool(keys=None, lead_key=None):
-    """An editor may narrow a film to exact, reviewed registry entries only."""
-    cards = json.loads((HERE / 'gms_cards.json').read_text())['cards']
+    """An editor may narrow a film to exact, reviewed registry entries only. A card marked "avoid" (a car shot, a
+    print cut by the photo's edge; 20 December 2026) never enters a film."""
+    cards = [c for c in json.loads((HERE / 'gms_cards.json').read_text())['cards'] if not c.get('avoid')]
     if keys is not None:
         if len(set(keys)) != len(keys) or len(keys) < 4:
             raise ValueError('A reviewed film pool needs at least four distinct photo keys')

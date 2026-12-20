@@ -1,0 +1,94 @@
+"""editor-kit/gms_photo_item.py: the checks every session runs before a GMS photo carousel is drawn or queued."""
+import importlib.util
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location('gms_photo_item', HERE / 'editor-kit' / 'gms_photo_item.py')
+G = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(G)
+
+BASE = 'https://cdn.shopify.com/s/files/1/1052/5442/0827/files/'
+
+
+class GmsPhotoItemChecks(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        cards = [dict(key=k, product='P', message='M.', url=BASE + f'{k}.jpg?v=1', note='worn', handle='h', detail={}, hero=False)
+                 for k in ('a', 'b', 'c', 'd', 'e', 'f')]
+        cards.append(dict(key='car', product='P', message='M.', url=BASE + 'car.jpg?v=1', note='worn', handle='h', detail={},
+                          hero=False, avoid='car shot'))
+        (root / 'videokit3d').mkdir()
+        (root / 'videokit3d' / 'gms_cards.json').write_text(json.dumps({'cards': cards}))
+        day_before = root / 'queue' / 'gms' / '2026-12-21' / 'carousel-1'
+        day_before.mkdir(parents=True)
+        (day_before / 'carousel.json').write_text(json.dumps({'photos': [BASE + 'a.jpg#crop=0,0,1,1']}))
+        (root / 'queue.json').write_text(json.dumps([dict(id='gms-2026-12-21-1', brand='gms', date='2026-12-21', slot=1,
+                                                          title='An old title')]))
+        self.saved = (G.ROOT, G.CARDS, G.QUEUE)
+        G.ROOT, G.CARDS, G.QUEUE = root, root / 'videokit3d' / 'gms_cards.json', root / 'queue.json'
+
+    def tearDown(self):
+        G.ROOT, G.CARDS, G.QUEUE = self.saved
+        self.tmp.cleanup()
+
+    def spec(self, **change):
+        s = dict(date='2026-12-22', slot=2, title='3 kind things that cost nothing', hook='No money, no planning.',
+                 points=[['Say thank you by name.', 'People remember who really saw them.', 'It takes one second.'],
+                         ['Let someone go first.', 'At the door, in the queue.', 'Nobody is late by one place.'],
+                         ['Answer the message.', 'A short reply beats a long silence.', 'Do it today.']],
+                 cards=['b', 'c#crop=0,0.1,1,0.9', 'd', 'e'], cta_card='b#crop=0.1,0.1,0.9,0.9',
+                 body='Find it at https://goodmessagestudio.com/.', ask='Which one first?', close='Send it to a friend.',
+                 tags='#GoodMessageStudio #BeKind #Kindness #Singapore #NewZealand')
+        s.update(change)
+        return s
+
+    def test_a_clean_post_passes(self):
+        self.assertEqual(G.problems(self.spec()), [])
+
+    def test_a_card_from_the_day_before_is_refused(self):
+        self.assertTrue(any('a is already in GMS 2026-12-21' in p for p in G.problems(self.spec(cards=['a', 'c', 'd', 'e'], cta_card='a'))))
+
+    def test_avoided_cards_repeats_and_six_tags_are_refused(self):
+        self.assertTrue(any('marked avoid' in p for p in G.problems(self.spec(cards=['car', 'c', 'd', 'e'], cta_card='car'))))
+        self.assertTrue(any('repeats' in p for p in G.problems(self.spec(cards=['b', 'c', 'c', 'e']))))
+        self.assertTrue(any('cover card only' in p for p in G.problems(self.spec(cta_card='d'))))
+        self.assertTrue(any('1 to 5 hashtags' in p for p in G.problems(self.spec(tags='#a #b #c #d #e #f'))))
+        self.assertTrue(any('already used' in p for p in G.problems(self.spec(title='An old title'))))
+        self.assertTrue(any('not in videokit3d' in p for p in G.problems(self.spec(cards=['b', 'zz', 'd', 'e']))))
+
+    def test_queue_adds_one_entry_in_the_next_publish_order_and_keeps_the_file_ending(self):
+        import contextlib, io
+        spec = self.spec(slot=3)
+        folder = G.ROOT / 'queue' / 'gms' / '2026-12-22' / 'carousel-3'
+        folder.mkdir(parents=True)
+        for name in ('slide-01.jpg', 'tiktok.mp4', 'carousel.json'):
+            (folder / name).write_bytes(name.encode())
+        path = G.ROOT / 'spec.json'
+        path.write_text(json.dumps(spec))
+        before = json.loads(G.QUEUE.read_text())
+        before.append(dict(id='gms-2026-12-22-1', brand='gms', date='2026-12-22', slot=1, title='A Reel', publish_order=1, kind='reel'))
+        G.QUEUE.write_text(json.dumps(before, indent=2))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            G.queue(str(path), 'every slide and the video inspected, cards b c d e, message readable')
+        items = json.loads(G.QUEUE.read_text())
+        self.assertEqual(items[-1]['id'], 'gms-2026-12-22-3')
+        self.assertEqual(items[-1]['publish_order'], 2)
+        self.assertEqual(sorted(items[-1]['sha256']), ['carousel.json', 'slide-01.jpg', 'tiktok.mp4'])
+        self.assertFalse(G.QUEUE.read_text().endswith('\n'))
+        with self.assertRaises(SystemExit):
+            with contextlib.redirect_stdout(io.StringIO()):
+                G.queue(str(path), 'again')
+
+    def test_the_caption_keeps_the_ships_line_and_ends_with_the_tags(self):
+        cap = G.caption(self.spec())
+        self.assertIn(G.SHIP, cap)
+        self.assertTrue(cap.endswith('#NewZealand'))
+
+
+if __name__ == '__main__':
+    unittest.main()
