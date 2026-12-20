@@ -4,14 +4,16 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 1,
+      "days_covered_including_today": 0,
       "coverage": [
         {
           "date": "2026-12-20",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sp-2026-12-20-1: The companion's photo replacement does not establish actual full-track listening. Current reel.json approved=true cites only offline pocketsphinx word counts and silence detection. Owner12-13December requires actual complete listening and explicitly excludes decoder/transcript/machine recognition as a substitute. Keep this still-unpublished current-day Reel unchanged pending genuine full audio and normal review; other eligible carousel items continue. No metadata-only clearance. This is editorial, not an API restriction."
+          ]
         },
         {
           "date": "2026-12-21",
@@ -63,14 +65,16 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 1,
+      "days_covered_including_today": 0,
       "coverage": [
         {
           "date": "2026-12-20",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sin-2026-12-20-1: The companion's photo replacement does not establish actual full-track listening. Current reel.json approved=true cites only offline pocketsphinx word counts and silence detection. Owner12-13December requires actual complete listening and explicitly excludes decoder/transcript/machine recognition as a substitute. Keep this still-unpublished current-day Reel unchanged pending genuine full audio and normal review; other eligible carousel items continue. No metadata-only clearance. This is editorial, not an API restriction."
+          ]
         },
         {
           "date": "2026-12-21",
@@ -137,7 +141,8 @@
           "approved_items": 0,
           "complete": false,
           "review_required": [
-            "gms-2026-12-21-1: Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction."
+            "gms-2026-12-21-1: Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction. Independent actual seven-slide visual review also shows a plain grey half-zip/model cover, plain orange/grey hoodies, garment-label detail and supplier T-shirt rack; these are not the owner's cleared full-message hoodie photos. Replace and genuinely review these companion images too.",
+            "gms-2026-12-21-2: Owner GMS image rules exclude studio/city/supplier/plain-front images and require cleared real full-message hoodie photos. Actual all7slides reviewed: slide03uses gm-studio.jpg (plain white hoodie), slide06uses gm-city.jpg (plain white hoodie); slide05is a supplier garment-label detail and slide02shows a cat-design hoodie instead of a cleared message range. Replace and review the excluded/non-message images, sources and rotation before normal approval. No provenance-only or rehash clearance. This is editorial, not an API restriction."
           ]
         },
         {
