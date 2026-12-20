@@ -23327,7 +23327,7 @@
     "title": "When your friend says no gifts this year",
     "folder": "queue/gms/2026-12-21/carousel-1",
     "sha256": {
-      "carousel.json": "4f6e8ff17b25100363c7ef1bf29ccd158af1b1a6277fbb225d06d5a21585ec70",
+      "carousel.json": "174741986832ad8e2a3815a56e4859fe28c04e932424906b728267f6d45e6a40",
       "slide-01.jpg": "a1ad28a9cddc07308985fd28a0a9d146641274b4c3110733323c00acc0d5916c",
       "slide-02.jpg": "5071bd11f0c69017d409bb6e23fcdf01a0c0582842e5518cb1376d107e310309",
       "slide-03.jpg": "9d882479565af8220108bcabda894453c145835c42e2a73a26b4c486395b1378",
@@ -23344,7 +23344,7 @@
     "reel_dir": "reel-1",
     "reel_sha256": {
       "reel.mp4": "5dee31b1b9090251f41a4a110bbd890e0095af1a1a9f0f3906aac0adec9b4771",
-      "reel.json": "c2e8138f12d500e1769363bde1d5539477aeefc97e5e2dd2f853210524b85f85",
+      "reel.json": "a5cef70423cc1c4b2a2d097376c62c5031562a2282e2a6745b4a3b5b0e32ff65",
       "cover.jpg": "180630d5fe60d2c392d3b788d448cc1711faa4d0c9861cfe7731e968a6686d76"
     },
     "reel_qa": "Paper layout (voicepaper.html), Microsoft neural voice en-US-AvaMultilingualNeural, captions on the spoken words; stills of every beat and the end card inspected 20 December 2026; 22.4 s 1080x1920 30 fps, decoded AAC mean -16.5 dB peak -0.5 dB; machine listening: 52 of 51 words heard, 0 silence gaps."
@@ -23357,7 +23357,7 @@
     "title": "3 questions to ask a friend before the year ends",
     "folder": "queue/gms/2026-12-21/carousel-2",
     "sha256": {
-      "carousel.json": "75d85de7957778794804b02bd20898ceb62403cfb0815ac03637cf13485d00c6",
+      "carousel.json": "0854c6aebebc2d8207c98c59b9c83ffa25167b3f7f1cb56d56f2479aabb6c3f3",
       "slide-01.jpg": "c12695649938a6424b57a9e1cd82df559a12b0a2e54fb0b8b6ab470ee7a875d1",
       "slide-02.jpg": "f5d71f3b478ff38118fa2c9b49c0ca00650255cb99b8fb523758499f04aa6a01",
       "slide-03.jpg": "5d3f895b6b33c6c4c2450e1ffaa2953306780b9698851b057c1428f8784fb3d2",
@@ -23365,8 +23365,88 @@
       "slide-05.jpg": "cab3e929b908264f0eb7494b808b76a6227e362813777f3afbbba640f6190b38",
       "tiktok.mp4": "08023fc5dd136573d46243e30ef449dd3f492ab314421a6ed1abb01872743779"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-2.json. Rebuilt 20 December after the hold of 20 December (gm-studio, gm-city, plain, supplier and cat photos): only message hoodies of the cleared range (You Are Not Alone, Imperfection Is Natural, Everything Will Be Okay), whole message readable on every slide. Two shop photos never posted (1c262564 two friends, added to gms_cards.json; c5d92c06 mint, cropped so the parked car at the right edge is out) and two cleared cards last shown on 7 December in gms-2026-12-07-5's video (everything-will-be-okay-1, you-are-not-alone-5, 14 days before): no cleared message photo has a longer gap, every other one appeared 8-18 December. The cover photo repeats blurred behind the last slide. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim.",
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-2.json. Rebuilt 20 December after the hold of 20 December (gm-studio, gm-city, plain, supplier and cat photos): only message hoodies of the cleared range (You Are Not Alone, Imperfection Is Natural, Everything Will Be Okay), whole message readable on every slide. Two shop photos never posted (1c262564 two friends, added to gms_cards.json; c5d92c06 mint, cropped so the parked car at the right edge is out) and two cleared cards last shown on 7 December in gms-2026-12-07-5's video (everything-will-be-okay-1, you-are-not-alone-5, 14 days before): no cleared message photo has a longer gap, every other one appeared 8-18 December. The cover photo repeats blurred behind the last slide. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim. Caption cut to 5 hashtags on 20 December (owner 20 Dec: no hashtag walls, at most 5).",
     "market_timezone": "Asia/Singapore",
     "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-21-3",
+    "brand": "gms",
+    "date": "2026-12-21",
+    "slot": 3,
+    "title": "3 things to tell yourself on a hard day",
+    "folder": "queue/gms/2026-12-21/carousel-3",
+    "sha256": {
+      "carousel.json": "edf1045c46c7ac9372ba396789aeddb357c83f295eb23222a07dc388db5b8288",
+      "slide-01.jpg": "519cfa0811b73367e89fe5ed2b356075a5d3733551320947dd54b1f3cecaac1f",
+      "slide-02.jpg": "73c1cfc1f7e5ba937df42c162ec6d0ec717c2e20ad0dea85d252ee066f8678c6",
+      "slide-03.jpg": "425a3d0bb6a2aeae3ed563b722d9883b2599f87082baf9a89ad1e70822802c56",
+      "slide-04.jpg": "17c82d0811cee322dc7ccde58ded4cc9162624af5fd428214763c1a323b9fdc4",
+      "slide-05.jpg": "e430b783423b1ff7b1bd32ba7e13c66271998d272939978afdd98e4c173dcf82",
+      "tiktok.mp4": "3cd8d230c7477dde37a749523221774a94baf2b3c9060a738ffa5f6703770e4c"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-3.json. Owner 20 December: GMS 15-20 posts a day; claim row 35 in VIDEO_FILM_TASKS.md. Only cleared message hoodies from videokit3d/gms_cards.json, the whole printed message readable on every slide: everything-will-be-okay-3 (cover, then blurred behind the last slide), everything-will-be-okay-2, everything-will-be-okay-5 (last shown 17 Dec) and imperfection-is-natural-0 (17 Dec). Every card was last shown at least 3 days before (owner 20 Dec: a photo may come back after 2 days with another crop or layout) and none repeats another 21 December post. Caption with 5 hashtags. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3
+  },
+  {
+    "id": "gms-2026-12-21-4",
+    "brand": "gms",
+    "date": "2026-12-21",
+    "slot": 4,
+    "title": "3 kind things that cost nothing",
+    "folder": "queue/gms/2026-12-21/carousel-4",
+    "sha256": {
+      "carousel.json": "e6635b91d3d7d61538083c3328a8586f3275a5babfa26a268c07a68aa4d46314",
+      "slide-01.jpg": "ae6bdaeda8dd700993c0f903e40dc2a0af0d870cd77796c2c0b11c4361040dda",
+      "slide-02.jpg": "a77531f865f58a2114c78107b177e83f4b836b0eec44926f38823a7d301ad1a2",
+      "slide-03.jpg": "561dc8cda24bdd199b849c1fad68f7e8e293ab5374d21eb12c58b7bc8b0a0cb2",
+      "slide-04.jpg": "a4474e2f444855fd918007387bb2767464c4a5a44982fcc666ba0955ee25aeb4",
+      "slide-05.jpg": "7e4cbe043b26a4e646fc91789941cc320477528a2ea3ed51625704f07980f596",
+      "tiktok.mp4": "bc6ae0673ed84190a2728365c6255987b3b86d90ebaed2b51481f9830e1742eb"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-4.json. Owner 20 December: GMS 15-20 posts a day; claim row 35 in VIDEO_FILM_TASKS.md. Only cleared message hoodies from videokit3d/gms_cards.json, the whole printed message readable on every slide: bekind-pink (cover, then blurred behind the last slide), bekind-white (16 Dec), you-are-not-alone-3 (17 Dec) and you-are-not-alone-2 (13 Dec, rounded shop frame cropped out). Every card was last shown at least 3 days before (owner 20 Dec: a photo may come back after 2 days with another crop or layout) and none repeats another 21 December post. Caption with 5 hashtags. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
+  },
+  {
+    "id": "gms-2026-12-21-5",
+    "brand": "gms",
+    "date": "2026-12-21",
+    "slot": 5,
+    "title": "Do what makes you happy, starting this week",
+    "folder": "queue/gms/2026-12-21/carousel-5",
+    "sha256": {
+      "carousel.json": "e6880a29c70ed98a708da8f4531370a7044c1dea474eb18be22fa6fb323a20ef",
+      "slide-01.jpg": "f0acb6059395c4b0c52278de24764ed62f0ee240a17cd92beaa085c842ba6cdb",
+      "slide-02.jpg": "031cd462bbee774f608111eb2dcb0b07b9bfcd08de541b82279d1bb225a657d3",
+      "slide-03.jpg": "acfb3b480ac1321a4390ef84357b3347e2f46245b973b22c4f18d5dfe0200329",
+      "slide-04.jpg": "463eb5e3e8b310a2d386d6dec5848ecfb90ff5d31ea229699b732fba197cb7f7",
+      "slide-05.jpg": "58011c1f591da20bdd9d2338171b8a02d4f97c6d3c37422fa48613621ce05ed8",
+      "tiktok.mp4": "943daa81413f08b9c6af92b74c259dd1a8cefb0033acbc4b3b6681f246254d20"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-5.json. Owner 20 December: GMS 15-20 posts a day; claim row 35 in VIDEO_FILM_TASKS.md. Only cleared message hoodies from videokit3d/gms_cards.json, the whole printed message readable on every slide: dwmyh-blue (cover, cropped so the whole print sits above the title, then blurred behind the last slide), dwmyh-pink (16 Dec), etlt-flat (18 Dec) and imperfection-is-natural-3 (17 Dec). Every card was last shown at least 3 days before (owner 20 Dec: a photo may come back after 2 days with another crop or layout) and none repeats another 21 December post. Caption with 5 hashtags. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5
+  },
+  {
+    "id": "gms-2026-12-21-6",
+    "brand": "gms",
+    "date": "2026-12-21",
+    "slot": 6,
+    "title": "3 things to stop apologising for",
+    "folder": "queue/gms/2026-12-21/carousel-6",
+    "sha256": {
+      "carousel.json": "44b9a914d23c61ee63e4ec0d192e2cb1bcd94c66013536417b4c081db76fd275",
+      "slide-01.jpg": "7d8b0f362655192068b06896489b30723c762e6b68310b897a9d5fb0e055959b",
+      "slide-02.jpg": "6c225c17d4343895f4acfa7a85b77ec2a344970051c89a690d6a27d55b3a4672",
+      "slide-03.jpg": "e35452d6b5917070e6eb1fc0b7d411d8aac3789c9f2bea06a7196157a44e914b",
+      "slide-04.jpg": "64ea49a8d0746708b271fbd3f4cf2513989fe46d7a58e5c47a44879340596e0f",
+      "slide-05.jpg": "e3fda10f2d9921927256491bb99dafaa5c0e4d1594a60a6daae8d45bc850cf91",
+      "tiktok.mp4": "9edc2d9589dada4358cd713bf891eca0b1d12f0f6366ff17fd64164342c612bc"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-6.json. Owner 20 December: GMS 15-20 posts a day; claim row 35 in VIDEO_FILM_TASKS.md. Only cleared message hoodies from videokit3d/gms_cards.json, the whole printed message readable on every slide: imperfection-is-natural-1 (cover, then blurred behind the last slide; 17 Dec), reviewed-dec05-3 (8 Dec, rounded shop frame cropped out), reviewed-dec05-8 (8 Dec) and reviewed-dec05-9 (8 Dec, zoomed on the print). Every card was last shown at least 3 days before (owner 20 Dec: a photo may come back after 2 days with another crop or layout) and none repeats another 21 December post. Caption with 5 hashtags. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
   }
 ]
