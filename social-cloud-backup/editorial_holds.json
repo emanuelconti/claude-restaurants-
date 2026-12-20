@@ -166,6 +166,34 @@
         "visual_review": "All7actualslidesviewed20Dec on all-seven.jpg;all7hashesmatchmanifest. No video/audioapprovalclaimed.",
         "scope": "OnlyunpublishedfutureGMS21-2;published20receipts/mediauntouched."
       }
+    },
+    "sp-2026-12-20-1": {
+      "brand": "sp",
+      "date": "2026-12-20",
+      "reason": "The companion's photo replacement does not establish actual full-track listening. Current reel.json approved=true cites only offline pocketsphinx word counts and silence detection. Owner12-13December requires actual complete listening and explicitly excludes decoder/transcript/machine recognition as a substitute. Keep this still-unpublished current-day Reel unchanged pending genuine full audio and normal review; other eligible carousel items continue. No metadata-only clearance. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-20 08:36:02 UTC",
+      "evidence": {
+        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
+        "reel_metadata_blob": "8f880831bd422164438f969524644e7b18baadf8",
+        "audio_review_verbatim": "Machine listening 19 December 2026 (offline recognizer pocketsphinx en-us, full track): 51 words heard for 45 scripted; silence gaps over 0.6 s at -35 dB: 0.",
+        "approved_field": true,
+        "publication_scope": "SP/Sowld20-1hadnoreceipt/attemptattimeofreview;GMS20-1alreadypublishedandNOTre-held/deleted/replayed.",
+        "companion_scope": "All7replacementslidesperbrandviewedandhashesmatched;thisnewstopconcernsaudioreview,nottheresolvedtext-onlyphotofailure. No complete listening claimed."
+      }
+    },
+    "sin-2026-12-20-1": {
+      "brand": "sin",
+      "date": "2026-12-20",
+      "reason": "The companion's photo replacement does not establish actual full-track listening. Current reel.json approved=true cites only offline pocketsphinx word counts and silence detection. Owner12-13December requires actual complete listening and explicitly excludes decoder/transcript/machine recognition as a substitute. Keep this still-unpublished current-day Reel unchanged pending genuine full audio and normal review; other eligible carousel items continue. No metadata-only clearance. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-20 08:36:02 UTC",
+      "evidence": {
+        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
+        "reel_metadata_blob": "42e23f3944db5853996dda70c9c75358713814d5",
+        "audio_review_verbatim": "Machine listening 19 December 2026 (offline recognizer pocketsphinx en-us, full track): 57 words heard for 57 scripted; silence gaps over 0.6 s at -35 dB: 0.",
+        "approved_field": true,
+        "publication_scope": "SP/Sowld20-1hadnoreceipt/attemptattimeofreview;GMS20-1alreadypublishedandNOTre-held/deleted/replayed.",
+        "companion_scope": "All7replacementslidesperbrandviewedandhashesmatched;thisnewstopconcernsaudioreview,nottheresolvedtext-onlyphotofailure. No complete listening claimed."
+      }
     }
   }
 }
