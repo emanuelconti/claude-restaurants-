@@ -144,6 +144,57 @@ def logo(b, size):
     return out
 
 
+def missing_glyphs(text, path):
+    """Characters of text that the font cannot draw: they would print as a "NO GLYPH" box.
+
+    The brand fonts are latin subsets, so an arrow or an emoji typed into a slide is the risk. A missing character
+    renders as the font's .notdef box, the same bitmap as a code point no font has."""
+    f = font(path, 40)
+    notdef = f.getmask('\U0010FFFD')
+    box = (notdef.size, bytes(notdef))
+    out = []
+    for ch in dict.fromkeys(text):
+        if ch.isspace():
+            continue
+        m = f.getmask(ch)
+        if (m.size, bytes(m)) == box:
+            out.append(ch)
+    return ''.join(out)
+
+
+def glyph_issues(spec):
+    """Every word the slides draw, checked against the font that draws it."""
+    b = BRANDS[spec['brand']]
+    texts = [(spec['title'], b['display']), (b['label'], b['body']), (SWIPE, b['body']),
+             (spec['cta']['title'], b['display']), (spec['cta']['line'], b['body']), (spec['cta']['pill'], b['body'])]
+    for heading, line, punch in spec['points']:
+        texts += [(heading.upper() if b['upper'] else heading, b['display']), (line, b['body']), (punch, b['body'])]
+    issues = []
+    for text, path in texts:
+        bad = missing_glyphs(text, path)
+        if bad:
+            issues.append(f'{Path(path).name} cannot draw {bad!r} in {text!r}')
+    return issues
+
+
+SWIPE = 'swipe'
+
+
+def swipe_hint(d, b, y, fill):
+    # The latin font subsets have no arrow glyph (a typed "\u2192" printed a NO GLYPH box until 20 December 2026),
+    # so the arrow is drawn as lines.
+    fs = font(b['body'], 26, 500)
+    tw, gap, aw = fs.getlength(SWIPE), 16, 30
+    x = (W - (tw + gap + aw)) / 2
+    d.text((x, y), SWIPE, font=fs, fill=fill)
+    top, bottom = fs.getbbox('x')[1], fs.getbbox('x')[3]
+    cy = y + (top + bottom) / 2
+    x0 = x + tw + gap
+    x1 = x0 + aw
+    d.line([(x0, cy), (x1 - 2, cy)], fill=fill, width=3)
+    d.line([(x1 - 10, cy - 8), (x1, cy), (x1 - 10, cy + 8)], fill=fill, width=3, joint='curve')
+
+
 def slide_cover(b, title, img):
     if b['serif']:
         # GMS: the hoodie print must stay readable, so the photo sits on top and the title on paper below it.
@@ -155,8 +206,7 @@ def slide_cover(b, title, img):
         d = ImageDraw.Draw(s)
         f, ls = fit(title, b['display'], 88, 56, W - 160, 3, None)
         centred(d, ls, f, 930, b['ink'], 1.08)
-        fs = font(b['body'], 26, 500)
-        d.text(((W - fs.getlength('swipe  →')) / 2, H - 70), 'swipe  →', font=fs, fill=b['muted'])
+        swipe_hint(d, b, H - 70, b['muted'])
         return s
     s = cover(img, W, H, 0.42).convert('RGBA')
     s.alpha_composite(gradient(W, 800, (8, 8, 14), 0, 240), (0, H - 800))
@@ -165,8 +215,7 @@ def slide_cover(b, title, img):
     mark_row(s, b, int(y - 70), True)
     d = ImageDraw.Draw(s)
     centred(d, ls, f, y, (255, 255, 255), 1.06)
-    fs = font(b['body'], 26, 500)
-    d.text(((W - fs.getlength('swipe  →')) / 2, H - 70), 'swipe  →', font=fs, fill=(235, 235, 240))
+    swipe_hint(d, b, H - 70, (235, 235, 240))
     return s.convert('RGB')
 
 
@@ -210,6 +259,9 @@ def slide_cta(b, cta, img):
 
 def render(spec, out):
     b = BRANDS[spec['brand']]
+    issues = glyph_issues(spec)
+    if issues:
+        raise ValueError('; '.join(issues))
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob('slide-*.jpg'):
