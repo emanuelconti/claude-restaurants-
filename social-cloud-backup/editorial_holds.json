@@ -62,7 +62,7 @@
     "gms-2026-12-21-1": {
       "brand": "gms",
       "date": "2026-12-21",
-      "reason": "Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction.",
+      "reason": "Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction. Independent actual seven-slide visual review also shows a plain grey half-zip/model cover, plain orange/grey hoodies, garment-label detail and supplier T-shirt rack; these are not the owner's cleared full-message hoodie photos. Replace and genuinely review these companion images too.",
       "registered_at_utc": "2026-12-20 08:11:38 UTC",
       "evidence": {
         "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
@@ -70,7 +70,101 @@
         "approved_field": true,
         "audio_review_verbatim": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 52 words heard for 51 scripted; silence gaps over 0.6 s at -35 dB: 0.",
         "primary_commit": "6aaf69eeb95cc10175840c10ddb52a071da1c450",
-        "scope": "Only3new21DecemberReelitems;20Decembercompanionsnotre-held,published20GMSreceiptsandallmediaunchanged. No listening/mediaapprovalclaimed."
+        "scope": "Only3new21DecemberReelitems;20Decembercompanionsnotre-held,published20GMSreceiptsandallmediaunchanged. No listening/mediaapprovalclaimed.",
+        "companion_review": {
+          "metadata_blob": "3d2f298e1a05b798bad7489c614541d00c339055",
+          "slides": [
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-01.jpg",
+              "sha256": "bf72d8635617be618a46d59e3c8476312dce2c30a8be566208d9b3803d9fc003"
+            },
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-02.jpg",
+              "sha256": "0cf33c293670e93bfaec453907ae3bff72e4d38f6698db10fe94dbc8f5eb1f80"
+            },
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-03.jpg",
+              "sha256": "6f22e8f3c4c7263be46dde202a4701d5ff2d0e0ab5ed82332861ee905d152bf6"
+            },
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-04.jpg",
+              "sha256": "c3db4affadc4be79243c39107d81081b22de7a21faae25209b071ba076f06c6c"
+            },
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-05.jpg",
+              "sha256": "e9197893fd5c04f47056d9ea49332d74d756347cfa3d8205b42cb74965f9ff93"
+            },
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-06.jpg",
+              "sha256": "37a61c2b8dcba579f40a4d3f15ef7bf79c4d03152bc818454fc7fbdeb8831d94"
+            },
+            {
+              "id": "gms-2026-12-21-1",
+              "file": "slide-07.jpg",
+              "sha256": "01553e292c2ef38d96358c3bf4b9457ac8792b1030ec482c4f8574e2453e6731"
+            }
+          ],
+          "visual_review": "All7actualslidesviewed20Dec;non-message/plain/supplierimagesidentified. Photo-led does not mean brand-approved. No audio review claimed."
+        }
+      }
+    },
+    "gms-2026-12-21-2": {
+      "brand": "gms",
+      "date": "2026-12-21",
+      "reason": "Owner GMS image rules exclude studio/city/supplier/plain-front images and require cleared real full-message hoodie photos. Actual all7slides reviewed: slide03uses gm-studio.jpg (plain white hoodie), slide06uses gm-city.jpg (plain white hoodie); slide05is a supplier garment-label detail and slide02shows a cat-design hoodie instead of a cleared message range. Replace and review the excluded/non-message images, sources and rotation before normal approval. No provenance-only or rehash clearance. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-20 08:33:26 UTC",
+      "evidence": {
+        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
+        "metadata_blob": "e260b8cc22e1ca3fa8aeb0592bb0a8bdd1d2463b",
+        "excluded_source_urls": [
+          "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-studio.jpg",
+          "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-city.jpg"
+        ],
+        "slides": [
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-01.jpg",
+            "sha256": "cbe62c377de11f5e90614211d8a441c7779be4aea3ba320651c6effddf7caf12"
+          },
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-02.jpg",
+            "sha256": "d2a3ee9b57a39ac4bde255c5f8308977598180763f33d63cea258f84b7b6115d"
+          },
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-03.jpg",
+            "sha256": "c64e53980abe3a9716e114c6bfde5461fe5f105fe79db0b2b386c11e3526faa1"
+          },
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-04.jpg",
+            "sha256": "b3245c09943ed9c01d41d816f9853c4e3b400792c35883078030473bc2d65eb6"
+          },
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-05.jpg",
+            "sha256": "befd73518e00594ddbfa597e39ff145e2de30b554fceb6270c67d240ab503c12"
+          },
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-06.jpg",
+            "sha256": "d254c336eb24e9feecdfee409c5951a19e7e0881cdbbdba32d1e5cbfb5ec3426"
+          },
+          {
+            "id": "gms-2026-12-21-2",
+            "file": "slide-07.jpg",
+            "sha256": "3ab35de22bf756c46ec55e90f1003d7be8cb06e5f5b859fc85205ca972029f3b"
+          }
+        ],
+        "visual_review": "All7actualslidesviewed20Dec on all-seven.jpg;all7hashesmatchmanifest. No video/audioapprovalclaimed.",
+        "scope": "OnlyunpublishedfutureGMS21-2;published20receipts/mediauntouched."
       }
     }
   }
