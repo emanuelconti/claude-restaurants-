@@ -4,22 +4,20 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 2,
       "coverage": [
         {
           "date": "2026-12-20",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-20-1: Owner16December requires every carousel, including the Reel companion, to be photo-led with at most2text-only slides. Actual companion slides01-03 each visually verified text-only and confirmed by existing slide_is_text_only; current metadata describes7typographic/no-photo slides. Replace/review the companion under current rights/rotation rules, then normal approval. No media rehash-only clearance; video/receipts preserved. This is editorial, not an API restriction."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-21",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
           "review_required": []
         },
         {
@@ -63,22 +61,20 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 2,
       "coverage": [
         {
           "date": "2026-12-20",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-20-1: Owner16December requires every carousel, including the Reel companion, to be photo-led with at most2text-only slides. Actual companion slides01-03 each visually verified text-only and confirmed by existing slide_is_text_only; current metadata describes7typographic/no-photo slides. Replace/review the companion under current rights/rotation rules, then normal approval. No media rehash-only clearance; video/receipts preserved. This is editorial, not an API restriction."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-21",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
           "review_required": []
         },
         {
@@ -122,22 +118,20 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 2,
       "coverage": [
         {
           "date": "2026-12-20",
           "queued_items": 2,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "gms-2026-12-20-1: Owner16December requires every carousel, including the Reel companion, to be photo-led with at most2text-only slides. Actual companion slides01-03 each visually verified text-only and confirmed by existing slide_is_text_only; current metadata describes7typographic/no-photo slides. Replace/review the companion under current rights/rotation rules, then normal approval. No media rehash-only clearance; video/receipts preserved. This is editorial, not an API restriction."
-          ]
+          "approved_items": 2,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-21",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
           "review_required": []
         },
         {
