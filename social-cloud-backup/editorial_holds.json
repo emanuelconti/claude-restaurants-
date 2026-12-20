@@ -112,60 +112,8 @@
           ],
           "visual_review": "All7actualslidesviewed20Dec;non-message/plain/supplierimagesidentified. Photo-led does not mean brand-approved. No audio review claimed."
         }
-      }
-    },
-    "gms-2026-12-21-2": {
-      "brand": "gms",
-      "date": "2026-12-21",
-      "reason": "Owner GMS image rules exclude studio/city/supplier/plain-front images and require cleared real full-message hoodie photos. Actual all7slides reviewed: slide03uses gm-studio.jpg (plain white hoodie), slide06uses gm-city.jpg (plain white hoodie); slide05is a supplier garment-label detail and slide02shows a cat-design hoodie instead of a cleared message range. Replace and review the excluded/non-message images, sources and rotation before normal approval. No provenance-only or rehash clearance. This is editorial, not an API restriction.",
-      "registered_at_utc": "2026-12-20 08:33:26 UTC",
-      "evidence": {
-        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
-        "metadata_blob": "e260b8cc22e1ca3fa8aeb0592bb0a8bdd1d2463b",
-        "excluded_source_urls": [
-          "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-studio.jpg",
-          "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/gm-city.jpg"
-        ],
-        "slides": [
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-01.jpg",
-            "sha256": "cbe62c377de11f5e90614211d8a441c7779be4aea3ba320651c6effddf7caf12"
-          },
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-02.jpg",
-            "sha256": "d2a3ee9b57a39ac4bde255c5f8308977598180763f33d63cea258f84b7b6115d"
-          },
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-03.jpg",
-            "sha256": "c64e53980abe3a9716e114c6bfde5461fe5f105fe79db0b2b386c11e3526faa1"
-          },
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-04.jpg",
-            "sha256": "b3245c09943ed9c01d41d816f9853c4e3b400792c35883078030473bc2d65eb6"
-          },
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-05.jpg",
-            "sha256": "befd73518e00594ddbfa597e39ff145e2de30b554fceb6270c67d240ab503c12"
-          },
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-06.jpg",
-            "sha256": "d254c336eb24e9feecdfee409c5951a19e7e0881cdbbdba32d1e5cbfb5ec3426"
-          },
-          {
-            "id": "gms-2026-12-21-2",
-            "file": "slide-07.jpg",
-            "sha256": "3ab35de22bf756c46ec55e90f1003d7be8cb06e5f5b859fc85205ca972029f3b"
-          }
-        ],
-        "visual_review": "All7actualslidesviewed20Dec on all-seven.jpg;all7hashesmatchmanifest. No video/audioapprovalclaimed.",
-        "scope": "OnlyunpublishedfutureGMS21-2;published20receipts/mediauntouched."
-      }
+      },
+      "photo_reason_resolved": "20 December 2026, Claude: the 7 companion slides were replaced with cleared message-hoodie cards (see the item's qa) and inspected; the listening stop is untouched."
     },
     "sp-2026-12-20-1": {
       "brand": "sp",
