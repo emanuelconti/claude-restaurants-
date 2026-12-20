@@ -1,5 +1,18 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-21 00:35: current Singapore-day review
+
+Failed / observed: yesterday20December's two Instagram posts have0 public likes/comments each. The two public Shorts have0 views/likes/comments each in the21December snapshot; both Threads posts have0 public likes/replies/reposts/quotes. Facebook history is available but engagement is unavailable. Instagram views, watch-through, follows, saves and shares are unavailable, never zero. No qualified view cohort exists. Best and worst in the last24hours are tied on the available public interaction counters; no measured creative winner can be named.
+
+Cause: exposure versus hook/message response cannot be separated without reach/views and mature comparable samples. A generic numbered opening being less shareable than one specific personal line is only an untested hypothesis.
+
+Single planned change in the NEXT genuinely researched/reviewed item: test one short, concrete personal sentence in the first frame instead of a generic numbered opening. This is a proposed hook test, not an already rendered/approved item, niche preflight or measured gain. No new batch or listening approval is claimed by this journal update. Result of yesterday's change: publication is verified, an engagement improvement remains unmeasurable.
+
+Owner20December's16-post daily GMS target and channel-specific ceilings are owner-mandated starting policy, not a result inferred from these zero/tiny samples. SP/Sowld and their14-day image rotation remain unchanged. Current sourcec6dfa345 has six GMS21items (one Reel still held for actual complete listening, five standalone carousels unheld), against16 requested; no GMS22item is queued. Row36's rendered22-2spec remains unapproved/unqueued and reserved, not another completed day. Do not duplicate its render. Fresh current-week3-5-comparable research is still required before selecting new topics; old or inaccessible observations are not passed preflight.
+
+Photo-repair verification only: all twelve replacement GMS21-1/2slides were downloaded, viewed and matched to manifest hashes. Cleared message-hoodie photographs replace the earlier plain/supplier/gm-city/gm-studio assets. The existing actual-listening stop on21-1 remains. No independent complete video/audio approval is attributed to this monitor; no new content is approved by this note.
+
+
 ## OTTIMIZZAZIONE 2026-12-14: Singapore market-day review
 
 Failed: yesterday13December's "The two-minute rule for heavy days" has0public Instagram likes/0comments; its public YouTube Short has1view/0likes/0comments, Threads0likes/replies/reposts/quotes in the14December snapshot. Facebook engagement is unavailable. Instagram views, watch-through, follows, saves and shares are unavailable, never zero. Seven-local-day public likes+comments median0(n=10), mixed ages/formats. These tiny groups do not establish a weakest layout, interaction-rate winner or a three-loss family.
