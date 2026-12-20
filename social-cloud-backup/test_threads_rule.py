@@ -66,7 +66,7 @@ if __name__ == '__main__':
 class ThreadsFull(unittest.TestCase):
     def test_full_threads_from_5_december(self):
         self.assertEqual(T.FULL_FROM, '2026-12-05')
-        self.assertEqual(T.FULL_MAX_PER_DAY, 3)
+        self.assertEqual(T.FULL_MAX_PER_DAY, 6)  # owner, 20 December: GMS 15-20 a day, a little less on Threads
         self.assertGreaterEqual(T.FULL_GAP, 120)
         os.environ['GMS_PUBLIC_VIDEO_URL'] = 'https://example.com/reel.mp4'
         try:

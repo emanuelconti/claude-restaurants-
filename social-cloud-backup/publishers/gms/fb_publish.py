@@ -38,8 +38,11 @@ import carousels as C  # noqa: E402
 import ig_publish as IG  # noqa: E402  (public asset validation only)
 
 API = "https://graph.facebook.com/v21.0"
-MAX_PER_DAY = 8  # Owner's standing Singapore cap, including posts by any publisher.
-MIN_GAP = 60  # minutes
+# Owner, 20 Dec 2026: GMS posts 15-20 times a day (policy.py: 16 hourly slots). Never stricter than the controller
+# (fb_gap 50 for GMS): a run 50-59 minutes after the last post would otherwise exit "too soon", which the
+# controller reads as a platform stop and locks the channel, or end on "daily cap" and hold the item.
+MAX_PER_DAY = 20  # Singapore day, including posts by any publisher
+MIN_GAP = 50  # minutes
 STOP_WORDS = ("blocked", "limit", "spam", "restricted", "temporarily")
 SINGAPORE = ZoneInfo("Asia/Singapore")
 

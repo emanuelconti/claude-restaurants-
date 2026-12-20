@@ -52,7 +52,7 @@ PHOTO_FROM = "2026-11-30"
 # channels: three a day (lunch, afternoon, evening, Singapore), Reels as videos and carousels as up to 3 slides,
 # never a link, at least FULL_GAP minutes apart; text only if the media host fails.
 FULL_FROM = "2026-12-05"
-FULL_MAX_PER_DAY = 3
+FULL_MAX_PER_DAY = 6  # owner, 20 Dec 2026: "un po' meno su Threads" while the other channels post 16 (policy GMS_CHANNEL_CAPS)
 FULL_GAP = 150  # minutes
 MIN_EACH = 5
 STOP_WORDS = ("blocked", "limit", "spam", "restricted", "temporarily", "too soon")

@@ -67,7 +67,7 @@ class PublisherPreflight(unittest.TestCase):
    @staticmethod
    def now(zone):return now.astimezone(zone)
    strptime=dt.datetime.strptime
-  for count,reason in [(1,'minimum-gap'),(3,'daily-cap')]:
+  for count,reason in [(1,'minimum-gap'),(T.FULL_MAX_PER_DAY,'daily-cap')]:  # the cap itself (6 from 20 December)
    with self.subTest(count=count),tempfile.TemporaryDirectory() as tmp:
     folder=Path(tmp)/'2026-12-11/carousel-1';folder.mkdir(parents=True)
     (folder/'carousel.json').write_text(json.dumps({'title':'A new topic','caption':'A new topic\n\nUseful text.'}))
