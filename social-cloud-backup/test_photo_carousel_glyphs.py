@@ -34,5 +34,21 @@ class Glyphs(unittest.TestCase):
             self.assertEqual(P.slide_cover(P.BRANDS[brand], 'A title', img).size, (P.W, P.H))
 
 
+class Crop(unittest.TestCase):
+    """20 December 2026: a shop photo can leave out an edge (a car badge, a rounded supplier frame) by a
+    "#crop=" suffix, while the recorded source stays the shop's own URL."""
+
+    def test_a_crop_suffix_keeps_only_that_part(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / 'p.jpg'
+            Image.new('RGB', (600, 400), (200, 100, 50)).save(path)
+            self.assertEqual(P.photo(str(path)).size, (600, 400))
+            self.assertEqual(P.photo(f'{path}#crop=0,0,0.5,1').size, (300, 400))
+            self.assertEqual(P.photo(f'{path}#crop=0.1,0.25,0.9,0.75').size, (480, 200))
+            with self.assertRaises(AssertionError):
+                P.photo(f'{path}#crop=0.5,0,0.4,1')
+
+
 if __name__ == '__main__':
     unittest.main()

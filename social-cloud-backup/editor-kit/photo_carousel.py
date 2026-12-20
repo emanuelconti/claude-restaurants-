@@ -55,15 +55,24 @@ def font(path, size, weight=None):
 
 
 def photo(src):
+    """A source may end in "#crop=x0,y0,x1,y1" (fractions of the photo) to leave out an edge, such as a car badge
+    or a rounded supplier frame; the source itself stays the shop's URL, so provenance checks still read it."""
+    src, _, frag = src.partition('#')
     CACHE.mkdir(parents=True, exist_ok=True)
     if os.path.exists(src):
-        return Image.open(src).convert('RGB')
-    url = src if src.startswith('http') else f'https://images.unsplash.com/photo-{src}?w=1600&q=85&fit=max'
-    p = CACHE / (hashlib.sha1(url.encode()).hexdigest()[:16] + '.jpg')
-    if not p.exists():
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        p.write_bytes(urllib.request.urlopen(req, timeout=60).read())
-    return Image.open(p).convert('RGB')
+        im = Image.open(src).convert('RGB')
+    else:
+        url = src if src.startswith('http') else f'https://images.unsplash.com/photo-{src}?w=1600&q=85&fit=max'
+        p = CACHE / (hashlib.sha1(url.encode()).hexdigest()[:16] + '.jpg')
+        if not p.exists():
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            p.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+        im = Image.open(p).convert('RGB')
+    if frag.startswith('crop='):
+        x0, y0, x1, y1 = (float(v) for v in frag[5:].split(','))
+        assert 0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1, 'crop fractions must lie inside the photo'
+        im = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+    return im
 
 
 def cover(img, w, h, fy=0.45):

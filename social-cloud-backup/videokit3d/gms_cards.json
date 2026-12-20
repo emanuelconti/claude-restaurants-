@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28: every photo inspected, the whole printed message visible; plain fronts and close-ups of the same products are excluded; 1 December 2026: handle, a close-up of the print (detail) and a clean hero shot per product for story3d-4; 4 December 2026: the 6 new CJ message hoodies (You Are Enough, Low Moments, Imperfection Is Natural, You Are Not Alone, You Matter, Everything Will Be Okay), two inspected photos each with the whole message visible; 4 December 2026 (owner: \"molte più immagini\"): every clean photo of the 6 new hoodies; 5 December 2026: ten additional distinct shop photos of the three cleared support designs visually inspected; excluded designs, automotive-logo shots, collage and size chart not added.",
+ "checked": "2026-11-28: every photo inspected, the whole printed message visible; plain fronts and close-ups of the same products are excluded; 1 December 2026: handle, a close-up of the print (detail) and a clean hero shot per product for story3d-4; 4 December 2026: the 6 new CJ message hoodies (You Are Enough, Low Moments, Imperfection Is Natural, You Are Not Alone, You Matter, Everything Will Be Okay), two inspected photos each with the whole message visible; 4 December 2026 (owner: \"molte più immagini\"): every clean photo of the 6 new hoodies; 5 December 2026: ten additional distinct shop photos of the three cleared support designs visually inspected; excluded designs, automotive-logo shots, collage and size chart not added. 20 December 2026: one more shop photo of You Are Not Alone (two friends, yellow) visually inspected and added; the other unlisted shop photos of the three support designs are duplicates of listed ones, a collage, a size chart or car shots.",
  "cards": [
   {
    "key": "etlt-boat",
@@ -460,6 +460,20 @@
     "zoom": 1.65,
     "x": 50,
     "y": 50
+   },
+   "hero": false
+  },
+  {
+   "key": "reviewed-dec20-1",
+   "product": "You Are Not Alone Hoodie",
+   "message": "You are not alone.",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/1c262564-837a-4cc2-a6ec-e31ce7d5460f.jpg",
+   "note": "Shop product-page photo visually inspected 20 December 2026: two friends in worn yellow hoodies on a beach, the whole printed message visible on the right one; no excluded design, collage, size chart, car or AI-looking model. The shop's rounded white frame is cropped out in carousels (#crop=0.04,0.035,0.96,0.965).",
+   "handle": "you-are-not-alone-hoodie",
+   "detail": {
+    "zoom": 1.65,
+    "x": 70,
+    "y": 45
    },
    "hero": false
   }
