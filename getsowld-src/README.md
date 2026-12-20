@@ -24,6 +24,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `topo.py` | Draws the contour lines behind the CTA. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
 | `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. With `--lqip-only` it refreshes only the preview. |
+| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-earth.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
 | `textures.py` | Rebuilds the six Earth textures in `getsowld-site/img`. Its output is byte-identical to what is online. |
 | `outline.py` | Prints the tag outline of `orig.html`, to find a block: `python3 outline.py 44 3`. |
 | `qa/` | The checks to run before pushing (below). |
@@ -108,6 +109,14 @@ node getsowld-src/poster.js 1400 1 0 /tmp/p1400.png && node getsowld-src/poster.
 ```bash
 python3 getsowld-src/posters.py /tmp/p1400.png /tmp/p860.png && python3 getsowld-src/build.py
 ```
+
+Render the link preview and the icons again, after a change to the hero, the mark or the Earth posters. It needs the server at the repository root (port 8766):
+
+```bash
+node getsowld-src/brand.js /tmp/brand && python3 getsowld-src/brand.py /tmp/brand
+```
+
+If the preview image changes, give it a new file name in `brand.py` and in the `og:image` and `twitter:image` tags of `orig.html`, then build again. WhatsApp, LinkedIn and the others keep the old image for days when the address stays the same. Bump `?v=` on the icon links in `orig.html` for the same reason.
 
 ## Checks before every push
 

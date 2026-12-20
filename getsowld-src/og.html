@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Link preview</title>
+<!-- The link preview (og:image) shown by WhatsApp, LinkedIn, iMessage, Slack and the rest.
+     Render it with brand.js. Same Earth poster, fonts, mark and pin as the hero. -->
+<style>
+@font-face{font-family:"Jost";src:url(../getsowld-site/fonts/jost.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Libre Baskerville";src:url(../getsowld-site/fonts/libre-baskerville.woff2) format("woff2");font-weight:400 700}
+@font-face{font-family:"Libre Baskerville";src:url(../getsowld-site/fonts/libre-baskerville-italic.woff2) format("woff2");font-weight:400 700;font-style:italic}
+@font-face{font-family:"Geist Mono";src:url(../getsowld-site/fonts/geist-mono.woff2) format("woff2");font-weight:400 600}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#04070d;color:#f2f0e8;-webkit-font-smoothing:antialiased}
+#c{position:absolute;inset:0;overflow:hidden;--gx:936px;--gy:318px;--gs:612px}
+#stars{position:absolute;inset:0}
+#glow{position:absolute;inset:0;background:radial-gradient(46% 72% at var(--gx) var(--gy),rgba(40,90,200,.17),transparent 70%)}
+#globe{position:absolute;width:var(--gs);height:var(--gs);left:calc(var(--gx) - var(--gs) / 2);top:calc(var(--gy) - var(--gs) / 2)}
+#globe img{position:absolute;inset:0;width:100%;height:100%}
+.ring{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border:1.5px solid rgba(229,83,61,.9);border-radius:50%;box-sizing:border-box}
+.pin{position:absolute;display:flex;align-items:flex-start;gap:10px;margin:-8px 0 0 10px}
+.pin:before{content:"";flex:none;width:50px;height:1px;margin-top:9px;background:linear-gradient(90deg,rgba(242,240,232,0),rgba(242,240,232,.65))}
+.pin span{display:flex;flex-direction:column;gap:5px;white-space:nowrap}
+.pin em{font-family:"Libre Baskerville";font-style:italic;font-size:15px;color:rgba(242,240,232,.82)}
+.pin b{font-family:Jost;font-weight:500;font-size:11.5px;letter-spacing:.28em;color:#f2f0e8}
+.logo{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:13px}
+.logo svg{width:31px;height:31px;display:block}
+.logo b{display:flex;flex-direction:column;line-height:1;font-weight:400}
+.logo b span:first-child{font-family:"Libre Baskerville";font-size:23px;letter-spacing:.14em}
+.logo b span+span{margin-top:6px;font-family:Jost;font-weight:500;font-size:8.6px;letter-spacing:.42em;color:rgba(242,240,232,.62)}
+.txt{position:absolute;left:64px;top:222px}
+.eyebrow{display:flex;align-items:center;gap:14px;margin:0;font-family:Jost;font-weight:500;font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:#bcc4c4}
+.eyebrow:before{content:"";width:30px;height:1px;background:rgba(242,240,232,.45)}
+h1{margin:24px 0 0;font-family:"Libre Baskerville";font-weight:400;font-size:50px;line-height:1.1;letter-spacing:-.018em}
+h1 em{display:block;color:#fff}
+.url{position:absolute;left:64px;bottom:54px;font-family:"Geist Mono";font-size:15px;letter-spacing:.1em;color:rgba(242,240,232,.7)}
+</style></head><body>
+<div id="c">
+  <canvas id="stars" width="1200" height="630"></canvas>
+  <div id="glow"></div>
+  <div id="globe"><img src="../getsowld-site/img/earth-1400.webp" alt=""><span class="ring" style="left:42.66%;top:33.82%"></span><span class="pin" style="left:42.66%;top:33.82%"><span><em>Based in</em><b>BARCELONA</b></span></span></div>
+  <div class="logo"><svg viewBox="0 0 100 90" aria-hidden="true"><g fill="none" stroke="#f2f0e8" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="#f2f0e8"/><circle cx="15" cy="72.5" r="5.3" fill="#f2f0e8"/></svg><b><span>SOWLD</span><span>PHYSICAL INTELLIGENCE</span></b></div>
+  <div class="txt"><p class="eyebrow">Engineering physical intelligence</p><h1>Machines that discover <em>physical reality.</em></h1></div>
+  <div class="url">getsowld.com</div>
+</div>
+<script>
+// Seeded star field, so every render is identical.
+(function () {
+  var s = 20261220, r = function () { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+  var c = document.getElementById('stars').getContext('2d');
+  for (var i = 0; i < 230; i++) {
+    var x = r() * 1200, y = r() * 630, a = 0.12 + 0.5 * r() * r(), z = 0.45 + 0.8 * r() * r();
+    c.fillStyle = 'rgba(242,240,232,' + a.toFixed(3) + ')'; c.beginPath(); c.arc(x, y, z, 0, 6.2832); c.fill();
+  }
+})();
+Promise.all([document.fonts.ready, document.querySelector('#globe img').decode()]).then(function () { window.DONE = true; });
+</script>
+</body></html>
