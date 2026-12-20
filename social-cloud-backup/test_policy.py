@@ -89,8 +89,13 @@ class SingaporeMarketTests(unittest.TestCase):
    self.assertEqual([x['publish_order'] for x in ordered],list(range(1,len(ordered)+1)))
    if len(ordered)==8:self.assertEqual(ordered[2].get('kind'),'reel')
    else:
-    self.assertIn(len(ordered),(2,3))  # latest owner rule: GMS may have three, SP/Sin stay two
-    self.assertEqual(sum(x.get('kind')=='reel' for x in ordered),1)
+    # Owner, 4 December: two or three with one Reel; 12 December: 2-6; 20 December: GMS 15-20 a day, so a day holds
+    # 2-20 items with at least one Reel and one carousel (policy.daily_inventory_complete decides).
+    from policy import daily_inventory_complete,CADENCE_FROM
+    self.assertTrue(daily_inventory_complete(ordered,day),day)
+    if day<CADENCE_FROM:
+     self.assertIn(len(ordered),(2,3))
+     self.assertEqual(sum(x.get('kind')=='reel' for x in ordered),1)
    self.assertTrue(all(x['market_timezone']=='Asia/Singapore' for x in ordered))
  def test_all_gms_inner_guards_use_singapore(self):
   from pathlib import Path
