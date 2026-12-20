@@ -30,6 +30,48 @@
       "brand": "gms",
       "date": "2026-12-13",
       "reason": "Owner12December: no account image reused within14days. Shopify source photographs in this unpublished carousel already occur in actually-used prior items; replace and review, no metadata-only clearance."
+    },
+    "sp-2026-12-21-1": {
+      "brand": "sp",
+      "date": "2026-12-21",
+      "reason": "Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-20 08:11:38 UTC",
+      "evidence": {
+        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
+        "reel_metadata_blob": "ef163cacc3a0b4f29dbfd3645fb98c6107670a68",
+        "approved_field": true,
+        "audio_review_verbatim": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 61 words heard for 62 scripted; silence gaps over 0.6 s at -35 dB: 0.",
+        "primary_commit": "6aaf69eeb95cc10175840c10ddb52a071da1c450",
+        "scope": "Only3new21DecemberReelitems;20Decembercompanionsnotre-held,published20GMSreceiptsandallmediaunchanged. No listening/mediaapprovalclaimed."
+      }
+    },
+    "sin-2026-12-21-1": {
+      "brand": "sin",
+      "date": "2026-12-21",
+      "reason": "Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-20 08:11:38 UTC",
+      "evidence": {
+        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
+        "reel_metadata_blob": "c7c49c7b9a87d0e0da29e770147301449a3f231e",
+        "approved_field": true,
+        "audio_review_verbatim": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 62 words heard for 60 scripted; silence gaps over 0.6 s at -35 dB: 0.",
+        "primary_commit": "6aaf69eeb95cc10175840c10ddb52a071da1c450",
+        "scope": "Only3new21DecemberReelitems;20Decembercompanionsnotre-held,published20GMSreceiptsandallmediaunchanged. No listening/mediaapprovalclaimed."
+      }
+    },
+    "gms-2026-12-21-1": {
+      "brand": "gms",
+      "date": "2026-12-21",
+      "reason": "Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction.",
+      "registered_at_utc": "2026-12-20 08:11:38 UTC",
+      "evidence": {
+        "reviewed_commit": "f33f8adad1580c154b4906d845d672b7def394b5",
+        "reel_metadata_blob": "8ab069a9edd8540a658c3be4d6ff946678a98b6c",
+        "approved_field": true,
+        "audio_review_verbatim": "Machine listening 20 December 2026 (offline recognizer pocketsphinx en-us, full track): 52 words heard for 51 scripted; silence gaps over 0.6 s at -35 dB: 0.",
+        "primary_commit": "6aaf69eeb95cc10175840c10ddb52a071da1c450",
+        "scope": "Only3new21DecemberReelitems;20Decembercompanionsnotre-held,published20GMSreceiptsandallmediaunchanged. No listening/mediaapprovalclaimed."
+      }
     }
   }
 }
