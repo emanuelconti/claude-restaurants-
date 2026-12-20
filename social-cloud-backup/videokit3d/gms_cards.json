@@ -13,7 +13,8 @@
     "x": 50,
     "y": 80
    },
-   "hero": false
+   "hero": false,
+   "avoid": "the last line of the print is cut by the bottom edge of the photo; use etlt-flat"
   },
   {
    "key": "etlt-flat",
@@ -265,7 +266,8 @@
     "x": 50,
     "y": 52
    },
-   "hero": false
+   "hero": false,
+   "avoid": "a car door fills the left half of the photo: never car shots (owner); kept only for the history of 7 December"
   },
   {
    "key": "you-are-not-alone-2",
