@@ -1,12 +1,12 @@
 # gms: daily measured results
-Market date: 2026-12-20. Timezone: Asia/Singapore.
+Market date: 2026-12-21. Timezone: Asia/Singapore.
 Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.
 Observed posts: 50.
 Timing: insufficient comparable samples.
 Hour 09:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 10:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
 Hour 12:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
-Hour 13:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
+Hour 13:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 14:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
 Hour 15:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
 Hour 16:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
