@@ -1,4 +1,4 @@
-import json, os, sys, tempfile, unittest
+import base64, json, os, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, str(Path(__file__).parent))
@@ -35,13 +35,17 @@ class TokenStore(unittest.TestCase):
         return cfg, log
 
     def test_renewed_values_survive_without_any_secret_write(self):
-        cfg, _ = self.run_at(0)
+        # Reproduce the CI fixture whose encoded ciphertext starts with T1.
+        # This nonce is fixed only for this test's first store write.
+        with mock.patch.object(S.secrets, 'token_bytes', return_value=base64.b64decode('gfKQO0FoFuZYJiqSJH9g/A==')):
+            cfg, _ = self.run_at(0)
         self.assertEqual(cfg['THREADS_TOKEN_GMS'], 'T1')
         self.assertTrue(cfg['PINTEREST_TOKEN_GMS'].startswith('A'))
         self.assertNotIn('PINTEREST_REFRESH_TOKEN_GMS', cfg)      # the publisher never rotates it behind the store
         raw = self.path.read_text()
         for secret in ('T1', 'R2', 'A2', 'appsecret'):
-            self.assertNotIn('"' + secret, raw)
+            # Match a complete JSON string, not an arbitrary base64 prefix.
+            self.assertNotIn(json.dumps(secret), raw)
         # 30 days later, same old secrets: the store's newest values are used and renewed again
         cfg2, _ = self.run_at(30)
         self.assertNotEqual(cfg2['THREADS_TOKEN_GMS'], 'T0')
