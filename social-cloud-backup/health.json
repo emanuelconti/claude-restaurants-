@@ -4,7 +4,7 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 1,
       "coverage": [
         {
           "date": "2026-12-20",
@@ -16,9 +16,11 @@
         {
           "date": "2026-12-21",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sp-2026-12-21-1: Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction."
+          ]
         },
         {
           "date": "2026-12-22",
@@ -61,7 +63,7 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 1,
       "coverage": [
         {
           "date": "2026-12-20",
@@ -73,9 +75,11 @@
         {
           "date": "2026-12-21",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sin-2026-12-21-1: Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction."
+          ]
         },
         {
           "date": "2026-12-22",
@@ -118,7 +122,7 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-20",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 1,
       "coverage": [
         {
           "date": "2026-12-20",
@@ -130,9 +134,11 @@
         {
           "date": "2026-12-21",
           "queued_items": 2,
-          "approved_items": 2,
-          "complete": true,
-          "review_required": []
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "gms-2026-12-21-1: Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction."
+          ]
         },
         {
           "date": "2026-12-22",
