@@ -1,5 +1,16 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-21 05:46: fresh Metricool evidence
+
+Observed / failed: the existing authorized Metricool brand8284349 (goodmessage_studio, Instagram only) now returns rows for20December, whereas earlier requests returned no rows. Exact post URLs/timestamps match the cloud history. Last24hours: feed carousel "How to make a friend feel remembered at Christmas" (DhJ0R2fgG4x) has1view, reach1,0likes/comments/saves/shares/follows; Reel "A text for a friend spending Christmas alone" (DhKWWJZyhLw) has0views/reach/likes/comments/saves/shares and average watch time0.0, retentionnull. Best and worst are tied at0available interactions. Raw1versus0views across formats is not a qualified winner. Reel-attributed follows are unavailable in these returned fields. The earlier daily snapshot's missing private metrics describes that source/time, not these newly returned Metricool rows.
+
+Comparison: query14December00:00 through21December05:46Singapore, feed and Reels kept separate. Excluding posts younger than24actualhours gives6feedposts with view counts14,15,10,17,18,15 (median15), and5Reels with5,4,6,24,117 (median6). Those are explicitly age-filtered stored lifetime counts, not equal-age or controlled cohorts. Latest two posts are still younger than24hours. All mature Reels have0likes/comments/saves/shares; only the15December09:59UTCfeedpost has1like, others0. No causal layout/cadence winner, no defensible change from these tiny samples. Retention values are null, not zero; Facebook engagement remains unavailable. No SP/Sowld connection or private metrics are established by this GMS-only result.
+
+Cause remains a hypothesis: limited exposure and first-frame/message response cannot be separated from these small unequal-age samples. One pending change stays the same: use a short concrete personal first-frame sentence in the NEXT genuinely researched/reviewed item instead of a generic numbered opening. This has not been rendered, applied or measured; result of yesterday's proposed change remains unavailable. Current-week3-5-comparable research and complete slide/scene/listening review are still required before that topic/batch is approved. No new item or audio approval from this metrics review. Owner16/daytarget stays owner-mandated, not statistically inferred.
+
+Evidence: fresh read-only Metricool IGPO/IGRE fields and exact13postrows, saved locally in social-gms-metricool-2026-12-20-2146.json; no new account connection, permission, paid service, credential change or publication.
+
+
 ## OTTIMIZZAZIONE GMS 2026-12-21 00:35: current Singapore-day review
 
 Failed / observed: yesterday20December's two Instagram posts have0 public likes/comments each. The two public Shorts have0 views/likes/comments each in the21December snapshot; both Threads posts have0 public likes/replies/reposts/quotes. Facebook history is available but engagement is unavailable. Instagram views, watch-through, follows, saves and shares are unavailable, never zero. No qualified view cohort exists. Best and worst in the last24hours are tied on the available public interaction counters; no measured creative winner can be named.
