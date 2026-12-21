@@ -1,0 +1,32 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 2202,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endHold": 3.0,
+ "endLine": "Tag them.",
+ "endAccent": "them.",
+ "endChip": "@socialperks.es",
+ "format": 6,
+ "sources": ["Editorial line written for SocialPerks on 21 December 2026 in format 6 (tag someone) of editor-kit/VIRAL_FORMATS.md: an everyday moment of making plans with friends, no statistic, study or customer claim."],
+ "beats": [
+  {"kind": "stamp", "label": "", "say": "Tag the friend who says: anywhere is fine.",
+   "caps": ["Tag the friend who says:", "anywhere is fine."], "big": "Anywhere is fine.", "accentWords": ["anywhere"]},
+  {"kind": "chat", "label": "", "say": "You send three places. They say: not that one.",
+   "caps": ["You send three places.", "They say: not that one."], "who": "Friday plans", "accentWords": ["not"],
+   "lines": [{"from": "me", "text": "tapas, sushi or pizza?"}, {"from": "them", "text": "anywhere is fine"},
+             {"from": "me", "text": "ok, sushi"}, {"from": "them", "text": "hmm, not sushi"}]},
+  {"kind": "stamp", "label": "", "say": "Anywhere is never fine.",
+   "caps": ["Anywhere is never fine."], "big": "Never fine.", "accentWords": ["never"]},
+  {"kind": "stamp", "label": "", "say": "Next time, send two places and a time. Done.",
+   "caps": ["Next time, send two places", "and a time. Done."], "big": "Two places. One time.", "accentWords": ["Done."]}
+ ]
+}

@@ -23493,5 +23493,90 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-22-2.json; cards imperfection-is-natural-4, you-are-not-alone-4, imperfection-is-natural-5, peace. Format 5 (which one are you), list layout. All 5 slides inspected on a contact sheet 21 December 2026: numbered headings on one line each, the printed messages readable above no overlay, CTA over the blurred cover; tiktok.mp4 13 s checked.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 2
+  },
+  {
+    "id": "sp-2026-12-22-1",
+    "brand": "sp",
+    "date": "2026-12-22",
+    "slot": 1,
+    "title": "Tag the friend who says 'anywhere is fine'",
+    "folder": "queue/sp/2026-12-22/carousel-1",
+    "sha256": {
+      "carousel.json": "bb3da5dd58910922096afd4e7d31ce6965a7a4f924e6597c7f52565965795d7d",
+      "slide-01.jpg": "ad51a595bdb43dc679d3fe78a34b5d903726d200b0675ac2f1d6984f56257d98",
+      "slide-02.jpg": "da8a7673df27da04177f4f01ae9179f02a94f451a7dac0b5c0b6842b71d1a433",
+      "slide-03.jpg": "e5462a5fd6f5a0afd010b84a76710f5509f61905ff2c6ff63838e42767afe3b1"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-22/sp-2026-12-22-1.json; format 6 (tag someone) of editor-kit/VIRAL_FORMATS.md; CC0 photos from the SocialPerks site assets not used by SocialPerks since 8 December, credits in carousel.json and caption; 3 slides inspected on a contact sheet 21 December 2026.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "b2fd39624eadabf4a1a2eb5763a78bb64fa42ca27f74462b917ab6fed32f96a4",
+      "reel.json": "852e59e10afd57b8c90a3b191ee0ad281891d2ba940231612f2c64a8f1ed3cd2",
+      "cover.jpg": "9fced061cf8f2311d315bc5eab0110a50f73f2cf783acef1275ec9a707b902ff"
+    },
+    "reel_qa": "Voiced paper Reel (Andrew, edge engine), story videokit3d/stories/sp-anywhere-paper.json, format 6 of editor-kit/VIRAL_FORMATS.md; one still per second (16) inspected 21 December 2026: hook on screen from the first frame, captions match the spoken words, no photo. Held for the owner's complete listening. 15.5 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.6 dB peak -1.2 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-22-2",
+    "brand": "sp",
+    "date": "2026-12-22",
+    "slot": 2,
+    "title": "Green flags de un bar en 5 segundos",
+    "folder": "queue/sp/2026-12-22/carousel-2",
+    "sha256": {
+      "carousel.json": "99f9dd708a5da98f96abe76f3acaf76466ee179985bb5a551702ae76d91650f9",
+      "slide-01.jpg": "79328eb62759fdea6534cd11ee74f0dd75038e36b05aa194acbae19c65562715",
+      "slide-02.jpg": "4b60bc1a4a3848c2a3ec895d82d81171cd669ebcc9588081c84ce86f7ac33874",
+      "slide-03.jpg": "e8725f5f7e88fa193af8cb8b4ffc01742486f9041082a58bdbe4cd9c39e45995",
+      "slide-04.jpg": "d7283fb672e3f8ec330ecb5ad3c91ee1c7990ffcb65471b3344cdce1e5e8637b",
+      "slide-05.jpg": "04bf08a0a370ba4a282a642d1929150092c9d150939ccfd352496392ccf4b8a8",
+      "slide-06.jpg": "345f1b42ea724c909657ace7aefdb838e94d98ba93541f9af7b567f2d3444bec"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-22/sp-2026-12-22-2.json; format 3 (green flags) of editor-kit/VIRAL_FORMATS.md, Spanish; CC0 photos from the SocialPerks site assets not used by SocialPerks since 8 December, every author credited in the caption; 6 slides inspected on a contact sheet 21 December 2026; opinions only, no statistic.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-22-1",
+    "brand": "sin",
+    "date": "2026-12-22",
+    "slot": 1,
+    "title": "Robots plan to beat the World Cup champions",
+    "folder": "queue/sin/2026-12-22/carousel-1",
+    "sha256": {
+      "carousel.json": "86147b062d08f9740ab1b0657cd3dee6775b75a2119b2904337014c1ff571410",
+      "slide-01.jpg": "ed9967f76a081175ffcaa74e9d61bde618fedd16892e5bb69ae836e4138d1d6a",
+      "slide-02.jpg": "53034642f3b3cbb76e032b0f57ac4e30accba937f94974ca5395ef6885170d96",
+      "slide-03.jpg": "99498789c7442d1d57d0df34ae8449fd9c2f47bad5d110bded4b4a8e20b5a9a6"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-22/sin-2026-12-22-1.json; format 12 (story with a twist) of editor-kit/VIRAL_FORMATS.md; CC BY 2.0 photos from the Open Images test set (RoboCup match by Team B-Human, cropped below the spectators; two robot arms), no identifiable person, authors credited in the caption; facts checked 21 December 2026 against robocup.org/objective and IEEE Spectrum; 3 slides inspected on a contact sheet.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "b3cc5d939c32850176d210d2fce3744788e586a4d01fbc9f57c5536f82ead718",
+      "reel.json": "846c0ca654268837ab37517147012d8984eea828814520e3e54db3766ac36dff",
+      "cover.jpg": "f4eb0293566db2d2f566897522fd4e40c17df700515d51205a6140ee952f064e"
+    },
+    "reel_qa": "Voiced paper Reel (Andrew, edge engine), story videokit3d/stories/sowld-robocup-paper.json, format 12 of editor-kit/VIRAL_FORMATS.md; one still per second (22) inspected 21 December 2026: hook on screen from the first frame, captions match the spoken words, no photo; facts sourced in reel.json. Held for the owner's complete listening. 22.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.0 dB peak -1.2 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-22-2",
+    "brand": "sin",
+    "date": "2026-12-22",
+    "slot": 2,
+    "title": "Rate these robots from 1 to 10",
+    "folder": "queue/sin/2026-12-22/carousel-2",
+    "sha256": {
+      "carousel.json": "31ab0a2815115a7b9ee442b54983991bfff31df9689e700e8f42587816ed6a4b",
+      "slide-01.jpg": "0978318816d067f6c1d2e64e6e87ef697387ecd6eeb8c5eb7d28c88b9094896e",
+      "slide-02.jpg": "1afc8fc3bc6b79305c6429d5b260071515a4db33926cc4681f912da6521d4915",
+      "slide-03.jpg": "adebb23915fbcc9dd29682047aa4e9289f519a3248f9fa479b203a6a04624d12",
+      "slide-04.jpg": "f47b83ee8bb1389b6480a206a76ffe38d59d48f810dc6576480d37146b234276",
+      "slide-05.jpg": "0b1fdc04b6f4ffbd214492eec8ebb0d8945226b4c4f20fdd5fc15f1f31c213f4"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-22/sin-2026-12-22-2.json; format 10 (rate it) of editor-kit/VIRAL_FORMATS.md; CC BY 2.0 photos from the Open Images test set (Omnibot 2000, LEGO Mindstorms, a FIRST Robotics team robot, a Fujitsu robot), no identifiable person, never used before by Sowld, authors credited in the caption; Omnibot date checked 21 December 2026 (Computer History Museum: 1985; written as 1980s); 5 slides inspected on a contact sheet.",
+    "market_timezone": "Europe/Paris"
   }
 ]

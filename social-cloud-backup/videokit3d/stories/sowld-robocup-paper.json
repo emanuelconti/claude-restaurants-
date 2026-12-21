@@ -1,0 +1,31 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 2203,
+ "endHold": 2.6,
+ "endLine": "Robots or humans? Comment.",
+ "endAccent": "Comment.",
+ "endChip": "SOWLD / physical intelligence",
+ "format": 12,
+ "sources": ["RoboCup Federation, RoboCup Objective (robocup.org/objective): by the middle of the 21st century, a team of fully autonomous humanoid robot soccer players shall win a soccer game, complying with the official rules of FIFA, against the winner of the most recent World Cup. The first RoboCup competition was held in 1997 (IEEE Spectrum, Will Robots Triumph over World Cup Winners by 2050?). Checked 21 December 2026."],
+ "beats": [
+  {"kind": "stamp", "label": "", "say": "Robots have a plan: beat the World Cup champions.",
+   "caps": ["Robots have a plan:", "beat the World Cup champions."], "big": "Beat the champions.", "accentWords": ["champions."]},
+  {"kind": "number", "label": "", "say": "RoboCup started in nineteen ninety-seven, with robot football matches.",
+   "caps": ["RoboCup started in nineteen ninety-seven,", "with robot football matches."], "big": "1997", "sub": "RoboCup"},
+  {"kind": "number", "label": "", "say": "Its official goal: by twenty fifty, a robot team beats the latest World Cup winners.",
+   "caps": ["Its official goal: by twenty fifty,", "a robot team beats", "the latest World Cup winners."], "big": "2050", "sub": "official goal"},
+  {"kind": "stamp", "label": "", "say": "Under FIFA rules. Fully autonomous. No remote control.",
+   "caps": ["Under FIFA rules.", "Fully autonomous.", "No remote control."], "big": "No remote control.", "accentWords": ["autonomous."]},
+  {"kind": "stamp", "label": "", "say": "Twenty-four years to go. Who wins?",
+   "caps": ["Twenty-four years to go.", "Who wins?"], "big": "Who wins?", "accentWords": ["wins?"]}
+ ]
+}
