@@ -23448,5 +23448,50 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py, spec editorial/photo-carousels-2026-12-20/gms-2026-12-21-6.json. Owner 20 December: GMS 15-20 posts a day; claim row 35 in VIDEO_FILM_TASKS.md. Only cleared message hoodies from videokit3d/gms_cards.json, the whole printed message readable on every slide: imperfection-is-natural-1 (cover, then blurred behind the last slide; 17 Dec), reviewed-dec05-3 (8 Dec, rounded shop frame cropped out), reviewed-dec05-8 (8 Dec) and reviewed-dec05-9 (8 Dec, zoomed on the print). Every card was last shown at least 3 days before (owner 20 Dec: a photo may come back after 2 days with another crop or layout) and none repeats another 21 December post. Caption with 5 hashtags. 5 slides and the 13 s video (music only, mean -21.7 dB, peak -6.7 dB) inspected 20 December 2026; editorial advice, no statistic or claim.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 6
+  },
+  {
+    "id": "gms-2026-12-22-1",
+    "brand": "gms",
+    "date": "2026-12-22",
+    "slot": 1,
+    "title": "If she sent you this, she misses you.",
+    "folder": "queue/gms/2026-12-22/carousel-1",
+    "sha256": {
+      "carousel.json": "f5f340d394b18f5a28be829818819f834d4c1ea2cc73a41560f838903ab2f2b1",
+      "slide-01.jpg": "751ad4bf060742c92120c1287b09e3176ee3cc8cfcc8e82ca270d63cbd94ea5a",
+      "slide-02.jpg": "3d8f16577ac57c3fb8fe3dd7de2828ad5dec9f55ae8aa8844c7ad76c6ff565a0",
+      "slide-03.jpg": "f8130c37169ba6198e1beb0514bf4d5171afc9b0b873b099a9682f2e88115e51"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout bold, spec editorial/photo-carousels-2026-12-22/gms-2026-12-22-1.json; format 6 (send this to) of editor-kit/VIRAL_FORMATS.md. Cards you-are-not-alone-0 and imperfection-is-natural-2, the only two cleared message-hoodie cards free on 22 December (none shown on 21, 22 or 23 December), main message visible; 3 slides inspected on a contact sheet 21 December 2026.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "f82962eac43fc1f81dfca913ed833cb7485702fe0eefd485e02988f96dc01f66",
+      "reel.json": "54b0e22803fba33a7ea477f850126c668dada1f5f654b4bcb091b58150b7450a",
+      "cover.jpg": "4ed43504782610e0672eca042f2acf43f659e8d3fd2faf7b36b2b479bbc91fc4"
+    },
+    "reel_qa": "Voiced paper Reel (Ava, edge engine), story videokit3d/stories/gms-misses-you-paper.json, format 6 of editor-kit/VIRAL_FORMATS.md; one still per second (16) inspected 21 December 2026: hook on screen from the first frame, captions match the spoken words, no photo. Held for the owner's complete listening. 15.3 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.8 dB peak -1.3 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "gms-2026-12-22-2",
+    "brand": "gms",
+    "date": "2026-12-22",
+    "slot": 2,
+    "title": "Which one are you today?",
+    "folder": "queue/gms/2026-12-22/carousel-2",
+    "sha256": {
+      "carousel.json": "f4517bfd49aa9887308236b06ce2993fe6f530cabd5cbd0d8c6f4b01f9ab9221",
+      "slide-01.jpg": "cf49c8cfd4269d257b170a4ae6e9c9d16b8bf153ca5563cd80df228b9708d8c0",
+      "slide-02.jpg": "5d724460b5915f8b0a5e2a0fd30ac90f638d19649a298d3ceffa44c8f1414c96",
+      "slide-03.jpg": "af23c5df85a654944a567c05de7c02013aaf03d478c248512434fb175c86da2a",
+      "slide-04.jpg": "b89fa9f6875bb3b6b27e81e2ce41e2b9669d12774ba5d7996c5f31c057c5b8e8",
+      "slide-05.jpg": "7d7f59a3c8bb923bcdf64d642ca9b5b0def26fa389605df75e67593b8ea327b4",
+      "tiktok.mp4": "adb782823e7273392b069ab59791be522acce8d87397ca6d4a9528d2f8be0f24"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-22-2.json; cards imperfection-is-natural-4, you-are-not-alone-4, imperfection-is-natural-5, peace. Format 5 (which one are you), list layout. All 5 slides inspected on a contact sheet 21 December 2026: numbered headings on one line each, the printed messages readable above no overlay, CTA over the blurred cover; tiktok.mp4 13 s checked.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
   }
 ]

@@ -1,0 +1,86 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 2201,
+ "endLine": "Send it to her.",
+ "endAccent": "her.",
+ "format": 6,
+ "sources": [
+  "Editorial line written for Good Message Studio on 21 December 2026 in format 6 (send this to) of editor-kit/VIRAL_FORMATS.md: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "If she sent you this, she misses you.",
+   "caps": [
+    "If she sent you this,",
+    "she misses you."
+   ],
+   "big": "She misses you.",
+   "accentWords": [
+    "misses"
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "She won't say it first. So she sent a video.",
+   "caps": [
+    "She won't say it first.",
+    "So she sent a video."
+   ],
+   "who": "Bestie",
+   "accentWords": [
+    "first."
+   ],
+   "lines": [
+    {
+     "from": "them",
+     "text": "saw this and thought of you"
+    },
+    {
+     "from": "me",
+     "text": "call tonight?"
+    }
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "You don't need the right words. Two will do.",
+   "caps": [
+    "You don't need the right words.",
+    "Two will do."
+   ],
+   "big": "Miss you.",
+   "accentWords": [
+    "Two"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Call her tonight. Or send it back.",
+   "caps": [
+    "Call her tonight.",
+    "Or send it back."
+   ],
+   "big": "Send it back.",
+   "accentWords": [
+    "back."
+   ]
+  }
+ ],
+ "endHold": 3.6
+}
