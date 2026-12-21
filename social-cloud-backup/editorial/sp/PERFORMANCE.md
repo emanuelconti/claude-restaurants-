@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-21: preparing22December under the new owner rule
+
+Observed / failed: the last closed market day20December has one feed carousel, "La opción marcada gana", with0likes/0comments. Views, watch-through, follows, saves and shares are unavailable in this account snapshot. The held Reel did not publish and is not a0-view observation. No private-metric winner or causal growth claim.
+
+Cause is a hypothesis: the previous long explanatory text may be harder to understand/share quickly, consistent with the owner's explicit21December feedback, not proven by a view experiment. Single change in the next22-3carousel: Use format4 POV with one relatable quick-drink moment, one short photo line and a tag CTA; English balances the existing Spanish22carousel. These are a vignette, not a venue/customer result or empirical statistic. This is selected from owner-approved VIRAL_FORMATS.md structure rotation; no live current-week viral competitor observation is fabricated. The21December "ship, then learn: no gates" instruction supersedes older mandatory comparable/equal-age/review-gate prose below. Facts, rights, rotation, no-spam, explicit owner-listening holds and actual --validate remain in force.
+
+Result of yesterday's proposed change remains unmeasured; the new item is not yet rendered/reviewed at this journal entry. Track next-day actual results; a3x-median owner replication trigger or two-day losing-format rule is applied only to actual measured data, never invented counters. No speech/music/Reel/audio approval is involved in this photo-only carousel.
+
+
 ## OTTIMIZZAZIONE 2026-12-14: previous market-day results
 
 Failed: the13December 3DReel "Customers sent by a friend are worth 16% more" and first paper Reel "Why a brilliant product barely sold in stores" each have0public likes/0comments; the later paper story "Why you always pick the restaurant with the queue" has1like/0comments. Views, watch-through, follows, saves and shares are unavailable. With only3posts and different ages, one like is not a layout or language winner. Cause: the owner judged the Tupperware story unclear; that qualitative observation is separate from the counters. Planned single change: retain the clearer named-subject, one-storyline/literal-visual hook for the next paper item, with brand only naturally at the end and no venue how-to. This is a brief for Claude main, not a new rendered/approved batch; Codex normal-carousel preflight still requires real comparable evidence. Result of yesterday's clearer-story change: delivery and1public like observed, no measured causal improvement or cadence increase. EN/ES performance comparison remains unavailable.
