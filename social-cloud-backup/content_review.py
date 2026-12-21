@@ -108,3 +108,41 @@ def text_only_carousel_issues(root, items, since=PHOTO_LED_FROM):
         if len(flat) > MAX_TEXT_ONLY_SLIDES:
             issues.append(f"{item['id']}: {len(flat)} of {len(slides)} slides are text-only; carousels must be photo-led (owner 16 December)")
     return issues
+
+
+# Owner, 21 December 2026: "facili e comprensibili da chiunque, non troppe parole, provocativi, che acchiappino like".
+# From 22 December every new item of every brand is short enough to read in a scroll: a hook title of at most
+# 9 words, slide points of at most 10 words, a caption of at most 70 words before the hashtags.
+SHORT_FROM = '2026-12-22'
+MAX_TITLE_WORDS = 9
+MAX_POINT_WORDS = 10
+MAX_CAPTION_WORDS = 70
+
+
+def _words(text):
+    return len([w for w in str(text or '').split() if not w.startswith('#')])
+
+
+def wordy_issues(root, items, since=SHORT_FROM):
+    import json
+    issues = []
+    for item in items:
+        if item['date'] < since:
+            continue
+        folder = Path(root) / item['folder']
+        meta_path = folder / 'carousel.json'
+        if not meta_path.exists():
+            continue
+        meta = json.loads(meta_path.read_text(encoding='utf-8'))
+        title = meta.get('title') or item.get('title', '')
+        if _words(title) > MAX_TITLE_WORDS:
+            issues.append(f"{item['id']}: title has {_words(title)} words (max {MAX_TITLE_WORDS}, owner 21 December: short hooks)")
+        for k, p in enumerate(meta.get('points') or [], 1):
+            text = p[0] if isinstance(p, (list, tuple)) else (p.get('title') if isinstance(p, dict) else p)
+            if _words(text) > MAX_POINT_WORDS:
+                issues.append(f"{item['id']}: point {k} has {_words(text)} words (max {MAX_POINT_WORDS})")
+        cap = (meta.get('caption') or '').strip()
+        body = cap.rsplit('\n\n', 1)[0] if cap.rsplit('\n\n', 1)[-1].lstrip().startswith('#') else cap
+        if _words(body) > MAX_CAPTION_WORDS:
+            issues.append(f"{item['id']}: caption has {_words(body)} words before the hashtags (max {MAX_CAPTION_WORDS})")
+    return issues
