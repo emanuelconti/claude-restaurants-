@@ -1,10 +1,10 @@
 # sin: daily measured results
-Market date: 2026-12-21. Timezone: Europe/Paris.
+Market date: 2026-12-22. Timezone: Europe/Paris.
 Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.
 Observed posts: 50.
 Timing: insufficient comparable samples.
 Hour 12:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
-Hour 13:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
+Hour 13:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 17:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 18:00: n=1, median public likes+comments=1 (posts 24h to 7d old).
 Instagram views, reach, saves and shares remain null when unavailable. Do not compare Reel views with static-post views or treat missing permission as zero performance.
