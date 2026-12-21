@@ -176,7 +176,11 @@ def glyph_issues(spec):
     b = BRANDS[spec['brand']]
     texts = [(spec['title'], b['display']), (b['label'], b['body']), (SWIPE, b['body']),
              (spec['cta']['title'], b['display']), (spec['cta']['line'], b['body']), (spec['cta']['pill'], b['body'])]
-    for heading, line, punch in spec['points']:
+    for pt in spec['points']:
+        if spec.get('layout') == 'punch':
+            texts.append((pt if isinstance(pt, str) else pt[0], b['display']))
+            continue
+        heading, line, punch = pt
         texts += [(heading.upper() if b['upper'] else heading, b['display']), (line, b['body']), (punch, b['body'])]
     issues = []
     for text, path in texts:
@@ -266,9 +270,49 @@ def slide_cta(b, cta, img):
     return s.convert('RGB')
 
 
+# Owner, 21 December 2026: "facili e comprensibili da chiunque, non troppe parole, provocativi, che acchiappino like".
+# Word ceilings every carousel must respect; the "punch" layout (one huge line over a full photo per slide) is the
+# default for new carousels.
+MAX_WORDS = dict(title=9, punch=10, heading=6, line=14, kicker=6)
+
+
+def word_issues(spec):
+    n = lambda t: len(str(t).split())
+    issues = []
+    if n(spec['title']) > MAX_WORDS['title']:
+        issues.append(f"title has {n(spec['title'])} words, at most {MAX_WORDS['title']}")
+    for i, pt in enumerate(spec['points'], 1):
+        if spec.get('layout') == 'punch':
+            t = pt if isinstance(pt, str) else pt[0]
+            if n(t) > MAX_WORDS['punch']:
+                issues.append(f'slide {i + 1} has {n(t)} words, at most {MAX_WORDS["punch"]}')
+        else:
+            h, l, k = pt
+            for text, key in ((h, 'heading'), (l, 'line'), (k, 'kicker')):
+                if n(text) > MAX_WORDS[key]:
+                    issues.append(f'point {i} {key} has {n(text)} words, at most {MAX_WORDS[key]}')
+    return issues
+
+
+def slide_punch(b, text, img, n=None, total=None):
+    """One huge line over a full photo: readable in one second, like the viral text-over-photo posts."""
+    s = cover(img, W, H, 0.45).convert('RGBA')
+    s.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 70)))
+    s.alpha_composite(gradient(W, 900, (6, 6, 10), 0, 225), (0, H - 900))
+    d = ImageDraw.Draw(s)
+    f, ls = fit(text, b['display'], 104, 66, W - 140, 4, 850)
+    y = H - 170 - len(ls) * f.size * 1.04
+    centred(d, ls, f, y, (255, 255, 255), 1.04)
+    if n:
+        fs = font(b['body'], 28, 700)
+        label = f'{n}/{total}'
+        d.text(((W - fs.getlength(label)) / 2, 60), label, font=fs, fill=(255, 255, 255))
+    return s.convert('RGB')
+
+
 def render(spec, out):
     b = BRANDS[spec['brand']]
-    issues = glyph_issues(spec)
+    issues = word_issues(spec) + glyph_issues(spec)
     if issues:
         raise ValueError('; '.join(issues))
     out = Path(out)
@@ -278,7 +322,11 @@ def render(spec, out):
     imgs = [photo(p) for p in spec['photos']]
     assert len(imgs) == len(spec['points']) + 2, 'one photo per slide: cover, each point, the last slide'
     slides = [slide_cover(b, spec['title'], imgs[0])]
-    slides += [slide_point(b, i, *pt, imgs[i]) for i, pt in enumerate(spec['points'], 1)]
+    if spec.get('layout') == 'punch':
+        k = len(spec['points'])
+        slides += [slide_punch(b, pt if isinstance(pt, str) else pt[0], imgs[i], i, k) for i, pt in enumerate(spec['points'], 1)]
+    else:
+        slides += [slide_point(b, i, *pt, imgs[i]) for i, pt in enumerate(spec['points'], 1)]
     slides.append(slide_cta(b, spec['cta'], imgs[-1]))
     names = []
     for i, s in enumerate(slides, 1):
@@ -287,7 +335,7 @@ def render(spec, out):
         names.append(n)
     meta = json.loads((out / 'carousel.json').read_text()) if (out / 'carousel.json').exists() else {}
     meta.update(title=spec['title'], slides=names, caption=spec['caption'], photo_sources=spec['photos'],
-                photo_credits=spec.get('credits', ''), look='photo-led (owner 16 December 2026)')
+                photo_credits=spec.get('credits', ''), look='punch (owner 21 December 2026)' if spec.get('layout') == 'punch' else 'photo-led (owner 16 December 2026)')
     (out / 'carousel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
     return names
 
