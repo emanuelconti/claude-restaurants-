@@ -1,5 +1,20 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-21 22:25: current posts now measured
+
+Owner21December supersedes the older comparable-research/equal-age/review creation gates below. Short original hooks, truth, licensed message photos, rotation, no spam and actual validation remain required. Do not reinstate those old research gates from historical journal entries. Existing explicit owner-OK Reel holds stay item-specific; no hearing or owner consent is fabricated.
+
+Fresh authorized Metricool query15December00:00 through21December22:25Singapore now returns12feedposts and6Reels, including all five21December feed carousels. Current-day raw views/reach, in publication order:21-2 "3 questions to ask a friend before the year ends"5/3;21-3 "3 things to tell yourself on a hard day"1/1;21-4 "3 kind things that cost nothing"0/0;21-5 "Do what makes you happy, starting this week"2/1;21-6 "3 things to stop apologising for"6/2. All five have0likes/comments/saves/shares/follows. Thus last24hour best by returned views is21-6(6), worst21-4(0); interactions tie0. No21December Reel published: its held file is not a0-view observation. Retention remainsnull and Facebook engagement/Reel-attributed follows unavailable.
+
+Raw trailing-window medians, kept separate by format: feed11views(n12), Reels6(n6), mixed ages disclosed but not a creation gate. Historical15December Reel "What to text a friend who's having a hard week" (Dg9lFUxvoW5) remains highest at117views,0public interactions, average watch4.538seconds, retentionnull.117 exceeds3x the returned Reel median6 under the owner's replication heuristic; it is not proof of causal lift. The20December Reel now has6views/reach4/watch1.446, not its earlier0counter.
+
+Cause hypothesis: a concrete personally useful line may travel better than a generic kindness list; exposure and analytics age still matter. Next-item change: adapt that sendable-text structure into format6 with three original hook variations: "Send this when 'I'm fine' sounds different.", "For the friend who's tired of pretending.", "You don't need the perfect words." These are proposed variations, not rendered/approved posts or copied creator text. The historical Reel has no new format number; no format with5measured assigned posts is identified for a pause. Never promise millions of views.
+
+Actual resource limit, not a research gate: canonical gms_photo_item.py cards21December AND22December each returns0of32clearedcards free under its existing same/adjacent-day check. Do not remove avoid flags, alias/crop around the check, use excluded/plain/supplier photos or claim new rights. No GMS batch was duplicated;22has its primaryReelheld+onecarousel,21has6queued/5feedused. SP/Sowld22received one additional reviewed photo-onlycarousel each using their own permitted sources; that is not GMS coverage. Existing GMS A MANETTA/Safari ownership and single publisher remain unchanged. Next-day result of a GMS hook variation is not measured because no eligible new GMS media was made.
+
+Evidence: fresh18Metricoolrows saved locally in social-gms-metricool-2026-12-21-1426.json; current receipts/history read in50807094798. No new connection/permission/paidservice, fabricated conversions/demographics, token change or extra publication.
+
+
 ## OTTIMIZZAZIONE GMS 2026-12-21 09:42: unchanged analytics, new publication receipts
 
 Observed / failed: a fresh read-only Metricool query for the exact trailing7days,14December09:42 through21December09:42Singapore, returns the same13rows and values as05:46. No21December post is in those rows yet, although normal cloud histories/receipts now prove21-2 and21-3 published. This is a metrics-coverage/freshness limit, never zero views on those new posts. The last24hours of available rows still contain20December's carousel DhJ0R2fgG4x at1view/reach1 with0likes/comments/saves/shares/follows, and Reel DhKWWJZyhLw at0views/reach/interactions, watch time0.0, retentionnull. Available interaction best/worst remain tied0; no qualified winner. Reel-attributed follows and Facebook engagement remain unavailable.
