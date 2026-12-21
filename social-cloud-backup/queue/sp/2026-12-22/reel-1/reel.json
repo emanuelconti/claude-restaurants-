@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-22",
+ "title": "Tag the friend who says 'anywhere is fine'",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 15.54,
+ "caption": "Tag the friend who says 'anywhere is fine'\n\nYou send three places. They say: not that one.\n\nNext time, send two places and a time. Done.\n\nTag them. They know who they are.\n\nPhotos: PICSELI and rawpixel (CC0).\n\n#friends #plans #nightout #foodie #socialperks",
+ "layout": "paper",
+ "scene": "voicepaper",
+ "voiced": true,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+ "music": "videokit3d/music3d.py, original seeded sp track",
+ "story": "videokit3d/stories/sp-anywhere-paper.json",
+ "sources": [
+  "Editorial line written for SocialPerks on 21 December 2026 in format 6 (tag someone) of editor-kit/VIRAL_FORMATS.md: an everyday moment of making plans with friends, no statistic, study or customer claim."
+ ],
+ "photos": [],
+ "format": 6,
+ "approved": false,
+ "audio_review": "Not yet listened to by the owner. Owner 12-13 December: only a complete human listening approves a Reel; held in editorial_holds.json until the owner says OK for this Reel."
+}
