@@ -1,47 +1,25 @@
 {
  "brand": "sp",
- "title": "Precios sin símbolo, cuentas más altas",
- "cta": {
-  "title": "Psicología para tu local.",
-  "line": "Ideas probadas para llenar tus horas flojas, cada semana.",
-  "pill": "@socialperks.es"
- },
+ "layout": "punch",
+ "format": 2,
+ "title": "Deja de poner «€» en cada precio",
  "points": [
-  [
-   "Tres cartas, los mismos platos",
-   "En un restaurante escuela de EE. UU., cada cliente recibió al azar una carta con el precio escrito de otra forma.",
-   "Con símbolo, solo número o en letras."
-  ],
-  [
-   "Solo el número",
-   "Quienes tuvieron la carta con solo números gastaron significativamente más que con el símbolo del dólar.",
-   "Mismo plato, cuenta más alta."
-  ],
-  [
-   "La idea",
-   "El símbolo recuerda que estás pagando. Sin él, el precio se lee como un número más.",
-   "Menos «dolor de pagar»."
-  ],
-  [
-   "En tu carta",
-   "Números limpios: «14», no «14,00 €» en cada línea.",
-   "Más fácil de leer."
-  ],
-  [
-   "La frontera",
-   "El precio tiene que estar claro y con IVA incluido. Dilo una vez en la carta.",
-   "Claro, siempre."
-  ]
+  "Cornell, 2009: mismos platos, tres cartas distintas.",
+  "Con solo números, la gente gastó más.",
+  "Basta una nota: «Precios en euros, IVA incluido»."
  ],
  "photos": [
   "/home/user/socialperks/src/assets/rewards/cocktail_bar-signature.jpg",
   "/home/user/socialperks/src/assets/rewards/brunch-eggs.jpg",
   "/home/user/socialperks/src/assets/rewards/cafe-cake.jpg",
   "/home/user/socialperks/src/assets/rewards/restaurant-vermut.jpg",
-  "/home/user/socialperks/src/assets/rewards/pizzeria-dessert.jpg",
-  "/home/user/socialperks/src/assets/rewards/bar-bottle.jpg",
-  "/home/user/socialperks/src/assets/rewards/restaurant-bottle.jpg"
+  "/home/user/socialperks/src/assets/rewards/bar-bottle.jpg"
  ],
- "caption": "Precios sin símbolo, cuentas más altas\n\nEn 2009, investigadores de la Universidad Cornell probaron tres cartas en un restaurante escuela de Estados Unidos: los mismos platos, con el precio escrito con el símbolo del dólar, solo con el número o en letras. Quienes recibieron la carta con solo números gastaron significativamente más que quienes la recibieron con el símbolo.\n\nEn tu carta: números limpios y una sola nota con «Precios en euros, IVA incluido». Es un único estudio, hecho en almuerzos: pruébalo y mira tus tickets.\n\nFuente: Yang, Kimes y Sessarego, «$ or Dollars: Effects of Menu-price Formats on Restaurant Checks», Cornell Hospitality Report 9(8), 2009.\n\nFotos: Dave Meier, Timur Saglambilek, Lisa Fotios, Markus Spiske y rawpixel (CC0).\n\n#psicologia #hosteleria #marketing #restaurantes #socialperks",
- "credits": "rawpixel and StockSnap CC0: cocktail_bar-signature: Dave Meier https://stocksnap.io/photo/mojito-cocktail-4178415E1A; brunch-eggs: rawpixel https://www.rawpixel.com/image/5925985/photo-image-public-domain-fruit-food; cafe-cake: Lisa Fotios https://stocksnap.io/photo/carrot-cake-A48UPBB6XM; restaurant-vermut: rawpixel https://www.rawpixel.com/image/5922448/photo-image-background-public-domain-celebration; pizzeria-dessert: rawpixel https://www.rawpixel.com/image/5921642/photo-image-background-public-domain-tree; bar-bottle: Timur Saglambilek https://stocksnap.io/photo/drinks-dining-MUUFPYI14D; restaurant-bottle: Markus Spiske https://www.rawpixel.com/image/431908/free-photo-image-wine-bottle-alcohol"
+ "cta": {
+  "title": "¿Lo quitarías de tu carta?",
+  "line": "Envíaselo a quien hace la carta.",
+  "pill": "@socialperks.es"
+ },
+ "caption": "Deja de poner «€» en cada precio\n\nCornell, 2009: mismos platos, tres cartas. Con solo números, los clientes gastaron más que con el símbolo del dólar. Es un solo estudio: pruébalo una semana y compara tus tickets.\n\nFuente: Yang, Kimes y Sessarego, Cornell Hospitality Report 9(8), 2009.\n\nFotos: Dave Meier, rawpixel, Lisa Fotios y Timur Saglambilek (CC0).\n\n#psicologia #hosteleria #marketing #restaurantes #socialperks",
+ "credits": "rawpixel and StockSnap CC0: cocktail_bar-signature: Dave Meier https://stocksnap.io/photo/mojito-cocktail-4178415E1A; brunch-eggs: rawpixel https://www.rawpixel.com/image/5925985/photo-image-public-domain-fruit-food; cafe-cake: Lisa Fotios https://stocksnap.io/photo/carrot-cake-A48UPBB6XM; restaurant-vermut: rawpixel https://www.rawpixel.com/image/5922448/photo-image-background-public-domain-celebration; bar-bottle: Timur Saglambilek https://stocksnap.io/photo/drinks-dining-MUUFPYI14D"
 }
