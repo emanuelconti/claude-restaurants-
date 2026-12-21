@@ -125,18 +125,9 @@
     },
     "gms": {
       "timezone": "Asia/Singapore",
-      "market_date": "2026-12-21",
+      "market_date": "2026-12-22",
       "days_covered_including_today": 0,
       "coverage": [
-        {
-          "date": "2026-12-21",
-          "queued_items": 6,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "gms-2026-12-21-1: Owner12-13December requires actual complete listening before Reel approval; the saved audio_review records only offline pocketsphinx recognition, word counts and silence detection. The owner explicitly states technical decoding/transcripts/machine recognition cannot substitute for complete listening. Preserve this new future Reel and companion unchanged and obtain genuine complete audio plus normal scene/source/research review before clearing; no metadata-only approval. This is editorial, not an API restriction. Independent actual seven-slide visual review also shows a plain grey half-zip/model cover, plain orange/grey hoodies, garment-label detail and supplier T-shirt rack; these are not the owner's cleared full-message hoodie photos. Replace and genuinely review these companion images too."
-          ]
-        },
         {
           "date": "2026-12-22",
           "queued_items": 2,
@@ -176,6 +167,13 @@
         },
         {
           "date": "2026-12-27",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-28",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,
