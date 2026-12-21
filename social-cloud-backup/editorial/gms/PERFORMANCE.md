@@ -1,5 +1,16 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-21 09:42: unchanged analytics, new publication receipts
+
+Observed / failed: a fresh read-only Metricool query for the exact trailing7days,14December09:42 through21December09:42Singapore, returns the same13rows and values as05:46. No21December post is in those rows yet, although normal cloud histories/receipts now prove21-2 and21-3 published. This is a metrics-coverage/freshness limit, never zero views on those new posts. The last24hours of available rows still contain20December's carousel DhJ0R2fgG4x at1view/reach1 with0likes/comments/saves/shares/follows, and Reel DhKWWJZyhLw at0views/reach/interactions, watch time0.0, retentionnull. Available interaction best/worst remain tied0; no qualified winner. Reel-attributed follows and Facebook engagement remain unavailable.
+
+Comparison stays separate by format and excludes age under24actualhours:6feedposts median15views,5Reels median6views. Lifetime counters at unequal ages and tiny cohorts cannot identify a causal hook/layout/hour or justify a volume change. Current SP/Sowld21snapshots newly show yesterday20one feed carousel each,0likes/comments; their private views/watch-through/saves/shares/follows remain unavailable. A held Reel is not a published0-view Reel.
+
+Cause: exposure/hook response versus analytics freshness still cannot be separated. Single pending change remains a short concrete personal first-frame sentence in the NEXT genuinely researched/reviewed item. No new item has implemented it, so result of the previous planned change is unmeasured, not an improvement. Current-week3-5-comparable research and actual complete slide/scene/listening review are still required before approval; this routine review does not satisfy those checks or clear an item.
+
+Delivery evidence: ordinary50707877806/job156471483165 executed843aeefa,171testsOK(3known dependency skips), all identities/history before normal item selection,21-3 published onIG/YouTube/Facebook/Pinterest; Threads correctly skipped before an attempt under its150-minute gap.21-2 had already published normally on all five channels. Queue remains920, GMS21sixitems versus16 with21-1listeninghold;22zeroqueued and22-2specreservedoutsidequeue. No duplicate render, extra publisher/check/validate, new permissions or media/audioapproval. Source snapshots and durable receipts preserved. Fresh read evidence saved locally in social-gms-metricool-2026-12-21-0142.json.
+
+
 ## OTTIMIZZAZIONE GMS 2026-12-21 05:46: fresh Metricool evidence
 
 Observed / failed: the existing authorized Metricool brand8284349 (goodmessage_studio, Instagram only) now returns rows for20December, whereas earlier requests returned no rows. Exact post URLs/timestamps match the cloud history. Last24hours: feed carousel "How to make a friend feel remembered at Christmas" (DhJ0R2fgG4x) has1view, reach1,0likes/comments/saves/shares/follows; Reel "A text for a friend spending Christmas alone" (DhKWWJZyhLw) has0views/reach/likes/comments/saves/shares and average watch time0.0, retentionnull. Best and worst are tied at0available interactions. Raw1versus0views across formats is not a qualified winner. Reel-attributed follows are unavailable in these returned fields. The earlier daily snapshot's missing private metrics describes that source/time, not these newly returned Metricool rows.
