@@ -103,6 +103,52 @@ class GmsPhotoItemChecks(unittest.TestCase):
         self.assertIn(G.SHIP, cap)
         self.assertTrue(cap.endswith('#NewZealand'))
 
+    def test_a_card_with_a_white_frame_is_always_cropped_inside_it(self):
+        # 21 December 2026: rounded white shop frames showed at the corners of point slides
+        reg = json.loads(G.CARDS.read_text())
+        for c in reg['cards']:
+            if c['key'] in ('c', 'd'):
+                c['frame'] = 0.035
+        G.CARDS.write_text(json.dumps(reg))
+        urls = G.photo_urls(self.spec())
+        self.assertEqual(urls[0], BASE + 'b.jpg')
+        self.assertEqual(urls[1], BASE + 'c.jpg#crop=0.035,0.1,0.965,0.9')
+        self.assertEqual(urls[2], BASE + 'd.jpg#crop=0.035,0.035,0.965,0.965')
+        self.assertEqual(urls[4], BASE + 'b.jpg#crop=0.1,0.1,0.9,0.9')
+
+    def test_requeue_keeps_the_entry_in_place_and_a_published_post_is_never_redrawn(self):
+        import contextlib, io
+        spec = self.spec()
+        folder = G.ROOT / 'queue' / 'gms' / '2026-12-22' / 'carousel-2'
+        folder.mkdir(parents=True)
+        for name in ('slide-01.jpg', 'tiktok.mp4', 'carousel.json'):
+            (folder / name).write_bytes(b'new ' + name.encode())
+        kept = G.ROOT / 'editorial' / 'gms-photo-items-2026-12'
+        kept.mkdir(parents=True)
+        (kept / 'gms-2026-12-22-2.json').write_text(json.dumps(spec))
+        path = G.ROOT / 'spec.json'
+        path.write_text(json.dumps(spec))
+        items = json.loads(G.QUEUE.read_text()) + [
+            dict(id='gms-2026-12-22-1', brand='gms', date='2026-12-22', slot=1, title='A Reel', publish_order=1),
+            dict(id='gms-2026-12-22-2', brand='gms', date='2026-12-22', slot=2, title=spec['title'], publish_order=2,
+                 sha256={'slide-01.jpg': 'old'}, qa='First look.'),
+            dict(id='gms-2026-12-22-3', brand='gms', date='2026-12-22', slot=3, title='Third', publish_order=3)]
+        G.QUEUE.write_text(json.dumps(items, indent=2) + '\n')
+        with contextlib.redirect_stdout(io.StringIO()):
+            G.requeue(str(path), 'cards c and d cropped inside their frames, every slide and the video inspected')
+        after = json.loads(G.QUEUE.read_text())
+        self.assertEqual([i['id'] for i in after], [i['id'] for i in items])
+        entry = after[2]
+        self.assertEqual(entry['publish_order'], 2)
+        self.assertEqual(sorted(entry['sha256']), ['carousel.json', 'slide-01.jpg', 'tiktok.mp4'])
+        self.assertTrue(entry['qa'].startswith('First look. Redrawn '))
+        self.assertTrue(G.QUEUE.read_text().endswith('\n'))
+        (G.ROOT / 'state.json').write_text(json.dumps({'gms-2026-12-22-2:ig': {'id': '1'}}))
+        for call in (lambda: G.redraw(str(path)), lambda: G.requeue(str(path), 'x' * 50)):
+            with self.assertRaises(SystemExit) as e:
+                call()
+            self.assertIn('publishing receipt', str(e.exception))
+
 
 if __name__ == '__main__':
     unittest.main()

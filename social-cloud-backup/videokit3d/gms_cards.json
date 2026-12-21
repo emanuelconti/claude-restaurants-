@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28: every photo inspected, the whole printed message visible; plain fronts and close-ups of the same products are excluded; 1 December 2026: handle, a close-up of the print (detail) and a clean hero shot per product for story3d-4; 4 December 2026: the 6 new CJ message hoodies (You Are Enough, Low Moments, Imperfection Is Natural, You Are Not Alone, You Matter, Everything Will Be Okay), two inspected photos each with the whole message visible; 4 December 2026 (owner: \"molte più immagini\"): every clean photo of the 6 new hoodies; 5 December 2026: ten additional distinct shop photos of the three cleared support designs visually inspected; excluded designs, automotive-logo shots, collage and size chart not added. 20 December 2026: one more shop photo of You Are Not Alone (two friends, yellow) visually inspected and added; the other unlisted shop photos of the three support designs are duplicates of listed ones, a collage, a size chart or car shots.",
+ "checked": "2026-11-28: every photo inspected, the whole printed message visible; plain fronts and close-ups of the same products are excluded; 1 December 2026: handle, a close-up of the print (detail) and a clean hero shot per product for story3d-4; 4 December 2026: the 6 new CJ message hoodies (You Are Enough, Low Moments, Imperfection Is Natural, You Are Not Alone, You Matter, Everything Will Be Okay), two inspected photos each with the whole message visible; 4 December 2026 (owner: \"molte più immagini\"): every clean photo of the 6 new hoodies; 5 December 2026: ten additional distinct shop photos of the three cleared support designs visually inspected; excluded designs, automotive-logo shots, collage and size chart not added. 20 December 2026: one more shop photo of You Are Not Alone (two friends, yellow) visually inspected and added; the other unlisted shop photos of the three support designs are duplicates of listed ones, a collage, a size chart or car shots. 21 December 2026: \"frame\" 0.035 on the 7 shop photos with a rounded white border (corners measured, white up to 2.2% of each side); dwmyh-blue \"frame\" 0.004 (a white first column); gms_photo_item.py always crops inside it.",
  "cards": [
   {
    "key": "etlt-boat",
@@ -42,7 +42,8 @@
     "x": 62,
     "y": 52
    },
-   "hero": false
+   "hero": false,
+   "frame": 0.004
   },
   {
    "key": "dwmyh-pink",
@@ -140,7 +141,8 @@
     "x": 55,
     "y": 58
    },
-   "hero": true
+   "hero": true,
+   "frame": 0.035
   },
   {
    "key": "you-are-not-alone-3",
@@ -252,7 +254,8 @@
     "x": 50,
     "y": 52
    },
-   "hero": false
+   "hero": false,
+   "frame": 0.035
   },
   {
    "key": "you-are-not-alone-1",
@@ -267,7 +270,8 @@
     "y": 52
    },
    "hero": false,
-   "avoid": "a car door fills the left half of the photo: never car shots (owner); kept only for the history of 7 December"
+   "avoid": "a car door fills the left half of the photo: never car shots (owner); kept only for the history of 7 December",
+   "frame": 0.035
   },
   {
    "key": "you-are-not-alone-2",
@@ -281,7 +285,8 @@
     "x": 50,
     "y": 52
    },
-   "hero": false
+   "hero": false,
+   "frame": 0.035
   },
   {
    "key": "you-are-not-alone-5",
@@ -295,7 +300,8 @@
     "x": 50,
     "y": 52
    },
-   "hero": false
+   "hero": false,
+   "frame": 0.035
   },
   {
    "key": "everything-will-be-okay-1",
@@ -351,7 +357,8 @@
     "x": 50,
     "y": 50
    },
-   "hero": false
+   "hero": false,
+   "frame": 0.035
   },
   {
    "key": "reviewed-dec05-4",
@@ -477,7 +484,8 @@
     "x": 70,
     "y": 45
    },
-   "hero": false
+   "hero": false,
+   "frame": 0.035
   }
  ],
  "excluded_products": "Owner, 4 December 2026: You Matter, You Are Enough and It's Okay To Have Low Moments are excluded from every post, Reel and ad (their back prints carry the 'Dear/To the person behind me' design of You Are Enough Co.: IP report risk on Meta). They stay on the site. Use You Are Not Alone, Imperfection Is Natural, Everything Will Be Okay."

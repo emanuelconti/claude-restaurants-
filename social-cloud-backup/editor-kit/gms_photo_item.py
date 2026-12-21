@@ -5,6 +5,11 @@ every 3-4 hours; "voi tutti Claude e GPT vi organizzate tra di voi").
     python3 gms_photo_item.py cards 2026-12-22              # cleared cards free that day, least recently shown first
     python3 gms_photo_item.py render spec.json              # every check, then slides + tiktok.mp4 (nothing queued)
     python3 gms_photo_item.py queue spec.json "what you inspected"   # after looking at every slide and the video
+    python3 gms_photo_item.py redraw spec.json              # a queued post not yet published, drawn again in place
+    python3 gms_photo_item.py requeue spec.json "what changed, what you inspected"   # same id and publish_order
+
+A card with "frame" in gms_cards.json (a shop photo with a rounded white border, that fraction of each side) is always
+cropped inside it, whatever crop the spec gives, so its white corners never reach a slide.
 
 spec.json, one post:
     {"date": "2026-12-22", "slot": 7,
@@ -40,6 +45,7 @@ import os
 import re
 import shutil
 import sys
+import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -205,7 +211,15 @@ def photo_urls(spec):
     out = []
     for src in list(spec['cards']) + [spec['cta_card']]:
         key, _, crop = src.partition('#')
-        out.append(reg[key]['url'].split('?')[0] + (('#' + crop) if crop else ''))
+        url = reg[key]['url'].split('?')[0]
+        f = float(reg[key].get('frame', 0))
+        if not f:
+            out.append(url + (('#' + crop) if crop else ''))
+            continue
+        # 21 December 2026: rounded white shop frames showed at the corners of point slides; stay inside the frame
+        x0, y0, x1, y1 = (float(v) for v in crop[5:].split(',')) if crop else (0, 0, 1, 1)
+        box = (max(x0, f), max(y0, f), min(x1, 1 - f), min(y1, 1 - f))
+        out.append(url + '#crop=' + ','.join(f'{v:g}' for v in box))
     return out
 
 
@@ -214,6 +228,79 @@ def render(spec_path):
     p = problems(spec)
     if p:
         sys.exit('not rendered:\n- ' + '\n- '.join(p))
+    draw(spec)
+    print('Look at every slide and the video, then: gms_photo_item.py queue', spec_path, '"what you inspected"')
+
+
+def published(item_id):
+    """True when state.json holds a publishing receipt of the item on any channel ("<id>:<channel>")."""
+    state = ROOT / 'state.json'
+    return state.exists() and any(str(k).split(':')[0] == item_id for k in json.loads(state.read_text()))
+
+
+def redraw(spec_path):
+    """A post already in queue.json but not yet published, drawn again from its corrected spec; the old folder comes
+    back if drawing fails. queue.json is untouched until requeue, after looking at every slide again."""
+    spec = json.loads(Path(spec_path).read_text())
+    p = problems(spec, folder_must_be_free=False)
+    item_id = f'gms-{spec.get("date")}-{spec.get("slot")}'
+    if not any(i.get('id') == item_id for i in queue_items()):
+        p.append(f'{item_id} is not in queue.json: render and queue it instead')
+    if published(item_id):
+        p.append(f'{item_id} has a publishing receipt in state.json: a published post is not drawn again')
+    if p:
+        sys.exit('not redrawn:\n- ' + '\n- '.join(p))
+    folder = ROOT / 'queue' / 'gms' / spec['date'] / f'carousel-{spec["slot"]}'
+    old = Path(tempfile.mkdtemp(prefix=item_id + '-'))
+    if folder.exists():
+        shutil.move(str(folder), str(old / folder.name))
+    try:
+        draw(spec)
+    except BaseException:
+        if folder.exists():
+            shutil.rmtree(folder)
+        if (old / folder.name).exists():
+            shutil.move(str(old / folder.name), str(folder))
+        raise
+    shutil.rmtree(old)
+    print('Look at every slide and the video again, then: gms_photo_item.py requeue', spec_path, '"what changed"')
+
+
+def requeue(spec_path, qa):
+    """After redraw: the same queue.json entry, in the same place and publish_order, with the new sha256 and a dated
+    line on what changed and what was inspected."""
+    spec = json.loads(Path(spec_path).read_text())
+    p = problems(spec, folder_must_be_free=False)
+    day, slot = spec['date'], spec['slot']
+    item_id = f'gms-{day}-{slot}'
+    folder = ROOT / 'queue' / 'gms' / day / f'carousel-{slot}'
+    kept = ROOT / 'editorial' / f'gms-photo-items-{day[:7]}' / f'{item_id}.json'
+    items = queue_items()
+    at = [n for n, i in enumerate(items) if i.get('id') == item_id]
+    if not at:
+        p.append(f'{item_id} is not in queue.json: use queue')
+    if published(item_id):
+        p.append(f'{item_id} has a publishing receipt in state.json: a published post is not changed')
+    if not (folder / 'tiktok.mp4').exists() or not list(folder.glob('slide-*.jpg')):
+        p.append(f'redraw first: {folder.relative_to(ROOT)} has no slides or no tiktok.mp4')
+    elif not kept.exists() or json.loads(kept.read_text()) != spec:
+        p.append(f'redraw first: {kept.relative_to(ROOT)} is not this spec')
+    if len(qa.strip()) < 40:
+        p.append('qa: say what changed and what you inspected (every slide, the video), at least 40 characters')
+    if p:
+        sys.exit('not requeued:\n- ' + '\n- '.join(p))
+    entry = items[at[0]]
+    entry['title'] = spec['title']
+    entry['sha256'] = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(folder.iterdir()) if f.is_file()}
+    entry['qa'] = (entry.get('qa', '').rstrip() + f' Redrawn {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC, cards '
+                   + ', '.join(list(spec['cards']) + [spec['cta_card']]) + ': ' + qa.strip())
+    raw = QUEUE.read_text()
+    QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''))
+    print('requeued', item_id, 'publish_order', entry.get('publish_order'))
+
+
+def draw(spec):
+    """Slides, carousel.json and tiktok.mp4 in queue/gms/<date>/carousel-<slot>; the spec is kept in editorial/."""
     sys.path.insert(0, str(CODE / 'publishers' / 'gms'))
     sys.path.insert(0, str(HERE))
     import photo_carousel as P
@@ -239,7 +326,6 @@ def render(spec_path):
     keep.mkdir(parents=True, exist_ok=True)
     (keep / f'gms-{day}-{slot}.json').write_text(json.dumps(spec, ensure_ascii=False, indent=1) + '\n')
     print(f'rendered {folder.relative_to(ROOT)}: ' + ' '.join(sorted(os.listdir(folder))))
-    print('Look at every slide and the video, then: gms_photo_item.py queue', spec_path, '"what you inspected"')
 
 
 def queue(spec_path, qa):
@@ -304,5 +390,9 @@ if __name__ == '__main__':
         render(sys.argv[2])
     elif len(sys.argv) >= 4 and sys.argv[1] == 'queue':
         queue(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 3 and sys.argv[1] == 'redraw':
+        redraw(sys.argv[2])
+    elif len(sys.argv) >= 4 and sys.argv[1] == 'requeue':
+        requeue(sys.argv[2], sys.argv[3])
     else:
         sys.exit(__doc__)
