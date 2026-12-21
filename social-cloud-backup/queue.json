@@ -23575,5 +23575,37 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-22/sin-2026-12-22-2.json; format 10 (rate it) of editor-kit/VIRAL_FORMATS.md; CC BY 2.0 photos from the Open Images test set (Omnibot 2000, LEGO Mindstorms, a FIRST Robotics team robot, a Fujitsu robot), no identifiable person, never used before by Sowld, authors credited in the caption; Omnibot date checked 21 December 2026 (Computer History Museum: 1985; written as 1980s); 5 slides inspected on a contact sheet.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-22-3",
+    "brand": "sp",
+    "date": "2026-12-22",
+    "slot": 3,
+    "title": "POV: you said 'one quick drink'",
+    "folder": "queue/sp/2026-12-22/carousel-3",
+    "sha256": {
+      "carousel.json": "0cff437b41c3c5ba21861f638333588fb1383406fd7d84bd75cbc62bf126dd63",
+      "slide-01.jpg": "6be887434134e7291792bfe5847b02fd87d80a49280c3c3f1396fe34c7a896b9",
+      "slide-02.jpg": "7985b36f5761934b56329ef598279d1d87450efcc6d098bf86aa3935fddf01f0",
+      "slide-03.jpg": "e1870b5d1749f3ee99cb0d5196cadf250d1eb4eec8e9a8e5ec6b32044e330d54"
+    },
+    "qa": "Actual all3 final1080x1350slides individually viewed21December; canonical photo_carousel.py layoutpunch, format4; every word/contrast/crop/brandmark checked, source rights and14-day separation recorded in spec. Sole photo carousel: no newvideo/audio/listeningclaim. Source photographs and exact bytes preserved; no empirical win or observed viral-post result fabricated.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-22-3",
+    "brand": "sin",
+    "date": "2026-12-22",
+    "slot": 3,
+    "title": "One week planned. 83 Martian days delivered.",
+    "folder": "queue/sin/2026-12-22/carousel-3",
+    "sha256": {
+      "carousel.json": "eaf8620b830cf1b2aa120c5d06c2fc865a013c0e9ecdaad8316e623e1c8f1f25",
+      "slide-01.jpg": "0dc8ea3823b5e5d0e5b0a959df5258ea71fa70b3d4a5e5131266f2d3e9051b06",
+      "slide-02.jpg": "2357677a63cf4e79530953a5b12624b84732a6d04181da26d489d48b691fbe5b",
+      "slide-03.jpg": "5e9719abe1967e3ff8c952c7b4b4a7e941bc7ce3fa44bdb7c3332d1f38f11cc0"
+    },
+    "qa": "Actual all3 final1080x1350slides individually viewed21December; canonical photo_carousel.py layoutpunch, format12; every word/contrast/crop/brandmark checked, source rights and14-day separation recorded in spec. Sole photo carousel: no newvideo/audio/listeningclaim. Source photographs and exact bytes preserved; no empirical win or observed viral-post result fabricated.",
+    "market_timezone": "Europe/Paris"
   }
 ]

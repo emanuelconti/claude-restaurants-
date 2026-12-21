@@ -1,0 +1,105 @@
+{
+  "brand": "sp",
+  "date": "2026-12-22",
+  "slot": 3,
+  "layout": "punch",
+  "format": 4,
+  "title": "POV: you said 'one quick drink'",
+  "points": [
+    "Then someone orders dessert."
+  ],
+  "photos": [
+    "editorial/sources/2026-12-22/cafe-juice.jpg",
+    "editorial/sources/2026-12-22/ice_cream-scoop.jpg",
+    "editorial/sources/2026-12-22/cafe-juice.jpg"
+  ],
+  "cta": {
+    "title": "Tag your 'quick drink' friend.",
+    "line": "One drink. A whole afternoon.",
+    "pill": "@socialperks.es"
+  },
+  "caption": "POV: you said 'one quick drink'\n\nNow it's dessert time. Send this to the friend who turns a quick drink into a whole afternoon.\n\nPhotos: WDnet Studio and Matt Bango, StockSnap, CC0.\n\n#friends #cafe #planes #socialperks",
+  "credits": "SocialPerks existing licensed asset library: WDnet Studio https://stocksnap.io/photo/lemon-juice-VWZSB0VCZ8 (CC0); Matt Bango https://stocksnap.io/photo/icecream-cone-R0QKXEQ7DG (CC0). POV vignette, not a reported customer event.",
+  "editorial_basis": "Owner21December VIRAL_FORMATS.md structure rotation; not claimed as a live observed weekly viral post or measured format winner.",
+  "source_checks": {
+    "checked_on": "2026-12-21",
+    "14_day_photo_separation": "No matching source filename, credit ID or original URL in account queue metadata9-22December; exact title/slot free before claim. Cover repeats only inside same carousel.",
+    "new_audio_or_video": false,
+    "brand_mark": "Exact SocialPerks public/icons/icon-512.png; configured existing canonical renderer mark path for this local host."
+  },
+  "source_credits": {
+    "cafe-juice": {
+      "id": "cce0ddfd-f73e-42f5-8fd6-9b6bd02334e8",
+      "query": "fresh orange juice glass",
+      "title": "Lemon Juice",
+      "source": "stocksnap",
+      "license": "cc0",
+      "author": "WDnet Studio",
+      "page": "https://stocksnap.io/photo/lemon-juice-VWZSB0VCZ8",
+      "alternatives": [
+        {
+          "id": "a23d7810-c64b-4313-9f55-f323e4c954d7",
+          "title": "Lemon Juice",
+          "source": "stocksnap"
+        },
+        {
+          "id": "f6d923a9-3471-4cba-9c17-00010b925517",
+          "title": "Orange juice png sticker, drinks",
+          "source": "rawpixel"
+        },
+        {
+          "id": "3ec9261a-27c6-4318-92ba-c72eed6d0a2a",
+          "title": "Orange juice clipart, drinks illustration",
+          "source": "rawpixel"
+        },
+        {
+          "id": "aaaa97b9-6664-482c-a86a-3493a1e8f644",
+          "title": "glass fresh cold orange juice",
+          "source": "rawpixel"
+        },
+        {
+          "id": "f076bb44-72d9-42cb-a4e6-939a93e2ff55",
+          "title": "Stocks-1084 (28164605967)",
+          "source": "wikimedia"
+        }
+      ]
+    },
+    "ice_cream-scoop": {
+      "id": "47d66d19-bcb7-437b-a112-247efdf97ab9",
+      "query": "ice cream scoops",
+      "title": "Icecream Cone",
+      "source": "stocksnap",
+      "license": "cc0",
+      "author": "Matt Bango",
+      "page": "https://stocksnap.io/photo/icecream-cone-R0QKXEQ7DG",
+      "alternatives": [
+        {
+          "id": "fe5de2a9-0f9a-4707-be72-209860ccf4a5",
+          "title": "child lick handmade ice cream",
+          "source": "flickr"
+        },
+        {
+          "id": "8ae4e150-a7cc-48c0-b556-a748c3bf6a65",
+          "title": "Procession of vintage cars at the Bribie Bridge opening, Moreton Bay Region",
+          "source": "flickr"
+        },
+        {
+          "id": "d42c233e-c40e-4deb-a252-99092bcfc8cf",
+          "title": "Project 365 #209: 280714 One Particular Harbour",
+          "source": "flickr"
+        },
+        {
+          "id": "25f11c83-520d-445e-b8b3-03c7121886b6",
+          "title": "20170721-AMS-LSC-0633",
+          "source": "flickr"
+        },
+        {
+          "id": "b86bff29-abea-4a44-83ba-5c71238eee34",
+          "title": "",
+          "source": "flickr"
+        }
+      ]
+    }
+  },
+  "brand_mark": "editorial/sources/2026-12-22/socialperks-mark.png"
+}

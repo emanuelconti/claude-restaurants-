@@ -1,0 +1,38 @@
+{
+  "brand": "sowld",
+  "date": "2026-12-22",
+  "slot": 3,
+  "layout": "punch",
+  "format": 12,
+  "title": "One week planned. 83 Martian days delivered.",
+  "points": [
+    "Sojourner. Mars. 1997."
+  ],
+  "photos": [
+    "editorial/sources/2026-12-22/PIA00638-portrait.jpg",
+    "editorial/sources/2026-12-22/PIA00621-portrait.jpg",
+    "editorial/sources/2026-12-22/PIA00638-portrait.jpg"
+  ],
+  "cta": {
+    "title": "Save the robot that outlasted its plan.",
+    "line": "Which robot should we cover next?",
+    "pill": "@sowld_robotics"
+  },
+  "caption": "One week planned. 83 Martian days delivered.\n\nSojourner landed on Mars in 1997. Its planned seven-day mission became 83 sols, or Martian days.\n\nSave this first step in Mars robotics.\n\nSource: NASA/JPL, https://science.nasa.gov/resource/mars-pathfinder-rover-traverse-image/\nPhotos: Courtesy NASA/JPL-Caltech, PIA00638 and PIA00621. No endorsement implied.\n\n#robotics #Mars #Sojourner #physicalAI",
+  "credits": "Courtesy NASA/JPL-Caltech. PIA00638 https://www.jpl.nasa.gov/images/pia00638-sojourner-near-barnacle-bill/; PIA00621 https://www.jpl.nasa.gov/images/pia00621-color-mosaic-of-rover-terrain/. Usage: https://www.jpl.nasa.gov/jpl-image-use-policy/. No third-party credit or identifiable people in the chosen archive photos; no NASA endorsement claimed.",
+  "editorial_basis": "Owner21December VIRAL_FORMATS.md structure rotation; not claimed as a live observed weekly viral post or measured format winner.",
+  "source_checks": {
+    "checked_on": "2026-12-21",
+    "14_day_photo_separation": "No matching source filename, credit ID or original URL in account queue metadata9-22December; exact title/slot free before claim. Cover repeats only inside same carousel.",
+    "new_audio_or_video": false,
+    "derivative": "Original source photographs resized onto a blurred same-photo portrait backdrop to preserve the entire rover; PIA00621 also crops only surrounding terrain, retaining all rover wheels. No generated scene or object."
+  },
+  "primary_fact_sources": [
+    "https://science.nasa.gov/resource/mars-pathfinder-rover-traverse-image/",
+    "https://www.jpl.nasa.gov/images/pia00638-sojourner-near-barnacle-bill/"
+  ],
+  "source_photo_urls": [
+    "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA00638.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA00621.jpg"
+  ]
+}
