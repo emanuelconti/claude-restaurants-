@@ -1,5 +1,14 @@
 # sin: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-21: preparing22December under the new owner rule
+
+Observed / failed: the last closed market day20December has one feed carousel, "AlphaZero learned chess in four hours", with0likes/0comments. Views, watch-through, follows, saves and shares are unavailable in this account snapshot. The held Reel did not publish and is not a0-view observation. No private-metric winner or causal growth claim.
+
+Cause is a hypothesis: the previous long explanatory text may be harder to understand/share quickly, consistent with the owner's explicit21December feedback, not proven by a view experiment. Single change in the next22-3carousel: Use format12 story-with-a-twist with one named real robot, Sojourner: a planned week versus83Martian days. Primary NASA/JPL facts and original Mars photographs; no fabricated present-dayrobot/company result. This is selected from owner-approved VIRAL_FORMATS.md structure rotation; no live current-week viral competitor observation is fabricated. The21December "ship, then learn: no gates" instruction supersedes older mandatory comparable/equal-age/review-gate prose below. Facts, rights, rotation, no-spam, explicit owner-listening holds and actual --validate remain in force.
+
+Result of yesterday's proposed change remains unmeasured; the new item is not yet rendered/reviewed at this journal entry. Track next-day actual results; a3x-median owner replication trigger or two-day losing-format rule is applied only to actual measured data, never invented counters. No speech/music/Reel/audio approval is involved in this photo-only carousel.
+
+
 ## OTTIMIZZAZIONE 2026-12-14: previous market-day results
 
 14December follow-up: the existing Chrome session now loads the genuine comparator profiles. Observed the most recent completed editorial week / trailing7days,7-14December at check time: BostonDynamics collaboration Reels11December,15.4K and42.9K visible likes; Figure9December,504; Unitree11December,58. Boundary posts were older;1X's July post excluded. Rounded public labels only, no equal-age views/retention/follows/saves/shares or current-window carousel winner. No cross-account causal ranking. The former owner-link request is no longer needed for these three Sowld observations; SP/GMS research is separate. Details and exact URLs/times: ../research-sowld-2026-12-14.json.
