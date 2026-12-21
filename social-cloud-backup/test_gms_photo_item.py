@@ -37,7 +37,7 @@ class GmsPhotoItemChecks(unittest.TestCase):
 
     def spec(self, **change):
         s = dict(date='2026-12-22', slot=2, title='Free. Still the best gift.', hook='Three things that cost nothing.',
-                 format='free-but-priceless', style='list',
+                 format=5, layout='list',
                  points=[['Her name, said warmly.', 'People remember it.', 'One second.'],
                          ['"Home safe?"', 'Two words.', 'Every time.'],
                          ['A fast reply.', 'Beats a long silence.', 'Today.']],
@@ -87,14 +87,15 @@ class GmsPhotoItemChecks(unittest.TestCase):
 
     def test_from_22_december_a_post_names_its_format_and_keeps_to_few_words(self):
         # owner, 21 December 2026: "facili e comprensibili da chiunque, poche parole, provocativi"
-        self.assertTrue(any('format must be one of' in p for p in G.problems(self.spec(format='how-to'))))
-        self.assertTrue(any('title has 9 words' in p for p in G.problems(self.spec(title='Nine words is far too many for a cover'))))
-        long_point = ['Say thank you by name.', 'People remember who really saw them.', 'It takes one second.']
-        self.assertTrue(any('point 1 puts 15 words' in p for p in G.problems(self.spec(points=[long_point] + self.spec()['points'][1:]))))
-        self.assertTrue(any('style must be' in p for p in G.problems(self.spec(style='classic'))))
-        self.assertTrue(any('cta_title has' in p for p in G.problems(self.spec(cta_title='Send this to the friend who always hosts dinner'))))
-        # a post of an earlier market date keeps the look it was reviewed with
-        self.assertEqual(G.viral_problems(dict(format='pov', style='bold', title='POV: she says fine', hook='Short.',
+        self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format='how-to'))))
+        self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format=15))))
+        self.assertTrue(any('title has 10 words' in p for p in G.problems(self.spec(title='Ten words is far too many for a cover, really'))))
+        long_point = ['Say a warm thank you to people by name.', 'It takes one second.', 'Do it.']
+        self.assertTrue(any('point 1 heading has 9 words' in p for p in G.problems(self.spec(points=[long_point] + self.spec()['points'][1:]))))
+        self.assertTrue(any('layout must be' in p for p in G.problems(self.spec(layout='classic'))))
+        self.assertTrue(any('cta_title has' in p for p in G.problems(self.spec(cta_title='Send this to the friend who always hosts the dinner'))))
+        self.assertTrue(any('caption has' in p for p in G.problems(self.spec(body=' '.join(['word'] * 60)))))
+        self.assertEqual(G.viral_problems(dict(format=4, layout='bold', title='POV: she says fine', hook='Short.',
                                                points=[['a b', 'c', 'd']])), [])
 
     def test_the_caption_keeps_the_ships_line_and_ends_with_the_tags(self):

@@ -17,10 +17,11 @@ spec.json, one post:
      "tags": "#GoodMessageStudio #EverythingWillBeOkay #SelfCare #Singapore #Australia"}
 
 From market date 2026-12-22 (owner, 21 December 2026: easy for anyone, few words, a provocative hook, made to be sent):
-    "format": one id of editorial/VIRAL_FORMATS.md (send-this, pov, unpopular-opinion, ...),
-    "style": "bold" (default, few big words) or "list" (the same, numbered),
-    title at most 7 words, hook at most 12, at most 12 words on a slide (heading + line + closing line together),
-    optional "cta_title" (at most 7 words) and "cta_line" (at most 12) for the last slide, e.g. "Send this to her."
+    "format": the number of a format in editor-kit/VIRAL_FORMATS.md (1 unpopular opinion ... 6 send this ... 14),
+    "layout": "bold" (default: few big words above the photo, the print stays clear), "list" (numbered) or "punch",
+    title and hook at most 9 words each, a heading at most 6, a line at most 10, a closing line at most 6, the
+    caption at most 70 words before the hashtags; optional "cta_title" (at most 9 words) and "cta_line" (at most 10)
+    for the last slide, e.g. "Send this to her."
 
 Checked before anything is drawn, and again before queueing:
 - only cards of videokit3d/gms_cards.json (inspected message hoodies, whole message visible), never an image of
@@ -50,12 +51,12 @@ SHIP = 'Ships to Singapore, Australia, New Zealand, Hong Kong & Malaysia.'
 CTA = dict(title='A good message, every day.', line='Follow for small reminders worth keeping, and worth wearing.',
            pill='@goodmessage_studio')
 # Owner, 21 December 2026: "facili e comprensibili da chiunque, poche parole, provocativi, che acchiappino like...
-# ispirati a popolari nel web e replica". From this market date every GMS carousel names one format of
-# editorial/VIRAL_FORMATS.md and keeps to few words; older items keep the look they were reviewed with.
+# ispirati a popolari nel web e replica". From this market date every GMS carousel names its format number of
+# editor-kit/VIRAL_FORMATS.md and keeps the word ceilings of that guide (content_review.wordy_issues checks the same in
+# --validate); older items keep the look they were reviewed with.
 VIRAL_FROM = '2026-12-22'
-FORMATS = ('send-this', 'pov', 'unpopular-opinion', 'nobody-tells-you', 'stop-saying', 'red-green-flag', 'this-or-that',
-           'which-one-are-you', 'free-but-priceless', 'text-her-this', 'myth-truth', 'rate-it', 'tiny-story')
-MAX_WORDS = dict(title=7, hook=12, slide=12, cta_title=7, cta_line=12)
+FORMATS = range(1, 15)
+MAX_WORDS = dict(title=9, hook=9, heading=6, line=10, punch=6, cta_title=9, cta_line=10, caption=70)
 CROP = re.compile(r'^[a-z0-9-]+(#crop=(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?))?$')
 
 
@@ -82,18 +83,22 @@ def words(text):
 def viral_problems(spec):
     """The 21 December rules a writer can fix: a named format, a short hook, few words on every slide."""
     p = []
-    if spec.get('format') not in FORMATS:
-        p.append(f'format must be one of {", ".join(FORMATS)} (editorial/VIRAL_FORMATS.md), got {spec.get("format")!r}')
-    if spec.get('style', 'bold') not in ('bold', 'list'):
-        p.append('style must be bold (no numbers) or list (numbered); the small classic print is for items before '
-                 + VIRAL_FROM)
+    if spec.get('format') not in FORMATS or isinstance(spec.get('format'), bool):
+        p.append(f'format must be the number (1 to 14) of a format in editor-kit/VIRAL_FORMATS.md, got {spec.get("format")!r}')
+    if spec.get('layout', 'bold') not in ('bold', 'list', 'punch'):
+        p.append('layout must be bold (few big words above the photo), list (the same, numbered) or punch; the small '
+                 'classic print is for items before ' + VIRAL_FROM)
     for k in ('title', 'hook', 'cta_title', 'cta_line'):
         if k in spec and words(spec[k]) > MAX_WORDS[k]:
             p.append(f'{k} has {words(spec[k])} words, at most {MAX_WORDS[k]}: {spec[k]!r}')
     for i, pt in enumerate(spec.get('points', []), 1):
-        n = sum(words(x) for x in pt) if isinstance(pt, list) else 0
-        if n > MAX_WORDS['slide']:
-            p.append(f'point {i} puts {n} words on its slide, at most {MAX_WORDS["slide"]}: {pt!r}')
+        for text, k in zip(pt if isinstance(pt, list) else [], ('heading', 'line', 'punch')):
+            if words(text) > MAX_WORDS[k]:
+                p.append(f'point {i} {k} has {words(text)} words, at most {MAX_WORDS[k]}: {text!r}')
+    if all(k in spec for k in ('title', 'hook', 'body', 'ask', 'close', 'tags')):
+        n = words(caption(spec).rsplit('\n\n', 1)[0])
+        if n > MAX_WORDS['caption']:
+            p.append(f'caption has {n} words before the hashtags, at most {MAX_WORDS["caption"]}')
     return p
 
 
@@ -219,12 +224,12 @@ def render(spec_path):
     viral = day >= VIRAL_FROM
     cta = dict(CTA, title=spec.get('cta_title', CTA['title']), line=spec.get('cta_line', CTA['line']))
     pspec = dict(brand='gms', title=spec['title'], points=spec['points'], photos=photos, caption=caption(spec),
-                 cta=cta, credits='', style=spec.get('style', 'bold') if viral else 'classic')
+                 cta=cta, credits='', layout=spec.get('layout', 'bold') if viral else 'classic')
     names = P.render(pspec, str(folder))
     meta = json.loads((folder / 'carousel.json').read_text())
     meta.update(date=day, slot=slot, points=spec['points'], photos=photos, cards=list(spec['cards']) + [spec['cta_card']])
     if viral:
-        meta.update(format=spec['format'], style=pspec['style'])
+        meta.update(format=spec['format'], layout=pspec['layout'])
     (folder / 'carousel.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     video = CR.build(str(folder), names)
     shutil.move(video, folder / 'tiktok.mp4')
