@@ -1,34 +1,38 @@
 {
  "date": "2026-12-22",
  "slot": 2,
- "title": "3 reminders for a heavy December",
- "hook": "Not everyone feels merry this month. Keep these close, and pass them on.",
+ "format": 5,
+ "title": "Which one are you today?",
+ "hook": "Pick your number. Be honest.",
  "points": [
   [
-   "You are not alone in it.",
-   "Many people find December harder than their photos show.",
-   "Tell a friend you are around."
+   "You are not alone.",
+   "For the quiet days.",
+   "Text someone."
   ],
   [
    "Imperfection is natural.",
-   "The gifts, the plans, the table: none of it has to be perfect.",
-   "Good enough is a real gift."
+   "For the messy days.",
+   "Good enough wins."
   ],
   [
    "Peace starts with us.",
-   "Skip one argument you do not need to win this week.",
-   "Let it go, and keep the evening."
+   "For the loud days.",
+   "Breathe first."
   ]
  ],
  "cards": [
-  "imperfection-is-natural-4",
+  "imperfection-is-natural-4#crop=0.12,0.12,0.92,0.8",
   "you-are-not-alone-4",
-  "imperfection-is-natural-5",
+  "imperfection-is-natural-5#crop=0.2,0.2,0.85,0.85",
   "peace"
  ],
  "cta_card": "imperfection-is-natural-4#crop=0.08,0.08,0.92,0.92",
- "body": "Message hoodies that say it for you: You Are Not Alone, Imperfection Is Natural and Peace Starts With Us. Find them at https://goodmessagestudio.com/.",
- "ask": "Which one do you need this week?",
- "close": "Send it to a friend who is quietly struggling.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #SelfCare #Singapore #Australia"
+ "cta_title": "Comment 1, 2 or 3.",
+ "cta_line": "Then send it to the friend who's a 1.",
+ "body": "Message hoodies that say it for you: You Are Not Alone, Imperfection Is Natural, Peace Starts With Us. https://goodmessagestudio.com/",
+ "ask": "Comment your number.",
+ "close": "Send it to the friend who's a 1.",
+ "tags": "#GoodMessageStudio #WhichOneAreYou #BestFriends #Singapore #Australia",
+ "layout": "list"
 }
