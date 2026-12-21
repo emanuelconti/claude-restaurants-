@@ -16,6 +16,12 @@ spec.json, one post:
      "ask": "Which one do you need today?", "close": "Save it for the next hard day.",
      "tags": "#GoodMessageStudio #EverythingWillBeOkay #SelfCare #Singapore #Australia"}
 
+From market date 2026-12-22 (owner, 21 December 2026: easy for anyone, few words, a provocative hook, made to be sent):
+    "format": one id of editorial/VIRAL_FORMATS.md (send-this, pov, unpopular-opinion, ...),
+    "style": "bold" (default, few big words) or "list" (the same, numbered),
+    title at most 7 words, hook at most 12, at most 12 words on a slide (heading + line + closing line together),
+    optional "cta_title" (at most 7 words) and "cta_line" (at most 12) for the last slide, e.g. "Send this to her."
+
 Checked before anything is drawn, and again before queueing:
 - only cards of videokit3d/gms_cards.json (inspected message hoodies, whole message visible), never an image of
   carousels.GMS_EXCLUDED_IMAGES (You Matter, You Are Enough, It's Okay To Have Low Moments);
@@ -43,6 +49,13 @@ QUEUE = ROOT / 'queue.json'
 SHIP = 'Ships to Singapore, Australia, New Zealand, Hong Kong & Malaysia.'
 CTA = dict(title='A good message, every day.', line='Follow for small reminders worth keeping, and worth wearing.',
            pill='@goodmessage_studio')
+# Owner, 21 December 2026: "facili e comprensibili da chiunque, poche parole, provocativi, che acchiappino like...
+# ispirati a popolari nel web e replica". From this market date every GMS carousel names one format of
+# editorial/VIRAL_FORMATS.md and keeps to few words; older items keep the look they were reviewed with.
+VIRAL_FROM = '2026-12-22'
+FORMATS = ('send-this', 'pov', 'unpopular-opinion', 'nobody-tells-you', 'stop-saying', 'red-green-flag', 'this-or-that',
+           'which-one-are-you', 'free-but-priceless', 'text-her-this', 'myth-truth', 'rate-it', 'tiny-story')
+MAX_WORDS = dict(title=7, hook=12, slide=12, cta_title=7, cta_line=12)
 CROP = re.compile(r'^[a-z0-9-]+(#crop=(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?))?$')
 
 
@@ -60,6 +73,28 @@ def cards():
 
 def basename(url):
     return url.split('?')[0].split('#')[0].rsplit('/', 1)[-1]
+
+
+def words(text):
+    return len(re.findall(r"[\w$%'’]+", text or ''))
+
+
+def viral_problems(spec):
+    """The 21 December rules a writer can fix: a named format, a short hook, few words on every slide."""
+    p = []
+    if spec.get('format') not in FORMATS:
+        p.append(f'format must be one of {", ".join(FORMATS)} (editorial/VIRAL_FORMATS.md), got {spec.get("format")!r}')
+    if spec.get('style', 'bold') not in ('bold', 'list'):
+        p.append('style must be bold (no numbers) or list (numbered); the small classic print is for items before '
+                 + VIRAL_FROM)
+    for k in ('title', 'hook', 'cta_title', 'cta_line'):
+        if k in spec and words(spec[k]) > MAX_WORDS[k]:
+            p.append(f'{k} has {words(spec[k])} words, at most {MAX_WORDS[k]}: {spec[k]!r}')
+    for i, pt in enumerate(spec.get('points', []), 1):
+        n = sum(words(x) for x in pt) if isinstance(pt, list) else 0
+        if n > MAX_WORDS['slide']:
+            p.append(f'point {i} puts {n} words on its slide, at most {MAX_WORDS["slide"]}: {pt!r}')
+    return p
 
 
 def shown_on(day):
@@ -121,6 +156,8 @@ def problems(spec, folder_must_be_free=True):
     pts = spec['points']
     if not (isinstance(pts, list) and 3 <= len(pts) <= 5 and all(isinstance(x, list) and len(x) == 3 for x in pts)):
         return p + ['points must be 3 to 5 lists of [heading, line, closing line]']
+    if day >= VIRAL_FROM:
+        p += viral_problems(spec)
     C = _load('gms_carousels_for_item', CODE / 'publishers' / 'gms' / 'carousels.py')
     topic = dict(title=spec['title'], hook=spec['hook'], points=[[h, [l], c] for h, l, c in pts])
     p += [e for e in C.check_topic(dict(topic, points=topic['points'] * 2))]
@@ -179,11 +216,15 @@ def render(spec_path):
     day, slot = spec['date'], spec['slot']
     folder = ROOT / 'queue' / 'gms' / day / f'carousel-{slot}'
     photos = photo_urls(spec)
+    viral = day >= VIRAL_FROM
+    cta = dict(CTA, title=spec.get('cta_title', CTA['title']), line=spec.get('cta_line', CTA['line']))
     pspec = dict(brand='gms', title=spec['title'], points=spec['points'], photos=photos, caption=caption(spec),
-                 cta=CTA, credits='')
+                 cta=cta, credits='', style=spec.get('style', 'bold') if viral else 'classic')
     names = P.render(pspec, str(folder))
     meta = json.loads((folder / 'carousel.json').read_text())
     meta.update(date=day, slot=slot, points=spec['points'], photos=photos, cards=list(spec['cards']) + [spec['cta_card']])
+    if viral:
+        meta.update(format=spec['format'], style=pspec['style'])
     (folder / 'carousel.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     video = CR.build(str(folder), names)
     shutil.move(video, folder / 'tiktok.mp4')

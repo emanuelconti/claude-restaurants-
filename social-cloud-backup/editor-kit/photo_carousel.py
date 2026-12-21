@@ -9,7 +9,8 @@ always passes.
 
 spec.json: {"brand": "sowld|sp|gms", "title": "...", "points": [[heading, line, punch] x5],
             "photos": [7 sources: Unsplash id "1544982560-63ad67a35c23" or an https URL or a local path],
-            "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "..."}
+            "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "...",
+            "style": "classic" (default) | "bold" (few big words, no numbers) | "list" (few big words, numbered)}
 """
 import hashlib
 import json
@@ -249,6 +250,39 @@ def slide_point(b, n, heading, line, punch, img):
     return s
 
 
+def slide_point_bold(b, n, heading, line, punch, img, numbered):
+    """Owner, 21 December 2026 ("poche parole... che acchiappino like"): the few words big enough to read in a
+    second, no small print; the photo starts under the words and still fills most of the slide."""
+    s = Image.new('RGB', (W, H), b['paper'])
+    head = (f'{n}. ' if numbered else '') + (heading.upper() if b['upper'] else heading)
+    f, ls = fit(head, b['display'], 96 if b['serif'] else 86, 60, W - 140, 3, 800)
+    for size in range(f.size, 59, -2):  # no single short word alone on the last line ("us.")
+        if len(ls) == 1 or len(ls[-1].split()) > 1:
+            break
+        f2 = font(b['display'], size, 800)
+        ls2 = wrap(head, f2, W - 140)
+        if len(ls2) <= 3 and (len(ls2) == 1 or len(ls2[-1].split()) > 1):
+            f, ls = f2, ls2
+            break
+    fb, lb = fit(line, b['body'], 46, 34, W - 160, 2, 500)
+    fp = font(b['body'], 46, 750)
+    y0 = 130
+    bottom = y0 + len(ls) * f.size * 1.06 + 12 + len(lb) * fb.size * 1.22 + 10 + fp.size * 1.15
+    top = int(max(310, bottom - 70))
+    ph = cover(img, W, H - top, 0.5).convert('RGBA')
+    ph.alpha_composite(gradient(W, 200, b['paper'], 255, 0), (0, 0))
+    s.paste(ph.convert('RGB'), (0, top))
+    d = ImageDraw.Draw(s)
+    lg = logo(b, 52)
+    s.paste(lg, ((W - 52) // 2, 44), lg)
+    d.line([((W - 52) / 2 - 110, 70), ((W - 52) / 2 - 24, 70)], fill=b['ink'], width=2)
+    d.line([((W + 52) / 2 + 24, 70), ((W + 52) / 2 + 110, 70)], fill=b['ink'], width=2)
+    y = centred(d, ls, f, y0, b['ink'], 1.06) + 12
+    y = centred(d, lb, fb, y, b['muted'], 1.22) + 10
+    centred(d, [punch], fp, y, b['accent'])
+    return s
+
+
 def slide_cta(b, cta, img):
     s = cover(img, W, H, 0.5).filter(ImageFilter.GaussianBlur(14)).convert('RGBA')
     s.alpha_composite(Image.new('RGBA', (W, H), (8, 8, 14, 185)))
@@ -278,7 +312,12 @@ def render(spec, out):
     imgs = [photo(p) for p in spec['photos']]
     assert len(imgs) == len(spec['points']) + 2, 'one photo per slide: cover, each point, the last slide'
     slides = [slide_cover(b, spec['title'], imgs[0])]
-    slides += [slide_point(b, i, *pt, imgs[i]) for i, pt in enumerate(spec['points'], 1)]
+    style = spec.get('style', 'classic')
+    assert style in ('classic', 'bold', 'list'), 'style must be classic, bold (no numbers) or list (numbered)'
+    if style == 'classic':
+        slides += [slide_point(b, i, *pt, imgs[i]) for i, pt in enumerate(spec['points'], 1)]
+    else:
+        slides += [slide_point_bold(b, i, *pt, imgs[i], style == 'list') for i, pt in enumerate(spec['points'], 1)]
     slides.append(slide_cta(b, spec['cta'], imgs[-1]))
     names = []
     for i, s in enumerate(slides, 1):
