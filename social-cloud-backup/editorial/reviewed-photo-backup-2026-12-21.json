@@ -269,5 +269,20 @@
     "result": "OK",
     "skipped": 3
   },
-  "cloud_validate": "pending;not a full queue PASS"
+  "cloud_validation": {
+    "run": 50821800682,
+    "job": 156845994672,
+    "executed_commit": "9b187d04710eac81e7a66f8f72f8d34acf63ce07",
+    "tests": 174,
+    "known_dependency_skips": 3,
+    "actual_mp4_checks": 720,
+    "manifest_hashes": "PASS",
+    "full_queue_approval": "correctly refused13existingeditorialholds; only first5 reasons printed",
+    "new_photo_items": "unheld",
+    "full_queue_wordy_issues": [],
+    "health_persist_rearm": "success",
+    "publication": false,
+    "timer": 50823042807,
+    "normal_wait_minutes": 45
+  }
 }
