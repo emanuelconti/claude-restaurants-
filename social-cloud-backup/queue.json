@@ -23607,5 +23607,90 @@
     },
     "qa": "Actual all3 final1080x1350slides individually viewed21December; canonical photo_carousel.py layoutpunch, format12; every word/contrast/crop/brandmark checked, source rights and14-day separation recorded in spec. Sole photo carousel: no newvideo/audio/listeningclaim. Source photographs and exact bytes preserved; no empirical win or observed viral-post result fabricated.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "gms-2026-12-23-1",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 1,
+    "title": "Send this to your 'I'm fine' friend.",
+    "folder": "queue/gms/2026-12-23/carousel-1",
+    "sha256": {
+      "carousel.json": "bbe339d09095e8fc943961ca5c4ab942bab1a676b3e3358f6762870fb26630b5",
+      "slide-01.jpg": "a18dc3d3f6720008012a853e63d23d91a1f356eba1177dcddf821ebdcff40fd8",
+      "slide-02.jpg": "c29f1d76149281d735a00b09a78f8d5199e2e422a9edc5731ba60bcd9c3e762b",
+      "slide-03.jpg": "0b1a7e5e729c9bf7673b8063fa1f7d36cb472503efec0f4a95ff2d56d81871da"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout bold, spec editorial/photo-carousels-2026-12-23/gms-2026-12-23-1.json; format 6 (send this to) of editor-kit/VIRAL_FORMATS.md, a variation of the best GMS Short of the last 7 days. Cards you-are-not-alone-3 and everything-will-be-okay-5, cleared message hoodies free on 23 December under the 2-day rule, each printed message whole; 3 slides inspected on a contact sheet 21 December 2026.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "cdcc0a8464a7c529f022f438823f499ce1c34ebf74350a62ac6c91f302fa86d8",
+      "reel.json": "bf956bc4e3bd8c35ae9bac6f5694a4b5131d43aa3c55db6f46a39b80c2be01e0",
+      "cover.jpg": "13a16b6d6b47b15bdfac2a16c77306f8afbd697416aed8dc2c2dbd1ee6b04a30"
+    },
+    "reel_qa": "Voiced paper Reel (Ava, edge engine), story videokit3d/stories/gms-im-fine-paper.json, format 6 of editor-kit/VIRAL_FORMATS.md, 16.1 s; one still per second (16) inspected 21 December 2026: the hook I'm fine big on screen from the first frame, captions match the spoken words, no photo, end card about 3 s. Held for the owner's complete listening. 16.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.8 dB peak -1.3 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "gms-2026-12-23-2",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 2,
+    "title": "3 texts for the friend who moved away",
+    "folder": "queue/gms/2026-12-23/carousel-2",
+    "sha256": {
+      "carousel.json": "0e704196be6586b4de85140c25e75c3daa22f739c21a50c10e03688037417faf",
+      "slide-01.jpg": "961e899a8ea980916784e9ee4fa47e0c5f05bffe07eb9debc35bb23ffc6b9ce8",
+      "slide-02.jpg": "c4c71d04ad178271da3367aeacd6d8c5061756976000d7f4bcb86d5fcc9b7f84",
+      "slide-03.jpg": "81901658127077145fbb9d8523cdad53a9640759ec8a8ebdc11f18c5c871f5e2",
+      "slide-04.jpg": "ba3c590732e9f4089531543e1c9aa6dc9052f3e3567e97e25b23ab856cfa09a9",
+      "slide-05.jpg": "adcab8f500656d013abae8804622c20e3af9c17d5ab1d8143e761b1d74dfadc5",
+      "tiktok.mp4": "0f0a667f4065e765cc1c50c99eb35e4739d2ec4b027f29bc90b7cdb8b30fafc8"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-2.json; cards reviewed-dec20-1, reviewed-dec05-5, you-are-not-alone-2, reviewed-dec05-1. Format 6 (texts to send), list layout: REPLICA of the best GMS Short of the last 7 days, Five texts for the friend who's quiet this December. All 5 slides inspected on a contact sheet 21 December 2026: numbered headings on one line each, every printed message whole and clear of the words, CTA over the blurred cover; tiktok.mp4 (13 s, 1080x1920) checked on six frames.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-23-3",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 3,
+    "title": "Green flags in a best friend",
+    "folder": "queue/gms/2026-12-23/carousel-3",
+    "sha256": {
+      "carousel.json": "28902526edde53c1fd0644e8e534c044159cf97dc9f9d383b3f8913357b4d745",
+      "slide-01.jpg": "de47f45965249f9d4c634f9ec6a35fad2d439a3ed2a0271229500024e3426df2",
+      "slide-02.jpg": "8a53546a68ab7cdc571ff4d771299e03a186d61c2a75d54fda0bc76aa909e8f6",
+      "slide-03.jpg": "20063d207d353e340a5ecb7aa0a735046eab6b0e4e5b3b903e180d99d9d4dbb7",
+      "slide-04.jpg": "1012a2ea94b7906b6ebe0240831214ad9351f00d4099e6f6796e11617a61af84",
+      "slide-05.jpg": "049bbf6eb33d1240cd3c62bf545fcda4fdc7b11ee65adef40514c103b11af716",
+      "tiktok.mp4": "c5786f5bfba29eab8e467e9668a6f2d4dfd2e893e0d2bbdca0500ba03b795963"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-3.json; cards imperfection-is-natural-1, bekind-pink, dwmyh-blue, everything-will-be-okay-1. Format 3 (green flags), bold layout. All 5 slides inspected on a contact sheet 21 December 2026 after a first render: the cover moved to imperfection-is-natural-1 because the tall Everything Will Be Okay print lost its last word under the cover title; headings on one line, every printed message whole, CTA over the blurred cover; tiktok.mp4 (13 s) checked on six frames.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3
+  },
+  {
+    "id": "gms-2026-12-23-4",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 4,
+    "title": "Voice note or long text? No middle.",
+    "folder": "queue/gms/2026-12-23/carousel-4",
+    "sha256": {
+      "carousel.json": "e23a3ded950ff587737952af9df122b215cf955a478587450b0e97bcf5cf504c",
+      "slide-01.jpg": "758fd7751700082b7e4563bdc3774747f7a1209f371407878ffb72110ce2e909",
+      "slide-02.jpg": "132cb12564304f90162e5255ec447b0c02843331153d8e0af49025b0c51ae217",
+      "slide-03.jpg": "8903c69c3c8d2d2649b0152b1fa2ba4052781cb787df837d36f60c58353eb6d9",
+      "slide-04.jpg": "d465a0522b4adea150346108b5d3e476f1495f50968cf23337eaa3b05158b72f",
+      "slide-05.jpg": "0fd396fe5e8ac7af63db3c4ef7196d2a2f5bc3dacfeb900fc3e43d7129125240",
+      "tiktok.mp4": "22a4cda85a38e03b039ae2f3526b87e9de14ac44c47812f82c1234ce9d76834c"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-4.json; cards reviewed-dec05-8, dwmyh-pink, bekind-white, everything-will-be-okay-2. Format 9 (this or that), bold layout. All 5 slides inspected on a contact sheet 21 December 2026 after a first render: the cover moved to reviewed-dec05-8 for the same reason (OKAY hidden under the title) and the lines shortened to one row; every printed message whole, CTA over the blurred cover; tiktok.mp4 (13 s) checked on six frames.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
   }
 ]

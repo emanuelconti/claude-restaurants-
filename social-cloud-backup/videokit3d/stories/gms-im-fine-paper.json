@@ -1,0 +1,99 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+0%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 2301,
+ "endLine": "Send it to them.",
+ "endAccent": "them.",
+ "format": 6,
+ "sources": [
+  "Editorial line written for Good Message Studio on 21 December 2026 in format 6 (send this to) of editor-kit/VIRAL_FORMATS.md, a variation of the best GMS Short of the last 7 days, \"Five texts for the friend who's quiet this December\": no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Send this to your I'm fine friend.",
+   "caps": [
+    "Send this to",
+    "your 'I'm fine' friend."
+   ],
+   "big": "'I'm fine.'",
+   "accentWords": [
+    "friend."
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "They say fine. They mean not really.",
+   "caps": [
+    "They say 'fine'.",
+    "They mean 'not really'."
+   ],
+   "who": "Bestie",
+   "accentWords": [
+    "really'."
+   ],
+   "lines": [
+    {
+     "from": "them",
+     "text": "i'm fine"
+    },
+    {
+     "from": "me",
+     "text": "ok. coming over anyway"
+    }
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "You don't have to be okay to text me back.",
+   "caps": [
+    "You don't have to be okay",
+    "to text me back."
+   ],
+   "big": "Text me back.",
+   "accentWords": [
+    "okay"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Three words are enough. Thinking of you.",
+   "caps": [
+    "Three words are enough.",
+    "Thinking of you."
+   ],
+   "big": "Thinking of you.",
+   "accentWords": [
+    "you."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Send it to them. They'll know why.",
+   "caps": [
+    "Send it to them.",
+    "They'll know why."
+   ],
+   "big": "Send it.",
+   "accentWords": [
+    "why."
+   ]
+  }
+ ],
+ "endHold": 3.2
+}

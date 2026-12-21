@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-23",
+ "title": "Send this to your 'I'm fine' friend.",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 16.11,
+ "caption": "Send this to your 'I'm fine' friend.\n\nThey say fine. They mean not really. You don't have to be okay to text back.\n\nMessage hoodies that say it for you: You Are Not Alone, Everything Will Be Okay. https://goodmessagestudio.com/\n\nWho came to mind first? Send it to them.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BestFriends #ImFine #Singapore #Australia",
+ "layout": "paper",
+ "scene": "voicepaper",
+ "voiced": true,
+ "voice": "en-US-AvaMultilingualNeural",
+ "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+ "music": "videokit3d/music3d.py, original seeded gms track",
+ "story": "videokit3d/stories/gms-im-fine-paper.json",
+ "sources": [
+  "Editorial line written for Good Message Studio on 21 December 2026 in format 6 (send this to) of editor-kit/VIRAL_FORMATS.md, a variation of the best GMS Short of the last 7 days, \"Five texts for the friend who's quiet this December\": no statistic, study or customer claim."
+ ],
+ "photos": [],
+ "format": 6,
+ "approved": false,
+ "audio_review": "Not yet listened to by the owner. Owner 12-13 December: only a complete human listening approves a Reel; held in editorial_holds.json until the owner says OK for this Reel."
+}
