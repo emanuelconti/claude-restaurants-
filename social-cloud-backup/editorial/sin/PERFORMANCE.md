@@ -1,5 +1,14 @@
 # sin: editorial performance journal
 
+## Delivery follow-up,22 December08:50UTC
+
+Row44's three-slide Bennu carousel was rendered with genuine NASA SamCam photographs and individually viewed, then delivered outside the active queue. Its final title is "A robot touched an asteroid. It almost sank." The cover was corrected from "grabbed" to "touched" for precision, and the final slide asks for one save action. Actual images, original source, credited factual-media rights, derivatives and hashes remain in the review record.
+
+The primary editor subsequently supplied23December Robonaut2 Reel and a different OpenImages carousel, sin-2026-12-23-3. Preserve that recent selection. The Bennu carousel remains an unused draft; the primary daily editor's OpenImages-only source choice is not evidence that the documented NASA factual-media rights failed. Do not duplicate its completed short-day preparation, add a surplus carousel, relabel this dated draft or approve the held Reel by metadata.
+
+Current937-item local suite passes176tests with three known optional-dependency skips. Cloud51014825141 is checking the meaningful primary additions; full approval and actual listening are not claimed. Last closed21December has one feed carousel with0likes/comments; private views, retention, saves, shares and follows remain unavailable. No engagement result of the future23December drafts is fabricated.
+
+
 ## OTTIMIZZAZIONE 2026-12-22:23December photo-only backup
 
 Observed/failed: last closed21December has one feed carousel, "Amazon paid $775 million for robots that can't pick", with0likes/0comments in the current snapshot. Its heldReel did not publish and is not a0-view observation. Privateviews/retention/follows/saves/shares unavailable. No measuredformat/languagewinner or3xreplicationtrigger can be asserted for this brand from missingviews.
