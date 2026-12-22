@@ -23792,5 +23792,90 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-5.json; cards imperfection-is-natural-3, reviewed-dec05-4, you-are-not-alone-5, reviewed-dec05-3. Every slide and the video inspected: cover title on three lines fits, the print readable on all four hoodies; you-are-not-alone-5 and reviewed-dec05-3 cropped inside their white shop frames (corner and edge scan clean); tiktok.mp4 13 s 1080x1920 with audio, 6 frames checked.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 5
+  },
+  {
+    "id": "gms-2026-12-24-1",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 1,
+    "title": "Unpopular opinion: the card beats the gift.",
+    "folder": "queue/gms/2026-12-24/carousel-1",
+    "sha256": {
+      "carousel.json": "2f7929915752267e243a99758848c91258132ceb3824aa7858ab4dce27a1a582",
+      "slide-01.jpg": "1934f07bc09d608510053ea23ddcdcc7ef4949436e2cc6a2c91702175b2c12ea",
+      "slide-02.jpg": "decd3d65165b8f31294458582e873c761ad57071437ae3d71697174a588f00e3",
+      "slide-03.jpg": "af24e12ad7b03c23f264b4d18050bf2f9c8601fc360abceba957b398b7d3a8e3"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout bold, spec editorial/photo-carousels-2026-12-24/gms-2026-12-24-1.json; format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md. Cards reviewed-dec05-11 and etlt-flat, cleared message hoodies free on 24 December under the 2-day rule, each printed message whole; 3 slides inspected on a contact sheet 22 December 2026.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "ae6cc927a3ade6b0094936224d7cf34bccdc68b3416dfa44906af49c80ac88d6",
+      "reel.json": "3c1a4c326865f71d0afce17955416671f86ea4efe603c781754fcf2db960641c",
+      "cover.jpg": "ae6cc8b78db4924835f772bf13b3886d6bd67b4154c25e7205f9713553afebf0"
+    },
+    "reel_qa": "Voiced paper Reel (Ava, edge engine), story videokit3d/stories/gms-card-wins-paper.json, format 1 of editor-kit/VIRAL_FORMATS.md, 19.1 s; one still per second (19) inspected 22 December 2026: the hook The card wins big on screen from the first frame, captions match the spoken words, no photo, end card about 3 s. Held for the owner's complete listening. 19.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.8 dB peak -1.3 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "gms-2026-12-24-2",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 2,
+    "title": "What to text a friend on Christmas Eve",
+    "folder": "queue/gms/2026-12-24/carousel-2",
+    "sha256": {
+      "carousel.json": "7ec138d86272abbd22c35001a7e71f65066fbebaedfa6fb861e2c1494592cd92",
+      "slide-01.jpg": "9e0a2e5fcc134260a5aafcaed0d5fafc4abd18622b51fcee89fe9c7479cbe9b9",
+      "slide-02.jpg": "d376b1e6310a57df55f50386477544d0b8320a0f6967d501899fb174fe27270b",
+      "slide-03.jpg": "6deba4b5ff6b53e5f03b407aae6e84a053f74536d9204ae5ff22bd97f77e43dc",
+      "slide-04.jpg": "9222285963b777ac1842b6eaf2c75c7a7aec222ef327a46d65803e0695ed4a6a",
+      "slide-05.jpg": "e962d10669e0872c4fedabd5beeb82bd79035b32a9b697bda6d470ca90423274",
+      "tiktok.mp4": "a2e20b690f34c30c2170794a6887e0b0a6d80ea4175096d6b3ca4326a33ed8f3"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-2.json; cards you-are-not-alone-4, reviewed-dec05-10, everything-will-be-okay-3, imperfection-is-natural-0. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-24-3",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 3,
+    "title": "3 signs you're the group's mum",
+    "folder": "queue/gms/2026-12-24/carousel-3",
+    "sha256": {
+      "carousel.json": "c9521280f166576126fac8c09126f389003469c623afdb206f9763fea0961af5",
+      "slide-01.jpg": "85b1a875a6e22a787a4f5ae9b16550ddbc5c14a1ff05b62c48df5704c4106d5c",
+      "slide-02.jpg": "fb0818ea470781cd24d7b295ed78270014f1dadad25dad56cfa7c5f95c08287b",
+      "slide-03.jpg": "c959686a647368cfb8c8271ea8dc3d6a2cdd0345d6fa596a8befe66a98ac5b43",
+      "slide-04.jpg": "5f49286fba4498a4bb7701d16da2cd37952cf286836b288c5177f817c5a342f2",
+      "slide-05.jpg": "7138c761715f6e6703e91253c34fbbfcf001e840427ba2a1d8e0462895292a96",
+      "tiktok.mp4": "5d321bcb60331475016710cd2b07b3f0d7e39d826d7427061cddf1489e05a582"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-3.json; cards imperfection-is-natural-4, reviewed-dec05-15, you-are-not-alone-0, reviewed-dec05-9. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3
+  },
+  {
+    "id": "gms-2026-12-24-4",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 4,
+    "title": "Nobody tells you this about old friends.",
+    "folder": "queue/gms/2026-12-24/carousel-4",
+    "sha256": {
+      "carousel.json": "03bda60669b960f50d1a3e1ba20e0d745048f3fa01126e8da43e29530a9c3ebb",
+      "slide-01.jpg": "3147dd132b57353b53cbff6a1b77e48afe4fe76c5726584c42234e080ec8b7de",
+      "slide-02.jpg": "37566b075bb89938be3e47b645835d3ce84f61a6e2afb958429915cf1875777a",
+      "slide-03.jpg": "5e86fcbacaf8d92ac7e834ed8e95c162214920c7a138b367327c01ea99b18214",
+      "slide-04.jpg": "13aeabcb8c859839b940c8414403b7758c303dbfcbde64f02eee72c66fd4126b",
+      "slide-05.jpg": "1447518dbb366417765b517fd9bc41165195f27ce61d86bee121592de41fc24f",
+      "tiktok.mp4": "787a4c5bb4be65dbc64a1f04a69d18a80a4d2e9f552ec4b1d4c37edd59015fd1"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-4.json; cards imperfection-is-natural-5, imperfection-is-natural-2, reviewed-dec05-17, peace. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
   }
 ]

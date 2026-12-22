@@ -1,0 +1,102 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+0%",
+ "footer": false,
+ "voice": "en-US-AvaMultilingualNeural",
+ "accent": "#c81a5c",
+ "accent2": "#f29bb8",
+ "music": "gms",
+ "logo": "/tmp/vk3/assets/gms-logo.png",
+ "endChip": "@goodmessage_studio",
+ "seed": 2401,
+ "endLine": "Write the card first.",
+ "endAccent": "first.",
+ "format": 1,
+ "sources": [
+  "Editorial opinion written for Good Message Studio on 22 December 2026 in format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md: no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Unpopular opinion. The card beats the gift.",
+   "caps": [
+    "Unpopular opinion:",
+    "the card beats the gift."
+   ],
+   "big": "The card wins.",
+   "accentWords": [
+    "card"
+   ]
+  },
+  {
+   "kind": "vs",
+   "label": "",
+   "say": "The gift gets used. The card gets kept.",
+   "caps": [
+    "The gift gets used.",
+    "The card gets kept."
+   ],
+   "items": [
+    "The gift",
+    "The card"
+   ],
+   "accentWords": [
+    "kept."
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Ask your friend which one they still have.",
+   "caps": [
+    "Ask your friend",
+    "which one they still have."
+   ],
+   "who": "Bestie",
+   "accentWords": [
+    "still"
+   ],
+   "lines": [
+    {
+     "from": "me",
+     "text": "what did i give you last year?"
+    },
+    {
+     "from": "them",
+     "text": "no idea. but i still have your card"
+    }
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "So write one true line tonight. Not just your name.",
+   "caps": [
+    "So write one true line tonight.",
+    "Not just your name."
+   ],
+   "big": "One true line.",
+   "accentWords": [
+    "true"
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Send this to someone still wrapping.",
+   "caps": [
+    "Send this to someone",
+    "still wrapping."
+   ],
+   "big": "Send it.",
+   "accentWords": [
+    "wrapping."
+   ]
+  }
+ ],
+ "endHold": 3.2
+}
