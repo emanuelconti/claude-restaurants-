@@ -17,10 +17,12 @@
         },
         {
           "date": "2026-12-23",
-          "queued_items": 0,
+          "queued_items": 2,
           "approved_items": 0,
           "complete": false,
-          "review_required": []
+          "review_required": [
+            "sp-2026-12-23-1: Owner 12-13 December requires the owner's own complete listening before a Reel is approved; no machine check substitutes for it. New voiced Reel of 22 December (format 1, 17.1 s) sent to the owner; remove this hold only after the owner writes OK for this Reel."
+          ]
         },
         {
           "date": "2026-12-24",
@@ -76,10 +78,12 @@
         },
         {
           "date": "2026-12-23",
-          "queued_items": 0,
+          "queued_items": 2,
           "approved_items": 0,
           "complete": false,
-          "review_required": []
+          "review_required": [
+            "sin-2026-12-23-1: Owner 12-13 December requires the owner's own complete listening before a Reel is approved; no machine check substitutes for it. New voiced Reel of 22 December (format 12, 20.3 s) sent to the owner; remove this hold only after the owner writes OK for this Reel."
+          ]
         },
         {
           "date": "2026-12-24",
