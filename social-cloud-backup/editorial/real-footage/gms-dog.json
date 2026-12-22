@@ -1,0 +1,129 @@
+{
+ "brand": "gms",
+ "title": "Unpopular opinion: they came for your dog.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.3,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Unpopular opinion:|they came for your dog.",
+  "to": "say:2-0.03",
+  "y": 0.05,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "42735.mp4",
+   "from": 4.5,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "42719.mp4",
+   "from": 2.2,
+   "crop": [
+    330,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "42715.mp4",
+   "from": 11.0,
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "42722.mp4",
+   "from": 6.0,
+   "crop": [
+    400,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "42725.mp4",
+   "from": 3.4,
+   "crop": [
+    470,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag the real host.",
+   "at": "say:5",
+   "to": 99,
+   "y": 0.06,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Unpopular opinion: they came for your dog.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "You opened the door. They looked down.",
+   "caps": [
+    "You opened the door.",
+    "They looked down."
+   ],
+   "pause": 0.32,
+   "y": 0.06
+  },
+  {
+   "text": "You asked, how are you? The dog answered.",
+   "caps": [
+    "You: “How are you?”",
+    "The dog answered."
+   ],
+   "pause": 0.32,
+   "y": 0.06
+  },
+  {
+   "text": "Best seat in the garden? Not yours.",
+   "caps": [
+    "Best seat|in the garden?",
+    "Not yours."
+   ],
+   "pause": 0.32,
+   "y": 0.06
+  },
+  {
+   "text": "Tag the real host.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 52,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

@@ -1,0 +1,125 @@
+{
+ "brand": "gms",
+ "title": "3 signs she's family, not just a friend",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.3,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "3 signs she's family,|not just a friend",
+  "to": "say:2-0.03",
+  "y": 0.68,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "12118.mp4",
+   "from": 3.5,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "12118.mp4",
+   "from": 6.0,
+   "crop": [
+    470,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "12119.mp4",
+   "from": 0.6,
+   "crop": [
+    690,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "12136.mp4",
+   "from": 4.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "12133.mp4",
+   "from": 9.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send it to her.",
+   "at": "say:5",
+   "to": 99,
+   "y": 0.72,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Three signs she's family, not just a friend.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "One. You hug before you say hello.",
+   "caps": [
+    "1. You hug|before hello."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Two. Ten minutes became four hours.",
+   "caps": [
+    "2. “Ten minutes”|became four hours."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Three. She stayed for dinner. Nobody invited her.",
+   "caps": [
+    "3. She stayed for dinner.",
+    "Nobody invited her."
+   ],
+   "pause": 0.32,
+   "y": 0.57
+  },
+  {
+   "text": "Send it to her.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 51,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

@@ -36,6 +36,12 @@ Used by SocialPerks, not again before 11 January: 40529, 3544, 18263, 18302, 427
 Used by Good Message Studio on 23 December slots 10 to 13, not again before 12 January: the clips of the four rows above except
 41236, 42592, 42754 and 42760. Checked by the 1080p test only: that evening the clip pages answered 429, nobody read them.
 
+Used by Good Message Studio on 24 December slots 9 to 12, not again before 13 January: 12118 (hug at the door), 12119 (sofa),
+12133 and 12136 (vertical, two friends at home); 42715, 42719, 42722, 42725, 42735 (friends with a black dog in a garden);
+4850, 4856, 4861, 4823 (dancing with headphones in a park, warm already: no grade); 44562, 44567 to 44579, 2721 (Christmas tree).
+Licence read on the pages of 12118, 4856, 44562 and 2721 (the address needs the whole name of the clip, the number alone
+opens a general page); the others passed the 1080p test only. The wrapping hands 101654 to 101676 have no 1080 file: not used.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)

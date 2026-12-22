@@ -1,0 +1,145 @@
+{
+ "brand": "gms",
+ "title": "POV: your song came on in public.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.3,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: your song|came on in public.",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "4856.mp4",
+   "from": 0.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "4861.mp4",
+   "from": 0.3,
+   "crop": [
+    590,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "4823.mp4",
+   "from": 1.0,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "4856.mp4",
+   "from": 7.9,
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "4850.mp4",
+   "from": 3.4,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "4856.mp4",
+   "from": 10.2,
+   "crop": [
+    530,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "What's your song?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "P.O.V.: your song came on in public.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Stay calm. Stay calm.",
+   "caps": [
+    "Stay calm.",
+    "Stay calm."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Nobody is looking.",
+   "caps": [
+    "Nobody is looking."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Okay. Everybody is looking.",
+   "caps": [
+    "Okay.",
+    "Everybody is looking."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Worth it.",
+   "caps": [
+    "Worth it."
+   ],
+   "pause": 0.32,
+   "y": 0.76
+  },
+  {
+   "text": "What's your song?",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 53,
+  "gain": 0.35
+ },
+ "grade": null
+}
