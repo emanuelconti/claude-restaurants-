@@ -542,7 +542,7 @@ def scene_story(ctx: Ctx, dur: float):
     d.rounded_rectangle((lx, 42, lx + lf.getlength(label) + 18, 80), 8, fill=INK)
     d.text((lx + 9, 44), label, font=lf, fill=WHITE)
     link_glyph(d, 160, 100, 34, SIGNAL, 5)
-    d.text((206, 96), f"socialperkses.com/s/{ctx.name.lower()}", font=font(32, 600, BODY), fill=SIGNAL)
+    d.text((206, 96), f"trysocialperks.com/s/{ctx.name.lower()}", font=font(32, 600, BODY), fill=SIGNAL)
     sticker = shadowed(st.rotate(4, expand=True, resample=Image.BICUBIC), blur=22, offset=12, opacity=120)
     # The Story's own chrome: progress, who posted it, the reply field.
     chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -679,7 +679,7 @@ def link_card(ctx: Ctx) -> Image.Image:
     card.paste(thumb, (20, 20), mask)
     d = ImageDraw.Draw(card)
     d.text((196, 34), ctx.place["venue"], font=font(42, 800, DISPLAY), fill=WHITE)
-    d.text((196, 98), f"socialperkses.com/s/{ctx.name.lower()}", font=font(30, 600, BODY), fill=(225, 222, 255))
+    d.text((196, 98), f"trysocialperks.com/s/{ctx.name.lower()}", font=font(30, 600, BODY), fill=(225, 222, 255))
     return card
 
 

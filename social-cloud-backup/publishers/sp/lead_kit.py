@@ -46,7 +46,7 @@ COPY = {
             ("counter", "En el mostrador: *un escaneo*. Sin escribir nada."),
             ("price", "*49 €* al mes.", "¿Menos de 3 clientes nuevos en un mes? *Te lo devolvemos.*"),
             ("grid", "Para *cualquier* local.", ["Peluquerías", "Barberías", "Uñas", "Tatuajes", "Gimnasios", "Bares"]),
-            ("end", "Primera semana *gratis*.", "Se activa en un minuto.", "socialperkses.com"),
+            ("end", "Primera semana *gratis*.", "Se activa en un minuto.", "trysocialperks.com"),
         ],
         "lead": [
             ("hook", "Para ti, Lead:", "¿Conoces a dueños de locales? Cada uno puede *pagarte cada mes*."),
@@ -56,7 +56,7 @@ COPY = {
             ("step", 3, "Lo escanea y activa su local. *Le ayudamos nosotros.*", "qr-scan"),
             ("money", "*49 €* por cada local que empieza a pagar.", "Y *9,80 €* cada mes, mientras siga pagando.", ["10 locales", "490 €", "+ 98 € al mes"]),
             ("free", "Sin jefe. Sin zonas. Sin mínimos. *Cobras en euros, cada mes.*"),
-            ("end", "Empieza *hoy*.", "Te registras en dos minutos.", "socialperkses.com/leads/join"),
+            ("end", "Empieza *hoy*.", "Te registras en dos minutos.", "trysocialperks.com/leads/join"),
         ],
     },
     "it": {
@@ -69,7 +69,7 @@ COPY = {
             ("counter", "Alla cassa: *una scansione*. Niente da scrivere."),
             ("price", "*49 €* al mese.", "Meno di 3 clienti nuovi in un mese? *Ti rimborsiamo.*"),
             ("grid", "Per *ogni* tipo di locale.", ["Parrucchieri", "Barbieri", "Unghie", "Tatuaggi", "Palestre", "Bar"]),
-            ("end", "Prima settimana *gratis*.", "Si attiva in un minuto.", "socialperkses.com"),
+            ("end", "Prima settimana *gratis*.", "Si attiva in un minuto.", "trysocialperks.com"),
         ],
         "lead": [
             ("hook", "Per te, Lead:", "Conosci titolari di locali? Ognuno può *pagarti ogni mese*."),
@@ -79,7 +79,7 @@ COPY = {
             ("step", 3, "Lo scansiona e attiva il locale. *Lo aiutiamo noi.*", "qr-scan"),
             ("money", "*49 €* per ogni locale che inizia a pagare.", "E *9,80 €* ogni mese, finché continua a pagare.", ["10 locali", "490 €", "+ 98 € al mese"]),
             ("free", "Niente capo. Niente zone. Niente minimi. *Pagato in euro, ogni mese.*"),
-            ("end", "Inizia *oggi*.", "Ti registri in due minuti.", "socialperkses.com/leads/join"),
+            ("end", "Inizia *oggi*.", "Ti registri in due minuti.", "trysocialperks.com/leads/join"),
         ],
     },
     "en": {
@@ -92,7 +92,7 @@ COPY = {
             ("counter", "At the counter: *one scan*. Nothing to type."),
             ("price", "*€49* a month.", "Fewer than 3 new clients in a month? *You get it back.*"),
             ("grid", "For *any* kind of venue.", ["Salons", "Barbers", "Nails", "Tattoo", "Gyms", "Bars"]),
-            ("end", "First week *free*.", "Ready in one minute.", "socialperkses.com"),
+            ("end", "First week *free*.", "Ready in one minute.", "trysocialperks.com"),
         ],
         "lead": [
             ("hook", "For you, Lead:", "Know venue owners? Each one can *pay you every month*."),
@@ -102,7 +102,7 @@ COPY = {
             ("step", 3, "They scan it and switch the venue on. *We help them set up.*", "qr-scan"),
             ("money", "*€49* for each venue that starts paying.", "Then *€9.80* every month, while it keeps paying.", ["10 venues", "€490", "+ €98 a month"]),
             ("free", "No boss. No territory. No minimums. *Paid in euros, every month.*"),
-            ("end", "Start *today*.", "Sign up in two minutes.", "socialperkses.com/leads/join"),
+            ("end", "Start *today*.", "Sign up in two minutes.", "trysocialperks.com/leads/join"),
         ],
     },
 }

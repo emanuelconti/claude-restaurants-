@@ -379,7 +379,7 @@ V1 = {
         ("shot", "Ready-made *Stories* and posts.", "content", ROSE),
         ("grid", "For *any* local business."),
         ("say", "Judge it on *real* paid visits, real costs and your team's time.", NIGHT),
-        ("end", "See it *live*.", "Open the demo. No account.", "socialperkses.com"),
+        ("end", "See it *live*.", "Open the demo. No account.", "trysocialperks.com"),
     ],
     "es": [
         ("photo", "Martes, 17:00", "Mesas listas. Y *no entra nadie*."),
@@ -405,7 +405,7 @@ V1 = {
         ("shot", "*Stories* y posts ya preparados.", "content", ROSE),
         ("grid", "Para *cualquier* negocio de barrio."),
         ("say", "Júzgalo por visitas pagadas *reales*, costes reales y el tiempo de tu equipo.", NIGHT),
-        ("end", "Míralo *en vivo*.", "Abre la demo. Sin cuenta.", "socialperkses.com"),
+        ("end", "Míralo *en vivo*.", "Abre la demo. Sin cuenta.", "trysocialperks.com"),
     ],
     "ca": [
         ("photo", "Dimarts, 17:00", "Taules a punt. I *no entra ningú*."),
@@ -431,7 +431,7 @@ V1 = {
         ("shot", "*Stories* i posts ja preparats.", "content", ROSE),
         ("grid", "Per a *qualsevol* negoci de barri."),
         ("say", "Jutja-ho per visites pagades *reals*, costos reals i el temps del teu equip.", NIGHT),
-        ("end", "Mira-ho *en directe*.", "Obre la demo. Sense compte.", "socialperkses.com"),
+        ("end", "Mira-ho *en directe*.", "Obre la demo. Sense compte.", "trysocialperks.com"),
     ],
 }
 
@@ -441,21 +441,21 @@ V2 = {
         ("stories", "Pick a quiet time and a small gift. Customers share *their own link*."),
         ("checkin", "Friends show a *code*. Staff confirm the visit and what was paid."),
         ("panel", "*No* monthly fee. Up to 5% of a new guest's first paid visit, max €3.", "fees", PAPER),
-        ("end", "You fund the *gift*.", "See it in the demo. No account.", "socialperkses.com"),
+        ("end", "You fund the *gift*.", "See it in the demo. No account.", "trysocialperks.com"),
     ],
     "es": [
         ("photo", "Martes, 17:00", "Tus clientes conocen a tus *próximos* clientes."),
         ("stories", "Eliges una hora floja y un detalle. Tus clientes comparten *su propio enlace*."),
         ("checkin", "Sus amigos enseñan un *código*. Tu equipo confirma la visita y lo pagado."),
         ("panel", "*Sin* cuota mensual. Hasta un 5 % de la primera visita pagada de un cliente nuevo, máx. 3 €.", "fees", PAPER),
-        ("end", "El detalle lo *pagas tú*.", "Míralo en la demo. Sin cuenta.", "socialperkses.com"),
+        ("end", "El detalle lo *pagas tú*.", "Míralo en la demo. Sin cuenta.", "trysocialperks.com"),
     ],
     "it": [
         ("photo", "Martedì, 17:00", "I tuoi clienti conoscono i tuoi *prossimi* clienti."),
         ("stories", "Scegli un'ora vuota e un omaggio. I clienti condividono *il loro link*."),
         ("checkin", "Gli amici mostrano un *codice*. Lo staff conferma la visita e quanto pagato."),
         ("panel", "*Nessun* canone mensile. Fino al 5% della prima visita pagata di un cliente nuovo, max 3 €.", "fees", PAPER),
-        ("end", "L'omaggio lo *paghi tu*.", "Guardalo nella demo. Senza account.", "socialperkses.com"),
+        ("end", "L'omaggio lo *paghi tu*.", "Guardalo nella demo. Senza account.", "trysocialperks.com"),
     ],
 }
 
@@ -468,7 +468,7 @@ L1 = {
         ("facts", "Good to know:", ["20% of our fee, not of the bill", "Founding Partners earn nothing", "30-day review, then monthly", "Under €25 carries over"]),
         ("say", "Rights you already signed stay valid. Any change, only *in writing*.", DARK),
         ("say", "New sign-ups are paused for now. Your private panel shows *your* numbers.", BLUE),
-        ("end", "Questions? Ask *Emanuel*.", "Your panel, your numbers.", "socialperkses.com"),
+        ("end", "Questions? Ask *Emanuel*.", "Your panel, your numbers.", "trysocialperks.com"),
     ],
     "es": [
         ("chapter", "Para Leads", "Gana con los locales *que conoces*.", DARK),
@@ -478,7 +478,7 @@ L1 = {
         ("facts", "Ten en cuenta:", ["20 % de la comisión, no del ticket", "Los Founding Partners no generan nada", "30 días de revisión, luego cada mes", "Menos de 25 € se acumula"]),
         ("say", "Los derechos que ya firmaste siguen valiendo. Cualquier cambio, solo *por escrito*.", DARK),
         ("say", "Las nuevas altas están en pausa por ahora. Tu panel privado muestra *tus* números.", BLUE),
-        ("end", "¿Dudas? Pregunta a *Emanuel*.", "Tu panel, tus números.", "socialperkses.com"),
+        ("end", "¿Dudas? Pregunta a *Emanuel*.", "Tu panel, tus números.", "trysocialperks.com"),
     ],
     "it": [
         ("chapter", "Per i Lead", "Guadagna con i locali *che conosci*.", DARK),
@@ -488,7 +488,7 @@ L1 = {
         ("facts", "Da sapere:", ["20% della commissione, non dello scontrino", "I Founding Partner non generano nulla", "30 giorni di verifica, poi ogni mese", "Sotto i 25 € si accumula"]),
         ("say", "I diritti che hai già firmato restano validi. Ogni cambio, solo *per iscritto*.", DARK),
         ("say", "Le nuove adesioni sono in pausa per ora. Il tuo pannello privato mostra *i tuoi* numeri.", BLUE),
-        ("end", "Domande? Chiedi a *Emanuel*.", "Il tuo pannello, i tuoi numeri.", "socialperkses.com"),
+        ("end", "Domande? Chiedi a *Emanuel*.", "Il tuo pannello, i tuoi numeri.", "trysocialperks.com"),
     ],
 }
 

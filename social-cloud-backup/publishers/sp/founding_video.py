@@ -334,7 +334,7 @@ def scene_end(line1, line2, note, dur=9.0):
     first = D.Words(line1, 140, 90, TEXT_W, 340, color=WHITE, hl=NIGHT["hl"], hl_text=WHITE, align="center")
     sub = D.Words(line2, 80, 56, TEXT_W, 260, weight=800, color=WHITE, align="center")
     tag = D.pill(note, 46, INK, (255, 255, 255, 240), weight=800)
-    site = D.text_sprite("socialperkses.com", 50, 700, D.BODY, NIGHT["sub"])
+    site = D.text_sprite("trysocialperks.com", 50, 700, D.BODY, NIGHT["sub"])
 
     def draw(t):
         fr = back.frame(t + 13)

@@ -449,7 +449,7 @@ EVERYDAY = [
 # the page does that for them every day).
 HANDLE = "@socialperks.es"
 CAPTION_FOLLOW = f"Síguenos ({HANDLE}): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite."
-CAPTION_SHARE = "¿Tienes un sitio favorito? Llévate a un amigo: socialperkses.com"
+CAPTION_SHARE = "¿Tienes un sitio favorito? Llévate a un amigo: trysocialperks.com"
 HASHTAGS = "#negociolocal #barcelona #emprendedores #pequeñocomercio #hosteleria #fidelizacion #bocaaboca #marketinglocal"
 
 # The last slide of every carousel: why to follow.
@@ -465,17 +465,17 @@ CTA = dict(
     title="¿Tienes un sitio favorito? Llévate a un amigo.",
     lines=["En los sitios con SocialPerks, quien llega por tu enlace tiene un detalle de bienvenida."],
     small="Los mejores sitios se descubren por amigos.",
-    url="socialperkses.com",
+    url="trysocialperks.com",
 )
 
 # The last slide for topics with "cta": "business": the venue side of SocialPerks.
 # The owner (31 October): we are B2B, so some posts must also win over the people who run a place.
-CAPTION_BUSINESS = "¿Tienes un local? Tus clientes ya hablan de ti: que te traigan a sus amigos. socialperkses.com"
+CAPTION_BUSINESS = "¿Tienes un local? Tus clientes ya hablan de ti: que te traigan a sus amigos. trysocialperks.com"
 CTA_BUSINESS = dict(
     title="¿Tienes un local? Tus clientes te traen a sus amigos.",
     lines=["Pones un detalle de bienvenida en tus horas flojas.", "Tus clientes comparten tu enlace y sus amigos vienen a probar."],
     small="El boca a boca, por fin en marcha.",
-    url="socialperkses.com",
+    url="trysocialperks.com",
 )
 
 

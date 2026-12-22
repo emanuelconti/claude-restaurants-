@@ -173,9 +173,9 @@ PUNCHES = [
 # Never "5% per customer" without its conditions; the old free week and refund
 # guarantee are gone and must not come back in a video.
 CTA = {
-    "es": dict(site="socialperkses.com", free="Sin cuota mensual",
+    "es": dict(site="trysocialperks.com", free="Sin cuota mensual",
                terms="Solo pagas por clientes nuevos que pagan: hasta un 5 % de su primera visita, como máximo 3 €."),
-    "en": dict(site="socialperkses.com", free="No monthly fee",
+    "en": dict(site="trysocialperks.com", free="No monthly fee",
                terms="You only pay for new clients who pay: up to 5% of their first visit, at most €3."),
 }
 
