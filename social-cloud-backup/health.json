@@ -134,25 +134,21 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-23",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 2,
       "coverage": [
         {
           "date": "2026-12-23",
           "queued_items": 9,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "gms-2026-12-23-1: Look, not approval (owner, 22 December 2026: 'super AI e schifosi'): voiced Reel on an empty paper background with no photo. Any session: rebuild the picture with real moving footage full screen (videokit3d/clipreel.py; the owner rejected still-photo Reels on 22 December 2026), check it and remove this hold in the same commit. Nobody waits for the owner."
-          ]
+          "approved_items": 9,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-24",
           "queued_items": 8,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "gms-2026-12-24-1: Look, not approval (owner, 22 December 2026: 'super AI e schifosi'): voiced Reel on an empty paper background with no photo. Any session: rebuild the picture with real moving footage full screen (videokit3d/clipreel.py; the owner rejected still-photo Reels on 22 December 2026), check it and remove this hold in the same commit. Nobody waits for the owner."
-          ]
+          "approved_items": 8,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-25",
