@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "slot": 6,
+ "format": 12,
+ "lang": "en",
+ "layout": "native",
+ "title": "A robot sang itself happy birthday.",
+ "points": [
+  "On Mars. Alone.",
+  "It hummed the tune with a lab instrument."
+ ],
+ "photos": [
+  "https://images-assets.nasa.gov/image/PIA24173/PIA24173~large.jpg",
+  "https://images-assets.nasa.gov/image/PIA22486/PIA22486~large.jpg",
+  "https://images-assets.nasa.gov/image/PIA24543/PIA24543~orig.jpg#crop=0.35,0,1,1",
+  "https://images-assets.nasa.gov/image/PIA22207/PIA22207~large.jpg"
+ ],
+ "text_y": [
+  0.08,
+  0.1,
+  0.08,
+  0.1
+ ],
+ "cta": {
+  "title": "Whose birthday is next?",
+  "line": "Tag them. Sing louder than Mars."
+ },
+ "body": "August 2013, one year after landing. NASA engineers made a science instrument inside the rover Curiosity vibrate to the notes of Happy Birthday.\n\nNo cake. No guests. Just a robot and a red desert.\n\nWhose birthday is next? Tag them.",
+ "tags": "#robotics #mars #nasa #happybirthday #space",
+ "sources": [
+  "NASA Goddard, August 2013"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, PIA24173",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA22486",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA24543",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA22207",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "date": "2026-12-22"
+}
