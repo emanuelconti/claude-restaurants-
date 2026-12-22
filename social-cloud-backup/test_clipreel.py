@@ -68,6 +68,7 @@ class ClipReel(unittest.TestCase):
             self.assertEqual([at for at, _ in seen], [0.13, 0.4, 0.67])
             self.assertTrue(all(fr.getpixel((180, 100))[0] > 200 and fr.getpixel((180, 500))[2] > 200 for _, fr in seen))
 
+    @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed: the publisher runs these tests without soundfile')
     def test_two_people_talk_each_with_a_voice_and_a_colour(self):
         import numpy as np
         from voicestory import SR

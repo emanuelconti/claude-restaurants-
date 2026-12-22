@@ -26,6 +26,7 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 
 - Before working: `git fetch`, read the open rows of `social-cloud-backup/VIDEO_FILM_TASKS.md` and the newest `queue.json`. Claim brand, day and slots in one row, push the row, then work. A claimed slot is never redone; a claim older than 24 hours without a commit is free.
 - One commit carries the item, its media and its queue entry together. An item whose files are missing or changed is set aside with a warning and not published (the rest still goes out), so check with `controller.py --validate` before pushing.
+- A failing test stops every post on every account. The publisher has only `pillow`, `numpy`, `certifi` and ffmpeg: a test that needs anything else (`soundfile`, `edge_tts`, playwright) is skipped when it is missing (22 December: one did not, and the 18:17 run published nothing). Before pushing code, run the tests in a clean environment: `python3 -m venv /tmp/v && /tmp/v/bin/pip install pillow numpy certifi && /tmp/v/bin/python -m unittest discover -s social-cloud-backup -p "test_*.py"`.
 - Always merge, never force-push, never touch receipts in `state.json`.
 - What has already gone out, on which network: `social-cloud-backup/state.json` (receipts). What is ready for the next seven days: `social-cloud-backup/health.json`. Read both before filling a slot.
 - Every Claude account and Codex starts from this file: `CLAUDE.md` and `AGENTS.md` on the default branch of `claude-restaurants-`, and those of `socialperks` and `sowld`, point here.
