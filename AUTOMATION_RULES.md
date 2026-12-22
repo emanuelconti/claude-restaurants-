@@ -27,6 +27,7 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 - Always merge, never force-push, never touch receipts in `state.json`.
 - What has already gone out, on which network: `social-cloud-backup/state.json` (receipts). What is ready for the next seven days: `social-cloud-backup/health.json`. Read both before filling a slot.
 - Every Claude account and Codex starts from this file: `CLAUDE.md` and `AGENTS.md` on the default branch of `claude-restaurants-`, and those of `socialperks` and `sowld`, point here.
+- Until 1 January 2027 four workflows of `emanuelconti/socialperks` are paused (CI, IndexNow, Outreach leads, Outreach watchdog): the 2,000 free minutes of December are used up and the spending limit is 0, so each run only sent the owner a failure e-mail. Do not enable them earlier and do not enable payments. Meanwhile run the CI commands of `ci.yml` in your own session before merging, and use the last list on branch `outreach-leads`.
 - `sincronia/landing/vercel.json` only switches off Vercel previews on this branch (each commit sent the owner a "deployment failed" e-mail). Keep it. The real landing page lives on `main`.
 - Never clone the whole repository (over 4 GB): `git clone --depth 30 --filter=blob:none --sparse -b codex/social-cloud-backup`, then sparse-checkout what is needed.
 - Scheduled tasks have their repositories attached since 22 December 2026. If one cannot push, write nothing to the owner: the daily check sees it.
