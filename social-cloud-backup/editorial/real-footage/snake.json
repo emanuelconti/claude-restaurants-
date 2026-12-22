@@ -1,0 +1,174 @@
+{
+ "brand": "sin",
+ "title": "This snake was built to look for alien life.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "This snake was built to look for alien life.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This snake was built to look for alien life.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "No wheels. No legs. It screws itself forward.",
+   "pause": 0.3,
+   "caps": [
+    "No wheels.",
+    "No legs.",
+    "It screws",
+    "itself forward."
+   ]
+  },
+  {
+   "text": "They tested it on snow, on sand, and down a glacier.",
+   "pause": 0.3,
+   "caps": [
+    "They tested it",
+    "on snow,",
+    "on sand,",
+    "and down a glacier."
+   ]
+  },
+  {
+   "text": "The real goal? An ocean, under the ice, on a moon of Saturn.",
+   "pause": 0.35,
+   "caps": [
+    "The real goal?",
+    "An ocean,",
+    "under the ice,",
+    "on a moon of Saturn."
+   ]
+  },
+  {
+   "text": "Would you follow it down there?",
+   "pause": 0.2,
+   "caps": [
+    "Would you follow it",
+    "down there?"
+   ]
+  }
+ ],
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "eels.mp4",
+   "from": 117.4,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": 1.75,
+   "clip": "eels.mp4",
+   "from": 115.3,
+   "crop": [
+    130,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "eels.mp4",
+   "from": 67.6,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.06
+  },
+  {
+   "at": "say:2+1.75",
+   "clip": "eels.mp4",
+   "from": 30.2,
+   "crop": [
+    330,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "eelsreel.mp4",
+   "from": 241.0,
+   "crop": [
+    500,
+    0,
+    405,
+    720
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3+1.45",
+   "clip": "eels.mp4",
+   "from": 37.6,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3+2.35",
+   "clip": "eels.mp4",
+   "from": 86.75,
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "eels.mp4",
+   "from": 111.2,
+   "crop": [
+    772,
+    252,
+    460,
+    818
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "eels.mp4",
+   "from": 92.8,
+   "crop": [
+    840,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 41,
+  "gain": 0.36
+ }
+}

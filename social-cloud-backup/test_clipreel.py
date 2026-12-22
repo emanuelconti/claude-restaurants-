@@ -27,6 +27,19 @@ class ClipReel(unittest.TestCase):
         self.assertEqual((layer.size, layer.mode), ((C.W, C.H), 'RGBA'))
         self.assertGreater(layer.getbbox()[1], 0.68 * C.H)
 
+    def test_the_camera_travels_and_stays_inside_the_photo(self):
+        path = [[0, 0.1, 0.5, 1], [2, 0.1, 0.5, 1], [3, 0.9, 0.9, 4]]
+        self.assertEqual(C.camera(path, 1), [0.1, 0.5, 1])
+        self.assertEqual(C.camera(path, 9), [0.9, 0.9, 4])
+        self.assertAlmostEqual(C.camera(path, 2.5)[2], 2)
+        self.assertAlmostEqual(C.camera(path, 2.25, ease=False)[0], 0.3)
+        img = Image.new('RGB', (6000, 5000), (180, 90, 40))
+        levels = C.looks(img, path)
+        self.assertGreater(len(levels), 1)
+        for t in (0, 2.2, 2.6, 5):
+            frame = C.path_frame(levels, img.size, dict(path=path), t)
+            self.assertEqual((frame.size, frame.getpixel((0, 0)), frame.getpixel((C.W - 1, C.H - 1))), ((C.W, C.H), (180, 90, 40), (180, 90, 40)))
+
     @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed for the render')
     def test_a_real_render_is_a_publishable_file(self):
         with tempfile.TemporaryDirectory() as t:

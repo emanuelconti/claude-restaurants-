@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "title": "Barcelona has a public holiday for leftovers.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.07,
+  "caption": "Barcelona has a public holiday for leftovers.\n\n26 December is Sant Esteve, a holiday in Catalonia. The meat from Christmas lunch becomes canelons, under a lot of béchamel.\n\nTag whoever is cooking today. They earned it.\n\n#santesteve #barcelona #canelons #catalonia #foodie",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 4154, 4061, 42148, 42138, 4678",
+    "Pexels, photos 11369775 and 34278827"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 4154, 4061, 42148, 42138, 4678",
+      "license": "Mixkit Stock Video Free License"
+    },
+    {
+      "by": "Pexels, photos 11369775 and 34278827",
+      "license": "Pexels licence"
+    }
+  ]
+}

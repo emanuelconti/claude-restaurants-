@@ -1,0 +1,167 @@
+{
+ "brand": "sp",
+ "title": "POV: you booked dinner at 7 in Barcelona.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+2%",
+ "grade": null,
+ "hook": {
+  "text": "POV: you booked dinner at 7 in Barcelona.",
+  "to": "say:2",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "POV: you booked dinner at seven, in Barcelona.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.25
+  },
+  {
+   "text": "It's just you. And the napkins.",
+   "pause": 0.5,
+   "caps": [
+    "It's just you.",
+    "And the napkins."
+   ]
+  },
+  {
+   "text": "Now, come back at ten.",
+   "pause": 0.35,
+   "caps": [
+    "Now, come back",
+    "at ten."
+   ]
+  },
+  {
+   "text": "That's dinner time.",
+   "pause": 0.4,
+   "caps": [
+    "That's dinner time."
+   ]
+  },
+  {
+   "text": "Send this to whoever books at seven.",
+   "pause": 0.2,
+   "caps": [
+    "Send this to",
+    "whoever books",
+    "at seven."
+   ]
+  }
+ ],
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk4195.mp4",
+   "from": 20,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "speed": 3
+  },
+  {
+   "at": 1.9,
+   "clip": "mk4195.mp4",
+   "from": 58,
+   "speed": 3,
+   "punch": 0.04,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "mk4195.mp4",
+   "from": 40,
+   "crop": [
+    930,
+    470,
+    343,
+    610
+   ],
+   "speed": 2,
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk4066.mp4",
+   "from": 0.4,
+   "crop": [
+    1080,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk4043.mp4",
+   "from": 0.3,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.06
+  },
+  {
+   "at": "say:4+0.95",
+   "clip": "mk4672.mp4",
+   "from": 5.0,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "warm"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "mk4043.mp4",
+   "from": 7.0,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "19:00",
+   "at": 0.0,
+   "to": "say:2",
+   "y": 0.36,
+   "style": "accent",
+   "size": 110
+  },
+  {
+   "text": "22:00",
+   "at": "say:3+0.75",
+   "to": "say:4",
+   "y": 0.13,
+   "style": "accent",
+   "size": 150
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 12,
+  "gain": 0.4
+ }
+}

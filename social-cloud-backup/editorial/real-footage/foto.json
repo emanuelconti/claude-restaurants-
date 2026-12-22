@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "Aquí nadie come hasta que haya foto.",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+4%",
+ "grade": "warm",
+ "hook": {
+  "text": "Aquí nadie come hasta que haya foto.",
+  "to": "say:2",
+  "y": 0.62,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Aquí nadie come hasta que haya foto.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Primero come el móvil.",
+   "pause": 0.35,
+   "caps": [
+    "Primero come",
+    "el móvil."
+   ]
+  },
+  {
+   "text": "Otra, por si acaso.",
+   "pause": 0.4,
+   "caps": [
+    "Otra,",
+    "por si acaso."
+   ]
+  },
+  {
+   "text": "¿Y la comida? Fría. Pero preciosa.",
+   "pause": 0.4,
+   "caps": [
+    "¿Y la comida?",
+    "Fría.",
+    "Pero preciosa."
+   ]
+  },
+  {
+   "text": "Etiqueta a la fotógrafa oficial de tu mesa.",
+   "pause": 0.2,
+   "caps": [
+    "Etiqueta a la",
+    "fotógrafa oficial",
+    "de tu mesa."
+   ]
+  }
+ ],
+ "hold": 0.9,
+ "caps_y": 0.68,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk42147.mp4",
+   "from": 0.15,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.41,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "mk42147.mp4",
+   "from": 2.5,
+   "path": [
+    [
+     0,
+     0.43,
+     0.55,
+     1.25
+    ],
+    [
+     2,
+     0.38,
+     0.52,
+     1.35
+    ]
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk42147.mp4",
+   "from": 0.5,
+   "path": [
+    [
+     0,
+     0.6,
+     0.42,
+     1.9
+    ],
+    [
+     1.0,
+     0.447,
+     0.42,
+     1.9
+    ],
+    [
+     1.7,
+     0.41,
+     0.42,
+     2.0
+    ]
+   ],
+   "punch": 0.08
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk42153.mp4",
+   "from": 0.5,
+   "punch": 0.05,
+   "crop": [
+    380,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4+1.2",
+   "clip": "mk42148.mp4",
+   "from": 5.2,
+   "punch": 0.05,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "mk42147.mp4",
+   "from": 2.6,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.36,
+     0.5,
+     1.0
+    ]
+   ],
+   "punch": 0.05,
+   "speed": 0.75
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 18,
+  "gain": 0.4
+ }
+}

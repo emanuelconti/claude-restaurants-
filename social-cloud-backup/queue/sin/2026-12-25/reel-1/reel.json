@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "title": "This is what Mars sounds like.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.43,
+  "caption": "This is what Mars sounds like.\n\nWind, a robot's arm and a small helicopter, recorded on Mars by the microphones of the Perseverance rover in 2021. NASA made the helicopter louder so we can hear it.\n\nWhich one gave you chills: 1, 2 or 3?\n\nSource: NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaéro.\n\n#mars #nasa #space #sound #perseverance",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 14,
+  "slot": 1,
+  "sources": [
+    "NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaéro"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech/ASU/MSSS/LANL/CNES/CNRS/ISAE-Supaéro, Perseverance sound and video, 2021, PIA26237"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech/ASU/MSSS/LANL/CNES/CNRS/ISAE-Supaéro, Perseverance sound and video, 2021, PIA26237",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

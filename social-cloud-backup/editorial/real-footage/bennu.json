@@ -1,0 +1,150 @@
+{
+ "brand": "sin",
+ "title": "This robot touched an asteroid. It almost sank.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "This robot touched an asteroid. It almost sank.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 98
+ },
+ "say": [
+  {
+   "text": "This robot touched an asteroid. It almost sank.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "The ground was as loose as a ball pit.",
+   "pause": 0.3,
+   "caps": [
+    "The ground was",
+    "as loose",
+    "as a ball pit."
+   ],
+   "y": 0.12
+  },
+  {
+   "text": "It fired its engines, and ran.",
+   "pause": 0.35,
+   "caps": [
+    "It fired its engines,",
+    "and ran."
+   ],
+   "y": 0.12
+  },
+  {
+   "text": "Three years later, it dropped something in the desert.",
+   "pause": 0.25,
+   "caps": [
+    "Three years later,",
+    "it dropped something",
+    "in the desert."
+   ]
+  },
+  {
+   "text": "A hundred and twenty-one grams of asteroid.",
+   "pause": 0.35,
+   "caps": [
+    "121 grams",
+    "of asteroid."
+   ]
+  },
+  {
+   "text": "Best delivery ever.",
+   "pause": 0.2,
+   "caps": [
+    "Best delivery ever."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "bennu.mp4",
+   "from": 24.0,
+   "crop": [
+    656,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "bennu.mp4",
+   "from": 31.35,
+   "punch": 0.05,
+   "crop": [
+    656,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "bennu.mp4",
+   "from": 33.7,
+   "punch": 0.06,
+   "crop": [
+    760,
+    250,
+    428,
+    760
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "twn.mp4",
+   "from": 27.6,
+   "punch": 0.05,
+   "crop": [
+    437,
+    0,
+    405,
+    720
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "photo": "photos/NHQ202309240003.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.55,
+     1.0
+    ],
+    [
+     2.8,
+     0.62,
+     0.62,
+     1.35
+    ]
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "bennu.mp4",
+   "from": 37.0,
+   "punch": 0.05,
+   "crop": [
+    380,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 23,
+  "gain": 0.36
+ }
+}

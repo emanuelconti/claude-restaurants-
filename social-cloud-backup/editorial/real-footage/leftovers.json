@@ -1,0 +1,174 @@
+{
+ "brand": "sp",
+ "title": "Barcelona has a public holiday for leftovers.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "Barcelona has a public holiday for leftovers.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 102
+ },
+ "say": [
+  {
+   "text": "Barcelona has a public holiday, for leftovers.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "It's today. Sant Esteve.",
+   "pause": 0.35,
+   "caps": [
+    "It's today.",
+    "Sant Esteve."
+   ]
+  },
+  {
+   "text": "You take the meat from Christmas Day, roll it in pasta, and drown it in béchamel.",
+   "pause": 0.35,
+   "caps": [
+    "You take the meat",
+    "from Christmas Day,",
+    "roll it in pasta,",
+    "and drown it",
+    "in béchamel."
+   ]
+  },
+  {
+   "text": "Nobody is hungry. Everybody eats.",
+   "pause": 0.4,
+   "caps": [
+    "Nobody is hungry.",
+    "Everybody eats."
+   ]
+  },
+  {
+   "text": "Tag whoever is cooking today.",
+   "pause": 0.2,
+   "caps": [
+    "Tag whoever",
+    "is cooking today."
+   ]
+  }
+ ],
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk4154.mp4",
+   "from": 0.2,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "mk4061.mp4",
+   "from": 1.0,
+   "punch": 0.05,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk42148.mp4",
+   "from": 4.6,
+   "punch": 0.05,
+   "grade": "warm",
+   "crop": [
+    180,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3+2.02",
+   "photo": "photos/px11369775.jpg",
+   "move": "up",
+   "zoom": 1.15,
+   "punch": 0.05,
+   "crop": [
+    0.22,
+    0.36,
+    1,
+    1
+   ]
+  },
+  {
+   "at": "say:3+3.36",
+   "photo": "photos/px34278827.jpg",
+   "move": "in",
+   "focus": [
+    0.47,
+    0.55
+   ],
+   "zoom": 1.25,
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk42138.mp4",
+   "from": 11.0,
+   "punch": 0.05,
+   "grade": "warm",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.58,
+     0.5,
+     1
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "mk4678.mp4",
+   "from": 7.0,
+   "punch": 0.05,
+   "grade": "warm",
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 26,
+  "gain": 0.4
+ },
+ "texts": [
+  {
+   "text": "Canelons.",
+   "at": "say:3+4.15",
+   "to": "say:4",
+   "y": 0.13,
+   "style": "accent",
+   "size": 130
+  }
+ ]
+}

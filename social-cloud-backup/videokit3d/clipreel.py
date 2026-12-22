@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Reels cut from real footage and real photos (owner, 22 December 2026: posts die because they look machine-made).
 
-    python3 clipreel.py spec.json <reel folder> [--stills]      reel.mp4, cover.jpg (first frame) and stills.jpg
+    python3 clipreel.py spec.json <reel folder> --sheet         first: three frames of every shot in sheet.jpg, in seconds
+    python3 clipreel.py spec.json <reel folder> [--stills]      then: reel.mp4, cover.jpg (first frame) and stills.jpg
 
 spec.json:
   {"brand": "sin", "title": "This is not CGI.", "seconds": 16.5 (only without a voice),
    "hook": {"text": "This is not CGI.", "to": 2.8, "y": 0.09},         big, in white boxes, from the first frame
    "shots": [{"at": 0, "clip": "edl.mp4", "from": 13.0, "speed": 1, "crop": [x, y, w, h]},   fills the frame
              {"at": 2.4, "clip": "edl.mp4", "from": 171, "stack": [[x,y,w,h], [x,y,w,h]]},   two views, one above the other
-             {"at": 5, "photo": "tio.jpg", "move": "in|out|left|right|up|down", "focus": [0.5, 0.4], "zoom": 1.12}],
+             {"at": 5, "photo": "tio.jpg", "move": "in|out|left|right|up|down", "focus": [0.5, 0.4], "zoom": 1.12},
+             {"at": 8, "photo": "panorama.jpg", "path": [[0, 0.3, 0.5, 1], [4, 0.6, 0.5, 1]]}],   the camera travels: at second
+                 0 it looks at 30 % of the width, at second 4 at 60 %; the last number is the zoom. Clips take "path" too
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
    "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
@@ -37,6 +40,7 @@ sys.path.insert(0, str(HERE.parent / 'editor-kit'))
 import photo_carousel as pc  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
+Image.MAX_IMAGE_PIXELS = None  # NASA panoramas go past Pillow's default ceiling
 CLIPS = Path(os.environ.get('CLIPS', '.'))
 # Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room.
 GRADES = {'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
@@ -91,6 +95,60 @@ def read_clip(shot, frames):
     return a
 
 
+def camera(path, t, ease=True):
+    """Where the camera looks at second t of a shot: "path" is a list of [second, x, y, zoom], eased from key to key.
+    With "ease": false it moves evenly, to follow something that was measured frame by frame."""
+    if t <= path[0][0]:
+        return path[0][1:]
+    for (t0, *a), (t1, *b) in zip(path, path[1:]):
+        if t < t1:
+            q = (t - t0) / (t1 - t0)
+            q = q * q * (3 - 2 * q) if ease else q
+            return [a[0] + (b[0] - a[0]) * q, a[1] + (b[1] - a[1]) * q, a[2] * (b[2] / a[2]) ** q]
+    return path[-1][1:]
+
+
+def looks(img, path):
+    """The photo in halved sizes, so a wide view of a huge panorama stays clean: [(share of full size, picture), ...]."""
+    base = max(W / img.width, H / img.height)
+    top = min(1.0, base * max(k[3] for k in path))
+    levels = [(top, img if top == 1 else img.resize((round(img.width * top), round(img.height * top)), Image.LANCZOS))]
+    while levels[-1][0] * 0.5 >= base * min(k[3] for k in path) * 0.99:
+        q, im = levels[-1]
+        levels.append((q / 2, im.resize((im.width // 2, im.height // 2), Image.LANCZOS)))
+    return levels
+
+
+def path_frame(levels, size, shot, t):
+    x, y, z = camera(shot['path'], t, shot.get('ease', True))
+    w0, h0 = size
+    s = max(W / w0, H / h0) * z  # screen pixels for one pixel of the full photo
+    q, img = min((lv for lv in levels if lv[0] >= s * 0.99), key=lambda lv: lv[0], default=levels[0])
+    s /= q
+    w, h = W / s, H / s
+    left = min(max(x * img.width - w / 2, 0), img.width - w)
+    top = min(max(y * img.height - h / 2, 0), img.height - h)
+    return img.transform((W, H), Image.AFFINE, (1 / s, 0, left, 0, 1 / s, top), Image.BICUBIC)
+
+
+def clip_frames(shot, n):
+    """The frames of a clip with a "path", one at a time and uncropped."""
+    v = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', str(find(shot['clip']))],
+                       check=True, capture_output=True, text=True).stdout.strip().split(',')
+    w, h = int(v[0]), int(v[1])
+    grade = ',' + GRADES[shot['grade']] if shot.get('grade') else ''
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(shot['from']), '-i', str(find(shot['clip'])), '-an', '-vf',
+                          f"setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}{grade}", '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                         stdout=subprocess.PIPE)
+    last = None
+    for _ in range(n):
+        raw = p.stdout.read(w * h * 3)
+        last = Image.frombytes('RGB', (w, h), raw) if len(raw) == w * h * 3 else last
+        yield last
+    p.stdout.close()
+    p.wait()
+
+
 def photo_frame(img, shot, p):
     """One frame of a photo with a slow, continuous move; p runs from 0 to 1."""
     z, move = shot.get('zoom', 1.12), shot.get('move', 'in')
@@ -106,43 +164,89 @@ def photo_frame(img, shot, p):
     return img.transform((W, H), Image.AFFINE, (1 / s, 0, x, 0, 1 / s, y), Image.BICUBIC)
 
 
+def words(fr, t, layers, cache):
+    """The words of second t on a frame; they pop in when they start after the first frame."""
+    for j, (a, b, spec) in enumerate(layers):
+        if not a <= t < b:
+            continue
+        if j not in cache:
+            cache[j] = boxes(*spec)
+        layer, age = cache[j], t - a
+        if a > 0 and age < 0.1:
+            z = 0.9 + age
+            small = layer.resize((round(W * z), round(H * z)), Image.BILINEAR)
+            layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            layer.paste(small, ((W - small.width) // 2, round(spec[4] * H * (1 - z))))
+        fr.paste(layer, (0, 0), layer)
+    return fr
+
+
+def load_photo(shot):
+    img = Image.open(find(shot['photo'])).convert('RGB')
+    if shot.get('crop'):
+        x0, y0, x1, y1 = shot['crop']
+        img = img.crop((round(x0 * img.width), round(y0 * img.height), round(x1 * img.width), round(y1 * img.height)))
+    return img
+
+
+def length(clip):
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(find(clip))],
+                                check=True, capture_output=True, text=True).stdout)
+
+
+def preview(job):
+    """Three frames of a shot (start, middle, end) without encoding anything: look at them before the real render."""
+    shot, n0, n1, layers, _ = job
+    n, out, cache = n1 - n0, [], {}
+    end = length(shot['clip']) - 0.12 if 'clip' in shot else 0  # past its end a clip holds its last frame
+    img = load_photo(shot) if 'photo' in shot else None
+    levels = looks(img, shot['path']) if img and shot.get('path') else None
+    for k in sorted({min(4, n - 1), n // 2, max(0, n - 4)}):
+        at = dict(shot, **({'from': min(end, shot['from'] + k / FPS * shot.get('speed', 1))} if 'clip' in shot else {}))
+        if 'clip' in shot and not shot.get('path'):
+            fr = Image.fromarray(read_clip(at, 1)[0])
+        elif 'clip' in shot:
+            full = next(clip_frames(at, 1))
+            fr = path_frame([(1.0, full)], full.size, shot, k / FPS)
+        else:
+            fr = path_frame(levels, img.size, shot, k / FPS) if levels else photo_frame(img, shot, k / max(1, n - 1))
+        out.append((round((n0 + k) / FPS, 2), words(fr, (n0 + k) / FPS, layers, cache).convert('RGB').resize((W // 3, H // 3), Image.LANCZOS)))
+    return out
+
+
 def render_part(job):
     """One shot to an intermediate file; every shot runs on its own core."""
     shot, n0, n1, layers, out = job
     n = n1 - n0
-    clip = read_clip(shot, n) if 'clip' in shot else None
-    img = None
-    if clip is None:
-        img = Image.open(find(shot['photo'])).convert('RGB')
-        if shot.get('crop'):
-            x0, y0, x1, y1 = shot['crop']
-            img = img.crop((round(x0 * img.width), round(y0 * img.height), round(x1 * img.width), round(y1 * img.height)))
+    path = shot.get('path')
+    clip = read_clip(shot, n) if 'clip' in shot and not path else None
+    live = clip_frames(shot, n) if 'clip' in shot and path else None
+    img = levels = None
+    if clip is None and live is None:
+        img = load_photo(shot)
         need = 1.25 * max(W / img.width, H / img.height)
-        if need > 1:  # soft enlarging once, not on every frame
+        if path:
+            levels = looks(img, path)
+        elif need > 1:  # soft enlarging once, not on every frame
             img = img.resize((round(img.width * need), round(img.height * need)), Image.LANCZOS)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     cache = {}
     for k in range(n):
-        fr = Image.fromarray(clip[k]) if clip is not None else photo_frame(img, shot, k / max(1, n - 1))
+        if clip is not None:
+            fr = Image.fromarray(clip[k])
+        elif live is not None:
+            full = next(live)
+            fr = path_frame([(1.0, full)], full.size, shot, k / FPS)
+        elif path:
+            fr = path_frame(levels, img.size, shot, k / FPS)
+        else:
+            fr = photo_frame(img, shot, k / max(1, n - 1))
         punch = shot.get('punch', 0)
         if punch and k < 5:  # a small push on the cut
             z = 1 + punch * (1 - k / 5)
             fr = fr.resize((round(W * z), round(H * z)), Image.BICUBIC).crop(((round(W * z) - W) // 2, (round(H * z) - H) // 2, (round(W * z) - W) // 2 + W, (round(H * z) - H) // 2 + H))
-        t = (n0 + k) / FPS
-        for j, (a, b, spec) in enumerate(layers):
-            if not a <= t < b:
-                continue
-            if j not in cache:
-                cache[j] = boxes(*spec)
-            layer = cache[j]
-            age = t - a
-            if a > 0 and age < 0.1:  # words pop in
-                z = 0.9 + age
-                small = layer.resize((round(W * z), round(H * z)), Image.BILINEAR)
-                layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-                layer.paste(small, ((W - small.width) // 2, round(spec[4] * H * (1 - z))))
-            fr.paste(layer, (0, 0), layer)
+        fr = words(fr, (n0 + k) / FPS, layers, cache)
         enc.stdin.write(np.asarray(fr.convert('RGB')).tobytes())
     enc.stdin.close()
     if enc.wait():
@@ -181,7 +285,7 @@ def audio_of(clip, a, b, gain, fade=0.04):
     return x
 
 
-def main(spec_path, out_dir, stills=False):
+def main(spec_path, out_dir, stills=False, sheet=False):
     spec = json.loads(Path(spec_path).read_text(encoding='utf-8'))
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -219,6 +323,16 @@ def main(spec_path, out_dir, stills=False):
     layers += [(when(x['at']), when(x['to']), (x['text'], brand, x.get('style', 'white'), x.get('size', 92), x.get('y', 0.7))) for x in texts]
     with tempfile.TemporaryDirectory() as td:
         jobs = [(s, a, b, layers, f'{td}/{k:02d}.mp4') for k, (s, a, b) in enumerate(zip(shots, marks, marks[1:])) if b > a]
+        if sheet:
+            with ProcessPoolExecutor(min(4, os.cpu_count() or 2)) as ex:
+                rows = [f for part in ex.map(preview, jobs) for f in part]
+            cols = min(8, len(rows))
+            page = Image.new('RGB', (cols * (W // 3 + 6), -(-len(rows) // cols) * (H // 3 + 6)), (40, 40, 40))
+            for i, (at, fr) in enumerate(rows):
+                page.paste(fr, ((i % cols) * (W // 3 + 6), (i // cols) * (H // 3 + 6)))
+            page.save(out_dir / 'sheet.jpg', quality=86)
+            print(json.dumps(dict(seconds=round(total, 2), says=[round(x, 2) for x in starts], frames=[a for a, _ in rows])))
+            return
         with ProcessPoolExecutor(min(4, os.cpu_count() or 2)) as ex:
             files = list(ex.map(render_part, jobs))
         Path(f'{td}/l.txt').write_text(''.join(f"file '{f}'\n" for f in files))
@@ -258,4 +372,4 @@ def main(spec_path, out_dir, stills=False):
 if __name__ == '__main__':
     if len(sys.argv) < 3:
         sys.exit(__doc__)
-    main(sys.argv[1], sys.argv[2], '--stills' in sys.argv)
+    main(sys.argv[1], sys.argv[2], '--stills' in sys.argv, '--sheet' in sys.argv)
