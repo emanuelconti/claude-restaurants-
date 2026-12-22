@@ -17,7 +17,7 @@
         },
         {
           "date": "2026-12-23",
-          "queued_items": 2,
+          "queued_items": 6,
           "approved_items": 0,
           "complete": false,
           "review_required": [
@@ -78,7 +78,7 @@
         },
         {
           "date": "2026-12-23",
-          "queued_items": 2,
+          "queued_items": 6,
           "approved_items": 0,
           "complete": false,
           "review_required": [
@@ -148,10 +148,12 @@
         },
         {
           "date": "2026-12-24",
-          "queued_items": 0,
+          "queued_items": 4,
           "approved_items": 0,
           "complete": false,
-          "review_required": []
+          "review_required": [
+            "gms-2026-12-24-1: Owner 12-13 December requires the owner's own complete listening before a Reel is approved; no machine check substitutes for it. New voiced Reel of 22 December (format 1, 19.1 s) sent to the owner; remove this hold only after the owner writes OK for this Reel."
+          ]
         },
         {
           "date": "2026-12-25",
