@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-25",
+ "title": "Say it before dessert.",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 9.21,
+ "caption": "Say it before dessert.\n\nNo card, no speech. Four words at the table.\n\nMessage hoodies that say the rest: https://goodmessagestudio.com/\n\nWho are you saying it to?\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BestFriends #Christmas #Singapore #Australia",
+ "layout": "punch",
+ "scene": "punchfilm",
+ "voiced": true,
+ "voice": "en-US-AvaMultilingualNeural",
+ "engine": "videokit3d/punchfilm.py (real photos in perspective, words on the spoken word)",
+ "music": "videokit3d/music3d.py, original track written in code",
+ "sources": [],
+ "format": 6,
+ "photos": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/5946603d-16fa-459e-99e4-85ff7d8f3abf.jpg#crop=0.004,0.004,0.996,0.996"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg"
+  },
+  {
+   "url": "https://goodmessagestudio.com/cdn/shop/files/01453b2a-20ce-45cd-aa91-a5a000d8744b.jpg"
+  }
+ ],
+ "approved": false,
+ "audio_review": "Not yet listened to by the owner; held in editorial_holds.json."
+}

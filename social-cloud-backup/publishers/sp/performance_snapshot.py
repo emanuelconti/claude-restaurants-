@@ -3,10 +3,12 @@ import datetime as dt,json,os,sys
 from zoneinfo import ZoneInfo
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"gms"))
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import ig_publish as IG
+import ig_metrics as IM
 brand,variable,expected,zone=sys.argv[1:]
 token=os.environ[variable]
-if token.startswith('EAA'):IG.API='https://graph.facebook.com/v21.0'
+if token.startswith('EAA'):IG.API='https://graph.facebook.com/v27.0'
 identity={'gms':'INSTAGRAM_USER_ID_SOWLD','sin':'SINCRONIA_IG_ID','sp':'INSTAGRAM_USER_ID'}
 known=IG.KNOWN_IG_IDS.get(variable) or os.environ.get(identity[brand])
 if known:os.environ['INSTAGRAM_USER_ID']=known
@@ -32,6 +34,7 @@ for p in posts:
    insights_available=False
  rows.append({'media_id':p.get('id'),'format':p.get('media_product_type') or p.get('media_type'),'views':counters.get('views'),'reach':counters.get('reach'),'saves':counters.get('saved'),'shares':counters.get('shares'),'insights_status':'available' if counters else 'unavailable','title':(p.get('caption') or '').split('\n')[0],'stamp':stamp.isoformat(),'local_hour':stamp.hour,'likes':p.get('like_count'),'comments':p.get('comments_count'),'url':p.get('permalink')})
 
+profile=IM.followers(IG.call,user,token)
 channels={}
 if brand=='gms':
  try:
@@ -74,4 +77,4 @@ if brand=='gms':
   channels['threads']={'availability':'available' if insights else 'history available; engagement not available with current grant','posts':threadrows}
  except Exception as error:channels['threads']={'availability':'unavailable with current grant','reason':type(error).__name__}
 
-print(json.dumps({'schema_version':4,'insights_error':insights_error,'channels':channels,'brand':brand,'account':handle,'timezone':zone,'posts':rows,'limits':'Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.'}))
+print(json.dumps({'schema_version':5,'followers':profile.get('followers'),'media_count':profile.get('media_count'),'insights_error':insights_error,'channels':channels,'brand':brand,'account':handle,'timezone':zone,'posts':rows,'limits':'Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.'}))

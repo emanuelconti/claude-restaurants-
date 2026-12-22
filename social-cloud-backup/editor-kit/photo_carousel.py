@@ -11,7 +11,10 @@ spec.json: {"brand": "sowld|sp|gms", "title": "...", "points": [[heading, line, 
             "photos": [7 sources: Unsplash id "1544982560-63ad67a35c23" or an https URL or a local path],
             "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "...",
             "layout": "classic" (default) | "punch" (one huge line over a full photo) | "bold" (few big words above
-            the photo, no numbers) | "list" (the same, numbered)}
+            the photo, no numbers) | "list" (the same, numbered) | "film" (the look of videokit3d/punchfilm.py: the
+            words over the photo's own blurred colours, the whole photo as a card under them; best for GMS prints),
+            "accent": ["words", "in colour"]   optional, for punch and film: the one or two words that carry the hook}
+punch and film take 0 to 5 points: a post with no points is a hook and its answer, two slides (owner, 22 December).
 """
 import hashlib
 import json
@@ -38,6 +41,12 @@ BRANDS = {
     'gms': dict(label='GOOD MESSAGE STUDIO', paper=(250, 246, 240), ink=(32, 28, 26), muted=(92, 86, 80), accent=(206, 28, 98),
                 display=PUB / 'gms/fonts/DMSerifDisplay-Regular.ttf', body=PUB / 'gms/fonts/Inter-latin.ttf', serif=True,
                 mark=PUB / 'gms/assets/gms-mark.png', upper=False),
+}
+
+# The one or two words that carry the hook, in colour over a photo (owner, 22 December 2026).
+ACCENT = {
+    'sowld': dict(fill=(150, 156, 255), path=None), 'sp': dict(fill=(255, 104, 176), path=None),
+    'gms': dict(fill=(255, 143, 184), path=PUB / 'gms/fonts/DMSerifDisplay-Italic.ttf'),
 }
 
 _f = {}
@@ -116,6 +125,43 @@ def centred(d, lines, f, y, fill, lead=1.12):
     return y
 
 
+def _key(word):
+    return ''.join(c for c in word.lower() if c.isalnum())
+
+
+def rich(d, brand, text, accent, path, smax, smin, max_w, max_lines, weight, fill, top=None, bottom=None, lead=1.06):
+    """Centred lines with the accent words in the brand's colour (GMS also in its italic). Returns (y0, y1).
+    The type shrinks until it fits, and until no single short word is left alone on the last line."""
+    marks = {_key(w) for a in (accent or []) for w in a.split()}
+    a = ACCENT[brand]
+    for size in range(smax, smin - 1, -2):
+        fonts = {False: font(path, size, weight), True: font(a['path'] or path, size, weight if not a['path'] else None)}
+        space = fonts[False].getlength(' ')
+        lines, cur, width = [], [], 0.0
+        for w in text.split():
+            acc = _key(w) in marks and bool(_key(w))
+            ww = fonts[acc].getlength(w)
+            if cur and width + space + ww > max_w:
+                lines.append((cur, width))
+                cur, width = [], 0.0
+            width += (space if cur else 0) + ww
+            cur.append((w, acc, ww))
+        lines.append((cur, width))
+        alone = len(lines) > 1 and len(lines[-1][0]) == 1 and lines[-1][1] < max_w * 0.3
+        if len(lines) <= max_lines and max(x[1] for x in lines) <= max_w and not alone:
+            break
+    height = len(lines) * size * lead
+    y = top if top is not None else bottom - height
+    y0 = y
+    for words_, width in lines:
+        x = (W - width) / 2
+        for w, acc, ww in words_:
+            d.text((x, y), w, font=fonts[acc], fill=a['fill'] if acc else fill)
+            x += ww + space
+        y += size * lead
+    return y0, y
+
+
 def gradient(w, h, rgb, a0, a1):
     g = Image.new('L', (1, h))
     for y in range(h):
@@ -140,7 +186,12 @@ def mark_row(img, b, y, light):
 
 
 def logo(b, size):
-    if b['mark'] and Path(b['mark']).exists():
+    spare = PUB / 'sp/assets/mark.png'
+    if b['label'] == 'SOCIALPERKS' and not Path(b['mark']).exists() and spare.exists():
+        m = Image.new('RGBA', (size, size), (255, 255, 255, 255))   # the transparent mark on its white tile
+        k = int(size * 0.74)
+        m.alpha_composite(Image.open(spare).convert('RGBA').resize((k, k), Image.LANCZOS), ((size - k) // 2, (size - k) // 2))
+    elif b['mark'] and Path(b['mark']).exists():
         m = Image.open(b['mark']).convert('RGBA').resize((size, size), Image.LANCZOS)
     else:
         m = Image.new('RGBA', (size, size), (0, 0, 0, 0))
@@ -179,7 +230,7 @@ def glyph_issues(spec):
     texts = [(spec['title'], b['display']), (b['label'], b['body']), (SWIPE, b['body']),
              (spec['cta']['title'], b['display']), (spec['cta']['line'], b['body']), (spec['cta']['pill'], b['body'])]
     for pt in spec['points']:
-        if spec.get('layout') == 'punch':
+        if spec.get('layout') in ('punch', 'film'):
             texts.append((pt if isinstance(pt, str) else pt[0], b['display']))
             continue
         heading, line, punch = pt
@@ -210,7 +261,7 @@ def swipe_hint(d, b, y, fill):
     d.line([(x1 - 10, cy - 8), (x1, cy), (x1 - 10, cy + 8)], fill=fill, width=3, joint='curve')
 
 
-def slide_cover(b, title, img):
+def slide_cover(b, title, img, brand=None, accent=None):
     if b['serif']:
         # GMS: the hoodie print must stay readable, so the photo sits on top and the title on paper below it.
         s = Image.new('RGB', (W, H), b['paper'])
@@ -225,11 +276,16 @@ def slide_cover(b, title, img):
         return s
     s = cover(img, W, H, 0.42).convert('RGBA')
     s.alpha_composite(gradient(W, 800, (8, 8, 14), 0, 240), (0, H - 800))
-    f, ls = fit(title, b['display'], 92, 60, W - 150, 4, 800)
-    y = H - 130 - len(ls) * f.size * 1.06
-    mark_row(s, b, int(y - 70), True)
     d = ImageDraw.Draw(s)
-    centred(d, ls, f, y, (255, 255, 255), 1.06)
+    if accent:
+        # Owner, 22 December 2026: the hook is the picture's headline: bigger, with the word that hurts in colour.
+        s.alpha_composite(gradient(W, 900, (6, 6, 12), 0, 150), (0, H - 900))
+        y, _ = rich(d, brand, title, accent, b['display'], 118, 70, W - 130, 4, 850, (255, 255, 255), bottom=H - 120, lead=1.04)
+    else:
+        f, ls = fit(title, b['display'], 92, 60, W - 150, 4, 800)
+        y = H - 130 - len(ls) * f.size * 1.06
+        centred(d, ls, f, y, (255, 255, 255), 1.06)
+    mark_row(s, b, int(y - 70), True)
     swipe_hint(d, b, H - 70, (235, 235, 240))
     return s.convert('RGB')
 
@@ -288,6 +344,59 @@ def slide_point_bold(b, n, heading, line, punch, img, numbered):
     return s
 
 
+def slide_film(b, brand, text, accent, img, cover_slide=False):
+    """Owner, 22 December 2026: the look of our films as a slide. The words sit on the photo's own colours, blurred and
+    deepened; the whole photo, print included, is a card under them, so nothing covers the message on the hoodie."""
+    small = cover(img, 108, 135, 0.5).filter(ImageFilter.GaussianBlur(7))
+    hsv = small.convert('HSV')
+    h_, s_, v_ = hsv.split()
+    hsv = Image.merge('HSV', (h_, s_.point(lambda v: min(255, int(v * 1.55 + 8))), v_))
+    bg = hsv.convert('RGB').resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(10)).convert('RGBA')
+    light = sum(small.convert('L').histogram()[i] * i for i in range(256)) / (108 * 135 * 255)
+    bg.alpha_composite(Image.new('RGBA', (W, H), (18, 12, 18, int(255 * min(0.60, 0.26 + 0.42 * light)))))
+    bg.alpha_composite(gradient(W, 620, (14, 10, 16), 110, 0), (0, 0))
+    d = ImageDraw.Draw(bg)
+    _, y1 = rich(d, brand, text, accent, b['display'], 128 if not b['serif'] else 132, 72, W - 120, 3, 850 if not b['serif'] else None,
+                 (255, 255, 255), top=74, lead=1.0 if b['serif'] else 1.04)
+    top = int(y1 + 46)
+    room = H - top - (92 if cover_slide else 60)
+    r_ = min((W - 110) / img.width, room / img.height)
+    pic = cover(img, W - 110, room, 0.5) if img.height * r_ < room * 0.82 or img.width * r_ < (W - 110) * 0.8 else \
+        img.resize((round(img.width * r_), round(img.height * r_)), Image.LANCZOS)
+    mask = Image.new('L', (pic.width * 2, pic.height * 2), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, mask.width - 1, mask.height - 1], radius=72, fill=255)
+    mask = mask.resize(pic.size, Image.LANCZOS)
+    x, y = (W - pic.width) // 2, top + (room - pic.height) // 2
+    shadow = Image.new('L', (W, H), 0)
+    shadow.paste(mask.point(lambda v: int(v * 0.6)), (x, y + 20))
+    shade = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    shade.putalpha(shadow.filter(ImageFilter.GaussianBlur(26)))
+    bg.alpha_composite(shade)
+    bg.paste(pic, (x, y), mask)
+    if cover_slide:
+        swipe_hint(ImageDraw.Draw(bg), b, H - 62, (240, 236, 240))
+    return bg.convert('RGB')
+
+
+def slide_answer(b, brand, cta, accent, img):
+    """The last slide of a punch or film post: the answer to the hook, big, over the same picture out of focus."""
+    s = cover(img, W, H, 0.5).filter(ImageFilter.GaussianBlur(20)).convert('RGBA')
+    s.alpha_composite(Image.new('RGBA', (W, H), (10, 8, 14, 150)))
+    lg = logo(b, 118)
+    s.alpha_composite(lg, ((W - 118) // 2, 250))
+    d = ImageDraw.Draw(s)
+    _, y = rich(d, brand, cta['title'], accent, b['display'], 124, 66, W - 130, 4, 850 if not b['serif'] else None, (255, 255, 255), top=430, lead=1.04)
+    if cta.get('line'):
+        fb, lb = fit(cta['line'], b['body'], 44, 32, W - 200, 2, 500)
+        y = centred(d, lb, fb, y + 24, (236, 234, 240), 1.25)
+    fp = font(b['body'], 38, 750)
+    tw = fp.getlength(cta['pill'])
+    y += 46
+    d.rounded_rectangle([(W - tw) / 2 - 46, y, (W + tw) / 2 + 46, y + 84], radius=42, fill=b['accent'])
+    d.text(((W - tw) / 2, y + 19), cta['pill'], font=fp, fill=(255, 255, 255))
+    return s.convert('RGB')
+
+
 def slide_cta(b, cta, img):
     s = cover(img, W, H, 0.5).filter(ImageFilter.GaussianBlur(14)).convert('RGBA')
     s.alpha_composite(Image.new('RGBA', (W, H), (8, 8, 14, 185)))
@@ -317,7 +426,7 @@ def word_issues(spec):
     if n(spec['title']) > MAX_WORDS['title']:
         issues.append(f"title has {n(spec['title'])} words, at most {MAX_WORDS['title']}")
     for i, pt in enumerate(spec['points'], 1):
-        if spec.get('layout') == 'punch':
+        if spec.get('layout') in ('punch', 'film'):
             t = pt if isinstance(pt, str) else pt[0]
             if n(t) > MAX_WORDS['punch']:
                 issues.append(f'slide {i + 1} has {n(t)} words, at most {MAX_WORDS["punch"]}')
@@ -329,15 +438,18 @@ def word_issues(spec):
     return issues
 
 
-def slide_punch(b, text, img, n=None, total=None):
+def slide_punch(b, text, img, n=None, total=None, brand=None, accent=None):
     """One huge line over a full photo: readable in one second, like the viral text-over-photo posts."""
     s = cover(img, W, H, 0.45).convert('RGBA')
     s.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 70)))
     s.alpha_composite(gradient(W, 900, (6, 6, 10), 0, 225), (0, H - 900))
     d = ImageDraw.Draw(s)
-    f, ls = fit(text, b['display'], 104, 66, W - 140, 4, 850)
-    y = H - 170 - len(ls) * f.size * 1.04
-    centred(d, ls, f, y, (255, 255, 255), 1.04)
+    if accent is not None:
+        rich(d, brand, text, accent, b['display'], 118, 66, W - 130, 4, 850, (255, 255, 255), bottom=H - 130, lead=1.04)
+    else:
+        f, ls = fit(text, b['display'], 104, 66, W - 140, 4, 850)
+        y = H - 170 - len(ls) * f.size * 1.04
+        centred(d, ls, f, y, (255, 255, 255), 1.04)
     if n:
         fs = font(b['body'], 28, 700)
         label = f'{n}/{total}'
@@ -356,18 +468,34 @@ def render(spec, out):
         old.unlink()
     imgs = [photo(p) for p in spec['photos']]
     assert len(imgs) == len(spec['points']) + 2, 'one photo per slide: cover, each point, the last slide'
-    slides = [slide_cover(b, spec['title'], imgs[0])]
     layout = spec.get('layout', 'classic')
-    assert layout in ('classic', 'punch', 'bold', 'list'), 'layout must be classic, punch, bold or list'
+    assert layout in ('classic', 'punch', 'bold', 'list', 'film'), 'layout must be classic, punch, bold, list or film'
+    accent, brand = spec.get('accent'), spec['brand']
+    assert accent is None or (isinstance(accent, list) and all(isinstance(a, str) for a in accent)), 'accent is a list of words'
+    if layout == 'film':
+        slides = [slide_film(b, brand, spec['title'], accent or [], imgs[0], cover_slide=True)]
+        slides += [slide_film(b, brand, pt if isinstance(pt, str) else pt[0], accent or [], imgs[i]) for i, pt in enumerate(spec['points'], 1)]
+        slides.append(slide_answer(b, brand, spec['cta'], accent or [], imgs[-1]))
+        return save(slides, spec, out, layout)
+    slides = [slide_cover(b, spec['title'], imgs[0], brand, accent)]
     if layout == 'punch':
         k = len(spec['points'])
-        slides += [slide_punch(b, pt if isinstance(pt, str) else pt[0], imgs[i], i, k) for i, pt in enumerate(spec['points'], 1)]
+        numbered = spec.get('numbers', accent is None) and k > 1
+        slides += [slide_punch(b, pt if isinstance(pt, str) else pt[0], imgs[i], i if numbered or accent is None else None, k, brand, accent)
+                   for i, pt in enumerate(spec['points'], 1)]
+        if accent is not None:
+            slides.append(slide_answer(b, brand, spec['cta'], accent, imgs[-1]))
+            return save(slides, spec, out, layout)
     elif layout in ('bold', 'list'):
         # GMS: the few words above the photo, so the hoodie's printed message stays clear of any overlay.
         slides += [slide_point_bold(b, i, *pt, imgs[i], layout == 'list') for i, pt in enumerate(spec['points'], 1)]
     else:
         slides += [slide_point(b, i, *pt, imgs[i]) for i, pt in enumerate(spec['points'], 1)]
     slides.append(slide_cta(b, spec['cta'], imgs[-1]))
+    return save(slides, spec, out, layout)
+
+
+def save(slides, spec, out, layout):
     names = []
     for i, s in enumerate(slides, 1):
         n = f'slide-{i:02d}.jpg'

@@ -119,7 +119,7 @@ def main():
     if not token:
         sys.exit(f"{args.token_env} is not set: nothing published")
     if token.startswith("EAA"):
-        IG.API = "https://graph.facebook.com/v21.0"
+        IG.API = "https://graph.facebook.com/v27.0"
     id_env = "INSTAGRAM_USER_ID" if args.token_env == "INSTAGRAM_ACCESS_TOKEN" else "INSTAGRAM_USER_ID_" + args.token_env.replace("INSTAGRAM_TOKEN_", "")
     known = os.environ.get(id_env, "").strip() or getattr(IG, "KNOWN_IG_IDS", {}).get(args.token_env, "")
     if known:

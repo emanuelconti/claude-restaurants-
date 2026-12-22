@@ -28,6 +28,12 @@ From market date 2026-12-22 (owner, 21 December 2026: easy for anyone, few words
     caption at most 70 words before the hashtags; optional "cta_title" (at most 9 words) and "cta_line" (at most 10)
     for the last slide, e.g. "Send this to her."
 
+One photo, one post (owner, 22 December 2026: three times the posts on every account). With "layout": "film" the points are
+0 to 3 plain strings, so a post is a hook and its answer on ONE card: "points": [], "cards": ["dwmyh-pink"],
+"cta_card": "dwmyh-pink", "cta_title": "the answer", "accent": ["words", "in", "colour"]. The 32 cleared cards then fill 16
+posts a day under the 2-day rule instead of 4. Film posts get a real short film (videokit3d/punchfilm.py) for YouTube
+instead of a slide show, whose 64 Shorts had a median of 0 views.
+
 Checked before anything is drawn, and again before queueing:
 - only cards of videokit3d/gms_cards.json (inspected message hoodies, whole message visible), never an image of
   carousels.GMS_EXCLUDED_IMAGES (You Matter, You Are Enough, It's Okay To Have Low Moments);
@@ -91,7 +97,7 @@ def viral_problems(spec):
     p = []
     if spec.get('format') not in FORMATS or isinstance(spec.get('format'), bool):
         p.append(f'format must be the number (1 to 14) of a format in editor-kit/VIRAL_FORMATS.md, got {spec.get("format")!r}')
-    if spec.get('layout', 'bold') not in ('bold', 'list', 'punch'):
+    if spec.get('layout', 'bold') not in ('bold', 'list', 'punch', 'film'):
         p.append('layout must be bold (few big words above the photo), list (the same, numbered) or punch; the small '
                  'classic print is for items before ' + VIRAL_FROM)
     for k in ('title', 'hook', 'cta_title', 'cta_line'):
@@ -165,13 +171,20 @@ def problems(spec, folder_must_be_free=True):
         if '\u2014' in spec[k] or '\u2013' in spec[k]:
             p.append(f'{k} has a dash')
     pts = spec['points']
-    if not (isinstance(pts, list) and 3 <= len(pts) <= 5 and all(isinstance(x, list) and len(x) == 3 for x in pts)):
+    film = spec.get('layout') == 'film'
+    if film:
+        if not (isinstance(pts, list) and len(pts) <= 3 and all(isinstance(x, str) and 0 < words(x) <= 10 for x in pts)):
+            return p + ['film points must be 0 to 3 strings of at most 10 words']
+        if not spec.get('cta_title'):
+            p.append('a film post needs cta_title: the answer to the hook')
+    elif not (isinstance(pts, list) and 3 <= len(pts) <= 5 and all(isinstance(x, list) and len(x) == 3 for x in pts)):
         return p + ['points must be 3 to 5 lists of [heading, line, closing line]']
     if day >= VIRAL_FROM:
         p += viral_problems(spec)
     C = _load('gms_carousels_for_item', CODE / 'publishers' / 'gms' / 'carousels.py')
-    topic = dict(title=spec['title'], hook=spec['hook'], points=[[h, [l], c] for h, l, c in pts])
-    p += [e for e in C.check_topic(dict(topic, points=topic['points'] * 2))]
+    if not film:
+        topic = dict(title=spec['title'], hook=spec['hook'], points=[[h, [l], c] for h, l, c in pts])
+        p += [e for e in C.check_topic(dict(topic, points=topic['points'] * 2))]
     excluded = tuple(C.GMS_EXCLUDED_IMAGES)
     registry = cards()
     srcs = list(spec['cards']) + [spec['cta_card']]
@@ -312,20 +325,46 @@ def draw(spec):
     cta = dict(CTA, title=spec.get('cta_title', CTA['title']), line=spec.get('cta_line', CTA['line']))
     pspec = dict(brand='gms', title=spec['title'], points=spec['points'], photos=photos, caption=caption(spec),
                  cta=cta, credits='', layout=spec.get('layout', 'bold') if viral else 'classic')
+    if spec.get('accent') and pspec['layout'] in ('film', 'punch'):
+        pspec['accent'] = spec['accent']
     names = P.render(pspec, str(folder))
     meta = json.loads((folder / 'carousel.json').read_text())
     meta.update(date=day, slot=slot, points=spec['points'], photos=photos, cards=list(spec['cards']) + [spec['cta_card']])
     if viral:
         meta.update(format=spec['format'], layout=pspec['layout'])
+    if pspec['layout'] == 'film':
+        meta['short'] = 'punchfilm'
     (folder / 'carousel.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1))
-    video = CR.build(str(folder), names)
-    shutil.move(video, folder / 'tiktok.mp4')
+    if pspec['layout'] == 'film':
+        film_short(spec, photos, folder / 'tiktok.mp4')
+    else:
+        shutil.move(CR.build(str(folder), names), folder / 'tiktok.mp4')
     if (folder / 'music.wav').exists():
         os.remove(folder / 'music.wav')
     keep = ROOT / 'editorial' / f'gms-photo-items-{day[:7]}'
     keep.mkdir(parents=True, exist_ok=True)
     (keep / f'gms-{day}-{slot}.json').write_text(json.dumps(spec, ensure_ascii=False, indent=1) + '\n')
     print(f'rendered {folder.relative_to(ROOT)}: ' + ' '.join(sorted(os.listdir(folder))))
+
+
+def marked(text, accent):
+    """punchfilm marks accent words with asterisks; the specs list them."""
+    keys = {re.sub(r'\W', '', w).lower() for a in accent or [] for w in a.split()}
+    return ' '.join(f'*{w}*' if re.sub(r'\W', '', w).lower() in keys and re.sub(r'\W', '', w) else w for w in text.split())
+
+
+def film_short(spec, photos, out):
+    """The same post as a film of 5 to 9 seconds: hook, points (or the print up close), answer. Music only, no voice."""
+    sys.path.insert(0, str(CODE / 'videokit3d'))
+    import punchfilm
+    acc = spec.get('accent')
+    scenes = [dict(text=marked(spec['title'], acc), photo=photos[0])]
+    scenes += [dict(text=marked(t, acc), photo=u) for t, u in zip(spec['points'], photos[1:])]
+    if len(scenes) == 1:
+        scenes.append(dict(text=marked(spec['hook'], acc), photo=photos[-1]))
+    seed = int(hashlib.sha256(spec['title'].encode()).hexdigest()[:6], 16) % 997
+    punchfilm.render(dict(brand='gms', seed=seed, scenes=scenes,
+                          end=dict(text=marked(spec['cta_title'], acc), pill=CTA['pill'])), str(out))
 
 
 def queue(spec_path, qa):

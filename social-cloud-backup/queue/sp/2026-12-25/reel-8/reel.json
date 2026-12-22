@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "title": "The friend who says 'one more' is right.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 9.51,
+  "caption": "The friend who says 'one more' is right.\n\nNobody ever told a great story about going home early.\n\nTag the one who never lets you.\n\n#friends #nightout #planes #socialperks",
+  "layout": "punch",
+  "scene": "punchfilm",
+  "voiced": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/punchfilm.py (real photos in perspective, words on the spoken word)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "sources": [],
+  "format": 6,
+  "photos": [
+    {
+      "url": "1467810563316-b5476525c0f9"
+    },
+    {
+      "url": "1533174072545-7a4b6ad7a6c3"
+    },
+    {
+      "url": "1492684223066-81342ee5ff30"
+    }
+  ],
+  "approved": false,
+  "audio_review": "Not yet listened to by the owner; held in editorial_holds.json.",
+  "slot": 8
+}

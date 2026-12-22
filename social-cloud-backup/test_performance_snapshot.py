@@ -17,6 +17,6 @@ class SnapshotTests(unittest.TestCase):
  def test_views_zero_is_observed_not_missing(self):
   data,_=self.run_snapshot([{'name':'views','values':[{'value':0}]}]);self.assertEqual(data['posts'][0]['views'],0);self.assertIsNone(data['posts'][0]['reach']);self.assertEqual(data['posts'][0]['format'],'REELS')
  def test_denied_insights_preserve_public_metrics_and_stop_probing(self):
-  data,calls=self.run_snapshot(fail=True);self.assertEqual(len(calls),2);self.assertTrue(all(x['views'] is None for x in data['posts']));self.assertEqual(data['posts'][0]['likes'],2)
+  data,calls=self.run_snapshot(fail=True);self.assertEqual(len([c for c in calls if c.endswith('/insights')]),1);self.assertEqual(calls.count('own'),1);self.assertTrue(all(x['views'] is None for x in data['posts']));self.assertEqual(data['posts'][0]['likes'],2)
  def test_total_value_and_missing_stay_distinct(self):
   data,_=self.run_snapshot([{'name':'views','total_value':{'value':42}}]);self.assertEqual(data['posts'][0]['views'],42);self.assertIsNone(data['posts'][0]['saves'])

@@ -1,0 +1,32 @@
+{
+  "title": "The Moon landing ran on 4KB of memory.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "caption": "The Moon landing ran on 4KB of memory.\n\nThe Apollo Guidance Computer had 2,048 words of erasable memory, about 4 KB.\n\nIt was enough for the Moon.\n\nPhotos: Unsplash.\n\n#engineering #apollo #space #computing #robotics",
+  "photo_sources": [
+    "1541873676-a18131494184",
+    "1591799264318-7e6ef8ddb7ea",
+    "1541873676-a18131494184"
+  ],
+  "photo_credits": "Photos: Unsplash.",
+  "look": "punch (owner 21 December 2026)",
+  "date": "2026-12-24",
+  "slot": 3,
+  "points": [
+    "Your lunch photo is bigger."
+  ],
+  "format": 12,
+  "layout": "punch",
+  "accent": [
+    "4KB",
+    "lunch"
+  ],
+  "lang": "en",
+  "sources": [
+    "NASA, Computers in Spaceflight, chapter 2: 2K words of erasable memory; righto.com on the AGC core memory (2048 words of 15 bits plus parity)"
+  ],
+  "photo_pages": []
+}
