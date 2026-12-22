@@ -48,46 +48,86 @@ document.addEventListener('click',function(e){
   addEventListener('resize',function(){ if(innerWidth>=1024) set(false); });
 })();
 
-/* ---------- hero: the Earth. The poster is the same frame at t = 0, drawn at the same size: the swap is invisible ---------- */
+/* ---------- hero: the Earth. The poster is the same frame at t = 0, drawn at the same size: the swap is invisible ----------
+   It turns on the screen's own beat, about 60 frames a second on a phone and on a computer, the page moving or not. A timer
+   used to let one frame in two through and did not always fall on the same one: the coastlines moved in small uneven steps.
+   A device that cannot keep up first draws a smaller picture, then exactly every second frame: slower, never uneven. */
 (function(){
   var box=document.querySelector('.sx-globe'); if(!box||!window.sxEarth||RM) return;
-  var pin=box.querySelector('.sx-pin'), hero=box.closest('.sx-hero');
-  var E=null, ready=false, run=false, raf=0, T=0, prev=0, minDt=LITE?32:0, lastDraw=0, L0=0, P0={x:.4266,y:.3382}, pinTx='', visible=true;
-  /* B: the poster this screen shows (860 or 1400 px). The canvas never draws smaller than it, with the same dot scale */
+  var hero=box.closest('.sx-hero')||box, E=null, ready=false, run=false, raf=0, visible=true, booted=false, lastScroll=-1e9;
+  /* B: the poster this screen shows (860 or 1400 px). The canvas never draws smaller than it, with the same dot scale,
+     nor larger than 1800 px, which is what the 4k maps hold */
   var B=matchMedia('(max-width: 899px)').matches?860:1400, D=window.sxEarthDot[B], DPR=Math.min(window.devicePixelRatio||1,2);
-  function res(w){ return LITE?B:Math.max(B,Math.round(w*DPR)); }
+  var gs=0, sL=-1e9, sR=1e9, small=false; /* the globe's box and the screen's edges, from the globe's left edge: read by an observer */
+  function res(){ return LITE||small?B:Math.min(1800,Math.max(B,Math.round((gs||B)*DPR))); }
+  function moving(ms){ return performance.now()-lastScroll<ms; }
+  addEventListener('scroll',function(){ lastScroll=performance.now(); },{passive:true});
+
+  /* the names travel with their lights. One shows while its city faces us, while it is whole on the screen, and while no
+     name before it in the list needs the place. Home is the first, with its two lines and its leader */
+  var names=[].map.call(box.querySelectorAll('[data-city]'),function(el){ return {el:el,i:+el.getAttribute('data-city'),left:el.className.indexOf('sx-city-l')>=0,p0:null,w:0,h:0,on:!el.classList.contains('sx-off')}; }).sort(function(a,b){ return a.i-b.i; });
+  if(window.ResizeObserver){ var ro=new ResizeObserver(function(es){ es.forEach(function(e){
+      if(e.target===box){ gs=e.contentRect.width; var l=box.getBoundingClientRect().left; sL=-l; sR=root.clientWidth-l; return; }
+      names.forEach(function(n){ if(n.el===e.target){ n.w=e.contentRect.width; n.h=e.contentRect.height; } }); }); });
+    ro.observe(box); names.forEach(function(n){ ro.observe(n.el); }); }
+  var GAP=10, LEAD=2; /* from a light to its name, as in sx.css; the empty strip over and under the letters */
+  function place(lon){ if(!gs||!E) return; var taken=[];
+    names.forEach(function(n){ var m=E.mark(lon,n.i); if(!n.p0) n.p0=E.mark(E.home,n.i);
+      /* a name that shows asks for a little less than one that is coming, so none flickers on the border */
+      var show=m.z>(n.on?.2:.26);
+      if(show&&n.w){ var x=m.x*gs, l=n.left?x-GAP-n.w:x+GAP, t=m.y*gs-(n.i?n.h/2:8)+LEAD, b=t+n.h-LEAD*2, a=n.on?0:6, o=n.on?0:2;
+        show=l-a>sL+8&&l+n.w+a<sR-8&&!taken.some(function(q){ return l-a<q.r&&l+n.w+a>q.l&&t-o<q.b&&b+o>q.t; });
+        if(show) taken.push({l:l,t:t,r:l+n.w,b:b}); }
+      if(m.z>0) n.el.style.transform='translate3d('+((m.x-n.p0.x)*gs).toFixed(2)+'px,'+((m.y-n.p0.y)*gs).toFixed(2)+'px,0)';
+      if(show!==n.on){ n.on=show; n.el.classList.toggle('sx-off',!show); } }); }
+
   function img(s){ return new Promise(function(ok,ko){ var i=new Image(); i.decoding='async'; i.onload=function(){ if(i.decode) i.decode().then(function(){ok(i);},function(){ok(i);}); else ok(i); }; i.onerror=ko; i.src=s; }); }
-  /* decoded off the main thread where the browser can, so the upload does not freeze the page */
+  /* decoded off the main thread where the browser can, fetched behind what the page needs first */
   function load(s){ if(!window.createImageBitmap||!window.fetch) return img(s);
-    return fetch(s).then(function(r){ if(!r.ok) throw r.status; return r.blob(); }).then(function(b){ return createImageBitmap(b); }).catch(function(){ return img(s); }); }
+    return fetch(s,{priority:'low'}).then(function(r){ if(!r.ok) throw r.status; return r.blob(); }).then(function(b){ return createImageBitmap(b); }).catch(function(){ return img(s); }); }
   function idle(f){ if(window.requestIdleCallback) requestIdleCallback(f,{timeout:400}); else setTimeout(f,40); }
-  function pinAt(lon){ if(!pin) return; var m=E.mark(lon), w=box.clientWidth;
-    var tx='translate3d('+((m.x-P0.x)*w).toFixed(1)+'px,'+((m.y-P0.y)*w).toFixed(1)+'px,0)';
-    if(tx!==pinTx){ pin.style.transform=tx; pinTx=tx; } pin.classList.toggle('sx-off',m.z<.2); }
-  function frame(now){ raf=0; if(!run) return;
-    /* it holds still while it takes the poster's place, then starts to turn, gently */
-    var dt=prev?Math.min(now-prev,50)/1000:0; prev=now;
-    if(L0){ var k=cl((now-L0-900)/1600); T+=dt*k*k*(3-2*k); }
-    if(!lastDraw||now-lastDraw>=minDt){ lastDraw=now; var lon=E.draw(T); pinAt(lon);
-      if(!L0){ L0=now; box.classList.add('sx-live','sx-ready'); setTimeout(function(){ box.classList.add('sx-done'); },900); } }
-    raf=requestAnimationFrame(frame); }
-  function start(){ if(run||!E||!ready||document.hidden) return; run=true; prev=0; lastDraw=0; raf=requestAnimationFrame(frame); }
+
+  var T=0, born=0, prev=0, warm=0, gaps=[], beat=0, every=1, half=1, again=true, n=0, seen=0, late=0;
+  function frame(now){ raf=0; if(!run||!E) return; raf=requestAnimationFrame(frame);
+    var gap=prev?now-prev:0; prev=now;
+    /* the screen's own beat, from its first frames: 60, 90 or 120 a second, or 30 with the battery low */
+    if(!beat&&gap){ gaps.push(gap); if(gaps.length>=14){ beat=Math.max(4,gaps.sort(function(a,b){ return a-b; })[4]); every=Math.max(1,Math.round(15/beat)); } }
+    /* it holds still while it takes the poster's place, then starts to turn, gently. It is where the clock says, however
+       late a frame is; only a long sleep does not count */
+    if(born){ var k=cl((now-born-800)/1400); T+=Math.min(gap,250)/1000*k*k*(3-2*k);
+      if(beat&&k===1){ seen++; if(gap>beat*1.6) late++;
+        if(seen>=(half<2?120:900)){
+          if(half<2&&late>30){ if(!LITE&&!small&&res()>B) small=true; else half=2; }
+          else if(half>1&&again&&late<20){ half=1; again=false; }
+          seen=late=0; } } }
+    if(n++%(every*half)) return;
+    place(E.draw(T));
+    /* drawn three times out of sight first: a card builds its program on the first, and that one is slow */
+    if(!born&&++warm>3){ born=now; box.classList.add('sx-live','sx-ready'); setTimeout(function(){ box.classList.add('sx-done'); },900); } }
+  function start(){ if(run||!E||!ready||document.hidden||!visible) return; run=true; prev=0; seen=late=0; raf=requestAnimationFrame(frame); }
   function stop(){ run=false; if(raf) cancelAnimationFrame(raf); raf=0; }
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visible=es[0].isIntersecting; if(visible) start(); else stop(); }).observe(hero);
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else start(); });
   function boot(){
+    if(booted) return;
+    /* on a phone the context is made, and the maps go to the graphics card, between strokes of the thumb */
+    if(LITE&&moving(250)) return void setTimeout(boot,150);
+    booted=true;
     window.sxEarth(box,{px:res,dot:function(px){ return D*px/B; }},function(e){
       if(!e) return; E=e;
       /* the same maps the poster was rendered with: 4k for the 1400 px poster, 2k for the 860 px one */
       var src=B>1000&&E.big()?['img/earth-day-4k.webp','img/earth-night-4k.webp','img/earth-clouds-2k.webp']:['img/earth-day-2k.webp','img/earth-night-2k.webp','img/earth-clouds-1k.webp'];
       Promise.all(src.map(load)).then(function(im){
-        var k=0; (function up(){ if(!E) return; E.tex(k,im[k]); if(im[k].close) im[k].close(); k++; if(k<3) idle(up); else { E.cloudOn(1); ready=true; if(visible) start(); } })();
+        var k=0; (function up(){ if(!E) return; if(LITE&&moving(150)) return void setTimeout(up,120);
+          E.tex(k,im[k]); if(im[k].close) im[k].close(); k++; if(k<3) idle(up); else { E.cloudOn(1); ready=true; start(); } })();
       },function(){ /* the poster stays */ });
-      E.cv.addEventListener('webglcontextlost',function(ev){ ev.preventDefault(); stop(); E=null; ready=false; box.classList.remove('sx-live','sx-done'); },false);
-      if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visible=es[0].isIntersecting; if(visible) start(); else stop(); }).observe(hero||box);
-      document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else if(visible) start(); });
+      E.cv.addEventListener('webglcontextlost',function(ev){ ev.preventDefault(); stop(); place(E.home); E=null; ready=false; box.classList.remove('sx-live','sx-done'); },false);
     });
   }
+  /* right after the poster is here, in idle time: the rest of the page is not waited for */
   function later(){ if(window.requestIdleCallback) requestIdleCallback(boot,{timeout:900}); else setTimeout(boot,120); }
-  if(document.readyState==='complete') later(); else addEventListener('load',later);
+  var still=box.querySelector('img');
+  if(!still||still.complete||document.readyState==='complete') later(); else { still.addEventListener('load',later); addEventListener('load',later); }
 })();
 
 /* ---------- triptych: compositor-only (transform and opacity), driven by scroll ---------- */

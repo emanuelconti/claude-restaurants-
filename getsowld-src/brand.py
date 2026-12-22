@@ -3,8 +3,8 @@
     python3 getsowld-src/brand.py /tmp/brand
 
 Writes:
-  img/og-earth.jpg       link preview, 1200x630 (og:image and twitter:image point here)
-  img/og.jpg             the same image, for anyone who still has the old address
+  img/og-cities.jpg      link preview, 1200x630 (og:image and twitter:image point here)
+  img/og-earth.jpg, img/og.jpg      the same image, for anyone who still has an old address
   img/apple-touch-icon.png, img/icon-512.png        full-bleed icons
   img/favicon-32.png, favicon.ico (16, 32, 48), img/mark.svg   browser tab icons
 
@@ -22,8 +22,9 @@ site = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'getsowld-
 img = os.path.join(site, 'img')
 
 og = Image.open(os.path.join(src, 'og.png')).convert('RGB').resize((1200, 630), Image.LANCZOS)
-og.save(os.path.join(img, 'og-earth.jpg'), quality=88, optimize=True, progressive=True, subsampling='4:2:0')
-shutil.copyfile(os.path.join(img, 'og-earth.jpg'), os.path.join(img, 'og.jpg'))
+og.save(os.path.join(img, 'og-cities.jpg'), quality=88, optimize=True, progressive=True, subsampling='4:2:0')
+for old in ('og-earth.jpg', 'og.jpg'):
+    shutil.copyfile(os.path.join(img, 'og-cities.jpg'), os.path.join(img, old))
 
 full = Image.open(os.path.join(src, 'icon-full.png')).convert('RGB')
 full.resize((180, 180), Image.LANCZOS).save(os.path.join(img, 'apple-touch-icon.png'), optimize=True)
@@ -34,5 +35,5 @@ round_.resize((32, 32), Image.LANCZOS).save(os.path.join(img, 'favicon-32.png'),
 round_.resize((48, 48), Image.LANCZOS).save(os.path.join(site, 'favicon.ico'), sizes=[(16, 16), (32, 32), (48, 48)])
 shutil.copyfile(os.path.join(src, 'mark.svg'), os.path.join(img, 'mark.svg'))
 
-for f in ('img/og-earth.jpg', 'img/apple-touch-icon.png', 'img/icon-512.png', 'img/favicon-32.png', 'favicon.ico', 'img/mark.svg'):
+for f in ('img/og-cities.jpg', 'img/apple-touch-icon.png', 'img/icon-512.png', 'img/favicon-32.png', 'favicon.ico', 'img/mark.svg'):
     print(f, os.path.getsize(os.path.join(site, f)), 'bytes')
