@@ -29,6 +29,6 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 - Scheduled tasks have their repositories attached since 22 December 2026. If one cannot push, write nothing to the owner: the daily check sees it.
 
 ## 4. Continuous optimisation
-- Every producer run reads `performance/<brand>.json`, repeats the hook and format of the best recent post twice, pauses a format below the median two runs in a row, and writes it in `editorial/optimisation-<date>.md`. All sessions read that file before choosing a topic, so they learn from each other.
+- Every producer run reads `performance/OPTIMISATION.md` (all accounts, rewritten every 4 hours by the publisher) and `performance/<brand>.json`, repeats the hook and format of the best recent post twice, pauses a format below the median two runs in a row, and writes it in `editorial/optimisation-<date>.md`. All sessions read that file before choosing a topic, so they learn from each other.
 - Owner on the Reels so far: "super AI e schifosi". No Reel on an empty paper background: every beat shows a real photo or real footage full screen, words as a person types them in the app (the `native` look of `editor-kit/photo_carousel.py`).
 - Free sources already checked: Mixkit clips marked "Stock Video Free License" (commercial and social use, no credit needed; never the "Restricted" ones), NASA images (images-api.nasa.gov), Pexels.

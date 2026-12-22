@@ -126,5 +126,10 @@ Five Facebook link-card posts (6 to 8 November) came from the OLD source-branch 
 
 ## Token renewal (5 December 2026, no owner step, no extra secret)
 - Every publisher run (controller.py) and the health step call `social-cloud-backup/token_store.py`: Threads GMS is refreshed every 7 days (th_refresh_token, 60-day tokens) and Pinterest when its access token has under 10 days or its 60-day rotating refresh token under 40 days.
-- The newest values are kept in `social-cloud-backup/tokens.enc.json` (private repo), encrypted and authenticated with a key derived from PINTEREST_APP_SECRET_GMS (fallback YOUTUBE_CLIENT_SECRET_GMS); the receipts step commits it. Do not edit or delete it: Pinterest's previous refresh tokens stop working after rotation.
+- The newest values are kept in `social-cloud-backup/tokens.enc.json` (the repository is PUBLIC, because Instagram fetches the media from it; the file is unreadable without the key), encrypted and authenticated with a key derived from PINTEREST_APP_SECRET_GMS (fallback YOUTUBE_CLIENT_SECRET_GMS); the receipts step commits it. Do not edit or delete it: Pinterest's previous refresh tokens stop working after rotation.
 - A new token put in the secrets by the owner is detected and followed automatically.
+
+## Graph API v27.0 and results every four hours (22 December 2026)
+- All Meta calls use v27.0. Meta removes v21.0 on 21 January 2027; do not write v21.0 in new code. `publishers/sp/insights_access_check.py` still compares the two on purpose.
+- `health_report.py` refreshes each account's numbers every 4 hours (was once a day): followers, views, reach, saves and shares where the token allows it (`publishers/ig_metrics.py` stops at the first refusal and writes the reason in `insights_error`).
+- Then `optimise.py` writes `performance/OPTIMISATION.md` (read it before making posts), `optimisation.json` and `history.json` (every measured post since November; snapshots only hold the last 30 to 50). It runs in GitHub Actions, uses no Claude or Codex quota, publishes nothing and changes no queue.

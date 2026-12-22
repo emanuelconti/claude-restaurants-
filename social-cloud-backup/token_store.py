@@ -6,7 +6,7 @@ token valid 60 days, and our runs saw it return a NEW string while the saved one
 must be kept, and repository secrets cannot be written by the workflow token.
 
 How: the publisher calls renew() at the start of every run. The newest values live in tokens.enc.json in this
-private repository, encrypted and authenticated with a key derived from a secret that already exists and does
+repository (public: Instagram fetches the media from it), encrypted and authenticated with a key derived from a secret that already exists and does
 not rotate (PINTEREST_APP_SECRET_GMS, else YOUTUBE_CLIENT_SECRET_GMS). Encryption is stdlib only:
 HMAC-SHA256 keystream (counter mode) + HMAC-SHA256 tag over nonce and ciphertext (encrypt-then-MAC).
 The "Persist publication receipts" step commits the file with state.json.
