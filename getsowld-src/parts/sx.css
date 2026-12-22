@@ -126,10 +126,11 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-globe.sx-live canvas{opacity:1}
 .sx-globe.sx-done img{visibility:hidden}
 .sx-hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;z-index:-1;pointer-events:none;background:linear-gradient(rgba(4,7,13,0),#04070d)}
-/* the cities' names: white, all alike, each beside its light. parts/sx.js seats them, frame by frame, and gives them sx-on
-   while they show. The soft shadow keeps them readable over the clouds */
-.sx-city{position:absolute;left:0;top:-6px;pointer-events:none;font-family:var(--sx-sans);font-weight:500;font-size:11.5px;line-height:12px;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:#fff;text-shadow:0 0 14px rgba(4,7,13,.9),0 0 5px rgba(4,7,13,.75),0 0 2px rgba(4,7,13,.6);opacity:0;transition:opacity .35s linear;will-change:transform}
-.sx-ready .sx-city.sx-on{opacity:1;transition-duration:.7s;transition-delay:var(--d)}
+/* the cities' names: white, all alike, each beside its light, as small and light as they still read: the planet is what one
+   looks at. parts/sx.js seats them, frame by frame, and gives them sx-on while they show. The soft shadow keeps them
+   readable over the clouds */
+.sx-city{position:absolute;left:0;top:-6px;pointer-events:none;font-family:var(--sx-sans);font-weight:400;font-size:11.5px;line-height:12px;letter-spacing:.01em;white-space:nowrap;color:rgba(255,255,255,.88);text-shadow:0 0 5px rgba(4,7,13,.75),0 0 2px rgba(4,7,13,.5);opacity:0;transition:opacity .6s linear;will-change:transform}
+.sx-ready .sx-city.sx-on{opacity:1;transition-duration:.9s;transition-delay:var(--d)}
 .sx-hero-in{position:relative;z-index:1;width:100%;max-width:1440px;margin:0 auto;padding:0 24px;box-sizing:border-box}
 @media (min-width:768px){.sx-hero-in{padding:0 64px}}
 @media (min-width:1280px){.sx-hero-in{padding:0 96px}}
@@ -146,9 +147,8 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
   .sx-h1{font-size:clamp(36px,9.6vw,46px);margin-top:18px}
   .sx-lead{font-size:16px;margin-top:18px}
   .sx-ctas{margin-top:26px}
-  .sx-city{font-size:9.5px;letter-spacing:.14em}
+  .sx-city{font-size:9.5px}
 }
-@media (max-width:374px){.sx-city{font-size:8.5px;letter-spacing:.1em}} /* San Francisco and the names across the ocean, side by side */
 @media (max-width:899px) and (max-height:700px){.sx-hero{padding-top:92px}.sx-lead{font-size:15px;line-height:1.55}}
 
 /* ---------- thesis ---------- */

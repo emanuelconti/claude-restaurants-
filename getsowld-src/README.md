@@ -16,7 +16,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `build.py` | Builds the page. It writes the new head, header, hero, thesis, triptych, manifesto, experiment, CTA and footer. It remaps the old violet colours, swaps photos and icons in the kept blocks, sets the section order and inlines everything. Run it with no arguments to write `../getsowld-site/index.html`. |
 | `parts/sx.css` | The design system and every new style. It is not inside `@layer`, so it overrides the old Tailwind CSS. |
 | `parts/sx.js` | The live globe start, header and menu, word reveals, chart progress, and in-page links (`sxJump`). |
-| `earth.js` | The WebGL 1 Earth: day, night lights, clouds, the sun on the sea and atmosphere, all in one ray-traced sphere, and the four cities' lights (`sxCities`) lying on its surface. |
+| `earth.js` | The WebGL 1 Earth: day, night lights, clouds, the sun on the sea and atmosphere, all in one ray-traced sphere, and the cities' lights (`sxCities`) lying on its surface. |
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
 | `parts/open.css`, `parts/fonts.js` | The opening: the poster fades in over the preview, and header and hero text wait for their fonts, so nothing jumps. |
 | `purge.py` | Drops the rules of the old Tailwind stylesheet that can never apply to this page (about 300 KB down to 67 KB). `build.py` runs it. |

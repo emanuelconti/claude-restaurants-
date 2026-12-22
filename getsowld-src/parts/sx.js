@@ -65,7 +65,7 @@ document.addEventListener('click',function(e){
 
   /* the names, each beside its light (window.sxCities, the same order as in the page) and travelling with it. A name shows
      while its city faces us, while it is whole on the screen and while it touches no other name or the title */
-  var T=0, words=0, taken=[], GAP=B===860?9:12, HALF=4; /* T: seconds of turning; words: the title's right edge */
+  var T=0, words=0, taken=[], GAP=B===860?6:8, HALF=4; /* T: seconds of turning; words: the title's right edge */
   var names=[].map.call(box.querySelectorAll('[data-city]'),function(el){ return {el:el,c:window.sxCities[+el.getAttribute('data-city')],left:el.getAttribute('data-side')==='l',dy:+el.getAttribute('data-dy'),w:0,on:false}; });
   function place(lon){ if(!gs) return; taken.length=0;
     var from=Math.max(sL+8,words,2), to=Math.min(sR-8,gs-2);
@@ -80,7 +80,7 @@ document.addEventListener('click',function(e){
   if(window.ResizeObserver){ var title=hero.querySelector('.sx-h1'), ro=new ResizeObserver(function(es){ es.forEach(function(e){
       if(e.target===box){ gs=e.contentRect.width; var l=box.getBoundingClientRect().left, R=document.createRange(); sL=-l; sR=root.clientWidth-l; words=0;
         if(B!==860&&title){ R.selectNodeContents(title); words=[].reduce.call(R.getClientRects(),function(m,q){ return Math.max(m,q.right); },0)-l+16; } return; }
-      names.forEach(function(n){ if(n.el===e.target) n.w=e.contentRect.width-1.5; }); }); place(facing()); }); /* 1.5: the empty space after the last letter */
+      names.forEach(function(n){ if(n.el===e.target) n.w=e.contentRect.width; }); }); place(facing()); });
     ro.observe(box); names.forEach(function(n){ ro.observe(n.el); }); }
   if(RM) return; /* the names stand on the still picture too; what follows is only for the globe that turns */
 
