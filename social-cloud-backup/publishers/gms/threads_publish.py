@@ -197,7 +197,10 @@ def media_params(folder: str, meta: dict, text: str, base_url: str | None, user:
     video = os.environ.get("GMS_PUBLIC_VIDEO_URL", "").strip()
     try:
         if video:
-            return "VIDEO", {"media_type": "VIDEO", "video_url": video, "text": text}
+            params = {"media_type": "VIDEO", "video_url": video, "text": text}
+            if os.environ.get("REEL_MADE_WITH_AI", "") == "1":
+                params["is_made_with_ai"] = "true"  # owner, 22 December 2026: Threads shows "AI info"
+            return "VIDEO", params
         slides = (meta.get("slides") or ["slide-01.jpg"])[:3]
         urls = []
         for name in slides:

@@ -12,6 +12,11 @@ def reel_folder(item):
  name=item.get('reel_dir','reel')
  assert Path(name).name==name and re.fullmatch(r'reel(-[1-8])?',name),name
  return R/'queue'/item['brand']/item['date']/name
+def made_with_ai(folder):
+ """A Reel with a synthetic voice or generated footage must carry each network's AI label."""
+ path=folder/'reel.json'
+ meta=json.loads(path.read_text()) if path.exists() else {}
+ return meta.get('voiced') is True or meta.get('ai_generated') is True
 def verify(item):
  folder=R/item['folder']
  assert folder.resolve().is_relative_to((R/'queue').resolve())
@@ -196,6 +201,9 @@ def process_channel(b,channel):
   reel_base=f'https://raw.githubusercontent.com/emanuelconti/claude-restaurants-/{sha}/social-cloud-backup/queue/{b}/{item["date"]}/{reel_dir}/'
   os.environ['REEL_PUBLIC_VIDEO_URL']=os.environ['GMS_PUBLIC_VIDEO_URL']=reel_base+'reel.mp4' if reel else ''
   os.environ['REEL_PUBLIC_COVER_URL']=reel_base+'cover.jpg' if reel and 'cover.jpg' in item.get('reel_sha256',{}) else ''
+  # Owner, 22 December 2026: a synthetic voice or generated footage is declared on every network. Threads reads this
+  # flag (its publisher only sees the companion carousel); the Reel publishers read reel.json themselves.
+  os.environ['REEL_MADE_WITH_AI']='1' if reel and made_with_ai(reel_folder(item)) else ''
   if channel=='ig':
    script='reel_publish.py' if reel else 'ig_publish.py'
    args+=['--token-env',brands[b][0]]
