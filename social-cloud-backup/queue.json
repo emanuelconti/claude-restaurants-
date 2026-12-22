@@ -25334,5 +25334,31 @@
     },
     "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-23-6",
+    "brand": "sin",
+    "date": "2026-12-23",
+    "slot": 6,
+    "title": "Today, this robot breaks a record on Mars.",
+    "folder": "queue/sin/2026-12-23/carousel-6",
+    "sha256": {
+      "carousel.json": "3336420a1676f0f5fa0eeea8b69997b60da72b94e4d288a097946ca5816eeb1a",
+      "slide-01.jpg": "42be74879cb3a8e94d491b62a70c35e069c0f19e85e2beb43fa273225d055512",
+      "slide-02.jpg": "84b241bec4122216db41c9a155ddcbfdfad503785658efe0a1f818760d5c0714",
+      "slide-03.jpg": "4f774b917c24b9519ac3a927530e86f8add8ad426f2122585d0cdf60a7073dd3",
+      "slide-04.jpg": "d42528c9402f5383b4aa6585ed667e38d98bb7d2019b08197846cd61415f338b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Record read in NASA's release of 8 December 2026. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "5c819a49140ce2af8a1873462ecff8f42955e2aeeaef3d15e7290488163790a7",
+      "reel.json": "1a40f50a9796c7328cc70bd1ad500ac807158464786b89462b31937ad6719f39",
+      "cover.jpg": "24620538f2fe207169477569921a4a5cb3faa3b06e67df2e910dc01c3f20f094"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Record read in NASA's release of 8 December 2026. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 18.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB.",
+    "publish_order": 0
   }
 ]

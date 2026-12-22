@@ -1,0 +1,164 @@
+{
+ "brand": "sin",
+ "title": "These robots elect their own boss.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "These robots elect their own boss.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "These robots elect their own boss.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Three small rovers, made for the Moon.",
+   "pause": 0.3,
+   "caps": [
+    "Three small rovers,",
+    "made for the Moon."
+   ]
+  },
+  {
+   "text": "Nobody on Earth tells them who does what.",
+   "pause": 0.3,
+   "caps": [
+    "Nobody on Earth",
+    "tells them",
+    "who does what."
+   ]
+  },
+  {
+   "text": "They pick a leader. The leader splits the work.",
+   "pause": 0.35,
+   "caps": [
+    "They pick a leader.",
+    "The leader",
+    "splits the work."
+   ]
+  },
+  {
+   "text": "No meetings. No emails.",
+   "pause": 0.35,
+   "caps": [
+    "No meetings.",
+    "No emails."
+   ]
+  },
+  {
+   "text": "Send this to your boss.",
+   "pause": 0.2,
+   "caps": [
+    "Send this",
+    "to your boss."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "cadre.mp4",
+   "from": 7.65,
+   "crop": [
+    1271,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "cadre.mp4",
+   "from": 9.0,
+   "path": [
+    [
+     0,
+     0.25,
+     0.445,
+     1.45
+    ],
+    [
+     2.6,
+     0.82,
+     0.47,
+     1.45
+    ]
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "cadre.mp4",
+   "from": 31.75,
+   "punch": 0.05,
+   "crop": [
+    590,
+    0,
+    466,
+    829
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "cadre.mp4",
+   "from": 12.62,
+   "speed": 0.8,
+   "punch": 0.05,
+   "crop": [
+    690,
+    0,
+    453,
+    806
+   ]
+  },
+  {
+   "at": "say:4+1.35",
+   "clip": "cadre.mp4",
+   "from": 17.1,
+   "speed": 0.55,
+   "punch": 0.05,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "cadre.mp4",
+   "from": 21.5,
+   "punch": 0.05,
+   "crop": [
+    660,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "cadre.mp4",
+   "from": 34.65,
+   "punch": 0.05,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 61,
+  "gain": 0.36
+ }
+}

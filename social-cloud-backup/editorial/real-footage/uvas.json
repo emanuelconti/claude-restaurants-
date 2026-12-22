@@ -1,0 +1,131 @@
+{
+ "brand": "sp",
+ "title": "Tonight, Spain races to eat 12 grapes.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "Tonight, Spain races to eat 12 grapes.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 102
+ },
+ "say": [
+  {
+   "text": "Tonight, all of Spain races to eat twelve grapes.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Midnight. Twelve bells. One grape for each one.",
+   "pause": 0.3,
+   "caps": [
+    "Midnight.",
+    "Twelve bells.",
+    "One grape",
+    "for each one."
+   ]
+  },
+  {
+   "text": "Finish them all, and you get a year of luck.",
+   "pause": 0.3,
+   "caps": [
+    "Finish them all,",
+    "and you get",
+    "a year of luck."
+   ]
+  },
+  {
+   "text": "Laugh with your mouth full, and you lose.",
+   "pause": 0.4,
+   "caps": [
+    "Laugh with",
+    "your mouth full,",
+    "and you lose."
+   ]
+  },
+  {
+   "text": "Who in your group always loses?",
+   "pause": 0.2,
+   "caps": [
+    "Who in your group",
+    "always loses?"
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk4152.mp4",
+   "from": 7.3,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "photo": "photos/px39397751.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.05
+    ],
+    [
+     4.2,
+     0.5,
+     0.53,
+     1.75
+    ]
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk51531.mp4",
+   "from": 0.6,
+   "punch": 0.05,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk51532.mp4",
+   "from": 1.3,
+   "punch": 0.05,
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "mk51538.mp4",
+   "from": 2.2,
+   "punch": 0.05,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 44,
+  "gain": 0.4
+ }
+}
