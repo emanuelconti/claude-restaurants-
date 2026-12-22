@@ -1,0 +1,142 @@
+{
+ "brand": "gms",
+ "title": "Every friend group has these three. Which are you?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Every friend group|has these three.",
+  "to": "say:2-0.03",
+  "y": 0.66,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "42757.mp4",
+   "from": 0.6,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "42761.mp4",
+   "from": 6.0,
+   "crop": [
+    1010,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "42756.mp4",
+   "from": 1.6,
+   "crop": [
+    400,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "42762.mp4",
+   "from": 4.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "42755.mp4",
+   "from": 4.4,
+   "crop": [
+    1313,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "42757.mp4",
+   "from": 2.8,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "1, 2 or 3?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.68,
+   "size": 140,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Every friend group has these three.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "One. Always cold.",
+   "caps": [
+    "1. Always cold."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Two. Only came for the snacks.",
+   "caps": [
+    "2. Only came|for the snacks."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Three. Laughs at their own jokes.",
+   "caps": [
+    "3. Laughs at|their own jokes."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "You need all three.",
+   "caps": [
+    "You need all three."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "So, which one are you?",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 43,
+  "gain": 0.35
+ },
+ "grade": "bright"
+}

@@ -1,0 +1,142 @@
+{
+ "brand": "gms",
+ "title": "POV: she said 'home by ten'. It's 2am.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+12%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: she said|“home by ten”.|It's 2am.",
+  "to": "say:2-0.03",
+  "y": 0.64,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "42591.mp4",
+   "from": 13.6,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "42590.mp4",
+   "from": 2.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "42589.mp4",
+   "from": 4.6,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "42582.mp4",
+   "from": 1.2,
+   "crop": [
+    780,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "42583.mp4",
+   "from": 1.0,
+   "crop": [
+    1240,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "42583.mp4",
+   "from": 10.2,
+   "crop": [
+    1240,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag your|“home by ten” friend.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "P.O.V.: she said, home by ten. It's two a.m.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "At nine, she was so tired.",
+   "caps": [
+    "9pm: “so tired.”"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "At ten, just one more song.",
+   "caps": [
+    "10pm: “one more song.”"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Midnight. I'm on my way!",
+   "caps": [
+    "Midnight:|“I’m on my way!”"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Two a.m. Nobody wants to go home.",
+   "caps": [
+    "2am: nobody wants|to go home."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Tag your home by ten friend.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 45,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

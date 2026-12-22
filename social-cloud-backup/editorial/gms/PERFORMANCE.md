@@ -2,6 +2,10 @@
 
 Cloud outcome,22December08:56UTC: validate51014825141/job157499881068 executedfff37cf on the937-item queue.176tests pass with three known dependency skips;727actualMP4checks and manifest hashes pass. Full approval correctly refuses16existing editorial holds, printing only the first five historic reasons. Health, receipt persistence and normal45-minute rearm succeed; no publication or actual listening in validate, no further unchanged revalidation. SP23-2 remains the exact reviewed carousel admitted by primary; the NASA Sowld alternative stays an unused draft. This is technical/admission evidence, not measured engagement growth.
 
+## OTTIMIZZAZIONE GMS 2026-12-22 20:20 UTC (GMS A MANETTA)
+
+Best / worst / format copied / change: no new GMS post is old enough since the 17:00 run, so best stays "Five texts for the friend who's quiet this December" (8 YouTube views) and worst "Which one are you today?" (0 views, 0 likes); formats copied = the "I haven't done much this year" recap (Chatfuel, update of 15 December: about 274,000 Reels) and the two-friends-two-tastes joke (SocialBee, 10 December), plus POV and "which one are you"; change = every Reel is one small scene with a joke or a turn (the cake, home by ten), instead of a list of advice. Numbers are tiny: a direction, not a proof. Compare 23-10 to 23-13 with 23-8 and 23-9 after 24 hours.
+
 ## OTTIMIZZAZIONE GMS 2026-12-22 17:00 UTC (GMS A MANETTA)
 
 Best / worst / format copied / change: best = "Five texts for the friend who's quiet this December" (8 YouTube views, the most in 14 days) and "When she says she's fine, but she isn't" (1 Instagram like); worst = "Which one are you today?" (22 December, 0 views, 0 likes); formats 4 (POV) and 9 (this or that), plus 6 (send this to, the friend line of the best post) and 8; the web check found no roundup that ranks formats for friendship accounts this week, so the choice comes from VIRAL_FORMATS.md; change = Reels of real moving footage with people laughing (`clipreel.py`) instead of the paper background. Numbers are tiny (median 0): a direction, not a proof. Read layout "footage" against "voicepaper" after 24 hours.

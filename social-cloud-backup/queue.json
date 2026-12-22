@@ -25793,5 +25793,101 @@
       "reel.mp4": "6ebbd63cb06f7da0290ca3e24bb9c1c0f8c9768dc80bde55efba5e8d50f0093d"
     },
     "reel_qa": "Reel of real moving footage, 8 shots of Christmas cards, gifts and candles, words as typed in the app. Finished film viewed two frames a second (36 frames): no word on a face, hook on screen from the first frame, last line stays to the end; the decoded voice was read back by an offline recogniser and matches the script. Replaces the paper Reel held for its look. 17.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.0 dB."
+  },
+  {
+    "id": "gms-2026-12-23-10",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 10,
+    "title": "She said 'I'm not hungry'. Then the cake came.",
+    "folder": "queue/gms/2026-12-23/carousel-10",
+    "sha256": {
+      "carousel.json": "5a78952baff558fc6e3295168c897a2d3b32bd75c692707782156b655cf35038",
+      "slide-01.jpg": "4d3cf343172d1061debf9957596fc4996dbe8ea7ace5f56b09908a6ba5857625",
+      "slide-02.jpg": "1510a1a089b2c57fd4e1c2da7dc355a5b3845737fe62dc62dc52a2d5c7354675"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reel of real moving footage, 7 shots of two friends, a cake and milkshakes on a terrace, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "dd75d08e6a72e5d1c75306f5215150eb9c5ef7f8cd16d2f7880002fd08f3157e",
+      "reel.json": "7f6e9469c171cbcd5226c9bee9cbcd2a10fdad3a8ed40395e299530c8d27e7f5",
+      "reel.mp4": "10fea0c7560a030fcefc7ea1fae52b69a8c14836847a6395f84a780cc755187a"
+    },
+    "reel_qa": "Reel of real moving footage, 7 shots of two friends, a cake and milkshakes on a terrace, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to. 15.2 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-23-11",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 11,
+    "title": "'I did nothing this year.' Are you sure?",
+    "folder": "queue/gms/2026-12-23/carousel-11",
+    "sha256": {
+      "carousel.json": "1a9973bae28b69786e46a42b6b366ed0e808deab5d167c0e87b7b80b6997240d",
+      "slide-01.jpg": "0efeb544581e891bb024229e704dcaffc869e61a7854d68601a0ca52066b212e",
+      "slide-02.jpg": "1be413aa0270e7978d6834847dde0177f9c61287d7ae2dd54b5477d8b48d18f3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reel of real moving footage, 7 shots of people at home and in a garden, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "d7d86dfc1b35da41bc5477f8069914897ec403f16ad50ec86d135409f8dce4b6",
+      "reel.json": "3989a47901cc3ff562aece021a164b90e5588887558b3bb69f0c313f86aed356",
+      "reel.mp4": "7f04ad1e661194152fa9ba48bf970363ba4032b1e6a04a6d2eafc459a4e1f89d"
+    },
+    "reel_qa": "Reel of real moving footage, 7 shots of people at home and in a garden, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to. 14.9 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-23-12",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 12,
+    "title": "Every friend group has these three. Which are you?",
+    "folder": "queue/gms/2026-12-23/carousel-12",
+    "sha256": {
+      "carousel.json": "bb8fc6c79e76fc19cd065ba5fe0b034834e70a964cbdcea447cd025cdd390684",
+      "slide-01.jpg": "3c5d95d606cac7e564cfa8f5635122fd2e7d729e76a3b3ed812b18668348d2a5",
+      "slide-02.jpg": "ee1bd20d8d38bb18e32650c862123545d1a336f15bc2c860443e364e103d9e78"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reel of real moving footage, 6 shots of friends around a fire at night, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "2178a7d92418aa82c5662dd6561668282250a18b80972dfb73229480004fc284",
+      "reel.json": "84d1fd654ceb28cc6373eb182a69420c0122828133863eb1bde19ff33da5c243",
+      "reel.mp4": "719a1ea64f5a4d3996edc5ef2b8a7fa028f2a38d0cefc9f891ca97d42c48c50f"
+    },
+    "reel_qa": "Reel of real moving footage, 6 shots of friends around a fire at night, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to. 13.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-23-13",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 13,
+    "title": "POV: she said 'home by ten'. It's 2am.",
+    "folder": "queue/gms/2026-12-23/carousel-13",
+    "sha256": {
+      "carousel.json": "d2de4f62db4eafa88b08c0361746b79bae99230e42c5e613c4f3184ac999668b",
+      "slide-01.jpg": "e383c98f0601170d4bd30f48e5dc7f5ef75b919989a6835d19bf376b13d8fe35",
+      "slide-02.jpg": "d4ba54220a0e2583cc9a53ed8005182e16aaa285b99ac7b9eb744e0f439ac5cc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reel of real moving footage, 6 shots of friends on a night bus in neon light, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "54f3da2a149262d04a1508802184865e2101d899b126f50e4a89995faedec0aa",
+      "reel.json": "5d4250d5f7268d793eb9552f507f593729416e9a6154115f009fc371a9ded77c",
+      "reel.mp4": "a3105d55ba1db5267eff39d4f38424494df2aaec74b8c0da52bf1e0d2eda902e"
+    },
+    "reel_qa": "Reel of real moving footage, 6 shots of friends on a night bus in neon light, words as typed in the app. Finished film viewed two frames a second: no word on a face's eyes, hook on screen from the first frame, last line stays to the end. Sound level measured, voice not listened to. 16.4 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   }
 ]

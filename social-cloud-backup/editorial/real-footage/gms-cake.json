@@ -1,0 +1,163 @@
+{
+ "brand": "gms",
+ "title": "She said 'I'm not hungry'. Then the cake came.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "She said “I'm not hungry”.|Then the cake came.",
+  "to": "say:2-0.03",
+  "y": 0.53,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "41235.mp4",
+   "from": 2.4,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "41232.mp4",
+   "from": 8.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "41233.mp4",
+   "from": 1.8,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "41230.mp4",
+   "from": 11.4,
+   "crop": [
+    1140,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "41224.mp4",
+   "from": 9.0,
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "41225.mp4",
+   "from": 5.4,
+   "crop": [
+    1290,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "41213.mp4",
+   "from": 3.2,
+   "crop": [
+    1250,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|your cake thief.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 104,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "She said, I'm not hungry. Then the cake came.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "You ordered one. For you.",
+   "caps": [
+    "You ordered one.",
+    "For you."
+   ]
+  },
+  {
+   "text": "Just a tiny bite.",
+   "caps": [
+    "“Just a tiny bite.”"
+   ],
+   "voice": "en-US-EmmaMultilingualNeural",
+   "style": "accent",
+   "pause": 0.3
+  },
+  {
+   "text": "That was not a tiny bite.",
+   "caps": [
+    "That was not|a tiny bite."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Half the cake. Gone.",
+   "caps": [
+    "Half the cake: gone."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Next time, order two.",
+   "caps": [
+    "Next time,|order two."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Send this to your cake thief.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 41,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

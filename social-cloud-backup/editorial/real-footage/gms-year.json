@@ -1,0 +1,177 @@
+{
+ "brand": "gms",
+ "title": "'I did nothing this year.' Are you sure?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I did nothing|this year.”",
+  "to": "say:3-0.03",
+  "y": 0.57,
+  "size": 108,
+  "style": "accent"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "41209.mp4",
+   "from": 5.2,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "41212.mp4",
+   "from": 1.6,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "12132.mp4",
+   "from": 3.6,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "41208.mp4",
+   "from": 1.5,
+   "crop": [
+    650,
+    0,
+    528,
+    940
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "41211.mp4",
+   "from": 2.6,
+   "crop": [
+    780,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "41234.mp4",
+   "from": 6.1,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "41223.mp4",
+   "from": 3.3,
+   "crop": [
+    660,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Are you sure?",
+   "at": "say:2",
+   "to": "say:3-0.03",
+   "y": 0.75,
+   "size": 108
+  },
+  {
+   "text": "Send this to someone|who needs it.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.8,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "I did nothing this year.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Are you sure?",
+   "show": false,
+   "pause": 0.4
+  },
+  {
+   "text": "You got up on the hard days.",
+   "caps": [
+    "You got up|on the hard days."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "You listened when a friend needed it.",
+   "caps": [
+    "You listened when|a friend needed it."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "You called back.",
+   "caps": [
+    "You called back."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "You even answered your texts. Eventually.",
+   "caps": [
+    "You even answered|your texts.",
+    "Eventually."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "That is not nothing.",
+   "caps": [
+    "That is not nothing."
+   ],
+   "y": 0.8,
+   "pause": 0.5
+  },
+  {
+   "text": "Send this to someone who needs it.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 42,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

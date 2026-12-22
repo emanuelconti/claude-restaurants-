@@ -18,6 +18,10 @@ the same listing also holds clips under the "Mixkit Restricted License" (persona
 | In bed with a phone | 39780, 39782, 39786 (alarm), 39789 |
 | Party in coloured light | 46871, 46873 to 46877, 46880 to 46882 (46872 and 46878 flash on and off: avoid) |
 | Dishes close up | 2427 to 2434, 2436 to 2446 (pasta, steak, cheesecake, prawns, salad); beer 8692 to 8712 (8712: a hand takes the glass and the table stays empty) |
+| Two friends with cake and milkshakes on a green terrace (warm, sunny) | 41213 (cheers, laughing), 41224 (cake from above), 41225, 41230 (eats from the plate), 41232 (cake close), 41233 (fork), 41235 and 41236 (vertical), 41223 and 41234 (her face) |
+| Friends on a night bus, neon light | 42582 (on the phone), 42583 (all laughing), 42589 (headphones, vertical), 42590 (bored, vertical), 42591 (dancing, vertical), 42592 |
+| Friends around a fire at night (dark: `"grade": "bright"`) | 42754, 42755, 42756 (marshmallow), 42757 (flames in front of her smile), 42760, 42761 (warm hands), 42762 (laughs at his own joke) |
+| At home | 41208 (video call in bed), 41209 (thinking, glasses), 41211 (tablet on the bed), 41212 (paper by the window), 12132 (listens to a friend, vertical) |
 | Other | 4152 and 4244 (fireworks), 3687 and 40344 (grapes), 4350 (a terrace in Paris: the street sign can be read, never call it Spain) |
 
 Quick licence test, checked on 22 December 2026 against 91 clips whose page had been read (39 restricted, 52 free, no
@@ -28,6 +32,9 @@ choose from: `<number>-thumb-360-0.jpg`, light copy `<number>-360.mp4`.
 Used by SocialPerks, not again before 11 January: 40529, 3544, 18263, 18302, 42778, 44002, 43247, 42776, 372, 8710
 (23 December); 44022, 44017, 44004, 2433, 2443, 43998, 44007, 44000 (27 December); 39789, 46880, 46876, 46881, 8712, 2441,
 43249, 39782 (28 December).
+
+Used by Good Message Studio on 23 December slots 10 to 13, not again before 12 January: the clips of the four rows above except
+41236, 42592, 42754 and 42760. Checked by the 1080p test only: that evening the clip pages answered 429, nobody read them.
 
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
