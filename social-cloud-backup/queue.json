@@ -25795,6 +25795,26 @@
     "reel_qa": "Reel of real moving footage, 8 shots of Christmas cards, gifts and candles, words as typed in the app. Finished film viewed two frames a second (36 frames): no word on a face, hook on screen from the first frame, last line stays to the end; the decoded voice was read back by an offline recogniser and matches the script. Replaces the paper Reel held for its look. 17.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.0 dB."
   },
   {
+    "id": "gms-2026-12-25-2",
+    "brand": "gms",
+    "date": "2026-12-25",
+    "slot": 2,
+    "title": "3 questions for Christmas dinner, not \"how's work?\"",
+    "folder": "queue/gms/2026-12-25/carousel-2",
+    "sha256": {
+      "carousel.json": "c0a43ebf76a75a587077348fa3a084bdb6175501ad6a9dc09a1cb51011449fda",
+      "slide-01.jpg": "317e698f66f0676cec9cc2d6dde288a82ade0f1d48e5462cd493001f14ea808f",
+      "slide-02.jpg": "3e948595d1bfb810a63ad70294269efbaaea0b92976bc016b9a1f7e481c2c508",
+      "slide-03.jpg": "9f3e4dd4583ad5eeff25c95a599b14eb74395a36818073af332d0e443f5eebd6",
+      "slide-04.jpg": "cf4f5dd284a0e16c2fb60c8a081ba776ee6a7601abc1cf0c83192dd0710ae29e",
+      "slide-05.jpg": "31004668fe65246a54b52a94c7170d77cca85b9b89e1fb6123c486276e6905cd",
+      "tiktok.mp4": "ea985f926d814f6739a7744fbb4c3ef649d567cd3df36926951fae03a30774df"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-2.json; cards you-are-not-alone-3, everything-will-be-okay-2, reviewed-dec05-5, reviewed-dec05-8. All five finished slides and thirteen frames of the video looked at one by one: every printed message whole and readable, no face covered, no word cut, short lines on one row; four different hoodie photos, none shown the day before or after.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13
+  },
+  {
     "id": "gms-2026-12-23-10",
     "brand": "gms",
     "date": "2026-12-23",
