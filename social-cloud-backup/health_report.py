@@ -96,17 +96,21 @@ def api(method,path,body=None):
  data=json.dumps(body).encode() if body is not None else None
  req=urllib.request.Request('https://api.github.com/repos/'+repo+'/'+path,data=data,method=method,headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','Content-Type':'application/json'})
  with urllib.request.urlopen(req,timeout=30) as response:return json.load(response)
+# Owner, 22 December 2026: GitHub answering 503 here turned a run red after its post was already out. The reminder
+# issue is only a reminder: a network error is a warning and the next run, 45 minutes later, writes it.
 if os.environ.get('GH_TOKEN'):
- title='Social publisher: reviewed queue needs attention'
- issues=api('GET','issues?state=open&per_page=100') or []
- existing=next((i for i in issues if i['title']==title and 'pull_request' not in i),None)
- if needs:
-  body='Primary/backup editors must replenish the reviewed queue. Publishing never invents or repeats missing content.\n\n'+'\n'.join(needs)+'\n\nSee SOCIAL_CLOUD_RUNBOOK.md and social-cloud-backup/health.json on codex/social-cloud-backup. No secrets are included.'
-  if not existing:api('POST','issues',{'title':title,'body':body})
-  elif existing.get('body')!=body:api('PATCH',f"issues/{existing['number']}",{'body':body})
- elif existing:api('PATCH',f"issues/{existing['number']}",{'state':'closed'})
-try:
- import optimise
- optimise.main(R,now)
-except Exception as error:print('Optimiser skipped:',type(error).__name__,'(publishing unaffected)')
+ try:
+  title='Social publisher: reviewed queue needs attention'
+  issues=api('GET','issues?state=open&per_page=100') or []
+  existing=next((i for i in issues if i['title']==title and 'pull_request' not in i),None)
+  if needs:
+   body='Primary/backup editors must replenish the reviewed queue. Publishing never invents or repeats missing content.\n\n'+'\n'.join(needs)+'\n\nSee SOCIAL_CLOUD_RUNBOOK.md and social-cloud-backup/health.json on codex/social-cloud-backup. No secrets are included.'
+   if not existing:api('POST','issues',{'title':title,'body':body})
+   elif existing.get('body')!=body:api('PATCH',f"issues/{existing['number']}",{'body':body})
+  elif existing:api('PATCH',f"issues/{existing['number']}",{'state':'closed'})
+ try:
+  import optimise
+  optimise.main(R,now)
+ except Exception as error:print('Optimiser skipped:',type(error).__name__,'(publishing unaffected)')
+ except OSError as e:print('::warning::queue reminder not updated this time ('+type(e).__name__+'); the next run retries.')
 print('Market result snapshots and independent queue-coverage checks completed.')
