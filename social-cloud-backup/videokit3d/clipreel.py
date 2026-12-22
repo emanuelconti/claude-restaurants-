@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""Reels cut from real footage and real photos (owner, 22 December 2026: posts die because they look machine-made).
+
+    python3 clipreel.py spec.json <reel folder> [--stills]      reel.mp4, cover.jpg (first frame) and stills.jpg
+
+spec.json:
+  {"brand": "sin", "title": "This is not CGI.", "seconds": 16.5 (only without a voice),
+   "hook": {"text": "This is not CGI.", "to": 2.8, "y": 0.09},         big, in white boxes, from the first frame
+   "shots": [{"at": 0, "clip": "edl.mp4", "from": 13.0, "speed": 1, "crop": [x, y, w, h]},   fills the frame
+             {"at": 2.4, "clip": "edl.mp4", "from": 171, "stack": [[x,y,w,h], [x,y,w,h]]},   two views, one above the other
+             {"at": 5, "photo": "tio.jpg", "move": "in|out|left|right|up|down", "focus": [0.5, 0.4], "zoom": 1.12}],
+   "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
+   "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
+   "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
+   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
+
+"say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
+it, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
+"voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
+"""
+import json
+import math
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parent / 'editor-kit'))
+import photo_carousel as pc  # noqa: E402
+
+W, H, FPS, SR = 1080, 1920, 30, 44100
+CLIPS = Path(os.environ.get('CLIPS', '.'))
+LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
+
+
+def find(name):
+    p = Path(name)
+    return p if p.exists() else CLIPS / name
+
+
+def boxes(text, brand, style, size, y):
+    """The words as an RGBA layer the size of the frame, in the boxes of the native carousel look."""
+    b = pc.BRANDS[LOOK[brand]]
+    layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    f, ls = pc.fit(text, b['display'], size, 50, W - 170, 4, 780)
+    ls = pc.balanced(text, f, len(ls), W - 170)
+    asc, desc = f.getmetrics()
+    top = int(y * H)
+    if style == 'bare':
+        d = ImageDraw.Draw(layer)
+        for k, ln in enumerate(ls):
+            x, yy = (W - f.getlength(ln)) / 2, top + k * f.size * 1.1
+            d.text((x, yy), ln, font=f, fill=(255, 255, 255, 255), stroke_width=7, stroke_fill=(0, 0, 0, 235))
+        return layer
+    ink, paper = ((14, 14, 18, 255), (255, 255, 255, 255)) if style == 'white' else ((255, 255, 255, 255), b['accent'] + (255,))
+    pc.text_boxes(layer, ls, f, top, ink, paper)
+    return layer
+
+
+def read_clip(shot, frames):
+    """Decoded frames of a clip shot, already cropped and scaled: uint8 (n, H, W, 3)."""
+    parts = shot.get('stack') or [shot['crop']]
+    h = H // len(parts)
+    chains, labels = [], []
+    for k, (x, y, w, ph) in enumerate(parts):
+        r = W / h  # crop each view further to the shape it fills
+        cw, ch = (w, round(w / r)) if w / ph < r else (round(ph * r), ph)
+        fx, fy = shot.get('focus', [0.5, 0.5])
+        cx, cy = x + int((w - cw) * fx), y + int((ph - ch) * fy)
+        chains.append(f'[s{k}]crop={cw}:{ch}:{cx}:{cy},scale={W}:{h}:flags=lanczos[o{k}]')
+        labels.append(f'[o{k}]')
+    split = f"[0:v]setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}" + (f',split={len(parts)}' if len(parts) > 1 else '') + ''.join(f'[s{k}]' for k in range(len(parts)))
+    join = ''.join(labels) + (f'vstack=inputs={len(parts)}[v]' if len(parts) > 1 else 'null[v]')
+    need = frames / FPS * shot.get('speed', 1) + 0.5
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(shot['from']), '-t', f'{need:.3f}', '-i', str(find(shot['clip'])), '-an',
+                          '-filter_complex', ';'.join([split] + chains + [join]), '-map', '[v]', '-frames:v', str(frames),
+                          '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], check=True, capture_output=True).stdout
+    a = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+    if len(a) < frames:  # a clip that ends early holds its last frame
+        a = np.concatenate([a, np.repeat(a[-1:], frames - len(a), 0)])
+    return a
+
+
+def photo_frame(img, shot, p):
+    """One frame of a photo with a slow, continuous move; p runs from 0 to 1."""
+    z, move = shot.get('zoom', 1.12), shot.get('move', 'in')
+    fx, fy = shot.get('focus', [0.5, 0.45])
+    base = max(W / img.width, H / img.height)
+    s = base * (1 + (z - 1) * (p if move == 'in' else 1 - p if move == 'out' else 1))
+    w, h = W / s, H / s
+    slide = (p - 0.5) * (z - 1) * 0.9
+    cx = fx * img.width + (slide * w * (move == 'right') - slide * w * (move == 'left'))
+    cy = fy * img.height + (slide * h * (move == 'down') - slide * h * (move == 'up'))
+    x = min(max(cx - w / 2, 0), img.width - w)
+    y = min(max(cy - h / 2, 0), img.height - h)
+    return img.transform((W, H), Image.AFFINE, (1 / s, 0, x, 0, 1 / s, y), Image.BICUBIC)
+
+
+def render_part(job):
+    """One shot to an intermediate file; every shot runs on its own core."""
+    shot, n0, n1, layers, out = job
+    n = n1 - n0
+    clip = read_clip(shot, n) if 'clip' in shot else None
+    img = None
+    if clip is None:
+        img = Image.open(find(shot['photo'])).convert('RGB')
+        if shot.get('crop'):
+            x0, y0, x1, y1 = shot['crop']
+            img = img.crop((round(x0 * img.width), round(y0 * img.height), round(x1 * img.width), round(y1 * img.height)))
+        need = 1.25 * max(W / img.width, H / img.height)
+        if need > 1:  # soft enlarging once, not on every frame
+            img = img.resize((round(img.width * need), round(img.height * need)), Image.LANCZOS)
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    cache = {}
+    for k in range(n):
+        fr = Image.fromarray(clip[k]) if clip is not None else photo_frame(img, shot, k / max(1, n - 1))
+        punch = shot.get('punch', 0)
+        if punch and k < 5:  # a small push on the cut
+            z = 1 + punch * (1 - k / 5)
+            fr = fr.resize((round(W * z), round(H * z)), Image.BICUBIC).crop(((round(W * z) - W) // 2, (round(H * z) - H) // 2, (round(W * z) - W) // 2 + W, (round(H * z) - H) // 2 + H))
+        t = (n0 + k) / FPS
+        for j, (a, b, spec) in enumerate(layers):
+            if not a <= t < b:
+                continue
+            if j not in cache:
+                cache[j] = boxes(*spec)
+            layer = cache[j]
+            age = t - a
+            if a > 0 and age < 0.1:  # words pop in
+                z = 0.9 + age
+                small = layer.resize((round(W * z), round(H * z)), Image.BILINEAR)
+                layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+                layer.paste(small, ((W - small.width) // 2, round(spec[4] * H * (1 - z))))
+            fr.paste(layer, (0, 0), layer)
+        enc.stdin.write(np.asarray(fr.convert('RGB')).tobytes())
+    enc.stdin.close()
+    if enc.wait():
+        raise RuntimeError('ffmpeg could not write ' + out)
+    return out
+
+
+def chunks(text):
+    """A spoken sentence as captions of 2 to 4 words: they end where the sentence pauses, never on "the" or "of"."""
+    out = []
+    for part in re.findall(r'[^.,!?:;]+[.,!?:;]*', text):
+        words = part.split()
+        while words:
+            n = min(4, len(words))
+            while n > 1 and len(' '.join(words[:n])) > 20:
+                n -= 1
+            if n < len(words):
+                while n > 1 and words[n - 1].lower().strip('"\'') in pc.LOOSE:
+                    n -= 1
+                if len(words) - n == 1 and n > 2:  # no single word left for the next caption
+                    n -= 1
+            out.append(' '.join(words[:n]))
+            words = words[n:]
+    return out
+
+
+def audio_of(clip, a, b, gain, fade=0.04):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(a), '-t', f'{b - a:.3f}', '-i', str(find(clip)), '-vn', '-ac', '1', '-ar', str(SR),
+                          '-f', 'f32le', '-'], check=True, capture_output=True).stdout
+    x = np.frombuffer(raw, np.float32).copy() * gain
+    k = min(len(x) // 2, int(0.04 * SR))
+    if k:
+        x[:k] *= np.linspace(0, 1, k)
+        k = min(len(x) // 2, max(k, int(fade * SR)))
+        x[-k:] *= np.linspace(1, 0, k)
+    return x
+
+
+def main(spec_path, out_dir, stills=False):
+    spec = json.loads(Path(spec_path).read_text(encoding='utf-8'))
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    brand, texts, voice = spec['brand'], list(spec.get('texts', [])), []
+    starts, t = [], spec.get('say_from', 0.12)
+    if spec.get('say'):
+        from voicestory import align_caps, edge_say, SR as VSR
+        for s in spec['say']:
+            a, words = edge_say(s['text'], spec.get('voice', 'en-US-AndrewMultilingualNeural'), spec.get('rate', '+4%'))
+            nz = np.where(np.abs(a) > 0.01)[0]
+            cut = max(0, nz[0] - 500)
+            a = a[cut:nz[-1] + 1000]
+            words = [(max(0.0, w - cut / VSR), x) for w, x in words]
+            at = s.get('at', t)
+            starts.append(at)
+            voice.append((at, a))
+            caps = s.get('caps') or chunks(s['text'])
+            if s.get('show', True):
+                times = align_caps(caps, words, len(a) / VSR, at)
+                for (c0, c1), c, nxt in zip(times, caps, [x[0] for x in times[1:]] + [None]):
+                    texts.append(dict(text=c, at=c0, to=nxt if nxt else c1 + 0.15, y=spec.get('caps_y', 0.66), style=spec.get('caps_style', 'white'), size=88))
+            t = at + len(a) / VSR + s.get('pause', 0.18)
+
+    def when(v):
+        if isinstance(v, str):
+            m = re.fullmatch(r'say:(\d+)([+-][\d.]+)?', v)
+            return starts[int(m.group(1)) - 1] + float(m.group(2) or 0)
+        return float(v)
+    total = float(spec.get('seconds') or t + spec.get('hold', 1.1))
+    shots = [dict(s, at=when(s['at'])) for s in spec['shots']]
+    marks = [round(s['at'] * FPS) for s in shots] + [round(total * FPS)]
+    assert marks[0] == 0 and marks == sorted(marks), 'the first shot starts at 0 and shots go in order'
+    hook = spec['hook']
+    layers = [(0, when(hook.get('to', 3)), (hook['text'], brand, hook.get('style', 'white'), hook.get('size', 116), hook.get('y', 0.1)))]
+    layers += [(when(x['at']), when(x['to']), (x['text'], brand, x.get('style', 'white'), x.get('size', 92), x.get('y', 0.7))) for x in texts]
+    with tempfile.TemporaryDirectory() as td:
+        jobs = [(s, a, b, layers, f'{td}/{k:02d}.mp4') for k, (s, a, b) in enumerate(zip(shots, marks, marks[1:])) if b > a]
+        with ProcessPoolExecutor(min(4, os.cpu_count() or 2)) as ex:
+            files = list(ex.map(render_part, jobs))
+        Path(f'{td}/l.txt').write_text(''.join(f"file '{f}'\n" for f in files))
+        n = int((total + 0.05) * SR)
+        real, talk = np.zeros(n, np.float32), np.zeros(n, np.float32)
+        for s in spec.get('sound', []):
+            x, a = audio_of(s['clip'], s['from'], s['to'], s.get('gain', 1), s.get('fade', 0.04)), int(when(s['at']) * SR)
+            x = x[:max(0, n - a)]
+            real[a:a + len(x)] += x
+        for at, a in voice:
+            x = np.interp(np.arange(int(len(a) * SR / VSR)) * VSR / SR, np.arange(len(a)), a).astype(np.float32)
+            i = int(at * SR)
+            x = x[:max(0, n - i)]
+            talk[i:i + len(x)] += x / max(1e-6, np.abs(x).max()) * 0.9
+        import soundfile as sf
+        sf.write(f'{td}/talk.wav', np.clip(real + talk, -1, 1), SR)
+        inputs, m = ['-f', 'concat', '-safe', '0', '-i', f'{td}/l.txt', '-i', f'{td}/talk.wav'], spec.get('music')
+        if m:
+            subprocess.run([sys.executable, str(HERE / 'music3d.py'), m.get('brand', brand), str(m.get('seed', 7)), f'{total:.2f}', str(m.get('beat', 0.5)),
+                            f"{max(0.0, total - 1.5):.2f}", f'{td}/m.wav'], check=True, stdout=subprocess.DEVNULL)
+            inputs += ['-i', f'{td}/m.wav']
+            af = (f"[1:a]asplit=2[v][k];[2:a]aresample={SR},volume={m.get('gain', 0.35)}[m];[m][k]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[d];"
+                  "[v][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
+        else:
+            af = '[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', af, '-map', '0:v', '-map', '[a]', '-t', f'{total:.3f}', '-r', str(FPS),
+                        '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '7M', '-bufsize', '14M', '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '160k', '-ar', str(SR), '-ac', '2', '-movflags', '+faststart', str(out_dir / 'reel.mp4')], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(out_dir / 'reel.mp4'), '-frames:v', '1', '-q:v', '2', str(out_dir / 'cover.jpg')], check=True)
+    if stills:
+        k = 12
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(out_dir / 'reel.mp4'), '-vf', f'fps={k / total:.5f},scale=300:-1,tile=6x2', '-frames:v', '1',
+                        str(out_dir / 'stills.jpg')], check=True)
+    print(json.dumps(dict(seconds=round(total, 2), shots=len(files), says=[round(x, 2) for x in starts])))
+
+
+if __name__ == '__main__':
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    main(sys.argv[1], sys.argv[2], '--stills' in sys.argv)

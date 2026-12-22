@@ -30,6 +30,13 @@ class AiLabel(unittest.TestCase):
         for meta in ({}, {'voiced': False}, {'ai_generated': False}, {'voiced': 'no'}):
             self.assertFalse(RC.made_with_ai(meta))
 
+    def test_voices_recorded_from_real_people_are_not_called_ai(self):
+        real = {'voiced': True, 'voice_source': 'recording'}
+        self.assertFalse(RC.made_with_ai(real))
+        self.assertTrue(RC.made_with_ai(dict(real, ai_generated=True)))          # real voices over generated footage
+        self.assertTrue(RC.made_with_ai({'voiced': True, 'voice_source': 'synthetic'}))
+        self.assertNotIn('is_ai_generated', self.shared_params(**real))
+
     def shared_params(self, **meta):
         """The container parameters SocialPerks and Sowld send."""
         sent = []
@@ -119,6 +126,8 @@ class AiLabel(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             self.assertTrue(scope['made_with_ai'](self.folder(root, voiced=True)))
             self.assertFalse(scope['made_with_ai'](Path(root) / 'missing'))
+        with tempfile.TemporaryDirectory() as root:
+            self.assertFalse(scope['made_with_ai'](self.folder(root, voiced=True, voice_source='recording')))
 
 
 if __name__ == '__main__':

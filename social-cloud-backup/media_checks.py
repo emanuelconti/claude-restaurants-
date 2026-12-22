@@ -2,7 +2,8 @@
 
 Reels/Shorts must be real 1080x1920 30 fps H.264 files with an audible AAC
 track (decoded, not just declared). Reels made from 5 November 2026 onward
-must also last 15-30 seconds and carry a 1080x1920 JPEG cover and a reel.json
+must also last 7 seconds or more with a voice (owner, 21 December 2026: 7-20 s, loops get
+rewatched), 15 to 30 without one, and carry a 1080x1920 JPEG cover and a reel.json
 whose caption starts with the queue item's exact title.
 """
 import json

@@ -36,8 +36,10 @@ def made_with_ai(meta: dict) -> bool:
     """A synthetic voice or generated footage: Meta asks us to declare it (owner, 22 December 2026).
 
     Realistic AI audio or video that is not declared is left out of the recommendations, so the label protects the
-    reach. Real photos, graphics, type and code music need no label."""
-    return meta.get("voiced") is True or meta.get("ai_generated") is True
+    reach. Real photos, graphics, type and code music need no label, and neither do voices recorded from real people
+    ("voice_source": "recording", for example mission control during a landing): calling those AI would be false."""
+    synthetic = meta.get("voiced") is True and meta.get("voice_source") != "recording"
+    return synthetic or meta.get("ai_generated") is True
 
 
 def publish(IG, user: str, username: str, token: str, folder: str, timezone: str, daily_cap: int) -> None:

@@ -13,10 +13,10 @@ def reel_folder(item):
  assert Path(name).name==name and re.fullmatch(r'reel(-[1-8])?',name),name
  return R/'queue'/item['brand']/item['date']/name
 def made_with_ai(folder):
- """A Reel with a synthetic voice or generated footage must carry each network's AI label."""
+ """A Reel with a synthetic voice or generated footage must carry each network's AI label (not a real recording)."""
  path=folder/'reel.json'
  meta=json.loads(path.read_text()) if path.exists() else {}
- return meta.get('voiced') is True or meta.get('ai_generated') is True
+ return (meta.get('voiced') is True and meta.get('voice_source')!='recording') or meta.get('ai_generated') is True
 def verify(item):
  folder=R/item['folder']
  assert folder.resolve().is_relative_to((R/'queue').resolve())
@@ -50,7 +50,7 @@ if '--validate' in sys.argv or '--check' in sys.argv:
    voiced=reel and (reel_folder(x)/'reel.json').exists() and json.loads((reel_folder(x)/'reel.json').read_text()).get('voiced') is True
    M.check_video(video,new_reel=reel and x.get('reel_dir','reel')!='reel',legacy_silent_ok=x['date']<'2026-11-04',voiced=voiced)
    if reel:M.check_reel_folder(reel_folder(x),x['title'])
-  print(f'PASS: {len(expected)} actual MP4 files are 1080x1920 H.264 with decoded non-silent AAC audio (3 November legacy Shorts exempt); new reels are 30 fps, 15-30 s, with matching covers and captions.')
+  print(f'PASS: {len(expected)} actual MP4 files are 1080x1920 H.264 with decoded non-silent AAC audio (3 November legacy Shorts exempt); new reels are 30 fps, 7 s or more, with matching covers and captions.')
 if '--validate' in sys.argv:
  assert len({x['id'] for x in manifest})==len(manifest),'Duplicate queue IDs'
  assert len({(x['brand'],x['title']) for x in manifest})==len(manifest),'Repeated brand/topic title'
