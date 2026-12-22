@@ -1,0 +1,155 @@
+{
+ "brand": "sin",
+ "title": "This robot searched for danger. It found a sock.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "This robot searched for danger. It found a sock.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This robot searched for danger. It found a sock.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "It lives on the space station. It flies by itself.",
+   "pause": 0.3,
+   "caps": [
+    "It lives on",
+    "the space station.",
+    "It flies by itself."
+   ]
+  },
+  {
+   "text": "In a test, something blocked an air vent.",
+   "pause": 0.15,
+   "caps": [
+    "In a test,",
+    "something blocked",
+    "an air vent."
+   ]
+  },
+  {
+   "text": "It went to look, all alone.",
+   "pause": 0.45,
+   "caps": [
+    "It went to look,",
+    "all alone."
+   ]
+  },
+  {
+   "text": "And there it was. A sock.",
+   "pause": 0.5,
+   "caps": [
+    "And there it was.",
+    "A sock."
+   ]
+  },
+  {
+   "text": "Even in space, you lose socks.",
+   "pause": 0.2,
+   "caps": [
+    "Even in space,",
+    "you lose socks."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "isaac.mp4",
+   "from": 29.5,
+   "crop": [
+    1187,
+    0,
+    479,
+    852
+   ]
+  },
+  {
+   "at": 2.0,
+   "clip": "isaac.mp4",
+   "from": 34.7,
+   "punch": 0.06,
+   "crop": [
+    597,
+    0,
+    479,
+    852
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "isaac.mp4",
+   "from": 14.5,
+   "punch": 0.05,
+   "crop": [
+    787,
+    0,
+    479,
+    852
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "isaac.mp4",
+   "from": 44.0,
+   "punch": 0.05,
+   "crop": [
+    7,
+    0,
+    479,
+    852
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "isaac.mp4",
+   "from": 53.4,
+   "punch": 0.05,
+   "crop": [
+    707,
+    0,
+    479,
+    852
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "isaac.mp4",
+   "from": 62.05,
+   "speed": 0.62,
+   "punch": 0.06,
+   "crop": [
+    802,
+    0,
+    479,
+    852
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "isaac.mp4",
+   "from": 35.6,
+   "punch": 0.05,
+   "crop": [
+    597,
+    0,
+    479,
+    852
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 17,
+  "gain": 0.36
+ }
+}
