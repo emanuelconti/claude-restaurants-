@@ -1,5 +1,5 @@
 """Cloud publisher for exact assets that passed local visual QA."""
-import datetime as dt,hashlib,json,os,re,subprocess,sys
+import datetime as dt,hashlib,json,os,re,subprocess,sys,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete
@@ -27,7 +27,16 @@ def verify(item):
  for name,digest in item.get('reel_sha256',{}).items():
   p=reel_folder(item)/name
   assert Path(name).name==name and hashlib.sha256(p.read_bytes()).hexdigest()==digest
-for item in manifest:verify(item)
+# Owner, 22 December 2026 ("non mi arrivano piu errori"): one item pushed before its slides stopped every brand
+# (run 51087590370). When publishing, a broken item is set aside with a warning and never sent; everything else goes
+# out. --validate and --check stay strict, so whoever prepares an item still sees the fault before pushing it.
+STRICT='--validate' in sys.argv or '--check' in sys.argv
+for item in manifest:
+ try:verify(item)
+ except (OSError,AssertionError,KeyError) as problem:
+  if STRICT:raise
+  item['_broken']=True
+  print(f"::warning::{item['id']}: media missing or changed ({type(problem).__name__}); set aside, not published.",flush=True)
 # Owner, 12 December 2026 (evening): a held item waits for its replacement and is never published, but the rest
 # of the day still goes out (a hold on one carousel had silenced a whole brand). Validate still reports holds.
 if '--validate' not in sys.argv and '--check' not in sys.argv:
@@ -87,8 +96,13 @@ PINTEREST_READY=bool(cfg.get('PINTEREST_BOARD_GMS') and (cfg.get('PINTEREST_TOKE
 cfg.update(GMS_YOUTUBE_ENABLED='1',GMS_THREADS_ENABLED='1',GMS_PINTEREST_ENABLED='1' if PINTEREST_READY else '0',GMS_TIKTOK_ENABLED='0',GMS_YOUTUBE_PRIVACY='public')
 (R/'private').mkdir(exist_ok=True);(R/'private/environment.json').write_text(json.dumps(cfg));os.chmod(R/'private/environment.json',0o600)
 def run(b,script,*args,quiet=False):
- p=subprocess.run([sys.executable,str(R/'run.py'),b,script,*args],capture_output=True,text=True)
- text=p.stdout+p.stderr
+ for attempt in (1,2):
+  p=subprocess.run([sys.executable,str(R/'run.py'),b,script,*args],capture_output=True,text=True)
+  text=p.stdout+p.stderr
+  # quiet=True is only used to read an account (history). A passing network error there gets one second look; a
+  # publication is never repeated, and neither is a read that a platform refused.
+  if not quiet or not p.returncode or attempt==2 or any(word in text.lower() for word in STOP_SIGNALS):break
+  time.sleep(20)
  if not quiet or p.returncode:print(text,flush=True)
  return p.returncode,text
 brands={'sp':('INSTAGRAM_ACCESS_TOKEN','socialperks.es'),'sin':('INSTAGRAM_TOKEN_SINCRONIA','sincronia.live'),'gms':('INSTAGRAM_TOKEN_SOWLD','goodmessage_studio')}
@@ -142,7 +156,7 @@ def process_channel(b,channel):
   return False
  try:
   brand_now=local_now(dt.datetime.now(dt.timezone.utc),b)
-  daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat()]
+  daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat() and not x.get('_broken')]
   review=editorial_hold_issues(R,daily)
   if '--check' not in sys.argv and review:raise EditorialReviewRequired('Editorial review hold for '+brand_now.date().isoformat()+': '+review[0])
   if '--check' not in sys.argv and b=='gms':
@@ -187,7 +201,7 @@ def process_channel(b,channel):
    print(tag+f': Facebook {fb_gap}-minute gap respected; skipped.');return False
   if channel=='threads' and not gap_ok(posts+receipt_stamps(tag),brand_now,150 if brand_now.date().isoformat()>='2026-12-05' else 1200):
    print(tag+': Threads minimum gap respected; skipped before an attempt.');return False
-  item=next_item([x for x in manifest if channel!='pinterest' or x.get('kind')!='reel'],b,channel,brand_now.date().isoformat(),state)
+  item=next_item([x for x in manifest if not x.get('_broken') and (channel!='pinterest' or x.get('kind')!='reel')],b,channel,brand_now.date().isoformat(),state)
   if item is None:
    # Owner,12December evening: holds skip one item, not the rest of the
    # day. Filtering held carousels may leave only one safe Reel. An empty
