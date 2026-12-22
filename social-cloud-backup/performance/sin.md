@@ -1,5 +1,5 @@
 # sin: daily measured results
-Market date: 2026-12-22. Timezone: Europe/Paris.
+Market date: 2026-12-23. Timezone: Europe/Paris.
 Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.
 Observed posts: 50.
 Timing: insufficient comparable samples.
@@ -7,6 +7,6 @@ Hour 12:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 13:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 17:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 18:00: n=1, median public likes+comments=1 (posts 24h to 7d old).
-Instagram insights unavailable: GET 18459425791126051/insights: (#10) Application does not have permission for this action
+Instagram insights unavailable: GET 17932735116441484/insights: (#10) Application does not have permission for this action
 Instagram views, reach, saves and shares remain null when unavailable. Do not compare Reel views with static-post views or treat missing permission as zero performance.
 Primary editor adapts future reviewed themes, captions and local windows from this evidence. Do not infer purchase conversion, causality or demographic targeting from these counters.

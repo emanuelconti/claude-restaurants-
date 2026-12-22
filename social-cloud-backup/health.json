@@ -3,18 +3,9 @@
   "brands": {
     "sp": {
       "timezone": "Europe/Madrid",
-      "market_date": "2026-12-22",
-      "days_covered_including_today": 0,
+      "market_date": "2026-12-23",
+      "days_covered_including_today": 1,
       "coverage": [
-        {
-          "date": "2026-12-22",
-          "queued_items": 7,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-22-1: Look, not approval (owner, 22 December 2026: 'super AI e schifosi'): voiced Reel on an empty paper background with no photo. Any session: rebuild the picture with real moving footage full screen (videokit3d/clipreel.py; the owner rejected still-photo Reels on 22 December 2026), check it and remove this hold in the same commit. Nobody waits for the owner."
-          ]
-        },
         {
           "date": "2026-12-23",
           "queued_items": 7,
@@ -62,24 +53,22 @@
           "approved_items": 6,
           "complete": true,
           "review_required": []
+        },
+        {
+          "date": "2026-12-29",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
         }
       ],
       "paused_channels": []
     },
     "sin": {
       "timezone": "Europe/Paris",
-      "market_date": "2026-12-22",
-      "days_covered_including_today": 0,
+      "market_date": "2026-12-23",
+      "days_covered_including_today": 1,
       "coverage": [
-        {
-          "date": "2026-12-22",
-          "queued_items": 7,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-22-1: Look, not approval (owner, 22 December 2026: 'super AI e schifosi'): voiced Reel on an empty paper background with no photo. Any session: rebuild the picture with real moving footage full screen (videokit3d/clipreel.py; the owner rejected still-photo Reels on 22 December 2026), check it and remove this hold in the same commit. Nobody waits for the owner."
-          ]
-        },
         {
           "date": "2026-12-23",
           "queued_items": 8,
@@ -126,6 +115,13 @@
           "queued_items": 6,
           "approved_items": 6,
           "complete": true,
+          "review_required": []
+        },
+        {
+          "date": "2026-12-29",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
           "review_required": []
         }
       ],
