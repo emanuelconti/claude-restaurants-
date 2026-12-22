@@ -115,10 +115,15 @@ def viral_problems(spec):
 
 
 def shown_on(day):
-    """Card keys whose photo is in any GMS post of that day (carousel.json, reel.json, any JSON of the day)."""
+    """Card keys whose photo is in any GMS post of that day (carousel.json, reel.json, any JSON of the day).
+
+    The companion carousel of a Reel is never posted, so its photos stay free; the Reel's own photos do count."""
     names = {basename(c['url']): k for k, c in cards().items()}
+    companions = {(ROOT / i['folder']).resolve() for i in queue_items() if i.get('brand') == 'gms' and i.get('kind') == 'reel' and i.get('folder')} if QUEUE.exists() else set()
     out = {}
     for f in glob.glob(str(ROOT / 'queue' / 'gms' / day / '**' / '*.json'), recursive=True):
+        if Path(f).resolve().parent in companions:
+            continue
         text = Path(f).read_text(errors='ignore')
         for name, key in names.items():
             if name in text:

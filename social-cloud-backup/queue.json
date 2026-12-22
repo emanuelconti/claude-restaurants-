@@ -24399,12 +24399,12 @@
     "title": "Red flag: friends who only text in December.",
     "folder": "queue/gms/2026-12-25/carousel-10",
     "sha256": {
-      "carousel.json": "8865e6b2a02d7d3cc5fc259f21f18a0a7655bb38c610d8103c0810498f1f5cd9",
-      "slide-01.jpg": "c82db130aefaf220a35f5db60c1ee58d1ce98791513416ac9740ad7167de7d54",
-      "slide-02.jpg": "73468291c86022e46c55042f1db0611520f7fd5a0d2abbdec12c621b146fb063",
-      "tiktok.mp4": "1cfdc6a98a1896b765a74a50b0cf0bfa91efb5ecfe83c032864894e4cb507148"
+      "carousel.json": "2bb03b9ea2c23ae47fc54e3be22f986971d7fe186247a0888e4157fc73edf083",
+      "slide-01.jpg": "82d9913a8812c71f44a9bd3aa0113398881ff35f3731035e31126ed733a4e56c",
+      "slide-02.jpg": "403fd03dde8a21fe8c73e2912e4dd478109faf4f48ecf4c6f15f5af01caed47f",
+      "tiktok.mp4": "42a4f29e87033ed10ef4bd6d3edbf3281450011fedd9855b5090642d73e64a90"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-10.json; cards you-are-not-alone-3. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-10.json; cards you-are-not-alone-3. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred. Redrawn 2026-12-22 15:51 UTC, cards you-are-not-alone-2, you-are-not-alone-2: Photo changed so the burgundy sunset hoodie is not shown three days in a row; both slides and a film frame viewed on 22 December 2026, words and print whole.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 3
   },
@@ -24949,5 +24949,73 @@
       "cover.jpg": "2b2776bcfd00e8495cfa62966b2ad16e85ac511d11e1fe6ef500925a61edf596"
     },
     "reel_qa": "Contact sheet of the whole Reel looked at on 22 December 2026: every shot, every line of text. Real mission control voices, cut on their silences, levels measured; nobody listened to it by ear. 17.0 s 1080x1920 30 fps, mean -16.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-23-6",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 6,
+    "title": "POV: it's the 23rd and nothing is wrapped.",
+    "folder": "queue/gms/2026-12-23/carousel-6",
+    "sha256": {
+      "carousel.json": "a1b406390cdbc7c544fee66d1553a55192652c0ba190e8be78c852d0fcb89f07",
+      "slide-01.jpg": "b8166619045f7d8cec5c8bc1f9467aa0d672745f85f8e0b62fa14057df010592",
+      "slide-02.jpg": "72988f62a377e9ea74255e09131555409c2bd9d4849f8f4ac5de8811c32a7895",
+      "tiktok.mp4": "da8c69b69acaf135d3d7911795d6c3df24c63f2a993b4522d8db085b351a39f7"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-6.json; cards everything-will-be-okay-5. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
+  },
+  {
+    "id": "gms-2026-12-23-7",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 7,
+    "title": "Send this to the friend who saved your year.",
+    "folder": "queue/gms/2026-12-23/carousel-7",
+    "sha256": {
+      "carousel.json": "32b6184f24816daa180ba944feb241bfdf7f095f3d544acdef4a56d705caf6d4",
+      "slide-01.jpg": "a7ab215c664af1eccd2a118c628f82e4e48a83db242afb253e7aa28817ee3e72",
+      "slide-02.jpg": "48d69c678e1f42859ff07db4256d8d4a670a082ab7191397ec4f0aaa055b5ef3",
+      "tiktok.mp4": "5324204db6afcfe72ff7622c1a54701b8143cba6bcc0f6ef7bc459562bf1b9f5"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-7.json; cards you-are-not-alone-3. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7
+  },
+  {
+    "id": "gms-2026-12-24-5",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 5,
+    "title": "Stop cleaning. They came to see you.",
+    "folder": "queue/gms/2026-12-24/carousel-5",
+    "sha256": {
+      "carousel.json": "74c704f45f353604c6d695dbc51d46e15b3d9d640ae8e92a55dcd44741f4b49f",
+      "slide-01.jpg": "cd9d83ac72fee525d2fb5299585f1416b1c0d0c0cd0c147eb236b2d59ab61c25",
+      "slide-02.jpg": "907d73f71dac5924240a139306564f82f164915004ae20ab08cec3250170acc2",
+      "tiktok.mp4": "aa70ede8ab65108bb5548d34d3f1078c75d9be76124de7e0c9c5c9c8b52624ff"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-5.json; cards etlt-flat. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5
+  },
+  {
+    "id": "gms-2026-12-24-6",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 6,
+    "title": "Unpopular opinion: burnt cookies taste better.",
+    "folder": "queue/gms/2026-12-24/carousel-6",
+    "sha256": {
+      "carousel.json": "852f3d8757565390084f554deeeebe1f27122d8cc0cc6380bb5330fd1e985dfd",
+      "slide-01.jpg": "1ae0034d85d06c94afc0927788977f20e86e43938a86cba0a2c6eb634d1d1085",
+      "slide-02.jpg": "5b22bb0503b65dd3065d6d3e1f6eb2e2fc4695c84e3e1ad44507b5079fba7a93",
+      "tiktok.mp4": "25451e5d128ebacd0360fbf93cbe97362eeee45b8580a3162240b031a8fdc5bf"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-6.json; cards reviewed-dec05-11. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
   }
 ]

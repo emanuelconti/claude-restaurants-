@@ -53,6 +53,15 @@ class GmsPhotoItemChecks(unittest.TestCase):
     def test_a_card_from_the_day_before_is_refused(self):
         self.assertTrue(any('a is already in GMS 2026-12-21' in p for p in G.problems(self.spec(cards=['a', 'c', 'd', 'e'], cta_card='a'))))
 
+    def test_the_companion_of_a_reel_is_never_posted_so_its_photo_stays_free(self):
+        G.QUEUE.write_text(json.dumps([dict(id='gms-2026-12-21-1', brand='gms', date='2026-12-21', slot=1, title='An old title', kind='reel',
+                                            folder='queue/gms/2026-12-21/carousel-1')]))
+        self.assertEqual(G.shown_on('2026-12-21'), {})
+        reel = G.ROOT / 'queue/gms/2026-12-21/reel-1'
+        reel.mkdir()
+        (reel / 'reel.json').write_text(json.dumps({'photos': [BASE + 'a.jpg']}))
+        self.assertIn('a', G.shown_on('2026-12-21'))
+
     def test_avoided_cards_repeats_and_six_tags_are_refused(self):
         self.assertTrue(any('marked avoid' in p for p in G.problems(self.spec(cards=['car', 'c', 'd', 'e'], cta_card='car'))))
         self.assertTrue(any('repeats' in p for p in G.problems(self.spec(cards=['b', 'c', 'c', 'e']))))
