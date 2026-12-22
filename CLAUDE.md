@@ -1,5 +1,9 @@
 # Notes for Claude Code
 
+## Automations: read this before publishing, scheduling or queueing anything
+
+One rulebook for every Claude account and Codex: `AUTOMATION_RULES.md` on branch `codex/social-cloud-backup` of `emanuelconti/claude-restaurants-` (`git fetch origin codex/social-cloud-backup && git show FETCH_HEAD:AUTOMATION_RULES.md`). It says who publishes, who fills the queue, how to claim a slot, and where to see what has already gone out. Nothing waits for the owner's approval, and he gets no alert unless a social network blocks an account or a login expires.
+
 If you work on the social accounts (@socialperks.es, Good Message Studio on Instagram and Facebook, @sincronia.live) or their routines, read `SOCIAL_HANDOFF.md` at the root of this repository first, and update it when you change something. It holds the owner's rules (limits that never change, premium look, cover rotation, Facebook carousel), where each account lives, and the scheduled routines.
 
 ## Sowld
