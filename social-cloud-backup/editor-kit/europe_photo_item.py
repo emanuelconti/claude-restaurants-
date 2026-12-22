@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""SocialPerks and Sowld photo carousels, the same way in every session (owner, 22 December 2026: three times the posts).
+
+    python3 europe_photo_item.py check  spec.json ...            # every rule below, nothing written
+    python3 europe_photo_item.py render spec.json ...            # checks, then the slides (nothing queued)
+    python3 europe_photo_item.py queue  "what you looked at" spec.json ...   # after looking at every slide
+
+spec.json, one post:
+    {"brand": "sp", "date": "2026-12-22", "slot": 4, "format": 6, "layout": "native",
+     "title": "No nos ha tocado el Gordo.",                       the hook, at most 9 words
+     "points": ["Pero a ti te toca pagar la cena."],              1 to 6 slides, at most 10 words each
+     "photos": ["https://images.pexels.com/photos/1/pexels-photo-1.jpeg", ...],   cover, one per point, last slide
+     "cta": {"title": "¿A quién le toca hoy?", "line": "Mándaselo."},
+     "body": "...", "tags": "#a #b", "sources": ["..."],
+     "credits": [{"by": "Pexels, photo 1", "license": "Pexels licence"}], "text_y": 0.12}
+
+"format" is a number of VIRAL_FORMATS.md; "layout" is native (words in white boxes, as typed in the app) or punch.
+A photo comes from Pexels or Unsplash by its own image address, from NASA's library (images-assets.nasa.gov), or from
+a file kept in editorial/sources with its author and licence. Never an AI picture, never a photo this account showed
+in the 14 days before.
+"""
+import datetime as dt
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(ROOT))
+HANDLE = {'sp': '@socialperks.es', 'sin': '@sowld_robotics'}
+LOOK = {'sp': 'sp', 'sin': 'sowld'}
+ZONE = {'sp': 'Europe/Madrid', 'sin': 'Europe/Paris'}
+HOSTS = ('https://images.pexels.com/photos/', 'https://images.unsplash.com/photo-', 'https://images-assets.nasa.gov/',
+         'editorial/sources/')
+REUSE_DAYS = 14
+
+
+def words(text):
+    return len([w for w in str(text or '').split() if not w.startswith('#')])
+
+
+def photo_key(src):
+    """The photo itself, whatever its size or crop: Pexels number, NASA id, Unsplash id or file name."""
+    src = src.split('#')[0].split('?')[0]
+    m = re.search(r'pexels\.com/photos/(\d+)/', src) or re.search(r'nasa\.gov/image/([^/]+)/', src)
+    return m.group(1).lower() if m else re.sub(r'^photo-', '', src.rsplit('/', 1)[-1]).rsplit('.jp', 1)[0].lower()
+
+
+def folder(spec):
+    return ROOT / 'queue' / spec['brand'] / spec['date'] / f"carousel-{spec['slot']}"
+
+
+def caption(spec):
+    parts = [spec['title'], spec['body']]
+    if spec.get('sources'):
+        parts.append('Source: ' + '; '.join(spec['sources']) + '.' if len(spec['sources']) == 1 else 'Sources: ' + '; '.join(spec['sources']) + '.')
+    by = list(dict.fromkeys(c['by'] for c in spec['credits'] if c.get('in_caption')))
+    if by:
+        parts.append(('Fotos: ' if spec.get('lang') == 'es' else 'Photos: ') + '; '.join(by) + '.')
+    return '\n\n'.join(parts + [spec['tags']])
+
+
+def recent_photos(brand, day, skip=None):
+    """Photo keys this account shows from 14 days before to 14 days after a day, with where."""
+    out, d0 = {}, dt.date.fromisoformat(day)
+    for path in (ROOT / 'queue' / brand).glob('*/*/carousel.json'):
+        try:
+            gap = abs((dt.date.fromisoformat(path.parts[-3]) - d0).days)
+        except ValueError:
+            continue
+        if gap <= REUSE_DAYS and path.parent != skip:
+            for s in json.loads(path.read_text(encoding='utf-8')).get('photo_sources') or []:
+                if isinstance(s, str):
+                    out[photo_key(s)] = '/'.join(path.parts[-3:-1])
+    return out
+
+
+def problems(spec, items, new=True):
+    from policy import daily_inventory_complete  # the day limit lives there; only its size is checked here
+    p = [f'{k} is missing' for k in ('brand', 'date', 'slot', 'format', 'title', 'points', 'photos', 'cta', 'body', 'tags', 'credits') if not spec.get(k)]
+    if p:
+        return p
+    b, day, slot = spec['brand'], spec['date'], spec['slot']
+    if b not in HANDLE:
+        return ['brand must be sp or sin (GMS: gms_photo_item.py)']
+    dt.date.fromisoformat(day)
+    same = [x for x in items if x['brand'] == b and x['date'] == day]
+    if new and any(x['slot'] == slot for x in same):
+        p.append(f'slot {slot} of {b} {day} is taken')
+    if not (isinstance(slot, int) and 1 <= slot <= 20):
+        p.append('slot must be 1 to 20')
+    if any(x['brand'] == b and x['title'].strip().lower() == spec['title'].strip().lower() and x['id'] != f'{b}-{day}-{slot}' for x in items):
+        p.append('this account already used the title')
+    if spec['format'] not in range(1, 15):
+        p.append('format must be 1 to 14')
+    if spec.get('layout', 'native') not in ('native', 'punch'):
+        p.append('layout must be native or punch')
+    if words(spec['title']) > 9:
+        p.append(f"title has {words(spec['title'])} words, at most 9")
+    p += [f'point {i} has {words(t)} words, at most 10' for i, t in enumerate(spec['points'], 1) if words(t) > 10]
+    if not 1 <= len(spec['points']) <= 6 or len(spec['photos']) != len(spec['points']) + 2:
+        p.append('1 to 6 points, and one photo for the cover, for each point and for the last slide')
+    tags = spec['tags'].split()
+    if not (1 <= len(tags) <= 5 and all(t.startswith('#') for t in tags)):
+        p.append('1 to 5 hashtags')
+    text = caption(spec)
+    if words(text.rsplit('\n\n', 1)[0]) > 70:
+        p.append(f"caption has {words(text.rsplit(chr(10) * 2, 1)[0])} words before the hashtags, at most 70")
+    everything = ' '.join([text, *spec['points'], spec['cta']['title'], spec['cta']['line']])
+    if re.search('[\u2013\u2014]|&(amp|#\\d+|quot);', everything):
+        p.append('no dashes and no HTML codes in the words')
+    for s in spec['photos']:
+        if not s.startswith(HOSTS):
+            p.append(f'{s[:70]} is not a source this account may use')
+        elif s.startswith('editorial/') and not (ROOT / s.split('#')[0]).exists():
+            p.append(f'{s} does not exist')
+    if any(not (c.get('by') and c.get('license')) for c in spec['credits']):
+        p.append('every credit needs "by" and "license"')
+    used = recent_photos(b, day, skip=folder(spec))
+    p += [f'photo {k} is already in {b} {used[k]} (14 days)' for k in dict.fromkeys(map(photo_key, spec['photos'])) if k in used]
+    return p
+
+
+def render(spec):
+    import photo_carousel as pc
+    out = folder(spec)
+    full = lambda s: str(ROOT / s) if s.startswith('editorial/') else s
+    pc.render(dict(brand=LOOK[spec['brand']], layout=spec.get('layout', 'native'), title=spec['title'], points=spec['points'],
+                   photos=[full(s) for s in spec['photos']], cta=dict(spec['cta'], pill=HANDLE[spec['brand']]),
+                   text_y=spec.get('text_y', 0.12), caption=caption(spec),
+                   credits='; '.join(f"{c['by']} ({c['license']})" for c in spec['credits'])), out)
+    path = out / 'carousel.json'
+    meta = json.loads(path.read_text(encoding='utf-8'))
+    meta.update(date=spec['date'], slot=spec['slot'], format=spec['format'], layout=spec.get('layout', 'native'),
+                points=spec['points'], photo_sources=spec['photos'], sources=spec.get('sources', []))
+    path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    return out
+
+
+def queue(specs, qa):
+    path = ROOT / 'queue.json'
+    raw = path.read_text(encoding='utf-8')
+    items, tail = json.loads(raw), '\n' if raw.endswith('\n') else ''
+    for spec in specs:
+        out = folder(spec)
+        files = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.suffix in ('.jpg', '.json')}
+        assert len(files) == len(spec['points']) + 3, f'{out}: render it first'
+        items.append(dict(id=f"{spec['brand']}-{spec['date']}-{spec['slot']}", brand=spec['brand'], date=spec['date'], slot=spec['slot'],
+                          title=spec['title'], folder=str(out.relative_to(ROOT)), sha256=files, qa=qa, market_timezone=ZONE[spec['brand']]))
+    path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + tail, encoding='utf-8')
+
+
+def main(argv):
+    if len(argv) < 2 or argv[0] not in ('check', 'render', 'queue'):
+        sys.exit(__doc__)
+    what, qa, files = argv[0], argv[1] if argv[0] == 'queue' else '', argv[2:] if argv[0] == 'queue' else argv[1:]
+    if what == 'queue' and (len(qa) < 40 or not files):
+        sys.exit('say what you looked at (40 characters at least), then the spec files')
+    specs, items, bad = [json.loads(Path(f).read_text(encoding='utf-8')) for f in files], json.loads((ROOT / 'queue.json').read_text(encoding='utf-8')), False
+    seen = {}
+    for f, spec in zip(files, specs):
+        issues = problems(spec, items)
+        for k in dict.fromkeys(map(photo_key, spec.get('photos', []))):
+            if (spec.get('brand'), k) in seen:
+                issues.append(f"photo {k} is also in {seen[spec['brand'], k]}")
+            seen[spec.get('brand'), k] = Path(f).stem
+        bad |= bool(issues)
+        print(Path(f).stem + ':', 'ok' if not issues else '')
+        for i in issues:
+            print('  -', i)
+    if bad:
+        sys.exit(1)
+    if what == 'render':
+        for spec in specs:
+            print(render(spec).relative_to(ROOT))
+    if what == 'queue':
+        queue(specs, qa)
+        print(f'{len(specs)} queued')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])

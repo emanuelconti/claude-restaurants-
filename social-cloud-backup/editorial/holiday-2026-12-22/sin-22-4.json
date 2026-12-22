@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "slot": 4,
+ "format": 12,
+ "lang": "en",
+ "layout": "native",
+ "title": "This marathon took 11 years.",
+ "points": [
+  "The runner was a robot. On Mars.",
+  "It still won. Nobody else was running."
+ ],
+ "photos": [
+  "https://images-assets.nasa.gov/image/PIA06739/PIA06739~orig.jpg",
+  "https://images-assets.nasa.gov/image/PIA17956/PIA17956~orig.jpg",
+  "https://images-assets.nasa.gov/image/PIA16923/PIA16923~orig.jpg",
+  "https://images-assets.nasa.gov/image/PIA16120/PIA16120~orig.jpg"
+ ],
+ "text_y": [
+  0.08,
+  0.08,
+  0.1,
+  0.1
+ ],
+ "cta": {
+  "title": "Tag your slowest running friend.",
+  "line": "They still have time."
+ },
+ "body": "On 24 March 2015 the rover Opportunity reached 42.2 km, the first marathon on another world. Time: 11 years and two months.\n\nThe photos are its own shadow, taken by the rover itself.\n\nWho runs slower? Tag them.",
+ "tags": "#robotics #mars #nasa #marathon #space",
+ "sources": [
+  "NASA/JPL, 24 March 2015"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, PIA06739",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA17956",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA16923",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA16120",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "date": "2026-12-22"
+}

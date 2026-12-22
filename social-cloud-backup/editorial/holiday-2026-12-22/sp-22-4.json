@@ -1,0 +1,42 @@
+{
+ "brand": "sp",
+ "slot": 4,
+ "format": 6,
+ "lang": "es",
+ "layout": "native",
+ "title": "No nos ha tocado el Gordo.",
+ "points": [
+  "Pero a ti te toca pagar la cena."
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/7016490/pexels-photo-7016490.jpeg?auto=compress&cs=tinysrgb&w=1800",
+  "https://images.pexels.com/photos/11364283/pexels-photo-11364283.jpeg?auto=compress&cs=tinysrgb&w=1800",
+  "https://images.pexels.com/photos/5858194/pexels-photo-5858194.jpeg?auto=compress&cs=tinysrgb&w=1800"
+ ],
+ "text_y": [
+  0.12,
+  0.62,
+  0.1
+ ],
+ "cta": {
+  "title": "¿A quién le toca hoy?",
+  "line": "Mándaselo."
+ },
+ "body": "El décimo no ha salido. La cuenta sí.\n\nMándaselo a quien le toca pagar hoy. Sin explicaciones.",
+ "tags": "#loteriadenavidad #elgordo #amigos #barcelona #socialperks",
+ "credits": [
+  {
+   "by": "Pexels, photo 7016490",
+   "license": "Pexels licence, free to use"
+  },
+  {
+   "by": "Pexels, photo 11364283",
+   "license": "Pexels licence, free to use"
+  },
+  {
+   "by": "Pexels, photo 5858194",
+   "license": "Pexels licence, free to use"
+  }
+ ],
+ "date": "2026-12-22"
+}

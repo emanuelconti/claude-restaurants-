@@ -1,0 +1,85 @@
+"""SocialPerks and Sowld photo posts: the rules the tool checks before a post enters the queue (owner, 22 December 2026)."""
+import copy, json, sys, tempfile, unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'editor-kit'))
+import europe_photo_item as E  # noqa: E402
+import photo_carousel as P  # noqa: E402
+
+PX = 'https://images.pexels.com/photos/{0}/pexels-photo-{0}.jpeg?w=1800'
+GOOD = dict(brand='sp', date='2099-01-10', slot=3, format=6, layout='native', title='No nos ha tocado el Gordo.',
+            points=['Pero a ti te toca pagar la cena.'], photos=[PX.format(n) for n in (1, 2, 3)],
+            cta=dict(title='¿A quién le toca hoy?', line='Mándaselo.'), body='El décimo no ha salido. La cuenta sí.',
+            tags='#amigos #barcelona', credits=[dict(by='Pexels, photo 1', license='Pexels licence')])
+
+
+class Rules(unittest.TestCase):
+    def issues(self, items=(), shown=None, **change):
+        spec = dict(copy.deepcopy(GOOD), **change)
+        with patch.object(E, 'recent_photos', return_value=shown or {}):
+            return ' | '.join(E.problems(spec, list(items)))
+
+    def test_a_good_post_passes(self):
+        self.assertEqual(self.issues(), '')
+
+    def test_too_many_words_dashes_and_html_codes_are_refused(self):
+        self.assertIn('title has 10 words', self.issues(title='uno dos tres cuatro cinco seis siete ocho nueve diez'))
+        self.assertIn('point 1 has 11 words', self.issues(points=['a b c d e f g h i j k']))
+        self.assertIn('caption has', self.issues(body='palabra ' * 70))
+        self.assertIn('no dashes', self.issues(body='Uno \u2014 dos.'))
+        self.assertIn('no dashes', self.issues(body='Pan &amp; vino.'))
+
+    def test_sources_and_reuse(self):
+        self.assertIn('not a source', self.issues(photos=['https://example.com/a.jpg', PX.format(2), PX.format(3)]))
+        self.assertIn('already in sp', self.issues(shown={'2': '2099-01-02/carousel-1'}))
+        self.assertEqual(E.photo_key(PX.format(77) + '#crop=0,0,1,0.5'), '77')
+        self.assertEqual(E.photo_key('https://images-assets.nasa.gov/image/PIA06739/PIA06739~orig.jpg'), 'pia06739')
+
+    def test_slot_and_title_are_free(self):
+        old = dict(id='sp-2099-01-10-3', brand='sp', date='2099-01-10', slot=3, title='Otro')
+        self.assertIn('is taken', self.issues([old]))
+        self.assertIn('already used the title', self.issues([dict(old, id='sp-2098-01-01-1', date='2098-01-01', title=GOOD['title'])]))
+
+    def test_the_source_line_reads_well(self):
+        one, two = E.caption(dict(GOOD, sources=['NASA'])), E.caption(dict(GOOD, sources=['NASA', 'ESA']))
+        self.assertIn('Source: NASA.', one)
+        self.assertIn('Sources: NASA; ESA.', two)
+        self.assertTrue(one.startswith(GOOD['title']) and one.endswith(GOOD['tags']))
+
+
+class NativeLook(unittest.TestCase):
+    def test_lines_are_even_and_never_end_on_an_article(self):
+        f = P.font(P.BRANDS['sp']['display'], 92, 750)
+        self.assertEqual(P.balanced('No nos ha tocado el Gordo.', f, 2, P.W - 190), ['No nos ha', 'tocado el Gordo.'])
+        self.assertEqual(P.balanced('It still won. Nobody else was running.', f, 1, P.W * 9), ['It still won. Nobody else was running.'])
+
+    def test_words_never_cover_the_handle(self):
+        dark = Image.new('RGB', (1080, 1350), (20, 20, 20))
+        for note in ('', 'Be honest in the comments.'):
+            s = P.slide_native(P.BRANDS['sowld'], 'Would you have seen it?', dark, 0.95, note)
+            self.assertEqual(s.size, (P.W, P.H))
+            band = s.crop((0, P.H - 100, P.W, P.H - 80)).getextrema()
+            self.assertTrue(all(hi < 60 for _, hi in band), band)
+
+    def test_queue_keeps_the_file_as_it_was_and_binds_every_file(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            (root / 'queue.json').write_text('[\n  {\n    "id": "x"\n  }\n]')
+            out = root / 'queue/sp/2099-01-10/carousel-3'
+            out.mkdir(parents=True)
+            for n in ('slide-01.jpg', 'slide-02.jpg', 'slide-03.jpg', 'carousel.json'):
+                (out / n).write_text(n)
+            with patch.object(E, 'ROOT', root):
+                E.queue([GOOD], 'Every slide looked at on a contact sheet, words and crops checked.')
+            raw = (root / 'queue.json').read_text()
+            item = json.loads(raw)[1]
+            self.assertFalse(raw.endswith('\n'))
+            self.assertEqual((item['id'], sorted(item['sha256']), item['market_timezone']),
+                             ('sp-2099-01-10-3', ['carousel.json', 'slide-01.jpg', 'slide-02.jpg', 'slide-03.jpg'], 'Europe/Madrid'))
+
+
+if __name__ == '__main__':
+    unittest.main()
