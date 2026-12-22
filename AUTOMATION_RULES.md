@@ -1,0 +1,34 @@
+# How every automation works together (all Claude and Codex sessions, read this first)
+
+Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere più niente", "smooth, silenzioso, impeccabile", "coordinati con altri Claude e Codex". This file wins over every older line about approvals, listening and alerts, in every file of this repository.
+
+## 1. Nothing waits for the owner
+- No Reel, carousel or post waits for the owner's OK or for his listening. Never write a hold whose reason is "waiting for the owner". The rule of 12-13 December (complete listening by the owner) is cancelled.
+- Whoever makes an item checks it and decides: look at the finished frames, decode the audio, `controller.py --validate`. Good: it goes in the queue and is published. Not good: fix it or replace it, then publish. Record in `reel_qa` / `qa` what was really checked, never a listening that did not happen.
+- A hold in `editorial_holds.json` is only for a real defect (wrong fact, rights, excluded product, ugly or empty look), says what to fix, and any session may fix the item and remove the hold in the same commit.
+- Everything else still stands: true facts, photo rights, excluded products, AI label, daily caps, no spam.
+
+## 2. Silence
+- No push notification and no message to the owner for: usage limit reached, a run that did not start or stopped halfway, a missing tool, connector or repository, an empty day, a held item, a failed clone or push, a normal finished run. Write it in the repository if another session needs it, reply "—", stop. The next run continues.
+- The only push allowed: a social network itself blocks or limits an account (a new `platform_block:` in `social-cloud-backup/state.json`), or a login token of a network has expired and only the owner can renew it. One push per event, sent by the daily check only, never repeated.
+- After a usage limit nobody catches up in bulk: the next run does its normal work.
+
+## 3. Who does what
+| Job | Who |
+|---|---|
+| Publishing on the networks | Only GitHub Actions ("Social publisher by market"). No session publishes by hand |
+| Filling the queue for SocialPerks and Sowld, topping up Good Message Studio, optimisation | Scheduled task "Editor social: tre mercati", every 4 hours |
+| SocialPerks Reels | Scheduled task "Reel con voce SocialPerks", twice a day |
+| Carousels and gaps | Codex and any free Claude session |
+| Daily check, the only one that may send the push of section 2 | Scheduled task "RIPARTENZA AUTOMATICA" |
+
+- Before working: `git fetch`, read the open rows of `social-cloud-backup/VIDEO_FILM_TASKS.md` and the newest `queue.json`. Claim brand, day and slots in one row, push the row, then work. A claimed slot is never redone; a claim older than 24 hours without a commit is free.
+- One commit carries the item, its media and its queue entry together. A queue entry pushed before its slides makes the publisher fail.
+- Always merge, never force-push, never touch receipts in `state.json`.
+- Never clone the whole repository (over 4 GB): `git clone --depth 30 --filter=blob:none --sparse -b codex/social-cloud-backup`, then sparse-checkout what is needed.
+- Scheduled tasks have their repositories attached since 22 December 2026. If one cannot push, write nothing to the owner: the daily check sees it.
+
+## 4. Continuous optimisation
+- Every producer run reads `performance/<brand>.json`, repeats the hook and format of the best recent post twice, pauses a format below the median two runs in a row, and writes it in `editorial/optimisation-<date>.md`. All sessions read that file before choosing a topic, so they learn from each other.
+- Owner on the Reels so far: "super AI e schifosi". No Reel on an empty paper background: every beat shows a real photo or real footage full screen, words as a person types them in the app (the `native` look of `editor-kit/photo_carousel.py`).
+- Free sources already checked: Mixkit clips marked "Stock Video Free License" (commercial and social use, no credit needed; never the "Restricted" ones), NASA images (images-api.nasa.gov), Pexels.
