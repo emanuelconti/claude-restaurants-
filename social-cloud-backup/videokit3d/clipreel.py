@@ -20,6 +20,7 @@ spec.json:
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
 it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
+"|" in a text or a caption starts a new line where the writer wants it,
 "voice", "rate" and "style" (white, accent, bare) may differ for each line, so two people can talk to each other, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
 "voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
 """
@@ -61,8 +62,12 @@ def boxes(text, brand, style, size, y):
     """The words as an RGBA layer the size of the frame, in the boxes of the native carousel look."""
     b = pc.BRANDS[LOOK[brand]]
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    f, ls = pc.fit(text, b['display'], size, 50, W - 170, 4, 780)
-    ls = pc.balanced(text, f, len(ls), W - 170)
+    if '|' in text:  # the writer chose the lines, as in the carousels
+        ls = [x.strip() for x in text.split('|')]
+        f = next(f for f in (pc.font(b['display'], z, 780) for z in range(size, 40, -2)) if max(map(f.getlength, ls)) <= W - 170)
+    else:
+        f, ls = pc.fit(text, b['display'], size, 50, W - 170, 4, 780)
+        ls = pc.balanced(text, f, len(ls), W - 170)
     asc, desc = f.getmetrics()
     top = int(y * H)
     if style == 'bare':
@@ -335,7 +340,7 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             caps = s.get('caps') or chunks(s['text'])
             t = at + len(a) / VSR + s.get('pause', 0.18)
             if s.get('show', True):
-                texts += spoken(caps, align_caps(caps, words, len(a) / VSR, at), t, s.get('y', spec.get('caps_y', 0.66)), s.get('style') or spec.get('caps_style', 'white'))
+                texts += spoken(caps, align_caps([c.replace('|', ' ') for c in caps], words, len(a) / VSR, at), t, s.get('y', spec.get('caps_y', 0.66)), s.get('style') or spec.get('caps_style', 'white'))
 
     def when(v):
         if isinstance(v, str):

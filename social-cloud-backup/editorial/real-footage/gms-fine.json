@@ -1,0 +1,210 @@
+{
+ "brand": "gms",
+ "title": "'I'm fine.' She's not fine.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "hold": 0.0,
+ "caps_y": 0.67,
+ "grade": "clean",
+ "hook": {
+  "text": "“I'm fine.”",
+  "to": "say:3-0.03",
+  "y": 0.115,
+  "size": 112,
+  "style": "accent"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43254.mp4",
+   "from": 6.9,
+   "path": [
+    [
+     0,
+     0.415,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.455,
+     0.5,
+     1
+    ]
+   ],
+   "ease": false
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m43260.mp4",
+   "from": 2.2,
+   "crop": [
+    1420,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m43254.mp4",
+   "from": 9.9,
+   "path": [
+    [
+     0,
+     0.485,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.54,
+     0.5,
+     1
+    ]
+   ],
+   "ease": false
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m43260.mp4",
+   "from": 0.15,
+   "crop": [
+    1330,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "m43248.mp4",
+   "from": 1.5,
+   "crop": [
+    1000,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:9-0.03",
+   "clip": "m43251.mp4",
+   "from": 5.5,
+   "crop": [
+    1330,
+    0,
+    1215,
+    2160
+   ],
+   "grade": null
+  },
+  {
+   "at": "say:10-0.03",
+   "clip": "m43257.mp4",
+   "from": 3.7,
+   "crop": [
+    1420,
+    0,
+    1215,
+    2160
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "She's not fine.",
+   "at": "say:2",
+   "to": "say:3-0.03",
+   "y": 0.715,
+   "size": 92
+  },
+  {
+   "text": "Send this to|your “I'm fine” friend.",
+   "at": "say:10",
+   "to": 99,
+   "y": 0.7
+  }
+ ],
+ "say": [
+  {
+   "text": "I'm fine.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+2%",
+   "style": "accent",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "She's not fine.",
+   "show": false,
+   "pause": 0.4
+  },
+  {
+   "text": "No worries!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+2%",
+   "style": "accent",
+   "pause": 0.2,
+   "caps": [
+    "“No worries!”"
+   ]
+  },
+  {
+   "text": "So many worries.",
+   "caps": [
+    "So many worries."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Ha ha.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+2%",
+   "style": "accent",
+   "pause": 0.2,
+   "caps": [
+    "“haha”"
+   ]
+  },
+  {
+   "text": "She did not laugh.",
+   "caps": [
+    "She did not laugh."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Don't ask again.",
+   "caps": [
+    "Don't ask again."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Just show up.",
+   "caps": [
+    "Just show up."
+   ],
+   "pause": 0.6
+  },
+  {
+   "text": "There she is.",
+   "caps": [
+    "There she is."
+   ],
+   "pause": 0.75
+  },
+  {
+   "text": "Send this to your I'm fine friend.",
+   "show": false,
+   "pause": 1.0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 31,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

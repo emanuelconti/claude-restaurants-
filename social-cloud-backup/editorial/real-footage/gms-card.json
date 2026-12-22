@@ -1,0 +1,184 @@
+{
+ "brand": "gms",
+ "title": "Unpopular opinion: the card beats the gift.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "hold": 0.0,
+ "caps_y": 0.67,
+ "grade": "clean",
+ "hook": {
+  "text": "Unpopular opinion:|the card beats the gift.",
+  "to": "say:2-0.03",
+  "y": 0.115,
+  "size": 88
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51365.mp4",
+   "from": 2.6,
+   "crop": [
+    330,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m51655.mp4",
+   "from": 5.0,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m51381.mp4",
+   "from": 2.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m51357.mp4",
+   "from": 15.6,
+   "crop": [
+    2150,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m51380.mp4",
+   "from": 3.4,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m51381.mp4",
+   "from": 7.0,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "m51365.mp4",
+   "from": 7.35,
+   "crop": [
+    330,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:9-0.03",
+   "clip": "m51368.mp4",
+   "from": 3.0,
+   "crop": [
+    900,
+    0,
+    1215,
+    2160
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to someone|still wrapping.",
+   "at": "say:9",
+   "to": 99,
+   "y": 0.7
+  }
+ ],
+ "say": [
+  {
+   "text": "Unpopular opinion: the card beats the gift.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Nobody ever cried over a candle.",
+   "caps": [
+    "Nobody ever cried|over a candle."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "They cry over one true line.",
+   "caps": [
+    "They cry over|one true line."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "So write it tonight.",
+   "caps": [
+    "So write it tonight."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "No words?",
+   "caps": [
+    "No words?"
+   ],
+   "pause": 0.12
+  },
+  {
+   "text": "Borrow these.",
+   "caps": [
+    "Borrow these."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "You are not alone.",
+   "rate": "+0%",
+   "style": "accent",
+   "caps": [
+    "“You are not alone.”"
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Everything will be okay.",
+   "rate": "+0%",
+   "style": "accent",
+   "caps": [
+    "“Everything will be okay.”"
+   ],
+   "pause": 0.6
+  },
+  {
+   "text": "Send this to someone still wrapping.",
+   "show": false,
+   "pause": 1.0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 44,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

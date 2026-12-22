@@ -1,22 +1,20 @@
 {
- "date": "2026-12-23",
- "title": "Send this to your 'I'm fine' friend.",
- "video": "reel.mp4",
- "cover": "cover.jpg",
- "seconds": 16.11,
- "caption": "Send this to your 'I'm fine' friend.\n\nThey say fine. They mean not really. You don't have to be okay to text back.\n\nMessage hoodies that say it for you: You Are Not Alone, Everything Will Be Okay. https://goodmessagestudio.com/\n\nWho came to mind first? Send it to them.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BestFriends #ImFine #Singapore #Australia",
- "layout": "paper",
- "scene": "voicepaper",
- "voiced": true,
- "voice": "en-US-AvaMultilingualNeural",
- "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
- "music": "videokit3d/music3d.py, original seeded gms track",
- "story": "videokit3d/stories/gms-im-fine-paper.json",
- "sources": [
-  "Editorial line written for Good Message Studio on 21 December 2026 in format 6 (send this to) of editor-kit/VIRAL_FORMATS.md, a variation of the best GMS Short of the last 7 days, \"Five texts for the friend who's quiet this December\": no statistic, study or customer claim."
- ],
- "photos": [],
- "format": 6,
- "approved": false,
- "audio_review": "Not yet listened to by the owner. Owner 12-13 December: only a complete human listening approves a Reel; held in editorial_holds.json until the owner says OK for this Reel."
+  "date": "2026-12-23",
+  "title": "'I'm fine.' She's not fine.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.41,
+  "caption": "'I'm fine.' She's not fine.\n\n'haha' She did not laugh.\n\n'No worries!' So many worries. Don't text her a third time. Show up with coffee. Words she can wear: the Everything Will Be Okay sweatshirt, https://goodmessagestudio.com/\n\nWhat does your friend type when she's not okay?\n\nSend this to your 'I'm fine' friend.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BestFriends #CheckOnYourFriends #Singapore #Australia",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural and en-US-EmmaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43254, 43260, 43248, 43251, 43257, Mixkit Stock Video Free License (checked 22 December 2026: each clip is offered at 1080p)"
+  ]
 }

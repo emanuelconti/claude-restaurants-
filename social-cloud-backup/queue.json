@@ -23641,31 +23641,6 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "gms-2026-12-23-1",
-    "brand": "gms",
-    "date": "2026-12-23",
-    "slot": 1,
-    "title": "Send this to your 'I'm fine' friend.",
-    "folder": "queue/gms/2026-12-23/carousel-1",
-    "sha256": {
-      "carousel.json": "bbe339d09095e8fc943961ca5c4ab942bab1a676b3e3358f6762870fb26630b5",
-      "slide-01.jpg": "a18dc3d3f6720008012a853e63d23d91a1f356eba1177dcddf821ebdcff40fd8",
-      "slide-02.jpg": "c29f1d76149281d735a00b09a78f8d5199e2e422a9edc5731ba60bcd9c3e762b",
-      "slide-03.jpg": "0b1a7e5e729c9bf7673b8063fa1f7d36cb472503efec0f4a95ff2d56d81871da"
-    },
-    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout bold, spec editorial/photo-carousels-2026-12-23/gms-2026-12-23-1.json; format 6 (send this to) of editor-kit/VIRAL_FORMATS.md, a variation of the best GMS Short of the last 7 days. Cards you-are-not-alone-3 and everything-will-be-okay-5, cleared message hoodies free on 23 December under the 2-day rule, each printed message whole; 3 slides inspected on a contact sheet 21 December 2026.",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 1,
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "cdcc0a8464a7c529f022f438823f499ce1c34ebf74350a62ac6c91f302fa86d8",
-      "reel.json": "bf956bc4e3bd8c35ae9bac6f5694a4b5131d43aa3c55db6f46a39b80c2be01e0",
-      "cover.jpg": "13a16b6d6b47b15bdfac2a16c77306f8afbd697416aed8dc2c2dbd1ee6b04a30"
-    },
-    "reel_qa": "Voiced paper Reel (Ava, edge engine), story videokit3d/stories/gms-im-fine-paper.json, format 6 of editor-kit/VIRAL_FORMATS.md, 16.1 s; one still per second (16) inspected 21 December 2026: the hook I'm fine big on screen from the first frame, captions match the spoken words, no photo, end card about 3 s. Held for the owner's complete listening. 16.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.8 dB peak -1.3 dB; 0 scene photos, all identical to the reviewed slides"
-  },
-  {
     "id": "gms-2026-12-23-2",
     "brand": "gms",
     "date": "2026-12-23",
@@ -23744,31 +23719,6 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-23-5.json; cards imperfection-is-natural-3, reviewed-dec05-4, you-are-not-alone-5, reviewed-dec05-3. Every slide and the video inspected: cover title on three lines fits, the print readable on all four hoodies; you-are-not-alone-5 and reviewed-dec05-3 cropped inside their white shop frames (corner and edge scan clean); tiktok.mp4 13 s 1080x1920 with audio, 6 frames checked.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 5
-  },
-  {
-    "id": "gms-2026-12-24-1",
-    "brand": "gms",
-    "date": "2026-12-24",
-    "slot": 1,
-    "title": "Unpopular opinion: the card beats the gift.",
-    "folder": "queue/gms/2026-12-24/carousel-1",
-    "sha256": {
-      "carousel.json": "2f7929915752267e243a99758848c91258132ceb3824aa7858ab4dce27a1a582",
-      "slide-01.jpg": "1934f07bc09d608510053ea23ddcdcc7ef4949436e2cc6a2c91702175b2c12ea",
-      "slide-02.jpg": "decd3d65165b8f31294458582e873c761ad57071437ae3d71697174a588f00e3",
-      "slide-03.jpg": "af24e12ad7b03c23f264b4d18050bf2f9c8601fc360abceba957b398b7d3a8e3"
-    },
-    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout bold, spec editorial/photo-carousels-2026-12-24/gms-2026-12-24-1.json; format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md. Cards reviewed-dec05-11 and etlt-flat, cleared message hoodies free on 24 December under the 2-day rule, each printed message whole; 3 slides inspected on a contact sheet 22 December 2026.",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 1,
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "ae6cc927a3ade6b0094936224d7cf34bccdc68b3416dfa44906af49c80ac88d6",
-      "reel.json": "3c1a4c326865f71d0afce17955416671f86ea4efe603c781754fcf2db960641c",
-      "cover.jpg": "ae6cc8b78db4924835f772bf13b3886d6bd67b4154c25e7205f9713553afebf0"
-    },
-    "reel_qa": "Voiced paper Reel (Ava, edge engine), story videokit3d/stories/gms-card-wins-paper.json, format 1 of editor-kit/VIRAL_FORMATS.md, 19.1 s; one still per second (19) inspected 22 December 2026: the hook The card wins big on screen from the first frame, captions match the spoken words, no photo, end card about 3 s. Held for the owner's complete listening. 19.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.8 dB peak -1.3 dB; 0 scene photos, all identical to the reviewed slides"
   },
   {
     "id": "gms-2026-12-24-2",
@@ -25795,5 +25745,53 @@
     },
     "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "gms-2026-12-23-1",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 1,
+    "title": "'I'm fine.' She's not fine.",
+    "folder": "queue/gms/2026-12-23/carousel-1",
+    "sha256": {
+      "carousel.json": "3263659b8af0127901fdbeef51d2fdbfe8b1e41c34d264d02d815995f66e85b1",
+      "slide-01.jpg": "ae79543c12eec1b85335f8ee4700b8a7e7516d22d652793eb3bcf8819b2302e4",
+      "slide-02.jpg": "4de3d1f921a9832a0e10f5948e4639db699c093e234311b937adfa6fb2eda91d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reel of real moving footage, 7 shots, two voices, words as typed in the app. Finished film viewed two frames a second (29 frames): no word on a face, hook on screen from the first frame, last line stays to the end; the decoded voice was read back by an offline recogniser and matches the script. Replaces the paper Reel held for its look.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "9b6d9b0827dbd7038779195b2a61a0b27efb3a634d5673dd9da192a6ddd405bd",
+      "reel.json": "adee9f3b5cc726bd55030d0fbdf7ac0068d6cd796fe22309f11da97c5d440f39",
+      "reel.mp4": "34e3e1c106f91b20ae973a564fcf5179e6f8cd6897628443da765efb3b9d1228"
+    },
+    "reel_qa": "Reel of real moving footage, 7 shots, two voices, words as typed in the app. Finished film viewed two frames a second (29 frames): no word on a face, hook on screen from the first frame, last line stays to the end; the decoded voice was read back by an offline recogniser and matches the script. Replaces the paper Reel held for its look. 14.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-24-1",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 1,
+    "title": "Unpopular opinion: the card beats the gift.",
+    "folder": "queue/gms/2026-12-24/carousel-1",
+    "sha256": {
+      "carousel.json": "dcabefbbb7738e218fd30c83d8cbbe22d3d8ff51949cba5641b81c590960b72b",
+      "slide-01.jpg": "f79f23c4d824218699087b5062587172815947e37e92ba41ed537110d8bcd102",
+      "slide-02.jpg": "8589f21cb46b1e9955f17423a160dffbcee8ec68d23eadf0ddb5d30df033782f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reel of real moving footage, 8 shots of Christmas cards, gifts and candles, words as typed in the app. Finished film viewed two frames a second (36 frames): no word on a face, hook on screen from the first frame, last line stays to the end; the decoded voice was read back by an offline recogniser and matches the script. Replaces the paper Reel held for its look.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "a3b778eaca6b76744f4fb46b63c14a0467257f838caffbceb200753ee0aa162c",
+      "reel.json": "a8845b54e6d6ea0a1e4b01e85c0152a1c6fddb44dabba558e361841dbf0510d5",
+      "reel.mp4": "6ebbd63cb06f7da0290ca3e24bb9c1c0f8c9768dc80bde55efba5e8d50f0093d"
+    },
+    "reel_qa": "Reel of real moving footage, 8 shots of Christmas cards, gifts and candles, words as typed in the app. Finished film viewed two frames a second (36 frames): no word on a face, hook on screen from the first frame, last line stays to the end; the decoded voice was read back by an offline recogniser and matches the script. Replaces the paper Reel held for its look. 17.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.0 dB."
   }
 ]

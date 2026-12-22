@@ -34,6 +34,12 @@ class ClipReel(unittest.TestCase):
         self.assertEqual((layer.size, layer.mode), ((C.W, C.H), 'RGBA'))
         self.assertGreater(layer.getbbox()[1], 0.68 * C.H)
 
+    def test_the_writer_can_choose_where_a_line_breaks(self):
+        rows = []
+        with patch.object(C.pc, 'text_boxes', side_effect=lambda layer, ls, *a: rows.append(ls)):
+            C.boxes("Send this to|your “I'm fine” friend.", 'gms', 'white', 88, 0.7)
+        self.assertEqual(rows, [['Send this to', "your “I'm fine” friend."]])
+
     def test_the_camera_travels_and_stays_inside_the_photo(self):
         path = [[0, 0.1, 0.5, 1], [2, 0.1, 0.5, 1], [3, 0.9, 0.9, 4]]
         self.assertEqual(C.camera(path, 1), [0.1, 0.5, 1])

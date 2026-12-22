@@ -1,22 +1,20 @@
 {
- "date": "2026-12-24",
- "title": "Unpopular opinion: the card beats the gift.",
- "video": "reel.mp4",
- "cover": "cover.jpg",
- "seconds": 19.07,
- "caption": "Unpopular opinion: the card beats the gift.\n\nThe gift gets used. The card gets kept. So write one true line tonight, not just your name.\n\nMessage hoodies for the friend who saves every note: Imperfection Is Natural, Enjoy The Little Things. https://goodmessagestudio.com/\n\nGift or card, which one do you keep? Send it to someone still wrapping.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BestFriends #ChristmasCard #Singapore #Australia",
- "layout": "paper",
- "scene": "voicepaper",
- "voiced": true,
- "voice": "en-US-AvaMultilingualNeural",
- "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
- "music": "videokit3d/music3d.py, original seeded gms track",
- "story": "videokit3d/stories/gms-card-wins-paper.json",
- "sources": [
-  "Editorial opinion written for Good Message Studio on 22 December 2026 in format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md: no statistic, study or customer claim."
- ],
- "photos": [],
- "format": 1,
- "approved": false,
- "audio_review": "Not yet listened to by the owner. Owner 12-13 December: only a complete human listening approves a Reel; held in editorial_holds.json until the owner says OK for this Reel."
+  "date": "2026-12-24",
+  "title": "Unpopular opinion: the card beats the gift.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.87,
+  "caption": "Unpopular opinion: the card beats the gift.\n\nNobody ever cried over a candle.\n\nThey cry over one true line. No words tonight? Borrow these: 'You are not alone.' 'Everything will be okay.' We print them on hoodies too: https://goodmessagestudio.com/\n\nCard or gift: which one do you keep?\n\nSend this to someone still wrapping.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #ChristmasEve #ChristmasCard #Singapore #Australia",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 1,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 51365, 51655, 51381, 51357, 51380, 51368, Mixkit Stock Video Free License (checked 22 December 2026: each clip is offered at 1080p)"
+  ]
 }
