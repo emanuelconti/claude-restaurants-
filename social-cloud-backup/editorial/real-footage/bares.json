@@ -1,0 +1,144 @@
+{
+ "brand": "sp",
+ "title": "«El año que viene, menos bares.»",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "«El año que viene, menos bares.»",
+  "to": "say:2",
+  "y": 0.7,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "El año que viene, menos bares.",
+   "at": 0.15,
+   "show": false,
+   "pause": 1.5
+  },
+  {
+   "text": "Lo dijiste el año pasado.",
+   "pause": 0.35,
+   "caps": [
+    "Lo dijiste",
+    "el año pasado."
+   ]
+  },
+  {
+   "text": "Y el anterior.",
+   "pause": 0.5,
+   "caps": [
+    "Y el anterior."
+   ]
+  },
+  {
+   "text": "Propósito realista: los mismos bares, mejor compañía.",
+   "pause": 0.4,
+   "caps": [
+    "Propósito realista:",
+    "los mismos bares,",
+    "mejor compañía."
+   ]
+  },
+  {
+   "text": "Mándaselo a quien lo va a decir hoy.",
+   "pause": 0.2,
+   "caps": [
+    "Mándaselo a quien",
+    "lo va a decir hoy."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk51534.mp4",
+   "from": 0.1,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": 1.95,
+   "clip": "mk51534.mp4",
+   "from": 7.7,
+   "punch": 0.06,
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "mk8709.mp4",
+   "from": 4.0,
+   "punch": 0.05,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk4043.mp4",
+   "from": 2.0,
+   "punch": 0.05,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk4043.mp4",
+   "from": 8.0,
+   "punch": 0.05,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4+2.35",
+   "clip": "mk51538.mp4",
+   "from": 2.0,
+   "punch": 0.05,
+   "crop": [
+    250,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "mk51532.mp4",
+   "from": 0.85,
+   "punch": 0.05,
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 36,
+  "gain": 0.4
+ }
+}

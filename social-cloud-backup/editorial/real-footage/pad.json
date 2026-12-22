@@ -1,0 +1,152 @@
+{
+ "brand": "sin",
+ "title": "This Moon robot is driven with a game controller.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "This Moon robot is driven with a game controller.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This Moon robot is driven with a game controller.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "It's a digger. NASA built it to collect Moon dust.",
+   "pause": 0.3,
+   "caps": [
+    "It's a digger.",
+    "NASA built it",
+    "to collect",
+    "Moon dust."
+   ]
+  },
+  {
+   "text": "And the person behind the glass is, basically, playing.",
+   "pause": 0.35,
+   "caps": [
+    "And the person",
+    "behind the glass",
+    "is, basically,",
+    "playing."
+   ]
+  },
+  {
+   "text": "So, about those hours on the sofa...",
+   "pause": 0.35,
+   "caps": [
+    "So, about",
+    "those hours",
+    "on the sofa..."
+   ]
+  },
+  {
+   "text": "Send this to your mum.",
+   "pause": 0.2,
+   "caps": [
+    "Send this",
+    "to your mum."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "rassor2.mp4",
+   "from": 140.8,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": 1.9,
+   "clip": "rassor2.mp4",
+   "from": 86.5,
+   "punch": 0.05,
+   "grade": "bright",
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "rassor2.mp4",
+   "from": 114.5,
+   "punch": 0.05,
+   "grade": "bright",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2+1.7",
+   "clip": "rassor2.mp4",
+   "from": 61.5,
+   "punch": 0.05,
+   "grade": "bright",
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "rassor2.mp4",
+   "from": 157,
+   "punch": 0.05,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "rassor2.mp4",
+   "from": 145,
+   "punch": 0.05,
+   "crop": [
+    660,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "rassor2.mp4",
+   "from": 174.8,
+   "punch": 0.05,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 57,
+  "gain": 0.36
+ }
+}

@@ -15,7 +15,7 @@ spec.json:
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
    "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
-   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
+   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|bright" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
 it, "y" moves its captions (never over a face: look at every shot), and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
@@ -42,8 +42,10 @@ import photo_carousel as pc  # noqa: E402
 W, H, FPS, SR = 1080, 1920, 30, 44100
 Image.MAX_IMAGE_PIXELS = None  # NASA panoramas go past Pillow's default ceiling
 CLIPS = Path(os.environ.get('CLIPS', '.'))
-# Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room.
-GRADES = {'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
+# Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room, "bright" lifts
+# footage filmed in the dark.
+GRADES = {'bright': "curves=all='0/0 0.18/0.27 0.45/0.63 0.75/0.88 1/1',eq=saturation=1.25",
+          'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
 LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
 
 
@@ -273,6 +275,20 @@ def chunks(text):
     return out
 
 
+def spoken(text, voice, rate):
+    """The Microsoft voice of a sentence, kept on this machine: a second preview or the final render does not ask again."""
+    import hashlib
+    import pickle
+    from voicestory import edge_say
+    keep = Path(tempfile.gettempdir()) / 'clipreel-voice' / (hashlib.sha256(f'{voice}|{rate}|{text}'.encode()).hexdigest()[:24] + '.pkl')
+    if keep.exists():
+        return pickle.loads(keep.read_bytes())
+    said = edge_say(text, voice, rate)
+    keep.parent.mkdir(parents=True, exist_ok=True)
+    keep.write_bytes(pickle.dumps(said))
+    return said
+
+
 def audio_of(clip, a, b, gain, fade=0.04):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(a), '-t', f'{b - a:.3f}', '-i', str(find(clip)), '-vn', '-ac', '1', '-ar', str(SR),
                           '-f', 'f32le', '-'], check=True, capture_output=True).stdout
@@ -292,9 +308,9 @@ def main(spec_path, out_dir, stills=False, sheet=False):
     brand, texts, voice = spec['brand'], list(spec.get('texts', [])), []
     starts, t = [], spec.get('say_from', 0.12)
     if spec.get('say'):
-        from voicestory import align_caps, edge_say, SR as VSR
+        from voicestory import align_caps, SR as VSR
         for s in spec['say']:
-            a, words = edge_say(s['text'], spec.get('voice', 'en-US-AndrewMultilingualNeural'), spec.get('rate', '+4%'))
+            a, words = spoken(s['text'], spec.get('voice', 'en-US-AndrewMultilingualNeural'), spec.get('rate', '+4%'))
             nz = np.where(np.abs(a) > 0.01)[0]
             cut = max(0, nz[0] - 500)
             a = a[cut:nz[-1] + 1000]

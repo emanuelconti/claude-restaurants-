@@ -1,0 +1,138 @@
+{
+ "brand": "sp",
+ "title": "The friend who takes photos is never in them.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+2%",
+ "hook": {
+  "text": "The friend who takes photos is never in them.",
+  "to": "say:2",
+  "y": 0.42,
+  "size": 98
+ },
+ "say": [
+  {
+   "text": "The friend who takes photos is never in them.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.4
+  },
+  {
+   "text": "They're the reason you remember that night.",
+   "pause": 0.35,
+   "caps": [
+    "They're the reason",
+    "you remember",
+    "that night."
+   ]
+  },
+  {
+   "text": "So look at your last ten group photos. Who's missing?",
+   "pause": 0.45,
+   "caps": [
+    "Look at your last",
+    "ten group photos.",
+    "Who's missing?"
+   ]
+  },
+  {
+   "text": "Tag them. And tonight, take one of them.",
+   "pause": 0.2,
+   "caps": [
+    "Tag them.",
+    "And tonight,",
+    "take one of them."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk51539.mp4",
+   "from": 3.5,
+   "stack": [
+    [
+     0,
+     60,
+     960,
+     853
+    ],
+    [
+     960,
+     150,
+     960,
+     853
+    ]
+   ],
+   "speed": 0.62
+  },
+  {
+   "at": 1.5,
+   "clip": "mk51539.mp4",
+   "from": 4.92,
+   "punch": 0.05,
+   "speed": 0.5,
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "mk51539.mp4",
+   "from": 7.6,
+   "punch": 0.05,
+   "speed": 0.7,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk51538.mp4",
+   "from": 0.3,
+   "punch": 0.05,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3+1.9",
+   "clip": "mk51540.mp4",
+   "from": 27.4,
+   "punch": 0.05,
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk51538.mp4",
+   "from": 2.4,
+   "punch": 0.05,
+   "crop": [
+    1160,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 31,
+  "gain": 0.4
+ }
+}
