@@ -142,7 +142,10 @@ def main():
         init = G.http("POST", UPLOAD, token, body={
             "snippet": {"title": title, "description": description, "categoryId": "26",
                         "tags": ["goodmessagestudio", "singapore", "australia", "newzealand", "hongkong", "malaysia", "kindness", "hoodie", "giftideas"]},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}},
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
+                       # Owner, 22 December 2026: disclose AI where platforms ask. A synthetic voice or any generated
+                       # footage is declared as altered/synthetic media (YouTube: the label does not lower reach).
+                       "containsSyntheticMedia": bool(meta.get("voiced") or meta.get("ai_generated"))}},
             headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
         location = init.get("_headers", {}).get("Location") or init.get("_headers", {}).get("location")
         if not location:

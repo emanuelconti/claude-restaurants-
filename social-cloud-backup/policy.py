@@ -19,11 +19,16 @@ CADENCE_HOURS = {'sp': (10, 12, 14, 17, 20, 22), 'sin': (12, 17, 20), 'gms': (9,
 # API quota). The day's queue still decides how many go out.
 GMS_MAX_FROM = '2026-12-20'
 GMS_MAX_HOURS = tuple(range(8, 24))
+# Owner, 22 December 2026: "pubblichiamo il triplo in tutti gli account". Sowld goes from 2-3 to 6 slots a day
+# (SocialPerks already has 6, GMS 16); the producers fill 6 a day for SocialPerks and Sowld.
+TRIPLE_FROM = '2026-12-22'
+TRIPLE_SIN_HOURS = (9, 11, 13, 15, 18, 21)
 GMS_CHANNEL_CAPS = {'threads': 6, 'pinterest': 4, 'youtube': 6}
 
 def post_hours(brand, day=None):
  """The publishing hours of one account on one market day."""
  if brand == 'gms' and day and day >= GMS_MAX_FROM: return GMS_MAX_HOURS
+ if brand == 'sin' and day and day >= TRIPLE_FROM: return TRIPLE_SIN_HOURS
  return CADENCE_HOURS[brand] if day and day >= CADENCE_FROM else POST_HOURS[brand]
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
 SP_CRON = '47 9-23 * * *'  # 09:47-23:47 Madrid
