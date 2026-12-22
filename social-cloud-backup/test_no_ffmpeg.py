@@ -18,7 +18,7 @@ class NoFfmpeg(unittest.TestCase):
         import mp4info as M
         i = M.info(self.video())
         self.assertEqual((i['width'], i['height']), (1080, 1920))
-        self.assertTrue(i['audio']); self.assertTrue(15 <= i['seconds'] <= 30)
+        self.assertTrue(i['audio']); self.assertTrue(7 <= i['seconds'] <= 45.5)   # media_checks.check_video, voiced
 
     def test_publishers_probe_without_ffprobe(self):
         import youtube_publish as Y, fb_reel_publish as FR
@@ -26,7 +26,7 @@ class NoFfmpeg(unittest.TestCase):
         with patch('shutil.which', return_value=None):
             w, h, s = Y.probe(v)
             self.assertEqual((w, h), (1080, 1920))
-            self.assertGreater(FR.probe(v)['seconds'], 15)
+            self.assertGreater(FR.probe(v)['seconds'], 7)
 
 
 if __name__ == '__main__':

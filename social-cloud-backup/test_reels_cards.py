@@ -289,7 +289,7 @@ class InstagramReelAllBrands(unittest.TestCase):
                 daily = [x for x in items if x['brand'] == brand and x['date'] == day]
                 reels = [x for x in daily if x.get('kind') == 'reel']
                 orders = sorted(x.get('publish_order', x['slot']) for x in reels)
-                if day >= '2026-12-04' and len(daily) < 8:
+                if day >= '2026-12-04' and (len(daily) < 8 or day >= '2026-12-20'):   # 20 December: up to 16 GMS posts a day
                     self.assertGreaterEqual(len(daily), 2, (brand, day))
                     self.assertLessEqual(len(daily), len(post_hours(brand, day)), (brand, day))
                     self.assertGreaterEqual(len(reels), 1, (brand, day))

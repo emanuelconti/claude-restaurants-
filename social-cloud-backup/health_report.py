@@ -1,4 +1,4 @@
-"""Daily public-result snapshots and a single changing queue-health alert."""
+"""Public-result snapshots every four hours (owner, 22 December 2026) and a single changing queue-health alert."""
 import base64,datetime as dt,json,os,subprocess,sys,urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -7,6 +7,11 @@ from zoneinfo import ZoneInfo
 from policy import timezone_for,daily_inventory_complete
 from content_review import gms_review_issues,editorial_hold_issues
 R=Path(__file__).resolve().parent
+REFRESH_HOURS=4
+def snapshot_due(old,market_date,now,schema):
+ """A new market day, an old format, or four hours since the last numbers (owner, 22 December: optimise every 3-4 hours)."""
+ if old.get('market_date')!=market_date or old.get('schema_version')!=schema or not old.get('taken_at'):return True
+ return (now-dt.datetime.fromisoformat(old['taken_at'])).total_seconds()>=REFRESH_HOURS*3600-300
 now=dt.datetime.now(dt.timezone.utc)
 repo='emanuelconti/claude-restaurants-'
 config=json.loads(os.environ['SOCIAL_BACKUP_ENV'])
@@ -42,13 +47,13 @@ for brand,variable,handle in [('sp','INSTAGRAM_ACCESS_TOKEN','socialperks.es'),(
  old=json.loads(path.read_text()) if path.exists() else {}
  paused=any(k.startswith('platform_block:'+brand+':') and v for k,v in platform_state.items())
  if paused:print(f'Public metrics for {brand} retained while a platform restriction requires verification; no extra API probes.')
- if not paused and (old.get('market_date')!=key or old.get('schema_version')!=(4 if brand=='sp' else 2)):
+ if not paused and snapshot_due(old,key,now,5 if brand=='sp' else 3):
   result=subprocess.run([sys.executable,str(R/'run.py'),brand,'performance_snapshot.py',brand,variable,handle,str(zone)],capture_output=True,text=True)
   if result.returncode:
    print(f'Public results unavailable for {brand}; publication remains independent.')
   else:
    try:
-    snapshot=json.loads(result.stdout);snapshot['market_date']=key
+    snapshot=json.loads(result.stdout);snapshot['market_date']=key;snapshot['taken_at']=now.isoformat(timespec='seconds')
     groups=defaultdict(list)
     for post in snapshot['posts']:
      age=(now-dt.datetime.fromisoformat(post['stamp'])).total_seconds()/3600
@@ -100,4 +105,8 @@ if os.environ.get('GH_TOKEN'):
   if not existing:api('POST','issues',{'title':title,'body':body})
   elif existing.get('body')!=body:api('PATCH',f"issues/{existing['number']}",{'body':body})
  elif existing:api('PATCH',f"issues/{existing['number']}",{'state':'closed'})
+try:
+ import optimise
+ optimise.main(R,now)
+except Exception as error:print('Optimiser skipped:',type(error).__name__,'(publishing unaffected)')
 print('Market result snapshots and independent queue-coverage checks completed.')

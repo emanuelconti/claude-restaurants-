@@ -1,0 +1,674 @@
+{
+ "written": "2026-12-22T15:23:39+00:00",
+ "days": 14,
+ "brands": {
+  "gms": {
+   "instagram": {
+    "measure": "likes, comments, shares",
+    "posts": 22,
+    "total": 2,
+    "median": 0.0,
+    "at_zero": 20,
+    "best": [
+     {
+      "title": "When she says she's fine, but she isn't",
+      "score": 1,
+      "url": "https://www.instagram.com/p/Dg9wzK8CUXX/",
+      "id": "gms-2026-12-15-3",
+      "format": null,
+      "layout": "other"
+     },
+     {
+      "title": "Texts that bring a friend back",
+      "score": 1,
+      "url": "https://www.instagram.com/reel/Dg0AlD0Oe22/",
+      "id": "gms-2026-12-12-1",
+      "format": null,
+      "layout": "voicestory3d"
+     }
+    ],
+    "kind": [
+     {
+      "name": "Reel",
+      "posts": 8,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "carousel",
+      "posts": 14,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": false
+     }
+    ],
+    "format": [],
+    "layout": [
+     {
+      "name": "voicestory3d",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "other",
+      "posts": 14,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": false
+     },
+     {
+      "name": "voicepaper",
+      "posts": 6,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
+    "hour": [
+     {
+      "name": "17",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "23",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "08",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "09",
+      "posts": 4,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 3,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "11",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 3,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "14",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "16",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "20",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ]
+   },
+   "threads": {
+    "measure": "likes, comments, shares",
+    "posts": 18,
+    "total": 0,
+    "median": 0.0,
+    "at_zero": 18,
+    "best": [],
+    "kind": [],
+    "format": [],
+    "layout": [],
+    "hour": [
+     {
+      "name": "09",
+      "posts": 3,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "11",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "14",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 4,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "16",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "23",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ]
+   },
+   "youtube": {
+    "measure": "views",
+    "posts": 22,
+    "total": 27,
+    "median": 0.0,
+    "at_zero": 13,
+    "best": [
+     {
+      "title": "Five texts for the friend who's quiet this December",
+      "score": 8,
+      "url": "https://www.youtube.com/shorts/SoBc7PX3dbA",
+      "id": "gms-2026-12-18-2",
+      "format": null,
+      "layout": "other"
+     },
+     {
+      "title": "Long-distance best friend? Do this.",
+      "score": 6,
+      "url": "https://www.youtube.com/shorts/aGA-rnepoFo",
+      "id": "gms-2026-12-17-1",
+      "format": null,
+      "layout": "voicepaper"
+     },
+     {
+      "title": "How to write a Christmas card she'll keep",
+      "score": 4,
+      "url": "https://www.youtube.com/shorts/D31hRlUvwmk",
+      "id": "gms-2026-12-16-2",
+      "format": null,
+      "layout": "other"
+     }
+    ],
+    "kind": [
+     {
+      "name": "carousel",
+      "posts": 14,
+      "median": 0.0,
+      "best": 8,
+      "few_posts": false
+     },
+     {
+      "name": "Reel",
+      "posts": 8,
+      "median": 0.0,
+      "best": 6,
+      "few_posts": true
+     }
+    ],
+    "format": [],
+    "layout": [
+     {
+      "name": "voicestory3d",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "other",
+      "posts": 14,
+      "median": 0.0,
+      "best": 8,
+      "few_posts": false
+     },
+     {
+      "name": "voicepaper",
+      "posts": 6,
+      "median": 0.0,
+      "best": 6,
+      "few_posts": true
+     }
+    ],
+    "hour": [
+     {
+      "name": "16",
+      "posts": 1,
+      "median": 3,
+      "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 2,
+      "median": 2.0,
+      "best": 4,
+      "few_posts": true
+     },
+     {
+      "name": "08",
+      "posts": 1,
+      "median": 2,
+      "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 3,
+      "median": 1,
+      "best": 8,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 3,
+      "median": 1,
+      "best": 6,
+      "few_posts": true
+     },
+     {
+      "name": "23",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "09",
+      "posts": 4,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "11",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "14",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "20",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ]
+   }
+  },
+  "sp": {
+   "instagram": {
+    "measure": "likes, comments, shares",
+    "posts": 23,
+    "total": 2,
+    "median": 0,
+    "at_zero": 21,
+    "best": [
+     {
+      "title": "Why you always pick the restaurant with the queue",
+      "score": 1,
+      "url": "https://www.instagram.com/reel/Dg5NCotpO4x/",
+      "id": "sp-2026-12-13-4",
+      "format": null,
+      "layout": "voicepaper"
+     },
+     {
+      "title": "Una estrella más vale hasta un 9%",
+      "score": 1,
+      "url": "https://www.instagram.com/reel/Dgz-HCjhM8y/",
+      "id": "sp-2026-12-11-1",
+      "format": null,
+      "layout": "voicestory3d"
+     }
+    ],
+    "kind": [
+     {
+      "name": "Reel",
+      "posts": 12,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": false
+     },
+     {
+      "name": "carousel",
+      "posts": 11,
+      "median": 0,
+      "best": 0,
+      "few_posts": false
+     }
+    ],
+    "format": [
+     {
+      "name": "2",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
+    "layout": [
+     {
+      "name": "voicepaper",
+      "posts": 7,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "voicestory3d",
+      "posts": 3,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "film-light",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "other",
+      "posts": 10,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": false
+     },
+     {
+      "name": "punch",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
+    "hour": [
+     {
+      "name": "16",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 4,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "11",
+      "posts": 6,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 6,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "20",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "21",
+      "posts": 3,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ]
+   }
+  },
+  "sin": {
+   "instagram": {
+    "measure": "likes, comments, shares",
+    "posts": 18,
+    "total": 2,
+    "median": 0.0,
+    "at_zero": 16,
+    "best": [
+     {
+      "title": "WABOT-1, the 1973 humanoid that walked and talked",
+      "score": 1,
+      "url": "https://www.instagram.com/p/DhGRBAJGs6a/",
+      "id": "sin-2026-12-18-2",
+      "format": null,
+      "layout": "other"
+     },
+     {
+      "title": "Ask one customer for honest feedback",
+      "score": 1,
+      "url": "https://www.instagram.com/reel/Dgzr11BhPjP/",
+      "id": "sin-2026-12-11-1",
+      "format": null,
+      "layout": "film-dark"
+     }
+    ],
+    "kind": [
+     {
+      "name": "Reel",
+      "posts": 8,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "carousel",
+      "posts": 10,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": false
+     }
+    ],
+    "format": [
+     {
+      "name": "12",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
+    "layout": [
+     {
+      "name": "film-dark",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "other",
+      "posts": 9,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "punch",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "voicepaper",
+      "posts": 5,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "voicestory3d",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
+    "hour": [
+     {
+      "name": "18",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 5,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 5,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 4,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "20",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "21",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ]
+   }
+  }
+ }
+}
