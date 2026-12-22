@@ -1,0 +1,32 @@
+{
+  "title": "This parachute hides a secret message.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This parachute hides a secret message.\n\nReal footage from 18 February 2021, as a robot fell towards Mars.\n\nAn engineer hid a code in the stripes. It also gives the coordinates of the lab that built it.\n\nWould you have noticed? Be honest.\n\nSource: NASA/JPL, Mars Decoder Ring, 2021.\n\n#robotics #mars #nasa #secretcode #space",
+  "photo_sources": [
+    "editorial/sources/2026-12-22-nasa/perseverance-parachute-1.jpg#crop=0.2,0,0.84,1",
+    "editorial/sources/2026-12-22-nasa/perseverance-parachute-2.jpg#crop=0.21,0,0.85,1",
+    "https://images-assets.nasa.gov/image/PIA24431/PIA24431~orig.jpg#crop=0,0,0.78,1",
+    "https://images-assets.nasa.gov/image/PIA25219/PIA25219~large.jpg",
+    "editorial/sources/2026-12-22-nasa/perseverance-parachute-3.jpg#crop=0.24,0,0.88,1"
+  ],
+  "photo_credits": "NASA/JPL-Caltech, onboard cameras of Perseverance, 18 February 2021 (NASA media, public domain); NASA/JPL-Caltech, PIA24431 (NASA media, public domain); NASA/JPL-Caltech, PIA25219 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-22",
+  "slot": 5,
+  "format": 7,
+  "layout": "native",
+  "points": [
+    "The stripes are binary code.",
+    "They say: DARE MIGHTY THINGS.",
+    "The internet cracked it in six hours."
+  ],
+  "sources": [
+    "NASA/JPL, Mars Decoder Ring, 2021"
+  ]
+}
