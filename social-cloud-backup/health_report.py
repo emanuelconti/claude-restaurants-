@@ -108,9 +108,9 @@ if os.environ.get('GH_TOKEN'):
    if not existing:api('POST','issues',{'title':title,'body':body})
    elif existing.get('body')!=body:api('PATCH',f"issues/{existing['number']}",{'body':body})
   elif existing:api('PATCH',f"issues/{existing['number']}",{'state':'closed'})
- try:
-  import optimise
-  optimise.main(R,now)
- except Exception as error:print('Optimiser skipped:',type(error).__name__,'(publishing unaffected)')
  except OSError as e:print('::warning::queue reminder not updated this time ('+type(e).__name__+'); the next run retries.')
+try:
+ import optimise
+ optimise.main(R,now)
+except Exception as error:print('Optimiser skipped:',type(error).__name__,'(publishing unaffected)')
 print('Market result snapshots and independent queue-coverage checks completed.')
