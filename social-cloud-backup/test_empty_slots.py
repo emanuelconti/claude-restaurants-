@@ -1,5 +1,7 @@
 """A held carousel can leave one safe Reel; empty later slots do nothing."""
+import contextlib
 import datetime as dt
+import io
 import unittest
 import test_controller as C
 from policy import SINGAPORE, daily_inventory_complete
@@ -32,11 +34,13 @@ class EmptySlots(unittest.TestCase):
   self.assertTrue(ns['process_channel']('gms','ig'))
   self.assertFalse(ns['process_channel']('gms','ig'))
   self.assertEqual(len(posts),1);self.assertEqual(ns['errors'],[])
- def test_missing_market_day_is_still_reported_as_missing_inventory(self):
+ def test_missing_market_day_publishes_nothing_and_is_a_warning_not_a_failed_run(self):
   ns,posts=self.fixture();ns['manifest']=[]
   ns['run']=lambda *args:self.fail('Missing inventory must never be invented')
-  self.assertFalse(ns['process_channel']('gms','ig'))
-  self.assertIn('Reviewed queue has no content for this market date',ns['errors'][0])
+  out=io.StringIO()
+  with contextlib.redirect_stdout(out):self.assertFalse(ns['process_channel']('gms','ig'))
+  self.assertIn('::warning::gms:ig: no reviewed content',out.getvalue())
+  self.assertEqual(ns['errors'],[])
   self.assertEqual(ns['state'],{})
 
 if __name__=='__main__':unittest.main()
