@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Link preview</title>
 <!-- The link preview (og:image) shown by WhatsApp, LinkedIn, iMessage, Slack and the rest.
-     Render it with brand.js. Same Earth poster, fonts, mark and pin as the hero. -->
+     Render it with brand.js. Same Earth poster, fonts, mark and cities as the hero. -->
 <style>
 @font-face{font-family:"Jost";src:url(../getsowld-site/fonts/jost.woff2) format("woff2");font-weight:100 900}
 @font-face{font-family:"Libre Baskerville";src:url(../getsowld-site/fonts/libre-baskerville.woff2) format("woff2");font-weight:400 700}
@@ -12,12 +12,9 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#04070d;
 #glow{position:absolute;inset:0;background:radial-gradient(46% 72% at var(--gx) var(--gy),rgba(40,90,200,.17),transparent 70%)}
 #globe{position:absolute;width:var(--gs);height:var(--gs);left:calc(var(--gx) - var(--gs) / 2);top:calc(var(--gy) - var(--gs) / 2)}
 #globe img{position:absolute;inset:0;width:100%;height:100%}
-.ring{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border:1.5px solid rgba(229,83,61,.9);border-radius:50%;box-sizing:border-box}
-.pin{position:absolute;display:flex;align-items:flex-start;gap:10px;margin:-8px 0 0 10px}
-.pin:before{content:"";flex:none;width:50px;height:1px;margin-top:9px;background:linear-gradient(90deg,rgba(242,240,232,0),rgba(242,240,232,.65))}
-.pin span{display:flex;flex-direction:column;gap:5px;white-space:nowrap}
-.pin em{font-family:"Libre Baskerville";font-style:italic;font-size:15px;color:rgba(242,240,232,.82)}
-.pin b{font-family:Jost;font-weight:500;font-size:11.5px;letter-spacing:.28em;color:#f2f0e8}
+/* the preview is seen small: the lights are drawn again, a little bigger than in the poster under them */
+.dot{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.16),0 0 10px 3px rgba(4,7,13,.55)}
+.name{position:absolute;margin-top:-9px;font-family:Jost;font-weight:500;font-size:14.5px;line-height:18px;letter-spacing:.18em;white-space:nowrap;color:#fff;text-shadow:0 0 14px rgba(4,7,13,.95),0 0 5px rgba(4,7,13,.8)}
 .logo{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:13px}
 .logo svg{width:31px;height:31px;display:block}
 .logo b{display:flex;flex-direction:column;line-height:1;font-weight:400}
@@ -33,12 +30,23 @@ h1 em{display:block;color:#fff}
 <div id="c">
   <canvas id="stars" width="1200" height="630"></canvas>
   <div id="glow"></div>
-  <div id="globe"><img src="../getsowld-site/img/earth-1400.webp" alt=""><span class="ring" style="left:42.66%;top:33.82%"></span><span class="pin" style="left:42.66%;top:33.82%"><span><em>Based in</em><b>BARCELONA</b></span></span></div>
+  <div id="globe"><img src="../getsowld-site/img/earth-1400.webp" alt=""></div>
   <div class="logo"><svg viewBox="0 0 100 90" aria-hidden="true"><g fill="none" stroke="#f2f0e8" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="#f2f0e8"/><circle cx="15" cy="72.5" r="5.3" fill="#f2f0e8"/></svg><b><span>SOWLD</span><span>PHYSICAL INTELLIGENCE</span></b></div>
   <div class="txt"><p class="eyebrow">Engineering physical intelligence</p><h1>Machines that discover <em>physical reality.</em></h1></div>
   <div class="url">getsowld.com</div>
 </div>
+<script src="earth.js"></script>
 <script>
+// The four cities where the poster has them: name, side of its light, pixels up or down (as CITIES in build.py).
+[['MANCHESTER','l',-7],['LONDON','l',7],['BARCELONA','l',0],['SAN FRANCISCO','r',0]].forEach(function (c, i) {
+  var m = sxSpot(sxCities[i], sxHome), g = document.getElementById('globe');
+  var d = document.createElement('i'), n = document.createElement('span');
+  d.className = 'dot'; n.className = 'name'; n.textContent = c[0];
+  d.style.left = m.x * 100 + '%'; d.style.top = m.y * 100 + '%';
+  n.style.top = 'calc(' + m.y * 100 + '% + ' + c[2] + 'px)';
+  if (c[1] === 'l') n.style.right = 'calc(' + (1 - m.x) * 100 + '% + 13px)'; else n.style.left = 'calc(' + m.x * 100 + '% + 16px)';
+  g.append(d, n);
+});
 // Seeded star field, so every render is identical.
 (function () {
   var s = 20261220, r = function () { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };

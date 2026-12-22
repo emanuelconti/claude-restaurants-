@@ -12,6 +12,6 @@ var CT=q.get('cities')?JSON.parse(q.get('cities')):null;
 var E=sxEarth(document.getElementById('b'),{still:true,size:S,cities:CT,px:function(){ return S; },dot:function(){ return D; }});
 function load(src){ return new Promise(function(res,rej){ var i=new Image(); i.onload=function(){res(i)}; i.onerror=rej; i.src=src; }); }
 Promise.all([load(I+(big?'earth-day-4k.webp':'earth-day-2k.webp')),load(I+(big?'earth-night-4k.webp':'earth-night-2k.webp')),load(I+(big?'earth-clouds-2k.webp':'earth-clouds-1k.webp'))]).then(function(a){
-  E.tex(0,a[0]); E.tex(1,a[1]); E.tex(2,a[2]); E.cloudOn(1); E.draw(T); window.DONE=E.cv.toDataURL('image/png'); window.MARK=E.mark(E.draw(T));
+  E.tex(0,a[0]); E.tex(1,a[1]); E.tex(2,a[2]); E.cloudOn(1); E.draw(T); window.DONE=E.cv.toDataURL('image/png'); window.MARK=(CT||sxCities).map(function(c){ return sxSpot(c,E.draw(T)); });
 }).catch(function(e){ window.DONE='ERR '+e; });
 </script></body></html>
