@@ -174,6 +174,11 @@ def process_channel(b,channel):
     state[k]=f'not published: absent from the remote history {age:.1f} hours after the attempt (automatic check); not resent'
     held.remove(k);print(tag+': '+k+' verified absent after 2 hours; recorded as not published, not resent.',flush=True)
   save()
+  if held and all(held_age_hours(state[k],dt.datetime.now(dt.timezone.utc)) is not None for k in held):
+   # Owner, 22 December 2026: the first ambiguous answer already failed its own run. Until the two-hour automatic
+   # check settles it, later runs only wait; they are not new faults.
+   print(f'::warning::{tag}: an earlier publication is still being checked; this channel waits, nothing resent.',flush=True)
+   return False
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
   if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.

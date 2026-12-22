@@ -4,7 +4,7 @@ import datetime as dt
 import io
 import unittest
 import test_controller as C
-from policy import SINGAPORE, daily_inventory_complete
+from policy import SINGAPORE, daily_inventory_complete, held_age_hours
 
 class EmptySlots(unittest.TestCase):
  def fixture(self):
@@ -42,5 +42,14 @@ class EmptySlots(unittest.TestCase):
   self.assertIn('::warning::gms:ig: no reviewed content',out.getvalue())
   self.assertEqual(ns['errors'],[])
   self.assertEqual(ns['state'],{})
+ def test_fresh_ambiguous_attempt_waits_quietly_and_is_never_resent(self):
+  ns,posts=self.fixture();ns['held_age_hours']=held_age_hours
+  held='held: publication attempt started at 2026-12-13T13:30:00+00:00; reconcile remotely before retry'
+  ns['state']={'gms-0:ig':held}
+  ns['run']=lambda *args:self.fail('An ambiguous item must never be resent')
+  out=io.StringIO()
+  with contextlib.redirect_stdout(out):self.assertFalse(ns['process_channel']('gms','ig'))
+  self.assertIn('::warning::gms:ig: an earlier publication is still being checked',out.getvalue())
+  self.assertEqual(ns['errors'],[]);self.assertEqual(ns['state'],{'gms-0:ig':held})
 
 if __name__=='__main__':unittest.main()
