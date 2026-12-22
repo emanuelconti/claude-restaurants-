@@ -32,6 +32,14 @@ def check_url(url: str, magic) -> None:
         raise RuntimeError("public asset is not the expected file type")
 
 
+def made_with_ai(meta: dict) -> bool:
+    """A synthetic voice or generated footage: Meta asks us to declare it (owner, 22 December 2026).
+
+    Realistic AI audio or video that is not declared is left out of the recommendations, so the label protects the
+    reach. Real photos, graphics, type and code music need no label."""
+    return meta.get("voiced") is True or meta.get("ai_generated") is True
+
+
 def publish(IG, user: str, username: str, token: str, folder: str, timezone: str, daily_cap: int) -> None:
     meta = json.load(open(os.path.join(folder, "reel.json"), encoding="utf-8"))
     video_url = os.environ.get("REEL_PUBLIC_VIDEO_URL", "")
@@ -54,6 +62,8 @@ def publish(IG, user: str, username: str, token: str, folder: str, timezone: str
         return
     check_url(video_url, lambda h: h[4:8] == b"ftyp")
     params = {"media_type": "REELS", "video_url": video_url, "caption": meta["caption"], "share_to_feed": "true"}
+    if made_with_ai(meta):
+        params["is_ai_generated"] = "true"  # Instagram shows "AI info"
     if cover_url:
         check_url(cover_url, lambda h: h[:3] == b"\xff\xd8\xff")
         params["cover_url"] = cover_url

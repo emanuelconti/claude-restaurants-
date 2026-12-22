@@ -85,6 +85,8 @@ def main():
         if not url:
             sys.exit("could not make the video public: " + "; ".join(problems))
         params = {"media_type": "REELS", "video_url": url, "caption": meta["caption"], "share_to_feed": "true"}
+        if meta.get("voiced") is True or meta.get("ai_generated") is True:
+            params["is_ai_generated"] = "true"  # owner, 22 December 2026: Instagram shows "AI info"
         cover = os.environ.get("REEL_PUBLIC_COVER_URL", "")
         if cover.startswith("https://raw.githubusercontent.com/emanuelconti/claude-restaurants-/"):
             IG.check_public(cover)
