@@ -1,5 +1,7 @@
 # sp: editorial performance journal
 
+Cloud outcome,22December08:56UTC: validate51014825141/job157499881068 executedfff37cf on the937-item queue.176tests pass with three known dependency skips;727actualMP4checks and manifest hashes pass. Full approval correctly refuses16existing editorial holds, printing only the first five historic reasons. Health, receipt persistence and normal45-minute rearm succeed; no publication or actual listening in validate, no further unchanged revalidation. SP23-2 remains the exact reviewed carousel admitted by primary; the NASA Sowld alternative stays an unused draft. This is technical/admission evidence, not measured engagement growth.
+
 ## Delivery follow-up,22 December08:50UTC
 
 The primary editor admitted sp-2026-12-23-2 from row44 after adding its own23December Reel. All three JPGs and carousel.json independently match the exact hashes of the images actually viewed in the Codex review. No new rendering or audio approval is claimed. The carousel is eligible independently of the companion Reel's explicit owner-OK hold. Queue937 and16existing holds are preserved.
