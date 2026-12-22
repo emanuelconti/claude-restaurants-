@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "title": "La pregunta que arruina cualquier comida de Navidad.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.63,
+  "caption": "La pregunta que arruina cualquier comida de Navidad.\n\n«¿Y tú, para cuándo?» Cae siempre entre el segundo plato y el postre.\n\n¿Cuál te ha caído hoy? La peor, en comentarios.\n\n#navidad #familia #humor #barcelona #comida",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "es-ES-AlvaroNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 9,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 42141, 42145, 42151, 42138"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 42141, 42145, 42151, 42138",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

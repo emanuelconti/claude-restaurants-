@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-26",
+  "title": "That dot is a helicopter. On Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.6,
+  "caption": "That dot is a helicopter. On Mars.\n\nIngenuity was built for five flights. It made 72. The last one, in January 2024, damaged its blades. It still sits in the sand where it stopped.\n\nSend it to someone who never quits.\n\nSource: NASA/JPL-Caltech.\n\n#ingenuity #mars #nasa #space #helicopter",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 1,
+  "sources": [
+    "NASA/JPL-Caltech"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech/ASU/MSSS, Ingenuity flights 1 and 4, PIA26237, PIA26243"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech/ASU/MSSS, Ingenuity flights 1 and 4, PIA26237, PIA26243",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

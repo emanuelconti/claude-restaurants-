@@ -25017,5 +25017,206 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-6.json; cards reviewed-dec05-11. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 6
+  },
+  {
+    "id": "sp-2026-12-23-5",
+    "brand": "sp",
+    "date": "2026-12-23",
+    "slot": 5,
+    "title": "POV: you booked dinner at 7 in Barcelona.",
+    "folder": "queue/sp/2026-12-23/carousel-5",
+    "sha256": {
+      "carousel.json": "d4428200113462306853ecc2b23ede6f7231a432d6f53761f217c5afe29ba2f9",
+      "slide-01.jpg": "30af699e122e28d87b370be60a4dffee3b41bed9848e7ce5f5ba3ddb1abd783c",
+      "slide-02.jpg": "4f212036fbd4308f68e1f71d0f690aadcb5155fed16c6843455320db0a5c7517",
+      "slide-03.jpg": "98552bacbf6231ed6a9ff5e65f97e372180d36697c6b1e3a45e71ed7dbd687ff",
+      "slide-04.jpg": "38cb479749ad8fa1bcb0250293476318d786d99aa92bd8dbdd44d33cf1bac46c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "349341b6c8a6c16e02885830fa6da9245c73d33950138a30220fb6af919560bd",
+      "reel.json": "2560fd20fc41129393734811413ad52353103c9692f6460cbbee7df170e6a8df",
+      "cover.jpg": "afe0a56b165f360239d7701b3383194b049e2cba504d4f6086b45ab61551bf80"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 12.1 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-26-1",
+    "brand": "sp",
+    "date": "2026-12-26",
+    "slot": 1,
+    "title": "Barcelona has a public holiday for leftovers.",
+    "folder": "queue/sp/2026-12-26/carousel-1",
+    "sha256": {
+      "carousel.json": "739aa13f48e5f4f97befbecd908a66ece80329e6c4abe6384f0b701365d9ac6b",
+      "slide-01.jpg": "cfcab00eb8b98847bdb628d62257a4cc849239211f27fb2966f09ef0030057bf",
+      "slide-02.jpg": "e648bb5c16a0e581fbcbb839aec0bc20a69edf2d5ee7750ff661feaf4e09c6ef",
+      "slide-03.jpg": "13cd69d062d68ef5277b08fbef275f12ba497919cfd9f8da7d0226ffdab5d6ca",
+      "slide-04.jpg": "3594c08aec6232ea1fd0ec24b3e6d8452077c900871f6bd6fc21c42642e87158"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "bc85668d5553c3266570bd6bfa276ec213580217adc97828ba50a12ad61d72a7",
+      "reel.json": "55aafd19b7054c48a5863c8b07e9f7da03740823173494587e26f7bb39c75cfd",
+      "cover.jpg": "6081e1b67bf64f0b773371ed35cebaaef860ff61c5fbfdfc49d6d2505d910bb9"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 16.1 s 1080x1920 30 fps, mean -17.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-23-2",
+    "brand": "sin",
+    "date": "2026-12-23",
+    "slot": 2,
+    "title": "This snake was built to look for alien life.",
+    "folder": "queue/sin/2026-12-23/carousel-2",
+    "sha256": {
+      "carousel.json": "acf4493fb6216579e72a2c68036f19b6ff37987f9e048e7495cd82e0f355313f",
+      "slide-01.jpg": "555a8ce88223b8c3e1ffd00dee311d5f97d10fcf6bb3003ce6e1e5a95cc0a1d1",
+      "slide-02.jpg": "70db7cc3dece5cc07b9f7a64a2c76768f51cb7a7779656e6524d36780da801c1",
+      "slide-03.jpg": "bba4f2b7d6278fce478cb395fccda7f977e9c278d28f39aa09b6af5282b5bd61",
+      "slide-04.jpg": "4306120d13c03e49659057e09c7b935ab3fb706c8b65705be2c6a3e16604b184"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "9321d08ab8cd72508a7f9985342ff3f3fa9d679a3f448f44362561706c44ab36",
+      "reel.json": "444bf84734b0f1fba3be0a96da5709dc35c5915cd91c9f805c6a50bcd632440c",
+      "cover.jpg": "3e17eebdb416c51b4068add4015685b4f86de64adcedda4cf6ca1408bc55678e"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 16.7 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-24-1",
+    "brand": "sp",
+    "date": "2026-12-24",
+    "slot": 1,
+    "title": "Aquí nadie come hasta que haya foto.",
+    "folder": "queue/sp/2026-12-24/carousel-1",
+    "sha256": {
+      "carousel.json": "c7d34cbd6be9dc049b3ee5249a9419e9ec76000449d1dfe9f7c5ef60701b3ac1",
+      "slide-01.jpg": "61835e5169b1861dec184e42a918db807e335b238281e4be84ce542dff138400",
+      "slide-02.jpg": "0dc8b5243b57ff58cdd1ff4ba26dd892306bc7ecddadac05950af6480dd7ea65",
+      "slide-03.jpg": "52d59a26733291b42d9585482553f8b9875f246248b948fc2a15ad0997de1fc5",
+      "slide-04.jpg": "1def2fcedbeb0f3aa4f622c0ebd7979028277a2f056b41cb3c3a58d619ee6d8c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. Spanish Microsoft voice, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "71f0c32815625f5c53462425c441010d916af7a6365f2c68de822f225c83e893",
+      "reel.json": "d00a1303dd468682bc882120b6f3810702dc1c54bcb565082f2e8d1adcc5159d",
+      "cover.jpg": "c5f7358ab7fa8d02090f61b8439c100e69338c68796e41c903b202f4dcd4c80d"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. Spanish Microsoft voice, levels measured; nobody listened to it by ear. 12.8 s 1080x1920 30 fps, mean -17.7 dB, peak -4.0 dB."
+  },
+  {
+    "id": "sp-2026-12-25-1",
+    "brand": "sp",
+    "date": "2026-12-25",
+    "slot": 1,
+    "title": "La pregunta que arruina cualquier comida de Navidad.",
+    "folder": "queue/sp/2026-12-25/carousel-1",
+    "sha256": {
+      "carousel.json": "9c01e2be399b2d8f0ab5912e74600d53de7d17ab8870b11b97c31adcee2668da",
+      "slide-01.jpg": "a0df8701bba97b573484f4be6e3254e3d50f0956cd1bccc46f50ec5f90850ba8",
+      "slide-02.jpg": "e2130e4e9f6bd080ec94cc52af65f4d06d0d32fb76525e0a349ee38a88c51d93",
+      "slide-03.jpg": "c3c2b40477074f04ef347bfcf7ec2a215d87385a94e62174513e601262667b07",
+      "slide-04.jpg": "807a12e9ba6d39299ba07a5248a4fe3a69a67b3ce869f3ccb3bf24221ab75410"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. Spanish Microsoft voice, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "8842536cb6c8ed45ea6263a69046717f45e86295682e6c8b981e08487e21edf7",
+      "reel.json": "17ce7b9913711308ac09598eb588122c8b4a661119370dca191278c8631c19b1",
+      "cover.jpg": "3fad8d43481308141b958b1cc33f2c03fee5b4da278c95aaf6ae04b60887a0d0"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. Spanish Microsoft voice, levels measured; nobody listened to it by ear. 13.6 s 1080x1920 30 fps, mean -17.2 dB, peak -3.9 dB."
+  },
+  {
+    "id": "sin-2026-12-24-1",
+    "brand": "sin",
+    "date": "2026-12-24",
+    "slot": 1,
+    "title": "This robot touched an asteroid. It almost sank.",
+    "folder": "queue/sin/2026-12-24/carousel-1",
+    "sha256": {
+      "carousel.json": "9362cdd77820303d7ae22189dcf0dbfefc4d3505cf2b751764cf7deacb3e73da",
+      "slide-01.jpg": "6dcad7cb7e0cf0e587d41eca69cc172b720a165b2b8d3d18283ca04ffb763a75",
+      "slide-02.jpg": "348a6902b466b3653f33f1e536b101ef872b1b7a5f0c8cdf263186e5c9a4377f",
+      "slide-03.jpg": "12dd9fa752aa1d22fbf1007adbb222f814664d100e0c4536ab28e0837833d263",
+      "slide-04.jpg": "f33476808e078f4e18028095cb585effb6013fbee1eaa29566ec52b04bd2de55"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. English voice, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "dde4d17b55e32ca758e8eee5317346efbad95e440a07722824a4df1d9fd9489a",
+      "reel.json": "b175fc041a8794268ef9558f79a33bce62c6d3c15cb81fbce97f46d1ca66d184",
+      "cover.jpg": "c3b79cbaf8de6ade742337ebe83b1fe5d0092ecc3fba6b667a8192f76cc453d7"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. English voice, levels measured; nobody listened to it by ear. 15.3 s 1080x1920 30 fps, mean -17.5 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sin-2026-12-26-1",
+    "brand": "sin",
+    "date": "2026-12-26",
+    "slot": 1,
+    "title": "That dot is a helicopter. On Mars.",
+    "folder": "queue/sin/2026-12-26/carousel-1",
+    "sha256": {
+      "carousel.json": "5e642707d31c93687f050a7a3e688460b69a0f6ac31e42b8e0566dbd55004580",
+      "slide-01.jpg": "637fe8cd6822c0b2549f5b726a3c03752437368aebc6c8b03ec6c447bdd6352f",
+      "slide-02.jpg": "e42ca579cf1b490f691ae0ae5482965f370657715b9388ca85de73e586c58110",
+      "slide-03.jpg": "0244331cb8c49bb4ca425d09c03bf1a9f724c0fb0ede450e4172c7508517e75d",
+      "slide-04.jpg": "9a29cd8f7fc49941542c62c1d7a423600ff524bd61099dcc7757c9dc6ac058e3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. English voice, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "1bd97003fe07e6bea0cf9136215dcd4f0c0b36ef17f09270927c589221c6a739",
+      "reel.json": "99b1fd57c3b5bc1977b41893651f76588b467cff53a75217062128a02fd80c77",
+      "cover.jpg": "61dc47384fe6b1f2400d0c33cc7270a519f839cb695de29a5e012603add1176f"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. English voice, levels measured; nobody listened to it by ear. 15.6 s 1080x1920 30 fps, mean -18.1 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2026-12-25-1",
+    "brand": "sin",
+    "date": "2026-12-25",
+    "slot": 1,
+    "title": "This is what Mars sounds like.",
+    "folder": "queue/sin/2026-12-25/carousel-1",
+    "sha256": {
+      "carousel.json": "13c0ffae489b306c8968e386fe9eef3f4a1d708e0daa677dc8b6048ca5d675af",
+      "slide-01.jpg": "0a5637f744e2925083676eb381290c7321c6353a4f8b5c8d1055b1738674e27a",
+      "slide-02.jpg": "2e440e426ace4f2e36471fc86e2860ecd9a726d9f363c77e2c5c37771607307c",
+      "slide-03.jpg": "6c98f5ee0199a81ab1550abae6e95a02d34ab63e95aa841b39aa9bd91d3adb96",
+      "slide-04.jpg": "da3d21b703a12d50bf69f53763e61cd968bab4504cbb18f54591d97d781229d1",
+      "slide-05.jpg": "8cf085e53724cba0273c36f0274e2c42e1a8ae2c6fd873d65c3388406ed91279"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Real sounds recorded on Mars and a synthetic voice that names them, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "5f8280aaf1877575e0b31a08d1f33749908cc94076a2582479c4471f3d7e0821",
+      "reel.json": "6ec1f56c5df621b594917a0fae8a4e5a3230f3b198e3cf2bbec5028562354807",
+      "cover.jpg": "7f6135e3e694a9a23b31a102ab270776e766b7f7ae5e4ae3f44491d9ba7247dd"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Real sounds recorded on Mars and a synthetic voice that names them, levels measured; nobody listened to it by ear. 18.4 s 1080x1920 30 fps, mean -16.3 dB, peak -4.4 dB."
   }
 ]

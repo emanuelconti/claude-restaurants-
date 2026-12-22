@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "title": "This snake was built to look for alien life.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.67,
+  "caption": "This snake was built to look for alien life.\n\nEELS is a NASA robot that moves by turning the screws along its body. It crossed snow and sand, and its sensor head went down a glacier. The target: the ocean under the ice of Enceladus, a moon of Saturn.\n\nWould you follow it?\n\nSource: NASA/JPL-Caltech.\n\n#robot #nasa #space #robotics #enceladus",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 2,
+  "sources": [
+    "NASA/JPL-Caltech"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech, EELS test footage, May 2023"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech, EELS test footage, May 2023",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

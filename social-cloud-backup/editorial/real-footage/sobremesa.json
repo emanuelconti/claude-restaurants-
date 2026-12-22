@@ -1,0 +1,123 @@
+{
+ "brand": "sp",
+ "title": "There's no English word for this.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+2%",
+ "hook": {
+  "text": "There's no English word for this.",
+  "to": "say:2",
+  "y": 0.6,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "There's no English word for this.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "The food is gone. The coffee is cold.",
+   "pause": 0.25
+  },
+  {
+   "text": "And nobody leaves the table.",
+   "pause": 0.4,
+   "y": 0.12
+  },
+  {
+   "text": "In Spain, it's called sobremesa.",
+   "pause": 0.45,
+   "caps": [
+    "In Spain,",
+    "it's called",
+    "sobremesa."
+   ]
+  },
+  {
+   "text": "Send this to the one who always stays last.",
+   "pause": 0.2
+  }
+ ],
+ "hold": 1.0,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mk42144.mp4",
+   "from": 3.0,
+   "crop": [
+    1080,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "mk42153.mp4",
+   "from": 0.6,
+   "crop": [
+    380,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.06
+  },
+  {
+   "at": "say:2+1.35",
+   "clip": "mk42150.mp4",
+   "from": 5.2,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "mk42155.mp4",
+   "from": 0.3,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.06
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "mk42143.mp4",
+   "from": 0.2,
+   "crop": [
+    930,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "mk42160.mp4",
+   "from": 2.6,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "caps_y": 0.66,
+ "music": {
+  "brand": "sp",
+  "seed": 33,
+  "gain": 0.38
+ },
+ "grade": "warm"
+}

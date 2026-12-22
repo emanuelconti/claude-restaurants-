@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "title": "Aquí nadie come hasta que haya foto.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.8,
+  "caption": "Aquí nadie come hasta que haya foto.\n\nPrimero la foto. Luego otra, por si acaso. Y si queda algo caliente, la cena.\n\nEtiqueta a la fotógrafa oficial de tu mesa.\n\n#nochebuena #navidad #barcelona #comida #amigos",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "es-ES-AlvaroNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 1,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 42147, 42148, 42153"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 42147, 42148, 42153",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}
