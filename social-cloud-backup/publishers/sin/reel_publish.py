@@ -27,7 +27,7 @@ def main():
     if not token:
         sys.exit(f"{args.token_env} is not set: nothing published")
     if not token.startswith("EAA"):
-        IG.API = "https://graph.instagram.com/v21.0"
+        IG.API = "https://graph.instagram.com/v27.0"
     try:
         user, username = IG.account(token, None)
         if str(user) != IG.SINCRONIA_KNOWN_ID:

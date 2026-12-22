@@ -31,7 +31,7 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-API = "https://graph.facebook.com/v21.0"
+API = "https://graph.facebook.com/v27.0"
 MAX_SLIDES = 10  # Instagram's limit for one carousel
 DAILY_CAP = 8  # temporary backup: eight actual posts per local day, including Claude posts
 MIN_GAP = 0  # owner, 2 Nov 2026: no wait between Instagram posts (Facebook keeps 60); 10/day cap stays
@@ -208,7 +208,7 @@ def main():
         sys.exit(f"{args.token_env} is not set: nothing published")
     global API
     if not token.startswith("EAA"):
-        API = "https://graph.instagram.com/v21.0"
+        API = "https://graph.instagram.com/v27.0"
 
     try:
         user, username = account(token, args.ig_id)

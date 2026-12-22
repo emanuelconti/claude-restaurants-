@@ -14,7 +14,7 @@ class AccessCheckTests(unittest.TestCase):
         with patch.object(diagnostic.IG, 'call', return_value={'username': 'wrong'}) as call:
             result = diagnostic.diagnose('test-token')
         self.assertEqual(call.call_count, 1)
-        self.assertEqual(result['checks']['v21.0']['identity'], 'mismatch; stopped')
+        self.assertEqual(result['checks']['v27.0']['identity'], 'mismatch; stopped')
 
     def test_diagnosis_is_read_only_and_redacts_denial(self):
         token = 'EAAtest-private-token'

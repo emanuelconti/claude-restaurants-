@@ -16,7 +16,7 @@ def diagnose(token):
     host = 'graph.facebook.com' if token.startswith('EAA') else 'graph.instagram.com'
     result = {'schema_version': 1, 'checked_at': dt.datetime.now(dt.timezone.utc).isoformat(),
               'account': EXPECTED, 'host': host, 'checks': {}}
-    for version in ('v21.0', 'v27.0'):
+    for version in ('v27.0', 'v27.0'):
         IG.API = f'https://{host}/{version}'
         check = {}
         result['checks'][version] = check

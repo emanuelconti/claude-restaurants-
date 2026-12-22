@@ -1,0 +1,50 @@
+{
+ "brand": "sp",
+ "slot": 5,
+ "format": 5,
+ "lang": "es",
+ "layout": "native",
+ "title": "¿Quién eres en la cena de empresa?",
+ "points": [
+  "1. «Me voy pronto.» Son las cinco.",
+  "2. Chupitos para todos. Nadie los pidió.",
+  "3. Le dice la verdad al jefe."
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/6405679/pexels-photo-6405679.jpeg?auto=compress&cs=tinysrgb&w=1800",
+  "https://images.pexels.com/photos/4589826/pexels-photo-4589826.jpeg?auto=compress&cs=tinysrgb&w=1800",
+  "https://images.pexels.com/photos/2209519/pexels-photo-2209519.jpeg?auto=compress&cs=tinysrgb&w=1800",
+  "https://images.pexels.com/photos/10375843/pexels-photo-10375843.jpeg?auto=compress&cs=tinysrgb&w=1800",
+  "https://images.pexels.com/photos/6405675/pexels-photo-6405675.jpeg?auto=compress&cs=tinysrgb&w=1800"
+ ],
+ "text_y": 0.12,
+ "cta": {
+  "title": "¿1, 2 o 3?",
+  "line": "Etiqueta al 3."
+ },
+ "body": "Todos juran que son el 1. Las fotos del día siguiente dicen otra cosa.\n\n¿Quién es quién en tu oficina? Etiquétalos. Se harán los locos.",
+ "tags": "#cenadeempresa #navidad #oficina #amigos #socialperks",
+ "credits": [
+  {
+   "by": "Pexels, photo 6405679",
+   "license": "Pexels licence, free to use"
+  },
+  {
+   "by": "Pexels, photo 4589826",
+   "license": "Pexels licence, free to use"
+  },
+  {
+   "by": "Pexels, photo 2209519",
+   "license": "Pexels licence, free to use"
+  },
+  {
+   "by": "Pexels, photo 10375843",
+   "license": "Pexels licence, free to use"
+  },
+  {
+   "by": "Pexels, photo 6405675",
+   "license": "Pexels licence, free to use"
+  }
+ ],
+ "date": "2026-12-22"
+}

@@ -103,7 +103,7 @@ def last_gms_post_elsewhere() -> dt.datetime | None:
         token = os.environ.get("INSTAGRAM_TOKEN_SOWLD", "").strip()
         if token:
             if token.startswith("EAA"):
-                IG.API = "https://graph.facebook.com/v21.0"
+                IG.API = "https://graph.facebook.com/v27.0"
             known = os.environ.get("INSTAGRAM_USER_ID_SOWLD", "").strip() or getattr(IG, "KNOWN_IG_IDS", {}).get("INSTAGRAM_TOKEN_SOWLD", "")
             if known:
                 os.environ["INSTAGRAM_USER_ID"] = known

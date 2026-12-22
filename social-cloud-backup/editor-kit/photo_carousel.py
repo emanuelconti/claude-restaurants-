@@ -10,13 +10,16 @@ always passes.
 spec.json: {"brand": "sowld|sp|gms", "title": "...", "points": [[heading, line, punch] x5],
             "photos": [7 sources: Unsplash id "1544982560-63ad67a35c23" or an https URL or a local path],
             "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "...",
-            "layout": "classic" (default) | "punch" (one huge line over a full photo) | "bold" (few big words above
-            the photo, no numbers) | "list" (the same, numbered) | "film" (the look of videokit3d/punchfilm.py: the
-            words over the photo's own blurred colours, the whole photo as a card under them; best for GMS prints),
+            "layout": "classic" (default) | "punch" (one huge line over a full photo) | "native" (the words in white
+            boxes on the plain photo, like a caption typed in the app; "text_y" 0-1 or one per slide moves them) |
+            "bold" (few big words above the photo, no numbers) | "list" (the same, numbered) | "film" (the look of
+            videokit3d/punchfilm.py: the words over the photo's own blurred colours, the whole photo as a card under
+            them; best for GMS prints),
             "accent": ["words", "in colour"]   optional, for punch and film: the one or two words that carry the hook}
 punch and film take 0 to 5 points: a post with no points is a hook and its answer, two slides (owner, 22 December).
 """
 import hashlib
+import itertools
 import json
 import math
 import os
@@ -230,7 +233,7 @@ def glyph_issues(spec):
     texts = [(spec['title'], b['display']), (b['label'], b['body']), (SWIPE, b['body']),
              (spec['cta']['title'], b['display']), (spec['cta']['line'], b['body']), (spec['cta']['pill'], b['body'])]
     for pt in spec['points']:
-        if spec.get('layout') in ('punch', 'film'):
+        if spec.get('layout') in ('punch', 'native', 'film'):
             texts.append((pt if isinstance(pt, str) else pt[0], b['display']))
             continue
         heading, line, punch = pt
@@ -426,7 +429,7 @@ def word_issues(spec):
     if n(spec['title']) > MAX_WORDS['title']:
         issues.append(f"title has {n(spec['title'])} words, at most {MAX_WORDS['title']}")
     for i, pt in enumerate(spec['points'], 1):
-        if spec.get('layout') in ('punch', 'film'):
+        if spec.get('layout') in ('punch', 'native', 'film'):
             t = pt if isinstance(pt, str) else pt[0]
             if n(t) > MAX_WORDS['punch']:
                 issues.append(f'slide {i + 1} has {n(t)} words, at most {MAX_WORDS["punch"]}')
@@ -457,6 +460,70 @@ def slide_punch(b, text, img, n=None, total=None, brand=None, accent=None):
     return s.convert('RGB')
 
 
+LOOSE = set("a al con de del e el en la las lo los o por que se su tu un una y no the a an of to and or for in on at is my your il lo di da che e un".split())
+
+
+def balanced(text, f, n, max_w):
+    """The same number of lines, as even as possible, none ending on an article or a preposition."""
+    words = text.split()
+    if n <= 1 or len(words) <= n:
+        return wrap(text, f, max_w)
+    best = None
+    for cut in itertools.combinations(range(1, len(words)), n - 1):
+        ls = [' '.join(words[i:j]) for i, j in zip((0,) + cut, cut + (len(words),))]
+        w = [f.getlength(x) for x in ls]
+        if max(w) > max_w:
+            continue
+        loose = sum(x.split()[-1].lower().strip('«"\'') in LOOSE for x in ls[:-1])
+        ends = sum(x[-1] in '.,:;?!»' for x in ls[:-1])  # a line that ends where the sentence pauses reads best
+        score = (max(w) - min(w)) / max_w + 0.5 * loose - 0.35 * ends
+        if best is None or score < best[0]:
+            best = (score, ls)
+    return best[1] if best else wrap(text, f, max_w)
+
+
+def text_boxes(img, lines, f, y, ink, paper, pad=(30, 14), radius=22):
+    """Lines centred in their own boxes that touch each other, the look of a caption typed in the app."""
+    d = ImageDraw.Draw(img, 'RGBA')
+    asc, desc = f.getmetrics()
+    h = asc + desc
+    step = h + 2 * pad[1] - 10
+    for k, ln in enumerate(lines):
+        w = f.getlength(ln)
+        x = (W - w) / 2
+        d.rounded_rectangle([x - pad[0], y + k * step, x + w + pad[0], y + k * step + h + 2 * pad[1]], radius=radius, fill=paper)
+    for k, ln in enumerate(lines):
+        d.text(((W - f.getlength(ln)) / 2, y + k * step + pad[1]), ln, font=f, fill=ink)
+    return y + len(lines) * step + 10
+
+
+def slide_native(b, text, img, y=0.14, note='', size=84):
+    """Owner, 22 December 2026: posts die because they look machine-made. The plain photo, no brand frame, the words
+    in white boxes as a person would type them in the app; the handle small at the bottom."""
+    s = cover(img, W, H, 0.45)
+    f, ls = fit(text, b['display'], size, 58, W - 190, 4, 750)
+    ls = balanced(text, f, len(ls), W - 190)
+    asc, desc = f.getmetrics()
+    tall = len(ls) * (asc + desc + 18) + 10
+    if note:
+        fn, ln = fit(note, b['display'], 52, 40, W - 220, 2, 700)
+        tall += 24 + len(ln) * (sum(fn.getmetrics()) + 10) + 10
+    top = min(max(int(y * H), 60), H - tall - 110)  # the words never reach the handle at the bottom
+    end = text_boxes(s, ls, f, top, (14, 14, 18, 255), (255, 255, 255, 255))
+    if note:
+        text_boxes(s, ln, fn, end + 14, (255, 255, 255, 255), b['accent'] + (255,), pad=(24, 10), radius=18)
+    d = ImageDraw.Draw(s)
+    fh = font(b['body'], 30, 650)
+    tag = HANDLES[b['label']]
+    x = (W - fh.getlength(tag)) / 2
+    d.text((x + 1, H - 74), tag, font=fh, fill=(0, 0, 0))
+    d.text((x, H - 76), tag, font=fh, fill=(255, 255, 255))
+    return s
+
+
+HANDLES = {'SOWLD': '@sowld_robotics', 'SOCIALPERKS': '@socialperks.es', 'GOOD MESSAGE STUDIO': '@goodmessage_studio'}
+
+
 def render(spec, out):
     b = BRANDS[spec['brand']]
     issues = word_issues(spec) + glyph_issues(spec)
@@ -469,13 +536,20 @@ def render(spec, out):
     imgs = [photo(p) for p in spec['photos']]
     assert len(imgs) == len(spec['points']) + 2, 'one photo per slide: cover, each point, the last slide'
     layout = spec.get('layout', 'classic')
-    assert layout in ('classic', 'punch', 'bold', 'list', 'film'), 'layout must be classic, punch, bold, list or film'
+    assert layout in ('classic', 'punch', 'native', 'bold', 'list', 'film'), 'layout must be classic, punch, native, bold, list or film'
     accent, brand = spec.get('accent'), spec['brand']
     assert accent is None or (isinstance(accent, list) and all(isinstance(a, str) for a in accent)), 'accent is a list of words'
     if layout == 'film':
         slides = [slide_film(b, brand, spec['title'], accent or [], imgs[0], cover_slide=True)]
         slides += [slide_film(b, brand, pt if isinstance(pt, str) else pt[0], accent or [], imgs[i]) for i, pt in enumerate(spec['points'], 1)]
         slides.append(slide_answer(b, brand, spec['cta'], accent or [], imgs[-1]))
+        return save(slides, spec, out, layout)
+    if layout == 'native':
+        ys = spec.get('text_y', 0.14)
+        ys = ys if isinstance(ys, list) else [ys] * len(imgs)
+        slides = [slide_native(b, spec['title'], imgs[0], ys[0], size=92)]
+        slides += [slide_native(b, pt if isinstance(pt, str) else pt[0], imgs[i], ys[i]) for i, pt in enumerate(spec['points'], 1)]
+        slides.append(slide_native(b, spec['cta']['title'], imgs[-1], ys[-1], spec['cta']['line']))
         return save(slides, spec, out, layout)
     slides = [slide_cover(b, spec['title'], imgs[0], brand, accent)]
     if layout == 'punch':

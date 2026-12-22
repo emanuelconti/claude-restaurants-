@@ -27,7 +27,7 @@ def main():
     if not token:
         sys.exit(f"{args.token_env} is not set: nothing published")
     if token.startswith("EAA"):
-        IG.API = "https://graph.facebook.com/v21.0"
+        IG.API = "https://graph.facebook.com/v27.0"
     try:
         user, username = IG.account(token)
         if username != "socialperks.es":

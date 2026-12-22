@@ -37,7 +37,7 @@ sys.path.insert(0, HERE)
 import carousels as C  # noqa: E402
 import ig_publish as IG  # noqa: E402  (public asset validation only)
 
-API = "https://graph.facebook.com/v21.0"
+API = "https://graph.facebook.com/v27.0"
 # Owner, 20 Dec 2026: GMS posts 15-20 times a day (policy.py: 16 hourly slots). Never stricter than the controller
 # (fb_gap 50 for GMS): a run 50-59 minutes after the last post would otherwise exit "too soon", which the
 # controller reads as a platform stop and locks the channel, or end on "daily cap" and hold the item.

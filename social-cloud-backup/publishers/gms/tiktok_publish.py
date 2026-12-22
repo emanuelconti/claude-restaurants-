@@ -141,7 +141,8 @@ def main():
         G.check_cross_channel()
         size = os.path.getsize(video)
         init = check_ok(G.http("POST", f"{API}/post/publish/video/init/", token, body={
-            "post_info": {"title": title, "privacy_level": privacy, "disable_comment": False, "disable_duet": False, "disable_stitch": False},
+            "post_info": {"title": title, "privacy_level": privacy, "disable_comment": False, "disable_duet": False, "disable_stitch": False,
+                          "is_aigc": bool(meta.get("voiced") or meta.get("ai_generated"))},  # owner, 22 December: AI disclosure
             "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}}), "init")
         with open(video, "rb") as fh:
             G.http("PUT", init["upload_url"], data=fh.read(), headers={"Content-Type": "video/mp4", "Content-Range": f"bytes 0-{size - 1}/{size}"}, timeout=600)

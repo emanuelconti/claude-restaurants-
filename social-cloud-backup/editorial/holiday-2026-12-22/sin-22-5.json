@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2026-12-22",
+ "slot": 5,
+ "format": 7,
+ "lang": "en",
+ "layout": "native",
+ "title": "This parachute hides a secret message.",
+ "points": [
+  "The stripes are binary code.",
+  "They say: DARE MIGHTY THINGS.",
+  "The internet cracked it in six hours."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-22-nasa/perseverance-parachute-1.jpg#crop=0.2,0,0.84,1",
+  "editorial/sources/2026-12-22-nasa/perseverance-parachute-2.jpg#crop=0.21,0,0.85,1",
+  "https://images-assets.nasa.gov/image/PIA24431/PIA24431~orig.jpg#crop=0,0,0.78,1",
+  "https://images-assets.nasa.gov/image/PIA25219/PIA25219~large.jpg",
+  "editorial/sources/2026-12-22-nasa/perseverance-parachute-3.jpg#crop=0.24,0,0.88,1"
+ ],
+ "text_y": [
+  0.74,
+  0.74,
+  0.78,
+  0.06,
+  0.7
+ ],
+ "cta": {
+  "title": "Would you have seen it?",
+  "line": "Be honest in the comments."
+ },
+ "body": "Real footage from 18 February 2021, as a robot fell towards Mars.\n\nAn engineer hid a code in the stripes. It also gives the coordinates of the lab that built it.\n\nWould you have noticed? Be honest.",
+ "tags": "#robotics #mars #nasa #secretcode #space",
+ "sources": [
+  "NASA/JPL, Mars Decoder Ring, 2021"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, onboard cameras of Perseverance, 18 February 2021",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA24431",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/JPL-Caltech, PIA25219",
+   "license": "NASA media, public domain"
+  }
+ ]
+}

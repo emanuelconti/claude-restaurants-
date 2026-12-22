@@ -43,7 +43,7 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-API = "https://graph.instagram.com/v21.0"  # graph.facebook.com for a Facebook Login token (main)
+API = "https://graph.instagram.com/v27.0"  # graph.facebook.com for a Facebook Login token (main)
 MAX_SLIDES = 10  # Instagram's limit for one carousel
 DAILY_CAP = 20  # owner, 20 Dec 2026: GMS posts 15-20 times a day (policy.py: 16 hourly slots); account-level ceiling, Claude posts included
 MIN_GAP = 0  # owner, 2 Nov 2026: no wait between Instagram posts (Facebook keeps 60); 10/day cap stays
@@ -283,7 +283,7 @@ def main():
         os.environ["IG_STRICT_ACCOUNT"] = "1"
     global API
     if token.startswith("EAA"):
-        API = "https://graph.facebook.com/v21.0"
+        API = "https://graph.facebook.com/v27.0"
     if args.recent:
         try:
             user, _ = resolve(token, args.expect_username)

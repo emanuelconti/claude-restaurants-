@@ -45,7 +45,7 @@ def main():
         os.environ["INSTAGRAM_USER_ID"] = resolved
     os.environ["IG_STRICT_ACCOUNT"] = "1"
     if token.startswith("EAA"):
-        IG.API = "https://graph.facebook.com/v21.0"
+        IG.API = "https://graph.facebook.com/v27.0"
     if os.path.basename(args.reel_dir) != args.reel_dir:
         sys.exit("invalid reel folder: nothing published")
     folder = os.path.join(args.out, args.date, args.reel_dir)
@@ -85,6 +85,8 @@ def main():
         if not url:
             sys.exit("could not make the video public: " + "; ".join(problems))
         params = {"media_type": "REELS", "video_url": url, "caption": meta["caption"], "share_to_feed": "true"}
+        if meta.get("voiced") is True or meta.get("ai_generated") is True:
+            params["is_ai_generated"] = "true"  # owner, 22 December 2026: Instagram shows "AI info"
         cover = os.environ.get("REEL_PUBLIC_COVER_URL", "")
         if cover.startswith("https://raw.githubusercontent.com/emanuelconti/claude-restaurants-/"):
             IG.check_public(cover)

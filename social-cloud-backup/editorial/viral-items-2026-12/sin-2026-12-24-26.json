@@ -1,142 +1,6 @@
 [
  {
   "brand": "sin",
-  "date": "2026-12-23",
-  "slot": 4,
-  "format": 12,
-  "lang": "en",
-  "title": "This isn't a painting. A robot took it.",
-  "accent": [
-   "painting",
-   "robot",
-   "Juno"
-  ],
-  "points": [
-   "Jupiter, seen by Juno."
-  ],
-  "photos": [
-   "1545156521-77bd85671d30",
-   "1545156521-77bd85671d30#crop=0.1,0.15,0.75,0.7"
-  ],
-  "cta_title": "Would you hang it?",
-  "cta_line": "Yes or no in the comments.",
-  "body": "Juno is a robotic spacecraft circling Jupiter. This view comes from its camera, with the colours enhanced.\n\nNo human has ever been there.",
-  "tags": "#robotics #space #jupiter #nasa #engineering",
-  "credits": "Photo: Unsplash.",
-  "sources": [
-   "NASA: Juno robotic mission to Jupiter, JunoCam images processed with enhanced colour"
-  ],
-  "photo_pages": []
- },
- {
-  "brand": "sin",
-  "date": "2026-12-23",
-  "slot": 5,
-  "format": 4,
-  "lang": "en",
-  "title": "POV: it finally works. Don't touch anything.",
-  "accent": [
-   "works",
-   "touch"
-  ],
-  "points": [
-   "Nobody knows why."
-  ],
-  "photos": [
-   "1517420704952-d9f39e95b43e",
-   "1603732551658-5fabbafa84eb"
-  ],
-  "cta_title": "Send it to your lab partner.",
-  "cta_line": "Slowly. No sudden moves.",
-  "body": "Forty wires, one of them important, nobody remembers which.\n\nWho does this remind you of?",
-  "tags": "#robotics #engineering #arduino #maker #electronics",
-  "credits": "Photos: Unsplash.",
-  "photo_pages": []
- },
- {
-  "brand": "sin",
-  "date": "2026-12-23",
-  "slot": 6,
-  "format": 9,
-  "lang": "en",
-  "title": "Would you let this robot in your house?",
-  "accent": [
-   "your house",
-   "dishes"
-  ],
-  "points": [
-   "It does the dishes. It also stares."
-  ],
-  "photos": [
-   "1516192518150-0d8fee5425e3",
-   "editorial/sources/2026-12-holidays/44fbd0a213c3e4d5.jpg"
-  ],
-  "cta_title": "Yes or no?",
-  "cta_line": "One word in the comments.",
-  "body": "Imagine it does every chore you hate, but it looks at you like this.\n\nDeal?",
-  "tags": "#robotics #humanoid #robots #ai #future",
-  "credits": "Photos: Stephan Hochhaus, Unsplash (CC BY 2.0).",
-  "photo_pages": [
-   "Stephan Hochhaus https://www.flickr.com/photos/stephanski/20361511592 CC BY 2.0"
-  ]
- },
- {
-  "brand": "sin",
-  "date": "2026-12-23",
-  "slot": 7,
-  "format": 1,
-  "lang": "en",
-  "title": "Unpopular opinion: hands are harder than brains.",
-  "accent": [
-   "hands",
-   "egg"
-  ],
-  "points": [
-   "Beating you at chess? Done. Picking an egg? Hard."
-  ],
-  "photos": [
-   "1608564697071-ddf911d81370",
-   "editorial/sources/2026-12-holidays/f3b5fcec2dd0b3eb.jpg#crop=0.2,0.1,0.95,0.95"
-  ],
-  "cta_title": "Agree or fight us.",
-  "cta_line": "Comments are open.",
-  "body": "Software learned chess long ago. Touch, grip and slip are still where robots struggle.\n\nWhat should a robot hand learn first?",
-  "tags": "#robotics #physicalai #engineering #robots #ai",
-  "credits": "Photos: Steve Jurvetson, Unsplash (CC BY 2.0).",
-  "photo_pages": [
-   "Steve Jurvetson https://www.flickr.com/photos/jurvetson/8000143255 CC BY 2.0"
-  ]
- },
- {
-  "brand": "sin",
-  "date": "2026-12-23",
-  "slot": 8,
-  "format": 12,
-  "lang": "en",
-  "title": "Two rockets landed together. It wasn't CGI.",
-  "accent": [
-   "together",
-   "CGI"
-  ],
-  "points": [
-   "6 February 2018. Side by side."
-  ],
-  "photos": [
-   "1517976547714-720226b864c1",
-   "1541185933-ef5d8ed016c2"
-  ],
-  "cta_title": "Where were you that day?",
-  "cta_line": "Tell us in the comments.",
-  "body": "The two side boosters of the first Falcon Heavy came back to Cape Canaveral almost in unison, flying themselves.\n\nStill hard to believe.",
-  "tags": "#robotics #rockets #falconheavy #space #engineering",
-  "credits": "Photos: Unsplash.",
-  "sources": [
-   "TechCrunch, 6 February 2018: SpaceX landed two of its three Falcon Heavy first-stage boosters; Astronomy.com: two boosters make synchronized landings"
-  ],
-  "photo_pages": []
- },
- {
-  "brand": "sin",
   "date": "2026-12-24",
   "slot": 3,
   "format": 12,
@@ -211,19 +75,18 @@
   ],
   "photos": [
    "editorial/sources/2026-12-holidays/0dbebc17104e65b8.jpg",
-   "editorial/sources/2026-12-holidays/cd08401490683c5a.jpg"
+   "1457369804613-52c61a468e7d"
   ],
   "cta_title": "Rename them. What's your word?",
   "cta_line": "Best one wins.",
   "body": "'Robota' is Czech for forced labour. Karel Capek used it in his play R.U.R., and the name stuck.\n\nWhat would you call them instead?",
   "tags": "#robotics #robots #history #ai #engineering",
-  "credits": "Photos: David DeHetre, ftzdomino (CC BY 2.0).",
+  "credits": "Photos: David DeHetre (CC BY 2.0), Unsplash.",
   "sources": [
    "NPR, 11 September 2025: where the word robot came from, R.U.R.; MIT Press Reader: The Czech Play That Gave Us the Word 'Robot'"
   ],
   "photo_pages": [
-   "David DeHetre https://www.flickr.com/photos/davedehetre/4436735299 CC BY 2.0",
-   "ftzdomino https://www.flickr.com/photos/ftzdomino/282217136 CC BY 2.0"
+   "David DeHetre https://www.flickr.com/photos/davedehetre/4436735299 CC BY 2.0"
   ]
  },
  {
@@ -252,28 +115,27 @@
   "brand": "sin",
   "date": "2026-12-24",
   "slot": 7,
-  "format": 13,
+  "format": 9,
   "lang": "en",
-  "title": "This robot builds cars. It can't fold laundry.",
+  "title": "Would you let this robot in your house?",
   "accent": [
-   "cars",
-   "laundry"
+   "your house",
+   "dishes"
   ],
   "points": [
-   "Same move, a million times: easy. A new sock: hard."
+   "It does the dishes. It also stares."
   ],
   "photos": [
-   "editorial/sources/2026-12-holidays/a2840794b27de811.jpg",
-   "editorial/sources/2026-12-holidays/cc39598f5effa231.jpg"
+   "1516192518150-0d8fee5425e3",
+   "editorial/sources/2026-12-holidays/44fbd0a213c3e4d5.jpg"
   ],
-  "cta_title": "What should it learn next?",
-  "cta_line": "One chore in the comments.",
-  "body": "Factory arms repeat one move perfectly. A pile of clothes never looks the same twice.\n\nThat gap is the interesting part.",
-  "tags": "#robotics #physicalai #automation #engineering #robots",
-  "credits": "Photos: Steve Jurvetson, Razvan Orendovici (CC BY 2.0).",
+  "cta_title": "Yes or no?",
+  "cta_line": "One word in the comments.",
+  "body": "Imagine it does every chore you hate, but it looks at you like this.\n\nDeal?",
+  "tags": "#robotics #humanoid #robots #ai #future",
+  "credits": "Photos: Stephan Hochhaus, Unsplash (CC BY 2.0).",
   "photo_pages": [
-   "Steve Jurvetson https://www.flickr.com/photos/jurvetson/7408451314 CC BY 2.0",
-   "Razvan Orendovici https://www.flickr.com/photos/razvanorendovici/4488277991 CC BY 2.0"
+   "Stephan Hochhaus https://www.flickr.com/photos/stephanski/20361511592 CC BY 2.0"
   ]
  },
  {
@@ -413,6 +275,91 @@
   "photo_pages": [
    "Haundreis https://www.flickr.com/photos/haundreis/2524063631 CC BY 2.0",
    "The Conmunity -  Pop Culture Geek https://www.flickr.com/photos/popculturegeek/4690240950 CC BY 2.0"
+  ]
+ },
+ {
+  "brand": "sin",
+  "date": "2026-12-26",
+  "slot": 3,
+  "format": 12,
+  "lang": "en",
+  "title": "This isn't a painting. A robot took it.",
+  "accent": [
+   "painting",
+   "robot",
+   "Juno"
+  ],
+  "points": [
+   "Jupiter, seen by Juno."
+  ],
+  "photos": [
+   "1545156521-77bd85671d30",
+   "1545156521-77bd85671d30#crop=0.1,0.15,0.75,0.7"
+  ],
+  "cta_title": "Would you hang it?",
+  "cta_line": "Yes or no in the comments.",
+  "body": "Juno is a robotic spacecraft circling Jupiter. This view comes from its camera, with the colours enhanced.\n\nNo human has ever been there.",
+  "tags": "#robotics #space #jupiter #nasa #engineering",
+  "credits": "Photo: Unsplash.",
+  "sources": [
+   "NASA: Juno robotic mission to Jupiter, JunoCam images processed with enhanced colour"
+  ],
+  "photo_pages": []
+ },
+ {
+  "brand": "sin",
+  "date": "2026-12-26",
+  "slot": 4,
+  "format": 12,
+  "lang": "en",
+  "title": "Two rockets landed together. It wasn't CGI.",
+  "accent": [
+   "together",
+   "CGI"
+  ],
+  "points": [
+   "6 February 2018. Side by side."
+  ],
+  "photos": [
+   "1517976547714-720226b864c1",
+   "1541185933-ef5d8ed016c2"
+  ],
+  "cta_title": "Where were you that day?",
+  "cta_line": "Tell us in the comments.",
+  "body": "The two side boosters of the first Falcon Heavy came back to Cape Canaveral almost in unison, flying themselves.\n\nStill hard to believe.",
+  "tags": "#robotics #rockets #falconheavy #space #engineering",
+  "credits": "Photos: Unsplash.",
+  "sources": [
+   "TechCrunch, 6 February 2018: SpaceX landed two of its three Falcon Heavy first-stage boosters; Astronomy.com: two boosters make synchronized landings"
+  ],
+  "photo_pages": []
+ },
+ {
+  "brand": "sin",
+  "date": "2026-12-26",
+  "slot": 6,
+  "format": 13,
+  "lang": "en",
+  "title": "This robot builds cars. It can't fold laundry.",
+  "accent": [
+   "cars",
+   "laundry"
+  ],
+  "points": [
+   "Same move, a million times: easy. A new sock: hard."
+  ],
+  "photos": [
+   "editorial/sources/2026-12-holidays/a2840794b27de811.jpg",
+   "editorial/sources/2026-12-holidays/cc39598f5effa231.jpg"
+  ],
+  "cta_title": "What should it learn next?",
+  "cta_line": "One chore in the comments.",
+  "body": "Factory arms repeat one move perfectly. A pile of clothes never looks the same twice.\n\nThat gap is the interesting part.",
+  "tags": "#robotics #physicalai #automation #engineering #robots",
+  "credits": "Photos: Steve Jurvetson, Razvan Orendovici (CC BY 2.0).",
+  "photo_pages": [
+   "Steve Jurvetson https://www.flickr.com/photos/jurvetson/7408451314 CC BY 2.0",
+   "Razvan Orendovici https://www.flickr.com/photos/razvanorendovici/4488277991 CC BY 2.0"
   ]
  }
 ]

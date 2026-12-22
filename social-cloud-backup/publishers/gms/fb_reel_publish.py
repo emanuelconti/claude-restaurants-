@@ -34,7 +34,7 @@ sys.path.insert(0, HERE)
 import fb_publish as F  # noqa: E402
 import mp4info as M4  # noqa: E402
 
-RUPLOAD = "https://rupload.facebook.com/video-upload/v21.0/"
+RUPLOAD = "https://rupload.facebook.com/video-upload/v27.0/"
 
 
 def reels(page: str, token: str) -> list:
@@ -136,8 +136,10 @@ def main():
         if not video_id:
             raise RuntimeError("Reel upload session not opened; nothing published")
         upload(video_id, token, path)
-        F.call("POST", f"{page}/video_reels", token, {"upload_phase": "finish", "video_id": video_id,
-                                                      "video_state": "PUBLISHED", "description": message})
+        finish = {"upload_phase": "finish", "video_id": video_id, "video_state": "PUBLISHED", "description": message}
+        if meta.get("voiced") is True or meta.get("ai_generated") is True:
+            finish["is_ai_generated"] = "true"  # owner, 22 December 2026: Facebook shows "AI info"
+        F.call("POST", f"{page}/video_reels", token, finish)
         status = {}
         for _ in range(60):
             status = F.call("GET", video_id, token, {"fields": "status,permalink_url,length"})

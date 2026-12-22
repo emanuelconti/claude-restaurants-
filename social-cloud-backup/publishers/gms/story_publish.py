@@ -65,7 +65,7 @@ def instagram(path: str) -> str:
     if not token:
         return "Instagram: INSTAGRAM_TOKEN_SOWLD missing, skipped"
     if token.startswith("EAA"):
-        IG.API = "https://graph.facebook.com/v21.0"
+        IG.API = "https://graph.facebook.com/v27.0"
     known = os.environ.get("INSTAGRAM_USER_ID_SOWLD", "").strip() or IG.KNOWN_IG_IDS.get("INSTAGRAM_TOKEN_SOWLD", "")
     if known:
         os.environ["INSTAGRAM_USER_ID"] = known
