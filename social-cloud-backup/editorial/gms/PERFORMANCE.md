@@ -1,5 +1,16 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-22 16:50Singapore
+
+Fresh read-only Metricool query of the existing brand8284349 returns13feed posts and6raw Reel rows. Only one post falls in the actual trailing24hours:22-2 "Which one are you today?",1view,reach1,0likes/comments/saves/shares/follows. It is both the best and worst of that one-item sample. The held22Reel is not a published0-view observation.
+
+The five21December feed posts now show12/6/4/9/11views in publication order, all0interactions.20December feed has12views/reach5; its Reel remains6views/reach4/watch1.446seconds. Feed median is12views(n13). The requested calendar window includes the15December117-view Reel, but that post is now33minutes older than7actual days: do not call it the current strict7-day winner. In the strict window the5Reels have median6views; the16December "The three-word text that changes her day" leads with24views,0interactions and2.227seconds average watch. It exceeds3xmedian under the owner's replication heuristic, not as causal proof. Retention is null; Facebook engagement and Reel-attributed follows are unavailable.
+
+Cause hypothesis and one applied change stay with the primary's latest20:08UTC journal: concrete lines addressed to a friend, rather than self-talk. The primary23-1/2 sendable-text variations already exist, alongside23-3/4/5. Do not fabricate another applied GMS change, format pause or batch. Current22photo pool is0/32; the8free23cards are explicitly reserved by row43for24. Preserve that allocation;24is not yet tomorrow at this check. No new photo aliases, source rights, permissions, paid service or audio approval.
+
+SP/Sowld23 now have primary structural short days; the SP Codex carousel was admitted unchanged, the NASA Sowld alternative remains outside queue. Neither is GMS coverage. Current queue937 has16item-specific editorial holds, no API pause; no full approved day or16-itemGMS target claimed. No conversion, demographic, sales or causal winner invented. Evidence: social-gms-metricool-2026-12-22-0850.json.
+
+
 ## OTTIMIZZAZIONE GMS 2026-12-22 08:25: current-window check, preserve primary23allocation
 
 Freshread-onlyMetricool8284349query returns12feedposts+6Reels, still no22postrow.21feedviews in publicationorder5/1/0/2/6 and all0likes/comments/saves/shares/follows; last24hbest21-6sixviews,worst21-4zero.20feedhas grown to12views/reach5,20Reel6views/reach4/watch1.446. Rawwindowformatmedians11feed(n12),6Reel(n6), unequalages disclosed, not a creationgate or causalwinner.15Decsendable-textReel117views/0interactions/watch4.538 still exceeds3xmedian6 under ownerheuristic; primaryrow42alreadymade23-1/2sendable-textvariations. Retentionnull;FBengagement/Reel-attributedfollows unavailable. Query endbound08:40was15minutes beyondwallclock, but only actualreturned rows through21are reported; no future22measurement invented.
