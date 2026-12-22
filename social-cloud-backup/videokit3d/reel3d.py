@@ -45,7 +45,7 @@ PALETTES = {
 }
 BRANDS = {
     'sp':  dict(palettes=['dusk', 'golden', 'night', 'teal'], accent='#ffd24a', accentInk='#15161b', serif=False, logo='sp-mark.png',
-                name='SocialPerks', cta='socialperkses.com', small='Llévate a un amigo a tu sitio favorito.'),
+                name='SocialPerks', cta='trysocialperks.com', small='Llévate a un amigo a tu sitio favorito.'),
     'sin': dict(palettes=['night', 'teal', 'dusk', 'golden'], accent='#c8955a', accentInk='#ffffff', serif=False, logo='sin-mark.png',
                 name='Sincronia', cta='Follow @sincronia.live', small='Funding readiness for European founders.'),
     'gms': dict(palettes=['dawn', 'dusk', 'golden', 'dawn'], accent='#c81a5c', accentInk='#ffffff', serif=True, logo='gms-logo.png',
