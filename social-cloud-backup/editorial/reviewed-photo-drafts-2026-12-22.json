@@ -6,7 +6,7 @@
   "claim_commit": "63261032ce9663bc3ecdb5e7e016e9b0aa8c2df8",
   "rule_blob": "3811823b3ada8482137f804a388af76b6fe60ed4",
   "sowld_positioning_blob": "f1f1e3641e455b146836d6fd772299af2aaa6ec3",
-  "status": "two visually reviewed photo-only drafts; not active queue or complete-day approval",
+  "status": "SP23-2 admitted unchanged by primary; Sowld23-2 remains an unused visually reviewed draft. Complete queue approval refused16existing editorial holds.",
   "visual_scope": "All6final1080x1350slides individually viewed; Sowld cover wording changed from grabbed to touched for factual precision and CTA reduced to one action; affected finalslides viewed again. SP real official mark configured in canonical renderer. No new video or audio exists.",
   "new_items": [
     {
@@ -21,7 +21,9 @@
         "slide-03.jpg": "28167dc62c7676a758b06cff3e14a36722bfb2560f5c70bc692bc1af07f41f34"
       },
       "approved": false,
-      "visual_review_complete": true
+      "visual_review_complete": true,
+      "active_queue_admitted": true,
+      "complete_day_approval": false
     },
     {
       "id": "sin-2026-12-23-2",
@@ -35,7 +37,9 @@
         "slide-03.jpg": "f367b064db1261373a8bd083308820b76176a7d171e93cc58d624d33c523fad1"
       },
       "approved": false,
-      "visual_review_complete": true
+      "visual_review_complete": true,
+      "active_queue_admitted": false,
+      "complete_day_approval": false
     }
   ],
   "source_hashes": {
@@ -51,10 +55,14 @@
   "rights": "SP existing authorized CC0 asset library with preserved original IDs/pages/authors; current normal requests to two primary license pages return403, not newly verified licenses. NASA original2-frame actual SamCam photographic GIF obtained via normal verifiedTLS; actual frame0/1 and full-frame portrait derivatives, no3D/AIphotos. NASA factual-media policy read; creditNASA/Goddard/UniversityofArizona, nopeople/logos/endorsement.",
   "rotation": "Same-account queue metadata10-23December checked by source filenames, creditIDs/URLs; exact-byte aliases checked across SP library. Two initial SP candidates used21December rejected. No priorBennu/OSIRIS/source13744entry in recentSowldmetadata.",
   "active_queue": {
-    "items": 933,
-    "holds": 14,
-    "modified": false,
-    "reason": "Both SP/Sowld23lack a paired genuinely reviewed Reel. Existing daily_inventory_complete requires at least one Reel and one carousel. Photo creation/review completed; no new listening or research gate imposed on photo-only media and no fakeReelapproval."
+    "items": 937,
+    "holds": 16,
+    "modified_by_codex_delivery": false,
+    "modified_by_primary_row45": true,
+    "sp23_2_admitted_unchanged": true,
+    "sowld23_2_admitted": false,
+    "sowld_primary_alternative": "sin-2026-12-23-3",
+    "further_preparation_stopped": true
   },
   "gms": {
     "22_pool": 0,
@@ -69,9 +77,50 @@
     "new_draft_wordy_issues": [],
     "new_draft_photo_issues": [],
     "all933_queue_wordy_issues": [],
-    "full_cloud_validate": "pending, dispatch once after merge; draft images checked locally, cloud validator does not admit these outside-queue drafts"
+    "full_cloud_validate": {
+      "run": 51014825141,
+      "job": 157499881068,
+      "execution": "fff37cf3234405e744c0e59f8e14330231766fb6",
+      "tests": 176,
+      "skips": 3,
+      "actual_mp4": 727,
+      "queue_items": 937,
+      "editorial_holds": 16,
+      "outcome": "Expected editorial refusal; tests/media/hash pass; exception prints only first5historic reasons. No publication or complete-queue approval.",
+      "health_persist_rearm": "success",
+      "timer": 51016173062,
+      "timer_job": 157504437564,
+      "timer_started": "2026-12-22T08:56:45Z",
+      "timer_state": "waiting normal45minutes, no reviewer",
+      "previous_timer_51012152730": "normally superseded"
+    },
+    "initial_cloud_validate": {
+      "run": 50936822802,
+      "job": 157242714889,
+      "execution": "99fada73b766595a7407ee75b044771ec1e70e62",
+      "tests": 176,
+      "skips": 3,
+      "mp4": 725,
+      "editorial_refusal": 14,
+      "drafts_outside_active_queue": true
+    },
+    "current_local_unittest": "176testsOK with3known optionaldependency skips on updated937queue, /private/tmp/social-photo-dec23-current-tests.log; fullqueue wordyissues[]."
   },
   "source_journals": "Expected three branch-specific PERFORMANCE paths not found at freshly resolvedsourceHEADs; existing editorial journals and current performance snapshots read as documentedfallback. GMSperformance/gms/PERFORMANCE latest20:08UTCread and preserved.",
   "metrics": "FreshMetricool existingGMS8284349only18rows; five21feedviews6/2/0/1/5inlatest-firstorder,0interactions;20feednow12views/reach5. Feedmedian11(n12),Reelmedian6(n6),117historicalReelnotcausalproof. No22posts in response, unavailable notzero; privateSP/Sowldmetrics andFBengagement unavailable.",
-  "new_publication_or_secret_change": false
+  "new_publication_or_secret_change": false,
+  "initial_status": "two visually reviewed photo-only drafts; not active queue or complete-day approval",
+  "initial_active_queue": {
+    "items": 933,
+    "holds": 14,
+    "modified": false,
+    "reason": "Both SP/Sowld23lack a paired genuinely reviewed Reel. Existing daily_inventory_complete requires at least one Reel and one carousel. Photo creation/review completed; no new listening or research gate imposed on photo-only media and no fakeReelapproval."
+  },
+  "followup": {
+    "primary_admission_verified": "All3SPJPGplusJSONexacthashesmatchreviewrecordandactualmanifest, independently checked through immutableGitbytes. No metadata/image/audio approval invented.",
+    "owner_approval": "All3current23ReelsremainexplicitownerOKheld; an unheldphoto-carouselcanpublishindependently.",
+    "sowld_draft": "Primary chose its OpenImages alternative. Preserve the existing reviewedNASA draft outsidequeue and stop surplus; that source choice is not proof that documentedNASA rights failed.",
+    "current_metrics": "Fresh22Dec08:50UTCMetricool19rows;22-2issoleactual24hpost:1view/reach1,0interactions. Strict7-dayReelsn5median6,best16Dec24views;15Dec117viewReelis33minolderthan7actualdays. Rawfeedmedian12(n13). Missingretention/FBmetrics remain unavailable. ../local social-gms-metricool-2026-12-22-0850.json",
+    "scope": "No newmedia after3c36965; laterupdatesare evidence/coordination/journals only, no further unchangedvalidation."
+  }
 }
