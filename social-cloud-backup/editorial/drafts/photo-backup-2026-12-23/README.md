@@ -1,0 +1,11 @@
+# European23December photo backups
+
+Row44 owns exactly sp23-2 and sin23-2. Each has three final photographs/slides, individually visually reviewed22December, metadata/specs/sourcebytes/credits and hashes in ../../reviewed-photo-drafts-2026-12-22.json. No video or audio was created.
+
+These photo-only drafts do not require listening: their slide review is complete. They remain outside queue.json because both23December European days lack the genuinely reviewed slot1Reel required by the existing complete-day validator. No new research/listening gate, Reel approval, complete-day approval or seven-day coverage is claimed. Preserve explicit existing ownerOKholds. The current assigned Reel editor can supply the actual reviewed companion, then admit this exact dated carousel with normal hashes, tests and full validation. Do not rerender a duplicate, relabel an expired draft, invent listening or weaken daily policy.
+
+Rendered with unchanged editor-kit/photo_carousel.py layoutpunch and original publisher fonts, from the adjacent JSONspecs with working directory social-cloud-backup. Configure BRANDS['sp']['mark'] to editorial/sources/2026-12-23-europe/socialperks-mark.png on a host without the canonicalLinuxmarkpath.
+
+NASA sources: actual two-frame SamCam GIF,20October2020, NASA/Goddard/UniversityofArizona, downloaded from https://www.nasa.gov/wp-content/uploads/2020/10/d_tag-2-frames.gif . Save each realRGBframe unchanged asPNG. Portrait derivatives retain the complete1024square photograph resized1080square at y135 on a1080x1350 blurred duplicate of the same photograph; no generated imagery. Factsource: https://www.nasa.gov/missions/surprise-again-asteroid-bennu-reveals-its-surface-is-like-a-plastic-ball-pit/ . NASA policy permits factual credited editorial use without endorsement; nopeople/logos/merchandise.
+
+SP sources: exact existing licensed restaurant-bottle.jpg (MarkusSpiske/RawpixelCC0) and cocktail_bar-bottle-cava.jpg (KristinHardwick/StockSnapCC0), documented original IDs/authors/pages in the spec. Primary sourcepage reads currently return403, not a new rights verification. Existing authorized catalogrights preserved. Samebytealiases and recent10-23December source IDs/URLs checked; unused in that period. Two alternatives used21December were rejected. The vignette is fictional, no real customer/venue claim.

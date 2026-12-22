@@ -1,5 +1,13 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE 2026-12-22:23December photo-only backup
+
+Observed/failed: last closed21December has one feed carousel, "Deja de poner «€» en cada precio", with0likes/0comments in the current snapshot. Its heldReel did not publish and is not a0-view observation. Privateviews/retention/follows/saves/shares unavailable. No measuredformat/languagewinner or3xreplicationtrigger can be asserted for this brand from missingviews.
+
+Cause hypothesis: a long explanation may lose clarity on a phone, consistent with owner21feedback, not proven by a controlledviewstudy. Actualsinglechange: format9, a Spanish two-choice friend-plan vignette with one short point and one tagCTA. One3-slidephoto-only23-2draft created with canonicalrenderer/fonts and reallicensedphotos, all3finalslides actuallyviewed; wordlimits/photo checks pass. These are drafts outsidequeue until a genuinely reviewed23Reel exists under currentdaypolicy, not a new research/listening gate on the photos and not inventedReelapproval. Normal176testsOK(3known optionaldependency skips); cloudvalidation pending.
+
+Result of previous22change:22publication/engagement not yet measured here; never invent improvement. Existing sourcejournalpath was unavailable at freshbranchHEAD; this editorialjournal and currentbrand snapshot are the fallback. No newcurrentweekviralaccountobservation fabricated; owner21ship-then-learnwins over oldercreationgates. No extra dates, model/customerresult, audio or productchange. Source/rights/rotation/hash evidence: ../reviewed-photo-drafts-2026-12-22.json.
+
 ## OTTIMIZZAZIONE 2026-12-21: preparing22December under the new owner rule
 
 Observed / failed: the last closed market day20December has one feed carousel, "La opción marcada gana", with0likes/0comments. Views, watch-through, follows, saves and shares are unavailable in this account snapshot. The held Reel did not publish and is not a0-view observation. No private-metric winner or causal growth claim.

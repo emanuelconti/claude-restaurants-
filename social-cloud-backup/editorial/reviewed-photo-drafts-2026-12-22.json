@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-12-22T00:34:19.796957+00:00",
+  "trigger": "2026-12-21T17:04:42.165Z",
+  "actual_start": "2026-12-22T00:20:22Z",
+  "source_head": "48ceac831e5b9213ffe58554a159f4568363a681",
+  "claim_commit": "63261032ce9663bc3ecdb5e7e016e9b0aa8c2df8",
+  "rule_blob": "3811823b3ada8482137f804a388af76b6fe60ed4",
+  "sowld_positioning_blob": "f1f1e3641e455b146836d6fd772299af2aaa6ec3",
+  "status": "two visually reviewed photo-only drafts; not active queue or complete-day approval",
+  "visual_scope": "All6final1080x1350slides individually viewed; Sowld cover wording changed from grabbed to touched for factual precision and CTA reduced to one action; affected finalslides viewed again. SP real official mark configured in canonical renderer. No new video or audio exists.",
+  "new_items": [
+    {
+      "id": "sp-2026-12-23-2",
+      "title": "¿Reservar o improvisar? Elige a tu cómplice.",
+      "format": 9,
+      "folder": "editorial/drafts/photo-backup-2026-12-23/sp-2026-12-23-2",
+      "sha256": {
+        "carousel.json": "c676fd1beb25b138f4d8c478081f8383b045c418707ec503af0dddbd76849913",
+        "slide-01.jpg": "9e215e34453cc0ab8d32f2860c205bb587690691150b0e5480977dbde938d2b4",
+        "slide-02.jpg": "3e31a9abaa076c368232d77fb5b6e2ec31ead110154f72ce7efe316f057e9961",
+        "slide-03.jpg": "28167dc62c7676a758b06cff3e14a36722bfb2560f5c70bc692bc1af07f41f34"
+      },
+      "approved": false,
+      "visual_review_complete": true
+    },
+    {
+      "id": "sin-2026-12-23-2",
+      "title": "A robot touched an asteroid. It almost sank.",
+      "format": 12,
+      "folder": "editorial/drafts/photo-backup-2026-12-23/sin-2026-12-23-2",
+      "sha256": {
+        "carousel.json": "ccfb4a12914162db83cfd63e40e05cf0e41d9672b10fa31e019995f85a52c77e",
+        "slide-01.jpg": "45de86cdad316241d492886134e78d3c416070200547963046c1e0bf97ffb51b",
+        "slide-02.jpg": "85c3c27399882b6a16a2fdfa50d125c2d82ca679778d944050dcae95aca4509c",
+        "slide-03.jpg": "f367b064db1261373a8bd083308820b76176a7d171e93cc58d624d33c523fad1"
+      },
+      "approved": false,
+      "visual_review_complete": true
+    }
+  ],
+  "source_hashes": {
+    "editorial/sources/2026-12-23-europe/bennu-samcam-0-portrait.jpg": "cc839a137de72f24b7371c24f349d3df4cef551a7f458e003137a5863821018f",
+    "editorial/sources/2026-12-23-europe/bennu-samcam-0.png": "554513774fd968d03ead117aafcf4b0cb84e7eedb6ab408a04b05ac6742255b0",
+    "editorial/sources/2026-12-23-europe/bennu-samcam-1-portrait.jpg": "8334caddafacce245520664da037218807a40253eae5d3b6aa31f74314784cc4",
+    "editorial/sources/2026-12-23-europe/bennu-samcam-1.png": "1f9ac082edccd3590835576a8a39aadb784fae8262752b1bc73d7518d33887c8",
+    "editorial/sources/2026-12-23-europe/cocktail_bar-bottle-cava.jpg": "6fbf3e736cdd4571c26f75f19b712a60b04eb118ab56a069001ee61a7eb853c6",
+    "editorial/sources/2026-12-23-europe/d_tag-2-frames.gif": "b4906780d0be1ec8b967545cc6917a91520ea2c38db060b3e1630671b0a1a042",
+    "editorial/sources/2026-12-23-europe/restaurant-bottle.jpg": "75b6a0a64e2ce0c9c7b640d0c31d658aeac6511cc022e7ae54ea9b4d6a690b10",
+    "editorial/sources/2026-12-23-europe/socialperks-mark.png": "2602c3afdf8177e43b6f9f17d747402c07214b4e1f56232015174dbcdaafa021"
+  },
+  "rights": "SP existing authorized CC0 asset library with preserved original IDs/pages/authors; current normal requests to two primary license pages return403, not newly verified licenses. NASA original2-frame actual SamCam photographic GIF obtained via normal verifiedTLS; actual frame0/1 and full-frame portrait derivatives, no3D/AIphotos. NASA factual-media policy read; creditNASA/Goddard/UniversityofArizona, nopeople/logos/endorsement.",
+  "rotation": "Same-account queue metadata10-23December checked by source filenames, creditIDs/URLs; exact-byte aliases checked across SP library. Two initial SP candidates used21December rejected. No priorBennu/OSIRIS/source13744entry in recentSowldmetadata.",
+  "active_queue": {
+    "items": 933,
+    "holds": 14,
+    "modified": false,
+    "reason": "Both SP/Sowld23lack a paired genuinely reviewed Reel. Existing daily_inventory_complete requires at least one Reel and one carousel. Photo creation/review completed; no new listening or research gate imposed on photo-only media and no fakeReelapproval."
+  },
+  "gms": {
+    "22_pool": 0,
+    "23_pool": 8,
+    "23_reserved": "All8 explicitly reserved by primaryrow43for24December; allocation preserved;24notrenderedearly.",
+    "23_primary_items": 5,
+    "today22_items": 2,
+    "new_primary_review_claimed": false
+  },
+  "checks": {
+    "local_unittest": "176testsOK,3known optionaldependency skips; /private/tmp/social-photo-dec23-tests.log",
+    "new_draft_wordy_issues": [],
+    "new_draft_photo_issues": [],
+    "all933_queue_wordy_issues": [],
+    "full_cloud_validate": "pending, dispatch once after merge; draft images checked locally, cloud validator does not admit these outside-queue drafts"
+  },
+  "source_journals": "Expected three branch-specific PERFORMANCE paths not found at freshly resolvedsourceHEADs; existing editorial journals and current performance snapshots read as documentedfallback. GMSperformance/gms/PERFORMANCE latest20:08UTCread and preserved.",
+  "metrics": "FreshMetricool existingGMS8284349only18rows; five21feedviews6/2/0/1/5inlatest-firstorder,0interactions;20feednow12views/reach5. Feedmedian11(n12),Reelmedian6(n6),117historicalReelnotcausalproof. No22posts in response, unavailable notzero; privateSP/Sowldmetrics andFBengagement unavailable.",
+  "new_publication_or_secret_change": false
+}

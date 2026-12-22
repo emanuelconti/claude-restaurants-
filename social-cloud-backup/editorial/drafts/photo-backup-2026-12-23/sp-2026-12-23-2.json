@@ -1,0 +1,90 @@
+{
+  "brand": "sp",
+  "date": "2026-12-23",
+  "slot": 2,
+  "layout": "punch",
+  "format": 9,
+  "title": "¿Reservar o improvisar? Elige a tu cómplice.",
+  "points": [
+    "Tú reservas. Tu amigo cambia el plan."
+  ],
+  "photos": [
+    "editorial/sources/2026-12-23-europe/restaurant-bottle.jpg",
+    "editorial/sources/2026-12-23-europe/cocktail_bar-bottle-cava.jpg",
+    "editorial/sources/2026-12-23-europe/restaurant-bottle.jpg"
+  ],
+  "cta": {
+    "title": "Etiqueta a quien nunca decide.",
+    "line": "Reservar. O ver qué pasa.",
+    "pill": "@socialperks.es"
+  },
+  "caption": "¿Reservar o improvisar? Elige a tu cómplice.\n\nUna persona guarda la mesa. La otra propone tres sitios más. Etiqueta a esa persona con la que cualquier plan acaba siendo una aventura.\n\nFotos: Markus Spiske, Rawpixel, y Kristin Hardwick, StockSnap. Biblioteca SocialPerks, CC0.\n\n#amigos #planes #socialperks",
+  "credits": "Existing SocialPerks licensed library, CC0: Markus Spiske https://www.rawpixel.com/image/431908/free-photo-image-wine-bottle-alcohol ; Kristin Hardwick https://stocksnap.io/photo/champagne-bottle-ZLASC4UKIX . Current normal source-page requests returned403; rights rely on preserved existing CREDITS.json, not a new rights claim. Fictional relatable vignette, not a customer testimonial.",
+  "source_credits": {
+    "restaurant-bottle": {
+      "id": "0f62ca17-36ae-4d61-8e0d-656a2aeab359",
+      "query": "bottle of red wine on restaurant table",
+      "title": "A bottle of red wine",
+      "source": "rawpixel",
+      "license": "cc0",
+      "author": "Markus Spiske",
+      "page": "https://www.rawpixel.com/image/431908/free-photo-image-wine-bottle-alcohol",
+      "alternatives": [
+        {
+          "id": "f8905255-f525-4826-af7b-ab8c5a541c08",
+          "title": "Free red wine bottle flat",
+          "source": "rawpixel"
+        },
+        {
+          "id": "8b5be0bc-fb34-4d82-8b4a-61e51ab27807",
+          "title": "2011 Canadian Tour of the California Wine Fair",
+          "source": "flickr"
+        }
+      ]
+    },
+    "cocktail_bar-bottle-cava": {
+      "id": "167e0031-89fd-4ed4-b057-dcac4b9a3d36",
+      "query": "champagne bottle",
+      "title": "Champagne Bottle",
+      "source": "stocksnap",
+      "license": "cc0",
+      "author": "Kristin Hardwick",
+      "page": "https://stocksnap.io/photo/champagne-bottle-ZLASC4UKIX",
+      "alternatives": [
+        {
+          "id": "0ffb529a-fe72-4579-ac61-6531c1b4ddaa",
+          "title": "Champagne Bottle",
+          "source": "stocksnap"
+        },
+        {
+          "id": "ddc213a4-4217-44c5-b550-5801b4ced8e9",
+          "title": "Champagne bottle, The Spoils",
+          "source": "rawpixel"
+        },
+        {
+          "id": "2d471c55-b992-4559-a37a-23b70d989481",
+          "title": "Veuve Clicquot elegant champagne bottle",
+          "source": "rawpixel"
+        },
+        {
+          "id": "a14f7d3e-bb27-4fe7-a1dd-9975a23996f1",
+          "title": "Champagne bottle, location unknown, date",
+          "source": "rawpixel"
+        },
+        {
+          "id": "906274ec-708a-4ac1-92ca-45e5d2557282",
+          "title": "Champagne Bottle Glass",
+          "source": "rawpixel"
+        },
+        {
+          "id": "c1beb2a3-5ce0-4fcc-92f1-044b15a814a4",
+          "title": "SC 201507 - Col. Roy N. Haggerty, Lubbock, Texas, Commanding Officer, 301st Infantry Regiment, 94th Division, known as 'Cigar and Cane', adds champagne to his outfit.",
+          "source": "flickr"
+        }
+      ]
+    }
+  },
+  "brand_mark": "editorial/sources/2026-12-23-europe/socialperks-mark.png",
+  "editorial_basis": "Owner21December VIRAL_FORMATS structure rotation; not claimed as a live observed weekly viral post or measured format winner. Current-week research is not a creation gate.",
+  "approval_state": "photo-only draft outside active queue; all slides must be actually viewed; no complete23day until a genuinely reviewed paired Reel exists"
+}

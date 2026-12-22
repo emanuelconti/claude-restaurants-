@@ -1,5 +1,13 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-22 08:25: current-window check, preserve primary23allocation
+
+Freshread-onlyMetricool8284349query returns12feedposts+6Reels, still no22postrow.21feedviews in publicationorder5/1/0/2/6 and all0likes/comments/saves/shares/follows; last24hbest21-6sixviews,worst21-4zero.20feedhas grown to12views/reach5,20Reel6views/reach4/watch1.446. Rawwindowformatmedians11feed(n12),6Reel(n6), unequalages disclosed, not a creationgate or causalwinner.15Decsendable-textReel117views/0interactions/watch4.538 still exceeds3xmedian6 under ownerheuristic; primaryrow42alreadymade23-1/2sendable-textvariations. Retentionnull;FBengagement/Reel-attributedfollows unavailable. Query endbound08:40was15minutes beyondwallclock, but only actualreturned rows through21are reported; no future22measurement invented.
+
+Primaryperformance/gms/PERFORMANCE20:08read: YouTubefriend-directedtopics beat self-talk in the smallactualsample; keep the editor's oneplannedchange, personally sendable friendlines, and don't fabricate a secondappliedGMSchange. Existing23fiveitems are recentprimarywork; currenthelper has0/32free22and8/32free23, but row43explicitlyreserves those8for24. Preserve that reservation and do not render24beforeitistomorrow. No duplicateGMSbatch, alias/avoidflagbypass or newaudioapproval. NewSP/Sowldphoto-onlydrafts are not GMScoverage.14explicitexistingholds preserved, fullqueueapproval not claimed. Sourcebranches'expectedjournalpath unavailable; editorialandprimaryperformancejournals read as fallback.
+
+Result: no measuredgain from23itemsbeforepublication, no formatpauseinvented withoutassignedpostdata. Metricool evidence saved locally in social-gms-metricool-2026-12-22-0025.json. No newconnections, permissions, paidservice, conversions/demographics or productchange.
+
 ## OTTIMIZZAZIONE GMS 2026-12-21 22:25: current posts now measured
 
 Owner21December supersedes the older comparable-research/equal-age/review creation gates below. Short original hooks, truth, licensed message photos, rotation, no spam and actual validation remain required. Do not reinstate those old research gates from historical journal entries. Existing explicit owner-OK Reel holds stay item-specific; no hearing or owner consent is fabricated.
