@@ -4,6 +4,11 @@
     python3 europe_photo_item.py check  spec.json ...            # every rule below, nothing written
     python3 europe_photo_item.py render spec.json ...            # checks, then the slides (nothing queued)
     python3 europe_photo_item.py queue  "what you looked at" spec.json ...   # after looking at every slide
+    python3 europe_photo_item.py reel   "what you looked at" spec.json <folder with reel.mp4 and cover.jpg>
+
+"reel" queues a Reel made with videokit3d/clipreel.py: the post drawn from the same spec is its companion (never posted
+on its own), and the spec adds "voice": a Microsoft voice name, or "recording" when the voices are real people, plus an
+optional "music". Slot 1 to 8. It measures the video, writes reel.json with the AI flag and adds the queue entry.
 
 spec.json, one post:
     {"brand": "sp", "date": "2026-12-22", "slot": 4, "format": 6, "layout": "native",
@@ -158,12 +163,48 @@ def queue(specs, qa):
     path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + tail, encoding='utf-8')
 
 
+def reel_meta(spec, seconds):
+    """reel.json of a Reel made of real footage. A synthetic voice is always declared; a real recording is not AI."""
+    real = spec['voice'] == 'recording'
+    return dict(date=spec['date'], title=spec['title'], video='reel.mp4', cover='cover.jpg', seconds=round(seconds, 2), caption=caption(spec),
+                layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
+                engine='videokit3d/clipreel.py (real footage and photos full screen)', music=spec.get('music', 'videokit3d/music3d.py, original track written in code'),
+                format=spec['format'], slot=spec['slot'], sources=spec.get('sources', []), footage=spec.get('footage', []),
+                credits=spec['credits'])
+
+
+def queue_reel(spec, source, qa):
+    import shutil
+    import media_checks as M
+    comp = folder(spec)
+    out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
+    assert 1 <= spec['slot'] <= 8 and spec.get('voice'), 'a Reel needs a slot from 1 to 8 and "voice"'
+    assert (comp / 'carousel.json').exists(), f'{comp}: render the companion first'
+    out.mkdir(parents=True, exist_ok=True)
+    for n in ('reel.mp4', 'cover.jpg'):
+        shutil.copyfile(Path(source) / n, out / n)
+    info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)
+    (out / 'reel.json').write_text(json.dumps(reel_meta(spec, info['seconds']), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    M.check_reel_folder(out, spec['title'])
+    queue([spec], 'Companion of the Reel, never posted on its own. ' + qa)
+    path = ROOT / 'queue.json'
+    raw = path.read_text(encoding='utf-8')
+    items = json.loads(raw)
+    items[-1].update(kind='reel', reel_dir=name, reel_sha256={n: hashlib.sha256((out / n).read_bytes()).hexdigest() for n in ('reel.mp4', 'reel.json', 'cover.jpg')},
+                     reel_qa=f"{qa} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB.")
+    path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
+
+
 def main(argv):
-    if len(argv) < 2 or argv[0] not in ('check', 'render', 'queue'):
+    if len(argv) < 2 or argv[0] not in ('check', 'render', 'queue', 'reel'):
         sys.exit(__doc__)
-    what, qa, files = argv[0], argv[1] if argv[0] == 'queue' else '', argv[2:] if argv[0] == 'queue' else argv[1:]
-    if what == 'queue' and (len(qa) < 40 or not files):
+    what, qa, files = argv[0], argv[1] if argv[0] in ('queue', 'reel') else '', argv[2:] if argv[0] in ('queue', 'reel') else argv[1:]
+    if what in ('queue', 'reel') and (len(qa) < 40 or not files):
         sys.exit('say what you looked at (40 characters at least), then the spec files')
+    if what == 'reel':
+        if len(files) != 2:
+            sys.exit('one spec and the folder with reel.mp4 and cover.jpg')
+        files, source = files[:1], files[1]
     specs, items, bad = [json.loads(Path(f).read_text(encoding='utf-8')) for f in files], json.loads((ROOT / 'queue.json').read_text(encoding='utf-8')), False
     seen = {}
     for f, spec in zip(files, specs):
@@ -184,6 +225,9 @@ def main(argv):
     if what == 'queue':
         queue(specs, qa)
         print(f'{len(specs)} queued')
+    if what == 'reel':
+        queue_reel(specs[0], source, qa)
+        print('Reel queued:', f"{specs[0]['brand']}-{specs[0]['date']}-{specs[0]['slot']}")
 
 
 if __name__ == '__main__':

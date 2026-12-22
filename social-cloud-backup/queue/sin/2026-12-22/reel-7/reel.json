@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "title": "This is not CGI.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.0,
+  "caption": "This is not CGI.\n\nThe cameras on board filmed Perseverance as it landed on Mars on 18 February 2021. The voices are mission control, live.\n\nSend it to someone who says it's fake.\n\nSource: NASA/JPL-Caltech.\n\n#mars #nasa #robotics #perseverance #space",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "recording",
+  "voice": "recording",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 7,
+  "sources": [
+    "NASA/JPL-Caltech"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech, Perseverance entry, descent and landing video, 18 February 2021"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech, landing video of Perseverance, PIA24428, PIA24429, PIA24430",
+      "license": "NASA media, public domain"
+    }
+  ]
+}
