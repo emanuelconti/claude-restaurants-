@@ -1,5 +1,7 @@
 # Notes for agents (Codex and others)
 
+Owner, 22 December 2026 (wins over everything below on approvals and alerts): read `AUTOMATION_RULES.md` first. No item waits for the owner, no alerts to the owner except a real block by a social network, claim before working, media and queue entry in the same commit.
+
 Every task, first thing: read the section "Outreach heartbeat" in `SOCIAL_HANDOFF.md` on branch `claude/ricerche-automatiche-performance-x5pstt` (`git fetch origin claude/ricerche-automatiche-performance-x5pstt && git show FETCH_HEAD:SOCIAL_HANDOFF.md`). If it says ALERT, or its date is more than 3 working days old, tell the owner before anything else: "outreach fermo: controlla le routine Claude (limite di utilizzo o connettori)".
 
 Owner, 12 December 2026, outreach (every Claude and Codex): before any email read the top block of `docs/coordination/OUTREACH.md` in emanuelconti/socialperks (main): at least 15 first emails a weekday split between all sessions, nobody contacted twice, never the same text, anti-AI filter, nothing burned.

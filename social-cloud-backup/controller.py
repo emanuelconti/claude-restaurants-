@@ -62,7 +62,12 @@ if '--validate' in sys.argv:
   if x.get('kind')=='reel' and x['date']>='2026-12-13':
    rj=reel_folder(x)/'reel.json'
    assert rj.exists() and json.loads(rj.read_text()).get('voiced') is True,('Reel without a voice',x['id'])
- issues=text_only_carousel_issues(R,manifest)+wordy_issues(R,manifest)+gms_review_issues(R,manifest)+editorial_hold_issues(R,manifest)
+ # Owner, 22 December 2026 ("non mi arrivano piu errori"): a hold is a decision that is waiting, not a fault. The
+ # publisher already skips every held item (see the filter above), so holds are listed here without failing the run.
+ # A broken hold registry still fails: then nobody can tell what is held.
+ holds=editorial_hold_issues(R,manifest)
+ for h in holds:print('HELD, not published: '+h[:220])
+ issues=text_only_carousel_issues(R,manifest)+wordy_issues(R,manifest)+gms_review_issues(R,manifest)+[h for h in holds if 'registry invalid' in h]
  assert not issues,'Editorial review required: '+'; '.join(issues[:5])
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()
@@ -145,7 +150,10 @@ def process_channel(b,channel):
    if issues:raise EditorialReviewRequired('Editorial review hold for '+brand_now.date().isoformat()+': '+issues[0])
   posts=history(b,channel)
   if '--check' not in sys.argv and not any(x['brand']==b and x['date']==brand_now.date().isoformat() for x in manifest):
-   raise RuntimeError('Reviewed queue has no content for this market date; replenish it, never invent or repost')
+   # Owner, 22 December 2026: an empty day used to fail every run (one failure e-mail every 45 minutes for days).
+   # It is a content shortage, reported once in the "reviewed queue needs attention" issue by health_report.py.
+   print(f'::warning::{tag}: no reviewed content for {brand_now.date()}; nothing published, nothing invented or repeated.',flush=True)
+   return False
   count=count_known_posts(posts,brand_now,b,channel,manifest,state)
   print(f'{tag}: identity verified; {count} posts today ({brand_now.tzinfo}, {brand_now.date()}).',flush=True)
   if '--check' in sys.argv:return False
@@ -166,6 +174,11 @@ def process_channel(b,channel):
     state[k]=f'not published: absent from the remote history {age:.1f} hours after the attempt (automatic check); not resent'
     held.remove(k);print(tag+': '+k+' verified absent after 2 hours; recorded as not published, not resent.',flush=True)
   save()
+  if held and all(held_age_hours(state[k],dt.datetime.now(dt.timezone.utc)) is not None for k in held):
+   # Owner, 22 December 2026: the first ambiguous answer already failed its own run. Until the two-hour automatic
+   # check settles it, later runs only wait; they are not new faults.
+   print(f'::warning::{tag}: an earlier publication is still being checked; this channel waits, nothing resent.',flush=True)
+   return False
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
   if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
   # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.

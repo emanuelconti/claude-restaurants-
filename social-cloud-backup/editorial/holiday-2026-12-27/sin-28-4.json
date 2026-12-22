@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 4,
+ "format": 7,
+ "lang": "en",
+ "layout": "native",
+ "title": "Nobody tells you: your hand has 17,000 sensors.",
+ "points": [
+  "That's how you find a coin in your pocket.",
+  "Many robot hands can't feel a thing."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-27-holiday/fa45d5117b063299.jpg",
+  "editorial/sources/2026-12-27-holiday/cdd33887d0fc7cdf.jpg",
+  "editorial/sources/2026-12-27-holiday/60bce07db3727339.jpg",
+  "editorial/sources/2026-12-27-holiday/fa45d5117b063299.jpg"
+ ],
+ "cta": {
+  "title": "Try it now.",
+  "line": "Eyes closed. Which coin is it?"
+ },
+ "body": "About 17,000 touch units sit in the skin of one palm and its fingers. You use them every time you reach into a bag without looking.",
+ "tags": "#robotics #touch #hands #physicalAI #science",
+ "sources": [
+  "Vallbo and Johansson, 1984"
+ ],
+ "text_y": [
+  0.62,
+  0.07,
+  0.07,
+  0.66
+ ],
+ "credits": [
+  {
+   "by": "Garret Alfert",
+   "license": "CC BY 2.0, https://www.flickr.com/photos/galfert/4467774250",
+   "in_caption": true
+  },
+  {
+   "by": "Brendan C",
+   "license": "CC BY 2.0, https://www.flickr.com/photos/brendan-c/5452028453",
+   "in_caption": true
+  },
+  {
+   "by": "The Conmunity - Pop Culture Geek",
+   "license": "CC BY 2.0, https://www.flickr.com/photos/popculturegeek/7034247407",
+   "in_caption": true
+  }
+ ]
+}

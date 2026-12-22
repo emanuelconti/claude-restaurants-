@@ -58,8 +58,10 @@ def caption(spec):
     if spec.get('sources'):
         parts.append('Source: ' + '; '.join(spec['sources']) + '.' if len(spec['sources']) == 1 else 'Sources: ' + '; '.join(spec['sources']) + '.')
     by = list(dict.fromkeys(c['by'] for c in spec['credits'] if c.get('in_caption')))
-    if by:
-        parts.append(('Fotos: ' if spec.get('lang') == 'es' else 'Photos: ') + '; '.join(by) + '.')
+    if by:  # Creative Commons asks for the name of the licence beside the authors
+        cc = {c['license'].split(',')[0] for c in spec['credits'] if c.get('in_caption')}
+        cc = f' ({cc.pop()})' if len(cc) == 1 and min(cc).startswith('CC ') else ''
+        parts.append(('Fotos' if spec.get('lang') == 'es' else 'Photos') + cc + ': ' + '; '.join(by) + '.')
     return '\n\n'.join(parts + [spec['tags']])
 
 
