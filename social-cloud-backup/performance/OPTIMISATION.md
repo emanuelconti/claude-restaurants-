@@ -1,12 +1,12 @@
 # What works now
 
-Written by optimise.py, 2026-12-22 15:23 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-22 15:42 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
 ## gms
 
-Followers: not measured yet.
+Followers: 20 (was 20 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 22 posts, 2 in all, median 0, 20 at zero.
 - best: 1 · When she says she's fine, but she isn't
@@ -17,17 +17,17 @@ Followers: not measured yet.
 
 **threads** (likes, comments, shares): 18 posts, 0 in all, median 0, 18 at zero.
 
-**youtube** (views): 22 posts, 27 in all, median 0, 13 at zero.
+**youtube** (views): 22 posts, 33 in all, median 0, 13 at zero.
 - best: 8 · Five texts for the friend who's quiet this December
+- best: 7 · 3 questions to ask a friend before the year ends
 - best: 6 · Long-distance best friend? Do this.
-- best: 4 · How to write a Christmas card she'll keep
 - median by kind: carousel 0 (n=14, best 8), Reel* 0 (n=8, best 6)
 - median by layout: voicestory3d* 0.5 (n=2, best 1), other 0 (n=14, best 8), voicepaper* 0 (n=6, best 6)
-- median by hour: 16* 3 (n=1, best 3), 15* 2 (n=2, best 4), 08* 2 (n=1, best 2), 13* 1 (n=3, best 8), 10* 1 (n=3, best 6), 23* 0.5 (n=2, best 1)
+- median by hour: 08* 7 (n=1, best 7), 16* 3 (n=1, best 3), 15* 2.5 (n=2, best 5), 13* 1 (n=3, best 8), 10* 1 (n=3, best 6), 23* 0.5 (n=2, best 1)
 
 ## sp
 
-Followers: not measured yet.
+Followers: 1055 (was 1055 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 23 posts, 2 in all, median 0, 21 at zero.
 - best: 1 · Why you always pick the restaurant with the queue
@@ -39,7 +39,7 @@ Followers: not measured yet.
 
 ## sin
 
-Followers: not measured yet.
+Followers: 12 (was 12 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 18 posts, 2 in all, median 0, 16 at zero.
 - best: 1 · WABOT-1, the 1973 humanoid that walked and talked

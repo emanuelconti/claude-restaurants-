@@ -1,5 +1,5 @@
 {
- "written": "2026-12-22T15:23:39+00:00",
+ "written": "2026-12-22T15:42:00+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -233,7 +233,7 @@
    "youtube": {
     "measure": "views",
     "posts": 22,
-    "total": 27,
+    "total": 33,
     "median": 0.0,
     "at_zero": 13,
     "best": [
@@ -246,20 +246,20 @@
       "layout": "other"
      },
      {
+      "title": "3 questions to ask a friend before the year ends",
+      "score": 7,
+      "url": "https://www.youtube.com/shorts/QxxLsgfsv-s",
+      "id": "gms-2026-12-21-2",
+      "format": null,
+      "layout": "other"
+     },
+     {
       "title": "Long-distance best friend? Do this.",
       "score": 6,
       "url": "https://www.youtube.com/shorts/aGA-rnepoFo",
       "id": "gms-2026-12-17-1",
       "format": null,
       "layout": "voicepaper"
-     },
-     {
-      "title": "How to write a Christmas card she'll keep",
-      "score": 4,
-      "url": "https://www.youtube.com/shorts/D31hRlUvwmk",
-      "id": "gms-2026-12-16-2",
-      "format": null,
-      "layout": "other"
      }
     ],
     "kind": [
@@ -304,6 +304,13 @@
     ],
     "hour": [
      {
+      "name": "08",
+      "posts": 1,
+      "median": 7,
+      "best": 7,
+      "few_posts": true
+     },
+     {
       "name": "16",
       "posts": 1,
       "median": 3,
@@ -313,15 +320,8 @@
      {
       "name": "15",
       "posts": 2,
-      "median": 2.0,
-      "best": 4,
-      "few_posts": true
-     },
-     {
-      "name": "08",
-      "posts": 1,
-      "median": 2,
-      "best": 2,
+      "median": 2.5,
+      "best": 5,
       "few_posts": true
      },
      {

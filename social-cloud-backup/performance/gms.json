@@ -1,10 +1,18 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
+  "followers": 20,
+  "media_count": 312,
+  "insights_error": "GET 18157782490545383/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Which one are you today?",
+          "stamp": "2026-12-22T00:35:30+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1481917514096043"
+        },
         {
           "title": "3 things to stop apologising for",
           "stamp": "2026-12-21T05:06:05+0000",
@@ -124,17 +132,21 @@
           "title": "Everything Will Be Okay, in everyday life",
           "stamp": "2026-12-08T09:32:12+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1467459958875132"
-        },
-        {
-          "title": "A small message, right on time",
-          "stamp": "2026-12-08T04:41:46+0000",
-          "url": "https://www.facebook.com/reel/1385791803507954/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Which one are you today? | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-22T00:35:25Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/l7Kx1jQsE9w"
+        },
         {
           "title": "3 things to stop apologising for | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-21T05:06:16Z",
@@ -175,7 +187,7 @@
           "title": "3 questions to ask a friend before the year ends | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-21T00:44:50Z",
           "visibility": "public",
-          "views": "2",
+          "views": "7",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/QxxLsgfsv-s"
@@ -256,7 +268,7 @@
           "title": "How to write a Christmas card she'll keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-16T07:37:27Z",
           "visibility": "public",
-          "views": "4",
+          "views": "5",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/D31hRlUvwmk"
@@ -395,15 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/XpvcvPPTT_8"
-        },
-        {
-          "title": "How to recharge before a busy December week | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-06T09:57:11Z",
-          "visibility": "public",
-          "views": "6",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/n5zsHKCSWTg"
         }
       ]
     },
@@ -638,9 +641,27 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "Which one are you today?",
+      "stamp": "2026-12-22T08:34:19+08:00",
+      "local_hour": 8,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhOxrpKmo6B/"
+    },
+    {
       "title": "3 things to stop apologising for",
       "stamp": "2026-12-21T13:05:37+08:00",
       "local_hour": 13,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhMr8UwoLLK/"
@@ -649,6 +670,11 @@
       "title": "Do what makes you happy, starting this week",
       "stamp": "2026-12-21T11:22:55+08:00",
       "local_hour": 11,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhMgLwSlm01/"
@@ -657,6 +683,11 @@
       "title": "3 kind things that cost nothing",
       "stamp": "2026-12-21T10:32:14+08:00",
       "local_hour": 10,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhMaYy_gJNs/"
@@ -665,6 +696,11 @@
       "title": "3 things to tell yourself on a hard day",
       "stamp": "2026-12-21T09:38:40+08:00",
       "local_hour": 9,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhMUQZjnRyJ/"
@@ -673,6 +709,11 @@
       "title": "3 questions to ask a friend before the year ends",
       "stamp": "2026-12-21T08:43:25+08:00",
       "local_hour": 8,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhMN7ecm0iB/"
@@ -681,6 +722,11 @@
       "title": "A text for a friend spending Christmas alone",
       "stamp": "2026-12-20T15:18:49+08:00",
       "local_hour": 15,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhKWWJZyhLw/"
@@ -689,6 +735,11 @@
       "title": "How to make a friend feel remembered at Christmas",
       "stamp": "2026-12-20T10:20:45+08:00",
       "local_hour": 10,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhJ0R2fgG4x/"
@@ -697,6 +748,11 @@
       "title": "What to write when you don't know what to say",
       "stamp": "2026-12-19T13:06:16+08:00",
       "local_hour": 13,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhHibQZII8M/"
@@ -705,6 +761,11 @@
       "title": "Your friend always hosts? Do this.",
       "stamp": "2026-12-19T09:39:57+08:00",
       "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhHKxrAz820/"
@@ -713,6 +774,11 @@
       "title": "Five texts for the friend who's quiet this December",
       "stamp": "2026-12-18T13:07:44+08:00",
       "local_hour": 13,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhE9zF_EkMQ/"
@@ -721,6 +787,11 @@
       "title": "How to check on a quiet friend",
       "stamp": "2026-12-18T09:39:18+08:00",
       "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhEl6FAh6HN/"
@@ -729,6 +800,11 @@
       "title": "Small habits of friends who stay close",
       "stamp": "2026-12-17T12:35:13+08:00",
       "local_hour": 12,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhCVR_ipHgy/"
@@ -737,6 +813,11 @@
       "title": "Long-distance best friend? Do this.",
       "stamp": "2026-12-17T10:02:10+08:00",
       "local_hour": 10,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhCDvFUIBDN/"
@@ -745,6 +826,11 @@
       "title": "How to write a Christmas card she'll keep",
       "stamp": "2026-12-16T15:36:57+08:00",
       "local_hour": 15,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhAFR6_IAB4/"
@@ -753,6 +839,11 @@
       "title": "The three-word text that changes her day",
       "stamp": "2026-12-16T14:45:05+08:00",
       "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dg__T_HBbyt/"
@@ -761,6 +852,11 @@
       "title": "When she says she's fine, but she isn't",
       "stamp": "2026-12-15T17:59:28+08:00",
       "local_hour": 17,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dg9wzK8CUXX/"
@@ -769,6 +865,11 @@
       "title": "For the friend who is too hard on herself",
       "stamp": "2026-12-15T17:08:53+08:00",
       "local_hour": 17,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dg9rAwcnSqt/"
@@ -777,6 +878,11 @@
       "title": "What to text a friend who's having a hard week",
       "stamp": "2026-12-15T16:17:26+08:00",
       "local_hour": 16,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dg9lFUxvoW5/"
@@ -785,6 +891,11 @@
       "title": "The two-minute rule for heavy days",
       "stamp": "2026-12-13T09:26:02+08:00",
       "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dg3saPuAg62/"
@@ -793,6 +904,11 @@
       "title": "Wear the words a friend needs",
       "stamp": "2026-12-12T20:36:11+08:00",
       "local_hour": 20,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dg2UWPdDeM1/"
@@ -801,6 +917,11 @@
       "title": "Stop apologising for these",
       "stamp": "2026-12-11T23:46:53+08:00",
       "local_hour": 23,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dg0FX4Am_Zd/"
@@ -809,6 +930,11 @@
       "title": "Texts that bring a friend back",
       "stamp": "2026-12-11T23:05:18+08:00",
       "local_hour": 23,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dg0AlD0Oe22/"
@@ -817,6 +943,11 @@
       "title": "Leave a little room in your evening",
       "stamp": "2026-12-08T20:37:55+08:00",
       "local_hour": 20,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgsBXIxj38r/"
@@ -825,6 +956,11 @@
       "title": "Everything Will Be Okay, in everyday life",
       "stamp": "2026-12-08T17:31:45+08:00",
       "local_hour": 17,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgrsEDvDbq7/"
@@ -833,6 +969,11 @@
       "title": "A small message, right on time",
       "stamp": "2026-12-08T12:40:21+08:00",
       "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgrKrHoycqU/"
@@ -841,6 +982,11 @@
       "title": "Imperfection Is Natural: a message worth wearing",
       "stamp": "2026-12-07T20:56:08+08:00",
       "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgpenQHo1Uj/"
@@ -849,6 +995,11 @@
       "title": "A Hong Kong evening with your best friend",
       "stamp": "2026-12-07T17:40:47+08:00",
       "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgpIQjaRnbX/"
@@ -857,6 +1008,11 @@
       "title": "Monday messages for a friend who needs a lift",
       "stamp": "2026-12-07T12:38:35+08:00",
       "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgolrIwgaGz/"
@@ -865,6 +1021,11 @@
       "title": "A cosy hoodie for cool evenings by the sea",
       "stamp": "2026-12-06T20:22:31+08:00",
       "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dgm1-FNCWWB/"
@@ -873,6 +1034,11 @@
       "title": "How to recharge before a busy December week",
       "stamp": "2026-12-06T17:56:35+08:00",
       "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgmlRGeBjE4/"
@@ -881,6 +1047,11 @@
       "title": "Sunday texts that make a friend's week",
       "stamp": "2026-12-06T12:18:03+08:00",
       "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dgl-h53O5CJ/"
@@ -889,6 +1060,11 @@
       "title": "Thoughtful gifts to say thank you to a friend",
       "stamp": "2026-12-05T21:27:47+08:00",
       "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgkYpZgxBXj/"
@@ -897,6 +1073,11 @@
       "title": "Weekend brunch ideas with your girls",
       "stamp": "2026-12-05T18:06:12+08:00",
       "local_hour": 18,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgkBlKiBRmy/"
@@ -905,6 +1086,11 @@
       "title": "Saturday morning texts to send your best friend",
       "stamp": "2026-12-05T13:17:15+08:00",
       "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dgjggq0T-EV/"
@@ -913,6 +1099,11 @@
       "title": "Friday lunch with your work friends",
       "stamp": "2026-12-04T20:47:43+08:00",
       "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DghvRLiBjzb/"
@@ -921,6 +1112,11 @@
       "title": "Secret Santa ideas your friends will actually love",
       "stamp": "2026-12-04T10:45:04+08:00",
       "local_hour": 10,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DggqV_uDtW5/"
@@ -929,6 +1125,11 @@
       "title": "Friday messages to make your friend smile",
       "stamp": "2026-12-04T08:57:01+08:00",
       "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dggd7Uni7Uw/"
@@ -937,6 +1138,11 @@
       "title": "Thursday night ways to switch off",
       "stamp": "2026-12-03T21:44:18+08:00",
       "local_hour": 21,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgfQ_BAjS2K/"
@@ -945,6 +1151,11 @@
       "title": "Signs you have a friend for life",
       "stamp": "2026-12-03T20:42:36+08:00",
       "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgfJ475hgVB/"
@@ -953,6 +1164,11 @@
       "title": "Words to write in a Christmas card for your bestie",
       "stamp": "2026-12-03T19:45:33+08:00",
       "local_hour": 19,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgfDXtaqa2a/"
@@ -961,6 +1177,11 @@
       "title": "How to be there for a friend who's struggling",
       "stamp": "2026-12-03T16:09:03+08:00",
       "local_hour": 16,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgeqoEVoMce/"
@@ -969,6 +1190,11 @@
       "title": "December plans that don't cost much",
       "stamp": "2026-12-03T15:13:17+08:00",
       "local_hour": 15,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgekPkZmL3R/"
@@ -977,6 +1203,11 @@
       "title": "Lunch break ideas to reset your Thursday",
       "stamp": "2026-12-03T13:10:34+08:00",
       "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgeWKBDOx8c/"
@@ -985,6 +1216,11 @@
       "title": "Little gifts for a friend who's had a long year",
       "stamp": "2026-12-03T10:26:33+08:00",
       "local_hour": 10,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgeDbiZDc1u/"
@@ -993,6 +1229,11 @@
       "title": "Midweek messages to send your best friend",
       "stamp": "2026-12-03T08:37:09+08:00",
       "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dgd23ZIo5mG/"
@@ -1001,6 +1242,11 @@
       "title": "A calm evening routine for busy weeks",
       "stamp": "2026-12-02T21:25:52+08:00",
       "local_hour": 21,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgcqFKyjQCG/"
@@ -1009,6 +1255,11 @@
       "title": "Christmas markets and summer nights in Melbourne",
       "stamp": "2026-12-02T20:29:41+08:00",
       "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dgcjnf8ghRA/"
@@ -1017,6 +1268,11 @@
       "title": "How to stay close to friends far away",
       "stamp": "2026-12-02T18:20:53+08:00",
       "local_hour": 18,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgcU4BRh7oZ/"
@@ -1025,31 +1281,39 @@
       "title": "Gifts that say what you mean",
       "stamp": "2026-12-02T15:43:16+08:00",
       "local_hour": 15,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgcC3sXDq2I/"
-    },
-    {
-      "title": "Kind things to say to yourself this week",
-      "stamp": "2026-12-02T14:47:21+08:00",
-      "local_hour": 14,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/Dgb8eyfDYiC/"
     }
   ],
-  "limits": "Public likes/comments only; no reach, saves, demographics, sales or conversion claimed.",
+  "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-22",
+  "taken_at": "2026-12-22T15:42:00+00:00",
   "mature_hour_summary": [
     {
+      "local_hour": 8,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
       "local_hour": 9,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 10,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 11,
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 12,
@@ -1058,8 +1322,8 @@
     },
     {
       "local_hour": 13,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,
@@ -1070,16 +1334,6 @@
       "local_hour": 15,
       "posts": 2,
       "median_public_interactions": 0.0
-    },
-    {
-      "local_hour": 16,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 17,
-      "posts": 2,
-      "median_public_interactions": 0.5
     }
   ],
   "view_cohorts": [],
