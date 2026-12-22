@@ -23609,6 +23609,86 @@
     "market_timezone": "Europe/Paris"
   },
   {
+    "id": "sp-2026-12-23-1",
+    "brand": "sp",
+    "date": "2026-12-23",
+    "slot": 1,
+    "title": "Unpopular opinion: split the bill evenly.",
+    "folder": "queue/sp/2026-12-23/carousel-1",
+    "sha256": {
+      "carousel.json": "b69e1cd40dd4477dac934409096970491e83413ec75304a9966ad65a7489dcba",
+      "slide-01.jpg": "ceb9883e69cde7af975798cd6328c6c054b8c9e047dbe41c2894caba3645ef71",
+      "slide-02.jpg": "6c37cbb3b3b85e8854ef3b188a546d12b2f5d847ed8185099e1aa36ef15508f6",
+      "slide-03.jpg": "ef1495184f05d6ab9d4369de42970395cbcf4c676a1334137ec2014e4a42b40e"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-23/sp-2026-12-23-1.json; format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md; CC0 photos from the SocialPerks site assets (rawpixel, Foodie Girl, WDnet Studio) not used by SocialPerks since 8 December, credits in carousel.json and caption; 3 slides inspected on a contact sheet 22 December 2026; opinion only, no statistic.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "d8e2e70fc45ced46d411311d493bdd0cec9f2d6ae19d6ba8ba29c66c90e28808",
+      "reel.json": "3e79b2bd29e7c3b14849d2225ab488ffcf71c297899782e35fb0d4d26060f57d",
+      "cover.jpg": "a2f7592426b4ec84b1ae12a2fdc7d88ce151021f7575848b026231e887f5f236"
+    },
+    "reel_qa": "Voiced paper Reel (Andrew, edge engine), story videokit3d/stories/sp-split-bill-paper.json, format 1 of editor-kit/VIRAL_FORMATS.md; one still per second (17) inspected 22 December 2026: hook on screen from the first frame, captions match the spoken words, no photo; audio peak limited to -1.9 dB (ffmpeg alimiter) after a 0.0 dB peak, video stream unchanged. Held for the owner's complete listening. 17.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.1 dB peak -1.9 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sin-2026-12-23-1",
+    "brand": "sin",
+    "date": "2026-12-23",
+    "slot": 1,
+    "title": "The first humanoid robot in space had no legs.",
+    "folder": "queue/sin/2026-12-23/carousel-1",
+    "sha256": {
+      "carousel.json": "56db6eae5eb1df1f6b9e0dce92dc58d6fe273dfbb8832961930bc094002d50e5",
+      "slide-01.jpg": "200f15ac9b95882109b938523416726283872396e6f3091aea6af398754c0dac",
+      "slide-02.jpg": "2e13bd28ba5ac9b0d620965c9bd877c59b724b4b4fb16488ca9096a398aef397",
+      "slide-03.jpg": "1309fce1404226b492305768b9ee3e64977c5c0d2e7c64d53fce608f46a11b12"
+    },
+    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-23/sin-2026-12-23-1.json; format 12 (story with a twist) of editor-kit/VIRAL_FORMATS.md; CC BY 2.0 Open Images photos of NASA's Robonaut 2 (Gavin St. Ours, Will Folsom, NASA Robonaut), cropped to leave out every person, authors credited in the caption; facts checked 22 December 2026 by web search of NASA, IEEE Spectrum and Space.com pages; 3 slides inspected on a contact sheet.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "18b107f1597946ff053b6364f58546e63b6d5428ee64172384332ed558357e38",
+      "reel.json": "39e5208aabc00bea3964c32dc352f1ae8160d3908e28d35a044efcd11b667437",
+      "cover.jpg": "4a64e1db902533cb0093f630f043b64f49e896b431293120245c08005a6dbe4d"
+    },
+    "reel_qa": "Voiced paper Reel (Andrew, edge engine), story videokit3d/stories/sowld-robonaut-paper.json, format 12 of editor-kit/VIRAL_FORMATS.md; one still per second (20) inspected 22 December 2026: hook on screen from the first frame, captions match the spoken words, no photo; facts sourced in reel.json. Held for the owner's complete listening. 20.3 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.3 dB peak -1.2 dB; 0 scene photos, all identical to the reviewed slides"
+  },
+  {
+    "id": "sp-2026-12-23-2",
+    "brand": "sp",
+    "date": "2026-12-23",
+    "slot": 2,
+    "title": "¿Reservar o improvisar? Elige a tu cómplice.",
+    "folder": "queue/sp/2026-12-23/carousel-2",
+    "sha256": {
+      "carousel.json": "c676fd1beb25b138f4d8c478081f8383b045c418707ec503af0dddbd76849913",
+      "slide-01.jpg": "9e215e34453cc0ab8d32f2860c205bb587690691150b0e5480977dbde938d2b4",
+      "slide-02.jpg": "3e31a9abaa076c368232d77fb5b6e2ec31ead110154f72ce7efe316f057e9961",
+      "slide-03.jpg": "28167dc62c7676a758b06cff3e14a36722bfb2560f5c70bc692bc1af07f41f34"
+    },
+    "qa": "Row 44 (Codex) reviewed photo draft admitted unchanged by row 45 as the slot 2 carousel: editorial/drafts/photo-backup-2026-12-23/sp-2026-12-23-2, every byte equal to editorial/reviewed-photo-drafts-2026-12-22.json; editor-kit/photo_carousel.py layout punch, format 9 (this or that), Spanish; CC0 photos from the SocialPerks site assets (Markus Spiske, Kristin Hardwick), unused by SocialPerks 9-22 December, no same-byte alias; 3 slides inspected again 22 December 2026; fictional everyday vignette, no customer claim.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-23-3",
+    "brand": "sin",
+    "date": "2026-12-23",
+    "slot": 3,
+    "title": "Tell me you build robots without telling me.",
+    "folder": "queue/sin/2026-12-23/carousel-3",
+    "sha256": {
+      "carousel.json": "8f9fbec723bdae8749c3c1cd7ad08c83e739b1fc19dd1b85daddf830628c78cc",
+      "slide-01.jpg": "5acd228d55a9b848a95b37128f1a0534f3762b7fa238965ff016b5e89822f6b3",
+      "slide-02.jpg": "b58ed67ee50af22ace4c59d971bd2c0670c996a28597aacbe32a2d53f0d6356d",
+      "slide-03.jpg": "e03bf4d4702a8e0e7006706ba666719ef4ca3a9de0860d3bb9c930f115f13063"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-23/sin-2026-12-23-3.json; format 11 (tell me without telling me) of editor-kit/VIRAL_FORMATS.md; CC BY 2.0 Open Images photos (Lenore Edman, Leon Ziegler, Simon Fraser University), cropped to leave out every person, authors credited in the caption; 3 slides inspected on a contact sheet 22 December 2026; a joke line, no fact or statistic. It takes the Sowld carousel place that row 44's NASA-photo draft could not: the daily routine admits only Open Images photos for Sowld.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
     "id": "gms-2026-12-23-1",
     "brand": "gms",
     "date": "2026-12-23",

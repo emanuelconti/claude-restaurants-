@@ -1,0 +1,97 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+4%",
+ "footer": false,
+ "accent": "#3a2be0",
+ "accent2": "#8b80ff",
+ "music": "sp",
+ "seed": 2302,
+ "logo": "/tmp/vk3/assets/sp-mark.png",
+ "endHold": 3.0,
+ "endLine": "Agree or disagree? Comment.",
+ "endAccent": "Comment.",
+ "endChip": "@socialperks.es",
+ "format": 1,
+ "sources": [
+  "Editorial opinion written for SocialPerks on 22 December 2026 in format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md: an everyday moment of paying a group dinner bill, no statistic, study or customer claim."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Unpopular opinion: split the bill evenly.",
+   "caps": [
+    "Unpopular opinion:",
+    "split the bill evenly."
+   ],
+   "big": "Split it evenly.",
+   "accentWords": [
+    "evenly."
+   ]
+  },
+  {
+   "kind": "chat",
+   "label": "",
+   "say": "Otherwise it's: I only had a salad. I didn't drink.",
+   "caps": [
+    "Otherwise it's:",
+    "I only had a salad.",
+    "I didn't drink."
+   ],
+   "who": "Dinner bill",
+   "accentWords": [
+    "salad."
+   ],
+   "lines": [
+    {
+     "from": "them",
+     "text": "I only had a salad"
+    },
+    {
+     "from": "them",
+     "text": "I didn't drink"
+    },
+    {
+     "from": "me",
+     "text": "who had the tiramisu?"
+    },
+    {
+     "from": "them",
+     "text": "not me"
+    }
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Nobody remembers who had dessert. Everyone remembers the calculator.",
+   "caps": [
+    "Nobody remembers who had dessert.",
+    "Everyone remembers",
+    "the calculator."
+   ],
+   "big": "The calculator.",
+   "accentWords": [
+    "calculator."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "Split it evenly. The big eater buys the next round.",
+   "caps": [
+    "Split it evenly.",
+    "The big eater buys",
+    "the next round."
+   ],
+   "big": "Next round: on them.",
+   "accentWords": [
+    "round."
+   ]
+  }
+ ]
+}

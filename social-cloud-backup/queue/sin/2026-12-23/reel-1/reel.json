@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-23",
+ "title": "The first humanoid robot in space had no legs.",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "seconds": 20.33,
+ "caption": "The first humanoid robot in space had no legs.\n\nRobonaut 2 reached the space station in 2011 as a torso. Its legs arrived in 2014. At the first power-up, they would not move. In 2018 it flew home for repairs.\n\nWould you fly with it? Comment.\n\nSources: NASA, IEEE Spectrum, Space.com.\n\n#robotics #NASA #humanoid #space #AI",
+ "layout": "paper",
+ "scene": "voicepaper",
+ "voiced": true,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "engine": "videokit3d/voicestory.py edge engine (Microsoft neural voice)",
+ "music": "videokit3d/music3d.py, original seeded sin track",
+ "story": "videokit3d/stories/sowld-robonaut-paper.json",
+ "sources": [
+  "NASA, Robonaut 2 mission to the International Space Station: launched 24 February 2011 on space shuttle Discovery (STS-133), the first humanoid robot in space; developed with General Motors; climbing legs added in 2014.",
+  "Space.com: when launched, R2 had only an upper torso; it returned to Earth on SpaceX Dragon (CRS-14), splashing down on 5 May 2018, for repairs.",
+  "IEEE Spectrum, Robonaut has been broken for years and now NASA is bringing it home: at the first operation with motor power after the leg upgrade, the legs would not move; problems kept it offline since 2014.",
+  "Checked 22 December 2026 by web search of those pages."
+ ],
+ "photos": [],
+ "format": 12,
+ "approved": false,
+ "audio_review": "Not yet listened to by the owner. Owner 12-13 December: only a complete human listening approves a Reel; held in editorial_holds.json until the owner says OK for this Reel."
+}
