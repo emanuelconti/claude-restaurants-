@@ -18,6 +18,11 @@ class ClipReel(unittest.TestCase):
             self.assertTrue(1 <= len(part.split()) <= 4, part)
             self.assertNotIn(part.split()[-1].lower(), C.pc.LOOSE)
 
+    def test_a_sentence_never_stays_over_the_next_one(self):
+        two = C.spoken(['A sock,', 'on an air vent.'], [(8.0, 8.5), (8.38, 9.28)], 9.34, 0.45)
+        self.assertEqual([(x['at'], x['to']) for x in two], [(8.0, 8.38), (8.38, 9.34)])
+        self.assertEqual([x['y'] for x in C.spoken(['One,', 'two.'], [(0, 0.5), (0.4, 1)], 9, [0.2, 0.7])], [0.2, 0.7])
+
     def test_words_and_photos_fill_the_frame(self):
         img = Image.new('RGB', (800, 600), (90, 110, 130))
         for move in ('in', 'out', 'left', 'right', 'up', 'down'):
@@ -39,6 +44,21 @@ class ClipReel(unittest.TestCase):
         for t in (0, 2.2, 2.6, 5):
             frame = C.path_frame(levels, img.size, dict(path=path), t)
             self.assertEqual((frame.size, frame.getpixel((0, 0)), frame.getpixel((C.W - 1, C.H - 1))), ((C.W, C.H), (180, 90, 40), (180, 90, 40)))
+
+    @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
+    def test_two_clips_one_above_the_other(self):
+        with tempfile.TemporaryDirectory() as t:
+            for name, colour in (('a', 'red'), ('b', 'blue')):
+                subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', f'color={colour}:s=640x360:r=30:d=0.5', f'{t}/{name}.mp4'], check=True)
+            shot = {'clip': f'{t}/a.mp4', 'from': 0, 'stack': [[100, 0, 400, 360], {'clip': f'{t}/b.mp4', 'from': 0.1, 'crop': [0, 0, 400, 360]}]}
+            a = C.read_clip(shot, 24)  # longer than either clip: the last frame stays
+            self.assertEqual(a.shape, (24, C.H, C.W, 3))
+            for f in (0, 23):
+                self.assertGreater(int(a[f, 300, 500, 0]), 200)
+                self.assertGreater(int(a[f, 1500, 500, 2]), 200)
+            seen = C.preview((shot, 0, 24, [], ''))
+            self.assertEqual([at for at, _ in seen], [0.13, 0.4, 0.67])
+            self.assertTrue(all(fr.getpixel((180, 100))[0] > 200 and fr.getpixel((180, 500))[2] > 200 for _, fr in seen))
 
     @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed for the render')
     def test_a_real_render_is_a_publishable_file(self):

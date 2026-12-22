@@ -30,6 +30,11 @@ class AlignCaps(unittest.TestCase):
         out = voicestory.align_caps(['one', 'two words', 'three'], [], 2.0, 0.0)
         self.assertEqual([round(a, 2) for a, _ in out], [0.0, 0.5, 1.5])
 
+    def test_a_number_spoken_as_one_word_does_not_shift_the_captions(self):
+        words = [(0.0, 'It'), (0.08, 'launched'), (0.76, 'in 2011'), (2.28, 'Arms'), (2.61, 'a'), (2.66, 'head'), (3.19, 'no'), (3.36, 'legs')]
+        out = voicestory.align_caps(['It launched in 2011.', 'Arms,', 'a head,', 'no legs.'], words, 4.0, 0.0)
+        self.assertEqual([a for a, _ in out], [0.0, 2.28, 2.61, 3.19])
+
 
 if __name__ == '__main__':
     unittest.main()

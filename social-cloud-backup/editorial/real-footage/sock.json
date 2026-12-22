@@ -1,155 +1,238 @@
 {
  "brand": "sin",
- "title": "This robot searched for danger. It found a sock.",
- "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+4%",
+ "title": "A robot found a sock. In space.",
+ "rate": "+6%",
+ "hold": 0.9,
+ "caps_y": 0.66,
  "hook": {
-  "text": "This robot searched for danger. It found a sock.",
+  "text": "A robot found a sock. In space.",
   "to": "say:2",
-  "y": 0.12,
-  "size": 96
+  "y": 0.125,
+  "size": 112
  },
- "say": [
-  {
-   "text": "This robot searched for danger. It found a sock.",
-   "at": 0.15,
-   "show": false,
-   "pause": 0.3
-  },
-  {
-   "text": "It lives on the space station. It flies by itself.",
-   "pause": 0.3,
-   "caps": [
-    "It lives on",
-    "the space station.",
-    "It flies by itself."
-   ]
-  },
-  {
-   "text": "In a test, something blocked an air vent.",
-   "pause": 0.15,
-   "caps": [
-    "In a test,",
-    "something blocked",
-    "an air vent."
-   ]
-  },
-  {
-   "text": "It went to look, all alone.",
-   "pause": 0.45,
-   "caps": [
-    "It went to look,",
-    "all alone."
-   ]
-  },
-  {
-   "text": "And there it was. A sock.",
-   "pause": 0.5,
-   "caps": [
-    "And there it was.",
-    "A sock."
-   ]
-  },
-  {
-   "text": "Even in space, you lose socks.",
-   "pause": 0.2,
-   "caps": [
-    "Even in space,",
-    "you lose socks."
-   ]
-  }
- ],
- "hold": 1.0,
- "caps_y": 0.7,
  "shots": [
   {
    "at": 0,
    "clip": "isaac.mp4",
-   "from": 29.5,
+   "from": 44.75,
    "crop": [
-    1187,
+    236,
     0,
-    479,
-    852
+    472,
+    840
    ]
   },
   {
-   "at": 2.0,
+   "at": 0.8,
    "clip": "isaac.mp4",
-   "from": 34.7,
-   "punch": 0.06,
+   "from": 64.9,
    "crop": [
-    597,
+    736,
     0,
-    479,
-    852
+    472,
+    840
    ]
   },
   {
-   "at": "say:2-0.05",
+   "at": 1.62,
    "clip": "isaac.mp4",
-   "from": 14.5,
-   "punch": 0.05,
+   "from": 34.3,
    "crop": [
-    787,
+    526,
     0,
-    479,
-    852
+    472,
+    840
    ]
   },
   {
-   "at": "say:3-0.05",
-   "clip": "isaac.mp4",
-   "from": 44.0,
-   "punch": 0.05,
+   "at": "say:2",
+   "clip": "s2g407.mp4",
+   "from": 70.5,
    "crop": [
-    7,
+    520,
     0,
-    479,
-    852
+    405,
+    720
    ]
   },
   {
-   "at": "say:4-0.05",
+   "at": "say:2+1.05",
    "clip": "isaac.mp4",
-   "from": 53.4,
-   "punch": 0.05,
+   "from": 47.0,
    "crop": [
-    707,
+    190,
     0,
-    479,
-    852
+    472,
+    840
    ]
   },
   {
-   "at": "say:5-0.05",
+   "at": "say:3",
    "clip": "isaac.mp4",
-   "from": 62.05,
-   "speed": 0.62,
-   "punch": 0.06,
+   "from": 50.45,
    "crop": [
-    802,
+    404,
     0,
-    479,
-    852
+    472,
+    840
    ]
   },
   {
-   "at": "say:6-0.05",
-   "clip": "isaac.mp4",
-   "from": 35.6,
-   "punch": 0.05,
+   "at": "say:3+1.15",
+   "clip": "s2g407.mp4",
+   "from": 73.5,
    "crop": [
-    597,
+    585,
     0,
-    479,
-    852
+    405,
+    720
    ]
+  },
+  {
+   "at": "say:4",
+   "clip": "isaac.mp4",
+   "from": 53.1,
+   "crop": [
+    820,
+    0,
+    472,
+    840
+   ]
+  },
+  {
+   "at": "say:5",
+   "clip": "isaac.mp4",
+   "from": 60.7,
+   "stack": [
+    [
+     60,
+     96,
+     830,
+     738
+    ],
+    [
+     1010,
+     96,
+     830,
+     738
+    ]
+   ]
+  },
+  {
+   "at": "say:6",
+   "clip": "isaac.mp4",
+   "from": 35.4,
+   "crop": [
+    526,
+    0,
+    472,
+    840
+   ]
+  },
+  {
+   "at": "say:7",
+   "clip": "isaac.mp4",
+   "from": 62.35,
+   "crop": [
+    712,
+    0,
+    472,
+    840
+   ]
+  },
+  {
+   "at": "say:8",
+   "clip": "s2g407.mp4",
+   "from": 76.5,
+   "crop": [
+    500,
+    0,
+    405,
+    720
+   ]
+  },
+  {
+   "at": "say:8+1.7",
+   "clip": "isaac.mp4",
+   "from": 64.2,
+   "crop": [
+    736,
+    0,
+    472,
+    840
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "A robot found a sock. In space.",
+   "show": false
+  },
+  {
+   "text": "An alarm said the station's air was bad.",
+   "caps": [
+    "An alarm said",
+    "the station's air",
+    "was bad."
+   ]
+  },
+  {
+   "text": "So Bumble flew off to find out why.",
+   "caps": [
+    "So Bumble flew off",
+    "to find out why."
+   ]
+  },
+  {
+   "text": "This is what it saw.",
+   "caps": [
+    "This is what it saw."
+   ]
+  },
+  {
+   "text": "A sock, on an air vent.",
+   "caps": [
+    "A sock,",
+    "on an air vent."
+   ],
+   "y": 0.455
+  },
+  {
+   "text": "Relax.",
+   "y": 0.2
+  },
+  {
+   "text": "NASA taped it there for a test.",
+   "caps": [
+    "NASA taped it there",
+    "for a test."
+   ]
+  },
+  {
+   "text": "Send this to someone who always loses one.",
+   "show": false
   }
  ],
  "music": {
   "brand": "sin",
-  "seed": 17,
-  "gain": 0.36
- }
+  "seed": 31,
+  "gain": 0.35,
+  "beat": 0.5
+ },
+ "texts": [
+  {
+   "text": "Send this to someone",
+   "at": "say:8",
+   "to": "say:8+0.95",
+   "y": 0.66,
+   "size": 88
+  },
+  {
+   "text": "who always loses one.",
+   "at": "say:8+0.95",
+   "to": 99,
+   "y": 0.66,
+   "size": 88
+  }
+ ]
 }

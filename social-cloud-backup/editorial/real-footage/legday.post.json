@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-23",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "The first humanoid robot in space skipped leg day.",
+ "points": [
+  "It launched in 2011. Arms, a head, no legs.",
+  "So in 2013, an astronaut lent it his.",
+  "Real legs arrived in 2014. They wouldn't move."
+ ],
+ "photos": [
+  "https://images-assets.nasa.gov/image/iss030e135140/iss030e135140~large.jpg",
+  "https://images-assets.nasa.gov/image/iss034e013990/iss034e013990~large.jpg",
+  "https://images-assets.nasa.gov/image/iss036e013254/iss036e013254~large.jpg",
+  "https://images-assets.nasa.gov/image/NHQ202410240008/NHQ202410240008~large.jpg",
+  "https://images-assets.nasa.gov/image/NHQ202410240002/NHQ202410240002~large.jpg"
+ ],
+ "cta": {
+  "title": "Now it's in a museum.",
+  "line": "Send this to a friend who skips leg day."
+ },
+ "body": "Robonaut 2 reached the space station as a torso. In 2013 the crew staged that photo: NASA worked out the legs were Luca Parmitano's. Its own legs would not move at the first power-up. It flew home in 2018.\n\nWho skips leg day? Tag them.",
+ "sources": [
+  "NASA",
+  "IEEE Spectrum",
+  "Space.com"
+ ],
+ "tags": "#robotics #nasa #space #legday #gym",
+ "credits": [
+  {
+   "by": "NASA films KSC-10-S-00075 (Robonaut 2, August 2010) and KSC-11-S-00010 (launch of STS-133)",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA photos ISS036-E-013254 and ISS030-E-135140; NASA/Keegan Barber NHQ202410240002 and NHQ202410240008",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA ksc_082710_robonaut (Robonaut 2 at Kennedy Space Center, August 2010)",
+  "NASA ksc_022411_sts133_launch (Discovery, 24 February 2011)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}

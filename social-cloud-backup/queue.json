@@ -23609,54 +23609,6 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "sp-2026-12-23-1",
-    "brand": "sp",
-    "date": "2026-12-23",
-    "slot": 1,
-    "title": "Unpopular opinion: split the bill evenly.",
-    "folder": "queue/sp/2026-12-23/carousel-1",
-    "sha256": {
-      "carousel.json": "b69e1cd40dd4477dac934409096970491e83413ec75304a9966ad65a7489dcba",
-      "slide-01.jpg": "ceb9883e69cde7af975798cd6328c6c054b8c9e047dbe41c2894caba3645ef71",
-      "slide-02.jpg": "6c37cbb3b3b85e8854ef3b188a546d12b2f5d847ed8185099e1aa36ef15508f6",
-      "slide-03.jpg": "ef1495184f05d6ab9d4369de42970395cbcf4c676a1334137ec2014e4a42b40e"
-    },
-    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-23/sp-2026-12-23-1.json; format 1 (unpopular opinion) of editor-kit/VIRAL_FORMATS.md; CC0 photos from the SocialPerks site assets (rawpixel, Foodie Girl, WDnet Studio) not used by SocialPerks since 8 December, credits in carousel.json and caption; 3 slides inspected on a contact sheet 22 December 2026; opinion only, no statistic.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "d8e2e70fc45ced46d411311d493bdd0cec9f2d6ae19d6ba8ba29c66c90e28808",
-      "reel.json": "3e79b2bd29e7c3b14849d2225ab488ffcf71c297899782e35fb0d4d26060f57d",
-      "cover.jpg": "a2f7592426b4ec84b1ae12a2fdc7d88ce151021f7575848b026231e887f5f236"
-    },
-    "reel_qa": "Voiced paper Reel (Andrew, edge engine), story videokit3d/stories/sp-split-bill-paper.json, format 1 of editor-kit/VIRAL_FORMATS.md; one still per second (17) inspected 22 December 2026: hook on screen from the first frame, captions match the spoken words, no photo; audio peak limited to -1.9 dB (ffmpeg alimiter) after a 0.0 dB peak, video stream unchanged. Held for the owner's complete listening. 17.1 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.1 dB peak -1.9 dB; 0 scene photos, all identical to the reviewed slides"
-  },
-  {
-    "id": "sin-2026-12-23-1",
-    "brand": "sin",
-    "date": "2026-12-23",
-    "slot": 1,
-    "title": "The first humanoid robot in space had no legs.",
-    "folder": "queue/sin/2026-12-23/carousel-1",
-    "sha256": {
-      "carousel.json": "56db6eae5eb1df1f6b9e0dce92dc58d6fe273dfbb8832961930bc094002d50e5",
-      "slide-01.jpg": "200f15ac9b95882109b938523416726283872396e6f3091aea6af398754c0dac",
-      "slide-02.jpg": "2e13bd28ba5ac9b0d620965c9bd877c59b724b4b4fb16488ca9096a398aef397",
-      "slide-03.jpg": "1309fce1404226b492305768b9ee3e64977c5c0d2e7c64d53fce608f46a11b12"
-    },
-    "qa": "Photo-led Reel companion (owner 16 December 2026), editor-kit/photo_carousel.py layout punch, spec editorial/photo-carousels-2026-12-23/sin-2026-12-23-1.json; format 12 (story with a twist) of editor-kit/VIRAL_FORMATS.md; CC BY 2.0 Open Images photos of NASA's Robonaut 2 (Gavin St. Ours, Will Folsom, NASA Robonaut), cropped to leave out every person, authors credited in the caption; facts checked 22 December 2026 by web search of NASA, IEEE Spectrum and Space.com pages; 3 slides inspected on a contact sheet.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "18b107f1597946ff053b6364f58546e63b6d5428ee64172384332ed558357e38",
-      "reel.json": "39e5208aabc00bea3964c32dc352f1ae8160d3908e28d35a044efcd11b667437",
-      "cover.jpg": "4a64e1db902533cb0093f630f043b64f49e896b431293120245c08005a6dbe4d"
-    },
-    "reel_qa": "Voiced paper Reel (Andrew, edge engine), story videokit3d/stories/sowld-robonaut-paper.json, format 12 of editor-kit/VIRAL_FORMATS.md; one still per second (20) inspected 22 December 2026: hook on screen from the first frame, captions match the spoken words, no photo; facts sourced in reel.json. Held for the owner's complete listening. 20.3 s 1080x1920 30 fps; original music (videokit3d/music3d.py), decoded AAC mean -16.3 dB peak -1.2 dB; 0 scene photos, all identical to the reviewed slides"
-  },
-  {
     "id": "sp-2026-12-23-2",
     "brand": "sp",
     "date": "2026-12-23",
@@ -25218,6 +25170,170 @@
       "cover.jpg": "7f6135e3e694a9a23b31a102ab270776e766b7f7ae5e4ae3f44491d9ba7247dd"
     },
     "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Real sounds recorded on Mars and a synthetic voice that names them, levels measured; nobody listened to it by ear. 18.4 s 1080x1920 30 fps, mean -16.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-23-1",
+    "brand": "sp",
+    "date": "2026-12-23",
+    "slot": 1,
+    "title": "“I only had a salad.” Every group has one.",
+    "folder": "queue/sp/2026-12-23/carousel-1",
+    "sha256": {
+      "carousel.json": "4d1d01c60e5d8f1fb9149b556eae3c3c690fdd9e588d52fb60399d61a7ee54f2",
+      "slide-01.jpg": "a7764127b7612034c95ef579cab34f13362e80e447dc2b3d961cf3875585c7ab",
+      "slide-02.jpg": "551038dc45b02544f67896779eefa1f1ae633a047b7090f89b4d7ccf5854b9e8",
+      "slide-03.jpg": "511a7e30a98a402de79587a39a58f54558fd52a83474c5f48ce1ed4ef873c13c",
+      "slide-04.jpg": "a32ea8531f16a4f93082ff65e5fe4cd83a242c97b85b407c1ab4f5c52239b9c5",
+      "slide-05.jpg": "8511866af445d3fe6f802a9a308fbee3b844f3cde1240fb4e08bb34e08df9609"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, licence line of every clip read. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "a8b646ccd6355d122190abf092db6d07b3bc3bf9e27268098e9cfc6615bebcf5",
+      "reel.json": "e27e2fa4a3c35f339b984ad80ea1d018e0b0f4b30d5a1c0c2bad32513e4aa457",
+      "cover.jpg": "2ebab75338e0211eedec255346c8d3748a5efdb56fd63b1f78a2d9bdfe601e43"
+    },
+    "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, licence line of every clip read. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear. 14.3 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-23-1",
+    "brand": "sin",
+    "date": "2026-12-23",
+    "slot": 1,
+    "title": "The first humanoid robot in space skipped leg day.",
+    "folder": "queue/sin/2026-12-23/carousel-1",
+    "sha256": {
+      "carousel.json": "a784892db24b63944ead0170145f9ea520ff321b5758088fcfda382524006b9b",
+      "slide-01.jpg": "7664556890cb0e883ec8fc37634e27e11cf53017c48d886d618101c6c0a6cd7a",
+      "slide-02.jpg": "78d66b0d3bf344b53f5a6439fa766b5da6c3bea8c972ccc89d367a16773fecd4",
+      "slide-03.jpg": "0c8fb5c19fe1c1f6e4d38e6091600a0c51352974e09acc76304c52a8e0d8dbb6",
+      "slide-04.jpg": "68261258070f8d9f8c938b174031d4394df3d130ee3e4013394405640492e051",
+      "slide-05.jpg": "fa065034bbfd97d90842206b27dee8b4627bb794e1a2d7bb8de0697373095cf5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, licence line of every clip read. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "2a8c518d76e07dfc8f188529e3522c19d9eef7ee28581a66ceed46a2f92944ea",
+      "reel.json": "c25731e9a4469475efadb3ad0dd0ed0587d1ea0d4e6cac56e504979253be8859",
+      "cover.jpg": "ed5eafa3addef1b0332db95b7d9f87348379e68d3e70b810801dda1f7935f899"
+    },
+    "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, licence line of every clip read. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear. 20.5 s 1080x1920 30 fps, mean -17.6 dB, peak -4.2 dB."
+  },
+  {
+    "id": "sin-2026-12-28-1",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 1,
+    "title": "A robot found a sock. In space.",
+    "folder": "queue/sin/2026-12-28/carousel-1",
+    "sha256": {
+      "carousel.json": "d82bcf1d5f102fa4f3a542f2e1c371a6712fdd604b6789c53a12b01f07369690",
+      "slide-01.jpg": "629f207be6e074fb6f6e97913324834c14327e76e1f6d5f007855d767b887e4f",
+      "slide-02.jpg": "90d06d64dd65700f3857559eb31913da2068a5fc69c728cb3a91a361ebdd5695",
+      "slide-03.jpg": "75bedb04e26c6e9aaa6687c03ff83b1e2342183fb2bf7c5a296302e71b0d2ec6",
+      "slide-04.jpg": "a256c153af2daac3b67ba1417896a179ea9516947b62f009747c202890b44544",
+      "slide-05.jpg": "8eb2a5f5bd4cabeb9885deb76aefad5750de91361d806cf780d6769f88ced627"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, licence line of every clip read. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "98c0b69433fad5286a7a57f530c0bc3f74e9c806f00debc5844e1871eee13cf8",
+      "reel.json": "2ce014fa4e8d550dbd503e9188329ea279eb57ad9bee578440caeca6cdb542ed",
+      "cover.jpg": "85cbecf7d4f67ba8da8170e160d830a02457b0573074c31fb0d3e69a72dc94e6"
+    },
+    "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, licence line of every clip read. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear. 15.5 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-28-2",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 2,
+    "title": "3 red flags in a robot video",
+    "folder": "queue/sin/2026-12-28/carousel-2",
+    "sha256": {
+      "carousel.json": "229ed3bc0220c181e52b6c2490d2052c86c0e01df7488c3483ad9abd7aa4159e",
+      "slide-01.jpg": "8cf6dcd4bb2b14aa8d4ebb77294bf9c61c028e81dac5184050e9926d39026004",
+      "slide-02.jpg": "070fcee03c457789b2ebff475ca344e07cf77b915aed0622fdc60addf4c9e82c",
+      "slide-03.jpg": "ea9e332b421d66bf7792efd61d2ea9b2527e101b376e8aeb838b6d5008b97b18",
+      "slide-04.jpg": "b15d1b28ec5bb671b42cd4b2208c95d530a2a86bb20a7478a459f94157cb23c3",
+      "slide-05.jpg": "3b0553e7886f1889e83182ec65be95505e24048b0d96b8565bd594e0830c0836"
+    },
+    "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-28-3",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 3,
+    "title": "The word 'robot' was born in a play.",
+    "folder": "queue/sin/2026-12-28/carousel-3",
+    "sha256": {
+      "carousel.json": "b5be97f2cda96d9641ea3b2d2d69fe8bcb152e7d10d9a5e1191817f07e9b727a",
+      "slide-01.jpg": "6e9434fa34f31e02a68d8ceee52df203dea66da7ec5112adb00a9c8fe213896a",
+      "slide-02.jpg": "8c3c3ac380f3a61a863e5dd0ead4d0ffac4b82c7028462d040ecc9daf4e4389d",
+      "slide-03.jpg": "ca4d5f7ee8bb6362fd53aabb21630fb6a1a9ec609466da72b198e47c5cc70dac",
+      "slide-04.jpg": "b179c9697ffe7d9a6ea00050e0cd53e8cfab4e82d689c799da69c756bfbbd379"
+    },
+    "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-28-4",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 4,
+    "title": "Nobody tells you: your hand has 17,000 sensors.",
+    "folder": "queue/sin/2026-12-28/carousel-4",
+    "sha256": {
+      "carousel.json": "341c91781d8a03eaff1898a30e1599661f180f069ed7a674bbafe3639e1a91ad",
+      "slide-01.jpg": "46bc1bdbf12822196dc752bcbc6814adf8801d244f00a6d5503544136a12fff6",
+      "slide-02.jpg": "3448978dc0dd9ff6344e3787e7107709b05801080927f5adf17865b4e3012705",
+      "slide-03.jpg": "890862df375b27012cb1e1941a45aa22185bc41a1f6a7d66ad312f79ee23ebf6",
+      "slide-04.jpg": "64a3edab4024c7baa7e4f23c43e157368cbeaefba9792bf28b39298a9e6ab908"
+    },
+    "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-28-5",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 5,
+    "title": "Ice, butter or soap: which slides first?",
+    "folder": "queue/sin/2026-12-28/carousel-5",
+    "sha256": {
+      "carousel.json": "5abce3bd53f14e632359348c93366498352ab0bd6674c2bc03735e5fd2399208",
+      "slide-01.jpg": "35c1f3da521177ff316027f17808b3f3bbdf1c5420322f48ad212dc87aec5e87",
+      "slide-02.jpg": "d993e79e1de6dc2a59b73cf606700553e462c427cd84a253ce42d8ebfc04e3ed",
+      "slide-03.jpg": "b3b990a45e59e8010dc5f776bbcfc384562fbe63697402bb6164f96b11f5e30c",
+      "slide-04.jpg": "f8edfed7064a89a97bd3b0c243f405c090f8259b2f53a7534737ea61f3e6bfab"
+    },
+    "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-28-6",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 6,
+    "title": "POV: the robot vacuum meets the Christmas tree",
+    "folder": "queue/sin/2026-12-28/carousel-6",
+    "sha256": {
+      "carousel.json": "3cafc55e532d3f985326605a8572787882db6c650cbbcbedbcb6d8a806d1d737",
+      "slide-01.jpg": "a7c3a9e6eb905879fa18ab5d4d4f7828313a48d75e1ef7caa09246d43aee3e6c",
+      "slide-02.jpg": "f22334aafab1d861ceea7121a92170612481ea346d8499e6e0c8ab3a24dcd678",
+      "slide-03.jpg": "5246e45e807648c3c9ced56b79c7aafdc00579e4a5c48f03bf6cf6c6e283b74e",
+      "slide-04.jpg": "a0a70e1cd93e21cbd6466253ca223a3a512e411a631b05bc34e5230462427d1d"
+    },
+    "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
+    "market_timezone": "Europe/Paris"
   },
   {
     "id": "sin-2026-12-23-6",

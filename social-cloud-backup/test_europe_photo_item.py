@@ -38,6 +38,16 @@ class Rules(unittest.TestCase):
         self.assertEqual(E.photo_key(PX.format(77) + '#crop=0,0,1,0.5'), '77')
         self.assertEqual(E.photo_key('https://images-assets.nasa.gov/image/PIA06739/PIA06739~orig.jpg'), 'pia06739')
 
+    def test_photos_of_a_rejected_post_are_free_and_those_of_a_held_one_are_not(self):
+        with tempfile.TemporaryDirectory() as t, patch.object(E, 'ROOT', Path(t)):
+            for slot in (1, 7, 8):
+                d = Path(t) / f'queue/sin/2099-01-12/carousel-{slot}'
+                d.mkdir(parents=True)
+                (d / 'carousel.json').write_text(json.dumps({'photo_sources': [PX.format(slot)]}))
+            reason = {'sin-2099-01-12-7': 'Look, not approval. Any session: rebuild it.', 'sin-2099-01-12-8': 'Rejected. Not to be published. Replace it.'}
+            (Path(t) / 'editorial_holds.json').write_text(json.dumps({'holds': {k: {'reason': v} for k, v in reason.items()}}))
+            self.assertEqual(sorted(E.recent_photos('sin', '2099-01-10')), ['1', '7'])
+
     def test_slot_and_title_are_free(self):
         old = dict(id='sp-2099-01-10-3', brand='sp', date='2099-01-10', slot=3, title='Otro')
         self.assertIn('is taken', self.issues([old]))
