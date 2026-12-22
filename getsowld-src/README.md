@@ -24,7 +24,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `topo.py` | Draws the contour lines behind the CTA. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
 | `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. With `--lqip-only` it refreshes only the preview. |
-| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-cities.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
+| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-globe.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
 | `textures.py` | Rebuilds the six Earth textures in `getsowld-site/img`. Its output is byte-identical to what is online. |
 | `outline.py` | Prints the tag outline of `orig.html`, to find a block: `python3 outline.py 44 3`. |
 | `qa/` | The checks to run before pushing (below). |
@@ -71,7 +71,8 @@ Some rules follow from this:
 
 - Keep the fades short (about 0.35 s): they start the moment things are ready, and a longer one only makes the page feel slower.
 - The poster is frame t=0 of the live globe. If you change `earth.js` (light, glint, rotation, size, dot), render the posters again, or the crossfade will jump.
-- The cities are in two places, in the same order: `sxCities` in `earth.js` (the lights) and `CITIES` in `build.py` (their names, written where the planet stands at t = 0; the build stops if the two differ). The first is home and has the "Based in" label. The others say the name and nothing else: no office is claimed. A name shows while its city faces us, while it is whole on the screen and while no name before it in the list needs the place.
+- The cities are in two places, in the same order: `sxCities` in `earth.js` (the lights) and `CITIES` in `build.py` (their names, the side of its light each stands on; the build stops if the two differ). All are alike, a white light and a name beside it: no lines, no colour, none is the centre, no "Based in", and no office is claimed. A name shows while its city faces us, while it is whole on the screen and while it touches no other name or the title.
+- The page opens on the Atlantic (`sxHome`): the one view with San Francisco, Manchester, London and Barcelona in it together.
 - One turn takes 100 s (`SPIN`). The clouds drift in turns of the map (`DRIFT`), not in radians.
 - Textures must be power-of-two (4096×2048, 2048×1024, 1024×512): WebGL 1 cannot mipmap any other size.
 - The globe uses the same maps as the poster it replaces: 4k day and night maps with the 1400 px poster (screens 900 px and wider), 2k with the 860 px one (phones).

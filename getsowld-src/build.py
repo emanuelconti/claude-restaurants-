@@ -160,32 +160,26 @@ LOGO = '<a class="sx-logo" href="#top" aria-label="Sowld, back to the top">%s<b>
 header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" aria-label="Main"><a href="#system">How it works</a><a href="#experiment">One experiment</a><a href="#models">What it learns</a><a href="#plans">Partners</a><a href="#faq">Questions</a></nav><a class="sx-pill sx-pill-l sx-hd-cta" href="#agent">Talk to us</a><button class="sx-burger" type="button" aria-label="Open menu"><i aria-hidden="true"></i></button></div></header>''' % LOGO
 
 # ---------------------------------------------------------------- hero
-# The cities on the globe. Their lights are in earth.js (sxCities, the same order); their names are text, here, beside
-# them, where the planet stands at t = 0 (the numbers are earth.js's: tilt, roll, radius and first longitude). The first
-# is home, with the "Based in" label; the others say the name and nothing else.
-CITIES = [('Barcelona', 2.17, 41.39, None), ('London', -.13, 51.51, 'r'), ('Manchester', -2.24, 53.48, 'l'), ('San Francisco', -122.42, 37.77, 'r')]
+# The cities on the globe. Their lights are in earth.js (sxCities, the same order); their names are text, here. All alike:
+# a white light and the name beside it, no lines and no "Based in" (22 December 2026: it read as one place only).
+# parts/sx.js seats them and moves them with their lights. The last two values: the side of its light a name stands on
+# (l, r), and the pixels it is moved down (or up, with a minus) to stay clear of its neighbour.
+CITIES = [('Manchester', -2.24, 53.48, 'l', -4), ('London', -.13, 51.51, 'l', 4), ('Barcelona', 2.17, 41.39, 'l', 0), ('San Francisco', -122.42, 37.77, 'r', 0)]
 _src = open(os.path.join(B, 'earth.js'), encoding='utf-8').read()
 assert json.loads(re.sub(r'(?<![0-9])\.', '0.', re.search(r'window\.sxCities=(\[\[.*?\]\]);', _src).group(1))) == [[c[1], c[2]] for c in CITIES], 'the cities here and in earth.js differ'
-def spot(lon, lat, l0=.36, tilt=.38, roll=.17, r=.42):
-    o, a = math.radians(lon) - l0, math.radians(lat)
-    x, y, z = math.cos(a)*math.sin(o), math.sin(a), math.cos(a)*math.cos(o)
-    y, z = y*math.cos(tilt) - z*math.sin(tilt), y*math.sin(tilt) + z*math.cos(tilt)
-    return .5 + (math.cos(roll)*x + math.sin(roll)*y)*r, .5 - (math.cos(roll)*y - math.sin(roll)*x)*r, z
 def city(i):
-    name, lon, lat, side = CITIES[i]; x, y, z = spot(lon, lat)
-    return '<span class="sx-city%s%s" data-city="%d" style="top:%.2f%%;%s:%.2f%%">%s</span>' % (' sx-city-l' if side == 'l' else '', '' if z > .26 else ' sx-off', i, y*100, 'right' if side == 'l' else 'left', (1 - x if side == 'l' else x)*100, name)
-_x, _y, _ = spot(*CITIES[0][1:3])
-assert ('%.2f' % (_x*100), '%.2f' % (_y*100)) == ('42.66', '33.82'), 'the "Based in" label stands elsewhere'
+    name, _lon, _lat, side, dy = CITIES[i]
+    return '<span class="sx-city" data-city="%d" data-side="%s" data-dy="%d" style="--d:%dms">%s</span>' % (i, side, dy, i*140, name)
 hero = '''<section class="sx-hero" id="top" aria-labelledby="sx-h1">
 <div class="sx-stars" aria-hidden="true"></div>
-<div class="sx-globe" aria-hidden="true"><picture><source media="(max-width: 899px)" srcset="img/earth-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/earth-860.webp" type="image/webp"><source srcset="img/earth-1400.avif" type="image/avif"><img src="img/earth-1400.webp" alt="" width="1400" height="1400" fetchpriority="high" decoding="async" onload="var i=this,g=i.parentNode.parentNode;(i.decode?i.decode():Promise.resolve()).catch(function(){}).then(function(){g.classList.add('sx-ready')})"></picture><canvas></canvas>CITY_NAMES<span class="sx-pin" data-city="0" style="left:42.66%;top:33.82%"><span><em>Based in</em><b>BARCELONA</b></span></span></div>
+<div class="sx-globe" aria-hidden="true"><picture><source media="(max-width: 899px)" srcset="img/earth-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/earth-860.webp" type="image/webp"><source srcset="img/earth-1400.avif" type="image/avif"><img src="img/earth-1400.webp" alt="" width="1400" height="1400" fetchpriority="high" decoding="async" onload="var i=this,g=i.parentNode.parentNode;(i.decode?i.decode():Promise.resolve()).catch(function(){}).then(function(){g.classList.add('sx-ready')})"></picture><canvas></canvas>CITY_NAMES</div>
 <div class="sx-hero-in">
 <p class="sx-eyebrow">Engineering physical intelligence</p>
 <h1 class="sx-h1" id="sx-h1">Machines that discover <em>physical reality.</em></h1>
 <p class="sx-lead">Sowld is developing autonomous robotic systems that learn through physical experimentation: touching, pushing, grasping and measuring how real objects behave, interact and fail.</p>
 <div class="sx-ctas"><a class="sx-pill sx-pill-l" href="#agent">Talk to us</a><a class="sx-pill sx-pill-o" href="#thesis">Discover more</a></div>
 </div>
-</section>'''.replace('CITY_NAMES', ''.join(city(i) for i in range(1, len(CITIES))))
+</section>'''.replace('CITY_NAMES', ''.join(city(i) for i in range(len(CITIES))))
 
 thesis = '''<section class="sx-thesis" id="thesis" aria-labelledby="sx-thesis-t">
 <p class="sx-giant" aria-hidden="true"><span>41°23′15″N</span> <span>2°10′07″E</span></p>

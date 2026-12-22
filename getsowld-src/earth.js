@@ -5,9 +5,17 @@
                           where the browser can (KHR_parallel_shader_compile), so the page never freezes for it.
    opt.px(w) -> canvas size in device px for a globe w css px wide; opt.dot(px) -> scale of the dots.
    The posters and the live globe use the same values (sxEarthDot), so frame t = 0 is the poster, pixel for pixel. */
-window.sxEarthDot={860:2,1400:1.6};
-/* longitude, latitude. The first is home: the bigger dot, with the ring that opens and the "Based in" label */
-window.sxCities=[[2.17,41.39],[-.13,51.51],[-2.24,53.48],[-122.42,37.77]]; /* Barcelona, London, Manchester, San Francisco */
+window.sxEarthDot={860:2,1400:2};
+/* longitude, latitude. One light each, all alike: none is the centre of the others (22 December 2026) */
+window.sxCities=[[-2.24,53.48],[-.13,51.51],[2.17,41.39],[-122.42,37.77]]; /* Manchester, London, Barcelona, San Francisco */
+/* the longitude, in radians, facing us when the page opens: the Atlantic, the one view with all four cities in it, San
+   Francisco on the left and the three European ones on the right. A new value needs new posters. */
+window.sxHome=-0.62;
+/* where a place is on screen, for its name: x and y as a share of the globe's box, z towards us (1 facing, 0 on the edge) */
+window.sxSpot=function(c,lon){ var o=c[0]*Math.PI/180-lon, l=c[1]*Math.PI/180;
+  var x=Math.cos(l)*Math.sin(o), y=Math.sin(l), z=Math.cos(l)*Math.cos(o);
+  var cl=Math.cos(.38),sl=Math.sin(.38), y2=y*cl-z*sl, z2=y*sl+z*cl, cr=Math.cos(.17),sr=Math.sin(.17);
+  return {x:.5+(cr*x+sr*y2)*.42, y:.5-(cr*y2-sr*x)*.42, z:z2}; };
 window.sxEarth=function(box,opt,cb){
   opt=opt||{};
   var cv=box.querySelector('canvas'); if(!cv) return cb?cb(null):null;
@@ -87,26 +95,23 @@ window.sxEarth=function(box,opt,cb){
   ' o.rgb+=vec3(dn)*(1.5/255.)*step(.004,o.a)*(1.-a*.85);',
   ' gl_FragColor=clamp(o,0.,1.);',
   '}'].join('\n');
-  /* the cities: one point each, placed on the sphere here and drawn lying on its surface, so they flatten towards the edge.
-     k.x is 1 for home. k.y is when a city's own ring opens, so they answer one another and never all at once. */
-  var CV=['attribute vec3 c;attribute vec2 k;uniform float uLon,uDot,uPulse,uBeat;varying vec2 w;varying vec4 q;',
+  /* the cities: one small white light each, set on the sphere here, round and sharp, going out as it passes behind the edge.
+     White and nothing else: a hair of shade keeps it apart from the clouds, and a fine ring opens around it, lying on the
+     ground. k is when a city's own ring opens, so they answer one another and never all at once. */
+  var CV=['attribute vec3 c;attribute float k;uniform float uLon,uDot,uBeat;varying vec2 w;varying vec3 q;',
   'void main(){float co=cos(uLon),so=sin(uLon);vec3 a=vec3(c.x*co-c.z*so,c.y,c.x*so+c.z*co);',
   ' float cl=cos(.38),sl=sin(.38);a=vec3(a.x,a.y*cl-a.z*sl,a.y*sl+a.z*cl);',
   ' float cr=cos(.17),sr=sin(.17);a=vec3(cr*a.x+sr*a.y,-sr*a.x+cr*a.y,a.z);',
-  ' float b=k.x>.5?uPulse:min(fract(uBeat+k.y)*5.,1.);',
-  ' w=length(a.xy)>.001?normalize(a.xy):vec2(1.,0.);q=vec4(max(a.z,.2),smoothstep(.02,.27,a.z),k.x,b);',
-  ' gl_Position=vec4(a.xy*.84,0.,1.);gl_PointSize=uDot*(k.x>.5?56.:32.);}'].join('\n');
+  ' w=length(a.xy)>.001?normalize(a.xy):vec2(1.,0.);q=vec3(max(a.z,.2),smoothstep(.02,.27,a.z),min(fract(uBeat+k)*2.2,1.));',
+  ' gl_Position=vec4(a.xy*.84,0.,1.);gl_PointSize=uDot*40.;}'].join('\n');
   var CF=['#ifdef GL_FRAGMENT_PRECISION_HIGH','precision highp float;','#else','precision mediump float;','#endif',
-  'varying vec2 w;varying vec4 q;',
-  'void main(){bool home=q.z>.5;vec2 p=(gl_PointCoord-.5)*(home?56.:32.);p.y=-p.y;',
-  ' float d=length(vec2(dot(p,w)/q.x,dot(p,vec2(-w.y,w.x))));',
-  ' float core=home?1.-smoothstep(2.6,3.6,d):1.-smoothstep(1.5,2.4,d);',
-  ' float halo=home?0.:exp(-d*d/17.)*.62;',
-  ' float rr=home?4.+20.*q.w:2.6+10.*q.w;',
-  ' float ring=(1.-smoothstep(0.,home?1.3:1.1,abs(d-rr)))*(1.-q.w)*(home?.78:.6);',
-  ' vec3 c=vec3(.93,.36,.27);float a=max(halo,ring);',
-  ' c=mix(c,vec3(.93,.58,.45),home?1.:ring);',
-  ' c=mix(c,vec3(1.,.9,.86),core);a=max(a,core)*q.y;gl_FragColor=vec4(c*a,a);}'].join('\n');
+  'varying vec2 w;varying vec3 q;',
+  'void main(){vec2 p=(gl_PointCoord-.5)*40.;p.y=-p.y;',
+  ' float r=length(p),d=length(vec2(dot(p,w)/q.x,dot(p,vec2(-w.y,w.x))));',
+  ' float core=1.-smoothstep(1.55,2.35,r);',
+  ' float ring=(1.-smoothstep(.25,1.05,abs(d-2.4-13.*q.z)))*(1.-q.z)*smoothstep(0.,.12,q.z)*.62;',
+  ' float white=max(core,ring),shade=exp(-r*r/9.)*.42;',
+  ' gl_FragColor=vec4(vec3(white),white+shade*(1.-white))*q.y;}'].join('\n');
   /* no status query until the link is done: asking earlier would wait for the compiler */
   function sh(t,s){ var o=gl.createShader(t); gl.shaderSource(o,s); gl.compileShader(o); return o; }
   function prog(v,f){ var p=gl.createProgram(); gl.attachShader(p,v); gl.attachShader(p,f); gl.linkProgram(p); return p; }
@@ -130,11 +135,12 @@ window.sxEarth=function(box,opt,cb){
   gl.uniform3f(U.uSun,sun[0],sun[1],sun[2]);
   function vec(c){ var o=c[0]*Math.PI/180, l=c[1]*Math.PI/180; return [Math.cos(l)*Math.sin(o),Math.sin(l),Math.cos(l)*Math.cos(o)]; }
   var CT=(opt.cities||window.sxCities).map(vec), UC=null, cbuf=null, ca=0, ck=0;
-  if(dots){ UC=names(pc,['uLon','uDot','uPulse','uBeat']); ca=gl.getAttribLocation(pc,'c'); ck=gl.getAttribLocation(pc,'k');
-    var data=[]; CT.forEach(function(v,i){ data.push(v[0],v[1],v[2],i?0:1,i?.2+.8*(i*.618%1):0); });
+  if(dots){ UC=names(pc,['uLon','uDot','uBeat']); ca=gl.getAttribLocation(pc,'c'); ck=gl.getAttribLocation(pc,'k');
+    /* a ring opens every BEAT seconds in each city, for a little under half of them. None is open on the first frame, which is the poster */
+    var data=[]; CT.forEach(function(v,i){ data.push(v[0],v[1],v[2],.47+.53*((.72+i*.618)%1)); });
     cbuf=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,cbuf); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.STATIC_DRAW);
     gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA); }
-  var LON0=0.36, SPIN=2*Math.PI/100, DRIFT=1/2600, PULSE=2.6, BEAT=9;
+  var LON0=window.sxHome, SPIN=2*Math.PI/100, DRIFT=1/2600, BEAT=6;
   /* DRIFT is in turns, like the map: the clouds cross the land once in 2600 s. It was 2*PI/2600, and they slid over the continents six times too fast. */
   function tex(unit,img){ var t=gl.createTexture(); gl.activeTexture(gl.TEXTURE0+unit); gl.bindTexture(gl.TEXTURE_2D,t);
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
@@ -152,16 +158,10 @@ window.sxEarth=function(box,opt,cb){
     gl.uniform1f(U.uLon,lon); gl.uniform1f(U.uCloudLon,-(DRIFT*t%1));
     gl.disable(gl.BLEND); gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLES,0,6);
     if(dots){ gl.useProgram(pc); gl.bindBuffer(gl.ARRAY_BUFFER,cbuf);
-      gl.enableVertexAttribArray(ca); gl.vertexAttribPointer(ca,3,gl.FLOAT,false,20,0); gl.enableVertexAttribArray(ck); gl.vertexAttribPointer(ck,2,gl.FLOAT,false,20,12);
-      gl.uniform1f(UC.uLon,lon); gl.uniform1f(UC.uPulse,(t%PULSE)/PULSE); gl.uniform1f(UC.uBeat,(t%BEAT)/BEAT);
+      gl.enableVertexAttribArray(ca); gl.vertexAttribPointer(ca,3,gl.FLOAT,false,16,0); gl.enableVertexAttribArray(ck); gl.vertexAttribPointer(ck,1,gl.FLOAT,false,16,12);
+      gl.uniform1f(UC.uLon,lon); gl.uniform1f(UC.uBeat,(t%BEAT)/BEAT);
       gl.enable(gl.BLEND); gl.drawArrays(gl.POINTS,0,CT.length); }
     return lon; }
-  /* where city i is on screen, for its label: x and y as a share of the box, z towards you */
-  function mark(lon,i){ var co=Math.cos(lon),so=Math.sin(lon), m=CT[i||0];
-    var x=m[0]*co-m[2]*so, y=m[1], z=m[0]*so+m[2]*co;
-    var cl=Math.cos(.38),sl=Math.sin(.38), y2=y*cl-z*sl, z2=y*sl+z*cl;
-    var cr=Math.cos(.17),sr=Math.sin(.17), x3=cr*x+sr*y2, y3=-sr*x+cr*y2;
-    return {x:.5+x3*.42, y:.5-y3*.42, z:z2}; }
-  return { gl:gl, cv:cv, home:LON0, tex:tex, draw:draw, mark:mark, cloudOn:function(k){ gl.useProgram(pr); gl.uniform1f(U.uCloudOn,k); }, big:function(){ var m=gl.getParameter(gl.MAX_TEXTURE_SIZE)||0; return m>=4096; } };
+  return { gl:gl, cv:cv, tex:tex, draw:draw, cloudOn:function(k){ gl.useProgram(pr); gl.uniform1f(U.uCloudOn,k); }, big:function(){ var m=gl.getParameter(gl.MAX_TEXTURE_SIZE)||0; return m>=4096; } };
   }
 };

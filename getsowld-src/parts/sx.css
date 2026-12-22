@@ -126,17 +126,10 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-globe.sx-live canvas{opacity:1}
 .sx-globe.sx-done img{visibility:hidden}
 .sx-hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;z-index:-1;pointer-events:none;background:linear-gradient(rgba(4,7,13,0),#04070d)}
-.sx-pin{position:absolute;z-index:0;display:flex;align-items:flex-start;gap:10px;margin:-8px 0 0 10px;pointer-events:none;transition:opacity .5s linear;will-change:transform}
-.sx-pin.sx-off,html.sx-js .sx-globe:not(.sx-ready) .sx-pin{opacity:0}
-.sx-pin:before{content:"";flex:none;width:46px;height:1px;margin-top:8px;background:linear-gradient(90deg,rgba(242,240,232,0),rgba(242,240,232,.6))}
-.sx-pin span{display:flex;flex-direction:column;gap:4px;white-space:nowrap}
-.sx-pin em{font-family:var(--sx-serif);font-style:italic;font-size:13px;color:rgba(242,240,232,.78)}
-.sx-pin b{font-family:var(--sx-sans);font-weight:500;font-size:10px;letter-spacing:.28em;color:#f2f0e8}
-/* the other cities' names: smaller and quieter than home's, each 10 px from its light. The soft shadow keeps them readable over the clouds */
-.sx-city{position:absolute;z-index:0;margin:-6px 0 0 10px;pointer-events:none;font-family:var(--sx-sans);font-weight:500;font-size:9.5px;line-height:12px;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:rgba(242,240,232,.88);text-shadow:0 0 8px rgba(4,7,13,.8),0 0 2px rgba(4,7,13,.6);transition:opacity .5s linear;will-change:transform}
-.sx-city-l{margin:-6px calc(10px - .2em) 0 0}
-.sx-city.sx-off,html.sx-js .sx-globe:not(.sx-ready) .sx-city{opacity:0}
-.sx-pin{text-shadow:0 0 8px rgba(4,7,13,.7),0 0 2px rgba(4,7,13,.5)}
+/* the cities' names: white, all alike, each beside its light. parts/sx.js seats them, frame by frame, and gives them sx-on
+   while they show. The soft shadow keeps them readable over the clouds */
+.sx-city{position:absolute;left:0;top:-6px;pointer-events:none;font-family:var(--sx-sans);font-weight:500;font-size:11.5px;line-height:12px;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:#fff;text-shadow:0 0 14px rgba(4,7,13,.9),0 0 5px rgba(4,7,13,.75),0 0 2px rgba(4,7,13,.6);opacity:0;transition:opacity .35s linear;will-change:transform}
+.sx-ready .sx-city.sx-on{opacity:1;transition-duration:.7s;transition-delay:var(--d)}
 .sx-hero-in{position:relative;z-index:1;width:100%;max-width:1440px;margin:0 auto;padding:0 24px;box-sizing:border-box}
 @media (min-width:768px){.sx-hero-in{padding:0 64px}}
 @media (min-width:1280px){.sx-hero-in{padding:0 96px}}
@@ -153,9 +146,9 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
   .sx-h1{font-size:clamp(36px,9.6vw,46px);margin-top:18px}
   .sx-lead{font-size:16px;margin-top:18px}
   .sx-ctas{margin-top:26px}
-  .sx-pin em{font-size:12px}.sx-pin:before{width:30px}
-  .sx-city{font-size:8.5px;letter-spacing:.17em}.sx-city-l{margin-right:calc(10px - .17em)}
+  .sx-city{font-size:9.5px;letter-spacing:.14em}
 }
+@media (max-width:374px){.sx-city{font-size:8.5px;letter-spacing:.1em}} /* San Francisco and the names across the ocean, side by side */
 @media (max-width:899px) and (max-height:700px){.sx-hero{padding-top:92px}.sx-lead{font-size:15px;line-height:1.55}}
 
 /* ---------- thesis ---------- */
