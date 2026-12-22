@@ -1,0 +1,151 @@
+{
+ "brand": "gms",
+ "title": "Send this to the friend who laughs at everything.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Send this to the friend who laughs at everything.",
+  "to": "say:2",
+  "y": 0.63,
+  "size": 92,
+  "style": "accent"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "51534.mp4",
+   "crop": [
+    737,
+    0,
+    607,
+    1080
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2",
+   "clip": "51532.mp4",
+   "crop": [
+    880,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 0.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3",
+   "clip": "51534.mp4",
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 7.0
+  },
+  {
+   "at": "say:4",
+   "clip": "51540.mp4",
+   "crop": [
+    440,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 3.5
+  },
+  {
+   "at": "say:4+1.3",
+   "clip": "51540.mp4",
+   "crop": [
+    690,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 25.9
+  },
+  {
+   "at": "say:5",
+   "clip": "51537.mp4",
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 4.0
+  },
+  {
+   "at": "say:6",
+   "clip": "51538.mp4",
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 1.5,
+   "grade": "bright"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag yours.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.68,
+   "size": 130,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Send this to the friend who laughs at everything.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "You say something mildly funny.",
+   "caps": [
+    "You say something",
+    "mildly funny."
+   ]
+  },
+  {
+   "text": "And she's gone.",
+   "pause": 0.5
+  },
+  {
+   "text": "Now you're laughing too, and nobody remembers why.",
+   "caps": [
+    "Now you're laughing too,",
+    "and nobody",
+    "remembers why."
+   ]
+  },
+  {
+   "text": "Every group needs one.",
+   "pause": 0.3
+  },
+  {
+   "text": "Tag yours.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 32,
+  "gain": 0.35
+ }
+}

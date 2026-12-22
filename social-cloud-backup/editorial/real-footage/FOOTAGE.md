@@ -13,7 +13,21 @@ the same listing also holds clips under the "Mixkit Restricted License" (persona
 | New Year's Eve party | 51527, 51528, 51529, 51530, 51531, 51532, 51534 (a doubt, then a laugh), 51537, 51538 (group photo), 51539, 51540, 51541, 51549, 51554 |
 | Barcelona | 4061 (roofs), 4066 (night), 4154 (La Rambla side, metro stairs), 4373 (Plaza Real), 4490, 4496 (sunrise) |
 | Bars and restaurants | 4043 (full bar), 4195 (empty restaurant), 4385, 4672, 4678 (grill), 8709 (beer tap, vertical), 43248, 2597 |
+| Two friends in a café, very expressive | 43243 to 43262 (43249 selfie, 43251 laughs with a drink, 43257 both on one phone, 43262 looks up) |
+| A couple with a pizza outdoors | 43998 to 44022 (44022 and 44000 her face, 44017 and 44016 his, 44007 and 44009 hands on the pizza); pizza oven 42470 to 42486 |
+| In bed with a phone | 39780, 39782, 39786 (alarm), 39789 |
+| Party in coloured light | 46871, 46873 to 46877, 46880 to 46882 (46872 and 46878 flash on and off: avoid) |
+| Dishes close up | 2427 to 2434, 2436 to 2446 (pasta, steak, cheesecake, prawns, salad); beer 8692 to 8712 (8712: a hand takes the glass and the table stays empty) |
 | Other | 4152 and 4244 (fireworks), 3687 and 40344 (grapes), 4350 (a terrace in Paris: the street sign can be read, never call it Spain) |
+
+Quick licence test, checked on 22 December 2026 against 91 clips whose page had been read (39 restricted, 52 free, no
+exception): only free clips have a file `<number>-1080.mp4`; a restricted clip stops at 720. If `-1080.mp4` answers 404, never
+use the clip. A free clip also has `<number>-2160.mp4` when it was filmed in 4K: better for tight vertical crops. Pictures to
+choose from: `<number>-thumb-360-0.jpg`, light copy `<number>-360.mp4`.
+
+Used by SocialPerks, not again before 11 January: 40529, 3544, 18263, 18302, 42778, 44002, 43247, 42776, 372, 8710
+(23 December); 44022, 44017, 44004, 2433, 2443, 43998, 44007, 44000 (27 December); 39789, 46880, 46876, 46881, 8712, 2441,
+43249, 39782 (28 December).
 
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
@@ -33,6 +47,14 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | isaac, bees | ARC-20210810-AAV3354-ISAAC-Astrobee-NASAWeb-1080p, ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | flying robots of the space station |
 | swim2 | JPL-20241119-TECHf-0001-Underwater_Robots_for_Space_Exploration | robot in a pool |
 | rassor2 | KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | Moon digger, driven with a game controller |
+| climb, clues, gpix, change | JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023, JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past, JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama, JPL-20210816-MSLf-0001-2160 | Curiosity: real drives seen from the wheels (climb 53 to 56), mission control in 2012 (climb 152.8 to 154.4), wide views of Mars |
+| viper, puff | VIPERMoonRoverEgressTest, JPL-20220401-M2020f-0001-Puff Whir Zap New Sounds from Mars | rover on its ramps; laser hitting a rock, with its real sound |
+| ng25hi | iss075m263350609, from 6096 s | the station arm catches the cargo ship Cygnus NG-25 on 1 December 2026, clean picture, no text (crop from y = 8) |
+| ng12hi | iss061m263080744, from 4990 s | the arm reaches for Cygnus NG-12, 4 November 2019, "Canada" readable on the arm |
+| htvhi | iss073m263021355, from 3316 s | the arm and the Japanese HTV-X1, 29 October 2025 |
+| minute0703 | NASA Minute July 3, 2026 | spacewalk of 30 June 2026, the new wrist joint of the arm (subtitles at the bottom) |
 | cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader |
+
+These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.
 
 Text printed on a NASA video must be cropped out or avoided: look at the first and last frame of every shot.

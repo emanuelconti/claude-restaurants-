@@ -19,6 +19,8 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 | Publishing on the networks | Only GitHub Actions ("Social publisher by market"). No session publishes by hand |
 | Filling the queue for SocialPerks and Sowld, topping up Good Message Studio, optimisation | Scheduled task "Editor social: tre mercati", every 4 hours |
 | SocialPerks Reels | Scheduled task "Reel con voce SocialPerks", twice a day |
+| Good Message Studio queue, up to 4 items a run | Scheduled task "GMS A MANETTA" (second Claude account), every 4 hours |
+| Backup when a brand has gaps today or tomorrow, up to 4 items | Scheduled task "BACKUP EDITOR social" (second Claude account), once a night |
 | Carousels and gaps | Codex and any free Claude session |
 | Daily check, the only one that may send the push of section 2 | Scheduled task "RIPARTENZA AUTOMATICA" |
 

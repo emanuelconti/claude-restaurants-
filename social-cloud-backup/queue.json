@@ -23808,7 +23808,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-3.json; cards imperfection-is-natural-4, reviewed-dec05-15, you-are-not-alone-0, reviewed-dec05-9. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 3
+    "publish_order": 4
   },
   {
     "id": "gms-2026-12-24-4",
@@ -23828,7 +23828,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-4.json; cards imperfection-is-natural-5, imperfection-is-natural-2, reviewed-dec05-17, peace. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 4
+    "publish_order": 5
   },
   {
     "id": "sp-2026-12-23-3",
@@ -24951,7 +24951,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-5.json; cards etlt-flat. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 5
+    "publish_order": 6
   },
   {
     "id": "gms-2026-12-24-6",
@@ -24968,7 +24968,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-6.json; cards reviewed-dec05-11. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 6
+    "publish_order": 7
   },
   {
     "id": "sp-2026-12-23-5",
@@ -25333,6 +25333,467 @@
       "slide-04.jpg": "a0a70e1cd93e21cbd6466253ca223a3a512e411a631b05bc34e5230462427d1d"
     },
     "qa": "Every slide of the finished carousel looked at at full size on 22 December 2026: words readable, nothing covered, photo licence and author checked, spelling and facts read again.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-23-6",
+    "brand": "sin",
+    "date": "2026-12-23",
+    "slot": 6,
+    "title": "Today, this robot breaks a record on Mars.",
+    "folder": "queue/sin/2026-12-23/carousel-6",
+    "sha256": {
+      "carousel.json": "3336420a1676f0f5fa0eeea8b69997b60da72b94e4d288a097946ca5816eeb1a",
+      "slide-01.jpg": "42be74879cb3a8e94d491b62a70c35e069c0f19e85e2beb43fa273225d055512",
+      "slide-02.jpg": "84b241bec4122216db41c9a155ddcbfdfad503785658efe0a1f818760d5c0714",
+      "slide-03.jpg": "4f774b917c24b9519ac3a927530e86f8add8ad426f2122585d0cdf60a7073dd3",
+      "slide-04.jpg": "d42528c9402f5383b4aa6585ed667e38d98bb7d2019b08197846cd61415f338b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Record read in NASA's release of 8 December 2026. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "5c819a49140ce2af8a1873462ecff8f42955e2aeeaef3d15e7290488163790a7",
+      "reel.json": "1a40f50a9796c7328cc70bd1ad500ac807158464786b89462b31937ad6719f39",
+      "cover.jpg": "24620538f2fe207169477569921a4a5cb3faa3b06e67df2e910dc01c3f20f094"
+    },
+    "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Record read in NASA's release of 8 December 2026. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 18.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB.",
+    "publish_order": 0
+  },
+  {
+    "id": "gms-2026-12-23-8",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 8,
+    "title": "POV: the group chat finally became a dinner.",
+    "folder": "queue/gms/2026-12-23/carousel-8",
+    "sha256": {
+      "carousel.json": "01fda544a48c909265959e01767fd5782e70c451ed3ae5fd70bf26891d038d91",
+      "slide-01.jpg": "364a6cda82bc9eb81c0e909324399c053811d7698fbfc18a75f2b8f7ae7ad6ca",
+      "slide-02.jpg": "b07eeb2895414164b6ef93f1bb5791f2f4a9b2fa621f8be452a7f3ee56025574"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "04e295b957b8ade480d091107a5b6dbc1d6dbfa795db4746f845a50e24bd2daa",
+      "reel.json": "c111298e690d77c852c96d10b7e2f13432884217ab6ab146e2ee15ef8b855e30",
+      "reel.mp4": "0a5532299b94a637b67f9b9b96e7bb80356372e3c192f5ba4ef7b8f2f76f6ff0"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 14.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-24-7",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 7,
+    "title": "You've been doing Christmas toasts wrong.",
+    "folder": "queue/gms/2026-12-24/carousel-7",
+    "sha256": {
+      "carousel.json": "e73c7158f25ef41f0b7e33aa26e25111f3e4e8be0820ccd45cbf31db845fc41c",
+      "slide-01.jpg": "a928bbc670b35d938766ff868db1472bf7b825f63174d73e7a8ffe143bf4f441",
+      "slide-02.jpg": "263c3bb8d05c1e444071bb36590e7f3706c50612137f924ea4b85878b0914a0f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "a923e2a72e9a7c26e74c09135816c246f1d59ba3bbf39e75cbcf530592bd654e",
+      "reel.json": "dbb8b12fe305a289038387aad74503595f6942ae68c83eb231e331c3898867ab",
+      "reel.mp4": "09aa0d3ff69febdebd94baee7fdf3351d727eb5db6e44b88ba2076d7e561c1a1"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 11.3 s 1080x1920 30 fps, mean -18.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-23-9",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 9,
+    "title": "Send this to the friend who laughs at everything.",
+    "folder": "queue/gms/2026-12-23/carousel-9",
+    "sha256": {
+      "carousel.json": "91abba08025b023034a6a53171e4f1516aa9b421e83b2c6dc2004cd028c8e354",
+      "slide-01.jpg": "d3451073acbe0c690429b3f57a90d05b11497c57bb6e4bf613c51ca180e32726",
+      "slide-02.jpg": "71cd7a751db475eb5a16854813d8b84c48119b9ea4b2c9bb51a347c19bb7673b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "7e1af3cf02616035a4123df426befdf7fc36a3b682947e1c41846fd4faff1f29",
+      "reel.json": "c9abcdee9638dc713f405cea1aeefebff0994f9fa727143236fcea66095d6521",
+      "reel.mp4": "d06f6fcdf2f9936effee26375cf11b4117a610a27da566bc899c200fa8e8257d"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 13.4 s 1080x1920 30 fps, mean -18.1 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-24-8",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 8,
+    "title": "Big party or small table? Pick one.",
+    "folder": "queue/gms/2026-12-24/carousel-8",
+    "sha256": {
+      "carousel.json": "48ed5158701250ccb5f27ac0b718274088cddcab396d80f47637e07065bb0b39",
+      "slide-01.jpg": "8008c10326cf0dd5cf2e98f0414f582287e96c3e28b950d761a32d9baf118a71",
+      "slide-02.jpg": "296b89377818202fc5a498ca0787dcf80325143e494fc6cbf9acebc7853ebc48"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "dfc63ca026a44ef4d5be40acf00a3226806db763cb64d901bede6653675275a2",
+      "reel.json": "8c1755454d0b0419497d0d9e27dd7383f8ed4c3175359a5ab5e6e248d5d2904f",
+      "reel.mp4": "015452c4be5f2e5dc8db3e35f156746a833d7b3ad914e0b380bf7a8239673b06"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 13.5 s 1080x1920 30 fps, mean -18.1 dB, peak -4.0 dB."
+  },
+  {
+    "id": "sp-2026-12-27-1",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 1,
+    "title": "“Anywhere is fine.” It's never fine.",
+    "folder": "queue/sp/2026-12-27/carousel-1",
+    "sha256": {
+      "carousel.json": "ab94aec0d24dd550cd6777f79229b96463fd6847235db55f88500d3ceb1a84d3",
+      "slide-01.jpg": "81896bc29abc279464671bd473cc075f0e7e8681a6695edd07a3375398f7efae",
+      "slide-02.jpg": "652c6e8bc76722bcada6612774372a46ec45e357413d3f7ae03726f99c0b07bf",
+      "slide-03.jpg": "e0d46e3bc108e3b32b64bc7a1c10b5f27e66a542f4b137508d87ce1a8c37835b",
+      "slide-04.jpg": "e32057e26e2e52ed6fc00cb059aa53cd190e1fa36fe5d82f74dcbe1c29a6de6f",
+      "slide-05.jpg": "14671bf5eb06a6b2eb1ab7225252220ac626344c108ff9885127a0746361b832"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face. Free licence of every clip checked: its page, or its 1080p file, which Mixkit serves only for free clips. Two English synthetic voices read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "6afe990695fbe2c4339c3bde1e1b11083e025a225176e9ab88ae504a6d83370c",
+      "reel.json": "b0cb53165623582e1b33476db80c628c84d4227e669765e8fbb8ea49d4c63e57",
+      "cover.jpg": "ea04fc2741dc4134122914f2240b6f8efa5d0d039e7e4f066417393911db0ea9"
+    },
+    "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face. Free licence of every clip checked: its page, or its 1080p file, which Mixkit serves only for free clips. Two English synthetic voices read back by an offline recogniser, levels measured; nobody listened to it by ear. 14.9 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-28-1",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 1,
+    "title": "“Estoy llegando.” Y sigue en la cama.",
+    "folder": "queue/sp/2026-12-28/carousel-1",
+    "sha256": {
+      "carousel.json": "b89b4dbea05591041363863eb2b18d0685cad97fc5f7f0a511012142278817de",
+      "slide-01.jpg": "dd2d89f2bb5ccaef0a8ac074e0e2df68ccc6b2cbf7559ea5269a90ad6cda8312",
+      "slide-02.jpg": "3097ce02cc74472ab66a5a59d210f445d40ea33ed6091df65c64e9903e533a26",
+      "slide-03.jpg": "6b77c020e68a730debcee0f96a732a026ccfd8ac13b812ef042ccc34f8bb6c85",
+      "slide-04.jpg": "3d6637e7f9a3a4415b63eedade6c4e0b280180b155c8146c1b781ab67aec4506",
+      "slide-05.jpg": "d9b106278bd5132b3591ddb3ca208cdb55499faf73ecccece49fdb9199abb9bd"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face. Free licence of every clip checked: its page, or its 1080p file, which Mixkit serves only for free clips. Two Spanish synthetic voices read back word for word by an offline Spanish recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "19915221fdcb5dfaa8920d9fc136cd27c3e7c5e519a4f09bb3d485edc89c961e",
+      "reel.json": "12d087404a7320981829581379495f6f5ddda36780c1737e21f5302428a658da",
+      "cover.jpg": "11946c40f6e3b7dea3afcce54407c24ef3cec05a8e950a5f8cfe8392889e0da2"
+    },
+    "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face. Free licence of every clip checked: its page, or its 1080p file, which Mixkit serves only for free clips. Two Spanish synthetic voices read back word for word by an offline Spanish recogniser, levels measured; nobody listened to it by ear. 18.9 s 1080x1920 30 fps, mean -17.4 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2026-12-27-1",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 1,
+    "title": "POV: you're a robot arm catching a spaceship.",
+    "folder": "queue/sin/2026-12-27/carousel-1",
+    "sha256": {
+      "carousel.json": "a789c8afffbd58cda7c95fa31df1376e0f84afe849c33bc1ae77a025a13184d8",
+      "slide-01.jpg": "73f45fb2365d0d1264abf24b96a8669d8115af27965be9929faa86ed4088cf73",
+      "slide-02.jpg": "c3d0dae01a764db64ae4548405a0f2657086144f6719d6134eb6386b6176f7a0",
+      "slide-03.jpg": "fff566f829ec06c6e77a914cb777c8b0e2072525b71abc568fca7004d411332a",
+      "slide-04.jpg": "707c28fc930c4afee6c6ddeb6d188227821e5af4721caee6db79d6d8bcd405e2",
+      "slide-05.jpg": "323868aa9b412870ca296e43a98e29fa0e1ec74b4e4c7ed0889712c5564be6f9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, dates and numbers checked against NASA and the Canadian Space Agency. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "b19f4ab8b1cd79a78e231acd0c6cd193b9bc86750c7df84606bc0d1962d4d9c2",
+      "reel.json": "19e1ebb948bd3be30f61f41f77ecd23be79a3183e4689a5184418d1e87a67308",
+      "cover.jpg": "32e543181683ea2b1c344aa985c8e735fd27c2c147071d2d2e5eb423e778c7ec"
+    },
+    "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, dates and numbers checked against NASA and the Canadian Space Agency. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear. 18.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-27-2",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 2,
+    "title": "Dime que eres camarero sin decir que eres camarero",
+    "folder": "queue/sp/2026-12-27/carousel-2",
+    "sha256": {
+      "carousel.json": "c30cb5c8571451602ec46169f0d79ac2e14bc7627028129b0a9248c7e7590b43",
+      "slide-01.jpg": "f71d6164ae6840cb84d873871736413a734126ae17ee8d362c2f0a0304f919d2",
+      "slide-02.jpg": "9bb859d3d59fefde44224166bf3a492f67ed62a611cbe533969c0ae53d889947",
+      "slide-03.jpg": "89a748944be5b36302564d3a4dd600084c197ccc63a8673a63fe2d66394536b4",
+      "slide-04.jpg": "7e3844cc5005b1dd95b4233c2b3862a2bc07e568eb97133e19eb8eb10eb819bc",
+      "slide-05.jpg": "9d62d24cfa64f452e19c469f9525a7f0ef8ec5f3e63f5cff1bac9a24c705be43"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-27-3",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 3,
+    "title": "3 signs you ate too much Christmas",
+    "folder": "queue/sp/2026-12-27/carousel-3",
+    "sha256": {
+      "carousel.json": "f46c5413669061f59fb31780077738088fdc84ff8e3e17277b2438fa50ff6f84",
+      "slide-01.jpg": "7f16c0371f59b9bd5047f2369c66577de448a4f6c1be3b68b868c045bd525954",
+      "slide-02.jpg": "bfeaea8217383b413ac2af572b5231dcf5e08e934c221d3e11cf964269d5b490",
+      "slide-03.jpg": "5c8c011f17df56a696118886bd17de60400d8b32fb4cb7944abf41abc598547b",
+      "slide-04.jpg": "4ec79ded505f8a845d19089ee5380cd1a752363c7ed379e4543cd056737180b7",
+      "slide-05.jpg": "337730edf042988e7d394f65d592db34712e7eb7a6a530edf99422df0579d3e3"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-27-4",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 4,
+    "title": "¿Sofá y manta o bajar al bar?",
+    "folder": "queue/sp/2026-12-27/carousel-4",
+    "sha256": {
+      "carousel.json": "8174b5a32a2ad89ec4fe1000b63e7cc583ecfe26264cb1d415c73fbc2dc318b1",
+      "slide-01.jpg": "b445918aeaaa4c0e58f73598a4a80f36f5e658cb65a5902a6bba51d1aa82b027",
+      "slide-02.jpg": "5a7e9b12ec2c83a037d8ef32a345f823c0f1be59cd58cd5270916b2650addcda",
+      "slide-03.jpg": "d0067c909dcfbb1043fd9a8abc4896f9ce638de39e3f023fd9648e8814aca902",
+      "slide-04.jpg": "0428a11847036afdf2be8dd5336b4b1c3534dd19bc9c9fff4e5f7b215118566d"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-27-5",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 5,
+    "title": "Rate these leftovers from 1 to 10",
+    "folder": "queue/sp/2026-12-27/carousel-5",
+    "sha256": {
+      "carousel.json": "6ffe27cc600a70c3c6ab1683100dd132062f938cde64a4ab0fb2aa31993688f6",
+      "slide-01.jpg": "afa00bee90e2526f1e9da7e43c80b66bfaca7467e718de65ad2c442e84aa1f9c",
+      "slide-02.jpg": "67515ceecff912f24eeaae7adddc294e7c135d32306b25531676af8bd751dac2",
+      "slide-03.jpg": "8e11983c6b2c23393caf462743bcc640f7cf3cef3a97e3e80d0d663da228d17c",
+      "slide-04.jpg": "566c7feba03c740abe8cea6a9f04b1f75dd6f38901f046f7e8e8be5cd4b9cd1e",
+      "slide-05.jpg": "e20852ef7c6758322f00f55acf7c121fdfe3454d8f426c1c84013ccdb1d85b04"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-27-6",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 6,
+    "title": "POV: vuelves de casa de mamá",
+    "folder": "queue/sp/2026-12-27/carousel-6",
+    "sha256": {
+      "carousel.json": "ec1f8d1dc57442417a692ddf26d91b409ed017ce28bf41536a03bb791a5ece13",
+      "slide-01.jpg": "ef111076b8e2df028e82c0ab2e8bbb99f5f35fa630662557b9b1ee4d4a50b835",
+      "slide-02.jpg": "bca91c7c300375bf7f56f651bbf78f96c3f33fba5c7e742c2857d1c7a3b1a793",
+      "slide-03.jpg": "560a343c6bd108743c806ebced2b29d1d4b17771bd2511c4e9499789a0b73331",
+      "slide-04.jpg": "c3220f5b62766b82e63060507817dfb015e6e717c0ef320513bf9aab1b489140"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-28-2",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 2,
+    "title": "Hoy es 28. No te fíes de nadie.",
+    "folder": "queue/sp/2026-12-28/carousel-2",
+    "sha256": {
+      "carousel.json": "ebec861365ca2104669c6cd45788e74e11e53dcf02917d8f29b976d6c3574e02",
+      "slide-01.jpg": "6da9414e0549d805a278e3044a54a3e790afa383b79f9ac464e1502513bbe179",
+      "slide-02.jpg": "a7129f7da78e916a2a5859f51a55d878ff3b724d49000773aaf16c04ddf0eb84",
+      "slide-03.jpg": "28c5ee2d7acb214228451c98dc4e7ddea2b8ad7bfbc868ac3d36c874d18fc069",
+      "slide-04.jpg": "7fd0663b1508f8100cc0c789724fd218b9d27d0f9b3f0dd030627b9bb67b57de",
+      "slide-05.jpg": "be533d8755f817c234820bcb09f1397c873082cd0727659d51fa352d38fad955"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-28-3",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 3,
+    "title": "In Spain, everyone lies today.",
+    "folder": "queue/sp/2026-12-28/carousel-3",
+    "sha256": {
+      "carousel.json": "7a962a5fdc658e6fc5e27f1159592444b119faa7334dfbc89d6511410b5c8c6c",
+      "slide-01.jpg": "88e8f8f13f1bc18ced68aa8d4d9d2ff4babca25b870c9703c30c63b1732503b2",
+      "slide-02.jpg": "b38de0f2addeab45bb36e9a82bd6f10eed57d2daed55e6a1b3f5ea2c90b048ec",
+      "slide-03.jpg": "a9f46be5b076f8838da83bc34a317a2049b1cea94f5788f5f58bf4fbd5752ea2",
+      "slide-04.jpg": "c1b41f5cdf885f6a6635f5bcdf6b5c55d4ba13b20abfa0525dea3c5b019ce5b0"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-28-4",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 4,
+    "title": "Opinión impopular: en Nochevieja se cena fuera",
+    "folder": "queue/sp/2026-12-28/carousel-4",
+    "sha256": {
+      "carousel.json": "ae187c23cf5f6596ecee5aa887690bb73cb7eb3c19715e20392bcf1d9d9a7fd9",
+      "slide-01.jpg": "fd4632722db2dc487515fdb20fd6098f5d3db286072cb8c6be11418656ad4b5f",
+      "slide-02.jpg": "f6a64a33d05ef55a940337a960de07cbb949e8dd33c80e0cddd0f064fc159df2",
+      "slide-03.jpg": "ed9cae402edb6b387cb9f9fb2866862145479f6b881caa6a2872525b1771d143"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-28-5",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 5,
+    "title": "Red flags in a New Year's Eve plan",
+    "folder": "queue/sp/2026-12-28/carousel-5",
+    "sha256": {
+      "carousel.json": "2634ac401640d42ce9edf3c817428eea10ef437923e8a64f3a2c43c15c71cab8",
+      "slide-01.jpg": "e91485aacc2a929a5a738db76f09760798a7b091979706e984b16d1f228a42dd",
+      "slide-02.jpg": "04beef27401ed76d6d1e2656bd1378009fd7eed0ff2bc3512b3077201c19af2f",
+      "slide-03.jpg": "2ab7211dcab555ad00ee5263de0362c9f3a678a6f9c133038caa9e37f49e3600",
+      "slide-04.jpg": "5d377740735dfea15e16895d6437d9d19fec24c72a035b3f6162ca3e5ee406fa",
+      "slide-05.jpg": "7d126945ad26f2da8fef8329b1c35922d18a47fba538feafc82bc59382a20463"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-28-6",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 6,
+    "title": "Nadie te cuenta esto de las 12 uvas",
+    "folder": "queue/sp/2026-12-28/carousel-6",
+    "sha256": {
+      "carousel.json": "0212a152786f72e8f01c55ac8627c322333b7e98cbb4ff14b28fe461094befc2",
+      "slide-01.jpg": "20400e7bbd4dd716ffe9a24d4c5e8f8b5f7eca58c9efb07c75548f5ffb3758f5",
+      "slide-02.jpg": "049a30fa266d5af4b127376b786a930fdba0b8650827df61950257dc332f9ef3",
+      "slide-03.jpg": "99527951fe1aa997883dc616c47b80d08d123f12f6afad00f5e0c44b6128fffb",
+      "slide-04.jpg": "6b9f2058291c8e3604910f06cf904db307589cb1756ab6caa93e5ba70902dda6",
+      "slide-05.jpg": "33d71deb8387307846de724628d7d1c7f220015b0774e8ca10027f1ef9957252"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-27-2",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 2,
+    "title": "200,000 robot vacuums are called Rosie.",
+    "folder": "queue/sin/2026-12-27/carousel-2",
+    "sha256": {
+      "carousel.json": "dc04d9866529f6ab3d7bc4e0becc1afe1b4f55b92a2b3abae66628b8c0f6098d",
+      "slide-01.jpg": "09da1c429f05a491406292922585746b9aea38781532b965e20ed366b2054d4f",
+      "slide-02.jpg": "22bd3ed2d49a223451ef7705b27212d757336cfb6ead0a5daa8fb6c3ee014389",
+      "slide-03.jpg": "06423d9450630bf9ad262fc3221319a46eec39300637af2bea7378e4c9912139"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-27-3",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 3,
+    "title": "One robot at home: cooks or cleans?",
+    "folder": "queue/sin/2026-12-27/carousel-3",
+    "sha256": {
+      "carousel.json": "ebb4f6e2ec62305f2ffdcd3139dc80ff89340a829ef5b92bc1d779c775e0bc87",
+      "slide-01.jpg": "a72efbcb730eeb10113e9ae207d990bc7b526f24a71dfb0674876f45826ea77d",
+      "slide-02.jpg": "47f24154640e13b599ed8253fd332c32dcdaecc788f59cae2609dccc870dd434",
+      "slide-03.jpg": "ccbef5f17cff597e3997bd6fa729082004403c31e6ebbb2fccadf8b738b7c10b",
+      "slide-04.jpg": "d3ab8edb66cb48aeacc49b3ad5bc751bbd695d4430e78d8b3637b7e77ea73fdd"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-27-4",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 4,
+    "title": "3 jobs robots do while you sleep",
+    "folder": "queue/sin/2026-12-27/carousel-4",
+    "sha256": {
+      "carousel.json": "6e56ed6aeec594d59a4fea7f295e13071c551199536481e04e2edd521e887ad3",
+      "slide-01.jpg": "055dc49481287f918c142533e9f097139a8061d6e675918faba8633fec471923",
+      "slide-02.jpg": "7ae7d840f856a63fa921871cc62be1e29e79899511317c4040ec825c56c05f81",
+      "slide-03.jpg": "2bed87832845da8bff7cc62fb8852412154af8df78e96226a47383180e0df913",
+      "slide-04.jpg": "d58ff2cfef633bc5c4b055372af7048c7942ac169b6db220fe345dee5faed5cf",
+      "slide-05.jpg": "9947c8f37a892dc13b35fc4e68db77022593d574c536436d1caf7c5d065174a1"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-27-5",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 5,
+    "title": "Unpopular opinion: most robots don't need legs.",
+    "folder": "queue/sin/2026-12-27/carousel-5",
+    "sha256": {
+      "carousel.json": "50f39be843cb6bcdc0a152703a44ed035ffeabb8b9a543e8cc57767fca8fc2bb",
+      "slide-01.jpg": "cfb5d05e5270dcfc9925d4944a120958227fc3e455e248ca335dbeb12a5cee48",
+      "slide-02.jpg": "bba3969e660a0543755998c84bf0f169d0ecf049348197284aab0ad913ca2e9e",
+      "slide-03.jpg": "57bf7d9077984080412cf9837f37ac92112854693d6191c541ba1fdf62a0b4bf",
+      "slide-04.jpg": "b02546415cdadebaaf4761d8a1b188f4428aebd588ea9a09e7d290bd724ba0bb"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-27-6",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 6,
+    "title": "Pick a room. The robot starts there.",
+    "folder": "queue/sin/2026-12-27/carousel-6",
+    "sha256": {
+      "carousel.json": "7b4c4276b926d6619df4f3c06bc45d11907eb3cd5ed920937cb3977db83c9821",
+      "slide-01.jpg": "dae376d6c12a885fd180f84dbaa6256cd41613d068306f8f3c71778e74f94193",
+      "slide-02.jpg": "3c53f5d0cb2908dd2eb593c7716cbe240ad01c40099967cb4c4acc82d65a84a7",
+      "slide-03.jpg": "99de32948c29eb50460a2e2755bc85fd888528944e67221b440ea19fcea54830",
+      "slide-04.jpg": "954a2cbeede4ce8d52bfef345e2ef730e6bbd20772dcc1a46a68e8037a732bea",
+      "slide-05.jpg": "b586b5547f34be86771d201d2946abc8330b27082f7286d6f638d98bd2940b13"
+    },
+    "qa": "Every slide looked at on 22 December 2026 at the size it is posted: photo, words, spelling, credits. Photos under CC BY 2.0 with their authors in the caption, no people.",
     "market_timezone": "Europe/Paris"
   }
 ]

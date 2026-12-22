@@ -1,0 +1,156 @@
+{
+ "brand": "gms",
+ "title": "POV: the group chat finally became a dinner.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: the group chat finally became a dinner.",
+  "to": "say:2",
+  "y": 0.62,
+  "size": 104
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "42141.mp4",
+   "crop": [
+    350,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.0,
+   "grade": "warm"
+  },
+  {
+   "at": "say:2",
+   "clip": "42138.mp4",
+   "crop": [
+    100,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 4.2,
+   "grade": "warm"
+  },
+  {
+   "at": "say:3",
+   "clip": "42150.mp4",
+   "crop": [
+    660,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 0.5,
+   "grade": "warm"
+  },
+  {
+   "at": "say:4",
+   "clip": "42160.mp4",
+   "crop": [
+    630,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 2.6,
+   "grade": "warm"
+  },
+  {
+   "at": "say:5",
+   "clip": "42147.mp4",
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 0.3,
+   "grade": "warm"
+  },
+  {
+   "at": "say:6",
+   "clip": "42144.mp4",
+   "crop": [
+    1060,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 3,
+   "grade": "warm"
+  },
+  {
+   "at": "say:7",
+   "clip": "42143.mp4",
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 2,
+   "grade": "warm"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to the group chat.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.68,
+   "size": 108,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "P.O.V.: the group chat finally became a dinner.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "It took two months, and eleven polls.",
+   "caps": [
+    "It took two months",
+    "and eleven polls."
+   ]
+  },
+  {
+   "text": "One brought the cake."
+  },
+  {
+   "text": "One ate most of it."
+  },
+  {
+   "text": "One took forty photos."
+  },
+  {
+   "text": "And nobody wants to go home.",
+   "caps": [
+    "And nobody wants",
+    "to go home."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Send this to the group chat.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 31,
+  "gain": 0.35
+ }
+}

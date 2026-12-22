@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "title": "“Anywhere is fine.” It's never fine.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.91,
+  "caption": "“Anywhere is fine.” It's never fine.\n\nPizza? Had it yesterday. Pasta? Too heavy. Seafood? On a Sunday? So… where? “I said anywhere.”\n\nWho is this in your group? Tag them. They'll say it's not them.\n\n#friends #dinner #pizza #foodie #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural, en-US-EmmaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 44022, 44017, 44004, 2433, 2443, 43998, 44007, 44000"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 44022, 44017, 44004, 2433, 2443, 43998, 44007, 44000",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

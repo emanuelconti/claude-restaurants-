@@ -1,0 +1,158 @@
+{
+ "brand": "sin",
+ "title": "Today, this robot breaks a record on Mars.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hook": {
+  "text": "Today, this robot breaks a record on Mars.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 102
+ },
+ "say": [
+  {
+   "text": "Today, this robot breaks a record on Mars.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Five thousand, one hundred and twelve Martian days at work.",
+   "pause": 0.35,
+   "caps": [
+    "5,112",
+    "Martian days",
+    "at work."
+   ]
+  },
+  {
+   "text": "It was sent for two years. That was in 2012.",
+   "pause": 0.35,
+   "caps": [
+    "It was sent",
+    "for two years.",
+    "That was in 2012."
+   ]
+  },
+  {
+   "text": "No holidays. No mechanic. No spare wheels.",
+   "pause": 0.4,
+   "caps": [
+    "No holidays.",
+    "No mechanic.",
+    "No spare wheels."
+   ]
+  },
+  {
+   "text": "And tomorrow? Back to work.",
+   "pause": 0.35,
+   "caps": [
+    "And tomorrow?",
+    "Back to work."
+   ]
+  },
+  {
+   "text": "Send this to someone who never takes a day off.",
+   "pause": 0.2,
+   "caps": [
+    "Send this to someone",
+    "who never takes",
+    "a day off."
+   ]
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gpix.mp4",
+   "from": 112.25,
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "climb.mp4",
+   "from": 53.55,
+   "punch": 0.05,
+   "speed": 0.85,
+   "crop": [
+    690,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "clues.mp4",
+   "from": 124.0,
+   "punch": 0.05,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3+1.6",
+   "clip": "climb.mp4",
+   "from": 152.78,
+   "punch": 0.05,
+   "speed": 0.85,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "climb.mp4",
+   "from": 15.8,
+   "punch": 0.05,
+   "crop": [
+    1050,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "climb.mp4",
+   "from": 71.5,
+   "punch": 0.05,
+   "crop": [
+    600,
+    0,
+    530,
+    942
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "clues.mp4",
+   "from": 160.6,
+   "punch": 0.05,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 66,
+  "gain": 0.36
+ }
+}

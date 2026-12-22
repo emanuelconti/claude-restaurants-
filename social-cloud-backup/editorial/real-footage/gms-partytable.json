@@ -1,0 +1,188 @@
+{
+ "brand": "gms",
+ "title": "Big party or small table? Pick one.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Big party or small table? Pick one.",
+  "to": "say:2",
+  "y": 0.44,
+  "size": 112
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "51538.mp4",
+   "from": 2.2,
+   "stack": [
+    {
+     "crop": [
+      300,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "42144.mp4",
+     "from": 1,
+     "crop": [
+      350,
+      0,
+      1215,
+      1080
+     ],
+     "grade": "warm"
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "at": "say:2",
+   "clip": "51537.mp4",
+   "crop": [
+    570,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 0.3
+  },
+  {
+   "at": "say:3",
+   "clip": "51540.mp4",
+   "crop": [
+    1240,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 27.7
+  },
+  {
+   "at": "say:4",
+   "clip": "42140.mp4",
+   "crop": [
+    880,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 5,
+   "grade": "warm"
+  },
+  {
+   "at": "say:5",
+   "clip": "42151.mp4",
+   "crop": [
+    400,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 0.2,
+   "grade": "warm"
+  },
+  {
+   "at": "say:5+1.1",
+   "clip": "42148.mp4",
+   "crop": [
+    450,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 5,
+   "grade": "warm"
+  },
+  {
+   "at": "say:6",
+   "clip": "51530.mp4",
+   "from": 2,
+   "stack": [
+    {
+     "crop": [
+      705,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "42139.mp4",
+     "from": 1.5,
+     "crop": [
+      100,
+      0,
+      1215,
+      1080
+     ],
+     "grade": "warm"
+    }
+   ],
+   "grade": "warm"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Party",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.36,
+   "size": 130
+  },
+  {
+   "text": "or table?",
+   "at": "say:6+0.4",
+   "to": 99,
+   "y": 0.86,
+   "size": 130,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Big party, or small table? Pick one.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Team party."
+  },
+  {
+   "text": "Glitter, sparklers, and no bedtime.",
+   "caps": [
+    "Glitter,",
+    "sparklers,",
+    "and no bedtime."
+   ]
+  },
+  {
+   "text": "Team table."
+  },
+  {
+   "text": "Candles, cake, and second helpings.",
+   "caps": [
+    "Candles, cake,",
+    "and second helpings."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Party, or table? Tell me.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 34,
+  "gain": 0.35
+ }
+}

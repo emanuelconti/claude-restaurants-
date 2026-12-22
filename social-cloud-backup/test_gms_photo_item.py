@@ -62,6 +62,19 @@ class GmsPhotoItemChecks(unittest.TestCase):
         (reel / 'reel.json').write_text(json.dumps({'photos': [BASE + 'a.jpg']}))
         self.assertIn('a', G.shown_on('2026-12-21'))
 
+    def test_the_companion_of_a_footage_reel_may_use_a_busy_card_but_keeps_every_other_rule(self):
+        s = self.spec(layout='film', points=[], cards=['a'], cta_card='a', cta_title='Tag her.')
+        self.assertTrue(any('already in GMS' in p for p in G.problems(s)))
+        self.assertEqual(G.problems(s, companion=True), [])
+        self.assertTrue(any('already used' in p for p in G.problems(dict(s, title='An old title'), companion=True)))
+
+    def test_a_reel_of_a_high_slot_gets_a_folder_the_publisher_accepts(self):
+        self.assertEqual(G.reel_folder_for('2026-12-21', 5).name, 'reel-5')
+        self.assertEqual(G.reel_folder_for('2026-12-21', 9).name, 'reel-2')
+        for n in range(1, 9):
+            (G.ROOT / f'queue/gms/2026-12-21/reel-{n}').mkdir()
+        self.assertIsNone(G.reel_folder_for('2026-12-21', 9))
+
     def test_avoided_cards_repeats_and_six_tags_are_refused(self):
         self.assertTrue(any('marked avoid' in p for p in G.problems(self.spec(cards=['car', 'c', 'd', 'e'], cta_card='car'))))
         self.assertTrue(any('repeats' in p for p in G.problems(self.spec(cards=['b', 'c', 'c', 'e']))))

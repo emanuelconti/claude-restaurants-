@@ -64,10 +64,10 @@ class ClipReel(unittest.TestCase):
 
     def test_two_people_talk_each_with_a_voice_and_a_colour(self):
         import numpy as np
-        import voicestory as V
+        from voicestory import SR
         calls, seen = [], []
-        say = lambda text, voice, rate, *a: calls.append((text, voice, rate)) or (np.full(V.SR, 0.5, np.float32), [(0.1, text)])
-        with tempfile.TemporaryDirectory() as t, patch.object(V, 'edge_say', say), \
+        say = lambda text, voice, rate, *a: calls.append((text, voice, rate)) or (np.full(SR, 0.5, np.float32), [(0.1, text)])
+        with tempfile.TemporaryDirectory() as t, patch.object(C, 'ask_voice', say), \
                 patch.object(C, 'spoken', side_effect=lambda *a: seen.append(a[4]) or []):
             Image.new('RGB', (900, 1200), (200, 30, 30)).save(f'{t}/p.jpg')
             spec = {'brand': 'sp', 'title': 'x', 'voice': 'narrator', 'rate': '+4%', 'hook': {'text': 'Pizza?', 'to': 0.5}, 'shots': [{'at': 0, 'photo': f'{t}/p.jpg'}],

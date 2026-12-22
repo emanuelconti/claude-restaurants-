@@ -1,0 +1,152 @@
+{
+ "brand": "gms",
+ "title": "You've been doing Christmas toasts wrong.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "You've been doing Christmas toasts wrong.",
+  "to": "say:2",
+  "y": 0.62,
+  "size": 108
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "42139.mp4",
+   "crop": [
+    250,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.0,
+   "grade": "warm"
+  },
+  {
+   "at": "say:2",
+   "clip": "42138.mp4",
+   "crop": [
+    540,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 11,
+   "grade": "warm"
+  },
+  {
+   "at": "say:3",
+   "clip": "42143.mp4",
+   "crop": [
+    950,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 4.4,
+   "grade": "warm"
+  },
+  {
+   "at": "say:4",
+   "clip": "42155.mp4",
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 1.6,
+   "grade": "warm"
+  },
+  {
+   "at": "say:5",
+   "clip": "42143.mp4",
+   "crop": [
+    1150,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 0,
+   "grade": "warm"
+  },
+  {
+   "at": "say:6",
+   "clip": "42141.mp4",
+   "crop": [
+    650,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 4.2,
+   "grade": "warm"
+  },
+  {
+   "at": "say:7",
+   "clip": "42144.mp4",
+   "crop": [
+    1060,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "from": 3.2,
+   "grade": "warm"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Try it tonight.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.68,
+   "size": 124,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "You've been doing Christmas toasts wrong.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Don't toast to health."
+  },
+  {
+   "text": "Don't toast to success."
+  },
+  {
+   "text": "Look at one person."
+  },
+  {
+   "text": "Say one thing you love about them.",
+   "caps": [
+    "Say one thing",
+    "you love about them."
+   ]
+  },
+  {
+   "text": "Then clink.",
+   "pause": 0.3
+  },
+  {
+   "text": "Try it tonight.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 33,
+  "gain": 0.35
+ }
+}
