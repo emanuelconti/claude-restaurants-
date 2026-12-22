@@ -95,23 +95,21 @@ window.sxEarth=function(box,opt,cb){
   ' o.rgb+=vec3(dn)*(1.5/255.)*step(.004,o.a)*(1.-a*.85);',
   ' gl_FragColor=clamp(o,0.,1.);',
   '}'].join('\n');
-  /* the cities: one small white light each, set on the sphere here, round and sharp, going out as it passes behind the edge.
-     White and nothing else: a hair of shade keeps it apart from the clouds, and a fine ring opens around it, lying on the
-     ground. k is when a city's own ring opens, so they answer one another and never all at once. */
-  var CV=['attribute vec3 c;attribute float k;uniform float uLon,uDot,uBeat;varying vec2 w;varying vec3 q;',
+  /* the cities: one point of white light each, set on the sphere here, as fine as a star, going out as it passes behind the
+     edge. White and nothing else: a hair of shade keeps it apart from the clouds, and now and then its glow swells and
+     settles. k is when a city's own glow swells, so they answer one another and never all at once. */
+  var CV=['attribute vec3 c;attribute float k;uniform float uLon,uDot,uBeat;varying vec2 q;',
   'void main(){float co=cos(uLon),so=sin(uLon);vec3 a=vec3(c.x*co-c.z*so,c.y,c.x*so+c.z*co);',
   ' float cl=cos(.38),sl=sin(.38);a=vec3(a.x,a.y*cl-a.z*sl,a.y*sl+a.z*cl);',
   ' float cr=cos(.17),sr=sin(.17);a=vec3(cr*a.x+sr*a.y,-sr*a.x+cr*a.y,a.z);',
-  ' w=length(a.xy)>.001?normalize(a.xy):vec2(1.,0.);q=vec3(max(a.z,.2),smoothstep(.02,.27,a.z),min(fract(uBeat+k)*2.2,1.));',
-  ' gl_Position=vec4(a.xy*.84,0.,1.);gl_PointSize=uDot*40.;}'].join('\n');
+  ' q=vec2(smoothstep(.02,.27,a.z),min(fract(uBeat+k)*2.2,1.));',
+  ' gl_Position=vec4(a.xy*.84,0.,1.);gl_PointSize=uDot*16.;}'].join('\n');
   var CF=['#ifdef GL_FRAGMENT_PRECISION_HIGH','precision highp float;','#else','precision mediump float;','#endif',
-  'varying vec2 w;varying vec3 q;',
-  'void main(){vec2 p=(gl_PointCoord-.5)*40.;p.y=-p.y;',
-  ' float r=length(p),d=length(vec2(dot(p,w)/q.x,dot(p,vec2(-w.y,w.x))));',
-  ' float core=1.-smoothstep(1.55,2.35,r);',
-  ' float ring=(1.-smoothstep(.25,1.05,abs(d-2.4-13.*q.z)))*(1.-q.z)*smoothstep(0.,.12,q.z)*.62;',
-  ' float white=max(core,ring),shade=exp(-r*r/9.)*.42;',
-  ' gl_FragColor=vec4(vec3(white),white+shade*(1.-white))*q.y;}'].join('\n');
+  'varying vec2 q;',
+  'void main(){float r=length(gl_PointCoord-.5)*16.,core=1.-smoothstep(.8,1.55,r);',
+  ' float glow=exp(-r*r/7.)*(.3+1.8*q.y*(1.-q.y));',
+  ' float white=max(core,glow),shade=exp(-r*r/6.)*.4;',
+  ' gl_FragColor=vec4(vec3(white),white+shade*(1.-white))*q.x;}'].join('\n');
   /* no status query until the link is done: asking earlier would wait for the compiler */
   function sh(t,s){ var o=gl.createShader(t); gl.shaderSource(o,s); gl.compileShader(o); return o; }
   function prog(v,f){ var p=gl.createProgram(); gl.attachShader(p,v); gl.attachShader(p,f); gl.linkProgram(p); return p; }
@@ -136,7 +134,7 @@ window.sxEarth=function(box,opt,cb){
   function vec(c){ var o=c[0]*Math.PI/180, l=c[1]*Math.PI/180; return [Math.cos(l)*Math.sin(o),Math.sin(l),Math.cos(l)*Math.cos(o)]; }
   var CT=(opt.cities||window.sxCities).map(vec), UC=null, cbuf=null, ca=0, ck=0;
   if(dots){ UC=names(pc,['uLon','uDot','uBeat']); ca=gl.getAttribLocation(pc,'c'); ck=gl.getAttribLocation(pc,'k');
-    /* a ring opens every BEAT seconds in each city, for a little under half of them. None is open on the first frame, which is the poster */
+    /* the glow swells every BEAT seconds in each city, for a little under half of them. All are at rest on the first frame, which is the poster */
     var data=[]; CT.forEach(function(v,i){ data.push(v[0],v[1],v[2],.47+.53*((.72+i*.618)%1)); });
     cbuf=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,cbuf); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.STATIC_DRAW);
     gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA); }
