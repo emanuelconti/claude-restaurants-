@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## Delivery follow-up,22 December08:50UTC
+
+The primary editor admitted sp-2026-12-23-2 from row44 after adding its own23December Reel. All three JPGs and carousel.json independently match the exact hashes of the images actually viewed in the Codex review. No new rendering or audio approval is claimed. The carousel is eligible independently of the companion Reel's explicit owner-OK hold. Queue937 and16existing holds are preserved.
+
+Both the original933-item preparation and current937-item local suites pass176tests, with three known optional-dependency skips. Initial cloud50936822802 executed99fada73:176tests/725actualMP4checks/hashchecks pass, then correctly refuses14existing holds; the drafts were outside that earlier active queue. One subsequent validate51014825141 is checking the meaningful primary admission and new media, not retrying unchanged holds. Full approval remains unclaimed pending its actual outcome and the16editorial holds.
+
+No23December engagement result yet. Last closed21December carousel still has0public likes/comments; private views, saves, shares, follows and watch-through remain unavailable. Stop additional preparation now that the primary has filled the structural short day; preserve its new Reel and existing owner review. No source, language or layout winner is invented.
+
+
 ## OTTIMIZZAZIONE 2026-12-22:23December photo-only backup
 
 Observed/failed: last closed21December has one feed carousel, "Deja de poner «€» en cada precio", with0likes/0comments in the current snapshot. Its heldReel did not publish and is not a0-view observation. Privateviews/retention/follows/saves/shares unavailable. No measuredformat/languagewinner or3xreplicationtrigger can be asserted for this brand from missingviews.
