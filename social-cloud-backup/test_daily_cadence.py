@@ -1,7 +1,7 @@
 """Owner, 12 December 2026: more Reels a day, alternating with carousels, Threads and Pinterest unchanged."""
 import datetime as dt
 import unittest
-from policy import CADENCE_FROM, daily_cap, daily_inventory_complete, next_item, post_hours, target, timezone_for
+from policy import CADENCE_FROM, CADENCE_HOURS, daily_cap, daily_inventory_complete, next_item, post_hours, target, timezone_for
 
 
 class DailyCadence(unittest.TestCase):
@@ -41,6 +41,20 @@ class DailyCadence(unittest.TestCase):
         self.assertFalse(daily_inventory_complete(mix(6, 1), day))
         self.assertFalse(daily_inventory_complete(mix(4, 0), day))
         self.assertFalse(daily_inventory_complete(mix(0, 3), day))
+
+    def test_eight_slots_in_the_holidays_then_six_again(self):
+        # Owner, 22 December 2026: the triple on every account for the holidays, as a rule that ends by itself.
+        for brand in ('sp', 'sin'):
+            for day, slots in (('2026-12-22', 8), ('2027-01-06', 8), ('2027-01-07', 6 if brand == 'sin' else len(CADENCE_HOURS['sp']))):
+                hours = post_hours(brand, day)
+                self.assertEqual((len(hours), list(hours)), (slots, sorted(set(hours))), (brand, day))
+                self.assertEqual(daily_cap('ig', 99, day, brand), slots)
+        self.assertEqual(len(post_hours('gms', '2026-12-25')), 16)
+        mix = lambda reels, carousels: [dict(slot=i, kind='reel') for i in range(reels)] + \
+            [dict(slot=10 + i) for i in range(carousels)]
+        self.assertTrue(daily_inventory_complete(mix(2, 5), '2026-12-24'))
+        self.assertFalse(daily_inventory_complete(mix(0, 7), '2026-12-24'))
+        self.assertFalse(daily_inventory_complete(mix(2, 5), '2027-01-07'))
 
 
 if __name__ == '__main__':

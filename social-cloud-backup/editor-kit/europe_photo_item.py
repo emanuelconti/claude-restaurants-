@@ -12,9 +12,10 @@ spec.json, one post:
      "photos": ["https://images.pexels.com/photos/1/pexels-photo-1.jpeg", ...],   cover, one per point, last slide
      "cta": {"title": "¿A quién le toca hoy?", "line": "Mándaselo."},
      "body": "...", "tags": "#a #b", "sources": ["..."],
-     "credits": [{"by": "Pexels, photo 1", "license": "Pexels licence"}], "text_y": 0.12}
+     "credits": [{"by": "Pexels, photo 1", "license": "Pexels licence"}], "text_y": 0.12, "box": "white"}
 
-"format" is a number of VIRAL_FORMATS.md; "layout" is native (words in white boxes, as typed in the app) or punch.
+"format" is a number of VIRAL_FORMATS.md; "layout" is native (words as typed in the app; "box"
+white, black or bare, never the same two posts in a row; "|" starts a new line) or punch. A title keeps no "|".
 A photo comes from Pexels or Unsplash by its own image address, from NASA's library (images-assets.nasa.gov), or from
 a file kept in editorial/sources with its author and licence. Never an AI picture, never a photo this account showed
 in the 14 days before.
@@ -39,7 +40,7 @@ REUSE_DAYS = 14
 
 
 def words(text):
-    return len([w for w in str(text or '').split() if not w.startswith('#')])
+    return len([w for w in str(text or '').replace('|', ' ').split() if not w.startswith('#')])
 
 
 def photo_key(src):
@@ -100,6 +101,8 @@ def problems(spec, items, new=True):
         p.append('format must be 1 to 14')
     if spec.get('layout', 'native') not in ('native', 'punch'):
         p.append('layout must be native or punch')
+    if spec.get('box', 'white') not in ('white', 'black', 'bare') or '|' in spec['title']:
+        p.append('box must be white, black or bare, and the title has no "|"')
     if words(spec['title']) > 9:
         p.append(f"title has {words(spec['title'])} words, at most 9")
     p += [f'point {i} has {words(t)} words, at most 10' for i, t in enumerate(spec['points'], 1) if words(t) > 10]
@@ -132,12 +135,12 @@ def render(spec):
     full = lambda s: str(ROOT / s) if s.startswith('editorial/') else s
     pc.render(dict(brand=LOOK[spec['brand']], layout=spec.get('layout', 'native'), title=spec['title'], points=spec['points'],
                    photos=[full(s) for s in spec['photos']], cta=dict(spec['cta'], pill=HANDLE[spec['brand']]),
-                   text_y=spec.get('text_y', 0.12), caption=caption(spec),
+                   text_y=spec.get('text_y', 0.12), box=spec.get('box', 'white'), caption=caption(spec),
                    credits='; '.join(f"{c['by']} ({c['license']})" for c in spec['credits'])), out)
     path = out / 'carousel.json'
     meta = json.loads(path.read_text(encoding='utf-8'))
-    meta.update(date=spec['date'], slot=spec['slot'], format=spec['format'], layout=spec.get('layout', 'native'),
-                points=spec['points'], photo_sources=spec['photos'], sources=spec.get('sources', []))
+    meta.update(date=spec['date'], slot=spec['slot'], format=spec['format'], layout=spec.get('layout', 'native'), box=spec.get('box', 'white'),
+                points=[pc.spoken(x) for x in spec['points']], photo_sources=spec['photos'], sources=spec.get('sources', []))
     path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     return out
 

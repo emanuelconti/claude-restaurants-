@@ -11,7 +11,8 @@ spec.json: {"brand": "sowld|sp|gms", "title": "...", "points": [[heading, line, 
             "photos": [7 sources: Unsplash id "1544982560-63ad67a35c23" or an https URL or a local path],
             "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "...",
             "layout": "classic" (default) | "punch" (one huge line over a full photo) | "native" (the words in white
-            boxes on the plain photo, like a caption typed in the app; "text_y" 0-1 or one per slide moves them) |
+            boxes on the plain photo, like a caption typed in the app; "text_y" 0-1 or one per slide moves them; "box"
+            white, black or bare changes the look from post to post; a "|" in the words starts a new line) |
             "bold" (few big words above the photo, no numbers) | "list" (the same, numbered) | "film" (the look of
             videokit3d/punchfilm.py: the words over the photo's own blurred colours, the whole photo as a card under
             them; best for GMS prints),
@@ -227,6 +228,11 @@ def missing_glyphs(text, path):
     return ''.join(out)
 
 
+def spoken(text):
+    """The words without the "|" that only marks a new line."""
+    return ' '.join(str(text).replace('|', ' ').split())
+
+
 def glyph_issues(spec):
     """Every word the slides draw, checked against the font that draws it."""
     b = BRANDS[spec['brand']]
@@ -424,7 +430,7 @@ MAX_WORDS = dict(title=9, punch=10, heading=6, line=14, kicker=6)
 
 
 def word_issues(spec):
-    n = lambda t: len(str(t).split())
+    n = lambda t: len(spoken(t).split())
     issues = []
     if n(spec['title']) > MAX_WORDS['title']:
         issues.append(f"title has {n(spec['title'])} words, at most {MAX_WORDS['title']}")
@@ -474,7 +480,7 @@ def balanced(text, f, n, max_w):
         w = [f.getlength(x) for x in ls]
         if max(w) > max_w:
             continue
-        loose = sum(x.split()[-1].lower().strip('«"\'') in LOOSE for x in ls[:-1])
+        loose = sum(x.split()[-1].lower().strip('«"\'') in LOOSE or x.split()[-1].isdigit() for x in ls[:-1])  # "45 km" stays whole
         ends = sum(x[-1] in '.,:;?!»' for x in ls[:-1])  # a line that ends where the sentence pauses reads best
         score = (max(w) - min(w)) / max_w + 0.5 * loose - 0.35 * ends
         if best is None or score < best[0]:
@@ -497,19 +503,33 @@ def text_boxes(img, lines, f, y, ink, paper, pad=(30, 14), radius=22):
     return y + len(lines) * step + 10
 
 
-def slide_native(b, text, img, y=0.14, note='', size=84):
+BOXES = {'white': ((14, 14, 18, 255), (255, 255, 255, 255)), 'black': ((255, 255, 255, 255), (12, 12, 16, 235)), 'bare': None}
+
+
+def slide_native(b, text, img, y=0.14, note='', size=84, box='white'):
     """Owner, 22 December 2026: posts die because they look machine-made. The plain photo, no brand frame, the words
     in white boxes as a person would type them in the app; the handle small at the bottom."""
     s = cover(img, W, H, 0.45)
-    f, ls = fit(text, b['display'], size, 58, W - 190, 4, 750)
-    ls = balanced(text, f, len(ls), W - 190)
+    size = size + 14 if box == 'bare' else size
+    if '|' in text:  # the writer chose the lines
+        ls = [x.strip() for x in text.split('|')]
+        f = next(f for f in (font(b['display'], z, 750) for z in range(size, 40, -2)) if max(map(f.getlength, ls)) <= W - 190)
+    else:
+        f, ls = fit(text, b['display'], size, 58, W - 190, 4, 750)
+        ls = balanced(text, f, len(ls), W - 190)
     asc, desc = f.getmetrics()
     tall = len(ls) * (asc + desc + 18) + 10
     if note:
         fn, ln = fit(note, b['display'], 52, 40, W - 220, 2, 700)
         tall += 24 + len(ln) * (sum(fn.getmetrics()) + 10) + 10
     top = min(max(int(y * H), 60), H - tall - 110)  # the words never reach the handle at the bottom
-    end = text_boxes(s, ls, f, top, (14, 14, 18, 255), (255, 255, 255, 255))
+    if BOXES[box]:
+        end = text_boxes(s, ls, f, top, *BOXES[box])
+    else:  # white letters with a dark edge, no box
+        d = ImageDraw.Draw(s)
+        for k, row in enumerate(ls):
+            d.text(((W - f.getlength(row)) / 2, top + 14 + k * (asc + desc + 6)), row, font=f, fill=(255, 255, 255), stroke_width=9, stroke_fill=(10, 10, 14))
+        end = top + len(ls) * (asc + desc + 6) + 24
     if note:
         text_boxes(s, ln, fn, end + 14, (255, 255, 255, 255), b['accent'] + (255,), pad=(24, 10), radius=18)
     d = ImageDraw.Draw(s)
@@ -547,9 +567,10 @@ def render(spec, out):
     if layout == 'native':
         ys = spec.get('text_y', 0.14)
         ys = ys if isinstance(ys, list) else [ys] * len(imgs)
-        slides = [slide_native(b, spec['title'], imgs[0], ys[0], size=92)]
-        slides += [slide_native(b, pt if isinstance(pt, str) else pt[0], imgs[i], ys[i]) for i, pt in enumerate(spec['points'], 1)]
-        slides.append(slide_native(b, spec['cta']['title'], imgs[-1], ys[-1], spec['cta']['line']))
+        box = spec.get('box', 'white')
+        slides = [slide_native(b, spec['title'], imgs[0], ys[0], size=92, box=box)]
+        slides += [slide_native(b, pt if isinstance(pt, str) else pt[0], imgs[i], ys[i], box=box) for i, pt in enumerate(spec['points'], 1)]
+        slides.append(slide_native(b, spec['cta']['title'], imgs[-1], ys[-1], spec['cta']['line'], box=box))
         return save(slides, spec, out, layout)
     slides = [slide_cover(b, spec['title'], imgs[0], brand, accent)]
     if layout == 'punch':

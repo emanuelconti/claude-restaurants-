@@ -69,6 +69,14 @@ class NativeLook(unittest.TestCase):
             band = s.crop((0, P.H - 100, P.W, P.H - 80)).getextrema()
             self.assertTrue(all(hi < 60 for _, hi in band), band)
 
+    def test_every_box_style_draws_the_note_as_one_line(self):
+        dark = Image.new('RGB', (1080, 1350), (20, 20, 20))
+        accent = P.BRANDS['sowld']['accent']
+        for box in P.BOXES:
+            s = P.slide_native(P.BRANDS['sowld'], 'Yes or no?|One word.', dark, 0.1, 'One word in the comments.', box=box)
+            ys = [y for y in range(0, P.H, 4) if any(s.getpixel((x, y)) == accent for x in range(300, 780, 12))]
+            self.assertTrue(ys and max(ys) - min(ys) < 110, (box, ys[:1], ys[-1:]))
+
     def test_queue_keeps_the_file_as_it_was_and_binds_every_file(self):
         with tempfile.TemporaryDirectory() as t:
             root = Path(t)

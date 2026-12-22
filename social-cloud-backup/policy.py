@@ -24,10 +24,16 @@ GMS_MAX_HOURS = tuple(range(8, 24))
 TRIPLE_FROM = '2026-12-22'
 TRIPLE_SIN_HOURS = (9, 11, 13, 15, 18, 21)
 GMS_CHANNEL_CAPS = {'threads': 6, 'pinterest': 4, 'youtube': 6}
+# Owner, 22 December 2026: "il triplo in tutti gli account per le vacanze, impostala come regola". Until Epiphany
+# SocialPerks and Sowld have eight slots a day, the ceiling of their own publishers (DAILY_CAP): six posts plus room
+# for Reels made of real footage. From 7 January the six slots above apply again, nobody has to change anything.
+HOLIDAY_FROM, HOLIDAY_TO = '2026-12-22', '2027-01-06'
+HOLIDAY_HOURS = {'sp': (10, 12, 13, 14, 17, 19, 20, 22), 'sin': (9, 11, 13, 15, 17, 18, 20, 21)}
 
 def post_hours(brand, day=None):
  """The publishing hours of one account on one market day."""
  if brand == 'gms' and day and day >= GMS_MAX_FROM: return GMS_MAX_HOURS
+ if brand in HOLIDAY_HOURS and day and HOLIDAY_FROM <= day <= HOLIDAY_TO: return HOLIDAY_HOURS[brand]
  if brand == 'sin' and day and day >= TRIPLE_FROM: return TRIPLE_SIN_HOURS
  return CADENCE_HOURS[brand] if day and day >= CADENCE_FROM else POST_HOURS[brand]
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
@@ -147,6 +153,8 @@ def daily_inventory_complete(items, day):
  # Owner, 20 December: a GMS day may hold up to 20 items (15-20 posts a day), still at least one Reel and one carousel.
  if day >= GMS_MAX_FROM and items and all(x.get('brand') == 'gms' for x in items):
   return 2 <= len(items) <= 20 and 1 <= reels < len(items)
+ # Owner, 22 December: up to eight in the holiday window, still at least one Reel and one carousel.
+ if HOLIDAY_FROM <= day <= HOLIDAY_TO: return 2 <= len(items) <= 8 and 1 <= reels < len(items)
  # Owner, 12 December: from CADENCE_FROM a day holds 2 to 6 items, at least one Reel and one carousel.
  if day >= CADENCE_FROM: return 2 <= len(items) <= 6 and 1 <= reels < len(items)
  return day >= '2026-12-04' and len(items) in (2, 3) and 1 <= reels < len(items)

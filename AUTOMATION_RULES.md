@@ -32,3 +32,15 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 - Every producer run reads `performance/OPTIMISATION.md` (all accounts, rewritten every 4 hours by the publisher) and `performance/<brand>.json`, repeats the hook and format of the best recent post twice, pauses a format below the median two runs in a row, and writes it in `editorial/optimisation-<date>.md`. All sessions read that file before choosing a topic, so they learn from each other.
 - Owner on the Reels so far: "super AI e schifosi". No Reel on an empty paper background: every beat shows a real photo or real footage full screen, words as a person types them in the app (the `native` look of `editor-kit/photo_carousel.py`).
 - Free sources already checked: Mixkit clips marked "Stock Video Free License" (commercial and social use, no credit needed; never the "Restricted" ones), NASA images (images-api.nasa.gov), Pexels.
+
+## 5. One tool per job (improve these, do not write another one)
+| Job | Tool |
+|---|---|
+| Reel from real clips and photos, full screen, words as typed in the app, real recordings or a Microsoft voice | `social-cloud-backup/videokit3d/clipreel.py` |
+| Fast Reel of 7 to 12 s from still photos | `social-cloud-backup/editor-kit/punch_reel.py` |
+| Photo posts for SocialPerks and Sowld: check, draw, put in the queue | `social-cloud-backup/editor-kit/europe_photo_item.py` |
+| Photo posts for Good Message Studio | `social-cloud-backup/editor-kit/gms_photo_item.py` |
+| What worked, all accounts | `social-cloud-backup/optimise.py`, result in `performance/OPTIMISATION.md` |
+
+- Holidays, 22 December to 6 January: SocialPerks and Sowld have 8 slots a day (`HOLIDAY_HOURS` in `policy.py`), Good Message Studio 16. From 7 January SocialPerks and Sowld go back to 6 by themselves.
+- Voices of real people from a real recording (mission control, an archive): `"voiced": true, "voice_source": "recording"` in `reel.json`, so the post is not called AI. A synthetic voice never gets that line.
