@@ -8,6 +8,12 @@ every 3-4 hours; "voi tutti Claude e GPT vi organizzate tra di voi").
     python3 gms_photo_item.py redraw spec.json              # a queued post not yet published, drawn again in place
     python3 gms_photo_item.py requeue spec.json "what changed, what you inspected"   # same id and publish_order
 
+    python3 gms_photo_item.py reel spec.json <folder with reel.mp4 and cover.jpg> "what you inspected"
+
+"reel" queues a Reel of real footage made with videokit3d/clipreel.py. Its spec is a film spec (below) plus "voice" (a
+Microsoft voice name, or "recording" for real people) and "footage" (the clips and their licence); the film post is drawn
+as the companion carousel, which is never posted, so the 2-day card rule does not apply to it.
+
 A card with "frame" in gms_cards.json (a shop photo with a rounded white border, that fraction of each side) is always
 cropped inside it, whatever crop the spec gives, so its white corners never reach a slide.
 
@@ -144,7 +150,7 @@ def gms_slots():
     return 20
 
 
-def problems(spec, folder_must_be_free=True):
+def problems(spec, folder_must_be_free=True, companion=False):
     p = []
     key_of = lambda src: src.split('#')[0]
     for k in ('date', 'slot', 'title', 'hook', 'points', 'cards', 'cta_card', 'body', 'ask', 'close', 'tags'):
@@ -211,7 +217,7 @@ def problems(spec, folder_must_be_free=True):
         p.append('a card repeats inside the post (only the last slide may repeat the cover)')
     if key_of(spec['cta_card']) in keys[1:]:
         p.append('the last slide may repeat the cover card only')
-    for d in (shift(day, -1), day, shift(day, 1)):
+    for d in () if companion else (shift(day, -1), day, shift(day, 1)):
         used = shown_on(d)
         for k in set(keys + [key_of(spec['cta_card'])]):
             where = used.get(k, set()) - ({f'carousel-{slot}'} if d == day and not folder_must_be_free else set())
@@ -317,7 +323,7 @@ def requeue(spec_path, qa):
     print('requeued', item_id, 'publish_order', entry.get('publish_order'))
 
 
-def draw(spec):
+def draw(spec, short=True):
     """Slides, carousel.json and tiktok.mp4 in queue/gms/<date>/carousel-<slot>; the spec is kept in editorial/."""
     sys.path.insert(0, str(CODE / 'publishers' / 'gms'))
     sys.path.insert(0, str(HERE))
@@ -337,10 +343,12 @@ def draw(spec):
     meta.update(date=day, slot=slot, points=spec['points'], photos=photos, cards=list(spec['cards']) + [spec['cta_card']])
     if viral:
         meta.update(format=spec['format'], layout=pspec['layout'])
-    if pspec['layout'] == 'film':
+    if pspec['layout'] == 'film' and short:
         meta['short'] = 'punchfilm'
     (folder / 'carousel.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1))
-    if pspec['layout'] == 'film':
+    if not short:  # the companion of a Reel: the Reel is its video
+        pass
+    elif pspec['layout'] == 'film':
         film_short(spec, photos, folder / 'tiktok.mp4')
     else:
         shutil.move(CR.build(str(folder), names), folder / 'tiktok.mp4')
@@ -409,6 +417,55 @@ def queue(spec_path, qa):
               '(policy.daily_inventory_complete); controller.py --validate fails until it has them.')
 
 
+def reel_folder_for(day, slot):
+    """The publisher accepts reel-1 to reel-8 only (controller.reel_folder), while a GMS slot goes up to 20: a higher
+    slot takes the first free number, and queue.json says which in reel_dir."""
+    base = ROOT / 'queue' / 'gms' / day
+    return next((base / f'reel-{n}' for n in [slot, *range(2, 9), 1] if n <= 8 and not (base / f'reel-{n}').exists()), None)
+
+
+def queue_reel(spec_path, source, qa):
+    """A clipreel.py Reel with its companion; a synthetic voice is declared in reel.json, a real recording is not AI."""
+    spec = json.loads(Path(spec_path).read_text())
+    p = problems(spec, companion=True)
+    if spec.get('layout') != 'film':
+        p.append('the companion of a Reel uses layout film')
+    if not spec.get('voice') or not spec.get('footage'):
+        p.append('a Reel needs "voice" and "footage" (clips and licence)')
+    if len(qa.strip()) < 40:
+        p.append('qa: say what you inspected (every shot, the words, the sound), at least 40 characters')
+    out = reel_folder_for(spec['date'], spec['slot'])
+    if not out:
+        p.append('the day already has eight Reel folders')
+    if p:
+        sys.exit('not queued:\n- ' + '\n- '.join(p))
+    sys.path.insert(0, str(CODE))
+    import media_checks as M
+    day, slot = spec['date'], spec['slot']
+    draw(spec, short=False)
+    comp = ROOT / 'queue' / 'gms' / day / f'carousel-{slot}'
+    out.mkdir()
+    for n in ('reel.mp4', 'cover.jpg'):
+        shutil.copyfile(Path(source) / n, out / n)
+    info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)
+    real = spec['voice'] == 'recording'
+    meta = dict(date=day, title=spec['title'], video='reel.mp4', cover='cover.jpg', seconds=round(info['seconds'], 2), caption=caption(spec),
+                layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
+                engine='videokit3d/clipreel.py (real footage full screen)', music='videokit3d/music3d.py, original track written in code',
+                format=spec['format'], slot=slot, sources=[], footage=spec['footage'])
+    (out / 'reel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
+    M.check_reel_folder(out, spec['title'])
+    items, raw = queue_items(), QUEUE.read_text()
+    sha = lambda folder: {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(folder.iterdir()) if f.is_file()}
+    items.append(dict(id=f'gms-{day}-{slot}', brand='gms', date=day, slot=slot, title=spec['title'], folder=f'queue/gms/{day}/carousel-{slot}',
+                      sha256=sha(comp), qa='Companion of the Reel, never posted on its own. ' + qa.strip(), market_timezone='Asia/Singapore',
+                      publish_order=1 + max([i.get('publish_order', 0) for i in items if i.get('brand') == 'gms' and i.get('date') == day] + [0]),
+                      kind='reel', reel_dir=out.name, reel_sha256=sha(out),
+                      reel_qa=f"{qa.strip()} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB."))
+    QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''))
+    print('Reel queued', items[-1]['id'], 'publish_order', items[-1]['publish_order'])
+
+
 def free_cards(day):
     near = {}
     for d in (shift(day, -1), day, shift(day, 1)):
@@ -438,5 +495,7 @@ if __name__ == '__main__':
         redraw(sys.argv[2])
     elif len(sys.argv) >= 4 and sys.argv[1] == 'requeue':
         requeue(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 5 and sys.argv[1] == 'reel':
+        queue_reel(sys.argv[2], sys.argv[3], sys.argv[4])
     else:
         sys.exit(__doc__)

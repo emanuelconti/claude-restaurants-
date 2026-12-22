@@ -23808,7 +23808,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-3.json; cards imperfection-is-natural-4, reviewed-dec05-15, you-are-not-alone-0, reviewed-dec05-9. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 3
+    "publish_order": 4
   },
   {
     "id": "gms-2026-12-24-4",
@@ -23828,7 +23828,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-4.json; cards imperfection-is-natural-5, imperfection-is-natural-2, reviewed-dec05-17, peace. every slide inspected at full size on 22 December 2026, words and printed messages whole; tiktok.mp4 (13 s) seen on a sheet of one still every two seconds",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 4
+    "publish_order": 5
   },
   {
     "id": "sp-2026-12-23-3",
@@ -24951,7 +24951,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-5.json; cards etlt-flat. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 5
+    "publish_order": 6
   },
   {
     "id": "gms-2026-12-24-6",
@@ -24968,7 +24968,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-24-6.json; cards reviewed-dec05-11. Both slides at full size on a sheet and a frame of the 9:16 film viewed on 22 December 2026: hook, answer and printed message whole.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 6
+    "publish_order": 7
   },
   {
     "id": "sp-2026-12-23-5",
@@ -25360,5 +25360,101 @@
     },
     "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, NASA footage only. Record read in NASA's release of 8 December 2026. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 18.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB.",
     "publish_order": 0
+  },
+  {
+    "id": "gms-2026-12-23-8",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 8,
+    "title": "POV: the group chat finally became a dinner.",
+    "folder": "queue/gms/2026-12-23/carousel-8",
+    "sha256": {
+      "carousel.json": "01fda544a48c909265959e01767fd5782e70c451ed3ae5fd70bf26891d038d91",
+      "slide-01.jpg": "364a6cda82bc9eb81c0e909324399c053811d7698fbfc18a75f2b8f7ae7ad6ca",
+      "slide-02.jpg": "b07eeb2895414164b6ef93f1bb5791f2f4a9b2fa621f8be452a7f3ee56025574"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "04e295b957b8ade480d091107a5b6dbc1d6dbfa795db4746f845a50e24bd2daa",
+      "reel.json": "c111298e690d77c852c96d10b7e2f13432884217ab6ab146e2ee15ef8b855e30",
+      "reel.mp4": "0a5532299b94a637b67f9b9b96e7bb80356372e3c192f5ba4ef7b8f2f76f6ff0"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 14.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-24-7",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 7,
+    "title": "You've been doing Christmas toasts wrong.",
+    "folder": "queue/gms/2026-12-24/carousel-7",
+    "sha256": {
+      "carousel.json": "e73c7158f25ef41f0b7e33aa26e25111f3e4e8be0820ccd45cbf31db845fc41c",
+      "slide-01.jpg": "a928bbc670b35d938766ff868db1472bf7b825f63174d73e7a8ffe143bf4f441",
+      "slide-02.jpg": "263c3bb8d05c1e444071bb36590e7f3706c50612137f924ea4b85878b0914a0f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "a923e2a72e9a7c26e74c09135816c246f1d59ba3bbf39e75cbcf530592bd654e",
+      "reel.json": "dbb8b12fe305a289038387aad74503595f6942ae68c83eb231e331c3898867ab",
+      "reel.mp4": "09aa0d3ff69febdebd94baee7fdf3351d727eb5db6e44b88ba2076d7e561c1a1"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 11.3 s 1080x1920 30 fps, mean -18.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-23-9",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 9,
+    "title": "Send this to the friend who laughs at everything.",
+    "folder": "queue/gms/2026-12-23/carousel-9",
+    "sha256": {
+      "carousel.json": "91abba08025b023034a6a53171e4f1516aa9b421e83b2c6dc2004cd028c8e354",
+      "slide-01.jpg": "d3451073acbe0c690429b3f57a90d05b11497c57bb6e4bf613c51ca180e32726",
+      "slide-02.jpg": "71cd7a751db475eb5a16854813d8b84c48119b9ea4b2c9bb51a347c19bb7673b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "7e1af3cf02616035a4123df426befdf7fc36a3b682947e1c41846fd4faff1f29",
+      "reel.json": "c9abcdee9638dc713f405cea1aeefebff0994f9fa727143236fcea66095d6521",
+      "reel.mp4": "d06f6fcdf2f9936effee26375cf11b4117a610a27da566bc899c200fa8e8257d"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 13.4 s 1080x1920 30 fps, mean -18.1 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-24-8",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 8,
+    "title": "Big party or small table? Pick one.",
+    "folder": "queue/gms/2026-12-24/carousel-8",
+    "sha256": {
+      "carousel.json": "48ed5158701250ccb5f27ac0b718274088cddcab396d80f47637e07065bb0b39",
+      "slide-01.jpg": "8008c10326cf0dd5cf2e98f0414f582287e96c3e28b950d761a32d9baf118a71",
+      "slide-02.jpg": "296b89377818202fc5a498ca0787dcf80325143e494fc6cbf9acebc7853ebc48"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "dfc63ca026a44ef4d5be40acf00a3226806db763cb64d901bede6653675275a2",
+      "reel.json": "8c1755454d0b0419497d0d9e27dd7383f8ed4c3175359a5ab5e6e248d5d2904f",
+      "reel.mp4": "015452c4be5f2e5dc8db3e35f156746a833d7b3ad914e0b380bf7a8239673b06"
+    },
+    "reel_qa": "Real moving footage only (Mixkit Stock Video Free License). Three frames of every shot and 12 stills of the finished Reel looked at on 22 December 2026: every line of text readable, no words over eyes or mouth, words match the picture. English synthetic voice (Ava) declared as AI, levels measured; nobody listened to it by ear. 13.5 s 1080x1920 30 fps, mean -18.1 dB, peak -4.0 dB."
   }
 ]
