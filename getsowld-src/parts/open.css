@@ -9,5 +9,5 @@
 html.sx-js .sx-globe img{opacity:0;transition:opacity .35s var(--sx-ease)}
 html.sx-js .sx-globe.sx-ready img{opacity:1}
 .sx-hd-in,.sx-hero-in,.sx-giant{transition:opacity .35s var(--sx-ease)}
-html.sx-fl .sx-hd-in,html.sx-fl .sx-hero-in,html.sx-fl .sx-pin,html.sx-fl .sx-giant{opacity:0}
+html.sx-fl .sx-hd-in,html.sx-fl .sx-hero-in,html.sx-fl .sx-pin,html.sx-fl .sx-city,html.sx-fl .sx-giant{opacity:0}
 html.sw-rm .sx-hd-in,html.sw-rm .sx-hero-in,html.sw-rm .sx-giant,html.sw-rm .sx-globe img,html.sw-rm .sx-globe:before{transition:none}

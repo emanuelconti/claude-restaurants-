@@ -5,11 +5,13 @@
 // Open through a server started at the repository root: /getsowld-src/poster.html?s=1400&big=1&t=0
 var q=new URLSearchParams(location.search), S=+q.get('s')||1400, big=q.get('big')!=='0', T=+(q.get('t')||0), I='../getsowld-site/img/';
 document.getElementById('b').style.setProperty('--s',S+'px');
-// d: scale of the Barcelona dot. Leave it out: sxEarthDot holds the value the live globe uses for this size.
+// d: scale of the dots. Leave it out: sxEarthDot holds the value the live globe uses for this size.
 var D=+(q.get('d')||sxEarthDot[S]||1);
-var E=sxEarth(document.getElementById('b'),{still:true,size:S,px:function(){ return S; },dot:function(){ return D; }});
+// cities: another list of points, as JSON; leave it out for Sowld's own (sxCities).
+var CT=q.get('cities')?JSON.parse(q.get('cities')):null;
+var E=sxEarth(document.getElementById('b'),{still:true,size:S,cities:CT,px:function(){ return S; },dot:function(){ return D; }});
 function load(src){ return new Promise(function(res,rej){ var i=new Image(); i.onload=function(){res(i)}; i.onerror=rej; i.src=src; }); }
 Promise.all([load(I+(big?'earth-day-4k.webp':'earth-day-2k.webp')),load(I+(big?'earth-night-4k.webp':'earth-night-2k.webp')),load(I+(big?'earth-clouds-2k.webp':'earth-clouds-1k.webp'))]).then(function(a){
-  E.tex(0,a[0]); E.tex(1,a[1]); E.tex(2,a[2]); E.cloudOn(1); E.draw(T); window.DONE=E.cv.toDataURL('image/png'); window.MARK=E.mark(0.36-2*Math.PI/260*T);
+  E.tex(0,a[0]); E.tex(1,a[1]); E.tex(2,a[2]); E.cloudOn(1); E.draw(T); window.DONE=E.cv.toDataURL('image/png'); window.MARK=E.mark(E.draw(T));
 }).catch(function(e){ window.DONE='ERR '+e; });
 </script></body></html>

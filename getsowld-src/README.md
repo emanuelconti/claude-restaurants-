@@ -16,7 +16,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `build.py` | Builds the page. It writes the new head, header, hero, thesis, triptych, manifesto, experiment, CTA and footer. It remaps the old violet colours, swaps photos and icons in the kept blocks, sets the section order and inlines everything. Run it with no arguments to write `../getsowld-site/index.html`. |
 | `parts/sx.css` | The design system and every new style. It is not inside `@layer`, so it overrides the old Tailwind CSS. |
 | `parts/sx.js` | The live globe start, header and menu, word reveals, chart progress, and in-page links (`sxJump`). |
-| `earth.js` | The WebGL 1 Earth: day, night lights, clouds, ocean glint and atmosphere, all in one ray-traced sphere. |
+| `earth.js` | The WebGL 1 Earth: day, night lights, clouds, the sun on the sea and atmosphere, all in one ray-traced sphere, and the four cities' lights (`sxCities`) lying on its surface. |
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
 | `parts/open.css`, `parts/fonts.js` | The opening: the poster fades in over the preview, and header and hero text wait for their fonts, so nothing jumps. |
 | `purge.py` | Drops the rules of the old Tailwind stylesheet that can never apply to this page (about 300 KB down to 67 KB). `build.py` runs it. |
@@ -24,7 +24,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `topo.py` | Draws the contour lines behind the CTA. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
 | `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. With `--lqip-only` it refreshes only the preview. |
-| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-earth.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
+| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-cities.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
 | `textures.py` | Rebuilds the six Earth textures in `getsowld-site/img`. Its output is byte-identical to what is online. |
 | `outline.py` | Prints the tag outline of `orig.html`, to find a block: `python3 outline.py 44 3`. |
 | `qa/` | The checks to run before pushing (below). |
@@ -61,15 +61,18 @@ This is what fixed the stutter when the site opens from LinkedIn. Keep every ste
 
 1. **Nothing measures the page while it loads.** Scripts never read layout (`scrollY`, `offsetTop`, `clientWidth`, `scrollWidth`, `getBoundingClientRect`, `getTotalLength`) when they start: they read it from a `ResizeObserver`, an `IntersectionObserver`, a frame (`requestAnimationFrame`) or idle time. One such read in a script that runs while the page is parsed costs a full layout of the whole page before the first paint: about 200 ms on a mid-range phone.
 2. **Small stylesheet.** `purge.py` keeps only the old Tailwind rules that can apply here. `qa/purge.js` checks it.
-3. **The Earth is there at once.** The 32 px preview from `parts/lqip.txt` (lossless, so already in the right colours) is in the first paint (`.sx-globe:before`). The poster `img/earth-860` or `img/earth-1400` is preloaded with high priority, AVIF first and WebP as fallback. Once it has decoded, the globe gets `sx-ready`: the poster fades in over the preview, then the preview fades out and the pin appears.
+3. **The Earth is there at once.** The 32 px preview from `parts/lqip.txt` (lossless, so already in the right colours) is in the first paint (`.sx-globe:before`). The poster `img/earth-860` or `img/earth-1400` is preloaded with high priority, AVIF first and WebP as fallback. Once it has decoded, the globe gets `sx-ready`: the poster fades in over the preview, then the preview fades out and the cities' names appear.
 4. **Text appears once, in its final font.** `parts/fonts.js` keeps header and hero text hidden (`sx-fl`) until Libre Baskerville and Jost are ready, checked at every frame, for 1 s at most. Then it fades in. There is no frame in a fallback font, and no empty buttons.
-5. **The live globe replaces the poster without a seam.** The canvas draws at the poster's size (860 or 1400 px, never smaller) with the same dot scale (`sxEarthDot` in `earth.js`), so its first frame is the poster, pixel for pixel. It holds still while it fades in (`sx-live`) and the poster is hidden (`sx-done`), then starts to turn, gently.
-6. **No freeze when the globe starts.** It starts after the load event, in idle time. The shader compiles off the main thread where the browser can. The textures are decoded off the main thread (`createImageBitmap`) and sent to the GPU one per idle moment.
+5. **The live globe replaces the poster without a seam.** The canvas draws at the poster's size (860 or 1400 px, never smaller, 1800 px at most) with the same dot scale (`sxEarthDot` in `earth.js`), so its first frame is the poster, pixel for pixel. It holds still while it fades in (`sx-live`) and the poster is hidden (`sx-done`), then starts to turn, gently.
+6. **No freeze when the globe starts.** It starts as soon as the poster is here, in idle time, without waiting for the rest of the page. The shader compiles off the main thread where the browser can. The textures are fetched behind what the page needs first, decoded off the main thread (`createImageBitmap`) and sent to the GPU one per idle moment. The first three frames are drawn out of sight, because a graphics card builds its program on the first.
+7. **It turns on the screen's own beat.** `parts/sx.js` measures the screen's rhythm from its first frames and draws on every one of them (every second one at 120 Hz), the page moving or not: about 60 steps a second, all the same size. Never put a time threshold back in the drawing ("draw if 30 ms have passed"): it let frames through unevenly and the coastlines moved in jerks. A device that cannot keep up first draws a smaller picture, then exactly every second frame.
 
 Some rules follow from this:
 
 - Keep the fades short (about 0.35 s): they start the moment things are ready, and a longer one only makes the page feel slower.
 - The poster is frame t=0 of the live globe. If you change `earth.js` (light, glint, rotation, size, dot), render the posters again, or the crossfade will jump.
+- The cities are in two places, in the same order: `sxCities` in `earth.js` (the lights) and `CITIES` in `build.py` (their names, written where the planet stands at t = 0; the build stops if the two differ). The first is home and has the "Based in" label. The others say the name and nothing else: no office is claimed. A name shows while its city faces us, while it is whole on the screen and while no name before it in the list needs the place.
+- One turn takes 100 s (`SPIN`). The clouds drift in turns of the map (`DRIFT`), not in radians.
 - Textures must be power-of-two (4096×2048, 2048×1024, 1024×512): WebGL 1 cannot mipmap any other size.
 - The globe uses the same maps as the poster it replaces: 4k day and night maps with the 1400 px poster (screens 900 px and wider), 2k with the 860 px one (phones).
 - Keep the credits in the footer: NASA Visible Earth, Blue Marble (day), and Solar System Scope, CC BY 4.0 (night lights and clouds).
