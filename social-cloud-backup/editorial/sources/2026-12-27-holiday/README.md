@@ -1,0 +1,79 @@
+# Photos for SocialPerks and Sowld, 27 and 28 December 2026
+
+Open Images (Flickr), all CC BY 2.0: name the author. No photo shows a recognisable person.
+
+- `0162547d90955919.jpg`: Untitled, Jocelyn Saurini, https://www.flickr.com/photos/jnissa/8393534874
+- `023da766dc2f8fea.jpg`: 20141024105527, 褒忠國中 雲端網, https://www.flickr.com/photos/pcjh/15613997832
+- `0579dc08d5951958.jpg`: Wedding Decoration, teodorpk, https://www.flickr.com/photos/71195941@N06/9231746279
+- `087dc664018d4f52.jpg`: Entrada metro Madrid, Alquiler de Coches, https://www.flickr.com/photos/reservasdecoches/3380875802
+- `0a449146fd461376.jpg`: Vintage Kitchen, Jeff Wright, https://www.flickr.com/photos/gojeffrey/3351027171
+- `0fe036c8ee34fb29.jpg`: Warm new year's Eve, Iryna Yeroshko, https://www.flickr.com/photos/mandarina94/8326242919
+- `10496727ba69cf8b.jpg`: DSC_0011, Bruce Harlick, https://www.flickr.com/photos/brucehh/228866314
+- `11e4b33e7445aa65.jpg`: Happy New year 2010!!, Dhinakaran Gajavarathan, https://www.flickr.com/photos/dhinakaran/4238528578
+- `12a4925c0c81976e.jpg`: Rusty and newspaper, Mark Nicolson, https://www.flickr.com/photos/m-nicolson/2500214532
+- `1459f98b6a04c90e.jpg`: conservar-sin-nevera, Francisco Becerro, https://www.flickr.com/photos/58743958@N04/11047439106
+- `1597087f860c64a5.jpg`: unsalted, nerissa's ring, https://www.flickr.com/photos/21524179@N08/4181459830
+- `1610d2c120d3af67.jpg`: Grapes of Missouri, Matthew, https://www.flickr.com/photos/mshipp/10163494825
+- `17e2313cd8312253.jpg`: The (Mosman) Daily, 1923, Mosman Library, https://www.flickr.com/photos/mosmanlibrary/6811811440
+- `219006a25d6cd3ab.jpg`: Friday evening with friends., Dan Lacher, https://www.flickr.com/photos/journeyscoffee/18061765209
+- `23121265aff341e1.jpg`: Jamon at La Rentaora Tapas bar in Valencia, Heather Cowper, https://www.flickr.com/photos/heatheronhertravels/2407402040
+- `2f22c405533b82aa.jpg`: Marinara, Bill Holsinger-Robinson, https://www.flickr.com/photos/billhr/3189998806
+- `35ef0e05052d6c63.jpg`: Tramways of Prague, sergejf, https://www.flickr.com/photos/sergejf/8706867707
+- `3a8dff74bf28a3f4.jpg`: Chocolate Carrot Cake, Chocolate-Dessert-Recipes.com, https://www.flickr.com/photos/66677611@N08/6064855304/
+- `3d24e7b23cb67a02.jpg`: DSC00002, Andreas Pizsa, https://www.flickr.com/photos/butterseite/311941217
+- `3f937eb7b3882872.jpg`: Yellow Cab, Kullez, https://www.flickr.com/photos/kullez/7482721606/
+- `408de0591e0982e5.jpg`: Actobotics Kit - ActoBitty 2, SparkFun Electronics, https://www.flickr.com/photos/sparkfun/15158416399
+- `4563e9b7a89e28a5.jpg`: karácsony - 2013, Photodiary of an Endless Summer, https://www.flickr.com/photos/cili-krisztian/15533298866/
+- `494273e0745ae61b.jpg`: Rune's chocolate cake, jennifer wu, https://www.flickr.com/photos/wippetywu/6241832792
+- `4a14a383bebbb39c.jpg`: Roomba, Peter Kaminski, https://www.flickr.com/photos/peterkaminski/1486730
+- `50fccc08fb18d454.jpg`: Grapes! Grapes! Grapes!, Moe Moosa, https://www.flickr.com/photos/mmoosa/3500052231
+- `52b19056f17e1154.jpg`: Baltimore rental house, Jeffrey Kontur, https://www.flickr.com/photos/jeff_kontur/15168365649
+- `5582b062fb3d5710.jpg`: Muestra Showtime (21), Municipalidad de Miraflores, https://www.flickr.com/photos/munimiraflores/7753705288
+- `58b50dce36e63205.jpg`: Organic hippie crap, Joshua Blount, https://www.flickr.com/photos/stickwithjosh/5177208422
+- `60bce07db3727339.jpg`: Star Wars @ the Discovery Science Center - Anakin's mechanical hand, The Conmunity - Pop Culture Geek, https://www.flickr.com/photos/popculturegeek/7034247407
+- `60e903f6809ccc72.jpg`: 107-365 170410 Ice-Nine, Nico Nelson, https://www.flickr.com/photos/niconelson/4528899335
+- `6626451ce6900ab5.jpg`: Robot dogs need roombas, cleverclevergirl, https://www.flickr.com/photos/cleverclevergirl/2099664758
+- `6bcd84559ccfde60.jpg`: 大きいレゴブロック, Tatsuo Yamashita, https://www.flickr.com/photos/yto/8917707183
+- `70a4b97dfb6ea2d8.jpg`: Green grapes, Thomas Quine, https://www.flickr.com/photos/quinet/5942340718
+- `755672ebabe159bc.jpg`: DSC08612, HomeAid Northern Virginia, https://www.flickr.com/photos/homeaidnova/15283264140
+- `75e1eceec6c72558.jpg`: ThinkTank, Sasha Taylor, https://www.flickr.com/photos/sashataylor/16954604932
+- `790caa34060e767b.jpg`: Cerveza, Alessandro Bonvini, https://www.flickr.com/photos/alebonvini/14218749840
+- `79bcd5c3550d9e65.jpg`: IMG_5775, Christina Xu, https://www.flickr.com/photos/crimsonninjagirl/5361069746
+- `89920df7ff1d242c.jpg`: Potato cutlets, eatingeast, https://www.flickr.com/photos/eatingeast/4943419634
+- `8d51d058a5f21775.jpg`: Sri Lanka : Anuradhapura : Randiya Hotel, Miran Rijavec, https://www.flickr.com/photos/miran/4142370893
+- `8f3e9c65df7ff034.jpg`: Christmas Placesettings on Dinner Table, David Goehring, https://www.flickr.com/photos/carbonnyc/3191752970
+- `900f28f25f2196d9.jpg`: Done Turkey!!!, Lauren, https://www.flickr.com/photos/laurgasms/3063851467
+- `93b10886cbef697b.jpg`: Santa!, young shanahan, https://www.flickr.com/photos/youngshanahan/11355816896
+- `9583e7789974cf13.jpg`: Bear Club Rath Cairn, desomurchu archive gallery, https://www.flickr.com/photos/35814052@N06/4731085670
+- `961378a112a51b1e.jpg`: Vache Savoyarde, Jeremy Couture, https://www.flickr.com/photos/jeremy-couture/4359518736
+- `9d1ccb1c2bbc0e50.jpg`: Red Stage, bfishadow, https://www.flickr.com/photos/bfishadow/3144319914
+- `9d7cb855ed6b711d.jpg`: Clean kitchen!, Lauren, https://www.flickr.com/photos/laurgasms/3339314051
+- `a14be3be4dd219ff.jpg`: CBF 2015 First Week (SF) (10), Charles & Adrienne Esseltine, https://www.flickr.com/photos/94246383@N00/17027303910
+- `a460db7efea7be6d.jpg`: Pokey, Sean Loyless, https://www.flickr.com/photos/haggismac/7390319686
+- `b03f52312d83cb08.jpg`: Chicken Noodle Soup, Carol VanHook, https://flickr.com/97651299@N00/16175473916
+- `b0aab6f4f45d5d95.jpg`: Juicy Seedless Grapes in HDR, iamNigelMorris, https://www.flickr.com/photos/34639903@N03/3370154896
+- `b2cb55e6b9099a42.jpg`: 365.294: Vacuum, Jessica Spengler, https://www.flickr.com/photos/wordridden/5336027413
+- `b5bf693e7e18a507.jpg`: Photo, Joel Bez, https://www.flickr.com/photos/lejoe/7139693775
+- `b62808421b4755d2.jpg`: Basílica de Candelaria, Jose Mesa, https://www.flickr.com/photos/liferfe/2070174858
+- `b77fab7a3202bbd5.jpg`: 02_opto_isolator_II_2, Golan Levin, https://www.flickr.com/photos/golanlevin/13141692253/
+- `bbb60c5612dec65e.jpg`: Karli, Dornenwolf, https://www.flickr.com/photos/gartenfreuden/14672893634
+- `bd81ced89073ff3a.jpg`: Swedish Schoolhouse Turned Home, decor8 holly, https://www.flickr.com/photos/decor8/9100897664
+- `c47c7714bd8ac422.jpg`: Small french supermarket, francois schnell, https://www.flickr.com/photos/frenchy/4405090078
+- `c9a13aff68ebb62b.jpg`: The Overgrown Bumble, Luke Hayfield, https://www.flickr.com/photos/altoexyl/3225862415
+- `caab750516644ab1.jpg`: iRobot Scooba 450, Kārlis Dambrāns, https://www.flickr.com/photos/janitors/13058944955
+- `cdd33887d0fc7cdf.jpg`: Coin Age #ds457, Brendan C, https://www.flickr.com/photos/brendan-c/5452028453
+- `cdfabe5698718b25.jpg`: antipasti, franzconde, https://www.flickr.com/photos/79928508@N00/4153918182
+- `d0bdd50d65fad8ad.jpg`: Emotional Baggage, scottnj, https://www.flickr.com/photos/scottod/13408034714
+- `d2ed42e9f9ae1954.jpg`: Prague Manhole, Jer Thorp, https://www.flickr.com/photos/blprnt/4606300372
+- `d43805603f3e4296.jpg`: DSCF2192, Thomas's Pics, https://www.flickr.com/photos/60900612@N08/10633166876/
+- `e039a6b738ffea33.jpg`: cats have their own idea of comfortable, stephen boisvert, https://www.flickr.com/photos/srboisvert/12366078044
+- `e320c049a67ea627.jpg`: raté !, OliBac, https://www.flickr.com/photos/olibac/2759571123
+- `e388e3ce8b6752ca.jpg`: Controlled, Christopher Robert Alba, https://www.flickr.com/photos/killahchris/4723854856
+- `e4a6bc2b5ef4b448.jpg`: sofaecke, Markus ›fin‹ Hametner, https://www.flickr.com/photos/mhxbhd/5157327175
+- `e879f09e65bdc6ff.jpg`: Snowman, vxla, https://www.flickr.com/photos/vxla/5316416925
+- `f1c8b4f56b579e15.jpg`: Mosh's pint o' Adnams, Rev Stan, https://www.flickr.com/photos/revstan/3536386321/
+- `f312f2af6e9a8073.jpg`: bed, Sean MacEntee, https://www.flickr.com/photos/smemon/16092175500
+- `f41d7d3ebcf88d10.jpg`: Despertador, Henrique Simplicio, https://www.flickr.com/photos/henriquesimplicio/9197295814
+- `fa45d5117b063299.jpg`: IMG_5360, Garret Alfert, https://www.flickr.com/photos/galfert/4467774250
+- `fe707a53f64f6fcb.jpg`: The Metro gives decaf the spoon down, morganiseit, https://www.flickr.com/photos/morganiseit/8609091626
+- `feefb6267d68e599.jpg`: Gruffalo and Star, three months old, Egidio Maurizio, https://www.flickr.com/photos/egidiomaurizio/7157031148

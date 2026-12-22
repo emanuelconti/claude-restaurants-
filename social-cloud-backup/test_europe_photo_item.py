@@ -49,6 +49,11 @@ class Rules(unittest.TestCase):
         self.assertIn('Sources: NASA; ESA.', two)
         self.assertTrue(one.startswith(GOOD['title']) and one.endswith(GOOD['tags']))
 
+    def test_creative_commons_authors_are_named_with_the_licence(self):
+        cc = [dict(by=n, license=f'CC BY 2.0, https://www.flickr.com/photos/{n}', in_caption=True) for n in ('Ana', 'Leo')]
+        self.assertIn('Fotos (CC BY 2.0): Ana; Leo.', E.caption(dict(GOOD, lang='es', credits=cc)))
+        self.assertIn('Photos: Ana; NASA.', E.caption(dict(GOOD, credits=[cc[0], dict(by='NASA', license='Public domain', in_caption=True)])))
+
 
 class NativeLook(unittest.TestCase):
     def test_lines_are_even_and_never_end_on_an_article(self):
