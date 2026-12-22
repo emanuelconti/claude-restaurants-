@@ -274,4 +274,4 @@ Supersedes "two of the eight daily topics per brand are Reels". The owner: peopl
 - The Claude routines (GMS on Singapore hours, SocialPerks + Sincronia on Madrid hours) and this GitHub publisher cover each other: both count what is already on the platform today before posting, so neither doubles the other. Never remove that check.
 - YouTube 13 November: stopped by invalid_client (old client secret); fixed the same day: the owner saved the new secret in the Claude Default environment and YOUTUBE_CLIENT_ID_GMS / YOUTUBE_CLIENT_SECRET_GMS / YOUTUBE_REFRESH_TOKEN_GMS in GitHub secrets; run 43456377557 published in public.
 - Be Kind Rainbow Hoodie is back in the Facebook product cards (domain verified in Meta Business, product Eligible). If it shows blank again, remove it and report the cause: it is not the domain.
-- Outreach emails speak as the SocialPerks team ('we'), signed 'Emanuel Conti · Team SocialPerks · https://www.socialperkses.com'.
+- Outreach emails speak as the SocialPerks team ('we'), signed as the 22 December 2026 block of `OUTREACH.md` (emanuelconti/socialperks) says.

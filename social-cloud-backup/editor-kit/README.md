@@ -43,7 +43,7 @@ Copy the newest file in `spgen/` (`day06.py` is the model) and change `D`,
 the topics and the photo lists. Never reuse a title already in queue.json.
 
 - **SP** (Spanish, Spain): 8 topics, alternating life (`False`) and venue
-  business (`True`, with the https://www.socialperkses.com/ link in the
+  business (`True`, with the https://www.trysocialperks.com/ link in the
   caption). Business niches, in this order (owner, 4 December 2026): independent
   salons (nails, lashes and brows, barbers, hairdressers) and tattoo studios, then
   gyms and boutique studios, padel for empty weekday hours; hotels, restaurants

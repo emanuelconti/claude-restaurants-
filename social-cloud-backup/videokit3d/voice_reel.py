@@ -5,7 +5,7 @@ in sync with the voice, the picture changes with every sentence. 1080x1920, 30 f
   python3 voice_reel.py script.json out.mp4
 
 script.json: {"engine": "elevenlabs", "voice_id": "<ElevenLabs voice id>"  (or "voice": "en-US-AndrewMultilingualNeural" for free Edge TTS), "rate": "+6%", "accent": ["SocialPerks", "gratis"],
-              "end": "socialperkses.com",
+              "end": "trysocialperks.com",
               "scenes": [{"text": "Ogni locale ha ore vuote.", "image": "/path/quiet.jpg"}, ...]}
 Free neural voice: Microsoft Edge TTS (edge-tts). Most natural: en-US-AndrewMultilingualNeural / en-US-AvaMultilingualNeural (English), es-ES-XimenaNeural (Spanish). Never the old it-IT/es-ES 'Diego/Alvaro' voices (owner: horrible). Word timings drive the captions.
 """

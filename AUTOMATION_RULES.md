@@ -34,6 +34,8 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 - Never clone the whole repository (over 4 GB): `git clone --depth 30 --filter=blob:none --sparse -b codex/social-cloud-backup`, then sparse-checkout what is needed.
 - Scheduled tasks have their repositories attached since 22 December 2026. If one cannot push, write nothing to the owner: the daily check sees it.
 
+- **SocialPerks address, 22 December 2026:** the site is `trysocialperks.com` (`https://www.trysocialperks.com` in a link, same paths and `?lang=`). Every new SocialPerks caption, end card and link uses it; posts already queued or published stay as they are, the old address opens the same page.
+
 ## 4. Continuous optimisation
 - Every producer run reads `performance/OPTIMISATION.md` (all accounts, rewritten every 4 hours by the publisher) and `performance/<brand>.json`, repeats the hook and format of the best recent post twice, pauses a format below the median two runs in a row, and writes it in `editorial/optimisation-<date>.md`. All sessions read that file before choosing a topic, so they learn from each other.
 - Owner on the Reels so far: "super AI e schifosi". No Reel on an empty paper background and, since the afternoon of 22 December, no Reel made of still photos: he rejected those and preferred the ones cut from real moving footage. Every beat shows real footage full screen, words as a person types them in the app (the `native` look of `editor-kit/photo_carousel.py`); a photo only for a beat that has no footage.
