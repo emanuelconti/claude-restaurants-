@@ -1,23 +1,35 @@
 {
- "title": "The first humanoid robot in space had no legs.",
- "slides": [
-  "slide-01.jpg",
-  "slide-02.jpg",
-  "slide-03.jpg"
- ],
- "caption": "The first humanoid robot in space had no legs.\n\nRobonaut 2 reached the space station in 2011 as a torso. Its legs arrived in 2014. At the first power-up, they would not move. In 2018 it flew home for repairs.\n\nWould you fly with it? Comment.\n\nSources: NASA, IEEE Spectrum, Space.com.\n\nPhotos (CC BY 2.0, Open Images): Gavin St. Ours, Will Folsom, NASA Robonaut.\n\n#robotics #NASA #humanoid #space #AI",
- "photo_sources": [
-  "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi2/88df39f4c6da6543.jpg#crop=0,0,0.74,1",
-  "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi2/e64052da6c9e9f01.jpg",
-  "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi2/b17c41ed7bdbbc8b.jpg#crop=0.6,0.2,1,0.75"
- ],
- "photo_credits": "Open Images (Flickr, CC BY 2.0): Gavin St. Ours https://www.flickr.com/photos/gavinmusic/5161466677 (https://creativecommons.org/licenses/by/2.0/); Will Folsom https://www.flickr.com/photos/willfolsom/5478346206 (https://creativecommons.org/licenses/by/2.0/); NASA Robonaut https://www.flickr.com/photos/nasarobonaut/6941654857 (https://creativecommons.org/licenses/by/2.0/). Cropped to leave out the people: the two visitors on the right of the first photo and the astronaut on the left of the last.",
- "look": "punch (owner 21 December 2026)",
- "date": "2026-12-23",
- "slot": 1,
- "points": [
-  "2011: just a torso. The legs came in 2014."
- ],
- "format": 12,
- "layout": "punch"
+  "title": "The first humanoid robot in space skipped leg day.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "The first humanoid robot in space skipped leg day.\n\nRobonaut 2 reached the space station as a torso. In 2013 the crew staged that photo: NASA worked out the legs were Luca Parmitano's. Its own legs would not move at the first power-up. It flew home in 2018.\n\nWho skips leg day? Tag them.\n\nSources: NASA; IEEE Spectrum; Space.com.\n\n#robotics #nasa #space #legday #gym",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/iss030e135140/iss030e135140~large.jpg",
+    "https://images-assets.nasa.gov/image/iss034e013990/iss034e013990~large.jpg",
+    "https://images-assets.nasa.gov/image/iss036e013254/iss036e013254~large.jpg",
+    "https://images-assets.nasa.gov/image/NHQ202410240008/NHQ202410240008~large.jpg",
+    "https://images-assets.nasa.gov/image/NHQ202410240002/NHQ202410240002~large.jpg"
+  ],
+  "photo_credits": "NASA films KSC-10-S-00075 (Robonaut 2, August 2010) and KSC-11-S-00010 (launch of STS-133) (NASA media, public domain); NASA photos ISS036-E-013254 and ISS030-E-135140; NASA/Keegan Barber NHQ202410240002 and NHQ202410240008 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-23",
+  "slot": 1,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "It launched in 2011. Arms, a head, no legs.",
+    "So in 2013, an astronaut lent it his.",
+    "Real legs arrived in 2014. They wouldn't move."
+  ],
+  "sources": [
+    "NASA",
+    "IEEE Spectrum",
+    "Space.com"
+  ]
 }

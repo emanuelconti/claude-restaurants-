@@ -1,0 +1,212 @@
+{
+ "brand": "sp",
+ "title": "“I only had a salad.” Every group has one.",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.68,
+ "hook": {
+  "text": "“I only had a salad.”",
+  "to": "say:2",
+  "y": 0.09,
+  "size": 116
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m40529.mp4",
+   "from": 0.45,
+   "crop": [
+    1200,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:1+1.19",
+   "clip": "m3544.mp4",
+   "from": 2.55,
+   "crop": [
+    1100,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:2",
+   "clip": "m18263.mp4",
+   "from": 0.5,
+   "crop": [
+    1250,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:2+1.2",
+   "clip": "m18302.mp4",
+   "from": 16.3,
+   "crop": [
+    560,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3",
+   "clip": "m42778.mp4",
+   "from": 0.8,
+   "crop": [
+    1080,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:4",
+   "clip": "m44002.mp4",
+   "from": 1.7,
+   "crop": [
+    1930,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:5",
+   "clip": "m43247.mp4",
+   "from": 7.6,
+   "crop": [
+    860,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:6",
+   "clip": "m42776.mp4",
+   "from": 2.9,
+   "crop": [
+    1200,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:7",
+   "clip": "m372.mp4",
+   "from": 5.6,
+   "crop": [
+    800,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7+0.72",
+   "clip": "m8710.mp4",
+   "from": 4.2,
+   "crop": [
+    1350,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:8",
+   "clip": "m40529.mp4",
+   "from": 3.55,
+   "crop": [
+    1900,
+    0,
+    1215,
+    2160
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Every group has one.",
+   "at": 0,
+   "to": "say:2",
+   "y": 0.245,
+   "size": 84
+  },
+  {
+   "text": "Send this to your salad friend.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.1,
+   "size": 112
+  }
+ ],
+ "say": [
+  {
+   "text": "I only had a salad. Every group has one.",
+   "show": false
+  },
+  {
+   "text": "The bill comes. Suddenly, an accountant.",
+   "caps": [
+    "The bill comes.",
+    "Suddenly,",
+    "an accountant."
+   ]
+  },
+  {
+   "text": "I didn't drink.",
+   "caps": [
+    "“I didn't drink.”"
+   ]
+  },
+  {
+   "text": "I had one slice.",
+   "caps": [
+    "“I had one slice.”"
+   ]
+  },
+  {
+   "text": "Everyone else just wants to go home.",
+   "caps": [
+    "Everyone else",
+    "just wants to go home."
+   ]
+  },
+  {
+   "text": "Split it evenly.",
+   "caps": [
+    "Split it evenly."
+   ]
+  },
+  {
+   "text": "The burger buys the next round.",
+   "caps": [
+    "The burger buys",
+    "the next round."
+   ]
+  },
+  {
+   "text": "Send this to your salad friend.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 23,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

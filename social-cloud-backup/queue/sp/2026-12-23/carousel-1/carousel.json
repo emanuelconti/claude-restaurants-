@@ -1,23 +1,31 @@
 {
- "title": "Unpopular opinion: split the bill evenly.",
- "slides": [
-  "slide-01.jpg",
-  "slide-02.jpg",
-  "slide-03.jpg"
- ],
- "caption": "Unpopular opinion: split the bill evenly.\n\nNobody remembers who had dessert. Everyone remembers the calculator.\n\nOur rule: split it evenly, and the big eater buys the next round.\n\nAgree or disagree? Comment.\n\nPhotos: rawpixel, Foodie Girl and WDnet Studio (CC0).\n\n#friends #dinner #nightout #foodie #socialperks",
- "photo_sources": [
-  "/home/user/socialperks/src/assets/rewards/pizzeria-dessert.jpg",
-  "/home/user/socialperks/src/assets/rewards/ice_cream-topping.jpg",
-  "/home/user/socialperks/src/assets/rewards/cafe-juice.jpg"
- ],
- "photo_credits": "StockSnap and rawpixel CC0: pizzeria-dessert: rawpixel https://www.rawpixel.com/image/5921642/photo-image-background-public-domain-tree; ice_cream-topping: Foodie Girl https://stocksnap.io/photo/cookie-sandwich-QJ7XQUZ8SQ; cafe-juice: WDnet Studio https://stocksnap.io/photo/lemon-juice-VWZSB0VCZ8",
- "look": "punch (owner 21 December 2026)",
- "date": "2026-12-23",
- "slot": 1,
- "points": [
-  "Nobody remembers who had dessert. Everyone remembers the calculator."
- ],
- "format": 1,
- "layout": "punch"
+  "title": "“I only had a salad.” Every group has one.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "“I only had a salad.” Every group has one.\n\nOne bite of your pizza. Half the fries. Two forks in the dessert. But they only had a salad.\n\nSplit it evenly, or pay for what you ate? Comment.\n\n#friends #dinner #splitthebill #foodie #socialperks",
+  "photo_sources": [
+    "editorial/sources/2026-12-23-salad/salad-1.jpg",
+    "editorial/sources/2026-12-23-salad/salad-2.jpg",
+    "editorial/sources/2026-12-23-salad/salad-3.jpg",
+    "editorial/sources/2026-12-23-salad/salad-4.jpg",
+    "editorial/sources/2026-12-23-salad/salad-5.jpg"
+  ],
+  "photo_credits": "Mixkit clips 40529, 3544, 18263, 18302, 42778, 44002, 43247, 42776, 372, 8710 (Mixkit Stock Video Free License)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-23",
+  "slot": 1,
+  "format": 6,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "The bill comes. Suddenly, an accountant.",
+    "“I didn't drink.” “I had one slice.”",
+    "Everyone else just wants to go home."
+  ],
+  "sources": []
 }

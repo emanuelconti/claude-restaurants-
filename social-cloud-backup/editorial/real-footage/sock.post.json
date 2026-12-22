@@ -1,0 +1,40 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "A robot found a sock. In space.",
+ "points": [
+  "An alarm said the station's air was bad.",
+  "So Bumble flew off to find out why.",
+  "A sock, on an air vent."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-28-sock/sock-1.jpg",
+  "editorial/sources/2026-12-28-sock/sock-2.jpg",
+  "editorial/sources/2026-12-28-sock/sock-3.jpg",
+  "editorial/sources/2026-12-28-sock/sock-4.jpg",
+  "editorial/sources/2026-12-28-sock/sock-5.jpg"
+ ],
+ "cta": {
+  "title": "Relax. It was a test.",
+  "line": "Send this to someone who always loses one."
+ },
+ "body": "April 2021, International Space Station. NASA gave Bumble, a flying robot, a fake alarm about the air. It looked around and spotted the cause: a sock over a vent. A paper one, taped there for the test.\n\nWho loses one in every wash? Tag them.",
+ "sources": [
+  "NASA Ames, ISAAC project"
+ ],
+ "tags": "#robotics #nasa #space #robot #laundry",
+ "credits": [
+  {
+   "by": "NASA Ames film of the ISAAC project (ARC-20210810-AAV3354) and NASA Space to Ground 407 (jcs2022m000007)",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA ARC-20210810-AAV3354-ISAAC-Astrobee-NASAWeb-1080p",
+  "NASA jcs2022m000007_Space to Ground_407_220204"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}

@@ -1,0 +1,254 @@
+{
+ "brand": "sin",
+ "title": "The first humanoid robot in space skipped leg day.",
+ "rate": "+6%",
+ "hold": 0.8,
+ "caps_y": 0.66,
+ "hook": {
+  "text": "The first humanoid robot in space skipped leg day.",
+  "to": "say:2",
+  "y": 0.43,
+  "size": 84
+ },
+ "shots": [
+  {
+   "clip": "r2-ksc.mp4",
+   "from": 111.3,
+   "stack": [
+    [
+     212,
+     60,
+     374,
+     332
+    ],
+    {
+     "from": 127.0,
+     "speed": 0.35,
+     "crop": [
+      198,
+      60,
+      374,
+      332
+     ]
+    }
+   ],
+   "at": 0
+  },
+  {
+   "at": 1.95,
+   "clip": "r2-ksc.mp4",
+   "from": 30.5,
+   "crop": [
+    283,
+    60,
+    187,
+    332
+   ]
+  },
+  {
+   "at": "say:2",
+   "clip": "sts133.mp4",
+   "from": 14.4,
+   "crop": [
+    315,
+    60,
+    187,
+    332
+   ]
+  },
+  {
+   "at": "say:2+2.2",
+   "clip": "r2-ksc.mp4",
+   "from": 89.3,
+   "stack": [
+    [
+     170,
+     60,
+     440,
+     332
+    ],
+    {
+     "from": 107.2,
+     "crop": [
+      110,
+      60,
+      420,
+      332
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2+3.12",
+   "clip": "r2-ksc.mp4",
+   "from": 126.95,
+   "speed": 0.5,
+   "crop": [
+    290,
+    60,
+    187,
+    332
+   ]
+  },
+  {
+   "at": "say:3",
+   "photo": "iss036e013254.jpg",
+   "path": [
+    [
+     0,
+     0.486,
+     0.331,
+     1.5
+    ],
+    [
+     3.3,
+     0.486,
+     0.553,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": "say:4",
+   "photo": "NHQ202410240008.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.22
+    ],
+    [
+     2.5,
+     0.5,
+     0.62,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": "say:5",
+   "photo": "iss030e135140.jpg",
+   "move": "in",
+   "focus": [
+    0.52,
+    0.5
+   ],
+   "zoom": 1.2
+  },
+  {
+   "at": "say:6",
+   "photo": "NHQ202410240002.jpg",
+   "path": [
+    [
+     0,
+     0.25,
+     0.5,
+     1.03
+    ],
+    [
+     2.9,
+     0.73,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "clip": "r2-ksc.mp4",
+   "from": 111.3,
+   "stack": [
+    [
+     212,
+     60,
+     374,
+     332
+    ],
+    {
+     "from": 127.0,
+     "speed": 0.35,
+     "crop": [
+      198,
+      60,
+      374,
+      332
+     ]
+    }
+   ],
+   "at": "say:7"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to a friend who skips leg day.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.45,
+   "size": 84
+  }
+ ],
+ "say": [
+  {
+   "text": "The first humanoid robot in space skipped leg day.",
+   "show": false
+  },
+  {
+   "text": "It launched in 2011. Arms, a head, no legs.",
+   "caps": [
+    "It launched in 2011.",
+    "Arms,",
+    "a head,",
+    "no legs."
+   ],
+   "y": [
+    0.72,
+    0.46,
+    0.46,
+    0.72
+   ]
+  },
+  {
+   "text": "So in 2013, an astronaut lent it his.",
+   "caps": [
+    "So in 2013,",
+    "an astronaut",
+    "lent it his."
+   ],
+   "y": 0.13
+  },
+  {
+   "text": "Real legs arrived in 2014.",
+   "caps": [
+    "Real legs arrived",
+    "in 2014."
+   ],
+   "y": 0.13
+  },
+  {
+   "text": "They wouldn't move.",
+   "caps": [
+    "They wouldn't move."
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "Now it's in a museum, next to the shuttle that flew it up.",
+   "caps": [
+    "Now it's in a museum,",
+    "next to the shuttle",
+    "that flew it up."
+   ],
+   "y": 0.72
+  },
+  {
+   "text": "Send this to a friend who skips leg day.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 17,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

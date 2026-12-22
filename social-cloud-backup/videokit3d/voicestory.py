@@ -62,6 +62,7 @@ def align_caps(caps, words, d, start):
     caps: the 1-3 word captions in order; words: [(t, w)] spoken word starts relative to the clip; d: clip length;
     start: absolute time of the clip. A caption starts on the spoken word it begins with (looked for a few words
     ahead), else at its share of the spoken words. Returns [(t0, t1)] absolute, monotonic, covering the clip."""
+    words = [(t, x) for t, w in words for x in str(w).split()]  # the voice service gives "in 2011" as one word
     n = max(1, len(words))
     toks = [max(1, len(c.split())) for c in caps]
     tot = sum(toks); acc = 0; i = 0; starts = []

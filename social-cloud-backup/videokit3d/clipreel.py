@@ -8,7 +8,8 @@ spec.json:
   {"brand": "sin", "title": "This is not CGI.", "seconds": 16.5 (only without a voice),
    "hook": {"text": "This is not CGI.", "to": 2.8, "y": 0.09},         big, in white boxes, from the first frame
    "shots": [{"at": 0, "clip": "edl.mp4", "from": 13.0, "speed": 1, "crop": [x, y, w, h]},   fills the frame
-             {"at": 2.4, "clip": "edl.mp4", "from": 171, "stack": [[x,y,w,h], [x,y,w,h]]},   two views, one above the other
+             {"at": 2.4, "clip": "edl.mp4", "from": 171, "stack": [[x,y,w,h], [x,y,w,h]]},   two views, one above the other;
+                 a view of another clip or moment is {"clip": "b.mp4", "from": 3, "speed": 1, "crop": [x,y,w,h]}
              {"at": 5, "photo": "tio.jpg", "move": "in|out|left|right|up|down", "focus": [0.5, 0.4], "zoom": 1.12},
              {"at": 8, "photo": "panorama.jpg", "path": [[0, 0.3, 0.5, 1], [4, 0.6, 0.5, 1]]}],   the camera travels: at second
                  0 it looks at 30 % of the width, at second 4 at 60 %; the last number is the zoom. Clips take "path" too
@@ -18,7 +19,7 @@ spec.json:
    "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
-it, "y" moves its captions (never over a face: look at every shot), and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
+it, "y" moves its captions, a number or one per caption (never over a face: look at every shot), and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
 "voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
 """
 import json
@@ -71,28 +72,32 @@ def boxes(text, brand, style, size, y):
     return layer
 
 
+def views(shot):
+    """The views of a clip shot, top to bottom; each knows its own clip, moment, speed and crop."""
+    return [dict(shot, **(v if isinstance(v, dict) else {'crop': v})) for v in shot.get('stack') or [shot['crop']]]
+
+
 def read_clip(shot, frames):
     """Decoded frames of a clip shot, already cropped and scaled: uint8 (n, H, W, 3)."""
-    parts = shot.get('stack') or [shot['crop']]
+    parts = views(shot)
     h = H // len(parts)
-    chains, labels = [], []
-    for k, (x, y, w, ph) in enumerate(parts):
+    inputs, chains, labels = [], [], []
+    for k, v in enumerate(parts):
+        (x, y, w, ph), speed = v['crop'], v.get('speed', 1)
         r = W / h  # crop each view further to the shape it fills
         cw, ch = (w, round(w / r)) if w / ph < r else (round(ph * r), ph)
-        fx, fy = shot.get('focus', [0.5, 0.5])
+        fx, fy = v.get('focus', [0.5, 0.5])
         cx, cy = x + int((w - cw) * fx), y + int((ph - ch) * fy)
-        chains.append(f'[s{k}]crop={cw}:{ch}:{cx}:{cy},scale={W}:{h}:flags=lanczos[o{k}]')
+        inputs += ['-ss', str(v['from']), '-t', f'{frames / FPS * speed + 0.5:.3f}', '-i', str(find(v['clip']))]
+        soft = ',unsharp=9:9:0.7:9:9:0' if W / cw > 2 else ''  # old, small footage: a little of its edge back
+        time = f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1' if speed < 0.7 else f'fps={FPS}'  # slow motion without steps
+        chains.append(f'[{k}:v]crop={cw}:{ch}:{cx}:{cy},setpts=(PTS-STARTPTS)/{speed},{time},scale={W}:{h}:flags=lanczos{soft},tpad=stop=-1:stop_mode=clone[o{k}]')
         labels.append(f'[o{k}]')
-    split = f"[0:v]setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}" + (f',split={len(parts)}' if len(parts) > 1 else '') + ''.join(f'[s{k}]' for k in range(len(parts)))
     join = ''.join(labels) + (f'vstack=inputs={len(parts)}' if len(parts) > 1 else 'null') + (',' + GRADES[shot['grade']] if shot.get('grade') else '') + '[v]'
-    need = frames / FPS * shot.get('speed', 1) + 0.5
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(shot['from']), '-t', f'{need:.3f}', '-i', str(find(shot['clip'])), '-an',
-                          '-filter_complex', ';'.join([split] + chains + [join]), '-map', '[v]', '-frames:v', str(frames),
+    raw = subprocess.run(['ffmpeg', '-v', 'error', *inputs, '-an',
+                          '-filter_complex', ';'.join(chains + [join]), '-map', '[v]', '-frames:v', str(frames),
                           '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], check=True, capture_output=True).stdout
-    a = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
-    if len(a) < frames:  # a clip that ends early holds its last frame
-        a = np.concatenate([a, np.repeat(a[-1:], frames - len(a), 0)])
-    return a
+    return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)  # a clip that ends early holds its last frame (tpad)
 
 
 def camera(path, t, ease=True):
@@ -198,15 +203,15 @@ def preview(job):
     """Three frames of a shot (start, middle, end) without encoding anything: look at them before the real render."""
     shot, n0, n1, layers, _ = job
     n, out, cache = n1 - n0, [], {}
-    end = length(shot['clip']) - 0.12 if 'clip' in shot else 0  # past its end a clip holds its last frame
+    # past its end a clip holds its last frame
+    later = lambda v, k: dict(v, **{'from': min(length(v['clip']) - 0.12, v['from'] + k / FPS * v.get('speed', 1)), 'speed': 1})
     img = load_photo(shot) if 'photo' in shot else None
     levels = looks(img, shot['path']) if img and shot.get('path') else None
     for k in sorted({min(4, n - 1), n // 2, max(0, n - 4)}):
-        at = dict(shot, **({'from': min(end, shot['from'] + k / FPS * shot.get('speed', 1))} if 'clip' in shot else {}))
         if 'clip' in shot and not shot.get('path'):
-            fr = Image.fromarray(read_clip(at, 1)[0])
+            fr = Image.fromarray(read_clip(dict(shot, stack=[later(v, k) for v in views(shot)]), 1)[0])
         elif 'clip' in shot:
-            full = next(clip_frames(at, 1))
+            full = next(clip_frames(later(shot, k), 1))
             fr = path_frame([(1.0, full)], full.size, shot, k / FPS)
         else:
             fr = path_frame(levels, img.size, shot, k / FPS) if levels else photo_frame(img, shot, k / max(1, n - 1))
@@ -273,6 +278,13 @@ def chunks(text):
     return out
 
 
+def spoken(caps, times, stop, y, style='white'):
+    """The captions of one sentence: each stays until the next, the last one never past stop, where the next sentence starts."""
+    ends = [x[0] for x in times[1:]] + [min(times[-1][1] + 0.15, stop)]
+    ys = y if isinstance(y, list) else [y] * len(caps)
+    return [dict(text=c, at=a, to=b, y=h, style=style, size=88) for c, (a, _), b, h in zip(caps, times, ends, ys)]
+
+
 def audio_of(clip, a, b, gain, fade=0.04):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(a), '-t', f'{b - a:.3f}', '-i', str(find(clip)), '-vn', '-ac', '1', '-ar', str(SR),
                           '-f', 'f32le', '-'], check=True, capture_output=True).stdout
@@ -303,11 +315,9 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             starts.append(at)
             voice.append((at, a))
             caps = s.get('caps') or chunks(s['text'])
-            if s.get('show', True):
-                times = align_caps(caps, words, len(a) / VSR, at)
-                for (c0, c1), c, nxt in zip(times, caps, [x[0] for x in times[1:]] + [None]):
-                    texts.append(dict(text=c, at=c0, to=nxt if nxt else c1 + 0.15, y=s.get('y', spec.get('caps_y', 0.66)), style=spec.get('caps_style', 'white'), size=88))
             t = at + len(a) / VSR + s.get('pause', 0.18)
+            if s.get('show', True):
+                texts += spoken(caps, align_caps(caps, words, len(a) / VSR, at), t, s.get('y', spec.get('caps_y', 0.66)), spec.get('caps_style', 'white'))
 
     def when(v):
         if isinstance(v, str):

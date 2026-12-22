@@ -72,12 +72,18 @@ def caption(spec):
 
 
 def recent_photos(brand, day, skip=None):
-    """Photo keys this account shows from 14 days before to 14 days after a day, with where."""
+    """Photo keys this account shows from 14 days before to 14 days after a day, with where.
+    A post the owner rejected for good ("Not to be published") is never shown, so its photos are free."""
     out, d0 = {}, dt.date.fromisoformat(day)
+    holds = ROOT / 'editorial_holds.json'
+    holds = json.loads(holds.read_text(encoding='utf-8'))['holds'] if holds.exists() else {}
+    rejected = {k for k, v in holds.items() if 'Not to be published' in v.get('reason', '')}
     for path in (ROOT / 'queue' / brand).glob('*/*/carousel.json'):
         try:
             gap = abs((dt.date.fromisoformat(path.parts[-3]) - d0).days)
         except ValueError:
+            continue
+        if f"{brand}-{path.parts[-3]}-{path.parts[-2].rsplit('-', 1)[-1]}" in rejected:
             continue
         if gap <= REUSE_DAYS and path.parent != skip:
             for s in json.loads(path.read_text(encoding='utf-8')).get('photo_sources') or []:
