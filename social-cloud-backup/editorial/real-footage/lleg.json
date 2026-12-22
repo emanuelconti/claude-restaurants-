@@ -1,0 +1,251 @@
+{
+ "brand": "sp",
+ "title": "“Estoy llegando.” Y sigue en la cama.",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.67,
+ "grade": "clean",
+ "hook": {
+  "text": "“Estoy llegando.”",
+  "to": "say:3-0.03",
+  "y": 0.115,
+  "size": 100,
+  "style": "accent"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m39789.mp4",
+   "from": 2.6,
+   "path": [
+    [
+     0,
+     0.752,
+     0.5,
+     1
+    ],
+    [
+     2.4,
+     0.705,
+     0.5,
+     1
+    ]
+   ],
+   "ease": false,
+   "grade": null
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m46880.mp4",
+   "from": 7.9,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m46876.mp4",
+   "from": 25.5,
+   "crop": [
+    1340,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m46881.mp4",
+   "from": 2.0,
+   "crop": [
+    620,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m8712.mp4",
+   "from": 2.4,
+   "crop": [
+    1400,
+    0,
+    1215,
+    2160
+   ],
+   "speed": 1.5
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m2441.mp4",
+   "from": 0.9,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ],
+   "grade": null
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "m2441.mp4",
+   "from": 2.75,
+   "crop": [
+    1500,
+    200,
+    900,
+    1600
+   ],
+   "grade": null
+  },
+  {
+   "at": "say:9-0.03",
+   "clip": "m43249.mp4",
+   "from": 3.6,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:10-0.03",
+   "clip": "m43249.mp4",
+   "from": 6.6,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:11-0.03",
+   "clip": "m39782.mp4",
+   "from": 8.4,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ],
+   "grade": null
+  }
+ ],
+ "texts": [
+  {
+   "text": "Y sigue en la cama.",
+   "at": "say:2",
+   "to": "say:3-0.03",
+   "y": 0.205,
+   "size": 88
+  },
+  {
+   "text": "Mándaselo al que siempre está llegando.",
+   "at": "say:11",
+   "to": 99,
+   "y": 0.67
+  }
+ ],
+ "say": [
+  {
+   "text": "Estoy llegando.",
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "caps": [
+    "“Estoy llegando.”"
+   ],
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "Y sigue en la cama.",
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Solo una y me voy.",
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "caps": [
+    "“Solo una y me voy.”"
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Son las cinco de la mañana.",
+   "caps": [
+    "Son las cinco",
+    "de la mañana."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "La próxima la pago yo.",
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "caps": [
+    "“La próxima la pago yo.”"
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Lo dice desde 2019.",
+   "caps": [
+    "Lo dice desde 2019."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "El lunes empiezo la dieta.",
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "caps": [
+    "“El lunes empiezo",
+    "la dieta.”"
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "No dijo qué lunes.",
+   "caps": [
+    "No dijo qué lunes."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Hoy es el Día de los Inocentes.",
+   "caps": [
+    "Hoy es el Día",
+    "de los Inocentes."
+   ],
+   "pause": 0.15
+  },
+  {
+   "text": "Tus amigos lo celebran todo el año.",
+   "caps": [
+    "Tus amigos lo celebran",
+    "todo el año."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Mándaselo al que siempre está llegando.",
+   "show": false,
+   "pause": 1.0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 47,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

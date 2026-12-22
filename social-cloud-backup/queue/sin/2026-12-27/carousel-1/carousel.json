@@ -1,0 +1,34 @@
+{
+  "title": "POV: you're a robot arm catching a spaceship.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "POV: you're a robot arm catching a spaceship.\n\nCanadarm2 has worked outside the space station since 2001. A wrist joint failed on 27 May. On 30 June, two astronauts spent 7 hours and 20 minutes fitting a new one. On 1 December it caught a cargo ship again.\n\nWould you drive it? Yes or no.\n\nSources: NASA space station blog; Canadian Space Agency.\n\n#robotics #nasa #space #robot #canadarm2",
+  "photo_sources": [
+    "editorial/sources/2026-12-27-arm/arm-1.jpg",
+    "editorial/sources/2026-12-27-arm/arm-2.jpg",
+    "editorial/sources/2026-12-27-arm/arm-3.jpg",
+    "editorial/sources/2026-12-27-arm/arm-4.jpg",
+    "editorial/sources/2026-12-27-arm/arm-5.jpg"
+  ],
+  "photo_credits": "NASA station video of the captures of Cygnus NG-25 (iss075m263350609, 1 December 2026), Cygnus NG-12 (iss061m263080744, 4 November 2019) and HTV-X1 (iss073m263021355, 29 October 2025), and NASA Minute of 3 July 2026 (spacewalk of 30 June 2026) (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-27",
+  "slot": 1,
+  "format": 4,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "You're both doing 28,000 km/h.",
+    "So, slowly. Slowly.",
+    "In May, your wrist broke. Two astronauts fixed it."
+  ],
+  "sources": [
+    "NASA space station blog",
+    "Canadian Space Agency"
+  ]
+}

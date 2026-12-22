@@ -5,6 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT / 'videokit3d'), str(ROOT / 'editor-kit')]
 import clipreel as C  # noqa: E402
+from unittest.mock import patch
+
 from PIL import Image  # noqa: E402
 
 READY = shutil.which('ffmpeg') and importlib.util.find_spec('soundfile')
@@ -59,6 +61,22 @@ class ClipReel(unittest.TestCase):
             seen = C.preview((shot, 0, 24, [], ''))
             self.assertEqual([at for at, _ in seen], [0.13, 0.4, 0.67])
             self.assertTrue(all(fr.getpixel((180, 100))[0] > 200 and fr.getpixel((180, 500))[2] > 200 for _, fr in seen))
+
+    def test_two_people_talk_each_with_a_voice_and_a_colour(self):
+        import numpy as np
+        import voicestory as V
+        calls, seen = [], []
+        say = lambda text, voice, rate, *a: calls.append((text, voice, rate)) or (np.full(V.SR, 0.5, np.float32), [(0.1, text)])
+        with tempfile.TemporaryDirectory() as t, patch.object(V, 'edge_say', say), \
+                patch.object(C, 'spoken', side_effect=lambda *a: seen.append(a[4]) or []):
+            Image.new('RGB', (900, 1200), (200, 30, 30)).save(f'{t}/p.jpg')
+            spec = {'brand': 'sp', 'title': 'x', 'voice': 'narrator', 'rate': '+4%', 'hook': {'text': 'Pizza?', 'to': 0.5}, 'shots': [{'at': 0, 'photo': f'{t}/p.jpg'}],
+                    'say': [{'text': 'Pizza?'}, {'text': 'Had it yesterday.', 'voice': 'friend', 'rate': '+9%', 'style': 'accent'}]}
+            Path(t, 's.json').write_text(json.dumps(spec))
+            C.main(f'{t}/s.json', f'{t}/out', sheet=True)
+            self.assertTrue(Path(t, 'out/sheet.jpg').exists())
+        self.assertEqual(calls, [('Pizza?', 'narrator', '+4%'), ('Had it yesterday.', 'friend', '+9%')])
+        self.assertEqual(seen, ['white', 'accent'])
 
     @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed for the render')
     def test_a_real_render_is_a_publishable_file(self):

@@ -1,0 +1,246 @@
+{
+ "brand": "sin",
+ "title": "POV: you're a robot arm catching a spaceship.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.7,
+ "caps_y": 0.68,
+ "hook": {
+  "text": "POV: you're a robot arm catching a spaceship.",
+  "to": "say:2-0.02",
+  "y": 0.425,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "ng25hi.mp4",
+   "from": 21.0,
+   "speed": 4.6,
+   "stack": [
+    [
+     309,
+     8,
+     792,
+     704
+    ],
+    {
+     "clip": "ng25hi.mp4",
+     "from": 100.0,
+     "speed": 12,
+     "crop": [
+      222,
+      8,
+      792,
+      704
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.04",
+   "clip": "ng12hi.mp4",
+   "from": 78.0,
+   "speed": 8,
+   "crop": [
+    472,
+    8,
+    400,
+    711
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:3-0.04",
+   "clip": "htvhi.mp4",
+   "from": 40.0,
+   "speed": 22,
+   "crop": [
+    442,
+    8,
+    400,
+    711
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:4-0.02",
+   "clip": "ng12hi.mp4",
+   "from": 142.0,
+   "speed": 5,
+   "crop": [
+    472,
+    8,
+    400,
+    711
+   ],
+   "punch": 0.07
+  },
+  {
+   "at": "say:5-0.04",
+   "clip": "ng12hi.mp4",
+   "from": 1.0,
+   "speed": 3,
+   "crop": [
+    120,
+    40,
+    382,
+    680
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.04",
+   "clip": "minute0703.mp4",
+   "from": 98.9,
+   "speed": 1.4,
+   "crop": [
+    300,
+    0,
+    534,
+    950
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:6+1.05",
+   "clip": "minute0703.mp4",
+   "from": 104.4,
+   "speed": 1.4,
+   "crop": [
+    300,
+    0,
+    534,
+    950
+   ]
+  },
+  {
+   "at": "say:6+2.05",
+   "clip": "minute0703.mp4",
+   "from": 110.5,
+   "speed": 1.4,
+   "crop": [
+    420,
+    0,
+    534,
+    950
+   ]
+  },
+  {
+   "at": "say:7-0.04",
+   "clip": "ng25hi.mp4",
+   "from": 240.0,
+   "speed": 8,
+   "stack": [
+    [
+     309,
+     8,
+     792,
+     704
+    ],
+    {
+     "clip": "ng25hi.mp4",
+     "from": 224.6,
+     "speed": 4,
+     "crop": [
+      222,
+      8,
+      792,
+      704
+     ]
+    }
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:8-0.04",
+   "clip": "ng25hi.mp4",
+   "from": 42.0,
+   "speed": 14,
+   "crop": [
+    418,
+    8,
+    400,
+    711
+   ],
+   "punch": 0.04
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to a friend who can't catch keys.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.6
+  }
+ ],
+ "say": [
+  {
+   "text": "POV: you're a robot arm catching a spaceship.",
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "You're both doing 28,000 kilometers an hour.",
+   "caps": [
+    "You're both doing",
+    "28,000 km/h."
+   ],
+   "y": 0.72
+  },
+  {
+   "text": "So, slowly. Slowly.",
+   "caps": [
+    "So, slowly.",
+    "Slowly."
+   ],
+   "y": 0.7,
+   "pause": 0.05
+  },
+  {
+   "text": "Got it.",
+   "caps": [
+    "Got it."
+   ],
+   "y": 0.7,
+   "pause": 0.3
+  },
+  {
+   "text": "In May, your wrist broke.",
+   "caps": [
+    "In May,",
+    "your wrist broke."
+   ],
+   "y": 0.62
+  },
+  {
+   "text": "Two astronauts went outside and gave you a new one.",
+   "caps": [
+    "Two astronauts",
+    "went outside",
+    "and gave you a new one."
+   ],
+   "y": 0.12,
+   "pause": 0.22
+  },
+  {
+   "text": "Now you're catching spaceships again.",
+   "caps": [
+    "Now you're catching",
+    "spaceships again."
+   ],
+   "y": 0.45,
+   "pause": 0.24
+  },
+  {
+   "text": "Send this to a friend who can't catch keys.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 29,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

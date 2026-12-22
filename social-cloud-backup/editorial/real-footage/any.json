@@ -1,0 +1,312 @@
+{
+ "brand": "sp",
+ "title": "“Anywhere is fine.” It's never fine.",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.67,
+ "grade": "clean",
+ "hook": {
+  "text": "“Anywhere is fine.”",
+  "to": "say:3-0.03",
+  "y": 0.462,
+  "size": 90,
+  "style": "accent"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "stack": [
+    {
+     "clip": "m44022.mp4",
+     "from": 5.6,
+     "crop": [
+      60,
+      190,
+      1640,
+      1458
+     ]
+    },
+    {
+     "clip": "m44017.mp4",
+     "from": 6.75,
+     "crop": [
+      1900,
+      0,
+      1640,
+      1458
+     ]
+    }
+   ],
+   "clip": "m44022.mp4"
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m44004.mp4",
+   "from": 0.4,
+   "crop": [
+    1300,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m44022.mp4",
+   "from": 2.25,
+   "crop": [
+    420,
+    130,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m2433.mp4",
+   "from": 2.2,
+   "crop": [
+    1240,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m44022.mp4",
+   "from": 3.0,
+   "crop": [
+    420,
+    130,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m2443.mp4",
+   "from": 3.2,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "m44022.mp4",
+   "from": 8.45,
+   "crop": [
+    420,
+    130,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:9-0.03",
+   "clip": "m44017.mp4",
+   "from": 1.5,
+   "crop": [
+    2060,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:10-0.03",
+   "clip": "m44022.mp4",
+   "from": 6.0,
+   "crop": [
+    420,
+    130,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:11-0.03",
+   "stack": [
+    {
+     "clip": "m43998.mp4",
+     "from": 0.3,
+     "crop": [
+      0,
+      330,
+      1660,
+      1476
+     ],
+     "speed": 9
+    },
+    {
+     "clip": "m43998.mp4",
+     "from": 0.3,
+     "crop": [
+      2050,
+      330,
+      1660,
+      1476
+     ],
+     "speed": 9
+    }
+   ],
+   "clip": "m43998.mp4"
+  },
+  {
+   "at": "say:12-0.03",
+   "clip": "m44007.mp4",
+   "from": 1.0,
+   "crop": [
+    1250,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:13-0.03",
+   "clip": "m44000.mp4",
+   "from": 2.55,
+   "crop": [
+    1230,
+    200,
+    1100,
+    1956
+   ]
+  },
+  {
+   "at": "say:14-0.03",
+   "clip": "m44000.mp4",
+   "from": 3.95,
+   "crop": [
+    1400,
+    330,
+    860,
+    1529
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "It's never fine.",
+   "at": "say:2",
+   "to": "say:3-0.03",
+   "y": 0.765,
+   "size": 90
+  },
+  {
+   "text": "They'll say it's not them.",
+   "at": "say:14",
+   "to": 99,
+   "y": 0.67
+  }
+ ],
+ "say": [
+  {
+   "text": "Anywhere is fine.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "style": "accent",
+   "show": false,
+   "pause": 0.12
+  },
+  {
+   "text": "It's never fine.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Pizza?",
+   "pause": 0.22
+  },
+  {
+   "text": "Had it yesterday.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "style": "accent",
+   "caps": [
+    "“Had it yesterday.”"
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Pasta?",
+   "pause": 0.22
+  },
+  {
+   "text": "Too heavy.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "style": "accent",
+   "caps": [
+    "“Too heavy.”"
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Seafood?",
+   "pause": 0.22
+  },
+  {
+   "text": "On a Sunday?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "style": "accent",
+   "caps": [
+    "“On a Sunday?”"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "So, where?",
+   "caps": [
+    "So… where?"
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "I said anywhere.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "style": "accent",
+   "caps": [
+    "“I said anywhere.”"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Forty minutes later.",
+   "caps": [
+    "40 minutes later."
+   ],
+   "y": 0.462,
+   "pause": 0.3
+  },
+  {
+   "text": "Pizza.",
+   "pause": 0.75
+  },
+  {
+   "text": "Send this to them.",
+   "pause": 0.2
+  },
+  {
+   "text": "They'll say it's not them.",
+   "show": false,
+   "pause": 1.1
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 41,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}

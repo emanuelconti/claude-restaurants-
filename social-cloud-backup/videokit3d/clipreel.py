@@ -16,10 +16,11 @@ spec.json:
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
    "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
-   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
+   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|clean" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
-it, "y" moves its captions, a number or one per caption (never over a face: look at every shot), and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
+it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
+"voice", "rate" and "style" (white, accent, bare) may differ for each line, so two people can talk to each other, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
 "voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
 """
 import json
@@ -44,7 +45,9 @@ W, H, FPS, SR = 1080, 1920, 30, 44100
 Image.MAX_IMAGE_PIXELS = None  # NASA panoramas go past Pillow's default ceiling
 CLIPS = Path(os.environ.get('CLIPS', '.'))
 # Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room.
-GRADES = {'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
+# "clean" is for clips that are already warm: a little contrast, faces keep their own colour.
+GRADES = {'clean': "curves=all='0/0 0.22/0.17 0.5/0.53 0.78/0.84 1/1',eq=saturation=1.12",
+          'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
 LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
 
 
@@ -306,7 +309,7 @@ def main(spec_path, out_dir, stills=False, sheet=False):
     if spec.get('say'):
         from voicestory import align_caps, edge_say, SR as VSR
         for s in spec['say']:
-            a, words = edge_say(s['text'], spec.get('voice', 'en-US-AndrewMultilingualNeural'), spec.get('rate', '+4%'))
+            a, words = edge_say(s['text'], s.get('voice') or spec.get('voice', 'en-US-AndrewMultilingualNeural'), s.get('rate') or spec.get('rate', '+4%'))
             nz = np.where(np.abs(a) > 0.01)[0]
             cut = max(0, nz[0] - 500)
             a = a[cut:nz[-1] + 1000]
@@ -317,7 +320,7 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             caps = s.get('caps') or chunks(s['text'])
             t = at + len(a) / VSR + s.get('pause', 0.18)
             if s.get('show', True):
-                texts += spoken(caps, align_caps(caps, words, len(a) / VSR, at), t, s.get('y', spec.get('caps_y', 0.66)), spec.get('caps_style', 'white'))
+                texts += spoken(caps, align_caps(caps, words, len(a) / VSR, at), t, s.get('y', spec.get('caps_y', 0.66)), s.get('style') or spec.get('caps_style', 'white'))
 
     def when(v):
         if isinstance(v, str):
