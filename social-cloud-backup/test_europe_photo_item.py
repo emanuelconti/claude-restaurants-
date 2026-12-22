@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / 'editor-kit'))
+sys.path[:0] = [str(Path(__file__).resolve().parent / d) for d in ('editor-kit', 'publishers')]
 import europe_photo_item as E  # noqa: E402
 import photo_carousel as P  # noqa: E402
 
@@ -53,6 +53,37 @@ class Rules(unittest.TestCase):
         cc = [dict(by=n, license=f'CC BY 2.0, https://www.flickr.com/photos/{n}', in_caption=True) for n in ('Ana', 'Leo')]
         self.assertIn('Fotos (CC BY 2.0): Ana; Leo.', E.caption(dict(GOOD, lang='es', credits=cc)))
         self.assertIn('Photos: Ana; NASA.', E.caption(dict(GOOD, credits=[cc[0], dict(by='NASA', license='Public domain', in_caption=True)])))
+
+
+class Reels(unittest.TestCase):
+    def test_reel_json_declares_the_voice_as_it_is(self):
+        import reel_common as F
+        for voice, declared in (('en-US-AndrewMultilingualNeural', True), ('recording', False)):
+            meta = E.reel_meta(dict(copy.deepcopy(GOOD), voice=voice), 12.345)
+            self.assertEqual((meta['voiced'], meta['seconds'], meta['title']), (True, 12.35, GOOD['title']))
+            self.assertTrue(meta['caption'].startswith(GOOD['title'] + '\n'))
+            self.assertEqual(F.made_with_ai(meta), declared, voice)
+
+    def test_a_reel_enters_the_queue_with_its_companion_and_hashes(self):
+        import media_checks as M
+        spec = dict(copy.deepcopy(GOOD), voice='recording')
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            comp, made = root / 'queue/sp/2099-01-10/carousel-3', root / 'made'
+            comp.mkdir(parents=True), made.mkdir()
+            for n in ('carousel.json', 'slide-01.jpg', 'slide-02.jpg', 'slide-03.jpg'):
+                (comp / n).write_text('x')
+            (made / 'reel.mp4').write_text('video')
+            Image.new('RGB', (1080, 1920)).save(made / 'cover.jpg')
+            (root / 'queue.json').write_text('[]\n')
+            with patch.object(E, 'ROOT', root), patch.object(M, 'check_video', return_value=dict(seconds=12.0, mean_db=-17.0, peak_db=-3.0)):
+                E.queue_reel(spec, made, 'Contact sheet looked at, every shot and every line of text.')
+                with self.assertRaises(AssertionError):
+                    E.queue_reel(dict(spec, slot=9), made, 'x')
+            item = json.loads((root / 'queue.json').read_text())[0]
+            self.assertEqual((item['id'], item['kind'], item['reel_dir'], sorted(item['reel_sha256'])), ('sp-2099-01-10-3', 'reel', 'reel-3', ['cover.jpg', 'reel.json', 'reel.mp4']))
+            self.assertEqual(len(item['sha256']), 4)
+            self.assertIn('12.0 s', item['reel_qa'])
 
 
 class NativeLook(unittest.TestCase):

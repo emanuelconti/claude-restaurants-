@@ -12,10 +12,10 @@ spec.json:
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
    "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
-   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
+   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
-it, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
+it, "y" moves its captions (never over a face: look at every shot), and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
 "voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
 """
 import json
@@ -38,6 +38,8 @@ import photo_carousel as pc  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
 CLIPS = Path(os.environ.get('CLIPS', '.'))
+# Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room.
+GRADES = {'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
 LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
 
 
@@ -78,7 +80,7 @@ def read_clip(shot, frames):
         chains.append(f'[s{k}]crop={cw}:{ch}:{cx}:{cy},scale={W}:{h}:flags=lanczos[o{k}]')
         labels.append(f'[o{k}]')
     split = f"[0:v]setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}" + (f',split={len(parts)}' if len(parts) > 1 else '') + ''.join(f'[s{k}]' for k in range(len(parts)))
-    join = ''.join(labels) + (f'vstack=inputs={len(parts)}[v]' if len(parts) > 1 else 'null[v]')
+    join = ''.join(labels) + (f'vstack=inputs={len(parts)}' if len(parts) > 1 else 'null') + (',' + GRADES[shot['grade']] if shot.get('grade') else '') + '[v]'
     need = frames / FPS * shot.get('speed', 1) + 0.5
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(shot['from']), '-t', f'{need:.3f}', '-i', str(find(shot['clip'])), '-an',
                           '-filter_complex', ';'.join([split] + chains + [join]), '-map', '[v]', '-frames:v', str(frames),
@@ -200,7 +202,7 @@ def main(spec_path, out_dir, stills=False):
             if s.get('show', True):
                 times = align_caps(caps, words, len(a) / VSR, at)
                 for (c0, c1), c, nxt in zip(times, caps, [x[0] for x in times[1:]] + [None]):
-                    texts.append(dict(text=c, at=c0, to=nxt if nxt else c1 + 0.15, y=spec.get('caps_y', 0.66), style=spec.get('caps_style', 'white'), size=88))
+                    texts.append(dict(text=c, at=c0, to=nxt if nxt else c1 + 0.15, y=s.get('y', spec.get('caps_y', 0.66)), style=spec.get('caps_style', 'white'), size=88))
             t = at + len(a) / VSR + s.get('pause', 0.18)
 
     def when(v):
@@ -209,7 +211,7 @@ def main(spec_path, out_dir, stills=False):
             return starts[int(m.group(1)) - 1] + float(m.group(2) or 0)
         return float(v)
     total = float(spec.get('seconds') or t + spec.get('hold', 1.1))
-    shots = [dict(s, at=when(s['at'])) for s in spec['shots']]
+    shots = [dict(s, at=when(s['at']), grade=s.get('grade', spec.get('grade'))) for s in spec['shots']]
     marks = [round(s['at'] * FPS) for s in shots] + [round(total * FPS)]
     assert marks[0] == 0 and marks == sorted(marks), 'the first shot starts at 0 and shots go in order'
     hook = spec['hook']

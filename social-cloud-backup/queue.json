@@ -24899,5 +24899,55 @@
       "slide-02.jpg": "e326c3008527a05799f9174f60c24ae81f3185c68de913c2a775ec254c862574",
       "slide-03.jpg": "1fe47c47c9b2e46d686d39256d0467a8b9d79ce697d1168b5e72f719de3f8816"
     }
+  },
+  {
+    "id": "sp-2026-12-22-7",
+    "brand": "sp",
+    "date": "2026-12-22",
+    "slot": 7,
+    "title": "There's no English word for this.",
+    "folder": "queue/sp/2026-12-22/carousel-7",
+    "sha256": {
+      "carousel.json": "410c885c7fb6af40fe0072dc28412c41af3284a244b0032dba1a7f30c9ada892",
+      "slide-01.jpg": "48d452c010de502b36eb15e616987680e2dd0cd5a4cd470efaab1fe011cfb06e",
+      "slide-02.jpg": "e634a0d7dc1b33701a6c926453fa4191d87b01272dafafe1c106e7d7378d016e",
+      "slide-03.jpg": "0e1b01f4bf555939a2baaaf6437fb636d25e2140c1d7d936fedc9fd335f04ec1",
+      "slide-04.jpg": "29857605588cf46ca3d1af94f7a10f29a6d6d5942e5488c4948ed56c64bc7d1f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the whole Reel looked at on 22 December 2026: every shot, every line of text, no face under the words. Voice read back by an offline recogniser, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "55bc04f88029b5b213d512f78a96cc20d7715955510e8873737ad7867f1c4580",
+      "reel.json": "5317a90f53198106c7fb0523e92b74a6e0ec761ca23082fc8230b6e06185ac4b",
+      "cover.jpg": "b6a06b60134931bf0556ccd09268c8c5a6906255f3d86fc31b398aba0e8863c3"
+    },
+    "reel_qa": "Contact sheet of the whole Reel looked at on 22 December 2026: every shot, every line of text, no face under the words. Voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 12.1 s 1080x1920 30 fps, mean -17.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-22-7",
+    "brand": "sin",
+    "date": "2026-12-22",
+    "slot": 7,
+    "title": "This is not CGI.",
+    "folder": "queue/sin/2026-12-22/carousel-7",
+    "sha256": {
+      "carousel.json": "8c555a9a6a424c74e0f9fe7c01fc3532ca8b71f1f9a512bd1a9a8e54a2d3b548",
+      "slide-01.jpg": "0d42b16756e9e80454bdc18f32749cee88f505c9ff7e40165b8f22b79515c42c",
+      "slide-02.jpg": "10123b3f10d2b0e8e544f4547665e732dc48f8dfcfa9c98ce9d15030d121f665",
+      "slide-03.jpg": "27ac20c44ede3eb1ad341704188032f1d3c8379b43676100be02e2950375c50a",
+      "slide-04.jpg": "3a6d14d0b482b03064c9565bb46e15ec5e3e3000007837d0dee4a2faadf4d50b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the whole Reel looked at on 22 December 2026: every shot, every line of text. Real mission control voices, cut on their silences, levels measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "af5fa8f71b5a106ac0b125942d858e04ecbb1352d3e41be52208daf5af19b822",
+      "reel.json": "cd1d794970473cfcfdc9df55ee72e72c9c0b40baba4ae31acbffdc0acf40dc49",
+      "cover.jpg": "2b2776bcfd00e8495cfa62966b2ad16e85ac511d11e1fe6ef500925a61edf596"
+    },
+    "reel_qa": "Contact sheet of the whole Reel looked at on 22 December 2026: every shot, every line of text. Real mission control voices, cut on their silences, levels measured; nobody listened to it by ear. 17.0 s 1080x1920 30 fps, mean -16.0 dB, peak -4.3 dB."
   }
 ]
