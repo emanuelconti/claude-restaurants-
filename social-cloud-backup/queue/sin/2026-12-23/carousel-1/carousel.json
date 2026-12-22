@@ -1,0 +1,23 @@
+{
+ "title": "The first humanoid robot in space had no legs.",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg"
+ ],
+ "caption": "The first humanoid robot in space had no legs.\n\nRobonaut 2 reached the space station in 2011 as a torso. Its legs arrived in 2014. At the first power-up, they would not move. In 2018 it flew home for repairs.\n\nWould you fly with it? Comment.\n\nSources: NASA, IEEE Spectrum, Space.com.\n\nPhotos (CC BY 2.0, Open Images): Gavin St. Ours, Will Folsom, NASA Robonaut.\n\n#robotics #NASA #humanoid #space #AI",
+ "photo_sources": [
+  "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi2/88df39f4c6da6543.jpg#crop=0,0,0.74,1",
+  "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi2/e64052da6c9e9f01.jpg",
+  "/tmp/claude-0/-home-user/2d42349b-948a-538a-874b-f74b1a96bd8a/scratchpad/oi2/b17c41ed7bdbbc8b.jpg#crop=0.6,0.2,1,0.75"
+ ],
+ "photo_credits": "Open Images (Flickr, CC BY 2.0): Gavin St. Ours https://www.flickr.com/photos/gavinmusic/5161466677 (https://creativecommons.org/licenses/by/2.0/); Will Folsom https://www.flickr.com/photos/willfolsom/5478346206 (https://creativecommons.org/licenses/by/2.0/); NASA Robonaut https://www.flickr.com/photos/nasarobonaut/6941654857 (https://creativecommons.org/licenses/by/2.0/). Cropped to leave out the people: the two visitors on the right of the first photo and the astronaut on the left of the last.",
+ "look": "punch (owner 21 December 2026)",
+ "date": "2026-12-23",
+ "slot": 1,
+ "points": [
+  "2011: just a torso. The legs came in 2014."
+ ],
+ "format": 12,
+ "layout": "punch"
+}

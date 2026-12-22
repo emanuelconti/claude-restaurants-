@@ -1,0 +1,88 @@
+{
+ "layout": "paper",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "lang": "en",
+ "locale": "en-US",
+ "rate": "+6%",
+ "footer": false,
+ "accent": "#4f46e5",
+ "accent2": "#a9a2ff",
+ "music": "sin",
+ "seed": 2303,
+ "endHold": 2.6,
+ "endLine": "Would you fly with it? Comment.",
+ "endAccent": "Comment.",
+ "endChip": "SOWLD / physical intelligence",
+ "format": 12,
+ "sources": [
+  "NASA, Robonaut 2 mission to the International Space Station: launched 24 February 2011 on space shuttle Discovery (STS-133), the first humanoid robot in space; developed with General Motors; climbing legs added in 2014.",
+  "Space.com: when launched, R2 had only an upper torso; it returned to Earth on SpaceX Dragon (CRS-14), splashing down on 5 May 2018, for repairs.",
+  "IEEE Spectrum, Robonaut has been broken for years and now NASA is bringing it home: at the first operation with motor power after the leg upgrade, the legs would not move; problems kept it offline since 2014.",
+  "Checked 22 December 2026 by web search of those pages."
+ ],
+ "beats": [
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "The first humanoid robot in space had no legs.",
+   "caps": [
+    "The first humanoid robot in space",
+    "had no legs."
+   ],
+   "big": "No legs.",
+   "accentWords": [
+    "legs."
+   ]
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "Robonaut 2 reached the space station in twenty eleven. Just a torso.",
+   "caps": [
+    "Robonaut 2 reached the",
+    "space station in 2011.",
+    "Just a torso."
+   ],
+   "big": "2011",
+   "sub": "Robonaut 2"
+  },
+  {
+   "kind": "number",
+   "label": "",
+   "say": "Its legs arrived three years later, in twenty fourteen.",
+   "caps": [
+    "Its legs arrived 3 years later,",
+    "in 2014."
+   ],
+   "big": "2014",
+   "sub": "the legs arrive"
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "First power-up with legs: they would not move.",
+   "caps": [
+    "First power-up with legs:",
+    "they would not move."
+   ],
+   "big": "They didn't move.",
+   "accentWords": [
+    "move."
+   ]
+  },
+  {
+   "kind": "stamp",
+   "label": "",
+   "say": "In twenty eighteen, it flew home for repairs.",
+   "caps": [
+    "In 2018,",
+    "it flew home for repairs."
+   ],
+   "big": "Sent home.",
+   "accentWords": [
+    "home."
+   ]
+  }
+ ]
+}
