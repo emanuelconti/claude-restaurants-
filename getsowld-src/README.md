@@ -55,6 +55,10 @@ It must never look like SocialPerks again: no violet, no neon green, no pink glo
 - **Photos.** No photo appears twice on the page.
 - **Motion.** Keep the reveals and the globe. Everything respects `prefers-reduced-motion`.
 
+## The screen's height is measured once
+
+In the browser inside LinkedIn, Instagram or WhatsApp the app's bars change the page's own height as they slide, and `vh`, `svh`, `dvh` and `max-height` queries with it. The Earth is sized by the height, so it grew and shrank by up to 12% while the page moved (the owner, 23 December 2026: "si ingrandisce e rimpicciolisce e va a scatti"). `parts/viewport.js` measures the height before the first layout and freezes it as `--sp-vh` (1% of it): every height uses `calc(var(--sp-vh) * N)`, and a low screen is the class `sx-low`. Never write a `vh`, `svh`, `dvh` or a `max-height` query again. `qa/bars.js` slides the bars and checks that the globe and the page keep one size.
+
 ## The opening: why nothing jumps
 
 This is what fixed the stutter when the site opens from LinkedIn. Keep every step.
@@ -130,6 +134,7 @@ With the site served on port 8765, each check should give the result shown.
 |---|---|
 | `node getsowld-src/qa/errors.js` | `errors: none`, on both desktop and phone. |
 | `node getsowld-src/qa/viewports.js` | `sw` equals `W` and `bad` is `[]` at every size, from 320 to 1920 px. Look at the screenshots in `getsowld-src/qa-out`. |
+| `node getsowld-src/qa/bars.js` | `one size` on the four phones: the Earth and the page keep their size while an app's bars slide. |
 | `node getsowld-src/qa/nav.js` | Every section lands between 0 and 128 px from the top. |
 | `node getsowld-src/qa/film.js` | No white frame once the page shows, no dark disc and no jump between poster and globe. Text appears once, already in its final font: never in a fallback font, never empty buttons. Look at the frames in `getsowld-src/qa-out/film`. |
 | `node getsowld-src/qa/purge.js` | `matching an element: 0` on desktop and phone: no rule removed by `purge.py` could ever apply. |

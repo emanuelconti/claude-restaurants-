@@ -152,7 +152,7 @@ head = '''<!doctype html>
 %s
 %s
 %s
-</head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + mini(P('open.css')).replace('LQIP', P('lqip.txt').strip()), detect + '\n<script>' + P('fonts.js').strip() + '</script>', lite_css, head_meta)
+</head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + mini(P('open.css')).replace('LQIP', P('lqip.txt').strip()), detect + '\n<script>' + P('viewport.js').strip() + '</script>\n<script>' + P('fonts.js').strip() + '</script>', lite_css, head_meta)
 
 # ---------------------------------------------------------------- new header
 MARK = '<svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="currentColor"/><circle cx="15" cy="72.5" r="5.3" fill="currentColor"/></svg>'

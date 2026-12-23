@@ -2,6 +2,8 @@
 (function(){
 var root=document.documentElement, LITE=root.classList.contains('sw-lite'), RM=root.classList.contains('sw-rm');
 function cl(x){ return x<0?0:x>1?1:x; }
+/* the screen's height as the page was laid out with it (parts/viewport.js), not as an app's bars leave it now */
+function screenH(){ return parseFloat(root.style.getPropertyValue('--sp-vh'))*100||innerHeight; }
 function ease(x){ return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2; }
 function onScrollRaf(fn){ var t=false; addEventListener('scroll',function(){ if(!t){ t=true; requestAnimationFrame(function(){ t=false; fn(); }); } },{passive:true}); }
 
@@ -138,7 +140,7 @@ document.addEventListener('click',function(e){
   var sec=document.querySelector('.sx-tri'); if(!sec||RM) return;
   var Lc=sec.querySelector('.sx-tri-l'), Rc=sec.querySelector('.sx-tri-r'), C=sec.querySelector('.sx-tri-c'), CI=C.querySelector('img'), S=sec.querySelector('.sx-tri-shade'), Tx=sec.querySelector('.sx-tri-txt');
   var top=0, h=1, W=1, H=1, near=false, G=6;
-  function measure(){ W=root.clientWidth; H=innerHeight; var r=sec.getBoundingClientRect(); top=r.top+scrollY; h=r.height; }
+  function measure(){ W=root.clientWidth; H=screenH(); var r=sec.getBoundingClientRect(); top=r.top+scrollY; h=r.height; }
   function upd(){ if(!near) return; var p=cl((scrollY-top)/Math.max(1,h-H)), s0=(W/3-G)/W;
     var e=ease(cl((p-.03)/.55)), sx=s0+(1-s0)*e;
     C.style.transform='scaleX('+sx.toFixed(4)+')'; CI.style.transform='scaleX('+(1/sx).toFixed(4)+')';
@@ -167,7 +169,7 @@ document.addEventListener('click',function(e){
   function len(pt){ if(!pt._l){ try{ pt._l=pt.getTotalLength(); }catch(e){ pt._l=0; } if(pt._l) pt.style.strokeDasharray=pt._l+' '+pt._l; } return pt._l; }
   if(RM){ if(slip) slip.classList.add('sx-on'); return; }
   var box=fig.querySelector('.sx-chart-box')||fig;
-  function upd(){ if(!near) return; var r=box.getBoundingClientRect(), H=innerHeight; var p=cl((H*.82-r.top)/(r.height*.8));
+  function upd(){ if(!near) return; var r=box.getBoundingClientRect(), H=screenH(); var p=cl((H*.82-r.top)/(r.height*.8));
     routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=(l*(1-p)).toFixed(1); });
     if(slip) slip.classList.toggle('sx-on',p>.98); }
   var armed=false; function arm(){ if(armed) return; armed=true; routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=l; }); }
