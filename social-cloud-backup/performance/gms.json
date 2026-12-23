@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 312,
-  "insights_error": "GET 18157782490545383/insights: (#10) Application does not have permission for this action",
+  "media_count": 313,
+  "insights_error": "GET 18120316445062121/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "'I'm fine.' She's not fine.",
+          "stamp": "2026-12-23T01:00:01+0000",
+          "url": "https://www.facebook.com/reel/1212946351387323/"
+        },
         {
           "title": "Which one are you today?",
           "stamp": "2026-12-22T00:35:30+0000",
@@ -127,17 +132,21 @@
           "title": "Leave a little room in your evening",
           "stamp": "2026-12-08T12:39:04+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1467614308859697"
-        },
-        {
-          "title": "Everything Will Be Okay, in everyday life",
-          "stamp": "2026-12-08T09:32:12+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1467459958875132"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "'I'm fine.' She's not fine. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-23T00:59:58Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/qq6E0gaqIXY"
+        },
         {
           "title": "Which one are you today? | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-22T00:35:25Z",
@@ -398,21 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Yl5bevzhaVM"
-        },
-        {
-          "title": "A cosy hoodie for cool evenings by the sea | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-06T12:23:37Z",
-          "visibility": "public",
-          "views": "41",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/XpvcvPPTT_8"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "'haha' She did not laugh.",
+          "stamp": "2026-12-23T00:59:18+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhRZTd9gfdN",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Small and doable beats big and someday. Keep one evening just for you. Notice one good thing a day. Stop waiting for the perfect moment.",
           "stamp": "2026-12-21T08:55:03+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "Send the text you keep postponing. You crossed my mind. No perfect message needed. Offer a simple plan. Leave room to reply.",
-          "stamp": "2026-12-08T04:41:01+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DgrKwTGhThn",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,19 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "'I'm fine.' She's not fine.",
+      "stamp": "2026-12-23T08:58:38+08:00",
+      "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhRZOnHAWFY/"
+    },
     {
       "title": "Which one are you today?",
       "stamp": "2026-12-22T08:34:19+08:00",
@@ -1276,29 +1289,16 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgcU4BRh7oZ/"
-    },
-    {
-      "title": "Gifts that say what you mean",
-      "stamp": "2026-12-02T15:43:16+08:00",
-      "local_hour": 15,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgcC3sXDq2I/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-23",
-  "taken_at": "2026-12-22T20:55:29+00:00",
+  "taken_at": "2026-12-23T01:00:17+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 9,
