@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 313,
-  "insights_error": "GET 18120316445062121/insights: (#10) Application does not have permission for this action",
+  "media_count": 317,
+  "insights_error": "GET 18139734373896539/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Send this to the friend who laughs at everything.",
+          "stamp": "2026-12-23T05:25:49+0000",
+          "url": "https://www.facebook.com/reel/2447330509416640/"
+        },
+        {
+          "title": "Green flags in a best friend",
+          "stamp": "2026-12-23T04:32:27+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1483176367303491"
+        },
+        {
+          "title": "POV: the group chat finally became a dinner.",
+          "stamp": "2026-12-23T03:37:52+0000",
+          "url": "https://www.facebook.com/reel/1908867636955336/"
+        },
+        {
+          "title": "3 texts for the friend who moved away",
+          "stamp": "2026-12-23T02:43:42+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1483106943977100"
+        },
         {
           "title": "'I'm fine.' She's not fine.",
           "stamp": "2026-12-23T01:00:01+0000",
@@ -112,32 +132,48 @@
           "title": "The two-minute rule for heavy days",
           "stamp": "2026-12-13T01:27:22+0000",
           "url": "https://www.facebook.com/reel/1350387060517442/"
-        },
-        {
-          "title": "Wear the words a friend needs",
-          "stamp": "2026-12-12T12:36:44+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1472025708418557"
-        },
-        {
-          "title": "Stop apologising for these",
-          "stamp": "2026-12-12T10:07:23+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1471896881764773"
-        },
-        {
-          "title": "Texts that bring a friend back",
-          "stamp": "2026-12-11T15:06:53+0000",
-          "url": "https://www.facebook.com/reel/1664847504853978/"
-        },
-        {
-          "title": "Leave a little room in your evening",
-          "stamp": "2026-12-08T12:39:04+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1467614308859697"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Send this to the friend who laughs at everything. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-23T05:25:32Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/5ZyW3qEeLns"
+        },
+        {
+          "title": "Green flags in a best friend | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-23T04:32:27Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/C74RxagtfZ8"
+        },
+        {
+          "title": "POV: the group chat finally became a dinner. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-23T03:37:38Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/J0mqXopaAxU"
+        },
+        {
+          "title": "3 texts for the friend who moved away | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-23T02:43:46Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/OvK6Rdxc69I"
+        },
         {
           "title": "'I'm fine.' She's not fine. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T00:59:58Z",
@@ -241,7 +277,7 @@
           "title": "Five texts for the friend who's quiet this December | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-18T05:08:34Z",
           "visibility": "public",
-          "views": "8",
+          "views": "9",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/SoBc7PX3dbA"
@@ -277,7 +313,7 @@
           "title": "How to write a Christmas card she'll keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-16T07:37:27Z",
           "visibility": "public",
-          "views": "5",
+          "views": "6",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/D31hRlUvwmk"
@@ -371,42 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/YFpLUSuIGBo"
-        },
-        {
-          "title": "A small message, right on time | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-08T04:41:31Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/nW0vhO1tQp4"
-        },
-        {
-          "title": "Imperfection Is Natural: a message worth wearing | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-07T12:57:20Z",
-          "visibility": "public",
-          "views": "4",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/chdPiDu90fc"
-        },
-        {
-          "title": "A Hong Kong evening with your best friend | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-07T09:41:19Z",
-          "visibility": "public",
-          "views": "22",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/1bJllxPo-Zo"
-        },
-        {
-          "title": "Monday messages for a friend who needs a lift | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-07T04:39:37Z",
-          "visibility": "public",
-          "views": "17",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/Yl5bevzhaVM"
         }
       ]
     },
@@ -414,9 +414,9 @@
       "availability": "available",
       "posts": [
         {
-          "title": "'haha' She did not laugh.",
-          "stamp": "2026-12-23T00:59:18+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DhRZTd9gfdN",
+          "title": "Copy one. Send it tonight. Still my first call. Your seat is still here. Same time next year?.",
+          "stamp": "2026-12-23T03:37:09+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhRrZkZEQiC",
           "public_interactions": {
             "likes": 0,
             "replies": 0,
@@ -641,6 +641,58 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "Send this to the friend who laughs at everything.",
+      "stamp": "2026-12-23T13:24:59+08:00",
+      "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhR3tUqys0o/"
+    },
+    {
+      "title": "Green flags in a best friend",
+      "stamp": "2026-12-23T12:31:56+08:00",
+      "local_hour": 12,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhRxq9PjTQc/"
+    },
+    {
+      "title": "POV: the group chat finally became a dinner.",
+      "stamp": "2026-12-23T11:36:22+08:00",
+      "local_hour": 11,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhRrRT-qmk0/"
+    },
+    {
+      "title": "3 texts for the friend who moved away",
+      "stamp": "2026-12-23T10:43:15+08:00",
+      "local_hour": 10,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhRlO58ICYN/"
+    },
+    {
       "title": "'I'm fine.' She's not fine.",
       "stamp": "2026-12-23T08:58:38+08:00",
       "local_hour": 8,
@@ -649,7 +701,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhRZOnHAWFY/"
     },
@@ -1237,63 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DgeDbiZDc1u/"
-    },
-    {
-      "title": "Midweek messages to send your best friend",
-      "stamp": "2026-12-03T08:37:09+08:00",
-      "local_hour": 8,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgd23ZIo5mG/"
-    },
-    {
-      "title": "A calm evening routine for busy weeks",
-      "stamp": "2026-12-02T21:25:52+08:00",
-      "local_hour": 21,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgcqFKyjQCG/"
-    },
-    {
-      "title": "Christmas markets and summer nights in Melbourne",
-      "stamp": "2026-12-02T20:29:41+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgcjnf8ghRA/"
-    },
-    {
-      "title": "How to stay close to friends far away",
-      "stamp": "2026-12-02T18:20:53+08:00",
-      "local_hour": 18,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgcU4BRh7oZ/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-23",
-  "taken_at": "2026-12-23T01:00:17+00:00",
+  "taken_at": "2026-12-23T05:25:57+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,

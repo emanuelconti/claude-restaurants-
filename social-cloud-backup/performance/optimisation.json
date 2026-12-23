@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T04:32:39+00:00",
+ "written": "2026-12-23T05:25:57+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -248,13 +248,13 @@
    "youtube": {
     "measure": "views",
     "posts": 23,
-    "total": 33,
+    "total": 35,
     "median": 0,
     "at_zero": 14,
     "best": [
      {
       "title": "Five texts for the friend who's quiet this December",
-      "score": 8,
+      "score": 9,
       "url": "https://www.youtube.com/shorts/SoBc7PX3dbA",
       "id": "gms-2026-12-18-2",
       "format": null,
@@ -269,12 +269,12 @@
       "layout": "other"
      },
      {
-      "title": "Long-distance best friend? Do this.",
+      "title": "How to write a Christmas card she'll keep",
       "score": 6,
-      "url": "https://www.youtube.com/shorts/aGA-rnepoFo",
-      "id": "gms-2026-12-17-1",
+      "url": "https://www.youtube.com/shorts/D31hRlUvwmk",
+      "id": "gms-2026-12-16-2",
       "format": null,
-      "layout": "voicepaper"
+      "layout": "other"
      }
     ],
     "kind": [
@@ -282,7 +282,7 @@
       "name": "carousel",
       "posts": 15,
       "median": 0,
-      "best": 8,
+      "best": 9,
       "few_posts": false
      },
      {
@@ -314,7 +314,7 @@
       "name": "other",
       "posts": 14,
       "median": 0.0,
-      "best": 8,
+      "best": 9,
       "few_posts": false
      },
      {
@@ -341,6 +341,13 @@
       "few_posts": true
      },
      {
+      "name": "15",
+      "posts": 2,
+      "median": 3.0,
+      "best": 6,
+      "few_posts": true
+     },
+     {
       "name": "16",
       "posts": 1,
       "median": 3,
@@ -348,17 +355,10 @@
       "few_posts": true
      },
      {
-      "name": "15",
-      "posts": 2,
-      "median": 2.5,
-      "best": 5,
-      "few_posts": true
-     },
-     {
       "name": "13",
       "posts": 3,
       "median": 1,
-      "best": 8,
+      "best": 9,
       "few_posts": true
      },
      {
