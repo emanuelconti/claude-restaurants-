@@ -1,0 +1,257 @@
+{
+ "brand": "sp",
+ "title": "Some friends never let you pay. Get even.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Some friends|never let you pay.",
+  "to": "say:2-0.05",
+  "y": 0.12,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Some friends never let you pay.",
+   "at": 0.25,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "I've got this. Every single time.",
+   "pause": 0.35,
+   "caps": [
+    "“I've got this.”",
+    "Every single time."
+   ]
+  },
+  {
+   "text": "So pay before they sit down.",
+   "pause": 0.35,
+   "caps": [
+    "So pay",
+    "before they sit down."
+   ]
+  },
+  {
+   "text": "Buy their dinner, as a gift.",
+   "pause": 0.3,
+   "caps": [
+    "Buy their dinner,",
+    "as a gift."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "They open it on their phone.",
+   "pause": 0.75,
+   "caps": [
+    "They open it",
+    "on their phone."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "And the bill is already paid.",
+   "pause": 1.95,
+   "caps": [
+    "And the bill",
+    "is already paid."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "Tag them. They'll be furious.",
+   "show": false,
+   "pause": 1.2
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag them.|They'll be furious.",
+   "at": "say:7-0.05",
+   "to": 99,
+   "y": 0.7,
+   "style": "accent",
+   "size": 84
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41229.mp4",
+   "from": 0.3,
+   "path": [
+    [
+     0,
+     0.645,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.645,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.7,
+     0.5,
+     1.03
+    ],
+    [
+     2.4,
+     0.69,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.08",
+   "clip": "m41225.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.8,
+     0.45,
+     1.02
+    ],
+    [
+     0.5,
+     0.78,
+     0.45,
+     1.02
+    ],
+    [
+     1.5,
+     0.29,
+     0.45,
+     1.02
+    ],
+    [
+     3,
+     0.27,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.08",
+   "clip": "m41229.mp4",
+   "from": 7.2,
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.8,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.08",
+   "clip": "bar-closed.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.45,
+     1.08
+    ],
+    [
+     2.6,
+     0.5,
+     0.26,
+     1.65
+    ],
+    [
+     4,
+     0.5,
+     0.24,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.08",
+   "clip": "bar-open.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.1
+    ],
+    [
+     5,
+     0.5,
+     0.46,
+     1.14
+    ]
+   ],
+   "speed": 1.2
+  },
+  {
+   "at": "say:7-0.85",
+   "clip": "m43257.mp4",
+   "from": 6.2,
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.08",
+   "clip": "m41225.mp4",
+   "from": 6.3,
+   "path": [
+    [
+     0,
+     0.29,
+     0.45,
+     1.05
+    ],
+    [
+     2.6,
+     0.28,
+     0.45,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 131,
+  "gain": 0.38
+ }
+}

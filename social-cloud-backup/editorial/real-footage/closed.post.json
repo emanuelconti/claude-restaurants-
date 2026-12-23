@@ -1,0 +1,49 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 8,
+ "format": 13,
+ "layout": "native",
+ "title": "Your bar is closed. It can still sell.",
+ "points": [
+  "Somebody's in bed,|remembering a birthday.",
+  "She buys a dinner for two.|At your place.",
+  "You've already been paid.|They come when you open."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01/closed-1.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2027-01-01/closed-2.jpg#crop=0.5,0,1,1",
+  "editorial/sources/2027-01-01/closed-3.jpg",
+  "editorial/sources/2027-01-01/closed-5.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-01/closed-4.jpg"
+ ],
+ "cta": {
+  "title": "Sell gifts this year.",
+  "line": "trysocialperks.com"
+ },
+ "body": "1 January. Everything's shut, and somebody remembers a birthday.\n\nAdd your payment link and she can buy a dinner at your place from bed. Her friend pulls a ribbon with your name on it, and comes when you're open.\n\nWe take 10% of the gifts you sell. Nothing else.\n\nTry it free: trysocialperks.com",
+ "tags": "#restaurants #barowner #hospitality #newyear #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 4206, 41211, 43994",
+   "license": "Mixkit Stock Video Free License"
+  },
+  {
+   "by": "SocialPerks, our own 3D gift",
+   "license": "own work"
+  }
+ ],
+ "footage": [
+  "Mixkit clips 4206, 41211, 43994",
+  "SocialPerks, our own 3D gift, filmed"
+ ],
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": [
+  0.08,
+  0.72,
+  0.8,
+  0.75,
+  0.8
+ ]
+}

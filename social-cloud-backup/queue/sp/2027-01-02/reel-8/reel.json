@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "title": "Two kinds of people on January 5th.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.7,
+  "caption": "Two kinds of people on January 5th.\n\nIn Spain, presents are opened on the morning of 6 January. So on the 5th, at nine at night, somebody is still in a shop.\n\nYou could send a dinner for two from the sofa. It opens on the phone like a real present, and it's already paid.\n\nWant to sell them at your place? trysocialperks.com\n\nWhich one are you?\n\n#reyesmagos #presents #lastminute #dinner #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 5,
+  "slot": 8,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43260, 43991, 43985",
+    "SocialPerks, our own 3D gift, filmed"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43260, 43991, 43985",
+      "license": "Mixkit Stock Video Free License"
+    },
+    {
+      "by": "SocialPerks, our own 3D gift",
+      "license": "own work"
+    }
+  ]
+}

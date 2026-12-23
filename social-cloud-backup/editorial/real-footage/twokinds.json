@@ -1,0 +1,220 @@
+{
+ "brand": "sp",
+ "title": "Two kinds of people on January 5th.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Two kinds of people|on January 5th.",
+  "to": "say:2-0.05",
+  "y": 0.455,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "There are two kinds of people on January fifth.",
+   "at": 0.25,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "One is still looking for a present. At nine at night.",
+   "pause": 0.35,
+   "caps": [
+    "One is still looking",
+    "for a present.",
+    "At nine at night."
+   ]
+  },
+  {
+   "text": "The other is already having a drink.",
+   "pause": 0.35,
+   "caps": [
+    "The other is already",
+    "having a drink."
+   ]
+  },
+  {
+   "text": "She sent a dinner for two.",
+   "pause": 0.3,
+   "caps": [
+    "She sent",
+    "a dinner for two."
+   ],
+   "y": 0.78
+  },
+  {
+   "text": "It opens on the phone. Already paid.",
+   "pause": 2.0,
+   "caps": [
+    "It opens",
+    "on the phone.",
+    "Already paid."
+   ],
+   "y": 0.78
+  },
+  {
+   "text": "So, which one are you?",
+   "show": false,
+   "pause": 1.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Which one|are you?",
+   "at": "say:6-0.05",
+   "to": 99,
+   "y": 0.7,
+   "style": "accent",
+   "size": 96
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "stack": [
+    {
+     "clip": "m43260.mp4",
+     "from": 0.2,
+     "speed": 0.8,
+     "crop": [
+      520,
+      40,
+      1080,
+      960
+     ]
+    },
+    {
+     "clip": "m43991.mp4",
+     "from": 0.6,
+     "crop": [
+      560,
+      0,
+      1080,
+      960
+     ]
+    }
+   ],
+   "grade": "clean",
+   "clip": "m43260.mp4",
+   "from": 0.2
+  },
+  {
+   "at": "say:2-0.08",
+   "clip": "m43260.mp4",
+   "from": 0.0,
+   "speed": 0.7,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.52,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.08",
+   "clip": "m43991.mp4",
+   "from": 2.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.08",
+   "clip": "bar-closed.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.45,
+     1.08
+    ],
+    [
+     2.6,
+     0.5,
+     0.26,
+     1.65
+    ],
+    [
+     4,
+     0.5,
+     0.24,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.08",
+   "clip": "bar-open.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.1
+    ],
+    [
+     5,
+     0.5,
+     0.46,
+     1.14
+    ]
+   ],
+   "speed": 1.2
+  },
+  {
+   "at": "say:6-0.08",
+   "clip": "m43985.mp4",
+   "from": 8.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 149,
+  "gain": 0.38
+ }
+}

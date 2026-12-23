@@ -1,0 +1,209 @@
+{
+ "brand": "sp",
+ "title": "Your bar is closed. It can still sell.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Your bar is closed today.|It can still sell.",
+  "to": "say:2-0.05",
+  "y": 0.12,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "January first. Your bar is closed. It can still sell.",
+   "at": 0.25,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Somebody's in bed, remembering a birthday.",
+   "pause": 0.35,
+   "caps": [
+    "Somebody's in bed,",
+    "remembering a birthday."
+   ]
+  },
+  {
+   "text": "She buys a dinner for two. At your place.",
+   "pause": 0.3,
+   "caps": [
+    "She buys a dinner for two.",
+    "At your place."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "Her friend opens it. You've already been paid.",
+   "pause": 1.9,
+   "caps": [
+    "Her friend opens it.",
+    "You've already been paid."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "And they come when you're open.",
+   "pause": 0.4,
+   "caps": [
+    "And they come",
+    "when you're open."
+   ]
+  },
+  {
+   "text": "Sell gifts this year. Try it free.",
+   "show": false,
+   "pause": 1.3
+  }
+ ],
+ "texts": [
+  {
+   "text": "Sell gifts this year.|trysocialperks.com",
+   "at": "say:6-0.05",
+   "to": 99,
+   "y": 0.7,
+   "style": "accent",
+   "size": 80
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4206.mp4",
+   "from": 1.0,
+   "speed": 1.5,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.58,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.08",
+   "clip": "m41211.mp4",
+   "from": 3.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.74,
+     0.55,
+     1.0
+    ],
+    [
+     2.8,
+     0.76,
+     0.55,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.08",
+   "clip": "bar-closed.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.45,
+     1.08
+    ],
+    [
+     2.6,
+     0.5,
+     0.26,
+     1.65
+    ],
+    [
+     4,
+     0.5,
+     0.24,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.08",
+   "clip": "bar-open.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.1
+    ],
+    [
+     5,
+     0.5,
+     0.46,
+     1.14
+    ]
+   ],
+   "speed": 1.2
+  },
+  {
+   "at": "say:5-0.08",
+   "clip": "m43994.mp4",
+   "from": 0.35,
+   "speed": 0.75,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.46,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.08",
+   "clip": "bar-closed.mp4",
+   "from": 2.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.12
+    ],
+    [
+     3,
+     0.5,
+     0.46,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 139,
+  "gain": 0.38
+ }
+}
