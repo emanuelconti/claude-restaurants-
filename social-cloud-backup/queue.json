@@ -26633,5 +26633,88 @@
       "cover.jpg": "8b46dc511f3ab026e60aa10c8069342485a42cb1b1413e225213608e584a5fd5"
     },
     "reel_qa": "Final cut looked at on 23 December 2026: ten frames of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.1 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-27-1",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 1,
+    "title": "POV: it's the 27th. What day is it?",
+    "folder": "queue/gms/2026-12-27/carousel-1",
+    "sha256": {
+      "carousel.json": "32ecce154b4478febd02d486ed3f6d4c848d7ec8b79cdc8f06148927915f40d1",
+      "slide-01.jpg": "cc00696b2f2912055a69530f6af3e36e61e0978f1ccf79a8a81be6848d2ed094",
+      "slide-02.jpg": "0f0a0f4bbac3f36d606478f104c238ee3f4887b4bf23e7cdf62bde49e8d3d01b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 23 frames of the final cut and at three frames of every shot: no words on a face, 27 December 2026 is a Sunday, sound decoded with no gap (levels measured, nobody listened).",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "0b15811e577bb9891a7a4396bc20e9169e5b845452db64c3c0cf458a44f1a322",
+      "reel.json": "c5063d05bf93e59d696973bd588c9074069784701d68fe0283b084c1f65fb09d",
+      "reel.mp4": "ed4dbf4d3705d43dfad921e621543613337f1972ce7f061e9dc5fa021d811c45"
+    },
+    "reel_qa": "Looked at 23 frames of the final cut and at three frames of every shot: no words on a face, 27 December 2026 is a Sunday, sound decoded with no gap (levels measured, nobody listened). 17.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-27-2",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 2,
+    "title": "Nobody talks about the week after Christmas.",
+    "folder": "queue/gms/2026-12-27/carousel-2",
+    "sha256": {
+      "carousel.json": "9fae6ab88a830e1fd9af79505ac14f4d2f2f9d726ed5b162685923dba206dbe3",
+      "slide-01.jpg": "2ebf393fec9910e6d0d44df55aedff8e3ec6a9ded7c523b607488cf3aac74600",
+      "slide-02.jpg": "6917d97cd58b2893ac2a79c41294e6e4d96bca46c99ab11fb4b6c2847431e7a4",
+      "tiktok.mp4": "de633084d940b5cefef6b40e3c4e16791e99da0a3133e4058a37d01fb9a90010"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-2.json; cards you-are-not-alone-3. Looked at both slides and at eight frames of the film: whole print readable, no text over it, words short.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-27-3",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 3,
+    "title": "Your 2026 friendship, wrapped.",
+    "folder": "queue/gms/2026-12-27/carousel-3",
+    "sha256": {
+      "carousel.json": "7147e53c48dd18fcf936595abac71b783b3190233bd0827f8b8afa6d17607209",
+      "slide-01.jpg": "02713285b20af012fad5205464a2d80912b31e6c0173e316151595609e7156d1",
+      "slide-02.jpg": "1cd489cd3299e089f583ef157702157af0b97d857f4fd46267cd7a4204b7513e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 22 frames of the final cut and at three frames of every shot: no words on a face, no invented number, sound decoded with no gap (levels measured, nobody listened).",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "a2b81c431f62389e3cae150a9b936b51cd54811e246c9d3f401a5a43815936c1",
+      "reel.json": "fd68d53bdca0742729af25e4c5348340c3e595bfc1b47cc4a52404784e1eabc5",
+      "reel.mp4": "de824cee73c4d9c25d5d5fd852b4e16b7ff6c720a213a2ad9145ab2d74ed373a"
+    },
+    "reel_qa": "Looked at 22 frames of the final cut and at three frames of every shot: no words on a face, no invented number, sound decoded with no gap (levels measured, nobody listened). 16.0 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-27-4",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 4,
+    "title": "Tell me you're peopled out without telling me.",
+    "folder": "queue/gms/2026-12-27/carousel-4",
+    "sha256": {
+      "carousel.json": "7f29f0c7be3ddff880400c7aaa093229ab70c1425133501ccb09712b1ae261e5",
+      "slide-01.jpg": "577554b9dee944116ce747d326a160cd0235ea914a8f72129e8721eed23268a4",
+      "slide-02.jpg": "30f208a72ad6ff7369491af68d7efbfcf2d816d627467cd162175489ca832e7f",
+      "slide-03.jpg": "e24d7e155077d87bf33e04470a07261d61792ca1d8422832fed39f6fd34879a6",
+      "tiktok.mp4": "d79fe1ea02476f11cb6a26ace64829e924ce219f3ab5966e208c7c0adef33d7a"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-4.json; cards dwmyh-pink, bekind-white. Looked at the three slides and at eight frames of the film: both prints whole and readable, no text over them, words short.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
   }
 ]

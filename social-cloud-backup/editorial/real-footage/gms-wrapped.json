@@ -1,0 +1,152 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "title": "Your 2026 friendship, wrapped.",
+ "hook": {
+  "text": "Your 2026 friendship,|wrapped.",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "43249.mp4",
+   "from": 4.2,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "43253.mp4",
+   "from": 0.6,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "43260.mp4",
+   "from": 0.3,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "43257.mp4",
+   "from": 3.4,
+   "crop": [
+    745,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "43249.mp4",
+   "from": 0.4,
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "51539.mp4",
+   "from": 17.0,
+   "crop": [
+    1170,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "speed": 0.75
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to her.|She won.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Your twenty twenty-six friendship, wrapped.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Photos of coffee: too many.",
+   "caps": [
+    "Photos of coffee:",
+    "too many."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Plans cancelled: most of them.",
+   "caps": [
+    "Plans cancelled:",
+    "most of them."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Secrets told: all of them.",
+   "caps": [
+    "Secrets told:",
+    "all of them."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Friend of the year: same as last year.",
+   "caps": [
+    "Friend of the year:",
+    "same as last year."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Send this to her. She won.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 83,
+  "gain": 0.35
+ },
+ "grade": null
+}

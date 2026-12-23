@@ -1,0 +1,167 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "title": "POV: it's the 27th. What day is it?",
+ "hook": {
+  "text": "POV: it's the 27th.|What day is it?",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "39780.mp4",
+   "from": 11.8,
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "39786.mp4",
+   "from": 0.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "speed": 0.75
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "2434.mp4",
+   "from": 3.0,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "4103.mp4",
+   "from": 8.0,
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "1479.mp4",
+   "from": 9.5,
+   "crop": [
+    780,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "39780.mp4",
+   "from": 15.2,
+   "crop": [
+    690,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "speed": 0.8
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "31399.mp4",
+   "from": 0.0,
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "speed": 0.7
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to someone|who forgot.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.74,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "POV: it's the twenty-seventh. What day is it?",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Monday? Saturday? Nobody knows.",
+   "caps": [
+    "Monday? Saturday?",
+    "Nobody knows."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "You had pasta for breakfast.",
+   "caps": [
+    "You had pasta|for breakfast."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "You live on the sofa now.",
+   "caps": [
+    "You live|on the sofa now."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Relax. It's Sunday.",
+   "caps": [
+    "Relax.",
+    "It's Sunday."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "So tomorrow is Monday. Sorry.",
+   "caps": [
+    "So tomorrow|is Monday.",
+    "Sorry."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Send this to someone who forgot.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 71,
+  "gain": 0.35
+ },
+ "grade": null
+}

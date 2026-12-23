@@ -74,6 +74,10 @@ Used by SocialPerks on 23 December slot 6 (penultima) and 24 December slot 8 (go
 46873, 46874, 46882, 42583; 42716, 42718, 42721, 42730, 42732 (friends with wine at a house in the woods). Licence read on the pages of 8692,
 8697, 46874, 42716, 42718 and 42730; the others passed the 1080p test only.
 
+Used by Good Message Studio on 27 December slots 1 and 3, not again before 16 January: 39780 (asleep, then a hand on her face), 39786, 31399
+(asleep until second 2.5), 2434 (pasta on a fork), 4103 (kitten in a hat), 1479 (dog on the grass); 43249, 43253 (photo of a coffee), 43260,
+43257 (all four `"grade": "clean"`), 51539 (sparklers; seconds 17 to 19.7, one laughing face). All passed the 1080p test only: the clip pages answered 429.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
