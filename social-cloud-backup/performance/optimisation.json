@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T10:14:08+00:00",
+ "written": "2026-12-23T11:09:29+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -430,10 +430,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 22,
+    "posts": 23,
     "total": 2,
-    "median": 0.0,
-    "at_zero": 20,
+    "median": 0,
+    "at_zero": 21,
     "best": [
      {
       "title": "Why you always pick the restaurant with the queue",
@@ -462,8 +462,8 @@
      },
      {
       "name": "carousel",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 0,
       "few_posts": false
      }
@@ -471,6 +471,13 @@
     "format": [
      {
       "name": "2",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "3",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -508,8 +515,8 @@
      },
      {
       "name": "punch",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -538,8 +545,8 @@
      },
      {
       "name": "11",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
