@@ -1,0 +1,277 @@
+{
+ "brand": "sp",
+ "title": "A new member. First month paid by someone else.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "A new member.|First month paid|by someone else.",
+  "to": "say:2-0.05",
+  "y": 0.62,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This new member's first month was paid by somebody else.",
+   "at": 0.25,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Your members buy it, as a gift for a friend.",
+   "pause": 0.3,
+   "caps": [
+    "Your members buy it,",
+    "as a gift",
+    "for a friend."
+   ]
+  },
+  {
+   "text": "Your gym's name is on the ribbon.",
+   "pause": 0.25,
+   "caps": [
+    "Your gym's name",
+    "is on the ribbon."
+   ]
+  },
+  {
+   "text": "The friend pulls it.",
+   "pause": 2.3,
+   "caps": [
+    "The friend pulls it."
+   ]
+  },
+  {
+   "text": "And walks in with a month already paid.",
+   "pause": 0.35,
+   "caps": [
+    "And walks in",
+    "with a month",
+    "already paid."
+   ]
+  },
+  {
+   "text": "If they like it, they stay.",
+   "pause": 0.4,
+   "caps": [
+    "If they like it,",
+    "they stay."
+   ]
+  },
+  {
+   "text": "We take ten percent of the gifts you sell. Nothing else.",
+   "pause": 0.3,
+   "caps": [
+    "We take 10%",
+    "of the gifts you sell.",
+    "Nothing else."
+   ]
+  },
+  {
+   "text": "Try it free.",
+   "show": false,
+   "pause": 1.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Try it free.|trysocialperks.com",
+   "at": "say:8-0.05",
+   "to": 99,
+   "y": 0.7,
+   "style": "accent",
+   "size": 84
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "g733.mp4",
+   "from": 1.2,
+   "speed": 1.25,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.44,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.08",
+   "clip": "g727.mp4",
+   "from": 0.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.86,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.86,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.08",
+   "clip": "gym-open.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     0.45,
+     1.06
+    ],
+    [
+     1.7,
+     0.5,
+     0.24,
+     1.75
+    ],
+    [
+     2.4,
+     0.5,
+     0.24,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.12",
+   "clip": "gym-open.mp4",
+   "from": 1.6,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.1
+    ],
+    [
+     5,
+     0.5,
+     0.46,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": "say:5+1.0",
+   "clip": "g725.mp4",
+   "from": 2.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.5,
+     0.45,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.08",
+   "clip": "g752.mp4",
+   "from": 1.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.79,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.77,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.08",
+   "clip": "g733.mp4",
+   "from": 7.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.44,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.08",
+   "clip": "gym-open.mp4",
+   "from": 0.0,
+   "speed": 0.75,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.12
+    ],
+    [
+     3,
+     0.5,
+     0.46,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 67,
+  "gain": 0.38
+ }
+}

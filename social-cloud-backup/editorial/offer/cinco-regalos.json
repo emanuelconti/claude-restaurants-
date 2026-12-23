@@ -1,0 +1,51 @@
+{
+ "brand": "sp",
+ "date": "2026-12-27",
+ "slot": 7,
+ "format": 14,
+ "layout": "native",
+ "lang": "es",
+ "title": "5 regalos que tu local puede vender en Reyes.",
+ "points": [
+  "1. El que pide perdón.",
+  "2. Para quien siempre|dice que va a empezar.",
+  "3. Con cuidado.|Se puede ofender.",
+  "4. Para la que|no madruga.",
+  "5. Para tu hermano.|Por favor."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-gifts/es-bar-closed.jpg#crop=0.0425,0,0.9575,0.643",
+  "editorial/sources/2026-12-gifts/es-bar-open.jpg#crop=0.0425,0.038,0.9575,0.681",
+  "editorial/sources/2026-12-gifts/es-club-open.jpg#crop=0.0425,0.038,0.9575,0.681",
+  "editorial/sources/2026-12-gifts/es-gym-open.jpg#crop=0.0425,0.038,0.9575,0.681",
+  "editorial/sources/2026-12-gifts/es-brunch-open.jpg#crop=0.0425,0.038,0.9575,0.681",
+  "editorial/sources/2026-12-gifts/es-corte-open.jpg#crop=0.0425,0.038,0.9575,0.681",
+  "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&q=85"
+ ],
+ "cta": {
+  "title": "Se pagan hoy. Vienen en enero.",
+  "line": "Pruébalo gratis: trysocialperks.com"
+ },
+ "body": "Tu cliente elige uno, te paga a ti y se lo manda a quien quiera. El otro tira del lazo, que lleva el nombre de tu local, y viene con todo pagado.\n\nNos quedamos el 10 % de los regalos que vendas. Nada más.\n\n¿Cuál venderías tú? Comenta 1, 2, 3, 4 o 5.",
+ "tags": "#reyesmagos #hosteleria #padel #gimnasio #socialperks",
+ "credits": [
+  {
+   "by": "SocialPerks, our own 3D gift",
+   "license": "own work"
+  },
+  {
+   "by": "Unsplash",
+   "license": "Unsplash licence"
+  }
+ ],
+ "box": "white",
+ "text_y": [
+  0.06,
+  0.045,
+  0.045,
+  0.045,
+  0.045,
+  0.045,
+  0.08
+ ]
+}

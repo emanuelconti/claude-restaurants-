@@ -1,0 +1,45 @@
+{
+ "brand": "sp",
+ "date": "2026-12-28",
+ "slot": 8,
+ "format": 1,
+ "layout": "native",
+ "lang": "es",
+ "title": "Enero no está flojo. Está sin vender.",
+ "points": [
+  "Vende hoy esa cena,|como regalo.",
+  "Tu cliente paga hoy.|Su amigo viene en enero.",
+  "Nosotros, el 10 %.|Nada más."
+ ],
+ "photos": [
+  "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/es-bar-closed2.jpg#crop=0.0425,0,0.9575,0.643",
+  "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=1600&q=85",
+  "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/es-cafe-closed.jpg#crop=0.0425,0,0.9575,0.643"
+ ],
+ "cta": {
+  "title": "Pruébalo gratis.",
+  "line": "trysocialperks.com"
+ },
+ "body": "La cuesta de enero la conoce cualquiera que tenga un bar. Lo que se vende poco es enero. Lo que se regala mucho es Reyes.\n\nJunta las dos cosas: la cena de enero se paga hoy, y quien la recibe la abre en su móvil con el nombre de tu local en el lazo.\n\n¿Qué regalo pondrías tú?",
+ "tags": "#hosteleria #cuestadeenero #restaurantes #bares #socialperks",
+ "credits": [
+  {
+   "by": "Unsplash",
+   "license": "Unsplash licence"
+  },
+  {
+   "by": "SocialPerks, our own 3D gift",
+   "license": "own work"
+  }
+ ],
+ "box": "white",
+ "text_y": [
+  0.08,
+  0.06,
+  0.08,
+  0.08,
+  0.06
+ ]
+}

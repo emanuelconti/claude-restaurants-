@@ -1,0 +1,45 @@
+{
+ "brand": "sp",
+ "date": "2027-01-04",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "lang": "es",
+ "title": "Domingo, 23:40. Vendes una cena en pijama.",
+ "points": [
+  "Una clienta la compra|desde su sofá.",
+  "Es para su hermano.",
+  "Te despiertas|con una cena pagada."
+ ],
+ "photos": [
+  "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1600&q=85",
+  "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/es-leo-closed.jpg#crop=0.0425,0,0.9575,0.643",
+  "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/es-leo-open.jpg#crop=0.0425,0.038,0.9575,0.681"
+ ],
+ "cta": {
+  "title": "Buenos días.",
+  "line": "trysocialperks.com"
+ },
+ "body": "Los regalos se compran tarde, con prisa y sin salir de casa. Si tu local los vende desde un enlace, esa venta es tuya aunque estés cerrado.\n\nTu cliente te paga a ti. Su hermano tira del lazo y viene a cenar.\n\nNosotros nos quedamos el 10 % de los regalos que vendas. Nada más.",
+ "tags": "#hosteleria #reyesmagos #restaurantes #bares #socialperks",
+ "credits": [
+  {
+   "by": "Unsplash",
+   "license": "Unsplash licence"
+  },
+  {
+   "by": "SocialPerks, our own 3D gift",
+   "license": "own work"
+  }
+ ],
+ "box": "white",
+ "text_y": [
+  0.08,
+  0.08,
+  0.05,
+  0.08,
+  0.05
+ ]
+}

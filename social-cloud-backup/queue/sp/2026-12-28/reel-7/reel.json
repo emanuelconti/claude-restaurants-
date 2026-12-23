@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "title": "A new member. First month paid by someone else.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.64,
+  "caption": "A new member. First month paid by someone else.\n\nJanuary fills the gym by itself. The hard part is the person who would never have walked in.\n\nA friend can bring them. They give a month at your gym, you're paid today, and somebody new arrives with it already paid.\n\nWe take 10% of the gifts you sell. Nothing else.\n\nTry it free: trysocialperks.com\n\n#gymowner #fitness #crossfit #newyear #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 7,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 733, 727, 725, 752",
+    "SocialPerks, our own 3D gift"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 733, 727, 725, 752",
+      "license": "Mixkit Stock Video Free License"
+    },
+    {
+      "by": "SocialPerks, our own 3D gift",
+      "license": "own work"
+    }
+  ]
+}
