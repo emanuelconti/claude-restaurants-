@@ -1,5 +1,5 @@
 # sp: daily measured results
-Market date: 2026-12-22. Timezone: Europe/Madrid.
+Market date: 2026-12-23. Timezone: Europe/Madrid.
 Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.
 Observed posts: 50.
 Timing: insufficient comparable samples.
