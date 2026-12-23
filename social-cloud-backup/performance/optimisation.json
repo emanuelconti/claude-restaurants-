@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T20:13:59+00:00",
+ "written": "2026-12-23T20:59:00+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -648,10 +648,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 20,
+    "posts": 21,
     "total": 2,
-    "median": 0.0,
-    "at_zero": 18,
+    "median": 0,
+    "at_zero": 19,
     "best": [
      {
       "title": "WABOT-1, the 1973 humanoid that walked and talked",
@@ -680,8 +680,8 @@
      },
      {
       "name": "carousel",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -696,8 +696,8 @@
      },
      {
       "name": "12",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -733,8 +733,8 @@
      },
      {
       "name": "native",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -812,8 +812,8 @@
      },
      {
       "name": "21",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }

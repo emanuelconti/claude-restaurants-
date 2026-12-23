@@ -1,13 +1,52 @@
 {
   "schema_version": 3,
   "followers": 13,
-  "media_count": 306,
-  "insights_error": "GET 18122885645088716/insights: (#10) Application does not have permission for this action",
+  "media_count": 309,
+  "insights_error": "GET 18084141176726065/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sin",
   "account": "sowld_robotics",
   "timezone": "Europe/Paris",
   "posts": [
+    {
+      "title": "POV: you asked a robot to wrap gifts",
+      "stamp": "2026-12-23T21:58:57+01:00",
+      "local_hour": 21,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhTiohWjWdv/"
+    },
+    {
+      "title": "Robot with a face, or without? Pick one.",
+      "stamp": "2026-12-23T20:34:56+01:00",
+      "local_hour": 20,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhTZAwwjbvY/"
+    },
+    {
+      "title": "AI won at chess. Socks are harder.",
+      "stamp": "2026-12-23T18:54:13+01:00",
+      "local_hour": 18,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhTNe12o5uH/"
+    },
     {
       "title": "This snake was built to look for alien life.",
       "stamp": "2026-12-23T18:02:56+01:00",
@@ -17,7 +56,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 6,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhTHlOkyzt6/"
     },
@@ -618,50 +657,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgdbIh0qnmS/"
-    },
-    {
-      "title": "How to price your first offer",
-      "stamp": "2026-12-02T19:08:13+01:00",
-      "local_hour": 19,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgdKZCbo6cL/"
-    },
-    {
-      "title": "Five habits of calm founders",
-      "stamp": "2026-12-02T17:17:30+01:00",
-      "local_hour": 17,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgc9rfvz30J/"
-    },
-    {
-      "title": "How to prepare a grant application calmly",
-      "stamp": "2026-12-02T14:25:06+01:00",
-      "local_hour": 14,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgcqABuG1cS/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-23",
-  "taken_at": "2026-12-23T17:03:16+00:00",
+  "taken_at": "2026-12-23T20:59:00+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 12,
@@ -687,6 +687,21 @@
       "local_hour": 18,
       "posts": 1,
       "median_public_interactions": 1
+    },
+    {
+      "local_hour": 19,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 20,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 21,
+      "posts": 1,
+      "median_public_interactions": 0
     }
   ],
   "view_cohorts": [],
