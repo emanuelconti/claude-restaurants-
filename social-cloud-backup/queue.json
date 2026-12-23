@@ -28143,5 +28143,87 @@
     },
     "qa": "Looked at every slide: five frames of real footage of two engineers at their desks, faces free of words, three quotes of three words each, the question on the last slide asks for a number.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "gms-2026-12-27-11",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 11,
+    "title": "POV: you forgot one person's gift.",
+    "folder": "queue/gms/2026-12-27/carousel-11",
+    "sha256": {
+      "carousel.json": "604e9534eb1445f8d78f0d26db8e01267448dad8414530ebe4f061bda970920b",
+      "slide-01.jpg": "ecd4f89767064940925ea0f5e08ee158c15b674518b7e3d8d61c8ee2da51f8e8",
+      "slide-02.jpg": "2ad8f72d940f319cb98ffb02bf180bb3ef723a11ac6628e4c50d820c9ba429b2",
+      "tiktok.mp4": "e84a1412cabf927492920c93e30459d9c5d652521892d44e67049ca1ed62c8e8"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-11.json; cards you-are-not-alone-5. Both slides and five frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9
+  },
+  {
+    "id": "gms-2026-12-27-12",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 12,
+    "title": "Red flag: her gifts are perfectly wrapped.",
+    "folder": "queue/gms/2026-12-27/carousel-12",
+    "sha256": {
+      "carousel.json": "89ef8d950b9041bb1f24069f90b66576de162367712cde4e96a1c170382e724a",
+      "slide-01.jpg": "24274084046bbb28711d2b434983414d937fd985b4612d9cfe5c9e0d6393c3a4",
+      "slide-02.jpg": "5a9e21cac49630496437c05152cebe359e6fce6181b94bf444f7d5189283a3f5",
+      "tiktok.mp4": "0a325ef7eb2aeff86173ae0b7b602aef9684f23cde81d219540bdce7494555ed"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-12.json; cards imperfection-is-natural-1. Both slides and five frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10
+  },
+  {
+    "id": "gms-2026-12-27-9",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 9,
+    "title": "She texted 'call me'. Nothing else.",
+    "folder": "queue/gms/2026-12-27/carousel-9",
+    "sha256": {
+      "carousel.json": "8f6c32f5a8a0768b8ae22c9f8af1450d07c77fdacaeafc8859f562278705fbed",
+      "slide-01.jpg": "7c58cb7a51945fed31c9809d343aa07484721b4bcbb8a57401b146717694f67d",
+      "slide-02.jpg": "c4dedab184b0098dbbbfe3c288240f0c0f350c00639577b919e3046bdd616e38"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 16.8 s, -15.4 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "0b5ae932e5f8d3f99654751d80c6db22db5e1ab7cab4da3849276062173392c1",
+      "reel.json": "85fd106a6a29781b349df21b45fbbe54e0352910fb58fea4b08c2f671d36c2a5",
+      "reel.mp4": "8bdbdbda4490e88f8a6dc8e8dc90df1d792cd26ac6ce115d24363e34b42b24a9"
+    },
+    "reel_qa": "Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 16.8 s, -15.4 LUFS 16.8 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-27-10",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 10,
+    "title": "Her texts, translated.",
+    "folder": "queue/gms/2026-12-27/carousel-10",
+    "sha256": {
+      "carousel.json": "7475f778660f3764f47152dd610c0dab24c411ccc58418d37eb4b0dbf6cdd002",
+      "slide-01.jpg": "7f541e87cbdf96e32e55979191dfd8fd3fcae545ac1ff91de6c046bc532cf7ba",
+      "slide-02.jpg": "b78904b6bc8626eca9d76c8825f33fb72d58d6c2d8d02ea973593fe15d5a75b6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 14.5 s",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "f6be6aef90b72d690688dc34101fc2f4a6b5874070a4ae92ef4c55941c76577a",
+      "reel.json": "88916cf5c323f42ed918a48292349ba16a8f8bb095492055f71f257584a0e538",
+      "reel.mp4": "97a7841ec0a24b289bf15f25acd7b4bcf26bdf8ba1f974d88d705c9b083c220c"
+    },
+    "reel_qa": "Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 14.5 s 14.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.1 dB."
   }
 ]
