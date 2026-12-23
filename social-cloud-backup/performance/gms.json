@@ -1,13 +1,38 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 317,
-  "insights_error": "GET 18139734373896539/insights: (#10) Application does not have permission for this action",
+  "media_count": 322,
+  "insights_error": "GET 18382398142212023/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "POV: it's the 23rd and nothing is wrapped.",
+          "stamp": "2026-12-23T10:14:02+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1483399057281222"
+        },
+        {
+          "title": "'I did nothing this year.' Are you sure?",
+          "stamp": "2026-12-23T09:20:28+0000",
+          "url": "https://www.facebook.com/reel/1498258022453193/"
+        },
+        {
+          "title": "Stop saying 'let me know if you need anything'.",
+          "stamp": "2026-12-23T08:26:10+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1483325917288536"
+        },
+        {
+          "title": "She said 'I'm not hungry'. Then the cake came.",
+          "stamp": "2026-12-23T07:31:18+0000",
+          "url": "https://www.facebook.com/reel/1153004754209256/"
+        },
+        {
+          "title": "Voice note or long text? No middle.",
+          "stamp": "2026-12-23T06:37:53+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1483256133962181"
+        },
         {
           "title": "Send this to the friend who laughs at everything.",
           "stamp": "2026-12-23T05:25:49+0000",
@@ -107,37 +132,21 @@
           "title": "How to write a Christmas card she'll keep",
           "stamp": "2026-12-16T08:12:55+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1476130448008083"
-        },
-        {
-          "title": "The three-word text that changes her day",
-          "stamp": "2026-12-16T06:46:35+0000",
-          "url": "https://www.facebook.com/reel/1514473143875377/"
-        },
-        {
-          "title": "When she says she's fine, but she isn't",
-          "stamp": "2026-12-15T11:39:32+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1475214111433050"
-        },
-        {
-          "title": "For the friend who is too hard on herself",
-          "stamp": "2026-12-15T10:00:00+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1475141948106933"
-        },
-        {
-          "title": "What to text a friend who's having a hard week",
-          "stamp": "2026-12-15T08:19:14+0000",
-          "url": "https://www.facebook.com/reel/1183167244464921/"
-        },
-        {
-          "title": "The two-minute rule for heavy days",
-          "stamp": "2026-12-13T01:27:22+0000",
-          "url": "https://www.facebook.com/reel/1350387060517442/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Voice note or long text? No middle. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-23T06:04:07Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/tC_9fEH-4zk"
+        },
         {
           "title": "Send this to the friend who laughs at everything. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T05:25:32Z",
@@ -169,7 +178,7 @@
           "title": "3 texts for the friend who moved away | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T02:43:46Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/OvK6Rdxc69I"
@@ -313,7 +322,7 @@
           "title": "How to write a Christmas card she'll keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-16T07:37:27Z",
           "visibility": "public",
-          "views": "6",
+          "views": "7",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/D31hRlUvwmk"
@@ -398,15 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/wUZo0C4wftI"
-        },
-        {
-          "title": "Everything Will Be Okay, in everyday life | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-08T09:32:25Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/YFpLUSuIGBo"
         }
       ]
     },
@@ -640,6 +640,71 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "POV: it's the 23rd and nothing is wrapped.",
+      "stamp": "2026-12-23T17:19:17+08:00",
+      "local_hour": 17,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhSSkBFnokm/"
+    },
+    {
+      "title": "'I did nothing this year.' Are you sure?",
+      "stamp": "2026-12-23T16:25:45+08:00",
+      "local_hour": 16,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhSMZKTuHyN/"
+    },
+    {
+      "title": "Stop saying 'let me know if you need anything'.",
+      "stamp": "2026-12-23T15:30:45+08:00",
+      "local_hour": 15,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhSGIaYDRFj/"
+    },
+    {
+      "title": "She said 'I'm not hungry'. Then the cake came.",
+      "stamp": "2026-12-23T14:36:52+08:00",
+      "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhR_7sjIjwc/"
+    },
+    {
+      "title": "Voice note or long text? No middle.",
+      "stamp": "2026-12-23T14:03:38+08:00",
+      "local_hour": 14,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhR8K70FAyV/"
+    },
     {
       "title": "Send this to the friend who laughs at everything.",
       "stamp": "2026-12-23T13:24:59+08:00",
@@ -1224,76 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgfJ475hgVB/"
-    },
-    {
-      "title": "Words to write in a Christmas card for your bestie",
-      "stamp": "2026-12-03T19:45:33+08:00",
-      "local_hour": 19,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgfDXtaqa2a/"
-    },
-    {
-      "title": "How to be there for a friend who's struggling",
-      "stamp": "2026-12-03T16:09:03+08:00",
-      "local_hour": 16,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgeqoEVoMce/"
-    },
-    {
-      "title": "December plans that don't cost much",
-      "stamp": "2026-12-03T15:13:17+08:00",
-      "local_hour": 15,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgekPkZmL3R/"
-    },
-    {
-      "title": "Lunch break ideas to reset your Thursday",
-      "stamp": "2026-12-03T13:10:34+08:00",
-      "local_hour": 13,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgeWKBDOx8c/"
-    },
-    {
-      "title": "Little gifts for a friend who's had a long year",
-      "stamp": "2026-12-03T10:26:33+08:00",
-      "local_hour": 10,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgeDbiZDc1u/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-23",
-  "taken_at": "2026-12-23T05:25:57+00:00",
+  "taken_at": "2026-12-23T10:14:08+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1326,14 +1326,9 @@
       "median_public_interactions": 0
     },
     {
-      "local_hour": 14,
+      "local_hour": 15,
       "posts": 1,
       "median_public_interactions": 0
-    },
-    {
-      "local_hour": 15,
-      "posts": 2,
-      "median_public_interactions": 0.0
     }
   ],
   "view_cohorts": [],
