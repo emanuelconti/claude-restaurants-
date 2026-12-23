@@ -2,20 +2,19 @@
  "brand": "sp",
  "slot": 4,
  "format": 4,
- "lang": "es",
- "title": "Cinco amigos. Cinco cafés distintos.",
+ "title": "Five friends. Five different coffees.",
  "points": [
-  "“Uno con leche. Templada.”",
-  "“Un cortado. Con hielo.”|En enero.",
-  "“Y uno con|la leche aparte.”"
+  "“One with milk. Lukewarm.”",
+  "“A cortado. With ice.”|In January.",
+  "“And one with|the milk on the side.”"
  ],
  "cta": {
-  "title": "“¿Me lo cambias por un té?”",
-  "line": "Mándaselo al de la leche templada."
+  "title": "“Could you make mine a tea?”",
+  "line": "Send this to the lukewarm one."
  },
- "body": "Si has trabajado en un bar, has leído esto con tic en el ojo.\n\n¿Cuál es el café más raro que has pedido, o que te han pedido? Lo queremos exacto.",
- "tags": "#cafe #camareros #bares #humor #socialperks",
- "voice": "es-ES-AlvaroNeural, es-ES-ElviraNeural",
+ "body": "If you've ever carried a tray, your eye just twitched.\n\nWhat's the strangest coffee you've ordered, or been asked for? We want it word for word.",
+ "tags": "#coffee #barista #waiter #humor #socialperks",
+ "voice": "en-US-AndrewMultilingualNeural, en-US-AvaMultilingualNeural",
  "text_y": 0.72,
  "credits": [
   {

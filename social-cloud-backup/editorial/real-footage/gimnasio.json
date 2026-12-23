@@ -1,12 +1,12 @@
 {
  "brand": "sp",
- "title": "El gimnasio en enero: día 1 y día 2.",
- "voice": "es-ES-AlvaroNeural",
+ "title": "The gym in January: day 1 and day 2.",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+5%",
  "hold": 1.1,
  "caps_y": 0.7,
  "hook": {
-  "text": "El gimnasio en enero:|día 1 y día 2.",
+  "text": "The gym in January:|day 1 and day 2.",
   "to": "say:2-0.03",
   "y": 0.1,
   "size": 96
@@ -157,57 +157,58 @@
  ],
  "say": [
   {
-   "text": "El gimnasio en enero. Día uno y día dos.",
+   "text": "The gym in January. Day one and day two.",
    "pause": 0.3,
    "show": false
   },
   {
-   "text": "Día uno. Eres una máquina.",
+   "text": "Day one. You're a machine.",
    "pause": 0.3,
    "caps": [
-    "Día 1.",
-    "Eres una máquina."
+    "Day 1.",
+    "You're a machine."
    ]
   },
   {
-   "text": "Te miras. Ya se nota.",
+   "text": "You check the mirror. It's already working.",
    "pause": 0.45,
    "caps": [
-    "Te miras.",
-    "Ya se nota."
+    "You check the mirror.",
+    "It's already working."
    ]
   },
   {
-   "text": "Día dos.",
+   "text": "Day two.",
    "pause": 0.4,
    "caps": [
-    "Día 2."
+    "Day 2."
    ],
    "style": "accent"
   },
   {
-   "text": "Te duele hasta reírte.",
+   "text": "It hurts to laugh.",
    "pause": 0.3,
    "caps": [
-    "Te duele|hasta reírte."
+    "It hurts|to laugh."
    ]
   },
   {
-   "text": "Te duele hasta el pelo.",
+   "text": "Even your hair hurts.",
    "pause": 0.4,
    "caps": [
-    "Te duele|hasta el pelo."
-   ]
+    "Even your|hair hurts."
+   ],
+   "y": 0.1
   },
   {
-   "text": "Día tres. Descanso merecido.",
+   "text": "Day three. Well-earned rest.",
    "pause": 0.3,
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "Día 3.|Descanso merecido.",
+   "text": "Day 3.|Well-earned rest.",
    "at": "say:7",
    "to": 99,
    "y": 0.7,

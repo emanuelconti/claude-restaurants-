@@ -1,14 +1,14 @@
 {
  "brand": "sp",
- "title": "«¿Lo de siempre?» Mejor que un te quiero.",
- "voice": "es-ES-ElviraNeural",
+ "title": "“The usual?” Better than an “I love you”.",
+ "voice": "en-US-AvaMultilingualNeural",
  "rate": "+5%",
  "hold": 1.1,
  "caps_y": 0.7,
  "hook": {
-  "text": "«¿Lo de siempre?»|Mejor que un te quiero.",
+  "text": "“The usual?” Better than|an “I love you”.",
   "to": "say:2-0.03",
-  "y": 0.1,
+  "y": 0.71,
   "size": 96
  },
  "shots": [
@@ -135,48 +135,48 @@
  ],
  "say": [
   {
-   "text": "¿Lo de siempre? Mejor que un te quiero.",
+   "text": "The usual? Better than an I love you.",
    "pause": 0.3,
    "show": false
   },
   {
-   "text": "No has dicho ni hola.",
+   "text": "You haven't even said hello.",
    "pause": 0.3,
    "caps": [
-    "No has dicho|ni hola."
+    "You haven't even|said hello."
    ]
   },
   {
-   "text": "Y tu café ya está hecho.",
+   "text": "And your coffee's already made.",
    "pause": 0.3,
    "caps": [
-    "Y tu café|ya está hecho."
+    "And your coffee's|already made."
    ]
   },
   {
-   "text": "Saben que antes de las nueve no hablas.",
+   "text": "They know you don't talk before nine.",
    "pause": 0.4,
    "caps": [
-    "Saben que antes de las 9|no hablas."
+    "They know you don't talk|before nine."
    ]
   },
   {
-   "text": "Eso no te lo da ninguna aplicación.",
+   "text": "No app gives you that.",
    "pause": 0.45,
    "caps": [
-    "Eso no te lo da|ninguna app."
+    "No app|gives you that."
    ],
    "style": "accent"
   },
   {
-   "text": "¿Cuál es tu sitio? Dilo aquí.",
+   "text": "What's your place? Say it here.",
    "pause": 0.3,
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "¿Cuál es tu sitio?|Dilo aquí.",
+   "text": "What's your place?|Say it here.",
    "at": "say:6",
    "to": 99,
    "y": 0.7,

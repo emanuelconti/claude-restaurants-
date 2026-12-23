@@ -1,14 +1,14 @@
 {
  "brand": "sp",
- "title": "Cambiar de barbero duele más que una ruptura.",
- "voice": "es-ES-ElviraNeural",
+ "title": "Changing barber hurts more than a breakup.",
+ "voice": "en-US-AvaMultilingualNeural",
  "rate": "+5%",
  "hold": 1.1,
  "caps_y": 0.7,
  "hook": {
-  "text": "Cambiar de barbero|duele más que una ruptura.",
+  "text": "Changing barber hurts|more than a breakup.",
   "to": "say:2-0.03",
-  "y": 0.1,
+  "y": 0.7,
   "size": 96
  },
  "shots": [
@@ -155,57 +155,57 @@
  ],
  "say": [
   {
-   "text": "Cambiar de barbero duele más que una ruptura.",
+   "text": "Changing barber hurts more than a breakup.",
    "pause": 0.3,
    "show": false
   },
   {
-   "text": "Fuiste a otro. Solo una vez.",
+   "text": "You went to someone else. Just once.",
    "pause": 0.3,
    "caps": [
-    "Fuiste a otro.",
-    "Solo una vez."
+    "You went to|someone else.",
+    "Just once."
    ]
   },
   {
-   "text": "Y hoy vuelves al tuyo.",
+   "text": "And today you're back.",
    "pause": 0.3,
    "caps": [
-    "Y hoy vuelves|al tuyo."
+    "And today|you're back."
    ]
   },
   {
-   "text": "¿Quién te ha cortado esto?",
+   "text": "Who cut this?",
    "pause": 0.5,
    "caps": [
-    "“¿Quién te ha|cortado esto?”"
+    "“Who cut this?”"
    ],
-   "voice": "es-ES-AlvaroNeural",
+   "voice": "en-US-AndrewMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "Tú, mirando al suelo.",
+   "text": "You, looking at the floor.",
    "pause": 0.4,
    "caps": [
-    "Tú, mirando|al suelo."
+    "You, looking|at the floor."
    ]
   },
   {
-   "text": "Él ya lo sabe.",
+   "text": "He already knows.",
    "pause": 0.4,
    "caps": [
-    "Él ya lo sabe."
+    "He already knows."
    ]
   },
   {
-   "text": "Etiqueta a tu barbero. Y pide perdón.",
+   "text": "Tag your barber. And say sorry.",
    "pause": 0.3,
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "Etiqueta a tu barbero.|Y pide perdón.",
+   "text": "Tag your barber.|And say sorry.",
    "at": "say:7",
    "to": 99,
    "y": 0.7,

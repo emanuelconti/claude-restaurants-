@@ -1,0 +1,279 @@
+{
+ "brand": "sp",
+ "title": "Pick a ribbon. Don't think.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Pick a ribbon.|Don't think.",
+  "to": "say:2-0.05",
+  "y": 0.12,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "Pick a ribbon. Don't think.",
+   "at": 0.2,
+   "pause": 0.7,
+   "show": false
+  },
+  {
+   "text": "Red. You order for the whole table.",
+   "pause": 0.35,
+   "caps": [
+    "Red.",
+    "You order",
+    "for the whole table."
+   ]
+  },
+  {
+   "text": "Blue. You're always ten minutes late.",
+   "pause": 0.35,
+   "caps": [
+    "Blue.",
+    "You're always",
+    "ten minutes late."
+   ]
+  },
+  {
+   "text": "Green. You know every waiter's name.",
+   "pause": 0.35,
+   "caps": [
+    "Green.",
+    "You know",
+    "every waiter's name."
+   ]
+  },
+  {
+   "text": "Plum. You split the bill to the cent.",
+   "pause": 0.4,
+   "caps": [
+    "Plum.",
+    "You split the bill",
+    "to the cent."
+   ]
+  },
+  {
+   "text": "And whatever you picked, there's something inside. Already paid.",
+   "pause": 0.9,
+   "caps": [
+    "Whatever you picked,",
+    "there's something inside.",
+    "Already paid."
+   ]
+  },
+  {
+   "text": "Tag a friend. Say their colour.",
+   "show": false,
+   "pause": 1.2
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag a friend.|Say their colour.",
+   "at": "say:7-0.05",
+   "to": 99,
+   "y": 0.7,
+   "style": "accent",
+   "size": 84
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "you-red.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     0.43,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 0.45,
+   "clip": "you-blue.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     0.43,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 0.9,
+   "clip": "you-green.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     0.43,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 1.35,
+   "clip": "you-plum.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.15
+    ],
+    [
+     1.4,
+     0.5,
+     0.43,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.08",
+   "clip": "you-red.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.12
+    ],
+    [
+     4,
+     0.5,
+     0.43,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.08",
+   "clip": "you-blue.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.12
+    ],
+    [
+     4,
+     0.5,
+     0.43,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.08",
+   "clip": "you-green.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.12
+    ],
+    [
+     4,
+     0.5,
+     0.43,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.08",
+   "clip": "you-plum.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.12
+    ],
+    [
+     4,
+     0.5,
+     0.43,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.08",
+   "clip": "you-open.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.1
+    ],
+    [
+     6,
+     0.5,
+     0.46,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.08",
+   "clip": "you-red.mp4",
+   "from": 0.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.43,
+     1.15
+    ],
+    [
+     1.5,
+     0.5,
+     0.43,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 71,
+  "gain": 0.38
+ }
+}

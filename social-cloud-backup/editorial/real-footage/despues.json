@@ -1,14 +1,14 @@
 {
  "brand": "sp",
- "title": "«Después de Reyes.» Pues mañana es después.",
- "voice": "es-ES-AlvaroNeural",
+ "title": "“After the holidays” starts tomorrow.",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+5%",
  "hold": 1.1,
  "caps_y": 0.7,
  "hook": {
-  "text": "«Después de Reyes.»|Pues mañana es después.",
+  "text": "“After the holidays”|starts tomorrow.",
   "to": "say:2-0.03",
-  "y": 0.1,
+  "y": 0.71,
   "size": 96
  },
  "shots": [
@@ -114,7 +114,7 @@
   },
   {
    "at": "say:6-0.03",
-   "clip": "m4043.mp4",
+   "clip": "m4678.mp4",
    "speed": 1,
    "path": [
     [
@@ -130,7 +130,7 @@
      1.05
     ]
    ],
-   "from": 8.0
+   "from": 2.0
   },
   {
    "at": "say:7-0.03",
@@ -155,55 +155,55 @@
  ],
  "say": [
   {
-   "text": "Después de Reyes. Pues mañana es después.",
+   "text": "After the holidays starts tomorrow.",
    "pause": 0.3,
    "show": false
   },
   {
-   "text": "La dieta.",
+   "text": "The diet.",
    "pause": 0.4,
    "caps": [
-    "La dieta."
+    "The diet."
    ]
   },
   {
-   "text": "El gimnasio.",
+   "text": "The gym.",
    "pause": 0.4,
    "caps": [
-    "El gimnasio."
+    "The gym."
    ]
   },
   {
-   "text": "El correo que no contestaste.",
+   "text": "The email you never answered.",
    "pause": 0.4,
    "caps": [
-    "El correo que|no contestaste."
+    "The email|you never answered."
    ]
   },
   {
-   "text": "Y esa cena pendiente desde octubre.",
+   "text": "And that dinner you've owed since October.",
    "pause": 0.4,
    "caps": [
-    "Y esa cena pendiente|desde octubre."
+    "And that dinner|you've owed since October."
    ],
    "style": "accent"
   },
   {
-   "text": "Empieza por la cena.",
+   "text": "Start with the dinner.",
    "pause": 0.45,
    "caps": [
-    "Empieza por la cena."
+    "Start with the dinner."
    ]
   },
   {
-   "text": "Mándaselo a quien te la debe.",
+   "text": "Send this to whoever owes you one.",
    "pause": 0.3,
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "Mándaselo a|quien te la debe.",
+   "text": "Send this to|whoever owes you one.",
    "at": "say:7",
    "to": 99,
    "y": 0.7,

@@ -25983,32 +25983,6 @@
     "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   },
   {
-    "id": "sp-2027-01-03-4",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 4,
-    "title": "Cinco amigos. Cinco cafés distintos.",
-    "folder": "queue/sp/2027-01-03/carousel-4",
-    "sha256": {
-      "carousel.json": "06b9929abba27471c36b297067d8b5384ae0c9dc7940846c792eaed7773c20d9",
-      "slide-01.jpg": "a3044c2a36417dd4729e40b37c8f6ffde4e526403833a5683b124ea3d71d8b79",
-      "slide-02.jpg": "d815c78ffc4ad3aa847757a2b9539d8deb5f329f55e5861b2b41ab4f6bd4aee9",
-      "slide-03.jpg": "06adcaf0b766ce3e986b11493efb8ab53ab19468d19ae7e27a28062675881d0b",
-      "slide-04.jpg": "1289aeb33df720637f991f27117ab0110c31f6a1d94e33afe6c71e933cf4ceb4",
-      "slide-05.jpg": "c12bc6b57563588dd4d4a6cce1e3d4109acb9b2804869940fd16adb579341365"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "370d87b60db4ee2ca37bf1b3141ce9bbd41ffad46043af101ec2097ac45be982",
-      "reel.json": "db1bddf0bcb1a8caf2eb540c61d91378b59fcab863b55e839779e1849b6fd3e5",
-      "cover.jpg": "0cdfdb9734d30ee272b4dade7ef0cbb8b5e0da4ef2f2d4f1194291156b3161ff"
-    },
-    "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 22.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
-  },
-  {
     "id": "sin-2027-01-03-1",
     "brand": "sin",
     "date": "2027-01-03",
@@ -26328,32 +26302,6 @@
     "market_timezone": "Europe/Madrid"
   },
   {
-    "id": "sp-2027-01-04-3",
-    "brand": "sp",
-    "date": "2027-01-04",
-    "slot": 3,
-    "title": "Cambiar de barbero duele más que una ruptura.",
-    "folder": "queue/sp/2027-01-04/carousel-3",
-    "sha256": {
-      "carousel.json": "6a2419d8cbdc0e5cd3d990be28005abfcd3a5409bebd5c81395bb4b69cf98c8d",
-      "slide-01.jpg": "5db3ba7c9cff6b29cf43092ff7423260e1764bf68cf55fe109468093a8effe1f",
-      "slide-02.jpg": "d775f8cb6fc139ddc2eaf95e4e5514644c7fa41ad02b4932520422f1b52fa0f7",
-      "slide-03.jpg": "7c8cb180bc1c6e99690a347be5ddd101d025b73910498f4232674d42c2a62b13",
-      "slide-04.jpg": "b23bf71122f9adfe8515f97a83b784420deb0056d1d71edbe4eb02da2818a66c",
-      "slide-05.jpg": "37cef40190d44e9cc1d418c0c11d0c604a45206495de0b0f77d00d5fbc10c4cf"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "540bcec2f764934fcc9b5600279fbe33b689b8fd20cdf3fb7f86f6223065ebb1",
-      "reel.json": "f84585f48cb13713d4dd4a8786660025a3be524702cdbf073dbd5e68371d0ef3",
-      "cover.jpg": "259bb0fa0feb727be4a77cc0c761868b27229cf6c25a051a35af747fc60cb800"
-    },
-    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 16.1 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
-  },
-  {
     "id": "sp-2027-01-04-4",
     "brand": "sp",
     "date": "2027-01-04",
@@ -26369,32 +26317,6 @@
     },
     "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
     "market_timezone": "Europe/Madrid"
-  },
-  {
-    "id": "sp-2027-01-04-5",
-    "brand": "sp",
-    "date": "2027-01-04",
-    "slot": 5,
-    "title": "POV: lunes 4 de enero. ¿Cuál era la contraseña?",
-    "folder": "queue/sp/2027-01-04/carousel-5",
-    "sha256": {
-      "carousel.json": "ea6de1b2c38e30fdd43cd1af4888a33c6cac70d422095560cb8b8bf442686723",
-      "slide-01.jpg": "d351849c6f7f450c066ba159b7f8d78a9e68d5da57ed0452e29141be18349faf",
-      "slide-02.jpg": "24165da1eb047a01696e22dd47e215431cdf8e06056639f50260789f7634f3c1",
-      "slide-03.jpg": "7a7aaa4e8413393fdf2b4dd95ca9c9861fd0d34becedee5501264151d0159371",
-      "slide-04.jpg": "8596f479f36a6b6a73a7b336827a8c48a3f0168bb1de49d3e9dd777c36f6d1f0",
-      "slide-05.jpg": "633c04defc7cefa5b9186e0e000a232fd9eecbe10b12fd770b7ca9f8a1392421"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "6baa1149b67578e9115643174ef97d24d79d9eea0242defb7f1755ab73ec5478",
-      "reel.json": "d72093c5e819638af60e6d4e5ab062d53ba98ce957e165fb2c51d4263c41e906",
-      "cover.jpg": "fa2355aa1fcea5fe96c6f0d1d57be0e555f553c3f0c01a557a6905eb9b87f797"
-    },
-    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 15.0 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2027-01-04-6",
@@ -26670,32 +26592,6 @@
     "publish_order": 4
   },
   {
-    "id": "sp-2027-01-05-1",
-    "brand": "sp",
-    "date": "2027-01-05",
-    "slot": 1,
-    "title": "POV: el regalo de Reyes llega el día 7.",
-    "folder": "queue/sp/2027-01-05/carousel-1",
-    "sha256": {
-      "carousel.json": "5333f9233b711397d9a74c1f59f6506cc843a6f5d838055aad5c054d802a5e70",
-      "slide-01.jpg": "2ed9c090095d03e27226a3e718559e2e1833cd637c5deb611ca5ec58911a4859",
-      "slide-02.jpg": "533db800a94e06d055cbbeeef94a3690c35accd03c037de3329731a7c48195fd",
-      "slide-03.jpg": "61a5f1892d4604ebe3ad0b0db5da681155072394c7621ca50632531e99a7fe25",
-      "slide-04.jpg": "1e35ea2fa200e599c6054910a64fd8cf153a6fef2e01f7781f0606bb6f878965",
-      "slide-05.jpg": "7aa7f2d3a1df713c3ee00b05e15a17f474acbb9e97ee01bf07978131b899979d"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "7a4a61bd8de49ee5874203c88c36e1c3b4b61a9bd278461cad4c7fb559263790",
-      "reel.json": "09306ae1b39963df522f2315b8cde5828d764f35e8df8374b3f4bb3e55307227",
-      "cover.jpg": "3554484a05b0428ff46c9405042dad139fb9c31b54f299712c5db3a4f118ffef"
-    },
-    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 14.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.3 dB."
-  },
-  {
     "id": "sp-2027-01-05-2",
     "brand": "sp",
     "date": "2027-01-05",
@@ -26711,31 +26607,6 @@
     },
     "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
     "market_timezone": "Europe/Madrid"
-  },
-  {
-    "id": "sp-2027-01-05-3",
-    "brand": "sp",
-    "date": "2027-01-05",
-    "slot": 3,
-    "title": "El gimnasio en enero: día 1 y día 2.",
-    "folder": "queue/sp/2027-01-05/carousel-3",
-    "sha256": {
-      "carousel.json": "fa7dde481c58f448d18324b97832cbf2b7bcfabd840657ae0de3b5914af131fb",
-      "slide-01.jpg": "dbffd3b53e1a0ca1e5369dc57622dd7b256d2a6d12b2e10c5d453fe157ef7814",
-      "slide-02.jpg": "61aae6d48992e4404a18502888904c2ce3cde6ef2fd0da7e5167a3f277b5292d",
-      "slide-03.jpg": "9215aa8816feaa4bfb575040ad0a612f17e85357f549eb1a4c3c1ca2fa1cb048",
-      "slide-04.jpg": "68b424f3519e2be7720c731c0b606fbf1983a9b6e03bca86602c40a9adad1b0e"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "34700b7bc0ea1d63a4c25326b9e5055b35ce774e5e41bb941222eef226f14e96",
-      "reel.json": "d0ffa6a4b849ad081a886586b40fbd669e407245350e55f78cfa341886a9d858",
-      "cover.jpg": "04072228aecc9dc30442e91e9ad94bc8d6e6d957cf641ef63ed42d9f85fb6c5c"
-    },
-    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 17.1 s 1080x1920 30 fps, mean -17.5 dB, peak -4.1 dB."
   },
   {
     "id": "sp-2027-01-05-4",
@@ -27044,32 +26915,6 @@
     "market_timezone": "Europe/Madrid"
   },
   {
-    "id": "sp-2027-01-06-3",
-    "brand": "sp",
-    "date": "2027-01-06",
-    "slot": 3,
-    "title": "«Después de Reyes.» Pues mañana es después.",
-    "folder": "queue/sp/2027-01-06/carousel-3",
-    "sha256": {
-      "carousel.json": "8598b8745c2a9f481540b4b1f602338a99f89c689b9205203c1d83c73fdfd64b",
-      "slide-01.jpg": "e62d02ae922a1d0665226bd7a19083f9de5be5768c8c7ae75c207bc28ba28ea3",
-      "slide-02.jpg": "74aec61c4688bb255fa581b4e024413fdc80c28ace3aa72bd4ae8f79a767fa6a",
-      "slide-03.jpg": "d6e5efa43ecac99c05f690072e43005e609c564a84366c26cd16f3c599c7ea46",
-      "slide-04.jpg": "705d6c0b105ce99bf56892bc68b1830c646a21fbaf3668427740db8f691bbfa5",
-      "slide-05.jpg": "3ce7dac8317dd33ace26f59820cfd55380b698d3ef892f9b6223abe96df167bf"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "891d8748c9b40ae80fa102f16774e9db1a2728f2bd1b227ff978bcbb409e6265",
-      "reel.json": "f2a38beb6b9db1283c179670c15906d22629df043fc4bc100d82ace8a7b4e9fa",
-      "cover.jpg": "e56cdfcf39e165924cdcc6604390e4c7b71ee0e5786a233a59de619a94b62c6f"
-    },
-    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 14.0 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
-  },
-  {
     "id": "sp-2027-01-06-4",
     "brand": "sp",
     "date": "2027-01-06",
@@ -27086,31 +26931,6 @@
     },
     "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
     "market_timezone": "Europe/Madrid"
-  },
-  {
-    "id": "sp-2027-01-06-5",
-    "brand": "sp",
-    "date": "2027-01-06",
-    "slot": 5,
-    "title": "«¿Lo de siempre?» Mejor que un te quiero.",
-    "folder": "queue/sp/2027-01-06/carousel-5",
-    "sha256": {
-      "carousel.json": "08dc517b1d62a2909a5acec60b246e32bb8ae58d4d2213f2c91b14b089f21bc7",
-      "slide-01.jpg": "601ba53971a146876b82f82eb5e7bb5113c3ac6b53a832b362b050c05af314cc",
-      "slide-02.jpg": "aed427590df016464e34d91ee5e90282c0cdd31396b35de050c6167f4fc8771b",
-      "slide-03.jpg": "c9b646e1115fba659208ba8ec5a0f1fea1840a99fda6185e8eef813fa905c681",
-      "slide-04.jpg": "a74952dbb05d3d8d047744e88faf98c63c69ea329f5987c47e3292b8d0c11331"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "ea39680c07d6a59a964831322c3989ffc181cb5d7b603ceb3ab028e38fc897f0",
-      "reel.json": "3e2a779539e381f5dea38befc148152374085a2ae0dcff09108a2f8924f25203",
-      "cover.jpg": "74ea2b3db1f51b69bd2a29201e98b99486bcefedd510c5f4eb0f81fef64ff6dd"
-    },
-    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.1 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2027-01-06-6",
@@ -27435,5 +27255,284 @@
     },
     "qa": "Every slide looked at full size: real photos and our own 3D gift, no words over a face or over the card, claims read against the offer on the site",
     "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-30-7",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 7,
+    "title": "Be honest. How many of these did you get?",
+    "folder": "queue/sp/2026-12-30/carousel-7",
+    "sha256": {
+      "carousel.json": "ec66a2f40f46fb3a2d11f2c16be2c532f47ddb3cb839952f55be0e8acd86648d",
+      "slide-01.jpg": "e60dcfdd6b4b446703378f84cd83f1c1c819cbc3bca3145e3b375b31c0f0129f",
+      "slide-02.jpg": "b6d8710e7bbd64e6e13c2c3f2c75b0bb56540f5fba46aa932df01745969eaf52",
+      "slide-03.jpg": "9eb4dca5ee3677add8f43032cd770453690d51d81e55deb0d311a20ac4f1909d",
+      "slide-04.jpg": "57a0cbbf5f4561a1aad7a94f5b3712d21833fb7c72d5699f36340d871a855df5",
+      "slide-05.jpg": "f990bbdf50f9fab599fd7b2ebc5c7debbf5727be5068e3da98f0bc6d57334e2f"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-03-7",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 7,
+    "title": "Quiet mornings, already sold.",
+    "folder": "queue/sp/2027-01-03/carousel-7",
+    "sha256": {
+      "carousel.json": "fd48cba5716917ec4067ede463b555aa1b5330b0756966825f264f0a0df5ad85",
+      "slide-01.jpg": "465a80c4904e664071f7f94f742f55253ca946977d60679d6cad463e8fdfead4",
+      "slide-02.jpg": "f5c6554f288b776e5c6ea313ef395cdc21552ea3b61afc9f65de85429d6d0e00",
+      "slide-03.jpg": "cfa093e38e81712f1e5d73e684de81daa3132a1891f78a542a7e9899df44f831",
+      "slide-04.jpg": "a1b57e0423b39ff72175d2e5bff76f650ed128571adf7a547a19acf6b8eaccde",
+      "slide-05.jpg": "952433e874ad5c18f30f35af1ad23f9770efa64d1229b86e2a622315cbda3ca6"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-04-7",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 7,
+    "title": "Domingo, 23:40. Vendes una cena en pijama.",
+    "folder": "queue/sp/2027-01-04/carousel-7",
+    "sha256": {
+      "carousel.json": "72687e3aa12879c1eac7393e30cb97afe02014238b36cbfdbfef463cbdda872a",
+      "slide-01.jpg": "206aca2203c384d826de18777da01a47bcb3c5b267698d8385caf07acd7fd2b1",
+      "slide-02.jpg": "ff7efaef4d37fdddeef5f039fa8f5549aba5c3af47691e4bccdad73158d38dfd",
+      "slide-03.jpg": "0c935686aa4110d0156472b14965448fecaca39f81a261e1f2641f89ab28a30e",
+      "slide-04.jpg": "78b858d7708311a80ae91c48f397b35eb3171b0a4eaa463faa827e1bbad93c99",
+      "slide-05.jpg": "04f51cd44a6888759e55c34dad9a3a982f544ec96a79730ec78405951065a40a"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-05-7",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 7,
+    "title": "POV: son las ocho del 5 de enero.",
+    "folder": "queue/sp/2027-01-05/carousel-7",
+    "sha256": {
+      "carousel.json": "0185c92c017279b98f42ba5fff60a5b79c2d7eaf73f2ed80f52c979ff27ccd23",
+      "slide-01.jpg": "39e5e67a020fb03d621966235f3e88588cc507139eb62bcd6eb1bc738b610377",
+      "slide-02.jpg": "545e1af0739913d165c26c821aab00acd4f304df796300968675fd22443bbfd6",
+      "slide-03.jpg": "a7b5c66475590c436750f154c381f46563ef24b23e4c2bb137fa4a7f0702e0a9",
+      "slide-04.jpg": "cf732304e8fb6b7fff9f9b2252820f490cc2a9ddb628ed24f7b22bec9dd24c99",
+      "slide-05.jpg": "b5919691a3117b9c0c0bad7ed428bddcab9195460b8d43dc15f71de87be9e269"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-30-8",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 8,
+    "title": "Pick a ribbon. Don't think.",
+    "folder": "queue/sp/2026-12-30/carousel-8",
+    "sha256": {
+      "carousel.json": "2aa450d7f05bc4fa62b5852186d61b746d24d04548b05477b1bc26305fd795c3",
+      "slide-01.jpg": "8aa1f4ffdb01407b057748ab3dade20f22e923b1f04dd075b9a1e2c90feda298",
+      "slide-02.jpg": "cd0c35d53991477063202e599249a2d19dfedf999a89a210441f9ef8dce73105",
+      "slide-03.jpg": "197c181232ea077f3c7aa207143c5f7dc0a39927398312f362180112aed0ca45",
+      "slide-04.jpg": "963d41dfae161698b76114e00d84dc49069c20b5bade7b9455486ebc30f8595e",
+      "slide-05.jpg": "b79b14796473d0d22db702d6ac7c104db4420e92e6391a4a8286ba129130075d",
+      "slide-06.jpg": "038ac94b3cd2a54ea577bd27c1b2746756cfcceb39c378511aa72900ce26e3dc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twelve frames across the Reel and the companion's six slides at full size; the ribbon's names read, the captions follow the voice, sound at -17.6 dB with no silence",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "cc2200e41f9af5aec89a4a543552bf52455f06917a9f5b801d95d3aeac4961f5",
+      "reel.json": "a358a165500e1bc5d2c0a4fa8cb0f5de1b798fc67069ccb6bdd9c65a7c2047c4",
+      "cover.jpg": "8477a6e531636ebd4350f3e35f6f0cdd4e4bd2f2e56a5264fcdd2450a53074f2"
+    },
+    "reel_qa": "Twelve frames across the Reel and the companion's six slides at full size; the ribbon's names read, the captions follow the voice, sound at -17.6 dB with no silence 18.9 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-03-4",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 4,
+    "title": "Five friends. Five different coffees.",
+    "folder": "queue/sp/2027-01-03/carousel-4",
+    "sha256": {
+      "carousel.json": "196607defd43e3b021a0d108e37f9db3de7993d19f058f330fe64922d1074531",
+      "slide-01.jpg": "9aae7691b0dfa2dc3b89febcde54a9327dea4768d5eb58b4194a07bd00ad2bbc",
+      "slide-02.jpg": "ebfcf51090e5ede684ec1a782beeb7907f3992ac8f6e2d1bb2470134591fa456",
+      "slide-03.jpg": "7e33feb164d1932af423962dee5251ed80a53de5c5d8c35f62e3c77bbe08c1b8",
+      "slide-04.jpg": "e4be753ed556f596b8710191f3608e2656b6ea384a0f3264cd18cc720469eaa7",
+      "slide-05.jpg": "40a6e092e6a47b9a4b91a4a1cc5c3521f6a9294237e550d51fd0f054cf0426f1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twelve frames across the Reel and the companion's five slides at full size; the English captions follow the voice, no face covered, sound at -17.7 dB with no silence",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "e62c8acfa9f3ad032ced1898ae000ee856d1dd62c365b6ef9e3d65d6054ead13",
+      "reel.json": "794e16c198a5361bb672b20a6c0e7d8a15b07db9c1ff7dfbef2ae8b2f6e41fd6",
+      "cover.jpg": "8381d35badd2937019079ad9d9cef538f7a11b3b0a9d079adce94eb20b5adf43"
+    },
+    "reel_qa": "Twelve frames across the Reel and the companion's five slides at full size; the English captions follow the voice, no face covered, sound at -17.7 dB with no silence 19.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-06-3",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 3,
+    "title": "“After the holidays” starts tomorrow.",
+    "folder": "queue/sp/2027-01-06/carousel-3",
+    "sha256": {
+      "carousel.json": "241a785e383a8076f6d90706a9c3db42ee7d8583a13c93b0e641744fac6a1701",
+      "slide-01.jpg": "9f55e4aad5f607c7caf2ae4db87910087669722a86fd2da82099871f489f5eb4",
+      "slide-02.jpg": "4524493ea5a9f68d0e0aa3c83c0ed1d3faf7d68f973325b69fd9885bb0c58551",
+      "slide-03.jpg": "54094cde47a138a70cfaa9808c32bf1191553b64689f2ae7ffff14324f19fda7",
+      "slide-04.jpg": "6fb9c2b2145dbc48eaabde3d4738812be119f1e9a3e28b5084872f8d49962b26",
+      "slide-05.jpg": "707ef049fc0ce451920fc01fa651711b60c18ac3ffccdf58a560c964aadc65db"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched the 12 stills and the frames between them: mug, diet, gym, email, phone in bed, dinner on the grill, a friend on the sofa; opening words under the man's face, every caption clear of eyes and mouth, sound level even, no silence.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "307536d94a8ffb99b1f3bfc3a8e42edb948dff32fd2a5abf1922ed29a3a7a6d0",
+      "reel.json": "5e4d6e25c34d89abd99ef8b9897409f4b04ad22d4f4c6cc21bfc14de8718eab2",
+      "cover.jpg": "2c9712199960eb8265628029c87392767f3e80ad134d7ead914b5d9465370e8e"
+    },
+    "reel_qa": "Watched the 12 stills and the frames between them: mug, diet, gym, email, phone in bed, dinner on the grill, a friend on the sofa; opening words under the man's face, every caption clear of eyes and mouth, sound level even, no silence. 12.6 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-06-5",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 5,
+    "title": "“The usual?” Better than an “I love you”.",
+    "folder": "queue/sp/2027-01-06/carousel-5",
+    "sha256": {
+      "carousel.json": "26a3af90f058d876c5c8fa913bd1a667f139ba8764162170cc91530050bf8312",
+      "slide-01.jpg": "700edacdff19f700084c0620b4666be848ba1d76aee9fa3e80589afb50f295b8",
+      "slide-02.jpg": "70ce6a54ecaedfc86bcc3a3890c3f82ea9ff24a8c0a8d50be38e96ae5ce8c0f6",
+      "slide-03.jpg": "986703fabef84d6d6c6bd8cdf0d2a866bea6951ea2ffa18c8bbfd46b58802291",
+      "slide-04.jpg": "d997b17a2bad28094baeab6c421d6501796651464bbafdbb9e53a0493e62b39f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched the 12 stills: steam over a red cup, a woman reading, the coffee already poured, her look over a green cup, the bar from above, the cup going down; words under the chin or on empty space in every shot, sound level even, no silence.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "b1a0cf2d1ee8c511825bb18579ac989487157779c0e0594f51f085adddb63790",
+      "reel.json": "ace5f68a6b9e2233ac505cc52a0b4bda817bde5b73bbb532bfefa22c5b826542",
+      "cover.jpg": "f408abc9936baa44196d3dd1836cb54b1757987461bbec24128822d221417e84"
+    },
+    "reel_qa": "Watched the 12 stills: steam over a red cup, a woman reading, the coffee already poured, her look over a green cup, the bar from above, the cup going down; words under the chin or on empty space in every shot, sound level even, no silence. 13.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
+  },
+  {
+    "id": "sp-2027-01-04-3",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 3,
+    "title": "Changing barber hurts more than a breakup.",
+    "folder": "queue/sp/2027-01-04/carousel-3",
+    "sha256": {
+      "carousel.json": "045bb2c4486d7d1d7d79255abd5777075509d38ebd6eb52f7f440629fb782875",
+      "slide-01.jpg": "9dee12d6160bfd39c44893c12935dff1d08d8fa3b585d323d58e896135cd982e",
+      "slide-02.jpg": "938ab9823df74674c04a3a3e31c18aa0eee40f930ad7e45eed6aaa56fd2a60f7",
+      "slide-03.jpg": "b022063b85ef7d59645abaf65c124863087378543d55bfafcb45ded20586c90f",
+      "slide-04.jpg": "35c786a68a1e7451fc3b361d3c23d7156c3c125c9d383d426180ee9bc60e8f45",
+      "slide-05.jpg": "07ac4271d3b34659162a2ceb5e34512ba52c6c920aee90639eb6a715a1f46e34"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched the 12 stills: the man under the clippers, the clippers on the nape, the empty leather chair, his look away, the barber over him; words under the beard, never on eyes or mouth, sound level even, no silence.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "5bbd7a64d75cee329a9bd028f5ac9045a046a35fbde31487aad1f659e98421e5",
+      "reel.json": "48bb7818ddd753a89617a909b9ff5ccadce64c99804bbff5b6b204e3779fa287",
+      "cover.jpg": "d74861eb7e18786cfca407808e1deb4b17b9723166976c59e28869ba87c0432a"
+    },
+    "reel_qa": "Watched the 12 stills: the man under the clippers, the clippers on the nape, the empty leather chair, his look away, the barber over him; words under the beard, never on eyes or mouth, sound level even, no silence. 14.9 s 1080x1920 30 fps, mean -18.1 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-05-1",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 1,
+    "title": "POV: the Reyes present arrives on the 7th.",
+    "folder": "queue/sp/2027-01-05/carousel-1",
+    "sha256": {
+      "carousel.json": "701ffc93be27825ae9bfd87bdbaf434f31cbaf79dadad0b090c1fd5b4a7535bc",
+      "slide-01.jpg": "fe6ad649625e1e470d3de061b5632af83a75fea29d75a18d514ec4e6766c8253",
+      "slide-02.jpg": "9ed2f13d23704d27274be31fc11a487f29261c88dd6f98810540b0c4335dd586",
+      "slide-03.jpg": "b63242329972113eca1273f3139d1fab88bee6080d42491ce15038b603c78148",
+      "slide-04.jpg": "d52588cda831ee79431747f1547395f1db4b889deb4ab672acbcd0d62b031812",
+      "slide-05.jpg": "1080ebc21b3bb6cf1135c738b75c84171b7c2ce9e4ab8580a8d8c0a99a5b06a4"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched the 12 stills: courier with a parcel, a man checking his phone, a pile of boxes, the courier in the street, flowers in the shop, a woman with the box; words on the chest or on the parcel, faces clear, sound level even, no silence.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "939b4ad37b437b0ffe6faf913c35b005ab077cb1bbb50036518bfb3fdc526ba5",
+      "reel.json": "dda2db1224966d5494ec8c7219bca597763f45ff1174cfad388012ba68083af0",
+      "cover.jpg": "9f7d04d9063e3c72f3791b58ed04ed3eb8bf7a12ff325d8787c8176ef8a9e63b"
+    },
+    "reel_qa": "Watched the 12 stills: courier with a parcel, a man checking his phone, a pile of boxes, the courier in the street, flowers in the shop, a woman with the box; words on the chest or on the parcel, faces clear, sound level even, no silence. 14.8 s 1080x1920 30 fps, mean -18.1 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-04-5",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 5,
+    "title": "POV: Monday, 4 January. What was the password?",
+    "folder": "queue/sp/2027-01-04/carousel-5",
+    "sha256": {
+      "carousel.json": "ad2e30ad8ed62f59f5e033cd7f096ca552d82e254735b7e7be2ed78cb225f28d",
+      "slide-01.jpg": "30937a8278160c1ff60eab23a44a2c1e1a1709e502b41fc9e6c61ae78ce649f6",
+      "slide-02.jpg": "5b6c47bd382998289d7e37f50235b59901197e9afae9f64e5b3fc68165c1dac3",
+      "slide-03.jpg": "f04387f6ec949961388f5422b297d9bc679bd993b54faa76baab65600ccd8d30",
+      "slide-04.jpg": "6815a68b3a6581ae4dc3ec24c0bb6ca4f336305c603988d805a3bb5019cbf048",
+      "slide-05.jpg": "d3fa42c653a1cd48d11a0ae3bf5b7a747ee0db733450bd69a74df3d4ffcdfe78"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched the 12 stills: a woman staring at a laptop, two keyboards, two people with a hand on the face, a smile over a screen, a man slumped in his chair; opening words above her head, quotation closed in one caption, sound level even, no silence.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "687d573a53b3231d997ede48eeff257621712f5745fa166be8a29fd4e9998197",
+      "reel.json": "aa11d71d30ce31ca020ac696cf63468b15cadf08376ecf043d1a7c3934b06ceb",
+      "cover.jpg": "ef17cf38c75cce7fd2e924608ab035470cc67cdc3c50eebf877b1fe814bb5ea7"
+    },
+    "reel_qa": "Watched the 12 stills: a woman staring at a laptop, two keyboards, two people with a hand on the face, a smile over a screen, a man slumped in his chair; opening words above her head, quotation closed in one caption, sound level even, no silence. 15.2 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-05-3",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 3,
+    "title": "The gym in January: day 1 and day 2.",
+    "folder": "queue/sp/2027-01-05/carousel-3",
+    "sha256": {
+      "carousel.json": "77e84e5e2d8e848aabc4087ac0de8df373b2050613cb2aaee0e02dbb8dfd663f",
+      "slide-01.jpg": "9dffad53f3563d5a25ff7d4ce1579b2befb26329abf44278c44bbe72a2bbbb81",
+      "slide-02.jpg": "d58de323ae62fb8d9f06ad020e4558389ae4dd0e16d21f7e7440cfa9945318b5",
+      "slide-03.jpg": "24ac2bd7d18abffe0847fe5d4704d9e36ebf59d9da8d1c391cbba770759400a7",
+      "slide-04.jpg": "79c0b96076fa7384306f6a9f52b7fede3c72bda7c1bbcaec90766f95f102c89d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched the 12 stills: ropes, a dumbbell, a woman wiping her brow, a runner bent on the track, a laugh, a face in close-up, a man eating on a bench; the line in the close-up moved up to the hair so the mouth is free, sound level even, no silence.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "a84b7875e44ff48bfdc9de675b4798956b9d03611f0f049537eb8b1383bea984",
+      "reel.json": "ae5f0628d94bc376dbe735aae0e304a2fe0e4552082c0d4d43c2ca0fb1a6892b",
+      "cover.jpg": "effd1b46b3613c27f3dadb066603a97dd850a2ef41f3c1d4d50a522fc96aaeba"
+    },
+    "reel_qa": "Watched the 12 stills: ropes, a dumbbell, a woman wiping her brow, a runner bent on the track, a laugh, a face in close-up, a man eating on a bench; the line in the close-up moved up to the hair so the mouth is free, sound level even, no silence. 14.6 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB."
   }
 ]
