@@ -1,0 +1,147 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "grade": null,
+ "title": "Pool or bed today? No middle.",
+ "hook": {
+  "text": "Pool or bed today?|No middle.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "52505.mp4",
+   "from": 16.5,
+   "crop": [
+    780,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "52496.mp4",
+   "from": 4,
+   "crop": [
+    100,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "39777.mp4",
+   "from": 1,
+   "crop": [
+    250,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "52484.mp4",
+   "from": 2,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "39772.mp4",
+   "from": 3,
+   "crop": [
+    1100,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "52484.mp4",
+   "from": 6.2,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "Pool or bed today? No middle.",
+   "pause": 0.28,
+   "show": false
+  },
+  {
+   "text": "Team pool came armed.",
+   "pause": 0.28,
+   "caps": [
+    "Team pool",
+    "came armed."
+   ]
+  },
+  {
+   "text": "Team bed hasn't moved since ten.",
+   "pause": 0.28,
+   "caps": [
+    "Team bed hasn't",
+    "moved since ten."
+   ]
+  },
+  {
+   "text": "Team pool says: get in!",
+   "pause": 0.28,
+   "caps": [
+    "Team pool:",
+    "'Get in!'"
+   ]
+  },
+  {
+   "text": "Team bed says: bring snacks.",
+   "pause": 0.4,
+   "caps": [
+    "Team bed:",
+    "'Bring snacks.'"
+   ]
+  },
+  {
+   "text": "One word. Pool, or bed?",
+   "pause": 0.28,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "One word:|pool or bed?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 58,
+  "gain": 0.35
+ }
+}

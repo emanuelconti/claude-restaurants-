@@ -2,6 +2,10 @@
 
 Cloud outcome,22December08:56UTC: validate51014825141/job157499881068 executedfff37cf on the937-item queue.176tests pass with three known dependency skips;727actualMP4checks and manifest hashes pass. Full approval correctly refuses16existing editorial holds, printing only the first five historic reasons. Health, receipt persistence and normal45-minute rearm succeed; no publication or actual listening in validate, no further unchanged revalidation. SP23-2 remains the exact reviewed carousel admitted by primary; the NASA Sowld alternative stays an unused draft. This is technical/admission evidence, not measured engagement growth.
 
+## OTTIMIZZAZIONE GMS 2026-12-23 16:30 UTC (GMS A MANETTA)
+
+Best / worst / format copied / change: no post of 23 December is 24 hours old yet, so best stays "Five texts for the friend who's quiet this December" (9 YouTube views), worst "Which one are you today?" (0); formats copied = 9 (this or that) and 4 (POV) from VIRAL_FORMATS.md, because the December trend lists found today (New Engen, SocialBee, SocialPilot) name recaps, sounds and tree graphics, nothing on friends; change = the ask is as small as possible, one word in the comments ("pool or bed?"), because Instagram and Threads show almost no comments. REPLICA: "Five texts for the friend who's quiet this December" -> "Green flag: 'text me when you're home.'" Numbers are tiny: a direction, not a proof. Compare 26-5 with 26-7 after 24 hours.
+
 ## OTTIMIZZAZIONE GMS 2026-12-23 12:10 UTC (GMS A MANETTA)
 
 Best / worst / format copied / change: the posts of 23 December are out but none is 24 hours old, so best stays "Five texts for the friend who's quiet this December" (9 YouTube views), worst "Which one are you today?" (0); formats copied = the getting-ready New Year clips that New Engen lists this month (structure only) and "stop saying this"; change = Reel 27-5 is a dialogue of messages between two friends with a joke at the end, not one voice giving advice. REPLICA: "Five texts for the friend who's quiet this December" -> "Stop asking 'any plans for New Year's?'". Numbers are tiny: a direction, not a proof. Compare 27-5 with 27-7 after 24 hours.

@@ -27536,6 +27536,88 @@
     "reel_qa": "Watched the 12 stills: ropes, a dumbbell, a woman wiping her brow, a runner bent on the track, a laugh, a face in close-up, a man eating on a bench; the line in the close-up moved up to the hair so the mouth is free, sound level even, no silence. 14.6 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB."
   },
   {
+    "id": "gms-2026-12-26-5",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 5,
+    "title": "Pool or bed today? No middle.",
+    "folder": "queue/gms/2026-12-26/carousel-5",
+    "sha256": {
+      "carousel.json": "98b58581ff8200f8b33fcde1081f0a815377d1a77f33c917f41f619de8945be6",
+      "slide-01.jpg": "03fa34277495dc68bf461509c52f297af68fd77a79cae3ad2fa3d89c95a5eebe",
+      "slide-02.jpg": "cd3cc90efdc617cc2738e4fd1dc9b62e6d7972308dc591c4f9f79fe801edb35e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and one frame a second of the final film: faces whole, words clear of faces, captions match the script. Sound checked by levels only, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "5dca2102fb15e961bb8238179d86736501ddf6d335bcec573cb49f1bfc715f87",
+      "reel.json": "54bfea0587063967f4f1239b78a6dca1b09d8977f1f605c278bebb160d18b47a",
+      "reel.mp4": "82d75d2406f72009083d758f6224cc5f8abcbd912b5e442375db804534a3c269"
+    },
+    "reel_qa": "Looked at three frames of every shot and one frame a second of the final film: faces whole, words clear of faces, captions match the script. Sound checked by levels only, nobody listened by ear. 15.2 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-26-6",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 6,
+    "title": "Stop saying 'you shouldn't have'.",
+    "folder": "queue/gms/2026-12-26/carousel-6",
+    "sha256": {
+      "carousel.json": "3fe468da10fe55efcf0ebe9a2019f9282e3d878525b713f1c9a9a58a8c18c16e",
+      "slide-01.jpg": "512c1f9d7c79075b35c380dc740939eee6d7ae0215d440ee74fc582081b46dee",
+      "slide-02.jpg": "04d8fb33bee3b2740add262a9357b64bf02a4c58faa59c19b7649fed00ea3481",
+      "tiktok.mp4": "f3ed1bb87009c490729a1180adc7d30c96c817aa79d95b570a79ac6deff160bf"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-6.json; cards dwmyh-blue. Looked at both slides and one frame a second of the film: the print is readable, few words, last slide with one easy action.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-26-7",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 7,
+    "title": "POV: you call her after the family Christmas.",
+    "folder": "queue/gms/2026-12-26/carousel-7",
+    "sha256": {
+      "carousel.json": "c90c89875d4997559497d987d351dce9ed3d5af79a4762c209c17527d7b4f216",
+      "slide-01.jpg": "f3231b5ba28adc7e57b0d54531c40f7286828b67051fde9c48fc601f6983c79a",
+      "slide-02.jpg": "80c176a24f2c85f6052b962d352dbf2232fa422b1066714c7792ef781e7c7cb9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and one frame a second of the final film: one friend on the phone, two voices in two colours, captions match the script. Sound checked by levels only, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "cbfb1d6aabc5692d6a1d1e2060cec27fc8cc9824760240138f1fcf2f1eb2d61a",
+      "reel.json": "dda919720fdf952e94b51d18192c142798c73e1a269654583d14bc8aed2e0797",
+      "reel.mp4": "3825ef824b921dfa48514ed0585ecdffbed1b25195a4b653c74692a0981e03af"
+    },
+    "reel_qa": "Looked at three frames of every shot and one frame a second of the final film: one friend on the phone, two voices in two colours, captions match the script. Sound checked by levels only, nobody listened by ear. 15.1 s 1080x1920 30 fps, mean -17.6 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-26-8",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 8,
+    "title": "Green flag: 'text me when you're home.'",
+    "folder": "queue/gms/2026-12-26/carousel-8",
+    "sha256": {
+      "carousel.json": "6d9e0be29adfbcd8f1783a7915472647cedbab1b6793215d861f0952ea8aef61",
+      "slide-01.jpg": "97ca3fe7293cda040b272b7e856cab4450a790cc29d7e6603eed1382addfe121",
+      "slide-02.jpg": "536cd555eaaf9b46147ec9a20b07cca55f6619395e483fadf3e5eaf08ade67a9",
+      "tiktok.mp4": "2ff6bea7ab97180780971ccaa88fae0734d79a69d48180340bc499b593c3ae35"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-8.json; cards you-are-not-alone-4. Looked at the first and last slide and one frame a second of the film: the print is readable, few words, last slide with one easy action.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
+  },
+  {
     "id": "sp-2026-12-31-8",
     "brand": "sp",
     "date": "2026-12-31",
