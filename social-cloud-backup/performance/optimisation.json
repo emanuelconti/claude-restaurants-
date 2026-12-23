@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T18:44:11+00:00",
+ "written": "2026-12-23T19:35:06+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -430,10 +430,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 25,
+    "posts": 26,
     "total": 3,
-    "median": 0,
-    "at_zero": 22,
+    "median": 0.0,
+    "at_zero": 23,
     "best": [
      {
       "title": "Why you always pick the restaurant with the queue",
@@ -470,8 +470,8 @@
      },
      {
       "name": "carousel",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 0,
       "few_posts": false
      }
@@ -500,6 +500,13 @@
      },
      {
       "name": "4",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "5",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -544,8 +551,8 @@
      },
      {
       "name": "native",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -608,6 +615,13 @@
       "few_posts": true
      },
      {
+      "name": "19",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "20",
       "posts": 1,
       "median": 0,
@@ -627,10 +641,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 19,
+    "posts": 20,
     "total": 2,
-    "median": 0,
-    "at_zero": 17,
+    "median": 0.0,
+    "at_zero": 18,
     "best": [
      {
       "title": "WABOT-1, the 1973 humanoid that walked and talked",
@@ -659,8 +673,8 @@
      },
      {
       "name": "carousel",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -675,8 +689,8 @@
      },
      {
       "name": "12",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -705,6 +719,13 @@
      },
      {
       "name": "footage",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "native",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -764,6 +785,13 @@
      {
       "name": "17",
       "posts": 5,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "19",
+      "posts": 1,
       "median": 0,
       "best": 0,
       "few_posts": true
