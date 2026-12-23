@@ -127,3 +127,35 @@ Numbers from `performance/sp.json` and `gms.json` (10:14 UTC), `sin.json` (08:26
 - 6 January complete: SocialPerks 6 (three Reels, three carousels), Sowld 6 (three Reels, three carousels): both at half Reels.
 - 29 December to 2 January still belong to row 53, and Sowld 26 December slots 5 and 7 to row 50. Both claims pass 24 hours this afternoon (row 50 at 15:01, row 53 at 15:45 UTC): if no commit has come by then, the next run takes 29 December first.
 - Good Message Studio has 14 items today and 13 tomorrow, same limit as rows 59 and 62.
+
+## 17:00 UTC
+
+Numbers from `performance/sin.json` (13:06 UTC), `sp.json` (14:29), `gms.json` (16:11) and `OPTIMISATION.md` (16:11). No views, saves or shares from Instagram. Every sample is tiny: one or two likes are a direction, not a proof.
+
+### SocialPerks (1,055 followers, unchanged)
+- Best since the last section: "“I only had a salad.” Every group has one." (Reel of real footage), from 0 to 1 like. Likely why: a sentence everybody has heard at a table, and a friend to think of. The four posts around it are at 0, so there is no single worst.
+- Best of 7 days, level: the same Reel, "3 signs you found a real Barcelona bar" (carousel, format 14, 1 like) and "There's no English word for this." (Reel, format 7, 1 comment).
+- MORE: a real sentence in quotes and the friend who says it; Spain explained in English. LESS: price psychology ("La opción marcada gana", "Deja de poner «€»..."), still at 0.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“Next year, fewer bars.” Sure." and "“Let's do this more often.” See you in 2028." (both made in this run, 29 December, Reels).
+- REPLICA: "There's no English word for this." -> "Spain has a word for friends who never pay." and "3 signs you found a real Barcelona bar" -> "3 signs the paella is a trap." (both made in this run, 29 December).
+
+### Sowld (13 followers, unchanged)
+- Since the last section: "Tell me you build robots without telling me." (carousel) and "The first humanoid robot in space skipped leg day." (Reel), both at 0, a few hours old at most: too early to judge, so no best and no worst.
+- Best of 7 days: "WABOT-1, the 1973 humanoid that walked and talked" (carousel, 1 like). The others are at 0.
+- MORE: one real machine with a name and a home. LESS: company news and money.
+- REPLICA: "WABOT-1..." -> "This NASA robot dog has its own doghouse." and "This robot writes Morse code on Mars." (both made in this run, 29 December).
+
+### Good Message Studio (20 followers, unchanged)
+- Since the last section: no post gained a like. The thirteen posts that followed "'I'm fine.' She's not fine." are at 0.
+- Best of 7 days: "'I'm fine.' She's not fine." (Reel of real footage, 2 likes). On YouTube, "Five texts for the friend who's quiet this December" (9 views).
+- MORE: a short quote and its real meaning, in both parts of the title. LESS: "Send this to the friend who..." twice on the same day, 0 both times.
+- REPLICA: "'I'm fine.' She's not fine." -> "'I'm not even tired.' She's asleep." and "'Do what you want.' Don't." (for the GMS producers).
+
+### Formats and trend
+- No format is paused: the median is 0 everywhere, nothing can be below it.
+- Trend used: the days between Christmas and New Year when nobody knows what day it is ("POV: es 29 y no sabes qué día es."), and the promises of Thursday night. It is the season, not a measured trend.
+
+### Queue
+- 29 December complete: SocialPerks slots 1 to 6 (three Reels, three carousels; 7 and 8 are of row 70), Sowld 6 (three Reels, three carousels).
+- Next: 30 December slots 1 to 6 of SocialPerks and Sowld, then 31 December, 1 and 2 January. "uvas" and "nunca" in `editorial/real-footage/` are ready for the 31st.
+- Good Message Studio has 14 items on 23 December and 13 on 24 December, same limit as rows 59 and 62.

@@ -1,0 +1,221 @@
+{
+ "brand": "sp",
+ "title": "“Let's do this more often.” See you in 2028.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Let's do this|more often.”",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4709.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.25,
+     1.45
+    ],
+    [
+     4,
+     0.6,
+     0.25,
+     1.5
+    ]
+   ],
+   "from": 2.4
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m4661.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42152.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m42582.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m44016.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m42629.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m51527.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Let's do this more often!",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "See you in twenty twenty eight.",
+   "pause": 0.45,
+   "caps": [
+    "See you|in 2028."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Everybody says yes.",
+   "pause": 0.3,
+   "caps": [
+    "Everybody|says yes."
+   ]
+  },
+  {
+   "text": "Then somebody works. Somebody moves.",
+   "pause": 0.3,
+   "caps": [
+    "Then somebody works.",
+    "Somebody moves."
+   ]
+  },
+  {
+   "text": "And suddenly it is June.",
+   "pause": 0.45,
+   "caps": [
+    "And suddenly|it is June."
+   ]
+  },
+  {
+   "text": "So pick the day before you ask for the bill.",
+   "pause": 0.45,
+   "caps": [
+    "So pick the day",
+    "before you ask|for the bill."
+   ]
+  },
+  {
+   "text": "Send this to that group.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this|to that group.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 117,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

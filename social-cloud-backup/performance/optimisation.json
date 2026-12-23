@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T16:11:35+00:00",
+ "written": "2026-12-23T18:44:11+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -430,10 +430,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 23,
-    "total": 2,
+    "posts": 25,
+    "total": 3,
     "median": 0,
-    "at_zero": 21,
+    "at_zero": 22,
     "best": [
      {
       "title": "Why you always pick the restaurant with the queue",
@@ -450,25 +450,40 @@
       "id": "sp-2026-12-11-1",
       "format": null,
       "layout": "voicestory3d"
+     },
+     {
+      "title": "There's no English word for this.",
+      "score": 1,
+      "url": "https://www.instagram.com/reel/DhQdmVhBHNH/",
+      "id": "sp-2026-12-22-7",
+      "format": 7,
+      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 0,
       "few_posts": false
      }
     ],
     "format": [
+     {
+      "name": "7",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
      {
       "name": "2",
       "posts": 1,
@@ -489,9 +504,23 @@
       "median": 0,
       "best": 0,
       "few_posts": true
+     },
+     {
+      "name": "6",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      }
     ],
     "layout": [
+     {
+      "name": "footage",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
      {
       "name": "voicepaper",
       "posts": 7,
@@ -508,6 +537,13 @@
      },
      {
       "name": "film-light",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "native",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -533,6 +569,13 @@
       "name": "16",
       "posts": 1,
       "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 2,
+      "median": 0.5,
       "best": 1,
       "few_posts": true
      },
@@ -584,10 +627,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 18,
+    "posts": 19,
     "total": 2,
-    "median": 0.0,
-    "at_zero": 16,
+    "median": 0,
+    "at_zero": 17,
     "best": [
      {
       "title": "WABOT-1, the 1973 humanoid that walked and talked",
@@ -609,8 +652,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -636,6 +679,13 @@
       "median": 0.0,
       "best": 0,
       "few_posts": true
+     },
+     {
+      "name": "7",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      }
     ],
     "layout": [
@@ -651,6 +701,13 @@
       "posts": 8,
       "median": 0.0,
       "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "footage",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
       "few_posts": true
      },
      {
@@ -706,8 +763,8 @@
      },
      {
       "name": "17",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },

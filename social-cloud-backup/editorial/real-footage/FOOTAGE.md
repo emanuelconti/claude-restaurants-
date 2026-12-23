@@ -115,6 +115,10 @@ Used by Good Message Studio on 26 December slots 5 and 7, not again before 15 Ja
 (three friends in a pool), 39777 and 39772 (in bed with a tablet); 39791 (vertical), 39778, 39785 (tablet text on the left: crop from x = 900), 39788 (same woman
 on a sofa with a phone). All passed the 1080p test only: the clip pages answered 429. Free and still unused: 52475, 52509, 52492, 39776, 39797, 39799, 39800.
 
+Used by SocialPerks on 29 December, not again before 13 January: 51534 (a doubt, then a laugh), 51537 (laughs with a bottle), 51529, 51527 (New Year's
+party), 8709, 8711 (beer), 344 (dancing, dark: `"grade": "bright"`); 42592, 42582 (night bus), 43256, 43254, 43262 (café), 12118 (door, dark), 18299 (empty
+wallet), 42139, 42152 (Christmas dinner); 4709 (group hug: zoom 1.45, y 0.25), 4661 (couple walking), 44016 (pizza), 42629 (calendar on a tablet).
+All passed the 1080p test only. Restricted by the same test: 34180, 22026, 6244, 6093, 38501, 17412, 22752, 8819, 8953, 99897, 99905, 23524, 23212.
 Used by Good Message Studio on 26 December slot 1 (forlife), not again before 15 January: 43251 (sips, wide eyes, then shows her teeth), 43262
 (a hand takes the green drink away at second 10.5), 43247 (the two sit in silence), 43256 (all four `"grade": "bright"`, the 2160 files). 1080p test only.
 
@@ -141,7 +145,7 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | selfie | JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD | the arm moving on Mars; 90 to 93 s is the arm's real sound |
 | isaac, bees | ARC-20210810-AAV3354-ISAAC-Astrobee-NASAWeb-1080p, ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | flying robots of the space station |
 | swim2 | JPL-20241119-TECHf-0001-Underwater_Robots_for_Space_Exploration | robot in a pool, used by Sowld on 3 January. Shots with no printed text: 2.1 to 2.9, 11.4 to 15.6, 24.4 to 25.9, 32.7 to 34, 44 to 46.8, 53 to 54.4 s. Its sound has music |
-| rassor2 | KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | Moon digger, driven with a game controller |
+| rassor2 | KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | Moon digger, driven with a game controller, used by Sowld on 29 December (flat: `"grade": "clean"`) |
 | climb, clues, gpix, change | JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023, JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past, JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama, JPL-20210816-MSLf-0001-2160 | Curiosity: real drives seen from the wheels (climb 53 to 56), mission control in 2012 (climb 152.8 to 154.4), wide views of Mars |
 | viper, puff | VIPERMoonRoverEgressTest, JPL-20220401-M2020f-0001-Puff Whir Zap New Sounds from Mars | rover on its ramps; laser hitting a rock, with its real sound |
 | ng25hi | iss075m263350609, from 6096 s | the station arm catches the cargo ship Cygnus NG-25 on 1 December 2026, clean picture, no text (crop from y = 8) |
@@ -155,7 +159,8 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | last | JPL-20240423-TECHf-0001-Ingenuity Last Downlink BRoll Reel | goodbye of the Mars helicopter's team, used by Sowld on 6 January (dark: `"grade": "bright"`). No added text: 12 to 33, 84 to 95, 254 to 259 s. Never name the people |
 | grover | GSFC_20130708_GROVER_m11305_Greenland | robot on the ice of Greenland, 720p, used by Sowld on 6 January. No printed text: 0 to 5, 33 to 44, 51 to 59, 66 to 73, 84 to 86, 90 to 100, 111 to 131, 135 to 137 s |
 | luna | KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343 | students repair Moon diggers, 22 minutes, only the first 6 looked at, used by Sowld on 6 January (dark: `"grade": "bright"`; university names on some shirts and boxes) |
-| cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader |
+| cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader, used by Sowld on 29 December (added text at the bottom from 9 to 15 s: crop above it) |
+| bees | ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | Astrobee built and tested, 720p, used by Sowld on 29 December. No added text: 18 to 200, 216 to 268 s; the name Honey is readable at 149 s; from 270 s it is an animation |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.
 
