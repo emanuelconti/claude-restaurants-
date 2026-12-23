@@ -1,0 +1,156 @@
+{
+ "brand": "gms",
+ "title": "POV: it's 1am. Your brain wants to talk.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "hold": 1.5,
+ "caps_y": 0.7,
+ "grade": "bright",
+ "hook": {
+  "text": "POV: it's 1am.|Your brain wants to talk.",
+  "to": "say:2-0.03",
+  "y": 0.05,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "51390.mp4",
+   "from": 17.2,
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "51400.mp4",
+   "from": 6,
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "51392.mp4",
+   "from": 20.7,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "51394.mp4",
+   "from": 20.2,
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "51392.mp4",
+   "from": 24.2,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "51396.mp4",
+   "from": 6,
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "POV: it's one a.m. Your brain wants to talk.",
+   "rate": "+18%",
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Remember the waiter who said, enjoy your meal?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent",
+   "caps": [
+    "'Remember the waiter",
+    "who said|enjoy your meal?'"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "You said: you too.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent",
+   "caps": [
+    "'You said:|you too.'"
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "That was six years ago.",
+   "caps": [
+    "'That was|six years ago.'"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "He remembers.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent",
+   "caps": [
+    "'He remembers.'"
+   ],
+   "pause": 0.7
+  },
+  {
+   "text": "Text your best friend. She's awake too.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Text your best friend.|She's awake too.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.8,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 91,
+  "gain": 0.3
+ }
+}

@@ -129,6 +129,11 @@ until second 3.4, then she smiles; `"grade": "clean"`), 39790 (worried on the ph
 Engineers at their desks, new on 23 December (Mixkit, 1080p test passed, `"grade": "clean"`): 29982 (man in black draws beside a screen with a 3D part; pan from the screen to his hands), 29983, 29984, 29999 (vertical; hands draw), 29985, 29986, 29987, 29988 (the same office), 29989 (man drinks coffee behind a laptop full of stickers, a model rocket in front), 29990 (he types, the rocket's engines up close), 29991 (hands on a keyboard, lines of code), 29993, 29994, 29995 (tools on the shelves), 29981 (woman thinks at a whiteboard with equations), 2381 (circuit board, vertical). They suit Sowld: hardware people, no stock robot.
 Used by Sowld on 25 December slot 8, not again before 9 January: 42138, 42142, 42145, 42146, 42147, 42155 (he looks down at his phone from second 4.3, a little soft), 42160. On 26 December slots 7 and 8, not again before 10 January: 50754, 39786, 3573 (coffee poured), 3525 (shoes, small brand label), 39780, 29982, 29989, 29990, 29991.
 
+Used by Good Message Studio on 26 December slots 10 and 12, not again before 15 January: 12120, 12121 (laughs behind her hand from second 11), 12122, 12125
+(two friends, selfie), 12128, 12129 (dinner, wine glasses); 51390 (awake from second 17), 51400, 51392 (from 20.7; hides her face at 24.2), 51394 (from 20.2), 51396
+(on the phone), the last five `"grade": "bright"`. All passed the 1080p test only: the site answered 429. Free by the same test and still unused: 12124, 12127,
+51391, 51399, 43272, 43273 and 43275 (friends in a car), 51120 to 51131 (woman with headphones and a phone), 10444 and 10445 (video call), 1542 to 1544 (woman with a cat, vertical).
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
