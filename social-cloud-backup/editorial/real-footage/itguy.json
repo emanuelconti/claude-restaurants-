@@ -1,0 +1,179 @@
+{
+ "brand": "sin",
+ "title": "“You work with computers, right?”",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+3%",
+ "grade": "clean",
+ "hook": {
+  "text": "“You work with computers, right?”",
+  "to": "say:2",
+  "y": 0.62,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "You work with computers, right?",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.4
+  },
+  {
+   "text": "Every engineer hears it at Christmas.",
+   "pause": 0.3,
+   "caps": [
+    "Every engineer",
+    "hears it",
+    "at Christmas."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "First, it's a phone.",
+   "pause": 0.25,
+   "caps": [
+    "First, it's a phone."
+   ],
+   "y": 0.72
+  },
+  {
+   "text": "Then the printer.",
+   "pause": 0.15,
+   "caps": [
+    "Then the printer."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "Then the wifi.",
+   "pause": 0.3,
+   "caps": [
+    "Then the wifi."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "By dessert, you're the IT department.",
+   "pause": 0.35,
+   "caps": [
+    "By dessert,",
+    "you're the",
+    "IT department."
+   ],
+   "y": 0.7
+  },
+  {
+   "text": "Send this to yours. And say thank you.",
+   "caps": [
+    "Send this to yours.",
+    "And say thank you."
+   ],
+   "y": 0.78
+  }
+ ],
+ "hold": 1.0,
+ "caps_y": 0.74,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42138.mp4",
+   "from": 6.3,
+   "crop": [
+    230,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42142.mp4",
+   "from": 0.2,
+   "crop": [
+    657,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42147.mp4",
+   "from": 0.2,
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m42145.mp4",
+   "from": 0.3,
+   "crop": [
+    520,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42146.mp4",
+   "from": 5.0,
+   "crop": [
+    610,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42160.mp4",
+   "from": 3.5,
+   "crop": [
+    610,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:6+0.85",
+   "clip": "m42155.mp4",
+   "from": 4.3,
+   "speed": 0.8,
+   "crop": [
+    1080,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m42142.mp4",
+   "from": 1.4,
+   "crop": [
+    657,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [],
+ "music": {
+  "brand": "sin",
+  "seed": 41,
+  "gain": 0.36
+ }
+}

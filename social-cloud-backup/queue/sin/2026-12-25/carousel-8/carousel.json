@@ -1,25 +1,31 @@
 {
-  "title": "Be honest: your robot vacuum has a name.",
+  "title": "“You work with computers, right?”",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg"
   ],
-  "caption": "Be honest: your robot vacuum has a name.\n\nNobody names the toaster.\n\nTell us what yours is called.\n\nPhotos: Karlis Dambrans, Mike Mozart, cleverclevergirl (CC BY 2.0).\n\n#robotics #robots #robotvacuum #funny #tech",
+  "caption": "“You work with computers, right?”\n\nMerry Christmas to everyone who spent it resetting a password.\n\nWhat did your family ask you to fix this year?\n\n#engineering #engineerlife #christmas #techsupport #robotics",
   "photo_sources": [
-    "editorial/sources/2026-12-holidays/caab750516644ab1.jpg",
-    "editorial/sources/2026-12-holidays/d4d4d12128161687.jpg",
-    "editorial/sources/2026-12-holidays/6626451ce6900ab5.jpg",
-    "editorial/sources/2026-12-holidays/caab750516644ab1.jpg"
+    "editorial/sources/2026-12-25-itguy/itguy-1.jpg#crop=0.03,0,0.48,1",
+    "editorial/sources/2026-12-25-itguy/itguy-2.jpg#crop=0.32,0,0.77,1",
+    "editorial/sources/2026-12-25-itguy/itguy-3.jpg#crop=0.2,0,0.65,1",
+    "editorial/sources/2026-12-25-itguy/itguy-4.jpg#crop=0.5,0,0.95,1",
+    "editorial/sources/2026-12-25-itguy/itguy-5.jpg#crop=0.27,0,0.72,1"
   ],
-  "photo_credits": "Photos: Karlis Dambrans, Mike Mozart, cleverclevergirl (CC BY 2.0).",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Mixkit clips 42138, 42142, 42145, 42146, 42147, 42155, 42160 (Mixkit Stock Video Free License)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 8,
-  "format": 4,
+  "format": 6,
+  "layout": "native",
+  "box": "white",
   "points": [
-    "You said sorry when you kicked it.",
-    "You lift your feet like it's a guest."
-  ]
+    "First, it's a phone.",
+    "Then the printer. Then the wifi.",
+    "By dessert, you're the IT department."
+  ],
+  "sources": []
 }

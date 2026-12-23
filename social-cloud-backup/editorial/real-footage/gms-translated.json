@@ -1,0 +1,226 @@
+{
+ "brand": "gms",
+ "title": "Her texts, translated.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Her texts,|translated.",
+  "to": "say:2-0.05",
+  "y": 0.73,
+  "size": 128
+ },
+ "say": [
+  {
+   "text": "Her texts, translated.",
+   "at": 0.15,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Kay.",
+   "pause": 0.2,
+   "caps": [
+    "“K.”"
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "You are in trouble.",
+   "pause": 0.4,
+   "style": "accent",
+   "caps": [
+    "You are in trouble."
+   ],
+   "y": 0.8
+  },
+  {
+   "text": "Haha.",
+   "pause": 0.2,
+   "caps": [
+    "“Haha.”"
+   ],
+   "y": 0.73
+  },
+  {
+   "text": "She did not laugh.",
+   "pause": 0.4,
+   "style": "accent",
+   "caps": [
+    "She did not laugh."
+   ],
+   "y": 0.73
+  },
+  {
+   "text": "No worries!",
+   "pause": 0.2,
+   "caps": [
+    "“No worries!”"
+   ],
+   "y": 0.73
+  },
+  {
+   "text": "There are worries.",
+   "pause": 0.45,
+   "style": "accent",
+   "caps": [
+    "There are worries."
+   ],
+   "y": 0.73
+  },
+  {
+   "text": "You up?",
+   "pause": 0.25,
+   "caps": [
+    "“You up?”"
+   ],
+   "y": 0.73
+  },
+  {
+   "text": "Call her. Now.",
+   "pause": 0.5,
+   "style": "accent",
+   "caps": [
+    "Call her. Now."
+   ],
+   "y": 0.73
+  },
+  {
+   "text": "Send this to the one who texts: kay.",
+   "caps": [
+    "Send this to the one",
+    "who texts “k”."
+   ],
+   "y": 0.73
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43258.mp4",
+   "from": 7.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.56,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43258.mp4",
+   "from": 9.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.57,
+     0.36,
+     1.45
+    ],
+    [
+     2.4,
+     0.57,
+     0.36,
+     1.55
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m39797.mp4",
+   "from": 3.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.31,
+     0.36,
+     1.55
+    ],
+    [
+     2.4,
+     0.26,
+     0.36,
+     1.62
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m25575.mp4",
+   "from": 2.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.46,
+     0.45,
+     1.15
+    ],
+    [
+     2.6,
+     0.42,
+     0.45,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m39782.mp4",
+   "from": 0.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m41219.mp4",
+   "from": 3.5,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.64,
+     0.5,
+     1.02
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 93,
+  "gain": 0.35
+ }
+}

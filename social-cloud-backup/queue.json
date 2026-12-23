@@ -24438,76 +24438,56 @@
     "publish_order": 16
   },
   {
-    "id": "sin-2026-12-24-8",
-    "brand": "sin",
-    "date": "2026-12-24",
-    "slot": 8,
-    "title": "POV: it finally works.",
-    "folder": "queue/sin/2026-12-24/carousel-8",
-    "sha256": {
-      "carousel.json": "0bc9aff9c82fa0b93a2ac2b4238000b8559279211d5b6d0f9b4693dfb3cadab8",
-      "slide-01.jpg": "f7743ea1785ba33beda711af3548ec260d78e9a23242e35419264b50d40ae7d5",
-      "slide-02.jpg": "a8759d545644b99d2f32044faae0c9ffdad9e030f6e971652cdf065aee6c58fc",
-      "slide-03.jpg": "a452fef242947b2ff23c45f8f4760b7ccdad5419b2141967a70a22bf2af8db2b",
-      "slide-04.jpg": "20475aeecc4cc9297e94def298263c59ca80955b7028b7ce5939f6e7130eda56"
-    },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "072643f9b8f16dd4f2b57bba75265ce708d4bc4f7d257fffb5e49295f507467c",
-      "reel.json": "ac6e20dc50cacaa52283a5c0bd018985ad2d8914dd610512989a4053edd2721c",
-      "cover.jpg": "53c1deb5bb0c409782875af32e954a3b70b4f898c4e42d5806b6d208c3a9b546"
-    },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 8.4 s 1080x1920 30 fps, mean -16.6 dB, peak -1.6 dB."
-  },
-  {
     "id": "sin-2026-12-25-8",
     "brand": "sin",
     "date": "2026-12-25",
     "slot": 8,
-    "title": "Be honest: your robot vacuum has a name.",
+    "title": "“You work with computers, right?”",
     "folder": "queue/sin/2026-12-25/carousel-8",
     "sha256": {
-      "carousel.json": "694eefb9c1fd622795c1a2454c61343cfcb8297631ceaedb8604de5c2e27b0ad",
-      "slide-01.jpg": "975828690f9f978e4a4fb2b8904631797c2dcbdf28a4897746f6b197d4dd52f5",
-      "slide-02.jpg": "7f4aab8daba9197d3b0ec82d36a88fc05db803edaa4fa252d810f4e1222f6f5c",
-      "slide-03.jpg": "f74b525c6a0716cc81e10fc5725d8a969af3ade513844bc09feb4215d6735b90",
-      "slide-04.jpg": "690f0ce473d1d2ea07bed7f75d985d53b3c5e927353a7a2975e698d67b7e4c99"
+      "carousel.json": "bf50625da8f35ef771670d9ef8903a73c080d36a62133462ffad50d114a5ea36",
+      "slide-01.jpg": "6914a27c49a1b1e400283c8f3474cfdb22ed5433a714b36ad987e3c88d2cbbf4",
+      "slide-02.jpg": "13bd04903f9d3d06ff05940667aec2dc2320598db5a04d12930c8febafe296ba",
+      "slide-03.jpg": "69a105b3146edc76e4df2dfabc4b5b09bdd299933d81dc810f54be77b507bfe1",
+      "slide-04.jpg": "3b193da09db88d0d5e860f98ea2c94820b4ba5c2c37558000db73a104a988ea6",
+      "slide-05.jpg": "06be55115f0bbd3bede347221d4b90ac1b394cb2451d092293f095a701cdc70b"
     },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
+    "qa": "Companion of the Reel, never posted on its own. Real footage: six people at one Christmas table. Looked at 24 frames of the cut and at the first frame: no words over a face, no printed text, the man looks down at his phone on the words IT department, the last shot is the toast.",
+    "market_timezone": "Europe/Paris",
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
-      "reel.mp4": "6af652f1a4397e6c04b81b714be9ab3155c48b8064b6fcfde15db8bab8292209",
-      "reel.json": "f8e3709e8799540d503c1a256e1747eab757b80dfc674428ce25467db4798cca",
-      "cover.jpg": "7d29d601283527872e99446b61a1185a9794b033391b4d6faa9647eee5e56dde"
+      "reel.mp4": "876bebe2ca73646c8c4fc32488b77d68fc28460fffa380d45bc337b0beea231d",
+      "reel.json": "ac919e9cfe22983bc3497040432efd24fd0d005ce5d37889749fcc0c9b604979",
+      "cover.jpg": "5bcdef978e7b768ce02878f026624874971454021a819bf5b5b878ffac4d1596"
     },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 9.5 s 1080x1920 30 fps, mean -17.2 dB, peak -2.0 dB."
+    "reel_qa": "Real footage: six people at one Christmas table. Looked at 24 frames of the cut and at the first frame: no words over a face, no printed text, the man looks down at his phone on the words IT department, the last shot is the toast. 12.7 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-26-8",
     "brand": "sin",
     "date": "2026-12-26",
     "slot": 8,
-    "title": "Easy for you. Brutal for a robot.",
+    "title": "You did 3 genius things before breakfast.",
     "folder": "queue/sin/2026-12-26/carousel-8",
     "sha256": {
-      "carousel.json": "9373368663af5074a316b862cb41d841c09f7baa17d57a9bef43c9ac33edd5b6",
-      "slide-01.jpg": "e27deb4eb8dbc31d6dc93435273d3fc51c8ebdf29a55ed30dec08aaba2f85405",
-      "slide-02.jpg": "3c57428af0fb1d59ad0c6be3c87f6632075e0d366e8707d16ed27507108ce272",
-      "slide-03.jpg": "38747ad3fb39a1436c3a4c0080fa9e24e79ac759654767fd94824a6243b48670",
-      "slide-04.jpg": "0200ae40cf2c7721141483e18eed39e5e61c4850a501706da7054458931a67f1"
+      "carousel.json": "ef4fce74b08940501552f6de58a584be41f49a88468f1464bd184c51f92cf889",
+      "slide-01.jpg": "5303db362a7aa6ae8d8f358e2432428c5cdcbe57195564a449ce63631d311279",
+      "slide-02.jpg": "859927d55381067a6140146ebada46800bfdda7b87fe8088e8ed1fd39de34cec",
+      "slide-03.jpg": "4453b2320bc44b14d9f776dcc5c8e7866cad8ee4c3cd3f439f3f6367d038dbe1",
+      "slide-04.jpg": "1be975c9ff167114f39b8c35e1f3e7067868b2690c77fb14190cb6c62c043049",
+      "slide-05.jpg": "640924cabb2a41bbee1a5490733807f0f49731360e1b26f265f74ee76e341e12"
     },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
+    "qa": "Companion of the Reel, never posted on its own. Real footage of a morning and of an engineer at a desk. Looked at 21 frames of the cut and at the first frame: words stay off the faces, the camera moves from the screen to the hands that draw, the last shot is the hand on the face.",
+    "market_timezone": "Europe/Paris",
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
-      "reel.mp4": "871fa07149ad729fa49358f48cc81290da3bbbfa9a5f7fd10cbdb3b1f0ab5933",
-      "reel.json": "7787d656cead6270cd4b54248a7f6c172730cae5af9bce43e33656b933fd244d",
-      "cover.jpg": "fe84042989cc311048728c7a10a88ae8b42391d4ddcaa45163a4f95f38005b55"
+      "reel.mp4": "b5c3bbb999531b6c71ca6c7faac518420673d080ab2ea3e664923dcdea83395e",
+      "reel.json": "e624c44e22dc5202b147cba8a1819b0148b5b2ec5930839bfb42d55e22512d70",
+      "cover.jpg": "06efc6cd688998cab1c19a51e9d7f02fc9fad91e21dc2b1217b71c2529b209c9"
     },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 8.4 s 1080x1920 30 fps, mean -16.4 dB, peak -1.5 dB."
+    "reel_qa": "Real footage of a morning and of an engineer at a desk. Looked at 21 frames of the cut and at the first frame: words stay off the faces, the camera moves from the screen to the hands that draw, the last shot is the hand on the face. 17.4 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-24-3",
@@ -28210,5 +28190,122 @@
       "reel.mp4": "19f5dc40ea43e4c8538828450395e3ce5f44404b6efeb5d548554756dfd2528c"
     },
     "reel_qa": "Looked at 31 frames of the finished Reel, the cover and the companion's two slides: the opening words sit above the eyes, no line covers an eye or a mouth, no readable screen; sound measured, no silence, nobody listened by ear. 15.4 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-26-5",
+    "brand": "sin",
+    "date": "2026-12-26",
+    "slot": 5,
+    "title": "Find the loose wire. You have five seconds.",
+    "folder": "queue/sin/2026-12-26/carousel-5",
+    "sha256": {
+      "carousel.json": "91d10d8b5c164f3e42558f3e1936a8b9b945577ee9dc227d09f7202d13384ca0",
+      "slide-01.jpg": "48ab4c716a5e2b108acd579f035110f7fe2136ee172befd564c7fac500f9ba98",
+      "slide-02.jpg": "76cbe31f74d0828d1433acb74a8323ff297293a948eb9292da63e93a0cabfd45",
+      "slide-03.jpg": "07dea1cf3ca477d0b5dcac4d57796482d0eff67b8bf07460b441a463d85ac4bc",
+      "slide-04.jpg": "1d287dda3988b470cfa435e5e8841e49d0657abd17da492df486b5018ffc9011"
+    },
+    "qa": "Looked at every slide: one photograph of a test bench seen in four crops, the tester really shows zeros, words readable on the dark box and never on a face; no brand name in sight.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-26-7",
+    "brand": "sin",
+    "date": "2026-12-26",
+    "slot": 7,
+    "title": "Three words every engineer hates.",
+    "folder": "queue/sin/2026-12-26/carousel-7",
+    "sha256": {
+      "carousel.json": "52db012ee93b2db5b36f5d69311b150415222c2c0f8772fb43cb0123f2c099d4",
+      "slide-01.jpg": "b511f370f0d75f303fa6083a47b1bf4ca7bfb479312cc99c824e7b9a514fe8c8",
+      "slide-02.jpg": "b3f248ebdb995f55a0a6f72fa16b4b3b4a1803f4cd4c30c70ee102f36f221803",
+      "slide-03.jpg": "00fb1e86f889f1240555d4722bc16461c7d96c6a5b5e38662dd62020d9c67fab",
+      "slide-04.jpg": "96a242603321da06477dde79401f5ac7728a025d760a6baa3616be07554665ad",
+      "slide-05.jpg": "e72a0afa1842497c60b33f8c33d93c2955096ad022266581ddb529e882c05ce9"
+    },
+    "qa": "Looked at every slide: five frames of real footage of two engineers at their desks, faces free of words, three quotes of three words each, the question on the last slide asks for a number.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "gms-2026-12-27-11",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 11,
+    "title": "POV: you forgot one person's gift.",
+    "folder": "queue/gms/2026-12-27/carousel-11",
+    "sha256": {
+      "carousel.json": "604e9534eb1445f8d78f0d26db8e01267448dad8414530ebe4f061bda970920b",
+      "slide-01.jpg": "ecd4f89767064940925ea0f5e08ee158c15b674518b7e3d8d61c8ee2da51f8e8",
+      "slide-02.jpg": "2ad8f72d940f319cb98ffb02bf180bb3ef723a11ac6628e4c50d820c9ba429b2",
+      "tiktok.mp4": "e84a1412cabf927492920c93e30459d9c5d652521892d44e67049ca1ed62c8e8"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-11.json; cards you-are-not-alone-5. Both slides and five frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9
+  },
+  {
+    "id": "gms-2026-12-27-12",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 12,
+    "title": "Red flag: her gifts are perfectly wrapped.",
+    "folder": "queue/gms/2026-12-27/carousel-12",
+    "sha256": {
+      "carousel.json": "89ef8d950b9041bb1f24069f90b66576de162367712cde4e96a1c170382e724a",
+      "slide-01.jpg": "24274084046bbb28711d2b434983414d937fd985b4612d9cfe5c9e0d6393c3a4",
+      "slide-02.jpg": "5a9e21cac49630496437c05152cebe359e6fce6181b94bf444f7d5189283a3f5",
+      "tiktok.mp4": "0a325ef7eb2aeff86173ae0b7b602aef9684f23cde81d219540bdce7494555ed"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-12.json; cards imperfection-is-natural-1. Both slides and five frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10
+  },
+  {
+    "id": "gms-2026-12-27-9",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 9,
+    "title": "She texted 'call me'. Nothing else.",
+    "folder": "queue/gms/2026-12-27/carousel-9",
+    "sha256": {
+      "carousel.json": "8f6c32f5a8a0768b8ae22c9f8af1450d07c77fdacaeafc8859f562278705fbed",
+      "slide-01.jpg": "7c58cb7a51945fed31c9809d343aa07484721b4bcbb8a57401b146717694f67d",
+      "slide-02.jpg": "c4dedab184b0098dbbbfe3c288240f0c0f350c00639577b919e3046bdd616e38"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 16.8 s, -15.4 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "0b5ae932e5f8d3f99654751d80c6db22db5e1ab7cab4da3849276062173392c1",
+      "reel.json": "85fd106a6a29781b349df21b45fbbe54e0352910fb58fea4b08c2f671d36c2a5",
+      "reel.mp4": "8bdbdbda4490e88f8a6dc8e8dc90df1d792cd26ac6ce115d24363e34b42b24a9"
+    },
+    "reel_qa": "Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 16.8 s, -15.4 LUFS 16.8 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-27-10",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 10,
+    "title": "Her texts, translated.",
+    "folder": "queue/gms/2026-12-27/carousel-10",
+    "sha256": {
+      "carousel.json": "7475f778660f3764f47152dd610c0dab24c411ccc58418d37eb4b0dbf6cdd002",
+      "slide-01.jpg": "7f541e87cbdf96e32e55979191dfd8fd3fcae545ac1ff91de6c046bc532cf7ba",
+      "slide-02.jpg": "b78904b6bc8626eca9d76c8825f33fb72d58d6c2d8d02ea973593fe15d5a75b6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 14.5 s",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "f6be6aef90b72d690688dc34101fc2f4a6b5874070a4ae92ef4c55941c76577a",
+      "reel.json": "88916cf5c323f42ed918a48292349ba16a8f8bb095492055f71f257584a0e538",
+      "reel.mp4": "97a7841ec0a24b289bf15f25acd7b4bcf26bdf8ba1f974d88d705c9b083c220c"
+    },
+    "reel_qa": "Contact sheet of 18 frames and 12 stills of the finished film looked at, companion slides looked at: no words over a face, message on the hoodie readable, voice in time with the captions, 14.5 s 14.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.1 dB."
   }
 ]

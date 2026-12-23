@@ -1,0 +1,38 @@
+{
+ "brand": "sin",
+ "date": "2026-12-25",
+ "slot": 8,
+ "format": 6,
+ "layout": "native",
+ "title": "“You work with computers, right?”",
+ "points": [
+  "First, it's a phone.",
+  "Then the printer.|Then the wifi.",
+  "By dessert, you're|the IT department."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-25-itguy/itguy-1.jpg#crop=0.03,0,0.48,1",
+  "editorial/sources/2026-12-25-itguy/itguy-2.jpg#crop=0.32,0,0.77,1",
+  "editorial/sources/2026-12-25-itguy/itguy-3.jpg#crop=0.2,0,0.65,1",
+  "editorial/sources/2026-12-25-itguy/itguy-4.jpg#crop=0.5,0,0.95,1",
+  "editorial/sources/2026-12-25-itguy/itguy-5.jpg#crop=0.27,0,0.72,1"
+ ],
+ "cta": {
+  "title": "Who fixes everything in your family?",
+  "line": "Send them this. Say thank you."
+ },
+ "body": "Merry Christmas to everyone who spent it resetting a password.\n\nWhat did your family ask you to fix this year?",
+ "tags": "#engineering #engineerlife #christmas #techsupport #robotics",
+ "credits": [
+  {
+   "by": "Mixkit clips 42138, 42142, 42145, 42146, 42147, 42155, 42160",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "Mixkit clips 42138, 42142, 42145, 42146, 42147, 42155, 42160"
+ ],
+ "text_y": 0.72,
+ "box": "white"
+}
