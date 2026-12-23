@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE sp 2026-12-23 07:30 UTC (Reel con voce)
+
+Numbers: `performance/sp.json`, 06:03 UTC. Likes and comments only; views, saves, shares and watch-through are not readable.
+- Best Reels: "There's no English word for this." (22 December, real footage, 1 comment) and "Why you always pick the restaurant with the queue" (13 December, paper, 1 like).
+- Worst: no single one, the other measured Reels of the last 14 days are all at 0 likes and 0 comments (paper Reels included).
+- Likely cause, a guess and not a proof: the paper Reels explain a study; the footage Reel shows a scene from life in Spain that people recognise and can answer.
+- The one thing changed today: topic angle. Both Reels are Spain explained in English, 15 to 16 s, one habit each. Layout is real footage, not paper: the owner's rule of 22 December wins over the older paper brief.
+- REPLICA: "There's no English word for this." -> "Nobody in Spain orders “the last drink”." (23 December slot 6) and "In Spain, leaving takes an hour." (24 December slot 8, in place of the photo Reel the owner rejected).
+
 Cloud outcome,22December08:56UTC: validate51014825141/job157499881068 executedfff37cf on the937-item queue.176tests pass with three known dependency skips;727actualMP4checks and manifest hashes pass. Full approval correctly refuses16existing editorial holds, printing only the first five historic reasons. Health, receipt persistence and normal45-minute rearm succeed; no publication or actual listening in validate, no further unchanged revalidation. SP23-2 remains the exact reviewed carousel admitted by primary; the NASA Sowld alternative stays an unused draft. This is technical/admission evidence, not measured engagement growth.
 
 ## Delivery follow-up,22 December08:50UTC

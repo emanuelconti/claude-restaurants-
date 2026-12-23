@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "title": "Nobody in Spain orders “the last drink”.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.7,
+  "caption": "Nobody in Spain orders “the last drink”.\n\nYou can leave after the penúltima. In theory.\n\nWhat do you call the last one where you live?\n\nSource: The Local, “The unwritten rules of partying with Spaniards”.\n\n#spain #barcelona #spanish #friends #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 6,
+  "sources": [
+    "The Local, “The unwritten rules of partying with Spaniards”"
+  ],
+  "footage": [
+    "Mixkit clips 8692, 46871, 8695, 46873, 46874, 46882, 8697, 42583"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 8692, 46871, 8695, 46873, 46874, 46882, 8697, 42583",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

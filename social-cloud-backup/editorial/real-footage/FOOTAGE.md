@@ -70,6 +70,10 @@ cape after second 2), 43233 (big logo on the cape), 361, 43225, 271, 43231, 4012
 4709 (group hug), 1210. Restricted by the same test: every robot, camel and nail salon clip tried (21921, 20961, 21451, 47256 to 47266, 49040 to 49042,
 11229, 12812, 13084, 15125, 36438), and the suitcase clips 45506 to 45509.
 
+Used by SocialPerks on 23 December slot 6 (penultima) and 24 December slot 8 (goodbye), not again before 8 January: 8692, 8695, 8697, 46871,
+46873, 46874, 46882, 42583; 42716, 42718, 42721, 42730, 42732 (friends with wine at a house in the woods). Licence read on the pages of 8692,
+8697, 46874, 42716, 42718 and 42730; the others passed the 1080p test only.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)

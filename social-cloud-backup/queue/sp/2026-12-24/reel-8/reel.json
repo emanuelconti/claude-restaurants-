@@ -1,30 +1,26 @@
 {
   "date": "2026-12-24",
-  "title": "Nobody remembers who paid.",
+  "title": "In Spain, leaving takes an hour.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 7.43,
-  "caption": "Nobody remembers who paid.\n\nThe bill is gone by January. The people at the table are not.\n\nWho always shows up?\n\n#friends #christmaseve #dinner #socialperks",
-  "layout": "punch",
-  "scene": "punchfilm",
+  "seconds": 16.07,
+  "caption": "In Spain, leaving takes an hour.\n\nThe real conversation starts at the door. With your coat on.\n\nWhat is your record for a goodbye?\n\n#spain #spanish #friends #expatlife #socialperks",
+  "layout": "footage",
   "voiced": true,
+  "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
-  "engine": "videokit3d/punchfilm.py (real photos in perspective, words on the spoken word)",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 8,
   "sources": [],
-  "format": 7,
-  "photos": [
-    {
-      "url": "1481833761820-0509d3217039"
-    },
-    {
-      "url": "1517457373958-b7bdd4587205"
-    },
-    {
-      "url": "1543269865-cbf427effbad"
-    }
+  "footage": [
+    "Mixkit clips 42718, 42721, 42716, 42732, 42730"
   ],
-  "approved": false,
-  "audio_review": "Not yet listened to by the owner; held in editorial_holds.json.",
-  "slot": 8
+  "credits": [
+    {
+      "by": "Mixkit clips 42718, 42721, 42716, 42732, 42730",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
 }

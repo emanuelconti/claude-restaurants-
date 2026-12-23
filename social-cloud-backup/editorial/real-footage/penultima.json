@@ -1,0 +1,174 @@
+{
+ "brand": "sp",
+ "title": "Nobody in Spain orders “the last drink”.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+2%",
+ "grade": "clean",
+ "hook": {
+  "text": "Nobody in Spain|orders “the last drink”.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "Nobody in Spain orders the last drink.",
+   "at": 0.12,
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "It sounds like bad luck.",
+   "pause": 0.3,
+   "caps": [
+    "It sounds like",
+    "bad luck."
+   ]
+  },
+  {
+   "text": "So we order la penúltima. The second to last.",
+   "pause": 0.4,
+   "caps": [
+    "So we order",
+    "la penúltima.",
+    "The second to last."
+   ]
+  },
+  {
+   "text": "At midnight. At two. At four.",
+   "pause": 0.35,
+   "caps": [
+    "At midnight.",
+    "At two.",
+    "At four."
+   ]
+  },
+  {
+   "text": "Still the second to last.",
+   "pause": 0.35,
+   "caps": [
+    "Still the",
+    "second to last."
+   ]
+  },
+  {
+   "text": "Send this to your penúltima friend.",
+   "caps": [
+    "Send this to your",
+    "penúltima friend."
+   ]
+  }
+ ],
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m8692.mp4",
+   "from": 1,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "speed": 2
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m46871.mp4",
+   "from": 1,
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m8695.mp4",
+   "from": 2,
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ],
+   "speed": 2,
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m46873.mp4",
+   "from": 9.35,
+   "crop": [
+    420,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+0.9",
+   "clip": "m46874.mp4",
+   "from": 1,
+   "crop": [
+    400,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+1.7",
+   "clip": "m46882.mp4",
+   "from": 5.9,
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m8697.mp4",
+   "from": 4,
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ],
+   "speed": 2,
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42583.mp4",
+   "from": 4,
+   "crop": [
+    1250,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [],
+ "music": {
+  "brand": "sp",
+  "seed": 23,
+  "gain": 0.4
+ }
+}
