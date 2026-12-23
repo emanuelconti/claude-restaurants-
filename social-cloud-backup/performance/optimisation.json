@@ -1,14 +1,14 @@
 {
- "written": "2026-12-23T00:01:59+00:00",
+ "written": "2026-12-23T01:00:17+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 22,
+    "posts": 23,
     "total": 2,
-    "median": 0.0,
-    "at_zero": 20,
+    "median": 0,
+    "at_zero": 21,
     "best": [
      {
       "title": "When she says she's fine, but she isn't",
@@ -37,13 +37,21 @@
      },
      {
       "name": "carousel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
     ],
-    "format": [],
+    "format": [
+     {
+      "name": "5",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
     "layout": [
      {
       "name": "voicestory3d",
@@ -58,6 +66,13 @@
       "median": 0.0,
       "best": 1,
       "few_posts": false
+     },
+     {
+      "name": "list",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      },
      {
       "name": "voicepaper",
@@ -84,8 +99,8 @@
      },
      {
       "name": "08",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -232,10 +247,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 22,
+    "posts": 23,
     "total": 33,
-    "median": 0.0,
-    "at_zero": 13,
+    "median": 0,
+    "at_zero": 14,
     "best": [
      {
       "title": "Five texts for the friend who's quiet this December",
@@ -265,8 +280,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 8,
       "few_posts": false
      },
@@ -278,7 +293,15 @@
       "few_posts": true
      }
     ],
-    "format": [],
+    "format": [
+     {
+      "name": "5",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     }
+    ],
     "layout": [
      {
       "name": "voicestory3d",
@@ -300,13 +323,20 @@
       "median": 0.0,
       "best": 6,
       "few_posts": true
+     },
+     {
+      "name": "list",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      }
     ],
     "hour": [
      {
       "name": "08",
-      "posts": 1,
-      "median": 7,
+      "posts": 2,
+      "median": 3.5,
       "best": 7,
       "few_posts": true
      },
