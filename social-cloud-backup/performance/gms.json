@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 322,
-  "insights_error": "GET 18382398142212023/insights: (#10) Application does not have permission for this action",
+  "media_count": 326,
+  "insights_error": "GET 17954137791361851/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Unpopular opinion: memes are love letters.",
+          "stamp": "2026-12-23T14:29:45+0000",
+          "url": "https://www.facebook.com/reel/1847246137410173/"
+        },
+        {
+          "title": "POV: she said 'home by ten'. It's 2am.",
+          "stamp": "2026-12-23T13:06:19+0000",
+          "url": "https://www.facebook.com/reel/1163474869996595/"
+        },
+        {
+          "title": "Send this to the friend who saved your year.",
+          "stamp": "2026-12-23T12:06:49+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1483483390606122"
+        },
+        {
+          "title": "Every friend group has these three. Which are you?",
+          "stamp": "2026-12-23T11:09:19+0000",
+          "url": "https://www.facebook.com/reel/1191348337213546/"
+        },
         {
           "title": "POV: it's the 23rd and nothing is wrapped.",
           "stamp": "2026-12-23T10:14:02+0000",
@@ -112,26 +132,6 @@
           "title": "Five texts for the friend who's quiet this December",
           "stamp": "2026-12-18T05:08:09+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1478091597811968"
-        },
-        {
-          "title": "How to check on a quiet friend",
-          "stamp": "2026-12-18T01:40:49+0000",
-          "url": "https://www.facebook.com/reel/1467607915005906/"
-        },
-        {
-          "title": "Small habits of friends who stay close",
-          "stamp": "2026-12-17T04:35:42+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1477055681248893"
-        },
-        {
-          "title": "Long-distance best friend? Do this.",
-          "stamp": "2026-12-17T02:03:31+0000",
-          "url": "https://www.facebook.com/reel/1891359601867184/"
-        },
-        {
-          "title": "How to write a Christmas card she'll keep",
-          "stamp": "2026-12-16T08:12:55+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1476130448008083"
         }
       ]
     },
@@ -640,6 +640,58 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Unpopular opinion: memes are love letters.",
+      "stamp": "2026-12-23T21:50:44+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhSxlO_hm0U/"
+    },
+    {
+      "title": "POV: she said 'home by ten'. It's 2am.",
+      "stamp": "2026-12-23T21:05:38+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhSsbAbhG8S/"
+    },
+    {
+      "title": "Send this to the friend who saved your year.",
+      "stamp": "2026-12-23T20:05:59+08:00",
+      "local_hour": 20,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhSlo1zjs6j/"
+    },
+    {
+      "title": "Every friend group has these three. Which are you?",
+      "stamp": "2026-12-23T19:08:40+08:00",
+      "local_hour": 19,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhSfCvYs6Dd/"
+    },
     {
       "title": "POV: it's the 23rd and nothing is wrapped.",
       "stamp": "2026-12-23T17:19:17+08:00",
@@ -1237,63 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DghvRLiBjzb/"
-    },
-    {
-      "title": "Secret Santa ideas your friends will actually love",
-      "stamp": "2026-12-04T10:45:04+08:00",
-      "local_hour": 10,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DggqV_uDtW5/"
-    },
-    {
-      "title": "Friday messages to make your friend smile",
-      "stamp": "2026-12-04T08:57:01+08:00",
-      "local_hour": 8,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dggd7Uni7Uw/"
-    },
-    {
-      "title": "Thursday night ways to switch off",
-      "stamp": "2026-12-03T21:44:18+08:00",
-      "local_hour": 21,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgfQ_BAjS2K/"
-    },
-    {
-      "title": "Signs you have a friend for life",
-      "stamp": "2026-12-03T20:42:36+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgfJ475hgVB/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-23",
-  "taken_at": "2026-12-23T10:14:08+00:00",
+  "taken_at": "2026-12-23T14:29:52+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
