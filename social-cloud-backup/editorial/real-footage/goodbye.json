@@ -1,0 +1,160 @@
+{
+ "brand": "sp",
+ "title": "In Spain, leaving takes an hour.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+2%",
+ "grade": "warm",
+ "hook": {
+  "text": "In Spain, leaving takes an hour.",
+  "to": "say:2",
+  "y": 0.12,
+  "size": 116
+ },
+ "say": [
+  {
+   "text": "In Spain, leaving takes an hour.",
+   "at": 0.12,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "First, someone says: bueno.",
+   "pause": 0.45,
+   "caps": [
+    "First, someone says:",
+    "“Bueno…”"
+   ]
+  },
+  {
+   "text": "Everybody stands up. Nobody leaves.",
+   "pause": 0.35,
+   "caps": [
+    "Everybody stands up.",
+    "Nobody leaves."
+   ]
+  },
+  {
+   "text": "One last thing, she says. Twenty minutes later.",
+   "pause": 0.35,
+   "caps": [
+    "One last thing,",
+    "she says.",
+    "Twenty minutes later."
+   ],
+   "y": [
+    0.72,
+    0.72,
+    0.82
+   ]
+  },
+  {
+   "text": "You're finally outside. Still talking.",
+   "pause": 0.35,
+   "caps": [
+    "You're finally outside.",
+    "Still talking."
+   ]
+  },
+  {
+   "text": "Tag the one who always starts again.",
+   "caps": [
+    "Tag the one",
+    "who always",
+    "starts again."
+   ]
+  }
+ ],
+ "hold": 0.9,
+ "caps_y": 0.72,
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42718.mp4",
+   "from": 0.5,
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42721.mp4",
+   "from": 0.5,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42716.mp4",
+   "from": 3,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m42732.mp4",
+   "from": 0.5,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4+1.2",
+   "clip": "m42732.mp4",
+   "from": 6,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42730.mp4",
+   "from": 3,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42721.mp4",
+   "from": 10,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [],
+ "music": {
+  "brand": "sp",
+  "seed": 31,
+  "gain": 0.4
+ }
+}

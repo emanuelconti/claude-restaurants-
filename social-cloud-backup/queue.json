@@ -24438,30 +24438,6 @@
     "publish_order": 16
   },
   {
-    "id": "sp-2026-12-24-8",
-    "brand": "sp",
-    "date": "2026-12-24",
-    "slot": 8,
-    "title": "Nobody remembers who paid.",
-    "folder": "queue/sp/2026-12-24/carousel-8",
-    "sha256": {
-      "carousel.json": "1fd371c1a2666682aa69dd4c82eac652535d5fe386c5075da6481a3121772e07",
-      "slide-01.jpg": "f50e0d6a999121612b6509d2a349d4182ee59618de6c4c5a015b36f2eb295eb5",
-      "slide-02.jpg": "ee54d98bfd335ac8e8723ff002178837c62283a87203898fd2699a5b5ec19ed4",
-      "slide-03.jpg": "6e31ff5f4a01606b01ace0b0b426c4e43d5e4cfa768bce141a4a555a3131a0be",
-      "slide-04.jpg": "2941e728f0bda3063d0f4532934637a411e7d7f32102025ac6cb6534c0d304a1"
-    },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "bb69690dd09ba3f6007b4da4af89caaf52a7ae0664e80823e0178477aea9898e",
-      "reel.json": "2ac9d2c029ec25d544ffb27f00b58b1ba5c5775ddcd7692e8ec6648ef028bec8",
-      "cover.jpg": "e40875d4075c42a42dfc58abb328d1a4e09e5a329110a5c66a7f8543ac104ed9"
-    },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 7.4 s 1080x1920 30 fps, mean -16.5 dB, peak -1.5 dB."
-  },
-  {
     "id": "sp-2026-12-25-8",
     "brand": "sp",
     "date": "2026-12-25",
@@ -26605,5 +26581,57 @@
     },
     "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-23-6",
+    "brand": "sp",
+    "date": "2026-12-23",
+    "slot": 6,
+    "title": "Nobody in Spain orders “the last drink”.",
+    "folder": "queue/sp/2026-12-23/carousel-6",
+    "sha256": {
+      "carousel.json": "7e36773b6d12a04d29e111c826d26fd064e6061e576cdb2c8b2718b5563ab494",
+      "slide-01.jpg": "97b7b25359953658769a1fbfd2fa4b00079c347084651c9e1f1fe3944af38a7c",
+      "slide-02.jpg": "7cc569de50d165add81612a0616cc6240310342a8ba4536de06d80c6398c9e12",
+      "slide-03.jpg": "6ef6e0ff09026216b5f5186ff63e049568751a834c8530ccf340c96a9c5f8b44",
+      "slide-04.jpg": "bce25258f5a4a0681478de81f9dac276236a3adb5fafc599e92bb173be9a9221",
+      "slide-05.jpg": "75d88cf12eea098885830b6ea29a284fca4ec377c0b8575e64a86b6ca5fc0ee1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 23 December 2026: ten frames of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "d3df579fc8d2917c55cf768234494a92fe551550544fbabedb38eaeaec42bc33",
+      "reel.json": "d96f69700bdd303740649d04cfbc7edb7727ab2c407f649ad7bbdd80ad7cd54d",
+      "cover.jpg": "09ed604c169372bc41f2b7cf983b703e801195d181fd1bf935269be1d824980a"
+    },
+    "reel_qa": "Final cut looked at on 23 December 2026: ten frames of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 14.7 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-24-8",
+    "brand": "sp",
+    "date": "2026-12-24",
+    "slot": 8,
+    "title": "In Spain, leaving takes an hour.",
+    "folder": "queue/sp/2026-12-24/carousel-8",
+    "sha256": {
+      "carousel.json": "23f3cd1929cc19f55a4084bec9e6e079ef579d04cbd68d7b8beab1dcfd666dea",
+      "slide-01.jpg": "9e3243228719d5be78e0886bde8ce271eaf373089aaa5e4bc8fbe3e721529cea",
+      "slide-02.jpg": "f46d865db78e4608c2711af94c54605fd67ee35535d463c273b09fab1308480b",
+      "slide-03.jpg": "5b7562ef4bb0d04fcf5b484d5af8c7eea83b1ab7b6756f3e1e5be40119c14bef",
+      "slide-04.jpg": "1ec05299676bb60f3389e843dff884ec784029f498b65254a541744c8b0fa593",
+      "slide-05.jpg": "d0e243260c66a7c4c6b440b6f4b64fb8dcc4f5f56a3581c2438688f4dcd721a8"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 23 December 2026: ten frames of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "4811743d21459f5b97147ce83d2598a3b2adf49e4f97c5ad20605141e49da6fa",
+      "reel.json": "2997176bc209e2635d6cc0296d269853c0bc96e4208c37b6c9880aae7f6d97e0",
+      "cover.jpg": "8b46dc511f3ab026e60aa10c8069342485a42cb1b1413e225213608e584a5fd5"
+    },
+    "reel_qa": "Final cut looked at on 23 December 2026: ten frames of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.1 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   }
 ]
