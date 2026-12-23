@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T14:29:52+00:00",
+ "written": "2026-12-23T15:07:18+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -430,10 +430,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 23,
     "total": 2,
-    "median": 0.0,
-    "at_zero": 22,
+    "median": 0,
+    "at_zero": 21,
     "best": [
      {
       "title": "Why you always pick the restaurant with the queue",
@@ -455,8 +455,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -508,8 +508,8 @@
      },
      {
       "name": "film-light",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -538,8 +538,8 @@
      },
      {
       "name": "15",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
