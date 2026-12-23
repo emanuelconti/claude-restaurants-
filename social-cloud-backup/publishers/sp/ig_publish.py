@@ -112,6 +112,22 @@ def account(token: str) -> tuple:
     return linked[0]["id"], linked[0].get("username", "?")
 
 
+def verified_account(token: str) -> tuple:
+    """SocialPerks' own account, recognised by its permanent numeric ID: the handle can be renamed, the ID cannot.
+
+    The ID is read back from the API, never from the environment, so any other account stops everything.
+    """
+    if API.startswith("https://graph.instagram.com"):
+        me = call("GET", "me", token, {"fields": "user_id,username"})
+        user = str(me.get("user_id") or me.get("id"))
+    else:
+        me = call("GET", SOCIALPERKS_IG_ID, token, {"fields": "id,username"})
+        user = str(me.get("id"))
+    if user != SOCIALPERKS_IG_ID or not me.get("username"):
+        raise ApiError("Instagram account identity mismatch: nothing published")
+    return user, me["username"]
+
+
 def _post_file(url: str, field: str, path: str, extra: dict) -> str:
     boundary = "----socialperks" + os.urandom(8).hex()
     body = b""
@@ -216,9 +232,11 @@ def main():
     global API
     if token.startswith("EAA"):
         API = "https://graph.facebook.com/v27.0"
+    # Another account is reached only when its ID is named on the command line; otherwise it is SocialPerks' own.
+    reach = account if args.ig_id else verified_account
     if args.recent:
         try:
-            user, _ = account(token)
+            user, _ = reach(token)
             posts = call("GET", f"{user}/media", token, {"fields": "caption,timestamp", "limit": min(args.recent, 100)}).get("data", [])
         except ApiError as error:
             sys.exit(f"Instagram: {error}")
@@ -227,7 +245,7 @@ def main():
         return
     if args.check_token:
         try:
-            user, username = account(token)
+            user, username = reach(token)
             can = call("GET", f"{user}/media", token, {"fields": "id", "limit": 1})
         except ApiError as error:
             sys.exit(f"Instagram: {error}")
@@ -241,7 +259,7 @@ def main():
         urls = [base + name for name in slides]
 
     try:
-        user, username = account(token)
+        user, username = reach(token)
         print(f"account: @{username}")
 
         # Never twice: today's caption already on one of the last posts means it is done.

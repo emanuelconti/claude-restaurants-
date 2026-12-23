@@ -13,8 +13,9 @@ identity={'gms':'INSTAGRAM_USER_ID_SOWLD','sin':'SINCRONIA_IG_ID','sp':'INSTAGRA
 known=IG.KNOWN_IG_IDS.get(variable) or os.environ.get(identity[brand])
 if known:os.environ['INSTAGRAM_USER_ID']=known
 os.environ['IG_STRICT_ACCOUNT']='1'
-user,handle=IG.resolve(token,expected)
-if handle!=expected:raise SystemExit('Account mismatch')
+user,handle=IG.resolve(token,None)
+# The numeric ID identifies the account; the handle can be renamed. Without a known ID the handle must match.
+if (str(user)!=str(known)) if known else (handle!=expected):raise SystemExit('Account mismatch')
 posts=IG.call('GET',str(user)+'/media',token,{'fields':'caption,timestamp,like_count,comments_count,permalink,media_type,media_product_type','limit':50}).get('data',[])
 rows=[]
 insights_available=True

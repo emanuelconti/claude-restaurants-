@@ -29,9 +29,7 @@ def main():
     if token.startswith("EAA"):
         IG.API = "https://graph.facebook.com/v27.0"
     try:
-        user, username = IG.account(token)
-        if username != "socialperks.es":
-            sys.exit("wrong Instagram account: nothing published")
+        user, username = IG.verified_account(token)  # the permanent ID, so a renamed handle keeps publishing
         RC.publish(IG, user, username, token, os.path.join(args.out, args.date, args.reel_dir), "Europe/Madrid", IG.DAILY_CAP)
     except IG.ApiError as error:
         sys.exit(f"Instagram: {error}")
