@@ -541,7 +541,7 @@ def slide_native(b, text, img, y=0.14, note='', size=84, box='white'):
     return s
 
 
-HANDLES = {'SOWLD': '@sowld_robotics', 'SOCIALPERKS': '@socialperks.es', 'GOOD MESSAGE STUDIO': '@goodmessage_studio'}
+HANDLES = {'SOWLD': '@sowld_robotics', 'SOCIALPERKS': '@trysocialperks', 'GOOD MESSAGE STUDIO': '@goodmessage_studio'}
 
 
 def render(spec, out):

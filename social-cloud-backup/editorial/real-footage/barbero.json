@@ -1,0 +1,221 @@
+{
+ "brand": "sp",
+ "title": "Cambiar de barbero duele más que una ruptura.",
+ "voice": "es-ES-ElviraNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Cambiar de barbero|duele más que una ruptura.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43235.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.3
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m357.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m43236.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m43222.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12.3
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m43227.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.68,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m43279.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.4
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m43235.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.6
+  }
+ ],
+ "say": [
+  {
+   "text": "Cambiar de barbero duele más que una ruptura.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Fuiste a otro. Solo una vez.",
+   "pause": 0.3,
+   "caps": [
+    "Fuiste a otro.",
+    "Solo una vez."
+   ]
+  },
+  {
+   "text": "Y hoy vuelves al tuyo.",
+   "pause": 0.3,
+   "caps": [
+    "Y hoy vuelves|al tuyo."
+   ]
+  },
+  {
+   "text": "¿Quién te ha cortado esto?",
+   "pause": 0.5,
+   "caps": [
+    "“¿Quién te ha|cortado esto?”"
+   ],
+   "voice": "es-ES-AlvaroNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Tú, mirando al suelo.",
+   "pause": 0.4,
+   "caps": [
+    "Tú, mirando|al suelo."
+   ]
+  },
+  {
+   "text": "Él ya lo sabe.",
+   "pause": 0.4,
+   "caps": [
+    "Él ya lo sabe."
+   ]
+  },
+  {
+   "text": "Etiqueta a tu barbero. Y pide perdón.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Etiqueta a tu barbero.|Y pide perdón.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 83,
+  "gain": 0.35
+ },
+ "grade": "bright"
+}

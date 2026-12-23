@@ -1,0 +1,33 @@
+{
+  "title": "POV: you park while everyone is watching.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "POV: you park while everyone is watching.\n\nThis is a prototype of VIPER, a NASA Moon rover, practising how to roll off its lander at Johnson Space Center.\n\nWho is the person in your life who always says \"you have loads of space\"? Tag them.\n\nSource: NASA.\n\n#robotics #nasa #moon #engineering #parking",
+  "photo_sources": [
+    "editorial/sources/2027-01-04/park-1.jpg#crop=0.1,0,0.6,0.8",
+    "editorial/sources/2027-01-04/park-2.jpg#crop=0.25,0,0.75,0.8",
+    "editorial/sources/2027-01-04/park-3.jpg#crop=0.1,0,0.6,0.8",
+    "editorial/sources/2027-01-04/park-4.jpg#crop=0.25,0,0.75,0.8",
+    "editorial/sources/2027-01-04/park-5.jpg#crop=0.1,0,0.6,0.8"
+  ],
+  "photo_credits": "NASA: VIPERMoonRoverEgressTest (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 4,
+  "format": 4,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "Slowly. Slower.",
+    "“You’ve got loads of space!”",
+    "You do not have loads of space."
+  ],
+  "sources": [
+    "NASA"
+  ]
+}

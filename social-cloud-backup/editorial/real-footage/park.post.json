@@ -1,0 +1,40 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 4,
+ "format": 4,
+ "layout": "native",
+ "title": "POV: you park while everyone is watching.",
+ "points": [
+  "Slowly. Slower.",
+  "“You’ve got|loads of space!”",
+  "You do not have|loads of space."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-04/park-1.jpg#crop=0.1,0,0.6,0.8",
+  "editorial/sources/2027-01-04/park-2.jpg#crop=0.25,0,0.75,0.8",
+  "editorial/sources/2027-01-04/park-3.jpg#crop=0.1,0,0.6,0.8",
+  "editorial/sources/2027-01-04/park-4.jpg#crop=0.25,0,0.75,0.8",
+  "editorial/sources/2027-01-04/park-5.jpg#crop=0.1,0,0.6,0.8"
+ ],
+ "cta": {
+  "title": "Rate the parking from 1 to 10.",
+  "line": "Be kind."
+ },
+ "body": "This is a prototype of VIPER, a NASA Moon rover, practising how to roll off its lander at Johnson Space Center.\n\nWho is the person in your life who always says \"you have loads of space\"? Tag them.",
+ "tags": "#robotics #nasa #moon #engineering #parking",
+ "credits": [
+  {
+   "by": "NASA: VIPERMoonRoverEgressTest",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA"
+ ],
+ "text_y": 0.1,
+ "voice": "en-US-AndrewMultilingualNeural, en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA: VIPERMoonRoverEgressTest"
+ ]
+}

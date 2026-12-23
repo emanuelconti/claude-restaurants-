@@ -1,0 +1,33 @@
+{
+  "title": "Pick your new coworker: 1, 2 or 3.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "Pick your new coworker: 1, 2 or 3.\n\nAll three are real, and all three have worked on the space station: Robonaut 2, Dextre and an Astrobee with tentacle arms.\n\nWho sits next to you?\n\nSource: NASA.\n\n#robotics #nasa #robot #office #tech",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/iss030e148273/iss030e148273~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss030e135163/iss030e135163~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss073e0422335/iss073e0422335~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss072e593737/iss072e593737~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss030e135187/iss030e135187~orig.jpg"
+  ],
+  "photo_credits": "NASA: iss030e148273, iss030e135163, iss073e0422335, iss072e593737, iss030e135187 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 3,
+  "format": 5,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "1. Never blinks on video calls.",
+    "2. Fixes everything. Never comes down.",
+    "3. A hugger. Sorry."
+  ],
+  "sources": [
+    "NASA"
+  ]
+}

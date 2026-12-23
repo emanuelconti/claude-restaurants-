@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(ROOT), str(ROOT / 'videokit3d')]
 LOOK = {'gms': 'gms', 'sp': 'sp', 'sin': 'sowld'}
-PILL = {'gms': '@goodmessage_studio', 'sp': '@socialperks.es', 'sin': '@sowld_robotics'}
+PILL = {'gms': '@goodmessage_studio', 'sp': '@trysocialperks', 'sin': '@sowld_robotics'}
 SHIP = 'Ships to Singapore, Australia, New Zealand, Hong Kong & Malaysia.'
 HOLD = ("Owner 12-13 December requires the owner's own complete listening before a Reel is approved; no machine check "
         'substitutes for it. New voiced punch film; released only when the owner says OK.')

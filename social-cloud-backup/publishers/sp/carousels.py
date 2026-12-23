@@ -447,7 +447,7 @@ EVERYDAY = [
 # What the page promises, so people follow it (the owner, 30 October: they
 # must come away pushed, focused, motivated, and understand that following
 # the page does that for them every day).
-HANDLE = "@socialperks.es"
+HANDLE = "@trysocialperks"
 CAPTION_FOLLOW = f"Síguenos ({HANDLE}): un empujón para tu día, cada día. Guárdalo y mándaselo a quien lo necesite."
 CAPTION_SHARE = "¿Tienes un sitio favorito? Llévate a un amigo: trysocialperks.com"
 HASHTAGS = "#negociolocal #barcelona #emprendedores #pequeñocomercio #hosteleria #fidelizacion #bocaaboca #marketinglocal"

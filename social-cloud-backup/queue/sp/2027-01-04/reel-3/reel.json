@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-04",
+  "title": "Cambiar de barbero duele más que una ruptura.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.12,
+  "caption": "Cambiar de barbero duele más que una ruptura.\n\nUna traición de diez euros y se te nota en la nuca.\n\n¿Cuántos años llevas con el mismo? Aquí hay quien ha cambiado de piso, de trabajo y de pareja, pero no de barbero.\n\n#barbero #barberia #pelo #humor #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "es-ES-ElviraNeural, es-ES-AlvaroNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 1,
+  "slot": 3,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43235, 357, 43236, 43222, 43227, 43279"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43235, 357, 43236, 43222, 43227, 43279",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

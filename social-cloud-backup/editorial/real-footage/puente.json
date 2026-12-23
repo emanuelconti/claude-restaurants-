@@ -1,0 +1,241 @@
+{
+ "brand": "sp",
+ "title": "English has no word for this week in Spain.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "English has no word|for this week in Spain.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4373.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m4490.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2
+  },
+  {
+   "at": "say:2+1.7",
+   "clip": "m4061.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.25,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m914.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m50753.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m31399.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m50752.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m4607.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.27,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.27,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12
+  }
+ ],
+ "say": [
+  {
+   "text": "English has no word for this week in Spain.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Wednesday, the sixth of January, is a holiday.",
+   "pause": 0.3,
+   "caps": [
+    "Wednesday 6 January|is a holiday."
+   ]
+  },
+  {
+   "text": "So, Monday and Tuesday?",
+   "pause": 0.3,
+   "caps": [
+    "So, Monday|and Tuesday?"
+   ]
+  },
+  {
+   "text": "Gone.",
+   "pause": 0.45,
+   "caps": [
+    "Gone."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "It's called a puente. A bridge.",
+   "pause": 0.3,
+   "caps": [
+    "It's called|a “puente”.",
+    "A bridge."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Two days? Then we say aqueduct.",
+   "pause": 0.4,
+   "caps": [
+    "Two days? Then we say|“aqueduct”."
+   ]
+  },
+  {
+   "text": "Who's at work today? Be honest.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Who is at work today?|Be honest.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 81,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

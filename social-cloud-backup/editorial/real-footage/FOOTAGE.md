@@ -61,6 +61,15 @@ the camera), 1548 (vertical), 1557 (jumps for a frisbee), 50686 (high five), 413
 the grass), 1541, 1210 (two dogs), 1479 (dog on the grass), 52537 (feet splashing), 10440 (call on a balcony), 39781 (tablet call).
 Restricted by the 1080p test: 49058, 48731, 48733, 48752, 33455, 32319, 33743, 32471, 7054, 45406, 45408, 45843, 45868, 45873.
 
+Used by SocialPerks on 4 January, not again before 19 January: 4373, 4490, 4061 (Barcelona), 914 (open office from above), 50753 and 50752
+(alarm clock, man asleep), 31399 (woman turns in bed), 4607 (two bored men in suits), 25575 (woman worried at a laptop), 42653 (hands close a
+laptop), 39852 (vertical, typing then hand on face), 25585 (man, hand on face), 4872 (two at a laptop, laughing), 43235, 43227, 43222,
+43279, 43236 (barber shop, dark: `"grade": "bright"`; 43279 shows a small logo on the apron), 357 (haircut from behind), 51234 (two friends, selfie
+and heart), 4285 (camels in the desert), 2597, 4672. All passed the 1080p test only. Free and still unused: 43232, 43240 (vertical, logo on the
+cape after second 2), 43233 (big logo on the cape), 361, 43225, 271, 43231, 40122, 40126 to 40129 (barber), 918, 4813, 42656, 39854 (office),
+4709 (group hug), 1210. Restricted by the same test: every robot, camel and nail salon clip tried (21921, 20961, 21451, 47256 to 47266, 49040 to 49042,
+11229, 12812, 13084, 15125, 36438), and the suitcase clips 45506 to 45509.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
@@ -85,6 +94,8 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | ng12hi | iss061m263080744, from 4990 s | the arm reaches for Cygnus NG-12, 4 November 2019, "Canada" readable on the arm |
 | htvhi | iss073m263021355, from 3316 s | the arm and the Japanese HTV-X1, 29 October 2025 |
 | minute0703 | NASA Minute July 3, 2026 | spacewalk of 30 June 2026, the new wrist joint of the arm (subtitles at the bottom) |
+| shk | JPL-20200518-M2020f-0001-Shake Rattle and Roll Testing NASAs Mars 2020 Perseverance Rover | tests of 2019, used by Sowld on 4 January: spin 12 to 18, shake 33 to 37, stands up 54 to 61, chamber 62 to 81, drives 116 to 142 s (small labels in the bottom corners; the original is 4K and 1.4 GB, make a 1080p copy) |
+| vip | VIPERMoonRoverEgressTest | Moon rover prototype on its ramps, used by Sowld on 4 January; subtitles at the bottom: zoom 1.24 with y 0.3 hides them |
 | cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.

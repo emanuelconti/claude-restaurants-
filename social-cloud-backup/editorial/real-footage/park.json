@@ -1,0 +1,219 @@
+{
+ "brand": "sin",
+ "title": "POV: you park while everyone is watching.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: you park while|everyone is watching.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "vip.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.35,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 20.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "vip.mp4",
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.55,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.55,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 23.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "vip.mp4",
+   "speed": 0.35,
+   "path": [
+    [
+     0,
+     0.6,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.6,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 17.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "vip.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.35,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 29.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "vip.mp4",
+   "speed": 0.6,
+   "path": [
+    [
+     0,
+     0.5,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.5,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 4.75
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "vip.mp4",
+   "speed": 0.75,
+   "path": [
+    [
+     0,
+     0.6,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.6,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 7.9
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "vip.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.3,
+     1.24
+    ],
+    [
+     4,
+     0.3,
+     0.3,
+     1.29
+    ]
+   ],
+   "from": 32.4
+  }
+ ],
+ "say": [
+  {
+   "text": "You park while everyone is watching.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Slowly.",
+   "pause": 0.4,
+   "caps": [
+    "Slowly."
+   ]
+  },
+  {
+   "text": "Slower.",
+   "pause": 0.4,
+   "caps": [
+    "Slower."
+   ]
+  },
+  {
+   "text": "You've got loads of space!",
+   "pause": 0.3,
+   "caps": [
+    "“You’ve got|loads of space!”"
+   ],
+   "voice": "en-US-AvaMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "You do not have loads of space.",
+   "pause": 0.4,
+   "caps": [
+    "You do not have|loads of space."
+   ]
+  },
+  {
+   "text": "And this one is practising for the Moon.",
+   "pause": 0.4,
+   "caps": [
+    "And this one is practising|for the Moon."
+   ]
+  },
+  {
+   "text": "Rate the parking from one to ten.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Rate the parking|from 1 to 10.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 89,
+  "gain": 0.35
+ }
+}

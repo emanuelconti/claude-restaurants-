@@ -1,0 +1,30 @@
+{
+  "title": "This robot splits in half. On purpose.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "caption": "This robot splits in half. On purpose.\n\nDuAxel, a NASA prototype, tested in the Mojave Desert. The rope is also its power cable and its phone line.\n\nWould you go down, or hold the rope?\n\nSource: NASA/JPL-Caltech.\n\n#robotics #nasa #robot #engineering #space",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/PIA24109/PIA24109~orig.jpg#crop=0.42,0,0.96,1",
+    "https://images-assets.nasa.gov/image/PIA24109/PIA24109~orig.jpg#crop=0.0,0.0,0.45,0.75",
+    "https://images-assets.nasa.gov/image/PIA24110/PIA24110~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA24109/PIA24109~orig.jpg#crop=0.5,0.3,0.95,1"
+  ],
+  "photo_credits": "NASA/JPL-Caltech: PIA24109, PIA24110 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 2,
+  "format": 12,
+  "layout": "native",
+  "box": "bare",
+  "points": [
+    "One half stays up and holds the rope.",
+    "The other half goes down the cliff."
+  ],
+  "sources": [
+    "NASA/JPL-Caltech"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "They tried to break this robot. On purpose.",
+ "points": [
+  "They spun it.|They shook it.",
+  "They locked it|in a chamber with no air.",
+  "Now it lives on Mars."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-04/breakit-1.jpg",
+  "editorial/sources/2027-01-04/breakit-2.jpg",
+  "editorial/sources/2027-01-04/breakit-3.jpg",
+  "editorial/sources/2027-01-04/breakit-4.jpg",
+  "editorial/sources/2027-01-04/breakit-5.jpg"
+ ],
+ "cta": {
+  "title": "So, how was your Monday?",
+  "line": "Worse than this?"
+ },
+ "body": "NASA, California, September to December 2019. Perseverance was spun, shaken and shut in a vacuum chamber. It landed on Mars in February 2021.\n\nBetter to fail in a room than millions of kilometres from the nearest screwdriver.\n\nHow was your Monday?",
+ "tags": "#robotics #nasa #mars #engineering #space",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: JPL-20200518-M2020f-0001",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA/JPL-Caltech"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20200518-M2020f-0001"
+ ]
+}

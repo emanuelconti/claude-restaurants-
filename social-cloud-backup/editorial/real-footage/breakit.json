@@ -1,0 +1,239 @@
+{
+ "brand": "sin",
+ "title": "They tried to break this robot. On purpose.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "They tried to break|this robot. On purpose.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "shk.mp4",
+   "speed": 0.7,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 129.2
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "shk.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 13.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "shk.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.68,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 33.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "shk.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.12
+    ],
+    [
+     4,
+     0.52,
+     0.45,
+     1.1700000000000002
+    ]
+   ],
+   "from": 58.4
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "shk.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 64.0
+  },
+  {
+   "at": "say:5+1.5",
+   "clip": "shk.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 78.6
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "shk.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 138.2
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "shk.mp4",
+   "speed": 0.65,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 29.3
+  }
+ ],
+ "say": [
+  {
+   "text": "They tried to break this robot. On purpose.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "They spun it.",
+   "pause": 0.3,
+   "caps": [
+    "They spun it."
+   ]
+  },
+  {
+   "text": "They shook it.",
+   "pause": 0.3,
+   "caps": [
+    "They shook it."
+   ]
+  },
+  {
+   "text": "They made it stand up on its own.",
+   "pause": 0.3,
+   "caps": [
+    "They made it stand up|on its own."
+   ]
+  },
+  {
+   "text": "They locked it in a chamber with no air.",
+   "pause": 0.45,
+   "caps": [
+    "They locked it|in a chamber",
+    "with no air."
+   ]
+  },
+  {
+   "text": "Now it lives on Mars.",
+   "pause": 0.45,
+   "caps": [
+    "Now it lives|on Mars."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "So, how was your Monday?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "So, how was|your Monday?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 87,
+  "gain": 0.35
+ }
+}

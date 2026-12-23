@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-04",
+  "title": "POV: you park while everyone is watching.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.73,
+  "caption": "POV: you park while everyone is watching.\n\nThis is a prototype of VIPER, a NASA Moon rover, practising how to roll off its lander at Johnson Space Center.\n\nWho is the person in your life who always says \"you have loads of space\"? Tag them.\n\nSource: NASA.\n\n#robotics #nasa #moon #engineering #parking",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural, en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 4,
+  "slot": 4,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: VIPERMoonRoverEgressTest"
+  ],
+  "credits": [
+    {
+      "by": "NASA: VIPERMoonRoverEgressTest",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

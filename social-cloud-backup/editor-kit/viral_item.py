@@ -27,7 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(ROOT)]
-PILL = {'sp': '@socialperks.es', 'sin': '@sowld_robotics'}
+PILL = {'sp': '@trysocialperks', 'sin': '@sowld_robotics'}
 LOOK = {'sp': 'sp', 'sin': 'sowld'}
 DAYS = 14
 

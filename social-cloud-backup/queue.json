@@ -26354,5 +26354,256 @@
       "reel.mp4": "98a30d3088c768064d15663945fd31bbc5e7c714d2716603b713df6c9c73c8cf"
     },
     "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping. 16.6 s 1080x1920 30 fps, mean -18.1 dB, peak -3.9 dB."
+  },
+  {
+    "id": "sp-2027-01-04-1",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 1,
+    "title": "English has no word for this week in Spain.",
+    "folder": "queue/sp/2027-01-04/carousel-1",
+    "sha256": {
+      "carousel.json": "899f2e475f0aee1fea23eae3106ae26e60abae6444fc6b173c9fc78a224c5aea",
+      "slide-01.jpg": "8a1e3fc261f970330c82c9bca65a967032a46c92a3e8ea035e486751146a1c60",
+      "slide-02.jpg": "a07a57ba90cf9cf4c755a799ecc250f52453c9e2474c6a55314bc76646e9f35a",
+      "slide-03.jpg": "94f8ca91366c0d509876e85aac0e09d698962be0752aa0c47e49adf5270d5d97",
+      "slide-04.jpg": "568808221cfeb43e00759bf3c78e276cfb0e74f7caf94cc1989a3bcd3075e7e8",
+      "slide-05.jpg": "843f3e07bfff5d8e7dd3afe8017c2580967943b751ccc0463291acdc9595139a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "310b059338ce232b76767ced38e72dfa1cf01d2fe617c6bdc1616df75ee48f2a",
+      "reel.json": "bc1d45d405114baf658e1cef418a0549c8457226289069a6a638a9c4af57ba09",
+      "cover.jpg": "524a3a0ced2ac44e0af956a14073ddf6eb9a4969d7b3ba99b99c0820c81d2878"
+    },
+    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 15.6 s 1080x1920 30 fps, mean -17.8 dB, peak -4.2 dB."
+  },
+  {
+    "id": "sp-2027-01-04-2",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 2,
+    "title": "POV: eres el camello de los Reyes.",
+    "folder": "queue/sp/2027-01-04/carousel-2",
+    "sha256": {
+      "carousel.json": "6f632cd543e3d3c47f289fc8270644efb1feb6f2a3870fd0da11bacacd317ac9",
+      "slide-01.jpg": "aa5ec9341d91853e6d89a6b28538799798ff13d16ef9fa7f33a8dfa45a0b179e",
+      "slide-02.jpg": "9c9a788cf53fb11614805968dafc7deacd7f5eca9f2648e0c411caf7f0514a1b",
+      "slide-03.jpg": "7540d04c3f24ac541ed4978685209ffc5f7718cf022067e8f0942ac48c8727aa",
+      "slide-04.jpg": "22629bd1d2fa72ddb3ad1d2e0cd130aa208c9d729070c9ed5ef84487de3511c8",
+      "slide-05.jpg": "52c2c0d3972362803aca81a982ae9355ad2d2887afa5853f30b71eac661fc1ca"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-04-3",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 3,
+    "title": "Cambiar de barbero duele más que una ruptura.",
+    "folder": "queue/sp/2027-01-04/carousel-3",
+    "sha256": {
+      "carousel.json": "6a2419d8cbdc0e5cd3d990be28005abfcd3a5409bebd5c81395bb4b69cf98c8d",
+      "slide-01.jpg": "5db3ba7c9cff6b29cf43092ff7423260e1764bf68cf55fe109468093a8effe1f",
+      "slide-02.jpg": "d775f8cb6fc139ddc2eaf95e4e5514644c7fa41ad02b4932520422f1b52fa0f7",
+      "slide-03.jpg": "7c8cb180bc1c6e99690a347be5ddd101d025b73910498f4232674d42c2a62b13",
+      "slide-04.jpg": "b23bf71122f9adfe8515f97a83b784420deb0056d1d71edbe4eb02da2818a66c",
+      "slide-05.jpg": "37cef40190d44e9cc1d418c0c11d0c604a45206495de0b0f77d00d5fbc10c4cf"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "540bcec2f764934fcc9b5600279fbe33b689b8fd20cdf3fb7f86f6223065ebb1",
+      "reel.json": "f84585f48cb13713d4dd4a8786660025a3be524702cdbf073dbd5e68371d0ef3",
+      "cover.jpg": "259bb0fa0feb727be4a77cc0c761868b27229cf6c25a051a35af747fc60cb800"
+    },
+    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 16.1 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-04-4",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 4,
+    "title": "Mándaselo a la amiga que propone y nunca viene.",
+    "folder": "queue/sp/2027-01-04/carousel-4",
+    "sha256": {
+      "carousel.json": "4d5213fdfe3406c45c0585ed6441a19f8ab6f5376984eb713e3fb1c8316cd4f8",
+      "slide-01.jpg": "0cfe0ee0b82ae515973499437d504ff8a5b886d44acb4530c401203fbaf470f4",
+      "slide-02.jpg": "d9f07a47407cb1910061cd40e32681b017965bb117de7f798811ebc4ec6e1bab",
+      "slide-03.jpg": "2d3404407a18b4de3984395070905403d08eab7ed975254d09ac12c0c7cba285",
+      "slide-04.jpg": "481d6b5a6cf68f7a00a46f6bdef7cb15dee4cdafe7eb61fb7ad8ecbc3b5cab4b"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-04-5",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 5,
+    "title": "POV: lunes 4 de enero. ¿Cuál era la contraseña?",
+    "folder": "queue/sp/2027-01-04/carousel-5",
+    "sha256": {
+      "carousel.json": "ea6de1b2c38e30fdd43cd1af4888a33c6cac70d422095560cb8b8bf442686723",
+      "slide-01.jpg": "d351849c6f7f450c066ba159b7f8d78a9e68d5da57ed0452e29141be18349faf",
+      "slide-02.jpg": "24165da1eb047a01696e22dd47e215431cdf8e06056639f50260789f7634f3c1",
+      "slide-03.jpg": "7a7aaa4e8413393fdf2b4dd95ca9c9861fd0d34becedee5501264151d0159371",
+      "slide-04.jpg": "8596f479f36a6b6a73a7b336827a8c48a3f0168bb1de49d3e9dd777c36f6d1f0",
+      "slide-05.jpg": "633c04defc7cefa5b9186e0e000a232fd9eecbe10b12fd770b7ca9f8a1392421"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "6baa1149b67578e9115643174ef97d24d79d9eea0242defb7f1755ab73ec5478",
+      "reel.json": "d72093c5e819638af60e6d4e5ab062d53ba98ce957e165fb2c51d4263c41e906",
+      "cover.jpg": "fa2355aa1fcea5fe96c6f0d1d57be0e555f553c3f0c01a557a6905eb9b87f797"
+    },
+    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 15.0 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-04-6",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 6,
+    "title": "Tu local un martes: ¿del 1 al 10?",
+    "folder": "queue/sp/2027-01-04/carousel-6",
+    "sha256": {
+      "carousel.json": "43524be885c7a6932983ac8911da109250332cac9031a26e9706749e4c29f9d0",
+      "slide-01.jpg": "9666f545aaf1d0d50fc72679721ae63db705ac57655e395185a811a8266915e2",
+      "slide-02.jpg": "ea9909c2850cc721d117f2640759d00e29a125b4490249b9dec8a72bea1a9e12",
+      "slide-03.jpg": "f8342f6b32fbb5f3b29ad65708ca1dff0c7c389d7ab645b3f878665e7c357d26",
+      "slide-04.jpg": "f42686343a262bf2c45c77cf42a65d9010da22ed0732513c80c539e4c63e3cf3"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2027-01-04-1",
+    "brand": "sin",
+    "date": "2027-01-04",
+    "slot": 1,
+    "title": "They tried to break this robot. On purpose.",
+    "folder": "queue/sin/2027-01-04/carousel-1",
+    "sha256": {
+      "carousel.json": "10d0f0f256be5e6b8959c38b21aa295001c3802976365407f863fb1e369ec976",
+      "slide-01.jpg": "3e0f8f8597831e8fe35779534a66c9e94dabf522864aca2ee176223e5521b3a0",
+      "slide-02.jpg": "ca608a433cb23bda308b23d310853e3911e31ef8ac86b317040db61e6a061e8b",
+      "slide-03.jpg": "62b176e6943788c0fb1bfdf6e151e8b6faa6d95c03568a5f06dbceed4855ce47",
+      "slide-04.jpg": "e3d0928438e01acebd4284763e4f79fbc58c7725b10a11ba2f46b0ce8dfbc3e4",
+      "slide-05.jpg": "6ac61d5e57d25802fe4839c2a634186f6af9802f6bb0e1dac7bbf3b5d2818c84"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "952155bba5bfe6c1f7cd915b847d40229a8482d2822ed3096c7fd0b54ad204aa",
+      "reel.json": "2b0f5925e760c9147f8b653a0ee12486558a94d1c6b3d319b3d472361e9a56b9",
+      "cover.jpg": "b3dba9f951f909dc0825208f6d3458f6cce5c9b557c34b1e6bf77a02520d58c6"
+    },
+    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 12.3 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-04-2",
+    "brand": "sin",
+    "date": "2027-01-04",
+    "slot": 2,
+    "title": "This robot splits in half. On purpose.",
+    "folder": "queue/sin/2027-01-04/carousel-2",
+    "sha256": {
+      "carousel.json": "dcd0990f6afb9d9500c75cfb090f106b944f08aede77365dfcdd4d4dc2f024d5",
+      "slide-01.jpg": "60e20bb7a0151df97cfae1f38f5deaadd36af3fc64fdeaf4bb2115ec865bf18a",
+      "slide-02.jpg": "6b797ca7f1ac382332e868f5cd77ff0b8670e06e67cec44a36705af5bc43de6d",
+      "slide-03.jpg": "94db7c80c5257e6912c1cdb3a5ca2bc214a091e5371c3a4f16de2c88655cf067",
+      "slide-04.jpg": "98e844400b6c49121c37d8d48943cc5af23cbb1cab2a01f8ca2cd55ed8058531"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-04-3",
+    "brand": "sin",
+    "date": "2027-01-04",
+    "slot": 3,
+    "title": "Pick your new coworker: 1, 2 or 3.",
+    "folder": "queue/sin/2027-01-04/carousel-3",
+    "sha256": {
+      "carousel.json": "282022fdf7cd3564bf77a41a1df53c42caa5989164bcdadd922fa995285f98bb",
+      "slide-01.jpg": "96324ba433763f55bf8cbfd378dd210a2fa2a7d029d156572dd1466c591df346",
+      "slide-02.jpg": "858bc388ac1a6ca044918e3a4dbda6ccfa97f24ad52645abd71b17666c7880e4",
+      "slide-03.jpg": "fd709b8069f0dd4290eed5f6f2d3b1fad1e3b2cd78be5470cdc6e7f8df40bdbc",
+      "slide-04.jpg": "76d5d67c82a988364334abd9eb9ade9fb49b63306d5760e29398eaeb0c2aeba3",
+      "slide-05.jpg": "9163767c35040966e586c7e925188975bc83d4930901be5a6a729662378868b5"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-04-4",
+    "brand": "sin",
+    "date": "2027-01-04",
+    "slot": 4,
+    "title": "POV: you park while everyone is watching.",
+    "folder": "queue/sin/2027-01-04/carousel-4",
+    "sha256": {
+      "carousel.json": "00ff2388c610532b185993f86d2d5b7252718e5e97501c5316a7da43f95408dc",
+      "slide-01.jpg": "2fd97ce614eb2b575a8329676a5a74309285800cdbcfd8bedffc39fca1b3931b",
+      "slide-02.jpg": "f4f4394e33f07f184645061caf34fe3401b4e83aa53954408aed2ad1173b4f0a",
+      "slide-03.jpg": "e22d6a90d7b06458a19cb43722bd5679b27697a7a9c22609fb0ac8e0e0f22b7b",
+      "slide-04.jpg": "f562266f4d35fcdcda77fc5280c32c521cc9105f26537b2463c390772eda3f01",
+      "slide-05.jpg": "4e552ee84ceab8f56df14ce574604d369b79e76effe74b5e40f58da6ffcc4277"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "5c7d21566e676c54c131f30e5abd4cd8c74c770bcf4637ce7760190cba62c7b5",
+      "reel.json": "aec64262ec04bd10e081227994a13fabefafcab1551b3fc2301000b6064774c7",
+      "cover.jpg": "318e386c2ba1b6ebb7b41c6fe5953cdd899e05bfd6342bbe6fd976285cdac4bb"
+    },
+    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 12.7 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-04-5",
+    "brand": "sin",
+    "date": "2027-01-04",
+    "slot": 5,
+    "title": "POV: it worked all night. Then investors arrived.",
+    "folder": "queue/sin/2027-01-04/carousel-5",
+    "sha256": {
+      "carousel.json": "6d5f1a1cc0cf1b067f1d9a8032681eecd76261c1b460a05eda32ed2f03bde2ef",
+      "slide-01.jpg": "c0bafce8b462ef792784210677df47cb46f63b96bae48a394f2988ff24238f46",
+      "slide-02.jpg": "b17268425c2fb591b68f972d7d2a27f34b6b7119f2efe830a89a51eef473ac99",
+      "slide-03.jpg": "802967f0b8016c283307fc5a8c9df820c96a269cafafe4f0b1504dd94a532994",
+      "slide-04.jpg": "5e03b85d588440d8f8638614a305e9f198c8cf76e5788ff89afba6dbb2d544b2"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-04-6",
+    "brand": "sin",
+    "date": "2027-01-04",
+    "slot": 6,
+    "title": "A sixth grader named this Mars robot.",
+    "folder": "queue/sin/2027-01-04/carousel-6",
+    "sha256": {
+      "carousel.json": "8064b0fdd37cb1139ef82c71462618341a89d7ffd70cd76b77ab7868dd310ca2",
+      "slide-01.jpg": "c33f9ce7860b877ee33b01494f31da4acc18dce42d19efb80345fd02a1c0778c",
+      "slide-02.jpg": "6c32916c8a9d282b5c2814b9e3d9f56a55064549cc524655d3b06723ef1bcf0d",
+      "slide-03.jpg": "821906f50b7723fc536024b1ca8de735cf7572f2df20165b7f908d3a86013a3f",
+      "slide-04.jpg": "046739dc06402bf37f49a97d874b73a83d7c14f35cf8942b472b117175261134"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, no face or word cut, real photos only.",
+    "market_timezone": "Europe/Paris"
   }
 ]

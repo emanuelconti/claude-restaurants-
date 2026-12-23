@@ -36,7 +36,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT))
-HANDLE = {'sp': '@socialperks.es', 'sin': '@sowld_robotics'}
+HANDLE = {'sp': '@trysocialperks', 'sin': '@sowld_robotics'}
 LOOK = {'sp': 'sp', 'sin': 'sowld'}
 ZONE = {'sp': 'Europe/Madrid', 'sin': 'Europe/Paris'}
 HOSTS = ('https://images.pexels.com/photos/', 'https://images.unsplash.com/photo-', 'https://images-assets.nasa.gov/',
