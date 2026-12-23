@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2026-12-29",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "These robots elect their own boss.",
+ "points": [
+  "3 small rovers,|made for the Moon.",
+  "They pick a leader.|It splits the work.",
+  "No meetings.|No emails."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-29/boss-1.jpg#crop=0.6,0,1,1",
+  "editorial/sources/2026-12-29/boss-2.jpg#crop=0.12,0,0.55,0.78",
+  "editorial/sources/2026-12-29/boss-3.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2026-12-29/boss-4.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2026-12-29/boss-5.jpg#crop=0.45,0,0.95,1"
+ ],
+ "cta": {
+  "title": "Send this to your boss.",
+  "line": "We dare you."
+ },
+ "body": "CADRE, by NASA's Jet Propulsion Laboratory. Each rover is about the size of a carry-on suitcase. People on Earth give the team a goal, and the rovers decide between them who does what.\n\nWould you vote for your boss? Careful, they may read this.",
+ "tags": "#robotics #moon #nasa #engineering #robot",
+ "credits": [
+  {
+   "by": "NASA/JPL: JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA JPL, CADRE"
+ ],
+ "text_y": 0.08,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL: JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD"
+ ]
+}

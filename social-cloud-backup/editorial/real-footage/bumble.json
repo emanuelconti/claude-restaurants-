@@ -1,0 +1,221 @@
+{
+ "brand": "sin",
+ "title": "This robot moved to space before you did.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This robot|moved to space|before you did.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 137.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 47.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 170.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 188.5
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 149.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.65,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.65,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 233.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "bees.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 77.0
+  }
+ ],
+ "say": [
+  {
+   "text": "This robot moved to space before you did.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "First, people built it by hand.",
+   "pause": 0.3,
+   "caps": [
+    "First, people|built it by hand."
+   ]
+  },
+  {
+   "text": "Then they checked how loud it is.",
+   "pause": 0.3,
+   "caps": [
+    "Then they checked|how loud it is."
+   ]
+  },
+  {
+   "text": "Because astronauts sleep up there.",
+   "pause": 0.45,
+   "caps": [
+    "Because astronauts|sleep up there."
+   ]
+  },
+  {
+   "text": "Three went up. Bumble, Honey and Queen.",
+   "pause": 0.4,
+   "caps": [
+    "Three went up.",
+    "Bumble, Honey|and Queen."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Their job? The boring chores.",
+   "pause": 0.45,
+   "caps": [
+    "Their job?",
+    "The boring chores."
+   ]
+  },
+  {
+   "text": "Which chore would you give them?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Which chore|would you give them?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 119,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

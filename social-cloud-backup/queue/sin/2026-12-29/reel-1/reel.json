@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "title": "These robots elect their own boss.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.53,
+  "caption": "These robots elect their own boss.\n\nCADRE, by NASA's Jet Propulsion Laboratory. Each rover is about the size of a carry-on suitcase. People on Earth give the team a goal, and the rovers decide between them who does what.\n\nWould you vote for your boss? Careful, they may read this.\n\nSource: NASA JPL, CADRE.\n\n#robotics #moon #nasa #engineering #robot",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA JPL, CADRE"
+  ],
+  "footage": [
+    "NASA/JPL: JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL: JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

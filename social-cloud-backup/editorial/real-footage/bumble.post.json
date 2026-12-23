@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2026-12-29",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "title": "This robot moved to space before you did.",
+ "points": [
+  "People built it|by hand.",
+  "Then checked|how loud it is.",
+  "3 went up. Bumble,|Honey and Queen."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-29/bumble-1.jpg#crop=0.38,0,0.88,1",
+  "editorial/sources/2026-12-29/bumble-2.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2026-12-29/bumble-3.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2026-12-29/bumble-4.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2026-12-29/bumble-5.jpg#crop=0.2,0,0.7,1"
+ ],
+ "cta": {
+  "title": "Which chore would you give them?",
+  "line": "One each."
+ },
+ "body": "Astrobee, NASA's flying cubes. Bumble and Honey reached the space station in April 2019, Queen that summer. They float around on little fans, take pictures and help keep track of things.\n\nThe lab in these pictures is on Earth, in California and Texas.\n\nOurs would start with the bins.",
+ "tags": "#robotics #space #iss #nasa #robot",
+ "credits": [
+  {
+   "by": "NASA Ames: ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA, Astrobee"
+ ],
+ "text_y": 0.1,
+ "box": "black",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA Ames: ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb"
+ ]
+}

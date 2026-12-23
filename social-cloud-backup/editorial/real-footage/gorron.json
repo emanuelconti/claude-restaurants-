@@ -1,0 +1,222 @@
+{
+ "brand": "sp",
+ "title": "Spain has a word for friends who never pay.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Spain has a word|for friends|who never pay.",
+  "to": "say:2-0.03",
+  "y": 0.68,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42592.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m43256.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m12118.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 10.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m18299.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m42139.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m43254.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.1
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m43262.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.1
+  }
+ ],
+ "say": [
+  {
+   "text": "Spain has a word for friends who never pay.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "El gorrón.",
+   "pause": 0.45,
+   "caps": [
+    "“El gorrón.”"
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "The bill comes? Bathroom.",
+   "pause": 0.4,
+   "caps": [
+    "The bill comes?",
+    "Bathroom."
+   ]
+  },
+  {
+   "text": "The card? In the other jacket.",
+   "pause": 0.4,
+   "caps": [
+    "The card?",
+    "In the other jacket."
+   ]
+  },
+  {
+   "text": "I'll get the next one!",
+   "pause": 0.4,
+   "caps": [
+    "“I'll get|the next one!”"
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "There is no next one.",
+   "pause": 0.5,
+   "caps": [
+    "There is|no next one."
+   ]
+  },
+  {
+   "text": "No names. Just send it.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "No names.|Just send it.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 115,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

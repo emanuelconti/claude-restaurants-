@@ -1,144 +1,213 @@
 {
  "brand": "sp",
- "title": "«El año que viene, menos bares.»",
- "voice": "es-ES-AlvaroNeural",
- "rate": "+4%",
- "hook": {
-  "text": "«El año que viene, menos bares.»",
-  "to": "say:2",
-  "y": 0.7,
-  "size": 104
- },
- "say": [
-  {
-   "text": "El año que viene, menos bares.",
-   "at": 0.15,
-   "show": false,
-   "pause": 1.5
-  },
-  {
-   "text": "Lo dijiste el año pasado.",
-   "pause": 0.35,
-   "caps": [
-    "Lo dijiste",
-    "el año pasado."
-   ]
-  },
-  {
-   "text": "Y el anterior.",
-   "pause": 0.5,
-   "caps": [
-    "Y el anterior."
-   ]
-  },
-  {
-   "text": "Propósito realista: los mismos bares, mejor compañía.",
-   "pause": 0.4,
-   "caps": [
-    "Propósito realista:",
-    "los mismos bares,",
-    "mejor compañía."
-   ]
-  },
-  {
-   "text": "Mándaselo a quien lo va a decir hoy.",
-   "pause": 0.2,
-   "caps": [
-    "Mándaselo a quien",
-    "lo va a decir hoy."
-   ]
-  }
- ],
- "hold": 1.0,
+ "title": "“Next year, fewer bars.” Sure.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
  "caps_y": 0.7,
+ "hook": {
+  "text": "“Next year,|fewer bars.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
  "shots": [
   {
    "at": 0,
-   "clip": "mk51534.mp4",
-   "from": 0.1,
-   "crop": [
-    620,
-    0,
-    607,
-    1080
+   "clip": "m51534.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": "say:1+1.6",
+   "clip": "m51534.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m8709.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m344.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m51529.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m8711.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m51537.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  }
+ ],
+ "say": [
+  {
+   "text": "Next year, fewer bars.",
+   "pause": 1.2,
+   "show": false
+  },
+  {
+   "text": "You said that last year.",
+   "pause": 0.3,
+   "caps": [
+    "You said that|last year."
    ]
   },
   {
-   "at": 1.95,
-   "clip": "mk51534.mp4",
-   "from": 7.7,
-   "punch": 0.06,
-   "crop": [
-    600,
-    0,
-    607,
-    1080
+   "text": "And the year before.",
+   "pause": 0.45,
+   "caps": [
+    "And the|year before."
    ]
   },
   {
-   "at": "say:2-0.05",
-   "clip": "mk8709.mp4",
-   "from": 4.0,
-   "punch": 0.05,
-   "crop": [
-    0,
-    0,
-    1080,
-    1920
+   "text": "So, a plan you can keep.",
+   "pause": 0.3,
+   "caps": [
+    "So, a plan|you can keep."
    ]
   },
   {
-   "at": "say:3-0.05",
-   "clip": "mk4043.mp4",
-   "from": 2.0,
-   "punch": 0.05,
-   "crop": [
-    900,
-    0,
-    607,
-    1080
-   ]
+   "text": "Same bars. Better company.",
+   "pause": 0.45,
+   "caps": [
+    "Same bars.",
+    "Better company."
+   ],
+   "style": "accent"
   },
   {
-   "at": "say:4-0.05",
-   "clip": "mk4043.mp4",
-   "from": 8.0,
-   "punch": 0.05,
-   "crop": [
-    560,
-    0,
-    607,
-    1080
-   ]
-  },
+   "text": "Send this to whoever says it on Thursday.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
   {
-   "at": "say:4+2.35",
-   "clip": "mk51538.mp4",
-   "from": 2.0,
-   "punch": 0.05,
-   "crop": [
-    250,
-    0,
-    607,
-    1080
-   ]
-  },
-  {
-   "at": "say:5-0.05",
-   "clip": "mk51532.mp4",
-   "from": 0.85,
-   "punch": 0.05,
-   "crop": [
-    760,
-    0,
-    607,
-    1080
-   ]
+   "text": "Send this to whoever|says it on Thursday.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
   }
  ],
  "music": {
   "brand": "sp",
-  "seed": 36,
-  "gain": 0.4
+  "seed": 113,
+  "gain": 0.35
  }
 }

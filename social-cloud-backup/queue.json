@@ -27616,5 +27616,263 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-8.json; cards you-are-not-alone-4. Looked at the first and last slide and one frame a second of the film: the print is readable, few words, last slide with one easy action.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 4
+  },
+  {
+    "id": "sp-2026-12-29-1",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 1,
+    "title": "“Next year, fewer bars.” Sure.",
+    "folder": "queue/sp/2026-12-29/carousel-1",
+    "sha256": {
+      "carousel.json": "adf048352d29e3e68037f5873b2c9efa656abe216028d36a57013e7123ea4db4",
+      "slide-01.jpg": "642b41c817a39b146f2bd97f11a91eb970efa271d95151c183fe6e3cfbca6843",
+      "slide-02.jpg": "b677227b3745fa7c54521216ec05821390d5f2dabfa594af0bab3a33aee07a75",
+      "slide-03.jpg": "3f4616c5687d6181e25e70fecdddf132d4121d2fe1601178c9ddc637bb94de2f",
+      "slide-04.jpg": "7bf930aa4984dbe75f9e2acc36a055738d2d4fe594e433dba9ef753e5db38406"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "b3370f4dee9a38dd5471d771b9c36d0e9e794033f2fd1dec5fa0f79c3510cac4",
+      "reel.json": "5e38856d5238618cc996537af6398f46a16f1d059089da01e1291f841bee3a2c",
+      "cover.jpg": "29cbb654f6724c4015e58f391d196089daa0e2a825778610335a0e330c3208d7"
+    },
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 13.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-29-2",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 2,
+    "title": "3 signs the paella is a trap.",
+    "folder": "queue/sp/2026-12-29/carousel-2",
+    "sha256": {
+      "carousel.json": "59f5a53f3ff98665889861a48ccda6ec7d813031befe09f395e2967aed445281",
+      "slide-01.jpg": "c0326bf5e60d0f1d0f5093d6d6f7fcf75a4b6890871767aad8c3cfdaa9cf056f",
+      "slide-02.jpg": "1cbd03b86b0da3a9b6cff2464dc1cc96d639cc416db9ad42e2e585c6af8ee960",
+      "slide-03.jpg": "d7530b393b7465a739521c7d088f38e183bfd6ad9326601e0941fa82cc217afc",
+      "slide-04.jpg": "7645d5c3a392f29999395d23391a84d2e7ce97c3e4c76c94fc2f8d06fd174038",
+      "slide-05.jpg": "58c69b818d1f69024b5fddf876e527cbedd5b3e5a80c747648bc1f1703c0f187"
+    },
+    "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-29-3",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 3,
+    "title": "Spain has a word for friends who never pay.",
+    "folder": "queue/sp/2026-12-29/carousel-3",
+    "sha256": {
+      "carousel.json": "1893912a3e703a33893e13972d280a4bd6210336abf86e3e6caa60972805b9d0",
+      "slide-01.jpg": "92b63a47c4cfba3f9aebd2df003059d8b06d70d6184002772582d1ed2e0a5854",
+      "slide-02.jpg": "774c387ff6aee7a0c1436aee1f1067f7491bc6adf9753efdd2277e2486470fa3",
+      "slide-03.jpg": "8ca2300f70bd4e8b381de60f30bb46613a3e774393e3b4005a2eca6fd829ab61",
+      "slide-04.jpg": "a229a2b4c3b2f2e09a69ea5fec41325df96e50ca15fa28f48cac07d54b32fa95",
+      "slide-05.jpg": "799df2b10c612941f843e2e1066015af7fdda773b21897db73dab77bc2e4a1d1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "73db3d28dfd9dee60d89ae992f7618541ce27c44baad901d5e4cac1685c09857",
+      "reel.json": "ea432b4d60a891cd377dc04d983c787c17445b33492aaec77f396bd098b9a883",
+      "cover.jpg": "6129500aac6b5c90ef9693733cb38f2a686f085d915ca75936153bb8b34c6890"
+    },
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 14.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-29-4",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 4,
+    "title": "POV: es 29 y no sabes qué día es.",
+    "folder": "queue/sp/2026-12-29/carousel-4",
+    "sha256": {
+      "carousel.json": "a35877c846819bd204c80b9e9b3f637954782413a0aa8e36ecf70033d0294dac",
+      "slide-01.jpg": "dbe59384ab423df572d333e6b8bbaa3843a68ebc5153bdb4926d66f9961842af",
+      "slide-02.jpg": "085228794ee10b8119fe51d965addc0945ef8bd9b7bf8ca822d3d65f04e45550",
+      "slide-03.jpg": "35676567ce91285a93344dd37e7568505dfb70454682e3ade8d9ba67f0510d15",
+      "slide-04.jpg": "d816168c525edaf04495c08a7d532f87a5fa11d91e8399a93966c47b8ad9ef68",
+      "slide-05.jpg": "7155ab157871ed4afc54f22ad23b5ad3f9b561834f9e69a72cb314e07ef69ef7"
+    },
+    "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-29-5",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 5,
+    "title": "“Let's do this more often.” See you in 2028.",
+    "folder": "queue/sp/2026-12-29/carousel-5",
+    "sha256": {
+      "carousel.json": "1ac28bbeb70743ce5bc57c19982e22d055d9275359a275671d94b2289a06c2f7",
+      "slide-01.jpg": "abd2cb7480dc9c43597119a0a1e2db64cfa07bf30bc4ea6bbc63cf83d4492f2b",
+      "slide-02.jpg": "a0a33c61904d1f620ac17d514f7589a08c6aac338171b286a9b0973376f1b04c",
+      "slide-03.jpg": "bf7863118241380bc5c89ab3bfea8ab48c3580bae78167923507697e71714075",
+      "slide-04.jpg": "d401a4e43a3cfd2929e4dba8cd82452ae254f4d5f2129302903564e1b2a349cf",
+      "slide-05.jpg": "91c60b956e8da04f6631b94b7973957bb45d6454c958edfddef742c843976812"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "8524924ab081dc36ff4abab9a7c34f8e1e2bc4eb6eff5b9df21c213c458e6562",
+      "reel.json": "347b00195251faf995a030fac20ce30e54958b679f144205c9b27a6394a5348f",
+      "cover.jpg": "795ea7b1b48606bba03fa3e8f3a289fa9a737ac0bb670e35a419c63631b6cd6f"
+    },
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 13.7 s 1080x1920 30 fps, mean -18.2 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-29-6",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 6,
+    "title": "Opinión impopular: el mejor bar está en el mercado.",
+    "folder": "queue/sp/2026-12-29/carousel-6",
+    "sha256": {
+      "carousel.json": "e18854de74130b84025e99f7fd4694a34a856e475bbadd2ebe2905f259c9a6e6",
+      "slide-01.jpg": "c2b0b1a1ac777abd502ce40da232d6514b3bef553ed6c22d61b9026c250e964f",
+      "slide-02.jpg": "c06cbd17745c306c577e829c3bac03f21f579fbfe7dbbea2db535a9aa55e827b",
+      "slide-03.jpg": "ca92c47b6bbc62d54b7be53012241f07f52c50e098911ea56b3c27c9ac81f24b",
+      "slide-04.jpg": "d4002e643ff513f21b3fe1f4b3e30c098f83c7a350e3fffa431bc2e4826eca92"
+    },
+    "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-29-1",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 1,
+    "title": "These robots elect their own boss.",
+    "folder": "queue/sin/2026-12-29/carousel-1",
+    "sha256": {
+      "carousel.json": "ca352bf40ade3693c09174258febd8a84217a68d467e52a419365b651962cbfa",
+      "slide-01.jpg": "ea772798a426aeee2d005c6e65c3a0a6d044ba3448cc12747422789db517b1ac",
+      "slide-02.jpg": "4dbbb1b97f4142fe34d02635a70249bf165233a602f4429a285b03723a17d89f",
+      "slide-03.jpg": "02a1154ca778eb8b7e0a300f738abe5d53782c778f51a16e3a1261ec557d9ff5",
+      "slide-04.jpg": "2f1996d9958978238e1e28d207d77d0e0c91df04d067d1dca6bec1ec22ab11d9",
+      "slide-05.jpg": "25f27859599ea0f72f410f8c2cbb87d62d3cd71cbf68238f1c3de8c2c0c35033"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "c9049c08f245a58429c7c0ba6bea0a57f5599f57c2cc62c60965f50fafd73da0",
+      "reel.json": "abb37eead0c0a8a145065e166cfaca524e3731e0c1f3a7261699358f292cf424",
+      "cover.jpg": "e392c91b75177514d0691f9bb8727e416052a9bb58b4962228f78b1059146045"
+    },
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 14.5 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-29-2",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 2,
+    "title": "This robot writes Morse code on Mars.",
+    "folder": "queue/sin/2026-12-29/carousel-2",
+    "sha256": {
+      "carousel.json": "364f47f83ad3f79d9be32f70cd49705500ab8b04c1ad84cfd58e7d3304855f08",
+      "slide-01.jpg": "2d91543086c09dd27df21a57eec10785d30ac406aac5ef24110b5452a1afa348",
+      "slide-02.jpg": "9e02eb1d7594d0a89995f41483c4b6c47c9499344fec3e74f0a7759df7f671e8",
+      "slide-03.jpg": "7c9b5796ffb568c192adc1458011fa8058260b1e49aea6650dfcbb1a3434dd85",
+      "slide-04.jpg": "8571e0da65cdaf169025254e02dcdfeb5e17d8fd16cf5444660cfb42d9684a35",
+      "slide-05.jpg": "784d5e9d774f6d6a214b94e8ab126b72f2da32513a975155ae93e4acb2254842"
+    },
+    "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-29-3",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 3,
+    "title": "Stop saying “AI-powered”. Say what it does.",
+    "folder": "queue/sin/2026-12-29/carousel-3",
+    "sha256": {
+      "carousel.json": "4799c6658e8060b49e4f8ece4ea625e81da5787f900f1d488d0dc9c12c6afb86",
+      "slide-01.jpg": "9cf6a8dfddc95724663159dadf4191b3468bf6e789ea9e3dc5fcc97c5bff80ef",
+      "slide-02.jpg": "aee23f06906057fcd3876ad61afe51abd512c0a7eab5850976e71266cdbba2b0",
+      "slide-03.jpg": "b84eea9cb108d4b105b47b1c2b91f9e79396ae440aa8a5103119512661563900",
+      "slide-04.jpg": "4479ba07af4862abd97febdc8f8e296ac0c7009006093cb7a44a295e78e8043e"
+    },
+    "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2026-12-29-4",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 4,
+    "title": "This Moon robot is driven with a game controller.",
+    "folder": "queue/sin/2026-12-29/carousel-4",
+    "sha256": {
+      "carousel.json": "bd147be537d7f0624b1984cfa4b3d7212b11fd1383d1f941c359398efd8cb64c",
+      "slide-01.jpg": "ffd7cc7f1a6f8299d8d0c13d96e70036b81dbafd2d24ff6fa441241d9a66bf14",
+      "slide-02.jpg": "2713b71084f744631215c779e85cadd959efab4c9c6cf6d87a007b24a2a2be8f",
+      "slide-03.jpg": "29646e372a8133772bae44bd29316f790571ee9a90d81b4ff4acd82d7884dca1",
+      "slide-04.jpg": "6089ac354fabae50dc1d42ae749f9b2a7d58420b1642778168807e487bdc4c3e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "f76dfe7b1eabadf136f81ec62cd7c2faaf6bca2366633ae310440c33fca70507",
+      "reel.json": "90083b7e407af18a8d991b70821650764d475627996b987707871cd4cf959216",
+      "cover.jpg": "4ba0cbcc22d93966ec29d05896d381ffac70b8722f1653b801b299a3da26b06a"
+    },
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 14.2 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-29-5",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 5,
+    "title": "This robot moved to space before you did.",
+    "folder": "queue/sin/2026-12-29/carousel-5",
+    "sha256": {
+      "carousel.json": "f017a195b4ce57ddd069727212e6e952a8346eee9ccee14f37f1507c1bda5f97",
+      "slide-01.jpg": "196b46d535d9776983c18942663b1f9d09677daf040b115e378f60e4b45f0225",
+      "slide-02.jpg": "968f3628651d661b49f60bf00907c6043f621464d86b33f58d9c71e194b2fec8",
+      "slide-03.jpg": "7e561725d475011d5a982ea7490cf45848c5158e21e1ae6f6ec5aec9f7993acb",
+      "slide-04.jpg": "d37f5e00ed555be3fa7739489447778d260a3596213a259e1f8a2e0e03dc2440",
+      "slide-05.jpg": "2228c4358649bda43f9be02e351b3c5f0a771776e933324f8f64951db81e23af"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "576a546095223fa16967064bb714edaf8c766391ea3c34178293b1e7dd52a73b",
+      "reel.json": "6400b5ac20063d4582b7ffebe22c6c0cca32e76e1bf62adf77027c9489f5d0ae",
+      "cover.jpg": "91ec77f4b64b81982897c4d995a64987816f3f938ec9de501bba2d552e9d4634"
+    },
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 17.6 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sin-2026-12-29-6",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 6,
+    "title": "This NASA robot dog has its own doghouse.",
+    "folder": "queue/sin/2026-12-29/carousel-6",
+    "sha256": {
+      "carousel.json": "131e3e5f7db4aac1cec02b280117dfe8af3b07cdf007a374c40f0abf664534bd",
+      "slide-01.jpg": "b5ef157cbdb562ed005fb899bb63ce437ee18271464790de9a4831627443eae4",
+      "slide-02.jpg": "dc695233b8f08945e18f6cc045a1e3ed1075695be473464a5a148a82c93fe71c",
+      "slide-03.jpg": "2acef5a2117893f0510bc2d9200cbb126ef2f728725f26b2d18741d0b219d02c"
+    },
+    "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
+    "market_timezone": "Europe/Paris"
   }
 ]

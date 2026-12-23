@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "title": "This Moon robot is driven with a game controller.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.2,
+  "caption": "This Moon robot is driven with a game controller.\n\nRASSOR, tested at NASA's Kennedy Space Center in June 2019. Two drums dig at the same time in opposite directions, so the light robot does not push itself away.\n\nWhich game trained you for this job?\n\nSource: NASA Kennedy Space Center.\n\n#robotics #gaming #moon #nasa #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 11,
+  "slot": 4,
+  "sources": [
+    "NASA Kennedy Space Center"
+  ],
+  "footage": [
+    "NASA Kennedy: KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817"
+  ],
+  "credits": [
+    {
+      "by": "NASA Kennedy: KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

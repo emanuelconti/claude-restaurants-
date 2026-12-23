@@ -1,0 +1,33 @@
+{
+  "title": "This robot writes Morse code on Mars.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This robot writes Morse code on Mars.\n\nCuriosity was built at the Jet Propulsion Laboratory. JPL. So its wheels print those three letters in the dust, in Morse, at every turn.\n\nIt is also useful: the rover photographs its own tracks to check how far it really moved.\n\nBest signature in engineering. Fight us.\n\nSource: NASA/JPL, Curiosity, 2012.\n\n#mars #curiosity #nasa #robotics #engineering",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/PIA21486/PIA21486~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA16112/PIA16112~orig.jpg#crop=0.1,0.25,0.9,1",
+    "https://images-assets.nasa.gov/image/PIA16111/PIA16111~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA16093/PIA16093~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA20169/PIA20169~orig.jpg#crop=0.3,0.12,0.7,0.6"
+  ],
+  "photo_credits": "NASA/JPL-Caltech: PIA21486, PIA16112, PIA16111, PIA16093, PIA20169 (NASA media, public domain)",
+  "look": "punch (owner 21 December 2026)",
+  "date": "2026-12-29",
+  "slot": 2,
+  "format": 7,
+  "layout": "punch",
+  "box": "white",
+  "points": [
+    "The holes in its wheels are letters.",
+    "J, P, L. Over and over.",
+    "It uses them to see how far it drove."
+  ],
+  "sources": [
+    "NASA/JPL, Curiosity, 2012"
+  ]
+}
