@@ -106,8 +106,8 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 @media (max-width:350px){.sx-hd .sx-logo b span+span{display:none}}
 
 /* ---------- hero: the Earth at night ---------- */
-.sx-hero{position:relative;isolation:isolate;overflow:hidden;background:#04070d;color:#f2f0e8;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:110px 0 64px;
-  --gs:min(102vh,57vw);--gx:75%;--gy:53%}
+.sx-hero{position:relative;isolation:isolate;overflow:hidden;background:#04070d;color:#f2f0e8;min-height:calc(var(--sp-vh) * 100);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:110px 0 64px;
+  --gs:min(calc(var(--sp-vh) * 102),57vw);--gx:75%;--gy:53%}
 .sx-stars{position:absolute;inset:0;z-index:-3;pointer-events:none;opacity:.9;
   background-image:
    radial-gradient(1px 1px at 7% 13%,rgba(255,255,255,.75),transparent 98%),radial-gradient(1px 1px at 19% 61%,rgba(255,255,255,.45),transparent 98%),
@@ -142,14 +142,15 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 @media (min-width:900px) and (max-width:1199px){.sx-hero{--gx:79%}}
 @media (max-width:899px){
-  .sx-hero{justify-content:flex-start;padding:104px 0 calc(var(--gs) * .76);--gs:min(116vw,62svh);--gx:50%}
+  .sx-hero{justify-content:flex-start;padding:104px 0 calc(var(--gs) * .76);--gs:min(116vw,calc(var(--sp-vh) * 62));--gx:50%}
   .sx-globe{top:auto;bottom:calc(var(--gs) * -.2)}
   .sx-h1{font-size:clamp(36px,9.6vw,46px);margin-top:18px}
   .sx-lead{font-size:16px;margin-top:18px}
   .sx-ctas{margin-top:26px}
   .sx-city{font-size:9.5px}
 }
-@media (max-width:899px) and (max-height:700px){.sx-hero{padding-top:92px}.sx-lead{font-size:15px;line-height:1.55}}
+/* sx-low: a screen of 700 px or less when the page opened (parts/viewport.js), never a max-height query: an app's bars switch it on and off */
+@media (max-width:899px){html.sx-low .sx-hero{padding-top:92px}html.sx-low .sx-lead{font-size:15px;line-height:1.55}}
 
 /* ---------- thesis ---------- */
 .sx-thesis{position:relative;display:flow-root;background:#04070d;color:#f2f0e8;padding:0 0 clamp(96px,11vw,168px)}
@@ -169,8 +170,8 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-copy .sx-pill{margin-top:34px}
 
 /* ---------- triptych: three columns, the middle one opens to the whole screen (as on Pampero Offshore) ---------- */
-.sx-tri{position:relative;height:260vh;background:#000;color:#f2f0e8}
-.sx-tri-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;background:#000}
+.sx-tri{position:relative;height:calc(var(--sp-vh) * 260);background:#000;color:#f2f0e8}
+.sx-tri-pin{position:sticky;top:0;height:calc(var(--sp-vh) * 100);overflow:hidden;isolation:isolate;background:#000}
 .sx-tri-col{position:absolute;top:0;bottom:0;margin:0;overflow:hidden;background:#0b0f16}
 .sx-tri-col img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .sx-tri-l{left:0;width:calc(33.333% - 3px)}
@@ -183,10 +184,10 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-tri-txt .sx-h2 em{display:block}
 .sx-tri-cap{position:absolute;left:0;right:0;bottom:16px;margin:0;text-align:center;font-size:10.5px;letter-spacing:.08em;color:rgba(242,240,232,.45)}
 .sx-tri.sx-anim .sx-tri-col,.sx-tri.sx-anim .sx-tri-c img,.sx-tri.sx-anim .sx-tri-txt,.sx-tri.sx-anim .sx-tri-shade{will-change:transform,opacity}
-@media (max-width:899px){.sx-tri{height:230vh}}
+@media (max-width:899px){.sx-tri{height:calc(var(--sp-vh) * 230)}}
 /* without motion: the open state, no pinning */
 html.sw-rm .sx-tri{height:auto}
-html.sw-rm .sx-tri-pin{position:relative;height:90vh}
+html.sw-rm .sx-tri-pin{position:relative;height:calc(var(--sp-vh) * 90)}
 html.sw-rm .sx-tri-c,html.sw-rm .sx-tri-c img{transform:none!important}
 html.sw-rm .sx-tri-l,html.sw-rm .sx-tri-r{display:none}
 html.sw-rm .sx-tri-shade,html.sw-rm .sx-tri-txt{opacity:1!important}
@@ -301,7 +302,7 @@ html.sx-js .sx-rv.sx-in{opacity:1;transform:none}
 html.sw-rm .sx-rv{opacity:1!important;transform:none!important;transition:none!important}
 
 /* ---------- partner call: full-bleed photo with a glass card ---------- */
-.sx-cta{position:relative;isolation:isolate;min-height:88vh;min-height:88svh;display:flex;align-items:flex-end;color:#f2f0e8;background:#0b0f16;overflow:hidden}
+.sx-cta{position:relative;isolation:isolate;min-height:calc(var(--sp-vh) * 88);display:flex;align-items:flex-end;color:#f2f0e8;background:#0b0f16;overflow:hidden}
 .sx-cta-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2}
 .sx-cta:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,7,13,.35) 0%,rgba(4,7,13,.2) 35%,rgba(4,7,13,.9) 100%)}
 .sx-cta-in{width:100%;max-width:1200px;margin:0 auto;padding:120px 24px clamp(48px,7vw,96px);box-sizing:border-box}
