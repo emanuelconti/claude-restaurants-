@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-23 20:13 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-23 20:59 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -44,10 +44,10 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 Followers: 13 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 20 posts, 2 in all, median 0, 18 at zero.
+**instagram** (likes, comments, shares): 21 posts, 2 in all, median 0, 19 at zero.
 - best: 1 · WABOT-1, the 1973 humanoid that walked and talked
 - best: 1 · Ask one customer for honest feedback
-- median by kind: Reel* 0 (n=8, best 1), carousel 0 (n=12, best 1)
-- median by format: 10* 0 (n=1, best 0), 12* 0 (n=3, best 0), 7* 0 (n=2, best 0)
-- median by layout: film-dark* 1 (n=1, best 1), other* 0 (n=7, best 1), footage* 0 (n=1, best 0), native* 0 (n=2, best 0), punch* 0 (n=3, best 0), voicepaper* 0 (n=5, best 0)
+- median by kind: Reel* 0 (n=8, best 1), carousel 0 (n=13, best 1)
+- median by format: 10* 0 (n=1, best 0), 12* 0 (n=4, best 0), 7* 0 (n=2, best 0)
+- median by layout: film-dark* 1 (n=1, best 1), other* 0 (n=7, best 1), footage* 0 (n=1, best 0), native* 0 (n=3, best 0), punch* 0 (n=3, best 0), voicepaper* 0 (n=5, best 0)
 - median by hour: 18* 1 (n=1, best 1), 13* 0 (n=4, best 1), 12* 0 (n=6, best 0), 16* 0 (n=1, best 0), 17* 0 (n=5, best 0), 19* 0 (n=1, best 0)

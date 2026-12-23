@@ -61,7 +61,7 @@
     "sin": {
       "timezone": "Europe/Paris",
       "market_date": "2026-12-23",
-      "days_covered_including_today": 1,
+      "days_covered_including_today": 7,
       "coverage": [
         {
           "date": "2026-12-23",
@@ -72,30 +72,24 @@
         },
         {
           "date": "2026-12-24",
-          "queued_items": 7,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-24-8: Rejected for its look by the owner (22 December 2026, in chat: the real-footage Reels of the other session are better). Not to be published. Replace it with a Reel of real footage (videokit3d/clipreel.py), or remove it from the queue once that day has another Reel."
-          ]
+          "queued_items": 6,
+          "approved_items": 6,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-25",
           "queued_items": 7,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-25-8: Rejected for its look by the owner (22 December 2026, in chat: the real-footage Reels of the other session are better). Not to be published. Replace it with a Reel of real footage (videokit3d/clipreel.py), or remove it from the queue once that day has another Reel."
-          ]
+          "approved_items": 7,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-26",
-          "queued_items": 5,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sin-2026-12-26-8: Rejected for its look by the owner (22 December 2026, in chat: the real-footage Reels of the other session are better). Not to be published. Replace it with a Reel of real footage (videokit3d/clipreel.py), or remove it from the queue once that day has another Reel."
-          ]
+          "queued_items": 7,
+          "approved_items": 7,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-27",
@@ -142,15 +136,15 @@
         },
         {
           "date": "2026-12-26",
-          "queued_items": 8,
-          "approved_items": 8,
+          "queued_items": 12,
+          "approved_items": 12,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2026-12-27",
-          "queued_items": 8,
-          "approved_items": 8,
+          "queued_items": 12,
+          "approved_items": 12,
           "complete": true,
           "review_required": []
         },
