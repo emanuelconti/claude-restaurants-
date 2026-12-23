@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T11:09:29+00:00",
+ "written": "2026-12-23T12:06:56+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -602,20 +602,27 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
      {
       "name": "carousel",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 1,
-      "few_posts": true
+      "few_posts": false
      }
     ],
     "format": [
+     {
+      "name": "10",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
      {
       "name": "12",
       "posts": 1,
@@ -627,8 +634,8 @@
     "layout": [
      {
       "name": "film-dark",
-      "posts": 2,
-      "median": 0.5,
+      "posts": 1,
+      "median": 1,
       "best": 1,
       "few_posts": true
      },
@@ -641,8 +648,8 @@
      },
      {
       "name": "punch",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -671,15 +678,15 @@
      },
      {
       "name": "13",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
      {
       "name": "12",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
