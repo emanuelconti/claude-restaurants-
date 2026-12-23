@@ -26005,5 +26005,53 @@
       "reel.mp4": "f28c306c8e5f3052771d264ef8ffe528bb5d6ee791a09c7f3c05f8ca9cc5d1de"
     },
     "reel_qa": "Reel of real moving footage, 6 shots of Christmas trees being decorated, words as typed in the app. Finished film viewed two frames a second: hook on screen from the first frame, no word on a face's eyes, last line stays to the end. Sound level measured, voice not listened to. 13.2 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-23-14",
+    "brand": "gms",
+    "date": "2026-12-23",
+    "slot": 14,
+    "title": "Unpopular opinion: memes are love letters.",
+    "folder": "queue/gms/2026-12-23/carousel-14",
+    "sha256": {
+      "carousel.json": "e3f9e6e7405c940eae135a5653894f18c425b7f5292208afe2edae8d2015c37d",
+      "slide-01.jpg": "67954321f75d38cb6340023b9f99aa15b6987824dfaaf29576140f880c0ca19d",
+      "slide-02.jpg": "9e0a8170df22ceefdf10eb0c452313d23b253cec1c340e608dc385b367ddb23e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping; companion slides looked at.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 14,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "684c8aeea5afc737d432a9dc816408cea8941b1513b2700522e6948cb4d1bf0a",
+      "reel.json": "6809d8ee4fba869fa69b8ef90d48ee18979f4923b40195c91611853848e9c769",
+      "reel.mp4": "ea48ad5ccbea8fb291e51f46a06983a0982cbeb81d1fef4ec7678aa3df08a027"
+    },
+    "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping; companion slides looked at. 15.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-24-13",
+    "brand": "gms",
+    "date": "2026-12-24",
+    "slot": 13,
+    "title": "Santa read your best friend's letter.",
+    "folder": "queue/gms/2026-12-24/carousel-13",
+    "sha256": {
+      "carousel.json": "6b28c3c068b7279fd7c35128b4510d5da33833e9a048e6035316c4a76f583388",
+      "slide-01.jpg": "7991dc0ab69d1fa924ddd5550fcaf8052eb020cb08b38565a0da0a5cf9069548",
+      "slide-02.jpg": "7764a09ce04e919ca263f443ea08636a05d3efba346502c39167a05516d47347"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping; companion slides looked at.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "f99b4031ac21e2f48adfe4f2c51dfe2aca2176a478b0e5cd66f4073934b5583a",
+      "reel.json": "f63900db24827b9afd6b8c1197cf45aaac9a337dc51cb134ab70ce72d34ecd6f",
+      "reel.mp4": "8bbba7ceab23a3ab0e0a85b4707c36d6a683e18cf5afaa4a5dcb1b386bb5ec09"
+    },
+    "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping; companion slides looked at. 13.1 s 1080x1920 30 fps, mean -18.9 dB, peak -4.3 dB."
   }
 ]

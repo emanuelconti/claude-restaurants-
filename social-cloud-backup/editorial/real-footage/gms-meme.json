@@ -1,0 +1,163 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "title": "Unpopular opinion: memes are love letters.",
+ "hook": {
+  "text": "Unpopular opinion:|memes are love letters.",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "8741.mp4",
+   "from": 1.1,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "4805.mp4",
+   "from": 2.0,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "1805.mp4",
+   "from": 5.2,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "51124.mp4",
+   "from": 1.0,
+   "crop": [
+    650,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "8741.mp4",
+   "from": 9.5,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "4898.mp4",
+   "from": 6.0,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "4760.mp4",
+   "from": 0.3,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to your|meme person.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Unpopular opinion: memes are love letters.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Your friend saw something silly.",
+   "caps": [
+    "Your friend saw|something silly."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "And thought of you first.",
+   "caps": [
+    "And thought|of you first."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "No hello. No how are you.",
+   "caps": [
+    "No hello.",
+    "No how are you."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Just a cat falling off a chair.",
+   "caps": [
+    "Just a cat|falling off a chair."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "It means: I miss you.",
+   "caps": [
+    "It means:",
+    "I miss you."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Send this to your meme person.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 67,
+  "gain": 0.35
+ },
+ "grade": null
+}

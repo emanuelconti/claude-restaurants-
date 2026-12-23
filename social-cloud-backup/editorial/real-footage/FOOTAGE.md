@@ -42,6 +42,12 @@ Used by Good Message Studio on 24 December slots 9 to 12, not again before 13 Ja
 Licence read on the pages of 12118, 4856, 44562 and 2721 (the address needs the whole name of the clip, the number alone
 opens a general page); the others passed the 1080p test only. The wrapping hands 101654 to 101676 have no 1080 file: not used.
 
+Used by Good Message Studio on 23 December slot 14 and 24 December slot 13, not again before 13 January: 8741 (laughs at his phone
+in bed), 4805 (man smiles at his phone), 1805 (woman smiles at her phone from second 5), 51124 (hands typing), 4898 and 4760 (laughing
+faces); Santa, all vertical and warm already (no grade): 51343 and 51338 (reads a card), 51339 (fixes his glasses), 51344 (close
+face), 51336 (laughs, hands on his belt), 51342 (gives a present). Licence read on every page except 51344 (1080p test only). Same
+Santa, still unused: 51325 to 51328 and 51335 (wide), 51337, 51340 and 51341 (vertical).
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)

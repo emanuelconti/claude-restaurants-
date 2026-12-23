@@ -1,0 +1,149 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "title": "Santa read your best friend's letter.",
+ "hook": {
+  "text": "Santa read your|best friend's letter.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 104
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "51343.mp4",
+   "from": 0.5,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "51338.mp4",
+   "from": 1.0,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "51339.mp4",
+   "from": 1.5,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "51344.mp4",
+   "from": 2.5,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "51336.mp4",
+   "from": 5.0,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "51342.mp4",
+   "from": 7.0,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Text her.|Santa is watching.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Santa read your best friend's letter.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "She didn't ask for shoes.",
+   "caps": [
+    "She didn't ask|for shoes."
+   ],
+   "pause": 0.28
+  },
+  {
+   "text": "She didn't ask for a bag.",
+   "caps": [
+    "She didn't ask|for a bag."
+   ],
+   "pause": 0.28
+  },
+  {
+   "text": "She asked for one thing.",
+   "caps": [
+    "She asked for|one thing."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "A text back.",
+   "caps": [
+    "A text back."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "From you.",
+   "caps": [
+    "From you."
+   ],
+   "pause": 0.6
+  },
+  {
+   "text": "Text her. Santa is watching.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 61,
+  "gain": 0.35
+ },
+ "grade": null
+}
