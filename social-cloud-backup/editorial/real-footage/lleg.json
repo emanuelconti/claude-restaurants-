@@ -1,13 +1,13 @@
 {
  "brand": "sp",
- "title": "“Estoy llegando.” Y sigue en la cama.",
- "voice": "es-ES-AlvaroNeural",
+ "title": "“On my way.” Still in bed.",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+6%",
  "hold": 0.0,
  "caps_y": 0.67,
  "grade": "clean",
  "hook": {
-  "text": "“Estoy llegando.”",
+  "text": "“On my way.”",
   "to": "say:3-0.03",
   "y": 0.115,
   "size": 100,
@@ -141,14 +141,14 @@
  ],
  "texts": [
   {
-   "text": "Y sigue en la cama.",
+   "text": "Still in bed.",
    "at": "say:2",
    "to": "say:3-0.03",
    "y": 0.205,
    "size": 88
   },
   {
-   "text": "Mándaselo al que siempre está llegando.",
+   "text": "Send it to the one who's always on the way.",
    "at": "say:11",
    "to": 99,
    "y": 0.67
@@ -156,88 +156,89 @@
  ],
  "say": [
   {
-   "text": "Estoy llegando.",
-   "voice": "es-ES-ElviraNeural",
+   "text": "On my way.",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "caps": [
-    "“Estoy llegando.”"
+    "“On my way.”"
    ],
    "pause": 0.15,
    "show": false
   },
   {
-   "text": "Y sigue en la cama.",
+   "text": "Still in bed.",
    "show": false,
    "pause": 0.35
   },
   {
-   "text": "Solo una y me voy.",
-   "voice": "es-ES-ElviraNeural",
+   "text": "Just one, then I'm off.",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "caps": [
-    "“Solo una y me voy.”"
+    "“Just one, then I'm off.”"
    ],
    "pause": 0.22
   },
   {
-   "text": "Son las cinco de la mañana.",
+   "text": "It's five in the morning.",
    "caps": [
-    "Son las cinco",
-    "de la mañana."
+    "It's five",
+    "in the morning."
    ],
    "pause": 0.35
   },
   {
-   "text": "La próxima la pago yo.",
-   "voice": "es-ES-ElviraNeural",
+   "text": "Next one's on me.",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "caps": [
-    "“La próxima la pago yo.”"
+    "“Next one's on me.”"
    ],
    "pause": 0.22
   },
   {
-   "text": "Lo dice desde 2019.",
+   "text": "She's been saying that since 2019.",
    "caps": [
-    "Lo dice desde 2019."
+    "She's been saying that",
+    "since 2019."
    ],
    "pause": 0.35
   },
   {
-   "text": "El lunes empiezo la dieta.",
-   "voice": "es-ES-ElviraNeural",
+   "text": "The diet starts Monday.",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "caps": [
-    "“El lunes empiezo",
-    "la dieta.”"
+    "“The diet starts",
+    "Monday.”"
    ],
    "pause": 0.22
   },
   {
-   "text": "No dijo qué lunes.",
+   "text": "Didn't say which Monday.",
    "caps": [
-    "No dijo qué lunes."
+    "Didn't say which Monday."
    ],
    "pause": 0.4
   },
   {
-   "text": "Hoy es el Día de los Inocentes.",
+   "text": "Today is April Fools' Day in Spain.",
    "caps": [
-    "Hoy es el Día",
-    "de los Inocentes."
+    "Today is April Fools' Day",
+    "in Spain."
    ],
    "pause": 0.15
   },
   {
-   "text": "Tus amigos lo celebran todo el año.",
+   "text": "Your friends celebrate it all year.",
    "caps": [
-    "Tus amigos lo celebran",
-    "todo el año."
+    "Your friends celebrate it",
+    "all year."
    ],
    "pause": 0.45
   },
   {
-   "text": "Mándaselo al que siempre está llegando.",
+   "text": "Send it to the one who's always on the way.",
    "show": false,
    "pause": 1.0
   }

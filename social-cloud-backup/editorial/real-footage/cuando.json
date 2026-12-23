@@ -1,55 +1,55 @@
 {
  "brand": "sp",
- "title": "La pregunta que arruina cualquier comida de Navidad.",
- "voice": "es-ES-AlvaroNeural",
+ "title": "The question that ruins every Christmas lunch.",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+4%",
  "grade": "warm",
  "hook": {
-  "text": "La pregunta que arruina cualquier comida de Navidad.",
+  "text": "The question that ruins every Christmas lunch.",
   "to": "say:2",
   "y": 0.62,
   "size": 96
  },
  "say": [
   {
-   "text": "Hay una pregunta que arruina cualquier comida de Navidad.",
+   "text": "There's one question that ruins every Christmas lunch.",
    "at": 0.15,
    "show": false,
    "pause": 0.4
   },
   {
-   "text": "«Bueno… ¿y tú, para cuándo?»",
+   "text": "So... when is it your turn?",
    "pause": 0.7,
    "caps": [
-    "«Bueno…",
-    "¿y tú,",
-    "para cuándo?»"
+    "“So…",
+    "when is it",
+    "your turn?”"
    ],
    "y": 0.1
   },
   {
-   "text": "Respuesta oficial: masticar. Muy despacio.",
+   "text": "Official answer: chew. Very slowly.",
    "pause": 0.4,
    "caps": [
-    "Respuesta oficial:",
-    "masticar.",
-    "Muy despacio."
+    "Official answer:",
+    "chew.",
+    "Very slowly."
    ],
    "y": 0.1
   },
   {
-   "text": "Y pedir más postre.",
+   "text": "And ask for more dessert.",
    "pause": 0.4,
    "caps": [
-    "Y pedir más postre."
+    "And ask for more dessert."
    ]
   },
   {
-   "text": "Mándaselo a quien hoy la va a oír.",
+   "text": "Send it to whoever will hear it today.",
    "pause": 0.2,
    "caps": [
-    "Mándaselo a quien",
-    "hoy la va a oír."
+    "Send it to whoever",
+    "will hear it today."
    ]
   }
  ],

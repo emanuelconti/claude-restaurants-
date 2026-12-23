@@ -292,6 +292,10 @@ def ask_voice(text, voice, rate):
     import hashlib
     import pickle
     from voicestory import edge_say
+    # Owner's rule (SOCIAL_MARKET_RULES.md): the Spanish synthetic voice sounds fake, so a Reel speaks English.
+    # Spanish stays in the written posts. It had slipped into ten Reels of 24 December to 6 January.
+    if not voice.startswith('en-'):
+        sys.exit(f'{voice}: a synthetic voice speaks English only (SOCIAL_MARKET_RULES.md). Rewrite the lines in English.')
     keep = Path(tempfile.gettempdir()) / 'clipreel-voice' / (hashlib.sha256(f'{voice}|{rate}|{text}'.encode()).hexdigest()[:24] + '.pkl')
     if keep.exists():
         return pickle.loads(keep.read_bytes())

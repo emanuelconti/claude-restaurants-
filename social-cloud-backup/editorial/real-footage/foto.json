@@ -1,54 +1,54 @@
 {
  "brand": "sp",
- "title": "Aquí nadie come hasta que haya foto.",
- "voice": "es-ES-AlvaroNeural",
+ "title": "Nobody eats until there's a photo.",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+4%",
  "grade": "warm",
  "hook": {
-  "text": "Aquí nadie come hasta que haya foto.",
+  "text": "Nobody eats until there's a photo.",
   "to": "say:2",
   "y": 0.62,
   "size": 104
  },
  "say": [
   {
-   "text": "Aquí nadie come hasta que haya foto.",
+   "text": "Nobody eats until there's a photo.",
    "at": 0.15,
    "show": false,
    "pause": 0.35
   },
   {
-   "text": "Primero come el móvil.",
+   "text": "The phone eats first.",
    "pause": 0.35,
    "caps": [
-    "Primero come",
-    "el móvil."
+    "The phone",
+    "eats first."
    ]
   },
   {
-   "text": "Otra, por si acaso.",
+   "text": "One more, just in case.",
    "pause": 0.4,
    "caps": [
-    "Otra,",
-    "por si acaso."
+    "One more,",
+    "just in case."
    ]
   },
   {
-   "text": "¿Y la comida? Fría. Pero preciosa.",
+   "text": "And the food? Cold. But gorgeous.",
    "pause": 0.4,
    "caps": [
-    "¿Y la comida?",
-    "Fría.",
-    "Pero preciosa."
+    "And the food?",
+    "Cold.",
+    "But gorgeous."
    ]
   },
   {
-   "text": "Etiqueta a la fotógrafa oficial de tu mesa.",
+   "text": "Tag the official photographer of your table.",
    "pause": 0.2,
    "caps": [
-    "Etiqueta a la",
-    "fotógrafa oficial",
-    "de tu mesa."
+    "Tag the",
+    "official photographer",
+    "of your table."
    ]
   }
  ],
