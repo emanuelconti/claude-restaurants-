@@ -1,5 +1,5 @@
 {
- "written": "2026-12-23T19:35:06+00:00",
+ "written": "2026-12-23T20:00:46+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -431,10 +431,18 @@
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 26,
-    "total": 3,
+    "total": 4,
     "median": 0.0,
-    "at_zero": 23,
+    "at_zero": 22,
     "best": [
+     {
+      "title": "3 signs you found a real Barcelona bar",
+      "score": 1,
+      "url": "https://www.instagram.com/p/DhQ1qkjjbwH/",
+      "id": "sp-2026-12-22-6",
+      "format": 14,
+      "layout": "punch"
+     },
      {
       "title": "Why you always pick the restaurant with the queue",
       "score": 1,
@@ -450,14 +458,6 @@
       "id": "sp-2026-12-11-1",
       "format": null,
       "layout": "voicestory3d"
-     },
-     {
-      "title": "There's no English word for this.",
-      "score": 1,
-      "url": "https://www.instagram.com/reel/DhQdmVhBHNH/",
-      "id": "sp-2026-12-22-7",
-      "format": 7,
-      "layout": "footage"
      }
     ],
     "kind": [
@@ -472,11 +472,18 @@
       "name": "carousel",
       "posts": 14,
       "median": 0.0,
-      "best": 0,
+      "best": 1,
       "few_posts": false
      }
     ],
     "format": [
+     {
+      "name": "14",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
      {
       "name": "7",
       "posts": 1,
@@ -529,6 +536,13 @@
       "few_posts": true
      },
      {
+      "name": "punch",
+      "posts": 4,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "voicepaper",
       "posts": 7,
       "median": 0,
@@ -558,15 +572,8 @@
      },
      {
       "name": "other",
-      "posts": 9,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "punch",
-      "posts": 3,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -574,6 +581,13 @@
     "hour": [
      {
       "name": "16",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "20",
       "posts": 1,
       "median": 1,
       "best": 1,
@@ -616,13 +630,6 @@
      },
      {
       "name": "19",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "20",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -696,8 +703,8 @@
      },
      {
       "name": "7",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -712,8 +719,8 @@
      },
      {
       "name": "other",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -726,8 +733,8 @@
      },
      {
       "name": "native",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
