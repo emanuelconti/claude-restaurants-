@@ -27792,5 +27792,83 @@
       "cover.jpg": "8e00f3f31d6f42f0ffd82b1814a0c7903466fde9e1a1de993216b70a1ead4374"
     },
     "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-26-3",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 3,
+    "title": "POV: your present is your own hoodie.",
+    "folder": "queue/gms/2026-12-26/carousel-3",
+    "sha256": {
+      "carousel.json": "00bc6398b0560af077014b17eb712bf122117596d09f4d4fab0d09d1d1af411d",
+      "slide-01.jpg": "c0511a1b332c96a4d710cce14e3c81bc4311d4dc9b4044a4223adb5629b0eaaf",
+      "slide-02.jpg": "3699dca8799b2cf270c407d5896f7a8a9cc4f327ca0013240070816a6ca11fcf",
+      "tiktok.mp4": "810e0f66b6abd8edd7675976e9a9f1b9d86d2175e436f590a59319a8cd958aee"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-3.json; cards reviewed-dec05-11. Looked at both slides and eight frames of the film: the whole print can be read, no word over the message, the crop has no white edge",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5
+  },
+  {
+    "id": "gms-2026-12-26-4",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 4,
+    "title": "Unpopular opinion: leftovers beat Christmas lunch.",
+    "folder": "queue/gms/2026-12-26/carousel-4",
+    "sha256": {
+      "carousel.json": "448ff425507f5f2f3b2895cf2016a62b2a6fc3723e0a22d0f86fc32b9278b4ee",
+      "slide-01.jpg": "bf7e93deebd37aafbc0d9a12d7406fa77f9816a4c51cab2082a8d16ffa1e8a5a",
+      "slide-02.jpg": "41d39c99c1f109943c7a61e4aea061fe204ece1bcd51af51825fbbf9aea75bf2",
+      "tiktok.mp4": "301c06f70502175be295ef5ba66e5fce2a279430b76f7c28571382b934065492"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-4.json; cards etlt-flat. Looked at both slides and eight frames of the film: the whole print can be read, no word over the message, the crop has no white edge",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
+  },
+  {
+    "id": "gms-2026-12-26-2",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 2,
+    "title": "What to do on Boxing Day with friends",
+    "folder": "queue/gms/2026-12-26/carousel-2",
+    "sha256": {
+      "carousel.json": "13386574d4f8f527a699a49e1fd80950b6cfa41290e0656a12a03c10d560f86e",
+      "slide-01.jpg": "13eb47c093393e20b3ff8b1408dbd3c8b821ed65d47c040bdb73ba15072c41ed",
+      "slide-02.jpg": "277f11b6be8860f5296eaf67b20b3701627bf5fc1da8163967c2f8a727f62d62",
+      "slide-03.jpg": "a548c322a4b2fe9a4ed03d599d9f362f5126c4691a2984e2992a01e8b647700b",
+      "slide-04.jpg": "8687667cb922462a5c1b7e4f31ded4e346224b17a7acd9cb45f258e377baf925",
+      "slide-05.jpg": "2663c5eb00bda95a65d461848526a826f5c9e453d99637a20036b5a10e5c3697",
+      "tiktok.mp4": "83437197be882ea5d4a51f32782820744aab7d56fe10fda714c1f377f6b8d3fe"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-2.json; cards bekind-pink, peace, reviewed-dec05-15, you-are-not-alone-0. Looked at the five slides and ten frames of the film: every print can be read, no word over a message, no white shop frame at the corners",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7
+  },
+  {
+    "id": "gms-2026-12-26-1",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 1,
+    "title": "How to spot a friend for life",
+    "folder": "queue/gms/2026-12-26/carousel-1",
+    "sha256": {
+      "carousel.json": "f2d0936bf54fd7f14921f2cd9ddfe31014f597c76ea8adaf590636f4f7c3883a",
+      "slide-01.jpg": "6b26d683551b287a51d3d1e733675f68faf73c1c5afc8c0a7422e29c6ee5c051",
+      "slide-02.jpg": "8f5e17cdd45e30e78f97dc2da1392d0bc8a98589106849afe9d64296ad2b1ace"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at fifteen frames, the cover and the companion's two slides: every face clear of words, the drink is taken while the voice says so; sound measured (mean -18 dB, no silence)",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "4d9eb18fc1ffb4c8db1c5d87992fd399170394e46c93fdd46e8607d4a0c94dae",
+      "reel.json": "1523f2127a47efbefb48035f49f800843e5c4452ae9d69947c10a344a2026e8c",
+      "reel.mp4": "a0601d63410b39014b22e697f12d966b59f4e278df04f8a3dd233d3a3934d5b0"
+    },
+    "reel_qa": "Looked at fifteen frames, the cover and the companion's two slides: every face clear of words, the drink is taken while the voice says so; sound measured (mean -18 dB, no silence) 18.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
   }
 ]

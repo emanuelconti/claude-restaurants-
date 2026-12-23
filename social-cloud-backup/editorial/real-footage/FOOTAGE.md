@@ -115,6 +115,9 @@ Used by Good Message Studio on 26 December slots 5 and 7, not again before 15 Ja
 (three friends in a pool), 39777 and 39772 (in bed with a tablet); 39791 (vertical), 39778, 39785 (tablet text on the left: crop from x = 900), 39788 (same woman
 on a sofa with a phone). All passed the 1080p test only: the clip pages answered 429. Free and still unused: 52475, 52509, 52492, 39776, 39797, 39799, 39800.
 
+Used by Good Message Studio on 26 December slot 1 (forlife), not again before 15 January: 43251 (sips, wide eyes, then shows her teeth), 43262
+(a hand takes the green drink away at second 10.5), 43247 (the two sit in silence), 43256 (all four `"grade": "bright"`, the 2160 files). 1080p test only.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
