@@ -1,0 +1,250 @@
+{
+ "brand": "sin",
+ "title": "This robot is training for an alien ocean.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+3%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This robot is training|for an alien ocean.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "swim2.mp4",
+   "from": 52.97,
+   "speed": 0.45,
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "swim2.mp4",
+   "from": 24.35,
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "swim2.mp4",
+   "from": 12.65,
+   "speed": 0.55,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "swim2.mp4",
+   "from": 32.7,
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "swim2.mp4",
+   "from": 44.1,
+   "speed": 0.9,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5+1.95",
+   "clip": "swim2.mp4",
+   "from": 2.1,
+   "speed": 0.42,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "swim2.mp4",
+   "from": 11.4,
+   "speed": 0.85,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6+1.25",
+   "photo": "PIA19048.jpg",
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.12
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "swim2.mp4",
+   "from": 14.55,
+   "speed": 0.6,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "This robot is training for an alien ocean.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "The first tests didn't go well.",
+   "caps": [
+    "The first tests|didn't go well."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "By the time it started to turn, it was hitting the wall.",
+   "caps": [
+    "“By the time it|started to turn,",
+    "it was hitting|the wall.”"
+   ],
+   "style": "accent",
+   "pause": 0.4
+  },
+  {
+   "text": "Same.",
+   "caps": [
+    "Same."
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "More than twenty rounds of tests later, it swims laps by itself.",
+   "caps": [
+    "20+ rounds|of tests later,",
+    "it swims laps|by itself."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Next stop, maybe: the ocean under the ice of Europa.",
+   "caps": [
+    "Next stop, maybe:",
+    "the ocean under|the ice of Europa."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Rate its swimming from one to ten.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Rate its swimming|from 1 to 10.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 92
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 71,
+  "gain": 0.35
+ }
+}

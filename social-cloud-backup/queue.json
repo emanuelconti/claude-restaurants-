@@ -26053,5 +26053,236 @@
       "reel.mp4": "8bbba7ceab23a3ab0e0a85b4707c36d6a683e18cf5afaa4a5dcb1b386bb5ec09"
     },
     "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping; companion slides looked at. 13.1 s 1080x1920 30 fps, mean -18.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-03-1",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 1,
+    "title": "English needs a word for this friend.",
+    "folder": "queue/sp/2027-01-03/carousel-1",
+    "sha256": {
+      "carousel.json": "1f4af282cec51dc77f7f1dc788327bd26482442a0f93f5161f80322ac118ec87",
+      "slide-01.jpg": "6cf0b5a05eea943c9878eb705cca960c05fc85550938b530d87bb35cc596aa46",
+      "slide-02.jpg": "3288fa19e835c0afdb6a78fc85ce5e56f7de4671309fc102fa4c0976043d5316",
+      "slide-03.jpg": "1f368d602935230084a76a2db001e3780a1ce15c2f005db2371d1f85db0ce3d5",
+      "slide-04.jpg": "53e623685ee7d26ed54a1604db5c43132d480acdf17bc356d379b7a224b80731",
+      "slide-05.jpg": "1c4d2b49238aa3c3d5a6f53454bcd15ec0b2fb9fed53a2b494a59e3c03eba730"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "13568a93b7824d6d832a214ac9ea32498c644e2851c53360b86d466be880907b",
+      "reel.json": "4527ebfcc258a992cf79cdd2aebb2597199f10943f44ffd8529b01674b8f43f6",
+      "cover.jpg": "6207573d2440639a190d0656d4798a379809337df25554d669bc322ce584e414"
+    },
+    "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-03-4",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 4,
+    "title": "Cinco amigos. Cinco cafés distintos.",
+    "folder": "queue/sp/2027-01-03/carousel-4",
+    "sha256": {
+      "carousel.json": "06b9929abba27471c36b297067d8b5384ae0c9dc7940846c792eaed7773c20d9",
+      "slide-01.jpg": "a3044c2a36417dd4729e40b37c8f6ffde4e526403833a5683b124ea3d71d8b79",
+      "slide-02.jpg": "d815c78ffc4ad3aa847757a2b9539d8deb5f329f55e5861b2b41ab4f6bd4aee9",
+      "slide-03.jpg": "06adcaf0b766ce3e986b11493efb8ab53ab19468d19ae7e27a28062675881d0b",
+      "slide-04.jpg": "1289aeb33df720637f991f27117ab0110c31f6a1d94e33afe6c71e933cf4ceb4",
+      "slide-05.jpg": "c12bc6b57563588dd4d4a6cce1e3d4109acb9b2804869940fd16adb579341365"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "370d87b60db4ee2ca37bf1b3141ce9bbd41ffad46043af101ec2097ac45be982",
+      "reel.json": "db1bddf0bcb1a8caf2eb540c61d91378b59fcab863b55e839779e1849b6fd3e5",
+      "cover.jpg": "0cdfdb9734d30ee272b4dade7ef0cbb8b5e0da4ef2f2d4f1194291156b3161ff"
+    },
+    "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 22.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-03-1",
+    "brand": "sin",
+    "date": "2027-01-03",
+    "slot": 1,
+    "title": "This robot is training for an alien ocean.",
+    "folder": "queue/sin/2027-01-03/carousel-1",
+    "sha256": {
+      "carousel.json": "4f54fd80c228dfe4d4be0fb2adf61f8de243b1a6dad4d60deedbc3854131e9fc",
+      "slide-01.jpg": "748c190eb7cc60150f42fb5bd19c08520699e41a4e4c7f669f106ec924faa414",
+      "slide-02.jpg": "6d16ed42fc8f9ebd38609be0cd6b554b015fe75bd0ad4c97122e73693da9415a",
+      "slide-03.jpg": "126d2056bf818ed6af30293055cd511790a4e3d004fee9ea3493357d0cf1150b",
+      "slide-04.jpg": "59bc8ed0b81cd07f83878940d239afd99a88e4329ce023f6604ee1d01faf5795",
+      "slide-05.jpg": "c8ffb110ce65cf8ac311120ea56d077cf6ad6b139c350716417d46a57f2cec63"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "5e9f0b8304ecff7cf57fc5baed9d9c4eaa603ddfb636223805ec55b09156c0df",
+      "reel.json": "8cb4781388fb02a88f6aa4b30e1baab6a8415e9991864a358170989dcccde949",
+      "cover.jpg": "50bfc73b213a45a4f002ce065aff453d5ad555daf1bcc4428000892216fd6eeb"
+    },
+    "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 19.6 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-03-2",
+    "brand": "sin",
+    "date": "2027-01-03",
+    "slot": 2,
+    "title": "This robot took a driving test.",
+    "folder": "queue/sin/2027-01-03/carousel-2",
+    "sha256": {
+      "carousel.json": "50b142a8f64308531c3cec2f0aeec102d9f55371ee604dc4f4234e45cdee8b67",
+      "slide-01.jpg": "27ee18073703a1f559e7681c6a016f5fd52ba386d3100e2f97733107a25dab78",
+      "slide-02.jpg": "60c1654ea62d5181197b689d7a1607b0ee0c5d8c4f1cb2c4ae1681db37568ad3",
+      "slide-03.jpg": "6b601f11da260b2a796f36b10f101726bc80bed6ccf6abe2741cc368ba389fd1",
+      "slide-04.jpg": "ff57941178d3ee6559c821d26d4fa6c05d107bbcd3faf23ed5c4f2539ec80064"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-03-3",
+    "brand": "sin",
+    "date": "2027-01-03",
+    "slot": 3,
+    "title": "Flowers from a robot: sweet or creepy?",
+    "folder": "queue/sin/2027-01-03/carousel-3",
+    "sha256": {
+      "carousel.json": "457c0d475468e542633bee9e7929c5759f3c3bc2484a7bb68e634327733882ba",
+      "slide-01.jpg": "a4d15518ecef6b305bc2ed75b5284d68a3ba85fc3f4441778c87860e1181ed9c",
+      "slide-02.jpg": "3ec46d6fb750cfd660adf7087eee25c1eced2219010d3a1be38a679d6a443b93",
+      "slide-03.jpg": "827b3e9a0490d5bf38a37fd88e35620deba62e4b07715d7035af56faa5f173ac",
+      "slide-04.jpg": "8187b54b2f639dc81ea199acd7f51906c394341e5ec1d7b640b52de57536db99"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-03-4",
+    "brand": "sin",
+    "date": "2027-01-03",
+    "slot": 4,
+    "title": "The Mars rover has a twin on Earth.",
+    "folder": "queue/sin/2027-01-03/carousel-4",
+    "sha256": {
+      "carousel.json": "281e23ac1558ac31bb70e7065d94295883606af47a498180c07e98c06e9f531c",
+      "slide-01.jpg": "fa489c1f2c0036144e68997f3202dca6a3a8f771bff72c88bb73cf6f733cd8d7",
+      "slide-02.jpg": "aa4d66590a4ce749bd1a454e2a8d08434afb77a23ec8af8e1df0fe3a822a48ce",
+      "slide-03.jpg": "64b23350c137fbf6d81caa9966261925e6e7b231ceb8d9bd583000e7f789fa9a",
+      "slide-04.jpg": "bbf819e227bfd83d0cc44f0b7fa65627a7ca288e2d04308c02d22016da05fa85"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-03-5",
+    "brand": "sin",
+    "date": "2027-01-03",
+    "slot": 5,
+    "title": "POV: you lost. It didn't even blink.",
+    "folder": "queue/sin/2027-01-03/carousel-5",
+    "sha256": {
+      "carousel.json": "353f583598d10609b04821acf8a2075ab5c19eb256327995283cf9013ea248a4",
+      "slide-01.jpg": "44fd795c435c13e1095f176261208ce51cb9b74447f657ca473b4e2741a92406",
+      "slide-02.jpg": "2117769297fbd00fd103d5177b17c08cb93c9a9fb1468a32b28ee9dddaa195f5",
+      "slide-03.jpg": "9d28892d4149885dc5bc8f32fda956f443cf85270b098ef0c8992080d60b516b"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-03-6",
+    "brand": "sin",
+    "date": "2027-01-03",
+    "slot": 6,
+    "title": "Unpopular opinion: a robot should fall more.",
+    "folder": "queue/sin/2027-01-03/carousel-6",
+    "sha256": {
+      "carousel.json": "f1de9b996a0ec0dcf599a9360f696fd0cac1bec5aaa991ca35e1def1d7260642",
+      "slide-01.jpg": "fe7095f21111d4d7f76294580b167001ad4313e60ac8b67a991c2f290ebbfe91",
+      "slide-02.jpg": "9f77df51139b79f77e62baa4c3179bc7ec11272329ed7e002a58a06a670aa8e3",
+      "slide-03.jpg": "8cb1f117a9f8e9be8f32b0a39e27c044612885a1912836e3d26fe2e2140afa16",
+      "slide-04.jpg": "e5c006f8c391f780d1d939d3c49d227e8d86081689561fc4a3776fddb432b66d"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2027-01-03-2",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 2,
+    "title": "Find the bean, you pay for the cake.",
+    "folder": "queue/sp/2027-01-03/carousel-2",
+    "sha256": {
+      "carousel.json": "0861979d8976fe080a2d814309b2a3c288037e0956dc21b2a9955d2a926722cc",
+      "slide-01.jpg": "80e03145646959bef4e164e32cd8a379ab6a7c61a7bac0a5ae3801fd62f25bd0",
+      "slide-02.jpg": "1f877f0252d9cd99cc3ddd5c8f7668b2d1f624660ccbc5f58518993368c0e099",
+      "slide-03.jpg": "fc830c11051deac03826b471ac1fb03d11b04af77e093b344a60cc78573f4c18",
+      "slide-04.jpg": "9c24ab531f634cb1de0cd84eb99733452f6b85ec44c7f39998387ef2fcde591a",
+      "slide-05.jpg": "72fc5eb287631bd5fd3ebb07165a0fc12f6033abdf288f96656f968c638484b0"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-03-3",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 3,
+    "title": "POV: dijiste «solo las puntas»",
+    "folder": "queue/sp/2027-01-03/carousel-3",
+    "sha256": {
+      "carousel.json": "bd538a5b3fbaf952d002aa890ac7036c5b3f63695c2246f9b86b9b7d920dc83c",
+      "slide-01.jpg": "c45fb70c5942d67129ae794d42fb0796d2d1d7c5a98f05a492b15ab876adecb2",
+      "slide-02.jpg": "e218f4aecbcb542a5406ba98c4c1fbeac2724ebe3f00c813c5ca6f61518f9e55",
+      "slide-03.jpg": "339154dff5ea05b1c9fc4ee4c664a4aca5aab7bcfc912e3c7707e5908ddee748",
+      "slide-04.jpg": "e44a3a09d327108c05450e19a0794ba8317e386b7464d61e0f9206d42c765bad"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-03-5",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 5,
+    "title": "¿Gimnasio mañana o el lunes que viene?",
+    "folder": "queue/sp/2027-01-03/carousel-5",
+    "sha256": {
+      "carousel.json": "3eb4e065ea84b8e408fea776de504f37aa3c71333110b5e0e306d6ef0d4a2a5a",
+      "slide-01.jpg": "dd9d3eb7536f76d553b77f0fdba4e272b0ba186edf565e17aa48decbdac6a798",
+      "slide-02.jpg": "a4768e0aa0cf4717e552f0ff87b9902aadd0a09f42fc8219fb6969270624b860",
+      "slide-03.jpg": "eabada9b0e1bf25c06afcb9289155edb2aa222ec21f153ea978d5cff597a8bef",
+      "slide-04.jpg": "39a332126e063b999a457eebdb24a8dac61eab8bda88453c754752f92538d393"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-03-6",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 6,
+    "title": "Opinión impopular: enero no tiene la culpa.",
+    "folder": "queue/sp/2027-01-03/carousel-6",
+    "sha256": {
+      "carousel.json": "822585ce659223c127a21370b466bda2607f589163db01040448a1a673ca4511",
+      "slide-01.jpg": "d2d3a6e1c85e2fa3e193cda84257bfec32003d5f0fa651bee32c3846bd43f3d2",
+      "slide-02.jpg": "a64577db6716ad36534d1bb1b71ce89f6b9dfeda796a5530e7d7a61e3c5e9d11",
+      "slide-03.jpg": "51ccd8d65b2ef8338d572c3d5565d7d5d616c8fb53ebf857988abc3dd8f29e7c",
+      "slide-04.jpg": "8322df21bab413eb33b5374cbebaa694654775976f359e283dd1769bd2ce5c74"
+    },
+    "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
+    "market_timezone": "Europe/Madrid"
   }
 ]

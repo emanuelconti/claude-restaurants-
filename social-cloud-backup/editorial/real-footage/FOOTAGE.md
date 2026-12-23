@@ -48,6 +48,11 @@ faces); Santa, all vertical and warm already (no grade): 51343 and 51338 (reads 
 face), 51336 (laughs, hands on his belt), 51342 (gives a present). Licence read on every page except 51344 (1080p test only). Same
 Santa, still unused: 51325 to 51328 and 51335 (wide), 51337, 51340 and 51341 (vertical).
 
+Used by SocialPerks on 3 January, not again before 18 January: 42754, 42757, 42761, 42762, 43268 (friends around the fire, a red cup);
+813 (waiter with a tray of cups, looks at the camera), 3573, 796 (coffee with ice in a glass), 43941, 41858, 5072 (vertical), 817
+(barista turns away), 810 (milk drawing). Licence read on the pages of the coffee clips and 43268; the four fire clips passed the
+1080p test only. Restricted by the same test: 12868, 24363, 47574.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
@@ -64,7 +69,7 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | sounda, soundb | JPL-20210222-M2020f-0003a-M2020_Audio_A_002, -0003b-M2020_Audio_B_002 | wind, with and without the rover's own noise |
 | selfie | JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD | the arm moving on Mars; 90 to 93 s is the arm's real sound |
 | isaac, bees | ARC-20210810-AAV3354-ISAAC-Astrobee-NASAWeb-1080p, ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | flying robots of the space station |
-| swim2 | JPL-20241119-TECHf-0001-Underwater_Robots_for_Space_Exploration | robot in a pool |
+| swim2 | JPL-20241119-TECHf-0001-Underwater_Robots_for_Space_Exploration | robot in a pool, used by Sowld on 3 January. Shots with no printed text: 2.1 to 2.9, 11.4 to 15.6, 24.4 to 25.9, 32.7 to 34, 44 to 46.8, 53 to 54.4 s. Its sound has music |
 | rassor2 | KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | Moon digger, driven with a game controller |
 | climb, clues, gpix, change | JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023, JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past, JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama, JPL-20210816-MSLf-0001-2160 | Curiosity: real drives seen from the wheels (climb 53 to 56), mission control in 2012 (climb 152.8 to 154.4), wide views of Mars |
 | viper, puff | VIPERMoonRoverEgressTest, JPL-20220401-M2020f-0001-Puff Whir Zap New Sounds from Mars | rover on its ramps; laser hitting a rock, with its real sound |

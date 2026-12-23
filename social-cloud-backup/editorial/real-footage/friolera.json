@@ -1,0 +1,190 @@
+{
+ "brand": "sp",
+ "title": "English needs a word for this friend.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hold": 1.2,
+ "caps_y": 0.7,
+ "grade": "bright",
+ "hook": {
+  "text": "English needs a word|for this friend.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42757.mp4",
+   "from": 0.2,
+   "path": [
+    [
+     0,
+     0.75,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.75,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m42754.mp4",
+   "from": 4.2,
+   "path": [
+    [
+     0,
+     0.95,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.95,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42761.mp4",
+   "from": 2.5,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m43268.mp4",
+   "from": 3,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m42757.mp4",
+   "from": 1.6,
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.1
+    ],
+    [
+     4,
+     0.7,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m42762.mp4",
+   "from": 4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "English needs a word for this friend.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "She takes a jacket to the beach. In August.",
+   "caps": [
+    "She takes a jacket|to the beach.",
+    "In August."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "She doesn't sit near the fire. She owns it.",
+   "caps": [
+    "She doesn't sit|near the fire.",
+    "She owns it."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Her coffee isn't a drink. It's a heater.",
+   "caps": [
+    "Her coffee|isn't a drink.",
+    "It's a heater."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "In Spanish, she's called a friolera.",
+   "caps": [
+    "In Spanish,|she's called",
+    "una friolera."
+   ],
+   "pause": 0.4,
+   "style": "accent"
+  },
+  {
+   "text": "Send this to the one who is always cold.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to the one|who is always cold.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 61,
+  "gain": 0.35
+ }
+}

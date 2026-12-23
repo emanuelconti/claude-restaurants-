@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "slot": 1,
+ "format": 12,
+ "title": "This robot is training for an alien ocean.",
+ "points": [
+  "First tests: “it was hitting the wall.”",
+  "20+ rounds of tests later:|laps by itself.",
+  "Next stop, maybe:|under the ice of Europa."
+ ],
+ "cta": {
+  "title": "Rate its swimming from 1 to 10.",
+  "line": "Be kind. It hit a wall."
+ },
+ "body": "A pool at Caltech, September 2024. \"By the time it started to turn, it was hitting the wall,\" says one of the engineers.\n\nThe idea is a swarm of small robots looking for life under the ice of a moon of Jupiter. It is years away.\n\nWhat was your first wall?",
+ "sources": [
+  "NASA/JPL-Caltech, SWIM project"
+ ],
+ "tags": "#robotics #nasa #europa #space #engineering",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech film JPL-20241119-TECHf-0001 and image PIA19048 (NASA/JPL-Caltech/SETI Institute)",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA JPL-20241119-TECHf-0001-Underwater_Robots_for_Space_Exploration",
+  "NASA PIA19048"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.72,
+ "date": "2027-01-03",
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03/swim-1.jpg",
+  "editorial/sources/2027-01-03/swim-2.jpg",
+  "editorial/sources/2027-01-03/swim-3.jpg",
+  "editorial/sources/2027-01-03/swim-4.jpg",
+  "editorial/sources/2027-01-03/swim-5.jpg"
+ ]
+}

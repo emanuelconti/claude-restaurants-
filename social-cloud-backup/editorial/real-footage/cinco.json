@@ -1,0 +1,274 @@
+{
+ "brand": "sp",
+ "title": "Cinco amigos. Cinco cafés distintos.",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+6%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "grade": "clean",
+ "hook": {
+  "text": "Cinco amigos.|Cinco cafés distintos.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m813.mp4",
+   "from": 6.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m3573.mp4",
+   "from": 2,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m796.mp4",
+   "from": 2,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m43941.mp4",
+   "from": 3,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m41858.mp4",
+   "from": 4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m5072.mp4",
+   "from": 3,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m813.mp4",
+   "from": 7.6,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.1550000000000002
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "m817.mp4",
+   "from": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.03",
+   "clip": "m810.mp4",
+   "from": 28,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "Cinco amigos. Cinco cafés distintos.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Uno con leche. Templada.",
+   "caps": [
+    "“Uno con leche.",
+    "Templada.”"
+   ],
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "pause": 0.18
+  },
+  {
+   "text": "Un cortado. Con hielo. En enero.",
+   "caps": [
+    "“Un cortado.",
+    "Con hielo.”",
+    "En enero."
+   ],
+   "pause": 0.18
+  },
+  {
+   "text": "Uno solo. Pero largo.",
+   "caps": [
+    "“Uno solo.",
+    "Pero largo.”"
+   ],
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "pause": 0.18
+  },
+  {
+   "text": "Uno igual, pero descafeinado.",
+   "caps": [
+    "“Uno igual, pero|descafeinado.”"
+   ],
+   "pause": 0.18
+  },
+  {
+   "text": "Y uno con la leche aparte.",
+   "caps": [
+    "“Y uno con|la leche aparte.”"
+   ],
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "pause": 0.35
+  },
+  {
+   "text": "Y cuando llegas con la bandeja...",
+   "caps": [
+    "Y cuando llegas|con la bandeja..."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "¿Me lo cambias por un té?",
+   "caps": [
+    "“¿Me lo cambias|por un té?”"
+   ],
+   "voice": "es-ES-ElviraNeural",
+   "style": "accent",
+   "pause": 0.5
+  },
+  {
+   "text": "Mándaselo al de la leche templada.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Mándaselo al de|la leche templada.",
+   "at": "say:9",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 67,
+  "gain": 0.35
+ }
+}
