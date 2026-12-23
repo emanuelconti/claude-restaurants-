@@ -1,0 +1,151 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "grade": null,
+ "title": "POV: you call her after the family Christmas.",
+ "hook": {
+  "text": "POV: you call her after|the family Christmas.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "39791.mp4",
+   "from": 0.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "39785.mp4",
+   "from": 1,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "39778.mp4",
+   "from": 1.5,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "39791.mp4",
+   "from": 8,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "39778.mp4",
+   "from": 6,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "39788.mp4",
+   "from": 9,
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "POV: you call her after the family Christmas.",
+   "pause": 0.28,
+   "show": false
+  },
+  {
+   "text": "They asked why I'm single. Twice.",
+   "pause": 0.28,
+   "caps": [
+    "'They asked why",
+    "I'm single. Twice.'"
+   ]
+  },
+  {
+   "text": "Only twice? Lucky.",
+   "pause": 0.28,
+   "voice": "en-US-EmmaMultilingualNeural",
+   "style": "accent",
+   "caps": [
+    "'Only twice?",
+    "Lucky.'"
+   ]
+  },
+  {
+   "text": "And my uncle sang. Again.",
+   "pause": 0.28,
+   "caps": [
+    "'And my uncle sang.",
+    "Again.'"
+   ]
+  },
+  {
+   "text": "Please tell me you filmed it.",
+   "pause": 0.4,
+   "voice": "en-US-EmmaMultilingualNeural",
+   "style": "accent",
+   "caps": [
+    "'Please tell me",
+    "you filmed it.'"
+   ]
+  },
+  {
+   "text": "Call her today. You both need it.",
+   "pause": 0.28,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Call her today.|You both need it.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 73,
+  "gain": 0.35
+ }
+}

@@ -104,6 +104,10 @@ Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 4
 Used by SocialPerks on 26 December slot 2 (january) and 28 December slot 7 (member), not again before 12 January: 4195, 43248, 4043, 4672;
 733 (barbell, blue light, a sports banner on the wall), 727 (woman with a kettlebell), 725 (man skipping rope), 752 (woman with a medicine ball, dark). All passed the 1080p test only.
 
+Used by Good Message Studio on 26 December slots 5 and 7, not again before 15 January: 52505 (man at the pool edge, splashed), 52496 (water gun), 52484
+(three friends in a pool), 39777 and 39772 (in bed with a tablet); 39791 (vertical), 39778, 39785 (tablet text on the left: crop from x = 900), 39788 (same woman
+on a sofa with a phone). All passed the 1080p test only: the clip pages answered 429. Free and still unused: 52475, 52509, 52492, 39776, 39797, 39799, 39800.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
