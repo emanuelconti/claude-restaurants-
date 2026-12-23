@@ -7,6 +7,6 @@ Hour 12:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 13:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 17:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 18:00: n=1, median public likes+comments=1 (posts 24h to 7d old).
-Instagram insights unavailable: GET 18143655130648019/insights: (#10) Application does not have permission for this action
+Instagram insights unavailable: GET 18007162455016860/insights: (#10) Application does not have permission for this action
 Instagram views, reach, saves and shares remain null when unavailable. Do not compare Reel views with static-post views or treat missing permission as zero performance.
 Primary editor adapts future reviewed themes, captions and local windows from this evidence. Do not infer purchase conversion, causality or demographic targeting from these counters.

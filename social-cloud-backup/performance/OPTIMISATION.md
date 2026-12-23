@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-23 12:06 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-23 13:06 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -31,13 +31,13 @@ Followers: 20 (was 20 on 2026-12-22).
 
 Followers: 1055 (was 1055 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 23 posts, 2 in all, median 0, 21 at zero.
+**instagram** (likes, comments, shares): 24 posts, 2 in all, median 0, 22 at zero.
 - best: 1 · Why you always pick the restaurant with the queue
 - best: 1 · Una estrella más vale hasta un 9%
-- median by kind: Reel 0 (n=12, best 1), carousel 0 (n=11, best 0)
-- median by format: 2* 0 (n=1, best 0), 3* 0 (n=1, best 0)
-- median by layout: voicepaper* 0 (n=7, best 1), voicestory3d* 0 (n=3, best 1), film-light* 0 (n=2, best 0), other* 0 (n=9, best 0), punch* 0 (n=2, best 0)
-- median by hour: 16* 1 (n=1, best 1), 15* 0 (n=4, best 1), 10* 0 (n=2, best 0), 11* 0 (n=7, best 0), 13* 0 (n=6, best 0), 20* 0 (n=1, best 0)
+- median by kind: Reel 0 (n=12, best 1), carousel 0 (n=12, best 0)
+- median by format: 2* 0 (n=1, best 0), 3* 0 (n=1, best 0), 4* 0 (n=1, best 0)
+- median by layout: voicepaper* 0 (n=7, best 1), voicestory3d* 0 (n=3, best 1), film-light* 0 (n=2, best 0), other* 0 (n=9, best 0), punch* 0 (n=3, best 0)
+- median by hour: 16* 1 (n=1, best 1), 15* 0 (n=4, best 1), 10* 0 (n=2, best 0), 11* 0 (n=7, best 0), 13* 0 (n=7, best 0), 20* 0 (n=1, best 0)
 
 ## sin
 
