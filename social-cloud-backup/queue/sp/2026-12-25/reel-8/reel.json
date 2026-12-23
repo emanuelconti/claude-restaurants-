@@ -1,30 +1,26 @@
 {
   "date": "2026-12-25",
-  "title": "The friend who says 'one more' is right.",
+  "title": "Every group has one friend who knows the bartender.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 9.51,
-  "caption": "The friend who says 'one more' is right.\n\nNobody ever told a great story about going home early.\n\nTag the one who never lets you.\n\n#friends #nightout #planes #socialperks",
-  "layout": "punch",
-  "scene": "punchfilm",
+  "seconds": 15.67,
+  "caption": "Every group has one friend who knows the bartender.\n\nYou went out for one drink. You came back knowing the whole staff.\n\nWho is this in your group?\n\n#friends #barlife #foodie #goingout #socialperks",
+  "layout": "footage",
   "voiced": true,
+  "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
-  "engine": "videokit3d/punchfilm.py (real photos in perspective, words on the spoken word)",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "sources": [],
   "format": 6,
-  "photos": [
-    {
-      "url": "1467810563316-b5476525c0f9"
-    },
-    {
-      "url": "1533174072545-7a4b6ad7a6c3"
-    },
-    {
-      "url": "1492684223066-81342ee5ff30"
-    }
+  "slot": 8,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43995, 4293, 43962, 4295, 44003, 41218, 41213"
   ],
-  "approved": false,
-  "audio_review": "Not yet listened to by the owner; held in editorial_holds.json.",
-  "slot": 8
+  "credits": [
+    {
+      "by": "Mixkit clips 43995, 4293, 43962, 4295, 44003, 41218, 41213",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
 }
