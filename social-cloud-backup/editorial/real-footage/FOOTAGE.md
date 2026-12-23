@@ -22,6 +22,9 @@ the same listing also holds clips under the "Mixkit Restricted License" (persona
 | Friends on a night bus, neon light | 42582 (on the phone), 42583 (all laughing), 42589 (headphones, vertical), 42590 (bored, vertical), 42591 (dancing, vertical), 42592 |
 | Friends around a fire at night (dark: `"grade": "bright"`) | 42754, 42755, 42756 (marshmallow), 42757 (flames in front of her smile), 42760, 42761 (warm hands), 42762 (laughs at his own joke) |
 | At home | 41208 (video call in bed), 41209 (thinking, glasses), 41211 (tablet on the bed), 41212 (paper by the window), 12132 (listens to a friend, vertical) |
+| Two friends at a café counter and on a green terrace | 41229 (one points at the menu board and laughs), 41219 (both laughing at a phone), 41225 (a high five; from second 6 she hides her face) |
+| A cocktail bar, warm light (`"grade": "clean"` or `"bright"`) | 43994 (two glasses meet: 0.3 to 1.8 s), 43991 (she sips), 43985 (a cocktail is handed over), 43997 (seen from behind her); 43996 has a painting of a naked child on the wall: crop it out or leave it |
+| Empty streets | 4206 (white alley, blue door), 2592 (sunny street); 4390 is a station hall with a painted look: not good. 2590 shows film characters on murals: never |
 | Other | 4152 and 4244 (fireworks), 3687 and 40344 (grapes), 4350 (a terrace in Paris: the street sign can be read, never call it Spain) |
 
 Quick licence test, checked on 22 December 2026 against 91 clips whose page had been read (39 restricted, 52 free, no
@@ -32,6 +35,10 @@ choose from: `<number>-thumb-360-0.jpg`, light copy `<number>-360.mp4`.
 Used by SocialPerks, not again before 11 January: 40529, 3544, 18263, 18302, 42778, 44002, 43247, 42776, 372, 8710
 (23 December); 44022, 44017, 44004, 2433, 2443, 43998, 44007, 44000 (27 December); 39789, 46880, 46876, 46881, 8712, 2441,
 43249, 39782 (28 December).
+
+Used by SocialPerks from 29 December to 2 January (slot 8), not again before 17 January: 41229, 41225, 43257 (29 December); 51530, 51527,
+4675, 41219, 51549 (31 December; 51527 has balloons with the first digits of a year in the upper right corner: crop them out); 4206, 41211,
+43994 (1 January); 43260, 43991, 43985 (2 January). They passed the 1080p test; that evening the clip pages answered 429, nobody read them.
 
 Used by Good Message Studio on 23 December slots 10 to 13, not again before 12 January: the clips of the four rows above except
 41236, 42592, 42754 and 42760. Checked by the 1080p test only: that evening the clip pages answered 429, nobody read them.
@@ -112,6 +119,8 @@ Used by SocialPerks on 29 December, not again before 13 January: 51534 (a doubt,
 party), 8709, 8711 (beer), 344 (dancing, dark: `"grade": "bright"`); 42592, 42582 (night bus), 43256, 43254, 43262 (café), 12118 (door, dark), 18299 (empty
 wallet), 42139, 42152 (Christmas dinner); 4709 (group hug: zoom 1.45, y 0.25), 4661 (couple walking), 44016 (pizza), 42629 (calendar on a tablet).
 All passed the 1080p test only. Restricted by the same test: 34180, 22026, 6244, 6093, 38501, 17412, 22752, 8819, 8953, 99897, 99905, 23524, 23212.
+Used by Good Message Studio on 26 December slot 1 (forlife), not again before 15 January: 43251 (sips, wide eyes, then shows her teeth), 43262
+(a hand takes the green drink away at second 10.5), 43247 (the two sit in silence), 43256 (all four `"grade": "bright"`, the 2160 files). 1080p test only.
 
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:

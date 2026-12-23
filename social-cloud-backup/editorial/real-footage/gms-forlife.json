@@ -1,0 +1,191 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.0,
+ "caps_y": 0.72,
+ "title": "How to spot a friend for life",
+ "hook": {
+  "text": "How to spot|a friend for life.",
+  "to": "say:2-0.05",
+  "y": 0.72,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "How to spot a friend for life.",
+   "at": 0.2,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "One. She steals your drink. She never asks.",
+   "pause": 0.35,
+   "caps": [
+    "1. She steals",
+    "your drink.",
+    "She never asks."
+   ]
+  },
+  {
+   "text": "Two. She tells you about the spinach in your teeth.",
+   "pause": 0.35,
+   "caps": [
+    "2. She tells you",
+    "about the spinach",
+    "in your teeth."
+   ]
+  },
+  {
+   "text": "Three. You can say nothing for an hour. And it's not weird.",
+   "pause": 0.45,
+   "caps": [
+    "3. You can say nothing",
+    "for an hour.",
+    "And it's not weird."
+   ]
+  },
+  {
+   "text": "Got one? Send her this.",
+   "pause": 0.35,
+   "caps": [
+    "Got one?",
+    "Send her this."
+   ]
+  },
+  {
+   "text": "And hide your drink.",
+   "pause": 1.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "And hide|your drink.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 104,
+   "style": "accent"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43251.mp4",
+   "from": 4.65,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.48,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43262.mp4",
+   "from": 8.25,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.64,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.64,
+     0.5,
+     1.03
+    ],
+    [
+     3.4,
+     0.72,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43251.mp4",
+   "from": 7.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.48,
+     0.46,
+     1.12
+    ],
+    [
+     2.8,
+     0.48,
+     0.42,
+     1.24
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43247.mp4",
+   "from": 6.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.68,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43256.mp4",
+   "from": 3.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.44,
+     0.48,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 91,
+  "gain": 0.35
+ }
+}

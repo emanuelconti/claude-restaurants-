@@ -27874,5 +27874,259 @@
     },
     "qa": "Every slide inspected on a contact sheet, 23 December 2026: real photos, words readable, no added text or face covered;",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-31-8",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 8,
+    "title": "“We should see each other more.” Every year.",
+    "folder": "queue/sp/2026-12-31/carousel-8",
+    "sha256": {
+      "carousel.json": "34750f08d0b425c5be0511152a65cf09277027a41340a14d6db648962ed3c5d8",
+      "slide-01.jpg": "6e3cd2404e958d3ab191a3239d4c3786335ceace7db3c7df3244c8e1a9f68f2f",
+      "slide-02.jpg": "58477e1e78d3ff1e61d2da8c31f581efea4943fd49f101b30f2bbb1c41775897",
+      "slide-03.jpg": "4e6e5eec44b60221a4a6eee28b8495c51824e0cdad936d4b6b0f4cff4c544b53",
+      "slide-04.jpg": "fe513443a6cb1eb415addb385ec55b7033e26655728d490e952a0d1af06bce7d",
+      "slide-05.jpg": "1202734cf87e54791a97f72216ef02321ced86c1977f44e5612aed45134b6f12"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "c412a93653644bfe6e4c224decb8b982644cff59dbf22d64dd7ea13418201446",
+      "reel.json": "9d1b90dca441941de35f487ed0db1aed59da14a5d578905660cae73b37287a51",
+      "cover.jpg": "25f452e3955aa91e0bebbff140b32592ef309028af0a2da67521d65f5422202c"
+    },
+    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 15.8 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sp-2027-01-01-8",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 8,
+    "title": "Your bar is closed. It can still sell.",
+    "folder": "queue/sp/2027-01-01/carousel-8",
+    "sha256": {
+      "carousel.json": "613569ebd569f36f1a625725ae8d8ab77c7a08d46028f25a428d5d2c735bee60",
+      "slide-01.jpg": "9d8dbc7053a6678a1278f880753bf43741958ee26c4cc77272094d575215973d",
+      "slide-02.jpg": "11ed343dc3ea870b66c0231da19188cec06a5ce6a8732518f2718fef40df5bca",
+      "slide-03.jpg": "6e0150f4dc0768d77ed4bdf1d292f7f76392e5da2f7f0a90fe5acd3cbfec481c",
+      "slide-04.jpg": "050ddbd3091f476e26e916a0c46eb2b21bdf002c95b949bdcbe3d8f038d4b98e",
+      "slide-05.jpg": "4ebdf56528a087848fe76bc5abc0b44415971395e8b7833778816d56fd54d5ea"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "f24705c49e0ad80e6ab349cfc26205ecd44bc331571c670bbe7b241c4601937f",
+      "reel.json": "40ecc1f260dcad12f843569bb7548486424718cbb27e3fa05acc9c7e084411df",
+      "cover.jpg": "76788f0479e07e9d3066de977fb0cee83ffac20d91f3226f1a2fce01de1f18dc"
+    },
+    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 17.9 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-02-8",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 8,
+    "title": "Two kinds of people on January 5th.",
+    "folder": "queue/sp/2027-01-02/carousel-8",
+    "sha256": {
+      "carousel.json": "2943cca198a875e208c1ac14b35c2b62b1c688030fb4e171f1b728e00e73ec89",
+      "slide-01.jpg": "2ec5bcccfe104ba2ac790bf64d6d8678391b9739a5818ab4faba2a7ae838c789",
+      "slide-02.jpg": "14ffb827e86ab1796092b49263216e0a1b47e1f639caa90a92afe83d28533819",
+      "slide-03.jpg": "a7cdd40db5f9a33ba563621fd684d8ec9991501f7e38a9715e5ba81206a0d11f",
+      "slide-04.jpg": "0d957770404742d387ef732b3e9a1704f94ac019259482d2b3c2661b6860bde1",
+      "slide-05.jpg": "623ba30ea44d62bf7cf989e96382a40b99de6829b1c478466c129f1b455fddc5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "8de0158de66defd108fe9730fcdfb4895b5f2695ba56f14e50311c0ce43e1412",
+      "reel.json": "62e95dfb065dd272a55a9ed89a2fc5d07d3eb2bee278cb4241efe5073920fd97",
+      "cover.jpg": "86d7a07739579211e3a61a5ddf59bfd6e283efd233c06344c1ee74e51503eaaf"
+    },
+    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 14.7 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-29-7",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 7,
+    "title": "¿Y si no vendes ni un regalo?",
+    "folder": "queue/sp/2026-12-29/carousel-7",
+    "sha256": {
+      "carousel.json": "6b022e0f4237037311799e0a4b352537274b85871ad184affc3b581f0df4ba9c",
+      "slide-01.jpg": "39eed47c9bd81897d421686b1584c5e6323cf87e7ccf6b09c8a5b98c58fbf8a8",
+      "slide-02.jpg": "b66c3f8c0efe1ac3557d37929cf42e43a8ebe731365e043dc60cd55bd3d851d4",
+      "slide-03.jpg": "249765b95f77a955fa4a8d3f0b9b75c39681b9a3590a8cd39c6e5e6b517e78b0",
+      "slide-04.jpg": "de7e68c6ff4ef6574bd206e2c2c2118c12b822da1b5043d07b1f8c55821d2582",
+      "slide-05.jpg": "67039aef57d74046165dbc7fefe0cbfc79ec03066e6218c2b28a238b5a7240a9"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-31-7",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 7,
+    "title": "Who do you owe a dinner?",
+    "folder": "queue/sp/2026-12-31/carousel-7",
+    "sha256": {
+      "carousel.json": "b49b0d20546a0339b085ff0132c76cd2b9cd995b9d529f1a2ed9180178d9fed7",
+      "slide-01.jpg": "9fa95a32bb98356077d6938953713f54bd84bee7253c83a14952e7985db9cf80",
+      "slide-02.jpg": "0c06fc10137bab15b1bcd8ee8062c2febb7d2c9739c27ee6d943a70c61a72e06",
+      "slide-03.jpg": "4cc7f80276eb2d6439fe1ef6f61a36d3bab97b4c5e98ac203049b316577d6978",
+      "slide-04.jpg": "cd2ca1de5a4dcf4d266d3c7711275c4c462983f86eab42141c8463a688a494cf",
+      "slide-05.jpg": "10900afc06257d5a33e8774b0530f171406b242efca709048bfcec5f5e509c30"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-01-7",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 7,
+    "title": "New Year's resolution for your bar.",
+    "folder": "queue/sp/2027-01-01/carousel-7",
+    "sha256": {
+      "carousel.json": "fe88c7c0a42c0e558b9fb718db63cf2ab2f63cb205ac47519689f99f210f0789",
+      "slide-01.jpg": "f3db55d55d8f78a76faf26120aabd566c5e22fa3288db970179004964eb48ece",
+      "slide-02.jpg": "cfaf85b0dcc66b6d99cde474b2bbb56c191b6999bfc7a746a3d3e8bb50ca66a1",
+      "slide-03.jpg": "f9a27851f01ea0db3aa791f45d4e4ea21334ce8ea27162c651de6ee504c65bd0",
+      "slide-04.jpg": "22a0a36da83079c63a8e05c0dfc9888162e6f9189b297e73997956f9c7f5168c",
+      "slide-05.jpg": "7eabecf8157f9a6c0af22a5b151ebea525e0bc1025daae57168969589268bd42"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-02-7",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 7,
+    "title": "Quedan 4 días para Reyes. ¿Tu local vende regalos?",
+    "folder": "queue/sp/2027-01-02/carousel-7",
+    "sha256": {
+      "carousel.json": "61372f3bdf545b7b80c5f2e4e36da4f30111d25f9e0124d889a16a3e84f796a6",
+      "slide-01.jpg": "c2641ef90775c2f79c01337f08b7c90d2fbd78ccddefd86be91de9018e872420",
+      "slide-02.jpg": "cbf96391b39313a71488727606438f51aeaf9fecc82ee89f8f43c721fdbf93d3",
+      "slide-03.jpg": "137147db9bb525e443bf55e94f31585891dc2f7b0da67ae61db4d47638fa303a",
+      "slide-04.jpg": "f98967b828e0a86cd0006cf2ac6a2b5ec9d6e7a990c988b989e3aadb2b07c5ba",
+      "slide-05.jpg": "772b1b5e4869cb255fcec7427c1496f95714c5cc12f70de7a6d7531f0e597f49"
+    },
+    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2026-12-29-8",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 8,
+    "title": "Some friends never let you pay. Get even.",
+    "folder": "queue/sp/2026-12-29/carousel-8",
+    "sha256": {
+      "carousel.json": "db179c3c5ddf4dce925aafcf16d3b7305abce5f7a5ef8161c32179e22dbf7400",
+      "slide-01.jpg": "8cb72163c6c8e0bdabcc213b50ba5d96f1319e8249fbd399496d517fa92f4a3f",
+      "slide-02.jpg": "911af350678e733d39c569817c75ef0e6823e69e9223d6653a233ac85a38beff",
+      "slide-03.jpg": "8136a52dca267d8610e1b6f47c5eab787de7edc1a312245047945f22c05fda8d",
+      "slide-04.jpg": "e23f00b8773e721b8f54c8532739b282782072f19b5bc8ff3f44d6245162dbdb",
+      "slide-05.jpg": "9af7c4991ada1d18812ea17c9ed4e9994c3b83deb54878064c251ba66b788ce0"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "d2e499491c67d8686a51a751fb4bc0dbdc8ace0c861083f2f7bec36fccfaa693",
+      "reel.json": "1ee6ad607e5d5162eb41bbe318009737fb7d723bcdc93a010fbf0cae62f8e871",
+      "cover.jpg": "8e00f3f31d6f42f0ffd82b1814a0c7903466fde9e1a1de993216b70a1ead4374"
+    },
+    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-26-3",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 3,
+    "title": "POV: your present is your own hoodie.",
+    "folder": "queue/gms/2026-12-26/carousel-3",
+    "sha256": {
+      "carousel.json": "00bc6398b0560af077014b17eb712bf122117596d09f4d4fab0d09d1d1af411d",
+      "slide-01.jpg": "c0511a1b332c96a4d710cce14e3c81bc4311d4dc9b4044a4223adb5629b0eaaf",
+      "slide-02.jpg": "3699dca8799b2cf270c407d5896f7a8a9cc4f327ca0013240070816a6ca11fcf",
+      "tiktok.mp4": "810e0f66b6abd8edd7675976e9a9f1b9d86d2175e436f590a59319a8cd958aee"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-3.json; cards reviewed-dec05-11. Looked at both slides and eight frames of the film: the whole print can be read, no word over the message, the crop has no white edge",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5
+  },
+  {
+    "id": "gms-2026-12-26-4",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 4,
+    "title": "Unpopular opinion: leftovers beat Christmas lunch.",
+    "folder": "queue/gms/2026-12-26/carousel-4",
+    "sha256": {
+      "carousel.json": "448ff425507f5f2f3b2895cf2016a62b2a6fc3723e0a22d0f86fc32b9278b4ee",
+      "slide-01.jpg": "bf7e93deebd37aafbc0d9a12d7406fa77f9816a4c51cab2082a8d16ffa1e8a5a",
+      "slide-02.jpg": "41d39c99c1f109943c7a61e4aea061fe204ece1bcd51af51825fbbf9aea75bf2",
+      "tiktok.mp4": "301c06f70502175be295ef5ba66e5fce2a279430b76f7c28571382b934065492"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-4.json; cards etlt-flat. Looked at both slides and eight frames of the film: the whole print can be read, no word over the message, the crop has no white edge",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
+  },
+  {
+    "id": "gms-2026-12-26-2",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 2,
+    "title": "What to do on Boxing Day with friends",
+    "folder": "queue/gms/2026-12-26/carousel-2",
+    "sha256": {
+      "carousel.json": "13386574d4f8f527a699a49e1fd80950b6cfa41290e0656a12a03c10d560f86e",
+      "slide-01.jpg": "13eb47c093393e20b3ff8b1408dbd3c8b821ed65d47c040bdb73ba15072c41ed",
+      "slide-02.jpg": "277f11b6be8860f5296eaf67b20b3701627bf5fc1da8163967c2f8a727f62d62",
+      "slide-03.jpg": "a548c322a4b2fe9a4ed03d599d9f362f5126c4691a2984e2992a01e8b647700b",
+      "slide-04.jpg": "8687667cb922462a5c1b7e4f31ded4e346224b17a7acd9cb45f258e377baf925",
+      "slide-05.jpg": "2663c5eb00bda95a65d461848526a826f5c9e453d99637a20036b5a10e5c3697",
+      "tiktok.mp4": "83437197be882ea5d4a51f32782820744aab7d56fe10fda714c1f377f6b8d3fe"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-2.json; cards bekind-pink, peace, reviewed-dec05-15, you-are-not-alone-0. Looked at the five slides and ten frames of the film: every print can be read, no word over a message, no white shop frame at the corners",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7
+  },
+  {
+    "id": "gms-2026-12-26-1",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 1,
+    "title": "How to spot a friend for life",
+    "folder": "queue/gms/2026-12-26/carousel-1",
+    "sha256": {
+      "carousel.json": "f2d0936bf54fd7f14921f2cd9ddfe31014f597c76ea8adaf590636f4f7c3883a",
+      "slide-01.jpg": "6b26d683551b287a51d3d1e733675f68faf73c1c5afc8c0a7422e29c6ee5c051",
+      "slide-02.jpg": "8f5e17cdd45e30e78f97dc2da1392d0bc8a98589106849afe9d64296ad2b1ace"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at fifteen frames, the cover and the companion's two slides: every face clear of words, the drink is taken while the voice says so; sound measured (mean -18 dB, no silence)",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "4d9eb18fc1ffb4c8db1c5d87992fd399170394e46c93fdd46e8607d4a0c94dae",
+      "reel.json": "1523f2127a47efbefb48035f49f800843e5c4452ae9d69947c10a344a2026e8c",
+      "reel.mp4": "a0601d63410b39014b22e697f12d966b59f4e278df04f8a3dd233d3a3934d5b0"
+    },
+    "reel_qa": "Looked at fifteen frames, the cover and the companion's two slides: every face clear of words, the drink is taken while the voice says so; sound measured (mean -18 dB, no silence) 18.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
   }
 ]
