@@ -1,0 +1,147 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "grade": null,
+ "title": "'I'm on my way!' She was not.",
+ "hook": {
+  "text": "'I'm on my way!'|She was not.",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "51170.mp4",
+   "from": 4,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "43270.mp4",
+   "from": 1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "367.mp4",
+   "from": 1.5,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "43270.mp4",
+   "from": 4.6,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "371.mp4",
+   "from": 2,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "4709.mp4",
+   "from": 4.3,
+   "crop": [
+    800,
+    60,
+    428,
+    760
+   ],
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "I'm on my way! She was not.",
+   "pause": 0.28,
+   "show": false
+  },
+  {
+   "text": "Eight o'clock. Where are you?",
+   "pause": 0.28,
+   "caps": [
+    "Eight o'clock.",
+    "'Where are you?'"
+   ]
+  },
+  {
+   "text": "Two minutes away!",
+   "pause": 0.28,
+   "caps": [
+    "'Two minutes away!'"
+   ]
+  },
+  {
+   "text": "Nine o'clock. Where are you?",
+   "pause": 0.28,
+   "caps": [
+    "Nine o'clock.",
+    "'Where are you?'"
+   ]
+  },
+  {
+   "text": "Parking now! She doesn't own a car.",
+   "pause": 0.4,
+   "caps": [
+    "'Parking now!'",
+    "She doesn't",
+    "own a car."
+   ]
+  },
+  {
+   "text": "Worth the wait. Every time.",
+   "pause": 0.28,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Worth the wait.|Every time.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 91,
+  "gain": 0.35
+ }
+}

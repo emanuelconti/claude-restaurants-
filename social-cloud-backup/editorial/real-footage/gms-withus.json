@@ -1,0 +1,129 @@
+{
+ "brand": "gms",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "grade": null,
+ "title": "Stop asking 'any plans for New Year's?'",
+ "hook": {
+  "text": "Stop asking 'any plans|for New Year's?'",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "51531.mp4",
+   "from": 0.3,
+   "crop": [
+    1110,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "51395.mp4",
+   "from": 1,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "39774.mp4",
+   "from": 4,
+   "crop": [
+    120,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "51528.mp4",
+   "from": 3.4,
+   "crop": [
+    1150,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "51541.mp4",
+   "from": 23.1,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "Stop asking: any plans for New Year's?",
+   "pause": 0.28,
+   "show": false
+  },
+  {
+   "text": "Not sure yet can mean: nobody asked me.",
+   "pause": 0.35,
+   "caps": [
+    "'Not sure yet'",
+    "can mean:",
+    "'Nobody asked me.'"
+   ]
+  },
+  {
+   "text": "So don't ask. Say this.",
+   "pause": 0.3,
+   "caps": [
+    "So don't ask.",
+    "Say this:"
+   ]
+  },
+  {
+   "text": "You're with us. Eight o'clock.",
+   "pause": 0.4,
+   "caps": [
+    "'You're with us.",
+    "Eight o'clock.'"
+   ]
+  },
+  {
+   "text": "Send it to one friend today.",
+   "pause": 0.28,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send it to one|friend today.",
+   "at": "say:5",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 47,
+  "gain": 0.35
+ }
+}

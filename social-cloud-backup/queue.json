@@ -26964,5 +26964,88 @@
     },
     "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "gms-2026-12-27-5",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 5,
+    "title": "'I'm on my way!' She was not.",
+    "folder": "queue/gms/2026-12-27/carousel-5",
+    "sha256": {
+      "carousel.json": "75fbdaee22129b61a330828199ae6d0d5779a2d1d907b04fc61564d2b6ae2c96",
+      "slide-01.jpg": "f92a36d3776b0e6e09831fa23f365652b0ed90d1447109dc8f274dbb7fd9c2fc",
+      "slide-02.jpg": "33b6fb3dd7d6e97d3a7131f9044e5fbe69ce00ca1705d3ca9388ef1d406463ef"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at frames of every shot, the last shot frame by frame and the companion slides: words readable, no caption over a face's eyes or mouth in the key frames, hook on the first frame; sound level measured on the decoded audio, not listened to.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "b7aa95241d467296ea7578f1bae7fad6d401077dd4e5cbd61bb243010ed8d7cb",
+      "reel.json": "58c62d3ef2201249b4d40ab93a19c3ef8812ddd7b05e9fbdc66b0b221afb9eed",
+      "reel.mp4": "865c53d10054e1ee135e3136d5142b552040f35d76a5b79e098c8ed6526b2d7d"
+    },
+    "reel_qa": "Looked at frames of every shot, the last shot frame by frame and the companion slides: words readable, no caption over a face's eyes or mouth in the key frames, hook on the first frame; sound level measured on the decoded audio, not listened to. 14.1 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-27-6",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 6,
+    "title": "Unpopular opinion: don't be a new you.",
+    "folder": "queue/gms/2026-12-27/carousel-6",
+    "sha256": {
+      "carousel.json": "dc4aa1283ddad6235866657da9f802ea01128335b8bfb55a3ff2e6d3e765ed44",
+      "slide-01.jpg": "2964a8c609ebcf468f995a044670a69821fe2c58633b66900ba14190ef05c513",
+      "slide-02.jpg": "02fa0e892816a01dc7e16d8c94185c25e3f183d85dc78888b1a36f73ff90c652",
+      "tiktok.mp4": "209e0f09d5d29eefe86523fb2e717a086611be62233e1d55ce6f6b6af72e4bf5"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-6.json; cards imperfection-is-natural-3. Looked at both slides and five frames of the film: print whole and readable, words short, no clipping.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
+  },
+  {
+    "id": "gms-2026-12-27-7",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 7,
+    "title": "Stop asking 'any plans for New Year's?'",
+    "folder": "queue/gms/2026-12-27/carousel-7",
+    "sha256": {
+      "carousel.json": "f0c4ed9822327caa6ba43be247f6c7750e64604ee4f86848171621092659770c",
+      "slide-01.jpg": "62b2d315f550204fc36e67362214f8cc7514e107b7a336d4e1eb9a8c117fb195",
+      "slide-02.jpg": "d8ef748f69470f3bda25b79d34d15f35fe9219d6aa48e464c76a63657c842c6f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at frames of every shot, the last shot frame by frame and the companion slides: words readable, no caption over a face's eyes or mouth in the key frames, hook on the first frame; sound level measured on the decoded audio, not listened to.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "c045a065269477898c606d7b760b735143397f272cecca5f2cd008432b2c3b87",
+      "reel.json": "3e04bd6b5aeca7581d31a2fb0d62f5e2979d2ec979e586de1d0abb4e0438f8ab",
+      "reel.mp4": "3c69b2257569d8b177390e45b1a17eafa082debe7d2ca4fb5982a034812a85be"
+    },
+    "reel_qa": "Looked at frames of every shot, the last shot frame by frame and the companion slides: words readable, no caption over a face's eyes or mouth in the key frames, hook on the first frame; sound level measured on the decoded audio, not listened to. 13.2 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-27-8",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 8,
+    "title": "Send this to the friend working today.",
+    "folder": "queue/gms/2026-12-27/carousel-8",
+    "sha256": {
+      "carousel.json": "aee20894058f3de0c2cbe2a328c350e9df0ac560677cbbf3865089d17595ebcc",
+      "slide-01.jpg": "ad414fc88dc78b16e389e31b46e0739189add01dd0d907f3a9f87a7b681b74dc",
+      "slide-02.jpg": "5f933896f56b6e21578eb4e2e2ada1a4ba4ae7e345fd4e41ecd92b62143843de",
+      "slide-03.jpg": "8bd05cd4644434d9cf2dcab5d83e9cdad854e02ecf1a147c4b1ed74aaec94188",
+      "tiktok.mp4": "aff12bf2ff76dc4ea3193a26fc89c33b897518fb606146ab7c31b1dff0504560"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-8.json; cards everything-will-be-okay-1, everything-will-be-okay-2. Looked at the three slides and five frames of the film: prints readable, words short, last slide with one easy action.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8
   }
 ]

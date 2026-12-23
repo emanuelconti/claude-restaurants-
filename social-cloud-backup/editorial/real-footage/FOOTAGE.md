@@ -85,6 +85,12 @@ in a gym), 40778 (grimace, then drinks), 26091 (man eats on the sofa); 4154, 174
 phone shows a real shop's Black Friday page. Free and still unused: 42121 to 42125, 42164, 31155, 31297 (parcels), 52079 to 52118 (same gym), 41229 (two
 friends order at a counter), 4661 (couple walking), 344 (dancing).
 
+Used by Good Message Studio on 27 December slots 5 and 7, not again before 16 January: 51170 (towel, face care), 43270 (vertical, waits
+with a phone), 367 (mascara), 371 (lipstick), 4709 (group hug, crop above the waist); 51531, 39774 (typing), 51528, 51541 (22.7 to 26 s), 51395 (in bed with a
+phone, `"grade": "bright"`). Licence read on every page except 51395 (page answered 429, 1080p test passed). Free, licence read, still unused: 42733
+(earrings at a mirror), 51178 (foam on her face, a brand label on the bottle). Never 39773: a real chat with a name can be read.
+Restricted: 101062, 101065, 101301, 47971, 47972, 47985, 47987, 47990, 12955, 20718, 47622, 100852.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
