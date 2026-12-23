@@ -1,0 +1,44 @@
+{
+ "brand": "sp",
+ "date": "2026-12-30",
+ "slot": 7,
+ "format": 10,
+ "layout": "native",
+ "title": "Be honest. How many of these did you get?",
+ "points": [
+  "The candle.|Your ninth.",
+  "The socks.|With lips on them.",
+  "The mug.|To go with the others."
+ ],
+ "photos": [
+  "https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=1600&q=85",
+  "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=1600&q=85",
+  "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=1600&q=85",
+  "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/en-dinner-open.jpg#crop=0.0425,0.038,0.9575,0.681"
+ ],
+ "cta": {
+  "title": "A dinner never ends up in a drawer.",
+  "line": "trysocialperks.com"
+ },
+ "body": "One point for each. Minus five if you're the one who gave it.\n\nA dinner for two, ten padel lessons, a month at the gym: ask your favourite place if they sell theirs. You pull a ribbon with their name on it, and you go.\n\nWhat's the strangest thing you got this year?",
+ "tags": "#presents #christmas #socks #humor #socialperks",
+ "credits": [
+  {
+   "by": "Unsplash",
+   "license": "Unsplash licence"
+  },
+  {
+   "by": "SocialPerks, our own 3D gift",
+   "license": "own work"
+  }
+ ],
+ "box": "white",
+ "text_y": [
+  0.08,
+  0.08,
+  0.7,
+  0.08,
+  0.05
+ ]
+}

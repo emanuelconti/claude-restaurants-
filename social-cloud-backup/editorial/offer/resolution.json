@@ -1,0 +1,44 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 7,
+ "format": 2,
+ "layout": "native",
+ "title": "New Year's resolution for your bar.",
+ "points": [
+  "Get paid before|they sit down.",
+  "Sell the dinner|as a gift.",
+  "They pay today.|The friend comes later."
+ ],
+ "photos": [
+  "https://images.unsplash.com/photo-1525610553991-2bede1a236e2?w=1600&q=85",
+  "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/en-tapas-closed.jpg#crop=0.0425,0,0.9575,0.643",
+  "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=1600&q=85",
+  "editorial/sources/2026-12-gifts/en-tapas-rise.jpg#crop=0.0425,0.03,0.9575,0.673"
+ ],
+ "cta": {
+  "title": "Easier than the gym.",
+  "line": "Try it free: trysocialperks.com"
+ },
+ "body": "Every other resolution costs effort. This one pays you first.\n\nA customer buys a dinner for a friend from the phone. You're paid at once. The friend pulls the ribbon with your name on it, and comes to eat.\n\nWe take 10% of the gifts you sell. Nothing else.",
+ "tags": "#barowner #restaurantowner #newyear #hospitality #socialperks",
+ "credits": [
+  {
+   "by": "Unsplash",
+   "license": "Unsplash licence"
+  },
+  {
+   "by": "SocialPerks, our own 3D gift",
+   "license": "own work"
+  }
+ ],
+ "box": "white",
+ "text_y": [
+  0.08,
+  0.08,
+  0.045,
+  0.08,
+  0.05
+ ]
+}

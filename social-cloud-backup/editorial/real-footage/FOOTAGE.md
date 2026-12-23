@@ -101,6 +101,16 @@ laughs with headphones). Licence read on every page. Free, licence read, still u
 
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
+Used by SocialPerks on 26 December slot 2 (january) and 28 December slot 7 (member), not again before 12 January: 4195, 43248, 4043, 4672;
+733 (barbell, blue light, a sports banner on the wall), 727 (woman with a kettlebell), 725 (man skipping rope), 752 (woman with a medicine ball, dark). All passed the 1080p test only.
+
+## Our own film: the 3D gift
+In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
+it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
+(Your Gym, blue, opens at 2 s, "A month at the gym"), `you-red`, `you-blue`, `you-green`, `you-plum` (the tag says "For You"), `you-open`
+("Brunch for two"). For an opening use `"path": [[0,0.5,0.46,1.1]]` or a closer zoom: at 1.0 the untied ribbon ends before the edge of the
+picture. Up close on the ribbon, to read the name: `[[0,0.5,0.24,1.75]]`.
+
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
 Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` and `/asset/<id>`.
 
