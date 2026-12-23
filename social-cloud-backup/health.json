@@ -130,7 +130,7 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-23",
-      "days_covered_including_today": 2,
+      "days_covered_including_today": 3,
       "coverage": [
         {
           "date": "2026-12-23",
@@ -148,12 +148,10 @@
         },
         {
           "date": "2026-12-25",
-          "queued_items": 13,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "gms-2026-12-25-8: Rejected for its look by the owner (22 December 2026, in chat: the real-footage Reels of the other session are better). Not to be published. Replace it with a Reel of real footage (videokit3d/clipreel.py), or remove it from the queue once that day has another Reel."
-          ]
+          "queued_items": 16,
+          "approved_items": 16,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-26",
