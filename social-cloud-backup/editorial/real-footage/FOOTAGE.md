@@ -78,6 +78,13 @@ Used by Good Message Studio on 27 December slots 1 and 3, not again before 16 Ja
 (asleep until second 2.5), 2434 (pasta on a fork), 4103 (kitten in a hat), 1479 (dog on the grass); 43249, 43253 (photo of a coffee), 43260,
 43257 (all four `"grade": "clean"`), 51539 (sparklers; seconds 17 to 19.7, one laughing face). All passed the 1080p test only: the clip pages answered 429.
 
+Used by SocialPerks on 5 January, not again before 20 January: 31139, 31136 (courier in red), 42128 (boxes among plants), 42130 (woman gets a
+parcel), 4805 (man smiles at his phone), 4742 (flower shop); 52317, 52111, 52102 (gym, dark: `"grade": "bright"`), 32794 (tired runners), 44432 (laughs
+in a gym), 40778 (grimace, then drinks), 26091 (man eats on the sofa); 4154, 1748 (menu board in English), 44001 (pizza), 4195, 4650 (hands on a map),
+43984 (barman); 3525 (shoes), 42124 (Christmas stocking out of a box). All passed the 1080p test only. Never use 42133 and 42136: the
+phone shows a real shop's Black Friday page. Free and still unused: 42121 to 42125, 42164, 31155, 31297 (parcels), 52079 to 52118 (same gym), 41229 (two
+friends order at a counter), 4661 (couple walking), 344 (dancing).
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
@@ -104,6 +111,8 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | minute0703 | NASA Minute July 3, 2026 | spacewalk of 30 June 2026, the new wrist joint of the arm (subtitles at the bottom) |
 | shk | JPL-20200518-M2020f-0001-Shake Rattle and Roll Testing NASAs Mars 2020 Perseverance Rover | tests of 2019, used by Sowld on 4 January: spin 12 to 18, shake 33 to 37, stands up 54 to 61, chamber 62 to 81, drives 116 to 142 s (small labels in the bottom corners; the original is 4K and 1.4 GB, make a 1080p copy) |
 | vip | VIPERMoonRoverEgressTest | Moon rover prototype on its ramps, used by Sowld on 4 January; subtitles at the bottom: zoom 1.24 with y 0.3 hides them |
+| soft | LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304 | soft robot gripper, used by Sowld on 5 January: 15 to 30 s and 131 to 134 s, no printed text |
+| slope | GRC-2022-CM-0102 | VIPER wheels in fake Moon sand, used by Sowld on 5 January. No printed text: 24.5 to 34, 52 to 54.8, 61.5 to 63.8, 90 to 94, 101.5 to 104.5 s |
 | cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.

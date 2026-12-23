@@ -1,0 +1,218 @@
+{
+ "brand": "sin",
+ "title": "POV: your job is a giant sandbox.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: your job is|a giant sandbox.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 32.2
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.25,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 27.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 52.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 24.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 61.6
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 90.2
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "slope.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 101.6
+  }
+ ],
+ "say": [
+  {
+   "text": "Your job is a giant sandbox.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "You make the sand perfect.",
+   "pause": 0.3,
+   "caps": [
+    "You make|the sand perfect."
+   ]
+  },
+  {
+   "text": "A robot ruins it.",
+   "pause": 0.4,
+   "caps": [
+    "A robot ruins it."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "You make it perfect again.",
+   "pause": 0.4,
+   "caps": [
+    "You make it|perfect again."
+   ]
+  },
+  {
+   "text": "Your mum asks what you do all day.",
+   "pause": 0.3,
+   "caps": [
+    "“So what do you|do all day?”"
+   ]
+  },
+  {
+   "text": "It's for the Moon, mum.",
+   "pause": 0.45,
+   "caps": [
+    "“It's for the Moon, mum.”"
+   ]
+  },
+  {
+   "text": "Tag someone who would never go home.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag someone who|would never go home.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 99,
+  "gain": 0.35
+ }
+}

@@ -63,3 +63,35 @@ Numbers from `performance/sp.json` (01:51 UTC), `sin.json` (03:38), `gms.json` (
 - 4 January complete: SocialPerks 6 (three Reels, three carousels), Sowld 6 (two Reels, four carousels).
 - 29 December to 2 January still belong to row 53. Its claim passes 24 hours today at 15:45 UTC: if no commit has come by then, take 29 December first.
 - Good Message Studio has 14 items today and 13 tomorrow, same limit as row 59 (eight Reel folders a day, no free hoodie card).
+
+## 09:00 UTC
+
+Numbers from `performance/sp.json` (06:03 UTC), `sin.json` (08:26), `gms.json` (05:25) and `OPTIMISATION.md` (08:26). No views, saves or shares from Instagram. Every sample is tiny: one or two likes are a direction, not a proof.
+
+### SocialPerks (1,055 followers, unchanged)
+- Since the last section: no post gained a like or a comment, so no best and no worst.
+- Best of 7 days, level: "3 signs you found a real Barcelona bar" (carousel, format 14, 1 like) and "There's no English word for this." (Reel of real footage, format 7, 1 comment). The other 14 posts are at 0. Likely why: Spain explained in English, a scene people recognise and can answer.
+- MORE: Spain explained in English, the small dramas of the week. LESS: price psychology, still at 0.
+- REPLICA: "3 signs you found a real Barcelona bar" -> "3 signs the menu is for tourists." (made in this run, 5 January, Reel) and "3 signs your barber is a keeper" (next run).
+- REPLICA: "There's no English word for this." -> "Spain opens its Christmas presents tomorrow." (made in this run, 5 January, same idea with a different hook).
+
+### Sowld (13 followers, unchanged)
+- Since the last section: one new post, "Today, this robot breaks a record on Mars." (Reel), 0 when the numbers were read, minutes after it went out: too early to judge.
+- Best of 7 days: "WABOT-1, the 1973 humanoid that walked and talked" (carousel, 1 like). The other 16 are at 0.
+- MORE: one real machine with one surprising fact. LESS: company news and money.
+- REPLICA: "WABOT-1..." -> "One wrong command ended this Mars robot." and "This robot has no bones." (both made in this run, 5 January).
+
+### Good Message Studio (20 followers, unchanged)
+- Best since the last section and of the last 7 days: "'I'm fine.' She's not fine." (Reel of real footage), from 0 to 2 likes. It is the first post with 2. Likely why: one sentence every friend has heard, and the twist is already in the title.
+- The four posts that followed it ("3 texts for the friend who moved away", "POV: the group chat finally became a dinner.", "Green flags in a best friend", "Send this to the friend who laughs at everything.") were at 0, a few hours old at most.
+- MORE: a short quote and its real meaning. LESS: general self-help.
+- REPLICA: "'I'm fine.' She's not fine." -> "'No worries!' She has many worries." and "'I'm five minutes away.' She's in the shower." (for the GMS producers).
+
+### Formats and trend
+- No format is paused: the median is 0 everywhere, nothing can be below it.
+- Trend used: the night of 5 January in Spain (parades, shoes by the window, the present that has not arrived). It is the season, not a measured trend.
+
+### Queue
+- 5 January complete: SocialPerks 6 (three Reels, three carousels), Sowld 6 (two Reels, four carousels).
+- 29 December to 2 January still belong to row 53. Its claim passes 24 hours today at 15:45 UTC: if no commit has come by then, take 29 December first.
+- Good Message Studio has 14 items today and 13 tomorrow, same limit as rows 59 and 62.

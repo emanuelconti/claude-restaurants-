@@ -1,0 +1,224 @@
+{
+ "brand": "sp",
+ "title": "POV: el regalo de Reyes llega el día 7.",
+ "voice": "es-ES-ElviraNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: el regalo de Reyes|llega el día 7.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m31139.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.27,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.27,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m4805.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42128.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.2
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m31136.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.2
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m31136.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.2
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m4742.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m42130.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.28,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.5
+  }
+ ],
+ "say": [
+  {
+   "text": "El regalo de Reyes llega el día siete.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Lo pediste el veinte de diciembre.",
+   "pause": 0.3,
+   "caps": [
+    "Lo pediste|el 20 de diciembre."
+   ]
+  },
+  {
+   "text": "En reparto.",
+   "pause": 0.4,
+   "caps": [
+    "“En reparto.”"
+   ],
+   "voice": "es-ES-AlvaroNeural",
+   "style": "accent"
+  },
+  {
+   "text": "En reparto.",
+   "pause": 0.4,
+   "caps": [
+    "“En reparto.”"
+   ],
+   "voice": "es-ES-AlvaroNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Sigue en reparto.",
+   "pause": 0.5,
+   "caps": [
+    "“Sigue en reparto.”"
+   ],
+   "voice": "es-ES-AlvaroNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Y la tienda de abajo lo tenía.",
+   "pause": 0.5,
+   "caps": [
+    "Y la tienda de abajo|lo tenía."
+   ]
+  },
+  {
+   "text": "Mándaselo a quien aún espera un paquete.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Mándaselo a quien|espera un paquete.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 91,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

@@ -1,0 +1,193 @@
+{
+ "brand": "sp",
+ "title": "3 signs the menu is for tourists.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "3 signs the menu|is for tourists.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4154.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m1748.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.4
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m44001.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m4195.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 10.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m4650.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m43984.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Three signs the menu is for tourists.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "One. It's only in English.",
+   "pause": 0.3,
+   "caps": [
+    "1. It's only|in English."
+   ]
+  },
+  {
+   "text": "Two. Every dish has a photo.",
+   "pause": 0.3,
+   "caps": [
+    "2. Every dish|has a photo."
+   ]
+  },
+  {
+   "text": "Three. Dinner's ready at six. And the room is empty.",
+   "pause": 0.45,
+   "caps": [
+    "3. Dinner's|ready at six.",
+    "And the room|is empty."
+   ]
+  },
+  {
+   "text": "Put the map away.",
+   "pause": 0.3,
+   "caps": [
+    "Put the map away."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Which bar would you send a friend to?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Which bar would you|send a friend to?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 95,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

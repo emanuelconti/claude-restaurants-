@@ -1,0 +1,193 @@
+{
+ "brand": "sin",
+ "title": "This robot has no bones.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This robot|has no bones.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "soft.mp4",
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.1
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.1500000000000001
+    ]
+   ],
+   "from": 22.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "soft.mp4",
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.05
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 18.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "soft.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.05
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 26.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "soft.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 131.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "soft.mp4",
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 15.1
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "soft.mp4",
+   "speed": 0.6,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 29.5
+  }
+ ],
+ "say": [
+  {
+   "text": "This robot has no bones.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "It's soft. Like a gummy bear.",
+   "pause": 0.3,
+   "caps": [
+    "It's soft.",
+    "Like a gummy bear."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "It doesn't grab. It hugs.",
+   "pause": 0.4,
+   "caps": [
+    "It doesn't grab.",
+    "It hugs."
+   ]
+  },
+  {
+   "text": "They make them by hand, at NASA.",
+   "pause": 0.3,
+   "caps": [
+    "They make them by hand,|at NASA."
+   ]
+  },
+  {
+   "text": "One day, it could build things in space.",
+   "pause": 0.4,
+   "caps": [
+    "One day, it could|build things in space."
+   ]
+  },
+  {
+   "text": "Would you shake its hand?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Would you|shake its hand?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 97,
+  "gain": 0.35
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "One wrong command ended this Mars robot.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "One wrong command ended this Mars robot.\n\nViking 1 landed on Mars in July 1976. On 11 November 1982 a faulty command went up from Earth, and it never answered again.\n\nSo whatever you deployed last week: it could be worse. And much further away.\n\nSource: NASA, Viking 1.\n\n#mars #nasa #robotics #space #engineering",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/PIA09703/PIA09703~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA00563/PIA00563~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA00567/PIA00567~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA00395/PIA00395~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA00384/PIA00384~orig.jpg"
+  ],
+  "photo_credits": "NASA/JPL: PIA09703, PIA00563, PIA00567, PIA00395, PIA00384 (NASA media, public domain)",
+  "look": "punch (owner 21 December 2026)",
+  "date": "2027-01-05",
+  "slot": 2,
+  "format": 12,
+  "layout": "punch",
+  "box": "white",
+  "points": [
+    "It was built to last 90 days.",
+    "It lasted six years.",
+    "Then Earth sent a bad command."
+  ],
+  "sources": [
+    "NASA, Viking 1"
+  ]
+}

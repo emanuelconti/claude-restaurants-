@@ -1,0 +1,30 @@
+{
+  "title": "This robot has no bones.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "caption": "This robot has no bones.\n\nA soft gripper from NASA's Langley Research Center in Virginia. The idea: gentle robot hands that help put structures together in space.\n\nRobots learned to be strong a long time ago. Gentle is the hard part.\n\nWould you shake its hand?\n\nSource: NASA Langley Research Center.\n\n#robotics #softrobotics #nasa #engineering #robot",
+  "photo_sources": [
+    "editorial/sources/2027-01-05/nobones-1.jpg#crop=0.25,0,0.75,1",
+    "editorial/sources/2027-01-05/nobones-2.jpg#crop=0.3,0,0.8,1",
+    "editorial/sources/2027-01-05/nobones-3.jpg#crop=0.2,0,0.7,1",
+    "editorial/sources/2027-01-05/nobones-4.jpg#crop=0.2,0,0.7,1"
+  ],
+  "photo_credits": "NASA Langley: LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-05",
+  "slot": 1,
+  "format": 7,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "It's soft. Like a gummy bear.",
+    "It doesn't grab. It hugs."
+  ],
+  "sources": [
+    "NASA Langley Research Center"
+  ]
+}

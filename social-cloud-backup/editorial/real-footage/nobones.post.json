@@ -1,0 +1,38 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 1,
+ "format": 7,
+ "layout": "native",
+ "title": "This robot has no bones.",
+ "points": [
+  "It's soft.|Like a gummy bear.",
+  "It doesn't grab.|It hugs."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-05/nobones-1.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-05/nobones-2.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2027-01-05/nobones-3.jpg#crop=0.2,0,0.7,1",
+  "editorial/sources/2027-01-05/nobones-4.jpg#crop=0.2,0,0.7,1"
+ ],
+ "cta": {
+  "title": "Would you shake its hand?",
+  "line": "Yes or no."
+ },
+ "body": "A soft gripper from NASA's Langley Research Center in Virginia. The idea: gentle robot hands that help put structures together in space.\n\nRobots learned to be strong a long time ago. Gentle is the hard part.\n\nWould you shake its hand?",
+ "tags": "#robotics #softrobotics #nasa #engineering #robot",
+ "credits": [
+  {
+   "by": "NASA Langley: LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Langley Research Center"
+ ],
+ "text_y": 0.74,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA Langley: LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304"
+ ]
+}

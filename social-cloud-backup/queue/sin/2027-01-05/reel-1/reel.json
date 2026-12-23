@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-05",
+  "title": "This robot has no bones.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.34,
+  "caption": "This robot has no bones.\n\nA soft gripper from NASA's Langley Research Center in Virginia. The idea: gentle robot hands that help put structures together in space.\n\nRobots learned to be strong a long time ago. Gentle is the hard part.\n\nWould you shake its hand?\n\nSource: NASA Langley Research Center.\n\n#robotics #softrobotics #nasa #engineering #robot",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 1,
+  "sources": [
+    "NASA Langley Research Center"
+  ],
+  "footage": [
+    "NASA Langley: LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304"
+  ],
+  "credits": [
+    {
+      "by": "NASA Langley: LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

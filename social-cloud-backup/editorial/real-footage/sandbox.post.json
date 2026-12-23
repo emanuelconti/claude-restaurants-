@@ -1,0 +1,40 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 4,
+ "format": 4,
+ "layout": "native",
+ "title": "POV: your job is a giant sandbox.",
+ "points": [
+  "You make|the sand perfect.",
+  "A robot ruins it.",
+  "“It is for|the Moon, mum.”"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-05/sandbox-1.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-05/sandbox-2.jpg#crop=0.05,0,0.55,1",
+  "editorial/sources/2027-01-05/sandbox-3.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-05/sandbox-4.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-05/sandbox-5.jpg#crop=0.25,0,0.75,1"
+ ],
+ "cta": {
+  "title": "Who would never go home?",
+  "line": "Tag them."
+ },
+ "body": "NASA Glenn, Ohio, 2021. The SLOPE Lab is a room full of fake Moon soil where the wheels of the VIPER rover learned not to get stuck.\n\nSomebody gets paid to prepare that sand. We checked: we are jealous.",
+ "tags": "#robotics #nasa #moon #engineering #dreamjob",
+ "credits": [
+  {
+   "by": "NASA Glenn: GRC-2022-CM-0102",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Glenn Research Center"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA Glenn: GRC-2022-CM-0102"
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "brand": "sp",
+ "title": "El gimnasio en enero: día 1 y día 2.",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "El gimnasio en enero:|día 1 y día 2.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52317.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.78,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.78,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m52111.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m52102.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.48,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m32794.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.2
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m44432.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.5,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m40778.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m26091.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  }
+ ],
+ "say": [
+  {
+   "text": "El gimnasio en enero. Día uno y día dos.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Día uno. Eres una máquina.",
+   "pause": 0.3,
+   "caps": [
+    "Día 1.",
+    "Eres una máquina."
+   ]
+  },
+  {
+   "text": "Te miras. Ya se nota.",
+   "pause": 0.45,
+   "caps": [
+    "Te miras.",
+    "Ya se nota."
+   ]
+  },
+  {
+   "text": "Día dos.",
+   "pause": 0.4,
+   "caps": [
+    "Día 2."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Te duele hasta reírte.",
+   "pause": 0.3,
+   "caps": [
+    "Te duele|hasta reírte."
+   ]
+  },
+  {
+   "text": "Te duele hasta el pelo.",
+   "pause": 0.4,
+   "caps": [
+    "Te duele|hasta el pelo."
+   ]
+  },
+  {
+   "text": "Día tres. Descanso merecido.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Día 3.|Descanso merecido.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 93,
+  "gain": 0.35
+ },
+ "grade": "bright"
+}

@@ -1,0 +1,36 @@
+{
+ "brand": "sp",
+ "date": "2027-01-05",
+ "slot": 3,
+ "format": 13,
+ "layout": "native",
+ "title": "El gimnasio en enero: día 1 y día 2.",
+ "points": [
+  "Día 1.|Eres una máquina.",
+  "Día 2.|Te duele hasta reírte."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-05/gimnasio-1.jpg#crop=0.35,0,0.85,1",
+  "editorial/sources/2027-01-05/gimnasio-2.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-05/gimnasio-3.jpg#crop=0.2,0,0.7,1",
+  "editorial/sources/2027-01-05/gimnasio-4.jpg#crop=0.05,0,0.55,1"
+ ],
+ "cta": {
+  "title": "Día 3. Descanso merecido.",
+  "line": "Etiqueta a tu compañero."
+ },
+ "body": "Bajar las escaleras el día 2 debería ser deporte olímpico.\n\n¿En qué día vas tú? Si es el cero, también vale. El roscón es mañana y tampoco vamos a mentir.",
+ "tags": "#gimnasio #enero #agujetas #humor #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 52317, 52111, 52102, 32794, 44432, 40778, 26091",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "lang": "es",
+ "text_y": 0.72,
+ "voice": "es-ES-AlvaroNeural",
+ "footage": [
+  "Mixkit clips 52317, 52111, 52102, 32794, 44432, 40778, 26091"
+ ]
+}

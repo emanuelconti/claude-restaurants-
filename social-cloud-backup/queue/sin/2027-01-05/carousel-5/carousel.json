@@ -1,0 +1,30 @@
+{
+  "title": "A robot that talks, or one that listens?",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "caption": "A robot that talks, or one that listens?\n\nSame question works for coworkers, by the way.\n\nThe ones in the photos work on the space station: Robonaut 2, golden helmet and all, and the Astrobees, the flying cubes.\n\nWhich one do you take home?\n\nSource: NASA.\n\n#robotics #robot #nasa #tech #futuretech",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/iss034e007386/iss034e007386~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss030e148256/iss030e148256~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss063e084515/iss063e084515~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss075e0190299/iss075e0190299~orig.jpg"
+  ],
+  "photo_credits": "NASA: iss034e007386, iss030e148256, iss063e084515, iss075e0190299 (NASA media, public domain)",
+  "look": "punch (owner 21 December 2026)",
+  "date": "2027-01-05",
+  "slot": 5,
+  "format": 9,
+  "layout": "punch",
+  "box": "white",
+  "points": [
+    "Talks: explains why the vase is broken.",
+    "Listens: already swept it up."
+  ],
+  "sources": [
+    "NASA"
+  ]
+}

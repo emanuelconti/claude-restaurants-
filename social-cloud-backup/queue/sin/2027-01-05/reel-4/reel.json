@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-05",
+  "title": "POV: your job is a giant sandbox.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.38,
+  "caption": "POV: your job is a giant sandbox.\n\nNASA Glenn, Ohio, 2021. The SLOPE Lab is a room full of fake Moon soil where the wheels of the VIPER rover learned not to get stuck.\n\nSomebody gets paid to prepare that sand. We checked: we are jealous.\n\nSource: NASA Glenn Research Center.\n\n#robotics #nasa #moon #engineering #dreamjob",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 4,
+  "slot": 4,
+  "sources": [
+    "NASA Glenn Research Center"
+  ],
+  "footage": [
+    "NASA Glenn: GRC-2022-CM-0102"
+  ],
+  "credits": [
+    {
+      "by": "NASA Glenn: GRC-2022-CM-0102",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

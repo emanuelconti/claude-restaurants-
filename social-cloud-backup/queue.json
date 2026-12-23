@@ -26716,5 +26716,253 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-4.json; cards dwmyh-pink, bekind-white. Looked at the three slides and at eight frames of the film: both prints whole and readable, no text over them, words short.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 4
+  },
+  {
+    "id": "sp-2027-01-05-1",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 1,
+    "title": "POV: el regalo de Reyes llega el día 7.",
+    "folder": "queue/sp/2027-01-05/carousel-1",
+    "sha256": {
+      "carousel.json": "5333f9233b711397d9a74c1f59f6506cc843a6f5d838055aad5c054d802a5e70",
+      "slide-01.jpg": "2ed9c090095d03e27226a3e718559e2e1833cd637c5deb611ca5ec58911a4859",
+      "slide-02.jpg": "533db800a94e06d055cbbeeef94a3690c35accd03c037de3329731a7c48195fd",
+      "slide-03.jpg": "61a5f1892d4604ebe3ad0b0db5da681155072394c7621ca50632531e99a7fe25",
+      "slide-04.jpg": "1e35ea2fa200e599c6054910a64fd8cf153a6fef2e01f7781f0606bb6f878965",
+      "slide-05.jpg": "7aa7f2d3a1df713c3ee00b05e15a17f474acbb9e97ee01bf07978131b899979d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "7a4a61bd8de49ee5874203c88c36e1c3b4b61a9bd278461cad4c7fb559263790",
+      "reel.json": "09306ae1b39963df522f2315b8cde5828d764f35e8df8374b3f4bb3e55307227",
+      "cover.jpg": "3554484a05b0428ff46c9405042dad139fb9c31b54f299712c5db3a4f118ffef"
+    },
+    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 14.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-05-2",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 2,
+    "title": "Mándaselo al amigo que merece carbón.",
+    "folder": "queue/sp/2027-01-05/carousel-2",
+    "sha256": {
+      "carousel.json": "9e3cccf99433199b1a21ccd55ba03ca0b296653ea2041c534062a2207a0902cf",
+      "slide-01.jpg": "55a177c23daf862b5f100ee60cf580068c94e38a87aaf91c55d4ae51b77c5620",
+      "slide-02.jpg": "eaac671d96c0823980950e97afebe41bc8ecbec20b9cb31f7531271ae02ea873",
+      "slide-03.jpg": "d8d8d868954b7c8b49821e5add95dcd639ed79433eec9378b8b56432cb5347ba",
+      "slide-04.jpg": "88d1b31cdc10ea95e745b932ffa46c0dbbdfdc136dde7a8f07c9304fb4f3264a"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-05-3",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 3,
+    "title": "El gimnasio en enero: día 1 y día 2.",
+    "folder": "queue/sp/2027-01-05/carousel-3",
+    "sha256": {
+      "carousel.json": "fa7dde481c58f448d18324b97832cbf2b7bcfabd840657ae0de3b5914af131fb",
+      "slide-01.jpg": "dbffd3b53e1a0ca1e5369dc57622dd7b256d2a6d12b2e10c5d453fe157ef7814",
+      "slide-02.jpg": "61aae6d48992e4404a18502888904c2ce3cde6ef2fd0da7e5167a3f277b5292d",
+      "slide-03.jpg": "9215aa8816feaa4bfb575040ad0a612f17e85357f549eb1a4c3c1ca2fa1cb048",
+      "slide-04.jpg": "68b424f3519e2be7720c731c0b606fbf1983a9b6e03bca86602c40a9adad1b0e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "34700b7bc0ea1d63a4c25326b9e5055b35ce774e5e41bb941222eef226f14e96",
+      "reel.json": "d0ffa6a4b849ad081a886586b40fbd669e407245350e55f78cfa341886a9d858",
+      "cover.jpg": "04072228aecc9dc30442e91e9ad94bc8d6e6d957cf641ef63ed42d9f85fb6c5c"
+    },
+    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 17.1 s 1080x1920 30 fps, mean -17.5 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sp-2027-01-05-4",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 4,
+    "title": "Spain opens its Christmas presents tomorrow.",
+    "folder": "queue/sp/2027-01-05/carousel-4",
+    "sha256": {
+      "carousel.json": "b7ab4d1577e822fa8603b845eccdb3c38499d5d045e58d365310e39246664aaa",
+      "slide-01.jpg": "9582262695b74a289b767b3b48383db4859ed7474fd4d55aceb753667ec9b8f2",
+      "slide-02.jpg": "b9b11e3426ea31cd92b28648d52ac6c099de954192e5794286e82916792db56d",
+      "slide-03.jpg": "bc9745ea54a28ca8c51b968ab2a7fbc7980f4857fc5e489dce49aaebd6d2ab67",
+      "slide-04.jpg": "496c02642e5cbb5ff7eece041dc345ed0cce26bec1ac7396dffab06cf0664660"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-05-5",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 5,
+    "title": "3 signs the menu is for tourists.",
+    "folder": "queue/sp/2027-01-05/carousel-5",
+    "sha256": {
+      "carousel.json": "830be78365aeff9bbf39936ee93f4ac0cba96721c2b1c8110a71271b79a3c40e",
+      "slide-01.jpg": "9f95531d0fe1180e8496292f833adb9fb080d398fc83b2fe35b84e511deb2959",
+      "slide-02.jpg": "07860c3bfcc5c6109ca7bec1cdcba16c165ca10e5bbf71baac2b07d17b9c144f",
+      "slide-03.jpg": "f12aae2cdcbd968c4fd9dd3f8f0c09f8506ffb47d90f5192445e426df9593ee9",
+      "slide-04.jpg": "56eeb2818c75dc63d8fdcb352272c5a7040aea50b6ac6a6394338c96f4c913d9",
+      "slide-05.jpg": "43d24443a8c1f42e0ef1c6ef48cc1f21c505792924d8aafa2f8f907e4ab1be41"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "109687d4c288e44e49fc5fa92011357269022af5106c1fbb239e076fa0e994e6",
+      "reel.json": "719141add000415615034a9fa166d883a38e90e2615ef6983f11217a08ab329e",
+      "cover.jpg": "8f88f9dcba54f7e3ad97ee10ee1748663b0c72d52c3acaa8477a6a753b13414f"
+    },
+    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 14.1 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-05-6",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 6,
+    "title": "Deja de decir «en enero no sale nadie».",
+    "folder": "queue/sp/2027-01-05/carousel-6",
+    "sha256": {
+      "carousel.json": "45799db14dc1a9db453685448d252c36796a840160c7f60f33822429268d06eb",
+      "slide-01.jpg": "8382e18a561f227cdd469d4bb65fb3c9e7703975675183fa088add12dd2bb958",
+      "slide-02.jpg": "9b384abb46aac19dc437c4ce08f30ae567a67ef930d043a250ff0740bcb518f5",
+      "slide-03.jpg": "dedaacd238b30e8788c34d0becc46b99d69bb8b359f6d97235c8bd8986ccb022",
+      "slide-04.jpg": "801f8a539dd2ad8fe905fe0c89877078ccf0234deae9f842c3dac2f4a2dd04f9"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2027-01-05-1",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 1,
+    "title": "This robot has no bones.",
+    "folder": "queue/sin/2027-01-05/carousel-1",
+    "sha256": {
+      "carousel.json": "018f5c6215930de71597b5b2dc8e4118327c6d96cfc1f9ae3821e2802e9e414e",
+      "slide-01.jpg": "320ecac9a1a9f0cfcc09f0d43a1e8230871014a73a44f519e64e050c6e3e2e70",
+      "slide-02.jpg": "28966f9ec34c1402157e73a53f5d873cb0d361e0d6280cf8fcf7c8db4212739c",
+      "slide-03.jpg": "55feb90876d47dedb446053ae75d294c524919c8eeea0e30155f13fd8adab048",
+      "slide-04.jpg": "a3f874f0097a4903b277bb70dae7fd08200a7a24dd31bdba234fe7d62c673905"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "956875ed92a4c25a528cbd624ae98b48b000843b65384c93c7f7d9393b90f10c",
+      "reel.json": "ace1e5c8e84c4a5141c2314af1314988fb816e60f01a17a918475501a6b9ca24",
+      "cover.jpg": "d5d8e05103480c5173fe8af301a6d2d59ea22e076dc1b07de08c29ec33801e1b"
+    },
+    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 12.3 s 1080x1920 30 fps, mean -18.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-05-2",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 2,
+    "title": "One wrong command ended this Mars robot.",
+    "folder": "queue/sin/2027-01-05/carousel-2",
+    "sha256": {
+      "carousel.json": "c98bb4b69fb214483cacca2e8b47ce82418b8fb6b1089b9de7a6ff41c049b8c9",
+      "slide-01.jpg": "fd994c6d506a11c3de7768a42c7ff2eff28ef1e26d69c9609c31f382f2d6300b",
+      "slide-02.jpg": "68ef532f8b7f78475cb7692b846aea91b27b5128c7f2e6ad7acb8dcef36edef2",
+      "slide-03.jpg": "05292bc651cb41f3d0fb9d5c1829eadc33731b2eb5c0e3b793fd056ffc646484",
+      "slide-04.jpg": "ac63b3ab0f29abc66c4561cb7d6d37f97aa998cafdac5fee555acb5fc6548ce9",
+      "slide-05.jpg": "79979a81403c24dafa9e7c6aa8fe2600190dbcfb8457ca1db234ed6d22cdb8ac"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-05-3",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 3,
+    "title": "Stop saying 'we have no competitors'.",
+    "folder": "queue/sin/2027-01-05/carousel-3",
+    "sha256": {
+      "carousel.json": "8a495d3bf0a71b4cf8732b2eae8a4250b17cf605c97903aff4f78b3dd0f988ec",
+      "slide-01.jpg": "40ff495b3bbf79e9bf02cd3e0e07ebb11fb4f1ecfe4ecc83de3ad8bf45fcad02",
+      "slide-02.jpg": "130bf0b8cba01f7dbc87019c4b9efb1f072a2fb477ee186b36c58325ae7c532e",
+      "slide-03.jpg": "6a97456fae2cb53609765c451c5218e56b437f8c0f5f74193894482b6a476d7f",
+      "slide-04.jpg": "5b187ee7d818aeb06cd973d56136d514e9a8ad644fc9f189f38f52d9af010ee1"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-05-4",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 4,
+    "title": "POV: your job is a giant sandbox.",
+    "folder": "queue/sin/2027-01-05/carousel-4",
+    "sha256": {
+      "carousel.json": "f00f9b40f035d765e14ce48390c0024460d2684deb4c03ca4d8051f4e2b32c57",
+      "slide-01.jpg": "921da71918c7d2d90c074561ebfb49988a7f8fa945f61bb23ccea55478be3a40",
+      "slide-02.jpg": "3713d4e9ce539c692aff321de955160cb2a78b3c97d91dd84222f24c2a19b268",
+      "slide-03.jpg": "d0ad05b9d8416b5c5662a9cf15ede8ca843e37dc1a8551d9b4d0c4fb51188918",
+      "slide-04.jpg": "3c733813fa1d310fdea081231b77d8db309df55cf646a29ead5afae75a997509",
+      "slide-05.jpg": "00b9c87b442b2ce0aa5731774eb322f61404afdc71ab1fc71798f698146d210d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "0f05255883453b98b03f230655ce29ce385e0b81c776b3a3f338dea958a3c92a",
+      "reel.json": "ab7a776c615b66fa3cb6ada0eb8486e4d0e9d032f16b0b30a8ebf9c25831305a",
+      "cover.jpg": "e08d5d321c4a16357d61ae452ccbbc6e25e5f92a2da0ee8f07d70a75a2e3e6fb"
+    },
+    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 14.4 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2027-01-05-5",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 5,
+    "title": "A robot that talks, or one that listens?",
+    "folder": "queue/sin/2027-01-05/carousel-5",
+    "sha256": {
+      "carousel.json": "4a155ff0c072c61bd330d57eb5b7509d7b0ce24fec7baaef4e9fe7ebef2f4a66",
+      "slide-01.jpg": "f412d1d302c162aabfdf18b4bae67d30f9bd0e0fb3161c8369fe50b909506b10",
+      "slide-02.jpg": "211d8a5c12c689dc9eb695143327aacbaeffbef497ea9a01f6ba38744d5ab72d",
+      "slide-03.jpg": "cf6f9cc2b9b8b6bdaee54bd033fc6e35249da09c20bfb70219f971ec3d88a4f1",
+      "slide-04.jpg": "2ba70bc62d976297d91f9bb676edd1fd1d068fb706f409aba3f44c46c53a3088"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-05-6",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 6,
+    "title": "Unpopular opinion: robots should look like robots.",
+    "folder": "queue/sin/2027-01-05/carousel-6",
+    "sha256": {
+      "carousel.json": "d2d08134e4a620fb8393f01ca011a560e830fc0ffd613f956bddb3bd045e3607",
+      "slide-01.jpg": "5739383b444baaa513d3d63348a17dccbe9f24a5a694407cf6e1b959e29b3e1d",
+      "slide-02.jpg": "0cf8926a719fe7fe2a60e333cd6df4ed4dfff34c59be9c49e0346c0f99b350ba",
+      "slide-03.jpg": "5767d3a80c88188efd8b14fdc440caf93ac663373c8132d3001d4191321feb8d",
+      "slide-04.jpg": "e617abea755e94700f8cd21f7c06840383eab60ce6607dc5579bc94c9532ad89"
+    },
+    "qa": "Every slide looked at on the contact sheet on 23 December: real photos, words short and readable, last slide with one easy action.",
+    "market_timezone": "Europe/Paris"
   }
 ]

@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-05",
+  "title": "POV: el regalo de Reyes llega el día 7.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.97,
+  "caption": "POV: el regalo de Reyes llega el día 7.\n\nEsta noche hay cabalgata y tu regalo sigue de gira por un polígono.\n\nTodavía hay tiendas abiertas. La de tu calle, por ejemplo. Y te lo envuelven.\n\n¿Qué te falta por comprar? Aquí no juzgamos.\n\n#reyesmagos #regalos #barrio #humor #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "es-ES-ElviraNeural, es-ES-AlvaroNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 4,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 31139, 4805, 42128, 31136, 4742, 42130"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 31139, 4805, 42128, 31136, 4742, 42130",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}
