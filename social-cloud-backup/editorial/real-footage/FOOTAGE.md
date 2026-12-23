@@ -92,7 +92,7 @@ phone, `"grade": "bright"`). Licence read on every page except 51395 (page answe
 Restricted: 101062, 101065, 101301, 47971, 47972, 47985, 47987, 47990, 12955, 20718, 47622, 100852.
 
 Used by SocialPerks on 6 January, not again before 21 January: 44010 (three slices, then one), 44012, 44005, 43261, 44014 (pizza among friends); 41209, 42160 (eats cake from
-second 3.6), 52115, 42656, 39782, 4043, 12132; 43255 (red cup), 43258, 43252, 4385, 43250 (café). All passed the 1080p test only.
+second 3.6), 52115, 42656, 39782, 4678 (grill; since the English version, in place of 4043), 12132; 43255 (red cup), 43258, 43252, 4385, 43250 (café). All passed the 1080p test only.
 
 Used by SocialPerks on 25 December slot 8 (bartender) and 26 December slot 8 (voicenote), not again before 10 January: 43995 (bar, a man behind the
 counter), 4293, 4295 (cocktails, warm), 43962, 44003 (pizza carried past, sharp only from second 4), 41218 (milkshakes on a tray), 41213; 52195 (woman at a
@@ -109,7 +109,8 @@ In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, 
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
 (Your Gym, blue, opens at 2 s, "A month at the gym"), `you-red`, `you-blue`, `you-green`, `you-plum` (the tag says "For You"), `you-open`
 ("Brunch for two"). For an opening use `"path": [[0,0.5,0.46,1.1]]` or a closer zoom: at 1.0 the untied ribbon ends before the edge of the
-picture. Up close on the ribbon, to read the name: `[[0,0.5,0.24,1.75]]`.
+picture. Up close on the ribbon, to read the name: `[[0,0.5,0.24,1.75]]`. The five `you-…` films were used by SocialPerks on 30 December
+slot 8 (ribbon, "Pick a ribbon. Don't think.").
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
 Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` and `/asset/<id>`.

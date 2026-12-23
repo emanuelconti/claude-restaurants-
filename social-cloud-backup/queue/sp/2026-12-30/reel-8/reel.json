@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "title": "Pick a ribbon. Don't think.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.9,
+  "caption": "Pick a ribbon. Don't think.\n\nWhatever you picked, there's something inside: a dinner, ten padel lessons, a month at the gym. Already paid, with the name of the place on the ribbon.\n\nYour favourite place can sell them too: trysocialperks.com\n\nSo, which colour are you? And your best friend?\n\n#friends #presents #dinner #padel #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 5,
+  "slot": 8,
+  "sources": [],
+  "footage": [
+    "SocialPerks, our own 3D gift, filmed"
+  ],
+  "credits": [
+    {
+      "by": "SocialPerks, our own 3D gift",
+      "license": "own work"
+    }
+  ]
+}

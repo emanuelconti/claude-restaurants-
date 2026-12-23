@@ -1,12 +1,12 @@
 {
  "brand": "sp",
- "title": "POV: lunes 4 de enero. ¿Cuál era la contraseña?",
- "voice": "es-ES-AlvaroNeural",
+ "title": "POV: Monday, 4 January. What was the password?",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+5%",
  "hold": 1.1,
  "caps_y": 0.7,
  "hook": {
-  "text": "POV: lunes 4 de enero.|¿Cuál era la contraseña?",
+  "text": "POV: Monday, 4 January.|What was the password?",
   "to": "say:2-0.03",
   "y": 0.1,
   "size": 96
@@ -175,15 +175,15 @@
  ],
  "say": [
   {
-   "text": "Cuatro de enero. ¿Cuál era la contraseña?",
+   "text": "Monday, January fourth. What was the password?",
    "pause": 0.3,
    "show": false
   },
   {
-   "text": "La de siempre.",
+   "text": "The usual one.",
    "pause": 0.3,
    "caps": [
-    "“La de siempre.”"
+    "“The usual one.”"
    ]
   },
   {
@@ -192,51 +192,50 @@
    "caps": [
     "No."
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "La de siempre, pero con un uno.",
+   "text": "The usual one, with a one at the end.",
    "pause": 0.3,
    "caps": [
-    "“La de siempre,|pero con un 1.”"
+    "“The usual one,|with a 1 at the end.”"
    ]
   },
   {
-   "text": "Tampoco.",
+   "text": "Still no.",
    "pause": 0.3,
    "caps": [
-    "Tampoco."
+    "Still no."
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "Cuenta bloqueada.",
+   "text": "Account locked.",
    "pause": 0.5,
    "caps": [
-    "Cuenta bloqueada."
+    "Account locked."
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "Bueno. ¿Un café?",
+   "text": "Right. Coffee?",
    "pause": 0.4,
    "caps": [
-    "“Bueno.",
-    "¿Un café?”"
+    "“Right. Coffee?”"
    ]
   },
   {
-   "text": "Mándaselo al que hoy también ha entrado así.",
+   "text": "Send this to whoever's back today too.",
    "pause": 0.3,
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "Mándaselo a quien|también vuelve hoy.",
+   "text": "Send this to whoever's|back today too.",
    "at": "say:8",
    "to": 99,
    "y": 0.7,

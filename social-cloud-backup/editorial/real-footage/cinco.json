@@ -1,13 +1,13 @@
 {
  "brand": "sp",
- "title": "Cinco amigos. Cinco cafés distintos.",
- "voice": "es-ES-AlvaroNeural",
+ "title": "Five friends. Five different coffees.",
+ "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+6%",
  "hold": 1.0,
  "caps_y": 0.7,
  "grade": "clean",
  "hook": {
-  "text": "Cinco amigos.|Cinco cafés distintos.",
+  "text": "Five friends.|Five different coffees.",
   "to": "say:2-0.03",
   "y": 0.1,
   "size": 96
@@ -187,79 +187,79 @@
  ],
  "say": [
   {
-   "text": "Cinco amigos. Cinco cafés distintos.",
+   "text": "Five friends. Five different coffees.",
    "show": false,
    "pause": 0.3
   },
   {
-   "text": "Uno con leche. Templada.",
+   "text": "One with milk. Lukewarm.",
    "caps": [
-    "“Uno con leche.",
-    "Templada.”"
+    "“One with milk.",
+    "Lukewarm.”"
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "pause": 0.18
   },
   {
-   "text": "Un cortado. Con hielo. En enero.",
+   "text": "A cortado. With ice. In January.",
    "caps": [
-    "“Un cortado.",
-    "Con hielo.”",
-    "En enero."
+    "“A cortado.",
+    "With ice.”",
+    "In January."
    ],
    "pause": 0.18
   },
   {
-   "text": "Uno solo. Pero largo.",
+   "text": "One black. But long.",
    "caps": [
-    "“Uno solo.",
-    "Pero largo.”"
+    "“One black.",
+    "But long.”"
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "pause": 0.18
   },
   {
-   "text": "Uno igual, pero descafeinado.",
+   "text": "The same, but decaf.",
    "caps": [
-    "“Uno igual, pero|descafeinado.”"
+    "“The same,|but decaf.”"
    ],
    "pause": 0.18
   },
   {
-   "text": "Y uno con la leche aparte.",
+   "text": "And one with the milk on the side.",
    "caps": [
-    "“Y uno con|la leche aparte.”"
+    "“And one with|the milk on the side.”"
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "pause": 0.35
   },
   {
-   "text": "Y cuando llegas con la bandeja...",
+   "text": "And when you arrive with the tray...",
    "caps": [
-    "Y cuando llegas|con la bandeja..."
+    "And when you arrive|with the tray..."
    ],
    "pause": 0.3
   },
   {
-   "text": "¿Me lo cambias por un té?",
+   "text": "Could you make mine a tea?",
    "caps": [
-    "“¿Me lo cambias|por un té?”"
+    "“Could you make|mine a tea?”"
    ],
-   "voice": "es-ES-ElviraNeural",
+   "voice": "en-US-AvaMultilingualNeural",
    "style": "accent",
    "pause": 0.5
   },
   {
-   "text": "Mándaselo al de la leche templada.",
+   "text": "Send this to the lukewarm one.",
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "Mándaselo al de|la leche templada.",
+   "text": "Send this to|the lukewarm one.",
    "at": "say:9",
    "to": 99,
    "y": 0.7,

@@ -1,14 +1,14 @@
 {
  "brand": "sp",
- "title": "POV: el regalo de Reyes llega el día 7.",
- "voice": "es-ES-ElviraNeural",
+ "title": "POV: the Reyes present arrives on the 7th.",
+ "voice": "en-US-AvaMultilingualNeural",
  "rate": "+5%",
  "hold": 1.1,
  "caps_y": 0.7,
  "hook": {
-  "text": "POV: el regalo de Reyes|llega el día 7.",
+  "text": "POV: the Reyes present|arrives on the 7th.",
   "to": "say:2-0.03",
-  "y": 0.1,
+  "y": 0.71,
   "size": 96
  },
  "shots": [
@@ -155,60 +155,60 @@
  ],
  "say": [
   {
-   "text": "El regalo de Reyes llega el día siete.",
+   "text": "The present for the sixth arrives on the seventh.",
    "pause": 0.3,
    "show": false
   },
   {
-   "text": "Lo pediste el veinte de diciembre.",
+   "text": "You ordered it on the twentieth of December.",
    "pause": 0.3,
    "caps": [
-    "Lo pediste|el 20 de diciembre."
+    "You ordered it|on 20 December."
    ]
   },
   {
-   "text": "En reparto.",
+   "text": "Out for delivery.",
    "pause": 0.4,
    "caps": [
-    "“En reparto.”"
+    "“Out for delivery.”"
    ],
-   "voice": "es-ES-AlvaroNeural",
+   "voice": "en-US-AndrewMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "En reparto.",
+   "text": "Out for delivery.",
    "pause": 0.4,
    "caps": [
-    "“En reparto.”"
+    "“Out for delivery.”"
    ],
-   "voice": "es-ES-AlvaroNeural",
+   "voice": "en-US-AndrewMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "Sigue en reparto.",
+   "text": "Still out for delivery.",
    "pause": 0.5,
    "caps": [
-    "“Sigue en reparto.”"
+    "“Still out|for delivery.”"
    ],
-   "voice": "es-ES-AlvaroNeural",
+   "voice": "en-US-AndrewMultilingualNeural",
    "style": "accent"
   },
   {
-   "text": "Y la tienda de abajo lo tenía.",
+   "text": "And the shop downstairs had it.",
    "pause": 0.5,
    "caps": [
-    "Y la tienda de abajo|lo tenía."
+    "And the shop downstairs|had it."
    ]
   },
   {
-   "text": "Mándaselo a quien aún espera un paquete.",
+   "text": "Send this to someone waiting for a parcel.",
    "pause": 0.3,
    "show": false
   }
  ],
  "texts": [
   {
-   "text": "Mándaselo a quien|espera un paquete.",
+   "text": "Send this to someone|waiting for a parcel.",
    "at": "say:7",
    "to": 99,
    "y": 0.7,
