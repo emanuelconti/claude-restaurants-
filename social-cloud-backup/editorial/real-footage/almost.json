@@ -1,0 +1,223 @@
+{
+ "brand": "sin",
+ "title": "“Almost done.” Every engineer says it.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Almost done.”|Every engineer says it.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 57.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 211.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 289.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 264.8
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 191.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 100.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "luna.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 319.9
+  }
+ ],
+ "say": [
+  {
+   "text": "Almost done. Every engineer says it.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Nine in the morning. Almost done.",
+   "pause": 0.3,
+   "caps": [
+    "9 a.m.",
+    "“Almost done.”"
+   ]
+  },
+  {
+   "text": "Lunch. Almost done.",
+   "pause": 0.3,
+   "caps": [
+    "Lunch.",
+    "“Almost done.”"
+   ]
+  },
+  {
+   "text": "Midnight. One screw left over.",
+   "pause": 0.45,
+   "caps": [
+    "Midnight.",
+    "One screw left over."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Nobody knows where it goes.",
+   "pause": 0.45,
+   "caps": [
+    "Nobody knows|where it goes."
+   ]
+  },
+  {
+   "text": "It works. Don't touch it.",
+   "pause": 0.45,
+   "caps": [
+    "It works.",
+    "Don't touch it."
+   ]
+  },
+  {
+   "text": "Send this to them. They're almost done.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to them.|They're almost done.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 111,
+  "gain": 0.35
+ },
+ "grade": "bright"
+}

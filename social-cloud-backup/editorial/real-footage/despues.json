@@ -1,0 +1,219 @@
+{
+ "brand": "sp",
+ "title": "«Después de Reyes.» Pues mañana es después.",
+ "voice": "es-ES-AlvaroNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "«Después de Reyes.»|Pues mañana es después.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41209.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m42160.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m52115.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m42656.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m39782.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m4043.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m12132.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Después de Reyes. Pues mañana es después.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "La dieta.",
+   "pause": 0.4,
+   "caps": [
+    "La dieta."
+   ]
+  },
+  {
+   "text": "El gimnasio.",
+   "pause": 0.4,
+   "caps": [
+    "El gimnasio."
+   ]
+  },
+  {
+   "text": "El correo que no contestaste.",
+   "pause": 0.4,
+   "caps": [
+    "El correo que|no contestaste."
+   ]
+  },
+  {
+   "text": "Y esa cena pendiente desde octubre.",
+   "pause": 0.4,
+   "caps": [
+    "Y esa cena pendiente|desde octubre."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Empieza por la cena.",
+   "pause": 0.45,
+   "caps": [
+    "Empieza por la cena."
+   ]
+  },
+  {
+   "text": "Mándaselo a quien te la debe.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Mándaselo a|quien te la debe.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 103,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

@@ -1,0 +1,192 @@
+{
+ "brand": "sp",
+ "title": "«¿Lo de siempre?» Mejor que un te quiero.",
+ "voice": "es-ES-ElviraNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "«¿Lo de siempre?»|Mejor que un te quiero.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43255.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m43258.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m43252.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m43258.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.3
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m4385.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m43250.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  }
+ ],
+ "say": [
+  {
+   "text": "¿Lo de siempre? Mejor que un te quiero.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "No has dicho ni hola.",
+   "pause": 0.3,
+   "caps": [
+    "No has dicho|ni hola."
+   ]
+  },
+  {
+   "text": "Y tu café ya está hecho.",
+   "pause": 0.3,
+   "caps": [
+    "Y tu café|ya está hecho."
+   ]
+  },
+  {
+   "text": "Saben que antes de las nueve no hablas.",
+   "pause": 0.4,
+   "caps": [
+    "Saben que antes de las 9|no hablas."
+   ]
+  },
+  {
+   "text": "Eso no te lo da ninguna aplicación.",
+   "pause": 0.45,
+   "caps": [
+    "Eso no te lo da|ninguna app."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "¿Cuál es tu sitio? Dilo aquí.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "¿Cuál es tu sitio?|Dilo aquí.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 105,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

@@ -1,0 +1,194 @@
+{
+ "brand": "sin",
+ "title": "Two students took a robot to Greenland.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Two students took|a robot to Greenland.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "grover.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "grover.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 40.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "grover.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 92.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "grover.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 113.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "grover.mp4",
+   "speed": 0.6,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 125.2
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "grover.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 135.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Two students took a robot to Greenland.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Five weeks on the ice.",
+   "pause": 0.3,
+   "caps": [
+    "5 weeks|on the ice."
+   ]
+  },
+  {
+   "text": "Freezing wind. Tiny screws.",
+   "pause": 0.4,
+   "caps": [
+    "Freezing wind.",
+    "Tiny screws."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "This was the office.",
+   "pause": 0.4,
+   "caps": [
+    "This was|the office."
+   ]
+  },
+  {
+   "text": "In the end, someone drove it from Idaho. By satellite.",
+   "pause": 0.45,
+   "caps": [
+    "In the end, someone|drove it from Idaho.",
+    "By satellite."
+   ]
+  },
+  {
+   "text": "Would you go? Yes or no.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Would you go?|Yes or no.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 109,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

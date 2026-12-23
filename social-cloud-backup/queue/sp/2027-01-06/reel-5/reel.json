@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-06",
+  "title": "«¿Lo de siempre?» Mejor que un te quiero.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.14,
+  "caption": "«¿Lo de siempre?» Mejor que un te quiero.\n\nHay un día exacto en que dejas de ser cliente y pasas a ser «el del cortado». Nadie te avisa. Pero lo notas.\n\nMañana vuelve la rutina, y eso es lo bueno: vuelve tu bar.\n\n¿Qué es «lo de siempre» para ti?\n\n#cafe #bardebarrio #barrio #rutina #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "es-ES-ElviraNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 1,
+  "slot": 5,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43255, 43258, 43252, 4385, 43250"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43255, 43258, 43252, 4385, 43250",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

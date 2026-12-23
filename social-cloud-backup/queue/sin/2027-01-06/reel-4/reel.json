@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-06",
+  "title": "Two students took a robot to Greenland.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.8,
+  "caption": "Two students took a robot to Greenland.\n\nGROVER, spring 2013. Two students from Boise State University tested it at Summit Camp, on the Greenland ice sheet. By the end a professor could steer it by satellite, from Idaho.\n\nYour internship had worse coffee, but better weather.\n\nSource: NASA Goddard, 2013.\n\n#robotics #greenland #nasa #engineering #students",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA Goddard, 2013"
+  ],
+  "footage": [
+    "NASA Goddard: GSFC_20130708_GROVER_m11305_Greenland"
+  ],
+  "credits": [
+    {
+      "by": "NASA Goddard: GSFC_20130708_GROVER_m11305_Greenland",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "brand": "sp",
+ "date": "2027-01-06",
+ "slot": 1,
+ "format": 7,
+ "layout": "native",
+ "title": "Spain has a name for the last slice.",
+ "points": [
+  "“La de la vergüenza.”|The one of shame.",
+  "Everybody wants it.|Nobody touches it.",
+  "Then you look away|for one second."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-06/ultimo-1.jpg#crop=0.05,0,0.55,1",
+  "editorial/sources/2027-01-06/ultimo-2.jpg#crop=0.15,0,0.65,1",
+  "editorial/sources/2027-01-06/ultimo-3.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-06/ultimo-4.jpg#crop=0.2,0,0.7,1",
+  "editorial/sources/2027-01-06/ultimo-5.jpg#crop=0.15,0,0.65,1"
+ ],
+ "cta": {
+  "title": "Who steals it in your group?",
+  "line": "Tag the thief."
+ },
+ "body": "Croquetas, olives, pizza, it does not matter. The last one always has the same name in Spain: la de la vergüenza.\n\nIt can sit there for twenty minutes while everybody says \"no, you\".\n\nDoes your language have a word for it?",
+ "tags": "#spain #tapas #spanishfood #friends #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 44010, 44012, 44005, 43261, 44014",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "text_y": 0.1,
+ "box": "black",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 44010, 44012, 44005, 43261, 44014"
+ ]
+}

@@ -91,6 +91,9 @@ phone, `"grade": "bright"`). Licence read on every page except 51395 (page answe
 (earrings at a mirror), 51178 (foam on her face, a brand label on the bottle). Never 39773: a real chat with a name can be read.
 Restricted: 101062, 101065, 101301, 47971, 47972, 47985, 47987, 47990, 12955, 20718, 47622, 100852.
 
+Used by SocialPerks on 6 January, not again before 21 January: 44010 (three slices, then one), 44012, 44005, 43261, 44014 (pizza among friends); 41209, 42160 (eats cake from
+second 3.6), 52115, 42656, 39782, 4043, 12132; 43255 (red cup), 43258, 43252, 4385, 43250 (café). All passed the 1080p test only.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)
@@ -119,6 +122,9 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | vip | VIPERMoonRoverEgressTest | Moon rover prototype on its ramps, used by Sowld on 4 January; subtitles at the bottom: zoom 1.24 with y 0.3 hides them |
 | soft | LRC_2022_B701_V_Odd_Jobs_for_Space_Soft_Robots_V0001304 | soft robot gripper, used by Sowld on 5 January: 15 to 30 s and 131 to 134 s, no printed text |
 | slope | GRC-2022-CM-0102 | VIPER wheels in fake Moon sand, used by Sowld on 5 January. No printed text: 24.5 to 34, 52 to 54.8, 61.5 to 63.8, 90 to 94, 101.5 to 104.5 s |
+| last | JPL-20240423-TECHf-0001-Ingenuity Last Downlink BRoll Reel | goodbye of the Mars helicopter's team, used by Sowld on 6 January (dark: `"grade": "bright"`). No added text: 12 to 33, 84 to 95, 254 to 259 s. Never name the people |
+| grover | GSFC_20130708_GROVER_m11305_Greenland | robot on the ice of Greenland, 720p, used by Sowld on 6 January. No printed text: 0 to 5, 33 to 44, 51 to 59, 66 to 73, 84 to 86, 90 to 100, 111 to 131, 135 to 137 s |
+| luna | KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343 | students repair Moon diggers, 22 minutes, only the first 6 looked at, used by Sowld on 6 January (dark: `"grade": "bright"`; university names on some shirts and boxes) |
 | cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.

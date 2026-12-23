@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-06",
+  "title": "This helicopter got a goodbye cake.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.47,
+  "caption": "This helicopter got a goodbye cake.\n\nIngenuity, the Mars helicopter. Last flight: 18 January 2024. On 16 April its team met one more time at NASA's Jet Propulsion Laboratory to read its data together. There was cake.\n\nTell us you have never said thank you to a machine. We won't believe you.\n\nSource: NASA JPL, 2024.\n\n#mars #nasa #robotics #ingenuity #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA JPL, 2024"
+  ],
+  "footage": [
+    "NASA/JPL: JPL-20240423-TECHf-0001-Ingenuity Last Downlink BRoll Reel"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL: JPL-20240423-TECHf-0001-Ingenuity Last Downlink BRoll Reel",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

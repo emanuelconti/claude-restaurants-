@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "title": "Two students took a robot to Greenland.",
+ "points": [
+  "5 weeks on the ice.",
+  "Freezing wind.|Tiny screws.",
+  "Then someone drove it|from Idaho."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-06/grover-1.jpg#crop=0.33,0,0.83,1",
+  "editorial/sources/2027-01-06/grover-2.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-06/grover-3.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-06/grover-4.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-06/grover-5.jpg#crop=0.2,0,0.7,1"
+ ],
+ "cta": {
+  "title": "Would you go?",
+  "line": "Yes or no."
+ },
+ "body": "GROVER, spring 2013. Two students from Boise State University tested it at Summit Camp, on the Greenland ice sheet. By the end a professor could steer it by satellite, from Idaho.\n\nYour internship had worse coffee, but better weather.",
+ "tags": "#robotics #greenland #nasa #engineering #students",
+ "credits": [
+  {
+   "by": "NASA Goddard: GSFC_20130708_GROVER_m11305_Greenland",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Goddard, 2013"
+ ],
+ "text_y": 0.08,
+ "box": "white",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA Goddard: GSFC_20130708_GROVER_m11305_Greenland"
+ ]
+}

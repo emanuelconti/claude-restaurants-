@@ -1,0 +1,39 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 5,
+ "format": 6,
+ "layout": "native",
+ "title": "“Almost done.” Every engineer says it.",
+ "points": [
+  "Midnight.|One screw left over.",
+  "It works.|Don't touch it."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-06/almost-1.jpg#crop=0.35,0,0.85,1",
+  "editorial/sources/2027-01-06/almost-2.jpg#crop=0.35,0,0.85,1",
+  "editorial/sources/2027-01-06/almost-3.jpg#crop=0.35,0,0.85,1",
+  "editorial/sources/2027-01-06/almost-4.jpg#crop=0.25,0,0.75,1"
+ ],
+ "cta": {
+  "title": "Who is almost done?",
+  "line": "Send it to them."
+ },
+ "body": "The pit area of NASA's Lunabotics, Florida, May 2022. Student teams, home made Moon diggers, and a lot of zip ties.\n\nWe love every one of them. And we know exactly what time they went to bed.\n\nWhat is your record for \"five more minutes\"?",
+ "tags": "#robotics #engineering #lunabotics #students #robot",
+ "credits": [
+  {
+   "by": "NASA Kennedy: KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Kennedy Space Center"
+ ],
+ "text_y": 0.72,
+ "box": "black",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA Kennedy: KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343"
+ ]
+}

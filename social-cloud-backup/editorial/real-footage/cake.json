@@ -1,0 +1,220 @@
+{
+ "brand": "sin",
+ "title": "This helicopter got a goodbye cake.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This helicopter got|a goodbye cake.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "last.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 28.2
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "last.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 22.6
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "last.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.2
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "last.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 18.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "last.mp4",
+   "speed": 0.6,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 26.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "last.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 256.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "last.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 84.5
+  }
+ ],
+ "say": [
+  {
+   "text": "This helicopter got a goodbye cake.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "NASA built it for five flights.",
+   "pause": 0.3,
+   "caps": [
+    "NASA built it|for 5 flights."
+   ]
+  },
+  {
+   "text": "It flew seventy two. On Mars.",
+   "pause": 0.3,
+   "caps": [
+    "It flew 72.",
+    "On Mars."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Then one landing went wrong.",
+   "pause": 0.45,
+   "caps": [
+    "Then one landing|went wrong."
+   ]
+  },
+  {
+   "text": "So its team came in for one last shift.",
+   "pause": 0.3,
+   "caps": [
+    "So its team came in|for one last shift."
+   ]
+  },
+  {
+   "text": "They clapped for a robot on another planet.",
+   "pause": 0.45,
+   "caps": [
+    "They clapped for a robot|on another planet."
+   ]
+  },
+  {
+   "text": "Would you cry? Be honest.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Would you cry?|Be honest.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 107,
+  "gain": 0.35
+ },
+ "grade": "bright"
+}

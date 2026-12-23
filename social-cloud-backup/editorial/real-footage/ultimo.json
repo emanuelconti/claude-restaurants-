@@ -1,0 +1,222 @@
+{
+ "brand": "sp",
+ "title": "Spain has a name for the last slice.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Spain has a name|for the last slice.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44010.mp4",
+   "speed": 0.35,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m44012.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m44005.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m43261.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m43261.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.2
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m44010.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.7
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m44014.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.2
+  }
+ ],
+ "say": [
+  {
+   "text": "Spain has a name for the last slice.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "La de la vergüenza. The one of shame.",
+   "pause": 0.3,
+   "caps": [
+    "“La de la vergüenza.”",
+    "The one of shame."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Everybody wants it.",
+   "pause": 0.3,
+   "caps": [
+    "Everybody|wants it."
+   ]
+  },
+  {
+   "text": "Nobody touches it.",
+   "pause": 0.4,
+   "caps": [
+    "Nobody|touches it."
+   ]
+  },
+  {
+   "text": "You have it. No, no. You.",
+   "pause": 0.3,
+   "caps": [
+    "“You have it.”",
+    "“No, no. You.”"
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Then you look away for one second.",
+   "pause": 0.45,
+   "caps": [
+    "Then you look away|for one second."
+   ]
+  },
+  {
+   "text": "Who steals it in your group?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Who steals it|in your group?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 101,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

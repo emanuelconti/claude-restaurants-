@@ -27047,5 +27047,264 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-8.json; cards everything-will-be-okay-1, everything-will-be-okay-2. Looked at the three slides and five frames of the film: prints readable, words short, last slide with one easy action.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 8
+  },
+  {
+    "id": "sp-2027-01-06-1",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 1,
+    "title": "Spain has a name for the last slice.",
+    "folder": "queue/sp/2027-01-06/carousel-1",
+    "sha256": {
+      "carousel.json": "c75cb30eae502bf48044c4d1b499f40a2bd52a29b25ec0750ed77d94024d3222",
+      "slide-01.jpg": "e31d12c01169aa5769eb63b2d1ad36805d722d656d39eace5887ae02f9933571",
+      "slide-02.jpg": "094b737850bb2b1e8221ef61165b2d5b60cc84dc80e81f1e2fed756240032ad1",
+      "slide-03.jpg": "76ef353f3ca963e1373863f05809b3036a74dcad5eeebfb9135c7c4fcb68683b",
+      "slide-04.jpg": "2549f9a2367ba54e19563ec3c56aa3c8338f9b2c48615676a23561fe1d38e741",
+      "slide-05.jpg": "acd52acf3cee6f7139979d6f87e9a516a557759ddf92e0c772fb9969acac18e3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "8c3272ffe37d1e9c5f0601d2e9c006913536b8fea4237fe44e2cbfca2bb8e80e",
+      "reel.json": "2ec861dd5d24b10773e86e1d083ba0abaf8920c7ec4c53abd1923b8bf015be82",
+      "cover.jpg": "3157db0b35361690787f4617eb31abdcdf6b49144640f223339ff8cd33562865"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.0 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sp-2027-01-06-2",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 2,
+    "title": "Rebajas mañana: ¿centro comercial o tu calle?",
+    "folder": "queue/sp/2027-01-06/carousel-2",
+    "sha256": {
+      "carousel.json": "fc66b82afee41defa8deb15ec4ae514131e81722b5c5c5e56c94844429299c23",
+      "slide-01.jpg": "4a5de2f13825c7fe0caf120cac130e0573d8b37fa622e43f85b403aeb91cd932",
+      "slide-02.jpg": "ea88915d0c52996bc71109d9efcb0dc60bb4bd6178fde6bb871e3c4204535a25",
+      "slide-03.jpg": "769acdc3fa617360a878b55644235ed19be7bda3a69d72b9f861a4aa6fc8b0f0",
+      "slide-04.jpg": "9950a8ef9bbc98e987d6bc59f8df17ade7680cf8accf77a5b35eab255df3a976"
+    },
+    "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-06-3",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 3,
+    "title": "«Después de Reyes.» Pues mañana es después.",
+    "folder": "queue/sp/2027-01-06/carousel-3",
+    "sha256": {
+      "carousel.json": "8598b8745c2a9f481540b4b1f602338a99f89c689b9205203c1d83c73fdfd64b",
+      "slide-01.jpg": "e62d02ae922a1d0665226bd7a19083f9de5be5768c8c7ae75c207bc28ba28ea3",
+      "slide-02.jpg": "74aec61c4688bb255fa581b4e024413fdc80c28ace3aa72bd4ae8f79a767fa6a",
+      "slide-03.jpg": "d6e5efa43ecac99c05f690072e43005e609c564a84366c26cd16f3c599c7ea46",
+      "slide-04.jpg": "705d6c0b105ce99bf56892bc68b1830c646a21fbaf3668427740db8f691bbfa5",
+      "slide-05.jpg": "3ce7dac8317dd33ace26f59820cfd55380b698d3ef892f9b6223abe96df167bf"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "891d8748c9b40ae80fa102f16774e9db1a2728f2bd1b227ff978bcbb409e6265",
+      "reel.json": "f2a38beb6b9db1283c179670c15906d22629df043fc4bc100d82ace8a7b4e9fa",
+      "cover.jpg": "e56cdfcf39e165924cdcc6604390e4c7b71ee0e5786a233a59de619a94b62c6f"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 14.0 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-06-4",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 4,
+    "title": "3 signs your barber is a keeper.",
+    "folder": "queue/sp/2027-01-06/carousel-4",
+    "sha256": {
+      "carousel.json": "e2eb72b2dc4bfd75ffe8052d909a8ed3fe4e8d00d60c75620822d543ab9ba3fa",
+      "slide-01.jpg": "92c9cb7e57561ad6c6f8d8a6bb1b99a502ff2ddd968bb1f277a9f29ecedc1e08",
+      "slide-02.jpg": "7a34a24075049eddb92654b8034fabfb81e6f0c998bfa53896d92d8bd893a3a2",
+      "slide-03.jpg": "9b053d2ecb574dc4983aac996f9ceef787efcf660293f4be53093cb3db202e54",
+      "slide-04.jpg": "42333efa56a4dfa7ac466b7dd4ed1f987dae9932f9be653c35c0a5079f47316b",
+      "slide-05.jpg": "686f31b8fc2301e566b04aa16ef5972a84f9f917625f284b2a939563cb9efbbe"
+    },
+    "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-06-5",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 5,
+    "title": "«¿Lo de siempre?» Mejor que un te quiero.",
+    "folder": "queue/sp/2027-01-06/carousel-5",
+    "sha256": {
+      "carousel.json": "08dc517b1d62a2909a5acec60b246e32bb8ae58d4d2213f2c91b14b089f21bc7",
+      "slide-01.jpg": "601ba53971a146876b82f82eb5e7bb5113c3ac6b53a832b362b050c05af314cc",
+      "slide-02.jpg": "aed427590df016464e34d91ee5e90282c0cdd31396b35de050c6167f4fc8771b",
+      "slide-03.jpg": "c9b646e1115fba659208ba8ec5a0f1fea1840a99fda6185e8eef813fa905c681",
+      "slide-04.jpg": "a74952dbb05d3d8d047744e88faf98c63c69ea329f5987c47e3292b8d0c11331"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "ea39680c07d6a59a964831322c3989ffc181cb5d7b603ceb3ab028e38fc897f0",
+      "reel.json": "3e2a779539e381f5dea38befc148152374085a2ae0dcff09108a2f8924f25203",
+      "cover.jpg": "74ea2b3db1f51b69bd2a29201e98b99486bcefedd510c5f4eb0f81fef64ff6dd"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.1 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-06-6",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 6,
+    "title": "Dime que hoy es 6 sin decirlo.",
+    "folder": "queue/sp/2027-01-06/carousel-6",
+    "sha256": {
+      "carousel.json": "297b9b0d342baf7838ea12a9e652b19efc092aba24201722ef4ba75774dc6b9e",
+      "slide-01.jpg": "2d803223c4b1ebe5d97219db7bba68ab7a89b45253e1d1c42ae15336e48d3450",
+      "slide-02.jpg": "00a5dad78c55806ef09e008427ffee9bc9e644c836c03c097dfaec61bab09f1c",
+      "slide-03.jpg": "e23a5c97783085bc581ddb54bb66b232ff7715e5502d5b4f48f8ebcfe071fb6c",
+      "slide-04.jpg": "e129c6aa609217f12b2b6a9ba2b1608042cd5dd5d7b1c40dc4b96516a460c3e6"
+    },
+    "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2027-01-06-1",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 1,
+    "title": "This helicopter got a goodbye cake.",
+    "folder": "queue/sin/2027-01-06/carousel-1",
+    "sha256": {
+      "carousel.json": "1653118e4661c45e7667e1ed3323c8066dbd718e6ebf650c2087ab8538aab9be",
+      "slide-01.jpg": "8030b35f98d97b3595439ad217f5b6a95ae18ac3dc989c70ce04619587f2913a",
+      "slide-02.jpg": "85fa77da75df330189e64f5f0b62760f9ae8db1fdc5a1220fedfaf3ec48a24d8",
+      "slide-03.jpg": "2924b1ed672c8a9289f22cc6e1b0d99c4003645eedec17c7dd83197c10c30dcd",
+      "slide-04.jpg": "5bfa159b25d6084baef1ca8c5bd1117c55602b59f89c34137146049f4265cd8a",
+      "slide-05.jpg": "4016faeb55f565d0fa544137c048ef5498e98929e23812a289e3fd04ca6a0132"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "2c545e7b20c64b60035bc02170f26f83db94da3348b8ea9cbb0c3db4ba0338d5",
+      "reel.json": "30726a26f8be0bc56228e1cb7761d571639d3c8d98906a0d90c95fabeac77491",
+      "cover.jpg": "b1eb6238094ea55a916353967dc06fdcc7ad2bc50eee16d62b3189e3ba95052c"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 16.5 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-06-2",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 2,
+    "title": "The space station's handyman is a robot.",
+    "folder": "queue/sin/2027-01-06/carousel-2",
+    "sha256": {
+      "carousel.json": "b7b6ed21af5d73ab672bbf5339839e79d767059c5931ce82a3ab1ecfca088f64",
+      "slide-01.jpg": "502c3bd720eb0292af3b3c744ed61980e662363de36eafd3f8f00ef416a51193",
+      "slide-02.jpg": "acfc693437a1a8c66ec18de39c58cd1677b9c405281bbd77fe144227a485dec3",
+      "slide-03.jpg": "5476f7b364b58cdfdeddfe1d7d7bac1d7b50b8b6c69b04c34f329a4f0671a5c5",
+      "slide-04.jpg": "7d388b9d9dca1863c6796ab30f8f66fc35d53ed63311b16432be389109516ae3",
+      "slide-05.jpg": "5e6c2d1681807eac23390933a0c20a42e8bbaf47b926bd0891442a810cf07eda"
+    },
+    "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-06-3",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 3,
+    "title": "Red flag: “We just need money.”",
+    "folder": "queue/sin/2027-01-06/carousel-3",
+    "sha256": {
+      "carousel.json": "17de6089123ef2d44cdfb8bd3e67122b195bb70fc188adeecb428453f0183332",
+      "slide-01.jpg": "6d2d31c04ffb9be71f4fd97751b5b566de9affb58e0ee32d986d555d6abfdfeb",
+      "slide-02.jpg": "aea58efa6d3393b12e4b990046e6e23d43f1a08e6050416d4cb816a9385cbbe8",
+      "slide-03.jpg": "39855fb4053d15c29d80c8dfc29a19e3816499e3b71e6744c37b17752a024d31",
+      "slide-04.jpg": "9956c088a868f56cac8240444085821a672edeb871dc06a15f10b75e816cace3"
+    },
+    "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-06-4",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 4,
+    "title": "Two students took a robot to Greenland.",
+    "folder": "queue/sin/2027-01-06/carousel-4",
+    "sha256": {
+      "carousel.json": "1d5d2a7591f90d25de73796b56e6d31c6d7f987781afa383f94dc3f18f31e59f",
+      "slide-01.jpg": "98c406b86acf633ec1b4de8911987da941c40cc6920f61df38eef4c2ea40f4d6",
+      "slide-02.jpg": "4afcede7b32290c3bc4c398e9f2e5886a1433ce71b8bd4f0d3f806ecc9f5914b",
+      "slide-03.jpg": "352f6e38fe7aee159a97a4e40e866f8f95e619af2e9a1b8b47d6042611fe5f7a",
+      "slide-04.jpg": "58b893db8687eee94315b3e8476c0e2dabe7b9bec48194511afac59ccb7d2aea",
+      "slide-05.jpg": "7c2329b1d651d5b30490e080623dd43a656827b95c4ac219b2a652e51b00fc4b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "0952f1102d8e0fc74a465db9bed7930bd2836b2da7abfd205d6340816be9acfd",
+      "reel.json": "4db6cd3b7d78552702fbbcb803dd2d4dccbda442f14c0a26d8f88a959faf20f2",
+      "cover.jpg": "9967ad19fe64b700a56741d7db32cdba0fbb5dd574eb82a39f8551f881b9affd"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.8 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sin-2027-01-06-5",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 5,
+    "title": "“Almost done.” Every engineer says it.",
+    "folder": "queue/sin/2027-01-06/carousel-5",
+    "sha256": {
+      "carousel.json": "d15d64594f9621db7cfa485e02a40fec99f0f949103901674c896a47dd61c55e",
+      "slide-01.jpg": "d6fc18ed6e6a8de4ca5a86bb3599c76618d0854c5812fd74b94c4097fc162f60",
+      "slide-02.jpg": "13c7c2069a7a6485ccbd11cb0812a3c0424ef063bb4e4f1cf8f2ae631ef42a05",
+      "slide-03.jpg": "909570263d4e27eb7f2777fae76465095d698caaecb69bd0bbefee2b44b4681d",
+      "slide-04.jpg": "b5a9cb378ed147a5252dd7e68f308cac220b49ae2036faa7d3d7a5d4a7ac5478"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "2a78cc5fca83b2ebacd96ebf89c0548bc9528bf33cbe208abcb4da4f6c190c28",
+      "reel.json": "24406fd5146b5a6e45ddb5329946a65296ae2a60fa3a572763093381cc6609b5",
+      "cover.jpg": "c99c3e881f3da7b65ea08cc6a1b8dca1cd8df05786c5612d810f61adddaf1f20"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.9 s 1080x1920 30 fps, mean -17.8 dB, peak -4.5 dB."
+  },
+  {
+    "id": "sin-2027-01-06-6",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 6,
+    "title": "A broken wheel made this robot famous.",
+    "folder": "queue/sin/2027-01-06/carousel-6",
+    "sha256": {
+      "carousel.json": "be789862cf642257cce41051d014e910c383a8112e197f99eecb745afbc4ecf4",
+      "slide-01.jpg": "cf94b712a2f243c7b6ba26aa7e810c6e51cbbc84f0ad2284045a56e39a2674eb",
+      "slide-02.jpg": "fb8599d48cba8d859d1375de456c9be57ae9825d8eae83de9d3327e142af6f21",
+      "slide-03.jpg": "fc6190184c0605d891f290829b1abba0aa1c893f8e9a5bc8be42e76c444ee50c",
+      "slide-04.jpg": "66ab40a9897acb667589287b3404d2b81785f11f08be2d8e0db4c5b5513de67a",
+      "slide-05.jpg": "f894497062c496ffd6958eff7d4418058863918f3f53aee02db9730a96411d54"
+    },
+    "qa": "Every slide looked at on a contact sheet on 23 December 2026: real photos, words readable, few words, photo fits its line.",
+    "market_timezone": "Europe/Paris"
   }
 ]

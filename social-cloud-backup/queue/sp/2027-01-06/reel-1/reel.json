@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-06",
+  "title": "Spain has a name for the last slice.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.97,
+  "caption": "Spain has a name for the last slice.\n\nCroquetas, olives, pizza, it does not matter. The last one always has the same name in Spain: la de la vergüenza.\n\nIt can sit there for twenty minutes while everybody says \"no, you\".\n\nDoes your language have a word for it?\n\n#spain #tapas #spanishfood #friends #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 44010, 44012, 44005, 43261, 44014"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 44010, 44012, 44005, 43261, 44014",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

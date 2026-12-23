@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-06",
+  "title": "“Almost done.” Every engineer says it.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.88,
+  "caption": "“Almost done.” Every engineer says it.\n\nThe pit area of NASA's Lunabotics, Florida, May 2022. Student teams, home made Moon diggers, and a lot of zip ties.\n\nWe love every one of them. And we know exactly what time they went to bed.\n\nWhat is your record for \"five more minutes\"?\n\nSource: NASA Kennedy Space Center.\n\n#robotics #engineering #lunabotics #students #robot",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 5,
+  "sources": [
+    "NASA Kennedy Space Center"
+  ],
+  "footage": [
+    "NASA Kennedy: KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343"
+  ],
+  "credits": [
+    {
+      "by": "NASA Kennedy: KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343",
+      "license": "NASA media, public domain"
+    }
+  ]
+}
