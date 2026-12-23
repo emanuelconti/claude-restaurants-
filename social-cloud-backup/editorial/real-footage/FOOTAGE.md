@@ -122,6 +122,11 @@ All passed the 1080p test only. Restricted by the same test: 34180, 22026, 6244,
 Used by Good Message Studio on 26 December slot 1 (forlife), not again before 15 January: 43251 (sips, wide eyes, then shows her teeth), 43262
 (a hand takes the green drink away at second 10.5), 43247 (the two sit in silence), 43256 (all four `"grade": "bright"`, the 2160 files). 1080p test only.
 
+Used by Good Message Studio on 26 December slots 10 and 12, not again before 15 January: 12120, 12121 (laughs behind her hand from second 11), 12122, 12125
+(two friends, selfie), 12128, 12129 (dinner, wine glasses); 51390 (awake from second 17), 51400, 51392 (from 20.7; hides her face at 24.2), 51394 (from 20.2), 51396
+(on the phone), the last five `"grade": "bright"`. All passed the 1080p test only: the site answered 429. Free by the same test and still unused: 12124, 12127,
+51391, 51399, 43272, 43273 and 43275 (friends in a car), 51120 to 51131 (woman with headphones and a phone), 10444 and 10445 (video call), 1542 to 1544 (woman with a cat, vertical).
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`

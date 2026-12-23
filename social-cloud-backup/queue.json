@@ -28128,5 +28128,87 @@
       "reel.mp4": "a0601d63410b39014b22e697f12d966b59f4e278df04f8a3dd233d3a3934d5b0"
     },
     "reel_qa": "Looked at fifteen frames, the cover and the companion's two slides: every face clear of words, the drink is taken while the voice says so; sound measured (mean -18 dB, no silence) 18.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-26-9",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 9,
+    "title": "Unpopular opinion: a late reply beats no reply.",
+    "folder": "queue/gms/2026-12-26/carousel-9",
+    "sha256": {
+      "carousel.json": "be34b8f987054d9aaeb9a92e963154d5948bdc8d458dbd3e2c8aa4b898d4d645",
+      "slide-01.jpg": "52665409950600230c0a90068da7ba02dc5f0742d78e539ad961556469b49f59",
+      "slide-02.jpg": "b876cffd9a12e2f98a007c303553ffe646793c1a5373c9b3ab1b93e5bb80cc2c",
+      "tiktok.mp4": "8e30e1097f5ef217142d44b21f42057d2bb85110318c6990b6683a51591d3756"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-9.json; cards reviewed-dec05-4. Looked at both slides and eight frames of the short film: the title is clear of the hoodie, the whole You are not alone message is visible, the answer slide reads at once.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9
+  },
+  {
+    "id": "gms-2026-12-26-10",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 10,
+    "title": "You've been catching up with friends wrong.",
+    "folder": "queue/gms/2026-12-26/carousel-10",
+    "sha256": {
+      "carousel.json": "5727bfcd12fd1724dc9d5cfac7d70840ff94c8567a67ac9d6b7e14cccb6c6bdc",
+      "slide-01.jpg": "42fa449524b9c8c05431bf876379cd08451978fa359abdeff6b1b0315097d6b5",
+      "slide-02.jpg": "9d7e33e3b87ca299f93d46de9f8be3e3d06a2639d11e746bf178550cbec5172e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 26 frames of the finished Reel, the cover and the companion's two slides: every face clear of words, each line on the face that says it, no brand or readable screen; sound measured, no silence, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "76d094ddbb7ae10d17ae6f5970d217184d6bf4c2673a78da5b35650ca27463d2",
+      "reel.json": "b99ad6cf6a43fa18451dfef4b9b8aee84ecb766b01ad1c31e641c94bd5a7c678",
+      "reel.mp4": "ca0461197e4a2153eb57a04946b8940dc29aab64534a4659f4842258b3280234"
+    },
+    "reel_qa": "Looked at 26 frames of the finished Reel, the cover and the companion's two slides: every face clear of words, each line on the face that says it, no brand or readable screen; sound measured, no silence, nobody listened by ear. 13.0 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-26-11",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 11,
+    "title": "Tell me Christmas went wrong without telling me.",
+    "folder": "queue/gms/2026-12-26/carousel-11",
+    "sha256": {
+      "carousel.json": "379b02d6101d5f2ce86c8dca82d47b1029ff8a78911b8c864267f9e0af682f03",
+      "slide-01.jpg": "4da3d90e1b3a37134293b12fcdf2b237642addde760316d5e8bfcc6a3bb9cd9b",
+      "slide-02.jpg": "ef4324214f46bf8801ebbda1b07e6e2a51e9e81ff5bc5ea5f06411a5959459e3",
+      "tiktok.mp4": "0ab5e69607a68dc70cfd24871fcc4ce596a8b3981ec0b68175dab6ff04a5b22c"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-11.json; cards imperfection-is-natural-0. Looked at both slides and eight frames of the short film: the title is clear of the hoodie, the whole Imperfection is natural message is visible, the answer slide reads at once.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11
+  },
+  {
+    "id": "gms-2026-12-26-12",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 12,
+    "title": "POV: it's 1am. Your brain wants to talk.",
+    "folder": "queue/gms/2026-12-26/carousel-12",
+    "sha256": {
+      "carousel.json": "382f898816a65c3a7e1c3f2a37ef22154c74b80f9a8dca08322eb3ec15032e3f",
+      "slide-01.jpg": "7dbfd8d0a007805507c1e00d92128ed8cf72623e1a4a300d6b659461d2178181",
+      "slide-02.jpg": "6240bb91762bcfe6c8045c4a67c972d3661669ebc8748178d4a6e5d74e328d1d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 31 frames of the finished Reel, the cover and the companion's two slides: the opening words sit above the eyes, no line covers an eye or a mouth, no readable screen; sound measured, no silence, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "f42981b51bfd2f9c7a1e27aaa3395f60074b44e4796202d0cbed479415566967",
+      "reel.json": "e358d787e03783b126afa80ef18c3f653614b3d7c6488b30d7ec9452f3e39b81",
+      "reel.mp4": "19f5dc40ea43e4c8538828450395e3ce5f44404b6efeb5d548554756dfd2528c"
+    },
+    "reel_qa": "Looked at 31 frames of the finished Reel, the cover and the companion's two slides: the opening words sit above the eyes, no line covers an eye or a mouth, no readable screen; sound measured, no silence, nobody listened by ear. 15.4 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
   }
 ]

@@ -1,0 +1,206 @@
+{
+ "brand": "gms",
+ "title": "You've been catching up with friends wrong.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.5,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "You've been catching up|with friends wrong.",
+  "to": "say:2-0.03",
+  "y": 0.7,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "12120.mp4",
+   "from": 0.2,
+   "crop": [
+    770,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "12121.mp4",
+   "from": 5,
+   "crop": [
+    430,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "12128.mp4",
+   "from": 3.6,
+   "crop": [
+    790,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "12121.mp4",
+   "from": 6.6,
+   "crop": [
+    430,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "12122.mp4",
+   "from": 0.4,
+   "crop": [
+    830,
+    0,
+    607,
+    1080
+   ],
+   "grade": "warm",
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "12121.mp4",
+   "from": 10.2,
+   "crop": [
+    430,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "12128.mp4",
+   "from": 0,
+   "crop": [
+    790,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "12125.mp4",
+   "from": 5,
+   "stack": [
+    {
+     "crop": [
+      250,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "12129.mp4",
+     "from": 7,
+     "crop": [
+      130,
+      0,
+      1215,
+      1080
+     ],
+     "grade": "clean"
+    }
+   ],
+   "grade": "warm",
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "You've been catching up with friends wrong.",
+   "show": false,
+   "pause": 0.25
+  },
+  {
+   "text": "How's work?",
+   "caps": [
+    "'How's work?'"
+   ],
+   "pause": 0.12
+  },
+  {
+   "text": "Busy. You?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "style": "accent",
+   "caps": [
+    "'Busy. You?'"
+   ],
+   "pause": 0.12
+  },
+  {
+   "text": "Busy.",
+   "caps": [
+    "'Busy.'"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Ask these two instead.",
+   "caps": [
+    "Ask these two|instead."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "What made you laugh until you cried?",
+   "caps": [
+    "'What made you laugh",
+    "until you cried?'"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And what are you not telling me?",
+   "caps": [
+    "'And what are you",
+    "not telling me?'"
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Then just listen.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Then just listen.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.465,
+   "size": 100,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 84,
+  "gain": 0.35
+ }
+}
