@@ -1,0 +1,42 @@
+{
+ "brand": "sin",
+ "date": "2026-12-26",
+ "slot": 8,
+ "format": 14,
+ "layout": "native",
+ "title": "You did 3 genius things before breakfast.",
+ "points": [
+  "You found your phone|with your eyes closed.",
+  "You poured a coffee|and stopped in time.",
+  "You tied your shoes|without looking."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-26-genius/genius-1.jpg#crop=0.46,0,0.91,1",
+  "editorial/sources/2026-12-26-genius/genius-2.jpg#crop=0.33,0,0.78,1",
+  "editorial/sources/2026-12-26-genius/genius-3.jpg#crop=0.4,0,0.85,1",
+  "editorial/sources/2026-12-26-genius/genius-4.jpg#crop=0.15,0,0.6,1",
+  "editorial/sources/2026-12-26-genius/genius-5.jpg#crop=0.1,0,0.55,1"
+ ],
+ "cta": {
+  "title": "Robots are still practising.",
+  "line": "Send this to someone half asleep."
+ },
+ "body": "In 1973 a robot in Tokyo could pick things up. In 2024 two robot arms at Google DeepMind tied a shoelace.\n\nYou did both before breakfast.\n\nWho deserves to hear that today?",
+ "tags": "#robotics #engineering #robots #morning #technology",
+ "sources": [
+  "Waseda University, WABOT-1",
+  "Google DeepMind, September 2024"
+ ],
+ "credits": [
+  {
+   "by": "Mixkit clips 50754, 39786, 3573, 3525, 29982, 39780",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "Mixkit clips 50754, 39786, 3573, 3525, 29982, 39780"
+ ],
+ "text_y": 0.74,
+ "box": "white"
+}

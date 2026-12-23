@@ -1,30 +1,29 @@
 {
   "date": "2026-12-26",
-  "title": "Easy for you. Brutal for a robot.",
+  "title": "You did 3 genius things before breakfast.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 8.38,
-  "caption": "Easy for you. Brutal for a robot.\n\nPush too hard and it slides away. Too soft and nothing happens. Your hands solve it without thinking.\n\nAdd one to the list.\n\nPhotos: Unsplash.\n\n#robotics #physicalai #robots #engineering",
-  "layout": "punch",
-  "scene": "punchfilm",
+  "seconds": 17.37,
+  "caption": "You did 3 genius things before breakfast.\n\nIn 1973 a robot in Tokyo could pick things up. In 2024 two robot arms at Google DeepMind tied a shoelace.\n\nYou did both before breakfast.\n\nWho deserves to hear that today?\n\nSources: Waseda University, WABOT-1; Google DeepMind, September 2024.\n\n#robotics #engineering #robots #morning #technology",
+  "layout": "footage",
   "voiced": true,
+  "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
-  "engine": "videokit3d/punchfilm.py (real photos in perspective, words on the spoken word)",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "sources": [],
-  "format": 7,
-  "photos": [
-    {
-      "url": "1593376893114-1aed528d80cf"
-    },
-    {
-      "url": "1549060279-7e168fcee0c2"
-    },
-    {
-      "url": "1540555700478-4be289fbecef"
-    }
+  "format": 14,
+  "slot": 8,
+  "sources": [
+    "Waseda University, WABOT-1",
+    "Google DeepMind, September 2024"
   ],
-  "approved": false,
-  "audio_review": "Not yet listened to by the owner; held in editorial_holds.json.",
-  "slot": 8
+  "footage": [
+    "Mixkit clips 50754, 39786, 3573, 3525, 29982, 39780"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 50754, 39786, 3573, 3525, 29982, 39780",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "title": "Find the loose wire. You have five seconds.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "caption": "Find the loose wire. You have five seconds.\n\nEvery robot looks like this before it looks like a robot.\n\nHow long did your last loose wire take to find?\n\n#electronics #engineering #robotics #maker #hardware",
+  "photo_sources": [
+    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.2,0.02,0.72,1",
+    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.31,0.3,0.62,0.9",
+    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.66,0.4,0.995,1",
+    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.03,0.13,0.36,0.75"
+  ],
+  "photo_credits": "Unsplash, photo 1517420704952 (Unsplash licence)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-26",
+  "slot": 5,
+  "format": 6,
+  "layout": "native",
+  "box": "black",
+  "points": [
+    "Not that one.",
+    "The meter says zero. Thanks, meter."
+  ],
+  "sources": []
+}
