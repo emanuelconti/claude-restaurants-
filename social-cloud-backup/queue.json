@@ -24251,32 +24251,6 @@
     }
   },
   {
-    "id": "gms-2026-12-25-8",
-    "brand": "gms",
-    "date": "2026-12-25",
-    "slot": 8,
-    "title": "Say it before dessert.",
-    "folder": "queue/gms/2026-12-25/carousel-8",
-    "sha256": {
-      "carousel.json": "251d773e70d38aacdbdeb5811da1c51b05cd66de1fdb0c24c832f57d2a602dfa",
-      "slide-01.jpg": "2f1983bcc2c6d61892667b50b08e719bb37c38b27f0b1ac8f73b37d6e6afa049",
-      "slide-02.jpg": "8950d18316a65671c3716d569da7757fa4a90c788b93852195782937e109eba6",
-      "slide-03.jpg": "89158f42de1d614b1612e8940719960497dc8d890cbcc83cc12a093aa8ddb996",
-      "slide-04.jpg": "bd5fb739db06348b14da6d9fbf58fa5f2cc5293f99fbeca73acb8e94094dd13a"
-    },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "8fa622ec9a2783384a11e0db9200d8962b118795353ce890f21002035368f01e",
-      "reel.json": "04a50be5f751bb67d0661b7fe32c680bc00d35e55ce26b8a336c69996e346d46",
-      "cover.jpg": "f6a65ab2327b57020649b3b351e2fbadc7a09c9e2d9c8984a1cb7244b2e81229"
-    },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 9.2 s 1080x1920 30 fps, mean -17.0 dB, peak -1.9 dB.",
-    "publish_order": 1,
-    "market_timezone": "Asia/Singapore"
-  },
-  {
     "id": "gms-2026-12-25-9",
     "brand": "gms",
     "date": "2026-12-25",
@@ -24291,7 +24265,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-9.json; cards reviewed-dec05-1. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 2
+    "publish_order": 1
   },
   {
     "id": "gms-2026-12-25-10",
@@ -24393,7 +24367,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-15.json; cards bekind-white. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 8
+    "publish_order": 9
   },
   {
     "id": "gms-2026-12-25-16",
@@ -24410,7 +24384,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-16.json; cards imperfection-is-natural-1. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 9
+    "publish_order": 11
   },
   {
     "id": "gms-2026-12-25-17",
@@ -24427,7 +24401,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-17.json; cards imperfection-is-natural-3. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 10
+    "publish_order": 13
   },
   {
     "id": "gms-2026-12-25-18",
@@ -24444,7 +24418,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-18.json; cards reviewed-dec20-1. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 11
+    "publish_order": 15
   },
   {
     "id": "gms-2026-12-25-19",
@@ -24461,7 +24435,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-19.json; cards everything-will-be-okay-5. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 12
+    "publish_order": 16
   },
   {
     "id": "sp-2026-12-24-8",
@@ -25812,7 +25786,7 @@
     },
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-2.json; cards you-are-not-alone-3, everything-will-be-okay-2, reviewed-dec05-5, reviewed-dec05-8. All five finished slides and thirteen frames of the video looked at one by one: every printed message whole and readable, no face covered, no word cut, short lines on one row; four different hoodie photos, none shown the day before or after.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 13
+    "publish_order": 12
   },
   {
     "id": "gms-2026-12-23-10",
@@ -26284,5 +26258,101 @@
     },
     "qa": "Every slide looked at on a contact sheet, 23 December 2026: photo fits its line, words readable, nothing cut, no logo of ours missing.",
     "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "gms-2026-12-25-3",
+    "brand": "gms",
+    "date": "2026-12-25",
+    "slot": 3,
+    "title": "Are you the dog friend or the cat friend?",
+    "folder": "queue/gms/2026-12-25/carousel-3",
+    "sha256": {
+      "carousel.json": "18a788f8a8c05de3d857d73d6fda68ec21adab50cec18773c01b3b3704dbca28",
+      "slide-01.jpg": "93bd3d0145b7fb01eecfe552cceb033944b62a43b59cc26f9f1baaa7b718680b",
+      "slide-02.jpg": "22f8febab31abb5732960b26a0597b6cdb0c0d4beb541296d6b63560608464b2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "f2286aa9a8aa9cdf9a470a0586da57760cdf3bfcbcb2517d0233f52a6f7c91e3",
+      "reel.json": "9aaed7686a8aa9de27c4780fb5e71e7a1b31d692ead7064de2499ece89bbbc8c",
+      "reel.mp4": "f7de3815c51a10a0e26eb1b4b072bb907834033769e0b8ffb8c6a3aead4db8d4"
+    },
+    "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping. 17.6 s 1080x1920 30 fps, mean -18.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-25-4",
+    "brand": "gms",
+    "date": "2026-12-25",
+    "slot": 4,
+    "title": "3 signs Christmas lunch won.",
+    "folder": "queue/gms/2026-12-25/carousel-4",
+    "sha256": {
+      "carousel.json": "d9204b7c4e47b07fbf9057e8b69dfdae956dc277f18d109daa57a6bda4f43c46",
+      "slide-01.jpg": "ddac420c29ac0a3409d3478baceb459a7f415fa4fe5c12411ca27741c6bf8d79",
+      "slide-02.jpg": "556719563e75d4d83cf3f825eaa87e247bab8d368c68394a0d0019de65f048e5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "74965facf3006b8c23adb30b0fbb092028389a5cc5466ddc77fc0b5c3a6c8349",
+      "reel.json": "f5e8c3e5baaf1f2d7e9d5e12296141f02bda55426bee7bc634d1c4db6b8f04c3",
+      "reel.mp4": "ce79d2a795698f4b34cb02c7acb255e9bcabb9d2af9b71c0195c3ef6796dc4e4"
+    },
+    "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping. 17.0 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-25-5",
+    "brand": "gms",
+    "date": "2026-12-25",
+    "slot": 5,
+    "title": "POV: it's Christmas and it's 30 degrees.",
+    "folder": "queue/gms/2026-12-25/carousel-5",
+    "sha256": {
+      "carousel.json": "077427b4559460d33dcaa8492fae3aba1ad70be74485c3370e26a0bd7a004196",
+      "slide-01.jpg": "dcb72ebcee7e0a2c29ca533087e9b292943593674e4c5da2a39cba0ff85c1708",
+      "slide-02.jpg": "6b57b26145d8c782771bc7441302dadb95a448b8c620c2ceea910d4dc4bc5568"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "c625ff6adf6853aec51600e13dbc11ad6d786589a28ea9064c7d0bcf9077973a",
+      "reel.json": "03870ef44a74e91980444002a33e9cf5e5cfc845d6d2b4b7d13eba66f0351508",
+      "reel.mp4": "a17e8c68475deef03c094b33fb04be46cdacf43f904e03435b8b185ede30051b"
+    },
+    "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping. 17.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-25-6",
+    "brand": "gms",
+    "date": "2026-12-25",
+    "slot": 6,
+    "title": "6,300 km apart. Still best friends.",
+    "folder": "queue/gms/2026-12-25/carousel-6",
+    "sha256": {
+      "carousel.json": "4621fcf4f7ef68556df700e1acaa2481a4d033a97acebc71dde4168a0652130a",
+      "slide-01.jpg": "eeb74cb0f1004bffba0f3af968aa5fb7c56e2e1855360cab86d18bd9b6cc797b",
+      "slide-02.jpg": "64eebb07fa3c808c91bf67e606906380f6a3facf3dbf884f5f3f18e293190fc6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 14,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "b961004fa46b6125c92812d3ecbdccf7ed4eed503675936ddb0a48c13021e0ac",
+      "reel.json": "f1d42bb12dbbbcacb7e6960d53f4153bbd24c7480ddb3a424b16d2f14548db8b",
+      "reel.mp4": "98a30d3088c768064d15663945fd31bbc5e7c714d2716603b713df6c9c73c8cf"
+    },
+    "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping. 16.6 s 1080x1920 30 fps, mean -18.1 dB, peak -3.9 dB."
   }
 ]

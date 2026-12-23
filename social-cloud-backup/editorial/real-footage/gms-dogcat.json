@@ -1,0 +1,179 @@
+{
+ "brand": "gms",
+ "title": "Are you the dog friend or the cat friend?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "Dog friend|or cat friend?",
+  "to": "say:2-0.03",
+  "y": 0.44,
+  "size": 112
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "1552.mp4",
+   "from": 3,
+   "stack": [
+    {
+     "clip": "1552.mp4",
+     "from": 3,
+     "crop": [
+      330,
+      60,
+      1080,
+      960
+     ]
+    },
+    {
+     "clip": "1535.mp4",
+     "from": 0,
+     "crop": [
+      60,
+      60,
+      1080,
+      960
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "1548.mp4",
+   "from": 2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "1557.mp4",
+   "from": 1.6,
+   "crop": [
+    330,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "1537.mp4",
+   "from": 0,
+   "crop": [
+    830,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "1535.mp4",
+   "from": 5,
+   "crop": [
+    450,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "1778.mp4",
+   "from": 8,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "50686.mp4",
+   "from": 1.2,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag yours:|dog or cat?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "Are you the dog friend or the cat friend?",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "The dog friend answers in two seconds.",
+   "caps": [
+    "The dog friend|answers in 2 seconds."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Every plan? Yes, yes, yes.",
+   "caps": [
+    "Every plan?",
+    "Yes, yes, yes."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "The cat friend read it on Tuesday.",
+   "caps": [
+    "The cat friend|read it on Tuesday."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Still no answer.",
+   "caps": [
+    "Still no answer."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "But on a bad day? Both show up.",
+   "caps": [
+    "But on a bad day?",
+    "Both show up."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Tag yours. Dog, or cat?",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 71,
+  "gain": 0.35
+ },
+ "grade": null
+}

@@ -1,0 +1,160 @@
+{
+ "brand": "gms",
+ "title": "3 signs Christmas lunch won.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "3 signs|Christmas lunch won.",
+  "to": "say:2-0.03",
+  "y": 0.09,
+  "size": 112
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "4130.mp4",
+   "from": 1,
+   "crop": [
+    420,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "50754.mp4",
+   "from": 0.6,
+   "crop": [
+    720,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "4102.mp4",
+   "from": 2,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "41518.mp4",
+   "from": 3.4,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "4130.mp4",
+   "from": 9,
+   "crop": [
+    520,
+    180,
+    506,
+    900
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "4130.mp4",
+   "from": 5,
+   "stack": [
+    {
+     "clip": "4130.mp4",
+     "from": 5,
+     "crop": [
+      250,
+      60,
+      1080,
+      960
+     ]
+    },
+    {
+     "clip": "4102.mp4",
+     "from": 8,
+     "crop": [
+      420,
+      60,
+      1080,
+      960
+     ]
+    }
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag the first|one asleep.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.445,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "3 signs Christmas lunch won.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "One. Dad is just resting his eyes.",
+   "caps": [
+    "1. Dad is “just|resting his eyes”."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Two. Even the cat gave up.",
+   "caps": [
+    "2. Even the cat|gave up."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Three. She said five minutes. Two hours ago.",
+   "caps": [
+    "3. She said|“five minutes”.",
+    "Two hours ago."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Who does the dishes? Silence.",
+   "caps": [
+    "Who does|the dishes?",
+    "Silence."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Tag the first one asleep.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 73,
+  "gain": 0.35
+ },
+ "grade": null
+}

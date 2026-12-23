@@ -53,6 +53,14 @@ Used by SocialPerks on 3 January, not again before 18 January: 42754, 42757, 427
 (barista turns away), 810 (milk drawing). Licence read on the pages of the coffee clips and 43268; the four fire clips passed the
 1080p test only. Restricted by the same test: 12868, 24363, 47574.
 
+Used by Good Message Studio on 25 December slots 3 to 6, not again before 14 January; licence read on every page. Dogs: 1552 (smiles at
+the camera), 1548 (vertical), 1557 (jumps for a frisbee), 50686 (high five), 4130 (white dog asleep). Cats: 1535, 1537 (black), 1778
+(chin scratched), 4102 (Siamese asleep). Asleep: 50754 (man), 41518 (woman, dark). Pool in the sun: 52497 (three friends jump), 1269
+(sunglasses on a ring, vertical), 52476 (pineapple float from above), 43067 (cold drinks), 43089 (group selfie). Video calls: 39814 and
+39813 (vertical), 39798 (waves, black hoodie), 8745, 10449 (laughs). Free and still unused: 4103 (kitten in a hat), 22732 (ginger cat in
+the grass), 1541, 1210 (two dogs), 1479 (dog on the grass), 52537 (feet splashing), 10440 (call on a balcony), 39781 (tablet call).
+Restricted by the 1080p test: 49058, 48731, 48733, 48752, 33455, 32319, 33743, 32471, 7054, 45406, 45408, 45843, 45868, 45873.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)

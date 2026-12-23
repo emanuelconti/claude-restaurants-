@@ -1,0 +1,143 @@
+{
+ "brand": "gms",
+ "title": "6,300 km apart. Still best friends.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "6,300 km apart.|Still best friends.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 108
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "39814.mp4",
+   "from": 0.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "39798.mp4",
+   "from": 2.6,
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "8745.mp4",
+   "from": 1.6,
+   "crop": [
+    780,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "10449.mp4",
+   "from": 0.2,
+   "crop": [
+    710,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "39813.mp4",
+   "from": 5.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "39798.mp4",
+   "from": 6.4,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Call your|far away friend.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "6,300 km apart. Still best friends.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "She moved from Singapore to Sydney.",
+   "caps": [
+    "She moved from|Singapore to Sydney."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "You still know what she had for lunch.",
+   "caps": [
+    "You still know what|she had for lunch."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "The wifi freezes. The gossip never does.",
+   "caps": [
+    "The wifi freezes.",
+    "The gossip never does."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Far away is not gone.",
+   "caps": [
+    "Far away|is not gone."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Call your far away friend.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 83,
+  "gain": 0.35
+ },
+ "grade": null
+}

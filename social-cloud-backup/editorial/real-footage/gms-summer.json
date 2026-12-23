@@ -1,0 +1,146 @@
+{
+ "brand": "gms",
+ "title": "POV: it's Christmas and it's 30 degrees.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.4,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "POV: it's Christmas|and it's 30 degrees.",
+  "to": "say:2-0.03",
+  "y": 0.08,
+  "size": 100
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "52497.mp4",
+   "from": 0.2,
+   "crop": [
+    870,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "1269.mp4",
+   "from": 1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "52476.mp4",
+   "from": 4,
+   "crop": [
+    330,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "43067.mp4",
+   "from": 2.2,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "43089.mp4",
+   "from": 0.3,
+   "crop": [
+    980,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "52497.mp4",
+   "from": 4.2,
+   "crop": [
+    930,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to a friend|in the snow.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.08,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "say": [
+  {
+   "text": "POV: it's Christmas and it's 30 degrees.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "No snow. Just sunscreen.",
+   "caps": [
+    "No snow.",
+    "Just sunscreen."
+   ],
+   "pause": 0.32,
+   "y": 0.1
+  },
+  {
+   "text": "Santa's sleigh is a pineapple.",
+   "caps": [
+    "Santa's sleigh|is a pineapple."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Hot soup? No. Cold juice? Yes.",
+   "caps": [
+    "Hot soup? No.",
+    "Cold juice? Yes."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Group photo: everyone's melting.",
+   "caps": [
+    "Group photo:",
+    "everyone's melting."
+   ],
+   "pause": 0.32
+  },
+  {
+   "text": "Send this to a friend in the snow.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 79,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}
