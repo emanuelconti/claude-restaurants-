@@ -94,6 +94,11 @@ Restricted: 101062, 101065, 101301, 47971, 47972, 47985, 47987, 47990, 12955, 20
 Used by SocialPerks on 6 January, not again before 21 January: 44010 (three slices, then one), 44012, 44005, 43261, 44014 (pizza among friends); 41209, 42160 (eats cake from
 second 3.6), 52115, 42656, 39782, 4043, 12132; 43255 (red cup), 43258, 43252, 4385, 43250 (café). All passed the 1080p test only.
 
+Used by SocialPerks on 25 December slot 8 (bartender) and 26 December slot 8 (voicenote), not again before 10 January: 43995 (bar, a man behind the
+counter), 4293, 4295 (cocktails, warm), 43962, 44003 (pizza carried past, sharp only from second 4), 41218 (milkshakes on a tray), 41213; 52195 (woman at a
+podcast microphone), 51135 (earphones), 41859 (latte art), 39790 (hand on her head on the phone), 51132 (big headphones), 51123 (typing), 43390 (vertical,
+laughs with headphones). Licence read on every page. Free, licence read, still unused: 51133, 51134 (same woman, headphones), 4210, 52121, 44008, 30001.
+
 Restricted, never use: 16373, 18045, 22429, 23046, 24789, 29050, 29518, 36091, 45462, 45727, 45976, 45977, 45978, 8900, 9497.
 
 ## NASA (public domain; credit NASA, never use its logo or suggest it backs us)

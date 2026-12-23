@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE sp 2026-12-23 14:50 UTC (Reel con voce)
+
+Numbers: `performance/sp.json`, newest reading of 23 December. Likes and comments only; views, saves, shares and watch-through are not readable.
+- Best Reels: "“I only had a salad.” Every group has one." (23 December, real footage, 1 like within hours) and "There's no English word for this." (22 December, real footage, 1 comment). Yesterday's receipts carry the second one.
+- Worst: no single one. "POV: you booked dinner at 7 in Barcelona." is at 0, but it was out for about an hour; the paper Reels of 15 to 19 December are all at 0 after days.
+- Likely cause, a guess and not a proof: one like is not a result, but both Reels that got something show a person everybody knows, not a study.
+- The one thing changed: topic angle, from Spanish habits to a type of friend, so the viewer has a name in mind to send it to. Voice, length (15 to 18 s) and real footage stay.
+- REPLICA: "“I only had a salad.” Every group has one." -> "Every group has one friend who knows the bartender." (25 December slot 8) and "Seven minutes isn't a voice note. It's a podcast." (26 December slot 8).
+
 ## OTTIMIZZAZIONE sp 2026-12-23 07:30 UTC (Reel con voce)
 
 Numbers: `performance/sp.json`, 06:03 UTC. Likes and comments only; views, saves, shares and watch-through are not readable.

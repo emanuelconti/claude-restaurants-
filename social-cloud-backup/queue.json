@@ -24438,54 +24438,6 @@
     "publish_order": 16
   },
   {
-    "id": "sp-2026-12-25-8",
-    "brand": "sp",
-    "date": "2026-12-25",
-    "slot": 8,
-    "title": "The friend who says 'one more' is right.",
-    "folder": "queue/sp/2026-12-25/carousel-8",
-    "sha256": {
-      "carousel.json": "78e98028f50ed9b40091bee5d2c9cc47ee26332e97d30e452c2e73cec56c2df6",
-      "slide-01.jpg": "ba1d808c2a78a3fdc42f6de980abbf76b7960eb56a6e8eda430a66e9b06d69bc",
-      "slide-02.jpg": "3cfec66355f14bf680bd48da9333e6b4dcb551bfe2ff9923ee889250bb2a96ac",
-      "slide-03.jpg": "dea84700c1a2fda55b85e250b56d166f1d68169de57a1736d123a5a27bd5fc59",
-      "slide-04.jpg": "35605fd35178931ab95f1488c4dd6e8628b05027918a3ab158af168c1131b852"
-    },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "809e07eb724bee793af93f1990dd3c20e04c965fb67758707e7081ef87a18c2f",
-      "reel.json": "18da0fa46c5fba00278f5030d8465d404b22b0b97f77db633e257a5d10937741",
-      "cover.jpg": "65cd0dfaa19627a687af5c673aaace09e3b4a75ea8861a5c81f39d4aca763cfb"
-    },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 9.5 s 1080x1920 30 fps, mean -16.9 dB, peak -2.1 dB."
-  },
-  {
-    "id": "sp-2026-12-26-8",
-    "brand": "sp",
-    "date": "2026-12-26",
-    "slot": 8,
-    "title": "Stop saying 'we should do this more often'.",
-    "folder": "queue/sp/2026-12-26/carousel-8",
-    "sha256": {
-      "carousel.json": "212c0cad57d60366bc34a606c7f720742b62d312ce58952387bab9972110d089",
-      "slide-01.jpg": "aa8c34ec2af291760d0baf2a9e2094dfd893ae694a4cf2d780702f9350b2b74b",
-      "slide-02.jpg": "8616db38969a0e2dd41e87f0462529313e11ca079446ebbf15c50568edcbb658",
-      "slide-03.jpg": "3d602d4cf6a77d04ea0390ee945bc441fbf27babbd93c66e50d5ced341674bf1",
-      "slide-04.jpg": "fa33197b8f0e8781e31ab0332e08c2b8911f5488905a744e05dec658860edcec"
-    },
-    "qa": "Companion of the Reel, never posted as a carousel. Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second.",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "831d0e32534a4acb71eb32b1cb009e5ac8e5b62cbb5457f72a3c103aa74573a5",
-      "reel.json": "721bb81d0354626e6adc7f6b8b2f4b1250417f0100c924732043bd732d4c31a5",
-      "cover.jpg": "d62cfe798f58954b332e44785c6575bf881f7175a818f741b9f6ff876f3a75c7"
-    },
-    "reel_qa": "Contact sheet with the first second, every scene and the end card viewed on 22 December 2026: words whole, photo matches each line, cut in the first second. 8.3 s 1080x1920 30 fps, mean -17.3 dB, peak -1.5 dB."
-  },
-  {
     "id": "sin-2026-12-24-8",
     "brand": "sin",
     "date": "2026-12-24",
@@ -24946,6 +24898,56 @@
     "reel_qa": "Contact sheet of the finished Reel looked at on 22 December 2026: every shot, every line of text, no words on a face, footage licence checked. English voice read back by an offline recogniser, levels measured; nobody listened to it by ear. 16.7 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   },
   {
+    "id": "sp-2026-12-24-1",
+    "brand": "sp",
+    "date": "2026-12-24",
+    "slot": 1,
+    "title": "Nobody eats until there's a photo.",
+    "folder": "queue/sp/2026-12-24/carousel-1",
+    "sha256": {
+      "carousel.json": "5214764ca005e7730680de40cad4107ec4dbe42495018371a2b3d40f93d4d861",
+      "slide-01.jpg": "c041120fa50ef149dfaebf297ba9584cb086c0d159b785f48ee8b4f138188ddc",
+      "slide-02.jpg": "b315e77a7192f99736ae147546c4baa555302eaead725169139c68628a24f268",
+      "slide-03.jpg": "b31e0c23325824d2c330513eeb76ff08e28a7fcf7c9606742ce7de3bf2eabadd",
+      "slide-04.jpg": "4893fa1abd8efb587117df59326d71f0b37cfb7948b58e59c6ecc4f9c682715d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "b2efe0421944d6f7af03b5cfb3eb7dda5566569a7b559dd395128a547b622604",
+      "reel.json": "bdf3e24afa802cc6cc2837add2ded40b421c0df7c399c1a4e27caabe9f69ec3a",
+      "cover.jpg": "42f03b573b63311fde539c4ff5cd4f96ee124f4a0753722f1131aead95752236"
+    },
+    "reel_qa": "Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at. 12.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-25-1",
+    "brand": "sp",
+    "date": "2026-12-25",
+    "slot": 1,
+    "title": "The question that ruins every Christmas lunch.",
+    "folder": "queue/sp/2026-12-25/carousel-1",
+    "sha256": {
+      "carousel.json": "da5d7ffecc240bd372f4e5693fe2097aef034e7ef26b51dbfa840fbb130b024d",
+      "slide-01.jpg": "74ea5f2188c9da5090076f62833ea258e02bb4c802ae92ff68ed9930f483daff",
+      "slide-02.jpg": "fd5e92e7f9f44ad5ef5fb3184dcc2ed040ceb5739f056b9a11283f7ebd8d57a1",
+      "slide-03.jpg": "cc1097e5a143b7a2cb0b4f4e01b359275d226cdfebbf51eb8d0ba73c99dafb5a",
+      "slide-04.jpg": "e3f321c442fdf6e446dde84f839bd491ac1bed777385c467940d170ecaefcf1a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "4ab23d41c391ccd5cbb7709a313b7de834b395ea2c9af1c1df23b8c2b76c28c3",
+      "reel.json": "bc48343d2220bd81cc0431a1fc304482ca35ce89c1c49630d138bfbf5bac6f80",
+      "cover.jpg": "eb8d27c1c82b7cbd591bfc10329352d55509d893403f8a51f89e1087e7bb69cd"
+    },
+    "reel_qa": "Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at. 13.2 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
     "id": "sin-2026-12-24-1",
     "brand": "sin",
     "date": "2026-12-24",
@@ -25332,6 +25334,32 @@
       "cover.jpg": "ea04fc2741dc4134122914f2240b6f8efa5d0d039e7e4f066417393911db0ea9"
     },
     "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face. Free licence of every clip checked: its page, or its 1080p file, which Mixkit serves only for free clips. Two English synthetic voices read back by an offline recogniser, levels measured; nobody listened to it by ear. 14.9 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-28-1",
+    "brand": "sp",
+    "date": "2026-12-28",
+    "slot": 1,
+    "title": "“On my way.” Still in bed.",
+    "folder": "queue/sp/2026-12-28/carousel-1",
+    "sha256": {
+      "carousel.json": "f9cfa0673483a3903c4463e4d0daac34dcaf107b67bf367d9b8c375d402868ed",
+      "slide-01.jpg": "7fbad6bf2c1e695facbbb2513fbe8a925f60976b6c5a13aee7b0f98545a8d09e",
+      "slide-02.jpg": "e5bd344b0f2c4f29dc4ed30ceff6facc2d915ede33c96fc0de2f5d0fece29507",
+      "slide-03.jpg": "31fa7aef019f3d4edc87e735233901ea0d2ae22e8ff243311511dd5335892a24",
+      "slide-04.jpg": "5ffd0bc480cadc00aa41e734d7caaccd3e588ba8c912beacea488d6d85d80e6a",
+      "slide-05.jpg": "6100848e14a233dac54ca2d7d91e9767256567ddfee1b1139c614674cf910016"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "53aa844562cf7b543db88258c179db2e6dc8ccd40b62016ab3e0a758a229faea",
+      "reel.json": "ae7d207eef84d5d6118484fad3f2e590046267583d22f5f9a486b5e9ddc6c078",
+      "cover.jpg": "be141b3a740ab3820416c77bf0842f51e58d16b9466d9b2d49124d2658437ff1"
+    },
+    "reel_qa": "Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at. 19.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-27-1",
@@ -27232,79 +27260,55 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "sp-2026-12-24-1",
-    "brand": "sp",
-    "date": "2026-12-24",
-    "slot": 1,
-    "title": "Nobody eats until there's a photo.",
-    "folder": "queue/sp/2026-12-24/carousel-1",
-    "sha256": {
-      "carousel.json": "5214764ca005e7730680de40cad4107ec4dbe42495018371a2b3d40f93d4d861",
-      "slide-01.jpg": "c041120fa50ef149dfaebf297ba9584cb086c0d159b785f48ee8b4f138188ddc",
-      "slide-02.jpg": "b315e77a7192f99736ae147546c4baa555302eaead725169139c68628a24f268",
-      "slide-03.jpg": "b31e0c23325824d2c330513eeb76ff08e28a7fcf7c9606742ce7de3bf2eabadd",
-      "slide-04.jpg": "4893fa1abd8efb587117df59326d71f0b37cfb7948b58e59c6ecc4f9c682715d"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "b2efe0421944d6f7af03b5cfb3eb7dda5566569a7b559dd395128a547b622604",
-      "reel.json": "bdf3e24afa802cc6cc2837add2ded40b421c0df7c399c1a4e27caabe9f69ec3a",
-      "cover.jpg": "42f03b573b63311fde539c4ff5cd4f96ee124f4a0753722f1131aead95752236"
-    },
-    "reel_qa": "Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at. 12.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2026-12-25-1",
+    "id": "sp-2026-12-25-8",
     "brand": "sp",
     "date": "2026-12-25",
-    "slot": 1,
-    "title": "The question that ruins every Christmas lunch.",
-    "folder": "queue/sp/2026-12-25/carousel-1",
+    "slot": 8,
+    "title": "Every group has one friend who knows the bartender.",
+    "folder": "queue/sp/2026-12-25/carousel-8",
     "sha256": {
-      "carousel.json": "da5d7ffecc240bd372f4e5693fe2097aef034e7ef26b51dbfa840fbb130b024d",
-      "slide-01.jpg": "74ea5f2188c9da5090076f62833ea258e02bb4c802ae92ff68ed9930f483daff",
-      "slide-02.jpg": "fd5e92e7f9f44ad5ef5fb3184dcc2ed040ceb5739f056b9a11283f7ebd8d57a1",
-      "slide-03.jpg": "cc1097e5a143b7a2cb0b4f4e01b359275d226cdfebbf51eb8d0ba73c99dafb5a",
-      "slide-04.jpg": "e3f321c442fdf6e446dde84f839bd491ac1bed777385c467940d170ecaefcf1a"
+      "carousel.json": "a705b98345287a396cb371db5fa1ef1ed7113158043f9467dce242ae31b859c9",
+      "slide-01.jpg": "5b9f46e2f51970d408399d24a275d534f2b8cd7b97919136d9ee3a4fdb708ff5",
+      "slide-02.jpg": "42f5c57674c4893eee689de9210f380ed955d9681f9908a01e9344fe5464f49c",
+      "slide-03.jpg": "e4f62b6edddb7d4981a45da6963ee9e2c9be9078228a0b8fb12379b310b3fc34",
+      "slide-04.jpg": "35c142c97bb535113215f24153cf711057bac40c19b7572b2f4b9cf72ba34b03",
+      "slide-05.jpg": "32630b79738ee7750426c1848a83c3f725f2cd217cac8ae043834c36b04f1a30"
     },
-    "qa": "Companion of the Reel, never posted on its own. Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at.",
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 23 December 2026: thirteen frames or more of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage, licence read on every clip page. Audio decoded and measured; nobody listened to it by ear.",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
-    "reel_dir": "reel-1",
+    "reel_dir": "reel-8",
     "reel_sha256": {
-      "reel.mp4": "4ab23d41c391ccd5cbb7709a313b7de834b395ea2c9af1c1df23b8c2b76c28c3",
-      "reel.json": "bc48343d2220bd81cc0431a1fc304482ca35ce89c1c49630d138bfbf5bac6f80",
-      "cover.jpg": "eb8d27c1c82b7cbd591bfc10329352d55509d893403f8a51f89e1087e7bb69cd"
+      "reel.mp4": "7c016adbe5122856faa8194528e501d4ad1b124cd4c54fc10034d76bb33a55e4",
+      "reel.json": "350261f1eb8b31f9b0ceb02d5550cc15458fccf62bc58602468da812ca9fc333",
+      "cover.jpg": "3b8381bfd6dd07bea58a77d4fb28bfa4885c9cd8f93e3974a798e2c9333433a7"
     },
-    "reel_qa": "Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at. 13.2 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+    "reel_qa": "Final cut looked at on 23 December 2026: thirteen frames or more of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage, licence read on every clip page. Audio decoded and measured; nobody listened to it by ear. 15.7 s 1080x1920 30 fps, mean -17.1 dB, peak -4.4 dB."
   },
   {
-    "id": "sp-2026-12-28-1",
+    "id": "sp-2026-12-26-8",
     "brand": "sp",
-    "date": "2026-12-28",
-    "slot": 1,
-    "title": "“On my way.” Still in bed.",
-    "folder": "queue/sp/2026-12-28/carousel-1",
+    "date": "2026-12-26",
+    "slot": 8,
+    "title": "Seven minutes isn't a voice note. It's a podcast.",
+    "folder": "queue/sp/2026-12-26/carousel-8",
     "sha256": {
-      "carousel.json": "f9cfa0673483a3903c4463e4d0daac34dcaf107b67bf367d9b8c375d402868ed",
-      "slide-01.jpg": "7fbad6bf2c1e695facbbb2513fbe8a925f60976b6c5a13aee7b0f98545a8d09e",
-      "slide-02.jpg": "e5bd344b0f2c4f29dc4ed30ceff6facc2d915ede33c96fc0de2f5d0fece29507",
-      "slide-03.jpg": "31fa7aef019f3d4edc87e735233901ea0d2ae22e8ff243311511dd5335892a24",
-      "slide-04.jpg": "5ffd0bc480cadc00aa41e734d7caaccd3e588ba8c912beacea488d6d85d80e6a",
-      "slide-05.jpg": "6100848e14a233dac54ca2d7d91e9767256567ddfee1b1139c614674cf910016"
+      "carousel.json": "fed2ac9a9132e848d048a6c6e6355cd38b4416d8947b7a135544d2ae5769ed35",
+      "slide-01.jpg": "b4d112fc7b0330851544324ae0e8e13ed4f0c86f4eb8a0b0474f6c60784ece53",
+      "slide-02.jpg": "963af580332812ee22e937cfe1006ff200c3d9999338fc188fb9db10caf9f159",
+      "slide-03.jpg": "a0d49590b629ad4376545a1191f37cf7d5c56a773823cf7f152316772caf2d93",
+      "slide-04.jpg": "493a6f2c15cba9bfaaabbb41c8b25c1a199c9b9ceca544e2cd60eb889aef55c7",
+      "slide-05.jpg": "99a2c13cbe4c1b68271f26a44c706101e92ec362934e848ea706607aed7eb026"
     },
-    "qa": "Companion of the Reel, never posted on its own. Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at.",
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 23 December 2026: thirteen frames or more of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage, licence read on every clip page. Audio decoded and measured; nobody listened to it by ear.",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
-    "reel_dir": "reel-1",
+    "reel_dir": "reel-8",
     "reel_sha256": {
-      "reel.mp4": "53aa844562cf7b543db88258c179db2e6dc8ccd40b62016ab3e0a758a229faea",
-      "reel.json": "ae7d207eef84d5d6118484fad3f2e590046267583d22f5f9a486b5e9ddc6c078",
-      "cover.jpg": "be141b3a740ab3820416c77bf0842f51e58d16b9466d9b2d49124d2658437ff1"
+      "reel.mp4": "a7ef3ea879189d8ced42e8b40e40e419658d74d5f18b93bb34b97ba6fd7c2bcb",
+      "reel.json": "95006f59231fb1fadea5de02882bcbebc5d106efc235b7e1c911dab324c5bc3f",
+      "cover.jpg": "088f140c4707bb642e9176b0176593a386a188e2157525cd873eca81f192f991"
     },
-    "reel_qa": "Finished Reel looked at on 23 December 2026: twelve frames of the final file, every shot and every line of text. Remade in English because the Spanish synthetic voice sounds fake (owner's rule); same free footage, same music. Every slide of the companion looked at. 19.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+    "reel_qa": "Final cut looked at on 23 December 2026: thirteen frames or more of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage, licence read on every clip page. Audio decoded and measured; nobody listened to it by ear. 17.7 s 1080x1920 30 fps, mean -17.3 dB, peak -4.3 dB."
   }
 ]
