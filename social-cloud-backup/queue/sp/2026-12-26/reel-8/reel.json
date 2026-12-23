@@ -1,29 +1,26 @@
 {
- "date": "2026-12-26",
- "title": "Stop saying 'we should do this more often'.",
- "video": "reel.mp4",
- "cover": "cover.jpg",
- "seconds": 8.28,
- "caption": "Stop saying 'we should do this more often'.\n\nEveryone means it. Nobody opens the calendar.\n\nSend this to the group and name a day.\n\n#friends #plans #dinner #barcelona #socialperks",
- "layout": "punch",
- "scene": "punchfilm",
- "voiced": true,
- "voice": "en-US-AndrewMultilingualNeural",
- "engine": "videokit3d/punchfilm.py (real photos in perspective, words on the spoken word)",
- "music": "videokit3d/music3d.py, original track written in code",
- "sources": [],
- "format": 9,
- "photos": [
-  {
-   "url": "1541532713592-79a0317b6b77"
-  },
-  {
-   "url": "1429962714451-bb934ecdc4ec"
-  },
-  {
-   "url": "1511527661048-7fe73d85e9a4"
-  }
- ],
- "approved": false,
- "audio_review": "Not yet listened to by the owner; held in editorial_holds.json."
+  "date": "2026-12-26",
+  "title": "Seven minutes isn't a voice note. It's a podcast.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.73,
+  "caption": "Seven minutes isn't a voice note. It's a podcast.\n\nAnd you listened to every second.\n\nWhat is the longest one you ever got?\n\n#voicenote #bestfriend #friends #relatable #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 8,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 52195, 51135, 41859, 39790, 51132, 51123, 43390"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 52195, 51135, 41859, 39790, 51132, 51123, 43390",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
 }

@@ -1,0 +1,165 @@
+{
+ "brand": "sp",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+2%",
+ "hold": 0.9,
+ "caps_y": 0.72,
+ "texts": [],
+ "title": "Seven minutes isn't a voice note. It's a podcast.",
+ "grade": "clean",
+ "hook": {
+  "text": "Seven minutes isn't|a voice note.|It's a podcast.",
+  "to": "say:2",
+  "y": 0.66,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "Seven minutes isn't a voice note. It's a podcast.",
+   "pause": 0.35,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "She starts with: I'll be quick.",
+   "pause": 0.35,
+   "caps": [
+    "She starts with:",
+    "“I'll be quick.”"
+   ]
+  },
+  {
+   "text": "Minute two. She's ordering a coffee.",
+   "pause": 0.35,
+   "caps": [
+    "Minute two.",
+    "She's ordering",
+    "a coffee."
+   ]
+  },
+  {
+   "text": "Minute five. Wait, what was I saying?",
+   "pause": 0.35,
+   "caps": [
+    "Minute five.",
+    "“Wait, what was",
+    "I saying?”"
+   ]
+  },
+  {
+   "text": "You listen to every second.",
+   "pause": 0.35,
+   "caps": [
+    "You listen to",
+    "every second."
+   ],
+   "y": 0.82
+  },
+  {
+   "text": "And you reply: haha, yes.",
+   "pause": 0.35,
+   "caps": [
+    "And you reply:",
+    "“Haha, yes.”"
+   ]
+  },
+  {
+   "text": "Send this to your favourite podcast.",
+   "pause": 0.35,
+   "caps": [
+    "Send this to your",
+    "favourite podcast."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52195.mp4",
+   "from": 0.3,
+   "crop": [
+    660,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m51135.mp4",
+   "from": 9.5,
+   "crop": [
+    650,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41859.mp4",
+   "from": 1,
+   "crop": [
+    520,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m39790.mp4",
+   "from": 0.5,
+   "crop": [
+    250,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m51132.mp4",
+   "from": 2,
+   "crop": [
+    650,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51123.mp4",
+   "from": 1,
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43390.mp4",
+   "from": 1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 57,
+  "gain": 0.4
+ }
+}
