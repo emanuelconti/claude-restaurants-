@@ -1,0 +1,196 @@
+{
+ "brand": "sp",
+ "title": "In Spain, “now” never means now.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "In Spain, “now”|never means now.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43251.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m43246.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m43259.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.2,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m43253.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.68,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m43251.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.44,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.2
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m43245.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  }
+ ],
+ "say": [
+  {
+   "text": "In Spain, now never means now.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Ahora means: in a while.",
+   "pause": 0.4,
+   "caps": [
+    "“Ahora”:",
+    "in a while."
+   ]
+  },
+  {
+   "text": "Ahora mismo: ten minutes.",
+   "pause": 0.4,
+   "caps": [
+    "“Ahora mismo”:",
+    "ten minutes."
+   ]
+  },
+  {
+   "text": "Ahora voy: I haven't moved.",
+   "pause": 0.4,
+   "caps": [
+    "“Ahora voy”:",
+    "I haven't moved."
+   ]
+  },
+  {
+   "text": "And luego? Never.",
+   "pause": 0.5,
+   "caps": [
+    "And “luego”?",
+    "Never."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Send this to whoever is coming now.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to whoever|is coming “now”.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 121,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

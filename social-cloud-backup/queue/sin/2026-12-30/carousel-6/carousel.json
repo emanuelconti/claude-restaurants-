@@ -1,0 +1,33 @@
+{
+  "title": "This robot has one rule: don't touch its neck.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This robot has one rule: don't touch its neck.\n\nRobonaut 2 went up on the space shuttle Discovery in 2011. Now the two of them share a hangar at the Smithsonian, near Washington. It points at the shuttle all day.\n\nSomebody, at some point, touched the neck. Labels like that always have a story.\n\nWhat label would your robot need?\n\nSource: NASA, October 2024.\n\n#robotics #nasa #space #museum #robot",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/NHQ202410240003/NHQ202410240003~orig.jpg#crop=0.3,0,1,1",
+    "https://images-assets.nasa.gov/image/NHQ202410240005/NHQ202410240005~orig.jpg#crop=0.3,0.1,0.9,1",
+    "https://images-assets.nasa.gov/image/iss026e034307/iss026e034307~orig.jpg",
+    "https://images-assets.nasa.gov/image/NHQ202410240010/NHQ202410240010~orig.jpg#crop=0.25,0,0.85,1",
+    "https://images-assets.nasa.gov/image/NHQ202410240001/NHQ202410240001~orig.jpg#crop=0.4,0,1,1"
+  ],
+  "photo_credits": "NASA/Keegan Barber: NHQ202410240001, 3, 5, 10 (NASA media, public domain); NASA: iss026e034307 (NASA media, public domain)",
+  "look": "punch (owner 21 December 2026)",
+  "date": "2026-12-30",
+  "slot": 6,
+  "format": 12,
+  "layout": "punch",
+  "box": "white",
+  "points": [
+    "It's written on its back.",
+    "It lived on the space station.",
+    "Now it's in a museum. Rule still applies."
+  ],
+  "sources": [
+    "NASA, October 2024"
+  ]
+}

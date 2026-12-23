@@ -134,6 +134,11 @@ Used by Good Message Studio on 26 December slots 10 and 12, not again before 15 
 (on the phone), the last five `"grade": "bright"`. All passed the 1080p test only: the site answered 429. Free by the same test and still unused: 12124, 12127,
 51391, 51399, 43272, 43273 and 43275 (friends in a car), 51120 to 51131 (woman with headphones and a phone), 10444 and 10445 (video call), 1542 to 1544 (woman with a cat, vertical).
 
+Used by SocialPerks on 30 December slots 1, 3 and 5, not again before 14 January: 43251, 43246 (a laptop with its maker's mark: crop from the left half), 43259, 43253,
+43245 (café); 12120, 12121, 12122, 12124, 12127, 12128, 12129 (two friends on a sofa and at dinner; in 12129 the one who laughs is at the far left); 41224, 41230 (the spoon arrives from
+the left at second 5), 41233, 41234, 41235, 41236 (cake on a terrace). Used by Sowld on 30 December slot 4, not again before 14 January: 29981, 29983, 29987, 29988, 29994 (hands open a circuit
+board from second 5), 2381. All passed the 1080p test only: the clip pages answered 429.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
@@ -155,6 +160,7 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | flight1 | JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight | take-off at second 15 |
 | sounda, soundb | JPL-20210222-M2020f-0003a-M2020_Audio_A_002, -0003b-M2020_Audio_B_002 | wind, with and without the rover's own noise |
 | selfie | JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD | the arm moving on Mars; 90 to 93 s is the arm's real sound |
+| selfie (again) | the same film, used by Sowld on 30 December slot 1 | no printed text: 36 to 39, 50 to 57 (small text on the left: x above 0.4), 59 to 64, 95, 122 to 128 s |
 | isaac, bees | ARC-20210810-AAV3354-ISAAC-Astrobee-NASAWeb-1080p, ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | flying robots of the space station |
 | swim2 | JPL-20241119-TECHf-0001-Underwater_Robots_for_Space_Exploration | robot in a pool, used by Sowld on 3 January. Shots with no printed text: 2.1 to 2.9, 11.4 to 15.6, 24.4 to 25.9, 32.7 to 34, 44 to 46.8, 53 to 54.4 s. Its sound has music |
 | rassor2 | KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | Moon digger, driven with a game controller, used by Sowld on 29 December (flat: `"grade": "clean"`) |

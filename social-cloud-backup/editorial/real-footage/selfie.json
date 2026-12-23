@@ -1,0 +1,194 @@
+{
+ "brand": "sin",
+ "title": "Nobody was there to take this photo.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Nobody was there|to take this photo.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "selfie.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 125.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "selfie.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 50.5
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "selfie.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 54.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "selfie.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 36.2
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "selfie.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.3,
+     1.5
+    ],
+    [
+     4,
+     0.4,
+     0.3,
+     1.55
+    ]
+   ],
+   "from": 60.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "selfie.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.72,
+     0.1,
+     1.15
+    ],
+    [
+     4,
+     0.72,
+     0.1,
+     1.2
+    ]
+   ],
+   "from": 125.5
+  }
+ ],
+ "say": [
+  {
+   "text": "Nobody was there to take this photo.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "The robot did. With its arm.",
+   "pause": 0.3,
+   "caps": [
+    "The robot did.",
+    "With its arm."
+   ]
+  },
+  {
+   "text": "One click? No. Sixty two photos.",
+   "pause": 0.4,
+   "caps": [
+    "One click? No.",
+    "62 photos."
+   ]
+  },
+  {
+   "text": "Glued into one, back on Earth.",
+   "pause": 0.4,
+   "caps": [
+    "Glued into one,|back on Earth."
+   ]
+  },
+  {
+   "text": "And look who photobombed. A helicopter.",
+   "pause": 0.45,
+   "caps": [
+    "And look who|photobombed.",
+    "A helicopter."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "How many do you take before you post?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "How many do you take|before you post?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 127,
+  "gain": 0.35
+ }
+}

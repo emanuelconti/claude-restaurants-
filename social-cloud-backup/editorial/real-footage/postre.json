@@ -1,0 +1,226 @@
+{
+ "brand": "sp",
+ "title": "“Let's share a dessert.” It's a trap.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Let's share|a dessert.”",
+  "to": "say:2-0.03",
+  "y": 0.04,
+  "size": 88
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41235.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m41230.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m41224.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m41234.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m41230.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.0,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.0,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.3
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m41233.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.36,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m41236.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Let's share a dessert.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "It's a trap.",
+   "pause": 0.3,
+   "caps": [
+    "It's a trap."
+   ],
+   "style": "accent",
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "One cake. Two forks. No rules.",
+   "pause": 0.3,
+   "caps": [
+    "One cake. Two forks.",
+    "No rules."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "I'm full, she says.",
+   "pause": 0.4,
+   "caps": [
+    "“I'm full,”|she says."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "She is not full.",
+   "pause": 0.45,
+   "caps": [
+    "She is|not full."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Look at your phone once. It's gone.",
+   "pause": 0.45,
+   "caps": [
+    "Look at your|phone once.",
+    "It's gone."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Send this to your dessert thief.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to your|dessert thief.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 125,
+  "gain": 0.35
+ }
+}

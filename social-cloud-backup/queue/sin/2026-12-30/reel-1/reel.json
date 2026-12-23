@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-30",
+  "title": "Nobody was there to take this photo.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.17,
+  "caption": "Nobody was there to take this photo.\n\nPerseverance took it on 6 April 2021, with a camera on the end of its arm. The little one behind is Ingenuity, the Mars helicopter.\n\nIt isn't vanity: engineers use these pictures to look for wear on the rover.\n\nSo that's our excuse from now on.\n\nSource: NASA/JPL.\n\n#mars #nasa #robotics #selfie #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA/JPL"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech/MSSS: JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech/MSSS: JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

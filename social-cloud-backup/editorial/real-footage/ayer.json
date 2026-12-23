@@ -1,0 +1,224 @@
+{
+ "brand": "sin",
+ "title": "“It worked yesterday.” Nobody touched it.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“It worked|yesterday.”",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m29987.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m29994.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.2,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m29994.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 11.2
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m2381.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m29981.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.12,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.12,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m29988.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m29983.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.0
+  }
+ ],
+ "say": [
+  {
+   "text": "It worked yesterday.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Nobody touched it.",
+   "pause": 0.4,
+   "caps": [
+    "Nobody|touched it."
+   ],
+   "style": "accent",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Okay. Somebody touched one thing.",
+   "pause": 0.4,
+   "caps": [
+    "Okay.",
+    "Somebody touched|one thing."
+   ],
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Which thing?",
+   "pause": 0.4,
+   "caps": [
+    "Which thing?"
+   ]
+  },
+  {
+   "text": "Nobody remembers.",
+   "pause": 0.5,
+   "caps": [
+    "Nobody|remembers."
+   ],
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Three hours later: it was unplugged.",
+   "pause": 0.5,
+   "caps": [
+    "Three hours later:",
+    "it was unplugged."
+   ]
+  },
+  {
+   "text": "Send this to whoever touched it.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to whoever|touched it.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 129,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

@@ -1,0 +1,223 @@
+{
+ "brand": "sp",
+ "title": "“Tell me everything.” Cancel your afternoon.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Tell me|everything.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m12121.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m12122.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m12128.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m12120.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m12129.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.14,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.14,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m12127.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.4
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m12124.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.5
+  }
+ ],
+ "say": [
+  {
+   "text": "Tell me everything.",
+   "pause": 0.4,
+   "show": false,
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Cancel your afternoon.",
+   "pause": 0.3,
+   "caps": [
+    "Cancel|your afternoon."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "First, the short version. Forty minutes.",
+   "pause": 0.3,
+   "caps": [
+    "First, the short version.",
+    "Forty minutes."
+   ]
+  },
+  {
+   "text": "Then the names. All of them.",
+   "pause": 0.4,
+   "caps": [
+    "Then the names.",
+    "All of them."
+   ]
+  },
+  {
+   "text": "And the ending? Nothing happened.",
+   "pause": 0.5,
+   "caps": [
+    "And the ending?",
+    "“Nothing happened.”"
+   ]
+  },
+  {
+   "text": "Worth every minute.",
+   "pause": 0.3,
+   "caps": [
+    "Worth|every minute."
+   ]
+  },
+  {
+   "text": "Who gets your long version?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Who gets your|long version?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 123,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}
