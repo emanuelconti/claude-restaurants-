@@ -1,0 +1,38 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 4,
+ "format": 6,
+ "layout": "native",
+ "title": "“One last test.” It's New Year's Eve.",
+ "points": [
+  "9 p.m.|It works. Almost.",
+  "11 p.m. Your friends|stop calling.",
+  "Midnight.|It passes."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-31/test-1.jpg#crop=0.4,0,0.9,1",
+  "editorial/sources/2026-12-31/test-2.jpg#crop=0.05,0,0.55,1",
+  "editorial/sources/2026-12-31/test-3.jpg#crop=0.15,0,0.65,1",
+  "editorial/sources/2026-12-31/test-4.jpg#crop=0.4,0,0.9,1",
+  "editorial/sources/2026-12-31/test-5.jpg#crop=0.1,0,0.6,1"
+ ],
+ "cta": {
+  "title": "Send this to whoever is still at work.",
+  "line": "Then call them."
+ },
+ "body": "You said you would leave at eight. Then the number on the screen moved, just a bit, in the right direction.\n\nEvery robot you admire has a night like this behind it, and a cold pizza.\n\nWhat was your last test of 2026?",
+ "tags": "#engineering #robotics #startuplife #hardware #newyearseve",
+ "credits": [
+  {
+   "by": "Mixkit clips 29984, 29985, 29993, 29995, 51531, 4244",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "text_y": 0.74,
+ "box": "black",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "Mixkit clips 29984, 29985, 29993, 29995, 51531, 4244"
+ ]
+}

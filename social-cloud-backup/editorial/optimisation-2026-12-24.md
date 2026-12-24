@@ -1,0 +1,33 @@
+# Optimisation, 24 December 2026
+
+## 00:45 UTC
+
+Numbers from `performance/sp.json` and `sin.json` (23 December 23:21 UTC), `gms.json` and `OPTIMISATION.md` (24 December 00:13 UTC).
+No views, saves or shares from Instagram. Samples are still tiny, but for the first time two posts stand clearly above the rest.
+
+### SocialPerks (1,055 followers, unchanged)
+- Best since the last section and of the last 7 days: "“I only had a salad.” Every group has one." (Reel of real footage, format 12), from 3 to 10 likes, the best post of the account so far in these files. Likely why: a sentence everybody has heard at a table, and one friend to send it to.
+- The four posts after 17:00 of 23 December are at 0, hours old at most: no single worst.
+- MORE: a real sentence in quotes, then the truth about it, always as a Reel of real footage. LESS: "Opinión impopular" and "Nadie te cuenta", both at 0.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“I'll only stay an hour.” It's 6am." (made in this run, 31 December, Reel) and "“I'm five minutes away.” She's in the shower." (next run).
+
+### Sowld (13 followers, unchanged)
+- Best since the last section and of the last 7 days: "This snake was built to look for alien life." (Reel of real footage), from 0 to 6 likes. Likely why: a machine nobody has seen, really moving, and a hook that says what it is for.
+- "AI won at chess. Socks are harder.", "Robot with a face, or without? Pick one." and "POV: you asked a robot to wrap gifts" (carousels) are at 0, hours old: too early to call one the worst.
+- MORE: one real machine filmed for real, and its strange job. LESS: robot carousels with a choice to make.
+- REPLICA: "This snake was built to look for alien life." -> "Wish this robot happy new year. Wait two days." and "This robot spends its 15th New Year's alone." (both made in this run, 31 December, Reels of NASA film).
+
+### Good Message Studio (20 followers, unchanged)
+- Since the last section: the five posts read after 17:00 Singapore time are at 0, hours old.
+- Best of 7 days: "'I'm fine.' She's not fine." (Reel of real footage, 2 likes). On YouTube, "Five texts for the friend who's quiet this December" (9 views).
+- MORE: the quote and what it really means. LESS: "Send this to the friend who...", still at 0.
+- REPLICA: "'I'm fine.' She's not fine." -> "'I'm nearly ready.' She's in a towel." and "'I don't need anything.' She made a list." (for the GMS producers).
+
+### Formats and trend
+- The best post of all three accounts is now a Reel of real footage with one plain sentence. Nothing is paused: the median is 0, so no format can be below it.
+- Trend used: Voyager 1, one light-day from Earth since November and sending science data again since 22 December (NASA). The only news of the week that fits; the rest is New Year's Eve, a season and not a measured trend.
+
+### Queue
+- 31 December complete: SocialPerks slots 1 to 6 (three Reels, three carousels; 7 and 8 are of row 70), Sowld 6 (three Reels, three carousels).
+- Next: 1 January slots 1 to 6 of both brands, then 2 January, then 7 January (6 slots a day).
+- Good Message Studio has 13 items on 24 December, same limit as rows 59 and 62 (eight Reel folders, no free hoodie card), and 16 on 25 December.

@@ -143,6 +143,11 @@ Used by Good Message Studio on 26 December slots 14 and 16, not again before 15 
 x = 1185); 1541 (black cat peeks out of a box), 1546 (yellow eye up close), 1542, 1543 (woman holds the same black cat), the last four vertical, no grade needed. 1080p test only:
 the clip pages answered 429. Free by the same test and still unused: 1544 (woman with a white cat), 1545 (blue cat eye), 43271 (blows a bubble), 43274 (pink glasses, yellow flowers).
 
+Used by SocialPerks on 31 December slots 1, 3 and 5, not again before 15 January: 4152 (fireworks), 51531, 51532 (she laughs from second 1.4 to 4, then a blur), 51538 (he holds the
+phone for a selfie at the right edge, x 0.84), 51539, 51540 (from second 22 a blue back fills the picture); 42589, 42590, 42591 (night bus), 46875 (man in a zebra shirt, x 0.3), 4496 (sunrise). Used by
+Sowld on 31 December slot 4, not again before 15 January: 29984, 29985, 29993, 29995, 51531, 4244 (fireworks). 29986 shows a picture of a woman's legs on the screen: do not use it. All
+passed the 1080p test only. 3687 (black grapes up close) does not read as grapes on a phone.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
@@ -183,6 +188,8 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | luna | KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343 | students repair Moon diggers, 22 minutes, only the first 6 looked at, used by Sowld on 6 January (dark: `"grade": "bright"`; university names on some shirts and boxes) |
 | cadre | JPL-20250206-CADREf-0001-Mini_Rovers_Prepped_for_Moon_Journey_UHD | three small rovers that elect a leader, used by Sowld on 29 December (added text at the bottom from 9 to 15 s: crop above it) |
 | bees | ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | Astrobee built and tested, 720p, used by Sowld on 29 December. No added text: 18 to 200, 216 to 268 s; the name Honey is readable at 149 s; from 270 s it is an animation |
+| voy | JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft | the Voyager team hears from Voyager 1, 20 April 2024, used by Sowld on 31 December. No printed text; arms go up at 15.5 and 29.5 s |
+| clues, change, climb (again) | see above, the "large" files are 1080p | used by Sowld on 31 December. No printed text: clues 89 to 94, 129 to 142, 163 to 172 s; change 143 to 158 s; climb 126 to 129 s (rover driver at his screens) |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.
 

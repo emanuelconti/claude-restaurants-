@@ -1,0 +1,200 @@
+{
+ "brand": "sp",
+ "title": "“I'll only stay an hour.” It's 6am.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'll only stay|an hour.”",
+  "to": "say:2-0.03",
+  "y": 0.76,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42590.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.4
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m42589.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m46875.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m42591.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m4496.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.05,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.05,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 11.5
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m42591.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.4
+  }
+ ],
+ "say": [
+  {
+   "text": "I'll only stay an hour.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Ten p.m. Coat still on.",
+   "pause": 0.4,
+   "caps": [
+    "10 p.m.",
+    "Coat still on."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Midnight. She knows the DJ's name.",
+   "pause": 0.4,
+   "caps": [
+    "Midnight.",
+    "She knows|the DJ's name."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Three a.m. She's teaching the dance.",
+   "pause": 0.4,
+   "caps": [
+    "3 a.m.",
+    "She's teaching|the dance."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Six a.m. Good morning, Barcelona.",
+   "pause": 0.45,
+   "caps": [
+    "6 a.m.",
+    "Good morning,|Barcelona."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Tag your one hour friend.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag your|“one hour” friend.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 135,
+  "gain": 0.35
+ }
+}

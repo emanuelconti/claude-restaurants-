@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "Wish this robot happy new year. Wait two days.",
+ "points": [
+  "Voyager 1 left Earth|in 1977.",
+  "Tonight it's one|light-day away.",
+  "This is the team|when it answers."
+ ],
+ "photos": [
+  "https://images-assets.nasa.gov/image/PIA21731/PIA21731~orig.jpg",
+  "https://images-assets.nasa.gov/image/PIA21747/PIA21747~orig.jpg",
+  "editorial/sources/2026-12-31/voyager-1.jpg#crop=0,0,0.45,1",
+  "editorial/sources/2026-12-31/voyager-2.jpg#crop=0.55,0,1,1",
+  "editorial/sources/2026-12-31/voyager-3.jpg#crop=0.35,0,0.85,1"
+ ],
+ "cta": {
+  "title": "What would you say to it?",
+  "line": "Keep it short."
+ },
+ "body": "A day for your message to get there, a day for the answer. This autumn it stopped sending data for weeks. In December NASA got it talking again.\n\nThe cheering: April 2024, after five months without readable data. The first photo: its test model.\n\nYour best message, below.",
+ "tags": "#voyager1 #nasa #space #robotics #engineering",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA, December 2026"
+ ],
+ "text_y": 0.08,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747"
+ ]
+}

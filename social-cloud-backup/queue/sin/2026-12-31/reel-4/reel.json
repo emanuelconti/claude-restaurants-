@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "title": "“One last test.” It's New Year's Eve.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.38,
+  "caption": "“One last test.” It's New Year's Eve.\n\nYou said you would leave at eight. Then the number on the screen moved, just a bit, in the right direction.\n\nEvery robot you admire has a night like this behind it, and a cold pizza.\n\nWhat was your last test of 2026?\n\n#engineering #robotics #startuplife #hardware #newyearseve",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 4,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 29984, 29985, 29993, 29995, 51531, 4244"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 29984, 29985, 29993, 29995, 51531, 4244",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

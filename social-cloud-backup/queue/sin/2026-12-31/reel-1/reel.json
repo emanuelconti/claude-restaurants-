@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "title": "Wish this robot happy new year. Wait two days.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.93,
+  "caption": "Wish this robot happy new year. Wait two days.\n\nA day for your message to get there, a day for the answer. This autumn it stopped sending data for weeks. In December NASA got it talking again.\n\nThe cheering: April 2024, after five months without readable data. The first photo: its test model.\n\nYour best message, below.\n\nSource: NASA, December 2026.\n\n#voyager1 #nasa #space #robotics #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA, December 2026"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

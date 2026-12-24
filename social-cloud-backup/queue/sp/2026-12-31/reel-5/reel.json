@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "title": "“I'll only stay an hour.” It's 6am.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.78,
+  "caption": "“I'll only stay an hour.” It's 6am.\n\nShe has work tomorrow. She is tired. She only came to say hi.\n\nNine hours later she is asking a stranger where they sell churros at this time.\n\nNever trust the coat. Who is this in your group?\n\n#friends #nightout #barcelona #newyearseve #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 42589, 42590, 42591, 46875, 4496"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 42589, 42590, 42591, 46875, 4496",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

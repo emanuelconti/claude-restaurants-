@@ -1,0 +1,189 @@
+{
+ "brand": "sin",
+ "title": "Wish this robot happy new year. Wait two days.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Wish this robot happy|new year. Wait two days.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "photo": "PIA21731.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     3.6,
+     0.5,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "photo": "PIA21747.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.6,
+     1.3
+    ],
+    [
+     3.5,
+     0.5,
+     0.35,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "voy.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.08,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.08,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "voy.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "voy.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 15.2
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "voy.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.95,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.95,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 29.2
+  }
+ ],
+ "say": [
+  {
+   "text": "Wish this robot happy new year. Then wait two days.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Voyager 1 left Earth in 1977.",
+   "pause": 0.3,
+   "caps": [
+    "Voyager 1",
+    "left Earth in 1977."
+   ]
+  },
+  {
+   "text": "Tonight it's one light-day away.",
+   "pause": 0.4,
+   "caps": [
+    "Tonight it's|one light-day away."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Your message needs a day. The answer needs another.",
+   "pause": 0.4,
+   "caps": [
+    "Your message|needs a day.",
+    "The answer|needs another."
+   ]
+  },
+  {
+   "text": "And this is the team when it answers.",
+   "pause": 0.5,
+   "caps": [
+    "And this is the team|when it answers."
+   ]
+  },
+  {
+   "text": "What would you say to it?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "What would|you say to it?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 137,
+  "gain": 0.35
+ }
+}

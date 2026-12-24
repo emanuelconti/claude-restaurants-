@@ -2,137 +2,159 @@
  "brand": "sp",
  "title": "The friend who takes photos is never in them.",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+2%",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
  "hook": {
-  "text": "The friend who takes photos is never in them.",
-  "to": "say:2",
-  "y": 0.42,
-  "size": 98
+  "text": "The friend who takes photos|is never in them.",
+  "to": "say:2-0.03",
+  "y": 0.08,
+  "size": 80
  },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51538.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.84,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.84,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m51539.mp4",
+   "speed": 0.7,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.6
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m51538.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.2
+  },
+  {
+   "at": "say:3+1.9",
+   "clip": "m51540.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.2
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m51538.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.84,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.84,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.3
+  }
+ ],
  "say": [
   {
    "text": "The friend who takes photos is never in them.",
-   "at": 0.15,
-   "show": false,
-   "pause": 0.4
+   "pause": 0.4,
+   "show": false
   },
   {
    "text": "They're the reason you remember that night.",
-   "pause": 0.35,
+   "pause": 0.3,
    "caps": [
-    "They're the reason",
-    "you remember",
+    "They're the reason|you remember",
     "that night."
-   ]
+   ],
+   "style": "accent",
+   "y": 0.08
   },
   {
-   "text": "So look at your last ten group photos. Who's missing?",
+   "text": "Look at your last ten group photos. Who's missing?",
    "pause": 0.45,
    "caps": [
-    "Look at your last",
-    "ten group photos.",
+    "Look at your last|ten group photos.",
     "Who's missing?"
    ]
   },
   {
    "text": "Tag them. And tonight, take one of them.",
-   "pause": 0.2,
-   "caps": [
-    "Tag them.",
-    "And tonight,",
-    "take one of them."
-   ]
+   "pause": 0.3,
+   "show": false
   }
  ],
- "hold": 1.0,
- "caps_y": 0.7,
- "shots": [
+ "texts": [
   {
-   "at": 0,
-   "clip": "mk51539.mp4",
-   "from": 3.5,
-   "stack": [
-    [
-     0,
-     60,
-     960,
-     853
-    ],
-    [
-     960,
-     150,
-     960,
-     853
-    ]
-   ],
-   "speed": 0.62
-  },
-  {
-   "at": 1.5,
-   "clip": "mk51539.mp4",
-   "from": 4.92,
-   "punch": 0.05,
-   "speed": 0.5,
-   "crop": [
-    860,
-    0,
-    607,
-    1080
-   ]
-  },
-  {
-   "at": "say:2-0.05",
-   "clip": "mk51539.mp4",
-   "from": 7.6,
-   "punch": 0.05,
-   "speed": 0.7,
-   "crop": [
-    640,
-    0,
-    607,
-    1080
-   ]
-  },
-  {
-   "at": "say:3-0.05",
-   "clip": "mk51538.mp4",
-   "from": 0.3,
-   "punch": 0.05,
-   "crop": [
-    620,
-    0,
-    607,
-    1080
-   ]
-  },
-  {
-   "at": "say:3+1.9",
-   "clip": "mk51540.mp4",
-   "from": 27.4,
-   "punch": 0.05,
-   "crop": [
-    680,
-    0,
-    607,
-    1080
-   ]
-  },
-  {
-   "at": "say:4-0.05",
-   "clip": "mk51538.mp4",
-   "from": 2.4,
-   "punch": 0.05,
-   "crop": [
-    1160,
-    0,
-    607,
-    1080
-   ]
+   "text": "Tag them. Tonight,|take one of them.",
+   "at": "say:4",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
   }
  ],
  "music": {
   "brand": "sp",
-  "seed": 31,
-  "gain": 0.4
+  "seed": 133,
+  "gain": 0.35
  }
 }

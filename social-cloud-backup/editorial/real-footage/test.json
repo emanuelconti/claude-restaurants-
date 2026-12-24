@@ -1,0 +1,228 @@
+{
+ "brand": "sin",
+ "title": "“One last test.” It's New Year's Eve.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“One last|test.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m29985.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.8,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m29984.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.12,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.12,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m29985.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m51531.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m29995.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.75,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.75,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m4244.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m29993.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.25,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0
+  }
+ ],
+ "say": [
+  {
+   "text": "One last test.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "It's eight p.m. on New Year's Eve.",
+   "pause": 0.4,
+   "caps": [
+    "8 p.m.",
+    "New Year's Eve."
+   ],
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Nine. It works. Almost.",
+   "pause": 0.4,
+   "caps": [
+    "9 p.m.",
+    "It works. Almost."
+   ],
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Eleven. Your friends stop calling.",
+   "pause": 0.4,
+   "caps": [
+    "11 p.m.",
+    "Your friends|stop calling."
+   ],
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "Midnight. It passes.",
+   "pause": 0.4,
+   "caps": [
+    "Midnight.",
+    "It passes."
+   ],
+   "voice": "en-US-AvaMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Nobody saw it. Best party of the year.",
+   "pause": 0.45,
+   "caps": [
+    "Nobody saw it.",
+    "Best party|of the year."
+   ]
+  },
+  {
+   "text": "Send this to whoever is still at work.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to whoever|is still at work.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 139,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}
