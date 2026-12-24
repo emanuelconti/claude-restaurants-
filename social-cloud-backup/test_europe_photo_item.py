@@ -1,5 +1,5 @@
 """SocialPerks and Sowld photo posts: the rules the tool checks before a post enters the queue (owner, 22 December 2026)."""
-import copy, json, sys, tempfile, unittest
+import copy, json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 from unittest.mock import patch
 
@@ -92,6 +92,26 @@ class Rules(unittest.TestCase):
             reason = {'sin-2099-01-12-7': 'Look, not approval. Any session: rebuild it.', 'sin-2099-01-12-8': 'Rejected. Not to be published. Replace it.'}
             (Path(t) / 'editorial_holds.json').write_text(json.dumps({'holds': {k: {'reason': v} for k, v in reason.items()}}))
             self.assertEqual(sorted(E.recent_photos('sin', '2099-01-10')), ['1', '7'])
+
+    def test_photos_of_posts_a_sparse_clone_keeps_out_of_the_disk_are_still_seen(self):
+        """24 December 2026: after a merge queue/ was empty in a sparse clone, and every photo looked free."""
+        def git(*a):
+            subprocess.run(['git', '-C', t, '-c', 'user.name=t', '-c', 'user.email=t@example.com', *a], check=True, capture_output=True)
+        with tempfile.TemporaryDirectory() as t, patch.object(E, 'ROOT', Path(t)), patch.object(E, 'LEFT_OUT', {}):
+            for slot in (1, 7):
+                d = Path(t) / f'queue/sin/2099-01-12/carousel-{slot}'
+                d.mkdir(parents=True)
+                (d / 'carousel.json').write_text(json.dumps({'title': 'caffè', 'photo_sources': [PX.format(slot)]}, ensure_ascii=False), encoding='utf-8')
+            (Path(t) / 'note.txt').write_text('stays')
+            git('init', '-q')
+            git('add', '-A')
+            git('commit', '-qm', 'two posts')
+            git('sparse-checkout', 'set', '--no-cone', '/note.txt')
+            self.assertFalse((Path(t) / 'queue').exists())
+            self.assertEqual(E.recent_photos('sin', '2099-01-10'), {'1': '2099-01-12/carousel-1', '7': '2099-01-12/carousel-7'})
+            self.assertEqual(sorted(E.recent_photos('sin', '2099-01-10', skip=Path(t) / 'queue/sin/2099-01-12/carousel-7')), ['1'])
+            self.assertEqual(E.recent_photos('sin', '2099-02-20'), {})
+            self.assertEqual(E.recent_photos('sp', '2099-01-10'), {})
 
     def test_slot_and_title_are_free(self):
         old = dict(id='sp-2099-01-10-3', brand='sp', date='2099-01-10', slot=3, title='Otro')
