@@ -1,15 +1,23 @@
 {
- "written": "2026-12-24T00:52:41+00:00",
+ "written": "2026-12-24T01:39:44+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 23,
-    "total": 2,
-    "median": 0,
+    "posts": 24,
+    "total": 4,
+    "median": 0.0,
     "at_zero": 21,
     "best": [
+     {
+      "title": "'I'm fine.' She's not fine.",
+      "score": 2,
+      "url": "https://www.instagram.com/reel/DhRZOnHAWFY/",
+      "id": "gms-2026-12-23-1",
+      "format": 6,
+      "layout": "footage"
+     },
      {
       "title": "When she says she's fine, but she isn't",
       "score": 1,
@@ -30,9 +38,9 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 8,
-      "median": 0.0,
-      "best": 1,
+      "posts": 9,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -45,6 +53,13 @@
     ],
     "format": [
      {
+      "name": "6",
+      "posts": 1,
+      "median": 2,
+      "best": 2,
+      "few_posts": true
+     },
+     {
       "name": "5",
       "posts": 1,
       "median": 0,
@@ -53,6 +68,13 @@
      }
     ],
     "layout": [
+     {
+      "name": "footage",
+      "posts": 1,
+      "median": 2,
+      "best": 2,
+      "few_posts": true
+     },
      {
       "name": "voicestory3d",
       "posts": 2,
@@ -99,9 +121,9 @@
      },
      {
       "name": "08",
-      "posts": 2,
-      "median": 0.0,
-      "best": 0,
+      "posts": 3,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -171,15 +193,22 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 18,
+    "posts": 19,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 18,
+    "median": 0,
+    "at_zero": 19,
     "best": [],
     "kind": [],
     "format": [],
     "layout": [],
     "hour": [
+     {
+      "name": "08",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
      {
       "name": "09",
       "posts": 3,
@@ -247,10 +276,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 23,
+    "posts": 24,
     "total": 37,
-    "median": 0,
-    "at_zero": 14,
+    "median": 0.0,
+    "at_zero": 15,
     "best": [
      {
       "title": "Five texts for the friend who's quiet this December",
@@ -287,8 +316,8 @@
      },
      {
       "name": "Reel",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 6,
       "few_posts": true
      }
@@ -296,6 +325,13 @@
     "format": [
      {
       "name": "5",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "6",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -325,6 +361,13 @@
       "few_posts": true
      },
      {
+      "name": "footage",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "list",
       "posts": 1,
       "median": 0,
@@ -338,13 +381,6 @@
       "posts": 2,
       "median": 4.0,
       "best": 8,
-      "few_posts": true
-     },
-     {
-      "name": "08",
-      "posts": 2,
-      "median": 3.5,
-      "best": 7,
       "few_posts": true
      },
      {
@@ -373,6 +409,13 @@
       "posts": 2,
       "median": 0.5,
       "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "08",
+      "posts": 3,
+      "median": 0,
+      "best": 7,
       "few_posts": true
      },
      {
