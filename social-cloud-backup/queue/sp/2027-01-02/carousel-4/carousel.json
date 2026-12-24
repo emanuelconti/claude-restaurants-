@@ -1,31 +1,54 @@
 {
-  "title": "Pick a table. It says a lot about you.",
+  "title": "5 restaurant tables, from worst to best",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Pick a table. It says a lot about you.\n\nThere is a fourth type: the one who walks past six empty tables, sits down, looks around and says “should we move?”\n\nWe love that person. We also know their coat never leaves their shoulders.\n\nWhich table is yours?\n\n#restaurants #friends #barcelona #foodie #socialperks",
+  "caption": "5 restaurant tables, from worst to best\n\nSame food, same bill, five very different evenings.\n\nWhen you book, add one line: “a quiet corner, if you have one.” Asking is free, and somebody has to sit there.\n\nWhich table is yours?\n\n#restaurants #eatingout #foodie #dinner #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/16051801/pexels-photo-16051801.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/10428139/pexels-photo-10428139.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/19343312/pexels-photo-19343312.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/14565658/pexels-photo-14565658.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/41550843/pexels-photo-41550843.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/2387675/pexels-photo-2387675.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/5338294/pexels-photo-5338294.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/5865152/pexels-photo-5865152.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/1636365/pexels-photo-1636365.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1",
+    "https://images.pexels.com/photos/5864797/pexels-photo-5864797.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/18702705/pexels-photo-18702705.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/18447739/pexels-photo-18447739.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933"
   ],
-  "photo_credits": "Pexels, photos 16051801, 10428139, 19343312, 14565658, 41550843 (Pexels licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 4,
-  "format": 5,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "1. The window: you came to watch people.",
-    "2. The dark corner: you came to gossip.",
-    "3. Outside, in January: you're from here."
+    [
+      "By the toilet door.",
+      "You will meet everybody. Twice."
+    ],
+    [
+      "In the middle of the room.",
+      "Everyone's bag touches your chair."
+    ],
+    [
+      "By the front door, in January.",
+      "A free breeze with every new guest."
+    ],
+    [
+      "Two stools at the bar.",
+      "Best view of the kitchen."
+    ],
+    [
+      "The corner, by the window.",
+      "Two walls, one street. Ask for it when you book."
+    ]
   ],
+  "gives": "Knows which table to ask for, which ones to avoid and the line to write when booking.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

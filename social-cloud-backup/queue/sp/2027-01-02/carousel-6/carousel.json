@@ -1,28 +1,57 @@
 {
-  "title": "POV: quedan 4 días y cero regalos.",
+  "title": "5 fechas de enero para llenar tu local",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "POV: quedan 4 días y cero regalos.\n\nHas abierto once pestañas. Has mirado unos calcetines durante ocho minutos. Has escrito «¿qué le compramos a mamá?» y nadie contesta.\n\nPista: lleva meses pidiéndote lo mismo. Que vayáis a comer juntos, sin prisa y sin móvil.\n\n¿Cuántos te faltan?\n\n#reyes #reyesmagos #regalos #familia #socialperks",
+  "caption": "5 fechas de enero para llenar tu local\n\nPara las tres primeras basta un cartel en la puerta.\n\nEl resto del mes, vende la cena como regalo. Tu cliente te paga en el momento y la otra persona viene con todo pagado. Nos quedamos el 10 % de los regalos que vendas. Empezar son 290 €: ese 10 % por adelantado.\n\nFuentes: Ajuntament de Barcelona; Diari Més.\n\n#restaurantes #hosteleria #enero #barcelona #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/11012494/pexels-photo-11012494.jpeg?auto=compress&w=1600#crop=0,0.24,1,1",
-    "https://images.pexels.com/photos/6333152/pexels-photo-6333152.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/10326691/pexels-photo-10326691.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9461261/pexels-photo-9461261.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/5386754/pexels-photo-5386754.jpeg?auto=compress&w=1600#crop=0.05,0,0.583,1",
+    "https://images.pexels.com/photos/35085043/pexels-photo-35085043.jpeg?auto=compress&w=1600#crop=0,0.0625,1,1",
+    "https://images.pexels.com/photos/5591206/pexels-photo-5591206.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/6567651/pexels-photo-6567651.jpeg?auto=compress&w=1600#crop=0.35,0,0.883,1",
+    "https://images.pexels.com/photos/5990704/pexels-photo-5990704.jpeg?auto=compress&w=1600#crop=0.15,0,0.683,1",
+    "https://images.pexels.com/photos/11022270/pexels-photo-11022270.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "editorial/sources/2026-12-gifts/es-rest-open.jpg#crop=0.0425,0.038,0.9575,0.681"
   ],
-  "photo_credits": "Pexels, photos 11012494, 6333152, 10326691, 9461261 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence); SocialPerks, our own 3D gift (own work)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 6,
-  "format": 4,
+  "format": 15,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    "Tu madre: «este año no hace falta nada».",
-    "Traducción: sí hace falta."
+    [
+      "La cabalgata, el 5.",
+      "Chocolate caliente al acabar."
+    ],
+    [
+      "La comida de Reyes, el 6.",
+      "Roscón de postre y mesa larga."
+    ],
+    [
+      "Las rebajas, desde el 7.",
+      "Pasan por tu puerta con bolsas. Menú rápido."
+    ],
+    [
+      "San Antón, el 17.",
+      "Cae en domingo. Terraza con agua para perros."
+    ],
+    [
+      "Los calçots, el 31.",
+      "Ese domingo es la gran fiesta en Valls."
+    ]
   ],
-  "sources": []
+  "gives": "Has five January dates to plan for, each with one simple thing to offer that day.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "Ajuntament de Barcelona",
+    "Diari Més"
+  ]
 }
