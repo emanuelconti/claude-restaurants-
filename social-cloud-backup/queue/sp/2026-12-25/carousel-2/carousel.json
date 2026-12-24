@@ -1,33 +1,54 @@
 {
-  "title": "What nobody tells you about gift cards.",
+  "title": "Forgot a present? 5 you can still send",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "What nobody tells you about gift cards.\n\nToast asked 850 adults in the United States about restaurant gift cards. Most had found a new place because somebody gave them one.\n\nSo it isn't a lazy present. It's an introduction.\n\nRun a bar or a gym? Your customers can give yours, with your name on the ribbon: trysocialperks.com\n\nSource: Toast, 2026.\n\n#christmasday #giftcard #restaurants #friends #socialperks",
+  "caption": "Forgot a present? 5 you can still send\n\nIt is Christmas, the shops are shut, and you have just remembered someone.\n\nAll five fit in a phone message. No wrapping, no queue.\n\nWhich one would you like to get?\n\n#christmas #giftideas #lastminute #barcelona #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1512909006721-3d6018887383?w=1600&q=85",
-    "https://images.unsplash.com/photo-1592861956120-e524fc739696?w=1600&q=85",
-    "https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=1600&q=85",
-    "https://images.unsplash.com/photo-1522336572468-97b06e8ef143?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/en-bar-rise.jpg#crop=0.0425,0.03,0.9575,0.673"
+    "https://images.pexels.com/photos/3958809/pexels-photo-3958809.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3171204/pexels-photo-3171204.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/39006350/pexels-photo-39006350.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/12673656/pexels-photo-12673656.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/7331674/pexels-photo-7331674.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6205530/pexels-photo-6205530.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3958807/pexels-photo-3958807.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 2,
-  "format": 7,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "bare",
   "points": [
-    "77% found a new place because of one.",
-    "9 in 10 sometimes spend more than the card.",
-    "84% use it within three months."
+    [
+      "Dinner at their favourite place.",
+      "Many places sell it online. It lands on their phone."
+    ],
+    [
+      "A ticket for a spring concert.",
+      "Send the screenshot. The waiting is half the present."
+    ],
+    [
+      "A promise with a date.",
+      "“Saturday the 9th, I cook.” Without a date, it is air."
+    ],
+    [
+      "Your year in ten photos.",
+      "One album, one message. Grandparents cry with this one."
+    ],
+    [
+      "A month of something.",
+      "Gym, films, coffee at the corner. Thirty days of you."
+    ]
   ],
-  "sources": [
-    "Toast, 2026"
-  ]
+  "gives": "Can send a real present today, from the phone, with every shop closed.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": []
 }
