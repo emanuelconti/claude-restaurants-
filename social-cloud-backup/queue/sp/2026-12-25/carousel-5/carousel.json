@@ -1,30 +1,60 @@
 {
-  "title": "La comida dura una hora. La sobremesa, cuatro.",
+  "title": "5 juegos de sobremesa sin cartas ni pantallas",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "La comida dura una hora. La sobremesa, cuatro.\n\nPrimero se come. Después empieza la Navidad de verdad.\n\n¿Cuánto dura la vuestra?\n\n#sobremesa #navidad #familia #españa #socialperks",
+  "caption": "5 juegos de sobremesa sin cartas ni pantallas\n\nPara esa hora en la que ya no cabe más turrón y todos miran el móvil.\n\nNo hace falta comprar nada: papel, boli y poca vergüenza.\n\n¿A qué se juega en tu casa?\n\n#sobremesa #juegos #navidad #familia #socialperks",
   "photo_sources": [
-    "1552566626-52f8b828add9",
-    "1555396273-367ea4eb4db5",
-    "1552566626-52f8b828add9"
+    "https://images.pexels.com/photos/6224643/pexels-photo-6224643.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6224711/pexels-photo-6224711.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6224714/pexels-photo-6224714.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6224717/pexels-photo-6224717.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6224689/pexels-photo-6224689.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6224692/pexels-photo-6224692.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6224645/pexels-photo-6224645.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 5,
   "points": [
-    "Y ahí pasa todo lo bueno."
+    [
+      "Dos verdades y una mentira.",
+      "Cada uno cuenta tres cosas. Los demás buscan la falsa."
+    ],
+    [
+      "¿Quién soy?",
+      "Un nombre en un papel, en la frente. Solo preguntas de sí o no."
+    ],
+    [
+      "Películas con mímica.",
+      "Un minuto y sin hablar. Señalar el póster no vale."
+    ],
+    [
+      "Palabras encadenadas.",
+      "Casa, sapo, pozo. Quien se quede en blanco recoge la mesa."
+    ],
+    [
+      "La historia a medias.",
+      "Cada uno añade una frase. Nadie sabe cómo acaba."
+    ]
   ],
-  "format": 13,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
   "accent": [
     "sobremesa",
     "cuatro"
   ],
   "lang": "es",
   "sources": [],
-  "photo_pages": []
+  "photo_pages": [],
+  "box": "bare",
+  "gives": "Can start one of five games at the table right now, with nothing to buy.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)"
 }

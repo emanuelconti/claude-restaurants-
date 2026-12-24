@@ -1,31 +1,52 @@
 {
-  "title": "Red flags en una comida familiar",
+  "title": "5 señales de que volverán a invitarte",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Red flags en una comida familiar\n\nUna sola se perdona. Las tres, no.\n\nEtiqueta a quien cumple alguna.\n\n#redflag #navidad #familia #humor #socialperks",
+  "caption": "5 señales de que volverán a invitarte\n\nHoy comes en casa de alguien. Mañana puede que también, si haces esto.\n\n¿Cuántas cumples de cinco? Sin mentir.\n\n#navidad #invitados #amigos #cenas #socialperks",
   "photo_sources": [
-    "1576919228236-a097c32a5cd4#crop=0.5,0,1,1",
-    "1511707171634-5f897ff02aa9",
-    "1504674900247-0877df9cc836",
-    "1565252556328-92ee4a9a0983",
-    "1576919228236-a097c32a5cd4#crop=0.5,0,1,1"
+    "https://images.pexels.com/photos/6954052/pexels-photo-6954052.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6954050/pexels-photo-6954050.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4667190/pexels-photo-4667190.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/372888/pexels-photo-372888.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3951673/pexels-photo-3951673.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4047830/pexels-photo-4047830.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6954048/pexels-photo-6954048.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 4,
   "points": [
-    "Mira el móvil.",
-    "No repite.",
-    "Se va antes del café."
+    [
+      "Llegas diez minutos tarde.",
+      "A la hora exacta, quien cocina todavía está en la ducha."
+    ],
+    [
+      "Traes hielo.",
+      "Siempre falta y nadie se acuerda de comprarlo."
+    ],
+    [
+      "Pruebas la salsa rara.",
+      "Alguien la hizo con miedo. Le acabas de arreglar el día."
+    ],
+    [
+      "Preguntas «¿dónde van los platos?»",
+      "Si dices «¿ayudo?», siempre te responden que no."
+    ],
+    [
+      "Te vas a tiempo.",
+      "Primer bostezo en el sofá: abrigo, besos y a casa."
+    ]
   ],
-  "format": 3,
-  "layout": "punch",
+  "format": 14,
+  "layout": "native",
   "accent": [
     "Red flags",
     "móvil",
@@ -34,5 +55,8 @@
   ],
   "lang": "es",
   "sources": [],
-  "photo_pages": []
+  "photo_pages": [],
+  "box": "white",
+  "gives": "Knows five small things to do today as a guest, so the hosts want them back.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)"
 }

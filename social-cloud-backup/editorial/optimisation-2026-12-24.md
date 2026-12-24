@@ -130,3 +130,39 @@ No views, saves or shares from Instagram. Samples are tiny: one like is a direct
 ### Queue
 - SocialPerks and Sowld hold at least 6 items on each of the 14 days from 24 December to 6 January. Next: 7 January (6 slots a day), missing from 25 December on.
 - Good Message Studio: 25 December holds 16. 24 December stays at 13: eight of eight Reel folders used and no free hoodie card (rows 59, 62 and 87). It cannot be filled.
+
+## 17:00 UTC
+
+Numbers from `performance/sp.json` and `sin.json` (24 December 16:58 UTC), `gms.json` (16:05 UTC) and `OPTIMISATION.md` (16:05 UTC).
+No views, saves or shares from Instagram. Samples are tiny: one like is a direction, not a proof.
+
+### SocialPerks (1,055 followers, unchanged)
+- Best since the last section: "“I hope there's enough.” He cooked for thirty." (Reel, format 6), 1 like in three and a half hours. It is a variation of the salad Reel: a line everybody has heard.
+- Worst: no single one. "3 frases que oirás esta noche" (carousel) is at 0 after two hours; "In Spain, leaving takes an hour." (Reel) had just gone out.
+- Best of the last 7 days: "“I only had a salad.” Every group has one." (Reel of real footage, format 6), 12 likes. Best carousel: "3 signs you found a real Barcelona bar" (format 14), 1 like. Likely why: signs you can check on the spot.
+- Worst of the last 7 days: no single one, most posts are at 0.
+- MORE: the quote, then the truth, as a Reel; lists you can use the same day. LESS: one-line carousels.
+- REPLICA: "3 signs you found a real Barcelona bar" -> "5 señales de que volverán a invitarte" (made in this run, 25 December) and "5 signs a tapas bar is for locals" (next run).
+
+### Sowld (13 followers, unchanged)
+- Since the last section: "The word 'robot' means forced labour." (carousel) is at 0 after two hours, "Pick 3 parts. What are you building?" had just gone out. No best, no worst.
+- Best of the last 7 days: "This snake was built to look for alien life." (Reel of NASA film), 6 likes. No carousel of 23 or 24 December has a like.
+- MORE: real NASA machines, and what an engineer can take from them. LESS: rate it, pick one, this or that.
+- REPLICA: "This snake was built to look for alien life." -> "5 robot failures that teach you to build" (made in this run: the same NASA machines, as a list, so not the same format) and one more Reel of NASA film (next run).
+
+### Good Message Studio (20 followers, unchanged)
+- The eleven newest Instagram posts, all of 24 December, are at 0, three to thirteen hours old when read. No best, no worst.
+- Best of 7 days: "'I'm fine.' She's not fine." (Reel, 2 likes). On YouTube, "How to write a Christmas card she'll keep" (10 views) and "Five texts for the friend who's quiet this December" (9).
+- MORE: words to copy. LESS: "Unpopular opinion", two more of 24 December at 0.
+- REPLICA: "Five texts for the friend who's quiet this December" -> "5 texts for the friend starting a new job" and "5 replies when she says 'I'm just tired'" (for the GMS producers).
+
+### Formats and trend
+- Nothing is paused by the numbers: the median is 0 on every account.
+- Trend: none measured. Christmas Day itself is the topic of the SocialPerks posts.
+
+### Queue
+- SocialPerks and Sowld hold at least 6 items on each of the 14 days from 24 December to 6 January. Good Message Studio holds 16 on 25 and 26 December; its 24 December is over in Singapore.
+- So this run replaced instead of adding (owner, 24 December). 25 December, same slots:
+  - SocialPerks 3 "5 frases para cambiar de tema en la mesa", 4 "5 señales de que volverán a invitarte", 5 "5 juegos de sobremesa sin cartas ni pantallas", 7 "5 things to make with Christmas leftovers".
+  - Sowld 4 "5 robot failures that teach you to build", 5 "5 free ways to start robotics this week", 7 "5 questions to ask any robot demo video".
+- Next: 25 December SocialPerks 2 and Sowld 3 and 6, then `content_review.py todo sp` and `todo sin` from 26 December, then 7 January.

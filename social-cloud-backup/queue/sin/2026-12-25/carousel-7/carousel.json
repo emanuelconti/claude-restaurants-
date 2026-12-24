@@ -1,25 +1,52 @@
 {
-  "title": "Stop asking if robots will take over.",
+  "title": "5 questions to ask any robot demo video",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Stop asking if robots will take over.\n\nThe hard part is still the ordinary world: doors, stairs, bags, wet floors.\n\nWhat would beat a robot in your home?\n\nPhotos: Haundreis, The Conmunity -  Pop Culture Geek (CC BY 2.0).\n\n#robotics #ai #robots #physicalai #engineering",
+  "caption": "5 questions to ask any robot demo video\n\nA robot folds a shirt and everybody claps. Ask these five things first.\n\nIn the photos: three real NASA robots, Robonaut 2, RASSOR and Astrobee.\n\nWhich one would you ask us?\n\n#robotics #robots #ai #physicalai #engineering",
   "photo_sources": [
-    "editorial/sources/2026-12-holidays/53fac696796a2ad6.jpg",
-    "editorial/sources/2026-12-holidays/f988880d136973b8.jpg",
-    "editorial/sources/2026-12-holidays/53fac696796a2ad6.jpg"
+    "https://images-assets.nasa.gov/image/NHQ202410240015/NHQ202410240015~large.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20190605-PH_KLS02_0051/KSC-20190605-PH_KLS02_0051~large.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20190605-PH_KLS02_0067/KSC-20190605-PH_KLS02_0067~large.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20190605-PH_KLS02_0023/KSC-20190605-PH_KLS02_0023~large.jpg",
+    "https://images-assets.nasa.gov/image/iss060e007162/iss060e007162~large.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20190605-PH_KLS02_0095/KSC-20190605-PH_KLS02_0095~large.jpg",
+    "https://images-assets.nasa.gov/image/NHQ202410240016/NHQ202410240016~large.jpg"
   ],
-  "photo_credits": "Photos: Haundreis, The Conmunity -  Pop Culture Geek (CC BY 2.0).",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 7,
   "points": [
-    "Ask if they can open your door."
+    [
+      "Is it playing at real speed?",
+      "Look in the corner for 1x, 4x or 10x."
+    ],
+    [
+      "Is somebody steering it?",
+      "If nobody says \"autonomous\", ask who holds the controls."
+    ],
+    [
+      "How many tries did it take?",
+      "One perfect take can hide fifty bad ones."
+    ],
+    [
+      "Has it seen this room before?",
+      "A new room is the real exam."
+    ],
+    [
+      "What happens when it fails?",
+      "Good teams show the fall, and how it gets up."
+    ]
   ],
-  "format": 2,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
   "accent": [
     "take over",
     "door"
@@ -29,5 +56,8 @@
   "photo_pages": [
     "Haundreis https://www.flickr.com/photos/haundreis/2524063631 CC BY 2.0",
     "The Conmunity -  Pop Culture Geek https://www.flickr.com/photos/popculturegeek/4690240950 CC BY 2.0"
-  ]
+  ],
+  "box": "bare",
+  "gives": "Can judge any robot video in a minute with five questions.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December"
 }

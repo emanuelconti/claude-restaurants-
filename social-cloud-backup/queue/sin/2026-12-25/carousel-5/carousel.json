@@ -1,32 +1,68 @@
 {
-  "title": "Engineers: what toy did you destroy first?",
+  "title": "5 free ways to start robotics this week",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Engineers: what toy did you destroy first?\n\nEvery engineer has one toy that never worked again.\n\nWhat was yours?\n\nPhotos: Abhi Sharma, Unsplash (CC BY 2.0).\n\n#engineering #maker #christmas #robotics #electronics",
+  "caption": "5 free ways to start robotics this week\n\nYou have a few free days and a laptop. That is enough to start.\n\nAll five are free. Search the name and you are in.\n\nWhat would you add?\n\nSources: Tinkercad; Northwestern University; ROS; NASA/JPL; Stanford SEE.\n\n#robotics #learnrobotics #arduino #ros2 #engineering",
   "photo_sources": [
-    "editorial/sources/2026-12-holidays/09d63f50658b37e6.jpg",
-    "1553406830-ef2513450d76",
-    "editorial/sources/2026-12-holidays/09d63f50658b37e6.jpg"
+    "https://images-assets.nasa.gov/image/KSC-20220526-PH-JBS01_0134/KSC-20220526-PH-JBS01_0134~large.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20220523-PH-JBS01_0078/KSC-20220523-PH-JBS01_0078~large.jpg",
+    "https://images.pexels.com/photos/10326694/pexels-photo-10326694.jpeg?auto=compress&w=1600",
+    "https://images-assets.nasa.gov/image/KSC-20220523-PH-JBS01_0009/KSC-20220523-PH-JBS01_0009~large.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20220526-PH-JBS01_0043/KSC-20220526-PH-JBS01_0043~large.jpg",
+    "https://images.pexels.com/photos/4047828/pexels-photo-4047828.jpeg?auto=compress&w=1600",
+    "https://images-assets.nasa.gov/image/KSC-20220526-PH-JBS01_0069/KSC-20220526-PH-JBS01_0069~large.jpg"
   ],
-  "photo_credits": "Photos: Abhi Sharma, Unsplash (CC BY 2.0).",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA (NASA media, public domain); Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 5,
   "points": [
-    "And did it go back together?"
+    [
+      "Build a circuit without buying parts.",
+      "Tinkercad Circuits simulates an Arduino in your browser."
+    ],
+    [
+      "Read a real textbook.",
+      "Modern Robotics has a free preprint online, with videos."
+    ],
+    [
+      "Learn the software many robots run.",
+      "The ROS 2 tutorials start with a small turtle on screen."
+    ],
+    [
+      "Study a Mars rover.",
+      "JPL's Open Source Rover plans are free. Only the parts cost money."
+    ],
+    [
+      "Take a Stanford class at home.",
+      "Introduction to Robotics, CS223A. Online, at no charge."
+    ]
   ],
-  "format": 7,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
   "accent": [
     "destroy",
     "together"
   ],
   "lang": "en",
-  "sources": [],
+  "sources": [
+    "Tinkercad",
+    "Northwestern University",
+    "ROS",
+    "NASA/JPL",
+    "Stanford SEE"
+  ],
   "photo_pages": [
     "Abhi Sharma https://www.flickr.com/photos/abee5/11665115023 CC BY 2.0"
-  ]
+  ],
+  "box": "black",
+  "gives": "Can start learning robotics today with five free, named resources.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December"
 }

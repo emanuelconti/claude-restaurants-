@@ -1,33 +1,65 @@
 {
-  "title": "Rate this robot from 1 to 10.",
+  "title": "5 robot failures that teach you to build",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Rate this robot from 1 to 10.\n\nWind-up legs, two dials, no updates needed.\n\nWhat do you give it?\n\nPhotos: Daniel MacDonald, Mike Mozart (CC BY 2.0).\n\n#robots #robotics #toys #vintage #engineering",
+  "caption": "5 robot failures that teach you to build\n\nThe best engineers alive made these mistakes. You can skip them.\n\nWhich one have you already made?\n\nSource: NASA Science and NASA/JPL mission pages.\n\n#robotics #engineering #nasa #robots #maker",
   "photo_sources": [
-    "editorial/sources/2026-12-holidays/7087d5d3536942c3.jpg",
-    "editorial/sources/2026-12-holidays/93df24abdca561cf.jpg#crop=0,0,0.52,1",
-    "editorial/sources/2026-12-holidays/7087d5d3536942c3.jpg"
+    "https://images-assets.nasa.gov/image/PIA24263/PIA24263~orig.jpg",
+    "https://images-assets.nasa.gov/image/KSC-98pc1084/KSC-98pc1084~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA23373/PIA23373~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA12103/PIA12103~medium.jpg",
+    "https://images-assets.nasa.gov/image/KSC-01pp1298/KSC-01pp1298~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA23616/PIA23616~large.jpg#crop=0,0,0.5,1",
+    "https://images-assets.nasa.gov/image/PIA24099/PIA24099~orig.jpg"
   ],
-  "photo_credits": "Photos: Daniel MacDonald, Mike Mozart (CC BY 2.0).",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 4,
   "points": [
-    "Bonus point for the smile."
+    [
+      "Mars Climate Orbiter mixed two unit systems.",
+      "Write the unit next to every number you send."
+    ],
+    [
+      "InSight's digger couldn't dig on Mars.",
+      "The sand clumped. Test on the worst ground, not the nicest."
+    ],
+    [
+      "Spirit got stuck in soft soil.",
+      "Engineers copied the trap on Earth. Keep a twin to test on."
+    ],
+    [
+      "Genesis never opened its parachute.",
+      "A switch was designed in backwards. Make parts that fit only one way."
+    ],
+    [
+      "Galileo's big antenna never opened.",
+      "It used the small one instead. Always build a plan B."
+    ]
   ],
-  "format": 10,
-  "layout": "punch",
+  "format": 17,
+  "layout": "native",
   "accent": [
     "1 to 10",
     "smile"
   ],
   "lang": "en",
-  "sources": [],
+  "sources": [
+    "NASA Science and NASA/JPL mission pages"
+  ],
   "photo_pages": [
     "Daniel MacDonald https://www.flickr.com/photos/danielmacdonald/5611327580 CC BY 2.0",
     "Mike Mozart https://www.flickr.com/photos/jeepersmedia/14371169305 CC BY 2.0"
-  ]
+  ],
+  "box": "white",
+  "gives": "Can check their own build against five real failures and the fix for each.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December"
 }
