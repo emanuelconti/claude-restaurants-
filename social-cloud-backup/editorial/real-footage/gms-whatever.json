@@ -1,0 +1,230 @@
+{
+ "brand": "gms",
+ "title": "She said 'do whatever you want'. Don't.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "“Do whatever|you want.”",
+  "to": "say:2-0.05",
+  "y": 0.74,
+  "size": 118
+ },
+ "say": [
+  {
+   "text": "Do whatever you want.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "-6%",
+   "at": 0.15,
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "Don't.",
+   "pause": 0.55,
+   "style": "accent",
+   "caps": [
+    "Don't."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "It's up to you.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "-4%",
+   "pause": 0.4,
+   "caps": [
+    "“It's up to you.”"
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "Also, don't.",
+   "pause": 0.45,
+   "style": "accent",
+   "caps": [
+    "Also, don't."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "The right answer is food.",
+   "pause": 0.7,
+   "caps": [
+    "The right answer",
+    "is food."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Now ask her again.",
+   "pause": 0.4,
+   "caps": [
+    "Now ask her again."
+   ],
+   "y": 0.6
+  },
+  {
+   "text": "Send this to someone about to get it wrong.",
+   "caps": [
+    "Send this to someone",
+    "about to get it wrong."
+   ],
+   "y": 0.76
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44000.mp4",
+   "from": 8.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.34,
+     1.45
+    ],
+    [
+     2.4,
+     0.5,
+     0.33,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m44018.mp4",
+   "from": 10.3,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.47,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.46,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44000.mp4",
+   "from": 14.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.34,
+     1.5
+    ],
+    [
+     2.0,
+     0.5,
+     0.34,
+     1.55
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44018.mp4",
+   "from": 15.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.46,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.46,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44019.mp4",
+   "from": 3.6,
+   "path": [
+    [
+     0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.41,
+     0.52,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44000.mp4",
+   "from": 0.3,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.47,
+     0.46,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43999.mp4",
+   "from": 7.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.58,
+     0.45,
+     1.0
+    ],
+    [
+     3.6,
+     0.57,
+     0.44,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 128,
+  "gain": 0.35
+ }
+}

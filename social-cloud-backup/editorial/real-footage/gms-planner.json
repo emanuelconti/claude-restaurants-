@@ -1,0 +1,225 @@
+{
+ "brand": "gms",
+ "title": "POV: you're the friend who plans everything.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.1,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "POV: you plan|everything.",
+  "to": "say:2-0.05",
+  "y": 0.74,
+  "size": 118
+ },
+ "say": [
+  {
+   "text": "POV: you're the friend who plans everything.",
+   "at": 0.12,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You made the group. You booked the table.",
+   "pause": 0.4,
+   "caps": [
+    "You made the group.",
+    "You booked the table."
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "What time again?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+8%",
+   "pause": 0.35,
+   "caps": [
+    "“What time again?”"
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "It's in the group.",
+   "pause": 0.45,
+   "style": "accent",
+   "caps": [
+    "It's in the group."
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "They just turn up. Looking great.",
+   "pause": 0.45,
+   "caps": [
+    "They just turn up.",
+    "Looking great."
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "Who plans something for you?",
+   "pause": 0.6,
+   "caps": [
+    "Who plans something",
+    "for you?"
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Send this to the group. Then wait.",
+   "caps": [
+    "Send this to the group.",
+    "Then wait."
+   ],
+   "y": 0.76
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43269.mp4",
+   "from": 3.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.47,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43280.mp4",
+   "from": 1.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43266.mp4",
+   "from": 5.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43266.mp4",
+   "from": 8.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.46,
+     0.42,
+     1.15
+    ],
+    [
+     1.6,
+     0.46,
+     0.4,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43272.mp4",
+   "from": 8.45,
+   "speed": 0.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.53,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.56,
+     0.48,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43269.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    [
+     2.2,
+     0.5,
+     0.44,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43265.mp4",
+   "from": 5.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.61,
+     0.5,
+     1.04
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 129,
+  "gain": 0.35
+ }
+}

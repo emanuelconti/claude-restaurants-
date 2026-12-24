@@ -29067,5 +29067,87 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-16.json; cards reviewed-dec05-9. Both slides and eight frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print; another photo was dropped because a bag strap hid a letter",
     "market_timezone": "Asia/Singapore",
     "publish_order": 16
+  },
+  {
+    "id": "gms-2026-12-28-5",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 5,
+    "title": "She said ‘do whatever you want’. Don’t.",
+    "folder": "queue/gms/2026-12-28/carousel-5",
+    "sha256": {
+      "carousel.json": "4a1ed8631338072a8278839a66b40b1c888bb080fd8e2a2e127110be341298b5",
+      "slide-01.jpg": "9ede47c8838f704c14a288098d5f13ebec62a2eef34110bc4af8e3fe5823ad8c",
+      "slide-02.jpg": "4cf620a16ee3d39311c5978cbf4c9d2303b8d874a70644c32e0ef37b080f3ba3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Whole Reel looked at frame by frame: her face with the quote, his worried face, the pizza landing on the table, her laugh; captions never cover a face, no logos; two voices checked for level (-15.3 LUFS), 12.2 s",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "be784e845e1a9c65bc68de1c187eb65d4ceb45773b4042f0cb7420b8cf46aefd",
+      "reel.json": "0f95283f5709ff59815f075de821ff1fdb80f3657363561839ba38269de6dc78",
+      "reel.mp4": "e0464116fcea653af96bb2545123d5ebbe52d84403b3ea758a2ffd14b5a53063"
+    },
+    "reel_qa": "Whole Reel looked at frame by frame: her face with the quote, his worried face, the pizza landing on the table, her laugh; captions never cover a face, no logos; two voices checked for level (-15.3 LUFS), 12.2 s 12.2 s 1080x1920 30 fps, mean -18.0 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2026-12-28-6",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 6,
+    "title": "You've been deleting your best photos.",
+    "folder": "queue/gms/2026-12-28/carousel-6",
+    "sha256": {
+      "carousel.json": "760b3ed06388db25946a47c523e8e772cb563a9ec4fb025a468e96742e4b77ed",
+      "slide-01.jpg": "c0bbb00cbc606817cc1190fe07d4dae2aff48677928d733f661718947d3fb4d3",
+      "slide-02.jpg": "f5495144916e33f4a0042fd8d4c0750b90e81f2173a7f5654f411b6bd078aba7",
+      "tiktok.mp4": "79b41d4926fbbfb6ee268154871d37e368c240ade7a7cc75d481f8cb66e5e05b"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-6.json; cards reviewed-dec05-8. Both slides and the film looked at: whole message of the black hoodie readable, no strap over the print, title clear of the photo, last slide readable",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6
+  },
+  {
+    "id": "gms-2026-12-28-7",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 7,
+    "title": "POV: you’re the friend who plans everything.",
+    "folder": "queue/gms/2026-12-28/carousel-7",
+    "sha256": {
+      "carousel.json": "ca68421ccc4d91942bec35c66272ad3a2f8782f7a8c7b5e195ff818ca1d23a80",
+      "slide-01.jpg": "e79b8094e525245a0d01a61a596b11ac4980f609bc3c8099b7dde65a2e989e2e",
+      "slide-02.jpg": "cd6082fe258fd243fe44e8e1c181bb1833641e455256a25fb8732afb775b97c1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Whole Reel looked at frame by frame: woman at a laptop, friends over a phone, two friends in a jeep without the number plate, laughing selfie; captions never cover a face; two voices checked for level (-15.4 LUFS), 15.9 s",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "33ec20afa1ac4229077cf6186f494ecf54b66737adb98152a07013173b009aeb",
+      "reel.json": "b8d060cbc0de2cab7b43923212e924717c6c64c2300e57b761fe5a0ef7453dcc",
+      "reel.mp4": "248e20470eac5a25e3e356a69acdaddf2fe84b18dcd4cd12dfb81b5ccca58092"
+    },
+    "reel_qa": "Whole Reel looked at frame by frame: woman at a laptop, friends over a phone, two friends in a jeep without the number plate, laughing selfie; captions never cover a face; two voices checked for level (-15.4 LUFS), 15.9 s 15.9 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-28-8",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 8,
+    "title": "Nobody tells you a friend can be your soulmate.",
+    "folder": "queue/gms/2026-12-28/carousel-8",
+    "sha256": {
+      "carousel.json": "34a96166346edef66cc85f3095b3e4df441cfbafae49d648b98cbecfd85282fd",
+      "slide-01.jpg": "e3522b0f8ede1e93e3565829d42afe7a596e171f279f41a2d5b92eeae980a06d",
+      "slide-02.jpg": "c22e1ab5e4e3dd329b0c45bc4554f8c5bf95d4a9dea3d2f3ffbdba2a3aea076a",
+      "tiktok.mp4": "af58a3afb1482adc819c7173d5ff8ec7aa75def06f5f165047e63016dbc5981e"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-8.json; cards reviewed-dec20-1. Both slides and the film looked at: two friends in yellow hoodies, the message readable on both, title clear of the photo, last slide readable",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8
   }
 ]

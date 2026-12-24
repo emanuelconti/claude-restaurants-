@@ -151,6 +151,10 @@ passed the 1080p test only. 3687 (black grapes up close) does not read as grapes
 Used by Good Message Studio on 27 December slots 13 and 15, not again before 16 January: 10444 (talks to her phone and gestures, dark: `"grade": "bright"`), 51120 (puts headphones
 on from second 1), 51121 (phone in hand), 51131 (peace sign from second 9), 51133 (eyes closed, headphones); 43271 (blows a bubble from second 1.5, it collapses at 10.5), 43274 (pink glasses,
 yellow flowers). All passed the 1080p test only: the clip pages answered 429. 43273 shows a readable number plate at the start: avoid it.
+Used by Good Message Studio on 28 December slots 5 and 7, not again before 17 January: 44000 (she stares, drinks juice while staring at 14 s, laughs and takes a slice from 0.3 to 2.6), 44018 (his worried
+face from 10.3), 44019 (the waiter puts the pizza on the table, 3.6 to 5.6 s, no grade), 43999 (he laughs over the pizza from 7.6), the first three at 2160; 43280 and 43269 (vertical; woman at a laptop
+in a café, `"bright"`), 43266 (a friend asks something over a phone, `"bright"`), 43272 (two friends pose in a jeep: only from second 8.4, before that a number plate can be read), 43265 (selfie, laughing). All
+passed the 1080p test only: the clip pages were not read. Free by the same test and still unused: 44013, 44020, 44021, 44008, 44009, 43275, 43276, 43277 (same jeep, pink and blue light), 42717, 42723, 42724, 42726, 42727 (house in the woods).
 
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
