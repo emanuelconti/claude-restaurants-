@@ -1,0 +1,220 @@
+{
+ "brand": "sin",
+ "title": "This isn't the Moon. It's Florida.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This isn't the Moon.|It's Florida.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.3
+    ],
+    [
+     4,
+     0.48,
+     0.5,
+     1.35
+    ]
+   ],
+   "from": 43.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 94.5
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.33,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 239.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 107.2
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 125.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 303.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "ipex.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 116.5
+  }
+ ],
+ "say": [
+  {
+   "text": "This isn't the Moon. It's Florida.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The dust is fake. The dark is a curtain.",
+   "pause": 0.3,
+   "caps": [
+    "The dust is fake.",
+    "The dark|is a curtain."
+   ]
+  },
+  {
+   "text": "The sun is a very big lamp.",
+   "pause": 0.3,
+   "caps": [
+    "The sun is|a very big lamp."
+   ]
+  },
+  {
+   "text": "But the robot is real.",
+   "pause": 0.3,
+   "caps": [
+    "But the robot|is real."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "It digs with two spinning drums.",
+   "pause": 0.3,
+   "caps": [
+    "It digs with|two spinning drums."
+   ]
+  },
+  {
+   "text": "The dream? Ten tonnes of real Moon.",
+   "pause": 0.45,
+   "caps": [
+    "The dream?",
+    "10 tonnes|of real Moon."
+   ]
+  },
+  {
+   "text": "Did it fool you?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Did it|fool you?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 163,
+  "gain": 0.35
+ }
+}

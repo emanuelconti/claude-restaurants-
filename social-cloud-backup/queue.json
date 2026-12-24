@@ -29626,5 +29626,233 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-16.json; cards everything-will-be-okay-3. Both slides and the video looked at on 24 December 2026: real sweatshirt photo with its whole message readable, title in three lines, nothing cut.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 16
+  },
+  {
+    "id": "sp-2027-01-02-2",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 2,
+    "title": "3 frases que todo camarero ha oído hoy.",
+    "folder": "queue/sp/2027-01-02/carousel-2",
+    "sha256": {
+      "carousel.json": "8df5110182504ecbc54a018fb454a453d915c97b5250bdbc20c8c3281c1de5d9",
+      "slide-01.jpg": "9073fc7ce7d0827af4d6218beda0acc4d98c9d2d497f4726fffd9b7351377da7",
+      "slide-02.jpg": "05b3100d95d0ef76e2eb58a646f6579b3c97b5f90c461081f4bb67080c451ada",
+      "slide-03.jpg": "59a1f421492f31c296571bdb4b2b4adc9b4a916cde42b01b824444d1abb861f1",
+      "slide-04.jpg": "b4fe842618b6ecaca88b7c0a39174824f314df25e129886ad92c7f285bb121c8",
+      "slide-05.jpg": "b0adde6ae1d940008b96467613de16507cfdc7b1a5efe0af7fe48ad7d40af5f2"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-02-4",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 4,
+    "title": "Pick a table. It says a lot about you.",
+    "folder": "queue/sp/2027-01-02/carousel-4",
+    "sha256": {
+      "carousel.json": "c1850bc4dc4f5dc77bfef33760c713d376a0a9af61f307a56d5af57c3aafa66f",
+      "slide-01.jpg": "5084f3832ec68c7069c977e11c6c85cd3bb14a91208aaf2afec4f56834e61512",
+      "slide-02.jpg": "4243ab1e275bd865d649317a9b2a1d2d9072edfcfc108f1938627d715e8e2922",
+      "slide-03.jpg": "6ee6a10565d71b8b532dd311581074683d62f9a445382b21d257fcfc0bca0f5f",
+      "slide-04.jpg": "092f56b7b54331de9b8ef9e0729e101f6f16712e23a674ae65f657d2b5241d17",
+      "slide-05.jpg": "b32b423c9709df556b1753dbc75387d974107b0d7673cd15f688b3d25680917d"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-02-6",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 6,
+    "title": "POV: quedan 4 días y cero regalos.",
+    "folder": "queue/sp/2027-01-02/carousel-6",
+    "sha256": {
+      "carousel.json": "5fb87386eaa25a107f689d3b8e49f776cb489483f97c2db1602a8c5ccf97e460",
+      "slide-01.jpg": "524d839965a9be5286c0c72f86ef6e9986924a1e4d909f0511c77cc6143b3833",
+      "slide-02.jpg": "8460ac48c3ced9a6803371a5515f995e1f0df561dc5c6029e518e04f9f1ec716",
+      "slide-03.jpg": "e934cc1eba24c05537f29e7ed8eaed3820344eb531df3f86b5f6b4c8fcfd4c62",
+      "slide-04.jpg": "875de352d9e47390334f348fb69451e0f9f705650fa17f980f54a229310ef906"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2027-01-02-2",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 2,
+    "title": "On 2 January, a robot missed the Moon.",
+    "folder": "queue/sin/2027-01-02/carousel-2",
+    "sha256": {
+      "carousel.json": "92194095fe86a19f12360fa8bd0d9dadfa08c924a47202065311b1fe33a7698d",
+      "slide-01.jpg": "1f8bbd24b6f4dee31e9de8ad9c763f7c9aff10718d693a184b7ba8b0f609868b",
+      "slide-02.jpg": "6d4ffe533b5d565b77199ea495aa895c1a9d16623b7f5b0e6934f5cab88a8cd4",
+      "slide-03.jpg": "9645c83e374b38fd76fb6ebb66889748e532273a1a0ec506e91dcedb89c9650f",
+      "slide-04.jpg": "86f396e376a644c27552d45dc1c628fde1ffc8809d6e3cfed813d7b2e2cbce5f",
+      "slide-05.jpg": "34208f21debc9e26326555ee213d96b1178499fb2f00c6d4ef53d6a29dd65df0"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-02-3",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 3,
+    "title": "On Mars, snowflakes are cubes.",
+    "folder": "queue/sin/2027-01-02/carousel-3",
+    "sha256": {
+      "carousel.json": "16b9279aef69e491e5d5fd83f152e391f918d698370b22cb14ca2428467b2abc",
+      "slide-01.jpg": "232a2e267b4c4beabf3e9c257ef12dc2a9a81f22fddf79f395060b1044164191",
+      "slide-02.jpg": "42586e5cb63d0950306b3fa4de5b9911a6730691b4e6ef25a664fbbb591397f1",
+      "slide-03.jpg": "1d11b1c4a0d9ecdb1f856d4a972bf6d51d3399705350ab286654187d08618be0",
+      "slide-04.jpg": "24b22315db49c89c4f2bd3152fba36b1e0c86dd2df503dcf7a3ac35ecbd5966f",
+      "slide-05.jpg": "6a4afdfc5b12faa814c535b719700f17fae5f6bb91cfdd426b98a7b382dc7e8d"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-02-5",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 5,
+    "title": "A robot left ten parcels on Mars.",
+    "folder": "queue/sin/2027-01-02/carousel-5",
+    "sha256": {
+      "carousel.json": "f94d31f5708cdb3b872fd5628e123d7aff364d1dba2f9d07056da538fdceef8c",
+      "slide-01.jpg": "1b5200bb80cf7ffaa2967398a904f184f0e4b041211cfcc0c265eb4072722dac",
+      "slide-02.jpg": "4db679148b20020f1203f869106948d17863b282e08679657c6f125ffbac9ad9",
+      "slide-03.jpg": "ac5a0d3eb070fd900bf475b9a016d8076c341fcd9b0e9a3546a7ba0142d5d05f",
+      "slide-04.jpg": "688332ac3f3038ab68db5fe4cf713ff906c0def0a8d6089db2ed325926709d1d",
+      "slide-05.jpg": "b678563d333da4338f650859184d8466f5110dab0b03cd4ea60cc3c91b745efc"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-02-6",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 6,
+    "title": "Saturday, 2 January: laptop or sofa?",
+    "folder": "queue/sin/2027-01-02/carousel-6",
+    "sha256": {
+      "carousel.json": "9104a3046dae6c8e6b20046296af9a07e7944292a1822840cc8d929f1472130a",
+      "slide-01.jpg": "08dbfee6e15bff40a18e80fbe46910d14257ff3941757aaadbb883cd5f962c0a",
+      "slide-02.jpg": "7681ad9eb894b0210a9f76a3411ff43e43749369b54fd725f4e3533191bf1c2a",
+      "slide-03.jpg": "5875186705be6947145f9be5b4a4c7f1fee5ec7aa12fc11ad4a523c9ecc24c66",
+      "slide-04.jpg": "0f387370014470155f9cbe499397c61ec6fed2a836b78580b04acf04548917ce"
+    },
+    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2027-01-02-3",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 3,
+    "title": "“Let's split the bill.” You had water.",
+    "folder": "queue/sp/2027-01-02/carousel-3",
+    "sha256": {
+      "carousel.json": "271cea3472fec8311af91c40bd09807d2a6a140f605b68e0ee2bce07f0d5f022",
+      "slide-01.jpg": "8500df0379a21a6df25be178906504e2b6ec1539f772ec0382da3fce2b5502e3",
+      "slide-02.jpg": "aa292c1e2c80807d47cdf40c579170c09318f040b6c2e748c809b2b319d58c0a",
+      "slide-03.jpg": "9fd7bf659014d009d9588c2fb3333e0e4b8b083739041b2c161e291d5ac79e91",
+      "slide-04.jpg": "bc220114cfa4e102af886714c8bf3a6922b4fcb68a5dc2cacb59d6cf4cdf826b",
+      "slide-05.jpg": "61745da301d32cffc5898f9adfe43a23ac4852ab7b5db07ad874ad5afcf43f8c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "e908a96df557a76b8ec389de46b37cbed3b99268c367b134b26110b197e4c54f",
+      "reel.json": "c981c1c17fad16cef3e7ad4abb0b0efaf32e79b405af2e755a95bad39cea2a3c",
+      "cover.jpg": "b1cac0cccb28289d439168c326ab746b66561acc476a2a7297327a4fc13e0d67"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 13.6 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-02-5",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 5,
+    "title": "“I don't dance.” Two songs later.",
+    "folder": "queue/sp/2027-01-02/carousel-5",
+    "sha256": {
+      "carousel.json": "ff15136bdab0bcc990bc2f0c6a05759c853b485a0a3997083b45dcc4a7d7d3c1",
+      "slide-01.jpg": "302c5443bc5b781fb55e5d044e340d80301302ef5b1d3779ece2966186397030",
+      "slide-02.jpg": "0294f33e319e57ad908d9314e0cc4fc7af1cea1ca58d3d46aabc42931f677d66",
+      "slide-03.jpg": "1a2f8e26d4598069ac248880ac2231c653dea8ae77f25de07ac702599a7dc983",
+      "slide-04.jpg": "cd73059a6fdbfced49f3385d880dd73675a7ca591003ccf97ab8b3c8f117992e",
+      "slide-05.jpg": "b29d3a05bd5244998e94a5d796fd4fe3e3cbeb1003e9f401f22d9fb88bbc2545"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "00c73054ca8dda6d990acd1ce6afc9da250d320942b4ad5c1ba766665646ac60",
+      "reel.json": "e9130478c838be0a5035f0be4a6167879ca2b7453820ed3f86d953ed27ba42d9",
+      "cover.jpg": "5c5a1b4d353d69ad99ecc8d3ae95151bb5e7e7dbd103cdad6ffe3f19a71746d6"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 14.0 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2027-01-02-1",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 1,
+    "title": "NASA beamed a cat video across space.",
+    "folder": "queue/sin/2027-01-02/carousel-1",
+    "sha256": {
+      "carousel.json": "88dd16cacc692729d8ba4e3dfba4cfb4e86d1dd04899264274a8a4242f67e9c0",
+      "slide-01.jpg": "c9750db0736ed09218c4f9d49f45e5e05b319408971e052146d3fe78c784235c",
+      "slide-02.jpg": "583988a51a783eeac9c838a98a0ae4b46ecd4930f04e2e70092b30431d8cc2f8",
+      "slide-03.jpg": "36d80a5f4ab2f32dc1e01c695e7d7e3affdc985adeea469097fd1f0b2b21a62f",
+      "slide-04.jpg": "2e820a377ac86617a08d4207144e8999a8900fc2049e5e4d43664cc27ed37a04",
+      "slide-05.jpg": "2320525f8fd87d2e0dc96996fb28982d93a9a20f8d7be1d32b6dec877b436058"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "03ac519c9237b97c9570dcb20c82c8711fe66a78d8dd8dd4ac85f9eed31a2196",
+      "reel.json": "d1eb7f2bad71e464701096b4480e216f481af222355069323c1cad6ca5ffb5e2",
+      "cover.jpg": "aca95b74a646e8d87ceda90e15c3fed82769cc14e157d172b5b9d24cdfc2177d"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 20.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-02-4",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 4,
+    "title": "This isn't the Moon. It's Florida.",
+    "folder": "queue/sin/2027-01-02/carousel-4",
+    "sha256": {
+      "carousel.json": "fda927bec389bd1107f59d652705c37b613da68524e3493608b30169ccaa15ab",
+      "slide-01.jpg": "340436cdef1dbd4ebdc1c36030f54bd131a01807e165f484861ce1a3162d30b1",
+      "slide-02.jpg": "b743ceab57c091e7e687e166221020b66bf77772f54adbffa7165348a890b183",
+      "slide-03.jpg": "d3e9da825138c52c38f0fff90c7fdef5f11898d07545d2b624250c2f8a6fbcbc",
+      "slide-04.jpg": "e2010b00d5b232ec4be55015eb8d01fdcb2e9b5906d1ca4a01a5f564829c424c",
+      "slide-05.jpg": "93e7ae242e306c33b734d917f980780be34eda7121a87d1a97ad9f36a135cc0b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "a4c883bc349212476a96f5c4f8a265ad24930e97e520aa2c90be90438f6d0c12",
+      "reel.json": "8667a1233e589a6f40a9727db308c2ecd2bdd562fb159a34254c8dffcfdcc8d2",
+      "cover.jpg": "aea0edd0fd734856315d4887228836c35738dd41cb8cdb86726e8a6de78566ee"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 16.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   }
 ]

@@ -1,0 +1,221 @@
+{
+ "brand": "sp",
+ "title": "“Let's split the bill.” You had water.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Let's split|the bill.”",
+  "to": "say:2-0.03",
+  "y": 0.74,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44011.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 10.9
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m42982.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.82,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.82,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42775.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m44015.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m42161.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.32,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.32,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.6
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m51644.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m51238.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  }
+ ],
+ "say": [
+  {
+   "text": "Let's split the bill.",
+   "pause": 0.4,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "You had water.",
+   "pause": 0.3,
+   "caps": [
+    "You had water."
+   ]
+  },
+  {
+   "text": "He had the wine.",
+   "pause": 0.3,
+   "caps": [
+    "He had the wine."
+   ]
+  },
+  {
+   "text": "And the pizza.",
+   "pause": 0.3,
+   "caps": [
+    "And the pizza."
+   ]
+  },
+  {
+   "text": "And half of your dessert.",
+   "pause": 0.4,
+   "caps": [
+    "And half|of your dessert."
+   ]
+  },
+  {
+   "text": "But sure. Same price for everyone.",
+   "pause": 0.45,
+   "caps": [
+    "But sure.",
+    "Same price|for everyone."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Send this to the friend who always says it.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to the friend|who always says it.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 157,
+  "gain": 0.35
+ }
+}

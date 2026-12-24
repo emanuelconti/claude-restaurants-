@@ -1,0 +1,200 @@
+{
+ "brand": "sp",
+ "title": "“I don't dance.” Two songs later.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I don't dance.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43992.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.78,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.78,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m350.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42299.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.2
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m40367.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m46896.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m42299.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.44,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.2
+  }
+ ],
+ "say": [
+  {
+   "text": "I don't dance.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Song one. Only the shoulders.",
+   "pause": 0.3,
+   "caps": [
+    "Song 1.",
+    "Only|the shoulders."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Song two. Oh no. She knows this one.",
+   "pause": 0.3,
+   "caps": [
+    "Song 2.",
+    "Oh no.",
+    "She knows|this one."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Please give her some space.",
+   "pause": 0.3,
+   "caps": [
+    "Please give her|some space."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "It's four in the morning. She's not leaving.",
+   "pause": 0.4,
+   "caps": [
+    "It's 4|in the morning.",
+    "She's not leaving."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Tag the friend who doesn't dance.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag the friend|who doesn't dance.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 159,
+  "gain": 0.35
+ }
+}

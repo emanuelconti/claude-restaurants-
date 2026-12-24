@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "title": "This isn't the Moon. It's Florida.",
+ "points": [
+  "The dust is fake.|The sun is a lamp.",
+  "But the robot|is real.",
+  "It digs with|two spinning drums."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02/florida-1.jpg#crop=0.25,0.1,0.75,0.9",
+  "editorial/sources/2027-01-02/florida-2.jpg#crop=0.05,0,0.65,1",
+  "editorial/sources/2027-01-02/florida-3.jpg#crop=0.15,0,0.75,1",
+  "editorial/sources/2027-01-02/florida-4.jpg#crop=0.3,0,0.9,1",
+  "editorial/sources/2027-01-02/florida-5.jpg#crop=0.3,0,0.9,1"
+ ],
+ "cta": {
+  "title": "Did it fool you?",
+  "line": "Be honest."
+ },
+ "body": "Kennedy Space Center has a room with fake Moon soil, big rocks and one blinding light, because on the Moon the shadows are the real enemy.\n\nThe robot is IPEx, a digger of about 30 kg. Ten tonnes is the goal, not a result.\n\nWhat gave it away?",
+ "tags": "#moon #robotics #nasa #engineering #hardware",
+ "credits": [
+  {
+   "by": "NASA: KSC-20240830-MH-GEB01-0001",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA, IPEx"
+ ],
+ "text_y": 0.1,
+ "box": "black",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA: KSC-20240830-MH-GEB01-0001"
+ ]
+}

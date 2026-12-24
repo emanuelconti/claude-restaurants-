@@ -1,0 +1,227 @@
+{
+ "brand": "sin",
+ "title": "NASA beamed a cat video across space.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "NASA beamed a cat video|across space.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "dsoc.mp4",
+   "path": [
+    [
+     0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     1.0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.6,
+     0.5,
+     1.03
+    ]
+   ],
+   "from": 12.9
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "dsoc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 31.3
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "dsoc2.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 22.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "dsoc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.74,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.74,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 22.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "dsoc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.88,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.88,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 111.5
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "dsoc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 88.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "dsoc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 148.6
+  }
+ ],
+ "say": [
+  {
+   "text": "NASA beamed a cat video across space.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "December 2023. The star is called Taters.",
+   "pause": 0.3,
+   "caps": [
+    "December 2023.",
+    "The star|is called Taters."
+   ]
+  },
+  {
+   "text": "It came from a spacecraft, 31 million kilometres away.",
+   "pause": 0.3,
+   "caps": [
+    "It came from|a spacecraft,",
+    "31 million|kilometres away."
+   ]
+  },
+  {
+   "text": "By laser. In 101 seconds.",
+   "pause": 0.3,
+   "caps": [
+    "By laser.",
+    "In 101 seconds."
+   ]
+  },
+  {
+   "text": "Then the telescope sent it to the lab, over the internet.",
+   "pause": 0.3,
+   "caps": [
+    "Then the telescope|sent it to the lab,",
+    "over the internet."
+   ]
+  },
+  {
+   "text": "That was the slow part.",
+   "pause": 0.5,
+   "caps": [
+    "That was|the slow part."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Which video would you send?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Which video|would you send?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 161,
+  "gain": 0.35
+ }
+}

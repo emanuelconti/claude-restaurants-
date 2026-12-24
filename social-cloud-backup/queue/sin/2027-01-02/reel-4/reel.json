@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This isn't the Moon. It's Florida.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.31,
+  "caption": "This isn't the Moon. It's Florida.\n\nKennedy Space Center has a room with fake Moon soil, big rocks and one blinding light, because on the Moon the shadows are the real enemy.\n\nThe robot is IPEx, a digger of about 30 kg. Ten tonnes is the goal, not a result.\n\nWhat gave it away?\n\nSource: NASA, IPEx.\n\n#moon #robotics #nasa #engineering #hardware",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA, IPEx"
+  ],
+  "footage": [
+    "NASA: KSC-20240830-MH-GEB01-0001"
+  ],
+  "credits": [
+    {
+      "by": "NASA: KSC-20240830-MH-GEB01-0001",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "title": "“I don't dance.” Two songs later.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.0,
+  "caption": "“I don't dance.” Two songs later.\n\nShe came “for one drink”. She said her feet hurt. She asked for a chair.\n\nThen the first two seconds of that song, and she handed you her bag without looking at you.\n\nWhat is the song that does this to you? Name it.\n\n#saturdaynight #dancing #friends #party #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43992, 350, 42299, 40367, 46896"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43992, 350, 42299, 40367, 46896",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

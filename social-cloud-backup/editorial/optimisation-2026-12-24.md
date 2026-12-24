@@ -63,3 +63,37 @@ No views, saves or shares from Instagram. Samples are tiny: two posts carry near
 - 1 January complete: SocialPerks slots 1 to 6 (three Reels, three carousels; 7 and 8 are of row 70), Sowld 6 (three Reels, three carousels).
 - Next: 2 January slots 1 to 6 of both brands, then 7 January (6 slots a day).
 - Good Message Studio has 13 items on 24 December, same limit as rows 59 and 62 (eight Reel folders, no free hoodie card), and 16 on 25 December.
+
+## 09:00 UTC
+
+Numbers from `performance/sp.json` and `sin.json` (24 December 07:48 UTC), `gms.json` (04:36 UTC) and `OPTIMISATION.md` (07:58 UTC).
+No views, saves or shares from Instagram. Samples are tiny: one or two likes are a direction, not a proof.
+
+### SocialPerks (1,055 followers, unchanged)
+- Best of the last 7 days: "“I only had a salad.” Every group has one." (Reel of real footage, format 12), still 12 likes: it has stopped growing. Likely why it won: a sentence everybody has heard at a table, and one friend to send it to.
+- Best since the last section: "Nadie te cuenta esto de la cena de Navidad" (carousel, format 7), from 0 to 1 like and 1 comment. "Pick a drink. It says a lot about you." (format 5) and "Opinión impopular: las rondas se pagan por turnos" (format 1) also stand at 1 like each. The three evening carousels got something, the afternoon ones nothing: too few posts to call it the hour.
+- Worst: no single one. "Nobody in Spain orders “the last drink”." and "POV: you booked dinner at 7 in Barcelona." (Reels) are at 0 after about fifteen hours or more.
+- MORE: a quote and the truth about it; a choice that says who you are. LESS: Spain explained to foreigners as a Reel, two at 0 on the same day.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“Let's split the bill.” You had water." and "“I don't dance.” Two songs later." (both made in this run, 2 January, Reels).
+- REPLICA: "Pick a drink. It says a lot about you." -> "Pick a table. It says a lot about you." (made in this run, 2 January) and "Pick a tapa. It says a lot about you." (next run).
+
+### Sowld (13 followers, unchanged)
+- Best of the last 7 days: "This snake was built to look for alien life." (Reel of NASA film), still 6 likes.
+- Since the last section: nothing moved. The three carousels after it are at 0, so no single worst.
+- MORE: real film with one absurd true detail. LESS: robot carousels that ask for a choice, 0 again.
+- REPLICA: "This snake was built to look for alien life." -> "NASA beamed a cat video across space." and "This isn't the Moon. It's Florida." (both made in this run, 2 January, Reels of NASA film).
+
+### Good Message Studio (20 followers, unchanged)
+- No new reading since 04:36 UTC: the five posts of 24 December were at 0, eight hours old at most when read. No best, no worst.
+- Best of 7 days: "'I'm fine.' She's not fine." (Reel of real footage, 2 likes). On YouTube, "How to write a Christmas card she'll keep" (10 views).
+- MORE: the quote and what it really means. LESS: "Unpopular opinion", two Reels at 0.
+- REPLICA: "'I'm fine.' She's not fine." -> "'No rush!' She's typing again." and "'I'm not crying.' Pass the tissues." (for the GMS producers).
+
+### Formats and trend
+- Nothing is paused by the numbers: the median is 0 on every account, so no format can be below it. Correction to 05:00: formats 1 and 7 are no longer at 0 on SocialPerks (1 like each), so they stay in the rotation.
+- Trend: no measured trend used. 2 January carries its own dates: a Saturday, four days to Reyes, and the launch of Luna 1 on 2 January 1959.
+
+### Queue
+- 2 January complete: SocialPerks 8 (slots 2 to 6 made in this run: two Reels, three carousels), Sowld 6 (two Reels, four carousels).
+- Every day from 24 December to 6 January now holds at least 6 items for both brands. Next: 7 January (6 slots a day).
+- Good Message Studio has 13 items on 24 December, same limit as rows 59 and 62 (eight Reel folders, no free hoodie card), and 16 on 25 December.

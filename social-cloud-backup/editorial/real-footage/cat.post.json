@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "NASA beamed a cat video across space.",
+ "points": [
+  "December 2023. The star|is called Taters.",
+  "31 million kilometres.|101 seconds.",
+  "Then the internet|was the slow part."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02/cat-1.jpg#crop=0.3,0,0.85,1",
+  "editorial/sources/2027-01-02/cat-2.jpg#crop=0.15,0,0.7,1",
+  "editorial/sources/2027-01-02/cat-3.jpg#crop=0.45,0,1,1",
+  "editorial/sources/2027-01-02/cat-4.jpg#crop=0.47,0,0.97,1",
+  "editorial/sources/2027-01-02/cat-5.jpg#crop=0.3,0,0.85,1"
+ ],
+ "cta": {
+  "title": "Which video would you send?",
+  "line": "The whole galaxy is watching."
+ },
+ "body": "The test was a new laser link on the Psyche spacecraft. They could have sent a chart. They sent an orange cat chasing a laser dot, so the laser carried a laser.\n\nTaters belongs to somebody on the team. Best employee of the month ever?",
+ "tags": "#nasa #cats #space #engineering #robotics",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: JPL-20231218-DSOCf-0001, JPL-20250918-PSYCHEf-0001",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA/JPL, 18 December 2023; NPR"
+ ],
+ "text_y": 0.72,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20231218-DSOCf-0001, JPL-20250918-PSYCHEf-0001"
+ ]
+}

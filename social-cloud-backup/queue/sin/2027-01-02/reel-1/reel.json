@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "NASA beamed a cat video across space.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 20.01,
+  "caption": "NASA beamed a cat video across space.\n\nThe test was a new laser link on the Psyche spacecraft. They could have sent a chart. They sent an orange cat chasing a laser dot, so the laser carried a laser.\n\nTaters belongs to somebody on the team. Best employee of the month ever?\n\nSource: NASA/JPL, 18 December 2023; NPR.\n\n#nasa #cats #space #engineering #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA/JPL, 18 December 2023; NPR"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech: JPL-20231218-DSOCf-0001, JPL-20250918-PSYCHEf-0001"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech: JPL-20231218-DSOCf-0001, JPL-20250918-PSYCHEf-0001",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "On 2 January, a robot missed the Moon.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "On 2 January, a robot missed the Moon.\n\nThe Soviet team wanted to crash into the Moon. A timing error sent the probe past it, and it became the first machine ever to orbit the Sun.\n\nThey renamed it “Dream”. That is how you handle a failed test.\n\nWhat went wrong for you, and turned out better?\n\nSource: NASA, Luna 1.\n\n#onthisday #space #moon #engineering #robotics",
+  "photo_sources": [
+    "https://images-assets.nasa.gov/image/iss060e008815/iss060e008815~large.jpg#crop=0.28,0,0.72,0.75",
+    "https://images-assets.nasa.gov/image/iss074e0431854/iss074e0431854~large.jpg#crop=0.2,0.2,0.8,0.8",
+    "https://images-assets.nasa.gov/image/iss072e364168/iss072e364168~large.jpg#crop=0.3,0,0.85,1",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~large.jpg",
+    "https://images-assets.nasa.gov/image/PIA18142/PIA18142~orig.jpg#crop=0,0,1,0.92"
+  ],
+  "photo_credits": "NASA; NASA/SDO: iss060e008815, iss074e0431854, iss072e364168, e000790, PIA18142 (NASA media, public domain)",
+  "look": "punch (owner 21 December 2026)",
+  "date": "2027-01-02",
+  "slot": 2,
+  "format": 12,
+  "layout": "punch",
+  "box": "white",
+  "points": [
+    "1959. Luna 1 aimed for a direct hit.",
+    "It missed by about 6,000 km.",
+    "So it went around the Sun. It's still there."
+  ],
+  "sources": [
+    "NASA, Luna 1"
+  ]
+}

@@ -211,6 +211,9 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | marc | JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel, seconds 224 to 322, cropped with `crop=1056:790:434:146` | 1965: engineers colour the first picture of Mars by hand, used by Sowld on 1 January. No printed text; the framed drawing is at 333 s of the original |
 | heli | JPL-20220623-TECHf-0001-Mars Helicopter Testing Media Reel | tests in the vacuum chamber, 720p, used by Sowld on 1 January: 2014 (17 to 43 s), 2016 (54 to 141), 2018 (156 to 236; text on the left: x above 0.4; a "0.5 m" mark from 171 to 195) |
 | eels, eelsreel (again) | see above | used by Sowld on 1 January: ice rink (eelsreel 57 to 89, eels 59.5 to 62.5), ski slope (eelsreel 284 to 322), helmets watching (eelsreel 250 to 262) |
+| dsoc | JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel | Taters the cat, 12 to 42 s (bars on the left: x above 0.33; NASA's logo in the upper right corner), the team watching 77 to 157 s; used by Sowld on 2 January |
+| dsoc2 | JPL-20250918-PSYCHEf-0001-Behind_the_Scenes_with_DSOC | launch of Psyche 15 to 22.5 s and 25 to 29 s, the dome at night 185 s; used by Sowld on 2 January |
+| ipex | KSC-20240830-MH-GEB01-0001-IPEx_Testbed_Filming-M8845 | Moon digger in a dark room with fake soil, no printed text from 28 s, used by Sowld on 2 January: whole robot 42 to 51, wheels 106 to 118, drums 120 to 134, the lamp 238 to 246 s |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.
 
@@ -224,3 +227,7 @@ Used by Good Message Studio on 28 December slots 13 and 15, not again before 17 
 drinks), 41814 (very close, the mouth wide open near 5 s), 41846 (laughs, close), 41847 (sends something on a phone, cactus). Two friends, one evening: 12126 (hug at sunset, then she is on the phone from 3 s),
 12123 (sofa, `"clean"`), 12127 (two glasses meet, candles), 12130 (goodbye at a blue door, it closes at 8 s). 1080p test only: the listing pages answered 429. Free by the same test: 41812, 41813, 41848 to 41852, 41864, 41865
 (same friend in yellow), 12117, 12124, 12131, 12134.
+
+Used by SocialPerks on 2 January slots 3 and 5, not again before 17 January: 44011 (from 11 s he laughs), 42982 (dark: `"grade": "bright"`), 42775 (wine poured, close from 6.5 s), 44015 (a slice of pizza), 42161 (cake), 51644 (dinner
+by candlelight, her dry look from 9 s), 51238 (ramen); 43992 (serious at 5 s), 350 (silhouette dancing), 42299 (two friends laughing), 40367 (dancing, green light), 46896 (party, the light changes from blue to red). 1080p test only: the clip pages were not
+read. Free by the same test: 43990, 41231, 40356, 303, 51252, 51257. Never 51298: a painting of a real athlete is on the wall. 18297 shows dollars: not Spain. No 1080 file: 45716 to 45728, 46660, 46672, 32457, 24405, 13070, 21780.

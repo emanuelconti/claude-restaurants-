@@ -1,0 +1,38 @@
+{
+ "brand": "sp",
+ "date": "2027-01-02",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "title": "“I don't dance.” Two songs later.",
+ "points": [
+  "Song 1.|Only the shoulders.",
+  "Song 2. Oh no.|She knows this one.",
+  "Please give her|some space."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02/dance-1.jpg#crop=0.5,0,1,1",
+  "editorial/sources/2027-01-02/dance-2.jpg#crop=0.15,0,0.65,1",
+  "editorial/sources/2027-01-02/dance-3.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-02/dance-4.jpg#crop=0.2,0,0.75,1",
+  "editorial/sources/2027-01-02/dance-5.jpg#crop=0.1,0,0.6,1"
+ ],
+ "cta": {
+  "title": "Tag the friend who doesn't dance.",
+  "line": "We have videos."
+ },
+ "body": "She came “for one drink”. She said her feet hurt. She asked for a chair.\n\nThen the first two seconds of that song, and she handed you her bag without looking at you.\n\nWhat is the song that does this to you? Name it.",
+ "tags": "#saturdaynight #dancing #friends #party #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 43992, 350, 42299, 40367, 46896",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "text_y": 0.72,
+ "box": "black",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 43992, 350, 42299, 40367, 46896"
+ ]
+}
