@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "NASA took a robot snake ice skating.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.54,
+  "caption": "NASA took a robot snake ice skating.\n\nIts name is EELS. It moves with screws all along its body, and the team needed real ice, so they went to the local rink.\n\nThe goal is Enceladus, where water shoots out through cracks. For now it is a prototype, not a mission.\n\nImagine being the ice rink guy that day.\n\nSource: NASA/JPL, EELS.\n\n#eels #robotics #nasa #enceladus #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA/JPL, EELS"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech: JPL-20240508-EELSf-0001, JPL-20240508-EELSf-0002"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech: JPL-20240508-EELSf-0001, JPL-20240508-EELSf-0002",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

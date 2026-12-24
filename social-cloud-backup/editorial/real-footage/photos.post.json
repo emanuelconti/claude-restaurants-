@@ -1,0 +1,38 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 1,
+ "format": 4,
+ "layout": "native",
+ "title": "POV: last night's photos just arrived.",
+ "points": [
+  "Photo 1.|Everyone looks great.",
+  "Photo 12.|What was so funny?",
+  "Photo 30.|He still can't breathe."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01/photos-1.jpg#crop=0,0,0.62,1",
+  "editorial/sources/2027-01-01/photos-2.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2027-01-01/photos-3.jpg#crop=0.5,0,1,1",
+  "editorial/sources/2027-01-01/photos-4.jpg#crop=0.4,0,0.9,1",
+  "editorial/sources/2027-01-01/photos-5.jpg#crop=0.5,0,1,1"
+ ],
+ "cta": {
+  "title": "Send this to whoever took them.",
+  "line": "They know what they did."
+ },
+ "body": "It is one in the afternoon. The chat has 84 new photos and you are in 11 of them, all from the same angle, all mid sentence.\n\nRule of the group: nobody deletes, nobody posts without asking, and the blurry one becomes the group picture.\n\nWho took yours?",
+ "tags": "#newyearsday #friends #groupchat #photos #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 39786, 8741, 51528, 51533, 51536, 51541",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "text_y": 0.72,
+ "box": "white",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 39786, 8741, 51528, 51533, 51536, 51541"
+ ]
+}

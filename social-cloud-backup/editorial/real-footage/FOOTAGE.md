@@ -156,6 +156,11 @@ face from 10.3), 44019 (the waiter puts the pizza on the table, 3.6 to 5.6 s, no
 in a café, `"bright"`), 43266 (a friend asks something over a phone, `"bright"`), 43272 (two friends pose in a jeep: only from second 8.4, before that a number plate can be read), 43265 (selfie, laughing). All
 passed the 1080p test only: the clip pages were not read. Free by the same test and still unused: 44013, 44020, 44021, 44008, 44009, 43275, 43276, 43277 (same jeep, pink and blue light), 42717, 42723, 42724, 42726, 42727 (house in the woods).
 
+Used by SocialPerks on 1 January slots 1, 3 and 5, not again before 16 January: 39786, 8741, 51528, 51533 (bends over laughing at 6.3), 51536 (laughing face at x 0.88 from 1.4 to 2.9 s, then he
+leaves the picture), 51541; 5016 (blue sea; from second 3 a drawing appears on the sand), 1090 (waves on black rocks from above), 50754 (awake, stares at the ceiling), 39780, 2592; 52088, 52112, 52097 (gym,
+dark: `"grade": "bright"`), 44008 (pizza, sharp until 4.5 s), 44020, 44009. All passed the 1080p test only. Free by the same test and still unused: 1093 (empty beach), 1012, 1015 (woman by the sea),
+51535 (new year, balloons), 51550 to 51553 (glasses filled), 43990, 43992 (cocktail bar), 44013, 44021. 46877 has a painting of nudes on the wall: do not use it.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
@@ -198,6 +203,9 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | bees | ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb | Astrobee built and tested, 720p, used by Sowld on 29 December. No added text: 18 to 200, 216 to 268 s; the name Honey is readable at 149 s; from 270 s it is an animation |
 | voy | JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft | the Voyager team hears from Voyager 1, 20 April 2024, used by Sowld on 31 December. No printed text; arms go up at 15.5 and 29.5 s |
 | clues, change, climb (again) | see above, the "large" files are 1080p | used by Sowld on 31 December. No printed text: clues 89 to 94, 129 to 142, 163 to 172 s; change 143 to 158 s; climb 126 to 129 s (rover driver at his screens) |
+| marc | JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel, seconds 224 to 322, cropped with `crop=1056:790:434:146` | 1965: engineers colour the first picture of Mars by hand, used by Sowld on 1 January. No printed text; the framed drawing is at 333 s of the original |
+| heli | JPL-20220623-TECHf-0001-Mars Helicopter Testing Media Reel | tests in the vacuum chamber, 720p, used by Sowld on 1 January: 2014 (17 to 43 s), 2016 (54 to 141), 2018 (156 to 236; text on the left: x above 0.4; a "0.5 m" mark from 171 to 195) |
+| eels, eelsreel (again) | see above | used by Sowld on 1 January: ice rink (eelsreel 57 to 89, eels 59.5 to 62.5), ski slope (eelsreel 284 to 322), helmets watching (eelsreel 250 to 262) |
 
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.
 

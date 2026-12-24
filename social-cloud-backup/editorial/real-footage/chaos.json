@@ -1,0 +1,226 @@
+{
+ "brand": "sin",
+ "title": "First test: chaos. Then it flew on Mars.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "First test: chaos.|Then it flew on Mars.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "heli.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.33,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 17.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "heli.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 37.4
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "heli.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.49,
+     0.75,
+     1.35
+    ],
+    [
+     4,
+     0.49,
+     0.75,
+     1.4000000000000001
+    ]
+   ],
+   "from": 70.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "heli.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.54,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 163.5
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "flight1.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.8,
+     2.0
+    ],
+    [
+     4,
+     0.5,
+     0.8,
+     2.05
+    ]
+   ],
+   "from": 14.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "flight1.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.8,
+     1.5
+    ],
+    [
+     4,
+     0.5,
+     0.8,
+     1.55
+    ]
+   ],
+   "from": 34.5
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "heli.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.54,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 218.0
+  }
+ ],
+ "say": [
+  {
+   "text": "First test: chaos. Then it flew on Mars.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "December 2014. Nobody told it where to go.",
+   "pause": 0.3,
+   "caps": [
+    "December 2014.",
+    "Nobody told it|where to go."
+   ]
+  },
+  {
+   "text": "2016. Same room. Air as thin as on Mars.",
+   "pause": 0.3,
+   "caps": [
+    "2016.",
+    "Same room.",
+    "Air as thin|as on Mars."
+   ]
+  },
+  {
+   "text": "2018. It climbs, it turns, it lands.",
+   "pause": 0.3,
+   "caps": [
+    "2018.",
+    "It climbs, it turns,|it lands."
+   ]
+  },
+  {
+   "text": "April 2021. This is Mars.",
+   "pause": 0.45,
+   "caps": [
+    "April 2021.",
+    "This is Mars."
+   ],
+   "style": "accent",
+   "y": 0.14
+  },
+  {
+   "text": "Five flights planned. Seventy two done.",
+   "pause": 0.45,
+   "caps": [
+    "5 flights planned.",
+    "72 done."
+   ],
+   "y": 0.14
+  },
+  {
+   "text": "What's your first test this year?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "What's your|first test this year?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 151,
+  "gain": 0.35
+ }
+}

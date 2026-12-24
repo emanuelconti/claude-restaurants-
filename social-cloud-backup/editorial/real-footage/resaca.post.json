@@ -1,0 +1,41 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 3,
+ "format": 7,
+ "layout": "native",
+ "title": "In Spain, your hangover is a wave.",
+ "points": [
+  "The word is|“resaca”.",
+  "It's also what a wave does|after it lands.",
+  "It goes back, and takes|everything with it."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01/resaca-1.jpg#crop=0.2,0,0.7,1",
+  "editorial/sources/2027-01-01/resaca-2.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-01/resaca-3.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2027-01-01/resaca-4.jpg#crop=0.45,0,0.95,1",
+  "editorial/sources/2027-01-01/resaca-5.jpg#crop=0.4,0,0.9,1"
+ ],
+ "cta": {
+  "title": "Send this to someone who needs silence.",
+  "line": "No voice notes today."
+ },
+ "body": "Same word for both. The sea does it all day, you do it on the first of January.\n\nSo nobody in Spain is a mess this morning. We are just water going back out.\n\nWhat do you call it in your language?",
+ "tags": "#spain #spanishwords #resaca #newyearsday #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 5016, 1090, 50754, 39780, 2592",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "sources": [
+  "RAE, Diccionario de la lengua española, “resaca”"
+ ],
+ "text_y": 0.72,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "Mixkit clips 5016, 1090, 50754, 39780, 2592"
+ ]
+}

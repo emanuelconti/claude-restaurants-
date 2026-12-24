@@ -1,0 +1,195 @@
+{
+ "brand": "sin",
+ "title": "NASA took a robot snake ice skating.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "NASA took a robot snake|ice skating.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "eelsreel.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 60.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "eels.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 60.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "eelsreel.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 294.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "eelsreel.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 252.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "eelsreel.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 303.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "eelsreel.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 78.0
+  }
+ ],
+ "say": [
+  {
+   "text": "NASA took a robot snake ice skating.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "A normal ice rink, in Pasadena.",
+   "pause": 0.3,
+   "caps": [
+    "A normal ice rink,",
+    "in Pasadena."
+   ]
+  },
+  {
+   "text": "Then a ski slope. No lift pass.",
+   "pause": 0.3,
+   "caps": [
+    "Then a ski slope.",
+    "No lift pass."
+   ]
+  },
+  {
+   "text": "Four metres long. A hundred kilos.",
+   "pause": 0.3,
+   "caps": [
+    "4 metres long.",
+    "100 kilos."
+   ]
+  },
+  {
+   "text": "The dream? The ice on a moon of Saturn.",
+   "pause": 0.45,
+   "caps": [
+    "The dream?",
+    "The ice on|a moon of Saturn."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Would you share the rink with it?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Would you share|the rink with it?",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 153,
+  "gain": 0.35
+ }
+}

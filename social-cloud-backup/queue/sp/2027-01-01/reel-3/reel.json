@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "In Spain, your hangover is a wave.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.2,
+  "caption": "In Spain, your hangover is a wave.\n\nSame word for both. The sea does it all day, you do it on the first of January.\n\nSo nobody in Spain is a mess this morning. We are just water going back out.\n\nWhat do you call it in your language?\n\nSource: RAE, Diccionario de la lengua española, “resaca”.\n\n#spain #spanishwords #resaca #newyearsday #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 3,
+  "sources": [
+    "RAE, Diccionario de la lengua española, “resaca”"
+  ],
+  "footage": [
+    "Mixkit clips 5016, 1090, 50754, 39780, 2592"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 5016, 1090, 50754, 39780, 2592",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

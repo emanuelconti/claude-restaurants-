@@ -29149,5 +29149,266 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-8.json; cards reviewed-dec20-1. Both slides and the film looked at: two friends in yellow hoodies, the message readable on both, title clear of the photo, last slide readable",
     "market_timezone": "Asia/Singapore",
     "publish_order": 8
+  },
+  {
+    "id": "sp-2027-01-01-1",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 1,
+    "title": "POV: last night's photos just arrived.",
+    "folder": "queue/sp/2027-01-01/carousel-1",
+    "sha256": {
+      "carousel.json": "bef2548bacee5eccdbf906d9d2fe8d61e106ea980f9bbad428dd562eec39ac64",
+      "slide-01.jpg": "d82eb263dbfdca47ed0c2e75def34796bef8cc8d04d3af576dbdfdb28936cb0d",
+      "slide-02.jpg": "70db67752e97747e2765aa432042a4584921811233c37908fa49a63ccce1e91b",
+      "slide-03.jpg": "efb11ab89d59a74a66837c3cf6faff74b2cd3291b6628698fcacc39993255caa",
+      "slide-04.jpg": "88bb225b56539da8769a115322058afccd1eb2549b0fda840064196b6e7ead72",
+      "slide-05.jpg": "dc39033c6325c26e1c21accd9469fb22b02cdb44c43420904ed6a8582f577803"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "7183768edfabd8e9403b0a108bbbb239824ccaf43de72146232dcefd52643f8f",
+      "reel.json": "fd9a4b59b983f7cc002bf5dde51bc2c6f407576bd7b44eb230e65eddab2fe335",
+      "cover.jpg": "0bdb1184df1039c2e158f89689c34d2d38764a808b585bb3a745542699f4c1a0"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-01-3",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 3,
+    "title": "In Spain, your hangover is a wave.",
+    "folder": "queue/sp/2027-01-01/carousel-3",
+    "sha256": {
+      "carousel.json": "08c110c4c676322e2b0cfa61d4952bb29c1fe8c9b9f0c9ec04fefa51687221a0",
+      "slide-01.jpg": "b64c27d815cd07afb414f939577f640b1b734c67b01f4cb79a337c0457975d8d",
+      "slide-02.jpg": "36f9b616e0cc0497b71038c6f297a4841a0e3d63f178fbd199af6308ac795d26",
+      "slide-03.jpg": "68a518944449c9198e7ad01516800499e548e7022e7528a10bf18e6088c27562",
+      "slide-04.jpg": "8e08409dc104982312bfeaf8488a2bd00e3dcbb6753bab0b0b0a2efb4df104ae",
+      "slide-05.jpg": "06b62d6f4d6098bc2edd93291196a801dd21a2a9025089c6f26b5511660810c1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "c7ab56b945bec86bac33e9b3e26b9e6ac43e6affcc99b976f778b9ea5e7086be",
+      "reel.json": "1ce95eff08f3bee48ac7281b822865920f9c21a1d5c036c900d5b1375006b06a",
+      "cover.jpg": "7b9fcac62ba3aa97d667266d66a16ceb9a26a4bc4f1925b7022ed8be99eb8274"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 19.2 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-01-5",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 5,
+    "title": "“New year, new me.” It lasted two days.",
+    "folder": "queue/sp/2027-01-01/carousel-5",
+    "sha256": {
+      "carousel.json": "cab3f49ebb0476d5c94568f74181d97686547bc0841f711f14f0516a052c9950",
+      "slide-01.jpg": "0c52ec7f7f35de27fb6b0ad7d7be65bb5ae96b9066adf63fc0912fd476b515d5",
+      "slide-02.jpg": "9f091ff33c5da162aa378eb563714ccbb440f4e4b7b1e8056bdacc5473ebcf4d",
+      "slide-03.jpg": "300f1394e60a6d6ed903340d7fcd005e83b6d18c44d3190470e097e3f67205c9",
+      "slide-04.jpg": "7bd86b17ff1df2c42b882720b527eb86e21acccb211a0644ac1e00f8bdf8b0fd",
+      "slide-05.jpg": "76f2bb395682c0bcb8951716434a40a9f701cda105133ca2e6fac1dcde24832d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "0ba2e4c25a679939b6c280cb26d1fd230fc10320f7d9139d7a23958dfffa4137",
+      "reel.json": "ea1fd26e80a896808d3de1615fbe226f4d7e12e4c3b9385e38f66fb4a5b6f967",
+      "cover.jpg": "bc2a4e26a9c1a600453e17ffeaa3078f9bb4b1416431ee9322da507e42356db5"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.1 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-01-1",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 1,
+    "title": "NASA's first picture of Mars was coloured by hand.",
+    "folder": "queue/sin/2027-01-01/carousel-1",
+    "sha256": {
+      "carousel.json": "bdd2aead1629fcc9c66ac79e2a37c0f6b6251245102308b5bab9e8569b5fef1d",
+      "slide-01.jpg": "96609839040de6d12e665baa1e090244f55da61369db2c40650e17fb07dec946",
+      "slide-02.jpg": "32544056f1b12cd540bc95c7b4c5ca160dc21f22cc7e3d381eb5f052bd9a7d78",
+      "slide-03.jpg": "f49cd12b8907da8b6fe3df061ddf28d46308c821dcc3244391c202780e65ed37",
+      "slide-04.jpg": "c4a600c7ac979b353fa44ec5cf4fd261e07d0d074b9cc4463c8d2f2d7e71c80d",
+      "slide-05.jpg": "edf115c1235ae73bbe6d1fc550e7fc914bd2dbfc78f520defcc9f360de60cd27"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "7a9ef43c5a78732369a7a9e48bf163ae52f71d7eb3f3efab04e157de7dc2ee5f",
+      "reel.json": "ebba86425bc2562b4632b5df1b7d680a1bf40a6f4b9222f904e375c9dc963c8d",
+      "cover.jpg": "5e0c9a40d51a2136bd720e32adc22b82e6b333db60a3a4faa5848cb7cfeb3a08"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 19.2 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2027-01-01-4",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 4,
+    "title": "First test: chaos. Then it flew on Mars.",
+    "folder": "queue/sin/2027-01-01/carousel-4",
+    "sha256": {
+      "carousel.json": "2f07bec5f296c6d3391780f872df8f3545fe3e1c06b22610c523d7a1c6620943",
+      "slide-01.jpg": "5cd190228e4a08c3555f8dc5d2d2c946b3b5c3cd81e0c6682d7336af4cc60c83",
+      "slide-02.jpg": "5ee1fe8b117f5c42dc9b5b0d7eec1689df8e5095ac00f5c2630afcc6afa445ed",
+      "slide-03.jpg": "88cb83242df4b8772de973fc4013eb30a4fddbfe2969ec4f7439c835698bfdb2",
+      "slide-04.jpg": "8a784321892e879ae4eb0b77663e81984f46698afc25a27dc1623419190fbae2",
+      "slide-05.jpg": "b768b3ca73f7d37141cb3f51a2070e345510ec0410dfa27b00963ebef7d29d53"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "9682c802b9031c8b61d4ace37e0e357cfab538e5735372e5819c33415b3d4835",
+      "reel.json": "2d476960e9d0a5b30b80c13e5ca3fc2823c6c4efe77097a1e945ca4eacc056c9",
+      "cover.jpg": "b1e5e654b248288676e33b39a51fc0ba84b7c3e831a32d3884fcec67ffcfe573"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 24.6 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2027-01-01-5",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 5,
+    "title": "NASA took a robot snake ice skating.",
+    "folder": "queue/sin/2027-01-01/carousel-5",
+    "sha256": {
+      "carousel.json": "6eb0602e4ef2bea635769bd6f748c46db1419495bdcf646e1b0c8d08edde24d6",
+      "slide-01.jpg": "09316c5e6c60594fc6202d67dfc905d7f4f8a00ac3545c9d8e9c4755d49d6ecb",
+      "slide-02.jpg": "8db731510918a57e3311e86b8953a7effa31cebbffe9fd4a54335307b6230511",
+      "slide-03.jpg": "b5e22561c1ec4cf57abb9da2b3e8431943bfed7168d7be047c51a5ac42e29631",
+      "slide-04.jpg": "ded40e721fc37f425c90bb17b9cd7fc2794f9927afc0039dfec378f53ea31d3d",
+      "slide-05.jpg": "59e4f3da061946781e1b5421c7a36a8af7d0fa97f63441bbaf9a7ef57d73fd0c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "9624903f1a6779d25db23d52e4b5cc0d8ca659eceee3f616d8f8ae6541e1ee9a",
+      "reel.json": "310d9252aada7481177dad74afea9bd8789d1148801d4c0f184620b3f7d3c40a",
+      "cover.jpg": "b1aa201b2928855ff4405decea9c10727cf5d08980a441f2c89863e085764c52"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.5 dB."
+  },
+  {
+    "id": "sp-2027-01-01-2",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 2,
+    "title": "Hoy solo abre el bar que te quiere.",
+    "folder": "queue/sp/2027-01-01/carousel-2",
+    "sha256": {
+      "carousel.json": "dbc4daf87516b60d305aaa358e7ec2cca85498f23053aaa3e696add846f79aa6",
+      "slide-01.jpg": "5cbbf87575394d81ccd6fd50121f1c3d9c70fe732169bf7e09f4dde862e4e1d7",
+      "slide-02.jpg": "459888660a47c6f3f45d70606f691982baf393b5188268933181caa6c7a8e3e2",
+      "slide-03.jpg": "21217176c107bc22f5329f7b3e8aeed3b42a47ec0d361550b6b9331a36d6d78c",
+      "slide-04.jpg": "5b1b82ebaad27f1035156c326e5fe4552e04d53b20c26188c3ac0c1c43bd46f7"
+    },
+    "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-01-4",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 4,
+    "title": "¿Qué superviviente de Nochevieja eres?",
+    "folder": "queue/sp/2027-01-01/carousel-4",
+    "sha256": {
+      "carousel.json": "1ac4f5c999f93f9783bb40511e70b49af1ef0fc751614585b52ace8742f55138",
+      "slide-01.jpg": "864644eae48e0c66381e8f306c108d1c19c129e24948b60e95177964fe16b6de",
+      "slide-02.jpg": "9f3f3e295867a1e01d2bf9f16627ec6fc9c2e6da66fea2c9542d23a507991973",
+      "slide-03.jpg": "e50f59fc2994d3dc18e47e6dbd2bb982d0eb5ddf678470cba570f113b065b94d",
+      "slide-04.jpg": "17fb94e2b46cb007ab834d55ee364c4fc1da553daa65de1de379fff9d22b2d1d",
+      "slide-05.jpg": "8b0f66f75afb83230949e3328b4056d92068999f8174bd0037ba5066904794bc"
+    },
+    "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-01-6",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 6,
+    "title": "Mándaselo a tu primer plan de 2027.",
+    "folder": "queue/sp/2027-01-01/carousel-6",
+    "sha256": {
+      "carousel.json": "4c85f663485251304975a6f07784be933d4f87512ac7c1810ec5bbd9ae3ca644",
+      "slide-01.jpg": "d0f0ab5a5c3a1295ad87fb6c2730845748fb703bbd4802f4f41f42685b9c9804",
+      "slide-02.jpg": "ee125fa2974c0c78fd732d842db121892de935f4c269173a7457d4d31a756eeb",
+      "slide-03.jpg": "4a647650e890695d81d6aba4bf694f6c53cfabf1ef1f3cbd6fbb7875bcb6f3ae",
+      "slide-04.jpg": "6bab133a44ec509c6922224562f1fbef751f4c3e93637cb9826bc56967b3e4ea"
+    },
+    "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2027-01-01-2",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 2,
+    "title": "Founders: pick one promise for 2027.",
+    "folder": "queue/sin/2027-01-01/carousel-2",
+    "sha256": {
+      "carousel.json": "b92bf2da218167077385a59295851036972d1a7ec07d4da5c341c3978e4515d2",
+      "slide-01.jpg": "6e087d0596038bf5d73d5e7cbedb9fff120386bc94c3244930b923d5c2c00297",
+      "slide-02.jpg": "790b849c509ee3df54fff5a539e80afa5c028fc0f8ccb58f5866b5b045e6b74f",
+      "slide-03.jpg": "641e4ce5e14987101efa4180c22d5b03ed84de056ae8bebd083fdf61e331b349",
+      "slide-04.jpg": "37e16ddeeab39d63f41c211900aa5ac0c7bc26ab58ebfe2f85e302a9ac91661c",
+      "slide-05.jpg": "bda3bed1901355cafb9623f2670f2ae46a322333a901ed3d4a6e74c4ae38bd69"
+    },
+    "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-01-3",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 3,
+    "title": "A robot spent New Year's Day with a snowman.",
+    "folder": "queue/sin/2027-01-01/carousel-3",
+    "sha256": {
+      "carousel.json": "987f6b2750942432d1a630824e8bf99e9786e278ea595228c3088bbfb6b6c295",
+      "slide-01.jpg": "89424f18df28e54db9a69a85b7ab054d8cf8326dcafba8710422720d200fc77c",
+      "slide-02.jpg": "d462219ede5b83e02cd9ec4427d5b39b07c6c775f6ce22a2b8e2bb077de52cbb",
+      "slide-03.jpg": "d253a7d9feec3af270563184ad08271214df7887e8c5aaa83ba8466233a7ea23",
+      "slide-04.jpg": "bd76e890b8863b45dcc09679a605a5cee925bb86da877684b3ea0cdbea4578c8",
+      "slide-05.jpg": "28b6affe8bf53d6b1123fc3c87bcdb544b11bbd8e81c14ba07e584f3d1012443"
+    },
+    "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
+    "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sin-2027-01-01-6",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 6,
+    "title": "Tell me an engineer opened this gift.",
+    "folder": "queue/sin/2027-01-01/carousel-6",
+    "sha256": {
+      "carousel.json": "281f4cd21e91090f3eac2ba7dcc9f0507e286c1bdd29e315fc6abdbb823cb9d2",
+      "slide-01.jpg": "c4240c110c07c44ede41981e31b950ec9e58e7f46b15c6a19e58a7dd3dfa3171",
+      "slide-02.jpg": "c95c6226c35922f8a43dcb1810d8504f794329a033598a251d9e904854b997fc",
+      "slide-03.jpg": "51a5df462dd180d4a9124319109b92fcf73c28b2168e7210e9cb1118a97a6b8b",
+      "slide-04.jpg": "40378253cfc6688e37b66c7e66bc7da612c0c704d88ce82845872c44a28e5225"
+    },
+    "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
+    "market_timezone": "Europe/Paris"
   }
 ]

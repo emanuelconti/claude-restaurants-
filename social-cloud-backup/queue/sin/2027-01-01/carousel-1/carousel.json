@@ -1,0 +1,33 @@
+{
+  "title": "NASA's first picture of Mars was coloured by hand.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "NASA's first picture of Mars was coloured by hand.\n\nMariner 4, the first close look at Mars. The team at JPL printed the data on paper strips, picked a colour for each range of numbers and started.\n\nTheir drawing got on television before the official picture did.\n\nBest use of a coffee break in history?\n\nSource: NASA/JPL, First TV Image of Mars; Scientific American.\n\n#mars #nasa #mariner4 #engineering #robotics",
+  "photo_sources": [
+    "editorial/sources/2027-01-01/hand-1.jpg#crop=0.1,0,0.9,1",
+    "editorial/sources/2027-01-01/hand-2.jpg#crop=0.1,0,0.9,1",
+    "editorial/sources/2027-01-01/hand-3.jpg#crop=0.1,0,0.9,1",
+    "editorial/sources/2027-01-01/hand-4.jpg#crop=0.2,0,1,1",
+    "editorial/sources/2027-01-01/hand-frame.jpg#crop=0.2,0,0.75,1"
+  ],
+  "photo_credits": "NASA/JPL-Caltech: JPL-20250710-MARINRs-0001 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-01",
+  "slot": 1,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "A spacecraft sent numbers, not a photo.",
+    "The engineers couldn't wait.",
+    "So they bought pastels."
+  ],
+  "sources": [
+    "NASA/JPL, First TV Image of Mars; Scientific American"
+  ]
+}

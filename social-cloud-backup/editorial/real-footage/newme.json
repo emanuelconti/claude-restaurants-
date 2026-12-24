@@ -1,0 +1,202 @@
+{
+ "brand": "sp",
+ "title": "“New year, new me.” It lasted two days.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“New year,|new me.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52088.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m52112.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m52097.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.9,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m44008.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m44020.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.2
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m44009.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.4
+  }
+ ],
+ "say": [
+  {
+   "text": "New year, new me.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "January first. Big plans.",
+   "pause": 0.3,
+   "caps": [
+    "1 January.",
+    "Big plans."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "January second. Bigger plans.",
+   "pause": 0.3,
+   "caps": [
+    "2 January.",
+    "Bigger plans."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "January third. One message: pizza?",
+   "pause": 0.35,
+   "caps": [
+    "3 January.",
+    "One message:|“Pizza?”"
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Same me. Very happy me.",
+   "pause": 0.4,
+   "caps": [
+    "Same me.",
+    "Very happy me."
+   ]
+  },
+  {
+   "text": "Tag the friend who sends that message.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag the friend who|sends that message.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 147,
+  "gain": 0.35
+ }
+}

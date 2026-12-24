@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "title": "POV: last night's photos just arrived.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.04,
+  "caption": "POV: last night's photos just arrived.\n\nIt is one in the afternoon. The chat has 84 new photos and you are in 11 of them, all from the same angle, all mid sentence.\n\nRule of the group: nobody deletes, nobody posts without asking, and the blurry one becomes the group picture.\n\nWho took yours?\n\n#newyearsday #friends #groupchat #photos #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 4,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 39786, 8741, 51528, 51533, 51536, 51541"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 39786, 8741, 51528, 51533, 51536, 51541",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

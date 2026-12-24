@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "NASA's first picture of Mars was coloured by hand.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.25,
+  "caption": "NASA's first picture of Mars was coloured by hand.\n\nMariner 4, the first close look at Mars. The team at JPL printed the data on paper strips, picked a colour for each range of numbers and started.\n\nTheir drawing got on television before the official picture did.\n\nBest use of a coffee break in history?\n\nSource: NASA/JPL, First TV Image of Mars; Scientific American.\n\n#mars #nasa #mariner4 #engineering #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA/JPL, First TV Image of Mars; Scientific American"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech: JPL-20250710-MARINRs-0001"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech: JPL-20250710-MARINRs-0001",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

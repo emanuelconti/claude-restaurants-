@@ -1,0 +1,223 @@
+{
+ "brand": "sp",
+ "title": "In Spain, your hangover is a wave.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "In Spain, your hangover|is a wave.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m5016.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m50754.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.8
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m1090.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m1090.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m39780.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.33,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.5
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m2592.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m50754.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.76,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.76,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.3
+  }
+ ],
+ "say": [
+  {
+   "text": "In Spain, your hangover is a wave.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The word is resaca.",
+   "pause": 0.3,
+   "caps": [
+    "The word is|“resaca”."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "It's also what a wave does after it lands.",
+   "pause": 0.3,
+   "caps": [
+    "It's also|what a wave does",
+    "after it lands."
+   ]
+  },
+  {
+   "text": "It goes back, and takes everything with it.",
+   "pause": 0.3,
+   "caps": [
+    "It goes back,",
+    "and takes everything|with it."
+   ]
+  },
+  {
+   "text": "Your voice. Your energy. Your plans.",
+   "pause": 0.3,
+   "caps": [
+    "Your voice.",
+    "Your energy.",
+    "Your plans."
+   ]
+  },
+  {
+   "text": "The cure? Sun, sunglasses, silence.",
+   "pause": 0.45,
+   "caps": [
+    "The cure?",
+    "Sun, sunglasses,|silence."
+   ]
+  },
+  {
+   "text": "Send this to someone who needs silence.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to someone|who needs silence.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 145,
+  "gain": 0.35
+ }
+}

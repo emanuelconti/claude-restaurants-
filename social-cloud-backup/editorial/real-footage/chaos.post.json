@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 4,
+ "format": 13,
+ "layout": "native",
+ "title": "First test: chaos. Then it flew on Mars.",
+ "points": [
+  "December 2014.|Nobody told it where to go.",
+  "2018. It climbs,|it turns, it lands.",
+  "5 flights planned.|72 done."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01/chaos-1.jpg#crop=0,0,0.5,1",
+  "editorial/sources/2027-01-01/chaos-2.jpg#crop=0.5,0,1,1",
+  "editorial/sources/2027-01-01/chaos-3.jpg#crop=0.3,0,0.78,1",
+  "editorial/sources/2027-01-01/chaos-4.jpg#crop=0.3,0.3,0.7,0.95",
+  "editorial/sources/2027-01-01/chaos-5.jpg#crop=0.3,0,0.78,1"
+ ],
+ "cta": {
+  "title": "What's your first test this year?",
+  "line": "It is allowed to be ugly."
+ },
+ "body": "Ingenuity, the Mars helicopter. The room is a vacuum chamber in California: they took out almost all the air to copy Mars.\n\nSix years from the first bounce to the first flight on another planet.\n\nKeep the video of your first test. You will want it later.",
+ "tags": "#ingenuity #mars #nasa #robotics #engineering",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech/ASU/MSSS: JPL-20220623-TECHf-0001, JPL-20210419-TECHf-0001",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA/JPL"
+ ],
+ "text_y": 0.1,
+ "box": "white",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech/ASU/MSSS: JPL-20220623-TECHf-0001, JPL-20210419-TECHf-0001"
+ ]
+}

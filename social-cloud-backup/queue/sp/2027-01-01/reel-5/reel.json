@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "title": "“New year, new me.” It lasted two days.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.15,
+  "caption": "“New year, new me.” It lasted two days.\n\nNobody has ever answered “no, I have a plan” to a margherita with friends. The gym will be there on Monday. It is very patient.\n\nOur prediction: the message arrives on Sunday, around eight, with no hello.\n\nHow long does yours last?\n\n#newyearnewme #pizza #friends #resolutions #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 52088, 52097, 52112, 44008, 44009, 44020"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 52088, 52097, 52112, 44008, 44009, 44020",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

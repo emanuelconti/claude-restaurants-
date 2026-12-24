@@ -1,0 +1,221 @@
+{
+ "brand": "sin",
+ "title": "NASA's first picture of Mars was coloured by hand.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "NASA's first picture of Mars|was coloured by hand.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 84
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "marc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 54.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "marc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "marc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 18.5
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "marc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 62.5
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "marc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 45.0
+  },
+  {
+   "at": "say:6-0.03",
+   "photo": "hand-frame.jpg",
+   "path": [
+    [
+     0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     4.0,
+     0.72,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "marc.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 81.0
+  }
+ ],
+ "say": [
+  {
+   "text": "NASA's first picture of Mars was coloured by hand.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "July 1965. A spacecraft sends numbers, not a photo.",
+   "pause": 0.3,
+   "caps": [
+    "July 1965.",
+    "A spacecraft|sends numbers,",
+    "not a photo."
+   ]
+  },
+  {
+   "text": "The computer is slow. The engineers can't wait.",
+   "pause": 0.3,
+   "caps": [
+    "The computer|is slow.",
+    "The engineers|can't wait."
+   ]
+  },
+  {
+   "text": "So they buy pastels.",
+   "pause": 0.3,
+   "caps": [
+    "So they|buy pastels."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "And colour Mars by numbers, on the wall.",
+   "pause": 0.3,
+   "caps": [
+    "And colour Mars|by numbers,",
+    "on the wall."
+   ]
+  },
+  {
+   "text": "Today it hangs at NASA. In a frame.",
+   "pause": 0.5,
+   "caps": [
+    "Today it hangs|at NASA.",
+    "In a frame."
+   ]
+  },
+  {
+   "text": "Would you have waited?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Would you|have waited?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 149,
+  "gain": 0.35
+ }
+}

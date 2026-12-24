@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "title": "NASA took a robot snake ice skating.",
+ "points": [
+  "Then a ski slope.|No lift pass.",
+  "4 metres long.|100 kilos.",
+  "The dream? The ice|on a moon of Saturn."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01/skate-1.jpg#crop=0.25,0,0.85,1",
+  "editorial/sources/2027-01-01/skate-2.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-01/skate-3.jpg#crop=0.2,0,0.75,1",
+  "editorial/sources/2027-01-01/skate-4.jpg#crop=0.1,0,0.65,1",
+  "editorial/sources/2027-01-01/skate-5.jpg#crop=0.4,0,1,1"
+ ],
+ "cta": {
+  "title": "Would you share the rink with it?",
+  "line": "Yes or no."
+ },
+ "body": "Its name is EELS. It moves with screws all along its body, and the team needed real ice, so they went to the local rink.\n\nThe goal is Enceladus, where water shoots out through cracks. For now it is a prototype, not a mission.\n\nImagine being the ice rink guy that day.",
+ "tags": "#eels #robotics #nasa #enceladus #engineering",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: JPL-20240508-EELSf-0001, JPL-20240508-EELSf-0002",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA/JPL, EELS"
+ ],
+ "text_y": 0.1,
+ "box": "black",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20240508-EELSf-0001, JPL-20240508-EELSf-0002"
+ ]
+}

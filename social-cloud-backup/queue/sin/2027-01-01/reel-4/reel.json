@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "First test: chaos. Then it flew on Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 24.58,
+  "caption": "First test: chaos. Then it flew on Mars.\n\nIngenuity, the Mars helicopter. The room is a vacuum chamber in California: they took out almost all the air to copy Mars.\n\nSix years from the first bounce to the first flight on another planet.\n\nKeep the video of your first test. You will want it later.\n\nSource: NASA/JPL.\n\n#ingenuity #mars #nasa #robotics #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 13,
+  "slot": 4,
+  "sources": [
+    "NASA/JPL"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech/ASU/MSSS: JPL-20220623-TECHf-0001, JPL-20210419-TECHf-0001"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech/ASU/MSSS: JPL-20220623-TECHf-0001, JPL-20210419-TECHf-0001",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

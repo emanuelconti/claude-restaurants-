@@ -1,0 +1,199 @@
+{
+ "brand": "sp",
+ "title": "POV: last night's photos just arrived.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "POV: last night's|photos just arrived.",
+  "to": "say:2-0.03",
+  "y": 0.74,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m39786.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.6
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m51528.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.4
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m51536.mp4",
+   "speed": 0.6,
+   "path": [
+    [
+     0,
+     0.88,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.88,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m51533.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.3
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m51541.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.9,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 26.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m8741.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Last night's photos just arrived.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Photo one. Everyone looks great.",
+   "pause": 0.3,
+   "caps": [
+    "Photo 1.",
+    "Everyone|looks great."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Photo twelve. What was so funny?",
+   "pause": 0.3,
+   "caps": [
+    "Photo 12.",
+    "What was|so funny?"
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Photo thirty. He still can't breathe.",
+   "pause": 0.3,
+   "caps": [
+    "Photo 30.",
+    "He still|can't breathe."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Photo fifty. Nobody remembers this one.",
+   "pause": 0.45,
+   "caps": [
+    "Photo 50.",
+    "Nobody remembers|this one."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Send this to whoever took them.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|whoever took them.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 143,
+  "gain": 0.35
+ }
+}
