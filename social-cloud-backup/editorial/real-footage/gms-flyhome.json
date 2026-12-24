@@ -1,0 +1,170 @@
+{
+ "brand": "gms",
+ "title": "3 texts for the friend flying home tomorrow",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "hold": 1.3,
+ "caps_y": 0.76,
+ "hook": {
+  "text": "3 texts for the friend|flying home tomorrow.",
+  "to": "say:2-0.05",
+  "y": 0.74,
+  "size": 98
+ },
+ "say": [
+  {
+   "text": "Three texts for the friend flying home tomorrow.",
+   "at": 0.15,
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "One. Text me when you land. Even at three a.m.",
+   "pause": 0.45,
+   "caps": [
+    "“Text me when you land.",
+    "Even at 3am.”"
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Two. Your side of the sofa is still yours.",
+   "pause": 0.45,
+   "caps": [
+    "“Your side of the sofa",
+    "is still yours.”"
+   ],
+   "y": 0.14
+  },
+  {
+   "text": "Three. Same table, next December?",
+   "pause": 0.5,
+   "caps": [
+    "“Same table,",
+    "next December?”"
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Send one tonight. She's packing.",
+   "style": "accent",
+   "caps": [
+    "Send one tonight.",
+    "She's packing."
+   ],
+   "y": 0.1
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m12126.mp4",
+   "from": 10.4,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.62,
+     0.48,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m12126.mp4",
+   "from": 3.4,
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.4,
+     0.5,
+     1.03
+    ],
+    [
+     4.2,
+     0.29,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m12123.mp4",
+   "from": 3.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.62,
+     0.55,
+     1.15
+    ],
+    [
+     3.2,
+     0.6,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m12127.mp4",
+   "from": 2.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.43,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.42,
+     0.48,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m12130.mp4",
+   "from": 5.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 156,
+  "gain": 0.35
+ }
+}
