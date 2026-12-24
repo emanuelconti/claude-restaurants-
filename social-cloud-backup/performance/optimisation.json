@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T16:58:55+00:00",
+ "written": "2026-12-24T17:54:43+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -571,10 +571,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 29,
+    "posts": 30,
     "total": 16,
-    "median": 0,
-    "at_zero": 24,
+    "median": 0.0,
+    "at_zero": 25,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -604,8 +604,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -634,8 +634,8 @@
      },
      {
       "name": "7",
-      "posts": 1,
-      "median": 1,
+      "posts": 2,
+      "median": 0.5,
       "best": 1,
       "few_posts": true
      },
@@ -678,8 +678,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 3,
-      "median": 1,
+      "posts": 4,
+      "median": 0.5,
       "best": 12,
       "few_posts": true
      },
@@ -777,6 +777,13 @@
       "few_posts": true
      },
      {
+      "name": "18",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "19",
       "posts": 1,
       "median": 0,
@@ -796,11 +803,19 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 25,
-    "total": 2,
+    "posts": 27,
+    "total": 8,
     "median": 0,
-    "at_zero": 23,
+    "at_zero": 24,
     "best": [
+     {
+      "title": "This snake was built to look for alien life.",
+      "score": 6,
+      "url": "https://www.instagram.com/reel/DhTHlOkyzt6/",
+      "id": "sin-2026-12-23-2",
+      "format": 7,
+      "layout": "footage"
+     },
      {
       "title": "WABOT-1, the 1973 humanoid that walked and talked",
       "score": 1,
@@ -821,20 +836,27 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 10,
-      "median": 0.0,
-      "best": 1,
+      "posts": 11,
+      "median": 0,
+      "best": 6,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
     ],
     "format": [
+     {
+      "name": "7",
+      "posts": 5,
+      "median": 0,
+      "best": 6,
+      "few_posts": true
+     },
      {
       "name": "10",
       "posts": 1,
@@ -851,14 +873,7 @@
      },
      {
       "name": "12",
-      "posts": 5,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "7",
-      "posts": 4,
+      "posts": 6,
       "median": 0.0,
       "best": 0,
       "few_posts": true
@@ -873,17 +888,17 @@
       "few_posts": true
      },
      {
+      "name": "footage",
+      "posts": 4,
+      "median": 0.0,
+      "best": 6,
+      "few_posts": true
+     },
+     {
       "name": "other",
       "posts": 7,
       "median": 0,
       "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "footage",
-      "posts": 3,
-      "median": 0,
-      "best": 0,
       "few_posts": true
      },
      {
@@ -895,8 +910,8 @@
      },
      {
       "name": "punch",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -918,9 +933,9 @@
     "hour": [
      {
       "name": "18",
-      "posts": 1,
+      "posts": 3,
       "median": 1,
-      "best": 1,
+      "best": 6,
       "few_posts": true
      },
      {
