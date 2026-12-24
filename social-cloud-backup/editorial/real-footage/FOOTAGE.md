@@ -148,6 +148,10 @@ phone for a selfie at the right edge, x 0.84), 51539, 51540 (from second 22 a bl
 Sowld on 31 December slot 4, not again before 15 January: 29984, 29985, 29993, 29995, 51531, 4244 (fireworks). 29986 shows a picture of a woman's legs on the screen: do not use it. All
 passed the 1080p test only. 3687 (black grapes up close) does not read as grapes on a phone.
 
+Used by Good Message Studio on 27 December slots 13 and 15, not again before 16 January: 10444 (talks to her phone and gestures, dark: `"grade": "bright"`), 51120 (puts headphones
+on from second 1), 51121 (phone in hand), 51131 (peace sign from second 9), 51133 (eyes closed, headphones); 43271 (blows a bubble from second 1.5, it collapses at 10.5), 43274 (pink glasses,
+yellow flowers). All passed the 1080p test only: the clip pages answered 429. 43273 shows a readable number plate at the start: avoid it.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`
