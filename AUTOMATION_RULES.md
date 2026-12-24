@@ -21,6 +21,8 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 | SocialPerks Reels | Scheduled task "Reel con voce SocialPerks", twice a day |
 | Good Message Studio queue, up to 4 items a run | Scheduled task "GMS A MANETTA" (second Claude account), every 4 hours |
 | Backup when a brand has gaps today or tomorrow, up to 4 items | Scheduled task "BACKUP EDITOR social" (second Claude account), once a night |
+| Script of the daily magic Reel | Scheduled task "Copione video Flow", once a day |
+| The daily magic Reel, one a day in all, Good Message Studio and SocialPerks in turn | Scheduled task "Video magico del giorno" on the owner's Mac; if `flowkit/daily.json` has no entry for today, any Claude or Codex session that has his Chrome, following `social-cloud-backup/flowkit/PRODUCE.md` |
 | Carousels and gaps | Codex and any free Claude session |
 | Daily check, the only one that may send the push of section 2 | Scheduled task "RIPARTENZA AUTOMATICA" |
 
