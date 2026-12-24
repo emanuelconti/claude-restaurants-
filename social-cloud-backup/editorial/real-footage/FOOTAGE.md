@@ -161,6 +161,11 @@ leaves the picture), 51541; 5016 (blue sea; from second 3 a drawing appears on t
 dark: `"grade": "bright"`), 44008 (pizza, sharp until 4.5 s), 44020, 44009. All passed the 1080p test only. Free by the same test and still unused: 1093 (empty beach), 1012, 1015 (woman by the sea),
 51535 (new year, balloons), 51550 to 51553 (glasses filled), 43990, 43992 (cocktail bar), 44013, 44021. 46877 has a painting of nudes on the wall: do not use it.
 
+Used by Good Message Studio on 28 December slots 9 and 11, not again before 17 January: 4607 (bored man, head on his hand, x 0.76 from 3.6 s; the other one leans back, x 0.37 from 19.2), 4806 (writes in a
+notebook, x 0.75), 4809 (meeting table from above), 4813 (man talks, x 0.72), 4872 (she laughs, x 0.6), all `"grade": "clean"`; 43029 (man fills a blender), 43030 (French toast in a pan), 43012 (grates over the eggs),
+43016 (milk into the eggs), 43027 (cream, then nuts from 12 s), all `"bright"`. 1080p test only: the clip pages were not read. Free by the same test and still unused: 4804, 4811 (writes), 4801, 4802, 4817 (office),
+43011, 43015, 43018, 43020, 43021, 43025, 43026, 43032 (same kitchen), 4814 (woman with a dog at sunset), 4812 (sleepy dog).
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`

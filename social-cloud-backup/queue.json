@@ -29462,5 +29462,87 @@
       "cover.jpg": "a347c81e8db7a1526e3942c41924f85b766d003e5b5e155947525e6479495288"
     },
     "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.0 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-28-9",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 9,
+    "title": "3 signs nobody is working today.",
+    "folder": "queue/gms/2026-12-28/carousel-9",
+    "sha256": {
+      "carousel.json": "05dc80daa8b24cdc5ba233dcaec9f0b027ac2cfbb366d6dbdbe538c05585d72e",
+      "slide-01.jpg": "def0118c789b264073db791e59df4ee0ee8d2e0d20ce78919ddb8a809d9b7a32",
+      "slide-02.jpg": "958d33a32e36130a3a35c8afc65ad01dd01e460439fd62b5984f55527a154a60"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 12 frames of the finished film looked at: no words over a face, pictures match the lines, captions in time by word timing, levels measured; not listened to by a person.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "ebc52a3dd41fca23fd8b4d9d988c1d401e338d5774cb1b5dddfab08b619a6d07",
+      "reel.json": "af70532cb2b23533760631cb38ce81ab625f73fd8842821ad9a6b0c14b258452",
+      "reel.mp4": "ecee3d87a9f39300aa493a6b6e0b289db059ac4310f9301dd917f6e02203a568"
+    },
+    "reel_qa": "12 frames of the finished film looked at: no words over a face, pictures match the lines, captions in time by word timing, levels measured; not listened to by a person. 14.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-28-10",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 10,
+    "title": "Stop texting 'we need to talk'.",
+    "folder": "queue/gms/2026-12-28/carousel-10",
+    "sha256": {
+      "carousel.json": "89adfdae60fbf9260fd023e76d38db591deaa9f3c09491c84ac47044d32eafbc",
+      "slide-01.jpg": "31f9924280767422b2b82c9999e62292e4099c0677ee1118014651fe1539a531",
+      "slide-02.jpg": "ee3819c1ea01e7bfd8d4ced3060be406dabe7133c8365406d326188027246700",
+      "tiktok.mp4": "48480bf6349ff04c0c2f97450a57233280aedf043b594a957626081c797dc838"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-10.json; cards reviewed-dec05-17. Both slides and six frames of the film looked at: whole message readable, no text over the photo.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10
+  },
+  {
+    "id": "gms-2026-12-28-11",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 11,
+    "title": "'I'll cook tonight!' He knows one recipe.",
+    "folder": "queue/gms/2026-12-28/carousel-11",
+    "sha256": {
+      "carousel.json": "3b7a03f1eb1c5c065f60eb8e9e0ea37cd169f95d33b1b9a3ce431c0c62042b9a",
+      "slide-01.jpg": "33e5ccaab9a63ef7ee39a9a63a278599b2f45010b7eebaad47a14275920de0ea",
+      "slide-02.jpg": "d151c0315eeb843fdd280b770c39067aff819f8b313e1090e3a5e2a18242d14a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 12 frames of the finished film looked at: no words over a face, pictures match the lines, captions in time by word timing, levels measured; not listened to by a person.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "d35559b450b23bcec98d0feb2d6f8f219c9e77832df9e9b5924d89835342b029",
+      "reel.json": "09eb05d6153e5e6cec0ae7ee49b1dc577c81f921f18e6a72e9d1cf939041ee18",
+      "reel.mp4": "536acc2375b5eef7109fa2926d43bcb57bd35cc04dde48c8ad44fb109c118958"
+    },
+    "reel_qa": "12 frames of the finished film looked at: no words over a face, pictures match the lines, captions in time by word timing, levels measured; not listened to by a person. 14.5 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-28-12",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 12,
+    "title": "Green flag: silence with her feels easy.",
+    "folder": "queue/gms/2026-12-28/carousel-12",
+    "sha256": {
+      "carousel.json": "53cd653301c2ee6fcb4c6171b101e3c751ee3b4ae783e333d4cf2fa8ba8c90f7",
+      "slide-01.jpg": "02bb837db1a8187ace141415f1277139a38f944ce26515b21967463ec1355527",
+      "slide-02.jpg": "b7f28e2cd4250e5d08d53facedfe843436c1f92cb529c4245cc85bc06af4b8a0",
+      "tiktok.mp4": "ad89ad4f08221fd8025f681a93891e158d280c9dfd477c2f355ad01bfda60c9e"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-12.json; cards reviewed-dec05-5. Both slides and six frames of the film looked at: whole message visible, no text over the photo.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12
   }
 ]
