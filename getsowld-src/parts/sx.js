@@ -1,4 +1,4 @@
-/* ===== Sowld 2026-12: hero Earth, header, triptych, manifesto, chart, reveal ===== */
+/* ===== Sowld 2026-12: hero Earth, header, film, triptych, manifesto, the deck form, reveal ===== */
 (function(){
 var root=document.documentElement, LITE=root.classList.contains('sw-lite'), RM=root.classList.contains('sw-rm');
 function cl(x){ return x<0?0:x>1?1:x; }
@@ -37,8 +37,8 @@ document.addEventListener('click',function(e){
 (function(){
   var btn=document.querySelector('.sx-burger'), hd=document.querySelector('.sx-hd'); if(!btn) return;
   var p=document.createElement('div'); p.id='sowld-menu'; p.hidden=true; p.className='sx-menu';
-  var L=[['The film','#film'],['How it works','#system'],['One experiment','#experiment'],['Four steps','#ambassador-point'],['What it learns','#models'],['Who it is for','#places'],['Partners','#plans'],['Questions','#faq'],['Careers','#agent']];
-  p.innerHTML='<nav aria-label="Menu">'+L.map(function(l,i){ return '<a href="'+l[1]+'" style="--i:'+i+'">'+l[0]+'</a>'; }).join('')+'</nav><a class="sx-pill sx-pill-l" href="#agent">Talk to us</a>';
+  var L=[['The film','#film'],['Watch it learn','#learn'],['The first cell','#cell'],['The plan','#plan'],['Team','#team'],['Questions','#faq'],['Careers','#agent']];
+  p.innerHTML='<nav aria-label="Menu">'+L.map(function(l,i){ return '<a href="'+l[1]+'" style="--i:'+i+'">'+l[0]+'</a>'; }).join('')+'</nav><a class="sx-pill sx-pill-l" href="#invest">Ask for the deck</a>';
   document.body.appendChild(p);
   var prev='';
   function set(o){ if(o===!p.hidden) return; p.hidden=!o; btn.setAttribute('aria-expanded',o); btn.setAttribute('aria-label',o?'Close menu':'Open menu'); hd.classList.toggle('sx-open',o); hd.classList.toggle('sx-solid',o||scrollY>24);
@@ -201,21 +201,23 @@ document.addEventListener('click',function(e){
   hl.forEach(function(x){ io.observe(x); });
 })();
 
-/* ---------- one experiment: the measured route is drawn as you scroll ---------- */
+/* ---------- ask for the deck: the form on the page, sent like the dialog's (sowldSend, in orig.html) ---------- */
 (function(){
-  var fig=document.querySelector('.sx-chart'); if(!fig) return;
-  var routes=[].slice.call(fig.querySelectorAll('.sxc-route')), slip=fig.querySelector('.sx-mk-slip'), near=false;
-  function len(pt){ if(!pt._l){ try{ pt._l=pt.getTotalLength(); }catch(e){ pt._l=0; } if(pt._l) pt.style.strokeDasharray=pt._l+' '+pt._l; } return pt._l; }
-  if(RM){ if(slip) slip.classList.add('sx-on'); return; }
-  var box=fig.querySelector('.sx-chart-box')||fig;
-  function upd(){ if(!near) return; var r=box.getBoundingClientRect(), H=screenH(); var p=cl((H*.82-r.top)/(r.height*.8));
-    routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=(l*(1-p)).toFixed(1); });
-    if(slip) slip.classList.toggle('sx-on',p>.98); }
-  var armed=false; function arm(){ if(armed) return; armed=true; routes.forEach(function(pt){ var l=len(pt); if(l) pt.style.strokeDashoffset=l; }); }
-  if(window.requestIdleCallback) requestIdleCallback(arm,{timeout:3000}); else setTimeout(arm,1500);
-  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) arm(); },{rootMargin:'150% 0px'}).observe(fig);
-    new IntersectionObserver(function(es){ near=es[0].isIntersecting; if(near){ arm(); upd(); } },{rootMargin:'10% 0px'}).observe(fig); } else { near=true; arm(); }
-  onScrollRaf(upd); addEventListener('resize',upd); upd();
+  var f=document.querySelector('.sx-ask'); if(!f) return;
+  var q=function(n){ return f.querySelector('[name="'+n+'"]'); }, btn=f.querySelector('button'), st=f.querySelector('.sx-ask-st'), MAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function bad(i,no){ i.setAttribute('aria-invalid',no?'true':'false'); return no; }
+  f.addEventListener('input',function(e){ if(e.target.getAttribute('aria-invalid')==='true'){ bad(e.target,false); st.textContent=''; } });
+  f.addEventListener('submit',function(e){ e.preventDefault();
+    var n=q('name'), m=q('email'), a=bad(n,!n.value.trim()), b=bad(m,!MAIL.test(m.value.trim()));
+    if(a||b){ st.textContent=a?'Please write your name'+(b?' and a valid email address.':'.'):'Please write a valid email address.'; (a?n:m).focus(); return; }
+    var call=q('call').checked, note=q('message').value.trim(), d={name:n.value.trim(),email:m.value.trim(),company:q('company').value.trim(),topic:'Investors',message:'Please send me the deck.'+(call?' I would also like a 20-minute call.':'')+(note?'\n\n'+note:''),honey:q('botcheck').checked,source:'Investor form'};
+    btn.disabled=true; btn.textContent='Sending\u2026'; st.textContent='';
+    window.sowldSend(d).then(function(){
+      var ok=document.createElement('div'); ok.className='sx-ask sx-asked'; ok.tabIndex=-1; ok.innerHTML='<h3></h3><p></p><p>While you wait: ten tries, you against the machine.</p><a class="sx-pill sx-pill-l" href="#learn">Your turn</a>';
+      ok.querySelector('h3').textContent='Thank you, '+d.name.split(' ')[0]+'.'; ok.querySelector('p').textContent='Emanuel will write to '+d.email+(call?' with the deck and a time for the call.':' with the deck.');
+      f.replaceWith(ok); ok.focus({preventScroll:true});
+    },function(){ btn.disabled=false; btn.textContent='Try again'; st.innerHTML='It could not be sent. Please try again, or <a>write to us by email</a>.'; st.querySelector('a').href=window.sowldMail(d); });
+  });
 })();
 
 /* ---------- reveal the new blocks as they arrive ---------- */
