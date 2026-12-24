@@ -1,14 +1,14 @@
 {
- "written": "2026-12-24T06:57:02+00:00",
+ "written": "2026-12-24T07:48:24+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 30,
+    "posts": 31,
     "total": 4,
-    "median": 0.0,
-    "at_zero": 27,
+    "median": 0,
+    "at_zero": 28,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -61,6 +61,13 @@
      },
      {
       "name": "12",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "2",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -126,8 +133,8 @@
      },
      {
       "name": "list",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -205,8 +212,8 @@
      },
      {
       "name": "15",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
