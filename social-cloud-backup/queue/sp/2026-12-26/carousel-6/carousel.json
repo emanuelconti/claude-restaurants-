@@ -1,38 +1,54 @@
 {
-  "title": "¿Qué amigo eres en la cena?",
+  "title": "5 formas de pagar la cuenta sin líos",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Qué amigo eres en la cena?\n\n1, 2 o 3. No vale decir 'depende'.\n\nTu número en comentarios.\n\n#amigos #cena #humor #restaurantes #socialperks",
+  "caption": "5 formas de pagar la cuenta sin líos\n\nEl momento más tenso de la cena no es elegir el sitio. Es cuando llega la cuenta.\n\nElegid una de estas cinco antes de pedir, no después.\n\n¿Quién saca la calculadora en tu mesa?\n\n#amigos #cenas #lacuenta #bizum #socialperks",
   "photo_sources": [
-    "1528605248644-14dd04022da1",
-    "1424847651672-bf20a4b0982b",
-    "1621523133136-cea844f32bdf",
-    "1565299624946-b28f40a0ae38",
-    "1528605248644-14dd04022da1"
+    "https://images.pexels.com/photos/5242813/pexels-photo-5242813.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4920855/pexels-photo-4920855.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5332483/pexels-photo-5332483.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3951670/pexels-photo-3951670.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3943729/pexels-photo-3943729.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5242818/pexels-photo-5242818.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/23496892/pexels-photo-23496892.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 6,
+  "format": 15,
+  "layout": "native",
+  "box": "white",
   "points": [
-    "1. El que pide por todos.",
-    "2. El que 'no tiene hambre' y pica.",
-    "3. El que divide la cuenta."
+    [
+      "A partes iguales.",
+      "Vale si habéis pedido parecido. Nadie discute por un café."
+    ],
+    [
+      "Uno paga, los demás Bizum.",
+      "Foto del tique y dinero enviado antes de levantarse."
+    ],
+    [
+      "El vino, aparte.",
+      "Quien no bebe no tiene por qué pagar la botella."
+    ],
+    [
+      "Bote desde el principio.",
+      "Todos ponen lo mismo. Cuando se acaba, a casa."
+    ],
+    [
+      "Hoy tú, mañana yo.",
+      "Para dos que se ven mucho. Y sin calculadora."
+    ]
   ],
-  "format": 5,
-  "layout": "punch",
-  "accent": [
-    "eres",
-    "pide",
-    "hambre",
-    "divide"
-  ],
-  "lang": "es",
-  "sources": [],
-  "photo_pages": []
+  "gives": "Can split the bill without an argument by choosing one of five ways before ordering.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
+  "sources": []
 }

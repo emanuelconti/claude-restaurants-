@@ -1,30 +1,54 @@
 {
-  "title": "POV: 47 mensajes y ningún plan",
+  "title": "5 mensajes que cierran un plan en el grupo",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "POV: 47 mensajes y ningún plan\n\nTodo grupo tiene a esa persona que propone, llama y reserva. Sin ella, seguiríais escribiendo.\n\n¿Quién es en el tuyo?\n\n#amigos #planes #humor #navidad #socialperks",
+  "caption": "5 mensajes que cierran un plan en el grupo\n\nCuarenta y siete mensajes, tres encuestas y nadie ha reservado.\n\nCopia estos cinco, en este orden, y el plan queda cerrado hoy.\n\n¿Quién organiza siempre en tu grupo?\n\n#amigos #planes #cenas #whatsapp #socialperks",
   "photo_sources": [
-    "1512941937669-90a1b58e7e9c",
-    "1575037614876-c38a4d44f5b8",
-    "1512941937669-90a1b58e7e9c"
+    "https://images.pexels.com/photos/4350223/pexels-photo-4350223.jpeg?auto=compress&w=1600#crop=0.41,0,0.943,1",
+    "https://images.pexels.com/photos/8775040/pexels-photo-8775040.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8951534/pexels-photo-8951534.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4353623/pexels-photo-4353623.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/36799159/pexels-photo-36799159.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/40242718/pexels-photo-40242718.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8921561/pexels-photo-8921561.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 3,
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "'Yo me adapto.'"
+    [
+      "«El viernes a las nueve. ¿Quién viene?»",
+      "Con «a ver si quedamos» no viene nadie. Con una hora, sí."
+    ],
+    [
+      "«¿Japonés o pizza?»",
+      "Dos opciones se votan. Diez se discuten hasta marzo."
+    ],
+    [
+      "«Reservo a las seis para quien diga sí.»",
+      "Con una hora límite contesta hasta el que lee y calla."
+    ],
+    [
+      "«¿Alguien no come algo?»",
+      "Pregúntalo antes. En la mesa ya es tarde para todos."
+    ],
+    [
+      "«Reservado. Es aquí.»",
+      "Manda la ubicación y fija el mensaje arriba del grupo."
+    ]
   ],
-  "format": 4,
-  "layout": "punch",
-  "accent": [
-    "ningún plan",
-    "adapto"
-  ],
-  "lang": "es",
-  "sources": [],
-  "photo_pages": []
+  "gives": "Can close a plan with friends today by copying five messages in order.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": []
 }

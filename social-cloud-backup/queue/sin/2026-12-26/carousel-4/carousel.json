@@ -1,32 +1,57 @@
 {
-  "title": "Two rockets landed together. It wasn't CGI.",
+  "title": "5 robot hands and what each is for",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Two rockets landed together. It wasn't CGI.\n\nThe two side boosters of the first Falcon Heavy came back to Cape Canaveral almost in unison, flying themselves.\n\nStill hard to believe.\n\nPhotos: Unsplash.\n\n#robotics #rockets #falconheavy #space #engineering",
+  "caption": "5 robot hands and what each is for\n\nA robot is only as useful as its hand.\n\nWe left out one you have surely seen: the suction cup. Fast on flat boxes, useless on a sponge.\n\nWhat else is missing?\n\nSources: NASA; Canadian Space Agency.\n\n#robotics #robothand #engineering #automation #robots",
   "photo_sources": [
-    "1517976547714-720226b864c1",
-    "1541185933-ef5d8ed016c2",
-    "1517976547714-720226b864c1"
+    "https://images.pexels.com/photos/8439085/pexels-photo-8439085.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/16544054/pexels-photo-16544054.jpeg?auto=compress&w=1600",
+    "https://images-assets.nasa.gov/image/jsc2004e03468/jsc2004e03468~orig.jpg",
+    "https://images-assets.nasa.gov/image/iss035e014462/iss035e014462~large.jpg",
+    "https://images-assets.nasa.gov/image/iss072e593734/iss072e593734~large.jpg",
+    "https://images.pexels.com/photos/34194565/pexels-photo-34194565.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8439084/pexels-photo-8439084.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Photos: Unsplash.",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA (NASA media, public domain); Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 4,
+  "format": 14,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "6 February 2018. Side by side."
+    [
+      "Two fingers.",
+      "The simplest one. Strong, cheap and easy to control."
+    ],
+    [
+      "Five fingers.",
+      "For tools made for people. Hard to build, harder to control."
+    ],
+    [
+      "A snare.",
+      "Three cables close around a pin. The space station's arm grabs like this."
+    ],
+    [
+      "Gecko pads.",
+      "They stick without glue. Tested on the space station in 2025."
+    ],
+    [
+      "No hand at all.",
+      "A drill, a camera, a sander. Often better than fingers."
+    ]
   ],
-  "format": 12,
-  "layout": "punch",
-  "accent": [
-    "together",
-    "CGI"
-  ],
-  "lang": "en",
+  "gives": "Can choose the right kind of robot hand for a job from five real ones.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "TechCrunch, 6 February 2018: SpaceX landed two of its three Falcon Heavy first-stage boosters; Astronomy.com: two boosters make synchronized landings"
-  ],
-  "photo_pages": []
+    "NASA",
+    "Canadian Space Agency"
+  ]
 }

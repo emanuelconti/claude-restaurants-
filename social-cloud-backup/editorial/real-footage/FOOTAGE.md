@@ -242,3 +242,7 @@ fill the picture), 43032, 43019 (the same man in a bright kitchen, all `"grade":
 bar, warm already (`"clean"`): 51258 (she looks at her phone, 3 to 5 s), 51251, 51240, 51239 (bowls, 3.5 s), 51244 (deadpan look, 0.5 s), 51237 (they share a dessert), 51242, 51246, 51243 (laughs, 4 to 6 s), 51249 (selfie); 2430 (a
 waiter's hand puts down a plate, 2.4 to 5 s). 1080p test only: the clip pages were not read. Free by the same test and still unused: 43017, 43022, 43026, 43028, 43031 (same kitchen), 51234, 51235, 51236, 51241, 51245, 51247, 51248,
 51250, 51253 to 51256 (same ramen bar), 51636 to 51643 (a couple's dinner by candlelight).
+
+Licence read on each clip's own page on 24 December, free and still unused: 3323 (snowy street), 3201, 3207 and 42981 (couples asleep), 40482 and
+40485 (bar, vertical), 4915 and 144 (hands typing), 2737 (hot chocolate), 3317 (look at it first). Free as well, already used by Good Message
+Studio: 4102, 4130. Restricted, never use: 14669, 24839, 33550, 48732.

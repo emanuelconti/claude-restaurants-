@@ -1,28 +1,54 @@
 {
-  "title": "Find the loose wire. You have five seconds.",
+  "title": "5 things to check before blaming the code",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Find the loose wire. You have five seconds.\n\nEvery robot looks like this before it looks like a robot.\n\nHow long did your last loose wire take to find?\n\n#electronics #engineering #robotics #maker #hardware",
+  "caption": "5 things to check before blaming the code\n\nThe robot moved yesterday. Today it stares at you.\n\nBefore you rewrite anything, check these five. They take ten minutes and one multimeter.\n\nWhat would you put at number six?\n\n#robotics #arduino #electronics #engineering #maker",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.2,0.02,0.72,1",
-    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.31,0.3,0.62,0.9",
-    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.66,0.4,0.995,1",
-    "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?w=2400&q=85#crop=0.03,0.13,0.36,0.75"
+    "https://images.pexels.com/photos/5023563/pexels-photo-5023563.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5806812/pexels-photo-5806812.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5023565/pexels-photo-5023565.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/32894960/pexels-photo-32894960.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5023567/pexels-photo-5023567.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5023561/pexels-photo-5023561.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5023562/pexels-photo-5023562.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Unsplash, photo 1517420704952 (Unsplash licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 5,
-  "format": 6,
+  "format": 15,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    "Not that one.",
-    "The meter says zero. Thanks, meter."
+    [
+      "The battery.",
+      "Low voltage looks exactly like a software bug. Measure it."
+    ],
+    [
+      "The loose cable.",
+      "Wiggle every connector while it runs. The bad one confesses."
+    ],
+    [
+      "The shared ground.",
+      "Two boards without a common ground don't hear each other."
+    ],
+    [
+      "The units.",
+      "Degrees or radians? Millimetres or metres? Say them out loud."
+    ],
+    [
+      "The last thing you changed.",
+      "Undo it. If it works again, you found it."
+    ]
   ],
+  "gives": "Can find a common robot fault in ten minutes, before touching the code.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

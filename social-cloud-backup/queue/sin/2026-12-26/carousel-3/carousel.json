@@ -1,33 +1,56 @@
 {
-  "title": "This isn't a painting. A robot took it.",
+  "title": "5 real photos no person could take",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "This isn't a painting. A robot took it.\n\nJuno is a robotic spacecraft circling Jupiter. This view comes from its camera, with the colours enhanced.\n\nNo human has ever been there.\n\nPhoto: Unsplash.\n\n#robotics #space #jupiter #nasa #engineering",
+  "caption": "5 real photos no person could take\n\nThe cover is Jupiter's south pole, seen by Juno. Betsy Asher Hall and Gervasio Robles joined the pictures and enhanced the colours.\n\nNobody has been to any of these places. Robots went, and sent the pictures home.\n\nSource: NASA/JPL Photojournal.\n\n#space #robots #nasa #mars #robotics",
   "photo_sources": [
-    "1545156521-77bd85671d30",
-    "1545156521-77bd85671d30#crop=0.1,0.15,0.75,0.7",
-    "1545156521-77bd85671d30"
+    "https://images-assets.nasa.gov/image/PIA21641/PIA21641~large.jpg",
+    "https://images-assets.nasa.gov/image/PIA26344/PIA26344~large.jpg#crop=0.4,0,0.968,1",
+    "https://images-assets.nasa.gov/image/PIA19400/PIA19400~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA17170/PIA17170~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA17172/PIA17172~large.jpg",
+    "https://images-assets.nasa.gov/image/PIA19952/PIA19952~large.jpg",
+    "https://images-assets.nasa.gov/image/PIA20012/PIA20012~orig.jpg"
   ],
-  "photo_credits": "Photo: Unsplash.",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA/JPL-Caltech, SwRI, MSSS, Space Science Institute, Johns Hopkins APL; cover processed by Betsy Asher Hall and Gervasio Robles (NASA media)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 3,
+  "format": 14,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "Jupiter, seen by Juno."
+    [
+      "A robot's selfie on Mars.",
+      "Perseverance took 62 pictures with the camera on its arm. 2024."
+    ],
+    [
+      "A sunset on Mars is blue.",
+      "Fine dust lets the blue light through. Curiosity, 2015."
+    ],
+    [
+      "Everyone you know is in that dot.",
+      "Big dot: Earth. Small dot: the Moon. Cassini, from Saturn, 2013."
+    ],
+    [
+      "Saturn, with the Sun behind it.",
+      "Same robot, same day. Cassini joined 141 pictures to make it."
+    ],
+    [
+      "Pluto has a heart.",
+      "New Horizons travelled nine years for this. Colours enhanced."
+    ]
   ],
-  "format": 12,
-  "layout": "punch",
-  "accent": [
-    "painting",
-    "robot",
-    "Juno"
-  ],
-  "lang": "en",
+  "gives": "Can name five real photos taken by robots, and the robot behind each one.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA: Juno robotic mission to Jupiter, JunoCam images processed with enhanced colour"
-  ],
-  "photo_pages": []
+    "NASA/JPL Photojournal"
+  ]
 }
