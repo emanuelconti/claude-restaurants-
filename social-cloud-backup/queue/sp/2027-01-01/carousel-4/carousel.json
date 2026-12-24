@@ -1,31 +1,54 @@
 {
-  "title": "¿Qué superviviente de Nochevieja eres?",
+  "title": "5 propósitos que puedes cumplir hoy mismo",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Qué superviviente de Nochevieja eres?\n\nEn cada grupo hay uno que hoy se levanta fresco, ha desayunado y tiene vídeos. Ese es el peligroso.\n\nTrátalo bien. Invítalo a un café. Lo que sabe no tiene precio.\n\n¿Con qué número has amanecido?\n\n#añonuevo #resaca #nochevieja #amigos #socialperks",
+  "caption": "5 propósitos que puedes cumplir hoy mismo\n\nLos propósitos grandes pueden esperar al lunes. Estos cinco caben en el día de hoy, con sueño y todo.\n\nEmpieza por el vaso de agua.\n\n¿A quién le toca fregar en tu casa?\n\n#añonuevo #propositos #1deenero #planes #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/23495695/pexels-photo-23495695.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/3419651/pexels-photo-3419651.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5716200/pexels-photo-5716200.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8526713/pexels-photo-8526713.jpeg?auto=compress&w=1600#crop=0.4,0.2,1,1",
-    "https://images.pexels.com/photos/4047832/pexels-photo-4047832.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/12176606/pexels-photo-12176606.jpeg?auto=compress&w=1600#crop=0,0.12,1,0.953",
+    "https://images.pexels.com/photos/6443432/pexels-photo-6443432.jpeg?auto=compress&w=1600#crop=0.12,0,0.653,1",
+    "https://images.pexels.com/photos/4499400/pexels-photo-4499400.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/41579470/pexels-photo-41579470.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6443380/pexels-photo-6443380.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/6940881/pexels-photo-6940881.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.86",
+    "https://images.pexels.com/photos/19417000/pexels-photo-19417000.jpeg?auto=compress&w=1600#crop=0,0.167,1,1"
   ],
-  "photo_credits": "Pexels, photos 23495695, 3419651, 5716200, 8526713, 4047832 (Pexels licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 4,
-  "format": 5,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "1. Se acuerda de todo. Da miedo.",
-    "2. Pregunta: «¿cómo volví a casa?»",
-    "3. No contesta hasta el día 3."
+    [
+      "Bebe un vaso de agua.",
+      "Primer propósito del año: hecho."
+    ],
+    [
+      "Da las gracias a quien recogió anoche.",
+      "O friega tú lo que queda."
+    ],
+    [
+      "Sal a dar una vuelta.",
+      "Diez minutos también cuentan."
+    ],
+    [
+      "Contesta a los que te felicitaron.",
+      "A las doce no había cobertura. Ahora sí."
+    ],
+    [
+      "Acuéstate antes de las once.",
+      "Nadie te espera."
+    ]
   ],
+  "gives": "Has five resolutions that can really be finished today, without waiting for Monday.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

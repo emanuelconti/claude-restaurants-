@@ -1,33 +1,58 @@
 {
-  "title": "A robot spent New Year's Day with a snowman.",
+  "title": "January belongs to robots: 5 dates",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "A robot spent New Year's Day with a snowman.\n\nThe robot is New Horizons. The snowman is Arrokoth, 36 km tall, the most distant thing a spacecraft has ever visited. The flyby was at 00:33 in Maryland, right after the toast.\n\nThe colours are real, a bit stronger than your eyes would see.\n\nBest place you ever were on 1 January?\n\nSource: NASA, New Horizons.\n\n#newhorizons #space #nasa #robotics #newyearsday",
+  "caption": "January belongs to robots: 5 dates\n\nIt is the month when nobody wants to go to work. They did.\n\nThe last date is our favourite: a word from a Czech play, and we still use it for everything with a motor.\n\nWhich January date is missing here?\n\nSources: NASA/JPL; ESA; MIT Press Reader.\n\nPhotos: NASA/JPL, NASA/JHUAPL/SwRI, ESA/NASA/JPL/University of Arizona.\n\n#space #robots #nasa #history #robotics",
   "photo_sources": [
-    "editorial/sources/2027-01-01/arrokoth-1.jpg#crop=0.1,0,0.9,1",
-    "editorial/sources/2027-01-01/arrokoth-2.jpg",
-    "https://images-assets.nasa.gov/image/NHQ201901010015/NHQ201901010015~large.jpg",
-    "https://images-assets.nasa.gov/image/NHQ201901010010/NHQ201901010010~large.jpg",
-    "https://images-assets.nasa.gov/image/NHQ201901010002/NHQ201901010002~large.jpg"
+    "https://images-assets.nasa.gov/image/PIA04928/PIA04928~large.jpg#crop=0,0.05,1,0.969",
+    "editorial/sources/2027-01-01/arrokoth-1.jpg#crop=0.2,0,0.7625,1",
+    "https://images-assets.nasa.gov/image/PIA05040/PIA05040~orig.jpg#crop=0.1,0,0.9,1",
+    "https://images-assets.nasa.gov/image/PIA08113/PIA08113~large.jpg#crop=0.4,0,0.9775,1",
+    "https://images-assets.nasa.gov/image/PIA00346/PIA00346~orig.jpg",
+    "https://images.pexels.com/photos/13331292/pexels-photo-13331292.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images-assets.nasa.gov/image/PIA21120/PIA21120~orig.jpg#crop=0.2,0,0.8256,1"
   ],
-  "photo_credits": "NASA/JHUAPL/SwRI; NASA/Bill Ingalls: Arrokoth, NHQ201901010015, NHQ201901010010, NHQ201901010002 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA/JPL, NASA/JHUAPL/SwRI, ESA/NASA/JPL/University of Arizona (NASA media); Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 3,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "1 January 2019. 6.6 billion kilometres away.",
-    "Mission control waited for one signal.",
-    "Everyone else wore a party hat."
+    [
+      "Arrokoth, 1 January 2019.",
+      "New Horizons passes the farthest world ever visited."
+    ],
+    [
+      "Spirit, 4 January 2004.",
+      "It lands on Mars for 90 days. It works for six years."
+    ],
+    [
+      "Titan, 14 January 2005.",
+      "The farthest landing ever. Huygens saw this on the way down."
+    ],
+    [
+      "Uranus, 24 January 1986.",
+      "Voyager 2 flies past. Nobody has been back."
+    ],
+    [
+      "“Robot”, 25 January 1921.",
+      "A play opens in Prague. The word never leaves."
+    ]
   ],
+  "gives": "Knows five January dates that changed what robots can do, from Prague in 1921 to the edge of the solar system.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA, New Horizons"
+    "NASA/JPL",
+    "ESA",
+    "MIT Press Reader"
   ]
 }
