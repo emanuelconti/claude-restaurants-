@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T20:06:01+00:00",
+ "written": "2026-12-24T20:52:46+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -572,9 +572,9 @@
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 31,
-    "total": 17,
+    "total": 19,
     "median": 0,
-    "at_zero": 25,
+    "at_zero": 24,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -585,19 +585,19 @@
       "layout": "footage"
      },
      {
+      "title": "Nadie te cuenta esto de la cena de Navidad",
+      "score": 2,
+      "url": "https://www.instagram.com/p/DhTddbDjSQG/",
+      "id": "sp-2026-12-23-7",
+      "format": 7,
+      "layout": "punch"
+     },
+     {
       "title": "3 signs you found a real Barcelona bar",
       "score": 1,
       "url": "https://www.instagram.com/p/DhQ1qkjjbwH/",
       "id": "sp-2026-12-22-6",
       "format": 14,
-      "layout": "punch"
-     },
-     {
-      "title": "Opinión impopular: las rondas se pagan por turnos",
-      "score": 1,
-      "url": "https://www.instagram.com/p/DhTY88WjWM9/",
-      "id": "sp-2026-12-23-4",
-      "format": 1,
       "layout": "punch"
      }
     ],
@@ -613,7 +613,7 @@
       "name": "carousel",
       "posts": 17,
       "median": 0,
-      "best": 1,
+      "best": 2,
       "few_posts": false
      }
     ],
@@ -623,6 +623,13 @@
       "posts": 2,
       "median": 6.0,
       "best": 12,
+      "few_posts": true
+     },
+     {
+      "name": "7",
+      "posts": 3,
+      "median": 1,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -636,13 +643,6 @@
       "name": "14",
       "posts": 1,
       "median": 1,
-      "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "7",
-      "posts": 2,
-      "median": 0.5,
       "best": 1,
       "few_posts": true
      },
@@ -692,9 +692,9 @@
      },
      {
       "name": "punch",
-      "posts": 6,
-      "median": 0.0,
-      "best": 1,
+      "posts": 7,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -720,13 +720,20 @@
      },
      {
       "name": "other",
-      "posts": 9,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
     ],
     "hour": [
+     {
+      "name": "21",
+      "posts": 2,
+      "median": 1.0,
+      "best": 2,
+      "few_posts": true
+     },
      {
       "name": "16",
       "posts": 1,
@@ -794,13 +801,6 @@
       "name": "19",
       "posts": 1,
       "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "21",
-      "posts": 2,
-      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
