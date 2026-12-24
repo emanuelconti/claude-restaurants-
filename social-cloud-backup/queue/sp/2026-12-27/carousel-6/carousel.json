@@ -1,27 +1,54 @@
 {
-  "title": "POV: vuelves de casa de mamá",
+  "title": "5 preguntas para tu abuela antes de irte",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "POV: vuelves de casa de mamá\n\n«Llévate esto, que a mí me sobra.» Nunca le sobra. Lo hizo para ti.\n\n¿Cuántos te has traído este año?\n\nFotos (CC BY 2.0): scottnj; Jocelyn Saurini; 褒忠國中 雲端網; eatingeast.\n\n#madre #croquetas #navidad #vueltaacasa #socialperks",
+  "caption": "5 preguntas para tu abuela antes de irte\n\nMañana cada uno vuelve a su casa y las preguntas se quedan en la mesa.\n\nPon el móvil a grabar, haz una y no interrumpas. Dentro de unos años no la cambias por ningún regalo.\n\n¿Qué le preguntarías tú?\n\n#abuelas #familia #navidad #recuerdos #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/d0bdd50d65fad8ad.jpg#crop=0.07,0,0.58,1",
-    "editorial/sources/2026-12-27-holiday/0162547d90955919.jpg",
-    "editorial/sources/2026-12-27-holiday/023da766dc2f8fea.jpg",
-    "editorial/sources/2026-12-27-holiday/89920df7ff1d242c.jpg"
+    "https://images.pexels.com/photos/5585289/pexels-photo-5585289.jpeg?auto=compress&w=1600#crop=0.23,0,0.76,1",
+    "https://images.pexels.com/photos/8791256/pexels-photo-8791256.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8153963/pexels-photo-8153963.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/17450216/pexels-photo-17450216.png?auto=compress&w=1600#crop=0.2,0,0.73,1",
+    "https://images.pexels.com/photos/28941717/pexels-photo-28941717.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7653163/pexels-photo-7653163.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5638644/pexels-photo-5638644.jpeg?auto=compress&w=1600#crop=0.18,0,0.71,1"
   ],
-  "photo_credits": "scottnj (CC BY 2.0, https://www.flickr.com/photos/scottod/13408034714); Jocelyn Saurini (CC BY 2.0, https://www.flickr.com/photos/jnissa/8393534874); 褒忠國中 雲端網 (CC BY 2.0, https://www.flickr.com/photos/pcjh/15613997832); eatingeast (CC BY 2.0, https://www.flickr.com/photos/eatingeast/4943419634)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 6,
-  "format": 4,
+  "format": 15,
   "layout": "native",
+  "box": "bare",
   "points": [
-    "Una maleta de ida. Seis táperes de vuelta.",
-    "Dos son de croquetas. No se comparten."
+    [
+      "«¿Cómo os conocisteis?»",
+      "Hay una versión oficial. Pide la otra."
+    ],
+    [
+      "«¿Dónde quedabais a mi edad?»",
+      "Siempre sale un bar. A veces sigue abierto."
+    ],
+    [
+      "«¿Cuánto es un poco de harina?»",
+      "La receta no está escrita. Grábala cocinando."
+    ],
+    [
+      "«¿Quién sale en esta foto?»",
+      "Apunta los nombres detrás. Solo los sabe ella."
+    ],
+    [
+      "«¿Dónde te llevo a comer?»",
+      "Elige ella. Ponle fecha antes de irte."
+    ]
   ],
+  "gives": "Can start five conversations with a grandparent today and keep the answers.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

@@ -1,27 +1,57 @@
 {
-  "title": "One robot at home: cooks or cleans?",
+  "title": "Buying a home robot? Check 5 things first",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "One robot at home: cooks or cleans?\n\nYou can only have one. No 'both', no 'it also folds the laundry'.\n\nWhich one moves in?\n\nPhotos (CC BY 2.0): decor8 holly; Bill Holsinger-Robinson; Jessica Spengler.\n\n#robotics #robots #homerobot #physicalAI #tech",
+  "caption": "Buying a home robot? Check 5 things first\n\nSome home robots call a human for the hard chores: a person sees your kitchen through the robot's camera and moves its arms. The maker of NEO says it openly.\n\nNothing wrong with that. You just want to know before you pay.\n\nSources: Engadget; Axios, 10 December 2024.\n\n#robots #homerobot #smarthome #privacy #robotics",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/bd81ced89073ff3a.jpg",
-    "editorial/sources/2026-12-27-holiday/2f22c405533b82aa.jpg",
-    "editorial/sources/2026-12-27-holiday/b2cb55e6b9099a42.jpg",
-    "editorial/sources/2026-12-27-holiday/bd81ced89073ff3a.jpg"
+    "https://images.pexels.com/photos/8294758/pexels-photo-8294758.jpeg?auto=compress&w=1600#crop=0.1,0,0.63,1",
+    "https://images.pexels.com/photos/8294749/pexels-photo-8294749.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8294562/pexels-photo-8294562.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4195333/pexels-photo-4195333.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8294742/pexels-photo-8294742.jpeg?auto=compress&w=1600#crop=0.05,0,0.58,1",
+    "https://images.pexels.com/photos/6755075/pexels-photo-6755075.jpeg?auto=compress&w=1600#crop=0.25,0,0.78,1",
+    "https://images.pexels.com/photos/8294677/pexels-photo-8294677.jpeg?auto=compress&w=1600#crop=0.1,0,0.63,1"
   ],
-  "photo_credits": "decor8 holly (CC BY 2.0, https://www.flickr.com/photos/decor8/9100897664); Bill Holsinger-Robinson (CC BY 2.0, https://www.flickr.com/photos/billhr/3189998806); Jessica Spengler (CC BY 2.0, https://www.flickr.com/photos/wordridden/5336027413)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 3,
-  "format": 9,
-  "layout": "punch",
+  "format": 14,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "It cooks. You still do the dishes.",
-    "It cleans. Dinner is your problem."
+    [
+      "Who controls it?",
+      "On its own, or a person watching through its camera?"
+    ],
+    [
+      "What if the company closes?",
+      "In 2024 the maker of Moxie closed. Its robots needed the cloud."
+    ],
+    [
+      "How long does the battery last?",
+      "And how long it takes to charge."
+    ],
+    [
+      "Where do its pictures go?",
+      "It carries a camera through your bedroom."
+    ],
+    [
+      "Who repairs it?",
+      "In your country, in your language."
+    ]
   ],
-  "sources": []
+  "gives": "Can ask a seller five questions that separate a useful home robot from an expensive ornament.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": [
+    "Engadget",
+    "Axios, 10 December 2024"
+  ]
 }

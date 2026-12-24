@@ -1,28 +1,54 @@
 {
-  "title": "Send this to your favourite bar.",
+  "title": "5 free ways to help your favourite bar",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Send this to your favourite bar.\n\nYou know the place you take everybody to? You could give it as a present. Dinner for two, already paid, with their name on the ribbon.\n\nIf they can't sell it to you from a phone yet, send them this. Gently.\n\nWhich bar are you sending it to?\n\n#barcelona #madrid #localbusiness #friends #socialperks",
+  "caption": "5 free ways to help your favourite bar\n\nJanuary is the quiet month, and a bar remembers who came.\n\nPick one tonight. It takes less than a minute and costs nothing.\n\nWhich bar would you be sad to lose?\n\n#supportlocal #bars #barcelona #hospitality #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=1600&q=85",
-    "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=1600&q=85",
-    "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/en-cafe-closed.jpg#crop=0.0425,0,0.9575,0.643"
+    "https://images.pexels.com/photos/29783623/pexels-photo-29783623.jpeg?auto=compress&w=1600#crop=0.42,0,0.95,1",
+    "https://images.pexels.com/photos/2560311/pexels-photo-2560311.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/30774368/pexels-photo-30774368.png?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7683665/pexels-photo-7683665.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/24706252/pexels-photo-24706252.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/15010935/pexels-photo-15010935.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/16374109/pexels-photo-16374109.jpeg?auto=compress&w=1600#crop=0.4,0,0.93,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 8,
-  "format": 6,
+  "format": 15,
   "layout": "native",
   "box": "black",
   "points": [
-    "“I want to give my sister a dinner at yours.”",
-    "“Can I buy it from my sofa?”"
+    [
+      "Book, don't just turn up.",
+      "They buy food for the tables they expect."
+    ],
+    [
+      "Cancel when you can't come.",
+      "An empty table at nine doesn't fill itself."
+    ],
+    [
+      "Write the review while you're there.",
+      "Two lines and the name of the dish."
+    ],
+    [
+      "Go on a Tuesday.",
+      "Saturday fills itself. Tuesday needs you."
+    ],
+    [
+      "Tag them in the photo.",
+      "Your friends trust you more than an ad."
+    ]
   ],
+  "gives": "Can help a bar they love tonight without spending anything, in five concrete ways.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

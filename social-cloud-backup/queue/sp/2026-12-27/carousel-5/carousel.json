@@ -1,30 +1,60 @@
 {
-  "title": "Rate these leftovers from 1 to 10",
+  "title": "6 words that feed you well in Spain",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Rate these leftovers from 1 to 10\n\nCold food, warm kitchen, nobody watching.\n\nGive us three numbers from 1 to 10. And tell us what is still in your fridge.\n\nPhotos (CC BY 2.0): Lauren; jennifer wu; Dan Lacher; Carol VanHook.\n\n#leftovers #food #christmasfood #foodie #socialperks",
+  "caption": "6 words that feed you well in Spain\n\nSix words and you order like you live here.\n\nNo pointing at the next table, no menu with photos. Say them with a smile. Nobody minds the accent.\n\nWhich word would you add?\n\n#spain #spanishfood #tapas #traveltips #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/900f28f25f2196d9.jpg",
-    "editorial/sources/2026-12-27-holiday/494273e0745ae61b.jpg",
-    "editorial/sources/2026-12-27-holiday/219006a25d6cd3ab.jpg",
-    "editorial/sources/2026-12-27-holiday/b03f52312d83cb08.jpg",
-    "editorial/sources/2026-12-27-holiday/900f28f25f2196d9.jpg"
+    "https://images.pexels.com/photos/33389174/pexels-photo-33389174.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5530261/pexels-photo-5530261.jpeg?auto=compress&w=1600#crop=0.17,0,0.7,1",
+    "https://images.pexels.com/photos/30496793/pexels-photo-30496793.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/16774295/pexels-photo-16774295.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/30335673/pexels-photo-30335673.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/27176564/pexels-photo-27176564.jpeg?auto=compress&w=1600#crop=0.3,0,0.83,1",
+    "https://images.pexels.com/photos/6816369/pexels-photo-6816369.jpeg?auto=compress&w=1600#crop=0.3,0.125,1,1",
+    "https://images.pexels.com/photos/6605273/pexels-photo-6605273.jpeg?auto=compress&w=1600#crop=0.3,0,0.83,1"
   ],
-  "photo_credits": "Lauren (CC BY 2.0, https://www.flickr.com/photos/laurgasms/3063851467); jennifer wu (CC BY 2.0, https://www.flickr.com/photos/wippetywu/6241832792); Dan Lacher (CC BY 2.0, https://www.flickr.com/photos/journeyscoffee/18061765209); Carol VanHook (CC BY 2.0, https://flickr.com/97651299@N00/16175473916)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 5,
-  "format": 10,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Breakfast: cake. No regrets.",
-    "Cheese. Standing up. Fridge open.",
-    "Turkey soup. Again. Day three."
+    [
+      "Caña.",
+      "A small beer from the tap. Stays cold, so order twice."
+    ],
+    [
+      "Ración.",
+      "A full plate to share. A tapa is the small one."
+    ],
+    [
+      "Para compartir.",
+      "Say it and the plate lands in the middle."
+    ],
+    [
+      "Menú del día.",
+      "Starter, main and dessert at one price. Weekday lunch, usually."
+    ],
+    [
+      "Sobremesa.",
+      "The hour of talking after the last plate. The best part."
+    ],
+    [
+      "La cuenta, por favor.",
+      "The bill. It only comes when you ask for it."
+    ]
   ],
+  "gives": "Can order, share, linger and pay in a Spanish bar with six words.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

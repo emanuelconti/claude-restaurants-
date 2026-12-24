@@ -1,30 +1,54 @@
 {
-  "title": "Dime que eres camarero sin decir que eres camarero",
+  "title": "5 frases de camarero y qué quieren decir",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Dime que eres camarero sin decir que eres camarero\n\nMientras los demás brindábamos, alguien llevaba las copas.\n\nEtiqueta a tu camarero o camarera de siempre. Que lo lea hoy.\n\nFotos (CC BY 2.0): Andreas Pizsa; morganiseit; Bruce Harlick; franzconde; desomurchu archive gallery.\n\n#camarero #hosteleria #bares #navidad #socialperks",
+  "caption": "5 frases de camarero y qué quieren decir\n\nLlevan ocho horas de pie y aún te preguntan si está todo bien.\n\nSi entiendes lo que dicen, comes mejor y esperas menos.\n\nCamareros, ¿qué frase falta?\n\n#camareros #hosteleria #restaurantes #barcelona #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/3d24e7b23cb67a02.jpg",
-    "editorial/sources/2026-12-27-holiday/fe707a53f64f6fcb.jpg",
-    "editorial/sources/2026-12-27-holiday/10496727ba69cf8b.jpg",
-    "editorial/sources/2026-12-27-holiday/cdfabe5698718b25.jpg",
-    "editorial/sources/2026-12-27-holiday/9583e7789974cf13.jpg"
+    "https://images.pexels.com/photos/3801649/pexels-photo-3801649.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/30729159/pexels-photo-30729159.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3801701/pexels-photo-3801701.jpeg?auto=compress&w=1600#crop=0.1,0,0.63,1",
+    "https://images.pexels.com/photos/3801451/pexels-photo-3801451.jpeg?auto=compress&w=1600#crop=0.22,0,0.75,1",
+    "https://images.pexels.com/photos/15753262/pexels-photo-15753262.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8921574/pexels-photo-8921574.jpeg?auto=compress&w=1600#crop=0.27,0,0.8,1",
+    "https://images.pexels.com/photos/3769740/pexels-photo-3769740.jpeg?auto=compress&w=1600#crop=0.25,0,0.78,1"
   ],
-  "photo_credits": "Andreas Pizsa (CC BY 2.0, https://www.flickr.com/photos/butterseite/311941217); morganiseit (CC BY 2.0, https://www.flickr.com/photos/morganiseit/8609091626); Bruce Harlick (CC BY 2.0, https://www.flickr.com/photos/brucehh/228866314); franzconde (CC BY 2.0, https://www.flickr.com/photos/79928508@N00/4153918182); desomurchu archive gallery (CC BY 2.0, https://www.flickr.com/photos/35814052@N06/4731085670)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 2,
-  "format": 11,
+  "format": 14,
   "layout": "native",
+  "box": "black",
   "points": [
-    "En casa contestas «¡marchando!»",
-    "Oyes «cuando puedas» y ya estás corriendo.",
-    "Tu cena de Navidad fue el 26, de madrugada."
+    [
+      "«Ahora mismo voy.»",
+      "Te ha visto. Tiene tres mesas delante."
+    ],
+    [
+      "«¿Ya sabéis?»",
+      "Es su segunda vuelta. Pedid las bebidas y ganáis tiempo."
+    ],
+    [
+      "«Hoy tenemos fuera de carta…»",
+      "Ha llegado fresco. Pregunta el precio y pídelo."
+    ],
+    [
+      "«La cocina está a punto de cerrar.»",
+      "Si vas a pedir, pide todo ahora."
+    ],
+    [
+      "«¿Todo bien?»",
+      "Es el momento de decirlo, no después en una reseña."
+    ]
   ],
+  "gives": "Can read what a waiter is really saying and act on it: order in time, ask the price, complain at the right moment.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

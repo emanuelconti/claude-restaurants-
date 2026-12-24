@@ -1,34 +1,59 @@
 {
-  "title": "3 jobs robots do while you sleep",
+  "title": "5 jobs robots do while you sleep",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "3 jobs robots do while you sleep\n\nNo legs, no face, no dancing videos. Just work that gets done at night.\n\nSources: European Patent Office (Lely); Husqvarna (Carus Green); Ocado Group.\n\nPhotos (CC BY 2.0): Sean MacEntee; Jeremy Couture; OliBac; francois schnell; Jeffrey Kontur.\n\n#robotics #robots #automation #didyouknow #tech",
+  "caption": "5 jobs robots do while you sleep\n\nCows, floors, shelves, stars and medicines. Somebody always had to stay awake for them.\n\nThe drones at IKEA work without anybody holding a remote.\n\nWhich night job should be next?\n\nSources: Ingka Group (IKEA); Avidbots; Aethon; University of Maryland Extension.\n\n#robots #automation #nightshift #drones #robotics",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/f312f2af6e9a8073.jpg",
-    "editorial/sources/2026-12-27-holiday/961378a112a51b1e.jpg",
-    "editorial/sources/2026-12-27-holiday/e320c049a67ea627.jpg",
-    "editorial/sources/2026-12-27-holiday/c47c7714bd8ac422.jpg",
-    "editorial/sources/2026-12-27-holiday/52b19056f17e1154.jpg"
+    "https://images.pexels.com/photos/4881678/pexels-photo-4881678.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4910769/pexels-photo-4910769.jpeg?auto=compress&w=1600#crop=0.24,0,0.77,1",
+    "https://images.pexels.com/photos/35254758/pexels-photo-35254758.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/38195854/pexels-photo-38195854.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/36054429/pexels-photo-36054429.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/18311941/pexels-photo-18311941.jpeg?auto=compress&w=1600#crop=0.23,0,0.76,1",
+    "https://images.pexels.com/photos/16816328/pexels-photo-16816328.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Sean MacEntee (CC BY 2.0, https://www.flickr.com/photos/smemon/16092175500); Jeremy Couture (CC BY 2.0, https://www.flickr.com/photos/jeremy-couture/4359518736); OliBac (CC BY 2.0, https://www.flickr.com/photos/olibac/2759571123); francois schnell (CC BY 2.0, https://www.flickr.com/photos/frenchy/4405090078); Jeffrey Kontur (CC BY 2.0, https://www.flickr.com/photos/jeff_kontur/15168365649)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 4,
   "format": 14,
   "layout": "native",
+  "box": "white",
   "points": [
-    "Milk cows, whenever the cow wants.",
-    "Mow golf courses before the first player.",
-    "Sort groceries, twenty-four hours a day."
+    [
+      "Milk the cows.",
+      "The cow walks in when she wants. Even at 3 a.m."
+    ],
+    [
+      "Scrub the airport floor.",
+      "Cincinnati's airport no longer closes at night. Robots help."
+    ],
+    [
+      "Count the boxes at IKEA.",
+      "Drones fly the aisles once the store has closed."
+    ],
+    [
+      "Watch the sky.",
+      "Some telescopes work a whole night with nobody there."
+    ],
+    [
+      "Carry the hospital's medicines.",
+      "A cart calls the lift and rolls down the corridor."
+    ]
   ],
+  "gives": "Can name five real jobs that robots already do at night, and where.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "European Patent Office (Lely)",
-    "Husqvarna (Carus Green)",
-    "Ocado Group"
+    "Ingka Group (IKEA)",
+    "Avidbots",
+    "Aethon",
+    "University of Maryland Extension"
   ]
 }
