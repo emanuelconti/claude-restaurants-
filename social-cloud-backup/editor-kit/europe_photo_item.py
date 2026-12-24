@@ -4,6 +4,7 @@
     python3 europe_photo_item.py check  spec.json ...            # every rule below, nothing written
     python3 europe_photo_item.py render spec.json ...            # checks, then the slides (nothing queued)
     python3 europe_photo_item.py queue  "what you looked at" spec.json ...   # after looking at every slide
+    python3 europe_photo_item.py replace "what you looked at" spec.json ...  # a queued post, not yet out, with a better one
     python3 europe_photo_item.py reel   "what you looked at" spec.json <folder with reel.mp4 and cover.jpg>
 
 "reel" queues a Reel made with videokit3d/clipreel.py: the post drawn from the same spec is its companion (never posted
@@ -13,7 +14,9 @@ optional "music". Slot 1 to 8. It measures the video, writes reel.json with the 
 spec.json, one post:
     {"brand": "sp", "date": "2026-12-22", "slot": 4, "format": 6, "layout": "native",
      "title": "No nos ha tocado el Gordo.",                       the hook, at most 9 words
-     "points": ["Pero a ti te toca pagar la cena."],              1 to 6 slides, at most 10 words each
+     "points": [["the thing", "why or how"], ...],                3 to 8 slides: the thing at most 10 words, the why 14
+     "gives": "what the reader can do after it, or the problem it solves",      (owner, 24 December: never an empty post)
+     "model": "the post with real numbers whose structure this follows",        our own title and count, or a public link
      "photos": ["https://images.pexels.com/photos/1/pexels-photo-1.jpeg", ...],   cover, one per point, last slide
      "cta": {"title": "¿A quién le toca hoy?", "line": "Mándaselo."},
      "body": "...", "tags": "#a #b", "sources": ["..."],
@@ -93,7 +96,7 @@ def recent_photos(brand, day, skip=None):
 
 
 def problems(spec, items, new=True):
-    from policy import daily_inventory_complete  # the day limit lives there; only its size is checked here
+    import content_review
     p = [f'{k} is missing' for k in ('brand', 'date', 'slot', 'format', 'title', 'points', 'photos', 'cta', 'body', 'tags', 'credits') if not spec.get(k)]
     if p:
         return p
@@ -108,24 +111,29 @@ def problems(spec, items, new=True):
         p.append('slot must be 1 to 20')
     if any(x['brand'] == b and x['title'].strip().lower() == spec['title'].strip().lower() and x['id'] != f'{b}-{day}-{slot}' for x in items):
         p.append('this account already used the title')
-    if spec['format'] not in range(1, 15):
-        p.append('format must be 1 to 14')
+    if spec['format'] not in range(1, 18):
+        p.append('format must be 1 to 17')
     if spec.get('layout', 'native') not in ('native', 'punch'):
         p.append('layout must be native or punch')
     if spec.get('box', 'white') not in ('white', 'black', 'bare') or '|' in spec['title']:
         p.append('box must be white, black or bare, and the title has no "|"')
     if words(spec['title']) > 9:
         p.append(f"title has {words(spec['title'])} words, at most 9")
-    p += [f'point {i} has {words(t)} words, at most 10' for i, t in enumerate(spec['points'], 1) if words(t) > 10]
-    if not 1 <= len(spec['points']) <= 6 or len(spec['photos']) != len(spec['points']) + 2:
-        p.append('1 to 6 points, and one photo for the cover, for each point and for the last slide')
+    head = lambda x: x if isinstance(x, str) else x[0]
+    if any(not isinstance(x, str) and (len(x) != 2 or spec.get('layout', 'native') != 'native') for x in spec['points']):
+        return p + ['a point is one line, or ["the thing", "why or how"] with layout native']
+    p += [f'point {i} has {words(head(t))} words, at most 10' for i, t in enumerate(spec['points'], 1) if words(head(t)) > 10]
+    if day >= content_review.USEFUL_FROM and not spec.get('voice'):  # a Reel's companion is never posted on its own
+        p += content_review.useful_problems(spec)
+    if not 1 <= len(spec['points']) <= 8 or len(spec['photos']) != len(spec['points']) + 2:
+        p.append('1 to 8 points, and one photo for the cover, for each point and for the last slide')
     tags = spec['tags'].split()
     if not (1 <= len(tags) <= 5 and all(t.startswith('#') for t in tags)):
         p.append('1 to 5 hashtags')
     text = caption(spec)
     if words(text.rsplit('\n\n', 1)[0]) > 70:
         p.append(f"caption has {words(text.rsplit(chr(10) * 2, 1)[0])} words before the hashtags, at most 70")
-    everything = ' '.join([text, *spec['points'], spec['cta']['title'], spec['cta']['line']])
+    everything = ' '.join([text, *map(content_review.point_text, spec['points']), spec['cta']['title'], spec['cta']['line']])
     if re.search('[\u2013\u2014]|&(amp|#\\d+|quot);', everything):
         p.append('no dashes and no HTML codes in the words')
     for s in spec['photos']:
@@ -151,7 +159,8 @@ def render(spec):
     path = out / 'carousel.json'
     meta = json.loads(path.read_text(encoding='utf-8'))
     meta.update(date=spec['date'], slot=spec['slot'], format=spec['format'], layout=spec.get('layout', 'native'), box=spec.get('box', 'white'),
-                points=[pc.spoken(x) for x in spec['points']], photo_sources=spec['photos'], sources=spec.get('sources', []))
+                points=[pc.spoken(x) if isinstance(x, str) else [pc.spoken(y) for y in x] for x in spec['points']],
+                gives=spec.get('gives', ''), model=spec.get('model', ''), photo_sources=spec['photos'], sources=spec.get('sources', []))
     path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     return out
 
@@ -167,6 +176,28 @@ def queue(specs, qa):
         items.append(dict(id=f"{spec['brand']}-{spec['date']}-{spec['slot']}", brand=spec['brand'], date=spec['date'], slot=spec['slot'],
                           title=spec['title'], folder=str(out.relative_to(ROOT)), sha256=files, qa=qa, market_timezone=ZONE[spec['brand']]))
     path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + tail, encoding='utf-8')
+
+
+def published(item_id):
+    state = ROOT / 'state.json'
+    return state.exists() and any(k.split(':')[0] == item_id for k in json.loads(state.read_text(encoding='utf-8')))
+
+
+def replace(specs, qa):
+    """The same slot with a better post: render first, look at every slide, then this. The day keeps its number of posts."""
+    path = ROOT / 'queue.json'
+    raw = path.read_text(encoding='utf-8')
+    items = json.loads(raw)
+    for spec in specs:
+        me = f"{spec['brand']}-{spec['date']}-{spec['slot']}"
+        item = next((x for x in items if x['id'] == me), None)
+        assert item and item.get('kind') != 'reel', f'{me} is not a queued carousel'
+        assert not published(me), f'{me} is already out: a published post is not changed'
+        out = folder(spec)
+        files = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.suffix in ('.jpg', '.json')}
+        assert len(files) == len(spec['points']) + 3 and json.loads((out / 'carousel.json').read_text(encoding='utf-8'))['title'] == spec['title'], f'{out}: render it first'
+        item.update(title=spec['title'], sha256=files, qa=f"Replaces {item['title']!r} (owner, 24 December 2026: posts that give something). {qa}")
+    path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
 
 
 def reel_meta(spec, seconds):
@@ -202,10 +233,11 @@ def queue_reel(spec, source, qa):
 
 
 def main(argv):
-    if len(argv) < 2 or argv[0] not in ('check', 'render', 'queue', 'reel'):
+    if len(argv) < 2 or argv[0] not in ('check', 'render', 'queue', 'replace', 'reel'):
         sys.exit(__doc__)
-    what, qa, files = argv[0], argv[1] if argv[0] in ('queue', 'reel') else '', argv[2:] if argv[0] in ('queue', 'reel') else argv[1:]
-    if what in ('queue', 'reel') and (len(qa) < 40 or not files):
+    said = argv[0] in ('queue', 'replace', 'reel')
+    what, qa, files = argv[0], argv[1] if said else '', argv[2:] if said else argv[1:]
+    if said and (len(qa) < 40 or not files):
         sys.exit('say what you looked at (40 characters at least), then the spec files')
     if what == 'reel':
         if len(files) != 2:
@@ -214,7 +246,11 @@ def main(argv):
     specs, items, bad = [json.loads(Path(f).read_text(encoding='utf-8')) for f in files], json.loads((ROOT / 'queue.json').read_text(encoding='utf-8')), False
     seen = {}
     for f, spec in zip(files, specs):
-        issues = problems(spec, items)
+        me = f"{spec.get('brand')}-{spec.get('date')}-{spec.get('slot')}"
+        swap = what in ('check', 'render', 'replace') and not spec.get('voice') and any(x['id'] == me and x.get('kind') != 'reel' for x in items)
+        issues = problems(spec, items, new=not swap) + ([f'{me} is already out'] if swap and published(me) else [])
+        if swap and what != 'replace':
+            print(f'{me} is queued: this draws over it, finish with "replace"')
         for k in dict.fromkeys(map(photo_key, spec.get('photos', []))):
             if (spec.get('brand'), k) in seen:
                 issues.append(f"photo {k} is also in {seen[spec['brand'], k]}")
@@ -231,6 +267,9 @@ def main(argv):
     if what == 'queue':
         queue(specs, qa)
         print(f'{len(specs)} queued')
+    if what == 'replace':
+        replace(specs, qa)
+        print(f'{len(specs)} replaced')
     if what == 'reel':
         queue_reel(specs[0], source, qa)
         print('Reel queued:', f"{specs[0]['brand']}-{specs[0]['date']}-{specs[0]['slot']}")

@@ -11,7 +11,10 @@ import photo_carousel as P  # noqa: E402
 
 PX = 'https://images.pexels.com/photos/{0}/pexels-photo-{0}.jpeg?w=1800'
 GOOD = dict(brand='sp', date='2099-01-10', slot=3, format=6, layout='native', title='No nos ha tocado el Gordo.',
-            points=['Pero a ti te toca pagar la cena.'], photos=[PX.format(n) for n in (1, 2, 3)],
+            points=[['Paga el que menos pidió.', 'Así nadie calcula el postre.'], ['Paga el último en llegar.', 'La próxima vez llega a tiempo.'],
+                    ['Paga quien eligió el sitio.', 'Y el mes que viene elige otro.']],
+            gives='Three fair ways to decide who pays tonight.', model='3 signs you found a real Barcelona bar, best SP carousel',
+            photos=[PX.format(n) for n in (1, 2, 3, 4, 5)],
             cta=dict(title='¿A quién le toca hoy?', line='Mándaselo.'), body='El décimo no ha salido. La cuenta sí.',
             tags='#amigos #barcelona', credits=[dict(by='Pexels, photo 1', license='Pexels licence')])
 
@@ -27,13 +30,41 @@ class Rules(unittest.TestCase):
 
     def test_too_many_words_dashes_and_html_codes_are_refused(self):
         self.assertIn('title has 10 words', self.issues(title='uno dos tres cuatro cinco seis siete ocho nueve diez'))
-        self.assertIn('point 1 has 11 words', self.issues(points=['a b c d e f g h i j k']))
+        self.assertIn('point 1 has 11 words', self.issues(points=['a b c d e f g h i j k'] + GOOD['points'][1:]))
         self.assertIn('caption has', self.issues(body='palabra ' * 70))
         self.assertIn('no dashes', self.issues(body='Uno \u2014 dos.'))
         self.assertIn('no dashes', self.issues(body='Pan &amp; vino.'))
 
+    def test_a_post_that_gives_nothing_is_refused(self):
+        self.assertIn('1 points', self.issues(points=['Mira el móvil.'], photos=GOOD['photos'][:3]))
+        self.assertIn('point 1 says nothing', self.issues(points=['Mira el móvil.'] + GOOD['points'][1:]))
+        self.assertIn('promises 5, the post has 3', self.issues(title='5 formas de pagar la cena'))
+        self.assertIn('"gives" is missing', self.issues(gives=''))
+        self.assertIn('"model" is missing', self.issues(model=''))
+        self.assertEqual(self.issues(points=['Una sola línea.'], photos=GOOD['photos'][:3], voice='recording'), '')  # a Reel's companion
+
+    def test_eight_points_fit_in_the_ten_slides_instagram_takes(self):
+        many = dict(points=[['La cosa número tal.', 'Y el porqué.']] * 8, photos=[PX.format(n) for n in range(1, 11)])
+        self.assertEqual(self.issues(title='8 señales de un bar bueno', **many), '')
+        self.assertIn('1 to 8 points', self.issues(points=many['points'] + many['points'][:1], photos=[PX.format(n) for n in range(1, 12)]))
+
+    def test_replace_keeps_the_slot_and_never_touches_a_published_post(self):
+        with tempfile.TemporaryDirectory() as t, patch.object(E, 'ROOT', Path(t)):
+            root, out = Path(t), Path(t) / 'queue/sp/2099-01-10/carousel-3'
+            out.mkdir(parents=True)
+            for n in range(1, 6):
+                (out / f'slide-0{n}.jpg').write_text(str(n))
+            (out / 'carousel.json').write_text(json.dumps({'title': GOOD['title']}))
+            (root / 'queue.json').write_text(json.dumps([dict(id='sp-2099-01-10-3', brand='sp', date='2099-01-10', slot=3, title='Vieja', qa='x', sha256={})]))
+            E.replace([GOOD], 'looked at')
+            item, = json.loads((root / 'queue.json').read_text())
+            self.assertEqual((item['id'], item['slot'], item['title'], len(item['sha256'])), ('sp-2099-01-10-3', 3, GOOD['title'], 6))
+            (root / 'state.json').write_text(json.dumps({'sp-2099-01-10-3:ig': 'success'}))
+            with self.assertRaises(AssertionError):
+                E.replace([GOOD], 'looked at')
+
     def test_sources_and_reuse(self):
-        self.assertIn('not a source', self.issues(photos=['https://example.com/a.jpg', PX.format(2), PX.format(3)]))
+        self.assertIn('not a source', self.issues(photos=['https://example.com/a.jpg', *GOOD['photos'][1:]]))
         self.assertIn('already in sp', self.issues(shown={'2': '2099-01-02/carousel-1'}))
         self.assertEqual(E.photo_key(PX.format(77) + '#crop=0,0,1,0.5'), '77')
         self.assertEqual(E.photo_key('https://images-assets.nasa.gov/image/PIA06739/PIA06739~orig.jpg'), 'pia06739')
@@ -81,7 +112,7 @@ class Reels(unittest.TestCase):
             root = Path(root)
             comp, made = root / 'queue/sp/2099-01-10/carousel-3', root / 'made'
             comp.mkdir(parents=True), made.mkdir()
-            for n in ('carousel.json', 'slide-01.jpg', 'slide-02.jpg', 'slide-03.jpg'):
+            for n in ('carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))):
                 (comp / n).write_text('x')
             (made / 'reel.mp4').write_text('video')
             Image.new('RGB', (1080, 1920)).save(made / 'cover.jpg')
@@ -92,7 +123,7 @@ class Reels(unittest.TestCase):
                     E.queue_reel(dict(spec, slot=9), made, 'x')
             item = json.loads((root / 'queue.json').read_text())[0]
             self.assertEqual((item['id'], item['kind'], item['reel_dir'], sorted(item['reel_sha256'])), ('sp-2099-01-10-3', 'reel', 'reel-3', ['cover.jpg', 'reel.json', 'reel.mp4']))
-            self.assertEqual(len(item['sha256']), 4)
+            self.assertEqual(len(item['sha256']), 6)
             self.assertIn('12.0 s', item['reel_qa'])
 
 
@@ -124,7 +155,7 @@ class NativeLook(unittest.TestCase):
             (root / 'queue.json').write_text('[\n  {\n    "id": "x"\n  }\n]')
             out = root / 'queue/sp/2099-01-10/carousel-3'
             out.mkdir(parents=True)
-            for n in ('slide-01.jpg', 'slide-02.jpg', 'slide-03.jpg', 'carousel.json'):
+            for n in (*(f'slide-0{k}.jpg' for k in range(1, 6)), 'carousel.json'):
                 (out / n).write_text(n)
             with patch.object(E, 'ROOT', root):
                 E.queue([GOOD], 'Every slide looked at on a contact sheet, words and crops checked.')
@@ -132,7 +163,7 @@ class NativeLook(unittest.TestCase):
             item = json.loads(raw)[1]
             self.assertFalse(raw.endswith('\n'))
             self.assertEqual((item['id'], sorted(item['sha256']), item['market_timezone']),
-                             ('sp-2099-01-10-3', ['carousel.json', 'slide-01.jpg', 'slide-02.jpg', 'slide-03.jpg'], 'Europe/Madrid'))
+                             ('sp-2099-01-10-3', ['carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))], 'Europe/Madrid'))
 
 
 if __name__ == '__main__':

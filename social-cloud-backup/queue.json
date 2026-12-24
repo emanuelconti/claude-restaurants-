@@ -24145,14 +24145,18 @@
     "brand": "sp",
     "date": "2026-12-25",
     "slot": 6,
-    "title": "¿Mañana sofá o caña? Sin excusas.",
+    "title": "5 señales de que has elegido buen sitio",
     "folder": "queue/sp/2026-12-25/carousel-6",
-    "qa": "Photo-led, editor-kit/viral_item.py. Every slide viewed on contact sheets on 22 December 2026: words whole, contrast, crop, photo matches the line, mark and handle. Real photos, no AI pictures.",
+    "qa": "Replaces '¿Mañana sofá o caña? Sin excusas.' (owner, 24 December 2026: posts that give something). All seven slides looked at on a contact sheet: words readable, each photo fits its line, handle clear.",
     "sha256": {
-      "carousel.json": "dd6180c97af52a1e37bba25b877b94536366f4dccf521c862ef50cead3290db3",
-      "slide-01.jpg": "a331e785c3e87db1c78bf70b0a2fa4a2f3eff8c75cb21866fb630872c099b6f6",
-      "slide-02.jpg": "0a9f1ccdb20bc075a65a49eab3d19656660d242bbf8bd1493bacf3733b11468d",
-      "slide-03.jpg": "0e4b87c2cba73052a6e3d65d048bf4512c0867712b007dfe1f3028486465e0ef"
+      "carousel.json": "6ae75872538396f6fcecb6d1d22051fd2235e2811ab07a60f9f79c5175ddb83a",
+      "slide-01.jpg": "f8e769c0072d8838b6d57257f51e1c0140cfe94bdb8900f5e8529eac52f6a6ee",
+      "slide-02.jpg": "f8021f6241c0685d76bb550e10bec9c282d2ca584f937d215e690738f0a2dd81",
+      "slide-03.jpg": "4a7dd93af70224426e5be25937867075bfb7628b187ed64e8b6f749ea40fdba2",
+      "slide-04.jpg": "93b94fa77f554fbfe3d2809ada021177bc5e6acf13a784ac8202c6fe14222a46",
+      "slide-05.jpg": "c01da4412534523430d489780769d8e1ba39e1c6f802b91704639bcb16292b0d",
+      "slide-06.jpg": "cb2bbfebb93cec1ba82971a2c38cd708044549dc911f6c3f1af456cd963a2c59",
+      "slide-07.jpg": "4ab1dd73911b809330eaa65fd0152430be6946be1d558c893ff9f16d80b812c6"
     }
   },
   {
@@ -24272,15 +24276,20 @@
     "brand": "gms",
     "date": "2026-12-25",
     "slot": 10,
-    "title": "Red flag: friends who only text in December.",
+    "title": "5 texts to send after months of silence",
     "folder": "queue/gms/2026-12-25/carousel-10",
     "sha256": {
-      "carousel.json": "2bb03b9ea2c23ae47fc54e3be22f986971d7fe186247a0888e4157fc73edf083",
-      "slide-01.jpg": "82d9913a8812c71f44a9bd3aa0113398881ff35f3731035e31126ed733a4e56c",
-      "slide-02.jpg": "403fd03dde8a21fe8c73e2912e4dd478109faf4f48ecf4c6f15f5af01caed47f",
-      "tiktok.mp4": "42a4f29e87033ed10ef4bd6d3edbf3281450011fedd9855b5090642d73e64a90"
+      "carousel.json": "213f074285d2e62e3d5a7822f500b826c56ddbe198352e4daf0b200f6d41b85e",
+      "slide-01.jpg": "e1f8a0e16b9865e4223233848ec37365d217808d5858c3571c02ee38f3599a30",
+      "slide-02.jpg": "89dbf69b7acd516bf178db50416e98ecebfbabab598707ba5eeaf156d8177c75",
+      "slide-03.jpg": "2d5bb6abe6566ac48e09d60871885081ed20a3698244e8a5f8a4c9c640a76069",
+      "slide-04.jpg": "53250f72ff7ba58017ece407d25f59c0a66587934f1ac2196cbbb4e3dda2e01a",
+      "slide-05.jpg": "1eea74e80d29f68581749cfdd1e7ed3421d67503c43269f361ae6882ba6af9bc",
+      "slide-06.jpg": "e1104096adcf3af8198268240b10c17922561fe57db5e428bc22ce00f7f0b6ec",
+      "slide-07.jpg": "9b724ff4fdac3aa833ba632c40884cbb2f554ee9a9c7a65173965c56cad18e6e",
+      "tiktok.mp4": "55fd0b9a09618efd3da31fdd999fb684f2bb51c931dc784c7b78451dfe27611f"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-10.json; cards you-are-not-alone-3. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred. Redrawn 2026-12-22 15:51 UTC, cards you-are-not-alone-2, you-are-not-alone-2: Photo changed so the burgundy sunset hoodie is not shown three days in a row; both slides and a film frame viewed on 22 December 2026, words and print whole.",
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-25-10.json; cards you-are-not-alone-3. Both slides and the first frame of the 9:16 film viewed on a contact sheet on 22 December 2026: hook and printed message whole, card centred. Redrawn 2026-12-22 15:51 UTC, cards you-are-not-alone-2, you-are-not-alone-2: Photo changed so the burgundy sunset hoodie is not shown three days in a row; both slides and a film frame viewed on 22 December 2026, words and print whole. Redrawn 2026-12-24 14:58 UTC, cards you-are-not-alone-2, you-are-not-alone-2#crop=0.05,0.05,0.95,0.8, you-are-not-alone-2#crop=0.1,0.15,0.9,0.9, you-are-not-alone-2#crop=0.05,0.2,0.95,0.95, you-are-not-alone-2#crop=0.04,0.12,0.96,0.97, you-are-not-alone-2#crop=0.05,0.1,0.85,0.85, you-are-not-alone-2: Rule of 24 December: one line and its answer became five texts to copy. All seven slides and the video looked at on contact sheets, print readable on every slide.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 3
   },

@@ -6,9 +6,15 @@ Every new Reel and carousel of every brand (GMS, SocialPerks, Sowld) uses ONE of
 written in the brand's language. These are formats that already travel on Reels/TikTok/Shorts; we copy the
 structure, never someone else's words, video or photos.
 
+## Carousels give something (owner, 24 December 2026; top block of `SOCIAL_MARKET_RULES.md`)
+- Carousels use formats 2, 3, 8, 12, 13, 14, 15, 16 or 17, with 3 to 8 points (GMS 3 to 5) that a stranger would save. The joke formats (1, 4, 5, 6, 7, 9, 10, 11) are for Reels, or need real points under them.
+- A point is the thing, then why or what to do: `["The menu has 12 dishes, not 80.", "A short menu means the food moves."]`.
+- `"gives"`: what the reader can do after it. `"model"`: the post with real numbers whose structure it follows.
+- Wrong: "Tell me you overate without telling me." with one line and a stock photo. Right: `sp-2026-12-25-6` "5 señales de que has elegido buen sitio" and `gms-2026-12-25-10` "5 texts to send after months of silence", made on 24 December as models.
+
 ## Hard limits (checked by `content_review.wordy_issues` in `controller.py --validate`, from 22 December)
 - Title / hook: at most 9 words. Readable in 1 second. Ideally 4-7.
-- Each slide or on-screen line: at most 10 words. One idea per slide.
+- Each slide or on-screen line: at most 10 words, plus at most 14 for the why under it. One idea per slide.
 - Caption: at most 70 words before the hashtags. First line = the hook again or a question.
 - Reel: the hook is on screen in the first second, big; 7-15 s total is best; a twist or payoff at the end.
 - Words a 12-year-old understands. No jargon, no "leverage", no long explanations.
@@ -29,7 +35,10 @@ structure, never someone else's words, video or photos.
 | 11 | Tell me without telling me | "Tell me you're {X} without telling me" | community replies |
 | 12 | Story with a twist | "{Surprising fact in 6 words}" then the twist | watch to the end |
 | 13 | Before / after | "{Thing} before vs after {change}" | visual payoff |
-| 14 | Countdown | "3 signs {surprising conclusion}" (3 max) | completion |
+| 14 | Signs | "8 signs {surprising conclusion}" (5 to 8, the best one last) | save, completion |
+| 15 | Things that | "5 things {people do / to say / to check} {when}" | save, send |
+| 16 | How to, in steps | "How to {result} in {n} steps" | save |
+| 17 | Mistakes | "6 mistakes {people} make {when}" and the fix on each slide | save, comments |
 
 Brand examples (models, write new ones every day):
 - GMS: "Unpopular opinion: 'no gifts' doesn't mean no gift." · "Send this to the friend who always checks on you." · "Green flags in a best friend:" · "Pick one hoodie. It says a lot." (photo grid 1-2-3)

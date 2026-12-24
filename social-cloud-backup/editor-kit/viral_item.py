@@ -73,8 +73,11 @@ def problems(batch):
         miss = [k for k in ('brand', 'date', 'slot', 'format', 'title', 'accent', 'points', 'photos', 'cta_title', 'body', 'tags') if k not in x]
         if miss:
             p.append(f'{me}: missing {miss}'); continue
-        if x['brand'] not in PILL or not 1 <= x['slot'] <= 8 or x['format'] not in range(1, 15):
-            p.append(f'{me}: brand, slot 1 to 8 or format 1 to 14 is wrong')
+        if x['brand'] not in PILL or not 1 <= x['slot'] <= 8 or x['format'] not in range(1, 18):
+            p.append(f'{me}: brand, slot 1 to 8 or format 1 to 17 is wrong')
+        import content_review
+        if x['date'] >= content_review.USEFUL_FROM:
+            p += [f'{me}: {i}' for i in content_review.useful_problems(x)]
         if any(q['id'] == me for q in queue) or me in slots:
             p.append(f'{me}: the slot is taken')
         slots.add(me)
@@ -123,7 +126,7 @@ def render(batch, sheet):
                       layout='punch', accent=x['accent'], caption=caption(x), credits=x.get('credits', ''),
                       cta=dict(title=x['cta_title'], line=x.get('cta_line', ''), pill=PILL[x['brand']])), str(f))
         meta = json.loads((f / 'carousel.json').read_text())
-        meta.update(date=x['date'], slot=x['slot'], points=x['points'], format=x['format'], layout='punch', accent=x['accent'],
+        meta.update(date=x['date'], slot=x['slot'], points=x['points'], format=x['format'], layout='punch', gives=x.get('gives', ''), model=x.get('model', ''), accent=x['accent'],
                     lang=x.get('lang', 'en'), sources=x.get('sources', []), photo_pages=x.get('photo_pages', []))
         (f / 'carousel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
         rows.append(sorted(f.glob('slide-*.jpg')))

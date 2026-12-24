@@ -11,7 +11,7 @@ spec.json: {"brand": "sowld|sp|gms", "title": "...", "points": [[heading, line, 
             "photos": [7 sources: Unsplash id "1544982560-63ad67a35c23" or an https URL or a local path],
             "cta": {"title": "...", "line": "...", "pill": "@handle"}, "caption": "...", "credits": "...",
             "layout": "classic" (default) | "punch" (one huge line over a full photo) | "native" (the words in white
-            boxes on the plain photo, like a caption typed in the app; "text_y" 0-1 or one per slide moves them; "box"
+            boxes on the plain photo, like a caption typed in the app; a point may be ["the thing", "why or how"], drawn numbered; "text_y" 0-1 or one per slide moves them; "box"
             white, black or bare changes the look from post to post; a "|" in the words starts a new line) |
             "bold" (few big words above the photo, no numbers) | "list" (the same, numbered) | "film" (the look of
             videokit3d/punchfilm.py: the words over the photo's own blurred colours, the whole photo as a card under
@@ -240,7 +240,7 @@ def glyph_issues(spec):
              (spec['cta']['title'], b['display']), (spec['cta']['line'], b['body']), (spec['cta']['pill'], b['body'])]
     for pt in spec['points']:
         if spec.get('layout') in ('punch', 'native', 'film'):
-            texts.append((pt if isinstance(pt, str) else pt[0], b['display']))
+            texts += [(pt, b['display'])] if isinstance(pt, str) else [(x, b['display']) for x in pt[:2]]
             continue
         heading, line, punch = pt
         texts += [(heading.upper() if b['upper'] else heading, b['display']), (line, b['body']), (punch, b['body'])]
@@ -439,6 +439,8 @@ def word_issues(spec):
             t = pt if isinstance(pt, str) else pt[0]
             if n(t) > MAX_WORDS['punch']:
                 issues.append(f'slide {i + 1} has {n(t)} words, at most {MAX_WORDS["punch"]}')
+            if spec.get('layout') == 'native' and not isinstance(pt, str) and n(pt[1]) > MAX_WORDS['line']:
+                issues.append(f'slide {i + 1}: the why has {n(pt[1])} words, at most {MAX_WORDS["line"]}')
         else:
             h, l, k = pt
             for text, key in ((h, 'heading'), (l, 'line'), (k, 'kicker')):
@@ -506,7 +508,7 @@ def text_boxes(img, lines, f, y, ink, paper, pad=(30, 14), radius=22):
 BOXES = {'white': ((14, 14, 18, 255), (255, 255, 255, 255)), 'black': ((255, 255, 255, 255), (12, 12, 16, 235)), 'bare': None}
 
 
-def slide_native(b, text, img, y=0.14, note='', size=84, box='white'):
+def slide_native(b, text, img, y=0.14, note='', size=84, box='white', note_lines=2):
     """Owner, 22 December 2026: posts die because they look machine-made. The plain photo, no brand frame, the words
     in white boxes as a person would type them in the app; the handle small at the bottom."""
     s = cover(img, W, H, 0.45)
@@ -520,7 +522,8 @@ def slide_native(b, text, img, y=0.14, note='', size=84, box='white'):
     asc, desc = f.getmetrics()
     tall = len(ls) * (asc + desc + 18) + 10
     if note:
-        fn, ln = fit(note, b['display'], 52, 40, W - 220, 2, 700)
+        fn, ln = fit(note, b['display'], 52, 40, W - 220, note_lines, 700)
+        ln = balanced(note, fn, len(ln), W - 220) if note_lines > 2 else ln
         tall += 24 + len(ln) * (sum(fn.getmetrics()) + 10) + 10
     top = min(max(int(y * H), 60), H - tall - 110)  # the words never reach the handle at the bottom
     if BOXES[box]:
@@ -569,7 +572,9 @@ def render(spec, out):
         ys = ys if isinstance(ys, list) else [ys] * len(imgs)
         box = spec.get('box', 'white')
         slides = [slide_native(b, spec['title'], imgs[0], ys[0], size=92, box=box)]
-        slides += [slide_native(b, pt if isinstance(pt, str) else pt[0], imgs[i], ys[i], box=box) for i, pt in enumerate(spec['points'], 1)]
+        # Owner, 24 December 2026: a point that gives something is [the thing, why or how]: number and thing big, the why under it.
+        slides += [slide_native(b, pt, imgs[i], ys[i], box=box) if isinstance(pt, str) else
+                   slide_native(b, f'{i}. {pt[0]}', imgs[i], ys[i], pt[1], box=box, note_lines=3) for i, pt in enumerate(spec['points'], 1)]
         slides.append(slide_native(b, spec['cta']['title'], imgs[-1], ys[-1], spec['cta']['line'], box=box))
         return save(slides, spec, out, layout)
     slides = [slide_cover(b, spec['title'], imgs[0], brand, accent)]

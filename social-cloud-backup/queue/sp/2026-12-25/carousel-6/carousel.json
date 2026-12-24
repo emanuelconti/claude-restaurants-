@@ -1,30 +1,60 @@
 {
-  "title": "¿Mañana sofá o caña? Sin excusas.",
+  "title": "5 señales de que has elegido buen sitio",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Mañana sofá o caña? Sin excusas.\n\nEl 26 se decide quién es quién.\n\n¿Sofá o caña?\n\n#planes #26dediciembre #amigos #bares #socialperks",
+  "caption": "5 señales de que has elegido buen sitio\n\nAntes de sentarte, mira estas cinco cosas. Se ven en un minuto y desde la puerta.\n\n¿Cuál te ha fallado alguna vez?\n\n#restaurantes #barcelona #dondecomer #planes #socialperks",
   "photo_sources": [
-    "1538688525198-9b88f6f53126",
-    "1536935338788-846bb9981813",
-    "1538688525198-9b88f6f53126"
+    "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1800",
+    "https://images.unsplash.com/photo-1442975631115-c4f7b05b8a2c?w=1800",
+    "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1800",
+    "https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1800",
+    "https://images.unsplash.com/photo-1659690402718-ea07d943fd42?w=1800",
+    "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1800",
+    "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1800"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Unsplash (Unsplash licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-25",
   "slot": 6,
   "points": [
-    "Tu grupo ya ha dicho 'caña'."
+    [
+      "La carta es corta.",
+      "Menos platos, más salida: lo fresco no espera."
+    ],
+    [
+      "Tres mesas han pedido lo mismo.",
+      "Es el plato de la casa. Pídelo sin mirar más."
+    ],
+    [
+      "La cocina está a la vista.",
+      "Quien te deja mirar cocina tranquilo."
+    ],
+    [
+      "Los platos vuelven limpios.",
+      "Mira las mesas que terminan: es la reseña más sincera."
+    ],
+    [
+      "Nadie pide la cuenta con prisa.",
+      "Si alargan la última copa, tú también lo harás."
+    ]
   ],
-  "format": 9,
-  "layout": "punch",
+  "format": 14,
+  "layout": "native",
   "accent": [
     "sofá",
     "caña"
   ],
   "lang": "es",
   "sources": [],
-  "photo_pages": []
+  "photo_pages": [],
+  "box": "white",
+  "gives": "Can tell from the door or the first five minutes whether a restaurant is worth staying in.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)"
 }
