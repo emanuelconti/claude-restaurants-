@@ -1,14 +1,14 @@
 {
- "written": "2026-12-24T01:59:40+00:00",
+ "written": "2026-12-24T02:51:42+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 25,
     "total": 4,
-    "median": 0.0,
-    "at_zero": 21,
+    "median": 0,
+    "at_zero": 22,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -54,8 +54,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 1,
-      "median": 2,
+      "posts": 2,
+      "median": 1.0,
       "best": 2,
       "few_posts": true
      },
@@ -91,8 +91,8 @@
      },
      {
       "name": "list",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -135,8 +135,8 @@
      },
      {
       "name": "10",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -276,9 +276,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 24,
-    "total": 37,
-    "median": 0.0,
+    "posts": 25,
+    "total": 40,
+    "median": 0,
     "at_zero": 15,
     "best": [
      {
@@ -309,8 +309,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 9,
       "few_posts": false
      },
@@ -324,14 +324,14 @@
     ],
     "format": [
      {
-      "name": "5",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
+      "name": "6",
+      "posts": 2,
+      "median": 1.5,
+      "best": 3,
       "few_posts": true
      },
      {
-      "name": "6",
+      "name": "5",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -339,6 +339,13 @@
      }
     ],
     "layout": [
+     {
+      "name": "list",
+      "posts": 2,
+      "median": 1.5,
+      "best": 3,
+      "few_posts": true
+     },
      {
       "name": "voicestory3d",
       "posts": 2,
@@ -366,13 +373,6 @@
       "median": 0,
       "best": 0,
       "few_posts": true
-     },
-     {
-      "name": "list",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
      }
     ],
     "hour": [
@@ -391,17 +391,17 @@
       "few_posts": true
      },
      {
+      "name": "10",
+      "posts": 4,
+      "median": 2.0,
+      "best": 6,
+      "few_posts": true
+     },
+     {
       "name": "13",
       "posts": 3,
       "median": 1,
       "best": 9,
-      "few_posts": true
-     },
-     {
-      "name": "10",
-      "posts": 3,
-      "median": 1,
-      "best": 6,
       "few_posts": true
      },
      {
