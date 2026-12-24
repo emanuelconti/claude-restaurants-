@@ -179,14 +179,14 @@ document.addEventListener('click',function(e){
 /* ---------- triptych: the style sheet ties it to the scroll (a view timeline). Where the browser has none, the same moves by script ---------- */
 (function(){
   var sec=document.querySelector('.sx-tri'); if(!sec||RM||tied('exit-crossing 0% exit-crossing 50%')) return;
-  var Lc=sec.querySelector('.sx-tri-l'), Rc=sec.querySelector('.sx-tri-r'), S=sec.querySelector('.sx-tri-shade'), Tx=sec.querySelector('.sx-tri-txt');
+  var pin=sec.querySelector('.sx-tri-pin'), Lc=sec.querySelector('.sx-tri-l'), Rc=sec.querySelector('.sx-tri-r'), S=sec.querySelector('.sx-tri-shade'), Tx=sec.querySelector('.sx-tri-txt'), Cp=sec.querySelector('.sx-tri-cap');
   var top=0, h=1, H=1, near=false, was=-1;
   function wave(x){ return .5-Math.cos(Math.PI*cl(x))/2; }
-  function measure(){ var r=sec.getBoundingClientRect(); H=screenH(); top=r.top+scrollY; h=r.height; }
+  function measure(){ var r=sec.getBoundingClientRect(); H=pin.offsetHeight; top=r.top+scrollY; h=r.height; }
   function upd(){ if(!near) return; var p=cl((scrollY-top)/Math.max(1,h-H)); if(p===was) return; was=p;
     var x=(100*wave((p-.03)/.57)).toFixed(2), t=wave((p-.5)/.22);
     Lc.style.transform='translate3d(-'+x+'%,0,0)'; Rc.style.transform='translate3d('+x+'%,0,0)';
-    S.style.opacity=cl((p-.36)/.3).toFixed(3); Tx.style.opacity=t.toFixed(3); Tx.style.transform='translate3d(0,calc(-50% + '+((1-t)*30).toFixed(1)+'px),0)'; }
+    S.style.opacity=cl((p-.36)/.3).toFixed(3); Cp.style.opacity=Tx.style.opacity=t.toFixed(3); Tx.style.transform='translate3d(0,calc(-50% + '+((1-t)*30).toFixed(1)+'px),0)'; }
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[es.length-1].isIntersecting; if(near){ measure(); upd(); } },{rootMargin:'50% 0px'}).observe(sec); else { near=true; measure(); }
   addEventListener('resize',function(){ if(near){ measure(); upd(); } });
   onScrollRaf(upd);

@@ -211,10 +211,10 @@ film = '''<section class="sx-film" id="film" aria-labelledby="sx-film-t">
 </section>''' % (PLAY, FILM_SAYS)
 
 # ---------------------------------------------------------------- pictures: our own renders, from the film's scene
-def pic(name, alt, w, h, phone=None, cls='', lazy=True, tag='s'):
-    """The AVIF and the WebP of a picture; phone=(w, h) when phones get their own crop, name-s (or name-p)."""
+def pic(name, alt, w, h, phone=None, cls='', lazy=True, tag='s', upto=899):
+    """The AVIF and the WebP of a picture; phone=(w, h) when phones get their own crop, name-s (or name-p), up to that width."""
     m = ''
-    if phone: m = ''.join('<source media="(max-width: 899px)" srcset="img/%s-%s.%s" type="image/%s" width="%d" height="%d">' % (name, tag, x, x, *phone) for x in ('avif', 'webp'))
+    if phone: m = ''.join('<source media="(max-width: %dpx)" srcset="img/%s-%s.%s" type="image/%s" width="%d" height="%d">' % (upto, name, tag, x, x, *phone) for x in ('avif', 'webp'))
     return '<picture>%s<source srcset="img/%s.avif" type="image/avif"><img src="img/%s.webp" alt="%s" width="%d" height="%d"%s%s decoding="async"></picture>' % (m, name, name, alt, w, h, ' class="%s"' % cls if cls else '', ' loading="lazy"' if lazy else '')
 def at(*ids):   # old addresses that people may have kept: they land on the section that took the place of theirs
     return ''.join('<span class="sx-at" id="%s"></span>' % i for i in ids)
@@ -240,15 +240,20 @@ gap = """<section class="sx-gap" id="thesis" aria-labelledby="sx-gap-t">
 # The middle picture is whole and never moves; the two at its sides lie on it, each with the black gap on its inner edge,
 # and slide out as the page scrolls. Nothing changes size, so no phone has to draw a picture again while it opens
 # (24 December 2026: the middle one used to grow, and an iPhone redrew it at every step).
+# The three are photographs, the only ones on the page besides the portraits, and the owner's choice (24 December 2026: with
+# the film's own renders it looked like the video again). photos.py cuts them; the line under them says what they are.
+# Their tall cuts are for a phone held upright (540 px, as in sx.css): a tablet and a phone on its side get the wide ones.
 tri = """<section class="sx-tri" id="system" aria-labelledby="sx-tri-t">%s
 <div class="sx-tri-pin">
 <figure class="sx-tri-col sx-tri-c">%s</figure>
 <figure class="sx-tri-col sx-tri-l">%s</figure>
 <figure class="sx-tri-col sx-tri-r">%s</figure>
 <div class="sx-tri-shade" aria-hidden="true"></div>
-<div class="sx-tri-txt"><p class="sx-eyebrow">How it learns</p><h2 class="sx-h2" id="sx-tri-t">It tips. It slips. It breaks. <em>That is the data.</em></h2></div>
+<div class="sx-tri-txt"><p class="sx-eyebrow">How it learns</p><h2 class="sx-h2" id="sx-tri-t">Nobody gets good at chess <em>by watching.</em></h2><p class="sx-p">You have to play, and sometimes lose. Sowld lets machines learn the physical world the same way.</p></div>
+<p class="sx-tri-cap">Stock photos, for illustration.</p>
 </div>
-</section>""" % (at('ambassador-point'), pic('slip', 'A robot hand losing its grip on a red box', 2200, 1238, (1170, 2532), tag='p'), pic('push', '', 900, 1500, (600, 2532), tag='p'), pic('break', '', 900, 1500, (600, 2532), tag='p'))
+</section>""" % (at('ambassador-point'), pic('tri-chess', 'A robot arm and a man with a white beard at the same chess board', 2400, 1602, (1170, 2532), tag='p', upto=540),
+  pic('tri-hands', 'Hands comparing samples on a table of light', 1080, 1800, (600, 2532), tag='p', upto=540), pic('tri-robot', 'A small white robot and its reflection', 1080, 1800, (600, 2532), tag='p', upto=540))
 
 def side(kind, title):
     return """<article class="sxl-side" data-side="%s">
@@ -307,31 +312,39 @@ plan = """<section class="sx-paper sx-plan" id="plan" aria-labelledby="sx-plan-t
   ''.join('<li class="sx-rv" style="--i:%d"><p>%s</p><h3>%s</h3><span>%s</span></li>' % (i, *x) for i, x in enumerate(STEPS)),
   ''.join('<div class="sx-rv"><dt>%s</dt><dd>%s</dd></div>' % x for x in EARN))
 
-# The team. Words and portraits from the founders' business plan of 24 December 2026 (pages 1 and 10). The engineers' present
-# employers are not named here. Nobody else is named before they say yes in writing.
+# The team. Every fact is in the founders' business plan or deck (24 and 20 December 2026); two are public and were checked on
+# 24 December 2026: Nexans' sales (its 2025 results: 6.1 billion euros at standard metal prices) and Ridwaan's post with the
+# size of the team (marsworks.sites.sheffield.ac.uk). The engineers' present employers are not named here. Nobody else is
+# named before they say yes in writing. In each card: what one remembers, where it was done, what the person does here.
 PEOPLE = [('emanuel', 'Emanuel Conti', 'Co-founder &amp; CEO', 'Barcelona',
-           'Emanuel worked in M&amp;A at the Nexans headquarters in Paris. As an MSc Fellow at Esade, he studied at WU Vienna through CEMS.',
-           'He built SocialPerks on his own: the product, an AI agent that works in eight languages, an iPhone app on the App Store and a network of venues in Spain and Italy. ESADE eWorks Accelerator 2026.',
-           'He leads fundraising and works with robotics labs to define the first pilots.'),
+           'Went from M&amp;A at a \u20ac6&nbsp;billion industrial group to building and launching a product alone.',
+           [('Nexans, Paris', 'M&amp;A at the headquarters of the listed cable group, which sold more than \u20ac6&nbsp;billion in 2025.'),
+            ('Esade and CEMS', 'MSc Fellow at Esade and part of its eWorks accelerator in 2026. Studied at WU Vienna through CEMS.'),
+            ('SocialPerks', 'Built alone: the product, an AI agent that works in eight languages, an iPhone app on the App Store and a network of venues in Spain and Italy.')],
+           'Leads fundraising and defines the first pilots with robotics labs.'),
           ('kanishk', 'Kanishk', 'Co-founder &amp; CTO', 'Precision robotics',
-           'While earning his MS in Robotics at Georgia Tech, Kanishk modelled soft robotic arms in MuJoCo and PyBullet. He has also trained the controllers of Cassie, a robot that walks on two legs.',
-           'In industry he used Stewart platforms to automate the assembly of medical optics with submicron precision. A patent application is on file.',
-           'He designs the control architecture for the arm and gripper and sets how the cell measures contact forces.'),
+           'Automated the assembly of medical optics to under a thousandth of a millimetre.',
+           [('Georgia Tech', 'MS in Robotics. Trained controllers by imitation and reinforcement learning, for a soft arm and for Cassie, a robot that walks on two legs.'),
+            ('Medical devices', 'The assembly runs on Stewart platforms, with a patent application on file. Also built real-time vision for an FDA-regulated product.'),
+            ('Construction', 'A four-legged robot with an arm that marks building sites to within 3&nbsp;mm.')],
+           'Designs how the arm and gripper are controlled, and how the cell measures every contact.'),
           ('ridwaan', 'Ridwaan Joomun', 'Co-founder &amp; Chief Engineer', 'Robotics and autonomy',
-           'Ridwaan built a visual tracking system in Python and ROS 2 and led work on rover navigation before becoming Chief Engineer at Project MarsWorks, where more than 50 students at the University of Sheffield design and build Mars rovers.',
-           'A three-time hackathon winner, he studies mechatronic and robotic engineering at Sheffield.',
-           'He integrates ROS 2 motion planning and visual tracking so the cell can reset between trials.')]
-def person(i, pic_name, name, role, field, one, two, does):
-    return """<article class="sx-rv" style="--i:%d"><div class="sx-who">%s<div><p class="sx-role">%s<span>%s</span></p><h3>%s</h3></div></div><p>%s</p><p>%s</p><p class="sx-does">%s</p></article>""" % (
-        i, pic('founder-' + pic_name, 'Portrait of ' + name, 420, 420, cls='sx-face'), role, field, name, one, two, does)
+           'Chief Engineer of a team of more than 50 students that builds Mars rovers.',
+           [('Project MarsWorks', 'Led the work on the rover\u2019s mapping, navigation and path planning, then became Chief Engineer.'),
+            ('Computer vision', 'Built a visual tracking system in Python and ROS&nbsp;2.'),
+            ('University of Sheffield', 'Studies mechatronic and robotic engineering. Has won three hackathons.')],
+           'Brings motion planning and visual tracking together, so that the cell can reset itself between trials.')]
+def person(i, pic_name, name, role, field, best, record, does):
+    return """<article class="sx-rv" style="--i:%d"><div class="sx-who">%s<div><p class="sx-role">%s<span>%s</span></p><h3>%s</h3></div></div><p class="sx-best">%s</p><dl>%s</dl><p class="sx-does"><b>At Sowld</b>%s</p></article>""" % (
+        i, pic('face-' + pic_name, 'Portrait of ' + name, 432, 432, cls='sx-face'), role, field, name, best, ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % x for x in record), does)
 SEAT = [('Real robots', 'Has trained robot policies on real hardware, not only in simulation.'),
         ('Research', 'Has published on manipulation, contact or world models.'),
         ('Leadership', 'Has led a team and taken a robot system to real use.')]
 team = """<section class="sx-mist sx-team" id="team" aria-labelledby="sx-team-t">%s
 <div class="sx-box">
-<div class="sx-team-head sx-rv"><p class="sx-eyebrow">The founders</p><h2 class="sx-h2" id="sx-team-t">Submicron robotics. Mars rovers. <em>Now this.</em></h2></div>
+<div class="sx-team-head sx-rv"><p class="sx-eyebrow">The founders</p><h2 class="sx-h2" id="sx-team-t">Why this team <em>can build it.</em></h2></div>
 <div class="sx-people">%s</div>
-<article class="sx-open sx-rv"><div><p class="sx-role">Open seat</p><h3>Chief scientist</h3><p>Robot learning and physical modelling. The person who decides what the machine asks the world first.</p><p class="sx-open-go"><a class="sx-pill sx-pill-d" href="#agent">This is me</a><a class="sx-link" href="#agent">I know someone</a></p></div><dl>%s</dl></article>
+<article class="sx-seat sx-rv"><div><p class="sx-role">Open seat</p><h3>Chief scientist</h3><p>Robot learning and physical modelling. The person who decides what the machine asks the world first.</p><p class="sx-seat-go"><a class="sx-pill sx-pill-d" href="#agent">This is me</a><a class="sx-link" href="#agent">I know someone</a></p></div><dl>%s</dl></article>
 </div>
 </section>""" % (P('topo.svg'), ''.join(person(i, *x) for i, x in enumerate(PEOPLE)), ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % x for x in SEAT))
 
@@ -376,7 +389,7 @@ footer = """<footer class="sx-ft">
 <div>%s<p class="sx-ft-claim">Engineering machines that discover physical reality.</p></div>
 <div><h3>Navigation</h3><ul><li><a href="#film">The film</a></li><li><a href="#learn">Watch it learn</a></li><li><a href="#cell">The first cell</a></li><li><a href="#plan">The plan</a></li><li><a href="#team">Team</a></li><li><a href="#invest">Investors</a></li><li><a href="#faq">Questions</a></li></ul></div>
 <div><h3>Contact</h3><ul><li><a href="mailto:sowld.team@gmail.com">sowld.team@gmail.com</a></li><li><a href="#agent">Talk to us</a></li><li><a href="#agent">Careers</a></li><li><span>Barcelona</span></li></ul></div>
-<div><h3>Credits</h3><ul><li><span>Earth: NASA Visible Earth, Blue Marble</span></li><li><span>Night lights and clouds: Solar System Scope, CC BY 4.0</span></li><li><span>Robots and objects: our own renders</span></li></ul></div>
+<div><h3>Credits</h3><ul><li><span>Earth: NASA Visible Earth, Blue Marble</span></li><li><span>Night lights and clouds: Solar System Scope, CC BY 4.0</span></li><li><span>Robot and objects: our own renders</span></li><li><span>Three photographs: Pexels</span></li></ul></div>
 </div>
 <div class="sx-ft-base"><p>© 2026 Sowld. All rights reserved.</p><p>Sowld is in development. Numbers on this site are design targets or illustrations, not results.</p></div>
 </footer>""" % LOGO

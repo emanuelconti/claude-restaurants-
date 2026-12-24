@@ -22,6 +22,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
 | `parts/open.css`, `parts/fonts.js` | The opening: the poster fades in over the preview, and header and hero text wait for their fonts, so nothing jumps. |
 | `purge.py` | Drops the rules of the old Tailwind stylesheet that can never apply to this page (about 300 KB down to 67 KB). `build.py` runs it. |
+| `photos.py` | Cuts, grades and encodes the photographs: the three of the triptych (`img/tri-*`) and the founders' portraits (`img/face-*`). It also takes the makers' names off them. |
 | `topo.py` | Draws the contour lines behind the team. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
 | `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. With `--lqip-only` it refreshes only the preview. |
@@ -38,7 +39,7 @@ Since 24 December 2026 the page speaks to angels and funds first (the owner's re
 2. Hero (`#top`): the Earth, "Watch the film", "For investors"
 3. The film (`#film`)
 4. The gap (`#thesis`), with three facts, each linked to its source
-5. Triptych (`#system`): tips, slips, breaks
+5. Triptych (`#system`): three photographs, the two at the sides open onto the robot at the chess board
 6. The live experiment (`#learn`)
 7. Why it grows (manifesto)
 8. The first cell (`#cell`), its parts named on the picture, then the instrument rail (`#lab-rec`)
@@ -55,7 +56,7 @@ Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point
 - That we are raising a first round, from whom, and what it pays for. **Never an amount, a valuation or terms:** they are in the investor materials, shared in confidence with whoever asks for access. The page never says "we send you the deck": the owner wants this part to read like a company's investor relations (24 December 2026). The line "For information only, not an offer of securities" stays.
 - That nothing is built yet: no cell, no customer, no revenue. The plan's numbers are called targets.
 - A fact about the market only with a link to its source, checked before it is written (`FACTS` in `build.py`).
-- **People:** the three founders, in the words of their business plan: Emanuel Conti, Kanishk (first name only, without the present employer) and Ridwaan Joomun. All three are here because the owner asked (24 December 2026). If one of them or the owner says so, take the card away at once, and the answer `team:` of the chat with it. Nobody else is named before they agree in writing. SocialPerks belongs in Emanuel's profile and nowhere else on the page.
+- **People:** the three founders, with facts from their business plan and deck only: Emanuel Conti, Kanishk (first name only, without the present employer) and Ridwaan Joomun. A card opens with the strongest true thing, then the names (Nexans, Esade, Georgia Tech, MarsWorks), then what the person does here. All three are here because the owner asked (24 December 2026). If one of them or the owner says so, take the card away at once, and the answer `team:` of the chat with it. Nobody else is named before they agree in writing. SocialPerks belongs in Emanuel's profile and nowhere else on the page.
 - The form sends through `sowldSend` in `orig.html`, the same service as the contact dialog. Open the page with `?sowldtest` to send a message marked as a test.
 
 ### The live experiment (`#learn`)
@@ -71,7 +72,10 @@ It must never look like SocialPerks again: no violet, no neon green, no pink glo
 - **Type.** Libre Baskerville for headings, with the italic for accents. Jost for text. Geist Mono for small labels. All three are served from `getsowld-site/fonts`, with fallback fonts sized to match, so the text does not jump when the fonts arrive. There is no Google Fonts call.
 - **Colours.** Night `#04070d`, ink `#0d0f12`, mist `#bcc4c4`, paper `#f2f0e8`. One signal red, `#e5533d` (dark `#b33a26`), used sparingly. The old greens become sea green `#4f8a7b`. `remap_rgb` in `build.py` applies these rules to the kept blocks.
 - **Reference.** The visual reference is pampero.emalloru.com, adapted to robotics: big serif type, coordinates, night and mist sections.
-- **Pictures.** Our own renders, from the film's scene, and the founders' portraits, all three in the same black and white. No stock photos, and no picture twice.
+- **Pictures.** Our own renders, from the film's scene, and no picture twice. Two exceptions, both the owner's (24 December 2026):
+  - the triptych is three photographs (Pexels: hands on a table of light, a robot arm and a man at a chess board, a white robot on black glass). With the film's renders it looked like the video again. The line "Stock photos, for illustration." stays: they are not our robot;
+  - the founders' portraits are in colour, never in black and white.
+- **Lines** (the owner, 24 December 2026). No dash before a small title, no coloured bar at the side of a text, no line or blur under the header: it is one solid colour. A thin line only where it separates the rows of a list.
 - **Motion.** Keep the reveals and the globe. Everything respects `prefers-reduced-motion`.
 
 ## Nothing may stutter
@@ -80,13 +84,13 @@ The owner saw the three pictures stutter on an iPhone (24 December 2026). What c
 
 - **Nothing changes size while it moves.** An iPhone draws a layer again at every step of a `scale`. In the triptych the middle picture is whole and still, and the two at its sides slide off it: only `translate` and `opacity`.
 - **The browser moves things, not a script.** Movement tied to the scroll is a view timeline (`animation-timeline`, Safari 26 and Chrome 115 on), inside `@supports (animation-range:...)`; `tied()` in `parts/sx.js` tells the script to do the same moves only where there is none. Movement that runs by itself is one animation (`parts/rail.js`), never a `requestAnimationFrame` loop: with the battery low an iPhone gives scripts half the frames.
-- **Pictures at the size a phone shows them.** The triptych's are `slip-p`, `push-p`, `break-p`: 844 points high at three pixels a point, drawn in the scene with the same framing as the wide ones.
+- **Pictures at the size a phone shows them.** The triptych's are `tri-chess-p`, `tri-hands-p`, `tri-robot-p`: 844 points high at three pixels a point, each with its own cut. They are for a phone held upright (up to 540 px); a tablet and a phone on its side get the wide ones.
 - **Nothing big is unpacked under the thumb.** After the page is up the pictures further down are fetched and decoded one at a time, and the sheet of `#learn` too.
 - **No masks on phones** (a veil of the background colour instead), no `translate3d` on a block at rest, no colour that changes in time (use `opacity`), no class switched on a block with hundreds of elements inside, nothing that changes its height after it is on the page.
 
 ## The screen's height is measured once
 
-In the browser inside LinkedIn, Instagram or WhatsApp the app's bars change the page's own height as they slide, and `vh`, `svh`, `dvh` and `max-height` queries with it. The Earth is sized by the height, so it grew and shrank by up to 12% while the page moved (the owner, 23 December 2026: "si ingrandisce e rimpicciolisce e va a scatti"). `parts/viewport.js` measures the height before the first layout and freezes it as `--sp-vh` (1% of it): every height uses `calc(var(--sp-vh) * N)`, and a low screen is the class `sx-low`. Never write a `vh`, `svh`, `dvh` or a `max-height` query again. `qa/bars.js` slides the bars and checks that the globe and the page keep one size.
+In the browser inside LinkedIn, Instagram or WhatsApp the app's bars change the page's own height as they slide, and `vh`, `svh`, `dvh` and `max-height` queries with it. The Earth is sized by the height, so it grew and shrank by up to 12% while the page moved (the owner, 23 December 2026: "si ingrandisce e rimpicciolisce e va a scatti"). `parts/viewport.js` measures the height before the first layout and freezes it as `--sp-vh` (1% of it): every height uses `calc(var(--sp-vh) * N)`, and a low screen is the class `sx-low`. What is pinned to the screen is `--sp-bars` taller, the room those bars leave when they slide away, or a black band shows under it. Never write a `vh`, `svh`, `dvh` or a `max-height` query again. `qa/bars.js` slides the bars and checks that the globe and the page keep one size.
 
 ## The film
 
@@ -174,8 +178,8 @@ With the site served on port 8765, each check should give the result shown.
 |---|---|
 | `node getsowld-src/qa/errors.js` | `errors: none`, on both desktop and phone. |
 | `node getsowld-src/qa/viewports.js` | `sw` equals `W` and `bad` is `[]` at every size, from 320 to 1920 px. Look at the screenshots in `getsowld-src/qa-out`. |
-| `node getsowld-src/qa/bars.js` | `one size` on the four phones: the Earth and the page keep their size while an app's bars slide. |
-| `node getsowld-src/qa/nav.js` | Every section lands between 0 and 128 px from the top, the old addresses too. |
+| `node getsowld-src/qa/bars.js` | `one size` and `no band` on the four phones: the Earth and the page keep their size while an app's bars slide, and the triptych still fills the screen when they are gone. |
+| `node getsowld-src/qa/nav.js` | Every section lands between 0 and 128 px from the top, the old addresses too. `the header stays` when a phone opens the menu. |
 | `node getsowld-src/qa/learn.mjs` | Experimenting about 90%, copying about 33%, wrong when sure well under 1%. |
 | `node getsowld-src/qa/film.js` | No white frame once the page shows, no dark disc and no jump between poster and globe. Text appears once, already in its final font: never in a fallback font, never empty buttons. Look at the frames in `getsowld-src/qa-out/film`. |
 | `node getsowld-src/qa/purge.js` | `matching an element: 0` on desktop and phone: no rule removed by `purge.py` could ever apply. |

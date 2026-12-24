@@ -18,7 +18,7 @@ Source of truth: the Sowld LinkedIn page. Follow it to the letter in every site,
 - An experiment cell (robot arm, force and torque sensing, tactile fingertips, microphones, cameras) that runs its own experiments and builds models of how objects behave, interact and fail.
 - Four behaviour families to learn first: **slip, tip, deform, break**.
 - What each experiment produces (planned): multimodal recordings, force and tactile traces, failure labels, a model of the object, open test results.
-- Based in Barcelona. Founder and CEO: Emanuel Conti.
+- Based in Barcelona. Three co-founders: Emanuel Conti (CEO), Kanishk (CTO, first name only) and Ridwaan Joomun (Chief Engineer). One open seat: chief scientist. What may be said of each is on getsowld.com (`PEOPLE` in `getsowld-src/build.py`), and nothing more.
 
 ## What Sowld is NOT (never write these)
 
