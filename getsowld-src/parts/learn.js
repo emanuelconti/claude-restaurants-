@@ -105,12 +105,15 @@ document.addEventListener('visibilitychange',kick);
 var ro=new ResizeObserver(function(es){ es.forEach(function(e){ var c=e.target, w=Math.round(e.contentRect.width*DPR), hh=Math.round(e.contentRect.height*DPR); if(!w||(c.width===w&&c.height===hh)) return; c.width=w; c.height=hh; hatch=null; both.forEach(function(s){ if(s.pic===c){ s.size.p=1; s.paint(s.k,-1,1); } if(s.str===c){ s.size.s=1; s.draw(1); } }); }); });
 both.forEach(function(s){ ro.observe(s.pic); ro.observe(s.str); });
 
-/* the sheet is fetched when the section is a screen away */
+/* the sheet is fetched when the section is a screen away, or before */
 var late=false;
 function fetchSheet(){ if(near) return; near=true; var u=sec.getAttribute(PHONE?'data-small':'data-sheet'); setTimeout(function(){ late=true; play(); },6000);
   function got(im){ sheet=im; fw=im.width/COLS; fh=im.height/7; both.forEach(function(s){ s.paint(s.k,-1,1); s.el.classList.add('sxl-ready'); }); play(); }
   function plain(s){ var i=new Image(); i.onload=function(){ (i.decode?i.decode():Promise.resolve()).then(function(){ got(i); },function(){ got(i); }); }; i.onerror=function(){ if(s!==u+'.webp') plain(u+'.webp'); }; i.src=s; }
   plain(u+'.avif'); }
 new IntersectionObserver(function(es){ if(es[0].isIntersecting) fetchSheet(); },{rootMargin:'100% 0px'}).observe(sec);
+/* or earlier, once the page is up and quiet: it is a big sheet, and unpacking it while the three pictures above slide open
+   was one of the things that made them stutter. On a slow line it waits for the section */
+(function(){ var net=navigator.connection||{}; if(net.saveData||/2g|3g/.test(net.effectiveType||'')) return; function soon(){ setTimeout(fetchSheet,1800); } if(document.readyState==='complete') soon(); else addEventListener('load',soon); })();
 new IntersectionObserver(function(es){ on=es[es.length-1].intersectionRatio>=.2; if(on){ play(); kick(); } },{threshold:[0,.2,.5]}).observe(sec.querySelector('.sxl'));
 })();

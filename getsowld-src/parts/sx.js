@@ -1,10 +1,12 @@
-/* ===== Sowld 2026-12: hero Earth, header, film, triptych, manifesto, the deck form, reveal ===== */
+/* ===== Sowld 2026-12: hero Earth, header, film, triptych, manifesto, the investors' form, reveal ===== */
 (function(){
 var root=document.documentElement, LITE=root.classList.contains('sw-lite'), RM=root.classList.contains('sw-rm');
 function cl(x){ return x<0?0:x>1?1:x; }
 /* the screen's height as the page was laid out with it (parts/viewport.js), not as an app's bars leave it now */
 function screenH(){ return parseFloat(root.style.getPropertyValue('--sp-vh'))*100||innerHeight; }
 function ease(x){ return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2; }
+/* true where the style sheet moves a block along the scroll by itself, with this range */
+function tied(range){ return !!(window.CSS&&CSS.supports&&CSS.supports('animation-range',range)); }
 function onScrollRaf(fn){ var t=false; addEventListener('scroll',function(){ if(!t){ t=true; requestAnimationFrame(function(){ t=false; fn(); }); } },{passive:true}); }
 
 /* ---------- header: solid once you scroll, away on the way down, back on the way up ---------- */
@@ -38,7 +40,7 @@ document.addEventListener('click',function(e){
   var btn=document.querySelector('.sx-burger'), hd=document.querySelector('.sx-hd'); if(!btn) return;
   var p=document.createElement('div'); p.id='sowld-menu'; p.hidden=true; p.className='sx-menu';
   var L=[['The film','#film'],['Watch it learn','#learn'],['The first cell','#cell'],['The plan','#plan'],['Team','#team'],['Questions','#faq'],['Careers','#agent']];
-  p.innerHTML='<nav aria-label="Menu">'+L.map(function(l,i){ return '<a href="'+l[1]+'" style="--i:'+i+'">'+l[0]+'</a>'; }).join('')+'</nav><a class="sx-pill sx-pill-l" href="#invest">Ask for the deck</a>';
+  p.innerHTML='<nav aria-label="Menu">'+L.map(function(l,i){ return '<a href="'+l[1]+'" style="--i:'+i+'">'+l[0]+'</a>'; }).join('')+'</nav><a class="sx-pill sx-pill-l" href="#invest">Investor relations</a>';
   document.body.appendChild(p);
   var prev='';
   function set(o){ if(o===!p.hidden) return; p.hidden=!o; btn.setAttribute('aria-expanded',o); btn.setAttribute('aria-label',o?'Close menu':'Open menu'); hd.classList.toggle('sx-open',o); hd.classList.toggle('sx-solid',o||scrollY>24);
@@ -164,8 +166,8 @@ document.addEventListener('click',function(e){
     if(!loud){ if(on) silent(); else v.pause(); }
     else if(!r&&performance.now()-asked>3000&&!v.webkitDisplayingFullscreen&&!document.fullscreenElement) v.pause(); },{threshold:[0,.35,.7]}).observe(box);
 
-  /* on a computer the picture opens as it arrives: compositor only, like the triptych */
-  if(LITE||RM) return;
+  /* on a computer the picture opens as it arrives. The style sheet does it with a view timeline; this is for browsers without */
+  if(LITE||RM||tied('cover 0% cover 50%')) return;
   var stage=box.parentNode, top=0, h=1, H=1, near=false;
   function measure(){ var r=stage.getBoundingClientRect(); top=r.top+scrollY; h=r.height; H=screenH(); }
   function upd(){ if(!near) return; var p=cl((scrollY+H-top)/((H+h)/2)); p=1-(1-p)*(1-p); box.style.transform=p===1?'none':'scale('+(.84+.16*p).toFixed(4)+')'; }
@@ -174,23 +176,20 @@ document.addEventListener('click',function(e){
   onScrollRaf(upd);
 })();
 
-/* ---------- triptych: compositor-only (transform and opacity), driven by scroll ---------- */
+/* ---------- triptych: the style sheet ties it to the scroll (a view timeline). Where the browser has none, the same moves by script ---------- */
 (function(){
-  var sec=document.querySelector('.sx-tri'); if(!sec||RM) return;
-  var Lc=sec.querySelector('.sx-tri-l'), Rc=sec.querySelector('.sx-tri-r'), C=sec.querySelector('.sx-tri-c'), CI=C.querySelector('img'), S=sec.querySelector('.sx-tri-shade'), Tx=sec.querySelector('.sx-tri-txt');
-  var top=0, h=1, W=1, H=1, near=false, G=6;
-  function measure(){ W=root.clientWidth; H=screenH(); var r=sec.getBoundingClientRect(); top=r.top+scrollY; h=r.height; }
-  function upd(){ if(!near) return; var p=cl((scrollY-top)/Math.max(1,h-H)), s0=(W/3-G)/W;
-    var e=ease(cl((p-.03)/.55)), sx=s0+(1-s0)*e;
-    C.style.transform='scaleX('+sx.toFixed(4)+')'; CI.style.transform='scaleX('+(1/sx).toFixed(4)+')';
-    var lx=W*(1-sx)/2-W/3-G/2;
-    Lc.style.transform='translate3d('+lx.toFixed(1)+'px,0,0)'; Rc.style.transform='translate3d('+(-lx).toFixed(1)+'px,0,0)';
-    S.style.opacity=cl((p-.36)/.3).toFixed(3);
-    var to=ease(cl((p-.5)/.22)); Tx.style.opacity=to.toFixed(3); Tx.style.transform='translate3d(0,calc(-50% + '+((1-to)*30).toFixed(1)+'px),0)'; }
-  addEventListener('resize',function(){ measure(); upd(); });
-  if(window.ResizeObserver) new ResizeObserver(function(){ measure(); upd(); }).observe(document.body);
-  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[0].isIntersecting; sec.classList.toggle('sx-anim',near); if(near){ measure(); upd(); } },{rootMargin:'50% 0px'}).observe(sec); else { near=true; measure(); }
-  onScrollRaf(upd); upd();
+  var sec=document.querySelector('.sx-tri'); if(!sec||RM||tied('exit-crossing 0% exit-crossing 50%')) return;
+  var Lc=sec.querySelector('.sx-tri-l'), Rc=sec.querySelector('.sx-tri-r'), S=sec.querySelector('.sx-tri-shade'), Tx=sec.querySelector('.sx-tri-txt');
+  var top=0, h=1, H=1, near=false, was=-1;
+  function wave(x){ return .5-Math.cos(Math.PI*cl(x))/2; }
+  function measure(){ var r=sec.getBoundingClientRect(); H=screenH(); top=r.top+scrollY; h=r.height; }
+  function upd(){ if(!near) return; var p=cl((scrollY-top)/Math.max(1,h-H)); if(p===was) return; was=p;
+    var x=(100*wave((p-.03)/.57)).toFixed(2), t=wave((p-.5)/.22);
+    Lc.style.transform='translate3d(-'+x+'%,0,0)'; Rc.style.transform='translate3d('+x+'%,0,0)';
+    S.style.opacity=cl((p-.36)/.3).toFixed(3); Tx.style.opacity=t.toFixed(3); Tx.style.transform='translate3d(0,calc(-50% + '+((1-t)*30).toFixed(1)+'px),0)'; }
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[es.length-1].isIntersecting; if(near){ measure(); upd(); } },{rootMargin:'50% 0px'}).observe(sec); else { near=true; measure(); }
+  addEventListener('resize',function(){ if(near){ measure(); upd(); } });
+  onScrollRaf(upd);
 })();
 
 /* ---------- manifesto: each line lights up as it crosses the middle of the screen ---------- */
@@ -201,7 +200,7 @@ document.addEventListener('click',function(e){
   hl.forEach(function(x){ io.observe(x); });
 })();
 
-/* ---------- ask for the deck: the form on the page, sent like the dialog's (sowldSend, in orig.html) ---------- */
+/* ---------- the investors' form: sent like the dialog's (sowldSend, in orig.html) ---------- */
 (function(){
   var f=document.querySelector('.sx-ask'); if(!f) return;
   var q=function(n){ return f.querySelector('[name="'+n+'"]'); }, btn=f.querySelector('button'), st=f.querySelector('.sx-ask-st'), MAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -209,13 +208,14 @@ document.addEventListener('click',function(e){
   f.addEventListener('input',function(e){ if(e.target.getAttribute('aria-invalid')==='true'){ bad(e.target,false); st.textContent=''; } });
   f.addEventListener('submit',function(e){ e.preventDefault();
     var n=q('name'), m=q('email'), a=bad(n,!n.value.trim()), b=bad(m,!MAIL.test(m.value.trim()));
-    if(a||b){ st.textContent=a?'Please write your name'+(b?' and a valid email address.':'.'):'Please write a valid email address.'; (a?n:m).focus(); return; }
-    var call=q('call').checked, note=q('message').value.trim(), d={name:n.value.trim(),email:m.value.trim(),company:q('company').value.trim(),topic:'Investors',message:'Please send me the deck.'+(call?' I would also like a 20-minute call.':'')+(note?'\n\n'+note:''),honey:q('botcheck').checked,source:'Investor form'};
+    if(a||b){ st.textContent=a?'Please enter your name'+(b?' and a valid email address.':'.'):'Please enter a valid email address.'; (a?n:m).focus(); return; }
+    var d={name:n.value.trim(),email:m.value.trim(),company:q('company').value.trim(),topic:'Investors',message:'Investor access request.\nInvesting as: '+q('kind').value,honey:q('botcheck').checked,source:'Investor form'};
     btn.disabled=true; btn.textContent='Sending\u2026'; st.textContent='';
     window.sowldSend(d).then(function(){
-      var ok=document.createElement('div'); ok.className='sx-ask sx-asked'; ok.tabIndex=-1; ok.innerHTML='<h3></h3><p></p><p>While you wait: ten tries, you against the machine.</p><a class="sx-pill sx-pill-l" href="#learn">Your turn</a>';
-      ok.querySelector('h3').textContent='Thank you, '+d.name.split(' ')[0]+'.'; ok.querySelector('p').textContent='Emanuel will write to '+d.email+(call?' with the deck and a time for the call.':' with the deck.');
-      f.replaceWith(ok); ok.focus({preventScroll:true});
+      var ok=document.createElement('div'); ok.className='sx-ask sx-asked'; ok.tabIndex=-1; ok.innerHTML='<p class="sx-eyebrow">Request received</p><h3></h3><p></p><p>Until then, see in one minute how the machine learns.</p><a class="sx-pill sx-pill-l" href="#learn">Watch it learn</a>';
+      ok.querySelector('h3').textContent='Thank you, '+d.name.split(' ')[0]+'.'; ok.querySelectorAll('p')[1].textContent='The founders have your request and will reply to '+d.email+'.';
+      f.replaceWith(ok); ok.focus({preventScroll:true}); /* shorter than the form: on a phone it could end above the screen */
+      if(ok.getBoundingClientRect().top<90) ok.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});
     },function(){ btn.disabled=false; btn.textContent='Try again'; st.innerHTML='It could not be sent. Please try again, or <a>write to us by email</a>.'; st.querySelector('a').href=window.sowldMail(d); });
   });
 })();
@@ -224,7 +224,20 @@ document.addEventListener('click',function(e){
 (function(){
   var els=[].slice.call(document.querySelectorAll('.sx-rv')); if(!els.length) return;
   if(RM||!('IntersectionObserver' in window)){ els.forEach(function(x){ x.classList.add('sx-in'); }); return; }
-  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('sx-in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -10% 0px'});
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('sx-in'); io.unobserve(e.target); } }); },{rootMargin:LITE?'0px 0px 6% 0px':'0px 0px -10% 0px'});
   els.forEach(function(x){ io.observe(x); });
+})();
+
+/* ---------- the pictures further down: fetched and decoded one after the other once the page is up, so that none is met for
+   the first time under the thumb. Not on a slow line, nor with data saving on: there each waits its turn, as written ---------- */
+(function(){
+  var net=navigator.connection||{}; if(net.saveData||/2g|3g/.test(net.effectiveType||'')) return;
+  var list=[].slice.call(document.querySelectorAll('main img[loading="lazy"]'));
+  function next(){ var i=list.shift(); if(!i) return; var on=function(){ setTimeout(next,20); };
+    var got=function(){ if(i.decode) i.decode().then(on,on); else on(); };
+    if(i.complete&&i.naturalWidth) return void got();
+    i.addEventListener('load',got,{once:true}); i.addEventListener('error',on,{once:true}); i.loading='eager'; }
+  function soon(){ setTimeout(next,900); }
+  if(document.readyState==='complete') soon(); else addEventListener('load',soon);
 })();
 })();
