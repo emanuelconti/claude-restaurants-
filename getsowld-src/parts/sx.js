@@ -37,7 +37,7 @@ document.addEventListener('click',function(e){
 (function(){
   var btn=document.querySelector('.sx-burger'), hd=document.querySelector('.sx-hd'); if(!btn) return;
   var p=document.createElement('div'); p.id='sowld-menu'; p.hidden=true; p.className='sx-menu';
-  var L=[['How it works','#system'],['One experiment','#experiment'],['Four steps','#ambassador-point'],['What it learns','#models'],['Who it is for','#places'],['Partners','#plans'],['Questions','#faq'],['Careers','#agent']];
+  var L=[['The film','#film'],['How it works','#system'],['One experiment','#experiment'],['Four steps','#ambassador-point'],['What it learns','#models'],['Who it is for','#places'],['Partners','#plans'],['Questions','#faq'],['Careers','#agent']];
   p.innerHTML='<nav aria-label="Menu">'+L.map(function(l,i){ return '<a href="'+l[1]+'" style="--i:'+i+'">'+l[0]+'</a>'; }).join('')+'</nav><a class="sx-pill sx-pill-l" href="#agent">Talk to us</a>';
   document.body.appendChild(p);
   var prev='';
@@ -133,6 +133,45 @@ document.addEventListener('click',function(e){
   function later(){ if(window.requestIdleCallback) requestIdleCallback(boot,{timeout:900}); else setTimeout(boot,120); }
   var still=box.querySelector('img');
   if(!still||still.complete||document.readyState==='complete') later(); else { still.addEventListener('load',later); addEventListener('load',later); }
+})();
+
+/* ---------- the film: silent and by itself while it is on the screen; with its sound, from the start, when asked ----------
+   Nothing of it is fetched before it shows, so the page opens as fast as without it. The still under it is its frame at
+   3.00 s, where the silent film starts. No film by itself with less motion, on a slow line or with data saving on. */
+(function(){
+  var sec=document.getElementById('film'); if(!sec) return;
+  var box=sec.querySelector('.sx-film-box'), v=box.querySelector('video'), go=sec.querySelector('.sx-film-go'), hold=sec.querySelector('.sx-film-hold');
+  var net=navigator.connection||{}, alone=!RM&&!net.saveData&&!/2g|3g/.test(net.effectiveType||'')&&'IntersectionObserver' in window;
+  var loud=false, held=false, on=false, asked=-1e9, STILL=3;
+  function src(at){ if(v.getAttribute('src')) return; v.src=go.getAttribute(matchMedia('(max-width: 899px)').matches?'data-small':'href')+at; }
+  function run(back){ var p=v.play(); if(p&&p.catch) p.catch(function(){ if(back) back(); }); }
+  function silent(){ if(loud||held||!alone||!on||document.hidden) return; src('#t='+STILL); v.muted=true; v.loop=true; run(); }
+  /* asked for: play() runs inside the tap, or an iPhone gives no sound */
+  function sound(){ asked=performance.now(); loud=true; held=false; sec.classList.add('sx-loud'); src(''); v.loop=false; v.muted=false; v.controls=true;
+    try{ v.currentTime=0; }catch(e){} run(function(){ if(loud&&v.paused) calm(); }); }
+  function calm(){ loud=false; sec.classList.remove('sx-loud'); v.pause(); v.controls=false; v.muted=true; try{ v.currentTime=STILL; }catch(e){} silent(); }
+  function mark(){ hold.classList.toggle('sx-held',held); hold.setAttribute('aria-label',held?'Play the film without sound':'Pause the film'); }
+  v.addEventListener('playing',function(){ sec.classList.add('sx-run'); });
+  v.addEventListener('ended',function(){ if(!loud) return;
+    if(v.webkitDisplayingFullscreen&&v.webkitExitFullscreen) v.webkitExitFullscreen(); else if(document.fullscreenElement&&document.exitFullscreen) document.exitFullscreen();
+    go.querySelector('span').textContent='Watch again'; calm(); });
+  go.addEventListener('click',function(e){ if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return; e.preventDefault(); sound(); });
+  box.addEventListener('click',function(){ if(!loud) sound(); });
+  hold.addEventListener('click',function(){ held=!held; mark(); if(held) v.pause(); else { on=true; silent(); } });
+  document.addEventListener('click',function(e){ if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return; if(e.target.closest&&e.target.closest('[data-film]')&&!loud) sound(); },true);
+  document.addEventListener('visibilitychange',function(){ if(loud) return; if(document.hidden) v.pause(); else silent(); });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ var r=es[es.length-1].intersectionRatio; on=r>=.35;
+    if(!loud){ if(on) silent(); else v.pause(); }
+    else if(!r&&performance.now()-asked>3000&&!v.webkitDisplayingFullscreen&&!document.fullscreenElement) v.pause(); },{threshold:[0,.35,.7]}).observe(box);
+
+  /* on a computer the picture opens as it arrives: compositor only, like the triptych */
+  if(LITE||RM) return;
+  var stage=box.parentNode, top=0, h=1, H=1, near=false;
+  function measure(){ var r=stage.getBoundingClientRect(); top=r.top+scrollY; h=r.height; H=screenH(); }
+  function upd(){ if(!near) return; var p=cl((scrollY+H-top)/((H+h)/2)); p=1-(1-p)*(1-p); box.style.transform=p===1?'none':'scale('+(.84+.16*p).toFixed(4)+')'; }
+  addEventListener('resize',function(){ measure(); upd(); });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ near=es[0].isIntersecting; sec.classList.toggle('sx-anim',near); if(near){ measure(); upd(); } },{rootMargin:'30% 0px'}).observe(stage);
+  onScrollRaf(upd);
 })();
 
 /* ---------- triptych: compositor-only (transform and opacity), driven by scroll ---------- */

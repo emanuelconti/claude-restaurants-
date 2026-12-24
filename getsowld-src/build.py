@@ -157,7 +157,7 @@ head = '''<!doctype html>
 # ---------------------------------------------------------------- new header
 MARK = '<svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="currentColor"/><circle cx="15" cy="72.5" r="5.3" fill="currentColor"/></svg>'
 LOGO = '<a class="sx-logo" href="#top" aria-label="Sowld, back to the top">%s<b><span>SOWLD</span><span>PHYSICAL INTELLIGENCE</span></b></a>' % MARK
-header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" aria-label="Main"><a href="#system">How it works</a><a href="#experiment">One experiment</a><a href="#models">What it learns</a><a href="#plans">Partners</a><a href="#faq">Questions</a></nav><a class="sx-pill sx-pill-l sx-hd-cta" href="#agent">Talk to us</a><button class="sx-burger" type="button" aria-label="Open menu"><i aria-hidden="true"></i></button></div></header>''' % LOGO
+header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" aria-label="Main"><a href="#film">The film</a><a href="#system">How it works</a><a href="#experiment">One experiment</a><a href="#models">What it learns</a><a href="#plans">Partners</a><a href="#faq">Questions</a></nav><a class="sx-pill sx-pill-l sx-hd-cta" href="#agent">Talk to us</a><button class="sx-burger" type="button" aria-label="Open menu"><i aria-hidden="true"></i></button></div></header>''' % LOGO
 
 # ---------------------------------------------------------------- hero
 # The cities on the globe. Their lights are in earth.js (sxCities, the same order); their names are text, here. All alike:
@@ -170,6 +170,7 @@ assert json.loads(re.sub(r'(?<![0-9])\.', '0.', re.search(r'window\.sxCities=(\[
 def city(i):
     name, _lon, _lat, side, dy = CITIES[i]
     return '<span class="sx-city" data-city="%d" data-side="%s" data-dy="%d" style="--d:%dms">%s</span>' % (i, side, dy, i*140, name)
+PLAY = '<svg viewBox="0 0 12 14" width="10" height="12" aria-hidden="true" focusable="false"><path d="M1 1.4v11.2L11 7z" fill="currentColor"/></svg>'
 hero = '''<section class="sx-hero" id="top" aria-labelledby="sx-h1">
 <div class="sx-stars" aria-hidden="true"></div>
 <div class="sx-globe" aria-hidden="true"><picture><source media="(max-width: 899px)" srcset="img/earth-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/earth-860.webp" type="image/webp"><source srcset="img/earth-1400.avif" type="image/avif"><img src="img/earth-1400.webp" alt="" width="1400" height="1400" fetchpriority="high" decoding="async" onload="var i=this,g=i.parentNode.parentNode;(i.decode?i.decode():Promise.resolve()).catch(function(){}).then(function(){g.classList.add('sx-ready')})"></picture><canvas></canvas>CITY_NAMES</div>
@@ -177,12 +178,29 @@ hero = '''<section class="sx-hero" id="top" aria-labelledby="sx-h1">
 <p class="sx-eyebrow">Engineering physical intelligence</p>
 <h1 class="sx-h1" id="sx-h1">Machines that discover <em>physical reality.</em></h1>
 <p class="sx-lead">Sowld is developing autonomous robotic systems that learn through physical experimentation: touching, pushing, grasping and measuring how real objects behave, interact and fail.</p>
-<div class="sx-ctas"><a class="sx-pill sx-pill-l" href="#agent">Talk to us</a><a class="sx-pill sx-pill-o" href="#thesis">Discover more</a></div>
+<div class="sx-ctas"><a class="sx-pill sx-pill-l" href="#agent">Talk to us</a><a class="sx-pill sx-pill-o" href="#film" data-film>PLAY_ICONWatch the film</a></div>
 </div>
-</section>'''.replace('CITY_NAMES', ''.join(city(i) for i in range(len(CITIES))))
+</section>'''.replace('CITY_NAMES', ''.join(city(i) for i in range(len(CITIES)))).replace('PLAY_ICON', PLAY)
+
+# The film (docs/sowld/video in the private repository emanuelconti/sowld renders it). It is a concept film and the page
+# says so: every image a render, the data illustrative, the first cell in development. The still is the frame at 3.00 s,
+# where the silent film starts, so the one takes the place of the other without a jump. parts/sx.js plays it.
+FILM_SAYS = ('What the film says: Robots learn by copying people. Every move needs a human in the loop. And no one demonstrates failure. '
+  'Sowld takes the human out of the loop. It pushes, and learns where it tips. It grasps, and learns when it slips. It squeezes, and learns how it deforms. '
+  'It drops, and learns where it breaks. Every failure becomes data. Touch. Sense. Model. Improve. No demonstrations, no teleoperation. '
+  'Others scale by recording people. Sowld scales by running experiments. Every robot that touches the world needs to know how it behaves. We\u2019ll find out.')
+film = '''<section class="sx-film" id="film" aria-labelledby="sx-film-t">
+<p class="sx-giant" aria-hidden="true"><span>41°23′15″N</span> <span>2°10′07″E</span></p>
+<h2 class="sx-vh" id="sx-film-t">The film</h2>
+<div class="sx-film-in">
+<div class="sx-film-box"><picture><source media="(max-width: 899px)" srcset="img/film-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/film-860.webp" type="image/webp"><source srcset="img/film-1600.avif" type="image/avif"><img src="img/film-1600.webp" alt="A robot arm hangs from strings like a puppet. On the picture: Robots learn by copying people." width="1600" height="900" loading="lazy" decoding="async"></picture><video width="1920" height="1080" preload="none" muted playsinline aria-label="The Sowld film" aria-describedby="sx-film-s"></video></div>
+<a class="sx-pill sx-pill-l sx-film-go" href="film/sowld-1080.mp4" data-small="film/sowld-720.mp4">%s<span>Play with sound</span><small>0:55</small></a>
+</div>
+<div class="sx-film-row"><p>A concept film: every image is a render and the data is illustrative. The first experiment cell is in development in Barcelona.</p><button class="sx-film-hold" type="button" aria-label="Pause the film"><i aria-hidden="true"></i></button></div>
+<p class="sx-vh" id="sx-film-s">%s</p>
+</section>''' % (PLAY, FILM_SAYS)
 
 thesis = '''<section class="sx-thesis" id="thesis" aria-labelledby="sx-thesis-t">
-<p class="sx-giant" aria-hidden="true"><span>41°23′15″N</span> <span>2°10′07″E</span></p>
 <div class="sx-wrap sx-thesis-grid">
 <div class="sx-stack sx-rv"><figure class="sx-ph sx-ph-a"><img src="img/8438966.webp" alt="A robot hand holding a flower without crushing it" width="1200" height="801" loading="lazy" decoding="async"></figure><figure class="sx-ph sx-ph-b"><img src="img/3913017.webp" alt="An engineer checking a 3D model on screen" width="700" height="467" loading="lazy" decoding="async"></figure><p class="sx-cap">Stock photos, for illustration.</p></div>
 <div class="sx-copy sx-rv">
@@ -248,14 +266,14 @@ night2 = '<div class="sx-night-sec sp-night"><div class="mx-auto flex w-full max
 footer = '''<footer class="sx-ft">
 <div class="sx-ft-in">
 <div>%s<p class="sx-ft-claim">Engineering machines that discover physical reality.</p></div>
-<div><h3>Navigation</h3><ul><li><a href="#system">How it works</a></li><li><a href="#experiment">One experiment</a></li><li><a href="#ambassador-point">Four steps</a></li><li><a href="#models">What it learns</a></li><li><a href="#places">Who it is for</a></li><li><a href="#plans">Partners</a></li><li><a href="#faq">Questions</a></li></ul></div>
+<div><h3>Navigation</h3><ul><li><a href="#film">The film</a></li><li><a href="#system">How it works</a></li><li><a href="#experiment">One experiment</a></li><li><a href="#ambassador-point">Four steps</a></li><li><a href="#models">What it learns</a></li><li><a href="#places">Who it is for</a></li><li><a href="#plans">Partners</a></li><li><a href="#faq">Questions</a></li></ul></div>
 <div><h3>Contact</h3><ul><li><a href="mailto:sowld.team@gmail.com">sowld.team@gmail.com</a></li><li><a href="#agent">Talk to us</a></li><li><a href="#agent">Careers</a></li><li><span>Barcelona</span></li></ul></div>
 <div><h3>Credits</h3><ul><li><span>Earth: NASA Visible Earth, Blue Marble</span></li><li><span>Night lights and clouds: Solar System Scope, CC BY 4.0</span></li><li><span>Photos: stock, for illustration</span></li></ul></div>
 </div>
 <div class="sx-ft-base"><p>© 2026 Sowld. All rights reserved.</p><p>Sowld is in development. Numbers on this site are design targets or illustrations, not results.</p></div>
 </footer>''' % LOGO.replace('class="sx-logo"', 'class="sx-logo"')
 
-body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, thesis, tri, mani, exp, light1, mist, night1, light2, cta, night2, '</main>', footer])
+body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, film, thesis, tri, mani, exp, light1, mist, night1, light2, cta, night2, '</main>', footer])
 
 # ---------------------------------------------------------------- scripts
 data_js = L[137]

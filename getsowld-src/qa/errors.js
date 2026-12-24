@@ -8,7 +8,8 @@ for (const [name,opt] of [['desktop 1440',{viewport:{width:1440,height:900}}],['
  const ctx=await b.newContext(opt); const p=await ctx.newPage(); const errs=[];
  p.on('pageerror',e=>errs.push('PAGEERROR '+e.message));
  p.on('console',m=>{ if(m.type()==='error'||m.type()==='warning'){ const t=m.text(); if(!SKIP.test(t)&&!/Failed to load resource/.test(t)) errs.push(m.type()+': '+t); } });
- p.on('requestfailed',r=>{ if(!SKIP.test(r.url())) errs.push('REQFAIL '+r.url()); });
+ // the film drops a request each time it jumps to another second: that is how a browser streams, not a failure
+ p.on('requestfailed',r=>{ if(!SKIP.test(r.url())&&!(/\.mp4$/.test(r.url())&&/ERR_ABORTED/.test(r.failure().errorText))) errs.push('REQFAIL '+r.url()); });
  p.on('response',r=>{ if(r.status()>=400&&!SKIP.test(r.url())) errs.push('HTTP '+r.status()+' '+r.url()); });
  await p.goto(SITE,{waitUntil:'load'});
  const H=await p.evaluate(()=>document.body.scrollHeight);
