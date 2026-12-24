@@ -1,31 +1,59 @@
 {
-  "title": "Founders: pick one promise for 2027.",
+  "title": "5 robots to watch in 2027",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Founders: pick one promise for 2027.\n\nTen promises last until Tuesday. One can last until December.\n\nOurs is number 3. It is the hardest one to say out loud, and it starts the best conversations.\n\nGeneral advice, no magic. Which one is yours?\n\n#founders #startups #hardware #robotics #europe",
+  "caption": "5 robots to watch in 2027\n\nFive robots, five dates, all in one year.\n\nEvery one of these left Earth, or will, to answer one question that no person can go and check.\n\nWhich answer do you want first?\n\nSources: JAXA; ESA; NASA; SwRI.\n\n#space #robots #2027 #nasa #esa",
   "photo_sources": [
-    "https://images.pexels.com/photos/3912369/pexels-photo-3912369.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/3861960/pexels-photo-3861960.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/31121900/pexels-photo-31121900.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/1181345/pexels-photo-1181345.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/33984280/pexels-photo-33984280.jpeg?auto=compress&w=1600"
+    "https://images-assets.nasa.gov/image/PIA26680/PIA26680~large.jpg#crop=0.4,0,0.85,1",
+    "https://images-assets.nasa.gov/image/PIA25329/PIA25329~orig.jpg#crop=0.03,0,0.48,1",
+    "https://images-assets.nasa.gov/image/PIA10359/PIA10359~orig.jpg",
+    "https://images-assets.nasa.gov/image/KSC-20210901-PH-GEB01_0002/KSC-20210901-PH-GEB01_0002~large.jpg#crop=0.3,0,0.833,1",
+    "https://images-assets.nasa.gov/image/PIA10368/PIA10368~large.jpg",
+    "https://images-assets.nasa.gov/image/GRC-2019-C-09937/GRC-2019-C-09937~large.jpg#crop=0.38,0,0.913,1",
+    "https://images-assets.nasa.gov/image/PIA13277/PIA13277~orig.jpg#crop=0.23,0,0.68,1"
   ],
-  "photo_credits": "Pexels, photos 3912369, 3861960, 31121900, 1181345, 33984280 (Pexels licence)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 2,
-  "format": 5,
+  "format": 15,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    "1. Talk to ten customers before building.",
-    "2. Show the ugly prototype.",
-    "3. Say what it can't do yet."
+    [
+      "Hera drops two probes.",
+      "16 and 30 January, by the asteroid NASA hit."
+    ],
+    [
+      "BepiColombo gets to work.",
+      "At Mercury, from April. The trip took eight years."
+    ],
+    [
+      "Lucy meets a Trojan.",
+      "11 August. No robot has ever seen one up close."
+    ],
+    [
+      "MMX reaches Mars.",
+      "In summer. Japan wants a piece of its moon Phobos."
+    ],
+    [
+      "VIPER hunts for ice.",
+      "On the Moon, late in the year, if its lander passes a first test."
+    ]
   ],
-  "sources": []
+  "gives": "Has five space robots to follow in 2027, each one with its date and what it will do.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": [
+    "JAXA",
+    "ESA",
+    "NASA",
+    "SwRI"
+  ]
 }

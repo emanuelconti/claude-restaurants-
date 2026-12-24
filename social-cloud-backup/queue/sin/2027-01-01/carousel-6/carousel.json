@@ -1,28 +1,54 @@
 {
-  "title": "Tell me an engineer opened this gift.",
+  "title": "Got a robot kit? 5 things to do first",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Tell me an engineer opened this gift.\n\nIt worked perfectly. That was the problem: you had no reason to look inside.\n\nNow it is in fourteen pieces on the kitchen table and somebody is asking when lunch is.\n\nIt will go back together. Almost all of it.\n\n#engineering #maker #hardware #robotics #newyearsday",
+  "caption": "Got a robot kit? 5 things to do first\n\nThe box is open, the parts are on the sofa and somebody has already lost a screw.\n\nTwenty minutes of this today, and tomorrow it moves on the first try. Or the second.\n\nWhat was in your box this year?\n\n#robotics #stem #makers #electronics #diy",
   "photo_sources": [
-    "https://images.pexels.com/photos/31862950/pexels-photo-31862950.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/40645008/pexels-photo-40645008.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/38709543/pexels-photo-38709543.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6754854/pexels-photo-6754854.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/7868892/pexels-photo-7868892.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "https://images.pexels.com/photos/17301204/pexels-photo-17301204.jpeg?auto=compress&w=1600#crop=0.28,0,0.776,1",
+    "https://images.pexels.com/photos/5805485/pexels-photo-5805485.jpeg?auto=compress&w=1600#crop=0,0.12,1,0.953",
+    "https://images.pexels.com/photos/19810747/pexels-photo-19810747.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/7869045/pexels-photo-7869045.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "https://images.pexels.com/photos/9242803/pexels-photo-9242803.jpeg?auto=compress&w=1600#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/7869134/pexels-photo-7869134.jpeg?auto=compress&w=1600#crop=0.46,0,0.993,1"
   ],
-  "photo_credits": "Pexels, photos 31862950, 40645008, 38709543, 6754854 (Pexels licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 6,
-  "format": 11,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "The warranty lasted nine minutes.",
-    "One screw left over. We don't discuss it."
+    [
+      "Count the parts.",
+      "Do it now. The shop can still help."
+    ],
+    [
+      "Read the last page first.",
+      "See what you're building before the first screw."
+    ],
+    [
+      "Charge the batteries tonight.",
+      "Tomorrow you build. You don't wait."
+    ],
+    [
+      "Spin every motor on its own.",
+      "Before it's buried under six other parts."
+    ],
+    [
+      "Take a photo at every step.",
+      "For the day you take it apart."
+    ]
   ],
+  "gives": "Can start a robot kit without losing parts, wasting a day or burying a dead motor.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }
