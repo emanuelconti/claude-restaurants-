@@ -1,0 +1,37 @@
+{
+  "id": "sin-one-line",
+  "brand": "sin",
+  "title": "\"It worked yesterday.\"",
+  "hook": "\"It worked|yesterday.\"",
+  "cta": "Tag him",
+  "lang": "en",
+  "room": "Vertical 9:16 phone photo, taken by hand at eye level. A cramped robotics workshop in a garage, a small robot arm on a scratched bench, tangled cables, two old monitors, cold neon light, an empty pizza box. Slightly soft, slightly grainy, nothing styled.",
+  "people": [
+    "A man of about 26, short beard, faded navy sweatshirt, a screwdriver in his hand, waist up",
+    "A woman of about 50, short grey hair, plain work jacket, a mug of coffee in her hand, waist up"
+  ],
+  "clips": [
+    {
+      "person": 0,
+      "seconds": 6,
+      "say": "It worked yesterday. I swear. I touched nothing.",
+      "motion": "Handheld phone video, vertical. The first person looks into the camera and talks like to a friend, small natural gestures, blinks, slight camera shake. Ordinary room sound, no music, no text on screen. The first person says: \"It worked yesterday. I swear. I touched nothing.\""
+    },
+    {
+      "person": 1,
+      "seconds": 6,
+      "say": "He changed one line. It is always one line.",
+      "motion": "Handheld phone video, vertical. The second person looks into the camera and talks like to a friend, small natural gestures, blinks, slight camera shake. Ordinary room sound, no music, no text on screen. The second person says: \"He changed one line. It is always one line.\""
+    },
+    {
+      "person": 0,
+      "seconds": 6,
+      "say": "Okay. I changed one line. But it was a very small line.",
+      "motion": "Handheld phone video, vertical. The first person looks into the camera and talks like to a friend, small natural gestures, blinks, slight camera shake. Ordinary room sound, no music, no text on screen. The first person says: \"Okay. I changed one line. But it was a very small line.\""
+    }
+  ],
+  "body": "Every robot that ever fell over has this person standing next to it.\n\nTag them.",
+  "tags": "#robotics #engineering #engineerlife #startup #sowld",
+  "why": "People first, robot in the background: the robotics account has almost no numbers yet, so the first test is a joke every engineer sends to a colleague.",
+  "used": null
+}

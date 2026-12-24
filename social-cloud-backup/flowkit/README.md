@@ -19,11 +19,21 @@ credible; the swaps make it surprising. Free tools only.
    -> 9:16 1080x1920, big word-by-word captions (one keyword in yellow), red title banner, closing CTA, cover.
    Captions come from a local transcript (faster-whisper); `--script` fixes the spelling.
 5. **Queue** it like any Reel with `"ai_generated": true` and `"flowkit": true` in reel.json and the queue item.
-   The publisher sends it automatically only to YouTube and TikTok, which get the AI label from the API.
-   Instagram, Facebook and Threads have no AI-label field in the API: the owner posts it there by hand with
-   the "AI info" toggle on (2 taps), using reel.mp4 and the caption from reel.json.
+   The publisher sends it by itself to Instagram, Facebook, Threads, YouTube and TikTok, and each publisher sets the
+   network's own AI label (`is_ai_generated`, `is_made_with_ai`, `containsSyntheticMedia`, `is_aigc`; since 22 December,
+   `test_ai_label.py`). Nothing is posted by hand.
 6. **Learn**: the next script compares views, watch time and saves of the flowkit Reels, reuses the best
    hooks, drops the worst, and changes ONE thing at a time (hook, character, length, place of the swap).
+
+## Without filming anything
+The owner does not want to film every day. When there are no takes, every shot is a FLOW clip and the trick stays the same:
+one ordinary room, two people, the cut swaps them. Three clips of 6 to 8 s = 30 of the 50 daily credits, two retries left.
+- Picture 1 from a text prompt (9:16 phone selfie in a lived-in room, "nothing styled, not cinematic"); picture 2 by editing
+  picture 1 ("keep exactly the same room, light and framing, replace the person with ..."); then animate each with its line.
+- Also for SocialPerks, where neither the owner's name nor his face is needed.
+- Complete scripts with prompts, lines and caption: `editorial/cast/*.json`. Write the queue id in `"used"` when one goes out.
+- `assemble.py --say "line one | line two | line three"` compares every clip with its line, cuts the silence before and after,
+  and refuses a clip under 85 % alike: Flow drops and invents words, and such a clip must be generated again.
 
 ## Rules (they win)
 - AI characters are never presented as real customers, staff or reviews: they are characters in a sketch.
