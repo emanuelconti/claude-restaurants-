@@ -1,27 +1,54 @@
 {
-  "title": "Ice, butter or soap: which slides first?",
+  "title": "5 first robots to build in January",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Ice, butter or soap: which slides first?\n\nSame plate, same tilt. One of them goes first, and a warm kitchen can change the answer.\n\nPlace your bet, then try it. Tell us what happened.\n\nPhotos (CC BY 2.0): Nico Nelson; nerissa's ring; Joshua Blount.\n\n#physics #robotics #experiment #physicalAI #science",
+  "caption": "5 first robots to build in January\n\nA new year, a free table and a few cheap parts. Each one teaches you what the next one needs: motors, sensors, then decisions.\n\nNobody has to buy a big kit for this.\n\nWhich one would you build with a child?\n\n#robotics #arduino #maker #diy #stem",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/60e903f6809ccc72.jpg",
-    "editorial/sources/2026-12-27-holiday/1597087f860c64a5.jpg",
-    "editorial/sources/2026-12-27-holiday/58b50dce36e63205.jpg",
-    "editorial/sources/2026-12-27-holiday/60e903f6809ccc72.jpg"
+    "https://images.pexels.com/photos/7869047/pexels-photo-7869047.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/7868836/pexels-photo-7868836.jpeg?auto=compress&w=1600#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/7263032/pexels-photo-7263032.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9028873/pexels-photo-9028873.jpeg?auto=compress&w=1600#crop=0.4,0,1,1",
+    "https://images.pexels.com/photos/11579194/pexels-photo-11579194.jpeg?auto=compress&w=1600#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/7219566/pexels-photo-7219566.jpeg?auto=compress&w=1600#crop=0,0.15,1,0.983",
+    "https://images.pexels.com/photos/39712877/pexels-photo-39712877.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Nico Nelson (CC BY 2.0, https://www.flickr.com/photos/niconelson/4528899335); nerissa's ring (CC BY 2.0, https://www.flickr.com/photos/21524179@N08/4181459830); Joshua Blount (CC BY 2.0, https://www.flickr.com/photos/stickwithjosh/5177208422)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 5,
-  "format": 9,
-  "layout": "punch",
+  "format": 16,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "You can't look it up. You have to try.",
-    "Robots should learn that way too."
+    [
+      "A car that follows a line.",
+      "Two motors, two light sensors and black tape on the floor."
+    ],
+    [
+      "A brush that walks.",
+      "A toothbrush head, a phone motor and a small battery."
+    ],
+    [
+      "An arm that pours.",
+      "Four small motors. Cut it from cardboard, print it later."
+    ],
+    [
+      "A car that avoids walls.",
+      "One ultrasonic sensor. It listens for its own echo."
+    ],
+    [
+      "A plant that asks for water.",
+      "A moisture sensor and a light. Small, and useful every day."
+    ]
   ],
+  "gives": "Can choose a first robot to build in January and knows the few parts it takes.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

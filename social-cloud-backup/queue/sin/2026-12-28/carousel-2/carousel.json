@@ -1,30 +1,54 @@
 {
-  "title": "3 red flags in a robot video",
+  "title": "5 robot films worth your evening",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "3 red flags in a robot video\n\nReal robots are slow, clumsy and wrong quite often. That is the interesting part.\n\nSave these three for the next viral clip.\n\nPhotos (CC BY 2.0): Golan Levin; Sasha Taylor; Christina Xu; Christopher Robert Alba.\n\n#robotics #robots #techtips #AI #physicalAI",
+  "caption": "5 robot films worth your evening\n\nFive evenings sorted, until New Year.\n\nEach one asks a better question about robots than most headlines do.\n\nWhich one made you cry? Be honest.\n\n#robots #movies #thewildrobot #walle #robotics",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/b77fab7a3202bbd5.jpg",
-    "editorial/sources/2026-12-27-holiday/75e1eceec6c72558.jpg",
-    "editorial/sources/2026-12-27-holiday/79bcd5c3550d9e65.jpg",
-    "editorial/sources/2026-12-27-holiday/e388e3ce8b6752ca.jpg",
-    "editorial/sources/2026-12-27-holiday/b77fab7a3202bbd5.jpg"
+    "https://images.pexels.com/photos/9807271/pexels-photo-9807271.jpeg?auto=compress&w=1600#crop=0,0.12,1,0.953",
+    "https://images.pexels.com/photos/128421/pexels-photo-128421.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/4272085/pexels-photo-4272085.jpeg?auto=compress&w=1600#crop=0.3,0,0.94,1",
+    "https://images.pexels.com/photos/18672597/pexels-photo-18672597.jpeg?auto=compress&w=1600#crop=0,0.03,1,0.863",
+    "https://images.pexels.com/photos/4021565/pexels-photo-4021565.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/4013157/pexels-photo-4013157.jpeg?auto=compress&w=1600#crop=0,0.02,1,0.77",
+    "https://images.pexels.com/photos/3853993/pexels-photo-3853993.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1"
   ],
-  "photo_credits": "Golan Levin (CC BY 2.0, https://www.flickr.com/photos/golanlevin/13141692253/); Sasha Taylor (CC BY 2.0, https://www.flickr.com/photos/sashataylor/16954604932); Christina Xu (CC BY 2.0, https://www.flickr.com/photos/crimsonninjagirl/5361069746); Christopher Robert Alba (CC BY 2.0, https://www.flickr.com/photos/killahchris/4723854856)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 2,
-  "format": 3,
+  "format": 15,
   "layout": "native",
+  "box": "black",
   "points": [
-    "Tiny text in the corner: 'sped up 10x'.",
-    "It never drops anything. Not once.",
-    "Somebody off camera is holding a controller."
+    [
+      "WALL·E (2008).",
+      "A robot alone with our rubbish. Almost no words at first."
+    ],
+    [
+      "The Wild Robot (2024).",
+      "Lost on an island, she raises an orphan gosling."
+    ],
+    [
+      "Robot Dreams (2023).",
+      "A dog builds a friend in New York. No dialogue at all."
+    ],
+    [
+      "Robot & Frank (2012).",
+      "A retired thief plans one more break-in, with his care robot."
+    ],
+    [
+      "The Iron Giant (1999).",
+      "A boy hides a giant robot. A flop then, a classic now."
+    ]
   ],
+  "gives": "Has five good films about robots to choose from tonight, with one reason for each.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

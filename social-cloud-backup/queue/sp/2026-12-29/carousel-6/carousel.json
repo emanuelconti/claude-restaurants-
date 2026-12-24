@@ -1,28 +1,54 @@
 {
-  "title": "Opinión impopular: el mejor bar está en el mercado.",
+  "title": "5 cosas que pedir en la barra del mercado",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Opinión impopular: el mejor bar está en el mercado.\n\nA la una menos cuarto, con la bolsa de la compra entre los pies y alguien pidiéndote que te muevas un poquito.\n\nNi carta ni mantel. Preguntas qué hay hoy y comes eso.\n\n¿Estás de acuerdo o eres de mesa y servilleta de tela?\n\n#mercado #barra #tapas #barrio #socialperks",
+  "caption": "5 cosas que pedir en la barra del mercado\n\nUn sitio sin reserva, con el pescado a dos metros y un taburete que no combina con nada.\n\nGuarda la lista para el sábado y ve por la mañana: después queda menos.\n\n¿Con quién irías?\n\n#mercado #tapas #vermut #comerbien #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=1600&q=85",
-    "https://images.unsplash.com/photo-1598511757337-fe2cafc31ba0?w=1600&q=85",
-    "https://images.unsplash.com/photo-1525648199074-cee30ba79a4a?w=1600&q=85",
-    "https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=1600&q=85"
+    "https://images.pexels.com/photos/17626644/pexels-photo-17626644.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/19443554/pexels-photo-19443554.jpeg?auto=compress&w=1600#crop=0.2,0,0.8,1",
+    "https://images.pexels.com/photos/20923043/pexels-photo-20923043.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/12896844/pexels-photo-12896844.jpeg?auto=compress&w=1600#crop=0.15,0,0.683,1",
+    "https://images.pexels.com/photos/14941247/pexels-photo-14941247.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/4109905/pexels-photo-4109905.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/17446520/pexels-photo-17446520.jpeg?auto=compress&w=1600#crop=0,0.187,1,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-29",
   "slot": 6,
-  "format": 1,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "Del puesto a la plancha. Cuatro metros.",
-    "Taburete, codo en la barra y a mirar."
+    [
+      "«¿Qué ha llegado hoy?»",
+      "Lo mejor no está en la carta. Está en el hielo."
+    ],
+    [
+      "Gambas a la plancha.",
+      "Las ves crudas y las comes a los cinco minutos."
+    ],
+    [
+      "Un plato de cuchara.",
+      "Garbanzos, callos o cap i pota. Mejor por la mañana."
+    ],
+    [
+      "Un pincho de tortilla.",
+      "Pregunta si está recién hecha. Cambia todo."
+    ],
+    [
+      "Un vermut con aceitunas.",
+      "A la una, de pie y sin prisa."
+    ]
   ],
+  "gives": "Knows what to order at the bar of a market, from what came in today to the vermouth.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

@@ -1,29 +1,58 @@
 {
-  "title": "The word 'robot' was born in a play.",
+  "title": "5 tech words with a strange origin",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "The word 'robot' was born in a play.\n\nKarel Čapek needed a name for his artificial workers. His brother Josef suggested 'roboti'.\n\nA hundred years later we still use it.\n\nSource: NPR.\n\nPhotos (CC BY 2.0): bfishadow; sergejf; Jer Thorp.\n\n#robotics #robots #history #theatre #didyouknow",
+  "caption": "5 tech words with a strange origin\n\nThe moth is real: in 1947 engineers found one inside a Harvard computer and taped it into the logbook. But the word was already old.\n\nWhich tech word would you like to trace back?\n\nSources: IEEE Spectrum; Guinness World Records; The Encyclopedia of Science Fiction.\n\n#robotics #words #technology #robots #etymology",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/9d1ccb1c2bbc0e50.jpg",
-    "editorial/sources/2026-12-27-holiday/35ef0e05052d6c63.jpg",
-    "editorial/sources/2026-12-27-holiday/d2ed42e9f9ae1954.jpg",
-    "editorial/sources/2026-12-27-holiday/9d1ccb1c2bbc0e50.jpg"
+    "https://images.pexels.com/photos/8294568/pexels-photo-8294568.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/713149/pexels-photo-713149.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/27563118/pexels-photo-27563118.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/12341611/pexels-photo-12341611.jpeg?auto=compress&w=1600#crop=0.25,0,0.85,1",
+    "https://images-assets.nasa.gov/image/S84-27562/S84-27562~large.jpg#crop=0.1,0,0.9,1",
+    "https://images.pexels.com/photos/1126785/pexels-photo-1126785.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8294555/pexels-photo-8294555.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "bfishadow (CC BY 2.0, https://www.flickr.com/photos/bfishadow/3144319914); sergejf (CC BY 2.0, https://www.flickr.com/photos/sergejf/8706867707); Jer Thorp (CC BY 2.0, https://www.flickr.com/photos/blprnt/4606300372)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence); NASA (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 3,
-  "format": 12,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "A Czech play, 1920. The artificial workers rebel.",
-    "In Czech, 'robota' means forced labour."
+    [
+      "Robot, 1920.",
+      "From a Czech play. “Robota” meant forced work."
+    ],
+    [
+      "Robotics, 1941.",
+      "Isaac Asimov wrote it in a short story."
+    ],
+    [
+      "Android, 1728.",
+      "Greek for “man-like”, almost three centuries before the phone."
+    ],
+    [
+      "Cyborg, 1960.",
+      "Invented for astronauts, not for films."
+    ],
+    [
+      "Bug, 1878.",
+      "Edison already had bugs. The famous moth came in 1947."
+    ]
   ],
+  "gives": "Knows where five words of technology come from and has a story to tell with each.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NPR"
+    "IEEE Spectrum",
+    "Guinness World Records",
+    "The Encyclopedia of Science Fiction"
   ]
 }
