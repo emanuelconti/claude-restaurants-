@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-24 10:48 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-24 11:40 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,13 +8,13 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 20 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 33 posts, 4 in all, median 0, 30 at zero.
+**instagram** (likes, comments, shares): 34 posts, 4 in all, median 0, 31 at zero.
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 1 · When she says she's fine, but she isn't
 - best: 1 · Texts that bring a friend back
-- median by kind: Reel 0 (n=13, best 2), carousel 0 (n=20, best 1)
+- median by kind: Reel 0 (n=14, best 2), carousel 0 (n=20, best 1)
 - median by format: 6* 0 (n=3, best 2), 1* 0 (n=1, best 0), 12* 0 (n=1, best 0), 2* 0 (n=1, best 0), 3* 0 (n=1, best 0), 4* 0 (n=2, best 0)
-- median by layout: voicestory3d* 0.5 (n=2, best 1), footage* 0 (n=5, best 2), other 0 (n=14, best 1), bold* 0 (n=2, best 0), film* 0 (n=1, best 0), list* 0 (n=3, best 0)
+- median by layout: voicestory3d* 0.5 (n=2, best 1), footage* 0 (n=6, best 2), other 0 (n=14, best 1), bold* 0 (n=2, best 0), film* 0 (n=1, best 0), list* 0 (n=3, best 0)
 - median by hour: 23* 0.5 (n=2, best 1), 08* 0 (n=3, best 2), 17* 0 (n=3, best 1), 09* 0 (n=4, best 0), 10* 0 (n=4, best 0), 11* 0 (n=2, best 0)
 
 **threads** (likes, comments, shares): 20 posts, 0 in all, median 0, 20 at zero.
@@ -45,10 +45,10 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 Followers: 13 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 22 posts, 2 in all, median 0, 20 at zero.
+**instagram** (likes, comments, shares): 23 posts, 2 in all, median 0, 21 at zero.
 - best: 1 · WABOT-1, the 1973 humanoid that walked and talked
 - best: 1 · Ask one customer for honest feedback
-- median by kind: Reel* 0 (n=9, best 1), carousel 0 (n=13, best 1)
-- median by format: 10* 0 (n=1, best 0), 12* 0 (n=4, best 0), 7* 0 (n=3, best 0)
-- median by layout: film-dark* 1 (n=1, best 1), other* 0 (n=7, best 1), footage* 0 (n=2, best 0), native* 0 (n=3, best 0), punch* 0 (n=3, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 18* 1 (n=1, best 1), 13* 0 (n=4, best 1), 09* 0 (n=1, best 0), 12* 0 (n=6, best 0), 16* 0 (n=1, best 0), 17* 0 (n=5, best 0)
+- median by kind: Reel* 0 (n=9, best 1), carousel 0 (n=14, best 1)
+- median by format: 10* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=4, best 0), 7* 0 (n=3, best 0)
+- median by layout: film-dark* 1 (n=1, best 1), other* 0 (n=7, best 1), footage* 0 (n=2, best 0), native* 0 (n=3, best 0), punch* 0 (n=4, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 18* 1 (n=1, best 1), 13* 0 (n=4, best 1), 09* 0 (n=1, best 0), 12* 0 (n=7, best 0), 16* 0 (n=1, best 0), 17* 0 (n=5, best 0)
