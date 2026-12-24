@@ -1,28 +1,54 @@
 {
-  "title": "Founders: don't email investors today.",
+  "title": "5 lines for your year-end investor update",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Founders: don't email investors today.\n\nIt's the 30th. Your best update of the year would land between a hotel bill and a family photo.\n\nWrite it now, while the year is fresh: what you built, what broke, what you need. Then Monday 11 January, in the morning.\n\nGeneral advice. Some investors do read on ski lifts.\n\n#startups #founders #fundraising #robotics #europe",
+  "caption": "5 lines for your year-end investor update\n\nQuiet days are good for this: twenty minutes, five lines, no slides.\n\nPeople can only help with what they know.\n\nThis is general advice. Check what your own agreement asks you to report.\n\nWhat would be your sixth line?\n\n#startups #robotics #founders #hardware #investors",
   "photo_sources": [
-    "https://images.pexels.com/photos/8430872/pexels-photo-8430872.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/30309577/pexels-photo-30309577.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8453810/pexels-photo-8453810.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/14756298/pexels-photo-14756298.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/1425146/pexels-photo-1425146.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "https://images.pexels.com/photos/19544232/pexels-photo-19544232.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/8294561/pexels-photo-8294561.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/34404298/pexels-photo-34404298.jpeg?auto=compress&w=1600#crop=0,0.25,1,0.954",
+    "https://images.pexels.com/photos/33795954/pexels-photo-33795954.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5279361/pexels-photo-5279361.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/30309577/pexels-photo-30309577.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Pexels, photos 8430872, 30309577, 8453810, 14756298 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-30",
   "slot": 2,
-  "format": 2,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "bare",
   "points": [
-    "They're on a ski lift. Phone in a glove.",
-    "Write it today. Send it on the 11th."
+    [
+      "One number that moved.",
+      "Hours without a fault, units shipped, pilots signed. Pick one."
+    ],
+    [
+      "What you built.",
+      "One photo of the real thing beats a paragraph."
+    ],
+    [
+      "What broke.",
+      "Say it before somebody else does. Then say the fix."
+    ],
+    [
+      "Money left, in months.",
+      "They all wonder. Nobody likes to ask."
+    ],
+    [
+      "One thing you need.",
+      "A name, a part, a first customer. Never “any help”."
+    ]
   ],
+  "gives": "A founder can write the year-end update to investors in twenty minutes with five ready lines.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

@@ -1,33 +1,57 @@
 {
-  "title": "This robot gets 16 sunrises a day.",
+  "title": "5 robots that work through New Year's Eve",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "This robot gets 16 sunrises a day.\n\nCanadarm2. The station goes around the Earth about every 90 minutes, so the sun comes up again before you finish a film.\n\nIt was built in Canada, and it grabs spaceships for a living.\n\nYou probably saw two sunrises this year. One was on purpose. Tell us about it.\n\nSource: NASA; Canadian Space Agency.\n\n#space #iss #robotics #canadarm2 #sunrise",
+  "caption": "5 robots that work through New Year's Eve\n\nWhile we count to twelve, they just carry on.\n\nSlide three is real: the same two asteroids on the screen of NASA's DART team, minutes before impact in 2022.\n\nAre you working tonight too? Say hi below.\n\nSources: ESA; Argo.\n\n#space #robots #newyearseve #esa #nasa",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/iss073e0490038/iss073e0490038~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss073e0695491/iss073e0695491~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss054e002538/iss054e002538~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss074e0519830/iss074e0519830~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss073e0299808/iss073e0299808~orig.jpg"
+    "https://images-assets.nasa.gov/image/iss073e0695491/iss073e0695491~large.jpg#crop=0.4,0,0.933,1",
+    "https://images-assets.nasa.gov/image/iss071e384199/iss071e384199~large.jpg",
+    "https://images-assets.nasa.gov/image/LRC-2022-0926-H1_P_DART-000397/LRC-2022-0926-H1_P_DART-000397~large.jpg#crop=0.3,0,0.593,0.55",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001545/GSFC_20171208_Archive_e001545~orig.png#crop=0.275,0,0.725,1",
+    "https://images.pexels.com/photos/33262065/pexels-photo-33262065.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8566455/pexels-photo-8566455.jpeg?auto=compress&w=1600#crop=0.07,0,0.67,1",
+    "https://images-assets.nasa.gov/image/iss054e002538/iss054e002538~large.jpg#crop=0.2,0,0.65,1"
   ],
-  "photo_credits": "NASA: iss073e0490038, iss073e0695491, iss054e002538, iss074e0519830, iss073e0299808 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA, NASA/JHUAPL/Carnegie Institution (NASA media); Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 3,
-  "format": 7,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "It's an arm. 17 metres long.",
-    "It works outside the space station.",
-    "No coat. No coffee."
+    [
+      "The arm on the space station.",
+      "Out there all night. Sixteen sunrises in one day."
+    ],
+    [
+      "Hera.",
+      "Flying around two asteroids since November. Nobody there to say cheers."
+    ],
+    [
+      "BepiColombo.",
+      "Eight years to Mercury together. This month the two probes split up."
+    ],
+    [
+      "About 4,000 ocean floats.",
+      "They sink two kilometres, measure, and come back every ten days."
+    ],
+    [
+      "Your robot vacuum.",
+      "The confetti is its problem."
+    ]
   ],
+  "gives": "Discovers five robots that are at work tonight, two of them with news from this very month.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA; Canadian Space Agency"
+    "ESA",
+    "Argo"
   ]
 }

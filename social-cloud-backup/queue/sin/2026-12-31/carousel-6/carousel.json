@@ -1,28 +1,54 @@
 {
-  "title": "Your 2026 in one error message. Go.",
+  "title": "5 resolutions for people who build robots",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Your 2026 in one error message. Go.\n\nOurs is \"device not found\". It was in the other hand.\n\nNo long reviews, no lessons learned. One line, the kind that shows up at 2am with no explanation.\n\nWe will read them all tomorrow, slowly, with coffee.\n\n#engineering #programmerhumor #robotics #startup #2026",
+  "caption": "5 resolutions for people who build robots\n\nPick one. Changing five habits at once breaks rule number three.\n\nWrite it on a piece of tape and stick it on the bench, where you will see it in March.\n\nWhich one did you already promise last year?\n\n#robotics #makers #engineering #hardware #newyear",
   "photo_sources": [
-    "https://images.pexels.com/photos/7927357/pexels-photo-7927357.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/19895773/pexels-photo-19895773.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/34404298/pexels-photo-34404298.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242166/pexels-photo-9242166.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/9242166/pexels-photo-9242166.jpeg?auto=compress&w=1600#crop=0.24,0,0.773,1",
+    "https://images.pexels.com/photos/4480525/pexels-photo-4480525.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/10217696/pexels-photo-10217696.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/7869033/pexels-photo-7869033.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/9242178/pexels-photo-9242178.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/9242175/pexels-photo-9242175.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/7927357/pexels-photo-7927357.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1"
   ],
-  "photo_credits": "Pexels, photos 7927357, 19895773, 34404298, 9242166 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 6,
-  "format": 11,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "“Works on my machine.”",
-    "“Battery low since June.”"
+    [
+      "Label every cable.",
+      "In March you won't remember which one is which."
+    ],
+    [
+      "Film every test.",
+      "The strange fault always happens off camera."
+    ],
+    [
+      "Change one thing at a time.",
+      "Change three and you learn nothing."
+    ],
+    [
+      "Read the datasheet before you plug it in.",
+      "The magic smoke only comes out once."
+    ],
+    [
+      "Show it before it's ready.",
+      "A stranger finds the problem in a minute."
+    ]
   ],
+  "gives": "Has five working habits that save hours on the next robot, and picks one for January.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

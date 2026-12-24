@@ -1,31 +1,54 @@
 {
-  "title": "¿Quién eres comiendo las uvas?",
+  "title": "5 señales de un buen año en tu bar",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Quién eres comiendo las uvas?\n\nCada 31 de diciembre alguien grita «¡que todavía no, que son los cuartos!» con cuatro uvas ya en la boca.\n\nEsa persona está en tu grupo. Si no sabes quién es, tenemos una mala noticia.\n\n¿Con qué número te quedas?\n\n#nochevieja #uvas #campanadas #amigos #socialperks",
+  "caption": "5 señales de un buen año en tu bar\n\nEl último día del año se cuentan estas cosas, no las mesas.\n\n¿Tienes un local? Haz hoy la foto del equipo. ¿Eres cliente? Díselo a tu camarero antes de las uvas.\n\nY para Reyes, tu bar también se regala: te lo pagan a ti en el momento y nosotros nos quedamos el 10 %.\n\n#hosteleria #bares #camareros #reyes #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/6224340/pexels-photo-6224340.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/24277434/pexels-photo-24277434.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6224687/pexels-photo-6224687.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6224715/pexels-photo-6224715.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6224647/pexels-photo-6224647.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/6284885/pexels-photo-6284885.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/9050571/pexels-photo-9050571.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9543873/pexels-photo-9543873.jpeg?auto=compress&w=1600#crop=0.13,0,0.663,1",
+    "https://images.pexels.com/photos/4920887/pexels-photo-4920887.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/15175097/pexels-photo-15175097.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/4349746/pexels-photo-4349746.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "editorial/sources/2026-12-gifts/es-bar-closed2.jpg#crop=0.0425,0.038,0.9575,0.681"
   ],
-  "photo_credits": "Pexels, photos 6224340, 24277434, 6224687, 6224715, 6224647 (Pexels licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence); SocialPerks, our own 3D gift (own work)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 2,
-  "format": 5,
-  "layout": "punch",
-  "box": "white",
+  "format": 14,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "1. Las tiene peladas desde las ocho.",
-    "2. Empieza en los cuartos. Todos los años.",
-    "3. Se ríe en la quinta y pierde."
+    [
+      "Alguien pide «lo de siempre».",
+      "Y tú ya lo estás poniendo."
+    ],
+    [
+      "Te eligieron para celebrar.",
+      "Un cumpleaños, un trabajo, un sí."
+    ],
+    [
+      "Los de siempre traen gente nueva.",
+      "Nadie recomienda un sitio que le da igual."
+    ],
+    [
+      "Te sabes los nombres.",
+      "De los clientes, de sus hijos y del perro."
+    ],
+    [
+      "El equipo brinda junto.",
+      "Hoy, antes de abrir. Cinco minutos, todos."
+    ]
   ],
+  "gives": "A bar owner can see in five signs what went well this year and has one thing to do with the team today.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

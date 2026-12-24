@@ -77,6 +77,17 @@ class Rules(unittest.TestCase):
             self.assertEqual(sorted(f.name for f in out.iterdir()), ['carousel.json', 'slide-01.jpg'])
             self.assertNotIn('photo_pages', json.loads((out / 'carousel.json').read_text()))
 
+    def test_the_writer_may_choose_the_lines_of_the_cover(self):
+        self.assertEqual(self.issues(cover='No nos ha tocado|el Gordo.'), '')
+        self.assertIn('"cover" is the title itself', self.issues(cover='Otra frase|cualquiera.'))
+        drawn = []
+        with tempfile.TemporaryDirectory() as t, patch.object(E, 'ROOT', Path(t)):
+            out = Path(t) / 'queue/sp/2099-01-10/carousel-3'
+            out.mkdir(parents=True)
+            with patch.object(P, 'render', side_effect=lambda spec, o: (drawn.append(spec['title']), (o / 'carousel.json').write_text(json.dumps(dict(title=spec['title']))))):
+                E.render(dict(GOOD, cover='No nos ha tocado|el Gordo.'))
+            self.assertEqual((drawn, json.loads((out / 'carousel.json').read_text())['title']), (['No nos ha tocado|el Gordo.'], GOOD['title']))
+
     def test_sources_and_reuse(self):
         self.assertIn('not a source', self.issues(photos=['https://example.com/a.jpg', *GOOD['photos'][1:]]))
         self.assertIn('already in sp', self.issues(shown={'2': '2099-01-02/carousel-1'}))
@@ -122,6 +133,8 @@ class Rules(unittest.TestCase):
         one, two = E.caption(dict(GOOD, sources=['NASA'])), E.caption(dict(GOOD, sources=['NASA', 'ESA']))
         self.assertIn('Source: NASA.', one)
         self.assertIn('Sources: NASA; ESA.', two)
+        self.assertIn('Fuente: AEP.', E.caption(dict(GOOD, lang='es', sources=['AEP'])))
+        self.assertIn('Fuentes: AEP; OMS.', E.caption(dict(GOOD, lang='es', sources=['AEP', 'OMS'])))
         self.assertTrue(one.startswith(GOOD['title']) and one.endswith(GOOD['tags']))
 
     def test_creative_commons_authors_are_named_with_the_licence(self):
