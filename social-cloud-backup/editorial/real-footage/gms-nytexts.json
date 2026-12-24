@@ -1,0 +1,163 @@
+{
+ "brand": "gms",
+ "title": "New Year texts for your best friend",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "hold": 0.9,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "New Year texts|for your best friend.",
+  "to": "say:2-0.05",
+  "y": 0.08,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "New Year texts for your best friend.",
+   "at": 0.15,
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "One. You were the best part of my year.",
+   "pause": 0.45,
+   "caps": [
+    "“You were the",
+    "best part of my year.”"
+   ]
+  },
+  {
+   "text": "Two. Same chaos next year?",
+   "pause": 0.45,
+   "caps": [
+    "“Same chaos",
+    "next year?”"
+   ]
+  },
+  {
+   "text": "Three. New year. You're still stuck with me.",
+   "pause": 0.5,
+   "caps": [
+    "“New year. You're",
+    "still stuck with me.”"
+   ]
+  },
+  {
+   "text": "Copy one. Save it for midnight.",
+   "style": "accent",
+   "caps": [
+    "Copy one.",
+    "Save it for midnight."
+   ],
+   "y": 0.4
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51529.mp4",
+   "from": 2.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.7,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m51535.mp4",
+   "from": 11.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     3,
+     0.55,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51533.mp4",
+   "from": 1.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     2.6,
+     0.47,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m51529.mp4",
+   "from": 5.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.58,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m51544.mp4",
+   "from": 4.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.42,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 101,
+  "gain": 0.35
+ }
+}

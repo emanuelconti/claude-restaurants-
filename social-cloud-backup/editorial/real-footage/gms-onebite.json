@@ -1,0 +1,166 @@
+{
+ "brand": "gms",
+ "title": "Red flag: 'just one bite.' It wasn't.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 0.9,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "Red flag:|“just one bite.”",
+  "to": "say:2-0.05",
+  "y": 0.74,
+  "size": 118
+ },
+ "say": [
+  {
+   "text": "Red flag: just one bite.",
+   "at": 0.12,
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "It was not one bite.",
+   "pause": 0.5,
+   "style": "accent",
+   "caps": [
+    "It was not one bite."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Green flag: she asks for two forks.",
+   "pause": 0.4,
+   "caps": [
+    "Green flag: she asks",
+    "for two forks."
+   ],
+   "y": 0.74
+  },
+  {
+   "text": "Greenest flag: she got you your own.",
+   "pause": 0.5,
+   "caps": [
+    "Greenest flag: she got",
+    "you your own."
+   ],
+   "y": 0.08
+  },
+  {
+   "text": "Send this to the one-bite friend.",
+   "caps": [
+    "Send this to the",
+    "one-bite friend."
+   ],
+   "y": 0.76
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42160.mp4",
+   "from": 1.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42160.mp4",
+   "from": 4.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.54,
+     0.42,
+     1.25
+    ],
+    [
+     2.2,
+     0.55,
+     0.42,
+     1.32
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41229.mp4",
+   "from": 0.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41231.mp4",
+   "from": 8.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.82,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.84,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41236.mp4",
+   "from": 7.9,
+   "speed": 0.7,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.53,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 104,
+  "gain": 0.35
+ }
+}
