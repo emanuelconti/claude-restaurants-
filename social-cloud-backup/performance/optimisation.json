@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T13:53:12+00:00",
+ "written": "2026-12-24T14:46:27+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -604,15 +604,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -655,8 +655,8 @@
      },
      {
       "name": "4",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -685,8 +685,8 @@
      },
      {
       "name": "punch",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -702,13 +702,6 @@
       "posts": 3,
       "median": 0,
       "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "film-light",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
       "few_posts": true
      },
      {
@@ -803,10 +796,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 25,
     "total": 2,
-    "median": 0.0,
-    "at_zero": 22,
+    "median": 0,
+    "at_zero": 23,
     "best": [
      {
       "title": "WABOT-1, the 1973 humanoid that walked and talked",
@@ -835,8 +828,8 @@
      },
      {
       "name": "carousel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -865,8 +858,8 @@
      },
      {
       "name": "7",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -902,8 +895,8 @@
      },
      {
       "name": "punch",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -953,6 +946,13 @@
      },
      {
       "name": "14",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "15",
       "posts": 1,
       "median": 0,
       "best": 0,
