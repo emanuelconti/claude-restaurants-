@@ -146,3 +146,81 @@ def wordy_issues(root, items, since=SHORT_FROM):
         if _words(body) > MAX_CAPTION_WORDS:
             issues.append(f"{item['id']}: caption has {_words(body)} words before the hashtags (max {MAX_CAPTION_WORDS})")
     return issues
+
+
+# Owner, 24 December 2026: "i caroselli devono avere senso, risolvere un problema o proporre cose tipo 5 cose che...,
+# 8 segnali...". A carousel that only makes a joke, or whose slides say nothing, is refused before it is queued.
+# Reels keep their own style. Posts queued before the rule are listed in useful_baseline.json: they still go out if
+# nobody replaces them, so the number of posts a day never drops; a replaced post (new title) has to pass.
+USEFUL_FROM = '2026-12-25'
+MIN_POINTS, MIN_POINT_TEXT, MAX_WHY_WORDS = 3, 5, 14
+SPELLED = {w: n for n, ws in {3: 'three tres tre', 4: 'four cuatro quattro', 5: 'five cinco cinque', 6: 'six seis sei',
+                              7: 'seven siete sette', 8: 'eight ocho otto'}.items() for w in ws.split()}
+
+
+def point_text(point):
+    """All the words of one point: a string, [heading, why] or [heading, line, closing line]."""
+    parts = point if isinstance(point, (list, tuple)) else [point]
+    return ' '.join(' '.join(x) if isinstance(x, (list, tuple)) else str(x) for x in parts if x).replace('|', ' ')
+
+
+def promised(title):
+    """The number a title promises when it opens with it: "5 señales de..." gives 5."""
+    first = str(title or '').strip('¿¡"\'“‘« ').split(' ')[0].lower()
+    return int(first) if first.isdigit() and 2 <= int(first) <= 10 else SPELLED.get(first)
+
+
+def useful_problems(meta):
+    """What stops a carousel from being worth a swipe. meta: title, points, gives, model."""
+    points = meta.get('points') or []
+    issues = []
+    if len(points) < MIN_POINTS:
+        issues.append(f'{len(points)} points: a carousel gives at least {MIN_POINTS} things (better 5 to 8); a joke or a single line is a Reel')
+    for k, point in enumerate(points, 1):
+        if _words(point_text(point)) < MIN_POINT_TEXT:
+            issues.append(f'point {k} says nothing ({point_text(point)!r}): the thing, then why or how, in at least {MIN_POINT_TEXT} words')
+        if isinstance(point, (list, tuple)) and len(point) == 2 and _words(point[1]) > MAX_WHY_WORDS:
+            issues.append(f'point {k}: the why has {_words(point[1])} words, at most {MAX_WHY_WORDS}')
+    n = promised(meta.get('title'))
+    if n and points and n != len(points):
+        issues.append(f'the title promises {n}, the post has {len(points)}')
+    if _words(meta.get('gives')) < 5:
+        issues.append('"gives" is missing: one sentence, the problem it solves or what the reader can do after it')
+    if len(str(meta.get('model') or '').strip()) < 15:
+        issues.append('"model" is missing: the post with real numbers whose structure this one follows (our own title and count, or a public link)')
+    return issues
+
+
+def useful_baseline(root):
+    path = Path(root) / 'useful_baseline.json'
+    return json.loads(path.read_text(encoding='utf-8'))['queued_before_the_rule'] if path.exists() else {}
+
+
+def useful_issues(root, items, since=USEFUL_FROM):
+    old, issues = useful_baseline(root), []
+    for item in items:
+        if item['date'] < since or item.get('kind') == 'reel' or old.get(item['id']) == item.get('title'):
+            continue
+        path = Path(root) / item['folder'] / 'carousel.json'
+        if path.exists():
+            issues += [f"{item['id']}: {x}" for x in useful_problems(json.loads(path.read_text(encoding='utf-8')))]
+    return issues
+
+
+def still_to_replace(root, items, today):
+    """The old-style carousels that are still queued and not out yet, nearest day first."""
+    state = Path(root) / 'state.json'
+    out = {str(k).split(':')[0] for k in json.loads(state.read_text(encoding='utf-8'))} if state.exists() else set()
+    old = useful_baseline(root)
+    return sorted((x['date'], x['brand'], x['slot'], x['title']) for x in items
+                  if old.get(x['id']) == x['title'] and x['date'] >= today and x.get('kind') != 'reel' and x['id'] not in out)
+
+
+if __name__ == '__main__':
+    # python3 content_review.py todo [sp|sin|gms]: what to replace first, so no slot is wasted on an empty post
+    import datetime as dt
+    import sys
+    here, brand = Path(__file__).resolve().parent, sys.argv[2] if len(sys.argv) > 2 else None
+    rows = [r for r in still_to_replace(here, json.loads((here / 'queue.json').read_text(encoding='utf-8')), dt.date.today().isoformat())
+            if brand in (None, r[1])]
+    print('\n'.join(f'{b}-{d}-{s}  {t}' for d, b, s, t in rows) or 'nothing left to replace')

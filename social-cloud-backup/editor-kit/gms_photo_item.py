@@ -34,6 +34,11 @@ From market date 2026-12-22 (owner, 21 December 2026: easy for anyone, few words
     caption at most 70 words before the hashtags; optional "cta_title" (at most 9 words) and "cta_line" (at most 10)
     for the last slide, e.g. "Send this to her."
 
+Posts that give something (owner, 24 December 2026): "layout": "list" with 3 to 5 points (texts to copy, signs, things
+to say), "gives" (what she can do after it) and "model" (the post with real numbers it follows). In a list the same
+hoodie may come back on every slide with another crop, so one or two cards are enough. The one-photo "film" post with 0
+to 2 points is now only the companion of a Reel.
+
 One photo, one post (owner, 22 December 2026: three times the posts on every account). With "layout": "film" the points are
 0 to 3 plain strings, so a post is a hook and its answer on ONE card: "points": [], "cards": ["dwmyh-pink"],
 "cta_card": "dwmyh-pink", "cta_title": "the answer", "accent": ["words", "in", "colour"]. The 32 cleared cards then fill 16
@@ -73,7 +78,7 @@ CTA = dict(title='A good message, every day.', line='Follow for small reminders 
 # editor-kit/VIRAL_FORMATS.md and keeps the word ceilings of that guide (content_review.wordy_issues checks the same in
 # --validate); older items keep the look they were reviewed with.
 VIRAL_FROM = '2026-12-22'
-FORMATS = range(1, 15)
+FORMATS = range(1, 18)
 MAX_WORDS = dict(title=9, hook=9, heading=6, line=10, punch=6, cta_title=9, cta_line=10, caption=70)
 CROP = re.compile(r'^[a-z0-9-]+(#crop=(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?))?$')
 
@@ -102,7 +107,7 @@ def viral_problems(spec):
     """The 21 December rules a writer can fix: a named format, a short hook, few words on every slide."""
     p = []
     if spec.get('format') not in FORMATS or isinstance(spec.get('format'), bool):
-        p.append(f'format must be the number (1 to 14) of a format in editor-kit/VIRAL_FORMATS.md, got {spec.get("format")!r}')
+        p.append(f'format must be the number (1 to 17) of a format in editor-kit/VIRAL_FORMATS.md, got {spec.get("format")!r}')
     if spec.get('layout', 'bold') not in ('bold', 'list', 'punch', 'film'):
         p.append('layout must be bold (few big words above the photo), list (the same, numbered) or punch; the small '
                  'classic print is for items before ' + VIRAL_FROM)
@@ -192,10 +197,13 @@ def problems(spec, folder_must_be_free=True, companion=False):
         return p + ['points must be 3 to 5 lists of [heading, line, closing line]']
     if day >= VIRAL_FROM:
         p += viral_problems(spec)
+    content_review = _load('content_review_for_gms_item', CODE / 'content_review.py')
+    if day >= content_review.USEFUL_FROM and not companion:
+        p += content_review.useful_problems(spec)  # owner, 24 December 2026: never an empty post
     C = _load('gms_carousels_for_item', CODE / 'publishers' / 'gms' / 'carousels.py')
     if not film:
         topic = dict(title=spec['title'], hook=spec['hook'], points=[[h, [l], c] for h, l, c in pts])
-        p += [e for e in C.check_topic(dict(topic, points=topic['points'] * 2))]
+        p += [e for e in C.check_topic(dict(topic, points=topic['points'] * (1 if len(pts) >= 5 else 2)))]  # check_topic wants 5 to 8
     excluded = tuple(C.GMS_EXCLUDED_IMAGES)
     registry = cards()
     srcs = list(spec['cards']) + [spec['cta_card']]
@@ -213,9 +221,11 @@ def problems(spec, folder_must_be_free=True, companion=False):
         elif c.get('avoid'):
             p.append(f'{key_of(src)} is marked avoid: {c["avoid"]}')
     keys = [key_of(s) for s in spec['cards']]
-    if len(set(keys)) != len(keys):
+    # A list gives 3 to 5 things and only 32 cards exist: in a list one hoodie may fill the post, each slide its own crop.
+    parts = keys if spec.get('layout') != 'list' else list(spec['cards'])
+    if len(set(parts)) != len(parts):
         p.append('a card repeats inside the post (only the last slide may repeat the cover)')
-    if key_of(spec['cta_card']) in keys[1:]:
+    if key_of(spec['cta_card']) in keys[1:] and spec.get('layout') != 'list':
         p.append('the last slide may repeat the cover card only')
     for d in () if companion else (shift(day, -1), day, shift(day, 1)):
         used = shown_on(d)
@@ -342,7 +352,7 @@ def draw(spec, short=True):
     meta = json.loads((folder / 'carousel.json').read_text())
     meta.update(date=day, slot=slot, points=spec['points'], photos=photos, cards=list(spec['cards']) + [spec['cta_card']])
     if viral:
-        meta.update(format=spec['format'], layout=pspec['layout'])
+        meta.update(format=spec['format'], layout=pspec['layout'], gives=spec.get('gives', ''), model=spec.get('model', ''))
     if pspec['layout'] == 'film' and short:
         meta['short'] = 'punchfilm'
     (folder / 'carousel.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1))

@@ -1,24 +1,57 @@
 {
  "date": "2026-12-25",
  "slot": 10,
- "format": 3,
- "layout": "film",
- "title": "Red flag: friends who only text in December.",
- "hook": "Merry Christmas. Then silence.",
- "points": [],
+ "format": 15,
+ "layout": "list",
+ "title": "5 texts to send after months of silence",
+ "hook": "Copy one. Send it today.",
+ "points": [
+  [
+   "\"This made me think of you.\"",
+   "Add a photo. No excuse needed.",
+   "The easiest one."
+  ],
+  [
+   "\"I miss us. Coffee this week?\"",
+   "A day is easier to answer than \"soon\".",
+   "Name the day."
+  ],
+  [
+   "\"No need to reply. Just hi.\"",
+   "For the friend who is tired.",
+   "Zero guilt."
+  ],
+  [
+   "\"I went quiet. I'm sorry.\"",
+   "One line is enough. Skip the long story.",
+   "Then ask about her."
+  ],
+  [
+   "\"What did I miss? Tell me.\"",
+   "\"Hey\" is hard to answer. A question isn't.",
+   "Then listen."
+  ]
+ ],
  "cards": [
-  "you-are-not-alone-2"
+  "you-are-not-alone-2",
+  "you-are-not-alone-2#crop=0.05,0.05,0.95,0.8",
+  "you-are-not-alone-2#crop=0.1,0.15,0.9,0.9",
+  "you-are-not-alone-2#crop=0.05,0.2,0.95,0.95",
+  "you-are-not-alone-2#crop=0.04,0.12,0.96,0.97",
+  "you-are-not-alone-2#crop=0.05,0.1,0.85,0.85"
  ],
  "cta_card": "you-are-not-alone-2",
- "cta_title": "Keep the ones who text in March.",
- "cta_line": "They mean it.",
+ "cta_title": "Pick one. Send it now.",
+ "cta_line": "She may be waiting too.",
  "accent": [
-  "only",
-  "December",
-  "March"
+  "months",
+  "silence",
+  "now"
  ],
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who texts you all year?",
- "close": "Send it to them today.",
- "tags": "#GoodMessageStudio #RedFlag #BestFriends #Singapore #Australia"
+ "body": "In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you want to receive?",
+ "close": "Save it for the friend you miss.",
+ "tags": "#GoodMessageStudio #BestFriends #Friendship #Singapore #Australia",
+ "gives": "Can restart a friendship today with a sentence to copy.",
+ "model": "Five texts for the friend who's quiet this December: 9 views on our YouTube, second best (small sample)"
 }

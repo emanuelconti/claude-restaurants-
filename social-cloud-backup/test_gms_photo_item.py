@@ -77,11 +77,27 @@ class GmsPhotoItemChecks(unittest.TestCase):
 
     def test_avoided_cards_repeats_and_six_tags_are_refused(self):
         self.assertTrue(any('marked avoid' in p for p in G.problems(self.spec(cards=['car', 'c', 'd', 'e'], cta_card='car'))))
-        self.assertTrue(any('repeats' in p for p in G.problems(self.spec(cards=['b', 'c', 'c', 'e']))))
-        self.assertTrue(any('cover card only' in p for p in G.problems(self.spec(cta_card='d'))))
+        self.assertTrue(any('repeats' in p for p in G.problems(self.spec(layout='bold', cards=['b', 'c', 'c', 'e']))))
+        self.assertTrue(any('cover card only' in p for p in G.problems(self.spec(layout='bold', cta_card='d'))))
         self.assertTrue(any('1 to 5 hashtags' in p for p in G.problems(self.spec(tags='#a #b #c #d #e #f'))))
         self.assertTrue(any('already used' in p for p in G.problems(self.spec(title='An old title'))))
         self.assertTrue(any('not in videokit3d' in p for p in G.problems(self.spec(cards=['b', 'zz', 'd', 'e']))))
+
+    def test_a_list_may_use_one_hoodie_with_a_new_crop_on_every_slide(self):
+        crops = ['b', 'b#crop=0,0,1,0.8', 'b#crop=0,0.2,1,1', 'b#crop=0.1,0.1,0.9,0.9']
+        self.assertEqual(G.problems(self.spec(cards=crops, cta_card='b')), [])
+        self.assertTrue(any('repeats' in p for p in G.problems(self.spec(cards=crops[:3] + crops[2:3], cta_card='b'))))
+
+    def test_five_points_are_accepted(self):
+        more = self.spec()['points'] + [['A song she loves.', 'Send the link alone.', 'No words needed.'], ['Her favourite snack.', 'Leave it on the desk.', 'Walk away.']]
+        self.assertEqual(G.problems(self.spec(points=more, cards=['b', 'c', 'd', 'e', 'c#crop=0,0,1,0.9', 'd#crop=0,0,1,0.9'])), [])
+
+    def test_from_christmas_day_a_post_gives_something(self):
+        film = dict(date='2026-12-25', layout='film', points=[], cards=['b'], cta_card='b', cta_title='Tag her.')
+        self.assertTrue(any('0 points' in p for p in G.problems(self.spec(**film))))
+        self.assertEqual(G.problems(self.spec(**film), companion=True), [])
+        self.assertEqual(G.problems(self.spec(date='2026-12-25', gives='Three free ways to make a friend feel seen.',
+                                              model='How to write a Christmas card, 10 views on YouTube')), [])
 
     def test_queue_adds_one_entry_in_the_next_publish_order_and_keeps_the_file_ending(self):
         import contextlib, io
@@ -110,7 +126,7 @@ class GmsPhotoItemChecks(unittest.TestCase):
     def test_from_22_december_a_post_names_its_format_and_keeps_to_few_words(self):
         # owner, 21 December 2026: "facili e comprensibili da chiunque, poche parole, provocativi"
         self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format='how-to'))))
-        self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format=15))))
+        self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format=18))))
         self.assertTrue(any('title has 10 words' in p for p in G.problems(self.spec(title='Ten words is far too many for a cover, really'))))
         long_point = ['Say a warm thank you to people by name.', 'It takes one second.', 'Do it.']
         self.assertTrue(any('point 1 heading has 9 words' in p for p in G.problems(self.spec(points=[long_point] + self.spec()['points'][1:]))))

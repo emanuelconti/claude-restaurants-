@@ -3,7 +3,7 @@ import datetime as dt,hashlib,json,os,re,subprocess,sys,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete
-from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired,text_only_carousel_issues,wordy_issues
+from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired,text_only_carousel_issues,wordy_issues,useful_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
 # Owner, 3 November: keep the cloud publisher running after the Claude quota reset.
@@ -76,7 +76,7 @@ if '--validate' in sys.argv:
  # A broken hold registry still fails: then nobody can tell what is held.
  holds=editorial_hold_issues(R,manifest)
  for h in holds:print('HELD, not published: '+h[:220])
- issues=text_only_carousel_issues(R,manifest)+wordy_issues(R,manifest)+gms_review_issues(R,manifest)+[h for h in holds if 'registry invalid' in h]
+ issues=text_only_carousel_issues(R,manifest)+wordy_issues(R,manifest)+useful_issues(R,manifest)+gms_review_issues(R,manifest)+[h for h in holds if 'registry invalid' in h]
  assert not issues,'Editorial review required: '+'; '.join(issues[:5])
  print(f'PASS: {len(manifest)} reviewed queue items, complete daily inventory (legacy eight or reviewed Reel plus carousel); asset hashes match. No credentials loaded or publications attempted.')
  sys.exit()
