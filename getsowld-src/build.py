@@ -314,8 +314,8 @@ plan = """<section class="sx-paper sx-plan" id="plan" aria-labelledby="sx-plan-t
 
 # The team. Every fact is in the founders' business plan or deck (24 and 20 December 2026); two are public and were checked on
 # 24 December 2026: Nexans' sales (its 2025 results: 6.1 billion euros at standard metal prices) and Ridwaan's post with the
-# size of the team (marsworks.sites.sheffield.ac.uk). The engineers' present employers are not named here. Nobody else is
-# named before they say yes in writing. In each card: what one remembers, where it was done, what the person does here.
+# size of the team (marsworks.sites.sheffield.ac.uk). The engineers' present employers are not named here. Only the three
+# founders are on the page, nobody else (the owner, 24 December 2026). In each card: what one remembers, where it was done, what the person does here.
 PEOPLE = [('emanuel', 'Emanuel Conti', 'Co-founder &amp; CEO', 'Barcelona',
            'Went from M&amp;A at a \u20ac6&nbsp;billion industrial group to building and launching a product alone.',
            [('Nexans, Paris', 'M&amp;A at the headquarters of the listed cable group, which sold more than \u20ac6&nbsp;billion in 2025.'),
