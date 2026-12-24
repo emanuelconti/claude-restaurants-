@@ -151,6 +151,8 @@ def problems(spec, items, new=True):
 def render(spec):
     import photo_carousel as pc
     out = folder(spec)
+    for old in [*out.glob('slide-*.jpg'), out / 'carousel.json']:  # a replaced post leaves no slide, author or note behind
+        old.unlink(missing_ok=True)
     full = lambda s: str(ROOT / s) if s.startswith('editorial/') else s
     pc.render(dict(brand=LOOK[spec['brand']], layout=spec.get('layout', 'native'), title=spec['title'], points=spec['points'],
                    photos=[full(s) for s in spec['photos']], cta=dict(spec['cta'], pill=HANDLE[spec['brand']]),

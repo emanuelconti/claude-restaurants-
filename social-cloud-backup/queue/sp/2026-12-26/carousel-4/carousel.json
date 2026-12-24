@@ -1,33 +1,54 @@
 {
-  "title": "Etiqueta al amigo que siempre llega tarde",
+  "title": "5 trucos para el amigo que llega tarde",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Etiqueta al amigo que siempre llega tarde\n\nLleva diez años diciendo 'ya salgo'. Le seguimos queriendo igual.\n\nEtiquétale, a ver si hoy llega.\n\n#amigos #impuntual #humor #planes #socialperks",
+  "caption": "5 trucos para el amigo que llega tarde\n\nTodos queremos a alguien que llega tarde. Y todos hemos cenado pan mientras tanto.\n\nPrueba uno en la próxima cena y cuéntanos si funciona.\n\n¿Cuánto son «cinco minutos» en tu grupo?\n\n#amigos #cenas #impuntual #planes #socialperks",
   "photo_sources": [
-    "1495364141860-b0d03eccd065",
-    "1544148103-0773bf10d330",
-    "1590846406792-0adc7f938f1d",
-    "1495364141860-b0d03eccd065"
+    "https://images.pexels.com/photos/7346178/pexels-photo-7346178.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/13915357/pexels-photo-13915357.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3535065/pexels-photo-3535065.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/14734398/pexels-photo-14734398.jpeg?auto=compress&w=1600#crop=0,0,1,0.86",
+    "https://images.pexels.com/photos/7180271/pexels-photo-7180271.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4389259/pexels-photo-4389259.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7346176/pexels-photo-7346176.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 4,
+  "format": 15,
+  "layout": "native",
+  "box": "white",
   "points": [
-    "'Cinco minutos y estoy.'",
-    "Sigue en la ducha."
+    [
+      "Dile media hora antes.",
+      "La mesa es a las nueve. En su chat, a las ocho y media."
+    ],
+    [
+      "Quedad dentro, no en la puerta.",
+      "Sentado y con algo de beber, esperar ya es un plan."
+    ],
+    [
+      "Pide sin esperar.",
+      "Croquetas al centro a la hora acordada. Quien tarda las come frías."
+    ],
+    [
+      "Dale una misión.",
+      "Si lleva la tarta, el grupo entero le escribe."
+    ],
+    [
+      "Pide su ubicación en directo.",
+      "«Estoy llegando» y el punto sigue en su casa."
+    ]
   ],
-  "format": 6,
-  "layout": "punch",
-  "accent": [
-    "siempre",
-    "ducha"
-  ],
-  "lang": "es",
-  "sources": [],
-  "photo_pages": []
+  "gives": "Can get a late friend to the table on time with five small tricks.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
+  "sources": []
 }

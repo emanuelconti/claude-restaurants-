@@ -1,33 +1,60 @@
 {
-  "title": "This robot builds cars. It can't fold laundry.",
+  "title": "6 robot words, explained in one line",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "This robot builds cars. It can't fold laundry.\n\nFactory arms repeat one move perfectly. A pile of clothes never looks the same twice.\n\nThat gap is the interesting part.\n\nPhotos: Steve Jurvetson, Razvan Orendovici (CC BY 2.0).\n\n#robotics #physicalai #automation #engineering #robots",
+  "caption": "6 robot words, explained in one line\n\nEvery robot video uses these words. Almost nobody explains them.\n\nSix lines and you can follow the whole conversation.\n\nWrite a word in the comments and we explain it in one line too.\n\n#robotics #robots #engineering #ai #learnrobotics",
   "photo_sources": [
-    "editorial/sources/2026-12-holidays/a2840794b27de811.jpg",
-    "editorial/sources/2026-12-holidays/cc39598f5effa231.jpg",
-    "editorial/sources/2026-12-holidays/a2840794b27de811.jpg"
+    "https://images.pexels.com/photos/8439006/pexels-photo-8439006.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/34207359/pexels-photo-34207359.jpeg?auto=compress&w=1600",
+    "https://images-assets.nasa.gov/image/iss073e0657546/iss073e0657546~large.jpg",
+    "https://images-assets.nasa.gov/image/s119e006589/s119e006589~large.jpg#crop=0,0,1,0.95",
+    "https://images-assets.nasa.gov/image/PIA26168/PIA26168~large.jpg",
+    "https://images-assets.nasa.gov/image/iss035e030794/iss035e030794~large.jpg#crop=0.07,0,0.601,1",
+    "https://images-assets.nasa.gov/image/KSC-20190605-PH_KLS02_0091/KSC-20190605-PH_KLS02_0091~large.jpg",
+    "https://images.pexels.com/photos/8439009/pexels-photo-8439009.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Photos: Steve Jurvetson, Razvan Orendovici (CC BY 2.0).",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA (NASA media, public domain); Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 6,
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Same move, a million times: easy. A new sock: hard."
+    [
+      "Actuator.",
+      "The muscle. It turns power into movement."
+    ],
+    [
+      "Degrees of freedom.",
+      "How many ways it can move. Your arm has seven."
+    ],
+    [
+      "Payload.",
+      "How much it can carry. Ask for it with the arm stretched out."
+    ],
+    [
+      "SLAM.",
+      "It draws the map and finds itself on it, at the same time."
+    ],
+    [
+      "Teleoperation.",
+      "A person is driving it from somewhere else. Always ask."
+    ],
+    [
+      "Sim to real.",
+      "It learns in a simulator first. Real floors are ruder."
+    ]
   ],
-  "format": 13,
-  "layout": "punch",
-  "accent": [
-    "cars",
-    "laundry"
-  ],
-  "lang": "en",
-  "sources": [],
-  "photo_pages": [
-    "Steve Jurvetson https://www.flickr.com/photos/jurvetson/7408451314 CC BY 2.0",
-    "Razvan Orendovici https://www.flickr.com/photos/razvanorendovici/4488277991 CC BY 2.0"
-  ]
+  "gives": "Can follow a conversation about robots after six words, one line each.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": []
 }

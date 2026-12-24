@@ -1,31 +1,54 @@
 {
-  "title": "Three words every engineer hates.",
+  "title": "5 things to say instead of “it should work”",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Three words every engineer hates.\n\nAdd “it's probably the cable” and you have a full meeting.\n\nWhich one did you hear last?\n\n#engineering #engineerlife #robotics #startup #hardware",
+  "caption": "5 things to say instead of “it should work”\n\n“It should work” is what we say when we are not sure.\n\nThese five say what you know and what you need, so somebody can help.\n\nWhat does your team say?\n\n#engineering #startup #teamwork #robotics #founders",
   "photo_sources": [
-    "editorial/sources/2026-12-26-words/words-4.jpg#crop=0.13,0,0.58,1",
-    "editorial/sources/2026-12-26-words/words-2.jpg#crop=0.2,0,0.65,1",
-    "editorial/sources/2026-12-26-words/words-3.jpg#crop=0.52,0,0.97,1",
-    "editorial/sources/2026-12-26-words/words-1.jpg#crop=0.24,0,0.69,1",
-    "editorial/sources/2026-12-26-words/words-5.jpg#crop=0.24,0,0.69,1"
+    "https://images.pexels.com/photos/9242848/pexels-photo-9242848.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242849/pexels-photo-9242849.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242852/pexels-photo-9242852.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242850/pexels-photo-9242850.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242834/pexels-photo-9242834.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242856/pexels-photo-9242856.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242842/pexels-photo-9242842.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Mixkit clips 29982, 29989, 29990, 29991 (Mixkit Stock Video Free License)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 7,
-  "format": 5,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "bare",
   "points": [
-    "1. “It worked yesterday.”",
-    "2. “Just one change.”",
-    "3. “Is it ready?”"
+    [
+      "“It worked nine times out of ten.”",
+      "Now people know what to expect. And what to fix."
+    ],
+    [
+      "“It works on this floor.”",
+      "Say where it works. Nobody gets a surprise on carpet."
+    ],
+    [
+      "“I don't know. I'll know by Tuesday.”",
+      "A date calms people down more than a guess."
+    ],
+    [
+      "“Here's the video of it failing.”",
+      "Ten seconds of video replace an hour of meeting."
+    ],
+    [
+      "“I need one part: this one.”",
+      "Name it. Somebody has it in a drawer."
+    ]
   ],
+  "gives": "Can replace a vague promise with one of five sentences that say what is known.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

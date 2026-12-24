@@ -1,35 +1,54 @@
 {
-  "title": "¿Barra o mesa? Sin término medio.",
+  "title": "5 formas de llenar la barra un martes",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Barra o mesa? Sin término medio.\n\nHay dos tipos de personas y las dos creen que tienen razón.\n\n¿Barra o mesa?\n\n#bares #planes #amigos #tapas #socialperks",
+  "caption": "5 formas de llenar la barra un martes\n\nLa barra es lo primero que se ve desde la calle. Vacía, también.\n\nEmpieza por la más barata: aprenderte un nombre.\n\nLa quinta la montamos contigo. El cliente te paga a ti y nosotros nos quedamos el 10 % de los regalos que vendas.\n\n¿Qué hace que te quedes en una barra?\n\n#hosteleria #bares #restaurantes #negociolocal #socialperks",
   "photo_sources": [
-    "1543007630-9710e4a00a20",
-    "1525268323446-0505b6fe7778",
-    "1537047902294-62a40c20a6ae",
-    "1543007630-9710e4a00a20"
+    "https://images.pexels.com/photos/11911798/pexels-photo-11911798.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/21327986/pexels-photo-21327986.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/18397573/pexels-photo-18397573.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9566086/pexels-photo-9566086.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7594131/pexels-photo-7594131.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/27530558/pexels-photo-27530558.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/14305477/pexels-photo-14305477.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 7,
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Barra: conoces a gente.",
-    "Mesa: tres horas sin moverte."
+    [
+      "Un plato que solo sale en la barra.",
+      "Quien lo prueba se lo cuenta a la mesa de al lado."
+    ],
+    [
+      "Un sitio puesto para quien viene solo.",
+      "Cubierto listo y gancho para el abrigo. Comer solo deja de dar corte."
+    ],
+    [
+      "Taburetes con respaldo.",
+      "Sin respaldo piden la cuenta. Con respaldo, otra ronda."
+    ],
+    [
+      "Un nombre nuevo cada martes.",
+      "A quien llamas por su nombre no se cambia de bar."
+    ],
+    [
+      "La barra, de regalo.",
+      "«Dos menús en la barra.» Te pagan hoy y vienen en enero."
+    ]
   ],
-  "format": 9,
-  "layout": "punch",
-  "accent": [
-    "Barra",
-    "mesa",
-    "gente",
-    "tres horas"
-  ],
-  "lang": "es",
-  "sources": [],
-  "photo_pages": []
+  "gives": "Whoever runs a bar can try five ways to fill the counter on a quiet day.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": []
 }

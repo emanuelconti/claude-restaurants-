@@ -63,6 +63,20 @@ class Rules(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 E.replace([GOOD], 'looked at')
 
+    def test_drawing_over_an_old_post_leaves_nothing_of_it(self):
+        def draw(spec, out):
+            (out / 'slide-01.jpg').write_text('new')
+            meta = json.loads((out / 'carousel.json').read_text()) if (out / 'carousel.json').exists() else {}
+            (out / 'carousel.json').write_text(json.dumps(dict(meta, title=spec['title'])))
+        with tempfile.TemporaryDirectory() as t, patch.object(E, 'ROOT', Path(t)), patch.object(P, 'render', side_effect=draw):
+            out = Path(t) / 'queue/sp/2099-01-10/carousel-3'
+            out.mkdir(parents=True)
+            (out / 'slide-09.jpg').write_text('old')
+            (out / 'carousel.json').write_text(json.dumps(dict(title='Vieja', photo_pages=['the author of a photo that is gone'])))
+            E.render(GOOD)
+            self.assertEqual(sorted(f.name for f in out.iterdir()), ['carousel.json', 'slide-01.jpg'])
+            self.assertNotIn('photo_pages', json.loads((out / 'carousel.json').read_text()))
+
     def test_sources_and_reuse(self):
         self.assertIn('not a source', self.issues(photos=['https://example.com/a.jpg', *GOOD['photos'][1:]]))
         self.assertIn('already in sp', self.issues(shown={'2': '2099-01-02/carousel-1'}))
