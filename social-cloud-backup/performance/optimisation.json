@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T09:54:53+00:00",
+ "written": "2026-12-24T10:48:00+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -557,11 +557,19 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 26,
-    "total": 4,
-    "median": 0.0,
+    "posts": 27,
+    "total": 16,
+    "median": 0,
     "at_zero": 22,
     "best": [
+     {
+      "title": "“I only had a salad.” Every group has one.",
+      "score": 12,
+      "url": "https://www.instagram.com/reel/DhSYvc9hMl7/",
+      "id": "sp-2026-12-23-1",
+      "format": 6,
+      "layout": "footage"
+     },
      {
       "title": "3 signs you found a real Barcelona bar",
       "score": 1,
@@ -577,22 +585,14 @@
       "id": "sp-2026-12-13-4",
       "format": null,
       "layout": "voicepaper"
-     },
-     {
-      "title": "Una estrella más vale hasta un 9%",
-      "score": 1,
-      "url": "https://www.instagram.com/reel/Dgz-HCjhM8y/",
-      "id": "sp-2026-12-11-1",
-      "format": null,
-      "layout": "voicestory3d"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 12,
-      "median": 0.0,
-      "best": 1,
+      "posts": 13,
+      "median": 0,
+      "best": 12,
       "few_posts": false
      },
      {
@@ -604,6 +604,13 @@
      }
     ],
     "format": [
+     {
+      "name": "6",
+      "posts": 2,
+      "median": 6.0,
+      "best": 12,
+      "few_posts": true
+     },
      {
       "name": "14",
       "posts": 1,
@@ -645,21 +652,14 @@
       "median": 0,
       "best": 0,
       "few_posts": true
-     },
-     {
-      "name": "6",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
      }
     ],
     "layout": [
      {
       "name": "footage",
-      "posts": 1,
-      "median": 1,
-      "best": 1,
+      "posts": 2,
+      "median": 6.5,
+      "best": 12,
       "few_posts": true
      },
      {
@@ -728,6 +728,13 @@
       "few_posts": true
      },
      {
+      "name": "11",
+      "posts": 8,
+      "median": 0.0,
+      "best": 12,
+      "few_posts": true
+     },
+     {
       "name": "15",
       "posts": 3,
       "median": 0,
@@ -738,13 +745,6 @@
       "name": "10",
       "posts": 2,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "11",
-      "posts": 7,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
