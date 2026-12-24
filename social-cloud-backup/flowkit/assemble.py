@@ -8,12 +8,15 @@ a title banner on top and a closing call to action. Everything here is free and 
 
 The clips are joined in the order given. Speech is transcribed locally (faster-whisper, "small", int8) for the
 word timings; --script corrects the words when the transcript mishears (same words, same order).
+With --say "line one | line two" (one line per clip) every clip is heard on its own: the silence around the line is cut,
+the captions show the written words at the moments they are spoken, and a clip that says something else is refused.
 Writes reel.mp4, cover.jpg and words.json next to --out. It never publishes: queue it like any other Reel
 with "ai_generated": true (YouTube and TikTok then declare it as AI; see SOCIAL_MARKET_RULES.md).
 """
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import os
 import re
@@ -26,6 +29,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 FONTS = HERE / 'fonts'
 W, H, FPS = 1080, 1920, 30
+SAME = 0.85  # how alike a clip and its line must be
 
 
 def run(*cmd):
@@ -72,6 +76,54 @@ def apply_script(words, script):
     return words
 
 
+def plain(word):
+    return re.sub(r'\W', '', word.lower())
+
+
+def place(written, heard):
+    """The written words at the times of the heard ones, and how alike the two are (0 to 1)."""
+    want, heard = [w for w in written.split() if plain(w)], [x for x in heard if plain(x['w'])]
+    if not want or not heard:
+        return [], 0.0
+    a, b = [plain(w) for w in want], [plain(x['w']) for x in heard]
+    alike = difflib.SequenceMatcher(None, ''.join(a), ''.join(b), autojunk=False).ratio()
+    times = [None] * len(want)
+    for i, j, n in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(n):
+            times[i + k] = (heard[j + k]['a'], heard[j + k]['b'])
+    k = 0
+    while k < len(want):  # words heard differently share the time between their neighbours
+        if times[k]:
+            k += 1
+            continue
+        e = k
+        while e < len(want) and not times[e]:
+            e += 1
+        start = times[k - 1][1] if k else heard[0]['a']
+        step = max(0.0, (times[e][0] if e < len(want) else heard[-1]['b']) - start) / (e - k)
+        for x in range(k, e):
+            times[x] = (start + step * (x - k), start + step * (x - k + 1))
+        k = e
+    return [dict(w=w, a=t[0], b=t[1]) for w, t in zip(want, times)], alike
+
+
+def cut_to_line(src, dst, line, lang, work, before=0.12, after=0.25):
+    """One clip from its first to its last word; returns its captions (from 0) and its length."""
+    heard = transcribe(src, lang, work)
+    placed, alike = place(line, heard)
+    if alike < SAME:
+        sys.exit(f'refused: {alike:.0%} alike. The clip says "{" ".join(x["w"] for x in heard)}", the script "{line}". Generate it again.')
+    start = max(0.0, placed[0]['a'] - before)
+    run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{start:.3f}', '-i', src, '-t', f"{placed[-1]['b'] + after - start:.3f}",
+        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', dst)
+    return [dict(w=x['w'], a=x['a'] - start, b=x['b'] - start) for x in placed], length(dst)
+
+
+def length(path):
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+                                capture_output=True, text=True).stdout.strip())
+
+
 def chunks(words, max_chars=16, max_words=3):
     """1-3 words on screen at a time, cut at punctuation, like the creator Reels."""
     out, cur = [], []
@@ -107,14 +159,14 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Anton,132,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,560,1
 Style: Title,Anton,80,&H00FFFFFF,&H00FFFFFF,&H002A2AE0,&H002A2AE0,0,0,0,0,100,100,1,0,3,18,0,8,90,90,150,1
-Style: Cta,Anton,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,3,30,0,5,80,80,0,1
+Style: Cta,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,3,26,0,8,80,80,150,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    ev = []
+    ev = []  # the request takes the place of the title at the end: in the middle it covered the face
     if title:
-        ev.append(f'Dialogue: 2,{ts(0)},{ts(duration)},Title,,0,0,0,,{esc(title.upper())}')
+        ev.append(f'Dialogue: 2,{ts(0)},{ts(duration - 2.6 if cta and duration > 5 else duration)},Title,,0,0,0,,{esc(title.upper())}')
     groups = chunks(words)
     for i, g in enumerate(groups):
         a = g[0]['a']
@@ -135,21 +187,31 @@ def main():
     ap.add_argument('--cta', default='')
     ap.add_argument('--lang', default='en')
     ap.add_argument('--script', help='the spoken words, to fix the transcript spelling')
+    ap.add_argument('--say', help='the line of each clip, in order, separated by |')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
+    lines = [x.strip() for x in a.say.split('|')] if a.say else []
+    if lines and len(lines) != len(a.clips):
+        ap.error(f'{len(a.clips)} clips and {len(lines)} lines in --say')
     out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as work:
-        parts = []
+        parts, said, t = [], [], 0.0
         for k, c in enumerate(a.clips):
-            p = os.path.join(work, f'p{k}.mp4'); normalise(c, p); parts.append(p)
+            p = os.path.join(work, f'p{k}.mp4'); normalise(c, p)
+            if lines:
+                q = os.path.join(work, f'q{k}.mp4')
+                caps, n = cut_to_line(p, q, lines[k], a.lang, work)
+                said += [dict(w=x['w'], a=round(x['a'] + t, 2), b=round(x['b'] + t, 2)) for x in caps]
+                t, p = t + n, q
+            parts.append(p)
         lst = os.path.join(work, 'list.txt')
         Path(lst).write_text(''.join(f"file '{p}'\n" for p in parts))
         base = os.path.join(work, 'base.mp4')
         run('ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', base)
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', base],
                                    capture_output=True, text=True).stdout.strip())
-        words = transcribe(base, a.lang, work)
-        if a.script:
+        words = said if lines else transcribe(base, a.lang, work)
+        if a.script and not lines:
             words = apply_script(words, Path(a.script).read_text() if os.path.exists(a.script) else a.script)
         (out.parent / 'words.json').write_text(json.dumps(words, ensure_ascii=False, indent=0))
         sub = os.path.join(work, 'caps.ass')
