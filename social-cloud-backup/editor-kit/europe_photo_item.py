@@ -207,7 +207,8 @@ def reel_meta(spec, seconds):
                 layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
                 engine='videokit3d/clipreel.py (real footage and photos full screen)', music=spec.get('music', 'videokit3d/music3d.py, original track written in code'),
                 format=spec['format'], slot=spec['slot'], sources=spec.get('sources', []), footage=spec.get('footage', []),
-                credits=spec['credits'])
+                credits=spec['credits'],
+                **({'ai_generated': True} if spec.get('ai_generated') else {}))
 
 
 def queue_reel(spec, source, qa):

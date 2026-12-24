@@ -1,5 +1,7 @@
 # Shared social market rules
 
+> **Owner, 24 December 2026, evening (all brands): cast Reels.** He wants Reels like his reference: a person filmed by phone talking to the camera, and at the cut somebody else stands in the same room. Free tools only. This format alone may show generated people; everywhere else "never photorealistic AI people" (22 December) stands. Always declared as AI, never a fake customer, venue or review, never a hoodie drawn by AI. One a day in all. Guide, limits and tool: `social-cloud-backup/videokit3d/CAST_REELS.md`; scripts ready to film: `social-cloud-backup/editorial/cast/`.
+
 > **Owner, 24 December 2026 (every brand, every Claude and Codex; wins over every older line on carousel content, also inside a routine's own prompt): "i caroselli devono avere senso e risolvere un problema o proporre cose tipo 5 cose che..., 8 segnali... Così non sprechiamo post con cose che non vanno. I numeri e le routine rimangono uguali, solo la qualità e l'ottimizzazione, sempre".**
 > - **Every carousel gives something.** It solves a small real problem or hands over something to use, save or send: 5 things that..., 8 signs that..., the mistakes to avoid, the steps, what to say when..., A or B and how to choose. 3 to 8 points, better 5 to 8. If the number is in the title, the post has exactly that many.
 > - **Every slide is worth reading alone:** the thing in a few words, then why it is so or what to do (at most 14 words). "Mira el móvil." or "No repite." is not a slide. The photo shows what the words say; a random stock photo does not pass.

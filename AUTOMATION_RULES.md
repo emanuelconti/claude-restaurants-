@@ -47,6 +47,7 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 | Job | Tool |
 |---|---|
 | Reel from real clips and photos, full screen, words as typed in the app, real recordings or a Microsoft voice | `social-cloud-backup/videokit3d/clipreel.py` |
+| Reel of people talking to the camera, filmed or made in Google Flow (cast Reel): captions from the real voice, refuses clips that say something else | `social-cloud-backup/videokit3d/castreel.py`, guide in `CAST_REELS.md` |
 | Fast Reel of 7 to 12 s from still photos: stopped, its Reels were rejected by the owner on 22 December | `social-cloud-backup/editor-kit/punch_reel.py` |
 | Photo posts for SocialPerks and Sowld: check, draw, put in the queue | `social-cloud-backup/editor-kit/europe_photo_item.py` |
 | Photo posts for Good Message Studio | `social-cloud-backup/editor-kit/gms_photo_item.py` |
