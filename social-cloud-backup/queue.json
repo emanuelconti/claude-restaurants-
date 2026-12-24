@@ -28560,5 +28560,87 @@
       "cover.jpg": "5741b7b2df79b8b46640a8ad1f0522883929a7d438baec683e347f5ae30b2f3d"
     },
     "reel_qa": "Final frames of the finished film (9, and the new cover) and the companion slides looked at: words readable, never over the eyes, footage matches the voice, captions with the voice; nobody listened by ear. 13.6 s 1080x1920 30 fps, mean -18.3 dB, peak -4.5 dB."
+  },
+  {
+    "id": "gms-2026-12-26-13",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 13,
+    "title": "Send this to the friend who drove everyone home.",
+    "folder": "queue/gms/2026-12-26/carousel-13",
+    "sha256": {
+      "carousel.json": "e9285545e78c575e27b51274a26101ee0ef67e2cd6a9b2309601b77fb891cdc6",
+      "slide-01.jpg": "0c7a0e21b902f5c11cbb692fcf9588e642be6e707eee86ebdb44a7deac01acb8",
+      "slide-02.jpg": "aeb7c7229251dee7ebf3f8496d7aa723926b2f1ac144ab7ac0a15fc372b88d42",
+      "tiktok.mp4": "ca5c7b3b0ba1c301fa5d54da669ce2f4033e33812fcd13264d4b51037f6467d3"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-13.json; cards reviewed-dec05-10. Both slides and 15 frames of the short film looked at: title readable, the whole message on the white hoodie visible, no word over the print.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13
+  },
+  {
+    "id": "gms-2026-12-26-14",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 14,
+    "title": "'I'm never eating again.' Day one.",
+    "folder": "queue/gms/2026-12-26/carousel-14",
+    "sha256": {
+      "carousel.json": "77b8ea6a200dddb70bb5c75014ce0a0f04ae2e75bf40ec9e0e1f36fa7d24f4ce",
+      "slide-01.jpg": "4a4f00ef3a628b2aedc28d02a716c98f7188b351efb78eb73f124b96699e44dd",
+      "slide-02.jpg": "3497ab6af7a4792995d621fddab07ff369f012ed6769594cb40bb1936c406602"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 18 frames of the finished film looked at: no words over a dog's face, two voices in turn with the captions by word timing, levels measured; not listened to by a person.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 14,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "31853014be0ebc05f8236a669f5c59eda11372868f7e46af70373b98543a8f4d",
+      "reel.json": "1c164c3cdc719e83dc1d7dcc806567da19b975eaf006e9b398761f3c2c4a3c4e",
+      "reel.mp4": "8c8f33f8f4c3ae99e1071be9d9d2f522bf710a280cf3ee4b7afc3efe0d5bca46"
+    },
+    "reel_qa": "18 frames of the finished film looked at: no words over a dog's face, two voices in turn with the captions by word timing, levels measured; not listened to by a person. 11.5 s 1080x1920 30 fps, mean -18.2 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-26-15",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 15,
+    "title": "Nobody tells you Boxing Day can feel lonely.",
+    "folder": "queue/gms/2026-12-26/carousel-15",
+    "sha256": {
+      "carousel.json": "dd592106de8d1d88bc5f39c8e05b7834f76b4e01578be4c978bdfbeaddab9ec0",
+      "slide-01.jpg": "4557264db22c3adaf9b2485cb1698b4c34170e67a20f8bcb2f74077061fc36b2",
+      "slide-02.jpg": "18431dcb1633a4165c72b537b6f7755676bf9114685d9db428249731d0aad82d",
+      "tiktok.mp4": "d8f154653b03a912cd6dfe5efa0b3623d30475872df570686cd3fd7bc4d8eb5f"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-26-15.json; cards everything-will-be-okay-3. Both slides and 14 frames of the short film looked at: title readable, all of EVERYTHING WILL BE OKAY visible under the title, no word over the print.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 15
+  },
+  {
+    "id": "gms-2026-12-26-16",
+    "brand": "gms",
+    "date": "2026-12-26",
+    "slot": 16,
+    "title": "Your cat reviews your best friend.",
+    "folder": "queue/gms/2026-12-26/carousel-16",
+    "sha256": {
+      "carousel.json": "cc40e7d6358431f4be1e28406b95832e82fb6d49757fea57ae8ac94b61c44f1f",
+      "slide-01.jpg": "4094303e01cfccf285470ff7c9841fe573b0c09785318c3a8800fb133ce32500",
+      "slide-02.jpg": "e30a7e49a6c52a3eb9042845028ce05252751bd4b33785adfe1163bfe870d392"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 18 frames of the finished film looked at after one line was rewritten to match the picture: no words over a face, captions in time by word timing, levels measured; not listened to by a person.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 16,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "61024865ff099e3d88a04ef6608dd73cf4a010238d09279188680dc766754464",
+      "reel.json": "b7f4e5c23c18a359a697824d8d4e168c5f0cff79ad0a343841bc45d8f43b8952",
+      "reel.mp4": "7c4ca12d56c850e63480ce24d0eb90d481d12031de81a1a9eee1ac8576bedd39"
+    },
+    "reel_qa": "18 frames of the finished film looked at after one line was rewritten to match the picture: no words over a face, captions in time by word timing, levels measured; not listened to by a person. 13.1 s 1080x1920 30 fps, mean -18.1 dB, peak -4.2 dB."
   }
 ]

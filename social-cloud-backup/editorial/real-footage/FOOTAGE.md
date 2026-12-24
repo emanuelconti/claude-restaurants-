@@ -139,6 +139,10 @@ Used by SocialPerks on 30 December slots 1, 3 and 5, not again before 14 January
 the left at second 5), 41233, 41234, 41235, 41236 (cake on a terrace). Used by Sowld on 30 December slot 4, not again before 14 January: 29981, 29983, 29987, 29988, 29994 (hands open a circuit
 board from second 5), 2381. All passed the 1080p test only: the clip pages answered 429.
 
+Used by Good Message Studio on 26 December slots 14 and 16, not again before 15 January: 1210 (two dogs side by side on white: brown one crop x = 366, black one
+x = 1185); 1541 (black cat peeks out of a box), 1546 (yellow eye up close), 1542, 1543 (woman holds the same black cat), the last four vertical, no grade needed. 1080p test only:
+the clip pages answered 429. Free by the same test and still unused: 1544 (woman with a white cat), 1545 (blue cat eye), 43271 (blows a bubble), 43274 (pink glasses, yellow flowers).
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`

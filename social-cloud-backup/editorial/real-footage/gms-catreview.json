@@ -1,0 +1,142 @@
+{
+ "brand": "gms",
+ "title": "Your cat reviews your best friend.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.5,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "Your cat reviews|your best friend.",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 108
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "1541-1080.mp4",
+   "from": 2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "1546-1080.mp4",
+   "from": 4,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "1541-1080.mp4",
+   "from": 7,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "1546-1080.mp4",
+   "from": 7,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "1542-1080.mp4",
+   "from": 2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "1543-1080.mp4",
+   "from": 5,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  }
+ ],
+ "say": [
+  {
+   "text": "Your cat reviews your best friend.",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "She said five minutes. She stayed four hours.",
+   "caps": [
+    "She said|'five minutes'.",
+    "She stayed|four hours."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "She sat in my chair.",
+   "caps": [
+    "She sat in|MY chair."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "She called me chubby.",
+   "caps": [
+    "She called me|'chubby'."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "But she scratches my ears.",
+   "caps": [
+    "But she|scratches my ears."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Five stars. She can come back.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Five stars.|She can come back.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.74,
+   "size": 96,
+   "style": "accent"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 127,
+  "gain": 0.35
+ }
+}
