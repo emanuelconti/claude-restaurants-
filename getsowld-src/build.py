@@ -202,7 +202,7 @@ def at(*ids):   # old addresses that people may have kept: they land on the sect
     return ''.join('<span class="sx-at" id="%s"></span>' % i for i in ids)
 
 # the three facts, each with its source. Checked on 24 December 2026; never add one without a link.
-FACTS = [('$60M', 'raised by Mecka AI in 2026 to record people moving, as training data for robots.', 'Fortune', 'https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/'),
+FACTS = [('$60M', 'raised by Mecka in October 2026, led by Sequoia, to record how people move and train robots with it.', 'Tech Funding News', 'https://techfundingnews.com/mecka-ai-raises-60m-from-sequoia-and-nvidia-to-pay-people-to-teach-robots-how-humans-move/'),
          ('3,000 h', 'of robot touch is roughly what one research team could gather from the public datasets.', 'IEEE Spectrum', 'https://spectrum.ieee.org/tactile-data-robots'),
          ('6 months', 'were enough for European robotics start-ups to raise more than in the two years before.', 'Sifted', 'https://sifted.eu/articles/european-robotics-startups-raised-more-in-six-months-than-past-two-years-combined')]
 gap = """<section class="sx-gap" id="thesis" aria-labelledby="sx-gap-t">
@@ -211,7 +211,7 @@ gap = """<section class="sx-gap" id="thesis" aria-labelledby="sx-gap-t">
 <div class="sx-copy sx-rv">
 <p class="sx-eyebrow">The gap</p>
 <h2 class="sx-h2" id="sx-gap-t">Nobody demonstrates <em>failure.</em></h2>
-<p class="sx-p">Robots learn by copying people: someone guides the arm, or is filmed doing the job. That teaches what a person does. It does not teach when a box starts to slip, or how hard is too hard, because nobody shows that on purpose.</p>
+<p class="sx-p">Robots learn by copying people: someone guides the arm, or is filmed doing the job. That teaches what a person does. It does not teach when a box starts to slip, or how hard is too hard, because a good demonstration never shows it.</p>
 <p class="sx-p">Every robot that touches the world needs to know it. Sowld builds machines that find out by themselves.</p>
 </div>
 </div>
