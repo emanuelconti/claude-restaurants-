@@ -43,6 +43,19 @@ one ordinary room, two people, the cut swaps them.
 - `assemble.py --say "line one | line two | line three"` compares every clip with its line, cuts the silence before and after,
   and refuses a clip under 85 % alike: Flow drops and invents words, and such a clip must be generated again.
 
+## Magic: this is the format (owner, 24 December, evening)
+Two people talking in turns, cut after cut, is **not** what he wants. In his reference the change happens inside the shot:
+a girl pulled in from outside the frame and thrown over the shoulder, the object in the hand that becomes another while he talks,
+another person in exactly the same pose, one walks out and another walks in. **At least one change in every clip.**
+- **Frames first, they cost no credits** (checked with 0 credits left): one base picture, then edit after edit: "Keep exactly the same room, light,
+  framing, phone camera, the same <object> in the same hand and exactly the same pose. Replace only <X> with <Y>."
+- **Change by movement:** Veo 3.1 Lite with a first and a last frame (slots "Inizio" and "Fine" in Anima): the video makes the move in between.
+- **Change in an instant:** a clip ends on a pose, the next one starts from the same pose with another person or object. The cut is the trick.
+- Fixed camera for the whole video: never "handheld" here, or the poses do not match.
+- A different voice for each person comes by itself from the clips.
+- Mount with `assemble.py --whole --say ...`: clips stay whole (cutting the silence would cut the magic) and each swap gets a whoosh.
+- Model, with frames A to H: `editorial/cast/gms-pick-her-up.json` (`"style": "magic"`). The same rule on meaning stands: one useful thing to take away.
+
 ## Rules (they win)
 - AI characters are never presented as real customers, staff or reviews: they are characters in a sketch.
 - Never a real, recognisable person (celebrities, politicians, creators), never police, army or medical
