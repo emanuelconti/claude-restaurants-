@@ -33,17 +33,18 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 
 1. Header
 2. Hero (`#top`): the Earth and the coordinates
-3. Thesis (`#thesis`)
-4. Triptych (`#system`)
-5. Manifesto
-6. Experiment chart (`#experiment`)
-7. On paper: stepper (`#ambassador-point`), customers (`#customers`), two sides
-8. On mist: models (`#models`)
-9. On night: lab record (`#lab-rec`)
-10. On paper: places (`#places`), plans (`#plans`), tools
-11. CTA (`#demo`)
-12. On night: contact (`#agent`), FAQ (`#faq`)
-13. Footer
+3. The film (`#film`)
+4. Thesis (`#thesis`)
+5. Triptych (`#system`)
+6. Manifesto
+7. Experiment chart (`#experiment`)
+8. On paper: stepper (`#ambassador-point`), customers (`#customers`), two sides
+9. On mist: models (`#models`)
+10. On night: lab record (`#lab-rec`)
+11. On paper: places (`#places`), plans (`#plans`), tools
+12. CTA (`#demo`)
+13. On night: contact (`#agent`), FAQ (`#faq`)
+14. Footer
 
 ## Look
 
@@ -58,6 +59,17 @@ It must never look like SocialPerks again: no violet, no neon green, no pink glo
 ## The screen's height is measured once
 
 In the browser inside LinkedIn, Instagram or WhatsApp the app's bars change the page's own height as they slide, and `vh`, `svh`, `dvh` and `max-height` queries with it. The Earth is sized by the height, so it grew and shrank by up to 12% while the page moved (the owner, 23 December 2026: "si ingrandisce e rimpicciolisce e va a scatti"). `parts/viewport.js` measures the height before the first layout and freezes it as `--sp-vh` (1% of it): every height uses `calc(var(--sp-vh) * N)`, and a low screen is the class `sx-low`. Never write a `vh`, `svh`, `dvh` or a `max-height` query again. `qa/bars.js` slides the bars and checks that the globe and the page keep one size.
+
+## The film
+
+The 55-second film (24 December 2026, asked for by the owner) sits right under the Earth. Its sources and the way to render it again are in the private repository, `docs/sowld/video`.
+
+- **It plays by itself, silent, while it is on the screen**, and stops when it is not. "Play with sound", a tap on the picture, or "Watch the film" in the opening play it from the start with its sound and the browser's own controls. At the end it goes back to playing silent.
+- **It costs the opening nothing:** `preload="none"` and no address on the `<video>` until it shows. Computers get `film/sowld-1080.mp4` (20 MB, the master itself), phones `film/sowld-720.mp4` (10 MB). They are streamed: a visitor downloads what they watch.
+- **The still is the film's frame at 3.00 s** (`img/film-1600`, `img/film-860`), where the silent film starts, so one takes the other's place without a jump. Change one, change the other (`STILL` in `parts/sx.js`).
+- With less motion asked for, data saving or a slow line it does not start by itself; an iPhone saving battery refuses it too. The still and the button are there all the same.
+- **Say what it is:** the line under it (concept film, renders, illustrative data, first cell in development) stays.
+- To look at it here use a server that answers byte ranges; `python3 -m http.server` does not, and the film then starts from second 0.
 
 ## The opening: why nothing jumps
 
