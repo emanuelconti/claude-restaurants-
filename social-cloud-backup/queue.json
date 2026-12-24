@@ -29544,5 +29544,87 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-12.json; cards reviewed-dec05-5. Both slides and six frames of the film looked at: whole message visible, no text over the photo.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 12
+  },
+  {
+    "id": "gms-2026-12-28-13",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 13,
+    "title": "‘Not one to gossip, but…’ Two hours later.",
+    "folder": "queue/gms/2026-12-28/carousel-13",
+    "sha256": {
+      "carousel.json": "0273e9e641921e1c1046adc5259f549a3857e363faa4430c8445cd7a19d6d387",
+      "slide-01.jpg": "5a541f13bf5ac674fe6dbee7dd25cde9e4cf760e4b15913a6056dc22917c7594",
+      "slide-02.jpg": "c9abf717e7a214c1fe39944afece498f59cce99dbbc248a48e447a6a289be831"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured (-15.5 LUFS); nobody listened to it by ear. Two voices, both synthetic; the same friend from the first shot to the last.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "879fd496e454c40229ccba4285f65d5299978bc7e3a8d895e08dd252025f98bd",
+      "reel.json": "b77c51ea8e0c6137e8cf896b2e5d1c5e078f12109aaa1098c378064be06e0fcf",
+      "reel.mp4": "bc02fcedf79e4c5f04e0fe02cf151d326ede2918182b36903339f6c83d0c7ff2"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured (-15.5 LUFS); nobody listened to it by ear. Two voices, both synthetic; the same friend from the first shot to the last. 13.7 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-28-14",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 14,
+    "title": "Unpopular opinion: clap when the food arrives.",
+    "folder": "queue/gms/2026-12-28/carousel-14",
+    "sha256": {
+      "carousel.json": "530f475785b4633384a94b03719d34bd21d774198cf5cc53ad9ab806a5aedf38",
+      "slide-01.jpg": "8b96f773e727f73a840e998be4a1d54252fbdfb917310c5cd47098c8f39d6215",
+      "slide-02.jpg": "0204005c833e1de0e8861d3bff3d4bd9a069707e579cd9154683f36542dc6f53",
+      "tiktok.mp4": "12a56636f9eb3617b2e0f3ac855392873c92707281466d9d9d9b71907de0a15f"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-14.json; cards imperfection-is-natural-0. Both slides and the video looked at on 24 December 2026: real hoodie photo with its whole message readable, title in three lines, nothing cut.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 14
+  },
+  {
+    "id": "gms-2026-12-28-15",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 15,
+    "title": "3 texts for the friend flying home tomorrow",
+    "folder": "queue/gms/2026-12-28/carousel-15",
+    "sha256": {
+      "carousel.json": "aa373de028d65359c60d70477632fd9c4084c20f0a914f51bb19f907e956c933",
+      "slide-01.jpg": "c67353509bb488ab953d77ee8995c4052b3a0e6b95037b3040aadc7574add494",
+      "slide-02.jpg": "b0adec5def4f3ef81453013b4a2ca56399b2cf708e3b0a8d1ab6e073bdb29afa"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage, the same two friends from the first shot to the last. Audio decoded and measured (-15.5 LUFS); nobody listened to it by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 15,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "774ca020430f2b29cc6906a12266e3457158cb06a731f28c6019834734691f9a",
+      "reel.json": "7016a901bf3872b52ae5ba290e0a0c4fb6633795a5771d9d726f7e467cfc740e",
+      "reel.mp4": "a72f6bf40ebae81eec27da8d7974b34cac8ea60fd1d6ceb117562132d2037fc1"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage, the same two friends from the first shot to the last. Audio decoded and measured (-15.5 LUFS); nobody listened to it by ear. 17.5 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-28-16",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 16,
+    "title": "Early, or ‘sorry, sorry, sorry’? Which are you?",
+    "folder": "queue/gms/2026-12-28/carousel-16",
+    "sha256": {
+      "carousel.json": "e8861eb1dbdc566d252dd6a463d4f0aa2f1630029eb59c8363f833f09f981191",
+      "slide-01.jpg": "11efeb5899819b2cbeb6a67a55f792d58c64105494b7eeff6df82a32ef9c20a5",
+      "slide-02.jpg": "ac99f1f54e2f3a40da96b75d36370316bc0b6d67c83b961a4bd549c07d31efc5",
+      "tiktok.mp4": "76770381fe5c885e250c326ccd656683d1b736c8d21cc1e39855472c9c0f8ba1"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-16.json; cards everything-will-be-okay-3. Both slides and the video looked at on 24 December 2026: real sweatshirt photo with its whole message readable, title in three lines, nothing cut.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 16
   }
 ]
