@@ -1,23 +1,52 @@
 {
  "date": "2026-12-25",
  "slot": 13,
- "format": 2,
- "layout": "film",
- "title": "Stop saying 'we should catch up'.",
- "hook": "It never happens.",
- "points": [],
+ "layout": "list",
  "cards": [
-  "reviewed-dec05-3"
+  "reviewed-dec05-3#crop=0,0.2,1,1",
+  "reviewed-dec05-3#crop=0.04,0.04,0.96,0.96",
+  "reviewed-dec05-3#crop=0.1,0.1,0.9,0.9",
+  "reviewed-dec05-3#crop=0.05,0.12,0.95,0.98",
+  "reviewed-dec05-3#crop=0.08,0.05,0.92,0.9",
+  "reviewed-dec05-3#crop=0.03,0.1,0.93,1"
  ],
  "cta_card": "reviewed-dec05-3",
- "cta_title": "Say 'Saturday, 11, my place.'",
- "cta_line": "A date beats a wish.",
- "accent": [
-  "Stop",
-  "Saturday"
+ "format": 15,
+ "title": "5 replies when she says 'I'm just tired'",
+ "hook": "'Get some sleep' is not one of them.",
+ "points": [
+  [
+   "\"Tired body or tired heart?\"",
+   "It lets her say the real thing.",
+   "No pressure."
+  ],
+  [
+   "\"Want to talk, or be distracted?\"",
+   "She picks. You follow.",
+   "Memes count."
+  ],
+  [
+   "\"I'm bringing dinner. Rice or noodles?\"",
+   "One small choice, nothing to organise.",
+   "Then go."
+  ],
+  [
+   "\"Cancel on me. I won't mind.\"",
+   "Sometimes a free evening is the gift.",
+   "Mean it."
+  ],
+  [
+   "\"I'll text you again tomorrow.\"",
+   "Now she doesn't have to reply today.",
+   "Then do it."
+  ]
  ],
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who do you owe a coffee?",
- "close": "Send it with a day attached.",
- "tags": "#GoodMessageStudio #CatchUp #Friendship #Singapore #Australia"
+ "cta_title": "Who said 'just tired' this week?",
+ "cta_line": "Send her number 1.",
+ "body": "In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which reply would help you most?",
+ "close": "Save it. She will say it again.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #FriendshipTexts #Singapore #Australia",
+ "gives": "Can answer 'I'm just tired' with a sentence that helps, ready to copy.",
+ "model": "'I'm fine.' She's not fine.: 153 views on our Instagram, read 24 December 2026"
 }

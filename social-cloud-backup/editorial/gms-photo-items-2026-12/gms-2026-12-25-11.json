@@ -1,22 +1,52 @@
 {
  "date": "2026-12-25",
  "slot": 11,
- "format": 7,
- "layout": "film",
- "title": "Nobody asks the strong friend how they are.",
- "hook": "They always say 'all good'.",
- "points": [],
+ "layout": "list",
  "cards": [
-  "you-are-not-alone-5"
+  "you-are-not-alone-5",
+  "you-are-not-alone-5#crop=0.04,0.04,0.96,0.96",
+  "you-are-not-alone-5#crop=0.1,0.1,0.9,0.9",
+  "you-are-not-alone-5#crop=0.05,0.12,0.95,0.98",
+  "you-are-not-alone-5#crop=0.08,0.05,0.92,0.9",
+  "you-are-not-alone-5#crop=0.03,0.1,0.93,1"
  ],
  "cta_card": "you-are-not-alone-5",
- "cta_title": "Ask twice.",
- "cta_line": "The second answer is the real one.",
- "accent": [
-  "strong"
+ "format": 15,
+ "title": "5 questions for the friend who's always strong",
+ "hook": "She asks everyone. Nobody asks her.",
+ "points": [
+  [
+   "\"Who looks after you?\"",
+   "Most people never ask her this.",
+   "Let her think."
+  ],
+  [
+   "\"What are you carrying this week?\"",
+   "Easier to answer than 'how are you?'",
+   "Then listen."
+  ],
+  [
+   "\"What can I take off you?\"",
+   "Offer one thing: a call, a lift.",
+   "Do it today."
+  ],
+  [
+   "\"When did you last rest?\"",
+   "If she laughs, that is the answer.",
+   "Plan a slow hour."
+  ],
+  [
+   "\"Do you want company or quiet?\"",
+   "Both are a good answer.",
+   "Believe her."
+  ]
  ],
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who came to mind?",
- "close": "Text them before you scroll on.",
- "tags": "#GoodMessageStudio #StrongFriend #CheckIn #Singapore #Australia"
+ "cta_title": "You know who she is.",
+ "cta_line": "Send her one question tonight.",
+ "body": "In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you want to be asked?",
+ "close": "Save it for the friend who holds everyone up.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
+ "gives": "Can ask a friend who never complains a question she will really answer.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026"
 }
