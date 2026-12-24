@@ -1,14 +1,14 @@
 {
- "written": "2026-12-24T12:40:19+00:00",
+ "written": "2026-12-24T13:34:14+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 35,
+    "posts": 36,
     "total": 4,
-    "median": 0,
-    "at_zero": 32,
+    "median": 0.0,
+    "at_zero": 33,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -89,8 +89,8 @@
      },
      {
       "name": "4",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -119,8 +119,8 @@
      },
      {
       "name": "footage",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -249,6 +249,13 @@
       "name": "20",
       "posts": 2,
       "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "21",
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -564,10 +571,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 28,
+    "posts": 29,
     "total": 16,
-    "median": 0.0,
-    "at_zero": 23,
+    "median": 0,
+    "at_zero": 24,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -597,8 +604,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -655,8 +662,8 @@
      },
      {
       "name": "5",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -671,8 +678,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 2,
-      "median": 6.5,
+      "posts": 3,
+      "median": 1,
       "best": 12,
       "few_posts": true
      },
@@ -770,6 +777,13 @@
       "few_posts": true
      },
      {
+      "name": "14",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "19",
       "posts": 1,
       "median": 0,
@@ -789,10 +803,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 23,
+    "posts": 24,
     "total": 2,
-    "median": 0,
-    "at_zero": 21,
+    "median": 0.0,
+    "at_zero": 22,
     "best": [
      {
       "title": "WABOT-1, the 1973 humanoid that walked and talked",
@@ -814,10 +828,10 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 1,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "carousel",
@@ -844,8 +858,8 @@
      },
      {
       "name": "12",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -874,8 +888,8 @@
      },
      {
       "name": "footage",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -933,6 +947,13 @@
      {
       "name": "12",
       "posts": 7,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "14",
+      "posts": 1,
       "median": 0,
       "best": 0,
       "few_posts": true

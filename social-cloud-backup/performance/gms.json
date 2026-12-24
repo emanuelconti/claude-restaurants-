@@ -1,13 +1,38 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 334,
-  "insights_error": "GET 18408683656203875/insights: (#10) Application does not have permission for this action",
+  "media_count": 339,
+  "insights_error": "GET 18123864782001796/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Santa read your best friend's letter.",
+          "stamp": "2026-12-24T13:34:08+0000",
+          "url": "https://www.facebook.com/reel/1679351036996521/"
+        },
+        {
+          "title": "Rate your Christmas tree from 1 to 10.",
+          "stamp": "2026-12-24T12:40:10+0000",
+          "url": "https://www.facebook.com/reel/1839798297249343/"
+        },
+        {
+          "title": "POV: your song came on in public.",
+          "stamp": "2026-12-24T11:40:38+0000",
+          "url": "https://www.facebook.com/reel/1660570661873451/"
+        },
+        {
+          "title": "Unpopular opinion: burnt cookies taste better.",
+          "stamp": "2026-12-24T10:47:54+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1484414147179713"
+        },
+        {
+          "title": "Unpopular opinion: they came for your dog.",
+          "stamp": "2026-12-24T09:54:51+0000",
+          "url": "https://www.facebook.com/reel/1197741096092877/"
+        },
         {
           "title": "Stop cleaning. They came to see you.",
           "stamp": "2026-12-24T07:48:19+0000",
@@ -107,31 +132,6 @@
           "title": "POV: the group chat finally became a dinner.",
           "stamp": "2026-12-23T03:37:52+0000",
           "url": "https://www.facebook.com/reel/1908867636955336/"
-        },
-        {
-          "title": "3 texts for the friend who moved away",
-          "stamp": "2026-12-23T02:43:42+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1483106943977100"
-        },
-        {
-          "title": "'I'm fine.' She's not fine.",
-          "stamp": "2026-12-23T01:00:01+0000",
-          "url": "https://www.facebook.com/reel/1212946351387323/"
-        },
-        {
-          "title": "Which one are you today?",
-          "stamp": "2026-12-22T00:35:30+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1481917514096043"
-        },
-        {
-          "title": "3 things to stop apologising for",
-          "stamp": "2026-12-21T05:06:05+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1481100674177727"
-        },
-        {
-          "title": "Do what makes you happy, starting this week",
-          "stamp": "2026-12-21T03:24:00+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1481035980850863"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "title": "What to text a friend on Christmas Eve | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-24T01:45:46Z",
           "visibility": "public",
-          "views": "0",
+          "views": "2",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/I9t1DU3y9k4"
@@ -414,6 +414,17 @@
       "availability": "available",
       "posts": [
         {
+          "title": "Every group has one. Snacks in every bag. 'Text me when you're home.'. Spare socks. Just in case.",
+          "stamp": "2026-12-24T09:54:13+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhU7WP4lfVQ",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
+        {
           "title": "Copy one. Send it tonight. Still my first call. Your seat is still here. Same time next year?.",
           "stamp": "2026-12-23T03:37:09+0000",
           "url": "https://www.threads.com/@goodmessage_studio/post/DhRrZkZEQiC",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "A small reminder for the everyday. A message you can wear. For a friend you think of. Let the words do the talking. Check the current details.",
-          "stamp": "2026-12-08T12:38:34+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DgsBb2ZmsJ1",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,71 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Santa read your best friend's letter.",
+      "stamp": "2026-12-24T21:33:27+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhVUZ9vwaNs/"
+    },
+    {
+      "title": "Rate your Christmas tree from 1 to 10.",
+      "stamp": "2026-12-24T20:38:33+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhVOHFHoj4v/"
+    },
+    {
+      "title": "POV: your song came on in public.",
+      "stamp": "2026-12-24T19:40:01+08:00",
+      "local_hour": 19,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhVHbXHCi0-/"
+    },
+    {
+      "title": "Unpopular opinion: burnt cookies taste better.",
+      "stamp": "2026-12-24T18:47:41+08:00",
+      "local_hour": 18,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhVBeRLGqU0/"
+    },
+    {
+      "title": "Unpopular opinion: they came for your dog.",
+      "stamp": "2026-12-24T17:53:32+08:00",
+      "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhU7PojpLMc/"
+    },
     {
       "title": "Stop cleaning. They came to see you.",
       "stamp": "2026-12-24T15:48:06+08:00",
@@ -1224,76 +1289,11 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dg0AlD0Oe22/"
-    },
-    {
-      "title": "Leave a little room in your evening",
-      "stamp": "2026-12-08T20:37:55+08:00",
-      "local_hour": 20,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgsBXIxj38r/"
-    },
-    {
-      "title": "Everything Will Be Okay, in everyday life",
-      "stamp": "2026-12-08T17:31:45+08:00",
-      "local_hour": 17,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgrsEDvDbq7/"
-    },
-    {
-      "title": "A small message, right on time",
-      "stamp": "2026-12-08T12:40:21+08:00",
-      "local_hour": 12,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgrKrHoycqU/"
-    },
-    {
-      "title": "Imperfection Is Natural: a message worth wearing",
-      "stamp": "2026-12-07T20:56:08+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgpenQHo1Uj/"
-    },
-    {
-      "title": "A Hong Kong evening with your best friend",
-      "stamp": "2026-12-07T17:40:47+08:00",
-      "local_hour": 17,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgpIQjaRnbX/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-24",
-  "taken_at": "2026-12-24T08:58:44+00:00",
+  "taken_at": "2026-12-24T13:34:14+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1337,6 +1337,26 @@
     },
     {
       "local_hour": 16,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 17,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 19,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 20,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 21,
       "posts": 1,
       "median_public_interactions": 0
     }
