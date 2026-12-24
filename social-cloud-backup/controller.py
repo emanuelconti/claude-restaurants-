@@ -201,7 +201,10 @@ def process_channel(b,channel):
    print(tag+f': Facebook {fb_gap}-minute gap respected; skipped.');return False
   if channel=='threads' and not gap_ok(posts+receipt_stamps(tag),brand_now,150 if brand_now.date().isoformat()>='2026-12-05' else 1200):
    print(tag+': Threads minimum gap respected; skipped before an attempt.');return False
-  item=next_item([x for x in manifest if not x.get('_broken') and (channel!='pinterest' or x.get('kind')!='reel')],b,channel,brand_now.date().isoformat(),state)
+  # Owner, 24 December 2026: Reels with AI-made people (flowkit, "ai_generated": true) go out automatically only
+  # where the API can declare them as AI (YouTube containsSyntheticMedia, TikTok is_aigc). Instagram, Facebook,
+  # Threads and Pinterest have no AI-label field: the owner posts those by hand with the "AI info" toggle.
+  item=next_item([x for x in manifest if not x.get('_broken') and (channel!='pinterest' or x.get('kind')!='reel') and (not x.get('ai_generated') or channel in ('youtube','tiktok'))],b,channel,brand_now.date().isoformat(),state)
   if item is None:
    # Owner,12December evening: holds skip one item, not the rest of the
    # day. Filtering held carousels may leave only one safe Reel. An empty
