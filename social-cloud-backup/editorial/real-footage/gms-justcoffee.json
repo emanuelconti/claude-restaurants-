@@ -1,0 +1,222 @@
+{
+ "brand": "gms",
+ "title": "'Just a coffee.' Then your food came.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "“Just a coffee for me.”|Then your food came.",
+  "to": "say:3-0.05",
+  "y": 0.72,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "Just a coffee for me.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+2%",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Then your food came.",
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "Can I try a tiny bit?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+2%",
+   "style": "accent",
+   "caps": [
+    "“Can I try|a tiny bit?”"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "It was not a tiny bit.",
+   "caps": [
+    "It was not|a tiny bit."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "You just watched.",
+   "caps": [
+    "You just watched."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Next time, order two.",
+   "caps": [
+    "Next time,",
+    "order two."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Send this to your just a coffee friend.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to your|“just a coffee” friend.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.74,
+   "size": 88,
+   "style": "accent"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41812.mp4",
+   "from": 1.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1
+    ],
+    [
+     2,
+     0.34,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41852.mp4",
+   "from": 10.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1
+    ],
+    [
+     2,
+     0.63,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41849.mp4",
+   "from": 5.4,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41851.mp4",
+   "from": 2.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41850.mp4",
+   "from": 6.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.86,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.86,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41864.mp4",
+   "from": 0.3,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1
+    ],
+    [
+     2,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m41849.mp4",
+   "from": 8.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1
+    ],
+    [
+     3,
+     0.62,
+     0.5,
+     1.04
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 141,
+  "gain": 0.35
+ }
+}

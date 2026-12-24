@@ -29854,5 +29854,88 @@
       "cover.jpg": "aea0edd0fd734856315d4887228836c35738dd41cb8cdb86726e8a6de78566ee"
     },
     "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 16.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-29-1",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 1,
+    "title": "'Just a coffee.' Then your food came.",
+    "folder": "queue/gms/2026-12-29/carousel-1",
+    "sha256": {
+      "carousel.json": "b774bb40d059f41f0c032c51522ce280933941f3fd7b0d2b8e548ee63b7b8914",
+      "slide-01.jpg": "51e1a54d5d85ac7f8461c329e2d16c56a7222f4b9ebcfbedb3898a263369d4d7",
+      "slide-02.jpg": "efbf478bab2866b387809b00710e3d404c89eee747949a2457cdd8cfd67bba05"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and one frame every 0.8 s of the finished Reel looked at on 24 December 2026: hook readable from the first frame, faces in the picture, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "c45342de8f20e783ded1cbff09638127ea9e72f0ec3e45146711403252f61d59",
+      "reel.json": "2124fef4dbd54c638afc1c7b98d8591c42ddb6b709d992e53938322634db4b44",
+      "reel.mp4": "ab32c3dd5d38b15aa85034c8fa14b1cf034df5cf4654e49e5cd8c72b6fec44b5"
+    },
+    "reel_qa": "Three frames of every shot and one frame every 0.8 s of the finished Reel looked at on 24 December 2026: hook readable from the first frame, faces in the picture, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 12.7 s 1080x1920 30 fps, mean -18.0 dB, peak -4.5 dB."
+  },
+  {
+    "id": "gms-2026-12-29-2",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 2,
+    "title": "Your quiet friend probably misses you too.",
+    "folder": "queue/gms/2026-12-29/carousel-2",
+    "sha256": {
+      "carousel.json": "a46420bae562b52e4ff8fe62a91b006105e02d1113257a47e7522d371fa24c46",
+      "slide-01.jpg": "7558230dce3cff6dbc5240153b6b4b3734c2f1fe07cb324d8a71e4313a7c746e",
+      "slide-02.jpg": "fe4995798b61d1743f568583e8e0639db081a4589c64e7bf9fbd36a1c1472c8e",
+      "tiktok.mp4": "fd873c3299b98084e323e5a70fe388c228382c515c69517eeda2a196160e5851"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-29-2.json; cards bekind-white. Every slide and six frames of the short film looked at on 24 December 2026: whole message readable, few words, no text on the print.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-29-3",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 3,
+    "title": "'No worries if not!' She has worries.",
+    "folder": "queue/gms/2026-12-29/carousel-3",
+    "sha256": {
+      "carousel.json": "afd82bf013f2bdf89c0372b4a247a7f4933258ae4d3f15a907ef238edfa17f7d",
+      "slide-01.jpg": "e134b4829ef9b075877d12a2a91c471938abd0f829ce898eb745e0203f7a064a",
+      "slide-02.jpg": "6684ebbebe7aca5e3d23982745c44a1db45a0dbd7f78dcae83ee04c91dbf4699"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and one frame every 0.8 s of the finished Reel looked at on 24 December 2026: hook readable from the first frame, faces in the picture, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "ada9428d98791699e61cd97a6e63665e1076ec369d149e16ab143803ec5e70e4",
+      "reel.json": "414f4af5f945b4f40c9e8696c7e5b83eddc6352ff54879f141f6603750a338ea",
+      "reel.mp4": "e77dc17d6ec9509ad856a4b40e6dca2e4aeba61d47c78961072f3dbafab618b9"
+    },
+    "reel_qa": "Three frames of every shot and one frame every 0.8 s of the finished Reel looked at on 24 December 2026: hook readable from the first frame, faces in the picture, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 14.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-29-4",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 4,
+    "title": "My day before one text from her.",
+    "folder": "queue/gms/2026-12-29/carousel-4",
+    "sha256": {
+      "carousel.json": "2b88d39de5aa94e3f1024a0354bbc470e6e9a6792f2e625b136d2f9e5fe4b43e",
+      "slide-01.jpg": "c0502e89d6108438035c97334e65fce1c42678b5be40ddc9475e7d7a84ef59df",
+      "slide-02.jpg": "056d1e6ff84e08b2ef20b84f591da5e0db15a64bdeb7cdc6a659742c57f654ae",
+      "slide-03.jpg": "509ec2a5a3591a9aa8cbbabfde487b1cc73be25f3b73e1ef006bcd6a50ebfa65",
+      "tiktok.mp4": "859f8d329f8863cf7cfb080f28c48e9ec0444056e3d79e683fc628f8de247edb"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-29-4.json; cards you-are-not-alone-2, dwmyh-pink. Every slide and six frames of the short film looked at on 24 December 2026: whole message readable, few words, no text on the print.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
   }
 ]

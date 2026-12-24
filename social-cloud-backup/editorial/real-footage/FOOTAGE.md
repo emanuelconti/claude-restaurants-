@@ -231,3 +231,8 @@ drinks), 41814 (very close, the mouth wide open near 5 s), 41846 (laughs, close)
 Used by SocialPerks on 2 January slots 3 and 5, not again before 17 January: 44011 (from 11 s he laughs), 42982 (dark: `"grade": "bright"`), 42775 (wine poured, close from 6.5 s), 44015 (a slice of pizza), 42161 (cake), 51644 (dinner
 by candlelight, her dry look from 9 s), 51238 (ramen); 43992 (serious at 5 s), 350 (silhouette dancing), 42299 (two friends laughing), 40367 (dancing, green light), 46896 (party, the light changes from blue to red). 1080p test only: the clip pages were not
 read. Free by the same test: 43990, 41231, 40356, 303, 51252, 51257. Never 51298: a painting of a real athlete is on the wall. 18297 shows dollars: not Spain. No 1080 file: 45716 to 45728, 46660, 46672, 32457, 24405, 13070, 21780.
+
+Used by Good Message Studio on 29 December slots 1 and 3, not again before 18 January. Brunch of two friends, all `"grade": "clean"`: 41812 (she drinks from a paper cup), 41849 (hand on her mouth, looks away from 5 s, looks down at 10),
+41850 (friend in yellow makes a face at 6 s, x 0.86), 41851 (cuts the egg, 2 to 4 s), 41852 (the whole plate from 10.6 s), 41864 (vertical, egg close). Same woman with the pink stripes as 51120 to 51134: 51122 (phone, no face), 51123 (hands typing),
+51127 (white headphones, looks down from 9.5 s), 51128 (looks at her phone from 8.9 s), 51130 (red glasses, dances and smiles from 12.6 s; she moves from x 0.5 to 0.36 and back to 0.7). 1080p test only: the clip pages were not read. Free by the same
+test and still unused: 41848, 41813, 41865 (coffee machine, vertical), 51124 to 51126, 51129, 51134, 51391, 51399, 42717, 42723, 42724, 42726, 42727, 22732, 4812, 4814, 1544.
