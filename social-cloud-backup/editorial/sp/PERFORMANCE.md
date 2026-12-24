@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE sp 2026-12-24 07:30 UTC (Reel con voce)
+
+Numbers: `performance/sp.json`, newest reading of 24 December. Likes and comments only; views, saves, shares and watch-through are not readable.
+- Best Reel: "“I only had a salad.” Every group has one." (23 December, real footage, 12 likes), the only post far above the median of 0.
+- Worst: "POV: you booked dinner at 7 in Barcelona." and "Nobody in Spain orders “the last drink”." (23 December), both at 0 likes and 0 comments, 17 and 13 hours old: no single worst.
+- Likely cause, a guess and not a proof: the salad Reel opens on a sentence everybody has heard at a table and one person to send it to; the two at 0 explain a habit of Spain.
+- The one thing changed: hook. Both new Reels open on a quoted sentence and the truth that contradicts it, not on Spain. Real footage (the owner's rule of 22 December wins over the paper brief), Andrew's voice and 16 s stay.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“I hope there's enough.” He cooked for thirty." (24 December slot 2) and "“I know a place.” We've walked for an hour." (2 January slot 1: 25 December to 1 January had no free slot).
+
 ## OTTIMIZZAZIONE sp 2026-12-23 14:50 UTC (Reel con voce)
 
 Numbers: `performance/sp.json`, newest reading of 23 December. Likes and comments only; views, saves, shares and watch-through are not readable.

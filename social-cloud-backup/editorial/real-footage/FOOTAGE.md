@@ -210,3 +210,7 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 These station films last hours: cut only the minutes you need, `ffmpeg -ss 6096 -i <address> -t 300 -an -c copy out.mp4`.
 
 Text printed on a NASA video must be cropped out or avoided: look at the first and last frame of every shot.
+
+Used by SocialPerks on 24 December slot 2 (enough), not again before 8 January: 43013, 43023, 43024 (a man cooks in a bright kitchen), 42144, 42157, 42150 (Christmas dinner), 2444, 2445, 2439 (dishes),
+4386 (chickens on the spit). On 2 January slot 1 (place), not again before 17 January: 4670, 4657, 4689 (a couple with a paper map; 4651 shows the map's title), 3428, 3429, 3432 (streets at dusk and at night; in 3432
+crop out the court's sign, from x = 1660), 4296 (barman), 4640 (dancing). All passed the 1080p test only: the listing pages answered 429, nobody read the clips' own pages. Free: 43014, 43015, 43022 (same kitchen), 44011 (from 11 s he laughs).

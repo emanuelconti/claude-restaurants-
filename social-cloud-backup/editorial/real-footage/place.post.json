@@ -1,0 +1,38 @@
+{
+ "brand": "sp",
+ "date": "2027-01-02",
+ "slot": 1,
+ "format": 6,
+ "layout": "native",
+ "title": "“I know a place.” We've walked for an hour.",
+ "points": [
+  "“Around the corner.” That was three corners ago.",
+  "“Two more minutes.” It's dark now.",
+  "We arrive. It closed in 2019."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02-place/place-1.jpg#crop=0.45,0,0.9,1",
+  "editorial/sources/2027-01-02-place/place-2.jpg#crop=0.35,0,0.8,1",
+  "editorial/sources/2027-01-02-place/place-3.jpg#crop=0.3,0,0.75,1",
+  "editorial/sources/2027-01-02-place/place-4.jpg#crop=0.4,0,0.85,1",
+  "editorial/sources/2027-01-02-place/place-5.jpg#crop=0.3,0,0.75,1"
+ ],
+ "cta": {
+  "title": "First bar we saw. Best night.",
+  "line": "Send this to your human map."
+ },
+ "body": "Nobody has ever found the place. Everybody remembers the bar you found instead.\n\nWho is the human map in your group?",
+ "tags": "#friends #goingout #barlife #foodie #socialperks",
+ "credits": [
+  {
+   "by": "Mixkit clips 4670, 4657, 3428, 3429, 3432, 4296, 4640, 4689",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "Mixkit clips 4670, 4657, 3428, 3429, 3432, 4296, 4640, 4689"
+ ],
+ "text_y": 0.7,
+ "box": "black"
+}
