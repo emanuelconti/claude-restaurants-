@@ -55,13 +55,9 @@ def remap_markup(h):
 
 # ---------------------------------------------------------------- pieces of the original page
 hdr_end = match_end(l44, 93)
-hero0, tools0, film0 = (3991, 6636), (6636, 8263), (8263, 14342)
-B1, B2, B3, B4 = l44[14529:17607], l44[17607:26348], l44[26348:43004], l44[43004:48576]
 B5 = l44[48576:] + '\n' + '\n'.join(L[44:136]) + '\n' + l137[:19]
 assert l137[:19] == '</script></section>', l137[:19]
-B6, B7, B8, B9 = l137[19:13650], l137[13650:22168], l137[22168:24988], l137[24988:33909]
-TOOLS = l44[6636:8263]
-assert B9.endswith('</div>') and l137[33909:33921] == '</div></div>'
+B7 = l137[13650:22168]
 
 # ---------------------------------------------------------------- edits inside the kept blocks
 # B5 (experiment readouts): lab css re-coloured as instruments on a night chart
@@ -91,28 +87,23 @@ B5 = swap(B5, "drag=null, vis=true, hold=0,", "drag=null, vis=!('IntersectionObs
 B5 = swap(B5, "  measure(); if(window.ResizeObserver) new ResizeObserver(measure).observe(track); else addEventListener('resize',measure);", "  if(window.ResizeObserver) new ResizeObserver(measure).observe(track); else { addEventListener('resize',measure); setTimeout(measure,0); }")
 B5 = swap(B5, "  put(); raf=requestAnimationFrame(step);\n})();", "  put(); if(vis) raf=requestAnimationFrame(step);\n})();")
 
-# B2 (customers): the chess photo now opens the triptych, the flower close-up opens the thesis
-B2 = swap(B2, 'object-cover object-[50%_30%]" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438923.webp"', 'object-cover object-[50%_30%]" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438990.webp"')
-B2 = swap(B2, 'src="img/8438966.webp"', 'src="img/8438945.webp"')
-B4 = swap(B4, 'alt="Grasp and slip" decoding="async" data-nimg="fill" class="object-cover" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438945.webp"', 'alt="Grasp and slip" decoding="async" data-nimg="fill" class="object-cover object-[50%_35%]" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438975.webp"')
-# B4: the hand-off photo is the partner call; 'push and topple' shows a piece being pushed
-B4 = swap(B4, 'alt="Push and topple" decoding="async" data-nimg="fill" class="object-cover" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438970.webp"', 'alt="Push and topple" decoding="async" data-nimg="fill" class="object-cover object-[58%_50%]" style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" src="img/8438944.webp"')
-# B3: loyalty icons (heart, house, handshake, crown) become lab icons
-ICONS = {
-  'heart': ('crosshair', '<circle cx="12" cy="12" r="3.2"></circle><path d="M12 2.5v4.2M12 17.3v4.2M2.5 12h4.2M17.3 12h4.2"></path>'),
-  'house': ('repeat', '<path d="m17 2 4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path><path d="m7 22-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path>'),
-  'handshake': ('chart-spline', '<path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M7 16c1.2-3.6 2.4-7 4.6-7 2.4 0 2.2 3.4 4.6 3.4 1.6 0 2.6-2.2 3.8-4.4"></path>'),
-  'crown': ('trending-up', '<path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path>'),
-}
-for old, (name, paths) in ICONS.items():
-    i = B3.index('lucide lucide-%s ' % old); a = B3.rindex('<svg', 0, i); b = B3.index('</svg>', i)
-    tag = B3[a:B3.index('>', a)+1].replace('lucide-%s ' % old, 'lucide-%s ' % name)
-    B3 = B3[:a] + tag + paths + B3[b:]
+# B5: the four cameras show the same moment of our own scene (the pouch as it leaves the pads), each with its box around it
+def cam_mark(x0, y0, x1, y1):
+    c = round(.24*min(x1-x0, y1-y0), 1); mx, my = (x0+x1)/2, (y0+y1)/2
+    return ('<path d="M%g,%gV%gH%g M%g,%gH%gV%g M%g,%gV%gH%g M%g,%gH%gV%g" fill="none" stroke="#7fa2ff" stroke-width="1.6"/>' % (x0, y0+c, y0, x0+c, x1-c, y0, x1, y0+c, x1, y1-c, y1, x1-c, x0+c, y1, x0, y1-c)
+        + '<line x1="%g" y1="0" x2="%g" y2="110" stroke="#7fa2ff" stroke-width=".6" stroke-dasharray="2 2"/><circle cx="%g" cy="%g" r="2.2" fill="none" stroke="#c9a7ff" stroke-width="1"/>' % (mx, mx, mx, my))
+for n, (name, box) in enumerate((('WRIST', (50, 45, 91, 82)), ('TOP', (54, 45, 93, 79)), ('SIDE', (64, 34, 89, 85)), ('FRONT', (54, 36, 93, 89))), 1):
+    B5, hits = re.subn(r'<div class="lab-cam"><img src="[^"]+"([^>]*)><svg ([^>]*)>(?:(?!</svg>).)*</svg><span class="lab-cl">CAM%d · %s</span>' % (n, name),
+        lambda m: '<div class="lab-cam"><img src="img/cam-%d.webp"%s><svg %s>%s</svg><span class="lab-cl">CAM%d · %s</span>' % (n, m.group(1), m.group(2), cam_mark(*box), n, name), B5, flags=re.S)
+    assert hits == 2, (name, hits)      # the rail holds its panels twice, so that it can turn without an end
+assert 'img/8' not in B5
+# B7 (the chat): one of the three ready questions is an investor's
+B7 = swap(B7, 'We need data on how parts fail', 'I invest in robotics. Are you raising?')
 
-B1, B2, B3, B4, B5, B6, B7, B8, B9, TOOLS = [tidy(b) for b in (B1, B2, B3, B4, B5, B6, B7, B8, B9, TOOLS)]
+B5, hits = re.subn(r'(<h2)[^>]*>(?:(?!</h2>).)*</h2>', r'\1 class="sx-h2">What every experiment <em>records.</em></h2>', B5, count=1, flags=re.S); assert hits == 1
+B5, B7 = tidy(B5), tidy(B7)
 
 # ---------------------------------------------------------------- new head
-marks = json.load(open(os.path.join(B, 'parts', 'chart_marks.json')))
 head_meta = '\n'.join(L[19:41])  # lines 20..41: duplicate description, agent meta, theme colour, icons, og, twitter, canonical
 head_meta = head_meta.replace('<meta name="description" content="Sowld is developing autonomous robotic systems that learn through physical experimentation, to understand how objects behave, interact and fail.">\n', '', 1)
 head_meta = head_meta.replace('<meta name="theme-color" content="#07060f">', '<meta name="theme-color" content="#04070d">')
@@ -157,7 +148,7 @@ head = '''<!doctype html>
 # ---------------------------------------------------------------- new header
 MARK = '<svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="currentColor"/><circle cx="15" cy="72.5" r="5.3" fill="currentColor"/></svg>'
 LOGO = '<a class="sx-logo" href="#top" aria-label="Sowld, back to the top">%s<b><span>SOWLD</span><span>PHYSICAL INTELLIGENCE</span></b></a>' % MARK
-header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" aria-label="Main"><a href="#film">The film</a><a href="#system">How it works</a><a href="#experiment">One experiment</a><a href="#models">What it learns</a><a href="#plans">Partners</a><a href="#faq">Questions</a></nav><a class="sx-pill sx-pill-l sx-hd-cta" href="#agent">Talk to us</a><button class="sx-burger" type="button" aria-label="Open menu"><i aria-hidden="true"></i></button></div></header>''' % LOGO
+header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" aria-label="Main"><a href="#film">The film</a><a href="#learn">Watch it learn</a><a href="#cell">The first cell</a><a href="#plan">The plan</a><a href="#team">Team</a><a href="#faq">Questions</a></nav><a class="sx-pill sx-pill-l sx-hd-cta" href="#invest">Investors</a><button class="sx-burger" type="button" aria-label="Open menu"><i aria-hidden="true"></i></button></div></header>''' % LOGO
 
 # ---------------------------------------------------------------- hero
 # The cities on the globe. Their lights are in earth.js (sxCities, the same order); their names are text, here. All alike:
@@ -178,7 +169,8 @@ hero = '''<section class="sx-hero" id="top" aria-labelledby="sx-h1">
 <p class="sx-eyebrow">Engineering physical intelligence</p>
 <h1 class="sx-h1" id="sx-h1">Machines that discover <em>physical reality.</em></h1>
 <p class="sx-lead">Sowld is developing autonomous robotic systems that learn through physical experimentation: touching, pushing, grasping and measuring how real objects behave, interact and fail.</p>
-<div class="sx-ctas"><a class="sx-pill sx-pill-l" href="#agent">Talk to us</a><a class="sx-pill sx-pill-o" href="#film" data-film>PLAY_ICONWatch the film</a></div>
+<div class="sx-ctas"><a class="sx-pill sx-pill-l" href="#film" data-film>PLAY_ICONWatch the film</a><a class="sx-pill sx-pill-o" href="#invest">Get the deck</a></div>
+<p class="sx-now">We are raising a first round from angels and funds.</p>
 </div>
 </section>'''.replace('CITY_NAMES', ''.join(city(i) for i in range(len(CITIES)))).replace('PLAY_ICON', PLAY)
 
@@ -200,87 +192,176 @@ film = '''<section class="sx-film" id="film" aria-labelledby="sx-film-t">
 <p class="sx-vh" id="sx-film-s">%s</p>
 </section>''' % (PLAY, FILM_SAYS)
 
-thesis = '''<section class="sx-thesis" id="thesis" aria-labelledby="sx-thesis-t">
-<div class="sx-wrap sx-thesis-grid">
-<div class="sx-stack sx-rv"><figure class="sx-ph sx-ph-a"><img src="img/8438966.webp" alt="A robot hand holding a flower without crushing it" width="1200" height="801" loading="lazy" decoding="async"></figure><figure class="sx-ph sx-ph-b"><img src="img/3913017.webp" alt="An engineer checking a 3D model on screen" width="700" height="467" loading="lazy" decoding="async"></figure><p class="sx-cap">Stock photos, for illustration.</p></div>
+# ---------------------------------------------------------------- pictures: our own renders, from the film's scene
+def pic(name, alt, w, h, phone=None, cls='', lazy=True):
+    """The AVIF and the WebP of a picture; phone=(w, h) when phones get their own crop, name-s."""
+    m = ''
+    if phone: m = ''.join('<source media="(max-width: 899px)" srcset="img/%s-s.%s" type="image/%s" width="%d" height="%d">' % (name, x, x, *phone) for x in ('avif', 'webp'))
+    return '<picture>%s<source srcset="img/%s.avif" type="image/avif"><img src="img/%s.webp" alt="%s" width="%d" height="%d"%s%s decoding="async"></picture>' % (m, name, name, alt, w, h, ' class="%s"' % cls if cls else '', ' loading="lazy"' if lazy else '')
+def at(*ids):   # old addresses that people may have kept: they land on the section that took the place of theirs
+    return ''.join('<span class="sx-at" id="%s"></span>' % i for i in ids)
+
+# the three facts, each with its source. Checked on 24 December 2026; never add one without a link.
+FACTS = [('$60M', 'raised by Mecka AI in 2026 to record people moving, as training data for robots.', 'Fortune', 'https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/'),
+         ('3,000 h', 'of robot touch is roughly what one research team could gather from the public datasets.', 'IEEE Spectrum', 'https://spectrum.ieee.org/tactile-data-robots'),
+         ('6 months', 'were enough for European robotics start-ups to raise more than in the two years before.', 'Sifted', 'https://sifted.eu/articles/european-robotics-startups-raised-more-in-six-months-than-past-two-years-combined')]
+gap = """<section class="sx-gap" id="thesis" aria-labelledby="sx-gap-t">
+<div class="sx-wrap sx-gap-grid">
+<figure class="sx-shot sx-shot-tall sx-rv">%s</figure>
 <div class="sx-copy sx-rv">
-<p class="sx-eyebrow">The thesis</p>
-<h2 class="sx-h2" id="sx-thesis-t">Physical knowledge, <em>learned first hand.</em></h2>
-<p class="sx-p">Sowld is developing autonomous robotic systems that learn through physical experimentation. Our approach combines robotic hardware, machine learning and multimodal sensing to understand how objects behave, interact and fail under real-world conditions.</p>
-<p class="sx-p">Our goal is to enable machines to acquire physical knowledge independently. The experiment cell that will run these experiments is being designed in Barcelona.</p>
-<a class="sx-pill sx-pill-o" href="#system">How it works</a>
+<p class="sx-eyebrow">The gap</p>
+<h2 class="sx-h2" id="sx-gap-t">Nobody demonstrates <em>failure.</em></h2>
+<p class="sx-p">Robots learn by copying people: someone guides the arm, or is filmed doing the job. That teaches what a person does. It does not teach when a box starts to slip, or how hard is too hard, because nobody shows that on purpose.</p>
+<p class="sx-p">Every robot that touches the world needs to know it. Sowld builds machines that find out by themselves.</p>
 </div>
 </div>
-</section>'''
+<div class="sx-wrap"><dl class="sx-facts sx-rv">%s</dl></div>
+</section>""" % (pic('puppet', 'A robot arm held up by strings, like a puppet, over a red box', 1200, 1500, (800, 1000)),
+  ''.join('<div><dt>%s</dt><dd>%s <a href="%s" target="_blank" rel="noopener">%s</a></dd></div>' % (n, t, u, src) for n, t, src, u in FACTS))
 
-tri = '''<section class="sx-tri" id="system" aria-labelledby="sx-tri-t">
+tri = """<section class="sx-tri" id="system" aria-labelledby="sx-tri-t">%s
 <div class="sx-tri-pin">
-<figure class="sx-tri-col sx-tri-l"><img src="img/3862131.webp" alt="" width="700" height="1049" loading="lazy" decoding="async"></figure>
-<figure class="sx-tri-col sx-tri-c"><img src="img/8438923.webp" alt="A robot arm at a chess board, next to a person" width="1200" height="801" loading="lazy" decoding="async"></figure>
-<figure class="sx-tri-col sx-tri-r"><img src="img/8294600.webp" alt="" width="935" height="1400" loading="lazy" decoding="async"></figure>
+<figure class="sx-tri-col sx-tri-l">%s</figure>
+<figure class="sx-tri-col sx-tri-c">%s</figure>
+<figure class="sx-tri-col sx-tri-r">%s</figure>
 <div class="sx-tri-shade" aria-hidden="true"></div>
-<div class="sx-tri-txt"><p class="sx-eyebrow">How it works</p><h2 class="sx-h2" id="sx-tri-t">It touches. It measures. <em>It learns how the world behaves.</em></h2></div>
-<p class="sx-tri-cap">Stock photos, for illustration.</p>
+<div class="sx-tri-txt"><p class="sx-eyebrow">How it learns</p><h2 class="sx-h2" id="sx-tri-t">It tips. It slips. It breaks. <em>That is the data.</em></h2></div>
 </div>
-</section>'''
+</section>""" % (at('ambassador-point'), pic('push', '', 900, 1500), pic('slip', 'A robot hand losing its grip on a red box', 2200, 1238, (900, 1440)), pic('break', '', 900, 1500))
 
-mani = '''<section class="sx-mani" aria-labelledby="sx-mani-t">
+def side(kind, title):
+    return """<article class="sxl-side" data-side="%s">
+<div class="sxl-view">%s<canvas class="sxl-pic" aria-hidden="true"></canvas>
+<div class="sxl-top"><h3>%s</h3><p class="sxl-cnt">0 / 10</p></div><p class="sxl-now"><b></b><span></span></p></div>
+<div class="sxl-know"><p class="sxl-why"></p><p class="sxl-num"><b>0%%</b><span>of grips it can predict</span></p>
+%s<div class="sxl-gauge"><canvas class="sxl-strip" aria-hidden="true"></canvas>%s<p class="sxl-ax" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20 N</span></p></div></div>
+</article>""" % ((kind, pic('pouch', '', 960, 540), title) + (('<p class="sxl-you"><output>8.0 N</output><button class="sx-pill sx-pill-l" type="button">Grip</button></p>', '<input class="sxl-drag" type="range" min="0" max="20" step="0.1" value="8" aria-label="Your grip, in newtons">') if kind == 'copy' else ('', '')))
+learn = """<section class="sx-learn" id="learn" aria-labelledby="sx-learn-t" data-sheet="img/pouch-l" data-small="img/pouch-s">%s
+<div class="sx-wrap sx-learn-head sx-rv"><p class="sx-eyebrow">Watch it learn</p><h2 class="sx-h2" id="sx-learn-t">One copies the person. <em>One learns the object.</em></h2><p class="sx-p">A soft pouch nobody has held before. Too light a grip and it slips, too hard and it is crushed. Both get ten tries. Which one can tell you what the next grip will do?</p></div>
+<div class="sx-wrap"><div class="sxl">%s%s</div>
+<div class="sxl-foot"><p class="sxl-res" aria-live="polite"></p><p class="sxl-acts"><button class="sx-pill sx-pill-l" type="button" data-you>Your turn</button><button class="sx-pill sx-pill-o" type="button" data-again>Another object</button></p></div>
+<p class="sx-note">It runs in your browser, live. The method is real: Bayesian experimental design, each try the one expected to teach the most. The pouch is simulated and the pictures are renders. The first cell will do this with real objects.</p></div>
+</section>""" % (at('experiment'), side('copy', 'It copies a careful person'), side('try', 'It runs its own experiments'))
+
+mani = """<section class="sx-mani" aria-labelledby="sx-mani-t">
 <div class="sx-wrap sx-mani-grid">
-<div class="sx-mani-l sx-rv"><p class="sx-eyebrow">What Sowld is</p><h2 class="sx-h2" id="sx-mani-t">Not a robot <em>for one job.</em></h2><p class="sx-p">Sowld does not build a robot for one task. It builds the physical intelligence every robot needs.</p></div>
+<div class="sx-mani-l sx-rv"><p class="sx-eyebrow">Why it grows</p><h2 class="sx-h2" id="sx-mani-t">Not a robot <em>for one job.</em></h2><p class="sx-p">Sowld builds the physical knowledge every robot needs, whoever makes the robot.</p></div>
 <div class="sx-mani-r">
-<p class="sx-hl">It <b>touches, pushes and grasps</b> real objects, and measures what happens.</p>
-<p class="sx-hl">It learns how they <b>behave, interact and fail</b>, from experiments it runs on its own.</p>
-<p class="sx-hl"><b>Failures are data:</b> the part that demonstrations never show.</p>
-<p class="sx-eyebrow">The goal</p>
-<p class="sx-hl">Machines that <b>acquire physical knowledge</b> independently.</p>
-<p class="sx-hl">Others scale by recording more people. <b>Sowld scales by running more experiments.</b></p>
+<p class="sx-hl">An object is <b>measured once.</b> Every robot that meets it can use the answer.</p>
+<p class="sx-hl">Others scale by recording more people. <b>Sowld scales by running more experiments,</b> day and night.</p>
+<p class="sx-hl">Every failure is kept. <b>That library is what we will own.</b></p>
+<p class="sx-hl">Our bet: the companies that build robots are <b>the customers, not the competition.</b></p>
 </div>
 </div>
-</section>'''
+</section>"""
 
-def mk(cls, key, em, b):
-    l, p = marks['l'][key], marks['p'][key]
-    return '<div class="sx-mk %s" style="--x:%.2f%%;--y:%.2f%%;--xp:%.2f%%;--yp:%.2f%%"><i></i><span><em>%s</em><b>%s</b></span></div>' % (cls, l[0], l[1], p[0], p[1], em, b)
+# the first cell, with its parts named. x, y on the wide picture and on the phones' crop, in %%; None: not in the crop
+PINS = [('An arm you can buy', 'Version zero uses parts that exist', 47.2, 29.7, 63.5, 36.9, 'r'),
+        ('Force, in the wrist', 'How hard it pushes, in every direction', 36.6, 61.6, 38.0, 62.0, 'l'),
+        ('Fingertips that feel', 'Pressure, and the first hint of a slip', 36.7, 75.7, 38.2, 75.9, 'l'),
+        ('Cameras that see depth', 'Four views of every try, on one clock', 76.6, 24.2, 28.2, 21.2, 'r'),
+        ('Objects it has never met', 'It picks what to try next', 49.7, 87.3, 69.5, 87.4, 'r')]
+cell = """<section class="sx-cell" id="cell" aria-labelledby="sx-cell-t">%s
+<div class="sx-wrap sx-cell-head sx-rv"><p class="sx-eyebrow">The first cell</p><h2 class="sx-h2" id="sx-cell-t">Built from parts <em>you can buy.</em></h2><p class="sx-p">An arm, a table and four senses: force, touch, sound and sight. It is designed. It is not built yet, and that is what the first money is for.</p></div>
+<figure class="sx-cell-fig"><div class="sx-cell-pic">%s<ol class="sx-pins">%s</ol></div>
+<figcaption>Render of the planned cell.</figcaption></figure>
+</section>""" % (at('models'), pic('cell', 'The planned experiment cell: a robot arm on a table between two posts with cameras, and three objects to test', 2160, 1010, (900, 1020)),
+  ''.join('<li class="sx-pin sx-pin-%s" style="--x:%.1f%%;--y:%.1f%%;--xp:%.1f%%;--yp:%.1f"><i aria-hidden="true">%d</i><span><b>%s</b><small>%s</small></span></li>' % (sd, x, y, xp, yp, n, t, d) for n, (t, d, x, y, xp, yp, sd) in enumerate(PINS, 1)))
+records = """<div class="sx-night-sec sp-night sx-records"><div class="mx-auto w-full max-w-5xl">%s</div></div>""" % B5
 
-exp = '''<section class="sx-exp" id="experiment" aria-labelledby="sx-exp-t">
-<div class="sx-wrap sx-exp-head sx-rv"><p class="sx-eyebrow">One experiment</p><h2 class="sx-h2" id="sx-exp-t">From first contact <em>to the slip.</em></h2><p class="sx-p">The arm grasps a soft pouch and tilts it until it slips. Force, touch, sound and vision are recorded all the way, and the model's prediction is checked against what really happened.</p></div>
-<figure class="sx-chart" role="img" aria-label="Illustrative chart of one experiment: the grasp moves through force space from first contact to the slip at 4.1 newtons, beyond the 3.6 newtons the model predicted."><div class="sx-chart-box">%s%s%s%s</div>
-<dl class="sx-card"><div><dt>In contact</dt><dd>~1.3 s</dd><small>first contact to slip</small></div><div><dt>Slip force</dt><dd>4.1 N</dd><small>the model predicted 3.6 N</small></div><div><dt>Friction</dt><dd>μ 0.38 ± 0.03</dd><small>pouch on the fingertip pads</small></div></dl>
-</figure>
-<p class="sx-note sx-wrap">Illustrative readout of the planned experiment cell. Values show the format, not results.</p>
-</section>''' % (P('chart_l.svg'), P('chart_p.svg'), mk('sx-mk-start', 'start', 'First contact', 'EXP 0142 · SOFT POUCH, 220 G'), mk('sx-mk-slip', 'slip', 'Slip detected', '4.1 N · T 1.32 S'))
-
-COL = '<div class="sp-cv-col mx-auto flex w-full max-w-5xl flex-col gap-12 sm:gap-20 lg:gap-24">'
-light1 = '<div class="sx-paper">%s%s%s%s</div></div>' % (COL, B3, B2, B1)
-mist = '<div class="sx-mist">%s<div class="mx-auto w-full max-w-5xl">%s</div></div>' % (P('topo.svg'), B4)
-night1 = '<div class="sx-night-sec sp-night"><div class="mx-auto w-full max-w-5xl">%s</div></div>' % B5
-light2 = '<div class="sx-paper">%s%s%s</div><div class="sx-tools">%s</div></div>' % (COL, B6, B8, TOOLS)
-cta = '''<section class="sx-cta" aria-labelledby="sx-cta-t">
-<img class="sx-cta-img" src="img/8438970.webp" alt="A robot arm handing a flower to a person" width="1200" height="801" loading="lazy" decoding="async">
-<div class="sx-cta-in sx-rv"><p class="sx-eyebrow">Research partners</p><h2 class="sx-h2" id="sx-cta-t">Run the first experiments <em>with us.</em></h2>
-<div class="sx-glass"><div><span>First experiment cell</span><b>Barcelona, 2027</b><small>Target: first half of the year</small></div><div><p>We are looking for the first research partners: robot makers and AI labs with objects their robots struggle with.</p><a class="sx-pill sx-pill-l" href="#agent">Become a research partner</a></div></div>
+STEPS = [('First half of 2027', 'The first cell runs', 'Built in Barcelona. It learns when things slip, tip, bend and break. Two research partners send the objects their robots struggle with.'),
+         ('Second half of 2027', 'Someone pays for it', 'Five paid pilots and three cells. One test set is published, so that anyone can check how well the models predict.'),
+         ('2028', 'Others build on it', 'Eight cells and fifteen partners. A robot maker asks our models a question through an API, before its robot touches the object.')]
+EARN = [('Pilots', 'One family of objects, a few weeks of experiments, the data and a written report.'),
+        ('Licences', 'The recordings and the models, to train and test robots. Measured once, licensed many times.'),
+        ('Tests', 'How a pack, a part or a material behaves when a robot handles it.')]
+plan = """<section class="sx-paper sx-plan" id="plan" aria-labelledby="sx-plan-t">%s
+<div class="sx-box">
+<div class="sx-plan-head"><div class="sx-rv"><p class="sx-eyebrow">The plan</p><h2 class="sx-h2" id="sx-plan-t">One cell first. <em>Then a library.</em></h2></div>
+<div class="sx-today sx-rv"><p><b>Today</b> there is a thesis, the design of the cell, and the method you can run on this page.</p><p><b>Not yet:</b> a built cell, a customer, revenue. Every number below is a target.</p></div></div>
+<ol class="sx-steps">%s</ol>
+<div class="sx-earn"><div class="sx-rv"><h3>How it earns</h3><p>Who pays is still a hypothesis: robot makers and AI labs first, then packaging and materials. The first pilots are there to prove it or to kill it.</p></div><dl>%s</dl></div>
 </div>
-</section>'''
-night2 = '<div class="sx-night-sec sp-night"><div class="mx-auto flex w-full max-w-5xl flex-col gap-20 sm:gap-28">%s%s</div></div>' % (B7, B9)
+</section>""" % (at('plans', 'places', 'customers'),
+  ''.join('<li class="sx-rv" style="--i:%d"><p>%s</p><h3>%s</h3><span>%s</span></li>' % (i, *x) for i, x in enumerate(STEPS)),
+  ''.join('<div class="sx-rv"><dt>%s</dt><dd>%s</dd></div>' % x for x in EARN))
 
-footer = '''<footer class="sx-ft">
+# The team. Words from the deck of 15 December 2026. Kanishk by first name only and "in talks", as there; no employer.
+# Nobody else is named here before they say yes in writing.
+team = """<section class="sx-mist sx-team" id="team" aria-labelledby="sx-team-t">%s
+<div class="sx-box">
+<div class="sx-team-head sx-rv"><p class="sx-eyebrow">Team</p><h2 class="sx-h2" id="sx-team-t">Who is building it, <em>and who is missing.</em></h2></div>
+<div class="sx-people">
+<article class="sx-rv">%s<p class="sx-role">Founder and CEO · Barcelona</p><h3>Emanuel Conti</h3><p>CEMS Master in Management, Esade and WU Vienna, with a background in M&amp;A and strategy.</p><p>Built SocialPerks alone: the product, an AI agent that works in eight languages, an iPhone app and a network of venues in Spain and Italy. ESADE eWorks accelerator 2026.</p><p class="sx-does">Leads the company, the partners and the round.</p></article>
+<article class="sx-rv">%s<p class="sx-role">Founding robotics engineer · in talks</p><h3>Kanishk</h3><p>MS in Robotics, Georgia Tech. Builds automated precision rigs on Stewart platforms, with real-time vision on NVIDIA Jetson.</p><p>Has trained controllers, by imitation and by reinforcement learning, for a soft robot arm and for Cassie, a robot that walks on two legs.</p><p class="sx-does">Would build the first cell: hardware, sensing and integration.</p></article>
+<article class="sx-open sx-rv"><span class="sx-seat" aria-hidden="true"></span><p class="sx-role">Open seat · we are looking now</p><h3>Chief scientist, technical co-founder</h3><p>Robot learning and physical modelling. The person who decides what the machine asks the world first.</p><ul><li>Has trained robot policies on real hardware, not only in simulation</li><li>Has published on manipulation, contact or world models</li><li>Has led a team and taken a robot system to real use</li></ul><p class="sx-open-go"><a class="sx-pill sx-pill-d" href="#agent">This is me</a><a class="sx-link" href="#agent">I know someone</a></p></article>
+</div>
+</div>
+</section>""" % (P('topo.svg'), *(pic(n, 'Portrait of ' + a, 360, 360, cls='sx-face') for n, a in (('emanuel', 'Emanuel Conti'), ('kanishk', 'Kanishk'))))
+
+invest = """<section class="sx-cta sx-invest" id="invest" aria-labelledby="sx-inv-t">
+<div class="sx-cta-in">
+<div class="sx-rv"><p class="sx-eyebrow">Angels and funds</p><h2 class="sx-h2" id="sx-inv-t">Come in before <em>the first cell.</em></h2>
+<p class="sx-p">We are raising a first round from people who know robotics, data or deep tech. It pays for the first cell, the scientist who leads it and the first partners.</p>
+<p class="sx-p">The deck has the amount, what it buys and what must be true before the next one.</p></div>
+%s
+<form class="sx-ask sx-rv" novalidate aria-labelledby="sx-ask-t">
+<h3 id="sx-ask-t">Ask for the deck</h3>
+<div class="sx-two"><p><label for="ask-n">Name</label><input id="ask-n" name="name" autocomplete="name" maxlength="120" required></p><p><label for="ask-e">Email</label><input id="ask-e" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required></p></div>
+<p><label for="ask-c">Fund or company <span>optional</span></label><input id="ask-c" name="company" autocomplete="organization" maxlength="160"></p>
+<p><label for="ask-m">What would you want to see first? <span>optional</span></label><textarea id="ask-m" name="message" rows="2" maxlength="2000"></textarea></p>
+<p class="sx-tick"><input id="ask-t" type="checkbox" name="call"><label for="ask-t">I would also like a 20-minute call</label></p>
+<p class="sx-hp" aria-hidden="true"><label for="ask-h">Leave empty</label><input id="ask-h" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></p>
+<button class="sx-pill sx-pill-l" type="submit">Send me the deck</button>
+<p class="sx-ask-st" role="status"></p>
+<p class="sx-fine">Emanuel answers by email. We use your details only for that. For information only, not an offer of securities.</p>
+</form>
+</div>
+</section>""" % pic('hall', 'Many experiment cells working side by side in a dark hall', 2200, 1375, (900, 750), 'sx-cta-img')
+
+FAQ = [('What is Sowld building?', 'An experiment cell: a robot arm with force, touch, sound and vision that pushes, grasps, presses and drops real objects. It chooses its next try by itself, and builds a model of how each object behaves, interacts and fails. Other robots can then use that model.'),
+       ('Is there a working cell today?', 'Not yet. There is the design, the method, which you can <a href="#learn">run on this page</a>, and the plan. The first cell is planned for the first half of 2027, in Barcelona.'),
+       ('Are you raising?', 'Yes, a first round from angels and funds who know robotics, data or deep tech. The amount, what it pays for and the milestones are in the deck: <a href="#invest">ask for it</a> and Emanuel sends it to you.'),
+       ('Why won\u2019t the big robot companies do this themselves?', 'Some will test their own objects. But a robot company is paid for the jobs its robot can do, and breaking ten thousand packs is not one of them. A measured object is worth the same to every robot, so one shared library costs each of them less than building its own. That is our bet, and the first partners are there to test it.'),
+       ('Can\u2019t simulation do this?', 'Simulation is fast and cheap, and we will use it to plan experiments. It is weakest where robots fail: friction, soft materials and breaking. Those numbers have to come from real objects.'),
+       ('How is it different from other robotics companies?', 'Most robot learning copies people: demonstrations, teleoperation, video of human hands. That teaches what people do, not how the world responds. Sowld lets the machine run its own experiments, including the failures nobody would demonstrate.'),
+       ('Who would pay for it?', 'Our working hypothesis: robot makers and AI labs that need real physical data and models, and companies that need to know how their objects and materials behave when robots handle them. None of these are customers yet.'),
+       ('Who owns the data?', 'Data recorded on a partner\u2019s objects is governed by the agreement with that partner. Data from our own experiments is ours, and part of it will be published as open test sets.')]
+faq = """<section class="sx-faq" id="faq" aria-labelledby="sx-faq-t"><p class="sx-eyebrow">Questions</p><h2 class="sx-h2" id="sx-faq-t">Asked before <em>the first call.</em></h2><div>%s</div></section>""" % ''.join('<details name="faq"><summary>%s</summary><p>%s</p></details>' % x for x in FAQ)
+night2 = '<div class="sx-night-sec sp-night"><div class="mx-auto flex w-full max-w-5xl flex-col gap-20 sm:gap-28">%s%s</div></div>' % (B7, faq)
+
+footer = """<footer class="sx-ft">
 <div class="sx-ft-in">
 <div>%s<p class="sx-ft-claim">Engineering machines that discover physical reality.</p></div>
-<div><h3>Navigation</h3><ul><li><a href="#film">The film</a></li><li><a href="#system">How it works</a></li><li><a href="#experiment">One experiment</a></li><li><a href="#ambassador-point">Four steps</a></li><li><a href="#models">What it learns</a></li><li><a href="#places">Who it is for</a></li><li><a href="#plans">Partners</a></li><li><a href="#faq">Questions</a></li></ul></div>
+<div><h3>Navigation</h3><ul><li><a href="#film">The film</a></li><li><a href="#learn">Watch it learn</a></li><li><a href="#cell">The first cell</a></li><li><a href="#plan">The plan</a></li><li><a href="#team">Team</a></li><li><a href="#invest">Investors</a></li><li><a href="#faq">Questions</a></li></ul></div>
 <div><h3>Contact</h3><ul><li><a href="mailto:sowld.team@gmail.com">sowld.team@gmail.com</a></li><li><a href="#agent">Talk to us</a></li><li><a href="#agent">Careers</a></li><li><span>Barcelona</span></li></ul></div>
-<div><h3>Credits</h3><ul><li><span>Earth: NASA Visible Earth, Blue Marble</span></li><li><span>Night lights and clouds: Solar System Scope, CC BY 4.0</span></li><li><span>Photos: stock, for illustration</span></li></ul></div>
+<div><h3>Credits</h3><ul><li><span>Earth: NASA Visible Earth, Blue Marble</span></li><li><span>Night lights and clouds: Solar System Scope, CC BY 4.0</span></li><li><span>Robots and objects: our own renders</span></li></ul></div>
 </div>
 <div class="sx-ft-base"><p>© 2026 Sowld. All rights reserved.</p><p>Sowld is in development. Numbers on this site are design targets or illustrations, not results.</p></div>
-</footer>''' % LOGO.replace('class="sx-logo"', 'class="sx-logo"')
+</footer>""" % LOGO
 
-body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, film, thesis, tri, mani, exp, light1, mist, night1, light2, cta, night2, '</main>', footer])
+body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, film, gap, tri, learn, mani, cell, records, plan, team, invest, night2, '</main>', footer])
 
 # ---------------------------------------------------------------- scripts
-data_js = L[137]
-main_js = '\n'.join(L[138:603])
+main_js = '\n'.join(L[138:max(i for i, x in enumerate(L) if x.strip() == '</script>') + 1])     # from line 139 to the last script's end, however long the chat grows
 # 1. the old hero (glass sphere) goes: the Earth replaces it
 a = main_js.index('/* ---------- hero: glass sphere'); b = main_js.index('/* ---------- agent: particle sphere')
 main_js = main_js[:a] + main_js[b:]
+# 1b. so do the scripts of the blocks that are no longer here: the stepper, the toggles, the old list of questions
+a = main_js.index('/* ---------- four-step pipeline stage'); b = main_js.index('/* ---------- contact: real form')
+main_js = main_js[:a] + main_js[b:]
+def js_swap(old, new):
+    global main_js
+    assert main_js.count(old) == 1, (old, main_js.count(old)); main_js = main_js.replace(old, new)
+# 1c. the form on the page (#invest, in sx.js) sends through the same service as the dialog
+js_swap("  window.sowldContact=openForm;", "  window.sowldContact=openForm; window.sowldSend=sendToSowld; window.sowldMail=mailtoLink;")
+# 1d. the dialog knows the two buttons of the open seat, and what to ask there
+js_swap("  function openForm(topic){", "  var HINT={'Co-founder seat':'What you have built, and what you would want the machine to find out first.','Introduction':'Who you have in mind, and how we could reach them.'};\n  function openForm(topic){")
+js_swap("if(topic) sel.value=topic;", "if(topic) sel.value=topic; if(HINT[topic]) f.querySelector('#sw-m').placeholder=HINT[topic];")
+js_swap("var TOPICS=['General','Research partnership','Propose an object','Careers','Press'];", "var TOPICS=['General','Investors','Research partnership','Propose an object','Co-founder seat','Introduction','Careers','Press'];")
+js_swap("    if(/career|join/.test(t)) return 'Careers';", "    if(/^this is me/.test(t)) return 'Co-founder seat'; if(/^i know someone/.test(t)) return 'Introduction';\n    if(/career|join/.test(t)) return 'Careers';")
+js_swap("var CONTACT=/^(talk to us|", "var CONTACT=/^(talk to us|this is me|i know someone|")
+js_swap("/packaging|fail|engineer/i", "/packaging|invest|engineer/i")
 # 2. the agent sphere: warm white points, no violet
 old_pt = "ctx.fillStyle='rgba('+Math.round(80+90*k)+','+Math.round(120+70*k)+',255,'+(.15+.75*k).toFixed(3)+')';"
 assert old_pt in main_js
@@ -314,7 +395,7 @@ main_js = main_js.replace("'.sw-dlg h2{font-family:var(--font-heading,inherit);f
 
 earth_js = open(os.path.join(B, 'earth.js'), encoding='utf-8').read()
 assert main_js.startswith('<script>') and main_js.rstrip().endswith('</script>')
-scripts = data_js + '\n' + main_js + '\n<script>' + earth_js + '\n' + P('sx.js') + '</script>'
+scripts = main_js + '\n<script>' + earth_js + '\n' + P('sx.js') + '\n' + P('learn.js') + '</script>'
 
 html = head + '\n' + body + '\n' + scripts + '\n</body>\n</html>\n'
 # the old stylesheet keeps only the rules that can apply to this page (about 300 KB -> 67 KB): see purge.py

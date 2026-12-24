@@ -12,6 +12,9 @@ for(const h of await p.$$eval('.sx-nav a[href^="#"]',a=>a.map(x=>x.getAttribute(
   console.log('header', h, await top(h));
 }
 await p.evaluate(()=>scrollTo(0,document.body.scrollHeight)); await p.waitForTimeout(500);
-await p.click('.sx-ft a[href="#ambassador-point"]'); await p.waitForTimeout(2400);
-console.log('footer #ambassador-point', await top('#ambassador-point'));
+await p.click('.sx-ft a[href="#invest"]'); await p.waitForTimeout(2400);
+console.log('footer #invest', await top('#invest'));
+// addresses people may have kept from the page before 24 December 2026: each lands on the section in its place
+for(const h of ['#experiment','#models','#plans','#places','#ambassador-point']){
+  await p.goto('about:blank'); await p.goto(SITE+h,{waitUntil:'load'}); await p.waitForTimeout(2200); console.log('address', h, await top(h)); }
 await b.close();})();

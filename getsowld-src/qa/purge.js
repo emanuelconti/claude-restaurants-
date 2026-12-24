@@ -24,12 +24,14 @@ for(const kind of ['desktop','phone']){
   for(let y=0;y<H;y+=500){ await p.evaluate(y=>scrollTo(0,y),y); await p.waitForTimeout(40); }
   await p.waitForTimeout(500); await look('scrolled'); await p.evaluate(()=>scrollTo(0,0)); await p.waitForTimeout(300);
   if(kind==='phone'){ await p.click('.sx-burger').catch(()=>{}); await p.waitForTimeout(400); await look('menu'); await p.click('.sx-burger').catch(()=>{}); await p.waitForTimeout(300); }
-  for(const f of (await p.$$('#faq button')).slice(0,4)) await f.click().catch(()=>{});
+  for(const f of (await p.$$('#faq summary')).slice(0,4)) await f.click().catch(()=>{});
   await look('faq');
   for(const t of (await p.$$('button[aria-pressed="false"]')).slice(0,6)) await t.click().catch(()=>{});
   await look('toggles');
   for(const t of await p.$$('[role=tab]')){ await t.click().catch(()=>{}); await p.waitForTimeout(150); await look('tabs'); }
-  await p.evaluate(()=>{ const a=document.querySelector('.sx-hero a[href="#agent"]'); if(a) a.click(); }); await p.waitForTimeout(600); await look('dialog');
+  await p.click('.sx-ask button').catch(()=>{}); await p.waitForTimeout(200); await look('form with errors');
+  await p.click('[data-you]').catch(()=>{}); await p.waitForTimeout(300); await look('your turn');
+  await p.evaluate(()=>{ const a=document.querySelector('.sx-open a.sx-pill'); if(a) a.click(); }); await p.waitForTimeout(600); await look('dialog');
   await p.keyboard.press('Escape');
   console.log(kind,'dropped selectors checked:',LIST.length,'(not checkable: '+bad+')','matching an element:',hits.size);
   for(const [s,st] of hits) console.log('   ',st,s);
