@@ -1,23 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 15,
- "format": 3,
- "layout": "film",
- "title": "Green flag: she remembers your coffee order.",
- "hook": "And how your exam went.",
- "points": [],
- "cards": [
-  "bekind-white"
+ "format": 15,
+ "layout": "list",
+ "title": "5 texts for the friend alone this Christmas",
+ "hook": "It takes ten seconds. Pick one.",
+ "points": [
+  [
+   "\"Saved you a plate. Coming over?\"",
+   "A plate is easier to accept than pity.",
+   "Mean it."
+  ],
+  [
+   "\"Call me? I'm hiding from family.\"",
+   "It makes her laugh first.",
+   "Five minutes."
+  ],
+  [
+   "\"What are you watching? Me too.\"",
+   "Same film, two sofas.",
+   "Press play together."
+  ],
+  [
+   "\"Walk tomorrow? I'll bring coffee.\"",
+   "Now she has a plan for Boxing Day.",
+   "Name a time."
+  ],
+  [
+   "\"No reply needed. Thinking of you.\"",
+   "Kind, with nothing to answer.",
+   "Send it anyway."
+  ]
  ],
- "cta_card": "bekind-white",
- "cta_title": "Keep her forever.",
- "cta_line": "And learn hers.",
+ "cta_title": "Who is on their own today?",
+ "cta_line": "Send her one before dinner.",
  "accent": [
-  "Green flag",
-  "coffee"
+  "alone"
  ],
- "body": "On her: the Be Kind Rainbow hoodie. https://goodmessagestudio.com/",
- "ask": "Who knows your order?",
- "close": "Tag her under this.",
- "tags": "#GoodMessageStudio #GreenFlag #BestFriends #Singapore #Australia"
+ "body": "In the photos: the Be Kind Rainbow hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you love to get?",
+ "close": "Save it, then text one person.",
+ "tags": "#GoodMessageStudio #Christmas #BeKind #Singapore #Australia",
+ "gives": "Can text a friend who is alone at Christmas with a sentence ready to copy.",
+ "model": "If your friend has been quiet lately, Be Kind hoodie: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "bekind-white",
+  "bekind-white#crop=0.04,0.04,0.96,0.96",
+  "bekind-white#crop=0.1,0.1,0.9,0.9",
+  "bekind-white#crop=0.05,0.12,0.95,0.98",
+  "bekind-white#crop=0.08,0.05,0.92,0.9",
+  "bekind-white#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "bekind-white"
 }

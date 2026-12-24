@@ -1,23 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 12,
- "format": 4,
- "layout": "film",
- "title": "POV: she still has your hoodie.",
- "hook": "It was only for one night.",
- "points": [],
- "cards": [
-  "dwmyh-pink"
+ "format": 16,
+ "layout": "list",
+ "title": "Group chat to real dinner in 5 steps",
+ "hook": "For the plan that never leaves the chat.",
+ "points": [
+  [
+   "Offer two dates, not 'whenever'.",
+   "'Friday or Sunday?' gets an answer.",
+   "Two. Not ten."
+  ],
+  [
+   "Pick the place yourself.",
+   "They can veto it once.",
+   "Close to most people."
+  ],
+  [
+   "Three yeses? It's happening.",
+   "Don't wait for all eight.",
+   "Book it."
+  ],
+  [
+   "Pin the day, time and address.",
+   "Nobody scrolls up 200 messages.",
+   "One message."
+  ],
+  [
+   "Choose the next date before leaving.",
+   "Everyone is already at the table.",
+   "Phones out."
+  ]
  ],
- "cta_card": "dwmyh-pink",
- "cta_title": "You're never getting it back.",
- "cta_line": "Send this to the thief.",
+ "cta_title": "Send this to the group chat.",
+ "cta_line": "Then write two dates under it.",
  "accent": [
-  "your hoodie",
-  "never"
+  "real dinner"
  ],
- "body": "On her: the Do What Makes You Happy hoodie. https://goodmessagestudio.com/",
- "ask": "Whose hoodie is it really?",
- "close": "Tag the thief.",
- "tags": "#GoodMessageStudio #BestFriends #Hoodie #Singapore #Australia"
+ "body": "In the photos: the Do What Makes You Happy hoodie. https://goodmessagestudio.com/",
+ "ask": "Which step does your group get stuck on?",
+ "close": "Save it for the next 'we should meet'.",
+ "tags": "#GoodMessageStudio #GroupChat #FriendsDinner #Singapore #Australia",
+ "gives": "Can turn a stuck group chat into a dinner with a date, a place and a booking.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "dwmyh-pink#crop=0,0.2,1,1",
+  "dwmyh-pink#crop=0.04,0.04,0.96,0.96",
+  "dwmyh-pink#crop=0.1,0.1,0.9,0.9",
+  "dwmyh-pink#crop=0.05,0.12,0.95,0.98",
+  "dwmyh-pink#crop=0.08,0.05,0.92,0.9",
+  "dwmyh-pink#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "dwmyh-pink"
 }

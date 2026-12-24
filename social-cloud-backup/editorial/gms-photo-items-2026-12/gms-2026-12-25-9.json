@@ -1,22 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 9,
- "format": 6,
- "layout": "film",
- "title": "Send this to the friend who hosted today.",
- "hook": "She still hasn't sat down.",
- "points": [],
- "cards": [
-  "reviewed-dec05-1"
+ "format": 14,
+ "layout": "list",
+ "title": "5 signs her 'I'm fine' isn't fine",
+ "hook": "Number 5 is the easy one to miss.",
+ "points": [
+  [
+   "She answers everything with 'haha'.",
+   "Short replies can hide a long day.",
+   "Call her instead."
+  ],
+  [
+   "She only ever asks about you.",
+   "Ask back: 'And you, really?'",
+   "Then wait."
+  ],
+  [
+   "She cancels and apologises three times.",
+   "Offer something smaller: tea, ten minutes.",
+   "No guilt."
+  ],
+  [
+   "She says 'just tired' every week.",
+   "Ask: 'Tired, or sad?'",
+   "Both are okay."
+  ],
+  [
+   "The loud one goes quiet.",
+   "Don't ask at the table. Text her later.",
+   "Just her."
+  ]
  ],
- "cta_card": "reviewed-dec05-1",
- "cta_title": "Tell her to sit down.",
- "cta_line": "You do the dishes.",
+ "cta_title": "Someone came to mind? Text her.",
+ "cta_line": "'I noticed. I'm here.' is enough.",
  "accent": [
-  "hosted today"
+  "fine"
  ],
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who fed everyone today?",
- "close": "Thank her before dessert.",
- "tags": "#GoodMessageStudio #Christmas #Hosting #Singapore #Australia"
+ "body": "Small signs, not a diagnosis. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one do you do?",
+ "close": "Save it for the friend who is always fine.",
+ "tags": "#GoodMessageStudio #BestFriends #CheckIn #Singapore #Australia",
+ "gives": "Can notice when a friend is struggling and knows one small thing to do or say.",
+ "model": "'I'm fine.' She's not fine.: 153 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-1",
+  "reviewed-dec05-1#crop=0.04,0.04,0.96,0.96",
+  "reviewed-dec05-1#crop=0.1,0.1,0.9,0.9",
+  "reviewed-dec05-1#crop=0.05,0.12,0.95,0.98",
+  "reviewed-dec05-1#crop=0.08,0.05,0.92,0.9",
+  "reviewed-dec05-1#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "reviewed-dec05-1"
 }

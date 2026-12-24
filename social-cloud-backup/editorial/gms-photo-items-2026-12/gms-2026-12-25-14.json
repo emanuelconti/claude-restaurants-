@@ -1,23 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 14,
- "format": 10,
- "layout": "film",
- "title": "Rate your best friend from 1 to 10.",
- "hook": "Be honest. She will see this.",
- "points": [],
- "cards": [
-  "everything-will-be-okay-1"
+ "format": 17,
+ "layout": "list",
+ "title": "5 mistakes we make when a friend cries",
+ "hook": "We mean well. Try this instead.",
+ "points": [
+  [
+   "Saying 'don't cry'.",
+   "Try: 'Take your time. I'm staying.'",
+   "Let her cry."
+  ],
+  [
+   "Telling your own story.",
+   "Try: 'Tell me what happened.'",
+   "Yours can wait."
+  ],
+  [
+   "Fixing it in two minutes.",
+   "Ask: 'Do you want advice or a hug?'",
+   "Then do that."
+  ],
+  [
+   "Starting with 'at least...'",
+   "Try: 'That really hurts. I'm sorry.'",
+   "Full stop."
+  ],
+  [
+   "Never bringing it up again.",
+   "Text tomorrow: 'How is today?'",
+   "It counts most."
+  ]
  ],
- "cta_card": "everything-will-be-okay-1",
- "cta_title": "Wrong. It's 11.",
- "cta_line": "Send her the correct answer.",
+ "cta_title": "Save this for the next hard day.",
+ "cta_line": "Or send it to someone who listens well.",
  "accent": [
-  "1 to 10",
-  "11"
+  "mistakes"
  ],
- "body": "On her: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
- "ask": "What's your number?",
- "close": "Tag her and wait.",
- "tags": "#GoodMessageStudio #BestFriends #RateIt #Singapore #Australia"
+ "body": "In the photos: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
+ "ask": "Advice or a hug: which one are you?",
+ "close": "Send it to the friend who always gets it right.",
+ "tags": "#GoodMessageStudio #Friendship #KindWords #Singapore #Australia",
+ "gives": "Knows what to say, word for word, when a friend is crying.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "everything-will-be-okay-1#crop=0,0.28,1,0.9",
+  "everything-will-be-okay-1#crop=0,0.05,1,0.95",
+  "everything-will-be-okay-1#crop=0.04,0.1,0.96,0.95",
+  "everything-will-be-okay-1#crop=0,0.15,1,1",
+  "everything-will-be-okay-1#crop=0.03,0.08,1,0.92",
+  "everything-will-be-okay-1#crop=0,0.12,0.97,0.97"
+ ],
+ "cta_card": "everything-will-be-okay-1"
 }
