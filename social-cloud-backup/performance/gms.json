@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 331,
-  "insights_error": "GET 18129929542912139/insights: (#10) Application does not have permission for this action",
+  "media_count": 334,
+  "insights_error": "GET 18408683656203875/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Stop cleaning. They came to see you.",
+          "stamp": "2026-12-24T07:48:19+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1484288570525604"
+        },
+        {
+          "title": "3 signs she's family, not just a friend",
+          "stamp": "2026-12-24T06:56:51+0000",
+          "url": "https://www.facebook.com/reel/3066702897031071/"
+        },
+        {
+          "title": "Nobody tells you this about old friends.",
+          "stamp": "2026-12-24T05:28:40+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1484198087201319"
+        },
         {
           "title": "Big party or small table? Pick one.",
           "stamp": "2026-12-24T04:35:53+0000",
@@ -117,27 +132,21 @@
           "title": "Do what makes you happy, starting this week",
           "stamp": "2026-12-21T03:24:00+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1481035980850863"
-        },
-        {
-          "title": "3 kind things that cost nothing",
-          "stamp": "2026-12-21T02:32:38+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1481003540854107"
-        },
-        {
-          "title": "3 things to tell yourself on a hard day",
-          "stamp": "2026-12-21T01:39:08+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1480970107524117"
-        },
-        {
-          "title": "3 questions to ask a friend before the year ends",
-          "stamp": "2026-12-21T00:44:37+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1480937624194032"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Nobody tells you this about old friends. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-24T05:28:46Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/h9_aQmCp6EU"
+        },
         {
           "title": "Big party or small table? Pick one. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-24T04:35:45Z",
@@ -223,7 +232,7 @@
           "title": "3 texts for the friend who moved away | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T02:43:46Z",
           "visibility": "public",
-          "views": "3",
+          "views": "6",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/OvK6Rdxc69I"
@@ -398,15 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/ZpuaNzXBsdI"
-        },
-        {
-          "title": "What to text a friend who's having a hard week | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-15T08:18:41Z",
-          "visibility": "public",
-          "views": "2",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/ySNmloSP7AA"
         }
       ]
     },
@@ -640,6 +640,45 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Stop cleaning. They came to see you.",
+      "stamp": "2026-12-24T15:48:06+08:00",
+      "local_hour": 15,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhUs698oQWO/"
+    },
+    {
+      "title": "3 signs she's family, not just a friend",
+      "stamp": "2026-12-24T14:55:43+08:00",
+      "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhUm45SPmdQ/"
+    },
+    {
+      "title": "Nobody tells you this about old friends.",
+      "stamp": "2026-12-24T13:28:15+08:00",
+      "local_hour": 13,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhUc6JnCVrJ/"
+    },
     {
       "title": "Big party or small table? Pick one.",
       "stamp": "2026-12-24T12:35:10+08:00",
@@ -1250,50 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgpIQjaRnbX/"
-    },
-    {
-      "title": "Monday messages for a friend who needs a lift",
-      "stamp": "2026-12-07T12:38:35+08:00",
-      "local_hour": 12,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgolrIwgaGz/"
-    },
-    {
-      "title": "A cosy hoodie for cool evenings by the sea",
-      "stamp": "2026-12-06T20:22:31+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgm1-FNCWWB/"
-    },
-    {
-      "title": "How to recharge before a busy December week",
-      "stamp": "2026-12-06T17:56:35+08:00",
-      "local_hour": 17,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgmlRGeBjE4/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-24",
-  "taken_at": "2026-12-24T04:36:02+00:00",
+  "taken_at": "2026-12-24T08:58:44+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1322,11 +1322,21 @@
     },
     {
       "local_hour": 13,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
+    },
+    {
+      "local_hour": 14,
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 15,
+      "posts": 2,
+      "median_public_interactions": 0.0
+    },
+    {
+      "local_hour": 16,
       "posts": 1,
       "median_public_interactions": 0
     }
