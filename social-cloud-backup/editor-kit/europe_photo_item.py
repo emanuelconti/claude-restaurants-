@@ -23,7 +23,8 @@ spec.json, one post:
      "credits": [{"by": "Pexels, photo 1", "license": "Pexels licence"}], "text_y": 0.12, "box": "white"}
 
 "format" is a number of VIRAL_FORMATS.md; "layout" is native (words as typed in the app; "box"
-white, black or bare, never the same two posts in a row; "|" starts a new line) or punch. A title keeps no "|".
+white, black or bare, never the same two posts in a row; "|" starts a new line) or punch. A title keeps no "|": to choose its lines
+on the cover, so that a box does not hide what the photo shows, add "cover": "5 rules for driving on|Mars".
 A photo comes from Pexels or Unsplash by its own image address, from NASA's library (images-assets.nasa.gov), or from
 a file kept in editorial/sources with its author and licence. Never an AI picture, never a photo this account showed
 in the 14 days before.
@@ -68,7 +69,8 @@ def folder(spec):
 def caption(spec):
     parts = [spec['title'], spec['body']]
     if spec.get('sources'):
-        parts.append('Source: ' + '; '.join(spec['sources']) + '.' if len(spec['sources']) == 1 else 'Sources: ' + '; '.join(spec['sources']) + '.')
+        name = ('Fuente', 'Fuentes') if spec.get('lang') == 'es' else ('Source', 'Sources')
+        parts.append(f"{name[len(spec['sources']) > 1]}: {'; '.join(spec['sources'])}.")
     by = list(dict.fromkeys(c['by'] for c in spec['credits'] if c.get('in_caption')))
     if by:  # Creative Commons asks for the name of the licence beside the authors
         cc = {c['license'].split(',')[0] for c in spec['credits'] if c.get('in_caption')}
@@ -141,6 +143,8 @@ def problems(spec, items, new=True):
         p.append('layout must be native or punch')
     if spec.get('box', 'white') not in ('white', 'black', 'bare') or '|' in spec['title']:
         p.append('box must be white, black or bare, and the title has no "|"')
+    if ' '.join(str(spec.get('cover', spec['title'])).replace('|', ' ').split()) != spec['title']:
+        p.append('"cover" is the title itself, only with "|" where a line ends')
     if words(spec['title']) > 9:
         p.append(f"title has {words(spec['title'])} words, at most 9")
     head = lambda x: x if isinstance(x, str) else x[0]
@@ -178,13 +182,13 @@ def render(spec):
     for old in [*out.glob('slide-*.jpg'), out / 'carousel.json']:  # a replaced post leaves no slide, author or note behind
         old.unlink(missing_ok=True)
     full = lambda s: str(ROOT / s) if s.startswith('editorial/') else s
-    pc.render(dict(brand=LOOK[spec['brand']], layout=spec.get('layout', 'native'), title=spec['title'], points=spec['points'],
+    pc.render(dict(brand=LOOK[spec['brand']], layout=spec.get('layout', 'native'), title=spec.get('cover', spec['title']), points=spec['points'],
                    photos=[full(s) for s in spec['photos']], cta=dict(spec['cta'], pill=HANDLE[spec['brand']]),
                    text_y=spec.get('text_y', 0.12), box=spec.get('box', 'white'), caption=caption(spec),
                    credits='; '.join(f"{c['by']} ({c['license']})" for c in spec['credits'])), out)
     path = out / 'carousel.json'
     meta = json.loads(path.read_text(encoding='utf-8'))
-    meta.update(date=spec['date'], slot=spec['slot'], format=spec['format'], layout=spec.get('layout', 'native'), box=spec.get('box', 'white'),
+    meta.update(title=spec['title'], date=spec['date'], slot=spec['slot'], format=spec['format'], layout=spec.get('layout', 'native'), box=spec.get('box', 'white'),
                 points=[pc.spoken(x) if isinstance(x, str) else [pc.spoken(y) for y in x] for x in spec['points']],
                 gives=spec.get('gives', ''), model=spec.get('model', ''), photo_sources=spec['photos'], sources=spec.get('sources', []))
     path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')

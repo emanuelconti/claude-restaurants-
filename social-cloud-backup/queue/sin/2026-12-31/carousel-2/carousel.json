@@ -1,31 +1,54 @@
 {
-  "title": "3 things to delete from your deck tonight.",
+  "title": "5 things to delete from your pitch deck",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "3 things to delete from your deck tonight.\n\nTen minutes, before the party. Your January self opens the laptop on the 11th and says thank you.\n\nWe would keep the photo of the prototype held together with tape. That one always gets a question.\n\nGeneral advice, no promises. What goes first?\n\n#startups #founders #pitchdeck #robotics #europe",
+  "caption": "5 things to delete from your pitch deck\n\nNobody has ever asked for a longer pitch deck.\n\nOpen yours, delete these five things and read it once out loud. It gets better every time something leaves.\n\nWhat did you cut from yours?\n\n#startups #pitchdeck #robotics #founders #hardware",
   "photo_sources": [
     "https://images.pexels.com/photos/9432955/pexels-photo-9432955.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6913190/pexels-photo-6913190.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/7413915/pexels-photo-7413915.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/32267578/pexels-photo-32267578.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3862372/pexels-photo-3862372.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
     "https://images.pexels.com/photos/8374286/pexels-photo-8374286.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6913195/pexels-photo-6913195.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/5591860/pexels-photo-5591860.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/17846111/pexels-photo-17846111.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6234107/pexels-photo-6234107.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Pexels, photos 9432955, 6913190, 7413915, 8374286, 6913195 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 2,
-  "format": 14,
+  "format": 17,
   "layout": "native",
-  "box": "black",
+  "box": "bare",
   "points": [
-    "1. The word “revolutionary”.",
-    "2. The slide nobody asks about.",
-    "3. The file called final_v9_REAL."
+    [
+      "The word “revolutionary”.",
+      "Put a number there instead."
+    ],
+    [
+      "The render.",
+      "A shaky video of the real robot says more."
+    ],
+    [
+      "The trillion-dollar market.",
+      "Say who pays first, and how much."
+    ],
+    [
+      "“We have no competitors.”",
+      "You do. Sometimes it's a person with a broom."
+    ],
+    [
+      "The file name final_v9_REAL.",
+      "Company, month, year. That's all."
+    ]
   ],
+  "gives": "A founder can make the pitch deck clearer today by deleting five precise things.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

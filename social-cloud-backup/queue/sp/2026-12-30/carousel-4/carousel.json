@@ -1,31 +1,56 @@
 {
-  "title": "Spain wears red underwear tomorrow night.",
+  "title": "5 lucky rules for New Year's Eve in Spain",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Spain wears red underwear tomorrow night.\n\nOn the 30th, every market stall and corner shop has a red corner. Grandmothers buy for the whole family, in bulk, without asking for sizes.\n\nRed socks count. Probably. Ask three Spaniards, get four answers.\n\nWhat is the strangest New Year habit in your country?\n\n#spain #newyearseve #traditions #barcelona #socialperks",
+  "caption": "5 lucky rules for New Year's Eve in Spain\n\nNobody in Spain will swear that it works. Nobody skips it either.\n\nFind something red today: tomorrow the shops close early.\n\nWhat does your family do at midnight?\n\nSource: The Local Spain.\n\n#spain #nochevieja #newyearseve #traditions #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/18325680/pexels-photo-18325680.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6139354/pexels-photo-6139354.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/14754671/pexels-photo-14754671.jpeg?auto=compress&w=1600#crop=0.2,0.35,0.7,1",
-    "https://images.pexels.com/photos/17310593/pexels-photo-17310593.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/20375484/pexels-photo-20375484.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/6224340/pexels-photo-6224340.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6139354/pexels-photo-6139354.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/14930215/pexels-photo-14930215.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/13672739/pexels-photo-13672739.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/5716265/pexels-photo-5716265.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/13322408/pexels-photo-13322408.jpeg?auto=compress&w=1600#crop=0,0,1,0.9375",
+    "https://images.pexels.com/photos/6113255/pexels-photo-6113255.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Pexels, photos 18325680, 6139354, 14754671, 17310593, 20375484 (Pexels licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-30",
   "slot": 4,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "It's for luck in the new year.",
-    "The rule: somebody has to give it to you.",
-    "Nobody checks. Everybody asks."
+    [
+      "Wear something red.",
+      "Underwear, mostly. Some say it only works if it's a gift."
+    ],
+    [
+      "Put gold in your glass.",
+      "A ring in the cava. Then one gulp. Not the ring."
+    ],
+    [
+      "Eat 12 grapes.",
+      "One per chime. The hard part is not laughing."
+    ],
+    [
+      "Right foot first.",
+      "Your first step after midnight. Literally."
+    ],
+    [
+      "Eat lentils.",
+      "They look like small coins. That's the whole theory."
+    ]
   ],
-  "sources": []
+  "gives": "Knows the five lucky things people do in Spain at New Year's Eve and can prepare them today.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "The Local Spain"
+  ]
 }

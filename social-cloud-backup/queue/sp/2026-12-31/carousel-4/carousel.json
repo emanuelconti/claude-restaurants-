@@ -1,28 +1,60 @@
 {
-  "title": "Deja de mandar «feliz año» copiado y pegado.",
+  "title": "6 mensajes de feliz año que sí contestan",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Deja de mandar «feliz año» copiado y pegado.\n\nA las doce y cinco te van a llegar treinta mensajes iguales, con copas y con brillos. No vas a contestar ni a tres.\n\nPero si alguien te escribe «¿te acuerdas de aquella cena?», contestas en el acto. Y acabáis quedando.\n\n¿A quién se lo mandas hoy?\n\n#nochevieja #felizaño #amigos #whatsapp #socialperks",
+  "caption": "6 mensajes de feliz año que sí contestan\n\n«Feliz año a todos» no lo contesta nadie. Una frase para una sola persona, sí.\n\nCopia una y mándala antes de la cena. A medianoche todos escriben a la vez.\n\n¿A quién le debes un mensaje desde verano?\n\n#nochevieja #felizaño #mensajes #amigos #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/7283501/pexels-photo-7283501.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/26863813/pexels-photo-26863813.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/27177294/pexels-photo-27177294.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5429025/pexels-photo-5429025.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/3775160/pexels-photo-3775160.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "https://images.pexels.com/photos/27177294/pexels-photo-27177294.jpeg?auto=compress&w=1600#crop=0,0,0.533,1",
+    "https://images.pexels.com/photos/11566309/pexels-photo-11566309.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/9789298/pexels-photo-9789298.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/18457617/pexels-photo-18457617.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/3585088/pexels-photo-3585088.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/8036690/pexels-photo-8036690.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/1452130/pexels-photo-1452130.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "Pexels, photos 7283501, 26863813, 27177294, 5429025 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 4,
-  "format": 2,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "bare",
   "points": [
-    "Nadie contesta a una cadena.",
-    "Prueba con esto: «¿te acuerdas de aquella cena?»"
+    [
+      "«¿Te acuerdas de aquella cena?»",
+      "Para quien no ves desde verano. Contesta seguro."
+    ],
+    [
+      "«Te debo una comida. ¿El día 9?»",
+      "Para quien te ayudó. Con fecha, no «un día»."
+    ],
+    [
+      "«Gracias por lo de marzo.»",
+      "Para quien estuvo. Sabe de qué hablas."
+    ],
+    [
+      "«Te echo de menos. ¿Café en enero?»",
+      "Para la amiga que vive lejos. Por vídeo también vale."
+    ],
+    [
+      "Una foto vuestra de este año.",
+      "Sin texto. No hace falta."
+    ],
+    [
+      "«Ya estoy en casa.»",
+      "Para tu madre, a las seis. El más importante."
+    ]
   ],
+  "gives": "Can copy six short New Year messages that people really answer, one for each kind of person.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

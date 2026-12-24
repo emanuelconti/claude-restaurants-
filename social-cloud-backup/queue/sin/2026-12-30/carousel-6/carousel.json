@@ -1,33 +1,56 @@
 {
-  "title": "This robot has one rule: don't touch its neck.",
+  "title": "5 rules for standing near a robot arm",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "This robot has one rule: don't touch its neck.\n\nRobonaut 2 went up on the space shuttle Discovery in 2011. Now the two of them share a hangar at the Smithsonian, near Washington. It points at the shuttle all day.\n\nSomebody, at some point, touched the neck. Labels like that always have a story.\n\nWhat label would your robot need?\n\nSource: NASA, October 2024.\n\n#robotics #nasa #space #museum #robot",
+  "caption": "5 rules for standing near a robot arm\n\nA robot arm does not know that you are there.\n\nThis is the short list, for visitors and for anyone on their first day. The rules of your own site come first.\n\nWhich one do people forget most?\n\nSource: OSHA Technical Manual.\n\n#robotics #safety #automation #engineering #manufacturing",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/NHQ202410240003/NHQ202410240003~orig.jpg#crop=0.3,0,1,1",
-    "https://images-assets.nasa.gov/image/NHQ202410240005/NHQ202410240005~orig.jpg#crop=0.3,0.1,0.9,1",
-    "https://images-assets.nasa.gov/image/iss026e034307/iss026e034307~orig.jpg",
-    "https://images-assets.nasa.gov/image/NHQ202410240010/NHQ202410240010~orig.jpg#crop=0.25,0,0.85,1",
-    "https://images-assets.nasa.gov/image/NHQ202410240001/NHQ202410240001~orig.jpg#crop=0.4,0,1,1"
+    "https://images.pexels.com/photos/34194570/pexels-photo-34194570.jpeg?auto=compress&w=1600#crop=0.34,0,0.873,1",
+    "https://images.pexels.com/photos/19667586/pexels-photo-19667586.jpeg?auto=compress&w=1600#crop=0,0.0625,1,1",
+    "https://images.pexels.com/photos/8438863/pexels-photo-8438863.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/34207360/pexels-photo-34207360.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "https://images.pexels.com/photos/8438990/pexels-photo-8438990.jpeg?auto=compress&w=1600#crop=0.467,0,1,1",
+    "https://images.pexels.com/photos/36740854/pexels-photo-36740854.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9242174/pexels-photo-9242174.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1"
   ],
-  "photo_credits": "NASA/Keegan Barber: NHQ202410240001, 3, 5, 10 (NASA media, public domain); NASA: iss026e034307 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-30",
   "slot": 6,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "It's written on its back.",
-    "It lived on the space station.",
-    "Now it's in a museum. Rule still applies."
+    [
+      "Find the red button first.",
+      "Before you look at the robot."
+    ],
+    [
+      "Stopped doesn't mean off.",
+      "It may be waiting for a signal. Then it moves."
+    ],
+    [
+      "Stay outside its full reach.",
+      "The arm, the gripper and what it holds."
+    ],
+    [
+      "Teach it slowly.",
+      "The usual limit is 250 millimetres a second."
+    ],
+    [
+      "Lock the power before you touch it.",
+      "Your padlock, your key, your pocket."
+    ]
   ],
+  "gives": "Knows five safety rules before standing next to an industrial robot for the first time.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA, October 2024"
+    "OSHA Technical Manual"
   ]
 }

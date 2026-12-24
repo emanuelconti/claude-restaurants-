@@ -1,28 +1,56 @@
 {
-  "title": "POV: only you're in the office on 30 December.",
+  "title": "Closing the lab? 5 things to do first",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "POV: only you're in the office on 30 December.\n\nNo meetings, no messages, nobody asking \"quick question?\". By eleven you have fixed the thing that ate all of November.\n\nThen you go to show somebody, and there is only the plant.\n\nWhat are you finishing before midnight tomorrow?\n\n#founders #startuplife #robotics #engineering #office",
+  "caption": "Closing the lab? 5 things to do first\n\nThe robot will be fine until January. The batteries, the code and the mug on the bench, maybe not.\n\nSave this and walk round the lab once before you lock the door.\n\nWhat else is on your list?\n\nSource: Battery University.\n\n#robotics #engineering #lab #makers #holidays",
   "photo_sources": [
-    "https://images.pexels.com/photos/5483233/pexels-photo-5483233.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5483245/pexels-photo-5483245.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/34578079/pexels-photo-34578079.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5483236/pexels-photo-5483236.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/35280311/pexels-photo-35280311.jpeg?auto=compress&w=1600#crop=0.08,0,0.613,1",
+    "https://images.pexels.com/photos/698485/pexels-photo-698485.jpeg?auto=compress&w=1600#crop=0.22,0,0.722,1",
+    "https://images.pexels.com/photos/18358118/pexels-photo-18358118.jpeg?auto=compress&w=1600#crop=0.2,0,0.9,0.583",
+    "https://images.pexels.com/photos/34194562/pexels-photo-34194562.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/19895773/pexels-photo-19895773.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/5310564/pexels-photo-5310564.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/34578079/pexels-photo-34578079.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Pexels, photos 5483233, 5483245, 34578079, 5483236 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-30",
   "slot": 5,
-  "format": 4,
+  "format": 16,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "The heating is off. Your jacket is on.",
-    "Everybody else is still here."
+    [
+      "Leave batteries at about 40%.",
+      "Not full, not empty. Somewhere cool and dry."
+    ],
+    [
+      "Unplug the chargers.",
+      "Nobody will be there to smell the smoke."
+    ],
+    [
+      "Rest the arm on something.",
+      "Without power, some arms fall under their own weight."
+    ],
+    [
+      "Push your code.",
+      "If the only copy is on the robot, it isn't a copy."
+    ],
+    [
+      "Write down where you stopped.",
+      "One line on the whiteboard. In January you won't remember."
+    ]
   ],
-  "sources": []
+  "gives": "Can close a robotics lab for the holidays in ten minutes without finding dead batteries or lost code in January.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": [
+    "Battery University"
+  ]
 }
