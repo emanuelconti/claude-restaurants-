@@ -1,14 +1,14 @@
 {
- "written": "2026-12-24T06:04:41+00:00",
+ "written": "2026-12-24T06:57:02+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 29,
+    "posts": 30,
     "total": 4,
-    "median": 0,
-    "at_zero": 26,
+    "median": 0.0,
+    "at_zero": 27,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
@@ -57,6 +57,13 @@
       "posts": 3,
       "median": 0,
       "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
       "few_posts": true
      },
      {
@@ -98,8 +105,8 @@
      },
      {
       "name": "footage",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -191,8 +198,8 @@
      },
      {
       "name": "14",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
