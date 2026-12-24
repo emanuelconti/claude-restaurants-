@@ -27,7 +27,11 @@ credible; the swaps make it surprising. Free tools only.
 
 ## Without filming anything
 The owner does not want to film every day. When there are no takes, every shot is a FLOW clip and the trick stays the same:
-one ordinary room, two people, the cut swaps them. Three clips of 6 to 8 s = 30 of the 50 daily credits, two retries left.
+one ordinary room, two people, the cut swaps them.
+- **28 to 40 seconds, 4 or 5 clips of 8 s** (owner, 24 December: "they must make sense and not be so short"). Four clips leave
+  one retry in the 50 daily credits, five leave none.
+- **It must make sense to a stranger:** a real problem, the mistake or the turn, one thing to do, say or send today, a payoff.
+  Test: write in one sentence what the viewer takes away. No sentence, no video. A joke alone is not enough.
 - Picture 1 from a text prompt (9:16 phone selfie in a lived-in room, "nothing styled, not cinematic"); picture 2 by editing
   picture 1 ("keep exactly the same room, light and framing, replace the person with ..."); then animate each with its line.
 - Also for SocialPerks, where neither the owner's name nor his face is needed.
