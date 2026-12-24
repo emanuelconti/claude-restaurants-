@@ -1,0 +1,197 @@
+{
+ "brand": "gms",
+ "title": "‘Not one to gossip, but…’ Two hours later.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.0,
+ "caps_y": 0.74,
+ "hook": {
+  "text": "“I'm not one|to gossip, but…”",
+  "to": "say:2-0.05",
+  "y": 0.5,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "I'm not one to gossip, but...",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "-4%",
+   "at": 0.15,
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "Two hours later.",
+   "pause": 0.6,
+   "style": "accent",
+   "caps": [
+    "Two hours later."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Anyway. That's all I know.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "-2%",
+   "pause": 0.45,
+   "caps": [
+    "“Anyway. That's",
+    "all I know.”"
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "It was not.",
+   "pause": 0.6,
+   "style": "accent",
+   "caps": [
+    "It was not."
+   ],
+   "y": 0.78
+  },
+  {
+   "text": "She's better than any podcast.",
+   "pause": 0.5,
+   "caps": [
+    "She's better than",
+    "any podcast."
+   ],
+   "y": 0.76
+  },
+  {
+   "text": "Send this to the friend with all the news.",
+   "caps": [
+    "Send this to the friend",
+    "with all the news."
+   ],
+   "y": 0.72
+  }
+ ],
+ "texts": [],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41863.mp4",
+   "from": 0.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.46,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41811.mp4",
+   "from": 0.5,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.46,
+     0.48,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41814.mp4",
+   "from": 4.8,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     2.4,
+     0.46,
+     0.45,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41814.mp4",
+   "from": 0.5,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.6,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41846.mp4",
+   "from": 7.4,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.55,
+     0.48,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41847.mp4",
+   "from": 4.4,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     3.6,
+     0.41,
+     0.48,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 155,
+  "gain": 0.35
+ }
+}

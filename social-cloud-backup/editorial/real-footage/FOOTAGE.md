@@ -219,3 +219,8 @@ Text printed on a NASA video must be cropped out or avoided: look at the first a
 Used by SocialPerks on 24 December slot 2 (enough), not again before 8 January: 43013, 43023, 43024 (a man cooks in a bright kitchen), 42144, 42157, 42150 (Christmas dinner), 2444, 2445, 2439 (dishes),
 4386 (chickens on the spit). On 2 January slot 1 (place), not again before 17 January: 4670, 4657, 4689 (a couple with a paper map; 4651 shows the map's title), 3428, 3429, 3432 (streets at dusk and at night; in 3432
 crop out the court's sign, from x = 1660), 4296 (barman), 4640 (dancing). All passed the 1080p test only: the listing pages answered 429, nobody read the clips' own pages. Free: 43014, 43015, 43022 (same kitchen), 44011 (from 11 s he laughs).
+
+Used by Good Message Studio on 28 December slots 13 and 15, not again before 17 January. One friend in yellow, coffee and phone: 41863 (vertical: she shrugs with a pastry in her hand), 41811 (listens and
+drinks), 41814 (very close, the mouth wide open near 5 s), 41846 (laughs, close), 41847 (sends something on a phone, cactus). Two friends, one evening: 12126 (hug at sunset, then she is on the phone from 3 s),
+12123 (sofa, `"clean"`), 12127 (two glasses meet, candles), 12130 (goodbye at a blue door, it closes at 8 s). 1080p test only: the listing pages answered 429. Free by the same test: 41812, 41813, 41848 to 41852, 41864, 41865
+(same friend in yellow), 12117, 12124, 12131, 12134.
