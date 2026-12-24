@@ -1,14 +1,14 @@
 {
- "written": "2026-12-24T04:36:02+00:00",
+ "written": "2026-12-24T05:28:45+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 27,
+    "posts": 28,
     "total": 4,
-    "median": 0,
-    "at_zero": 24,
+    "median": 0.0,
+    "at_zero": 25,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -54,8 +54,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 2,
-      "median": 1.0,
+      "posts": 3,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -83,17 +83,17 @@
     ],
     "layout": [
      {
-      "name": "footage",
-      "posts": 2,
-      "median": 1.0,
-      "best": 2,
-      "few_posts": true
-     },
-     {
       "name": "voicestory3d",
       "posts": 2,
       "median": 0.5,
       "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "footage",
+      "posts": 3,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -177,8 +177,8 @@
      },
      {
       "name": "13",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -297,9 +297,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 27,
-    "total": 47,
-    "median": 0,
+    "posts": 28,
+    "total": 50,
+    "median": 0.0,
     "at_zero": 16,
     "best": [
      {
@@ -337,8 +337,8 @@
      },
      {
       "name": "Reel",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 6,
       "few_posts": false
      }
@@ -353,8 +353,8 @@
      },
      {
       "name": "6",
-      "posts": 2,
-      "median": 1.5,
+      "posts": 3,
+      "median": 3,
       "best": 3,
       "few_posts": true
      },
@@ -411,9 +411,9 @@
      },
      {
       "name": "footage",
-      "posts": 2,
-      "median": 0.0,
-      "best": 0,
+      "posts": 3,
+      "median": 0,
+      "best": 3,
       "few_posts": true
      }
     ],
@@ -440,17 +440,17 @@
       "few_posts": true
      },
      {
+      "name": "13",
+      "posts": 4,
+      "median": 2.0,
+      "best": 9,
+      "few_posts": true
+     },
+     {
       "name": "10",
       "posts": 4,
       "median": 2.0,
       "best": 6,
-      "few_posts": true
-     },
-     {
-      "name": "13",
-      "posts": 3,
-      "median": 1,
-      "best": 9,
       "few_posts": true
      },
      {
