@@ -97,3 +97,36 @@ No views, saves or shares from Instagram. Samples are tiny: one or two likes are
 - 2 January complete: SocialPerks 8 (slots 2 to 6 made in this run: two Reels, three carousels), Sowld 6 (two Reels, four carousels).
 - Every day from 24 December to 6 January now holds at least 6 items for both brands. Next: 7 January (6 slots a day).
 - Good Message Studio has 13 items on 24 December, same limit as rows 59 and 62 (eight Reel folders, no free hoodie card), and 16 on 25 December.
+
+## 12:00 UTC
+
+Numbers from `performance/sp.json` and `sin.json` (24 December 12:40 UTC), `gms.json` (08:58 UTC) and `OPTIMISATION.md` (12:40 UTC).
+No views, saves or shares from Instagram. Samples are tiny: one like is a direction, not a proof.
+
+### SocialPerks (1,055 followers, unchanged)
+- Best of the last 7 days: "“I only had a salad.” Every group has one." (Reel of real footage, format 6), still 12 likes, unchanged since 03:44 UTC. Likely why it won: a sentence everybody has heard at a table, and one friend to send it to.
+- Since the last section: "Nobody eats until there's a photo." (Reel) and "La Tardebuena importa más que la Nochebuena." (carousel) are at 0, three hours old at most. No best, and too early for a worst.
+- MORE: the quote, then the truth, as a Reel. LESS: Reels that describe a habit without anybody saying a line.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“I'm not hungry.” Hide your fries." and "“I'm five minutes away.” She's in the shower." (both next run, 7 January, Reels).
+
+### Sowld (13 followers, unchanged)
+- Best of the last 7 days: "This snake was built to look for alien life." (Reel of NASA film), still 6 likes.
+- Best since the last section: "This robot touched an asteroid. It almost sank." (Reel), 1 like in its first three hours. Likely why: the same recipe as the snake, one real machine and one absurd true detail.
+- Worst: no single one. "The Moon landing ran on 4KB of memory." and "Wheels or legs? No middle." (carousels) are at 0, two hours old at most.
+- MORE: "This robot + what happened to it", on real film. LESS: this or that between two kinds of robot, 0 again.
+- REPLICA: "This robot touched an asteroid. It almost sank." -> two Reels of NASA film with the same hook, one real machine and the odd thing that happened to it (next run, 7 January; titles once the film and the fact are checked).
+
+### Good Message Studio (20 followers, unchanged)
+- Since the last section: the eight Instagram posts of 24 December in the file are at 0, eight hours old at most when read. No best, no worst.
+- Best of 7 days: "'I'm fine.' She's not fine." (Reel of real footage, 2 likes). On YouTube, "How to write a Christmas card she'll keep" (10 views).
+- On YouTube "3 texts for the friend who moved away" has 6 views and "Green flags in a best friend" 5, while the six Shorts of 24 December are at 0, seven hours old at most.
+- MORE: the quote and what it really means; words to copy on YouTube. LESS: "Unpopular opinion".
+- REPLICA: "'I'm fine.' She's not fine." -> "'It's nothing.' It's definitely something." and "'I'm over it.' She wrote three paragraphs." (for the GMS producers).
+
+### Formats and trend
+- Nothing is paused by the numbers: the median is 0 on every account, so no format can be below it.
+- Trend: none measured or used in this run, nothing new was made.
+
+### Queue
+- SocialPerks and Sowld hold at least 6 items on each of the 14 days from 24 December to 6 January. Next: 7 January (6 slots a day), missing from 25 December on.
+- Good Message Studio: 25 December holds 16. 24 December stays at 13: eight of eight Reel folders used and no free hoodie card (rows 59, 62 and 87). It cannot be filled.
