@@ -6,6 +6,7 @@ session without his Chrome cannot do steps 2 to 4: it writes scripts, mounts a s
 One video a day in all: one Google account, its 50 free credits. **Never use more accounts to get more free credits:** the
 allowance is per person, and it would put at risk the owner's Google account, which holds his mail and his YouTube channels.
 
+0. **Chrome first.** No Chrome of the owner in the session: claim nothing, say it in one line, stop.
 1. **Claim.** `git fetch`; read `flowkit/daily.json` (`{"2026-12-25": {"script": "gms-pick-her-up", "by": "...", "status": "..."}}`).
    If today (Paris) has an entry younger than 3 hours or `queued`, stop. Otherwise write yours with status `claimed` and push first.
    Script: the newest `flowkit/scripts/<date>.md`, or the unused `"style": "magic"` one of today's brand (24 December sp, 25 gms, then in turn).
@@ -15,11 +16,12 @@ allowance is per person, and it would put at risk the owner's Google account, wh
 3. **Clips.** On the first frame: "Anima", put the last frame in the slot "Fine" when the clip has one, paste the motion prompt, settings:
    9:16, **Veo 3.1 Lite** (it falls back to Omni 360p every time: check "720p, 10 crediti" before sending). Do not leave the page before the
    tile appears in the collection. No credits left: status `waiting`, stop. Never press "Esegui l'upgrade", never accept terms, never buy.
-   Between 15:00 and 18:00 Paris the free plan may refuse videos.
+   The credits come back **every day at 17:20 Paris** (read in the account menu on 24 December): start after 18:00, never in the morning.
+   Between 15:00 and 18:00 the free plan may refuse videos.
 4. **Scene.** Open clip 1, "+", "Aggiungi clip", in the order of the script; select the last clip before each "+". Play it once.
    Download the scene (one file).
 5. **Mount:** `assemble.py --whole --every 8 --lang en --title ... --cta ... --say "line | line | ..." --out out/reel.mp4 scene.mp4`.
-   Look at 12 frames: the change is there, the poses match, no extra fingers, no garbled words. A clip refused or ugly: status `retry`
+   Look at 12 frames: the change is there, the poses match, no extra fingers, no garbled words. The finished `reel.mp4` always goes to the owner in the chat too. A clip refused or ugly: status `retry`
    with the clip number; the next day starts from it. Never publish a video without the changes.
 6. **Queue** with `europe_photo_item.py reel` (sp) or `gms_photo_item.py reel` (gms): spec with `"ai_generated": true, "voice": "flow"`,
    next free slot, `controller.py --validate`, pull request, merge. `"used"` in the script, status `queued` in `daily.json`.
