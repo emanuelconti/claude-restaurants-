@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T17:54:43+00:00",
+ "written": "2026-12-24T21:43:08+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -571,10 +571,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 30,
-    "total": 16,
-    "median": 0.0,
-    "at_zero": 25,
+    "posts": 31,
+    "total": 19,
+    "median": 0,
+    "at_zero": 24,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -585,20 +585,20 @@
       "layout": "footage"
      },
      {
+      "title": "Nadie te cuenta esto de la cena de Navidad",
+      "score": 2,
+      "url": "https://www.instagram.com/p/DhTddbDjSQG/",
+      "id": "sp-2026-12-23-7",
+      "format": 7,
+      "layout": "punch"
+     },
+     {
       "title": "3 signs you found a real Barcelona bar",
       "score": 1,
       "url": "https://www.instagram.com/p/DhQ1qkjjbwH/",
       "id": "sp-2026-12-22-6",
       "format": 14,
       "layout": "punch"
-     },
-     {
-      "title": "Why you always pick the restaurant with the queue",
-      "score": 1,
-      "url": "https://www.instagram.com/reel/Dg5NCotpO4x/",
-      "id": "sp-2026-12-13-4",
-      "format": null,
-      "layout": "voicepaper"
      }
     ],
     "kind": [
@@ -611,9 +611,9 @@
      },
      {
       "name": "carousel",
-      "posts": 16,
-      "median": 0.0,
-      "best": 1,
+      "posts": 17,
+      "median": 0,
+      "best": 2,
       "few_posts": false
      }
     ],
@@ -626,16 +626,23 @@
       "few_posts": true
      },
      {
-      "name": "14",
+      "name": "7",
+      "posts": 3,
+      "median": 1,
+      "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "1",
       "posts": 1,
       "median": 1,
       "best": 1,
       "few_posts": true
      },
      {
-      "name": "7",
-      "posts": 2,
-      "median": 0.5,
+      "name": "14",
+      "posts": 1,
+      "median": 1,
       "best": 1,
       "few_posts": true
      },
@@ -685,9 +692,9 @@
      },
      {
       "name": "punch",
-      "posts": 5,
+      "posts": 7,
       "median": 0,
-      "best": 1,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -713,13 +720,20 @@
      },
      {
       "name": "other",
-      "posts": 9,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
     ],
     "hour": [
+     {
+      "name": "21",
+      "posts": 2,
+      "median": 1.0,
+      "best": 2,
+      "few_posts": true
+     },
      {
       "name": "16",
       "posts": 1,
@@ -729,8 +743,8 @@
      },
      {
       "name": "20",
-      "posts": 1,
-      "median": 1,
+      "posts": 2,
+      "median": 1.0,
       "best": 1,
       "few_posts": true
      },
@@ -789,13 +803,6 @@
       "median": 0,
       "best": 0,
       "few_posts": true
-     },
-     {
-      "name": "21",
-      "posts": 2,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
      }
     ]
    }
@@ -803,10 +810,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 27,
+    "posts": 29,
     "total": 8,
     "median": 0,
-    "at_zero": 24,
+    "at_zero": 26,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -843,7 +850,7 @@
      },
      {
       "name": "carousel",
-      "posts": 16,
+      "posts": 18,
       "median": 0.0,
       "best": 1,
       "few_posts": false
@@ -875,6 +882,20 @@
       "name": "12",
       "posts": 6,
       "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "4",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "9",
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -910,7 +931,7 @@
      },
      {
       "name": "punch",
-      "posts": 6,
+      "posts": 8,
       "median": 0.0,
       "best": 0,
       "few_posts": true
@@ -996,15 +1017,15 @@
      },
      {
       "name": "20",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
      {
       "name": "21",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
