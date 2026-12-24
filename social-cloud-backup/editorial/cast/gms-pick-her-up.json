@@ -1,0 +1,72 @@
+{
+  "id": "gms-pick-her-up",
+  "brand": "gms",
+  "title": "How to pick up a sad friend",
+  "hook": "How to pick up|a sad friend",
+  "cta": "Send it to her",
+  "lang": "en",
+  "style": "magic",
+  "room": "Vertical 9:16 frame from a phone video on a tripod at chest height. A small ordinary living room in the evening, plain pale wall, one warm lamp, a sofa with a crumpled blanket at the edge, a cable on the floor. Slightly soft, slightly grainy, natural skin, nothing styled, not cinematic. No text, no logos.",
+  "people": [
+    "A woman of about 27, East Asian, shoulder-length black hair, plain white t-shirt and jeans",
+    "A grandmother of about 75, short curly grey hair, glasses on a cord, flowered blouse, purple cardigan",
+    "A huge friendly man of about 30, very muscular, shaved head, short beard, tight dark green t-shirt",
+    "The friend: late 20s, long curly brown hair, beige blanket, grey sweatpants, white socks"
+  ],
+  "frames": {
+    "A": "the woman alone, arms free",
+    "B": "she carries the friend over her shoulder like a sack",
+    "C": "A, a black phone held up in her right hand, left hand open",
+    "D": "C, the phone is a white tub of ice cream with a spoon",
+    "E": "D, the grandmother instead of the woman, same pose, same tub",
+    "F": "E, the big man instead of the grandmother, same pose, same tub",
+    "G": "the big man lifts the laughing friend above his head with both arms",
+    "H": "G, the first woman instead of the man, same pose"
+  },
+  "clips": [
+    {
+      "person": 0,
+      "seconds": 8,
+      "first": "A",
+      "last": "B",
+      "say": "My friend said she's fine. So I went and got her.",
+      "motion": "Fixed phone video, vertical, real time, natural light, ordinary room sound, no music, no text on screen. She talks to the camera, leans out of the frame on the left, reaches with both hands, pulls her friend in from outside the frame by the arms and swings her onto her shoulder in one move, then looks into the camera. She says: \"My friend said she's fine. So I went and got her.\""
+    },
+    {
+      "person": 0,
+      "seconds": 8,
+      "first": "C",
+      "last": "D",
+      "say": "Don't text let me know if you need anything. Bring something. Anything. Ice cream works.",
+      "motion": "Fixed phone video, vertical, real time, natural light, ordinary room sound, no music, no text on screen. She talks to the camera waving the phone. When she says bring something she flicks her wrist and in the same instant the phone in her hand is a tub of ice cream. She says: \"Don't text let me know if you need anything. Bring something. Anything. Ice cream works.\""
+    },
+    {
+      "person": 1,
+      "seconds": 8,
+      "first": "E",
+      "last": "E",
+      "say": "And no advice. Just ask her: and then what happened? Then be quiet, and listen.",
+      "motion": "Fixed phone video, vertical, real time, natural light, ordinary room sound, no music, no text on screen. The grandmother talks to the camera, strict and funny, points with the spoon, then goes back to the same pose. She says: \"And no advice. Just ask her: and then what happened? Then be quiet, and listen.\""
+    },
+    {
+      "person": 2,
+      "seconds": 8,
+      "first": "F",
+      "last": "G",
+      "say": "Or do it my way. No talking. Just up you go!",
+      "motion": "Fixed phone video, vertical, real time, natural light, ordinary room sound, no music, no text on screen. The big man talks to the camera, puts the tub down out of the frame, reaches down, and in one strong move lifts his laughing friend from below the frame high above his head. He says: \"Or do it my way. No talking. Just up you go!\""
+    },
+    {
+      "person": 0,
+      "seconds": 8,
+      "first": "H",
+      "last": null,
+      "say": "Ten minutes, and she's laughing. Everybody needs picking up sometimes. Send this to yours.",
+      "motion": "Fixed phone video, vertical, real time, natural light, ordinary room sound, no music, no text on screen. The woman holds her laughing friend above her head, notices she is strong enough, laughs, arms shaking a little, looks into the camera. She says: \"Ten minutes, and she's laughing. Everybody needs picking up sometimes. Send this to yours.\""
+    }
+  ],
+  "body": "Three ways to pick up a sad friend:\n1. Don't text \"let me know if you need anything\". Bring something.\n2. No advice. Ask \"and then what happened?\"\n3. If all else fails, lift.\n\nWho picks you up?",
+  "tags": "#bestfriend #friendship #girlhood #sendthistoher #friendshipgoals",
+  "why": "The viewer takes away three things to do for a sad friend tonight. The changes are inside the shot, as in the owner's reference: pulled in from outside the frame, the object in the hand, three people in one pose, lifted into the air.",
+  "used": null
+}

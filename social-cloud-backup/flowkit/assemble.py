@@ -107,16 +107,36 @@ def place(written, heard):
     return [dict(w=w, a=t[0], b=t[1]) for w, t in zip(want, times)], alike
 
 
-def cut_to_line(src, dst, line, lang, work, before=0.12, after=0.25):
-    """One clip from its first to its last word; returns its captions (from 0) and its length."""
+def cut_to_line(src, dst, line, lang, work, before=0.12, after=0.25, whole=False, swap=False):
+    """One clip from its first to its last word; returns its captions (from 0) and its length.
+    whole: nothing is cut, because the change happens before or after the words and the cut must fall on the pose.
+    swap: a short whoosh on the first frame, where somebody or something has just changed."""
     heard = transcribe(src, lang, work)
     placed, alike = place(line, heard)
     if alike < SAME:
         sys.exit(f'refused: {alike:.0%} alike. The clip says "{" ".join(x["w"] for x in heard)}", the script "{line}". Generate it again.')
+    if whole:
+        whoosh = ('[0:a]aresample=48000,aformat=channel_layouts=stereo[v];anoisesrc=d=0.28:c=pink:r=48000:a=0.5,highpass=f=500,lowpass=f=6000,'
+                  'afade=t=in:d=0.05,afade=t=out:st=0.08:d=0.2,aformat=channel_layouts=stereo[n];[v][n]amix=inputs=2:duration=first:normalize=0[a]')
+        run('ffmpeg', '-y', '-loglevel', 'error', '-i', src, *(['-filter_complex', whoosh, '-map', '0:v', '-map', '[a]'] if swap else []),
+            '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', dst)
+        return placed, length(dst)
     start = max(0.0, placed[0]['a'] - before)
     run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{start:.3f}', '-i', src, '-t', f"{placed[-1]['b'] + after - start:.3f}",
         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', dst)
     return [dict(w=x['w'], a=x['a'] - start, b=x['b'] - start) for x in placed], length(dst)
+
+
+def split(scene, count, every, work):
+    """The clips of a scene joined in Flow, one file each."""
+    if abs(length(scene) - count * every) > every / 2:
+        sys.exit(f'{scene} lasts {length(scene):.1f} s: not {count} clips of {every:g} s')
+    out = []
+    for k in range(count):
+        out.append(os.path.join(work, f's{k}.mp4'))
+        run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{k * every:.3f}', '-i', scene, '-t', f'{every:.3f}',
+            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-c:a', 'aac', '-b:a', '192k', out[-1])
+    return out
 
 
 def length(path):
@@ -188,19 +208,25 @@ def main():
     ap.add_argument('--lang', default='en')
     ap.add_argument('--script', help='the spoken words, to fix the transcript spelling')
     ap.add_argument('--say', help='the line of each clip, in order, separated by |')
+    ap.add_argument('--whole', action='store_true', help='with --say: keep every clip whole and put a whoosh on each swap (magic videos)')
+    ap.add_argument('--every', type=float, help='one file joined in Flow: cut it every N seconds (8) into the clips of --say')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     lines = [x.strip() for x in a.say.split('|')] if a.say else []
-    if lines and len(lines) != len(a.clips):
+    if a.every and (len(a.clips) != 1 or not lines):
+        ap.error('--every needs one file and --say')
+    if lines and not a.every and len(lines) != len(a.clips):
         ap.error(f'{len(a.clips)} clips and {len(lines)} lines in --say')
     out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as work:
         parts, said, t = [], [], 0.0
+        if a.every:
+            a.clips = split(a.clips[0], len(lines), a.every, work)
         for k, c in enumerate(a.clips):
             p = os.path.join(work, f'p{k}.mp4'); normalise(c, p)
             if lines:
                 q = os.path.join(work, f'q{k}.mp4')
-                caps, n = cut_to_line(p, q, lines[k], a.lang, work)
+                caps, n = cut_to_line(p, q, lines[k], a.lang, work, whole=a.whole, swap=k > 0)
                 said += [dict(w=x['w'], a=round(x['a'] + t, 2), b=round(x['b'] + t, 2)) for x in caps]
                 t, p = t + n, q
             parts.append(p)
