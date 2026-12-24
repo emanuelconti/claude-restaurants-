@@ -30,8 +30,10 @@ in the 14 days before.
 """
 import datetime as dt
 import hashlib
+import io
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -45,6 +47,7 @@ ZONE = {'sp': 'Europe/Madrid', 'sin': 'Europe/Paris'}
 HOSTS = ('https://images.pexels.com/photos/', 'https://images.unsplash.com/photo-', 'https://images-assets.nasa.gov/',
          'editorial/sources/')
 REUSE_DAYS = 14
+LEFT_OUT = {}  # carousel.json files already read from git (left_out)
 
 
 def words(text):
@@ -74,6 +77,28 @@ def caption(spec):
     return '\n\n'.join(parts + [spec['tags']])
 
 
+def left_out(folders):
+    """{path: text} of the carousel.json files a sparse clone keeps out of the disk, read from git and fetched in one go.
+    After a merge or a branch switch queue/ is empty there: the photo rule used to find nothing and pass (24 December 2026)."""
+    git = lambda *a, **k: subprocess.run(['git', '-C', str(ROOT), *a], capture_output=True, **k).stdout
+    rows = [r.split('\t', 1) for r in git('ls-files', '-t', '-s', '--', *folders).decode().splitlines() if r.startswith('S ')]
+    want = {path: row.split()[2] for row, path in rows if path.endswith('/carousel.json') and path not in LEFT_OUT and not (ROOT / path).exists()}
+    if want:
+        ids = '\n'.join(sorted(set(want.values()))).encode() + b'\n'
+        if git('config', 'remote.origin.promisor').strip() == b'true':
+            git('-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head', '--recurse-submodules=no',
+                '--filter=blob:none', '--stdin', 'origin', input=ids)
+        got, texts = io.BytesIO(git('cat-file', '--batch', input=ids)), {}
+        while head := got.readline().split():
+            if len(head) == 3:
+                texts[head[0].decode()] = got.read(int(head[2]) + 1)[:-1].decode('utf-8')
+        gone = [path for path, i in want.items() if i not in texts]
+        if gone:
+            sys.exit(f'{len(gone)} posts around this day cannot be read from git (first: {gone[0]}): the 14-day photo rule cannot run, nothing done')
+        LEFT_OUT.update({path: texts[i] for path, i in want.items()})
+    return {path: text for path, text in LEFT_OUT.items() if path.rsplit('/', 2)[0] in folders and not (ROOT / path).exists()}
+
+
 def recent_photos(brand, day, skip=None):
     """Photo keys this account shows from 14 days before to 14 days after a day, with where.
     A post the owner rejected for good ("Not to be published") is never shown, so its photos are free."""
@@ -81,17 +106,16 @@ def recent_photos(brand, day, skip=None):
     holds = ROOT / 'editorial_holds.json'
     holds = json.loads(holds.read_text(encoding='utf-8'))['holds'] if holds.exists() else {}
     rejected = {k for k, v in holds.items() if 'Not to be published' in v.get('reason', '')}
-    for path in (ROOT / 'queue' / brand).glob('*/*/carousel.json'):
-        try:
-            gap = abs((dt.date.fromisoformat(path.parts[-3]) - d0).days)
-        except ValueError:
+    days = [f'queue/{brand}/{d0 + dt.timedelta(n)}' for n in range(-REUSE_DAYS, REUSE_DAYS + 1)]
+    posts = left_out(days)
+    posts.update({str(f.relative_to(ROOT)): f.read_text(encoding='utf-8') for d in days for f in (ROOT / d).glob('*/carousel.json')})
+    for path, text in posts.items():
+        date, name = path.split('/')[2:4]
+        if f"{brand}-{date}-{name.rsplit('-', 1)[-1]}" in rejected or (ROOT / path).parent == skip:
             continue
-        if f"{brand}-{path.parts[-3]}-{path.parts[-2].rsplit('-', 1)[-1]}" in rejected:
-            continue
-        if gap <= REUSE_DAYS and path.parent != skip:
-            for s in json.loads(path.read_text(encoding='utf-8')).get('photo_sources') or []:
-                if isinstance(s, str):
-                    out[photo_key(s)] = '/'.join(path.parts[-3:-1])
+        for s in json.loads(text).get('photo_sources') or []:
+            if isinstance(s, str):
+                out[photo_key(s)] = f'{date}/{name}'
     return out
 
 
