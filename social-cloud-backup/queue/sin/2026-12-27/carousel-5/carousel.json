@@ -1,27 +1,56 @@
 {
-  "title": "Unpopular opinion: most robots don't need legs.",
+  "title": "5 ways robots move, and when each wins",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Unpopular opinion: most robots don't need legs.\n\nLegs look great in videos. Wheels fall less and break less. Until somebody builds a step.\n\nYour call: legs or wheels?\n\nPhotos (CC BY 2.0): SparkFun Electronics; Municipalidad de Miraflores; Alquiler de Coches.\n\n#robotics #humanoid #robots #engineering #physicalAI",
+  "caption": "5 ways robots move, and when each wins\n\nLegs look better. Floors are usually flat.\n\nLook at the ground first, then at the hours it has to work, then at the price.\n\nWhich one would you pick for a supermarket?\n\nSource: Boston Dynamics, Spot specifications.\n\n#robotics #engineering #robots #drones #design",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/408de0591e0982e5.jpg",
-    "editorial/sources/2026-12-27-holiday/5582b062fb3d5710.jpg",
-    "editorial/sources/2026-12-27-holiday/087dc664018d4f52.jpg",
-    "editorial/sources/2026-12-27-holiday/087dc664018d4f52.jpg"
+    "https://images.pexels.com/photos/9026299/pexels-photo-9026299.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8566532/pexels-photo-8566532.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8566471/pexels-photo-8566471.jpeg?auto=compress&w=1600#crop=0.37,0,0.97,1",
+    "https://images.pexels.com/photos/9026286/pexels-photo-9026286.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/2100075/pexels-photo-2100075.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/16544056/pexels-photo-16544056.jpeg?auto=compress&w=1600#crop=0.35,0,0.95,1",
+    "https://images.pexels.com/photos/8566623/pexels-photo-8566623.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "SparkFun Electronics (CC BY 2.0, https://www.flickr.com/photos/sparkfun/15158416399); Municipalidad de Miraflores (CC BY 2.0, https://www.flickr.com/photos/munimiraflores/7753705288); Alquiler de Coches (CC BY 2.0, https://www.flickr.com/photos/reservasdecoches/3380875802)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 5,
-  "format": 1,
-  "layout": "punch",
+  "format": 14,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Floors are flat. Wheels win.",
-    "Then come the stairs."
+    [
+      "Wheels.",
+      "Flat ground. Fast, cheap, and the battery lasts longest."
+    ],
+    [
+      "Tracks.",
+      "Mud, snow and rubble. Slower, and hungrier than wheels."
+    ],
+    [
+      "Legs.",
+      "Stairs and rocks. Spot walks about 90 minutes on a battery."
+    ],
+    [
+      "Propellers.",
+      "When the ground is the problem. Minutes, not hours."
+    ],
+    [
+      "No movement at all.",
+      "A fixed arm, if the work can come to it."
+    ]
   ],
-  "sources": []
+  "gives": "Can choose how a robot should move by looking at the ground and at the hours of work.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": [
+    "Boston Dynamics, Spot specifications"
+  ]
 }

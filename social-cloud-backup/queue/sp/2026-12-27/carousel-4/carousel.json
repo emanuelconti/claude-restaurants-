@@ -1,27 +1,54 @@
 {
-  "title": "¿Sofá y manta o bajar al bar?",
+  "title": "5 señales de que necesitas salir hoy",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Sofá y manta o bajar al bar?\n\nDomingo 27 de diciembre. Nadie sabe qué día es, y da igual.\n\n¿De qué equipo eres hoy? «Las dos cosas» es hacer trampa.\n\nFotos (CC BY 2.0): stephen boisvert; Egidio Maurizio; Alessandro Bonvini; Heather Cowper.\n\n#domingo #sofaymanta #bar #planes #socialperks",
+  "caption": "5 señales de que necesitas salir hoy\n\n27 de diciembre. Ni fiesta ni lunes, ni turrón ni verdura.\n\nNo hace falta un planazo. Hace falta ponerse los zapatos y avisar a una persona.\n\n¿A quién avisas?\n\n#navidad #planes #amigos #humor #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/e039a6b738ffea33.jpg",
-    "editorial/sources/2026-12-27-holiday/feefb6267d68e599.jpg",
-    "editorial/sources/2026-12-27-holiday/790caa34060e767b.jpg",
-    "editorial/sources/2026-12-27-holiday/23121265aff341e1.jpg"
+    "https://images.pexels.com/photos/4113949/pexels-photo-4113949.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3786637/pexels-photo-3786637.jpeg?auto=compress&w=1600#crop=0.25,0,0.78,1",
+    "https://images.pexels.com/photos/7283704/pexels-photo-7283704.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/10379533/pexels-photo-10379533.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6736088/pexels-photo-6736088.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6632932/pexels-photo-6632932.jpeg?auto=compress&w=1600#crop=0.42,0,0.95,1",
+    "https://images.pexels.com/photos/30055290/pexels-photo-30055290.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "stephen boisvert (CC BY 2.0, https://www.flickr.com/photos/srboisvert/12366078044); Egidio Maurizio (CC BY 2.0, https://www.flickr.com/photos/egidiomaurizio/7157031148); Alessandro Bonvini (CC BY 2.0, https://www.flickr.com/photos/alebonvini/14218749840); Heather Cowper (CC BY 2.0, https://www.flickr.com/photos/heatheronhertravels/2407402040)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 4,
-  "format": 9,
+  "format": 14,
   "layout": "native",
+  "box": "white",
   "points": [
-    "Equipo sofá: hoy no existo para nadie.",
-    "Equipo bar: «una y subo». Volvió de noche."
+    [
+      "Llevas dos días en pijama.",
+      "El pijama no es el problema. El segundo día, sí."
+    ],
+    [
+      "Hablas con la tele.",
+      "Y te parece que contesta. Un café con alguien lo arregla."
+    ],
+    [
+      "Conoces todos los imanes de la nevera.",
+      "La has abierto diez veces. No es hambre, es aburrimiento."
+    ],
+    [
+      "Contestas en dos segundos.",
+      "Aprovecha: escribe tú y propón hora y sitio."
+    ],
+    [
+      "El sofá ya tiene tu forma.",
+      "Una vuelta de veinte minutos y luego decides."
+    ]
   ],
+  "gives": "Can count their own signs and leave the sofa today with one small first step for each.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

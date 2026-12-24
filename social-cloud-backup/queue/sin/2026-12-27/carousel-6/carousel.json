@@ -1,30 +1,54 @@
 {
-  "title": "Pick a room. The robot starts there.",
+  "title": "5 signs you don't need a robot",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Pick a room. The robot starts there.\n\nA factory is the easy part: everything stays where you left it. A home never does.\n\nWhich room would you give to a robot first?\n\nPhotos (CC BY 2.0): Markus ›fin‹ Hametner; Jeff Wright; HomeAid Northern Virginia; Tatsuo Yamashita.\n\n#robotics #homerobot #robots #physicalAI #tech",
+  "caption": "5 signs you don't need a robot\n\nA robot is often the expensive answer. Sometimes the right one is a shelf, a slope or a better box.\n\nIf your idea gets through all five, it deserves a prototype.\n\nWhat is it?\n\n#robotics #engineering #startup #prototype #automation",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/e4a6bc2b5ef4b448.jpg",
-    "editorial/sources/2026-12-27-holiday/0a449146fd461376.jpg",
-    "editorial/sources/2026-12-27-holiday/755672ebabe159bc.jpg",
-    "editorial/sources/2026-12-27-holiday/6bcd84559ccfde60.jpg",
-    "editorial/sources/2026-12-27-holiday/e4a6bc2b5ef4b448.jpg"
+    "https://images.pexels.com/photos/3913031/pexels-photo-3913031.jpeg?auto=compress&w=1600#crop=0.13,0,0.66,1",
+    "https://images.pexels.com/photos/30361320/pexels-photo-30361320.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/6172482/pexels-photo-6172482.jpeg?auto=compress&w=1600#crop=0.35,0,0.88,1",
+    "https://images.pexels.com/photos/9966684/pexels-photo-9966684.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4114778/pexels-photo-4114778.jpeg?auto=compress&w=1600#crop=0.2,0,0.73,1",
+    "https://images.pexels.com/photos/6614748/pexels-photo-6614748.jpeg?auto=compress&w=1600#crop=0.3,0,0.83,1",
+    "https://images.pexels.com/photos/3862618/pexels-photo-3862618.jpeg?auto=compress&w=1600#crop=0.3,0,0.83,1"
   ],
-  "photo_credits": "Markus ›fin‹ Hametner (CC BY 2.0, https://www.flickr.com/photos/mhxbhd/5157327175); Jeff Wright (CC BY 2.0, https://www.flickr.com/photos/gojeffrey/3351027171); HomeAid Northern Virginia (CC BY 2.0, https://www.flickr.com/photos/homeaidnova/15283264140); Tatsuo Yamashita (CC BY 2.0, https://www.flickr.com/photos/yto/8917707183)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 6,
-  "format": 5,
+  "format": 14,
   "layout": "native",
+  "box": "bare",
   "points": [
-    "Kitchen: grease, glass and knives. Good luck.",
-    "Bedroom: one fitted sheet. Nobody can fold it.",
-    "Kids' room: Lego. At least it won't feel it."
+    [
+      "A shelf would solve it.",
+      "Move the things, not the arm."
+    ],
+    [
+      "It happens once a week.",
+      "A robot earns its place by repeating."
+    ],
+    [
+      "Every piece is different.",
+      "Start with the one that repeats."
+    ],
+    [
+      "Nobody has timed it by hand.",
+      "Measure a person first. Then decide."
+    ],
+    [
+      "The first question is what it looks like.",
+      "Ask what it lifts, how often, how far."
+    ]
   ],
+  "gives": "Can test an idea against five signs before spending money on a robot.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

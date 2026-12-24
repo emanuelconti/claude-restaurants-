@@ -1,26 +1,56 @@
 {
-  "title": "200,000 robot vacuums are called Rosie.",
+  "title": "New robot vacuum? Do these 5 things",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "200,000 robot vacuums are called Rosie.\n\nRosie is by far the most popular name for a Roomba: over 200,000 are registered in the app. DJ Roomba made the top 50 too.\n\nWhat do you call yours?\n\nSource: iRobot, top 50 Roomba names.\n\nPhotos (CC BY 2.0): cleverclevergirl; Peter Kaminski.\n\n#robots #roomba #robotics #smarthome #tech",
+  "caption": "New robot vacuum? Do these 5 things\n\nIt isn't broken. It probably met a cable, a dark room or a full bin.\n\nTen minutes before the first run save you an afternoon under the sofa.\n\nDoes yours have a name yet?\n\nSource: iRobot, care and dock guides.\n\n#robotvacuum #smarthome #robots #cleaning #robotics",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/6626451ce6900ab5.jpg",
-    "editorial/sources/2026-12-27-holiday/4a14a383bebbb39c.jpg",
-    "editorial/sources/2026-12-27-holiday/6626451ce6900ab5.jpg#crop=0.05,0.05,0.95,0.72"
+    "https://images.pexels.com/photos/8566448/pexels-photo-8566448.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5691500/pexels-photo-5691500.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8566450/pexels-photo-8566450.jpeg?auto=compress&w=1600#crop=0.1,0,0.7,1",
+    "https://images.pexels.com/photos/4112723/pexels-photo-4112723.jpeg?auto=compress&w=1600#crop=0.3,0,0.9,1",
+    "https://images.pexels.com/photos/15094232/pexels-photo-15094232.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/8566426/pexels-photo-8566426.jpeg?auto=compress&w=1600#crop=0.27,0,0.87,1",
+    "https://images.pexels.com/photos/8566446/pexels-photo-8566446.jpeg?auto=compress&w=1600#crop=0.18,0,0.78,1"
   ],
-  "photo_credits": "cleverclevergirl (CC BY 2.0, https://www.flickr.com/photos/cleverclevergirl/2099664758); Peter Kaminski (CC BY 2.0, https://www.flickr.com/photos/peterkaminski/1486730)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 2,
-  "format": 12,
+  "format": 16,
   "layout": "native",
+  "box": "black",
   "points": [
-    "The Jetsons' robot maid had it first."
+    [
+      "Pick up the cables first.",
+      "One charger stops it faster than any wall."
+    ],
+    [
+      "Let it map with the lights on.",
+      "Many see with a camera. In the dark they guess."
+    ],
+    [
+      "Empty it after every run.",
+      "A full bin only moves the dust around."
+    ],
+    [
+      "Cut the hair off the brush.",
+      "Scissors, once a week. More often if there is a dog."
+    ],
+    [
+      "Give the dock some space.",
+      "Half a metre each side. It has to see home."
+    ]
   ],
+  "gives": "Can set up a new robot vacuum so that it gets stuck less: five checks, ten minutes.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "iRobot, top 50 Roomba names"
+    "iRobot, care and dock guides"
   ]
 }

@@ -1,30 +1,56 @@
 {
-  "title": "3 signs you ate too much Christmas",
+  "title": "5 cheap plans in Barcelona this week",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "3 signs you ate too much Christmas\n\nThe 27th of December is not a date. It's a state of the stomach.\n\nHow many did you tick? Be honest.\n\nPhotos (CC BY 2.0): Luke Hayfield; Francisco Becerro; Miran Rijavec; Chocolate-Dessert-Recipes.com.\n\n#christmas #leftovers #food #friends #socialperks",
+  "caption": "5 cheap plans in Barcelona this week\n\nChristmas emptied the wallet. The city doesn't mind.\n\nNo booking, no dress code, and the beach and the sunset are free.\n\nWhich one goes first?\n\nSource: Ajuntament de Barcelona, Mercats de forquilla.\n\n#barcelona #thingstodoinbarcelona #cheapplans #vermut #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/c9a13aff68ebb62b.jpg",
-    "editorial/sources/2026-12-27-holiday/1459f98b6a04c90e.jpg",
-    "editorial/sources/2026-12-27-holiday/8d51d058a5f21775.jpg",
-    "editorial/sources/2026-12-27-holiday/3a8dff74bf28a3f4.jpg",
-    "editorial/sources/2026-12-27-holiday/c9a13aff68ebb62b.jpg"
+    "https://images.pexels.com/photos/12678649/pexels-photo-12678649.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7270393/pexels-photo-7270393.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/4128504/pexels-photo-4128504.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/1377070/pexels-photo-1377070.jpeg?auto=compress&w=1600#crop=0.42,0,0.95,1",
+    "https://images.pexels.com/photos/29792595/pexels-photo-29792595.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/9295691/pexels-photo-9295691.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/1874675/pexels-photo-1874675.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Luke Hayfield (CC BY 2.0, https://www.flickr.com/photos/altoexyl/3225862415); Francisco Becerro (CC BY 2.0, https://www.flickr.com/photos/58743958@N04/11047439106); Miran Rijavec (CC BY 2.0, https://www.flickr.com/photos/miran/4142370893); Chocolate-Dessert-Recipes.com (CC BY 2.0, https://www.flickr.com/photos/66677611@N08/6064855304/)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 3,
-  "format": 14,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "The fridge door doesn't close anymore.",
-    "The jeans stay on the bed.",
-    "You just asked what's for dessert."
+    [
+      "Vermouth in the sun.",
+      "One o'clock, a terrace, some olives. That is the whole plan."
+    ],
+    [
+      "Churros on Carrer de Petritxol.",
+      "Granja Dulcinea or La Pallaresa. Thick chocolate, cold hands."
+    ],
+    [
+      "The beach with a coat on.",
+      "Barceloneta, a coffee to go, no towels in sight."
+    ],
+    [
+      "Sunset from the Carmel Bunkers.",
+      "Be up there by five. They close at half past."
+    ],
+    [
+      "A fork breakfast on Monday.",
+      "Esmorzar de forquilla: a stew before eleven, at a market bar."
+    ]
   ],
-  "sources": []
+  "gives": "Can fill five free moments between Christmas and New Year in Barcelona, with the hour and the place.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "Ajuntament de Barcelona, Mercats de forquilla"
+  ]
 }
