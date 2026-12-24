@@ -1,0 +1,204 @@
+{
+ "brand": "gms",
+ "title": "'I'll cook tonight!' He knows one recipe.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "“I'll cook tonight!”|He knows one recipe.",
+  "to": "say:3-0.05",
+  "y": 0.72,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "I'll cook tonight!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+8%",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "He knows one recipe.",
+   "show": false,
+   "pause": 0.4
+  },
+  {
+   "text": "French toast. For dinner.",
+   "caps": [
+    "French toast.",
+    "For dinner."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "It's a secret family recipe.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "style": "accent",
+   "caps": [
+    "“It's a secret",
+    "family recipe.”"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "It's eggs and bread.",
+   "caps": [
+    "It's eggs|and bread."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Okay. It's really good.",
+   "caps": [
+    "Okay.",
+    "It's really good."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Send this to the friend with one recipe.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to the friend|with one recipe.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.74,
+   "size": 88,
+   "style": "accent"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43029.mp4",
+   "from": 1,
+   "path": [
+    [
+     0,
+     0.57,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.57,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43030.mp4",
+   "from": 4.5,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43012.mp4",
+   "from": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43016.mp4",
+   "from": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43027.mp4",
+   "from": 0.2,
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43027.mp4",
+   "from": 12,
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 133,
+  "gain": 0.35
+ }
+}

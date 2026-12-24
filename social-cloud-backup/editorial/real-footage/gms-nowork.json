@@ -1,0 +1,196 @@
+{
+ "brand": "gms",
+ "title": "3 signs nobody is working today.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "3 signs nobody|is working today.",
+  "to": "say:2-0.05",
+  "y": 0.72,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Three signs nobody is working today.",
+   "at": 0.15,
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "One. He's thinking.",
+   "caps": [
+    "1. He's “thinking”."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Two. Her notes are a shopping list.",
+   "caps": [
+    "2. Her notes are",
+    "a shopping list."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Three. This meeting is about lunch.",
+   "caps": [
+    "3. This meeting",
+    "is about lunch."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Noodles or rice?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+6%",
+   "style": "accent",
+   "caps": [
+    "“Noodles or rice?”"
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Send this to your work best friend.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to your|work best friend.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.72,
+   "size": 92,
+   "style": "accent"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4607.mp4",
+   "from": 3.6,
+   "path": [
+    [
+     0,
+     0.76,
+     0.5,
+     1.12
+    ],
+    [
+     3,
+     0.76,
+     0.5,
+     1.1760000000000002
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4607.mp4",
+   "from": 19.2,
+   "path": [
+    [
+     0,
+     0.37,
+     0.5,
+     1.35
+    ],
+    [
+     3,
+     0.37,
+     0.5,
+     1.4175000000000002
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4806.mp4",
+   "from": 3,
+   "path": [
+    [
+     0,
+     0.75,
+     0.45,
+     1.0
+    ],
+    [
+     3,
+     0.75,
+     0.45,
+     1.05
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m4809.mp4",
+   "from": 4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     3,
+     0.5,
+     0.55,
+     1.05
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4813.mp4",
+   "from": 8,
+   "path": [
+    [
+     0,
+     0.72,
+     0.45,
+     1.15
+    ],
+    [
+     3,
+     0.72,
+     0.45,
+     1.2075
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m4872.mp4",
+   "from": 0.3,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "grade": "clean"
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 131,
+  "gain": 0.35
+ }
+}
