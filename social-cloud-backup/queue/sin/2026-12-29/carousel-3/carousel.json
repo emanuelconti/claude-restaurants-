@@ -1,28 +1,54 @@
 {
-  "title": "Stop saying “AI-powered”. Say what it does.",
+  "title": "5 numbers to read on a robot's spec sheet",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Stop saying “AI-powered”. Say what it does.\n\nThe truck is an invented example. The silence after \"platform\" is not.\n\nTry this: explain it to whoever sits next to you at New Year's Eve dinner. If they ask a second question, keep that sentence for investors too.\n\nGeneral advice, no magic.\n\n#startups #founders #pitch #robotics #europe",
+  "caption": "5 numbers to read on a robot's spec sheet\n\nA video shows you the best minute of a robot. The spec sheet shows you the rest of the day.\n\nFive numbers are enough to know if it can do your job. If one is missing, ask for it in writing.\n\n#robotics #engineering #automation #industry #robots",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1600&q=85",
-    "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1600&q=85",
-    "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1600&q=85",
-    "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1600&q=85"
+    "https://images.pexels.com/photos/11951215/pexels-photo-11951215.jpeg?auto=compress&w=1600#crop=0.36,0,0.87,1",
+    "https://images.pexels.com/photos/27810161/pexels-photo-27810161.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/8438977/pexels-photo-8438977.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/8762844/pexels-photo-8762844.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/1078057/pexels-photo-1078057.jpeg?auto=compress&w=1600#crop=0.2,0,0.65,1",
+    "https://images.pexels.com/photos/8956445/pexels-photo-8956445.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/15603042/pexels-photo-15603042.jpeg?auto=compress&w=1600"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-29",
   "slot": 3,
-  "format": 2,
+  "format": 15,
   "layout": "native",
-  "box": "black",
+  "box": "bare",
   "points": [
-    "“An AI-powered platform.” Nobody asks a question.",
-    "“It empties a truck while you have lunch.”"
+    [
+      "Payload.",
+      "What it can lift. The gripper counts as weight too."
+    ],
+    [
+      "Reach.",
+      "How far the arm gets. Measure your table before you buy."
+    ],
+    [
+      "Repeatability.",
+      "How well it returns to the same point. Not accuracy."
+    ],
+    [
+      "Runtime.",
+      "Ask for it with a load, not standing still."
+    ],
+    [
+      "The IP rating.",
+      "Two digits: first for dust, second for water."
+    ]
   ],
+  "gives": "Can read a robot data sheet and ask the seller for the five numbers that matter.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

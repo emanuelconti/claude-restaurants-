@@ -1,29 +1,56 @@
 {
-  "title": "Nobody tells you: your hand has 17,000 sensors.",
+  "title": "5 senses a robot needs, and what gives them",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Nobody tells you: your hand has 17,000 sensors.\n\nAbout 17,000 touch units sit in the skin of one palm and its fingers. You use them every time you reach into a bag without looking.\n\nSource: Vallbo and Johansson, 1984.\n\nPhotos (CC BY 2.0): Garret Alfert; Brendan C; The Conmunity - Pop Culture Geek.\n\n#robotics #touch #hands #physicalAI #science",
+  "caption": "5 senses a robot needs, and what gives them\n\nYour hand alone has about 17,000 touch sensors. A robot starts from zero: somebody has to add every single one.\n\nSave it: it is the short list for almost any machine that moves.\n\nWhich one do you think is hardest to build?\n\nSource: Vallbo and Johansson, 1984, touch sensors of the human hand.\n\n#robotics #sensors #engineering #robots #howitworks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/fa45d5117b063299.jpg",
-    "editorial/sources/2026-12-27-holiday/cdd33887d0fc7cdf.jpg",
-    "editorial/sources/2026-12-27-holiday/60bce07db3727339.jpg",
-    "editorial/sources/2026-12-27-holiday/fa45d5117b063299.jpg"
+    "https://images.pexels.com/photos/8566444/pexels-photo-8566444.jpeg?auto=compress&w=1600#crop=0,0,1,0.938",
+    "https://images.pexels.com/photos/8294565/pexels-photo-8294565.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/8438971/pexels-photo-8438971.jpeg?auto=compress&w=1600#crop=0,0.15,1,0.983",
+    "https://images.pexels.com/photos/404153/pexels-photo-404153.jpeg?auto=compress&w=1600#crop=0.1,0,0.61,1",
+    "https://images.pexels.com/photos/8439004/pexels-photo-8439004.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/6249821/pexels-photo-6249821.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7323809/pexels-photo-7323809.jpeg?auto=compress&w=1600#crop=0.2,0,0.65,1"
   ],
-  "photo_credits": "Garret Alfert (CC BY 2.0, https://www.flickr.com/photos/galfert/4467774250); Brendan C (CC BY 2.0, https://www.flickr.com/photos/brendan-c/5452028453); The Conmunity - Pop Culture Geek (CC BY 2.0, https://www.flickr.com/photos/popculturegeek/7034247407)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 4,
-  "format": 7,
+  "format": 15,
   "layout": "native",
+  "box": "white",
   "points": [
-    "That's how you find a coin in your pocket.",
-    "Many robot hands can't feel a thing."
+    [
+      "Sight.",
+      "A depth camera: colour, plus the distance of every point."
+    ],
+    [
+      "Touch.",
+      "A force sensor. It stops the grip before the flower breaks."
+    ],
+    [
+      "Balance.",
+      "A chip called IMU. Your phone has one too."
+    ],
+    [
+      "Where its own arms are.",
+      "Encoders: one in every joint, counting every small turn."
+    ],
+    [
+      "Distance in the dark.",
+      "Lidar: it times the echo of its own light."
+    ]
   ],
+  "gives": "Can name the part that gives a robot sight, touch, balance, position and distance.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "Vallbo and Johansson, 1984"
+    "Vallbo and Johansson, 1984, touch sensors of the human hand"
   ]
 }

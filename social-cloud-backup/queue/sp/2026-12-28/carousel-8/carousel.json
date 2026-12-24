@@ -1,31 +1,54 @@
 {
-  "title": "Enero no está flojo. Está sin vender.",
+  "title": "5 questions better than “How are you?”",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Enero no está flojo. Está sin vender.\n\nLa cuesta de enero la conoce cualquiera que tenga un bar. Lo que se vende poco es enero. Lo que se regala mucho es Reyes.\n\nJunta las dos cosas: la cena de enero se paga hoy, y quien la recibe la abre en su móvil con el nombre de tu local en el lazo.\n\n¿Qué regalo pondrías tú?\n\n#hosteleria #cuestadeenero #restaurantes #bares #socialperks",
+  "caption": "5 questions better than “How are you?”\n\nYou ask “how are you?”, they say “fine”, and that was the conversation.\n\nChange the question. Pick one of these five and ask it at the next dinner.\n\nWhich one would you like to be asked?\n\n#friends #dinner #conversation #barcelona #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-bar-closed2.jpg#crop=0.0425,0,0.9575,0.643",
-    "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=1600&q=85",
-    "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-cafe-closed.jpg#crop=0.0425,0,0.9575,0.643"
+    "https://images.pexels.com/photos/6621646/pexels-photo-6621646.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/696218/pexels-photo-696218.jpeg?auto=compress&w=1600#crop=0.46,0,0.993,1",
+    "https://images.pexels.com/photos/5055745/pexels-photo-5055745.jpeg?auto=compress&w=1600#crop=0.12,0,0.7,1",
+    "https://images.pexels.com/photos/10594753/pexels-photo-10594753.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6565249/pexels-photo-6565249.jpeg?auto=compress&w=1600#crop=0,0.12,1,0.953",
+    "https://images.pexels.com/photos/5966307/pexels-photo-5966307.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/1269025/pexels-photo-1269025.jpeg?auto=compress&w=1600#crop=0.07,0,0.603,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 8,
-  "format": 1,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "Vende hoy esa cena, como regalo.",
-    "Tu cliente paga hoy. Su amigo viene en enero.",
-    "Nosotros, el 10 %. Nada más."
+    [
+      "“What made you laugh this week?”",
+      "Nobody answers “fine, and you?” to this one."
+    ],
+    [
+      "“What did you change your mind about?”",
+      "It was a long year. Everybody has one."
+    ],
+    [
+      "“Where would you take me for dinner?”",
+      "You learn their taste. And you get a plan."
+    ],
+    [
+      "“Who do you miss?”",
+      "Ask it late. Then let them talk."
+    ],
+    [
+      "“What are you looking forward to?”",
+      "If there's nothing, book something together."
+    ]
   ],
+  "gives": "Has five questions to start a real conversation at the next dinner.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

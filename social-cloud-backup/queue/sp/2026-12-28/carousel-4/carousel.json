@@ -1,24 +1,54 @@
 {
-  "title": "Opinión impopular: en Nochevieja se cena fuera",
+  "title": "5 preguntas antes de reservar la Nochevieja",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Opinión impopular: en Nochevieja se cena fuera\n\nTu cuñado dice que en casa se está mejor. Tu cuñado no friega.\n\n¿Dónde cenas el 31?\n\nFotos (CC BY 2.0): Iryna Yeroshko; Lauren; David Goehring.\n\n#nochevieja #cena #restaurantes #opinionimpopular #socialperks",
+  "caption": "5 preguntas antes de reservar la Nochevieja\n\nQuedan tres días y en el grupo nadie ha llamado.\n\nCopia estas cinco preguntas. Se hacen en dos minutos y te ahorran la sorpresa cuando llega la cuenta.\n\n¿Cenas fuera o en casa?\n\n#nochevieja #cenadenochevieja #planes #amigos #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/0fe036c8ee34fb29.jpg",
-    "editorial/sources/2026-12-27-holiday/9d7cb855ed6b711d.jpg",
-    "editorial/sources/2026-12-27-holiday/8f3e9c65df7ff034.jpg"
+    "https://images.pexels.com/photos/5847900/pexels-photo-5847900.jpeg?auto=compress&w=1600#crop=0.42,0,0.95,1",
+    "https://images.pexels.com/photos/5083578/pexels-photo-5083578.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/9832717/pexels-photo-9832717.jpeg?auto=compress&w=1600#crop=0.08,0,0.613,1",
+    "https://images.pexels.com/photos/30748774/pexels-photo-30748774.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/9807275/pexels-photo-9807275.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/3771124/pexels-photo-3771124.jpeg?auto=compress&w=1600#crop=0.45,0,0.983,1",
+    "https://images.pexels.com/photos/3171736/pexels-photo-3171736.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "Iryna Yeroshko (CC BY 2.0, https://www.flickr.com/photos/mandarina94/8326242919); Lauren (CC BY 2.0, https://www.flickr.com/photos/laurgasms/3339314051); David Goehring (CC BY 2.0, https://www.flickr.com/photos/carbonnyc/3191752970)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 4,
-  "format": 1,
+  "format": 15,
   "layout": "native",
+  "box": "white",
   "points": [
-    "Fregar a las doce no es empezar bien el año."
+    [
+      "«¿Qué entra en el precio?»",
+      "Vino, cava, uvas y cotillón. O solo el plato."
+    ],
+    [
+      "«¿Hasta cuándo puedo cancelar?»",
+      "Alguien del grupo se pondrá malo. Siempre pasa."
+    ],
+    [
+      "«¿A qué hora sale el postre?»",
+      "Si llega a las doce y diez, mal plan."
+    ],
+    [
+      "«¿Se ven las campanadas?»",
+      "Pide la mesa que mira a la tele."
+    ],
+    [
+      "«¿Cuándo hay que irse?»",
+      "Unos recogen a la una. Otros ponen música."
+    ]
   ],
+  "gives": "Can call a restaurant today and know the real price, the cancellation and the end of the New Year dinner.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

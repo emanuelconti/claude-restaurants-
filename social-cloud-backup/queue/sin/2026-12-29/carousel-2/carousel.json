@@ -1,33 +1,56 @@
 {
-  "title": "This robot writes Morse code on Mars.",
+  "title": "5 messages hidden on NASA's Mars rovers",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "This robot writes Morse code on Mars.\n\nCuriosity was built at the Jet Propulsion Laboratory. JPL. So its wheels print those three letters in the dust, in Morse, at every turn.\n\nIt is also useful: the rover photographs its own tracks to check how far it really moved.\n\nBest signature in engineering. Fight us.\n\nSource: NASA/JPL, Curiosity, 2012.\n\n#mars #curiosity #nasa #robotics #engineering",
+  "caption": "5 messages hidden on NASA's Mars rovers\n\nThe first one is on Curiosity, the other four travel on Perseverance.\n\nEngineers hide small things where only people who look will find them. Some do a job too: the marks of the wheels help the rover measure how far it has driven.\n\nSource: NASA/JPL-Caltech.\n\n#mars #nasa #space #robotics #perseverance",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA21486/PIA21486~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA16112/PIA16112~orig.jpg#crop=0.1,0.25,0.9,1",
-    "https://images-assets.nasa.gov/image/PIA16111/PIA16111~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA16093/PIA16093~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA20169/PIA20169~orig.jpg#crop=0.3,0.12,0.7,0.6"
+    "https://images-assets.nasa.gov/image/PIA24542/PIA24542~large.jpg#crop=0.413,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA16111/PIA16111~orig.jpg#crop=0.2,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA24261/PIA24261~large.jpg#crop=0.02,0,0.457,1",
+    "https://images-assets.nasa.gov/image/PIA23769/PIA23769~large.jpg#crop=0.2,0,0.8,1",
+    "https://images-assets.nasa.gov/image/PIA24178/PIA24178~orig.jpg#crop=0.12,0,0.877,1",
+    "https://images-assets.nasa.gov/image/PIA23921/PIA23921~large.jpg#crop=0.18,0,0.82,1",
+    "https://images-assets.nasa.gov/image/PIA23828/PIA23828~large.jpg#crop=0.27,0,0.72,1"
   ],
-  "photo_credits": "NASA/JPL-Caltech: PIA21486, PIA16112, PIA16111, PIA16093, PIA20169 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA/JPL-Caltech, MSSS (NASA media)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-29",
   "slot": 2,
-  "format": 7,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "The holes in its wheels are letters.",
-    "J, P, L. Over and over.",
-    "It uses them to see how far it drove."
+    [
+      "Curiosity signs the ground.",
+      "Holes in its wheels print JPL in Morse code."
+    ],
+    [
+      "Sherlock Holmes's address.",
+      "It's on a piece of astronaut visor. It doubles as a geocache."
+    ],
+    [
+      "Almost 11 million names.",
+      "On three chips, each the size of a fingernail. Maybe yours."
+    ],
+    [
+      "A dinosaur on the colour chart.",
+      "Around it, the motto: “Two worlds, one beginning.”"
+    ],
+    [
+      "A plate for health workers.",
+      "Earth, held up by a staff and a snake. Added in 2020."
+    ]
   ],
+  "gives": "Can find five small messages in photos of the Mars rovers and tell what each one says.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA/JPL, Curiosity, 2012"
+    "NASA/JPL-Caltech"
   ]
 }

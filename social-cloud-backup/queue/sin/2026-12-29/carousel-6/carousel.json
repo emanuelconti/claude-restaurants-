@@ -1,27 +1,57 @@
 {
-  "title": "This NASA robot dog has its own doghouse.",
+  "title": "5 animals in NASA's robot zoo",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "This NASA robot dog has its own doghouse.\n\nAstro works at NASA's Glenn Research Center in Ohio. He walks around the machines with a camera and a microphone, driven by remote control. Then he goes home to recharge.\n\nSomebody built that little house and put a bone on it. That person gets a 10 as well.\n\nSource: NASA Glenn Research Center.\n\n#robotics #robotdog #nasa #engineering #robot",
+  "caption": "5 animals in NASA's robot zoo\n\nNature solved walking, hopping and digging long ago. So engineers copy it, and then they copy the name too.\n\nThe bees work on the Space Station. The dog works in Ohio, where the noise would hurt human ears.\n\nWhich animal is still missing?\n\nSources: NASA; NASA/JPL-Caltech.\n\n#nasa #robots #space #robotics #animals",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/GRC-2024-C-00349/GRC-2024-C-00349~orig.JPG",
-    "https://images-assets.nasa.gov/image/GRC-2023-C-11380/GRC-2023-C-11380~orig.JPG#crop=0.24,0.2,0.66,0.8",
-    "https://images-assets.nasa.gov/image/GRC-2024-C-00349/GRC-2024-C-00349~orig.JPG#crop=0.05,0.35,0.95,0.98"
+    "https://images-assets.nasa.gov/image/iss071e046284/iss071e046284~large.jpg#crop=0.25,0,0.783,1",
+    "https://images-assets.nasa.gov/image/iss069e010815/iss069e010815~large.jpg#crop=0.467,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA18791/PIA18791~large.jpg#crop=0.3,0,0.833,1",
+    "https://images-assets.nasa.gov/image/PIA18536/PIA18536~orig.jpg",
+    "https://images-assets.nasa.gov/image/PIA23896/PIA23896~orig.jpg#crop=0.1,0,0.9,1",
+    "https://images-assets.nasa.gov/image/GRC-2024-C-00349/GRC-2024-C-00349~large.jpg",
+    "https://images-assets.nasa.gov/image/iss066e134729/iss066e134729~large.jpg#crop=0.4,0,0.933,1"
   ],
-  "photo_credits": "NASA/Sara Lowthian-Hanna: GRC-2024-C-00349 (NASA media, public domain); NASA Glenn: GRC-2023-C-11380 (NASA media, public domain)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-29",
   "slot": 6,
-  "format": 10,
+  "format": 15,
   "layout": "native",
   "box": "white",
   "points": [
-    "It checks rooms too loud for people."
+    [
+      "Astrobee, the bee.",
+      "Three flying cubes in the Space Station: Honey, Queen and Bumble."
+    ],
+    [
+      "RoboSimian, the ape.",
+      "Four limbs, each good for walking and for grabbing."
+    ],
+    [
+      "Hedgehog.",
+      "A cube with spikes, made to hop across comets and asteroids."
+    ],
+    [
+      "The mole.",
+      "Made to dig five metres into Mars. The soil said no."
+    ],
+    [
+      "Astro, the dog.",
+      "Inspects a very loud building. It recharges in its own doghouse."
+    ]
   ],
+  "gives": "Can name five NASA robots that copy an animal and what each one is for.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA Glenn Research Center"
+    "NASA",
+    "NASA/JPL-Caltech"
   ]
 }

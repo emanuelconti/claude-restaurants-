@@ -1,29 +1,57 @@
 {
-  "title": "In Spain, everyone lies today.",
+  "title": "Spain's prank day is today: 5 things to know",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "In Spain, everyone lies today.\n\n28 December is Día de los Santos Inocentes, Spain's April Fools' Day. If someone laughs behind you, check your back.\n\nSource: The Olive Press.\n\nPhotos (CC BY 2.0): Mark Nicolson; Mosman Library; Charles & Adrienne Esseltine.\n\n#spain #aprilfools #santosinocentes #travelspain #socialperks",
+  "caption": "Spain's prank day is today: 5 things to know\n\nIf something sounds too strange today, wait five minutes.\n\n28 December is Santos Inocentes, Spain's own April Fools'. Friends, offices and newspapers all play.\n\nHas anyone got you yet?\n\nSources: Ajuntament de Barcelona, Sants Innocents; Euronews, Els Enfarinats of Ibi.\n\n#spain #barcelona #santosinocentes #livinginspain #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/12a4925c0c81976e.jpg#crop=0.18,0,0.74,1",
-    "editorial/sources/2026-12-27-holiday/17e2313cd8312253.jpg",
-    "editorial/sources/2026-12-27-holiday/a14be3be4dd219ff.jpg",
-    "editorial/sources/2026-12-27-holiday/12a4925c0c81976e.jpg#crop=0.18,0,0.74,1"
+    "https://images.pexels.com/photos/16374127/pexels-photo-16374127.jpeg?auto=compress&w=1600#crop=0.22,0,0.753,1",
+    "https://images.pexels.com/photos/29988784/pexels-photo-29988784.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/15686338/pexels-photo-15686338.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7255370/pexels-photo-7255370.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1",
+    "https://images.pexels.com/photos/784633/pexels-photo-784633.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/5055262/pexels-photo-5055262.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/6974933/pexels-photo-6974933.jpeg?auto=compress&w=1600#crop=0.233,0,0.767,1"
   ],
-  "photo_credits": "Mark Nicolson (CC BY 2.0, https://www.flickr.com/photos/m-nicolson/2500214532); Mosman Library (CC BY 2.0, https://www.flickr.com/photos/mosmanlibrary/6811811440); Charles & Adrienne Esseltine (CC BY 2.0, https://www.flickr.com/photos/94246383@N00/17027303910)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 3,
-  "format": 12,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "Real newspapers. One fake story. On purpose.",
-    "Friends stick paper men on your back."
+    [
+      "It isn't the 1st of April.",
+      "In Spain the jokes come on 28 December. That's today."
+    ],
+    [
+      "Check your back.",
+      "The classic is a paper doll, taped on without you noticing."
+    ],
+    [
+      "Read the news twice.",
+      "Some newspapers slip in a fake story, just for today."
+    ],
+    [
+      "One town throws flour and eggs.",
+      "Ibi, near Alicante. A mock army runs the town until sunset."
+    ],
+    [
+      "If you fall for it, smile.",
+      "They'll call you “inocente”. It's nothing personal."
+    ]
   ],
+  "gives": "A visitor or newcomer understands the strange jokes of today and does not fall for them.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": [
-    "The Olive Press"
+    "Ajuntament de Barcelona, Sants Innocents",
+    "Euronews, Els Enfarinats of Ibi"
   ]
 }

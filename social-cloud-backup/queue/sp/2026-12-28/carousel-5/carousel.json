@@ -1,30 +1,57 @@
 {
-  "title": "Red flags in a New Year's Eve plan",
+  "title": "5 New Year's Eve mistakes in Barcelona",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Red flags in a New Year's Eve plan\n\nEvery group has one person who books and thirteen who ask 'so what's the plan?'\n\nSend this to the chat before the 31st.\n\nPhotos (CC BY 2.0): Thomas's Pics; Joel Bez; teodorpk; Kullez.\n\n#newyearseve #friends #groupchat #redflags #socialperks",
+  "caption": "5 New Year's Eve mistakes in Barcelona\n\nGrapes, chimes, fireworks, metro: New Year's Eve here has its own rules.\n\nSave this for the 31st. You will want it at about 11:40 pm.\n\nWho are you spending it with?\n\nSources: Ajuntament de Barcelona, Nadal 2026; TMB, Christmas timetable 2026.\n\n#barcelona #newyearseve #thingstodoinbarcelona #spain #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/d43805603f3e4296.jpg",
-    "editorial/sources/2026-12-27-holiday/b5bf693e7e18a507.jpg",
-    "editorial/sources/2026-12-27-holiday/0579dc08d5951958.jpg",
-    "editorial/sources/2026-12-27-holiday/3f937eb7b3882872.jpg",
-    "editorial/sources/2026-12-27-holiday/d43805603f3e4296.jpg"
+    "https://images.pexels.com/photos/10515226/pexels-photo-10515226.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/734562/pexels-photo-734562.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/7903978/pexels-photo-7903978.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/6446807/pexels-photo-6446807.jpeg?auto=compress&w=1600#crop=0.25,0,0.755,1",
+    "https://images.pexels.com/photos/6642537/pexels-photo-6642537.jpeg?auto=compress&w=1600#crop=0,0.06,1,0.893",
+    "https://images.pexels.com/photos/34998186/pexels-photo-34998186.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/18068018/pexels-photo-18068018.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933"
   ],
-  "photo_credits": "Thomas's Pics (CC BY 2.0, https://www.flickr.com/photos/60900612@N08/10633166876/); Joel Bez (CC BY 2.0, https://www.flickr.com/photos/lejoe/7139693775); teodorpk (CC BY 2.0, https://www.flickr.com/photos/71195941@N06/9231746279); Kullez (CC BY 2.0, https://www.flickr.com/photos/kullez/7482721606/)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 5,
-  "format": 3,
-  "layout": "punch",
+  "format": 17,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "'We'll find somewhere.' On the 31st.",
-    "Fourteen people. Zero bookings.",
-    "Midnight. In a taxi. Again."
+    [
+      "Looking for dinner on the night.",
+      "Many places serve one set menu that night. Book today."
+    ],
+    [
+      "Eating the grapes too early.",
+      "Four double chimes come first. Those don't count."
+    ],
+    [
+      "Arriving at Montjuïc at midnight.",
+      "The free show starts at 11:50 pm, on Avinguda Maria Cristina."
+    ],
+    [
+      "Waiting for a taxi home.",
+      "The metro runs all night on the 31st."
+    ],
+    [
+      "Making shopping plans for the morning.",
+      "Most shops are shut on the 1st. The beach isn't."
+    ]
   ],
-  "sources": []
+  "gives": "Knows five things that spoil New Year's Eve in Barcelona and how to avoid each one.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "Ajuntament de Barcelona, Nadal 2026",
+    "TMB, Christmas timetable 2026"
+  ]
 }

@@ -1,31 +1,54 @@
 {
-  "title": "¿Y si no vendes ni un regalo?",
+  "title": "¿Vender regalos en tu local? 5 dudas, respondidas",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "¿Y si no vendes ni un regalo?\n\nTu local vende regalos: una cena, diez clases, un mes de gimnasio. Nosotros nos quedamos el 10 % de lo vendido.\n\nAl empezar pagas 290 €, que son nuestro 10 % por adelantado. A los 90 días, la parte que no hayamos ganado la pides y vuelve.\n\nAntes de pagar nada, pruébalo gratis: trysocialperks.com\n\n#hosteleria #negociolocal #restaurantes #gimnasio #socialperks",
+  "caption": "¿Vender regalos en tu local? 5 dudas, respondidas\n\nUna cena, diez clases, un mes de gimnasio: tu cliente lo compra desde un enlace o un QR, y quien lo recibe viene con todo pagado.\n\nNosotros nos quedamos el 10 % de los regalos que vendes. Nada más.\n\nReyes es el 6 de enero. ¿Qué regalarían de tu local?\n\n#hosteleria #negociolocal #restaurantes #reyes #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-peluqueria-closed.jpg#crop=0.0425,0,0.9575,0.643",
-    "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=1600&q=85",
-    "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-bar-rise.jpg#crop=0.0425,0.03,0.9575,0.673"
+    "https://images.pexels.com/photos/6205523/pexels-photo-6205523.jpeg?auto=compress&w=1600#crop=0,0,1,0.91",
+    "https://images.pexels.com/photos/4473399/pexels-photo-4473399.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1",
+    "https://images.pexels.com/photos/5900077/pexels-photo-5900077.jpeg?auto=compress&w=1600#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/6684788/pexels-photo-6684788.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/3752746/pexels-photo-3752746.jpeg?auto=compress&w=1600#crop=0.172,0,0.705,1",
+    "editorial/sources/2026-12-gifts/es-bar-closed.jpg#crop=0.0425,0.038,0.9575,0.681",
+    "editorial/sources/2026-12-gifts/es-brunch-open.jpg#crop=0.0425,0.038,0.9575,0.681"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence); SocialPerks, our own 3D gift (own work)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-29",
   "slot": 7,
-  "format": 1,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "Pues nosotros no ganamos nada.",
-    "Los 290 € del principio te los devolvemos.",
-    "¿Vendes 6.000 €? Entonces sí: 600."
+    [
+      "«¿Cuánto cuesta probar?»",
+      "Nada. Sin tarjeta: 30 días o los 3 primeros regalos."
+    ],
+    [
+      "«¿Y después?»",
+      "290 €: nuestro 10 % por adelantado de tus primeros 2.900 €."
+    ],
+    [
+      "«¿Quién cobra?»",
+      "Tú. El cliente te paga a ti en el momento."
+    ],
+    [
+      "«¿Y si vendo poco?»",
+      "A los 90 días puedes pedir la parte que no hayamos ganado."
+    ],
+    [
+      "«¿Qué recibe la otra persona?»",
+      "Un mensaje con una caja 3D y el nombre de tu local."
+    ]
   ],
+  "gives": "A venue owner has the five answers needed to decide about selling gifts: price, who is paid, what if little is sold.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

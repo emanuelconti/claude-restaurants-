@@ -1,31 +1,54 @@
 {
-  "title": "Hoy es 28. No te fíes de nadie.",
+  "title": "5 inocentadas que no enfadan a nadie",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Hoy es 28. No te fíes de nadie.\n\n28 de diciembre, Día de los Santos Inocentes. Hoy cuela todo.\n\nMándaselo a tu amigo más mentiroso y no digas nada más.\n\nFotos (CC BY 2.0): Dornenwolf; Henrique Simplicio; Dhinakaran Gajavarathan; Rev Stan; Sean Loyless.\n\n#santosinocentes #28dediciembre #inocente #amigos #socialperks",
+  "caption": "5 inocentadas que no enfadan a nadie\n\nHoy, 28 de diciembre, está permitido.\n\nLa regla es una: si no se arregla en un minuto, no es una broma.\n\n¿Cuál te han hecho a ti?\n\n#santosinocentes #inocentadas #bromas #amigos #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-27-holiday/bbb60c5612dec65e.jpg",
-    "editorial/sources/2026-12-27-holiday/f41d7d3ebcf88d10.jpg",
-    "editorial/sources/2026-12-27-holiday/11e4b33e7445aa65.jpg",
-    "editorial/sources/2026-12-27-holiday/f1c8b4f56b579e15.jpg",
-    "editorial/sources/2026-12-27-holiday/a460db7efea7be6d.jpg"
+    "https://images.pexels.com/photos/4923035/pexels-photo-4923035.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/33736848/pexels-photo-33736848.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/7015915/pexels-photo-7015915.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/19766948/pexels-photo-19766948.jpeg?auto=compress&w=1600#crop=0.22,0,0.753,1",
+    "https://images.pexels.com/photos/6184767/pexels-photo-6184767.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/5745010/pexels-photo-5745010.jpeg?auto=compress&w=1600#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/5234250/pexels-photo-5234250.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "Dornenwolf (CC BY 2.0, https://www.flickr.com/photos/gartenfreuden/14672893634); Henrique Simplicio (CC BY 2.0, https://www.flickr.com/photos/henriquesimplicio/9197295814); Dhinakaran Gajavarathan (CC BY 2.0, https://www.flickr.com/photos/dhinakaran/4238528578); Rev Stan (CC BY 2.0, https://www.flickr.com/photos/revstan/3536386321/); Sean Loyless (CC BY 2.0, https://www.flickr.com/photos/haggismac/7390319686)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 2,
-  "format": 6,
+  "format": 15,
   "layout": "native",
+  "box": "black",
   "points": [
-    "«Mañana madrugo.» Inocente.",
-    "«Hoy no bebo.» Inocente.",
-    "«Este año ahorro.» Inocente, inocente."
+    [
+      "El móvil en finés.",
+      "Cambia el idioma. Y apunta antes cómo se vuelve atrás."
+    ],
+    [
+      "El monigote en la espalda.",
+      "Papel, celo y una palmadita. Nunca falla."
+    ],
+    [
+      "La mesa a nombre de Inocente.",
+      "Reserva para todos y deja que pregunte tu amigo."
+    ],
+    [
+      "El menú de Nochevieja a 400 euros.",
+      "Mándalo al grupo. El de verdad, un minuto después."
+    ],
+    [
+      "Un papelito bajo el ratón.",
+      "No se mueve. Al darle la vuelta lee: «¡Inocente!»."
+    ]
   ],
-  "sources": [],
-  "box": "white"
+  "gives": "Can play five harmless jokes today, each one ready in two minutes.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": []
 }
