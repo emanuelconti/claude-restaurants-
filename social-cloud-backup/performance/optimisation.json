@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T21:43:08+00:00",
+ "written": "2026-12-24T22:36:05+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -571,9 +571,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 31,
-    "total": 19,
-    "median": 0,
+    "posts": 32,
+    "total": 20,
+    "median": 0.0,
     "at_zero": 24,
     "best": [
      {
@@ -611,8 +611,8 @@
      },
      {
       "name": "carousel",
-      "posts": 17,
-      "median": 0,
+      "posts": 18,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      }
@@ -647,6 +647,13 @@
       "few_posts": true
      },
      {
+      "name": "5",
+      "posts": 3,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "2",
       "posts": 1,
       "median": 0,
@@ -662,13 +669,6 @@
      },
      {
       "name": "4",
-      "posts": 2,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "5",
       "posts": 2,
       "median": 0.0,
       "best": 0,
@@ -692,8 +692,8 @@
      },
      {
       "name": "punch",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.5,
       "best": 2,
       "few_posts": true
      },
@@ -745,6 +745,13 @@
       "name": "20",
       "posts": 2,
       "median": 1.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "23",
+      "posts": 1,
+      "median": 1,
       "best": 1,
       "few_posts": true
      },
