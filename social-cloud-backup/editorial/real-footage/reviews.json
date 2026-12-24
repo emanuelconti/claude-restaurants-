@@ -1,0 +1,225 @@
+{
+ "brand": "sp",
+ "title": "“I read the reviews.” All four hundred.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "grade": "clean",
+ "hook": {
+  "text": "“I read|the reviews.”",
+  "to": "say:2",
+  "y": 0.08,
+  "size": 120
+ },
+ "texts": [
+  {
+   "text": "All four hundred.",
+   "at": 0,
+   "to": "say:2",
+   "y": 0.72,
+   "size": 92
+  },
+  {
+   "text": "Send this to the friend who reads them all.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.66,
+   "size": 92
+  }
+ ],
+ "say": [
+  {
+   "text": "I read the reviews. All four hundred.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "She knows which table wobbles.",
+   "pause": 0.3,
+   "caps": [
+    "She knows which|table wobbles."
+   ]
+  },
+  {
+   "text": "She knows the waiter's name. He's never met her.",
+   "pause": 0.3,
+   "caps": [
+    "She knows|the waiter's name.",
+    "He's never met her."
+   ]
+  },
+  {
+   "text": "One review says the soup is too hot. It's soup.",
+   "pause": 0.3,
+   "caps": [
+    "One review says",
+    "the soup is too hot.",
+    "It's soup."
+   ]
+  },
+  {
+   "text": "Then she orders what her friend is having.",
+   "pause": 0.3,
+   "caps": [
+    "Then she orders",
+    "what her friend|is having."
+   ]
+  },
+  {
+   "text": "Four hundred strangers. One friend.",
+   "pause": 0.3,
+   "caps": [
+    "400 strangers.",
+    "One friend."
+   ]
+  },
+  {
+   "text": "The friend wins. Every time.",
+   "pause": 0.3,
+   "caps": [
+    "The friend wins.",
+    "Every time."
+   ]
+  },
+  {
+   "text": "Send this to the friend who reads them all.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51258.mp4",
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:1+1.2",
+   "clip": "m51251.mp4",
+   "crop": [
+    250,
+    0,
+    607,
+    1080
+   ],
+   "from": 9.9,
+   "punch": 0.05
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m51240.mp4",
+   "crop": [
+    540,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.0,
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m2430.mp4",
+   "crop": [
+    1080,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.4
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m51239.mp4",
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.5,
+   "punch": 0.05
+  },
+  {
+   "at": "say:4+2.3",
+   "clip": "m51244.mp4",
+   "crop": [
+    380,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.5,
+   "punch": 0.08
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m51237.mp4",
+   "crop": [
+    1060,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.2
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51242.mp4",
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:6+1.35",
+   "clip": "m51246.mp4",
+   "crop": [
+    520,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.6,
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m51243.mp4",
+   "crop": [
+    780,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.8,
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m51249.mp4",
+   "crop": [
+    880,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 83,
+  "gain": 0.36
+ }
+}
