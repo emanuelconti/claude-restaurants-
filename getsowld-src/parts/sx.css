@@ -161,6 +161,11 @@ html.sw-lite .sx-hd.sx-solid{background:rgba(4,7,13,.97)}
 .sx-film-in{position:relative;width:min(100% - 48px,1360px,(var(--sp-vh) * 100 - 148px) * 16 / 9);margin:clamp(30px,3.4vw,56px) auto 0}
 .sx-film-box{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#05080e;cursor:pointer;transform-origin:50% 100%;box-shadow:0 0 0 1px rgba(242,240,232,.07),0 60px 120px -50px rgba(60,110,220,.35)}
 .sx-anim .sx-film-box{will-change:transform}
+@keyframes sx-film-in{from{transform:scale(.84)}to{transform:none}}
+@supports (animation-range:cover 0% cover 50%){
+  html:not(.sw-lite):not(.sw-rm) .sx-film-in{view-timeline:--sx-film block}
+  html:not(.sw-lite):not(.sw-rm) .sx-film-box{animation:sx-film-in auto cubic-bezier(.5,1,.89,1) both;animation-timeline:--sx-film;animation-range:cover 0% cover 50%}
+}
 .sx-film-box img,.sx-film-box video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
 .sx-film-box video{opacity:0;transition:opacity .4s linear}
 .sx-run .sx-film-box video,.sx-loud .sx-film-box video{opacity:1}
@@ -208,27 +213,48 @@ html.sw-rm .sx-film-box video{transition:none}
 .sx-facts a:hover{text-decoration-color:#e5533d}
 @media (min-width:900px){.sx-facts{grid-template-columns:repeat(3,1fr);gap:clamp(32px,4vw,64px)}.sx-facts>div{border-bottom:0;padding:30px 0 0}}
 
-/* ---------- triptych: three columns, the middle one opens to the whole screen (as on Pampero Offshore) ---------- */
-.sx-tri{position:relative;height:calc(var(--sp-vh) * 260);background:#000;color:#f2f0e8}
+/* ---------- triptych: three columns, the middle one opens to the whole screen (as on Pampero Offshore) ----------
+   The middle picture is whole and still; the two at its sides lie on it, each with the black gap on its inner edge, and
+   slide out. Nothing changes size, so nothing is drawn again while it opens. The browser itself ties the slide to the
+   scroll (a view timeline), so it cannot fall behind the thumb, however busy the page or low the battery. The percentages
+   are shares of the section scrolled past the top of the screen: 1 screen in 2.6 (2.3 on phones) is never scrolled. Where
+   there is no view timeline yet, parts/sx.js moves the same four things. */
+.sx-tri{position:relative;height:calc(var(--sp-vh) * 260);background:#000;color:#f2f0e8;view-timeline:--sx-tri block}
 .sx-tri-pin{position:sticky;top:0;height:calc(var(--sp-vh) * 100);overflow:hidden;isolation:isolate;background:#000}
-.sx-tri-col{position:absolute;top:0;bottom:0;margin:0;overflow:hidden;background:#0b0f16}
+.sx-tri-col{position:absolute;top:0;bottom:0;margin:0;box-sizing:content-box;background:#0b0f16}
 .sx-tri-col img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.sx-tri-l{left:0;width:calc(33.333% - 3px)}
-.sx-tri-r{right:0;width:calc(33.333% - 3px)}
-.sx-tri-c{left:0;width:100%;transform:scaleX(.329);transform-origin:50% 50%}
-.sx-tri-c img{transform:scaleX(3.04);transform-origin:50% 50%}
-.sx-tri-shade{position:absolute;inset:0;background:radial-gradient(75% 65% at 50% 52%,rgba(0,0,0,.5),rgba(0,0,0,.72));opacity:0;pointer-events:none}
-.sx-tri-txt{position:absolute;left:0;right:0;top:50%;transform:translate3d(0,-50%,0);text-align:center;padding:0 24px;opacity:0}
+.sx-tri-c{left:0;width:100%}
+.sx-tri-l,.sx-tri-r{width:calc(33.333% - 3px);will-change:transform}
+.sx-tri-l{left:0;border-right:6px solid #000}
+.sx-tri-r{right:0;border-left:6px solid #000}
+.sx-tri-shade{position:absolute;inset:0;background:radial-gradient(75% 65% at 50% 52%,rgba(0,0,0,.5),rgba(0,0,0,.72));opacity:0;pointer-events:none;will-change:opacity}
+.sx-tri-txt{position:absolute;left:0;right:0;top:50%;transform:translate3d(0,-50%,0);text-align:center;padding:0 24px;opacity:0;will-change:transform,opacity}
 .sx-tri-txt .sx-h2{font-size:clamp(34px,4.3vw,64px);line-height:1.12;margin:18px auto 0;max-width:18em}
 .sx-tri-txt .sx-h2 em{display:block}
-.sx-tri.sx-anim .sx-tri-col,.sx-tri.sx-anim .sx-tri-c img,.sx-tri.sx-anim .sx-tri-txt,.sx-tri.sx-anim .sx-tri-shade{will-change:transform,opacity}
-@media (max-width:899px){.sx-tri{height:calc(var(--sp-vh) * 230)}}
-/* without motion: the open state, no pinning */
+@keyframes sx-tri-l{from{transform:translate3d(0,0,0)}to{transform:translate3d(-100%,0,0)}}
+@keyframes sx-tri-r{from{transform:translate3d(0,0,0)}to{transform:translate3d(100%,0,0)}}
+@keyframes sx-tri-s{from{opacity:0}to{opacity:1}}
+@keyframes sx-tri-t{from{opacity:0;transform:translate3d(0,calc(-50% + 30px),0)}to{opacity:1;transform:translate3d(0,-50%,0)}}
+@supports (animation-range:exit-crossing 0% exit-crossing 50%){
+  .sx-tri-l,.sx-tri-r,.sx-tri-shade,.sx-tri-txt{animation-duration:auto;animation-fill-mode:both;animation-timing-function:cubic-bezier(.45,.05,.55,.95);animation-timeline:--sx-tri}
+  .sx-tri-l,.sx-tri-r{animation-name:sx-tri-l;animation-range:exit-crossing 1.85% exit-crossing 36.92%}
+  .sx-tri-r{animation-name:sx-tri-r}
+  .sx-tri-shade{animation-name:sx-tri-s;animation-timing-function:linear;animation-range:exit-crossing 22.15% exit-crossing 40.62%}
+  .sx-tri-txt{animation-name:sx-tri-t;animation-range:exit-crossing 30.77% exit-crossing 44.31%}
+}
+@media (max-width:899px){
+  .sx-tri{height:calc(var(--sp-vh) * 230)}
+  @supports (animation-range:exit-crossing 0% exit-crossing 50%){
+    .sx-tri-l,.sx-tri-r{animation-range:exit-crossing 1.7% exit-crossing 33.91%}
+    .sx-tri-shade{animation-range:exit-crossing 20.35% exit-crossing 37.3%}
+    .sx-tri-txt{animation-range:exit-crossing 28.26% exit-crossing 40.7%}
+  }
+}
+/* less motion: the opened picture and its words, still */
 html.sw-rm .sx-tri{height:auto}
 html.sw-rm .sx-tri-pin{position:relative;height:calc(var(--sp-vh) * 90)}
-html.sw-rm .sx-tri-c,html.sw-rm .sx-tri-c img{transform:none!important}
 html.sw-rm .sx-tri-l,html.sw-rm .sx-tri-r{display:none}
-html.sw-rm .sx-tri-shade,html.sw-rm .sx-tri-txt{opacity:1!important}
+html.sw-rm .sx-tri-shade,html.sw-rm .sx-tri-txt{animation:none;opacity:1!important}
 
 /* ---------- manifesto: words light up as they cross the middle of the screen ---------- */
 .sx-mani{background:#04070d;color:#f2f0e8;padding:clamp(96px,12vw,176px) 0}
@@ -236,12 +262,11 @@ html.sw-rm .sx-tri-shade,html.sw-rm .sx-tri-txt{opacity:1!important}
 @media (min-width:900px){.sx-mani-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(48px,8vw,140px)}.sx-mani-l{position:sticky;top:30vh;align-self:start}}
 .sx-mani-l .sx-h2{margin-top:20px}
 .sx-mani-l .sx-p{margin-top:28px;font-size:15px;max-width:24em}
-.sx-hl{margin:0 0 .95em;font-family:var(--sx-serif);font-size:clamp(22px,2.1vw,31px);line-height:1.32;letter-spacing:-.01em;color:rgba(242,240,232,.28);transition:color .9s var(--sx-ease)}
-.sx-hl b{font-weight:400;color:rgba(242,240,232,.42);transition:color .9s var(--sx-ease)}
-.sx-hl.sx-on{color:rgba(242,240,232,.5)}
-.sx-hl.sx-on b{color:#f2f0e8}
-.sx-mani-r .sx-eyebrow{margin:2.4em 0 1.4em}
-html.sw-rm .sx-hl,html.sw-rm .sx-hl b{transition:none}
+.sx-hl{margin:0 0 .95em;font-family:var(--sx-serif);font-size:clamp(22px,2.1vw,31px);line-height:1.32;letter-spacing:-.01em;color:rgba(242,240,232,.5)}
+.sx-hl b{font-weight:400;color:#f2f0e8}
+/* a line lights up by opacity: the browser does that without drawing its words again at every frame */
+html.sx-js:not(.sw-rm) .sx-hl{opacity:.5;transition:opacity .9s var(--sx-ease)}
+html.sx-js:not(.sw-rm) .sx-hl.sx-on{opacity:1}
 
 /* ---------- #learn: two ways to learn one object, live (parts/learn.js) ---------- */
 .sx-learn{position:relative;background:#04070d;color:#f2f0e8;padding:clamp(88px,9vw,140px) 0 clamp(72px,8vw,120px)}
@@ -306,7 +331,7 @@ html.sw-rm .sx-hl,html.sw-rm .sx-hl b{transition:none}
   .sxl-top,.sxl-now{left:16px;right:16px}.sxl-top{top:12px}.sxl-now{bottom:8px}
   .sxl-know{padding:8px 16px 12px;gap:8px 16px}
   .sxl-num{flex-direction:row;align-items:baseline;gap:8px}.sxl-num span{margin:0}
-  .sxl-why{min-height:1.5em;grid-column:1/-1;order:2}
+  .sxl-why{min-height:3em;align-self:start;grid-column:1/-1;order:2}
   .sxl-gauge{order:3}
   .sxl-num{grid-column:1/-1;order:1}
   .sxl-mine [data-side="copy"] .sxl-num{grid-column:1;flex-direction:column;align-items:flex-start;gap:4px}
@@ -333,7 +358,9 @@ html.sw-rm .sx-hl,html.sw-rm .sx-hl b{transition:none}
 .sx-pin-l span{right:calc(100% - var(--x) + clamp(46px,5.4vw,88px));text-align:right}
 .sx-pin-l span:before{left:calc(100% + 10px)}
 @media (max-width:899px){
-  .sx-cell-pic img{-webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 88%,transparent);mask-image:linear-gradient(180deg,transparent,#000 14%,#000 88%,transparent)}
+  .sx-cell-pic img{-webkit-mask-image:none;mask-image:none}
+  .sx-cell-pic picture{position:relative;display:block}
+  .sx-cell-pic picture:after{content:"";position:absolute;inset:-1px 0;background:linear-gradient(180deg,#04070d,rgba(4,7,13,0) 14%,rgba(4,7,13,0) 88%,#04070d)}
   .sx-pins{display:grid;padding:4px 24px 0;counter-reset:pin}
   .sx-pin{display:grid;grid-template-columns:28px 1fr;align-items:baseline;gap:12px;padding:13px 0;border-top:1px solid rgba(242,240,232,.13);counter-increment:pin}
   .sx-pin:before{content:counter(pin);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid rgba(242,240,232,.5);font-size:12px;line-height:1}
@@ -364,7 +391,8 @@ html.sw-rm .sx-hl,html.sw-rm .sx-hl b{transition:none}
 .sp-night :where(.text-muted,.text-slate){color:rgba(242,240,232,.62)}
 .sp-night :where(.border-line,.border-edge,.border-edge-strong){border-color:rgba(242,240,232,.12)}
 .sx-group{display:flex;flex-direction:column;gap:clamp(64px,9vw,120px)}
-html.sx-jump .sp-cv-off{content-visibility:visible}
+/* phones: the small lights of the instrument panels stand still there, so they need no surface of their own */
+html.sw-lite .lab-dot,html.sw-lite .lab-cur{will-change:auto!important}
 
 /* ---------- the plan, on paper ---------- */
 .sx-box{max-width:1200px;margin:0 auto}
@@ -403,33 +431,36 @@ html.sx-jump .sp-cv-off{content-visibility:visible}
 }
 html.sx-js .sx-steps .sx-rv{transition-delay:calc(var(--i) * 110ms)}
 
-/* ---------- the team, on mist: two people and the seat that is open ---------- */
-.sx-team-head{max-width:760px}
+/* ---------- the founders, on mist, and the seat that is open ---------- */
+html.sw-lite .sx-team .sx-topo{display:none}
+.sx-team-head{max-width:820px}
 .sx-people{display:grid;gap:16px;margin-top:clamp(36px,4.4vw,60px)}
 .sx-people article{display:flex;flex-direction:column;padding:26px 24px;border-radius:14px;background:#eef0ee;font-size:15.5px;line-height:1.6;color:#33383b}
-.sx-people article>p{margin:0}
+.sx-people article>p{margin:0;text-wrap:pretty}
 .sx-people article>p+p{margin-top:.75em}
-.sx-face,.sx-seat{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;box-sizing:border-box}
-.sx-face{background:#d3d8d6}
-.sx-seat{position:relative;border:1.5px dashed rgba(242,240,232,.6)}
-.sx-seat:before,.sx-seat:after{content:"";position:absolute;left:50%;top:50%;width:22px;height:1.5px;margin:-.75px 0 0 -11px;background:#f2f0e8}
-.sx-seat:after{transform:rotate(90deg)}
-.sx-people article>.sx-role{margin-top:22px;font-size:14px;font-weight:500;color:#a53523}
-.sx-people h3{margin:6px 0 14px;font-family:var(--sx-serif);font-weight:400;font-size:clamp(23px,2vw,28px);line-height:1.22;letter-spacing:-.01em;color:#0d0f12}
+.sx-who{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.sx-who picture{flex:none}
+.sx-face{display:block;width:104px;height:104px;border-radius:50%;object-fit:cover;background:#d3d8d6}
+.sx-role{margin:0;font-size:13.5px;font-weight:500;line-height:1.4;color:#a53523}
+.sx-role span{display:block;font-weight:400;color:#4a5357}
+.sx-people h3{margin:7px 0 0;font-family:var(--sx-serif);font-weight:400;font-size:clamp(22px,1.9vw,27px);line-height:1.2;letter-spacing:-.01em;color:#0d0f12}
 .sx-people article>.sx-does{margin-top:auto;font-weight:500;color:#0d0f12}
 .sx-people article>.sx-does:before{content:"";display:block;height:1px;margin:22px 0 16px;background:rgba(13,15,18,.16)}
-.sx-people .sx-open{background:#04070d;color:rgba(242,240,232,.78)}
-.sx-people .sx-open h3{color:#f2f0e8}
-.sx-people .sx-open>.sx-role{color:#f0a593}
-.sx-open ul{list-style:none;margin:16px 0 0;padding:0}
-.sx-open li{padding:11px 0;border-top:1px solid rgba(242,240,232,.16);font-size:14.5px;line-height:1.5}
-.sx-people .sx-open>.sx-open-go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:auto;padding-top:20px}
+.sx-open{display:grid;gap:26px;margin-top:16px;padding:30px 24px;border-radius:14px;background:#04070d;font-size:15.5px;line-height:1.6;color:rgba(242,240,232,.8)}
+.sx-open .sx-role{color:#f0a593}
+.sx-open h3{margin:8px 0 12px;font-family:var(--sx-serif);font-weight:400;font-size:clamp(25px,2.4vw,34px);line-height:1.18;letter-spacing:-.01em;color:#f2f0e8}
+.sx-open p{margin:0;max-width:30em;text-wrap:pretty}
+.sx-open dl{margin:0}
+.sx-open dl>div{padding:15px 0;border-top:1px solid rgba(242,240,232,.18)}
+.sx-open dt{font-family:var(--sx-serif);font-size:18px;line-height:1.3;color:#f2f0e8}
+.sx-open dd{margin:5px 0 0}
+.sx-open .sx-open-go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding-top:24px}
 .sx-open .sx-pill-d{background:#f2f0e8;border-color:#f2f0e8;color:#0d0f12}
 .sx-open .sx-pill-d:hover{background:#fff;border-color:#fff}
 .sx-link{display:inline-flex;align-items:center;min-height:44px;font-size:14.5px;color:#f2f0e8;text-decoration:underline;text-decoration-color:rgba(242,240,232,.45);text-underline-offset:5px}
 .sx-link:hover{text-decoration-color:#e5533d}
-@media (min-width:640px) and (max-width:1023px){.sx-people{grid-template-columns:1fr 1fr}.sx-open{grid-column:1/-1}}
-@media (min-width:1024px){.sx-people{grid-template-columns:1fr 1fr 1.16fr;gap:20px}.sx-people article{padding:30px 28px}}
+@media (min-width:760px){.sx-open{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);padding:38px 34px;align-items:center}.sx-open dl>div:first-child{border-top:0}}
+@media (min-width:1024px){.sx-people{grid-template-columns:repeat(3,1fr);gap:20px}.sx-people article{padding:30px 28px}.sx-open{margin-top:20px;padding:44px 44px}}
 
 /* ---------- questions ---------- */
 .sx-faq{max-width:860px;width:100%;margin:0 auto;text-align:center;scroll-margin-top:96px}
@@ -459,8 +490,9 @@ html.sx-js .sx-steps .sx-rv{transition-delay:calc(var(--i) * 110ms)}
 .sx-ft-base p{margin:0;max-width:60em}
 
 /* reveal on scroll for the new blocks */
-html.sx-js .sx-rv{opacity:0;transform:translate3d(0,26px,0);transition:opacity 1s var(--sx-ease),transform 1.1s var(--sx-ease)}
-html.sx-js .sx-rv.sx-in{opacity:1;transform:none}
+html.sx-js .sx-rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--sx-ease),transform 1.1s var(--sx-ease)}
+html.sw-lite.sx-js .sx-rv{transform:translateY(16px);transition-duration:.6s,.7s}
+html.sx-js .sx-rv.sx-in,html.sw-lite.sx-js .sx-rv.sx-in{opacity:1;transform:none}
 html.sw-rm .sx-rv{opacity:1!important;transform:none!important;transition:none!important}
 
 /* ---------- the investors' call: the hall of cells and one short form ---------- */
@@ -468,7 +500,9 @@ html.sw-rm .sx-rv{opacity:1!important;transform:none!important;transition:none!i
 .sx-cta-in{width:100%;max-width:1200px;margin:0 auto;padding:clamp(88px,10vw,150px) 24px;box-sizing:border-box}
 .sx-cta-img{display:block;width:100%;height:auto}
 @media (max-width:899px){
-  .sx-cta picture{display:block;margin:8px -24px -34px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 26%,#000 72%,transparent);mask-image:linear-gradient(180deg,transparent,#000 26%,#000 72%,transparent)}
+  .sx-cta picture{position:relative;display:block;margin:8px -24px -34px}
+  .sx-cta .sx-ask{position:relative;z-index:1}
+  .sx-cta picture:after{content:"";position:absolute;inset:-1px 0;background:linear-gradient(180deg,#04070d,rgba(4,7,13,0) 26%,rgba(4,7,13,0) 72%,#04070d)}
 }
 @media (min-width:900px){
   .sx-cta{min-height:calc(var(--sp-vh) * 100);display:flex;align-items:center}
@@ -482,7 +516,12 @@ html.sw-rm .sx-rv{opacity:1!important;transform:none!important;transition:none!i
 .sx-cta .sx-h2 em{display:block}
 .sx-cta .sx-p{margin-top:28px;max-width:26em;font-size:17px;color:rgba(242,240,232,.88);text-shadow:0 0 18px rgba(4,7,13,.8);text-wrap:pretty}
 .sx-cta .sx-p+.sx-p{margin-top:14px}
-.sx-ask{margin:0;padding:26px 24px 22px;border-radius:14px;background:rgba(8,12,18,.78);border:1px solid rgba(242,240,232,.18);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);display:grid;gap:14px}
+.sx-road{list-style:none;margin:34px 0 0;padding:0;max-width:30em;counter-reset:r;border-bottom:1px solid rgba(242,240,232,.18)}
+.sx-road li{display:grid;grid-template-columns:34px 1fr;padding:16px 0;border-top:1px solid rgba(242,240,232,.18);counter-increment:r}
+.sx-road li:before{content:counter(r);grid-row:1/3;font-family:var(--sx-serif);font-size:19px;line-height:1.35;color:#f0a593}
+.sx-road b{font-family:var(--sx-serif);font-weight:400;font-size:19px;line-height:1.35;color:#f2f0e8}
+.sx-road span{margin-top:3px;font-size:15px;line-height:1.55;color:rgba(242,240,232,.78);text-wrap:pretty}
+.sx-ask{margin:0;padding:28px 24px 24px;border-radius:14px;background:rgba(8,12,18,.78);border:1px solid rgba(242,240,232,.18);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);display:grid;gap:14px}
 html.sw-lite .sx-ask{background:rgba(8,12,18,.93);-webkit-backdrop-filter:none;backdrop-filter:none}
 .sx-ask p{margin:0}
 .sx-ask h3{margin:0 0 2px;font-family:var(--sx-serif);font-weight:400;font-size:24px;line-height:1.25}
@@ -490,13 +529,11 @@ html.sw-lite .sx-ask{background:rgba(8,12,18,.93);-webkit-backdrop-filter:none;b
 @media (min-width:420px){.sx-two{grid-template-columns:1fr 1fr}}
 .sx-ask label{display:block;margin:0 0 7px;font-size:14px;line-height:1.4;color:rgba(242,240,232,.9)}
 .sx-ask label span{color:rgba(188,196,196,.8)}
-.sx-ask input:not([type=checkbox]),.sx-ask textarea{display:block;width:100%;box-sizing:border-box;min-height:46px;padding:10px 13px;border:1px solid rgba(242,240,232,.3);border-radius:8px;background:rgba(4,7,13,.55);color:#f2f0e8;font:400 16px/1.45 var(--sx-sans)}
-.sx-ask textarea{min-height:72px;resize:vertical}
-.sx-ask input:focus-visible,.sx-ask textarea:focus-visible{outline:2px solid #e5533d;outline-offset:1px;border-color:transparent}
+.sx-ask input:not([type=checkbox]),.sx-ask select{display:block;width:100%;box-sizing:border-box;min-height:46px;padding:10px 13px;border:1px solid rgba(242,240,232,.3);border-radius:8px;background:rgba(4,7,13,.55);color:#f2f0e8;font:400 16px/1.45 var(--sx-sans)}
+.sx-ask select{-webkit-appearance:none;appearance:none;padding-right:34px;text-overflow:ellipsis;background:linear-gradient(45deg,transparent 50%,currentColor 50%) calc(100% - 19px) 54%/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) calc(100% - 13px) 54%/6px 6px no-repeat,rgba(4,7,13,.55)}
+.sx-ask select option{color:#0d0f12;background:#fff}
+.sx-ask input:focus-visible,.sx-ask select:focus-visible{outline:2px solid #e5533d;outline-offset:1px;border-color:transparent}
 .sx-ask [aria-invalid=true]{border-color:#f0a593!important}
-.sx-tick{display:flex;align-items:center;gap:11px;min-height:28px}
-.sx-tick input{flex:none;width:20px;height:20px;margin:0;accent-color:#e5533d}
-.sx-ask .sx-tick label{margin:0;padding:6px 0;font-size:15px}
 .sx-ask .sx-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .sx-ask .sx-pill{width:100%;min-height:50px;font-size:12px}
 .sx-ask .sx-pill[disabled]{opacity:.6;cursor:default}

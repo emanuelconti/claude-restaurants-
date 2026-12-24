@@ -15,7 +15,8 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `orig.html` | The old exported page (Next.js and Tailwind). Two of its blocks are kept and restyled, the instrument rail (`B5`) and the chat (`B7`), with the contact dialog, its form and the chat's ready answers in six languages. Their text is changed here. |
 | `build.py` | Builds the page. It holds every section of the page and its words, remaps the old violet colours in the kept blocks, sets the order and inlines everything. Run it with no arguments to write `../getsowld-site/index.html`. |
 | `parts/sx.css` | The design system and every new style. It is not inside `@layer`, so it overrides the old Tailwind CSS. |
-| `parts/sx.js` | The live globe start, header and menu, the film, the form that asks for the deck, and in-page links (`sxJump`). |
+| `parts/sx.js` | The live globe start, header and menu, the film, the investors' form, the pictures fetched ahead, and in-page links (`sxJump`). |
+| `parts/rail.js` | The rail of instruments: one animation the browser runs by itself, that a finger or a mouse can take hold of. |
 | `earth.js` | The WebGL 1 Earth: day, night lights, clouds, the sun on the sea and atmosphere, all in one ray-traced sphere, and the cities' lights (`sxCities`) lying on its surface. |
 | `parts/learn.js` | `#learn`, the live experiment (see below). |
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
@@ -34,7 +35,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 Since 24 December 2026 the page speaks to angels and funds first (the owner's request), then to the scientist who is missing, then to partners.
 
 1. Header: the pill is "Investors"
-2. Hero (`#top`): the Earth, "Watch the film", "Get the deck"
+2. Hero (`#top`): the Earth, "Watch the film", "For investors"
 3. The film (`#film`)
 4. The gap (`#thesis`), with three facts, each linked to its source
 5. Triptych (`#system`): tips, slips, breaks
@@ -42,8 +43,8 @@ Since 24 December 2026 the page speaks to angels and funds first (the owner's re
 7. Why it grows (manifesto)
 8. The first cell (`#cell`), its parts named on the picture, then the instrument rail (`#lab-rec`)
 9. On paper: the plan (`#plan`), what exists today and what does not, and how it earns
-10. On mist: the team (`#team`): two people and the open seat
-11. Investors (`#invest`): the form that asks for the deck
+10. On mist: the founders (`#team`): three people and the open seat
+11. Investor relations (`#invest`): the three steps (materials, call, technical session) and the request for access
 12. On night: the chat (`#agent`), questions (`#faq`)
 13. Footer
 
@@ -51,17 +52,17 @@ Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point
 
 ### What it may say to investors
 
-- That we are raising a first round, from whom, and what it pays for. **Never an amount, a valuation or terms:** they are in the deck, which goes out by email on request. The line "For information only, not an offer of securities" stays.
+- That we are raising a first round, from whom, and what it pays for. **Never an amount, a valuation or terms:** they are in the investor materials, shared in confidence with whoever asks for access. The page never says "we send you the deck": the owner wants this part to read like a company's investor relations (24 December 2026). The line "For information only, not an offer of securities" stays.
 - That nothing is built yet: no cell, no customer, no revenue. The plan's numbers are called targets.
 - A fact about the market only with a link to its source, checked before it is written (`FACTS` in `build.py`).
-- **People:** Emanuel Conti, and Kanishk by first name only, "in talks", without the present employer. Both are here because the owner asked (24 December 2026). If Kanishk or the owner says so, take the card away at once. Nobody else is named before they agree in writing.
+- **People:** the three founders, in the words of their business plan: Emanuel Conti, Kanishk (first name only, without the present employer) and Ridwaan Joomun. All three are here because the owner asked (24 December 2026). If one of them or the owner says so, take the card away at once, and the answer `team:` of the chat with it. Nobody else is named before they agree in writing. SocialPerks belongs in Emanuel's profile and nowhere else on the page.
 - The form sends through `sowldSend` in `orig.html`, the same service as the contact dialog. Open the page with `?sowldtest` to send a message marked as a test.
 
 ### The live experiment (`#learn`)
 
 Two sides get ten tries to learn how hard a soft pouch may be held. One copies a careful person, the other chooses each grip by itself. The arithmetic is real and runs in the visitor's browser: a probability for every pair of edges (where it slips, where it is crushed), corrected after every try, and the next grip is the one expected to teach the most (Bayesian experimental design). The pouch is simulated, and the note under it says so: keep that note. `node getsowld-src/qa/learn.mjs` repeats the check on 300 random objects: about 90% of grips predicted against about 33%.
 
-The pictures are 53 frames on one sheet, 8 to a row (`img/pouch-l`, `img/pouch-s`), rendered from the film's own scene, like every other picture of the robot. The scene is in the private repository, `docs/sowld/video`. The sheet is fetched only when the section is near, the canvas sizes come from a `ResizeObserver`, it stops off the screen, and with less motion asked for it shows the ten tries at once.
+The pictures are 53 frames on one sheet, 8 to a row (`img/pouch-l`, `img/pouch-s`), rendered from the film's own scene, like every other picture of the robot. The scene is in the private repository, `docs/sowld/video`. The sheet is fetched once the page is up and quiet, or when the section is near on a slow line, the canvas sizes come from a `ResizeObserver`, it stops off the screen, and with less motion asked for it shows the ten tries at once.
 
 ## Look
 
@@ -70,8 +71,18 @@ It must never look like SocialPerks again: no violet, no neon green, no pink glo
 - **Type.** Libre Baskerville for headings, with the italic for accents. Jost for text. Geist Mono for small labels. All three are served from `getsowld-site/fonts`, with fallback fonts sized to match, so the text does not jump when the fonts arrive. There is no Google Fonts call.
 - **Colours.** Night `#04070d`, ink `#0d0f12`, mist `#bcc4c4`, paper `#f2f0e8`. One signal red, `#e5533d` (dark `#b33a26`), used sparingly. The old greens become sea green `#4f8a7b`. `remap_rgb` in `build.py` applies these rules to the kept blocks.
 - **Reference.** The visual reference is pampero.emalloru.com, adapted to robotics: big serif type, coordinates, night and mist sections.
-- **Pictures.** Our own renders, from the film's scene, and the two portraits. No stock photos, and no picture twice.
+- **Pictures.** Our own renders, from the film's scene, and the founders' portraits, all three in the same black and white. No stock photos, and no picture twice.
 - **Motion.** Keep the reveals and the globe. Everything respects `prefers-reduced-motion`.
+
+## Nothing may stutter
+
+The owner saw the three pictures stutter on an iPhone (24 December 2026). What caused it, and the rules that came out of it:
+
+- **Nothing changes size while it moves.** An iPhone draws a layer again at every step of a `scale`. In the triptych the middle picture is whole and still, and the two at its sides slide off it: only `translate` and `opacity`.
+- **The browser moves things, not a script.** Movement tied to the scroll is a view timeline (`animation-timeline`, Safari 26 and Chrome 115 on), inside `@supports (animation-range:...)`; `tied()` in `parts/sx.js` tells the script to do the same moves only where there is none. Movement that runs by itself is one animation (`parts/rail.js`), never a `requestAnimationFrame` loop: with the battery low an iPhone gives scripts half the frames.
+- **Pictures at the size a phone shows them.** The triptych's are `slip-p`, `push-p`, `break-p`: 844 points high at three pixels a point, drawn in the scene with the same framing as the wide ones.
+- **Nothing big is unpacked under the thumb.** After the page is up the pictures further down are fetched and decoded one at a time, and the sheet of `#learn` too.
+- **No masks on phones** (a veil of the background colour instead), no `translate3d` on a block at rest, no colour that changes in time (use `opacity`), no class switched on a block with hundreds of elements inside, nothing that changes its height after it is on the page.
 
 ## The screen's height is measured once
 
@@ -153,7 +164,7 @@ Render the link preview and the icons again, after a change to the hero, the mar
 node getsowld-src/brand.js /tmp/brand && python3 getsowld-src/brand.py /tmp/brand
 ```
 
-If the preview image changes, give it a new file name in `brand.py` and in the `og:image` and `twitter:image` tags of `orig.html`, then build again. WhatsApp, LinkedIn and the others keep the old image for days when the address stays the same. Bump `?v=` on the icon links in `orig.html` for the same reason.
+If the preview image changes, give it a new file name in `brand.py` and in the `og:image` and `twitter:image` tags of `orig.html`, then build again. WhatsApp, LinkedIn and the others keep the old image for days when the address stays the same. The icons keep their addresses (`favicon.ico`, `img/icon-96.png`, `img/icon-192.png`, `img/mark.svg`; the links are in `build.py`): Google wants an icon of 48 px or a multiple of it at an address that does not change. Next to them the head says who we are in schema.org's words (`WebSite`, `Organization`), so that a search result shows the name and the logo.
 
 ## Checks before every push
 
@@ -169,10 +180,10 @@ With the site served on port 8765, each check should give the result shown.
 | `node getsowld-src/qa/film.js` | No white frame once the page shows, no dark disc and no jump between poster and globe. Text appears once, already in its final font: never in a fallback font, never empty buttons. Look at the frames in `getsowld-src/qa-out/film`. |
 | `node getsowld-src/qa/purge.js` | `matching an element: 0` on desktop and phone: no rule removed by `purge.py` could ever apply. |
 
-Also check a phone by eye (390 px): open the menu, follow a link, open and close the "Talk to Sowld" dialog, press "Send me the deck" with the fields empty, and play one round of "Your turn".
+Also check a phone by eye (390 px): open the menu, follow a link, open and close the "Talk to Sowld" dialog, press "Request access" with the fields empty, and play one round of "Your turn".
 
 ## Public repository
 
-This repository is public. Never put private notes here: people's names (beyond the two on the page), advisors, investor talks or outreach contacts. Those live in the private repository emanuelconti/sowld.
+This repository is public. Never put private notes here: people's names (beyond the three on the page), advisors, investor talks or outreach contacts. Those live in the private repository emanuelconti/sowld.
 
 Never invent customers, traction, team or results. Contact is sowld.team@gmail.com.
