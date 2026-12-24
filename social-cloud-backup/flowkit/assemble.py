@@ -119,6 +119,18 @@ def cut_to_line(src, dst, line, lang, work, before=0.12, after=0.25):
     return [dict(w=x['w'], a=x['a'] - start, b=x['b'] - start) for x in placed], length(dst)
 
 
+def split(scene, count, every, work):
+    """The clips of a scene joined in Flow, one file each."""
+    if abs(length(scene) - count * every) > every / 2:
+        sys.exit(f'{scene} lasts {length(scene):.1f} s: not {count} clips of {every:g} s')
+    out = []
+    for k in range(count):
+        out.append(os.path.join(work, f's{k}.mp4'))
+        run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{k * every:.3f}', '-i', scene, '-t', f'{every:.3f}',
+            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-c:a', 'aac', '-b:a', '192k', out[-1])
+    return out
+
+
 def length(path):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
                                 capture_output=True, text=True).stdout.strip())
@@ -188,14 +200,19 @@ def main():
     ap.add_argument('--lang', default='en')
     ap.add_argument('--script', help='the spoken words, to fix the transcript spelling')
     ap.add_argument('--say', help='the line of each clip, in order, separated by |')
+    ap.add_argument('--every', type=float, help='one file joined in Flow: cut it every N seconds (8) into the clips of --say')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     lines = [x.strip() for x in a.say.split('|')] if a.say else []
-    if lines and len(lines) != len(a.clips):
+    if a.every and (len(a.clips) != 1 or not lines):
+        ap.error('--every needs one file and --say')
+    if lines and not a.every and len(lines) != len(a.clips):
         ap.error(f'{len(a.clips)} clips and {len(lines)} lines in --say')
     out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as work:
         parts, said, t = [], [], 0.0
+        if a.every:
+            a.clips = split(a.clips[0], len(lines), a.every, work)
         for k, c in enumerate(a.clips):
             p = os.path.join(work, f'p{k}.mp4'); normalise(c, p)
             if lines:
