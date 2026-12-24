@@ -1,3 +1,37 @@
+# State on 24 December 2026 (read this block first; where older text below disagrees, this block wins)
+
+**The living rulebook is `AUTOMATION_RULES.md` at the root of branch `codex/social-cloud-backup`** (`git fetch origin codex/social-cloud-backup && git show FETCH_HEAD:AUTOMATION_RULES.md`), then the owner blocks at the top of `SOCIAL_MARKET_RULES.md` on the same branch. This file only says where to look and what changed.
+
+| Account | Audience | Token variable |
+|---|---|---|
+| SocialPerks: Instagram **@trysocialperks** (was @socialperks.es), site **trysocialperks.com**, mail info@trysocialperks.com | people who go out in Spain, plus one post a day for venues (slot 7) | `INSTAGRAM_ACCESS_TOKEN` |
+| Good Message Studio: @goodmessage_studio and its other channels | women in Singapore, Australia, New Zealand, Hong Kong, Malaysia | `INSTAGRAM_TOKEN_SOWLD` |
+| Sowld: **@sowld_robotics** (was @sincronia.live) | people curious about robots, founders | `INSTAGRAM_TOKEN_SINCRONIA` |
+
+**Owner's decisions of 22 to 24 December**
+- **Holidays, 22 December to 6 January, triple volume:** SocialPerks and Sowld up to 8 posts a day, Good Message Studio 16. From 7 January SocialPerks and Sowld go back to 6 by themselves (`policy.py`). Optimise every 3 to 4 hours.
+- **Carousels:** each one solves a problem or gives something ("5 things that...", "8 signs..."): 3 to 8 points, each with its reason, the number in the title equal to the points. First replace the weak ones already queued, in the same slot, then add new days. Never empty a slot, never touch a published post. The tools refuse the rest.
+- **Reels:** only real moving footage, or the daily "magic" Reel of `social-cloud-backup/flowkit`. No still-photo Reels, no empty paper backgrounds. The voice speaks English; Spanish only in written posts. Jokes and POV are Reels, not carousels.
+- **Nothing waits for the owner** and he gets no messages, except when a network blocks an account or a login expires.
+- **What SocialPerks sells** (section 6 of `AUTOMATION_RULES.md`): the venue sells its own gifts, the customer pays the venue at once, we take 10% of the gifts sold, 290 euro at the start as an advance on that 10%, trying is free. Older prices and promises are cancelled.
+
+**How a session works without stepping on another one**
+1. Read the last rows of `social-cloud-backup/VIDEO_FILM_TASKS.md`, claim brand, day and slots in one row, push it (branch `claude/<topic>`, pull request into `codex/social-cloud-backup`, merge commit), then work. A claim older than 24 hours without a commit is free.
+2. Photo posts for SocialPerks and Sowld: `editor-kit/europe_photo_item.py` (`check`, `render`, look at every slide, `replace` or `add`). Good Message Studio: `gms_photo_item.py`. Real-footage Reels: `videokit3d/clipreel.py`. `python3 social-cloud-backup/content_review.py todo sp` (or `sin`, `gms`) lists what is still old.
+3. Before pushing run every test in an environment that has only pillow, numpy, certifi and ffmpeg: one failing test stops all accounts.
+4. Never publish by hand: GitHub Actions publishes from that branch. Never clone the whole repository (over 4 GB).
+
+**Things learned**
+- After every branch switch in a sparse clone `queue/` is empty and the 14-day photo rule passes without checking: bring back the `carousel.json` and `reel.json` files of the last and next two weeks first.
+- Open the primary source of every fact, not only the search summary: on 24 December two sentences had to be corrected that way.
+- Some Pexels photos answer 404 as `.jpeg` and exist as `.png`; the numbers next to a good photo are often the same shoot. Words never on a face, no third-party logo on a cover.
+
+**Numbers, 24 December 17:54 UTC** (`performance/OPTIMISATION.md`, rewritten every 4 hours): followers SocialPerks 1055, Good Message Studio 20, Sowld 13, unchanged since 22 December. Median likes, comments and shares per post: 0 on every account. Best: the SocialPerks Reel "I only had a salad" (12) and the Sowld Reel on the snake robot (6), both real footage. Nothing is viral yet.
+
+**Only the owner can do:** renew the Instagram logins with the `instagram_manage_insights` permission (without it no session can read views), and look at Settings, Account status, in the app for each account.
+
+---
+
 > Current owner instruction, 3 November 2026: read SOCIAL_MARKET_RULES.md and SOCIAL_CLOUD_RUNBOOK.md FIRST. The cloud is the sole standing publisher, also after Thursday. Chrome Claude is primary editor; Safari Claude is backup editor only. Each brand has its own audience and market calendar; GMS is English, women in Singapore AND Australia since 28 November 2026 (see the top of the GMS section in SOCIAL_MARKET_RULES.md: no Australia shipping claims until the shop ships there; vary the site photos), calendar Asia/Singapore. Older schedules and channel lists below are historical.
 
 # Social accounts: shared handoff (read this before touching any of them)
