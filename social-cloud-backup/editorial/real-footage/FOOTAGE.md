@@ -236,3 +236,9 @@ Used by Good Message Studio on 29 December slots 1 and 3, not again before 18 Ja
 41850 (friend in yellow makes a face at 6 s, x 0.86), 41851 (cuts the egg, 2 to 4 s), 41852 (the whole plate from 10.6 s), 41864 (vertical, egg close). Same woman with the pink stripes as 51120 to 51134: 51122 (phone, no face), 51123 (hands typing),
 51127 (white headphones, looks down from 9.5 s), 51128 (looks at her phone from 8.9 s), 51130 (red glasses, dances and smiles from 12.6 s; she moves from x 0.5 to 0.36 and back to 0.7). 1080p test only: the clip pages were not read. Free by the same
 test and still unused: 41848, 41813, 41865 (coffee machine, vertical), 51124 to 51126, 51129, 51134, 51391, 51399, 42717, 42723, 42724, 42726, 42727, 22732, 4812, 4814, 1544.
+
+Used by SocialPerks on 3 January slot 8 (home), not again before 18 January: 43011 (eggs broken in a dish), 43014 (mixer), 43018, 43020 (whisked egg), 43021 (bacon cut), 43025 (his face from 8.3 s; before that the apron's words
+fill the picture), 43032, 43019 (the same man in a bright kitchen, all `"grade": "bright"`), 2427, 2431, 2432, 2436 (table and pasta, `"clean"`). On 4 January slot 8 (reviews), not again before 19 January: two friends in a ramen
+bar, warm already (`"clean"`): 51258 (she looks at her phone, 3 to 5 s), 51251, 51240, 51239 (bowls, 3.5 s), 51244 (deadpan look, 0.5 s), 51237 (they share a dessert), 51242, 51246, 51243 (laughs, 4 to 6 s), 51249 (selfie); 2430 (a
+waiter's hand puts down a plate, 2.4 to 5 s). 1080p test only: the clip pages were not read. Free by the same test and still unused: 43017, 43022, 43026, 43028, 43031 (same kitchen), 51234, 51235, 51236, 51241, 51245, 51247, 51248,
+51250, 51253 to 51256 (same ramen bar), 51636 to 51643 (a couple's dinner by candlelight).

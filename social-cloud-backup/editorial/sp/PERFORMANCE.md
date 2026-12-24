@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE sp 2026-12-24 14:50 UTC (Reel con voce)
+
+Numbers: `performance/sp.json`, 24 December 12:40 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: all eight items of 23 December confirmed on Instagram.
+- Best Reel: "“I only had a salad.” Every group has one." (23 December, real footage), 12 likes, still the only post far above the median of 0.
+- Worst: "POV: you booked dinner at 7 in Barcelona." and "Nobody in Spain orders “the last drink”." (23 December), both at 0 likes and 0 comments after almost a day: no single worst. "Nobody eats until there's a photo." (24 December) is at 0 too, but was only a few hours old.
+- Likely cause, a guess and not a proof: the salad Reel is one sentence a friend says at a restaurant table, then that friend is caught out. The two at 0 explain a habit of a country.
+- The one thing changed: topic angle, back to what is said at the restaurant table (this morning's two were a home kitchen and a walk). Quoted hook, real footage (the owner's rule of 22 December wins over the paper brief), Andrew's voice stay; both run about 20 s.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“I could make this at home.” He couldn't." (3 January slot 8) and "“I read the reviews.” All four hundred." (4 January slot 8): 24 December to 2 January had no free slot. The second ends on a friend's tip beating 400 strangers, the brand's idea without naming it.
+
 ## OTTIMIZZAZIONE sp 2026-12-24 07:30 UTC (Reel con voce)
 
 Numbers: `performance/sp.json`, newest reading of 24 December. Likes and comments only; views, saves, shares and watch-through are not readable.

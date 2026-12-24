@@ -29937,5 +29937,57 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-29-4.json; cards you-are-not-alone-2, dwmyh-pink. Every slide and six frames of the short film looked at on 24 December 2026: whole message readable, few words, no text on the print.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 4
+  },
+  {
+    "id": "sp-2027-01-03-8",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 8,
+    "title": "“I could make this at home.” He couldn't.",
+    "folder": "queue/sp/2027-01-03/carousel-8",
+    "sha256": {
+      "carousel.json": "6380be610b1eb210e63bc9cf7aafa2bed423b6e141b69adf8e9ac3b73b23eb40",
+      "slide-01.jpg": "5c676a4144ed7a71a061f8fa2321dedf1accfb115aeed665896ce9eef601aee7",
+      "slide-02.jpg": "6a34271da955e5dbed4aa70835ea9f686be4ce409bfa8c70f6f056f8380bbaa2",
+      "slide-03.jpg": "12357a96a24ce0ec20e3a3db0bba338d274890aa51b75fa4d1735d531aae3f98",
+      "slide-04.jpg": "758fd3a3147a747de04cd108bd3fc2a93813f845f2cd37021aaf25d4d495ca5b",
+      "slide-05.jpg": "37483b26d00f0eff5d3bbfae363e6d14ff2ca494f23bd3c08f16e3e43eec9f1b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "904eb85661e50ff04acb7d140a21dca67c6897b2e41b4d94c32d0aadf7e6a456",
+      "reel.json": "d468490709b68e41ba28651dd5660444d339d93c910b39494f05c9059b8348fc",
+      "cover.jpg": "51246a10a98cbf56bbb4732c305550ceb406110ca9513023b8925833af635634"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 20.7 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-04-8",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 8,
+    "title": "“I read the reviews.” All four hundred.",
+    "folder": "queue/sp/2027-01-04/carousel-8",
+    "sha256": {
+      "carousel.json": "6be2a295d254f433c8a626ebadb7d487b388a07b13c9b25aaff836ea46c6d5aa",
+      "slide-01.jpg": "cbbf81d86cb04bce1831662657a8e2db2f28b51e08b2587e8552255ce0a341a4",
+      "slide-02.jpg": "6851c3d5668ffdf2ec545c21250bb3a73a2f35b2d7d596ef103ce48b058d67a6",
+      "slide-03.jpg": "0fd6edf4910e1e6be9001a802756c28c57ad513375fb099bc183b011460765b7",
+      "slide-04.jpg": "b3ccc70889e6eb6e7dab74fd8225bdec5dce8e131641627a975e85acfde93c8a",
+      "slide-05.jpg": "c8add99801d3b87621568b2ff2d97c671ad953e9470167f8a89f18517db308f1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "efbde51e8326305248baf7a72e1aae6221adca92baff9408d2a3980e3a84cb3d",
+      "reel.json": "0370ad11e81d78cc20268a7dae6d8a68e81a5f264bafd4d65954586d57552ae3",
+      "cover.jpg": "1f3f45c3916cff7893758892630dab14f9f9d9a4e897eed64b0631d0f2010f97"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 19.8 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   }
 ]

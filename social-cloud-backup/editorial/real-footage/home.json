@@ -1,0 +1,252 @@
+{
+ "brand": "sp",
+ "title": "“I could make this at home.” He couldn't.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "grade": "clean",
+ "hook": {
+  "text": "“I could make|this at home.”",
+  "to": "say:1+1.2",
+  "y": 0.08,
+  "size": 116
+ },
+ "texts": [
+  {
+   "text": "He couldn't.",
+   "at": "say:1+1.2",
+   "to": "say:2",
+   "y": 0.7,
+   "size": 108
+  },
+  {
+   "text": "Send this to your home chef.",
+   "at": "say:9",
+   "to": 99,
+   "y": 0.64,
+   "size": 104
+  }
+ ],
+ "say": [
+  {
+   "text": "I could make this at home. He couldn't.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "It's just eggs and bacon.",
+   "pause": 0.3,
+   "caps": [
+    "“It's just eggs",
+    "and bacon.”"
+   ]
+  },
+  {
+   "text": "First, he buys a machine. He'll use it once.",
+   "pause": 0.3,
+   "caps": [
+    "First, he buys|a machine.",
+    "He'll use it once."
+   ]
+  },
+  {
+   "text": "The recipe says twenty minutes. That was two hours ago.",
+   "pause": 0.3,
+   "caps": [
+    "The recipe says|20 minutes.",
+    "That was|two hours ago."
+   ]
+  },
+  {
+   "text": "It's supposed to be pasta. It's soup.",
+   "pause": 0.3,
+   "caps": [
+    "It's supposed|to be pasta.",
+    "It's soup."
+   ]
+  },
+  {
+   "text": "Friday. Same restaurant. Same order.",
+   "pause": 0.3,
+   "caps": [
+    "Friday.",
+    "Same restaurant.",
+    "Same order."
+   ]
+  },
+  {
+   "text": "And he says it again.",
+   "pause": 0.3,
+   "caps": [
+    "And he says it again."
+   ]
+  },
+  {
+   "text": "You know, I could make this at home.",
+   "pause": 0.3,
+   "caps": [
+    "“You know,",
+    "I could make|this at home.”"
+   ]
+  },
+  {
+   "text": "Send this to your home chef.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m2431.mp4",
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:1+1.2",
+   "clip": "m43025.mp4",
+   "crop": [
+    380,
+    0,
+    607,
+    1080
+   ],
+   "from": 8.3,
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43011.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 4.0,
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:2+0.75",
+   "clip": "m43021.mp4",
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.5,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43014.mp4",
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.0,
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43018.mp4",
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "from": 7.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+2.1",
+   "clip": "m43032.mp4",
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "from": 4.0,
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43020.mp4",
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m2427.mp4",
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.0,
+   "punch": 0.05
+  },
+  {
+   "at": "say:6+1.75",
+   "clip": "m2432.mp4",
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m2436.mp4",
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.0
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m43019.mp4",
+   "crop": [
+    720,
+    0,
+    607,
+    1080
+   ],
+   "from": 8.6,
+   "grade": "bright",
+   "punch": 0.05
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 71,
+  "gain": 0.36
+ }
+}
