@@ -1,0 +1,220 @@
+{
+ "brand": "sp",
+ "title": "“I hope there's enough.” He cooked for thirty.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "grade": "warm",
+ "hook": {
+  "text": "“I hope|there's enough.”",
+  "to": "say:2",
+  "y": 0.05,
+  "size": 112
+ },
+ "texts": [
+  {
+   "text": "He cooked for thirty.",
+   "at": 0,
+   "to": "say:2",
+   "y": 0.66,
+   "size": 88
+  },
+  {
+   "text": "Send this to whoever's cooking tonight.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.64,
+   "size": 100
+  }
+ ],
+ "say": [
+  {
+   "text": "I hope there's enough. He cooked for thirty.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "There are four of us.",
+   "pause": 0.3,
+   "caps": [
+    "There are|four of us."
+   ]
+  },
+  {
+   "text": "This is the starter. So is this.",
+   "pause": 0.3,
+   "caps": [
+    "This is the starter.",
+    "So is this."
+   ]
+  },
+  {
+   "text": "This is the main course.",
+   "pause": 0.15,
+   "caps": [
+    "This is the main course."
+   ]
+  },
+  {
+   "text": "And this is the other main course.",
+   "pause": 0.3,
+   "caps": [
+    "And this is the|other main course."
+   ]
+  },
+  {
+   "text": "You've eaten nothing! You can't breathe.",
+   "pause": 0.3,
+   "caps": [
+    "“You've eaten nothing!”",
+    "You can't breathe."
+   ]
+  },
+  {
+   "text": "And then comes dessert.",
+   "pause": 0.3,
+   "caps": [
+    "And then|comes dessert."
+   ]
+  },
+  {
+   "text": "Send this to whoever's cooking tonight.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43013.mp4",
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.4
+  },
+  {
+   "at": "say:1+1.35",
+   "clip": "m43023.mp4",
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.0,
+   "punch": 0.05
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42144.mp4",
+   "stack": [
+    [
+     0,
+     130,
+     960,
+     853
+    ],
+    [
+     960,
+     130,
+     960,
+     853
+    ]
+   ],
+   "from": 2.6
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m2444.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+1.25",
+   "clip": "m2445.mp4",
+   "crop": [
+    650,
+    0,
+    607,
+    1080
+   ],
+   "from": 1,
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m2439.mp4",
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "from": 8.0,
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4386.mp4",
+   "crop": [
+    720,
+    20,
+    467,
+    830
+   ],
+   "from": 4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42157.mp4",
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m42150.mp4",
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.3,
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43024.mp4",
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "from": 21.5
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 57,
+  "gain": 0.36
+ }
+}

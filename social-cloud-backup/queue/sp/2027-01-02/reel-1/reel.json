@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "title": "“I know a place.” We've walked for an hour.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.97,
+  "caption": "“I know a place.” We've walked for an hour.\n\nNobody has ever found the place. Everybody remembers the bar you found instead.\n\nWho is the human map in your group?\n\n#friends #goingout #barlife #foodie #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 4670, 4657, 3428, 3429, 3432, 4296, 4640, 4689"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 4670, 4657, 3428, 3429, 3432, 4296, 4640, 4689",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

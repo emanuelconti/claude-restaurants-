@@ -29410,5 +29410,57 @@
     },
     "qa": "Every slide looked at on a contact sheet, 24 December 2026: real photos, words readable on a phone, titles clear of the faces.",
     "market_timezone": "Europe/Paris"
+  },
+  {
+    "id": "sp-2026-12-24-2",
+    "brand": "sp",
+    "date": "2026-12-24",
+    "slot": 2,
+    "title": "“I hope there's enough.” He cooked for thirty.",
+    "folder": "queue/sp/2026-12-24/carousel-2",
+    "sha256": {
+      "carousel.json": "efbe6d2614876bd905446fa62733dbb87bc43597257785f18018ed3d49215539",
+      "slide-01.jpg": "bedf899505fc85c9db340bd315ef7915e28798ddb087c9ed23a4420eb5030949",
+      "slide-02.jpg": "4dd3a0ddd24d44e979abeeffb673dd03aa847986a78d3ac78d4d1ac5a49d3013",
+      "slide-03.jpg": "6a8d298f10a45a988d1cb141f3bc54452cd5471aa0e7161a4e2e0e4bb8253f80",
+      "slide-04.jpg": "456ecf4866c0e02e0b8f937f298603c163e999e94c1530ad9c2b73bbe9651361",
+      "slide-05.jpg": "049acf2d72ee082eeb9422961e716a54e9616dc34d95a0981da9c41b3c308a79"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "ea808b630343faf57c39191aa16e5d5812340ee91496fc4eee902d1d1096185a",
+      "reel.json": "f473fef5630a53181e25d516b469480e807293091c12be1d81cb8fad9fc9a4b6",
+      "cover.jpg": "de96f394727c9daac8fbfee32b7d689289a3eeeca35107366c243b2ad84dab08"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.4 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-02-1",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 1,
+    "title": "“I know a place.” We've walked for an hour.",
+    "folder": "queue/sp/2027-01-02/carousel-1",
+    "sha256": {
+      "carousel.json": "e2bea25c4523031addd83c7a9511af548f34a41bb35c082abdd6c19966f2dd58",
+      "slide-01.jpg": "06afa6c041b77abf662668b67df480656803f9b40ed174ff08459112aa54ec4b",
+      "slide-02.jpg": "09e4ae9c5fdafd8cb21d90960863686cc12365ffcade106cb8ad3a10c25108a4",
+      "slide-03.jpg": "79edba613ea2f335a9746dbe18054d7d1b7150af75f8a06667e2d4916aaf38fa",
+      "slide-04.jpg": "f3d9905742545542a73e792de63a0f3164a5739a843251905ba97be7f236a066",
+      "slide-05.jpg": "726c194b29a87ae5b1794367d081d0a480e4896ec4622e4f091777d10014d28b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "86f15d9e09e8dbcfb09c158473508ccb69060ab5c75d2e4a8fbc66408b03f1ee",
+      "reel.json": "75167f0ae19576ee647d6333e97e528dfa8e24ec62650613811ec8e100cf3520",
+      "cover.jpg": "a347c81e8db7a1526e3942c41924f85b766d003e5b5e155947525e6479495288"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.0 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
   }
 ]

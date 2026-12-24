@@ -1,0 +1,192 @@
+{
+ "brand": "sp",
+ "title": "“I know a place.” We've walked for an hour.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "grade": "clean",
+ "hook": {
+  "text": "“I know a place.”",
+  "to": "say:2",
+  "y": 0.55,
+  "size": 116
+ },
+ "texts": [
+  {
+   "text": "We've walked|for an hour.",
+   "at": 0,
+   "to": "say:2",
+   "y": 0.73,
+   "size": 88
+  },
+  {
+   "text": "Send this to your human map.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.66,
+   "size": 108
+  }
+ ],
+ "say": [
+  {
+   "text": "I know a place. We've walked for an hour.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "It's just around the corner. That was three corners ago.",
+   "pause": 0.3,
+   "caps": [
+    "“It's just around|the corner.”",
+    "That was|three corners ago."
+   ]
+  },
+  {
+   "text": "Two more minutes. It's dark now.",
+   "pause": 0.3,
+   "caps": [
+    "“Two more minutes.”",
+    "It's dark now."
+   ]
+  },
+  {
+   "text": "We arrive. It closed in 2019.",
+   "pause": 0.3,
+   "caps": [
+    "We arrive.",
+    "It closed in 2019."
+   ]
+  },
+  {
+   "text": "So we sit in the first bar we see.",
+   "pause": 0.3,
+   "caps": [
+    "So we sit in the|first bar we see."
+   ]
+  },
+  {
+   "text": "Best night of the year.",
+   "pause": 0.3,
+   "caps": [
+    "Best night|of the year."
+   ],
+   "y": 0.79
+  },
+  {
+   "text": "Send this to your human map.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4670.mp4",
+   "crop": [
+    880,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.2
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4657.mp4",
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.6,
+   "punch": 0.05
+  },
+  {
+   "at": "say:2+1.5",
+   "clip": "m3428.mp4",
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.5
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4670.mp4",
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "from": 9.8,
+   "punch": 0.05
+  },
+  {
+   "at": "say:3+1.15",
+   "clip": "m3429.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m3432.mp4",
+   "crop": [
+    1040,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4296.mp4",
+   "crop": [
+    1200,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.5
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m4640.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.6,
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m4689.mp4",
+   "crop": [
+    650,
+    0,
+    607,
+    1080
+   ],
+   "from": 13.0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 63,
+  "gain": 0.36
+ }
+}
