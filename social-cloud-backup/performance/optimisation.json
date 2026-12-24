@@ -1,14 +1,14 @@
 {
- "written": "2026-12-24T03:44:10+00:00",
+ "written": "2026-12-24T04:36:02+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 26,
+    "posts": 27,
     "total": 4,
-    "median": 0.0,
-    "at_zero": 23,
+    "median": 0,
+    "at_zero": 24,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -57,6 +57,13 @@
       "posts": 2,
       "median": 1.0,
       "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "3",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
       "few_posts": true
      },
      {
@@ -95,6 +102,13 @@
       "median": 0.0,
       "best": 1,
       "few_posts": false
+     },
+     {
+      "name": "bold",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      },
      {
       "name": "list",
@@ -156,8 +170,8 @@
      },
      {
       "name": "12",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -283,24 +297,24 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 26,
-    "total": 40,
-    "median": 0.0,
+    "posts": 27,
+    "total": 47,
+    "median": 0,
     "at_zero": 16,
     "best": [
+     {
+      "title": "How to write a Christmas card she'll keep",
+      "score": 10,
+      "url": "https://www.youtube.com/shorts/D31hRlUvwmk",
+      "id": "gms-2026-12-16-2",
+      "format": null,
+      "layout": "other"
+     },
      {
       "title": "Five texts for the friend who's quiet this December",
       "score": 9,
       "url": "https://www.youtube.com/shorts/SoBc7PX3dbA",
       "id": "gms-2026-12-18-2",
-      "format": null,
-      "layout": "other"
-     },
-     {
-      "title": "How to write a Christmas card she'll keep",
-      "score": 8,
-      "url": "https://www.youtube.com/shorts/D31hRlUvwmk",
-      "id": "gms-2026-12-16-2",
       "format": null,
       "layout": "other"
      },
@@ -316,9 +330,9 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 16,
-      "median": 0.0,
-      "best": 9,
+      "posts": 17,
+      "median": 0,
+      "best": 10,
       "few_posts": false
      },
      {
@@ -330,6 +344,13 @@
      }
     ],
     "format": [
+     {
+      "name": "3",
+      "posts": 1,
+      "median": 5,
+      "best": 5,
+      "few_posts": true
+     },
      {
       "name": "6",
       "posts": 2,
@@ -354,6 +375,13 @@
     ],
     "layout": [
      {
+      "name": "bold",
+      "posts": 1,
+      "median": 5,
+      "best": 5,
+      "few_posts": true
+     },
+     {
       "name": "list",
       "posts": 2,
       "median": 1.5,
@@ -371,7 +399,7 @@
       "name": "other",
       "posts": 14,
       "median": 0.0,
-      "best": 9,
+      "best": 10,
       "few_posts": false
      },
      {
@@ -393,8 +421,8 @@
      {
       "name": "15",
       "posts": 2,
-      "median": 4.0,
-      "best": 8,
+      "median": 5.0,
+      "best": 10,
       "few_posts": true
      },
      {
@@ -402,6 +430,13 @@
       "posts": 1,
       "median": 3,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 2,
+      "median": 2.5,
+      "best": 5,
       "few_posts": true
      },
      {
@@ -443,13 +478,6 @@
       "name": "11",
       "posts": 2,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "12",
-      "posts": 1,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },

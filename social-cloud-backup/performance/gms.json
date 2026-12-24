@@ -1,13 +1,38 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 326,
-  "insights_error": "GET 17954137791361851/insights: (#10) Application does not have permission for this action",
+  "media_count": 331,
+  "insights_error": "GET 18129929542912139/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Big party or small table? Pick one.",
+          "stamp": "2026-12-24T04:35:53+0000",
+          "url": "https://www.facebook.com/reel/4626280460961135/"
+        },
+        {
+          "title": "3 signs you're the group's mum",
+          "stamp": "2026-12-24T03:43:58+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1484130087208119"
+        },
+        {
+          "title": "You've been doing Christmas toasts wrong.",
+          "stamp": "2026-12-24T02:51:34+0000",
+          "url": "https://www.facebook.com/reel/1955435982286625/"
+        },
+        {
+          "title": "What to text a friend on Christmas Eve",
+          "stamp": "2026-12-24T01:45:48+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1484052923882502"
+        },
+        {
+          "title": "Unpopular opinion: the card beats the gift.",
+          "stamp": "2026-12-24T00:52:26+0000",
+          "url": "https://www.facebook.com/reel/4552109248267412/"
+        },
         {
           "title": "Unpopular opinion: memes are love letters.",
           "stamp": "2026-12-23T14:29:45+0000",
@@ -107,37 +132,57 @@
           "title": "3 questions to ask a friend before the year ends",
           "stamp": "2026-12-21T00:44:37+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1480937624194032"
-        },
-        {
-          "title": "A text for a friend spending Christmas alone",
-          "stamp": "2026-12-20T07:20:07+0000",
-          "url": "https://www.facebook.com/reel/1164932076519716/"
-        },
-        {
-          "title": "How to make a friend feel remembered at Christmas",
-          "stamp": "2026-12-20T02:21:55+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1480017617619366"
-        },
-        {
-          "title": "What to write when you don't know what to say",
-          "stamp": "2026-12-19T05:06:47+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1479126217708506"
-        },
-        {
-          "title": "Your friend always hosts? Do this.",
-          "stamp": "2026-12-19T01:41:22+0000",
-          "url": "https://www.facebook.com/reel/1158788456999475/"
-        },
-        {
-          "title": "Five texts for the friend who's quiet this December",
-          "stamp": "2026-12-18T05:08:09+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1478091597811968"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Big party or small table? Pick one. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-24T04:35:45Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/nyC2lVfxK1s"
+        },
+        {
+          "title": "3 signs you're the group's mum | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-24T03:43:59Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/jiHHX4d54Fc"
+        },
+        {
+          "title": "You've been doing Christmas toasts wrong. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-24T02:51:36Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/V9t9ezoGHi0"
+        },
+        {
+          "title": "What to text a friend on Christmas Eve | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-24T01:45:46Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/I9t1DU3y9k4"
+        },
+        {
+          "title": "Unpopular opinion: the card beats the gift. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-24T00:52:27Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/abVePraeFlg"
+        },
         {
           "title": "Voice note or long text? No middle. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T06:04:07Z",
@@ -160,7 +205,7 @@
           "title": "Green flags in a best friend | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T04:32:27Z",
           "visibility": "public",
-          "views": "4",
+          "views": "5",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/C74RxagtfZ8"
@@ -322,7 +367,7 @@
           "title": "How to write a Christmas card she'll keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-16T07:37:27Z",
           "visibility": "public",
-          "views": "8",
+          "views": "10",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/D31hRlUvwmk"
@@ -362,51 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/ySNmloSP7AA"
-        },
-        {
-          "title": "The two-minute rule for heavy days | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-13T01:27:22Z",
-          "visibility": "public",
-          "views": "1",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/BOPrz5-bO30"
-        },
-        {
-          "title": "Wear the words a friend needs | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-12T12:36:41Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/Ig_HVzO3O88"
-        },
-        {
-          "title": "Stop apologising for these | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-11T15:47:23Z",
-          "visibility": "public",
-          "views": "1",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/DaCLVoMTfRY"
-        },
-        {
-          "title": "Texts that bring a friend back | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-11T15:06:23Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/YVyo-czNUvk"
-        },
-        {
-          "title": "Leave a little room in your evening | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-08T12:39:01Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/wUZo0C4wftI"
         }
       ]
     },
@@ -640,6 +640,71 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Big party or small table? Pick one.",
+      "stamp": "2026-12-24T12:35:10+08:00",
+      "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhUWzt-BBgD/"
+    },
+    {
+      "title": "3 signs you're the group's mum",
+      "stamp": "2026-12-24T11:42:49+08:00",
+      "local_hour": 11,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhUQ1_TkSRP/"
+    },
+    {
+      "title": "You've been doing Christmas toasts wrong.",
+      "stamp": "2026-12-24T10:50:53+08:00",
+      "local_hour": 10,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhUK3JWBkMG/"
+    },
+    {
+      "title": "What to text a friend on Christmas Eve",
+      "stamp": "2026-12-24T09:45:17+08:00",
+      "local_hour": 9,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhUDZb9j9ux/"
+    },
+    {
+      "title": "Unpopular opinion: the card beats the gift.",
+      "stamp": "2026-12-24T08:51:02+08:00",
+      "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhT9JvaBbhL/"
+    },
     {
       "title": "Unpopular opinion: memes are love letters.",
       "stamp": "2026-12-23T21:50:44+08:00",
@@ -1224,81 +1289,16 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgmlRGeBjE4/"
-    },
-    {
-      "title": "Sunday texts that make a friend's week",
-      "stamp": "2026-12-06T12:18:03+08:00",
-      "local_hour": 12,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgl-h53O5CJ/"
-    },
-    {
-      "title": "Thoughtful gifts to say thank you to a friend",
-      "stamp": "2026-12-05T21:27:47+08:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgkYpZgxBXj/"
-    },
-    {
-      "title": "Weekend brunch ideas with your girls",
-      "stamp": "2026-12-05T18:06:12+08:00",
-      "local_hour": 18,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgkBlKiBRmy/"
-    },
-    {
-      "title": "Saturday morning texts to send your best friend",
-      "stamp": "2026-12-05T13:17:15+08:00",
-      "local_hour": 13,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgjggq0T-EV/"
-    },
-    {
-      "title": "Friday lunch with your work friends",
-      "stamp": "2026-12-04T20:47:43+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DghvRLiBjzb/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-24",
-  "taken_at": "2026-12-24T00:13:06+00:00",
+  "taken_at": "2026-12-24T04:36:02+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 9,
@@ -1312,8 +1312,8 @@
     },
     {
       "local_hour": 11,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 12,
