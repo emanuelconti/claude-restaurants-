@@ -1,33 +1,57 @@
 {
-  "title": "On 2 January, a robot missed the Moon.",
+  "title": "Spy on a space robot: 5 free pages",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "On 2 January, a robot missed the Moon.\n\nThe Soviet team wanted to crash into the Moon. A timing error sent the probe past it, and it became the first machine ever to orbit the Sun.\n\nThey renamed it “Dream”. That is how you handle a failed test.\n\nWhat went wrong for you, and turned out better?\n\nSource: NASA, Luna 1.\n\n#onthisday #space #moon #engineering #robotics",
+  "caption": "Spy on a space robot: 5 free pages\n\nNo app, no account, no money. Type these names into any search engine:\n\nMars 2020 raw images. Perseverance location map. DSN Now. Where are Voyager 1 and 2 now. NASA's Eyes.\n\nTell us what you saw.\n\nSources: NASA; NASA/JPL.\n\n#space #nasa #mars #voyager #robots",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/iss060e008815/iss060e008815~large.jpg#crop=0.28,0,0.72,0.75",
-    "https://images-assets.nasa.gov/image/iss074e0431854/iss074e0431854~large.jpg#crop=0.2,0.2,0.8,0.8",
-    "https://images-assets.nasa.gov/image/iss072e364168/iss072e364168~large.jpg#crop=0.3,0,0.85,1",
-    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~large.jpg",
-    "https://images-assets.nasa.gov/image/PIA18142/PIA18142~orig.jpg#crop=0,0,1,0.92"
+    "https://images-assets.nasa.gov/image/PIA25136/PIA25136~large.jpg#crop=0.2,0,0.8,1",
+    "https://images-assets.nasa.gov/image/PIA26479/PIA26479~large.jpg#crop=0.4,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA26402/PIA26402~large.jpg#crop=0.1,0,0.843,1",
+    "https://images-assets.nasa.gov/image/PIA24163/PIA24163~large.jpg#crop=0.2,0,0.8,1",
+    "https://images-assets.nasa.gov/image/PIA14111/PIA14111~orig.jpg#crop=0.2,0,0.8,1",
+    "https://images-assets.nasa.gov/image/PIA10969/PIA10969~orig.jpg#crop=0.05,0,0.85,1",
+    "https://images-assets.nasa.gov/image/PIA25137/PIA25137~large.jpg#crop=0.2,0,0.8,1"
   ],
-  "photo_credits": "NASA; NASA/SDO: iss060e008815, iss074e0431854, iss072e364168, e000790, PIA18142 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 2,
-  "format": 12,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
   "box": "white",
   "points": [
-    "1959. Luna 1 aimed for a direct hit.",
-    "It missed by about 6,000 km.",
-    "So it went around the Sun. It's still there."
+    [
+      "Perseverance's newest photos.",
+      "Straight from Mars. You can vote for the best one."
+    ],
+    [
+      "The rover's map.",
+      "Every dot is where a drive ended."
+    ],
+    [
+      "DSN Now.",
+      "Who is talking to Earth, updated every five seconds."
+    ],
+    [
+      "Voyager's distance counter.",
+      "Both probes, counted live."
+    ],
+    [
+      "NASA's Eyes.",
+      "The solar system in 3D, in your browser."
+    ]
   ],
+  "gives": "Can follow working space robots tonight on five free NASA pages, and knows what to type to find them.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA, Luna 1"
+    "NASA",
+    "NASA/JPL"
   ]
 }

@@ -1,33 +1,58 @@
 {
-  "title": "On Mars, snowflakes are cubes.",
+  "title": "5 weather reports from other worlds",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "On Mars, snowflakes are cubes.\n\nIt only falls in the coldest places, at the poles, at night, under clouds. Our robots would not survive there, so scientists worked out the shape from the way dry ice freezes.\n\nThe white in these pictures is real Martian frost and ice, seen from orbit.\n\nSource: NASA/JPL, Winter Wonderland on Mars, 2022.\n\n#mars #snow #nasa #space #robotics",
+  "caption": "5 weather reports from other worlds\n\nEvery one of these reports came from a robot. Nobody has ever stood in this weather.\n\nOn the cover, a hurricane at Saturn's north pole. Its colours and those of Venus are added. On the last slide, one of ours, seen from the space station.\n\nWhere would you take an umbrella?\n\nSources: NASA; BIRA-IASB; UPC.\n\n#space #planets #nasa #weather #robots",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA26517/PIA26517~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA17636/PIA17636~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA18832/PIA18832~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA22870/PIA22870~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA22349/PIA22349~orig.jpg"
+    "https://images-assets.nasa.gov/image/PIA14944/PIA14944~orig.jpg#crop=0.1,0,0.9,1",
+    "https://images-assets.nasa.gov/image/PIA22463/PIA22463~orig.jpg#crop=0.35,0,0.85,1",
+    "https://images-assets.nasa.gov/image/PIA00124/PIA00124~orig.jpg#crop=0.2,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA21615/PIA21615~orig.jpg#crop=0.12,0,0.879,1",
+    "https://images-assets.nasa.gov/image/PIA02210/PIA02210~orig.jpg#crop=0.1,0,0.9,1",
+    "https://images-assets.nasa.gov/image/PIA01384/PIA01384~large.jpg#crop=0.32,0,0.995,1",
+    "https://images-assets.nasa.gov/image/iss056e150297/iss056e150297~large.jpg#crop=0.15,0,0.6,1"
   ],
-  "photo_credits": "NASA/JPL-Caltech/University of Arizona: PIA26517, PIA17636, PIA18832, PIA22870, PIA22349 (NASA media, public domain)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 3,
-  "format": 12,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "They're dry ice, not water.",
-    "Smaller than the width of a hair.",
-    "No camera has ever filmed one falling."
+    [
+      "Mars: cube-shaped snow.",
+      "Dry ice, each cube thinner than a hair."
+    ],
+    [
+      "Venus: acid rain that never lands.",
+      "It evaporates about 30 km up. The ground is at 467 °C."
+    ],
+    [
+      "Titan: showers of methane.",
+      "They fill rivers, lakes and seas. Minus 179 °C."
+    ],
+    [
+      "Neptune: winds over 2,000 km/h.",
+      "Earth's strongest: about 400."
+    ],
+    [
+      "Jupiter: a storm as wide as Earth.",
+      "Blowing for at least 190 years."
+    ]
   ],
+  "gives": "Knows five real weather facts from Mars, Venus, Titan, Neptune and Jupiter that make our rain look kind.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA/JPL, Winter Wonderland on Mars, 2022"
+    "NASA",
+    "BIRA-IASB",
+    "UPC"
   ]
 }

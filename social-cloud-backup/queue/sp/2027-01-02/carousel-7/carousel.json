@@ -1,31 +1,54 @@
 {
-  "title": "Quedan 4 días para Reyes. ¿Tu local vende regalos?",
+  "title": "5 regalos de Reyes que nadie devuelve",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Quedan 4 días para Reyes. ¿Tu local vende regalos?\n\nEl 6 de enero se abren regalos en toda España. Uno puede ser una cena en tu casa.\n\nEl cliente la compra desde el móvil, el amigo tira del lazo con el nombre de tu local y tú ya has cobrado.\n\nNos quedamos el 10 % de los regalos que vendas. Nada más.\n\n#reyesmagos #hosteleria #restaurantes #madrid #socialperks",
+  "caption": "5 regalos de Reyes que nadie devuelve\n\nQuedan cuatro días para Reyes y las tiendas ya dan miedo.\n\nNinguno de estos cinco lleva ticket regalo. El primero se compra desde el sofá: pregunta en tu restaurante de siempre si venden cenas para regalar.\n\n¿Qué es lo mejor que te han regalado sin caja?\n\n#reyesmagos #regalos #ideasregalo #enero #socialperks",
   "photo_sources": [
-    "editorial/sources/2026-12-gifts/es-rest-closed.jpg#crop=0.0425,0,0.9575,0.643",
-    "https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=1600&q=85",
-    "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600&q=85#crop=0.471,0,1,1",
-    "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=1600&q=85#crop=0.1,0,0.6333,1",
-    "editorial/sources/2026-12-gifts/es-rest-open.jpg#crop=0.0425,0.038,0.9575,0.681"
+    "https://images.pexels.com/photos/6074028/pexels-photo-6074028.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/19721743/pexels-photo-19721743.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/1154089/pexels-photo-1154089.jpeg?auto=compress&w=1600#crop=0.24,0,0.773,1",
+    "https://images.pexels.com/photos/3832028/pexels-photo-3832028.jpeg?auto=compress&w=1600#crop=0,0.14,1,0.973",
+    "https://images.pexels.com/photos/6034398/pexels-photo-6034398.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/34941860/pexels-photo-34941860.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/6533978/pexels-photo-6533978.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 7,
-  "format": 14,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "bare",
   "points": [
-    "1. Elige el regalo y el precio.",
-    "2. Pon el QR en la barra.",
-    "3. Te pagan a ti. Hoy."
+    [
+      "Una cena con fecha puesta.",
+      "«Cuando quieras» acaba en nunca."
+    ],
+    [
+      "Arreglarle la bici.",
+      "O la lámpara. Eso que lleva meses roto."
+    ],
+    [
+      "Tu libro, con tus notas.",
+      "El que has subrayado tú."
+    ],
+    [
+      "Una mañana sin hijos.",
+      "Te los llevas tú al bosque."
+    ],
+    [
+      "El plato de su madre.",
+      "Hecho por ti. Pide la receta en secreto."
+    ]
   ],
+  "gives": "Has five last minute presents that need no shop, and knows how to make each one work.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

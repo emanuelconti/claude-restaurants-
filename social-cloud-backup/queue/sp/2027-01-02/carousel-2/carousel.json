@@ -1,31 +1,57 @@
 {
-  "title": "3 frases que todo camarero ha oído hoy.",
+  "title": "5 museos gratis mañana en Barcelona",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "3 frases que todo camarero ha oído hoy.\n\nSon las cuatro y cuarto, la plancha está fría y entra alguien con una sonrisa: «solo picar algo».\n\nNo somos inocentes. La de «somos cuatro, bueno, siete» la hemos dicho todos.\n\nHoy, al pedir la cuenta, di «gracias» mirando a los ojos. Y cuéntanos la mejor que has oído.\n\n#camareros #hosteleria #bares #restaurantes #socialperks",
+  "caption": "5 museos gratis mañana en Barcelona\n\nMañana es el primer domingo del mes y estos cinco no cobran entrada.\n\nHorarios mirados en sus webs en diciembre: dales un vistazo antes de salir. El Picasso también es gratis, pero solo con reserva.\n\n¿Con cuál empiezas?\n\nFuentes: webs de los cinco museos; Ajuntament de Barcelona.\n\n#barcelona #museos #gratis #planesbarcelona #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/36799163/pexels-photo-36799163.jpeg?auto=compress&w=1600#crop=0.2,0,0.85,1",
-    "https://images.pexels.com/photos/1398266/pexels-photo-1398266.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/3951672/pexels-photo-3951672.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5332487/pexels-photo-5332487.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/4921156/pexels-photo-4921156.jpeg?auto=compress&w=1600"
+    "https://images.pexels.com/photos/18803552/pexels-photo-18803552.jpeg?auto=compress&w=1600#crop=0.175,0,0.775,1",
+    "https://images.pexels.com/photos/14513878/pexels-photo-14513878.jpeg?auto=compress&w=1600#crop=0.1,0,0.7,1",
+    "https://images.pexels.com/photos/12663741/pexels-photo-12663741.jpeg?auto=compress&w=1600#crop=0,0,1,0.9375",
+    "https://images.pexels.com/photos/17345893/pexels-photo-17345893.jpeg?auto=compress&w=1600#crop=0.2,0,0.8,1",
+    "https://images.pexels.com/photos/10936417/pexels-photo-10936417.jpeg?auto=compress&w=1600#crop=0.2,0,0.84,1",
+    "https://images.pexels.com/photos/2726724/pexels-photo-2726724.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/26424659/pexels-photo-26424659.jpeg?auto=compress&w=1600#crop=0.467,0,1,1"
   ],
-  "photo_credits": "Pexels, photos 36799163, 1398266, 3951672, 5332487, 4921156 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 2,
-  "format": 14,
+  "format": 15,
   "layout": "native",
   "box": "white",
   "points": [
-    "«¿La cocina sigue abierta?»",
-    "«Somos cuatro. Bueno, siete.»",
-    "«¿Nos cobras por separado?»"
+    [
+      "MNAC, de 10 a 15.",
+      "Pinturas de hace 900 años, en un palacio de Montjuïc."
+    ],
+    [
+      "El Born, de 10 a 19.",
+      "Las calles de 1700, bajo un mercado de hierro."
+    ],
+    [
+      "Pavelló Mies, de 10 a 18.",
+      "Mármol, agua y silencio. Sin reserva."
+    ],
+    [
+      "MUHBA Plaça del Rei, de 10 a 20.",
+      "La Barcelona romana está debajo del Gòtic."
+    ],
+    [
+      "Ciències Naturals, de 10 a 20.",
+      "Fósiles y animales. El plan si hay niños."
+    ]
   ],
-  "sources": []
+  "gives": "Knows five Barcelona museums that are free tomorrow, with the opening hours of each one.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "webs de los cinco museos",
+    "Ajuntament de Barcelona"
+  ]
 }

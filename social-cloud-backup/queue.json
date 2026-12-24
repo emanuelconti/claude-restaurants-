@@ -28197,17 +28197,19 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 7,
-    "title": "Quedan 4 días para Reyes. ¿Tu local vende regalos?",
+    "title": "5 regalos de Reyes que nadie devuelve",
     "folder": "queue/sp/2027-01-02/carousel-7",
     "sha256": {
-      "carousel.json": "61372f3bdf545b7b80c5f2e4e36da4f30111d25f9e0124d889a16a3e84f796a6",
-      "slide-01.jpg": "c2641ef90775c2f79c01337f08b7c90d2fbd78ccddefd86be91de9018e872420",
-      "slide-02.jpg": "cbf96391b39313a71488727606438f51aeaf9fecc82ee89f8f43c721fdbf93d3",
-      "slide-03.jpg": "137147db9bb525e443bf55e94f31585891dc2f7b0da67ae61db4d47638fa303a",
-      "slide-04.jpg": "f98967b828e0a86cd0006cf2ac6a2b5ec9d6e7a990c988b989e3aadb2b07c5ba",
-      "slide-05.jpg": "772b1b5e4869cb255fcec7427c1496f95714c5cc12f70de7a6d7531f0e597f49"
+      "carousel.json": "78ce1a1367c76e5103d77520d5806447944016516a2c9027dfdbe19f26fd3f70",
+      "slide-01.jpg": "20fec9b2ea6f68a05a14909f10ee9e8b5f3b538d3107fc05bdf41233af4aed31",
+      "slide-02.jpg": "b604a803651ba96debb45e6beb52c98a47de1f3359f76849a0e0d7fa1bafc3e9",
+      "slide-03.jpg": "13305f1ab40814dff92893a6100be004892dee64a7ab9b130e4c4071c00e1ade",
+      "slide-04.jpg": "6ea0f64277e0bab799323ccd1701c49cfa3ba5532fdf645850115fb997a347ee",
+      "slide-05.jpg": "d8bb702d2370735dadf163ae0cd14049bab0ac8ce78af1738b68b15402b8246c",
+      "slide-06.jpg": "de808460289d5164c5c6a7d529f298b65af5d5018ff6c63842c39009c5fc6926",
+      "slide-07.jpg": "d8dc31c54032371dc31ec2e086fe8cf3cf75c86c6faef4225373206d2a051d79"
     },
-    "qa": "Every slide opened at full size: words readable, no face or gift covered, names spelled right, no invented figure",
+    "qa": "Replaces 'Quedan 4 días para Reyes. ¿Tu local vende regalos?' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -29892,17 +29894,19 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 2,
-    "title": "3 frases que todo camarero ha oído hoy.",
+    "title": "5 museos gratis mañana en Barcelona",
     "folder": "queue/sp/2027-01-02/carousel-2",
     "sha256": {
-      "carousel.json": "8df5110182504ecbc54a018fb454a453d915c97b5250bdbc20c8c3281c1de5d9",
-      "slide-01.jpg": "9073fc7ce7d0827af4d6218beda0acc4d98c9d2d497f4726fffd9b7351377da7",
-      "slide-02.jpg": "05b3100d95d0ef76e2eb58a646f6579b3c97b5f90c461081f4bb67080c451ada",
-      "slide-03.jpg": "59a1f421492f31c296571bdb4b2b4adc9b4a916cde42b01b824444d1abb861f1",
-      "slide-04.jpg": "b4fe842618b6ecaca88b7c0a39174824f314df25e129886ad92c7f285bb121c8",
-      "slide-05.jpg": "b0adde6ae1d940008b96467613de16507cfdc7b1a5efe0af7fe48ad7d40af5f2"
+      "carousel.json": "cde0f49cd3067f27f22dd29692b466e6cc6c601287fef78e1e2527c8a81b1b37",
+      "slide-01.jpg": "6574d98c4e07fd4e2bcb12c1e447c956a4d1ec10b2e55699e0b884ed832c4c0c",
+      "slide-02.jpg": "7188c186f8c2faf6885be9f2e58446d2aaaf3e3cd9069d56ed143e5bbb1f2cf3",
+      "slide-03.jpg": "f645f07ce34968f39f37393ca0d470a04475f3a188b890689ae162ecc9caba06",
+      "slide-04.jpg": "edf2b8443bf2159cb2b8df9553dc504c37a0207867f91d7877e99dbe5277253b",
+      "slide-05.jpg": "0a8b5bc7f774600a0de9a0285759fe95db57466e88d49a6279fb8d4b64ceca8d",
+      "slide-06.jpg": "b41b656a46650a77dda8d948ea67fe9316848fd7dfc13c12a61f4f5665ac4bf4",
+      "slide-07.jpg": "141291edcba2785ab8e5247963cffcd7e4dcf3b9bae9ec2724c802660bc02b2c"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces '3 frases que todo camarero ha oído hoy.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -29910,17 +29914,19 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 4,
-    "title": "Pick a table. It says a lot about you.",
+    "title": "5 restaurant tables, from worst to best",
     "folder": "queue/sp/2027-01-02/carousel-4",
     "sha256": {
-      "carousel.json": "c1850bc4dc4f5dc77bfef33760c713d376a0a9af61f307a56d5af57c3aafa66f",
-      "slide-01.jpg": "5084f3832ec68c7069c977e11c6c85cd3bb14a91208aaf2afec4f56834e61512",
-      "slide-02.jpg": "4243ab1e275bd865d649317a9b2a1d2d9072edfcfc108f1938627d715e8e2922",
-      "slide-03.jpg": "6ee6a10565d71b8b532dd311581074683d62f9a445382b21d257fcfc0bca0f5f",
-      "slide-04.jpg": "092f56b7b54331de9b8ef9e0729e101f6f16712e23a674ae65f657d2b5241d17",
-      "slide-05.jpg": "b32b423c9709df556b1753dbc75387d974107b0d7673cd15f688b3d25680917d"
+      "carousel.json": "1f9a35a96eeb2e93c29f439efec1d18e1a61416bcb02c49294e4d1c2b4a5eab4",
+      "slide-01.jpg": "02dc5694ac25cac643392c08a33876fd722e1a65f8ddbbe82639322b3783fdfa",
+      "slide-02.jpg": "59f772d968802d631ed20d19bf85d2bb6fca81aad528aefba572dd10fd148414",
+      "slide-03.jpg": "cd9177806ecd294fbb24b07579c269a98b59e7e6cf47a01f90d545007bf91b05",
+      "slide-04.jpg": "12e32599486078cebdbe561ee8b08b7a728cd00e7d7c4bda9e38bf07e8e3bf7a",
+      "slide-05.jpg": "753d9ca493c7d148cc87c0efec160f35b11468c4afca0f2de28b4da25d0609ab",
+      "slide-06.jpg": "55c0bea9e52e62cc7e45ffe70ca0b12c70b7b377efdd1d74ec4d313e9a6c2229",
+      "slide-07.jpg": "f08e4815a39a539af5ccccb9736cd21299cf412067467bffddf59694e6967bcb"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces 'Pick a table. It says a lot about you.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -29928,16 +29934,19 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 6,
-    "title": "POV: quedan 4 días y cero regalos.",
+    "title": "5 fechas de enero para llenar tu local",
     "folder": "queue/sp/2027-01-02/carousel-6",
     "sha256": {
-      "carousel.json": "5fb87386eaa25a107f689d3b8e49f776cb489483f97c2db1602a8c5ccf97e460",
-      "slide-01.jpg": "524d839965a9be5286c0c72f86ef6e9986924a1e4d909f0511c77cc6143b3833",
-      "slide-02.jpg": "8460ac48c3ced9a6803371a5515f995e1f0df561dc5c6029e518e04f9f1ec716",
-      "slide-03.jpg": "e934cc1eba24c05537f29e7ed8eaed3820344eb531df3f86b5f6b4c8fcfd4c62",
-      "slide-04.jpg": "875de352d9e47390334f348fb69451e0f9f705650fa17f980f54a229310ef906"
+      "carousel.json": "ec9e8d4a72c09218b3c0a49e61224a637c307b0807b10de214ff67c722434aac",
+      "slide-01.jpg": "0e0625b1ee19ca56783b45d92ad6e931f2826988854a14a3c3c55d2d5dee4457",
+      "slide-02.jpg": "b3fca5edf21aa310a4c0e6d242f543782d0a66005b120a91bb3dad23abe8b8a7",
+      "slide-03.jpg": "5f9cd4bca47517a97c376cd882cb565c8e0c4fc1290b89d396a70f7180b60d2b",
+      "slide-04.jpg": "a49687a41ea7f4526ed3882bf7a95c9049dd0792f557fc6f6374fa8f96e821be",
+      "slide-05.jpg": "b78fa3cc7716afd0a3af995dc2586751a21a059453dfbb65ee9d4424ec3eb1d4",
+      "slide-06.jpg": "398b0351c16d30afb70f52eedb0382c07dd1697e978b7e0c3e6df797e4793b8f",
+      "slide-07.jpg": "7e17479b1687cb8fd29d9cb9e69c7834de9b6e3aefbde191c99e9fa93de83321"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces 'POV: quedan 4 días y cero regalos.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Madrid"
   },
   {
@@ -29945,17 +29954,19 @@
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 2,
-    "title": "On 2 January, a robot missed the Moon.",
+    "title": "Spy on a space robot: 5 free pages",
     "folder": "queue/sin/2027-01-02/carousel-2",
     "sha256": {
-      "carousel.json": "92194095fe86a19f12360fa8bd0d9dadfa08c924a47202065311b1fe33a7698d",
-      "slide-01.jpg": "1f8bbd24b6f4dee31e9de8ad9c763f7c9aff10718d693a184b7ba8b0f609868b",
-      "slide-02.jpg": "6d4ffe533b5d565b77199ea495aa895c1a9d16623b7f5b0e6934f5cab88a8cd4",
-      "slide-03.jpg": "9645c83e374b38fd76fb6ebb66889748e532273a1a0ec506e91dcedb89c9650f",
-      "slide-04.jpg": "86f396e376a644c27552d45dc1c628fde1ffc8809d6e3cfed813d7b2e2cbce5f",
-      "slide-05.jpg": "34208f21debc9e26326555ee213d96b1178499fb2f00c6d4ef53d6a29dd65df0"
+      "carousel.json": "2825f0ddadb0d4034a0f76cbb3a301d24e29edbbe1f6a66a7d076b6e57746dee",
+      "slide-01.jpg": "c3efb5c5154efbab51f6758fd962b3f4a15c868b3d1e26fb73fa0ebf65f4a8ea",
+      "slide-02.jpg": "a549b6c01d0cae8895f9d43b05d1926be3974fc1be1a3541ec25c34edcb8bb68",
+      "slide-03.jpg": "c6e664ac48c9a5dc91d5fe9f4bb808366e3f3045ccb5594e8148a83c12e91401",
+      "slide-04.jpg": "facacd95d091387bbeccaf7bb8ddebb923de1831b568ee674bacf6f5f3ff0b94",
+      "slide-05.jpg": "6ee353b0eb195e9f2f60a8e929b18f29ade568655151da1cb9a20b1ceebb62af",
+      "slide-06.jpg": "b427e64c818d055d1847941c874f3cc340852b939652dd18894625f227fe6a88",
+      "slide-07.jpg": "488d33f4956a80e1fce703e8d58c5f45e493cb46e66ef6445aefa0c8b1f39b4f"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces 'On 2 January, a robot missed the Moon.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -29963,17 +29974,19 @@
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 3,
-    "title": "On Mars, snowflakes are cubes.",
+    "title": "5 weather reports from other worlds",
     "folder": "queue/sin/2027-01-02/carousel-3",
     "sha256": {
-      "carousel.json": "16b9279aef69e491e5d5fd83f152e391f918d698370b22cb14ca2428467b2abc",
-      "slide-01.jpg": "232a2e267b4c4beabf3e9c257ef12dc2a9a81f22fddf79f395060b1044164191",
-      "slide-02.jpg": "42586e5cb63d0950306b3fa4de5b9911a6730691b4e6ef25a664fbbb591397f1",
-      "slide-03.jpg": "1d11b1c4a0d9ecdb1f856d4a972bf6d51d3399705350ab286654187d08618be0",
-      "slide-04.jpg": "24b22315db49c89c4f2bd3152fba36b1e0c86dd2df503dcf7a3ac35ecbd5966f",
-      "slide-05.jpg": "6a4afdfc5b12faa814c535b719700f17fae5f6bb91cfdd426b98a7b382dc7e8d"
+      "carousel.json": "cab802cf0a4919d17b638d187aecf7331a16fa6623f7de531c2168aaa4949edc",
+      "slide-01.jpg": "0512e27c7af6a360701667175c1e6c5d94d663eb284ff6dd34b63877f80ec037",
+      "slide-02.jpg": "ab215ea114850b40be583de177e9c7d88da6cef127899eb5d4078a8d8a36587c",
+      "slide-03.jpg": "dfed2bd52f9d92e5d7695c018ca47a8951bb2c37b4d13b50a6ef551a39ccf283",
+      "slide-04.jpg": "211c6a501db3bed2d3958a1d47656dd25c83926faab1279c89c5b2a9679e73a6",
+      "slide-05.jpg": "f6deb0f993e4ffd16243d1c09cf6580f133ae35dad90a1e1a50aa33fbcc0bb0c",
+      "slide-06.jpg": "462f604a9a3ed349c49f1bf6aa497519049388dbf403c4ae7d0cf0cc58624c66",
+      "slide-07.jpg": "2ac78c5107ee03e460ebb6572de631a5135a4b9104dad7e99ad60208f2297877"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces 'On Mars, snowflakes are cubes.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -29981,17 +29994,19 @@
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 5,
-    "title": "A robot left ten parcels on Mars.",
+    "title": "5 free programs to design a robot",
     "folder": "queue/sin/2027-01-02/carousel-5",
     "sha256": {
-      "carousel.json": "f94d31f5708cdb3b872fd5628e123d7aff364d1dba2f9d07056da538fdceef8c",
-      "slide-01.jpg": "1b5200bb80cf7ffaa2967398a904f184f0e4b041211cfcc0c265eb4072722dac",
-      "slide-02.jpg": "4db679148b20020f1203f869106948d17863b282e08679657c6f125ffbac9ad9",
-      "slide-03.jpg": "ac5a0d3eb070fd900bf475b9a016d8076c341fcd9b0e9a3546a7ba0142d5d05f",
-      "slide-04.jpg": "688332ac3f3038ab68db5fe4cf713ff906c0def0a8d6089db2ed325926709d1d",
-      "slide-05.jpg": "b678563d333da4338f650859184d8466f5110dab0b03cd4ea60cc3c91b745efc"
+      "carousel.json": "c394eb175605bad0f6fb6cca20224cbc982ff98ae0cfb54eb56ed13eece60fa9",
+      "slide-01.jpg": "fcdaea0407e842e4f81f1c8e1801ebb88ec632cd3b838f1f90a9274913a27df1",
+      "slide-02.jpg": "60794a5dffcf458fefd1267c7747ad3518be00bfade917d266b8e754e186c180",
+      "slide-03.jpg": "b4a1d30bf2563118317ef6b6e3821f8925d1997f40b342a9a3ab1f87ffdb27e7",
+      "slide-04.jpg": "dc2d08100bbca1de35f52fa93094d1054d27e794a4392f12d59ba3b56068a18e",
+      "slide-05.jpg": "01f07b3ec8be6a33ad17aa3e058dadceb180c98a7717ff5446920902662b73e3",
+      "slide-06.jpg": "78f8d30d6718ededf7facc9c56857dd21e4a23c686dc8f7174f56b49594c0b76",
+      "slide-07.jpg": "644244bca0ed0220c6472755653d6a01c5e7da152f80353f5cb1381bb385baa4"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces 'A robot left ten parcels on Mars.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Paris"
   },
   {
@@ -29999,16 +30014,19 @@
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 6,
-    "title": "Saturday, 2 January: laptop or sofa?",
+    "title": "5 robot tricks from your kitchen drawer",
     "folder": "queue/sin/2027-01-02/carousel-6",
     "sha256": {
-      "carousel.json": "9104a3046dae6c8e6b20046296af9a07e7944292a1822840cc8d929f1472130a",
-      "slide-01.jpg": "08dbfee6e15bff40a18e80fbe46910d14257ff3941757aaadbb883cd5f962c0a",
-      "slide-02.jpg": "7681ad9eb894b0210a9f76a3411ff43e43749369b54fd725f4e3533191bf1c2a",
-      "slide-03.jpg": "5875186705be6947145f9be5b4a4c7f1fee5ec7aa12fc11ad4a523c9ecc24c66",
-      "slide-04.jpg": "0f387370014470155f9cbe499397c61ec6fed2a836b78580b04acf04548917ce"
+      "carousel.json": "79e55795f387bbbedc51caaa02016776dbc84f5c4ddfdefab5ed104e334c3f26",
+      "slide-01.jpg": "23f07cc5f0ae3f946c92894fc7db95cf52726bf920176695cc7cab0202a19b4e",
+      "slide-02.jpg": "8991c16ff1f27e4a798a4e0f81aca004a1bfa22a56e87a6fc701508e6af7f8eb",
+      "slide-03.jpg": "6384f0e7c22540bd809a5f3f0f028792024a70a1ac4435307eafca895ad22420",
+      "slide-04.jpg": "0e0fb6d374eb2d14b9ed649146ca6be37b985475295ffff303450e4b64b1bcd2",
+      "slide-05.jpg": "66eff0a47e7f7f97ba78020d1a41190081ec4b681769a1d7f8f81fbcb066b8e5",
+      "slide-06.jpg": "4cb53402cf383d36e74bd652d1646fdd3e9dd06552ec545b099e7843098c380b",
+      "slide-07.jpg": "af1829c1f087e23dbf4173783b3183d8030cd76121204491c80e76db55201c47"
     },
-    "qa": "Photo-led, editor-kit/europe_photo_item.py. Every slide looked at on a contact sheet on 24 December 2026: words readable, no face covered by a box, real photos only, credits kept.",
+    "qa": "Replaces 'Saturday, 2 January: laptop or sofa?' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Paris"
   },
   {
