@@ -28903,5 +28903,87 @@
       "cover.jpg": "7e58f367f3f1d379ce7df1d045c3996113cb6444aeee61d19a5b4107378240ac"
     },
     "reel_qa": "Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person. 16.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-28-1",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 1,
+    "title": "New Year texts for your best friend",
+    "folder": "queue/gms/2026-12-28/carousel-1",
+    "sha256": {
+      "carousel.json": "96662ed74a16f8105143ebd4cc8b001d09cff8c827ec72f5d7ad824d7bcc4550",
+      "slide-01.jpg": "ba606a32408f9e41d115a30c14b57fc2bd85e33cb37b3ced7c68df581b5e2b30",
+      "slide-02.jpg": "722c1d5b3ce4cfd8e836add391f18685ac9bb6f067bc69bcf9028cd454ead1e2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of 28 frames and 12 stills of the finished film looked at: no words over a face, no year printed on a balloon, no logo, three texts readable, voice in time with the captions",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "eb609d3ff3212462b678312e920045efd85b92850b5d6b64d35e819c54f90820",
+      "reel.json": "c1179b7c81127a763bd2bdb99a9b7415f0e28ca17c2eeb3aef349edc79915176",
+      "reel.mp4": "221cd757e633253cd9c2ac0025998a3ac79da5fd968dbc5797196ae1e8d4e19e"
+    },
+    "reel_qa": "Contact sheet of 28 frames and 12 stills of the finished film looked at: no words over a face, no year printed on a balloon, no logo, three texts readable, voice in time with the captions 14.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-28-2",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 2,
+    "title": "Stop replying ‘maybe’. She’s counting chairs.",
+    "folder": "queue/gms/2026-12-28/carousel-2",
+    "sha256": {
+      "carousel.json": "9c274ba46daa8cd948f20612213141c7c33f64171e47eac3d6bb5971ebf14b8f",
+      "slide-01.jpg": "7badc4f51b2007ed47593f893e2b00f34bbc41258137d40354af4e25e546f576",
+      "slide-02.jpg": "3cbdc3fa223078f630d8e9339aeaf5bcdf02578a9f1ff6c703a0da928b9fcc13",
+      "tiktok.mp4": "4cf36ab569ecd91e8bf0c0482edcf4d11005187efb042f3469985af378104917"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-2.json; cards bekind-pink. Both slides and eight frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2
+  },
+  {
+    "id": "gms-2026-12-28-3",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 3,
+    "title": "Red flag: ‘just one bite.’ It wasn’t.",
+    "folder": "queue/gms/2026-12-28/carousel-3",
+    "sha256": {
+      "carousel.json": "729ce6466c34187c95fe4628345e9f306550363896189a6354b0e8f5e28289ad",
+      "slide-01.jpg": "23321f37852c67b0c4d40615c7bdc5bdba64a03061d552444be7ae627e41dd4c",
+      "slide-02.jpg": "319fc4698b67678c89bacf0667131ee5df96884125ad6c4fa82e5a9de0a80e61"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of 26 frames and 12 stills of the finished film looked at: no words over a face, no logo, last shot changed for a wider one, voice in time with the captions",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "1ab28d1b832b7a75969dcb8f59b9ad2a6665f90ca266f6a96dde3512adaa4d9d",
+      "reel.json": "7faff05eb41618de27be89c89981a8f6c850683749a0ac79889f6684e9b02790",
+      "reel.mp4": "90e0cb54b24c450a83b10b8d328a01b2f79f62a8f08979e01f7e7489873b2a70"
+    },
+    "reel_qa": "Contact sheet of 26 frames and 12 stills of the finished film looked at: no words over a face, no logo, last shot changed for a wider one, voice in time with the captions 12.3 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-28-4",
+    "brand": "gms",
+    "date": "2026-12-28",
+    "slot": 4,
+    "title": "Your 2026 in one word. Go.",
+    "folder": "queue/gms/2026-12-28/carousel-4",
+    "sha256": {
+      "carousel.json": "b45157e1b5bacd9bd7f5a0e2dfcd5aaa059a600605718db0ce800bfbd784cf7a",
+      "slide-01.jpg": "95b3621da687c2220be76665353f298bd7f656aa8dbf72b2f2b40e000c921284",
+      "slide-02.jpg": "04b2e57ddca04876f5bd10d0ac313a854c6b6f88a001e66c295594cd63e36e86",
+      "tiktok.mp4": "b431430b5194ffef0120a345d487ea562c41c19f9c8efcb4f0067bb8a2ad97ab"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-4.json; cards everything-will-be-okay-5. Both slides and eight frames of the short film looked at: the whole message on the sweatshirt reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4
   }
 ]
