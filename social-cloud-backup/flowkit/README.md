@@ -36,6 +36,10 @@ one ordinary room, two people, the cut swaps them.
   picture 1 ("keep exactly the same room, light and framing, replace the person with ..."); then animate each with its line.
 - Also for SocialPerks, where neither the owner's name nor his face is needed.
 - Complete scripts with prompts, lines and caption: `editorial/cast/*.json`. Write the queue id in `"used"` when one goes out.
+- **Join the clips in Flow** in the order of the script (open clip 1, "+", "Aggiungi clip"; it makes a scene): the owner watches
+  the story in order and downloads one file. Flow lists the newest clip first, so single clips make no sense to him.
+- **Never hand over bare clips as the video.** The finished Reel always has the title, word-by-word captions and the closing request:
+  `assemble.py --every 8 --say "line one | line two | ..." --title "..." --cta "..." --out reel.mp4 scene.mp4`.
 - `assemble.py --say "line one | line two | line three"` compares every clip with its line, cuts the silence before and after,
   and refuses a clip under 85 % alike: Flow drops and invents words, and such a clip must be generated again.
 
