@@ -1,5 +1,5 @@
 {
- "written": "2026-12-24T18:48:51+00:00",
+ "written": "2026-12-24T19:44:26+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -571,9 +571,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 30,
-    "total": 16,
-    "median": 0.0,
+    "posts": 31,
+    "total": 17,
+    "median": 0,
     "at_zero": 25,
     "best": [
      {
@@ -593,12 +593,12 @@
       "layout": "punch"
      },
      {
-      "title": "Why you always pick the restaurant with the queue",
+      "title": "Opinión impopular: las rondas se pagan por turnos",
       "score": 1,
-      "url": "https://www.instagram.com/reel/Dg5NCotpO4x/",
-      "id": "sp-2026-12-13-4",
-      "format": null,
-      "layout": "voicepaper"
+      "url": "https://www.instagram.com/p/DhTY88WjWM9/",
+      "id": "sp-2026-12-23-4",
+      "format": 1,
+      "layout": "punch"
      }
     ],
     "kind": [
@@ -611,8 +611,8 @@
      },
      {
       "name": "carousel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -623,6 +623,13 @@
       "posts": 2,
       "median": 6.0,
       "best": 12,
+      "few_posts": true
+     },
+     {
+      "name": "1",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
       "few_posts": true
      },
      {
@@ -685,8 +692,8 @@
      },
      {
       "name": "punch",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -729,8 +736,8 @@
      },
      {
       "name": "20",
-      "posts": 1,
-      "median": 1,
+      "posts": 2,
+      "median": 1.0,
       "best": 1,
       "few_posts": true
      },
@@ -803,10 +810,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 27,
+    "posts": 28,
     "total": 8,
-    "median": 0,
-    "at_zero": 24,
+    "median": 0.0,
+    "at_zero": 25,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -843,8 +850,8 @@
      },
      {
       "name": "carousel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -875,6 +882,13 @@
       "name": "12",
       "posts": 6,
       "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "9",
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -910,8 +924,8 @@
      },
      {
       "name": "punch",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -996,8 +1010,8 @@
      },
      {
       "name": "20",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
