@@ -28985,5 +28985,87 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-4.json; cards everything-will-be-okay-5. Both slides and eight frames of the short film looked at: the whole message on the sweatshirt reads, no word cut, nothing over the print",
     "market_timezone": "Asia/Singapore",
     "publish_order": 4
+  },
+  {
+    "id": "gms-2026-12-27-13",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 13,
+    "title": "'Quick voice note!' It's nine minutes.",
+    "folder": "queue/gms/2026-12-27/carousel-13",
+    "sha256": {
+      "carousel.json": "a0f8867c4dd7b478f07c238afcb9f214696f9089f6d7577422bce829b7da4120",
+      "slide-01.jpg": "6534bae40f9326f392683435a7f28eb86fcdbfc8c38d442a6f58ddbb2e22db68",
+      "slide-02.jpg": "6cecf5685241da9696c27bd70e7e3e93c021c3d441ea6441a87229e029cc82fb"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at in 20 frames of the finished Reel: seven shots of real footage, captions match the voice lines, none covers a face, audio decoded and levels measured (nobody listened).",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "c9e9d849322e97aecd09ab5228342d43e3e68e0c44a928bfcbf70ef73f6cc343",
+      "reel.json": "4858908a2ba4e6ef0f8c801161326808c09f4758293b9ff76a7b836a6e245a50",
+      "reel.mp4": "f62f30f5eb50fdb86ec262b8dda542d7e2081e47f940b856d66f58fbbce9e457"
+    },
+    "reel_qa": "Every shot looked at in 20 frames of the finished Reel: seven shots of real footage, captions match the voice lines, none covers a face, audio decoded and levels measured (nobody listened). 14.2 s 1080x1920 30 fps, mean -17.9 dB, peak -4.5 dB."
+  },
+  {
+    "id": "gms-2026-12-27-14",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 14,
+    "title": "Nobody checks on the funny friend.",
+    "folder": "queue/gms/2026-12-27/carousel-14",
+    "sha256": {
+      "carousel.json": "2e567ca490a7d05221b8be0a4b8cd20e7f8d17687bbe4f233158ff88a447fc44",
+      "slide-01.jpg": "d6531ef91db75d37924f3d2147242532a2fbc6341c25a7fab3b4394819930a62",
+      "slide-02.jpg": "a159288f8a2e1c1bca5b3767729567f0ef8844637ba5906077afb83e4f8cab42",
+      "tiktok.mp4": "c1f49e72661bdb873ab06fa240ebdbd9f4a672344bd81dd028fddf968588387a"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-14.json; cards reviewed-dec05-3. Both slides and eight frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 14
+  },
+  {
+    "id": "gms-2026-12-27-15",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 15,
+    "title": "Your New Year's resolution, in one bubble.",
+    "folder": "queue/gms/2026-12-27/carousel-15",
+    "sha256": {
+      "carousel.json": "8f58cfc95c0bd6dfd40ee66bc5ad3ecc0fb5300e7b311dfd1d51945393ce2bfd",
+      "slide-01.jpg": "171436123bae138164c39f2c61a52c64e3b09b0beff0c3ecc43b64f69961a86e",
+      "slide-02.jpg": "f4fff08f0f50f33ca0d6a971216ce58e89d102577955dba22aaee5ed129a206c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at in 20 frames of the finished Reel: the bubble grows with the list and collapses on January 2nd, captions match the voice lines, none covers a face, audio decoded and levels measured (nobody listened).",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 15,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "25beebc13f5cba13ad125b4117da8a6ead41dcd367af24cd51e5e4789e4f63c4",
+      "reel.json": "11af68868f1283c144260585bb0dbd47651f8fb58cfe8ccbaee558ffa8e55ff1",
+      "reel.mp4": "addef049dfb145216d9e516ab0f6ca50cc308a4e5269dbc5ccff7b1d7dddc32f"
+    },
+    "reel_qa": "Every shot looked at in 20 frames of the finished Reel: the bubble grows with the list and collapses on January 2nd, captions match the voice lines, none covers a face, audio decoded and levels measured (nobody listened). 14.3 s 1080x1920 30 fps, mean -18.1 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2026-12-27-16",
+    "brand": "gms",
+    "date": "2026-12-27",
+    "slot": 16,
+    "title": "Sleep now or one more episode? No middle.",
+    "folder": "queue/gms/2026-12-27/carousel-16",
+    "sha256": {
+      "carousel.json": "2a763d9fd2a50b019f89c7127c93fab4c654f39770a751142aa3ae1267b872e1",
+      "slide-01.jpg": "f454914d841b57fcdad941019fff6e177c5065dc11b191b1d37fc085314ebaea",
+      "slide-02.jpg": "8766ce3fa23e50b9938741c51308db7e0afdc5baee245def034de87b7b7cf078",
+      "tiktok.mp4": "484ae40ecef9e742d989e955f4678d7643c435f7a8d07447d343c7218a0f2a83"
+    },
+    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-16.json; cards reviewed-dec05-9. Both slides and eight frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print; another photo was dropped because a bag strap hid a letter",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 16
   }
 ]
