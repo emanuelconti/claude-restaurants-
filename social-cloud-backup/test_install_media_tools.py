@@ -1,16 +1,22 @@
 """Runner vendor-repository failures must not disable verified media preflights."""
+import hashlib
+import io
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
+import tarfile
 import tempfile
 import unittest
 
 SCRIPT = Path(__file__).with_name('install-media-tools.sh')
+PINNED = re.compile(r'\b[0-9a-f]{64}\b')
+UNPACK = ('sha256sum', 'tar', 'bzip2', 'mkdir', 'ln', 'cp')
 
 
 class MediaToolInstall(unittest.TestCase):
-    def run_install(self, *, existing=False, ubuntu=True, update_fail=False, missing='', allow_default=False):
+    def run_install(self, *, existing=False, ubuntu=True, update_fail=False, missing='', allow_default=False, second=''):
         with tempfile.TemporaryDirectory() as scratch:
             root = Path(scratch)
             bins = root / 'bin'
@@ -22,7 +28,7 @@ class MediaToolInstall(unittest.TestCase):
                                   'Suites: resolute\nComponents: main universe\n'
                                   'Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg\n')
             original_source = source.read_bytes() if ubuntu else None
-            for name in ('mktemp', 'rmdir', 'chmod'):
+            for name in ('mktemp', 'rmdir', 'chmod') + (UNPACK if second else ()):
                 (bins / name).symlink_to(shutil.which(name))
             def executable(name, text):
                 p = bins / name
@@ -32,8 +38,25 @@ class MediaToolInstall(unittest.TestCase):
             if existing:
                 for name in ('ffprobe', 'ffmpeg'):
                     executable(name, 'exit 0\n')
+            text = SCRIPT.read_text().replace('/etc/apt/sources.list.d/ubuntu.sources', str(source))
+            if second:  # conda-forge answers with a small archive whose program "installs" both tools
+                made = b'''#!/bin/bash
+printf 'micromamba %s\\n' "$*" >> "$SOCIAL_TEST_LOG"
+mkdir -p "$5/bin"
+for tool in ffprobe ffmpeg; do printf '#!/bin/bash\\nexit 0\\n' > "$5/bin/$tool"; chmod +x "$5/bin/$tool"; done
+'''
+                with tarfile.open(root / 'pack', 'w:bz2') as pack:
+                    member = tarfile.TarInfo('bin/micromamba')
+                    member.size, member.mode = len(made), 0o755
+                    pack.addfile(member, io.BytesIO(made))
+                pinned = PINNED.search(text).group()
+                if second == 'genuine':
+                    text = text.replace(pinned, hashlib.sha256((root / 'pack').read_bytes()).hexdigest())
+                executable('curl', 'while [[ "$1" != -o ]]; do shift; done; exec cp "$SOCIAL_TEST_PACK" "$2"\n')
+                executable('timeout', 'shift; exec "$@"\n')
             executable('sudo', r'''
 printf '%s\n' "$*" >> "$SOCIAL_TEST_LOG"
+if [[ "$1" == ln ]]; then exec ln -sf "$3" "$4" "$SOCIAL_TEST_BIN/"; fi
 case "$*" in
   *AllowUnauthenticated*|*AllowInsecure*|*Verify-Peer=false*) exit 97 ;;
 esac
@@ -63,10 +86,11 @@ fi
 exit 0
 ''')
             script = root / 'install.sh'
-            script.write_text(SCRIPT.read_text().replace('/etc/apt/sources.list.d/ubuntu.sources', str(source)))
+            script.write_text(text)
             env = dict(os.environ, PATH=str(bins), RUNNER_TEMP=str(root), SOCIAL_TEST_BIN=str(bins),
                        SOCIAL_TEST_LOG=str(log), SOCIAL_TEST_UPDATE_FAIL=str(int(update_fail)),
-                       SOCIAL_TEST_ALLOW_DEFAULT=str(int(allow_default)), SOCIAL_TEST_MISSING=missing)
+                       SOCIAL_TEST_ALLOW_DEFAULT=str(int(allow_default)), SOCIAL_TEST_MISSING=missing,
+                       SOCIAL_TEST_PACK=str(root / 'pack'))
             result = subprocess.run(['/bin/bash', str(script)], env=env, capture_output=True, text=True, timeout=10)
             calls = log.read_text().splitlines() if log.exists() else []
             if ubuntu:
@@ -90,6 +114,20 @@ exit 0
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual(len(calls), 2)
         self.assertTrue(all(' update ' in c for c in calls))
+
+    @unittest.skipUnless(all(map(shutil.which, UNPACK)), 'needs the usual unpacking tools')
+    def test_second_source_when_ubuntu_does_not_answer(self):
+        result, calls = self.run_install(update_fail=True, second='genuine')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual([c.split()[0] for c in calls], ['timeout', 'micromamba', 'ln'])  # Ubuntu first, asked once
+        self.assertIn('--override-channels -c conda-forge ffmpeg', calls[1])
+        self.assertTrue(calls[2].endswith(' /usr/local/bin/'))
+
+    @unittest.skipUnless(all(map(shutil.which, UNPACK)), 'needs the usual unpacking tools')
+    def test_changed_download_is_never_run(self):
+        result, calls = self.run_install(update_fail=True, second='changed')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual([c.split()[0] for c in calls], ['timeout', 'timeout'])  # Ubuntu twice, the program never
 
     def test_missing_tool_after_install_is_not_success(self):
         for missing in ('ffprobe', 'ffmpeg'):
