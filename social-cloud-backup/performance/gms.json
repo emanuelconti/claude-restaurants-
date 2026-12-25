@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 340,
-  "insights_error": "GET 18106824647646131/insights: (#10) Application does not have permission for this action",
+  "media_count": 344,
+  "insights_error": "GET 18135067357853601/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Are you the dog friend or the cat friend?",
+          "stamp": "2026-12-25T04:45:52+0000",
+          "url": "https://www.facebook.com/reel/1037235395519565/"
+        },
+        {
+          "title": "5 texts to send after months of silence",
+          "stamp": "2026-12-25T03:51:53+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1485189797102148"
+        },
+        {
+          "title": "3 signs Christmas lunch won.",
+          "stamp": "2026-12-25T02:58:50+0000",
+          "url": "https://www.facebook.com/reel/2268278930396226/"
+        },
+        {
+          "title": "5 signs her 'I'm fine' isn't fine",
+          "stamp": "2026-12-25T01:54:13+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1485093687111759"
+        },
         {
           "title": "POV: it's Christmas and it's 30 degrees.",
           "stamp": "2026-12-25T00:20:52+0000",
@@ -112,32 +132,48 @@
           "title": "Stop saying 'let me know if you need anything'.",
           "stamp": "2026-12-23T08:26:10+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1483325917288536"
-        },
-        {
-          "title": "She said 'I'm not hungry'. Then the cake came.",
-          "stamp": "2026-12-23T07:31:18+0000",
-          "url": "https://www.facebook.com/reel/1153004754209256/"
-        },
-        {
-          "title": "Voice note or long text? No middle.",
-          "stamp": "2026-12-23T06:37:53+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1483256133962181"
-        },
-        {
-          "title": "Send this to the friend who laughs at everything.",
-          "stamp": "2026-12-23T05:25:49+0000",
-          "url": "https://www.facebook.com/reel/2447330509416640/"
-        },
-        {
-          "title": "Green flags in a best friend",
-          "stamp": "2026-12-23T04:32:27+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1483176367303491"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Are you the dog friend or the cat friend? | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-25T04:45:26Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/3bAefCOEeC4"
+        },
+        {
+          "title": "5 texts to send after months of silence | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-25T03:51:54Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/xcMWXkEXRtU"
+        },
+        {
+          "title": "3 signs Christmas lunch won. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-25T02:58:44Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/9r36XFZM55I"
+        },
+        {
+          "title": "5 signs her 'I'm fine' isn't fine | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-25T01:54:06Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/M2cSUADinSo"
+        },
         {
           "title": "POV: it's Christmas and it's 30 degrees. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-25T00:20:47Z",
@@ -371,59 +407,12 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/iATEMFCXVDQ"
-        },
-        {
-          "title": "Long-distance best friend? Do this. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-17T02:03:27Z",
-          "visibility": "public",
-          "views": "6",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/aGA-rnepoFo"
-        },
-        {
-          "title": "How to write a Christmas card she'll keep | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-16T07:37:27Z",
-          "visibility": "public",
-          "views": "11",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/D31hRlUvwmk"
-        },
-        {
-          "title": "The three-word text that changes her day | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-16T06:46:26Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/Rp6VM8Xl6Lc"
-        },
-        {
-          "title": "When she says she's fine, but she isn't | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-15T10:00:08Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/D1XQBGZdxds"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
-        {
-          "title": "No snow. Just sunscreen.",
-          "stamp": "2026-12-25T00:20:20+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DhWeb6jBTki",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
-        },
         {
           "title": "Every group has one. Snacks in every bag. 'Text me when you're home.'. Spare socks. Just in case.",
           "stamp": "2026-12-24T09:54:13+0000",
@@ -632,6 +621,17 @@
             "reposts": 0,
             "quotes": 0
           }
+        },
+        {
+          "title": "A friendship can go quiet without anyone meaning it. One text changes that. Saw this and thought of you. No need to reply. I am proud of you. I miss you.",
+          "stamp": "2026-12-11T15:05:55+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dg0AqD9OK-V",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
         }
       ]
     }
@@ -640,6 +640,58 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Are you the dog friend or the cat friend?",
+      "stamp": "2026-12-25T12:45:14+08:00",
+      "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhW8vploarz/"
+    },
+    {
+      "title": "5 texts to send after months of silence",
+      "stamp": "2026-12-25T11:51:25+08:00",
+      "local_hour": 11,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhW2oUQieCi/"
+    },
+    {
+      "title": "3 signs Christmas lunch won.",
+      "stamp": "2026-12-25T10:57:33+08:00",
+      "local_hour": 10,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhWwa9aqI8C/"
+    },
+    {
+      "title": "5 signs her 'I'm fine' isn't fine",
+      "stamp": "2026-12-25T09:53:31+08:00",
+      "local_hour": 9,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhWpIXYCRpq/"
+    },
     {
       "title": "POV: it's Christmas and it's 30 degrees.",
       "stamp": "2026-12-25T08:19:42+08:00",
@@ -1237,68 +1289,16 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dg9rAwcnSqt/"
-    },
-    {
-      "title": "What to text a friend who's having a hard week",
-      "stamp": "2026-12-15T16:17:26+08:00",
-      "local_hour": 16,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dg9lFUxvoW5/"
-    },
-    {
-      "title": "The two-minute rule for heavy days",
-      "stamp": "2026-12-13T09:26:02+08:00",
-      "local_hour": 9,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dg3saPuAg62/"
-    },
-    {
-      "title": "Wear the words a friend needs",
-      "stamp": "2026-12-12T20:36:11+08:00",
-      "local_hour": 20,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/Dg2UWPdDeM1/"
-    },
-    {
-      "title": "Stop apologising for these",
-      "stamp": "2026-12-11T23:46:53+08:00",
-      "local_hour": 23,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/Dg0FX4Am_Zd/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-25",
-  "taken_at": "2026-12-25T00:21:08+00:00",
+  "taken_at": "2026-12-25T04:46:01+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 9,
@@ -1307,18 +1307,18 @@
     },
     {
       "local_hour": 10,
+      "posts": 4,
+      "median_public_interactions": 0.0
+    },
+    {
+      "local_hour": 11,
       "posts": 3,
       "median_public_interactions": 0
     },
     {
-      "local_hour": 11,
+      "local_hour": 12,
       "posts": 2,
       "median_public_interactions": 0.0
-    },
-    {
-      "local_hour": 12,
-      "posts": 1,
-      "median_public_interactions": 0
     },
     {
       "local_hour": 13,
@@ -1362,5 +1362,5 @@
     }
   ],
   "view_cohorts": [],
-  "timing_status": "insufficient comparable samples"
+  "timing_status": "editor review required before changing schedule"
 }
