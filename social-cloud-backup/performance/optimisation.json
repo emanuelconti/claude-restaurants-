@@ -1,5 +1,5 @@
 {
- "written": "2026-12-25T16:57:57+00:00",
+ "written": "2026-12-25T17:06:37+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -605,10 +605,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 35,
+    "posts": 36,
     "total": 20,
-    "median": 0,
-    "at_zero": 27,
+    "median": 0.0,
+    "at_zero": 28,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -638,8 +638,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -688,6 +688,13 @@
       "few_posts": true
      },
      {
+      "name": "12",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "2",
       "posts": 1,
       "median": 0,
@@ -719,8 +726,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 6,
-      "median": 0.5,
+      "posts": 7,
+      "median": 0,
       "best": 12,
       "few_posts": true
      },
@@ -797,17 +804,17 @@
       "few_posts": true
      },
      {
-      "name": "17",
-      "posts": 2,
-      "median": 0.5,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "11",
       "posts": 8,
       "median": 0.0,
       "best": 12,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 3,
+      "median": 0,
+      "best": 1,
       "few_posts": true
      },
      {
@@ -851,10 +858,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 32,
+    "posts": 33,
     "total": 8,
-    "median": 0.0,
-    "at_zero": 29,
+    "median": 0,
+    "at_zero": 30,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -891,8 +898,8 @@
      },
      {
       "name": "carousel",
-      "posts": 21,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -934,6 +941,13 @@
       "few_posts": true
      },
      {
+      "name": "5",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "9",
       "posts": 2,
       "median": 0.0,
@@ -965,8 +979,8 @@
      },
      {
       "name": "punch",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 0,
       "few_posts": false
      },
@@ -1051,8 +1065,8 @@
      },
      {
       "name": "17",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
