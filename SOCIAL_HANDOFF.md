@@ -4,7 +4,7 @@
 
 | Account | Audience | Token variable |
 |---|---|---|
-| SocialPerks: Instagram **@trysocialperks** (was @socialperks.es), site **trysocialperks.com**, mail info@trysocialperks.com | people who go out in Spain, plus one post a day for venues, about 19:47 Madrid | `INSTAGRAM_ACCESS_TOKEN` |
+| SocialPerks: Instagram **@trysocialperks** (was @socialperks.es), site **trysocialperks.com**, mail info@trysocialperks.com | people who go out in Spain, plus one post a day for venues, before dinner: 19:47 Madrid until 6 January, 17:47 from 7 January | `INSTAGRAM_ACCESS_TOKEN` |
 | Good Message Studio: @goodmessage_studio and its other channels | women in Singapore, Australia, New Zealand, Hong Kong, Malaysia | `INSTAGRAM_TOKEN_SOWLD` |
 | Sowld: **@sowld_robotics** (was @sincronia.live) | people curious about robots, founders | `INSTAGRAM_TOKEN_SINCRONIA` |
 
@@ -15,19 +15,21 @@
 - **Nothing waits for the owner** and he gets no messages, except when a network blocks an account or a login expires.
 - **What SocialPerks sells** (section 6 of `AUTOMATION_RULES.md`): the venue sells its own gifts, the customer pays the venue at once, we take 10% of the gifts sold, 290 euro at the start as an advance on that 10%, trying is free. Older prices and promises are cancelled.
 
-**What is ready, 25 December 09:05 UTC**
+**What is ready, 25 December 09:55 UTC**
 - **SocialPerks and Sowld, 25 December to 7 January:** no old one-line carousel is left (`content_review.py todo` finds nothing). All 120, 64 and 56, are lists that give something, made and looked at slide by slide (rows 92, 93, 95, 96, 97 and 100 of `VIDEO_FILM_TASKS.md`; pull requests #115 to #126 and #130 to #133). Titles, photos and sources are in `editor-kit/days/`. The Reels of those days are real footage.
 - **From 8 January on nothing is queued yet.** "Editor social" adds the next date by itself as soon as fewer than 14 days are left, so 8 January arrives on the 26th. From 7 January the posts say birthdays and "gracias", not Reyes.
 - **Good Message Studio:** 16 a day until 28 December, 29 December from slot 5 on to fill, by its own task (rows 98, 99, 102).
 
+- **The way to make a day changed on 25 December (row 103, pull request #135).** `social-cloud-backup/editor-kit/README.md` is new: from an empty folder to the push, tried command by command in a new clone. With it, `editor-kit/photo_desk.py` (what is missing, where a photo was used, candidates on one sheet, points already said, the hour of each post, the last check before a push) and `editor-kit/PHOTOS.md` (about 600 photos already looked at, by subject, and those never to use). Start there for 8 January and after.
+
 **How a session works without stepping on another one**
 1. Read the last rows of `social-cloud-backup/VIDEO_FILM_TASKS.md`, claim brand, day and slots in one row, push it (branch `claude/<topic>`, pull request into `codex/social-cloud-backup`, merge commit), then work. A claim older than 24 hours without a commit is free.
-2. Photo posts for SocialPerks and Sowld: `editor-kit/europe_photo_item.py` (`check`, `render`, look at every slide twice, then `replace` for a slot that exists or `queue` for a new one). Good Message Studio: `gms_photo_item.py`. Real-footage Reels: `videokit3d/clipreel.py`. `python3 social-cloud-backup/content_review.py todo sp` (or `sin`, `gms`) lists what is still old.
+2. The guide with every command is `social-cloud-backup/editor-kit/README.md`. Photo posts for SocialPerks and Sowld: `editor-kit/europe_photo_item.py` (`check`, `render`, look at every slide twice, then `replace` for a slot that exists or `queue` for a new one). Good Message Studio: `gms_photo_item.py`. Real-footage Reels: `videokit3d/clipreel.py`. `python3 social-cloud-backup/content_review.py todo sp` (or `sin`, `gms`) lists what is still old.
 3. Before pushing run every test in an environment that has only pillow, numpy, certifi and ffmpeg: one failing test stops all accounts.
-4. Never publish by hand: GitHub Actions publishes from that branch. Never clone the whole repository (over 4 GB).
+4. Never publish by hand: GitHub Actions publishes from that branch. Never clone the whole repository (over 4 GB), and never run `git ls-tree -l` in a small clone: it downloads everything.
 
 **Things learned**
-- **A slot number is not an hour.** The publisher alternates Reels and carousels, a Reel first; inside each kind the order is `publish_order`, else `slot`. Two posts in a row never use the same text box (white, black, bare).
+- **A slot number is not an hour.** The publisher alternates Reels and carousels, a Reel first; inside each kind the order is `publish_order`, else `slot`. Two posts in a row never use the same text box (white, black, bare). `photo_desk.py order sp <day>` prints the hours; on 7 January it showed the venue post at 22:47, now 17:47.
 - After every branch switch in a sparse clone `queue/` is empty. `europe_photo_item.py` now reads the missing posts from git by itself (PR #122); the other two tools still need the `carousel.json` and `reel.json` files of the weeks around yours.
 - Open the primary source of every fact, not only the search summary. Dropped because no page confirmed them: Hubble's software used on mammograms, the weight of the Fukushima sample, the 36 seconds of the bells of Puerta del Sol, hospital robots with UV light.
 - Some Pexels photos answer 404 as `.jpeg` and exist as `.png`; the numbers next to a good photo are often the same shoot. Pexels search pages can be read by a `web-fetch` agent. Words never on a face, on hands at work or on the subject, no third-party logo on a cover, no readable name of a real venue in a post about bad signs.
