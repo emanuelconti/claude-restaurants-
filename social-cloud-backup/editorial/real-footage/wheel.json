@@ -1,0 +1,206 @@
+{
+ "brand": "sin",
+ "title": "“Don't reinvent the wheel.” NASA did.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.2,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "“Don't reinvent|the wheel.”|NASA did.",
+  "to": "say:3-0.05",
+  "y": 0.405,
+  "size": 104
+ },
+ "shots": [
+  {
+   "at": 0,
+   "stack": [
+    {
+     "clip": "tire2.mp4",
+     "from": 65.85,
+     "speed": 0.7,
+     "crop": [
+      235,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "tire2.mp4",
+     "from": 28.86,
+     "speed": 0.7,
+     "crop": [
+      330,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "tire2.mp4",
+   "from": 100.6,
+   "speed": 0.7,
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.02
+    ],
+    [
+     3,
+     0.6,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "tire2.mp4",
+   "from": 103.14,
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     3,
+     0.44,
+     0.44,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:4+0.95",
+   "clip": "tire2.mp4",
+   "from": 29.05,
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.1,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "photo": "editorial/sources/2026-12-27/wheel-mars.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.79,
+     0.6,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "tire2.mp4",
+   "from": 97.0,
+   "speed": 0.75,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     5,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "Don't reinvent the wheel.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "NASA did.",
+   "pause": 0.55,
+   "show": false
+  },
+  {
+   "text": "No air inside. Just a net of metal.",
+   "pause": 0.25,
+   "caps": [
+    "No air inside.",
+    "Just a net|of metal."
+   ]
+  },
+  {
+   "text": "Crush it, and it goes back to its shape.",
+   "pause": 0.3,
+   "caps": [
+    "Crush it,",
+    "and it goes back|to its shape."
+   ],
+   "y": 0.75
+  },
+  {
+   "text": "Because this one is on Mars.",
+   "pause": 0.12,
+   "caps": [
+    "Because this one|is on Mars."
+   ],
+   "y": 0.06
+  },
+  {
+   "text": "And nobody's coming to change it.",
+   "pause": 0.45,
+   "caps": [
+    "And nobody's coming|to change it."
+   ],
+   "y": 0.06
+  },
+  {
+   "text": "Send this to whoever says it in every meeting.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|whoever says it|in every meeting.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.09,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 107,
+  "gain": 0.4
+ }
+}

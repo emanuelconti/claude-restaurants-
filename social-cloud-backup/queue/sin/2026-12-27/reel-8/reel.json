@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "title": "“It's just a small bug.”",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.08,
+  "caption": "“It's just a small bug.”\n\nWhite Sands, New Mexico. NASA shoots small beads at metal plates, at more than seven kilometres a second, to learn what space junk would do to a spaceship. The first plate gets a neat hole. The second one gets everything else.\n\nEvery developer knows this bug. Who would you send it to?\n\nSource: NASA White Sands Test Facility.\n\n#engineering #nasa #developer #coding #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "NASA White Sands Test Facility"
+  ],
+  "footage": [
+    "NASA: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing"
+  ],
+  "credits": [
+    {
+      "by": "NASA: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

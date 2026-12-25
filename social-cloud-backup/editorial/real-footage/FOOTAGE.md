@@ -257,9 +257,6 @@ Studio: 4102, 4130. Restricted, never use: 14669, 24839, 33550, 48732.
 ### NASA films looked at on 25 December and still unused (clean seconds; avoid faces and printed text)
 | NASA id | What |
 |---|---|
-| Surprisingly_STEM_1080 (no sound) | metal net wheel that needs no air: over rocks 27 to 30.9 and 64.4 to 67.9, a fist pushes it in 102.95 to 105.3, wheels side by side 97 to 100.4, net up close 100.5 to 102.9, in sand 134.6 to 138. |
-| jsc2021m000811_WSTF-Hypervelocity_Impact_Testing | beads fired at 7 km/s: shadow films 11.4 to 18.3, 55.9 to 60.4, 69.4 to 73.1; amber impact 75.4 to 79.1; gun 19 to 24.5, 38.4 to 41.4; clean hole 74.6 and 80.6 to 82.9; torn plates 83.6 to 88 |
-| jsc2021m000794_JSC_NBL | space station modules at the bottom of a pool: 8.7, 12.2, 15.7, 19.2, suits lowered 26.1 to 36.6, 85 to 107, 144.5 to 172 |
 | KSC-20250108-VP-CDC01-001-CLPS-EDS-TOTH-M10574 | dust jumps off a plate: 8.8 to 11.3, 41 to 46.5, 127 to 135 |
 | LPV Operation | real film on the Moon, March 2025: hazy until 5, a gas blast lifts the dust at 6.6, clear from 12 (4000x3000, no sound) |
 | GP011149 | window of a capsule falling home from the Moon: glowing 5 to 44, Earth 54 to 200, parachutes 478 to 705 |
@@ -271,3 +268,9 @@ Studio: 4102, 4130. Restricted, never use: 14669, 24839, 33550, 48732.
 | KSC-20201210-MH-GEB01_0001-Astrobotic_CubeRover_Testing-3264785 | small rover climbs towards the camera 103 to 115.3 |
 | ROVER CHALLENGE-VOY_UHD-H264 | students in pedal Moon cars: 61.5, 73 to 79, 94.7 to 102.5, 108 to 112 |
 | JPL-20211213-TECHf-0001-POINTER_A_Beacon_In_The_Dark | firefighters in smoke: 9.8 to 18, 38 to 46, 80 to 88, 114 to 117 |
+| vns_argus_9_lister-video-dynamic.0013 (no sound, 1440x1080) | real film on the Moon, March 2025: a drill blows its way into the ground. Dark and still until 16, gas and dust 17 to 26, stones thrown out 26 to 38, still after 40 |
+| LMS_CLPS_BROLL (1440x1080) | real film on the Moon, March 2025: the lander's shadow with the Earth as a white dot over the horizon 0 to 15, something thrown on the ground 16 to 34, a lattice mast that unrolls 38 to 40, Earth beside it |
+
+Used by Sowld, not again before the date: Surprisingly_STEM_1080 (metal net wheel) and the torn wheel of Curiosity in "JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023" at 65.0 to 66.0 (27 December slot 7, not before 11 January);
+jsc2021m000811_WSTF-Hypervelocity_Impact_Testing (27 December slot 8, not before 11 January); jsc2021m000794_JSC_NBL, pool, clean seconds of the 1080p file: 11.3 to 14.0, 14.1 to 18.0, 18.1 to 22.3, 27.0 to 28.3, 142.4 to 144.0, 105.0 to 107.8 (28 December slot 7, not before 12 January).
+The seconds of a film's small copy can be half a second off the 1080p one: choose the cut on the 1080p file.

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "title": "There's a space station in this pool.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.14,
+  "caption": "There's a space station in this pool.\n\nNASA's Neutral Buoyancy Laboratory, in Houston. A pool about 12 metres deep, with full-size copies of parts of the Space Station on the floor. Under water, in a training spacesuit, astronauts practise their spacewalks before the real ones.\n\nWho would still try a cannonball?\n\nSource: NASA Johnson Space Center.\n\n#nasa #space #engineering #astronaut #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "NASA Johnson Space Center"
+  ],
+  "footage": [
+    "NASA: jsc2021m000794_JSC_NBL"
+  ],
+  "credits": [
+    {
+      "by": "NASA: jsc2021m000794_JSC_NBL",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

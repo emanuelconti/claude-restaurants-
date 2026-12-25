@@ -2,10 +2,11 @@
 """Reels cut from real footage and real photos (owner, 22 December 2026: posts die because they look machine-made).
 
     python3 clipreel.py spec.json <reel folder> --sheet         first: three frames of every shot in sheet.jpg, in seconds
-    python3 clipreel.py spec.json <reel folder> [--stills]      then: reel.mp4, cover.jpg (first frame) and stills.jpg
+    python3 clipreel.py spec.json <reel folder> [--stills]      then: reel.mp4, cover.jpg (first frame, or the second "cover" says) and stills.jpg
 
 spec.json:
   {"brand": "sin", "title": "This is not CGI.", "seconds": 16.5 (only without a voice),
+   "cover": 2.3,        the second shown in the profile's grid, when the first frame is not the best one ("say:2+0.4" works too)
    "hook": {"text": "This is not CGI.", "to": 2.8, "y": 0.09},         big, in white boxes, from the first frame
    "shots": [{"at": 0, "clip": "edl.mp4", "from": 13.0, "speed": 1, "crop": [x, y, w, h]},   fills the frame
              {"at": 2.4, "clip": "edl.mp4", "from": 171, "stack": [[x,y,w,h], [x,y,w,h]]},   two views, one above the other;
@@ -57,8 +58,8 @@ LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
 
 
 def find(name):
-    p = Path(name)
-    return p if p.exists() else CLIPS / name
+    """A file as it is named, or in this repository (editorial/sources/...), or in $CLIPS."""
+    return next((p for p in (Path(name), HERE.parent / name) if p.exists()), CLIPS / name)
 
 
 def boxes(text, brand, style, size, y):
@@ -92,6 +93,11 @@ def hidden(shot):
 def views(shot):
     """The views of a clip shot, top to bottom; each knows its own clip, moment, speed and crop."""
     return [dict(shot, **(v if isinstance(v, dict) else {'crop': v})) for v in shot.get('stack') or [shot['crop']]]
+
+
+def moving(shot):
+    """A shot of film: a clip, or two views that each name their own."""
+    return 'clip' in shot or bool(shot.get('stack'))
 
 
 def read_clip(shot, frames):
@@ -225,7 +231,7 @@ def preview(job):
     img = load_photo(shot) if 'photo' in shot else None
     levels = looks(img, shot['path']) if img and shot.get('path') else None
     for k in sorted({min(4, n - 1), n // 2, max(0, n - 4)}):
-        if 'clip' in shot and not shot.get('path'):
+        if moving(shot) and not shot.get('path'):
             fr = Image.fromarray(read_clip(dict(shot, stack=[later(v, k) for v in views(shot)]), 1)[0])
         elif 'clip' in shot:
             full = next(clip_frames(later(shot, k), 1))
@@ -241,7 +247,7 @@ def render_part(job):
     shot, n0, n1, layers, out = job
     n = n1 - n0
     path = shot.get('path')
-    clip = read_clip(shot, n) if 'clip' in shot and not path else None
+    clip = read_clip(shot, n) if moving(shot) and not path else None
     live = clip_frames(shot, n) if 'clip' in shot and path else None
     img = levels = None
     if clip is None and live is None:
@@ -416,7 +422,8 @@ def main(spec_path, out_dir, stills=False, sheet=False):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', af, '-map', '0:v', '-map', '[a]', '-t', f'{total:.3f}', '-r', str(FPS),
                         '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '7M', '-bufsize', '14M', '-pix_fmt', 'yuv420p',
                         '-c:a', 'aac', '-b:a', '160k', '-ar', str(SR), '-ac', '2', '-movflags', '+faststart', str(out_dir / 'reel.mp4')], check=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(out_dir / 'reel.mp4'), '-frames:v', '1', '-q:v', '2', str(out_dir / 'cover.jpg')], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(when(spec.get('cover', 0))), '-i', str(out_dir / 'reel.mp4'), '-frames:v', '1', '-q:v', '2',
+                    str(out_dir / 'cover.jpg')], check=True)
     if stills:
         k = 12
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(out_dir / 'reel.mp4'), '-vf', f'fps={k / total:.5f},scale=300:-1,tile=6x2', '-frames:v', '1',

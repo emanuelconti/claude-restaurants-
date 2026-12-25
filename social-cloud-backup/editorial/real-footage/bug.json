@@ -1,0 +1,246 @@
+{
+ "brand": "sin",
+ "title": "“It's just a small bug.”",
+ "cover": 2.3,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.3,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "“It's just|a small bug.”",
+  "to": "say:2-0.05",
+  "y": 0.58,
+  "size": 112
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "hyper.mp4",
+   "from": 68.82,
+   "speed": 0.9,
+   "path": [
+    [
+     0,
+     0.545,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.535,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4.2,
+     0.45,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "hyper.mp4",
+   "from": 80.95,
+   "speed": 0.8,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "hyper.mp4",
+   "from": 83.55,
+   "speed": 0.8,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.49,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.52,
+     0.46,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "hyper.mp4",
+   "from": 85.2,
+   "speed": 0.7,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.485,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.505,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "hyper.mp4",
+   "from": 19.7,
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.48,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:5+3.1",
+   "clip": "hyper.mp4",
+   "from": 40.3,
+   "speed": 0.93,
+   "path": [
+    [
+     0,
+     0.455,
+     0.47,
+     1.05
+    ],
+    [
+     0.5,
+     0.49,
+     0.47,
+     1.12
+    ],
+    [
+     2,
+     0.495,
+     0.45,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "stack": [
+    {
+     "clip": "hyper.mp4",
+     "from": 75.3,
+     "speed": 0.8,
+     "crop": [
+      420,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "hyper.mp4",
+     "from": 55.86,
+     "speed": 0.8,
+     "crop": [
+      300,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "It's just a small bug.",
+   "pause": 1.55,
+   "show": false,
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "On your laptop.",
+   "pause": 0.35,
+   "caps": [
+    "On your laptop."
+   ],
+   "y": 0.12
+  },
+  {
+   "text": "In production.",
+   "pause": 0.45,
+   "caps": [
+    "In production."
+   ],
+   "y": 0.12,
+   "style": "accent"
+  },
+  {
+   "text": "Same bead. One plate later.",
+   "pause": 0.35,
+   "caps": [
+    "Same bead.",
+    "One plate later."
+   ],
+   "y": 0.08
+  },
+  {
+   "text": "NASA fires these at seven kilometres a second. To test spaceships.",
+   "pause": 0.35,
+   "caps": [
+    "NASA fires these|at 7 km a second.",
+    "To test spaceships."
+   ],
+   "y": 0.08
+  },
+  {
+   "text": "Send this to whoever deploys on Fridays.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|whoever deploys|on Fridays.",
+   "at": "say:6",
+   "to": 99,
+   "y": 0.4,
+   "size": 92
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 109,
+  "gain": 0.4
+ }
+}

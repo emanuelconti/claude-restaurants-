@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-27",
+ "slot": 8,
+ "format": 12,
+ "layout": "native",
+ "title": "“It's just a small bug.”",
+ "points": [
+  "On your laptop:|a neat little hole.",
+  "In production:|same bead, next plate.",
+  "NASA fires them|at 7 km a second."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-27/bug-1.jpg",
+  "editorial/sources/2026-12-27/bug-2.jpg",
+  "editorial/sources/2026-12-27/bug-3.jpg",
+  "editorial/sources/2026-12-27/bug-4.jpg",
+  "editorial/sources/2026-12-27/bug-5.jpg"
+ ],
+ "cta": {
+  "title": "Who deploys on Fridays?",
+  "line": "They'll know why."
+ },
+ "body": "White Sands, New Mexico. NASA shoots small beads at metal plates, at more than seven kilometres a second, to learn what space junk would do to a spaceship. The first plate gets a neat hole. The second one gets everything else.\n\nEvery developer knows this bug. Who would you send it to?",
+ "tags": "#engineering #nasa #developer #coding #robotics",
+ "credits": [
+  {
+   "by": "NASA: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA White Sands Test Facility"
+ ],
+ "text_y": [
+  0.62,
+  0.1,
+  0.07,
+  0.07,
+  0.52
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing"
+ ]
+}

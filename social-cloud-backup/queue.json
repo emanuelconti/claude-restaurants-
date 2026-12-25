@@ -30836,5 +30836,83 @@
       "cover.jpg": "c9e528d288352e708b7608e71d6c505a8fef528da7b13ebf3be8e1138cb41681"
     },
     "reel_qa": "Every shot looked at twice as a strip of frames (25 December 2026): the tank tears where the voice stops, words stay off the torn part, the two bangs are the films' own sound, the last question is readable. 17.7 s 1080x1920 30 fps, mean -19.9 dB, peak -4.5 dB."
+  },
+  {
+    "id": "sin-2026-12-27-7",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 7,
+    "title": "“Don't reinvent the wheel.” NASA did.",
+    "folder": "queue/sin/2026-12-27/carousel-7",
+    "sha256": {
+      "carousel.json": "2cb4018ce7a9984a39e2757f9ba5946a09edda966208a531831749f387eb0565",
+      "slide-01.jpg": "c6b2524a19eff118b9c073fb8e2e42ffe413b79ab9faf270b223b7c3f3aaf8c8",
+      "slide-02.jpg": "130cef50da4c92a3e48d4020e8bce0a79c8d25b2f258b5dd5a9d4b5fe8f32505",
+      "slide-03.jpg": "9ba45704449af93895300c1888c0b1b3433a8ff8f0d1c7cb23a669f871c5f21c",
+      "slide-04.jpg": "a6202087b0762e526a502d5260dec71becd058d2c4c60a92e4bdc0d3ee7daea9",
+      "slide-05.jpg": "d1642fb81871fa91e51bfaac335304eee9d411af1f9fb6317ca682555312d93c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. All real film: NASA Glenn's metal net wheel over rocks, pressed by a fist, and Curiosity's torn wheel on Mars. Contact sheet, 37 frames of the cut, the cover and the five slides looked at twice; no face, no caption on a hand.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "9eb3bc90200c8252e20bebcbf4e9ca420ff2a1f4d2488fb1e61e92f03b0ec122",
+      "reel.json": "36e43d5f0e98d6d79f2c7e55f336bf4cf4df98e958ee33b24b64658dcf754f27",
+      "cover.jpg": "f34fd10facdf6d3545d6c76b11a33329f4347b03174bfc4f84ef77eb5fcab9ab"
+    },
+    "reel_qa": "All real film: NASA Glenn's metal net wheel over rocks, pressed by a fist, and Curiosity's torn wheel on Mars. Contact sheet, 37 frames of the cut, the cover and the five slides looked at twice; no face, no caption on a hand. 15.5 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-27-8",
+    "brand": "sin",
+    "date": "2026-12-27",
+    "slot": 8,
+    "title": "“It's just a small bug.”",
+    "folder": "queue/sin/2026-12-27/carousel-8",
+    "sha256": {
+      "carousel.json": "7e3d94b42862be3461d46b7a45afa3ae9da683941a780ab48e416130a8aa64d9",
+      "slide-01.jpg": "ac0d25e1429ac959372138e6e19760f91890d6e02808d82fc117591fbb02caa7",
+      "slide-02.jpg": "a1a15458f81ae58c81dfb857d982c5c7f0989850fbde302bcf2a9f766867acd3",
+      "slide-03.jpg": "d37afa65c32527fb514483d07da21e7d51787b8a307652fa9007acf25c3eb278",
+      "slide-04.jpg": "818430936c1d5a2125c6bf3dc46a94f615c59406b3cada1d5584323206d7cc93",
+      "slide-05.jpg": "7d1dd4b1e1914ee4cb6699465f08049ecfa12d414ff5304f46ac9dea8e509a86"
+    },
+    "qa": "Companion of the Reel, never posted on its own. All real film: NASA White Sands' beads hitting plates, the clean first hole and the torn second one, the gun. Contact sheets of two versions, 38 frames of the cut, the cover and the five slides looked at twice; no face, no printed text.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "5b3df165475bf840c9a6dc65b29c5478359c9cbf65a57e486248506697cb761a",
+      "reel.json": "65eedb32ab1b36f3833ea948b97ef1b9f436fe8726f891f4f44ff755fb513ab5",
+      "cover.jpg": "c234ae2d9f2a018eeb4b171c7d0da5055e36f08fa9abd29dd5da99727e193cc1"
+    },
+    "reel_qa": "All real film: NASA White Sands' beads hitting plates, the clean first hole and the torn second one, the gun. Contact sheets of two versions, 38 frames of the cut, the cover and the five slides looked at twice; no face, no printed text. 16.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.2 dB."
+  },
+  {
+    "id": "sin-2026-12-28-7",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 7,
+    "title": "There's a space station in this pool.",
+    "folder": "queue/sin/2026-12-28/carousel-7",
+    "sha256": {
+      "carousel.json": "04ffc26324c8e2b5f65b9cdc8fdcc16688b74ca7e51fc955548efdc9198d1aa0",
+      "slide-01.jpg": "05e937b8c1d5b266fa6a78937715e9486d6a0c7fbff0a5388ba36aff5349e1a1",
+      "slide-02.jpg": "9c2d84da4fc765ca3b12270baf5e8578f67eae47ec7cbd797d9e72dd0aefdd78",
+      "slide-03.jpg": "15957571369f57f29e991b05268715fd78569a35488316abebd38e78b1744d4b",
+      "slide-04.jpg": "c713527b6bb5033bab4c60f6b4799dc2b067bd14c73a5f38882b717367fb5dd2",
+      "slide-05.jpg": "3a90f7e268a65602ffa5cfb5f3cff7b66b857f37f7a2aab8630f995ac41f46be"
+    },
+    "qa": "Companion of the Reel, never posted on its own. All real film: NASA's Neutral Buoyancy Laboratory, the station copies under water, a suit at work, the diver's bubbles. Contact sheets of two versions, 39 frames of the cut, the cover and the five slides looked at twice; the face behind the visor cannot be recognised.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "9dbc1fde6a4d8d5f3cd3fb1d990bb949912f8d5823893dfd6a5896d96033af47",
+      "reel.json": "de15d964bc29a8861034ca515e68af9074cf590c894b684d582c93b3911b76bf",
+      "cover.jpg": "17cf96b4be2aded47d8de5a181e4172c3c9e6091bad9634afd8cfb6f125f9a3a"
+    },
+    "reel_qa": "All real film: NASA's Neutral Buoyancy Laboratory, the station copies under water, a suit at work, the diver's bubbles. Contact sheets of two versions, 39 frames of the cut, the cover and the five slides looked at twice; the face behind the visor cannot be recognised. 16.1 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
   }
 ]

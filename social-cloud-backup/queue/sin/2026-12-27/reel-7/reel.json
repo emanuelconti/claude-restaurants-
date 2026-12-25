@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-27",
+  "title": "“Don't reinvent the wheel.” NASA did.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.53,
+  "caption": "“Don't reinvent the wheel.” NASA did.\n\nNASA's wheel for the Moon and Mars has no air in it. It's a net made of a metal that remembers its shape: it climbs a rock, bends, and goes round again. Curiosity's aluminium wheels have had holes since 2013, and the nearest garage is on another planet.\n\nWho says “don't reinvent the wheel” at your work?\n\nSources: NASA Glenn Research Center; NASA/JPL-Caltech/MSSS.\n\n#engineering #nasa #robotics #mars #innovation",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "NASA Glenn Research Center",
+    "NASA/JPL-Caltech/MSSS"
+  ],
+  "footage": [
+    "NASA: Surprisingly_STEM_1080",
+    "NASA: JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023"
+  ],
+  "credits": [
+    {
+      "by": "NASA: Surprisingly_STEM_1080",
+      "license": "NASA media, public domain"
+    },
+    {
+      "by": "NASA: JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023",
+      "license": "NASA media, public domain"
+    }
+  ]
+}
