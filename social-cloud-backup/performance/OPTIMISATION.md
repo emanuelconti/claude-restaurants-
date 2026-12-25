@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-25 17:06 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-25 18:00 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -44,11 +44,11 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 Followers: 13 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 33 posts, 8 in all, median 0, 30 at zero.
+**instagram** (likes, comments, shares): 34 posts, 8 in all, median 0, 31 at zero.
 - best: 6 · This snake was built to look for alien life. (format 7)
 - best: 1 · WABOT-1, the 1973 humanoid that walked and talked
 - best: 1 · This robot touched an asteroid. It almost sank. (format 7)
-- median by kind: Reel 0 (n=11, best 6), carousel 0 (n=22, best 1)
+- median by kind: Reel 0 (n=11, best 6), carousel 0 (n=23, best 1)
 - median by format: 7* 0 (n=7, best 6), 10* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0), 4* 0 (n=1, best 0), 5* 0 (n=1, best 0)
-- median by layout: footage* 0 (n=5, best 6), other* 0 (n=7, best 1), native* 0 (n=3, best 0), punch 0 (n=12, best 0), voicepaper* 0 (n=5, best 0), voicestory3d* 0 (n=1, best 0)
-- median by hour: 18* 1 (n=3, best 6), 10* 1 (n=1, best 1), 09* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0), 13* 0 (n=4, best 0)
+- median by layout: footage* 0 (n=5, best 6), other* 0 (n=7, best 1), native* 0 (n=3, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0), voicestory3d* 0 (n=1, best 0)
+- median by hour: 10* 1 (n=1, best 1), 18* 0.5 (n=4, best 6), 09* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0), 13* 0 (n=4, best 0)
