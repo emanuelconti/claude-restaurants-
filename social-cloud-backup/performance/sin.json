@@ -1,13 +1,52 @@
 {
   "schema_version": 3,
   "followers": 13,
-  "media_count": 315,
-  "insights_error": "GET 17981458440029123/insights: (#10) Application does not have permission for this action",
+  "media_count": 318,
+  "insights_error": "GET 18041499767851432/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sin",
   "account": "sowld_robotics",
   "timezone": "Europe/Paris",
   "posts": [
+    {
+      "title": "NASA is about to drop this. With passengers.",
+      "stamp": "2026-12-25T13:31:27+01:00",
+      "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhXyGrdhTI9/"
+    },
+    {
+      "title": "5 robots that won't be home for Christmas",
+      "stamp": "2026-12-25T12:36:13+01:00",
+      "local_hour": 12,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhXr0IfmmhD/"
+    },
+    {
+      "title": "This is what Mars sounds like.",
+      "stamp": "2026-12-25T09:42:11+01:00",
+      "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhXX3ZfP8dP/"
+    },
     {
       "title": "Would you let this robot in your house?",
       "stamp": "2026-12-24T18:54:31+01:00",
@@ -618,53 +657,24 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dgf_kbHjXi_/"
-    },
-    {
-      "title": "How to recover after a hard week",
-      "stamp": "2026-12-03T20:34:25+01:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dgf5BMfzV59/"
-    },
-    {
-      "title": "Simple bookkeeping before the year closes",
-      "stamp": "2026-12-03T18:43:55+01:00",
-      "local_hour": 18,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgfsaNkmCQf/"
-    },
-    {
-      "title": "Turning down a feature request without losing the customer",
-      "stamp": "2026-12-03T16:47:16+01:00",
-      "local_hour": 16,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgffBCIiKF7/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-25",
-  "taken_at": "2026-12-25T07:49:21+00:00",
+  "taken_at": "2026-12-25T12:32:56+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 9,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 10,
+      "posts": 1,
+      "median_public_interactions": 1
+    },
+    {
+      "local_hour": 11,
       "posts": 1,
       "median_public_interactions": 0
     },
@@ -675,8 +685,8 @@
     },
     {
       "local_hour": 13,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,

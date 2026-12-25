@@ -148,7 +148,7 @@
   "gms-2026-11-06-2:threads": "confirmed remotely: https://www.threads.com/@goodmessage_studio/post/DfYXt3vCQ7y",
   "gms-2026-11-06-2:youtube": "confirmed remotely: https://www.youtube.com/shorts/NhWu1Cnv330",
   "gms-2026-11-06-2:facebook": "confirmed remotely: https://www.facebook.com/1429179606036501/posts/1433373822283746",
-  "last_publish_utc:gms:facebook": "2026-12-25T11:38:31+00:00",
+  "last_publish_utc:gms:facebook": "2026-12-25T12:32:55+00:00",
   "gms-2026-11-06-3:ig": "confirmed remotely: 5 kind lines for a friend changing direction",
   "gms-2026-11-06-3:threads": "confirmed remotely: https://www.threads.com/@goodmessage_studio/post/DfYipEZjNz6",
   "gms-2026-11-06-3:youtube": "confirmed remotely: https://www.youtube.com/shorts/020RHRmK0mw",
@@ -1511,7 +1511,7 @@
   "sp-2026-12-23-5:ig": "confirmed remotely: POV: you booked dinner at 7 in Barcelona.",
   "sin-2026-12-23-1:ig": "confirmed remotely: The first humanoid robot in space skipped leg day.",
   "gms-2026-12-23-13:ig": "confirmed remotely: POV: she said 'home by ten'. It's 2am.",
-  "gms-2026-12-23-13:facebook": "confirmed remotely: https://www.facebook.com/reel/1163474869996595/",
+  "gms-2026-12-23-13:facebook": "confirmed remotely: /reel/1163474869996595/",
   "gms-2026-12-23-14:ig": "confirmed remotely: Unpopular opinion: memes are love letters.",
   "sp-2026-12-23-3:ig": "confirmed remotely: POV: tu amiga dice \u00abyo no tengo hambre\u00bb",
   "sin-2026-12-23-4:ig": "confirmed remotely: Easy for you. A nightmare for robots.",
@@ -1615,8 +1615,11 @@
   "gms-2026-12-25-14:ig": "confirmed remotely: 5 mistakes we make when a friend cries",
   "gms-2026-12-25-14:facebook": "confirmed remotely: https://www.facebook.com/1429179606036501/posts/1485447950409666",
   "sp-2026-12-25-1:ig": "held: publication attempt started at 2026-12-25T11:34:56+00:00; reconcile remotely before retry",
-  "sin-2026-12-25-3:ig": "success: account: @sowld_robotics\n7 slides are public (base-url)\npublished: https://www.instagram.com/p/DhXr0IfmmhD/\nwarning: could not check https://raw.githubusercontent.com/emanuelconti/claude-restaurants-/66f98d9d25afc06986788384dcf99161c4a88227/social-cloud-backup/queue/sin/2026-12-25/carousel-3/slide-01.jpg (HTTP Error 503: Backend.max_conn reached); Instagram will fetch it itself",
-  "gms-2026-12-25-15:ig": "success: account: @goodmessage_studio\n7 slides are public (base-url)\npublished: https://www.instagram.com/p/DhXr7rBmms4/",
+  "sin-2026-12-25-3:ig": "confirmed remotely: 5 robots that won't be home for Christmas",
+  "gms-2026-12-25-15:ig": "confirmed remotely: 5 texts for the friend alone this Christmas",
   "gms-2026-12-25-3:threads": "success: published: https://www.threads.com/@goodmessage_studio/post/DhXr-TlC0dW",
-  "gms-2026-12-25-15:facebook": "success: published: https://www.facebook.com/1429179606036501/posts/1485543377066790"
+  "gms-2026-12-25-15:facebook": "confirmed remotely: https://www.facebook.com/1429179606036501/posts/1485543377066790",
+  "sin-2026-12-25-2:ig": "success: account: @sowld_robotics\npublished: https://www.instagram.com/reel/DhXyGrdhTI9/",
+  "gms-2026-12-25-16:ig": "success: account: @goodmessage_studio\n7 slides are public (base-url)\npublished: https://www.instagram.com/p/DhXyP0pDWsC/",
+  "gms-2026-12-25-16:facebook": "success: published: https://www.facebook.com/1429179606036501/posts/1485586817062446"
 }

@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T11:38:33+00:00",
+ "written": "2026-12-25T12:32:56+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 47,
+    "posts": 48,
     "total": 4,
-    "median": 0,
-    "at_zero": 44,
+    "median": 0.0,
+    "at_zero": 45,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 21,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
@@ -96,8 +96,8 @@
      },
      {
       "name": "4",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -140,8 +140,8 @@
      },
      {
       "name": "footage",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
@@ -268,8 +268,8 @@
      },
      {
       "name": "19",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -873,9 +873,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 31,
-    "total": 9,
-    "median": 0,
+    "posts": 30,
+    "total": 8,
+    "median": 0.0,
     "at_zero": 27,
     "best": [
      {
@@ -895,19 +895,19 @@
       "layout": "other"
      },
      {
-      "title": "Ask one customer for honest feedback",
+      "title": "This robot touched an asteroid. It almost sank.",
       "score": 1,
-      "url": "https://www.instagram.com/reel/Dgzr11BhPjP/",
-      "id": "sin-2026-12-11-1",
-      "format": null,
-      "layout": "film-dark"
+      "url": "https://www.instagram.com/reel/DhU7LYcPQvv/",
+      "id": "sin-2026-12-24-1",
+      "format": 7,
+      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 6,
       "few_posts": false
      },
@@ -964,13 +964,6 @@
      }
     ],
     "layout": [
-     {
-      "name": "film-dark",
-      "posts": 1,
-      "median": 1,
-      "best": 1,
-      "few_posts": true
-     },
      {
       "name": "footage",
       "posts": 5,
@@ -1030,13 +1023,6 @@
       "few_posts": true
      },
      {
-      "name": "13",
-      "posts": 4,
-      "median": 0.0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "09",
       "posts": 1,
       "median": 0,
@@ -1053,6 +1039,13 @@
      {
       "name": "12",
       "posts": 7,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 3,
       "median": 0,
       "best": 0,
       "few_posts": true
