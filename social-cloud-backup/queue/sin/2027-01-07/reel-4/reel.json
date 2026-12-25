@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-07",
+  "title": "This Mars rover never left Earth.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.3,
+  "caption": "This Mars rover never left Earth.\n\nPerseverance is on Mars. Its full-size twin lives at NASA's Jet Propulsion Laboratory and tries the hard moves first, in a yard full of rocks.\n\nNext door lives MAGGIE, the twin of Curiosity. Two rovers, one garage, zero trips.\n\nWho is the OPTIMISM of your team?\n\nSource: NASA/JPL.\n\n#mars #nasa #rover #robotics #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA/JPL"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech: JPL-20200904-M2020f-0001, JPL-20201006-M2020f-0001"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech: JPL-20200904-M2020f-0001, JPL-20201006-M2020f-0001",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

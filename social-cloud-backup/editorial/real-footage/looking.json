@@ -1,0 +1,227 @@
+{
+ "brand": "sp",
+ "title": "“I'm only looking.” The courier knows her name.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'm only looking.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42133.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.45,
+     1.12
+    ],
+    [
+     4,
+     0.55,
+     0.45,
+     1.1700000000000002
+    ]
+   ],
+   "from": 6.9
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m42123.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.8,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42136.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m31155.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m42130.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.33,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.7
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m42125.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.3
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m42122.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.8,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.6
+  }
+ ],
+ "say": [
+  {
+   "text": "I'm only looking.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "First day of the sales. Midnight.",
+   "pause": 0.3,
+   "caps": [
+    "First day|of the sales.",
+    "Midnight."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "One lamp. Fifty percent off.",
+   "pause": 0.3,
+   "caps": [
+    "“One lamp.”",
+    "“50% off.”"
+   ]
+  },
+  {
+   "text": "Three days later. Knock knock.",
+   "pause": 0.3,
+   "caps": [
+    "3 days later.",
+    "Knock, knock."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "The courier knows her name.",
+   "pause": 0.3,
+   "caps": [
+    "The courier|knows her name."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "And the box? It's not the lamp.",
+   "pause": 0.45,
+   "caps": [
+    "And the box?",
+    "It's not the lamp."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Tag the one who was only looking.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag the one who|was “only looking”.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 203,
+  "gain": 0.35
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-07",
+  "title": "“Quick question.” There goes your afternoon.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.47,
+  "caption": "“Quick question.” There goes your afternoon.\n\nYou had it. The bug was right there. Then someone leaned over with a coffee and two words.\n\nA small rule that helps: questions go in one list, and the list gets answered at four.\n\nWhat is the longest “quick question” you ever got?\n\n#engineering #startups #developers #founders #work",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 4872, 41639, 4547, 4607, 39852, 39854"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 4872, 41639, 4547, 4607, 39852, 39854",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

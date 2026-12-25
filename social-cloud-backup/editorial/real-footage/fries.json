@@ -1,0 +1,224 @@
+{
+ "brand": "sp",
+ "title": "“I'm not hungry.” Hide your fries.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'm not hungry.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m3537.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m3533.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.1,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m3539.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m3549.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m3533.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.6
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m372.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.2
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m3537.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.75,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.75,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  }
+ ],
+ "say": [
+  {
+   "text": "I'm not hungry.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Hide your fries.",
+   "pause": 0.3,
+   "caps": [
+    "Hide your fries."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Just one. To taste.",
+   "pause": 0.3,
+   "caps": [
+    "“Just one.”",
+    "“To taste.”"
+   ]
+  },
+  {
+   "text": "That was eleven.",
+   "pause": 0.3,
+   "caps": [
+    "That was eleven."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Are you going to finish that?",
+   "pause": 0.3,
+   "caps": [
+    "“Are you going|to finish that?”"
+   ]
+  },
+  {
+   "text": "Yes. I was.",
+   "pause": 0.5,
+   "caps": [
+    "Yes.",
+    "I was."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Send this to your fries thief.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|your fries thief.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 205,
+  "gain": 0.35
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-07",
+  "title": "Two screws stopped NASA for months.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.93,
+  "caption": "Two screws stopped NASA for months.\n\nOSIRIS-REx brought pieces of the asteroid Bennu home in September 2023. In October, two of the 35 fasteners refused to move, and only approved tools could go inside the clean box.\n\nThe team made new ones. On 10 January 2024 it opened. Total: 121.6 grams of asteroid.\n\nSource: NASA, OSIRIS-REx blog.\n\n#nasa #engineering #asteroid #robotics #space",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA, OSIRIS-REx blog"
+  ],
+  "footage": [
+    "NASA Johnson: OSIRIS-REx Asteroid Sample Curation, jsc2023m000188"
+  ],
+  "credits": [
+    {
+      "by": "NASA Johnson: OSIRIS-REx Asteroid Sample Curation, jsc2023m000188",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

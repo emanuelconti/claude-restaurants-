@@ -1,0 +1,38 @@
+{
+ "brand": "sin",
+ "date": "2027-01-07",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "title": "“Quick question.” There goes your afternoon.",
+ "points": [
+  "It has 11 parts.",
+  "“Let's get everyone|in a room.”",
+  "So... where was the bug?"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-07/question-1.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-07/question-2.jpg#crop=0.15,0,0.65,1",
+  "editorial/sources/2027-01-07/question-3.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-07/question-4.jpg",
+  "editorial/sources/2027-01-07/question-5.jpg"
+ ],
+ "cta": {
+  "title": "Send this to the “quick question” person.",
+  "line": "It will only take a minute."
+ },
+ "body": "You had it. The bug was right there. Then someone leaned over with a coffee and two words.\n\nA small rule that helps: questions go in one list, and the list gets answered at four.\n\nWhat is the longest “quick question” you ever got?",
+ "tags": "#engineering #startups #developers #founders #work",
+ "credits": [
+  {
+   "by": "Mixkit clips 4872, 41639, 4547, 4607, 39852, 39854",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "text_y": 0.72,
+ "box": "bare",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 4872, 41639, 4547, 4607, 39852, 39854"
+ ]
+}

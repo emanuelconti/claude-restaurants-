@@ -1,0 +1,54 @@
+{
+  "title": "5 motors and what each one is for",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "caption": "5 motors and what each one is for\n\nWrong motor, and the robot shakes, gets hot or never moves. Right motor, and nobody notices it at all.\n\nSave this before you order. Then check two numbers on the page: torque and voltage.\n\nWhat are you trying to move?\n\n#robotics #motors #engineering #maker #electronics",
+  "photo_sources": [
+    "https://images.pexels.com/photos/22491105/pexels-photo-22491105.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/13513543/pexels-photo-13513543.jpeg?auto=compress&w=1600#crop=0.2,0,0.73,1",
+    "https://images.pexels.com/photos/31853334/pexels-photo-31853334.jpeg?auto=compress&w=1600#crop=0.22,0,0.75,1",
+    "https://images.pexels.com/photos/6779859/pexels-photo-6779859.jpeg?auto=compress&w=1600#crop=0.25,0,0.85,1",
+    "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/3912367/pexels-photo-3912367.jpeg?auto=compress&w=1600#crop=0.3,0,0.83,1",
+    "https://images.pexels.com/photos/9242816/pexels-photo-9242816.jpeg?auto=compress&w=1600"
+  ],
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-07",
+  "slot": 2,
+  "format": 15,
+  "layout": "native",
+  "box": "black",
+  "points": [
+    [
+      "Stepper: exact positions.",
+      "It moves in tiny steps. Look inside a 3D printer."
+    ],
+    [
+      "Brushless: fast and light.",
+      "It keeps drones in the air. It needs its own controller."
+    ],
+    [
+      "DC with gears: cheap and strong.",
+      "For wheels. Add a sensor to know how far it went."
+    ],
+    [
+      "Servo: go to this angle.",
+      "Small arms, steering. The easiest one to start with."
+    ],
+    [
+      "Vibration: just say hello.",
+      "A tiny off-centre weight. There is one in many phones."
+    ]
+  ],
+  "gives": "Can pick the right kind of motor for a first robot before ordering.",
+  "model": "Ask one customer for honest feedback: best useful Sowld post in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": []
+}

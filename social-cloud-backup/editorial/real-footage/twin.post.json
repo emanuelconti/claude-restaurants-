@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-07",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "title": "This Mars rover never left Earth.",
+ "points": [
+  "Its twin got the trip.|This one got a garage.",
+  "Its job? Make|the mistakes first.",
+  "They named it|OPTIMISM."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-07/twin-1.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2027-01-07/twin-2.jpg#crop=0.3,0,0.85,1",
+  "editorial/sources/2027-01-07/twin-3.jpg#crop=0.3,0,0.8,1",
+  "editorial/sources/2027-01-07/twin-4.jpg#crop=0.2,0,0.7,1",
+  "editorial/sources/2027-01-07/twin-5.jpg#crop=0.25,0,0.75,1"
+ ],
+ "cta": {
+  "title": "Mars, or the garage?",
+  "line": "Pick your side."
+ },
+ "body": "Perseverance is on Mars. Its full-size twin lives at NASA's Jet Propulsion Laboratory and tries the hard moves first, in a yard full of rocks.\n\nNext door lives MAGGIE, the twin of Curiosity. Two rovers, one garage, zero trips.\n\nWho is the OPTIMISM of your team?",
+ "tags": "#mars #nasa #rover #robotics #engineering",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: JPL-20200904-M2020f-0001, JPL-20201006-M2020f-0001",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA/JPL"
+ ],
+ "text_y": 0.72,
+ "box": "black",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20200904-M2020f-0001, JPL-20201006-M2020f-0001"
+ ]
+}

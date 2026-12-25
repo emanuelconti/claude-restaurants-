@@ -1,0 +1,225 @@
+{
+ "brand": "sin",
+ "title": "“Quick question.” There goes your afternoon.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Quick question.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4872.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m41639.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m4872.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m4547.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m4607.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.66,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 10.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m39852.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m39854.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.6
+  }
+ ],
+ "say": [
+  {
+   "text": "Quick question!",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "You had the bug. You almost had it.",
+   "pause": 0.3,
+   "caps": [
+    "You had the bug.",
+    "Almost."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "It has eleven parts.",
+   "pause": 0.3,
+   "caps": [
+    "It has 11 parts."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Let's get everyone in a room.",
+   "pause": 0.3,
+   "caps": [
+    "“Let's get everyone|in a room.”"
+   ]
+  },
+  {
+   "text": "It's five o'clock.",
+   "pause": 0.3,
+   "caps": [
+    "It's 5 o'clock."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "So. Where was the bug?",
+   "pause": 0.5,
+   "caps": [
+    "So...",
+    "where was the bug?"
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Send this to the quick question person.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to the|“quick question” person.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 211,
+  "gain": 0.35
+ }
+}

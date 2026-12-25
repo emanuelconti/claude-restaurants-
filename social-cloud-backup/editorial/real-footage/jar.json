@@ -1,0 +1,250 @@
+{
+ "brand": "sin",
+ "title": "Two screws stopped NASA for months.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Two screws stopped|NASA for months.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 88
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "osi.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 25.8
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "osib.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.3
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "osib.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 204.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "osi.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 64.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "osi.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 34.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "osi.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 70.4
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "osi.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 108.4
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "osi.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 124.8
+  }
+ ],
+ "say": [
+  {
+   "text": "Two screws stopped NASA for months.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "A robot flew to this asteroid.",
+   "pause": 0.3,
+   "caps": [
+    "A robot flew|to this asteroid."
+   ]
+  },
+  {
+   "text": "It came home with a full box.",
+   "pause": 0.3,
+   "caps": [
+    "It came home|with a full box."
+   ],
+   "y": 0.28
+  },
+  {
+   "text": "Thirty five screws. Two would not move.",
+   "pause": 0.3,
+   "caps": [
+    "35 screws.",
+    "2 wouldn't move."
+   ]
+  },
+  {
+   "text": "No hammer. No drill. No touching.",
+   "pause": 0.3,
+   "caps": [
+    "No hammer.",
+    "No drill.",
+    "No touching."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "So they built a new screwdriver. Just for this.",
+   "pause": 0.3,
+   "caps": [
+    "So they built|a new screwdriver.",
+    "Just for this."
+   ]
+  },
+  {
+   "text": "Then it opened.",
+   "pause": 1.0,
+   "caps": [
+    "Then it opened."
+   ]
+  },
+  {
+   "text": "What are you stuck on?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "What are|you stuck on?",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 207,
+  "gain": 0.35
+ }
+}

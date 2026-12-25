@@ -1,0 +1,221 @@
+{
+ "brand": "sin",
+ "title": "This Mars rover never left Earth.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This Mars rover|never left Earth.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 88
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "tw2.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 122.2
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "tw2.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "tw1.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.4
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "tw2.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 32.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "tw1.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 20.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "tw2.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 126.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "tw2.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 57.5
+  }
+ ],
+ "say": [
+  {
+   "text": "This Mars rover never left Earth.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Its twin got the trip.",
+   "pause": 0.3,
+   "caps": [
+    "Its twin|got the trip."
+   ]
+  },
+  {
+   "text": "This one got a garage in California.",
+   "pause": 0.3,
+   "caps": [
+    "This one got a garage",
+    "in California."
+   ]
+  },
+  {
+   "text": "Same size. Same wheels.",
+   "pause": 0.3,
+   "caps": [
+    "Same size.",
+    "Same wheels."
+   ]
+  },
+  {
+   "text": "Its job? Make the mistakes first.",
+   "pause": 0.3,
+   "caps": [
+    "Its job?",
+    "Make the mistakes|first."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "They named it Optimism.",
+   "pause": 0.45,
+   "caps": [
+    "They named it|OPTIMISM."
+   ]
+  },
+  {
+   "text": "Mars, or the garage?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Mars,|or the garage?",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 209,
+  "gain": 0.35
+ }
+}
