@@ -1,23 +1,56 @@
 {
  "date": "2026-12-26",
+ "layout": "list",
  "slot": 8,
- "format": 3,
- "layout": "film",
- "points": [],
- "title": "Green flag: 'text me when you're home.'",
- "hook": "Five words. She means every one.",
- "cards": [
-  "you-are-not-alone-4"
+ "format": 14,
+ "title": "5 signs your friend had a hard Christmas",
+ "hook": "She won't say it. Look for these.",
+ "points": [
+  [
+   "'It was fine.' Full stop.",
+   "No story, no photo, no joke.",
+   "Ask for one story."
+  ],
+  [
+   "She's online at 3am.",
+   "Don't ask why. Send 'awake too?'",
+   "Only if you are."
+  ],
+  [
+   "She only talks about the food.",
+   "Try: 'And how were the people?'",
+   "Wait for the answer."
+  ],
+  [
+   "She went home early.",
+   "Text: 'Want company or quiet?'",
+   "Both are good answers."
+  ],
+  [
+   "'Next year will be better.'",
+   "Ask: 'What was hard about this one?'",
+   "Don't fix it. Listen."
+  ]
  ],
- "cta_card": "you-are-not-alone-4",
- "cta_title": "Be the friend who checks.",
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who always sends you this text?",
- "close": "Send this to her when you get home.",
- "tags": "#GoodMessageStudio #GreenFlag #BestFriends #Singapore #Australia",
- "cta_line": "Send it tonight.",
+ "cta_title": "Thought of someone? Text her today.",
+ "cta_line": "'No need to reply. I'm here.'",
  "accent": [
-  "home",
-  "checks"
- ]
+  "hard",
+  "Christmas"
+ ],
+ "body": "Small signs, not a diagnosis. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one have you done yourself?",
+ "close": "Send it to a friend who always notices.",
+ "tags": "#GoodMessageStudio #CheckOnYourFriends #BoxingDay #Singapore #Australia",
+ "gives": "Can notice that a friend had a difficult Christmas and knows what to say or do for each sign.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "you-are-not-alone-4#crop=0,0.22,1,1",
+  "you-are-not-alone-4#crop=0.04,0.04,0.96,0.96",
+  "you-are-not-alone-4#crop=0.1,0.1,0.9,0.9",
+  "you-are-not-alone-4#crop=0.05,0.12,0.95,0.98",
+  "you-are-not-alone-4#crop=0.08,0.05,0.92,0.9",
+  "you-are-not-alone-4#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "you-are-not-alone-4"
 }

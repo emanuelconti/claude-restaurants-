@@ -1,24 +1,55 @@
 {
  "date": "2026-12-26",
- "layout": "film",
+ "layout": "list",
  "slot": 4,
- "format": 1,
- "points": [],
- "title": "Unpopular opinion: leftovers beat Christmas lunch.",
- "hook": "Cold. Standing up. Straight from the fridge.",
- "cards": [
-  "etlt-flat"
+ "format": 2,
+ "title": "Stop inventing excuses. 5 honest texts to cancel",
+ "hook": "Love her. Still staying home.",
+ "points": [
+  [
+   "'Miss you. Also completely exhausted.'",
+   "Both are true. Say both.",
+   "No fake headache."
+  ],
+  [
+   "'Not tonight. Sunday breakfast instead?'",
+   "A no with a date feels kind.",
+   "Then show up."
+  ],
+  [
+   "'I can do one hour.'",
+   "Say it before, not at the door.",
+   "One hour counts."
+  ],
+  [
+   "'Peopled out. Call me later?'",
+   "For the friend who gets it.",
+   "Pyjamas allowed."
+  ],
+  [
+   "'Have fun! Send me photos.'",
+   "You're home, but still part of it.",
+   "Heart every one."
+  ]
  ],
- "cta_card": "etlt-flat",
- "cta_title": "Enjoy the little things. Like cold stuffing.",
- "cta_line": "Send it to whoever brings a container.",
- "body": "The hoodie says it: Enjoy The Little Things. https://goodmessagestudio.com/",
- "ask": "What are you eating straight from the fridge?",
- "close": "Send it to whoever brings a container.",
- "tags": "#GoodMessageStudio #BoxingDay #Leftovers #Singapore #Australia",
+ "cta_title": "Copy one before you say 'maybe'.",
+ "cta_line": "Then enjoy the sofa.",
  "accent": [
-  "leftovers",
-  "little",
-  "things"
- ]
+  "honest"
+ ],
+ "body": "A kind no beats a fake yes. In the photos: Enjoy The Little Things, like a quiet sofa. https://goodmessagestudio.com/",
+ "ask": "What's your most used excuse?",
+ "close": "Save it for the next invitation.",
+ "tags": "#GoodMessageStudio #SocialBattery #BestFriends #Singapore #Australia",
+ "gives": "Can cancel or shorten a plan honestly, with a text to copy that does not hurt the friend.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "etlt-flat#crop=0,0.1,1,1",
+  "etlt-flat#crop=0.04,0.04,0.96,0.96",
+  "etlt-flat#crop=0.1,0.1,0.9,0.9",
+  "etlt-flat#crop=0.05,0.12,0.95,0.98",
+  "etlt-flat#crop=0.08,0.05,0.92,0.9",
+  "etlt-flat#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "etlt-flat"
 }

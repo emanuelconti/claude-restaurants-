@@ -1,23 +1,55 @@
 {
  "date": "2026-12-26",
+ "layout": "list",
  "slot": 6,
- "format": 2,
- "layout": "film",
- "points": [],
- "title": "Stop saying 'you shouldn't have'.",
- "hook": "She picked it for you. Show her.",
- "cards": [
-  "dwmyh-blue"
+ "format": 15,
+ "title": "5 thank-you texts she'll actually keep",
+ "hook": "Better than 'thanks, love it!'",
+ "points": [
+  [
+   "'I'm wearing it right now.'",
+   "Add a photo. Messy hair is fine.",
+   "Proof wins."
+  ],
+  [
+   "'How did you know?'",
+   "It tells her she really listens.",
+   "Then let her answer."
+  ],
+  [
+   "'This is my favourite now.'",
+   "Works for a mug, even for socks.",
+   "Small gifts too."
+  ],
+  [
+   "'My mum wants one now.'",
+   "Funny, warm, and only if it's true.",
+   "Mums always do."
+  ],
+  [
+   "'Great gift. Even better friend.'",
+   "For the friend who hates long messages.",
+   "Five words. Done."
+  ]
  ],
- "cta_card": "dwmyh-blue",
- "cta_title": "Say 'I'm wearing it now.'",
- "body": "On her: the Do What Makes You Happy hoodie. https://goodmessagestudio.com/",
- "ask": "Which present are you wearing today?",
- "close": "Send her a photo in it.",
- "tags": "#GoodMessageStudio #BoxingDay #BestFriends #Singapore #Australia",
- "cta_line": "Then send her the photo.",
+ "cta_title": "Pick one. Send it before dinner.",
+ "cta_line": "She is still wondering if you liked it.",
  "accent": [
-  "wearing",
-  "shouldn't"
- ]
+  "keep"
+ ],
+ "body": "Five texts to copy today. In the photos: the Do What Makes You Happy hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one are you sending?",
+ "close": "Save it for the next birthday.",
+ "tags": "#GoodMessageStudio #ThankYou #BestFriends #Singapore #Australia",
+ "gives": "Can thank a friend for a present with a warm, specific text to copy, in one minute.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "dwmyh-blue#crop=0,0.12,1,1",
+  "dwmyh-blue#crop=0.04,0.04,0.96,0.96",
+  "dwmyh-blue#crop=0.1,0.1,0.9,0.9",
+  "dwmyh-blue#crop=0.05,0.12,0.95,0.98",
+  "dwmyh-blue#crop=0.08,0.05,0.92,0.9",
+  "dwmyh-blue#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "dwmyh-blue"
 }

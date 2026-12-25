@@ -1,24 +1,55 @@
 {
  "date": "2026-12-26",
- "layout": "film",
+ "layout": "list",
  "slot": 3,
- "format": 4,
- "points": [],
- "title": "POV: your present is your own hoodie.",
- "hook": "She borrowed it in March.",
- "cards": [
-  "reviewed-dec05-11"
+ "format": 15,
+ "title": "Broke after Christmas? 5 free ways to meet",
+ "hook": "Your friends are broke too. Ask them.",
+ "points": [
+  [
+   "Sunset, one blanket",
+   "Any beach or park. Bring leftovers.",
+   "No booking."
+  ],
+  [
+   "Walk each other home",
+   "Take the long way. Talk more.",
+   "Then walk back."
+  ],
+  [
+   "Wardrobe swap",
+   "Three things each that you never wear.",
+   "New clothes, zero shopping."
+  ],
+  [
+   "Boring jobs together",
+   "She folds laundry. You sort your photos.",
+   "Weirdly the best one."
+  ],
+  [
+   "Library date",
+   "Pick a book for each other.",
+   "Swap in January."
+  ]
  ],
- "cta_card": "reviewed-dec05-11",
- "cta_title": "She even put a bow on it.",
- "cta_line": "Tag the hoodie thief.",
- "body": "Buy her one of her own: Imperfection Is Natural. https://goodmessagestudio.com/",
- "ask": "What has she never given back?",
- "close": "Tag the hoodie thief.",
- "tags": "#GoodMessageStudio #HoodieThief #BestFriends #Singapore #Australia",
+ "cta_title": "Send this to your broke best friend.",
+ "cta_line": "Ask her: 'Number 1, 2, 3, 4 or 5?'",
  "accent": [
-  "own",
-  "hoodie",
-  "bow"
- ]
+  "free"
+ ],
+ "body": "Five plans that cost nothing. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one first?",
+ "close": "Save it for the last week of any month.",
+ "tags": "#GoodMessageStudio #FreeThingsToDo #BestFriends #Singapore #Australia",
+ "gives": "Can plan a meeting with a friend this week without spending any money.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-11",
+  "reviewed-dec05-11#crop=0.04,0.04,0.96,0.96",
+  "reviewed-dec05-11#crop=0.1,0.1,0.9,0.9",
+  "reviewed-dec05-11#crop=0.05,0.12,0.95,0.98",
+  "reviewed-dec05-11#crop=0.08,0.05,0.92,0.9",
+  "reviewed-dec05-11#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "reviewed-dec05-11"
 }
