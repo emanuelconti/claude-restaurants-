@@ -1,23 +1,55 @@
 {
  "date": "2026-12-27",
- "layout": "film",
+ "layout": "list",
  "slot": 11,
- "format": 4,
- "points": [],
- "title": "POV: you forgot one person's gift.",
- "hook": "She said 'it's fine'. It isn't.",
- "cards": [
-  "you-are-not-alone-5"
- ],
- "cta_card": "you-are-not-alone-5",
- "cta_title": "Late is okay. Silence isn't.",
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who did you forget? Be honest.",
- "close": "Late is okay. Silence isn't.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
+ "format": 16,
+ "title": "Forgot someone's gift? Fix it in 5 steps",
+ "hook": "Late is okay. Silence isn't.",
  "accent": [
-  "forgot",
-  "fine'.",
-  "Late"
- ]
+  "Fix"
+ ],
+ "points": [
+  [
+   "Tell her before she notices",
+   "'Your gift is late. I'm not hiding.'",
+   "Funny beats a fake excuse."
+  ],
+  [
+   "Don't blame the courier",
+   "She'll ask for the tracking number.",
+   "'I forgot' is only two words."
+  ],
+  [
+   "Give a date, not 'soon'",
+   "'Saturday, coffee, and your gift.'",
+   "Now she has a plan."
+  ],
+  [
+   "Pick one thing she mentioned",
+   "Scroll up in your chat. It's there.",
+   "Listening is the gift."
+  ],
+  [
+   "Write one real line",
+   "'This made me think of you because...'",
+   "Finish it by hand."
+  ]
+ ],
+ "cta_title": "Send this to a late shopper.",
+ "cta_line": "It's the 27th. You still have time.",
+ "body": "Five steps to fix a forgotten gift, with the words to say. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Who did you forget this year? Be honest.",
+ "close": "Save it for the next birthday, too.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #GiftIdeas #Singapore #Australia",
+ "gives": "Can repair a forgotten gift in five steps, with the words to send today.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "you-are-not-alone-5#crop=0.08,0.16,0.92,0.96",
+  "you-are-not-alone-5#crop=0.12,0.14,0.92,0.9",
+  "you-are-not-alone-5#crop=0.16,0.22,0.9,0.92",
+  "you-are-not-alone-5#crop=0.06,0.1,0.88,0.88",
+  "you-are-not-alone-5#crop=0.14,0.18,0.94,0.94",
+  "you-are-not-alone-5#crop=0.1,0.08,0.9,0.86"
+ ],
+ "cta_card": "you-are-not-alone-5"
 }

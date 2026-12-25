@@ -1,5 +1,13 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-25 16:15 UTC (GMS A MANETTA)
+
+OTTIMIZZAZIONE GMS 2026-12-25 16: best (views/likes) = Instagram baseline read by hand on 24 December: "If your friend has been quiet lately" with the Be Kind hoodie in view (225 views); most liked in OPTIMISATION.md (25 December 16:00 UTC) "'I'm fine.' She's not fine." (2); YouTube "How to write a Christmas card she'll keep" (11 views) / worst = 20 of the 33 YouTube Shorts counted at 0 views, Threads 0 on all 20 posts / median = 13 views on Instagram (baseline), 0 likes on Instagram, 0 views on YouTube / winner repeated = see REPLICA / test = "5 red flags that are actually green flags" (27-12) / change = nothing added, because 26 to 28 December are full: the last four old one-line photo posts of 27 December became lists of five, same slots, same hoodies. Instagram views are still missing from `gms.json` (insights refused: no permission), so nothing newer is claimed. No format is dropped: the median is 0, so none can be under it.
+
+REPLICA: "Texts that bring a friend back" -> "Forgot someone's gift? Fix it in 5 steps" (27-11) and "5 goodnight texts for a friend who can't sleep" (27-16); "If your friend has been quiet lately" -> "5 signs the funny friend isn't okay" (27-14).
+
+TEST: 27-12 is the first list in the red flag / green flag format (3) with the meaning turned around. After 24 hours compare it with the signs list 27-14 of the same evening: a hint, not a result. No trend search was made in this run, so no format is called popular this week.
+
 ## OTTIMIZZAZIONE GMS 2026-12-25 12:15 UTC (GMS A MANETTA)
 
 OTTIMIZZAZIONE GMS 2026-12-25 12: best (views/likes) = Instagram baseline read by hand on 24 December: "If your friend has been quiet lately" with the Be Kind hoodie in view (225 views); most liked in OPTIMISATION.md (25 December 11:38 UTC) "'I'm fine.' She's not fine." (2); YouTube "How to write a Christmas card she'll keep" (11 views) / worst = 21 of the 35 YouTube Shorts counted at 0 views, Threads 0 on all 21 posts / median = 13 views on Instagram (baseline), 0 likes on Instagram, 0 views on YouTube / winner repeated = see REPLICA / test = "How to leave a party early in 5 steps" (27-4) / change = nothing added, because 25 to 28 December are full: four old one-line photo posts of 27 December became lists of five, same slots. Instagram views are still missing from `gms.json` (insights refused: no permission), so nothing newer is claimed. No format is dropped: the median is 0, so none can be under it. The lists of 25 December are younger than 24 hours: not judged yet.

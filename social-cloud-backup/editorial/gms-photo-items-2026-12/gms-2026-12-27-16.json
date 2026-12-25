@@ -1,24 +1,55 @@
 {
  "date": "2026-12-27",
- "layout": "film",
+ "layout": "list",
  "slot": 16,
- "points": [],
- "format": 9,
- "title": "Sleep now or one more episode? No middle.",
- "hook": "It's late. We both know.",
- "cta_title": "One more. Then bed. Promise.",
- "body": "On the hoodie: Imperfection Is Natural. https://goodmessagestudio.com/",
- "ask": "Sleep or episode? One word.",
- "close": "Send it to whoever says 'just one more'.",
- "tags": "#GoodMessageStudio #ImperfectionIsNatural #SundayNight #Singapore #Australia",
+ "format": 15,
+ "title": "5 goodnight texts for a friend who can't sleep",
+ "hook": "It's late. Copy one. Send it.",
  "accent": [
-  "Sleep",
-  "episode?",
-  "both",
-  "Promise."
+  "goodnight"
  ],
+ "points": [
+  [
+   "'Awake too? Same.'",
+   "She thinks she's the only one.",
+   "Now there are two."
+  ],
+  [
+   "'Tomorrow can wait.'",
+   "For the friend writing lists in bed.",
+   "The list won't run away."
+  ],
+  [
+   "'Tell me the boring version.'",
+   "For the friend with a noisy head.",
+   "Let her type it out."
+  ],
+  [
+   "'You did enough today.'",
+   "For the friend who counts mistakes.",
+   "She won't say it herself."
+  ],
+  [
+   "'No reply needed. Sleep.'",
+   "The kindest text after eleven.",
+   "Then put your phone down."
+  ]
+ ],
+ "cta_title": "Who's awake? Send one.",
+ "cta_line": "Then it's your turn to sleep.",
+ "body": "Five short texts for the friend who is awake right now. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you like to get tonight?",
+ "close": "Save it for the next late night.",
+ "tags": "#GoodMessageStudio #ImperfectionIsNatural #GoodnightTexts #Singapore #Australia",
+ "gives": "Has five short texts to copy for a friend who is awake late at night.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
  "cards": [
-  "reviewed-dec05-9"
+  "reviewed-dec05-9#crop=0.02,0.2,0.74,0.92",
+  "reviewed-dec05-9#crop=0.06,0.26,0.7,0.9",
+  "reviewed-dec05-9#crop=0.1,0.3,0.7,0.9",
+  "reviewed-dec05-9#crop=0.04,0.16,0.76,0.88",
+  "reviewed-dec05-9#crop=0.12,0.24,0.8,0.92",
+  "reviewed-dec05-9#crop=0,0.22,0.66,0.88"
  ],
  "cta_card": "reviewed-dec05-9"
 }
