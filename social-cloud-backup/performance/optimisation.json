@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T13:27:20+00:00",
+ "written": "2026-12-25T13:49:15+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 49,
+    "posts": 50,
     "total": 4,
-    "median": 0,
-    "at_zero": 46,
+    "median": 0.0,
+    "at_zero": 47,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 23,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
@@ -75,8 +75,8 @@
      },
      {
       "name": "12",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -147,8 +147,8 @@
      },
      {
       "name": "footage",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
@@ -289,8 +289,8 @@
      },
      {
       "name": "21",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -634,9 +634,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 34,
-    "total": 20,
-    "median": 0.0,
+    "posts": 35,
+    "total": 21,
+    "median": 0,
     "at_zero": 26,
     "best": [
      {
@@ -667,8 +667,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -683,8 +683,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 2,
-      "median": 6.0,
+      "posts": 3,
+      "median": 1,
       "best": 12,
       "few_posts": true
      },
@@ -748,8 +748,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.5,
       "best": 12,
       "few_posts": true
      },
@@ -819,6 +819,13 @@
       "few_posts": true
      },
      {
+      "name": "14",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "17",
       "posts": 2,
       "median": 0.5,
@@ -849,13 +856,6 @@
      {
       "name": "13",
       "posts": 9,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "14",
-      "posts": 1,
       "median": 0,
       "best": 0,
       "few_posts": true
