@@ -1,30 +1,63 @@
 {
-  "title": "A sixth grader named this Mars robot.",
+  "title": "6 Mars robots named by schoolkids",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "A sixth grader named this Mars robot.\n\n2009. A student from Kansas wins the essay contest, and a robot the size of a car gets its name. It is still driving on Mars.\n\nWrong answers welcome too.\n\nSource: NASA/JPL-Caltech.\n\n#mars #nasa #curiosity #robotics #space",
+  "caption": "6 Mars robots named by schoolkids\n\nSince the first rover, the names of NASA's Mars robots come from school essays.\n\nThe cover is the real helicopter, before it left. Picture 2 is a montage, 6 an illustration.\n\nWhat would your word be?\n\nSources: NASA; JPL.\n\n#mars #nasa #space #robots #stem",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA16239/PIA16239~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA14258/PIA14258~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA20316/PIA20316~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA19807/PIA19807~orig.jpg"
+    "https://images-assets.nasa.gov/image/PIA23882/PIA23882~large.jpg#crop=0.2,0,0.733,1",
+    "https://images-assets.nasa.gov/image/PIA01122/PIA01122~orig.jpg#crop=0.15,0,0.885,1",
+    "https://images-assets.nasa.gov/image/PIA03231/PIA03231~orig.jpg#crop=0.62,0.2,0.909,0.9",
+    "https://images-assets.nasa.gov/image/PIA17759/PIA17759~large.jpg#crop=0.13,0,0.78,1",
+    "https://images-assets.nasa.gov/image/PIA20602/PIA20602~large.jpg#crop=0,0,1,0.9375",
+    "https://images-assets.nasa.gov/image/PIA25681/PIA25681~large.jpg#crop=0.253,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA24466/PIA24466~large.jpg#crop=0.323,0,1,1",
+    "https://images-assets.nasa.gov/image/PIA15277/PIA15277~large.jpg#crop=0.03,0,0.563,1"
   ],
-  "photo_credits": "NASA/JPL-Caltech: PIA16239, PIA14258, PIA20316, PIA19807 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA/JPL-Caltech, NASA/JPL-Caltech/MSSS (NASA media)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 6,
-  "format": 7,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "NASA asked schools for ideas.",
-    "She wrote one word: Curiosity."
+    [
+      "Sojourner.",
+      "By a 12-year-old. It means “traveler”."
+    ],
+    [
+      "Spirit.",
+      "By a girl of nine, born in Siberia."
+    ],
+    [
+      "Opportunity.",
+      "Same girl, same essay. Nearly 10,000 entries."
+    ],
+    [
+      "Curiosity.",
+      "By a sixth grader. It beat 9,000 names."
+    ],
+    [
+      "Perseverance.",
+      "By a seventh grader. One of 28,000 essays."
+    ],
+    [
+      "Ingenuity.",
+      "By a high school student. It flew 72 times."
+    ]
   ],
+  "gives": "Knows who really named six Mars robots, a good story to tell a child tonight.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA/JPL-Caltech"
+    "NASA",
+    "JPL"
   ]
 }

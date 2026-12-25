@@ -1,28 +1,60 @@
 {
-  "title": "Mándaselo a la amiga que propone y nunca viene.",
+  "title": "6 excusas para no salir y qué contestar",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Mándaselo a la amiga que propone y nunca viene.\n\nTodas tenemos una. La queremos muchísimo. La vemos dos veces al año.\n\nSi estás leyendo esto y eres tú: jueves, a las ocho. Ya está dicho.\n\n#amigas #planes #humor #amistad #socialperks",
+  "caption": "6 excusas para no salir y qué contestar\n\nLa excusa llega siempre a las siete, con la mesa ya reservada.\n\nGuárdate estas seis respuestas. Son cortas y no ofenden a nadie.\n\n¿Cuál te ponen siempre a ti?\n\n#amigos #planes #cenaconamigos #humor #socialperks",
   "photo_sources": [
-    "editorial/sources/2027-01-04/propone-1.jpg#crop=0.28,0,0.78,1",
-    "editorial/sources/2027-01-04/propone-2.jpg#crop=0.5,0,1,1",
-    "editorial/sources/2027-01-04/propone-3.jpg#crop=0.5,0,1,1",
-    "editorial/sources/2027-01-04/propone-4.jpg#crop=0.25,0,0.75,1"
+    "https://images.pexels.com/photos/16704509/pexels-photo-16704509.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6632934/pexels-photo-6632934.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
+    "https://images.pexels.com/photos/8454342/pexels-photo-8454342.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/7601411/pexels-photo-7601411.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/6210572/pexels-photo-6210572.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/12001949/pexels-photo-12001949.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/9773757/pexels-photo-9773757.jpeg?auto=compress&w=1600#crop=0,0,1,0.844",
+    "https://images.pexels.com/photos/17303315/pexels-photo-17303315.jpeg?auto=compress&w=1600#crop=0,0.0625,1,1"
   ],
-  "photo_credits": "Mixkit clips 51234 (Mixkit Stock Video Free License)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 4,
-  "format": 6,
+  "format": 15,
   "layout": "native",
   "box": "black",
   "points": [
-    "«Tenemos que vernos.» Lo dijo en marzo.",
-    "«Esta semana, seguro.» Era otra semana."
+    [
+      "«Estoy cansada.»",
+      "Cenar se hace sentado. Te recojo a las ocho."
+    ],
+    [
+      "«No tengo nada que ponerme.»",
+      "Ven en chándal. Yo también."
+    ],
+    [
+      "«Estoy a dieta.»",
+      "Tienen ensalada. Yo pido el postre."
+    ],
+    [
+      "«Hace frío.»",
+      "Dentro hay calefacción. Y croquetas."
+    ],
+    [
+      "«Estoy sin un euro.»",
+      "Hoy invito yo. La próxima, tú."
+    ],
+    [
+      "«Es lunes.»",
+      "Por eso hay mesa."
+    ]
   ],
+  "gives": "Has a short, kind answer ready for the six excuses friends use to stay at home.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

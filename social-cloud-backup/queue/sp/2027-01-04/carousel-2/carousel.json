@@ -1,31 +1,62 @@
 {
-  "title": "POV: eres el camello de los Reyes.",
+  "title": "Cabalgata mañana: 6 trucos para verla bien",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "POV: eres el camello de los Reyes.\n\nMañana por la noche, muchas casas dejan un cubo de agua en el balcón. Y por la mañana está medio vacío.\n\n¿Qué dejabais en tu casa? En la nuestra, turrón. Del duro, el que no quería nadie.\n\n#reyesmagos #nochedereyes #navidad #humor #socialperks",
+  "caption": "Cabalgata mañana: 6 trucos para verla bien\n\nSalida a las 18:00 en la Ciutadella. Después: 18:55 Colom, 19:45 Mercat de Sant Antoni, 20:50 avinguda Maria Cristina. Las horas son del Ajuntament; mañana, míralas otra vez.\n\nLos Reyes llegan antes, a las 16:30, al Portal de la Pau.\n\n¿Dónde os ponéis vosotros?\n\nFuente: Ajuntament de Barcelona.\n\n#reyesmagos #cabalgata #barcelona #planesconniños #socialperks",
   "photo_sources": [
-    "editorial/sources/2027-01-04/camello-1.jpg",
-    "editorial/sources/2027-01-04/camello-2.jpg",
-    "editorial/sources/2027-01-04/camello-3.jpg",
-    "editorial/sources/2027-01-04/camello-4.jpg",
-    "editorial/sources/2027-01-04/camello-5.jpg"
+    "https://images.pexels.com/photos/15062591/pexels-photo-15062591.jpeg?auto=compress&w=1600#crop=0.425,0,1,1",
+    "https://images.pexels.com/photos/30109959/pexels-photo-30109959.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/8670031/pexels-photo-8670031.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6276139/pexels-photo-6276139.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/29379514/pexels-photo-29379514.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/29210886/pexels-photo-29210886.jpeg?auto=compress&w=1600#crop=0.45,0,0.983,1",
+    "https://images.pexels.com/photos/11794317/pexels-photo-11794317.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/34745538/pexels-photo-34745538.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "Mixkit clips 4285 (Mixkit Stock Video Free License)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 2,
-  "format": 4,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
   "box": "white",
   "points": [
-    "Trabajas una noche al año.",
-    "Pero qué noche.",
-    "Y de premio: un cubo de agua."
+    [
+      "Llegad una hora antes.",
+      "La primera fila se gana esperando."
+    ],
+    [
+      "Llevad una bolsa.",
+      "Los bolsillos se llenan enseguida."
+    ],
+    [
+      "Escribid vuestro número en una tarjeta.",
+      "En su bolsillo, por si os perdéis."
+    ],
+    [
+      "Pactad un punto de encuentro.",
+      "El árbol grande, por ejemplo."
+    ],
+    [
+      "Id en metro.",
+      "Con el centro cortado, el coche no llega."
+    ],
+    [
+      "Reservad la cena.",
+      "A las nueve, medio barrio busca mesa."
+    ]
   ],
-  "sources": []
+  "gives": "A family can see the Barcelona parade tomorrow without losing a place, a child or dinner.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "Ajuntament de Barcelona"
+  ]
 }

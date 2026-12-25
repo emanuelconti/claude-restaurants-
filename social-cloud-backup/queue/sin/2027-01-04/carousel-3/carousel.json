@@ -1,33 +1,69 @@
 {
-  "title": "Pick your new coworker: 1, 2 or 3.",
+  "title": "7 robot jobs that don't need a PhD",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
   ],
-  "caption": "Pick your new coworker: 1, 2 or 3.\n\nAll three are real, and all three have worked on the space station: Robonaut 2, Dextre and an Astrobee with tentacle arms.\n\nWho sits next to you?\n\nSource: NASA.\n\n#robotics #nasa #robot #office #tech",
+  "caption": "7 robot jobs that don't need a PhD\n\nSomebody designs the brain. Everybody else keeps the robot working.\n\nIn the US the usual way in for a robotics technician is a two-year degree, says the Bureau of Labor Statistics. Not a PhD.\n\nWhich of these is already your job?\n\nSources: US Bureau of Labor Statistics; O*NET.\n\n#robotics #careers #jobs #engineering #stem",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/iss030e148273/iss030e148273~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss030e135163/iss030e135163~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss073e0422335/iss073e0422335~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss072e593737/iss072e593737~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss030e135187/iss030e135187~orig.jpg"
+    "https://images.pexels.com/photos/40049039/pexels-photo-40049039.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/8981858/pexels-photo-8981858.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6720531/pexels-photo-6720531.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/29393030/pexels-photo-29393030.jpeg?auto=compress&w=1600#crop=0.112,0,0.645,1",
+    "https://images-assets.nasa.gov/image/GRC-2021-C-00496/GRC-2021-C-00496~large.jpg#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/19149826/pexels-photo-19149826.jpeg?auto=compress&w=1600#crop=0.08,0,0.613,1",
+    "https://images.pexels.com/photos/6615294/pexels-photo-6615294.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/34718926/pexels-photo-34718926.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
+    "https://images.pexels.com/photos/8438979/pexels-photo-8438979.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "NASA: iss030e148273, iss030e135163, iss073e0422335, iss072e593737, iss030e135187 (NASA media, public domain)",
+  "photo_credits": "Pexels (Pexels licence); NASA/GRC/Bridget Caswell (NASA media)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 3,
-  "format": 5,
+  "format": 15,
   "layout": "native",
   "box": "white",
   "points": [
-    "1. Never blinks on video calls.",
-    "2. Fixes everything. Never comes down.",
-    "3. A hugger. Sorry."
+    [
+      "Robot operator.",
+      "Takes over when it gets stuck."
+    ],
+    [
+      "Field technician.",
+      "Fixes it where it broke."
+    ],
+    [
+      "Machinist.",
+      "Turns the drawing into a real part."
+    ],
+    [
+      "Test driver.",
+      "Tries to break it. Writes down how."
+    ],
+    [
+      "3D designer.",
+      "Draws the part on Monday. Holds it on Tuesday."
+    ],
+    [
+      "Technical writer.",
+      "Explains it to people who never saw one."
+    ],
+    [
+      "Safety officer.",
+      "Decides where the yellow line goes."
+    ]
   ],
+  "gives": "Somebody changing jobs sees seven real ways into robotics without a PhD.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA"
+    "US Bureau of Labor Statistics",
+    "O*NET"
   ]
 }

@@ -1,30 +1,64 @@
 {
-  "title": "This robot splits in half. On purpose.",
+  "title": "6 strange ways to land on another world",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "This robot splits in half. On purpose.\n\nDuAxel, a NASA prototype, tested in the Mojave Desert. The rope is also its power cable and its phone line.\n\nWould you go down, or hold the rope?\n\nSource: NASA/JPL-Caltech.\n\n#robotics #nasa #robot #engineering #space",
+  "caption": "6 strange ways to land on another world\n\nTwenty-three years ago today a rover reached Mars inside a ball of airbags. Three weeks later its twin did the same.\n\nThe cover, 2, 6 and the last picture are illustrations. The others are photographs.\n\nWhich landing would you watch live?\n\nSources: NASA; JPL; ESA.\n\n#space #nasa #mars #robots #history",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA24109/PIA24109~orig.jpg#crop=0.42,0,0.96,1",
-    "https://images-assets.nasa.gov/image/PIA24109/PIA24109~orig.jpg#crop=0.0,0.0,0.45,0.75",
-    "https://images-assets.nasa.gov/image/PIA24110/PIA24110~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA24109/PIA24109~orig.jpg#crop=0.5,0.3,0.95,1"
+    "https://images-assets.nasa.gov/image/PIA22813/PIA22813~large.jpg#crop=0.07,0,0.93,1",
+    "https://images-assets.nasa.gov/image/KSC-03pd1062/KSC-03pd1062~large.jpg#crop=0.28,0,0.813,1",
+    "https://images-assets.nasa.gov/image/PIA24319/PIA24319~orig.jpg#crop=0.275,0,0.725,1",
+    "https://images-assets.nasa.gov/image/KSC-97PC1022/KSC-97PC1022~orig.jpg#crop=0.23,0,0.763,1",
+    "https://images-assets.nasa.gov/image/Bennu_Sample2/Bennu_Sample2~large.jpg#crop=0,0,0.783,1",
+    "https://images-assets.nasa.gov/image/PIA02137/PIA02137~orig.jpg#crop=0.1,0,0.9,1",
+    "https://images-assets.nasa.gov/image/PIA18177/PIA18177~large.jpg#crop=0.14,0,0.747,1",
+    "https://images-assets.nasa.gov/image/PIA24316/PIA24316~orig.jpg#crop=0.25,0,0.7,1"
   ],
-  "photo_credits": "NASA/JPL-Caltech: PIA24109, PIA24110 (NASA media, public domain)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 2,
-  "format": 12,
+  "format": 15,
   "layout": "native",
-  "box": "bare",
+  "box": "black",
   "points": [
-    "One half stays up and holds the rope.",
-    "The other half goes down the cliff."
+    [
+      "Bounce.",
+      "Airbags. Spirit bounced 28 times, today in 2004."
+    ],
+    [
+      "Use a jetpack.",
+      "Perseverance, on cables, in 2021."
+    ],
+    [
+      "Fall for two hours.",
+      "Huygens: 2 h 27 min under parachutes, onto Titan."
+    ],
+    [
+      "Touch and leave.",
+      "OSIRIS-REx: five seconds on an asteroid. 121 grams home."
+    ],
+    [
+      "Crash on purpose.",
+      "Deep Impact hit a comet. This is the flash."
+    ],
+    [
+      "Land without legs.",
+      "NEAR wasn't built to land. It did, at 6 km/h."
+    ]
   ],
+  "gives": "Knows six real ways a robot has touched another world, one with today as its anniversary.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA/JPL-Caltech"
+    "NASA",
+    "JPL",
+    "ESA"
   ]
 }
