@@ -1,23 +1,56 @@
 {
  "date": "2026-12-26",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 15,
- "format": 7,
- "title": "Nobody tells you Boxing Day can feel lonely.",
- "hook": "Loud yesterday. Very quiet today.",
- "cards": [
-  "everything-will-be-okay-3"
- ],
- "cta_card": "everything-will-be-okay-3",
- "cta_title": "Text her: 'How are you, really?'",
- "cta_line": "One message. Send it today.",
- "body": "On her: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
- "ask": "Who went quiet after the party?",
- "close": "Send her this if words are hard.",
- "tags": "#GoodMessageStudio #CheckOnYourFriends #BoxingDay #Singapore #NewZealand",
+ "format": 16,
+ "title": "How to feel less lonely tonight in 5 steps",
+ "hook": "Boxing Day can be very quiet.",
  "accent": [
-  "lonely",
-  "really"
- ]
+  "less",
+  "lonely"
+ ],
+ "points": [
+  [
+   "Put the group photos away",
+   "Everyone posts the best ten seconds.",
+   "Nobody posts the washing up."
+  ],
+  [
+   "Go where people are",
+   "A café, a night market, a late shop.",
+   "You don't have to talk."
+  ],
+  [
+   "Send one voice note",
+   "'Nothing urgent. I wanted to say hi.'",
+   "Ten seconds is enough."
+  ],
+  [
+   "Cook something that smells good",
+   "Toast counts. Eat it at the table.",
+   "Phone in another room."
+  ],
+  [
+   "Give tomorrow one plan",
+   "One walk or one coffee. Write the time.",
+   "Now tomorrow has a shape."
+  ]
+ ],
+ "cta_title": "Quiet night? Start with number three.",
+ "cta_line": "Or send this to a friend who's alone.",
+ "body": "Five small steps for a quiet night. In the photos: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
+ "ask": "Which step are you doing first?",
+ "close": "Save it for the next quiet evening.",
+ "tags": "#GoodMessageStudio #EverythingWillBeOkay #BoxingDay #Singapore #Australia",
+ "gives": "Has five small steps to do tonight, in order, to feel less alone.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "everything-will-be-okay-3#crop=0,0.2,1,1",
+  "everything-will-be-okay-3#crop=0.04,0.04,0.96,0.96",
+  "everything-will-be-okay-3#crop=0.1,0.1,0.9,0.9",
+  "everything-will-be-okay-3#crop=0.05,0.06,0.95,0.93",
+  "everything-will-be-okay-3#crop=0,0.03,1,0.98",
+  "everything-will-be-okay-3#crop=0.02,0.05,0.96,0.97"
+ ],
+ "cta_card": "everything-will-be-okay-3"
 }
