@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T12:32:56+00:00",
+ "written": "2026-12-25T13:27:20+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 48,
+    "posts": 49,
     "total": 4,
-    "median": 0.0,
-    "at_zero": 45,
+    "median": 0,
+    "at_zero": 46,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 22,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -62,6 +62,13 @@
      {
       "name": "1",
       "posts": 5,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 1,
       "median": 0,
       "best": 0,
       "few_posts": true
@@ -140,8 +147,8 @@
      },
      {
       "name": "footage",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -275,8 +282,8 @@
      },
      {
       "name": "20",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -627,10 +634,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 33,
+    "posts": 34,
     "total": 20,
-    "median": 0,
-    "at_zero": 25,
+    "median": 0.0,
+    "at_zero": 26,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -667,8 +674,8 @@
      },
      {
       "name": "carousel",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 2,
       "few_posts": false
      }
@@ -697,8 +704,8 @@
      },
      {
       "name": "1",
-      "posts": 2,
-      "median": 0.5,
+      "posts": 3,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -740,17 +747,17 @@
     ],
     "layout": [
      {
-      "name": "punch",
-      "posts": 8,
-      "median": 0.5,
-      "best": 2,
-      "few_posts": true
-     },
-     {
       "name": "footage",
       "posts": 5,
       "median": 0,
       "best": 12,
+      "few_posts": true
+     },
+     {
+      "name": "punch",
+      "posts": 9,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -841,8 +848,8 @@
      },
      {
       "name": "13",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -873,10 +880,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 30,
+    "posts": 31,
     "total": 8,
-    "median": 0.0,
-    "at_zero": 27,
+    "median": 0,
+    "at_zero": 28,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -913,8 +920,8 @@
      },
      {
       "name": "carousel",
-      "posts": 19,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -957,8 +964,8 @@
      },
      {
       "name": "9",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -987,10 +994,10 @@
      },
      {
       "name": "punch",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 0,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "voicepaper",
@@ -1045,8 +1052,8 @@
      },
      {
       "name": "13",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
