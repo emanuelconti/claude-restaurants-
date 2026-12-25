@@ -1,28 +1,60 @@
 {
-  "title": "Deja de decir «en enero no sale nadie».",
+  "title": "6 señales de que tu carta pide cambios",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Deja de decir «en enero no sale nadie».\n\nPasado mañana se acaban las fiestas y empieza la frase de siempre.\n\nMira el bar de tu calle un jueves de enero. Alguien lo está llenando.\n\n¿Quieres que sea el tuyo? Hablemos: https://www.trysocialperks.com/\n\n#hosteleria #negociolocal #barrio #enero #socialperks",
+  "caption": "6 señales de que tu carta pide cambios\n\nAbre tu carta como si fuera la primera vez.\n\nLa línea que falta la ponemos nosotros: vendes tu cena para dos con un enlace. Tu cliente te paga en el momento y la otra persona viene con todo pagado. Nos quedamos el 10 % de los regalos que vendas. Empezar son 290 €: ese 10 % por adelantado.\n\n#hosteleria #restaurantes #barcelona #carta #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=85",
-    "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1600&q=85",
-    "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1600&q=85",
-    "https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600&q=85"
+    "https://images.pexels.com/photos/37593671/pexels-photo-37593671.jpeg?auto=compress&w=2400#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/16011383/pexels-photo-16011383.jpeg?auto=compress&w=2400#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/36799163/pexels-photo-36799163.jpeg?auto=compress&w=2400#crop=0.3,0,0.75,1",
+    "https://images.pexels.com/photos/33685474/pexels-photo-33685474.jpeg?auto=compress&w=2400#crop=0.35,0,0.95,1",
+    "https://images.pexels.com/photos/12258207/pexels-photo-12258207.png?auto=compress&fm=jpg&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/5531294/pexels-photo-5531294.jpeg?auto=compress&w=2400#crop=0,0,1,0.869",
+    "https://images.pexels.com/photos/6874217/pexels-photo-6874217.jpeg?auto=compress&w=2400#crop=0,0,1,0.833",
+    "editorial/sources/2026-12-gifts/es-leo-closed.jpg#crop=0.0425,0.038,0.9575,0.681"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence); SocialPerks, our own 3D gift (own work)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 6,
-  "format": 2,
-  "layout": "punch",
+  "format": 14,
+  "layout": "native",
   "box": "white",
   "points": [
-    "Sí salen. Van donde ya conocen.",
-    "Di: «todavía no nos conocen»."
+    [
+      "Nadie la lee entera.",
+      "Más de dos páginas es un libro."
+    ],
+    [
+      "La misma pregunta.",
+      "«¿Qué lleva?» Escríbelo debajo."
+    ],
+    [
+      "Tres platos no salen nunca.",
+      "Ocupan nevera y memoria."
+    ],
+    [
+      "El plato estrella está escondido.",
+      "Ponlo el primero."
+    ],
+    [
+      "Nada de temporada.",
+      "Una pizarra lo arregla en un minuto."
+    ],
+    [
+      "De noche no se lee.",
+      "Prueba tú, a las diez y sin gafas."
+    ]
   ],
+  "gives": "A restaurant owner can see in two minutes what to change in the menu.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }

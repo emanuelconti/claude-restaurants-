@@ -1,30 +1,60 @@
 {
-  "title": "A robot that talks, or one that listens?",
+  "title": "6 things films get wrong about robots",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "A robot that talks, or one that listens?\n\nSame question works for coworkers, by the way.\n\nThe ones in the photos work on the space station: Robonaut 2, golden helmet and all, and the Astrobees, the flying cubes.\n\nWhich one do you take home?\n\nSource: NASA.\n\n#robotics #robot #nasa #tech #futuretech",
+  "caption": "6 things films get wrong about robots\n\nFilms need a hero or a villain. A real robot needs a charger, a flat floor and a person with a screwdriver.\n\nNo robot was hurt in these pictures. One stood very close to the edge.\n\nWhich film got it right?\n\n#robots #movies #scifi #robotics #tech",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/iss034e007386/iss034e007386~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss030e148256/iss030e148256~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss063e084515/iss063e084515~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss075e0190299/iss075e0190299~orig.jpg"
+    "https://images.pexels.com/photos/14025956/pexels-photo-14025956.jpeg?auto=compress&w=2400",
+    "https://images.pexels.com/photos/10482131/pexels-photo-10482131.jpeg?auto=compress&w=2400",
+    "https://images.pexels.com/photos/9026734/pexels-photo-9026734.jpeg?auto=compress&w=2400",
+    "https://images.pexels.com/photos/8566521/pexels-photo-8566521.jpeg?auto=compress&w=2400#crop=0,0.0625,1,1",
+    "https://images.pexels.com/photos/36847304/pexels-photo-36847304.png?auto=compress&fm=jpg&w=1600#crop=0.1,0,0.9,1",
+    "https://images.pexels.com/photos/17502664/pexels-photo-17502664.jpeg?auto=compress&w=2400",
+    "https://images.pexels.com/photos/4102557/pexels-photo-4102557.jpeg?auto=compress&w=2400",
+    "https://images.pexels.com/photos/8294659/pexels-photo-8294659.jpeg?auto=compress&w=2400"
   ],
-  "photo_credits": "NASA: iss034e007386, iss030e148256, iss063e084515, iss075e0190299 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 5,
-  "format": 9,
-  "layout": "punch",
-  "box": "white",
+  "format": 17,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "Talks: explains why the vase is broken.",
-    "Listens: already swept it up."
+    [
+      "They never fall.",
+      "Real ones fall. A lot."
+    ],
+    [
+      "They see in red.",
+      "They see numbers. No colour filter."
+    ],
+    [
+      "They have a plan.",
+      "They have a to-do list. You wrote it."
+    ],
+    [
+      "They never stop.",
+      "Most need a plug within hours."
+    ],
+    [
+      "They fix themselves.",
+      "Somebody holds the screwdriver."
+    ],
+    [
+      "They panic.",
+      "It's painted on."
+    ]
   ],
-  "sources": [
-    "NASA"
-  ]
+  "gives": "A film fan learns six ways real robots differ from the ones on screen.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": []
 }
