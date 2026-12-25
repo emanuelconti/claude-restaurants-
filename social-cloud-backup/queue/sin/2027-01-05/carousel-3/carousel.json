@@ -1,28 +1,60 @@
 {
-  "title": "Stop saying 'we have no competitors'.",
+  "title": "6 investor questions, translated",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Stop saying 'we have no competitors'.\n\nAn investor hears \"no competitors\" and thinks \"no customers\", or \"no homework\".\n\nSo name the rival. The spreadsheet, the intern, the thing people already put up with.\n\nWho are you really up against?\n\n#startups #founders #pitch #fundraising #europe",
+  "caption": "6 investor questions, translated\n\nThe top line is what they say. The bottom line is what they want to know.\n\nWrite one honest sentence for each. If one is hard, that's your work for the week.\n\nWhich one caught you the first time?\n\n#startups #robotics #founders #pitch #hardware",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=85",
-    "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1600&q=85",
-    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&q=85",
-    "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=1600&q=85"
+    "https://images.pexels.com/photos/6814535/pexels-photo-6814535.jpeg?auto=compress&w=2400#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/36766001/pexels-photo-36766001.jpeg?auto=compress&w=2400#crop=0.2,0,0.65,1",
+    "https://images.pexels.com/photos/8134018/pexels-photo-8134018.jpeg?auto=compress&w=2400#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/16856088/pexels-photo-16856088.jpeg?auto=compress&w=2400#crop=0.28,0,0.813,1",
+    "https://images.pexels.com/photos/4427923/pexels-photo-4427923.jpeg?auto=compress&w=2400#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/8761536/pexels-photo-8761536.jpeg?auto=compress&w=2400#crop=0.45,0,0.983,1",
+    "https://images.pexels.com/photos/7876099/pexels-photo-7876099.jpeg?auto=compress&w=2400#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/6814536/pexels-photo-6814536.jpeg?auto=compress&w=2400#crop=0,0,0.533,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 3,
-  "format": 2,
+  "format": 15,
   "layout": "native",
   "box": "black",
   "points": [
-    "Somebody does the job today.",
-    "Even if it is Excel. Or a tired cousin."
+    [
+      "“Why a robot?”",
+      "Would a cheaper tool do it?"
+    ],
+    [
+      "“How many work today?”",
+      "Outside your lab, with no engineer."
+    ],
+    [
+      "“Who fixes it?”",
+      "At 3 am, 400 km away."
+    ],
+    [
+      "“What does it cost?”",
+      "This one. Not the thousandth."
+    ],
+    [
+      "“Who has paid?”",
+      "Paid. Not “loved it”."
+    ],
+    [
+      "“What if a giant copies it?”",
+      "What do you know that they don't?"
+    ]
   ],
+  "gives": "A robotics founder knows what six investor questions really ask and can prepare the answers.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

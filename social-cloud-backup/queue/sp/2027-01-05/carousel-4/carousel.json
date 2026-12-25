@@ -1,30 +1,54 @@
 {
-  "title": "Spain opens its Christmas presents tomorrow.",
+  "title": "5 trucos para dormir a un niño esta noche",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Spain opens its Christmas presents tomorrow.\n\nThe 5th of January is the big night here. Parades, sweets flying at your head, and shoes by the window.\n\nPlenty of families now do both, Santa and the Kings. Smart kids.\n\nWhich one came to your house?\n\nSource: spain.info, Three Kings parades.\n\n#spain #threekings #barcelona #christmas #socialperks",
+  "caption": "5 trucos para dormir a un niño esta noche\n\nLa noche en que nadie quiere dormir.\n\nGuárdate la lista para las nueve, cuando la cama quede muy lejos.\n\n¿A qué hora se durmió el vuestro el año pasado?\n\n#reyesmagos #nochedereyes #padres #familia #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1511527661048-7fe73d85e9a4?w=1600&q=85",
-    "editorial/sources/2027-01-05/tomorrow-1.jpg",
-    "editorial/sources/2027-01-05/tomorrow-2.jpg",
-    "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=1600&q=85"
+    "https://images.pexels.com/photos/5801240/pexels-photo-5801240.jpeg?auto=compress&w=2400#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/12721058/pexels-photo-12721058.jpeg?auto=compress&w=2400#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/11369126/pexels-photo-11369126.jpeg?auto=compress&w=2400#crop=0.33,0,0.863,1",
+    "https://images.pexels.com/photos/5895047/pexels-photo-5895047.jpeg?auto=compress&w=2400#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/5895044/pexels-photo-5895044.jpeg?auto=compress&w=2400#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/7938244/pexels-photo-7938244.jpeg?auto=compress&w=2400#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/6715103/pexels-photo-6715103.jpeg?auto=compress&w=2400#crop=0.3,0,0.833,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); Mixkit clips 3525, 42124 (Mixkit Stock Video Free License)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 4,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Tonight, kids leave their shoes out.",
-    "Three Kings fill them while everyone sleeps."
+    [
+      "Volved andando.",
+      "La cabalgata emociona. El paseo cansa."
+    ],
+    [
+      "Cenad pronto.",
+      "Con hambre y nervios no duerme nadie."
+    ],
+    [
+      "Un cuento largo.",
+      "Con tu voz más aburrida."
+    ],
+    [
+      "La frase mágica.",
+      "«Si estás despierto, pasan de largo.»"
+    ],
+    [
+      "Acuéstate tú también.",
+      "Mañana te despiertan a las siete."
+    ]
   ],
-  "sources": [
-    "spain.info, Three Kings parades"
-  ]
+  "gives": "Parents have five small tricks to get an excited child to sleep tonight.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": []
 }

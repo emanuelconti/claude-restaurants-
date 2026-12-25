@@ -1,30 +1,60 @@
 {
-  "title": "Unpopular opinion: robots should look like robots.",
+  "title": "6 ways a robot can earn your trust",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Unpopular opinion: robots should look like robots.\n\nNobody needs a washing machine with a smile. A robot that looks like a machine tells you what it is.\n\nIn the photos: Robonaut, built by NASA, and an Astrobee with tentacle arms. No eyelashes on either.\n\nSource: NASA.\n\n#robotics #robot #design #humanoid #tech",
+  "caption": "6 ways a robot can earn your trust\n\nTrust doesn't come from a demo. It comes from a hundred boring days.\n\nIf you build robots, this is a checklist. If you meet one in a corridor, it's the least you can ask.\n\nWhat would make you trust one?\n\n#robotics #robots #design #safety #tech",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/NHQ202410240007/NHQ202410240007~orig.jpg",
-    "https://images-assets.nasa.gov/image/JSC2003-00263/JSC2003-00263~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss072e593717/iss072e593717~orig.jpg",
-    "https://images-assets.nasa.gov/image/NHQ202410240004/NHQ202410240004~orig.jpg"
+    "https://images.pexels.com/photos/6153344/pexels-photo-6153344.jpeg?auto=compress&w=2400",
+    "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&w=2400#crop=0.28,0,0.813,1",
+    "https://images.pexels.com/photos/8438922/pexels-photo-8438922.jpeg?auto=compress&w=2400#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/8566570/pexels-photo-8566570.jpeg?auto=compress&w=2400#crop=0.33,0.14,0.786,0.9",
+    "https://images.pexels.com/photos/11446856/pexels-photo-11446856.jpeg?auto=compress&w=2400#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/3525397/pexels-photo-3525397.jpeg?auto=compress&w=2400#crop=0,0.1,1,0.803",
+    "https://images.pexels.com/photos/35280155/pexels-photo-35280155.jpeg?auto=compress&w=2400#crop=0.1,0,0.89,0.66",
+    "https://images.pexels.com/photos/8439089/pexels-photo-8439089.jpeg?auto=compress&w=2400#crop=0.36,0,0.894,1"
   ],
-  "photo_credits": "NASA: NHQ202410240007, JSC2003-00263, iss072e593717, NHQ202410240004 (NASA media, public domain)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 6,
-  "format": 1,
+  "format": 15,
   "layout": "native",
   "box": "white",
   "points": [
-    "Fake skin? Creepy.",
-    "Visible screws? Honest."
+    [
+      "It slows down.",
+      "Fast is for empty rooms."
+    ],
+    [
+      "It waits its turn.",
+      "You first. Always."
+    ],
+    [
+      "You see it coming.",
+      "A flag, a light. No surprises."
+    ],
+    [
+      "It asks when it's lost.",
+      "Stopping beats guessing."
+    ],
+    [
+      "It has a red button.",
+      "And you can reach it."
+    ],
+    [
+      "It looks like a robot.",
+      "Nobody takes it for a person."
+    ]
   ],
-  "sources": [
-    "NASA"
-  ]
+  "gives": "A robot maker gets six design choices that make people feel safe next to the machine.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": []
 }
