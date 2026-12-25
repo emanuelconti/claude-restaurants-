@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2026-12-27",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "title": "“Don't reinvent the wheel.” NASA did.",
+ "points": [
+  "No air inside.|Just a net of metal.",
+  "Crush it,|and it goes back.",
+  "On Mars, nobody comes|to change a wheel."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-27/wheel-1.jpg",
+  "editorial/sources/2026-12-27/wheel-2.jpg",
+  "editorial/sources/2026-12-27/wheel-3.jpg",
+  "editorial/sources/2026-12-27/wheel-4.jpg",
+  "editorial/sources/2026-12-27/wheel-5.jpg"
+ ],
+ "cta": {
+  "title": "Who says it in every meeting?",
+  "line": "Send it to them."
+ },
+ "body": "NASA's wheel for the Moon and Mars has no air in it. It's a net made of a metal that remembers its shape: it climbs a rock, bends, and goes round again. Curiosity's aluminium wheels have had holes since 2013, and the nearest garage is on another planet.\n\nWho says “don't reinvent the wheel” at your work?",
+ "tags": "#engineering #nasa #robotics #mars #innovation",
+ "credits": [
+  {
+   "by": "NASA: Surprisingly_STEM_1080",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA: JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Glenn Research Center",
+  "NASA/JPL-Caltech/MSSS"
+ ],
+ "text_y": [
+  0.7,
+  0.68,
+  0.66,
+  0.07,
+  0.07
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: Surprisingly_STEM_1080",
+  "NASA: JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023"
+ ]
+}

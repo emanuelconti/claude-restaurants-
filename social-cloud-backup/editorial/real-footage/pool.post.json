@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "title": "There's a space station in this pool.",
+ "points": [
+  "A copy of the station,|full size.",
+  "Astronauts practise|their spacewalks here.",
+  "23 million litres.|No cannonballs."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-28/pool-1.jpg",
+  "editorial/sources/2026-12-28/pool-2.jpg",
+  "editorial/sources/2026-12-28/pool-3.jpg",
+  "editorial/sources/2026-12-28/pool-4.jpg",
+  "editorial/sources/2026-12-28/pool-5.jpg"
+ ],
+ "cta": {
+  "title": "Who'd jump in anyway?",
+  "line": "Tag that friend."
+ },
+ "body": "NASA's Neutral Buoyancy Laboratory, in Houston. A pool about 12 metres deep, with full-size copies of parts of the Space Station on the floor. Under water, in a training spacesuit, astronauts practise their spacewalks before the real ones.\n\nWho would still try a cannonball?",
+ "tags": "#nasa #space #engineering #astronaut #robotics",
+ "credits": [
+  {
+   "by": "NASA: jsc2021m000794_JSC_NBL",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Johnson Space Center"
+ ],
+ "text_y": [
+  0.07,
+  0.09,
+  0.76,
+  0.07,
+  0.42
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: jsc2021m000794_JSC_NBL"
+ ]
+}

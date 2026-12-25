@@ -67,6 +67,8 @@ class ClipReel(unittest.TestCase):
             seen = C.preview((shot, 0, 24, [], ''))
             self.assertEqual([at for at, _ in seen], [0.13, 0.4, 0.67])
             self.assertTrue(all(fr.getpixel((180, 100))[0] > 200 and fr.getpixel((180, 500))[2] > 200 for _, fr in seen))
+            alone = {'stack': [{'clip': f'{t}/a.mp4', 'from': 0, 'crop': [100, 0, 400, 360]}, shot['stack'][1]]}  # each view names its own clip
+            self.assertEqual([fr.getpixel((180, 500)) for _, fr in C.preview((alone, 0, 24, [], ''))], [fr.getpixel((180, 500)) for _, fr in seen])
 
     @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
     def test_a_logo_can_be_filled_from_what_is_around_it(self):
@@ -126,6 +128,10 @@ class ClipReel(unittest.TestCase):
             v = next(s for s in info if s['codec_name'] == 'h264')
             self.assertEqual((v['width'], v['height'], v['r_frame_rate']), (1080, 1920, '30/1'))
             self.assertEqual(Image.open(t / 'out/cover.jpg').size, (1080, 1920))
+            (t / 's.json').write_text(json.dumps(dict(spec, cover=0.6)))
+            C.main(t / 's.json', t / 'out')
+            r, g, b = Image.open(t / 'out/cover.jpg').resize((1, 1)).getpixel((0, 0))  # the photo, not the first shot
+            self.assertTrue(abs(r - 200) < 20 and abs(g - 120) < 20 and abs(b - 60) < 20, (r, g, b))
 
 
 if __name__ == '__main__':

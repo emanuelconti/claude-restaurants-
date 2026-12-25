@@ -1,0 +1,35 @@
+{
+  "title": "“It's just a small bug.”",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "“It's just a small bug.”\n\nWhite Sands, New Mexico. NASA shoots small beads at metal plates, at more than seven kilometres a second, to learn what space junk would do to a spaceship. The first plate gets a neat hole. The second one gets everything else.\n\nEvery developer knows this bug. Who would you send it to?\n\nSource: NASA White Sands Test Facility.\n\n#engineering #nasa #developer #coding #robotics",
+  "photo_sources": [
+    "editorial/sources/2026-12-27/bug-1.jpg",
+    "editorial/sources/2026-12-27/bug-2.jpg",
+    "editorial/sources/2026-12-27/bug-3.jpg",
+    "editorial/sources/2026-12-27/bug-4.jpg",
+    "editorial/sources/2026-12-27/bug-5.jpg"
+  ],
+  "photo_credits": "NASA: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-27",
+  "slot": 8,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "On your laptop: a neat little hole.",
+    "In production: same bead, next plate.",
+    "NASA fires them at 7 km a second."
+  ],
+  "gives": "",
+  "model": "",
+  "sources": [
+    "NASA White Sands Test Facility"
+  ]
+}
