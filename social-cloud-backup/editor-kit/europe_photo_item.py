@@ -79,18 +79,25 @@ def caption(spec):
     return '\n\n'.join(parts + [spec['tags']])
 
 
+def git(*a, **k):
+    return subprocess.run(['git', '-C', str(ROOT), *a], capture_output=True, **k).stdout
+
+
+def bring(ids):
+    """Files a small clone has left on GitHub, fetched in one go: git by itself asks for them one at a time."""
+    if ids and git('config', 'remote.origin.promisor').strip() == b'true':
+        git('-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head', '--recurse-submodules=no',
+            '--filter=blob:none', '--stdin', 'origin', input='\n'.join(sorted(set(ids))).encode() + b'\n')
+
+
 def left_out(folders):
     """{path: text} of the carousel.json files a sparse clone keeps out of the disk, read from git and fetched in one go.
     After a merge or a branch switch queue/ is empty there: the photo rule used to find nothing and pass (24 December 2026)."""
-    git = lambda *a, **k: subprocess.run(['git', '-C', str(ROOT), *a], capture_output=True, **k).stdout
     rows = [r.split('\t', 1) for r in git('ls-files', '-t', '-s', '--', *folders).decode().splitlines() if r.startswith('S ')]
     want = {path: row.split()[2] for row, path in rows if path.endswith('/carousel.json') and path not in LEFT_OUT and not (ROOT / path).exists()}
     if want:
-        ids = '\n'.join(sorted(set(want.values()))).encode() + b'\n'
-        if git('config', 'remote.origin.promisor').strip() == b'true':
-            git('-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '-q', '--no-tags', '--no-write-fetch-head', '--recurse-submodules=no',
-                '--filter=blob:none', '--stdin', 'origin', input=ids)
-        got, texts = io.BytesIO(git('cat-file', '--batch', input=ids)), {}
+        bring(want.values())
+        got, texts = io.BytesIO(git('cat-file', '--batch', input='\n'.join(sorted(set(want.values()))).encode() + b'\n')), {}
         while head := got.readline().split():
             if len(head) == 3:
                 texts[head[0].decode()] = got.read(int(head[2]) + 1)[:-1].decode('utf-8')
@@ -168,7 +175,7 @@ def problems(spec, items, new=True):
         if not s.startswith(HOSTS):
             p.append(f'{s[:70]} is not a source this account may use')
         elif s.startswith('editorial/') and not (ROOT / s.split('#')[0]).exists():
-            p.append(f'{s} does not exist')
+            p.append(f"{s} does not exist here. Small clone? git -C {ROOT.parent} sparse-checkout add /{ROOT.name}/{s.split('#')[0].rsplit('/', 1)[0]}/")
     if any(not (c.get('by') and c.get('license')) for c in spec['credits']):
         p.append('every credit needs "by" and "license"')
     used = recent_photos(b, day, skip=folder(spec))

@@ -1,116 +1,150 @@
-# Editor kit: one new market day for SocialPerks, Sincronia and GMS
+# Editor kit: a day of SocialPerks and Sowld, from an empty folder
 
-The daily social editor runs in a fresh cloud session every time (owner, 4
-December 2026: routines must never depend on one session staying alive).
-Everything it needs is in git: this folder, `videokit3d/`, `reelkit/`, the
-publishers, and the fonts and logos listed in `assets.manifest` (restored from
-the branches that track them).
+For any Claude or Codex session, with nothing in memory. Every command here was run from an empty folder on 25 December 2026, all
+but the final push. Good Message Studio has its own tool: section 7.
 
-## Current compact days, owner rules of 4 December
+**These win over this file and over the prompt that started you:** `AUTOMATION_RULES.md` (who does what; section 6: what
+SocialPerks sells), then the blocks of 22 and 24 December at the top of `SOCIAL_MARKET_RULES.md`. A prompt may still ask for
+older things. What the owner wants now:
 
-From the first missing date, prepare only two items for SocialPerks, two for
-Sincronia and up to three for GMS, with a reviewed Reel and carousel mix.
-The eight-topic commands and day files below are historical examples; do not
-run their hard-coded eight-item loops unchanged for a new compact day. The
-8 December editorial JSON blocks and queue entries are the current compact
-examples. Render them with the same publisher carousel functions and bind
-only actually inspected media. No automatic QA text is evidence of review.
+| | Now | No longer |
+|---|---|---|
+| Carousel | A list that gives something: 3 to 8 points, better 5 to 8, each with its real photo, `"layout": "native"` | `punch` slides, typographic slides, one-line jokes, "no 5 reasons decks" |
+| Reel | Real moving footage, English voice, 7 to 20 seconds (a Sowld story up to 35). Jokes and POV live here | Still photos, paper background, 3D scenes, Spanish synthetic voice |
+| How many | 6 a day for each account (8 places until 6 January), about half Reels, 14 days ahead | Two items a day, fewer than 4 days ahead |
+| SocialPerks | @trysocialperks, trysocialperks.com, "we take 10% of the gifts you sell" | @socialperks.es, "the venue pays only for new customers" |
 
-For `story3d-4`, `--card-keys` and `--lead-card` can constrain **every** scene
-to exact previously reviewed registry photos; an unselected catalogue image
-cannot enter the mosaic. Check source photos against prior three-date media,
-including visual duplicates with different file names. Registered photo
-aliases are not new pictures. Keep current product-page price/currency
-evidence and genuine scene/audio review before approval.
+GitHub Actions publishes what `queue.json` holds. Never post by hand, never change a post that is already out.
 
-## 0. Workspace (2-4 minutes)
+## 0. Workspace (half a minute)
 
 ```bash
-cd <repo> && git fetch origin codex/social-cloud-backup && git checkout -B codex/social-cloud-backup origin/codex/social-cloud-backup
-bash social-cloud-backup/editor-kit/bootstrap.sh /tmp/edk
-cd /tmp/edk
+git clone -q --depth 30 --filter=blob:none --no-checkout -b codex/social-cloud-backup https://github.com/emanuelconti/claude-restaurants- soc && cd soc
+git sparse-checkout set --no-cone '/*.md' '/.github/workflows/social-cloud-backup.yml' '/social-cloud-backup/*' '!/social-cloud-backup/queue/' '!/social-cloud-backup/editorial/sources/'
+git checkout -q codex/social-cloud-backup
+bash social-cloud-backup/editor-kit/bootstrap.sh fonts
+python3 -m venv /tmp/v && /tmp/v/bin/pip install -q pillow numpy certifi       # draws the lists, and runs the tests as the publisher does
+cd social-cloud-backup && P=/tmp/v/bin/python
 ```
 
-## 1. Which day is missing
+This leaves the old slides on GitHub (the whole repository is over 4 GB); the tools fetch what they need. Never run `git ls-tree -l`
+here: it downloads everything. The pictures of our gift, or the slides of a queued day, come with
+`git -C .. sparse-checkout add /social-cloud-backup/editorial/sources/2026-12-gifts/` (or `/social-cloud-backup/queue/sp/2027-01-07/`).
 
-A brand needs a new day when fewer than 4 market days from today (inclusive)
-are in `social-cloud-backup/queue.json`. Add exactly ONE date, the earliest
-date missing for any brand below 4; build only the brands missing that date.
-
-## 2. Topics: write `spgen/dayDD.py`
-
-Copy the newest file in `spgen/` (`day06.py` is the model) and change `D`,
-the topics and the photo lists. Never reuse a title already in queue.json.
-
-- **SP** (Spanish, Spain): 8 topics, alternating life (`False`) and venue
-  business (`True`, with the https://www.trysocialperks.com/ link in the
-  caption). Business niches, in this order (owner, 4 December 2026): independent
-  salons (nails, lashes and brows, barbers, hairdressers) and tattoo studios, then
-  gyms and boutique studios, padel for empty weekday hours; hotels, restaurants
-  and cafés rarely. The business message: the venue pays only for customers who
-  are really new, checked against its own client list, so never a regular; B2B
-  and discreet ("<Venue> by SocialPerks"). No numbers or results invented. Each point's last field is its photo
-  set (`life cafe city wellness restaurant beauty gym shop`). `SP_PH` picks
-  photo numbers; match them to the topic (cafés 0 8 10 59 65 67 70, city 74,
-  drinks 25, restaurants 11 13 15 17 21 22 23 24 26, beauty 27-34, wellness
-  36 39 40 41, gym 42-45 60, shops 46-49).
-- **SIN** (English, European founders, funding readiness, general guidance):
-  8 topics, point sets `work life city`.
-- **GMS** (English, women 18-38 in Singapore, Australia, New Zealand, Hong Kong
-  and Malaysia; owner, 4 December 2026): 8 topics as `(title, hook, hashtags, points)`;
-  about half work for every market (friendship, self-kindness, gifting), the rest
-  rotate one local moment (Singapore, Sydney/Melbourne, Auckland, Hong Kong,
-  Kuala Lumpur; December is summer in Australia and New Zealand); 2 product
-  showcases a day (message hoodies, including the 6 new ones of 4 December), the
-  rest life first. Hashtags: any topic tags you like; the publisher
-  (carousels.market_caption) always adds #singapore #australia #newzealand
-  #hongkong #malaysia plus a daily local pair, and the line "Ships to Singapore,
-  Australia, New Zealand, Hong Kong & Malaysia." Never prices in a currency or
-  delivery times the shop does not show, never #australianmade or "made in".
-- No em dashes. Only brands missing the day: `NOGMS=1` leaves GMS out.
+## 1. What is missing, and the claim
 
 ```bash
-cd spgen
-../pyenv/bin/python mkday.py topics dayDD.py          # must end "topics ok"
-for b in sp sin gms; do ../pyenv/bin/python mkday.py render dayDD.py $b; done
-for b in sp sin gms; do ../pyenv/bin/python sheet.py ../social/social-cloud-backup/queue $b 2026-MM-DD sheet-$b.jpg; done
+$P editor-kit/photo_desk.py days                 # Reels + carousels of each day, from today; the first MISSING is yours
+$P content_review.py todo sp                     # old-style posts still queued: replace those first, in the same slot
+tail -5 VIDEO_FILM_TASKS.md                      # who is working on what
 ```
 
-Look at each `sheet-*.jpg` (one per brand). Every photo must fit its line; fix
-the photo numbers and render that brand again if not.
+Add one row at the end of `VIDEO_FILM_TASKS.md` (brand, date, slots, who, UTC time, "in progress") and push it before you draw
+(section 6). Never take a claimed slot; a claim older than 24 hours without a commit is free. One date a run is enough.
 
-## 3. Queue, GMS media, reels
+## 2. A list that gives something
+
+1. **Topic.** `performance/OPTIMISATION.md` says what worked; `VIRAL_FORMATS.md` has the formats (14 signs, 15 things, 16 steps, 17 mistakes).
+   `$P editor-kit/photo_desk.py said sp 2026-12-25 2027-01-31` prints every title and point already used: do not repeat one.
+   Test: what can the reader do after it? No answer, no post. SocialPerks: bars, food, friends, hair, gym, Barcelona, in Spanish (about one in
+   three in English, for visitors). Sowld: robots, space, building hardware, always English. Look up every fact, and name the source in the caption.
+2. **Photos, before the last word is written:** `editor-kit/PHOTOS.md` has about 600 already looked at, by subject. The photo shows what the words say.
+
+   ```bash
+   $P editor-kit/photo_desk.py used 9271980 4109907 PIA25217           # "free", or the posts that show it already
+   $P editor-kit/photo_desk.py sheet /tmp/a.jpg 9271980 4109907 PIA25217   # look at it: a red mark each tenth of the width, for the crop
+   $P editor-kit/photo_desk.py zoom /tmp/b.jpg 9271980:0,0,0.5,0.5     # brands, names, years and faces only show here
+   ```
+
+   More: `https://www.pexels.com/search/<word>/` with your page reader, or a web search limited to pexels.com; NASA: `photo_desk.py nasa "mars rover wheel"`,
+   then `sizes` and `nasa <id>` for the official caption. No photo twice within 14 days on the same account (the tool refuses it).
+3. **The spec.** Copy `editor-kit/days/day2027-01-04-06-replace.py` to `days/day<date>.py` and change `POSTS`; it writes one JSON a post. Rules the tool
+   enforces: title at most 9 words, and its number is the number of points; thing at most 10 words, why at most 14; one photo for the cover, one a point, one for
+   the last slide; caption at most 70 words before the hashtags, at most 5 hashtags, no dashes; `"gives"` and `"model"` filled in.
+4. **Where the words sit** (slides are 1080x1350, `"text_y"` takes one number or one per slide). Never on a face, on hands at work or on the thing the slide is about.
+   Part of the height the words cover, measured:
+
+   | Lines of the thing + of the why | `"text_y": 0.03` | `"text_y": 0.8` |
+   |---|---|---|
+   | 1 + 1, or a cover of 2 lines | 0.04 to 0.24 | 0.73 to 0.92 |
+   | 1 + 2 | 0.04 to 0.28 | 0.69 to 0.92 |
+   | 2 + 1, or a cover of 3 lines | 0.04 to 0.33 | 0.63 to 0.92 |
+   | 2 + 2 | 0.04 to 0.37 | 0.59 to 0.92 |
+
+   - One line holds about 22 letters of the thing, number included (19 with `bare`), and 34 of the why. Choose the lines of the cover with `"cover": "5 rules for|driving on Mars"`.
+   - `"box"`: `white`, `black` or `bare` (big white letters, dark edge). Never the same in two posts that leave one after the other.
+   - `#crop=x0,y0,x1,y1` in fractions: a 3:2 photo keeps 0.533 of its width, 4:3 0.6, 16:9 0.45, a square 0.8; a tall 2:3 keeps 0.833 of its height.
+5. **Draw, look, correct, draw, look again** (owner: "controlla almeno 2/3 volte ogni cosa"):
+
+   ```bash
+   $P editor-kit/europe_photo_item.py check  /tmp/specs/*.json
+   $P editor-kit/europe_photo_item.py render /tmp/specs/*.json
+   $P editor-kit/photo_desk.py look /tmp/look.jpg queue/sp/2027-01-08/carousel-2
+   $P editor-kit/europe_photo_item.py queue "Every slide looked at twice on contact sheets, 26 December: words clear of faces" /tmp/specs/*.json
+   ```
+
+   For a slot that is already queued the last word is `replace` instead of `queue`. A changed caption needs a new `render` too.
+
+## 3. The post for venues, one a day (SocialPerks)
+
+One carousel speaks to whoever runs a bar, a restaurant, a salon or a gym: a list they can use today, and our gift on the cover or on the last slide
+(`editorial/sources/2026-12-gifts/`, free ones in `PHOTOS.md`). It never teaches our own method. Words approved: "Tu cliente te paga en el momento y la otra
+persona viene con todo pagado. Nos quedamos el 10 % de los regalos que vendas. Empezar son 290 €: ese 10 % por adelantado."
+
+It leaves before dinner: 19:47 until 6 January, **17:47 from 7 January**, when a day has six posts. A slot number is not an hour (Reels and carousels alternate, a
+Reel first), so look, and if it is not the third carousel (until 6 January) or the second (from 7 January), give the carousels of that day a `"publish_order"` in `queue.json`:
 
 ```bash
-sed 's/2026-12-06/2026-MM-DD/g' gmsqa-template.json > gmsqa-2026-MM-DD.json
-../pyenv/bin/python mkday.py queue dayDD.py sp  "Every slide of the eight carousels visually inspected on contact sheets, <today>"
-../pyenv/bin/python mkday.py queue dayDD.py sin "Every slide of the eight carousels visually inspected on contact sheets, <today>; founder preparation, general guidance only"
-../pyenv/bin/python mkday.py queue dayDD.py gms "All seven slides visually inspected in contact sheets, <today>"
-(cd ../social && SSL_CERT_FILE=${SSL_CERT_FILE:-} ../pyenv/bin/python social-cloud-backup/reelkit/fb_modern.py --ids gms-DAY-1,gms-DAY-4,gms-DAY-6 --cache /tmp/edk/cache/rk --sheets /tmp/edk/spgen/fb)
-../pyenv/bin/python gms_media.py 2026-MM-DD
-../pyenv/bin/python mkday.py queue dayDD.py gms "All seven slides visually inspected in contact sheets, <today>"
-cd ../vk3 && ../pyenv/bin/python reel3d.py gms-DAY-1 gms-DAY-5 gms-DAY-6 gms-DAY-7 sp-DAY-1 sp-DAY-3 sp-DAY-5 sp-DAY-7 sin-DAY-1 sin-DAY-3 sin-DAY-5 sin-DAY-7
+$P editor-kit/photo_desk.py order sp 2027-01-08         # hour, kind, slot, box, title: also shows two equal boxes in a row
 ```
 
-Reels take about a minute each: run them in the background. Look at the
-contact sheets in `vk3/sheets/` (one combined image per brand), then bind:
+## 4. A Reel of real footage
+
+`videokit3d/clipreel.py` cuts it; its first lines explain the spec. `editorial/real-footage/` holds the specs of every Reel so far, `FOOTAGE.md` the clips already
+checked with their licence and their best seconds. `editor-kit/days/day2027-01-07.py` is a whole day, Reels and lists together.
 
 ```bash
-cd ../social && B=social-cloud-backup
-mkdir -p $B/editorial/qa-reels-DAY && cp /tmp/edk/vk3/sheets/*-DAY-*.jpg $B/editorial/qa-reels-DAY/
-../pyenv/bin/python $B/reelkit/approve.py --ids gms-DAY-1,gms-DAY-5,gms-DAY-6,gms-DAY-7 --qa "Contact sheet of the videokit3d 3D Reel inspected <today>: hook readable from the first frame, real message-hoodie photos only, one short line per scene, shop end card correct;"
-../pyenv/bin/python $B/reelkit/approve.py --ids sp-DAY-1,sp-DAY-3,sp-DAY-5,sp-DAY-7,sin-DAY-1,sin-DAY-3,sin-DAY-5,sin-DAY-7 --qa "Contact sheet of the videokit3d film-style Reel inspected <today>: hook readable from the first frame, one short line per scene, every photo is from its reviewed slides, brand end card correct;"
-# Since 5 December 2026 reel3d.py renders SocialPerks and Sincronia in the film style (film9x16.html); see VIDEO_FILM_TASKS.md.
-../pyenv/bin/python -m unittest discover -s $B -p 'test_*.py'
+python3 -m venv /tmp/vr && /tmp/vr/bin/pip install -q pillow numpy certifi edge-tts soundfile      # ffmpeg missing? bash install-media-tools.sh
+export CLIPS=/tmp/clips && mkdir -p $CLIPS && curl -sfo $CLIPS/m42139.mp4 https://assets.mixkit.co/videos/42139/42139-1080.mp4
+/tmp/vr/bin/python videokit3d/clipreel.py reel.json /tmp/reel --sheet          # three frames of every shot: look, fix
+/tmp/vr/bin/python videokit3d/clipreel.py reel.json /tmp/reel --stills         # reel.mp4, cover.jpg, stills.jpg: look again
+$P editor-kit/europe_photo_item.py render reel.post.json                       # its companion post, never published on its own
+$P editor-kit/europe_photo_item.py reel "Stills and sound of the final cut checked, 26 December" reel.post.json /tmp/reel
 ```
 
-## 4. Publish
+Every shot shows what the voice says, the hook is readable in the first frame, no caption on a face. A synthetic voice is declared as AI by itself.
+
+## 5. When the tool says no
+
+- "photo ... is already in ...": take another; `used` first saves the time.
+- HTTP 403 or 404 from NASA: that size does not exist, `photo_desk.py sizes <id>` says which do. A photo of Pexels may exist only as `.png` (address `.png?auto=compress&fm=jpg&w=1600`).
+- A photo cannot be used because an old post beside yours still shows it: draw that one first.
+- `queue.json` in conflict after a merge: keep their file, then run `queue` or `replace` again for your posts only.
+- A site that refuses you once: leave it, use another source.
+
+## 6. Check and publish
 
 ```bash
-COMMIT_TRAILERS="<the session's Co-Authored-By and Claude-Session lines>" bash /tmp/edk/spgen/publish.sh "Social queue DAY: ..." \
-  $B/queue.json $B/editorial/europe-DAY.txt $B/editorial/gms-DAY.txt $B/editorial/qa-reels-DAY $B/queue/sp/DAY $B/queue/sin/DAY $B/queue/gms/DAY
+cd .. && B=social-cloud-backup
+$P -m unittest discover -s $B -p 'test_*.py'                                # one failing test stops every account
+git add --sparse -A $B/queue/sp/2027-01-08 $B/queue/sin/2027-01-08 $B/queue.json
+$P $B/editor-kit/photo_desk.py sums '(sp|sin)-2027-01-08-[1-8]'               # must end "0 wrong"; it replaces controller.py --validate in a small clone
+COMMIT_TRAILERS="<the Co-Authored-By and Claude-Session lines of your session>" bash $B/editor-kit/publish.sh "Social queue 2027-01-08: ..." \
+  $B/queue.json $B/queue/sp/2027-01-08 $B/queue/sin/2027-01-08 $B/VIDEO_FILM_TASKS.md $B/editor-kit/days/day2027-01-08.py $B/editor-kit/PHOTOS.md
+git fetch -q origin codex/social-cloud-backup && $P $B/editor-kit/photo_desk.py sums '(sp|sin)-2027-01-08-[1-8]' FETCH_HEAD
 ```
 
-Commit `spgen/dayDD.py` into `editor-kit/days/` in the same push, so the next
-run sees the newest model. Never commit `publishers/*/fonts` or
-`publishers/*/assets`.
+`publish.sh` merges and never forces. If your session may push only `claude/` branches, open a pull request into `codex/social-cloud-backup` with `gh api` and merge it.
+A Reel also needs its two specs (`$B/editorial/real-footage/<name>.json`, `<name>.post.json`) and its frames (`$B/editorial/sources/<date>/`) in the push.
+Close your row of `VIDEO_FILM_TASKS.md` in the same push: what was made, what was looked at. New photos, good or bad, go into `PHOTOS.md`. Never commit
+`publishers/*/fonts` or `publishers/*/assets`, never touch the receipts in `state.json`.
+
+## 7. Good Message Studio
+
+`editor-kit/gms_photo_item.py` (its first lines explain it): `cards <date>` lists the free photos, then `render`, look, `queue`. Lists of 3 to 5 points with `"layout": "list"`;
+Reels with `clipreel.py` and `gms_photo_item.py reel`. Markets and excluded hoodies: `SOCIAL_MARKET_RULES.md`, FIVE MARKETS and EXCLUDED FROM POSTS AND ADS.
+
+## 8. History, not to be used for new posts
+
+`mkday.py`, `sheet.py`, `gms_media.py`, `viral_item.py`, `punch_reel.py`, `vk3/`, `days/day03.py` to `day13gms.py` and `bootstrap.sh /tmp/edk` made the typographic days of 4 to
+19 December. Their guide is in git: `git log -- social-cloud-backup/editor-kit/README.md`.
