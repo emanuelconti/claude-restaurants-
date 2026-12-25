@@ -1,33 +1,65 @@
 {
-  "title": "The space station's handyman is a robot.",
+  "title": "Meet 6 robots of the Space Station",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "The space station's handyman is a robot.\n\nTwo arms, built in Canada, flown up in 2008. People on the ground can drive it while the crew does something else, or sleeps.\n\nOurs would start with that kitchen drawer. And yours?\n\nSource: NASA; Canadian Space Agency.\n\n#robotics #space #iss #engineering #robot",
+  "caption": "Meet 6 robots of the Space Station\n\nThree work outside. The small ones were made to float inside, next to the crew.\n\nIn July 2025 astronaut Takuya Onishi spoke to CIMON, and CIMON steered Int-Ball2: a robot passing orders to a robot, 400 km up.\n\nOn the last slide, another Astrobee.\n\nSources: NASA; CSA; ESA; JAXA.\n\n#robotics #space #spacestation #nasa #robots",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/iss067e356122/iss067e356122~orig.jpg",
-    "https://images-assets.nasa.gov/image/KSC-07pd2562/KSC-07pd2562~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss026e024414/iss026e024414~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss066e078371/iss066e078371~orig.jpg",
-    "https://images-assets.nasa.gov/image/iss058e005961/iss058e005961~orig.jpg"
+    "https://images-assets.nasa.gov/image/iss070e102490/iss070e102490~large.jpg#crop=0.17,0,0.703,1",
+    "https://images-assets.nasa.gov/image/iss058e000081/iss058e000081~large.jpg#crop=0.42,0,0.955,1",
+    "https://images-assets.nasa.gov/image/iss039e016800/iss039e016800~large.jpg#crop=0,0.167,1,1",
+    "https://images-assets.nasa.gov/image/iss068e017665/iss068e017665~large.jpg#crop=0.02,0,0.553,1",
+    "https://images-assets.nasa.gov/image/iss075e0190299/iss075e0190299~large.jpg#crop=0.08,0,0.613,1",
+    "https://images-assets.nasa.gov/image/iss073e0384104/iss073e0384104~large.jpg#crop=0.2,0,0.733,1",
+    "https://images-assets.nasa.gov/image/iss073e0030966/iss073e0030966~large.jpg#crop=0.23,0,0.763,1",
+    "https://images-assets.nasa.gov/image/iss067e382649/iss067e382649~large.jpg#crop=0.4,0,0.933,1"
   ],
-  "photo_credits": "NASA: iss067e356122, KSC-07pd2562, iss026e024414, iss066e078371, iss058e005961 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-06",
   "slot": 2,
-  "format": 7,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Its name is Dextre.",
-    "It fixes things outside.",
-    "Astronauts stay in. No suit needed."
+    [
+      "Canadarm2.",
+      "17.6 m long. It catches spaceships."
+    ],
+    [
+      "Dextre.",
+      "Two arms, seven joints each. The handyman."
+    ],
+    [
+      "ERA.",
+      "Over 11 m. It moves hand over hand."
+    ],
+    [
+      "Astrobee.",
+      "It flies on fans and parks itself to charge."
+    ],
+    [
+      "CIMON.",
+      "In 2025 it passed orders to another robot."
+    ],
+    [
+      "Int-Ball2.",
+      "The one that took the orders."
+    ]
   ],
+  "gives": "A robot fan can name six machines of the Space Station and say what each one does.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA; Canadian Space Agency"
+    "NASA",
+    "CSA",
+    "ESA",
+    "JAXA"
   ]
 }
