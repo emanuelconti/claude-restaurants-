@@ -1,28 +1,54 @@
 {
-  "title": "Opinión impopular: enero no tiene la culpa.",
+  "title": "5 signs you're the friend who plans everything",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Opinión impopular: enero no tiene la culpa.\n\n¿Cuál fue el último sitio al que fuiste porque te lo dijo un amigo? Nosotros aún no recordamos ningún anuncio.\n\nSi el local es tuyo, hablemos: https://www.trysocialperks.com/\n\n#hosteleria #restaurantes #enero #barcelona #socialperks",
+  "caption": "5 signs you're the friend who plans everything\n\nEvery group has one. Without them you would still be saying “we should meet soon”.\n\nThey never ask for anything, so here is the hint: pick the place, pick the day and tell them only the time.\n\nWho is it in your group?\n\n#friends #friendship #groupchat #plans #socialperks",
   "photo_sources": [
-    "editorial/sources/2027-01-03/local-1.jpg",
-    "editorial/sources/2027-01-03/local-2.jpg",
-    "editorial/sources/2027-01-03/local-3.jpg",
-    "editorial/sources/2027-01-03/local-4.jpg"
+    "https://images.pexels.com/photos/5239790/pexels-photo-5239790.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/4542998/pexels-photo-4542998.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/14808296/pexels-photo-14808296.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/7890176/pexels-photo-7890176.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/5638748/pexels-photo-5638748.jpeg?auto=compress&w=1600#crop=0.23,0,0.763,1",
+    "https://images.pexels.com/photos/11101863/pexels-photo-11101863.jpeg?auto=compress&w=1600#crop=0,0.0625,1,1",
+    "https://images.pexels.com/photos/7368310/pexels-photo-7368310.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1"
   ],
-  "photo_credits": "Mixkit clips 4195, 4385, 4043 (Mixkit Stock Video Free License)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 6,
-  "format": 1,
+  "format": 14,
   "layout": "native",
-  "box": "black",
+  "box": "bare",
   "points": [
-    "Tu local está vacío. El de enfrente, no.",
-    "A ese lo recomendó un amigo."
+    [
+      "Map pins: 214.",
+      "Sorted by mood."
+    ],
+    [
+      "You say 8:30. You mean 9.",
+      "You know your people."
+    ],
+    [
+      "“I'm easy” scares you.",
+      "Somebody always hates onions."
+    ],
+    [
+      "You booked, then asked.",
+      "And they all came."
+    ],
+    [
+      "You plan your own birthday.",
+      "Every single year."
+    ]
   ],
+  "gives": "Recognises the friend who organises everything, and gets a simple way to pay them back.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

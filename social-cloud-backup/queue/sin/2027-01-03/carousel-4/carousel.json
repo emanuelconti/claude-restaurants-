@@ -1,30 +1,60 @@
 {
-  "title": "The Mars rover has a twin on Earth.",
+  "title": "5 places robots go first",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "The Mars rover has a twin on Earth.\n\nPerseverance drives on Mars. Its full-size copy stays in a yard in California and tries the risky moves before the real one does.\n\nWho makes your mistakes first?\n\nSource: NASA/JPL-Caltech.\n\n#mars #nasa #robotics #space #engineering",
+  "caption": "5 places robots go first\n\nSame idea every time: if it goes wrong, you lose a machine and not a person.\n\nTheir names: VolcanoBot, Icefin, Telesco (Fukushima, 2024), Djedi in the Great Pyramid and Saildrone, in Hurricane Sam.\n\nOn the cover, NASA's IceNode under a frozen lake. The reactor in the photo is in Germany.\n\nSources: NASA/JPL; NSF; TEPCO; University of Leeds; NOAA.\n\n#robots #exploration #science #volcano #nasa",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA23965/PIA23965~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA24526/PIA24526~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA23965/PIA23965~orig.jpg#crop=0.3,0.3,0.72,0.85",
-    "https://images-assets.nasa.gov/image/PIA24526/PIA24526~orig.jpg"
+    "https://images-assets.nasa.gov/image/PIA26421/PIA26421~large.jpg#crop=0.23,0,0.83,1",
+    "https://images.pexels.com/photos/35613489/pexels-photo-35613489.jpeg?auto=compress&w=1600#crop=0.46,0,0.993,1",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000908/GSFC_20171208_Archive_e000908~large.jpg#crop=0.1,0,0.7,1",
+    "https://images.pexels.com/photos/6795499/pexels-photo-6795499.jpeg?auto=compress&w=1600#crop=0.05,0,0.583,1",
+    "https://images.pexels.com/photos/18991511/pexels-photo-18991511.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images-assets.nasa.gov/image/iss065e432572/iss065e432572~large.jpg#crop=0.25,0,0.783,1",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000911/GSFC_20171208_Archive_e000911~large.jpg#crop=0.2,0,0.8,1"
   ],
-  "photo_credits": "NASA/JPL-Caltech: PIA23965, PIA24526 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media); Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 4,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "It makes the mistakes first.",
-    "Its name? OPTIMISM."
+    [
+      "Down a volcano.",
+      "25 metres down a crack in Hawaii."
+    ],
+    [
+      "Under Antarctic ice.",
+      "Icefin swam below a glacier in 2020."
+    ],
+    [
+      "Into a broken reactor.",
+      "It took melted fuel out of Fukushima."
+    ],
+    [
+      "Into the pyramid.",
+      "Red signs, hidden for 4,500 years."
+    ],
+    [
+      "Into a hurricane.",
+      "A sailing drone filmed it, in 2021."
+    ]
   ],
+  "gives": "Knows five places where a robot goes in so that a person does not have to.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA/JPL-Caltech"
+    "NASA/JPL",
+    "NSF",
+    "TEPCO",
+    "University of Leeds",
+    "NOAA"
   ]
 }

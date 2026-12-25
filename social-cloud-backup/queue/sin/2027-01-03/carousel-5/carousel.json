@@ -1,25 +1,61 @@
 {
-  "title": "POV: you lost. It didn't even blink.",
+  "title": "5 games robots already win",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
-    "slide-03.jpg"
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "POV: you lost. It didn't even blink.\n\nBeating you at chess is the easy part for a machine. Picking up the piece without knocking over the others is the hard one.\n\nRematch or not?\n\n#chess #robotics #ai #robot #engineering",
+  "caption": "5 games robots already win\n\nChess was the easy one, in 1997. These five need hands, legs or wings: Curly (2020), Swift (2022), Ace and Purdue's cube (2025), Lightning in Beijing (2026).\n\nRoboCup has a date for football too: beat the world champions by 2050.\n\nWhich game do we keep?\n\nSources: University of Zurich; Nature; Science Robotics; Purdue University; NPR; RoboCup.\n\n#robots #sports #ai #robotics #tech",
   "photo_sources": [
-    "https://images.pexels.com/photos/8438918/pexels-photo-8438918.jpeg?w=1800",
-    "https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?w=1800",
-    "https://images.pexels.com/photos/8438918/pexels-photo-8438918.jpeg?w=1800"
+    "https://images.pexels.com/photos/8438918/pexels-photo-8438918.jpeg?auto=compress&w=1600#crop=0,0,0.533,1",
+    "https://images.pexels.com/photos/442587/pexels-photo-442587.jpeg?auto=compress&w=1600#crop=0.06,0,0.593,1",
+    "https://images.pexels.com/photos/3771083/pexels-photo-3771083.jpeg?auto=compress&w=1600#crop=0,0,0.562,1",
+    "https://images.pexels.com/photos/7544375/pexels-photo-7544375.jpeg?auto=compress&w=1600#crop=0.15,0,0.683,1",
+    "https://images.pexels.com/photos/30711897/pexels-photo-30711897.jpeg?auto=compress&w=1600#crop=0.28,0,0.813,1",
+    "https://images.pexels.com/photos/29596317/pexels-photo-29596317.jpeg?auto=compress&w=1600#crop=0.17,0,0.703,1",
+    "https://images.pexels.com/photos/12039815/pexels-photo-12039815.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933"
   ],
-  "photo_credits": "Pexels, photo 8438918 (Pexels licence); Pexels, photo 8438923 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 5,
-  "format": 4,
+  "format": 15,
   "layout": "native",
   "box": "black",
   "points": [
-    "It has no face. Somehow it looks smug."
+    [
+      "Drone racing.",
+      "15 of 25 races against champions."
+    ],
+    [
+      "Table tennis.",
+      "3 of 5 matches against elite players."
+    ],
+    [
+      "Curling.",
+      "3 of 4 matches against top teams."
+    ],
+    [
+      "The puzzle cube.",
+      "Solved in 0.103 seconds."
+    ],
+    [
+      "The half marathon.",
+      "50:26. The human record is 57:20."
+    ]
   ],
-  "sources": []
+  "gives": "Knows five games where a robot has already beaten strong human players, with the scores.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": [
+    "University of Zurich",
+    "Nature",
+    "Science Robotics",
+    "Purdue University",
+    "NPR",
+    "RoboCup"
+  ]
 }

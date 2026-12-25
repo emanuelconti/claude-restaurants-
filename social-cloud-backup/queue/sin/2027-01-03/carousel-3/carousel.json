@@ -1,28 +1,54 @@
 {
-  "title": "Flowers from a robot: sweet or creepy?",
+  "title": "5 numbers every robot startup should know",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Flowers from a robot: sweet or creepy?\n\nHolding a flower without breaking it is hard. Too soft and it slips, too strong and it snaps. You do it without thinking.\n\nSo, would you say thank you?\n\n#robotics #robot #ai #engineering #tech",
+  "caption": "5 numbers every robot startup should know\n\nSomebody will ask you these five: an investor, a customer, a journalist. The worst answer is “I'll get back to you”.\n\nWrite them on a card tonight and update it every Monday.\n\nWhich number would you add?\n\n#startups #robotics #founders #hardware #deeptech",
   "photo_sources": [
-    "https://images.pexels.com/photos/8438979/pexels-photo-8438979.jpeg?w=1800",
-    "https://images.pexels.com/photos/8438970/pexels-photo-8438970.jpeg?w=1800",
-    "https://images.pexels.com/photos/8439089/pexels-photo-8439089.jpeg?w=1800",
-    "https://images.pexels.com/photos/8438979/pexels-photo-8438979.jpeg?w=1800"
+    "https://images.pexels.com/photos/8294606/pexels-photo-8294606.jpeg?auto=compress&w=1600#crop=0.23,0,0.763,1",
+    "https://images.pexels.com/photos/1476318/pexels-photo-1476318.jpeg?auto=compress&w=1600#crop=0.28,0,0.813,1",
+    "https://images.pexels.com/photos/6133070/pexels-photo-6133070.jpeg?auto=compress&w=1600#crop=0.1,0,0.7,1",
+    "https://images.pexels.com/photos/12499181/pexels-photo-12499181.jpeg?auto=compress&w=1600#crop=0.34,0,0.873,1",
+    "https://images.pexels.com/photos/8294847/pexels-photo-8294847.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/5466798/pexels-photo-5466798.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/8438967/pexels-photo-8438967.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "Pexels, photo 8438979 (Pexels licence); Pexels, photo 8438970 (Pexels licence); Pexels, photo 8439089 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 3,
-  "format": 9,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "Sweet: it didn't crush the stem.",
-    "Creepy: somebody had to program this."
+    [
+      "Cost of one robot.",
+      "Every screw, every hour."
+    ],
+    [
+      "Hours per failure.",
+      "Count them on site, not in the lab."
+    ],
+    [
+      "Human help per day.",
+      "If it needs a nanny, say so."
+    ],
+    [
+      "Days until it works.",
+      "From open box to first useful job."
+    ],
+    [
+      "Months of money left.",
+      "Say it without opening the laptop."
+    ]
   ],
+  "gives": "Has five numbers to write on a card tonight, and knows what each one has to count.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }

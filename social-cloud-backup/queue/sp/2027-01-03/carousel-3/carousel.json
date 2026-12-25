@@ -1,28 +1,54 @@
 {
-  "title": "POV: dijiste «solo las puntas»",
+  "title": "5 frases que salvan un corte de pelo",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "POV: dijiste «solo las puntas»\n\n¿Cuánto te cortaron cuando pediste dos dedos? Dilo en centímetros, aquí no juzgamos.\n\nY si tu peluquería sí sabe lo que son dos dedos, etiquétala. Se lo merece.\n\n#peluqueria #pelo #humor #amigas #socialperks",
+  "caption": "5 frases que salvan un corte de pelo\n\nEn la peluquería nadie adivina: traducen. Cuanto más claro lo dices, mejor sales.\n\nY si algo no te convence, dilo antes de levantarte. Son cinco minutos.\n\n¿Qué frase añadirías?\n\n#peluqueria #cortedepelo #pelo #barcelona #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?w=1800",
-    "https://images.pexels.com/photos/7755222/pexels-photo-7755222.jpeg?w=1800",
-    "https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?w=1800",
-    "https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?w=1800"
+    "https://images.pexels.com/photos/7755166/pexels-photo-7755166.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/7984828/pexels-photo-7984828.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/28994396/pexels-photo-28994396.jpeg?auto=compress&w=1600#crop=0.15,0,0.683,1",
+    "https://images.pexels.com/photos/7321237/pexels-photo-7321237.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/20894394/pexels-photo-20894394.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/7697640/pexels-photo-7697640.jpeg?auto=compress&w=1600#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/3992856/pexels-photo-3992856.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933"
   ],
-  "photo_credits": "Pexels, photo 3065209 (Pexels licence); Pexels, photo 7755222 (Pexels licence); Pexels, photo 3993449 (Pexels licence)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 3,
-  "format": 4,
+  "format": 15,
   "layout": "native",
   "box": "white",
   "points": [
-    "«Dos dedos», dijiste.",
-    "Nadie aclaró de quién."
+    [
+      "«Quiero esto.»",
+      "Con dos fotos: delante y detrás."
+    ],
+    [
+      "«Dos centímetros.»",
+      "«Solo las puntas» no es una medida."
+    ],
+    [
+      "«Tengo 5 minutos.»",
+      "Es lo que te peinas cada mañana."
+    ],
+    [
+      "«Me teñí en mayo.»",
+      "El color de antes cambia el de hoy."
+    ],
+    [
+      "«Para, ¿lo vemos?»",
+      "A mitad se arregla. Al final, no."
+    ]
   ],
+  "gives": "Has five sentences to say at the hairdresser, so the haircut is the one they wanted.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }
