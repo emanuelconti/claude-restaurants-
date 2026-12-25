@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 339,
-  "insights_error": "GET 18123864782001796/insights: (#10) Application does not have permission for this action",
+  "media_count": 340,
+  "insights_error": "GET 18106824647646131/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "POV: it's Christmas and it's 30 degrees.",
+          "stamp": "2026-12-25T00:20:52+0000",
+          "url": "https://www.facebook.com/reel/1719172786470973/"
+        },
         {
           "title": "Santa read your best friend's letter.",
           "stamp": "2026-12-24T13:34:08+0000",
@@ -127,11 +132,6 @@
           "title": "Green flags in a best friend",
           "stamp": "2026-12-23T04:32:27+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1483176367303491"
-        },
-        {
-          "title": "POV: the group chat finally became a dinner.",
-          "stamp": "2026-12-23T03:37:52+0000",
-          "url": "https://www.facebook.com/reel/1908867636955336/"
         }
       ]
     },
@@ -139,10 +139,19 @@
       "availability": "available",
       "posts": [
         {
+          "title": "POV: it's Christmas and it's 30 degrees. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-25T00:20:47Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/Mnt85BFHp44"
+        },
+        {
           "title": "Nobody tells you this about old friends. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-24T05:28:46Z",
           "visibility": "public",
-          "views": "1",
+          "views": "2",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/h9_aQmCp6EU"
@@ -178,7 +187,7 @@
           "title": "What to text a friend on Christmas Eve | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-24T01:45:46Z",
           "visibility": "public",
-          "views": "2",
+          "views": "3",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/I9t1DU3y9k4"
@@ -376,7 +385,7 @@
           "title": "How to write a Christmas card she'll keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-16T07:37:27Z",
           "visibility": "public",
-          "views": "10",
+          "views": "11",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/D31hRlUvwmk"
@@ -398,21 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/D1XQBGZdxds"
-        },
-        {
-          "title": "For the friend who is too hard on herself | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-15T09:09:31Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/ZpuaNzXBsdI"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "No snow. Just sunscreen.",
+          "stamp": "2026-12-25T00:20:20+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhWeb6jBTki",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Every group has one. Snacks in every bag. 'Text me when you're home.'. Spare socks. Just in case.",
           "stamp": "2026-12-24T09:54:13+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "A friendship can go quiet without anyone meaning it. One text changes that. Saw this and thought of you. No need to reply. I am proud of you. I miss you.",
-          "stamp": "2026-12-11T15:05:55+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg0AqD9OK-V",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,19 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "POV: it's Christmas and it's 30 degrees.",
+      "stamp": "2026-12-25T08:19:42+08:00",
+      "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhWeXPzBlbM/"
+    },
     {
       "title": "Santa read your best friend's letter.",
       "stamp": "2026-12-24T21:33:27+08:00",
@@ -1276,24 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/Dg0FX4Am_Zd/"
-    },
-    {
-      "title": "Texts that bring a friend back",
-      "stamp": "2026-12-11T23:05:18+08:00",
-      "local_hour": 23,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dg0AlD0Oe22/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-25",
-  "taken_at": "2026-12-24T20:06:01+00:00",
+  "taken_at": "2026-12-25T00:21:08+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
