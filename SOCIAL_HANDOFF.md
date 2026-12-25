@@ -1,10 +1,10 @@
-# State on 24 December 2026 (read this block first; where older text below disagrees, this block wins)
+# State on 25 December 2026 (read this block first; where older text below disagrees, this block wins)
 
 **The living rulebook is `AUTOMATION_RULES.md` at the root of branch `codex/social-cloud-backup`** (`git fetch origin codex/social-cloud-backup && git show FETCH_HEAD:AUTOMATION_RULES.md`), then the owner blocks at the top of `SOCIAL_MARKET_RULES.md` on the same branch. This file only says where to look and what changed.
 
 | Account | Audience | Token variable |
 |---|---|---|
-| SocialPerks: Instagram **@trysocialperks** (was @socialperks.es), site **trysocialperks.com**, mail info@trysocialperks.com | people who go out in Spain, plus one post a day for venues (slot 7) | `INSTAGRAM_ACCESS_TOKEN` |
+| SocialPerks: Instagram **@trysocialperks** (was @socialperks.es), site **trysocialperks.com**, mail info@trysocialperks.com | people who go out in Spain, plus one post a day for venues, about 19:47 Madrid | `INSTAGRAM_ACCESS_TOKEN` |
 | Good Message Studio: @goodmessage_studio and its other channels | women in Singapore, Australia, New Zealand, Hong Kong, Malaysia | `INSTAGRAM_TOKEN_SOWLD` |
 | Sowld: **@sowld_robotics** (was @sincronia.live) | people curious about robots, founders | `INSTAGRAM_TOKEN_SINCRONIA` |
 
@@ -15,20 +15,27 @@
 - **Nothing waits for the owner** and he gets no messages, except when a network blocks an account or a login expires.
 - **What SocialPerks sells** (section 6 of `AUTOMATION_RULES.md`): the venue sells its own gifts, the customer pays the venue at once, we take 10% of the gifts sold, 290 euro at the start as an advance on that 10%, trying is free. Older prices and promises are cancelled.
 
+**What is ready, 25 December 09:05 UTC**
+- **SocialPerks and Sowld, 25 December to 7 January:** no old one-line carousel is left (`content_review.py todo` finds nothing). All 120, 64 and 56, are lists that give something, made and looked at slide by slide (rows 92, 93, 95, 96, 97 and 100 of `VIDEO_FILM_TASKS.md`; pull requests #115 to #126 and #130 to #133). Titles, photos and sources are in `editor-kit/days/`. The Reels of those days are real footage.
+- **From 8 January on nothing is queued yet.** "Editor social" adds the next date by itself as soon as fewer than 14 days are left, so 8 January arrives on the 26th. From 7 January the posts say birthdays and "gracias", not Reyes.
+- **Good Message Studio:** 16 a day until 28 December, 29 December from slot 5 on to fill, by its own task (rows 98, 99, 102).
+
 **How a session works without stepping on another one**
 1. Read the last rows of `social-cloud-backup/VIDEO_FILM_TASKS.md`, claim brand, day and slots in one row, push it (branch `claude/<topic>`, pull request into `codex/social-cloud-backup`, merge commit), then work. A claim older than 24 hours without a commit is free.
-2. Photo posts for SocialPerks and Sowld: `editor-kit/europe_photo_item.py` (`check`, `render`, look at every slide, `replace` or `add`). Good Message Studio: `gms_photo_item.py`. Real-footage Reels: `videokit3d/clipreel.py`. `python3 social-cloud-backup/content_review.py todo sp` (or `sin`, `gms`) lists what is still old.
+2. Photo posts for SocialPerks and Sowld: `editor-kit/europe_photo_item.py` (`check`, `render`, look at every slide twice, then `replace` for a slot that exists or `queue` for a new one). Good Message Studio: `gms_photo_item.py`. Real-footage Reels: `videokit3d/clipreel.py`. `python3 social-cloud-backup/content_review.py todo sp` (or `sin`, `gms`) lists what is still old.
 3. Before pushing run every test in an environment that has only pillow, numpy, certifi and ffmpeg: one failing test stops all accounts.
 4. Never publish by hand: GitHub Actions publishes from that branch. Never clone the whole repository (over 4 GB).
 
 **Things learned**
-- After every branch switch in a sparse clone `queue/` is empty and the 14-day photo rule passes without checking: bring back the `carousel.json` and `reel.json` files of the last and next two weeks first.
-- Open the primary source of every fact, not only the search summary: on 24 December two sentences had to be corrected that way.
-- Some Pexels photos answer 404 as `.jpeg` and exist as `.png`; the numbers next to a good photo are often the same shoot. Words never on a face, no third-party logo on a cover.
+- **A slot number is not an hour.** The publisher alternates Reels and carousels, a Reel first; inside each kind the order is `publish_order`, else `slot`. Two posts in a row never use the same text box (white, black, bare).
+- After every branch switch in a sparse clone `queue/` is empty. `europe_photo_item.py` now reads the missing posts from git by itself (PR #122); the other two tools still need the `carousel.json` and `reel.json` files of the weeks around yours.
+- Open the primary source of every fact, not only the search summary. Dropped because no page confirmed them: Hubble's software used on mammograms, the weight of the Fukushima sample, the 36 seconds of the bells of Puerta del Sol, hospital robots with UV light.
+- Some Pexels photos answer 404 as `.jpeg` and exist as `.png`; the numbers next to a good photo are often the same shoot. Pexels search pages can be read by a `web-fetch` agent. Words never on a face, on hands at work or on the subject, no third-party logo on a cover, no readable name of a real venue in a post about bad signs.
+- **Views cannot be read with today's logins, by any route.** On 25 December the public counter of Business Discovery (`view_count`) was tried once per account: same answer as the insights, "(#10) Application does not have permission". Do not look for another way.
 
-**Numbers, 24 December 17:54 UTC** (`performance/OPTIMISATION.md`, rewritten every 4 hours): followers SocialPerks 1055, Good Message Studio 20, Sowld 13, unchanged since 22 December. Median likes, comments and shares per post: 0 on every account. Best: the SocialPerks Reel "I only had a salad" (12) and the Sowld Reel on the snake robot (6), both real footage. Nothing is viral yet.
+**Numbers, 25 December 08:44 UTC** (`performance/OPTIMISATION.md`, rewritten every 4 hours): followers SocialPerks 1055, Good Message Studio 20, Sowld 13, unchanged since 22 December. Median likes, comments and shares per post: 0 on every account. Best: the SocialPerks Reel "I only had a salad" (12) and the Sowld Reel on the snake robot (6), both real footage. Nothing is viral yet; the first useful lists of SocialPerks and Sowld go out on 25 December, so they have no numbers yet.
 
-**Only the owner can do:** renew the Instagram logins with the `instagram_manage_insights` permission (without it no session can read views), and look at Settings, Account status, in the app for each account.
+**Only the owner can do:** renew the three Instagram logins with the `instagram_manage_insights` permission (without it no session can see views, so we optimise almost blind), and look at Settings, Account status, in the app for each account.
 
 ---
 
