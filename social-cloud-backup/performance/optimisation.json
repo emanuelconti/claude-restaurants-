@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T01:33:32+00:00",
+ "written": "2026-12-25T01:54:26+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 38,
+    "posts": 39,
     "total": 4,
-    "median": 0.0,
-    "at_zero": 35,
+    "median": 0,
+    "at_zero": 36,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 21,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -54,8 +54,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -147,8 +147,8 @@
      },
      {
       "name": "list",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -184,8 +184,8 @@
      },
      {
       "name": "09",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -346,9 +346,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 30,
-    "total": 54,
-    "median": 0.0,
+    "posts": 31,
+    "total": 57,
+    "median": 0,
     "at_zero": 18,
     "best": [
      {
@@ -379,8 +379,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -402,8 +402,8 @@
      },
      {
       "name": "6",
-      "posts": 3,
-      "median": 3,
+      "posts": 4,
+      "median": 3.0,
       "best": 6,
       "few_posts": true
      },
@@ -439,8 +439,8 @@
     "layout": [
      {
       "name": "list",
-      "posts": 2,
-      "median": 3.0,
+      "posts": 3,
+      "median": 3,
       "best": 6,
       "few_posts": true
      },
@@ -532,9 +532,9 @@
      },
      {
       "name": "09",
-      "posts": 4,
-      "median": 0.0,
-      "best": 1,
+      "posts": 5,
+      "median": 0,
+      "best": 3,
       "few_posts": true
      },
      {
