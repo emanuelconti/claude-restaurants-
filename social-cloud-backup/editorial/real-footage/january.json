@@ -3,7 +3,7 @@
  "title": "Your January tables. Paid today.",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+6%",
- "hold": 0.0,
+ "hold": 1.0,
  "caps_y": 0.7,
  "hook": {
   "text": "Your January tables.|Paid today.",
@@ -58,24 +58,15 @@
    ]
   },
   {
-   "text": "We take ten percent of the gifts you sell. Nothing else.",
-   "pause": 0.3,
-   "caps": [
-    "We take 10%",
-    "of the gifts you sell.",
-    "Nothing else."
-   ]
-  },
-  {
-   "text": "Try it free.",
+   "text": "Set it up before dinner.",
    "show": false,
    "pause": 1.5
   }
  ],
  "texts": [
   {
-   "text": "Try it free.|trysocialperks.com",
-   "at": "say:7-0.05",
+   "text": "Set it up before dinner.|trysocialperks.com",
+   "at": "say:6-0.05",
    "to": 99,
    "y": 0.7,
    "style": "accent",
@@ -187,18 +178,6 @@
   },
   {
    "at": "say:6-0.08",
-   "clip": "n4672.mp4",
-   "from": 0.8,
-   "grade": "clean",
-   "crop": [
-    790,
-    0,
-    607,
-    1080
-   ]
-  },
-  {
-   "at": "say:7-0.08",
    "clip": "bar-closed.mp4",
    "from": 2.4,
    "path": [

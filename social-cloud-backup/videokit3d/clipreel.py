@@ -41,6 +41,8 @@ from PIL import Image, ImageDraw, ImageFilter
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / 'editor-kit'))
+sys.path.insert(1, str(HERE.parent))
+import content_review  # noqa: E402
 import photo_carousel as pc  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
@@ -330,8 +332,18 @@ def audio_of(clip, a, b, gain, fade=0.04):
     return x
 
 
+def spoken_and_written(spec):
+    """Every word a Reel says or shows."""
+    hook = spec.get('hook') or {}
+    return ' '.join([spec.get('title', ''), hook.get('text', '') if isinstance(hook, dict) else str(hook),
+                     *(x['text'] for x in spec.get('texts', [])), *(' '.join([s['text'], *s.get('caps', [])]) for s in spec.get('say', []))])
+
+
 def main(spec_path, out_dir, stills=False, sheet=False):
     spec = json.loads(Path(spec_path).read_text(encoding='utf-8'))
+    terms = spec['brand'] == 'sp' and content_review.offer_words(spoken_and_written(spec))
+    if terms:
+        sys.exit(f'"{terms}" states the terms of SocialPerks, and they are changing: the idea and trysocialperks.com, nothing else (AUTOMATION_RULES.md, section 6)')
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     brand, texts, voice = spec['brand'], list(spec.get('texts', [])), []

@@ -192,8 +192,8 @@ POSTS = {
                   ['Manicura para dos.', 'Dos amigas, la misma tarde, un solo regalo.'],
                   ['Un «gracias» peinado.', 'Para quien cuidó de los niños toda la Navidad.']],
                   [pc(7755659, 0.42, 0.95), pc(3993443), pc(7755486), pc(7518719), pc(7755665, 0.1, 0.63), pc(8834045, 0.25, 0.78), pc(7755657, 0.2, 0.73)],
-                  'Prueba gratis.', 'trysocialperks.com',
-                  'Los Reyes ya han pasado. Los cumpleaños, no.\n\nEl regalo lo vendes tú, desde un enlace o un QR: tu cliente te paga en el momento y la otra persona viene con todo pagado. Nos quedamos el 10 % de los regalos vendidos. Nada más.\n\n¿Cuál venderías primero?',
+                  '¿Cuál vendes primero?', 'Móntalo: trysocialperks.com',
+                  'Los Reyes ya han pasado. Los cumpleaños, no.\n\nEl regalo lo vendes tú, desde un enlace o un QR: tu cliente te paga en el momento y la otra persona viene con todo pagado. Se monta en trysocialperks.com.\n\n¿Cuál venderías primero?',
                   '#peluqueria #salondebelleza #barberia #negociolocal #socialperks', PEX, gives='A salon owner has five gifts ready to offer in January and knows who each one is for.', model=SIGNS,
                   lang='es', box='bare', text_y=0.72),
     # Sowld

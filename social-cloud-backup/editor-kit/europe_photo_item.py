@@ -5,7 +5,7 @@
     python3 europe_photo_item.py render spec.json ...            # checks, then the slides (nothing queued)
     python3 europe_photo_item.py queue  "what you looked at" spec.json ...   # after looking at every slide
     python3 europe_photo_item.py replace "what you looked at" spec.json ...  # a queued post, not yet out, with a better one
-    python3 europe_photo_item.py reel   "what you looked at" spec.json <folder with reel.mp4 and cover.jpg>
+    python3 europe_photo_item.py reel   "what you looked at" spec.json <folder with reel.mp4 and cover.jpg>   # new, or a queued one cut again
 
 "reel" queues a Reel made with videokit3d/clipreel.py: the post drawn from the same spec is its companion (never posted
 on its own), and the spec adds "voice": a Microsoft voice name, or "recording" when the voices are real people, plus an
@@ -171,6 +171,8 @@ def problems(spec, items, new=True):
     everything = ' '.join([text, *map(content_review.point_text, spec['points']), spec['cta']['title'], spec['cta']['line']])
     if re.search('[\u2013\u2014]|&(amp|#\\d+|quot);', everything):
         p.append('no dashes and no HTML codes in the words')
+    if b == 'sp' and content_review.offer_words(everything):
+        p.append(f'"{content_review.offer_words(everything)}" states our terms, and they are changing: the idea and trysocialperks.com, nothing else (AUTOMATION_RULES.md, section 6)')
     for s in spec['photos']:
         if not s.startswith(HOSTS):
             p.append(f'{s[:70]} is not a source this account may use')
@@ -202,17 +204,19 @@ def render(spec):
     return out
 
 
+def entry(spec, qa):
+    out = folder(spec)
+    files = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.suffix in ('.jpg', '.json')}
+    assert len(files) == len(spec['points']) + 3, f'{out}: render it first'
+    return dict(id=f"{spec['brand']}-{spec['date']}-{spec['slot']}", brand=spec['brand'], date=spec['date'], slot=spec['slot'],
+                title=spec['title'], folder=str(out.relative_to(ROOT)), sha256=files, qa=qa, market_timezone=ZONE[spec['brand']])
+
+
 def queue(specs, qa):
     path = ROOT / 'queue.json'
     raw = path.read_text(encoding='utf-8')
-    items, tail = json.loads(raw), '\n' if raw.endswith('\n') else ''
-    for spec in specs:
-        out = folder(spec)
-        files = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.suffix in ('.jpg', '.json')}
-        assert len(files) == len(spec['points']) + 3, f'{out}: render it first'
-        items.append(dict(id=f"{spec['brand']}-{spec['date']}-{spec['slot']}", brand=spec['brand'], date=spec['date'], slot=spec['slot'],
-                          title=spec['title'], folder=str(out.relative_to(ROOT)), sha256=files, qa=qa, market_timezone=ZONE[spec['brand']]))
-    path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + tail, encoding='utf-8')
+    items = json.loads(raw) + [entry(spec, qa) for spec in specs]
+    path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
 
 
 def published(item_id):
@@ -248,9 +252,15 @@ def reel_meta(spec, seconds):
 
 
 def queue_reel(spec, source, qa):
+    """A new Reel, or a queued one cut again: it keeps its place, and one that is already out is never changed."""
     import shutil
     import media_checks as M
-    comp = folder(spec)
+    comp, me, path = folder(spec), f"{spec['brand']}-{spec['date']}-{spec['slot']}", ROOT / 'queue.json'
+    raw = path.read_text(encoding='utf-8')
+    items = json.loads(raw)
+    at = next((i for i, x in enumerate(items) if x['id'] == me), len(items))
+    assert at == len(items) or items[at].get('kind') == 'reel', f'{me} is a queued carousel'
+    assert not published(me), f'{me} is already out: a published post is not changed'
     out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
     assert 1 <= spec['slot'] <= 8 and spec.get('voice'), 'a Reel needs a slot from 1 to 8 and "voice"'
     assert (comp / 'carousel.json').exists(), f'{comp}: render the companion first'
@@ -260,12 +270,9 @@ def queue_reel(spec, source, qa):
     info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)
     (out / 'reel.json').write_text(json.dumps(reel_meta(spec, info['seconds']), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     M.check_reel_folder(out, spec['title'])
-    queue([spec], 'Companion of the Reel, never posted on its own. ' + qa)
-    path = ROOT / 'queue.json'
-    raw = path.read_text(encoding='utf-8')
-    items = json.loads(raw)
-    items[-1].update(kind='reel', reel_dir=name, reel_sha256={n: hashlib.sha256((out / n).read_bytes()).hexdigest() for n in ('reel.mp4', 'reel.json', 'cover.jpg')},
-                     reel_qa=f"{qa} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB.")
+    items[at:at + 1] = [{**(items[at] if at < len(items) else {}), **entry(spec, 'Companion of the Reel, never posted on its own. ' + qa),
+                         'kind': 'reel', 'reel_dir': name, 'reel_sha256': {n: hashlib.sha256((out / n).read_bytes()).hexdigest() for n in ('reel.mp4', 'reel.json', 'cover.jpg')},
+                         'reel_qa': f"{qa} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB."}]
     path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
 
 
@@ -284,10 +291,12 @@ def main(argv):
     seen = {}
     for f, spec in zip(files, specs):
         me = f"{spec.get('brand')}-{spec.get('date')}-{spec.get('slot')}"
-        swap = what in ('check', 'render', 'replace') and not spec.get('voice') and any(x['id'] == me and x.get('kind') != 'reel' for x in items)
+        film, old = bool(spec.get('voice')), next((x for x in items if x['id'] == me), None)
+        last = 'reel' if film else 'replace'
+        swap = what in ('check', 'render', last) and old is not None and (old.get('kind') == 'reel') == film
         issues = problems(spec, items, new=not swap) + ([f'{me} is already out'] if swap and published(me) else [])
-        if swap and what != 'replace':
-            print(f'{me} is queued: this draws over it, finish with "replace"')
+        if swap and what != last:
+            print(f'{me} is queued: this draws over it, finish with "{last}"')
         for k in dict.fromkeys(map(photo_key, spec.get('photos', []))):
             if (spec.get('brand'), k) in seen:
                 issues.append(f"photo {k} is also in {seen[spec['brand'], k]}")
