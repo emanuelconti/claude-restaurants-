@@ -166,6 +166,11 @@ notebook, x 0.75), 4809 (meeting table from above), 4813 (man talks, x 0.72), 48
 43016 (milk into the eggs), 43027 (cream, then nuts from 12 s), all `"bright"`. 1080p test only: the clip pages were not read. Free by the same test and still unused: 4804, 4811 (writes), 4801, 4802, 4817 (office),
 43011, 43015, 43018, 43020, 43021, 43025, 43026, 43032 (same kitchen), 4814 (woman with a dog at sunset), 4812 (sleepy dog).
 
+Used by SocialPerks on 5 January slot 8 (friends), not again before 20 January: 51636 to 51643 (a couple's dinner by candlelight; 51639 she laughs from 0 to 2 s, 51641 he
+smiles from 6.5), 51645 (he kneels at 3 s, they hug from 18), 51647 (ring box from 3.6), all `"grade": "bright"`. On 6 January slot 7 (great), not again before 21 January: 42156 (chocolate cake), 42157 (deadpan
+at the table), 42158, 42162 (big smile until 1.5 s; from 4 s the camera drops), 44019 (waiter with a pizza, 1.7 to 3 s), 40526 (she talks with her hands from 5 s, he listens). 1080p test only: the clip
+pages were not read. Free by the same test and still unused: 51635, 51646 (same couple), 42142, 42146, 42149, 42154 (Christmas hats), 42163 (a present is handed over), 2428, 2438 (dishes), 43990, 43993 (cocktail bar), 42723.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`

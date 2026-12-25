@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE sp 2026-12-25 07:00 UTC (Reel con voce)
+
+Numbers: `performance/sp.json` and `performance/OPTIMISATION.md`, 25 December 06:02 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: all eight items of 24 December confirmed on Instagram.
+- Best Reel of 24 December: "“I hope there's enough.” He cooked for thirty.", 1 like; best of the last 14 days still "“I only had a salad.” Every group has one.", 12 likes.
+- Worst: "Nobody eats until there's a photo." and "In Spain, leaving takes an hour." (24 December), both at 0 likes and 0 comments after 20 and 13 hours: no single worst.
+- Likely cause, a guess and not a proof (one like proves little): the two Reels that got something open on a quoted sentence that the next line contradicts; the two at 0 state a habit.
+- The one thing changed: the shape of the story. The quoted hook and the restaurant table stay, but now one small plot runs to a payoff at the end (a proposal; the truth told the next day) instead of a list of jokes. Real footage stays (the owner's rule of 22 December wins over the paper brief), Andrew's voice, 20 s.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“We're just friends.” Sure you are." (5 January slot 8) and "“Everything's great, thanks.” It was not great." (6 January slot 7): 25 December to 4 January had no free slot.
+
 ## OTTIMIZZAZIONE sp 2026-12-24 14:50 UTC (Reel con voce)
 
 Numbers: `performance/sp.json`, 24 December 12:40 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: all eight items of 23 December confirmed on Instagram.

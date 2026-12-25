@@ -1,0 +1,228 @@
+{
+ "brand": "sp",
+ "title": "“Everything's great, thanks.” It was not great.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.9,
+ "caps_y": 0.72,
+ "grade": "warm",
+ "hook": {
+  "text": "“Everything's|great, thanks.”",
+  "to": "say:2",
+  "y": 0.06,
+  "size": 116
+ },
+ "texts": [
+  {
+   "text": "It was not great.",
+   "at": "say:1+1.5",
+   "to": "say:2",
+   "y": 0.74,
+   "size": 100
+  },
+  {
+   "text": "Send this to the friend who always says “great”.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.7,
+   "size": 90
+  }
+ ],
+ "say": [
+  {
+   "text": "Everything's great, thanks. It was not great.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "The cake is dry. Desert dry.",
+   "pause": 0.3,
+   "caps": [
+    "The cake is dry.",
+    "Desert dry."
+   ]
+  },
+  {
+   "text": "The whole table knows.",
+   "pause": 0.3,
+   "caps": [
+    "The whole table|knows."
+   ]
+  },
+  {
+   "text": "Then the waiter comes. Is everything okay?",
+   "pause": 0.3,
+   "caps": [
+    "Then the waiter|comes.",
+    "“Is everything okay?”"
+   ]
+  },
+  {
+   "text": "Nobody breathes.",
+   "pause": 0.6,
+   "caps": [
+    "Nobody breathes."
+   ]
+  },
+  {
+   "text": "Delicious! Thank you so much.",
+   "pause": 0.3,
+   "caps": [
+    "“Delicious!",
+    "Thank you|so much.”"
+   ],
+   "y": 0.82
+  },
+  {
+   "text": "The next day, the truth comes out. For forty minutes.",
+   "pause": 0.3,
+   "caps": [
+    "The next day,",
+    "the truth|comes out.",
+    "For 40 minutes."
+   ]
+  },
+  {
+   "text": "Send this to the friend who always says great.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42162.mp4",
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.7
+  },
+  {
+   "at": "say:1+1.5",
+   "clip": "m42158.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 3.6,
+   "punch": 0.05
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42156.mp4",
+   "crop": [
+    540,
+    0,
+    607,
+    1080
+   ],
+   "from": 2.0,
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42157.mp4",
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44019.mp4",
+   "crop": [
+    1100,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.7,
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:4+1.25",
+   "clip": "m42157.mp4",
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42158.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 4.8,
+   "punch": 0.08
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42162.mp4",
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.3,
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m40526.mp4",
+   "crop": [
+    60,
+    0,
+    607,
+    1080
+   ],
+   "from": 7.4,
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:7+1.9",
+   "clip": "m40526.mp4",
+   "crop": [
+    1200,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m42157.mp4",
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.6
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 109,
+  "gain": 0.36
+ }
+}

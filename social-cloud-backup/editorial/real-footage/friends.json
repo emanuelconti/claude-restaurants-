@@ -1,0 +1,240 @@
+{
+ "brand": "sp",
+ "title": "“We're just friends.” Sure you are.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "grade": "bright",
+ "hook": {
+  "text": "“We're|just friends.”",
+  "to": "say:2",
+  "y": 0.08,
+  "size": 120
+ },
+ "texts": [
+  {
+   "text": "Sure you are.",
+   "at": "say:1+1.15",
+   "to": "say:2",
+   "y": 0.72,
+   "size": 100
+  },
+  {
+   "text": "Send this to your two “just friends”.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.7,
+   "size": 96
+  }
+ ],
+ "say": [
+  {
+   "text": "We're just friends. Sure you are.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Dinner for two. Candles. Roses.",
+   "pause": 0.3,
+   "caps": [
+    "Dinner for two.",
+    "Candles.",
+    "Roses."
+   ]
+  },
+  {
+   "text": "She laughs at all his jokes. They're not good jokes.",
+   "pause": 0.3,
+   "caps": [
+    "She laughs|at all his jokes.",
+    "They're not|good jokes."
+   ]
+  },
+  {
+   "text": "He hasn't looked at the menu once.",
+   "pause": 0.3,
+   "caps": [
+    "He hasn't looked",
+    "at the menu once."
+   ]
+  },
+  {
+   "text": "The waiter knows. The whole group chat knows.",
+   "pause": 0.3,
+   "caps": [
+    "The waiter knows.",
+    "The whole|group chat knows."
+   ]
+  },
+  {
+   "text": "Only two people don't.",
+   "pause": 0.3,
+   "caps": [
+    "Only two people|don't."
+   ]
+  },
+  {
+   "text": "And then, one night. Just friends.",
+   "pause": 0.7,
+   "caps": [
+    "And then,|one night.",
+    "“Just friends.”"
+   ],
+   "y": 0.86
+  },
+  {
+   "text": "Send this to your two just friends.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51643.mp4",
+   "crop": [
+    545,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m51638.mp4",
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.0,
+   "punch": 0.05
+  },
+  {
+   "at": "say:2+1.85",
+   "clip": "m51640.mp4",
+   "crop": [
+    1313,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51639.mp4",
+   "crop": [
+    60,
+    0,
+    607,
+    1080
+   ],
+   "from": 0.0,
+   "punch": 0.05
+  },
+  {
+   "at": "say:3+1.9",
+   "clip": "m51636.mp4",
+   "crop": [
+    1060,
+    0,
+    607,
+    1080
+   ],
+   "from": 5.6
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m51641.mp4",
+   "crop": [
+    1040,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.5,
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m51642.mp4",
+   "crop": [
+    420,
+    0,
+    607,
+    1080
+   ],
+   "from": 6.0
+  },
+  {
+   "at": "say:5+1.2",
+   "clip": "m51637.mp4",
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "from": 1.6
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51643.mp4",
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "from": 15.5,
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m51645.mp4",
+   "from": 2.6,
+   "stack": [
+    {
+     "clip": "m51645.mp4",
+     "from": 2.6,
+     "crop": [
+      380,
+      0,
+      1200,
+      1067
+     ]
+    },
+    {
+     "clip": "m51647.mp4",
+     "from": 3.6,
+     "crop": [
+      900,
+      0,
+      1000,
+      889
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m51645.mp4",
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "from": 18.0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 97,
+  "gain": 0.36
+ }
+}

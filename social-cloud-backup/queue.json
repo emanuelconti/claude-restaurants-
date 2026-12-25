@@ -30606,5 +30606,59 @@
       "cover.jpg": "f5722ef48a99f3990e17a8b75bcc5534ce97b397f53984e3156e9052cc8a55b8"
     },
     "reel_qa": "Looked at on 25 December 2026: three frames of every shot before the render, twelve frames of the final cut and every companion slide; captions follow the word timings of the voice engine. Real footage only. Audio decoded and measured; nobody listened to it by ear. 12.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-05-8",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 8,
+    "title": "“We're just friends.” Sure you are.",
+    "folder": "queue/sp/2027-01-05/carousel-8",
+    "sha256": {
+      "carousel.json": "3e628f72f26cbc8f5f03b9212f5464863ecf4397746e55fcdf90a3c3e6f4133d",
+      "slide-01.jpg": "864b8d788aab93d17759e682106124a1e07722726f181a59251babc8543a3f82",
+      "slide-02.jpg": "b27a56f1401f45b3e0c1bfb24ae9266b960b3a856c66d19580877a6c8204db54",
+      "slide-03.jpg": "b7eace87328be17acc48494b29884b6f6dcd5773cb9161521b17c66dfccd68c3",
+      "slide-04.jpg": "73e41db2c305bd7a36e6b0cf627ebb7e068cf4e85af267360580feb172522877",
+      "slide-05.jpg": "a8b67d7bab5c8b9792ffc1e3b25a17dbb6548b486de9ab0e00266bf93d46eda0",
+      "slide-06.jpg": "dfa1484573a02728dab45b9f4333a0428788bd598d3c1e4a7fc51754f28920df"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 25 December 2026: every shot looked at on the preview sheet, then 20 frames of the final cut and the 6 companion slides; captions carry the spoken words (Microsoft voice Andrew); decoded audio measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "2d3dfa6dda015047675a88110faeccc82d471fc9f905f83213de689566b97a91",
+      "reel.json": "1aed5e1a912e2c494103a5e3c403bb4012736c357eb5839824c45cfe055fb935",
+      "cover.jpg": "2f5572f4676e31a2dd0bd9133eefcf648f4958372e4a63d05d2e13d61bf11766"
+    },
+    "reel_qa": "25 December 2026: every shot looked at on the preview sheet, then 20 frames of the final cut and the 6 companion slides; captions carry the spoken words (Microsoft voice Andrew); decoded audio measured, nobody listened by ear. 19.6 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-06-7",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 7,
+    "title": "“Everything's great, thanks.” It was not great.",
+    "folder": "queue/sp/2027-01-06/carousel-7",
+    "sha256": {
+      "carousel.json": "485a5359f1c302926da5a60f49bb29b3d919d54bb22ef50fb2fb808244ac9fa8",
+      "slide-01.jpg": "1472dbee8fb5bbb1e3ada0d4c1085ebf4559f260b768554c9991abf18a0caffa",
+      "slide-02.jpg": "54e44bc40c68d855881bcf3b8c1603bc98bd02cd0d18c744149feec157b3bb79",
+      "slide-03.jpg": "c1fdd84747c66a7f0d230c2b08c1c79a93ba033c1faa0e70545fb2274ffaff01",
+      "slide-04.jpg": "09be1bba8b4607dfdb18a4d595b77b9a461798c2a69fe6cfe75e75df0a1bb60e",
+      "slide-05.jpg": "7670fb10e37cade8226da714a411cdad90368e9905e75ca0f0ff903d3c7d7575",
+      "slide-06.jpg": "27912b23e7ab55ed5b29d0e95e17cf270d738b2d7f760cf8b9fd0f6a4ebad03a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 25 December 2026: every shot looked at on the preview sheet, then 20 frames of the final cut and the 6 companion slides; captions carry the spoken words (Microsoft voice Andrew); decoded audio measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "2c66755632193eed6d10e4f57c863a45062b310eeff9643d10797c0ffcc42a8d",
+      "reel.json": "2e2b3b2f302fd781a0ed578fa05906b606e14830cb58f67e1fc41c0b32c5966f",
+      "cover.jpg": "2e159ed6937b04512dcc783fbc66b83e80bca8c4815268765c2c64bf68bee744"
+    },
+    "reel_qa": "25 December 2026: every shot looked at on the preview sheet, then 20 frames of the final cut and the 6 companion slides; captions carry the spoken words (Microsoft voice Andrew); decoded audio measured, nobody listened by ear. 19.6 s 1080x1920 30 fps, mean -17.6 dB, peak -4.0 dB."
   }
 ]
