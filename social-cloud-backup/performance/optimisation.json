@@ -1,5 +1,5 @@
 {
- "written": "2026-12-25T18:00:29+00:00",
+ "written": "2026-12-25T18:53:45+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -605,10 +605,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 36,
+    "posts": 37,
     "total": 20,
-    "median": 0.0,
-    "at_zero": 28,
+    "median": 0,
+    "at_zero": 29,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -645,25 +645,25 @@
      },
      {
       "name": "carousel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 2,
       "few_posts": false
      }
     ],
     "format": [
      {
-      "name": "6",
-      "posts": 3,
-      "median": 1,
-      "best": 12,
-      "few_posts": true
-     },
-     {
       "name": "7",
       "posts": 3,
       "median": 1,
       "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "6",
+      "posts": 4,
+      "median": 0.5,
+      "best": 12,
       "few_posts": true
      },
      {
@@ -733,8 +733,8 @@
      },
      {
       "name": "punch",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -847,8 +847,8 @@
      },
      {
       "name": "19",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
