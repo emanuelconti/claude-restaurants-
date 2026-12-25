@@ -1,13 +1,52 @@
 {
   "schema_version": 3,
   "followers": 13,
-  "media_count": 320,
-  "insights_error": "GET 17878141452692566/insights: (#10) Application does not have permission for this action",
+  "media_count": 323,
+  "insights_error": "GET 18095334566311708/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sin",
   "account": "sowld_robotics",
   "timezone": "Europe/Paris",
   "posts": [
+    {
+      "title": "5 questions to ask any robot demo video",
+      "stamp": "2026-12-25T21:48:55+01:00",
+      "local_hour": 21,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhYrECMlN6K/"
+    },
+    {
+      "title": "5 easy things robots find really hard",
+      "stamp": "2026-12-25T20:46:52+01:00",
+      "local_hour": 20,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhYj90bF62I/"
+    },
+    {
+      "title": "5 free ways to start robotics this week",
+      "stamp": "2026-12-25T19:00:15+01:00",
+      "local_hour": 19,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhYXws2D1y0/"
+    },
     {
       "title": "\u201cYou work with computers, right?\u201d",
       "stamp": "2026-12-25T17:57:38+01:00",
@@ -17,7 +56,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhYQkCUBzU3/"
     },
@@ -618,50 +657,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgmwYS7gaXL/"
-    },
-    {
-      "title": "Picking one book for the weekend as a founder",
-      "stamp": "2026-12-05T21:33:18+01:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DglJWGZBw1S/"
-    },
-    {
-      "title": "Saturday reset: one hour to close the week",
-      "stamp": "2026-12-05T12:46:27+01:00",
-      "local_hour": 12,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgkNDsetm2E/"
-    },
-    {
-      "title": "What to do with investor feedback you don't agree with",
-      "stamp": "2026-12-04T20:32:38+01:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DgidmofBA9t/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-25",
-  "taken_at": "2026-12-25T16:57:57+00:00",
+  "taken_at": "2026-12-25T20:58:25+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 9,
@@ -705,13 +705,13 @@
     },
     {
       "local_hour": 17,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 18,
       "posts": 3,
-      "median_public_interactions": 1
+      "median_public_interactions": 0
     },
     {
       "local_hour": 19,
