@@ -1,31 +1,62 @@
 {
-  "title": "Domingo, 23:40. Vendes una cena en pijama.",
+  "title": "6 things that surprise you in a Spanish bar",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Domingo, 23:40. Vendes una cena en pijama.\n\nMuchos regalos se compran tarde, con prisa y sin salir de casa. Si tu local los vende desde un enlace, esa venta es tuya aunque estés cerrado.\n\nTu cliente te paga a ti. Su hermano tira del lazo y viene a cenar.\n\nNosotros nos quedamos el 10 % de los regalos que vendas. Nada más.\n\n#hosteleria #reyesmagos #restaurantes #bares #socialperks",
+  "caption": "6 things that surprise you in a Spanish bar\n\nNobody forgot you and nothing is closed. It just happens in another order.\n\nDon't want the bread? Say “sin pan, gracias” before it lands.\n\nWhat surprised you on your first night?\n\nSource: The Local Spain.\n\n#spain #travelspain #tapas #barcelona #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1600&q=85",
-    "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-leo-closed.jpg#crop=0.0425,0,0.9575,0.643",
-    "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-leo-open.jpg#crop=0.0425,0.038,0.9575,0.681"
+    "https://images.pexels.com/photos/52065/pexels-photo-52065.jpeg?auto=compress&w=1600#crop=0.24,0,0.773,1",
+    "https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/5242826/pexels-photo-5242826.jpeg?auto=compress&w=1600#crop=0.13,0,0.663,1",
+    "https://images.pexels.com/photos/1269042/pexels-photo-1269042.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
+    "https://images.pexels.com/photos/5529903/pexels-photo-5529903.jpeg?auto=compress&w=1600#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/34935559/pexels-photo-34935559.jpeg?auto=compress&w=1600#crop=0.03,0,0.95,0.92",
+    "https://images.pexels.com/photos/1672150/pexels-photo-1672150.jpeg?auto=compress&w=1600",
+    "https://images.pexels.com/photos/13229768/pexels-photo-13229768.jpeg?auto=compress&w=1600#crop=0,0.167,1,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 7,
-  "format": 12,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "Una clienta la compra desde su sofá.",
-    "Es para su hermano.",
-    "Te despiertas con una cena pagada."
+    [
+      "Dinner is at nine.",
+      "At seven the kitchen is still asleep."
+    ],
+    [
+      "The bread is on the bill.",
+      "You didn't order it. You can say no."
+    ],
+    [
+      "You pay at the end.",
+      "Five rounds, one bill."
+    ],
+    [
+      "That's not a fight.",
+      "That's two friends agreeing."
+    ],
+    [
+      "Kids out at eleven.",
+      "They're having dinner too."
+    ],
+    [
+      "“Que aproveche.”",
+      "A stranger says it to your plate. Say “gracias”."
+    ]
   ],
-  "sources": []
+  "gives": "A visitor knows six things that feel strange in a Spanish bar and what to do about them.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "The Local Spain"
+  ]
 }

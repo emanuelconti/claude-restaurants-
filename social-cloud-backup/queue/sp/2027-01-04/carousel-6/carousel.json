@@ -1,28 +1,60 @@
 {
-  "title": "Tu local un martes: ¿del 1 al 10?",
+  "title": "Antes de reservar, miran 6 cosas de tu local",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Tu local un martes: ¿del 1 al 10?\n\nMañana es martes. Víspera de Reyes, sí, pero martes.\n\nPon tu nota en los comentarios. Sin nombre de local, prometemos no preguntar.\n\nY si quieres que suba, hablemos: https://www.trysocialperks.com/\n\n#negociolocal #hosteleria #barberia #comercio #socialperks",
+  "caption": "Antes de reservar, miran 6 cosas de tu local\n\nQuien busca mesa decide en el móvil. Cinco las arreglas esta noche.\n\nLa sexta la ponemos nosotros: vendes tu cena para dos con un enlace. Tu cliente te paga en el momento y la otra persona viene con todo pagado. Nos quedamos el 10 % de los regalos que vendas. Empezar son 290 €: ese 10 % por adelantado.\n\n#hosteleria #restaurantes #barcelona #reyes #socialperks",
   "photo_sources": [
-    "editorial/sources/2027-01-04/nota-1.jpg",
-    "editorial/sources/2027-01-04/nota-2.jpg",
-    "editorial/sources/2027-01-04/nota-3.jpg",
-    "editorial/sources/2027-01-04/nota-4.jpg"
+    "https://images.pexels.com/photos/5706110/pexels-photo-5706110.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/8951603/pexels-photo-8951603.jpeg?auto=compress&w=1600#crop=0.17,0,0.703,1",
+    "https://images.pexels.com/photos/16023652/pexels-photo-16023652.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/5953631/pexels-photo-5953631.jpeg?auto=compress&w=1600#crop=0.08,0,0.613,1",
+    "https://images.pexels.com/photos/5706115/pexels-photo-5706115.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/6963601/pexels-photo-6963601.jpeg?auto=compress&w=1600#crop=0.23,0,0.763,1",
+    "https://images.pexels.com/photos/36747296/pexels-photo-36747296.jpeg?auto=compress&w=1600",
+    "editorial/sources/2026-12-gifts/es-rest-closed.jpg#crop=0.0425,0.038,0.9575,0.681"
   ],
-  "photo_credits": "Mixkit clips 43236, 2597, 4672 (Mixkit Stock Video Free License)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence); SocialPerks, our own 3D gift (own work)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 6,
-  "format": 10,
-  "layout": "punch",
+  "format": 14,
+  "layout": "native",
   "box": "white",
   "points": [
-    "Un 2: tú, la radio y la puerta.",
-    "Un 10: ya no se oye la radio."
+    [
+      "Las fotos.",
+      "¿Sale un plato o la persiana?"
+    ],
+    [
+      "El horario.",
+      "El del día 6 también. ¿Abres?"
+    ],
+    [
+      "La carta.",
+      "Con precios, y que se lea en el móvil."
+    ],
+    [
+      "La última reseña.",
+      "Y si la has contestado."
+    ],
+    [
+      "El botón de reservar.",
+      "Dos toques. No una llamada que nadie coge."
+    ],
+    [
+      "Si se puede regalar.",
+      "Cena para dos: la pagan hoy y vienen en enero."
+    ]
   ],
+  "gives": "A venue owner can check tonight the six things people look at before they book.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": []
 }
