@@ -3,7 +3,7 @@
  "title": "A new member. First month paid by someone else.",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+6%",
- "hold": 0.0,
+ "hold": 1.0,
  "caps_y": 0.7,
  "hook": {
   "text": "A new member.|First month paid|by someone else.",
@@ -60,24 +60,15 @@
    ]
   },
   {
-   "text": "We take ten percent of the gifts you sell. Nothing else.",
-   "pause": 0.3,
-   "caps": [
-    "We take 10%",
-    "of the gifts you sell.",
-    "Nothing else."
-   ]
-  },
-  {
-   "text": "Try it free.",
+   "text": "Set it up this week.",
    "show": false,
    "pause": 1.4
   }
  ],
  "texts": [
   {
-   "text": "Try it free.|trysocialperks.com",
-   "at": "say:8-0.05",
+   "text": "Set it up this week.|trysocialperks.com",
+   "at": "say:7-0.05",
    "to": 99,
    "y": 0.7,
    "style": "accent",
@@ -230,26 +221,6 @@
   },
   {
    "at": "say:7-0.08",
-   "clip": "g733.mp4",
-   "from": 7.6,
-   "grade": "clean",
-   "path": [
-    [
-     0,
-     0.44,
-     0.5,
-     1.0
-    ],
-    [
-     4,
-     0.44,
-     0.5,
-     1.04
-    ]
-   ]
-  },
-  {
-   "at": "say:8-0.08",
    "clip": "gym-open.mp4",
    "from": 0.0,
    "speed": 0.75,

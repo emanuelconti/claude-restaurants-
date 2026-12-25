@@ -43,6 +43,10 @@ class Rules(unittest.TestCase):
         self.assertIn('"model" is missing', self.issues(model=''))
         self.assertEqual(self.issues(points=['Una sola línea.'], photos=GOOD['photos'][:3], voice='recording'), '')  # a Reel's companion
 
+    def test_a_socialperks_post_never_states_the_terms_while_they_change(self):
+        self.assertIn('states our terms', self.issues(body='Nos quedamos el 10 % de los regalos que vendas.'))
+        self.assertIn('states our terms', self.issues(cta=dict(GOOD['cta'], title='Prueba gratis.')))
+
     def test_eight_points_fit_in_the_ten_slides_instagram_takes(self):
         many = dict(points=[['La cosa número tal.', 'Y el porqué.']] * 8, photos=[PX.format(n) for n in range(1, 11)])
         self.assertEqual(self.issues(title='8 señales de un bar bueno', **many), '')
@@ -172,6 +176,31 @@ class Reels(unittest.TestCase):
             self.assertEqual((item['id'], item['kind'], item['reel_dir'], sorted(item['reel_sha256'])), ('sp-2099-01-10-3', 'reel', 'reel-3', ['cover.jpg', 'reel.json', 'reel.mp4']))
             self.assertEqual(len(item['sha256']), 6)
             self.assertIn('12.0 s', item['reel_qa'])
+
+    def test_a_queued_reel_cut_again_keeps_its_place_and_a_published_one_never_changes(self):
+        import media_checks as M
+        spec = dict(copy.deepcopy(GOOD), voice='recording')
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            comp, made = root / 'queue/sp/2099-01-10/carousel-3', root / 'made'
+            comp.mkdir(parents=True), made.mkdir()
+            for n in ('carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))):
+                (comp / n).write_text('x')
+            (made / 'reel.mp4').write_text('first cut')
+            Image.new('RGB', (1080, 1920)).save(made / 'cover.jpg')
+            old = [dict(id='sp-2099-01-10-3', brand='sp', slot=3, title='Vieja', kind='reel', publish_order=2, reel_sha256={}), dict(id='sp-2099-01-10-4', brand='sp', slot=4, title='Otra')]
+            (root / 'queue.json').write_text(json.dumps(old))
+            with patch.object(E, 'ROOT', root), patch.object(M, 'check_video', return_value=dict(seconds=12.0, mean_db=-17.0, peak_db=-3.0)):
+                E.queue_reel(spec, made, 'Contact sheet looked at, every shot and every line of text.')
+                items = json.loads((root / 'queue.json').read_text())
+                self.assertEqual([x['id'] for x in items], ['sp-2099-01-10-3', 'sp-2099-01-10-4'])
+                self.assertEqual((items[0]['title'], items[0]['publish_order'], len(items[0]['reel_sha256'])), (GOOD['title'], 2, 3))
+                self.assertEqual(items[1], old[1])
+                with self.assertRaises(AssertionError):
+                    E.queue_reel(dict(spec, slot=4), made, 'a carousel is not a Reel')
+                (root / 'state.json').write_text(json.dumps({'sp-2099-01-10-3:ig': 'success'}))
+                with self.assertRaises(AssertionError):
+                    E.queue_reel(spec, made, 'already out')
 
 
 class NativeLook(unittest.TestCase):

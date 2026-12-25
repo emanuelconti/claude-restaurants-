@@ -3,7 +3,7 @@
  "title": "Your bar is closed. It can still sell.",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+6%",
- "hold": 0.0,
+ "hold": 1.4,
  "caps_y": 0.7,
  "hook": {
   "text": "Your bar is closed today.|It can still sell.",
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "text": "Sell gifts this year. Try it free.",
+   "text": "Sell gifts this year.",
    "show": false,
    "pause": 1.3
   }

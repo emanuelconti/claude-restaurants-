@@ -33,5 +33,18 @@ class UsefulPosts(unittest.TestCase):
             self.assertIn('sp-2026-12-26-2', {x.split(':')[0] for x in C.useful_issues(r, items)})
 
 
+class Offer(unittest.TestCase):
+    """Owner, 25 December 2026: the terms are being rewritten, so no SocialPerks post states them."""
+    def test_terms_are_found_in_both_languages(self):
+        for said in ('We take 10% of the gifts you sell.', 'Nos quedamos el 10 % de los regalos que vendas.', 'We take ten percent.', 'Empezar son 290 €', 'Desde 49€',
+                     'Try it free: trysocialperks.com', 'Prueba|gratis.', 'La sexta se prueba gratis', '10% del primer regalo', 'Sin tarjeta'):
+            self.assertTrue(C.offer_words(said), said)
+
+    def test_the_idea_alone_passes(self):
+        for said in ('Tu cliente te paga en el momento y la otra persona viene con todo pagado.', 'Set it up before dinner. trysocialperks.com', 'Deja un 10 % de propina si te apetece.',
+                     'La entrada es gratis el primer domingo.', 'The usual tip is 10% of the bill.', 'Deja el 10 % de la cuenta.', '1.290 € al mes', 'You can try the free tapas first.'):
+            self.assertEqual(C.offer_words(said), '', said)
+
+
 if __name__ == '__main__':
     unittest.main()

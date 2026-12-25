@@ -83,6 +83,16 @@ class ClipReel(unittest.TestCase):
                 self.assertGreater(after[0], 200)
                 self.assertLess(after[2], 60)
 
+    def test_a_socialperks_reel_never_states_the_terms_while_they_change(self):
+        spec = dict(brand='sp', title='Your January tables', hook={'text': 'Paid today.'}, texts=[{'text': 'Set it up:|trysocialperks.com'}],
+                    say=[{'text': 'We take ten percent of the gifts you sell.', 'caps': ['We take 10%']}], shots=[])
+        with tempfile.TemporaryDirectory() as t:
+            (Path(t) / 'r.json').write_text(json.dumps(spec))
+            with self.assertRaises(SystemExit) as stop:
+                C.main(Path(t) / 'r.json', Path(t) / 'out')
+        self.assertIn('states the terms', str(stop.exception))
+        self.assertEqual(C.content_review.offer_words(C.spoken_and_written(dict(spec, say=[{'text': 'Set it up before dinner.'}]))), '')
+
     @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed: the publisher runs these tests without soundfile')
     def test_two_people_talk_each_with_a_voice_and_a_colour(self):
         import numpy as np

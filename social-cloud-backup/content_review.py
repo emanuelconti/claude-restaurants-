@@ -1,6 +1,7 @@
 """Read-only exclusion checks shared by validation, publication and coverage."""
 import importlib.util
 import json
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -205,6 +206,22 @@ def useful_issues(root, items, since=USEFUL_FROM):
         if path.exists():
             issues += [f"{item['id']}: {x}" for x in useful_problems(json.loads(path.read_text(encoding='utf-8')))]
     return issues
+
+
+# Owner, 25 December 2026: the terms of SocialPerks are being rewritten. A post written now may go out before or after the change,
+# so it states none of them: the idea and trysocialperks.com, no price or percentage of ours, no free trial. Whoever publishes
+# the new site rewrites section 6 of AUTOMATION_RULES.md and this pattern together.
+OFFER = re.compile(r"(?:we take|we keep|nos quedamos|nos llevamos|nuestro)\W+(?:\w+\W+){0,3}?(?:\d+|ten|diez) ?(?:%|percent|por ciento)"
+                   r"|(?:\d+|ten|diez) ?(?:%|percent|por ciento) (?:of|del?) (?:[\w'’]+ ){0,3}?(?:gifts?|regalos?|ventas|sales)"
+                   r"|(?:€ ?(?:49|290)|(?<![\d.,])(?:49|290) ?(?:€|euros?))(?!\w)"
+                   r"|\btry (?:it|us|socialperks) (?:for )?free|\bfree trial|\bprueba gratis|\bpru[eé]ba(?:lo|la|nos)? gratis|\bse prueba gratis|\bprobar(?:lo|la)? (?:es )?gratis|\bgratis: trysocialperks"
+                   r"|\b(?:sin tarjeta|no card)\b", re.I)
+
+
+def offer_words(text):
+    """The words of a SocialPerks text that state our terms, or an empty string."""
+    found = OFFER.search(' '.join(str(text).replace('|', ' ').split()))
+    return found.group(0) if found else ''
 
 
 def still_to_replace(root, items, today):

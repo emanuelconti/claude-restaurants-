@@ -4,7 +4,7 @@ For any Claude or Codex session, with nothing in memory. Every command here was 
 but the final push. Good Message Studio has its own tool: section 7.
 
 **These win over this file and over the prompt that started you:** `AUTOMATION_RULES.md` (who does what; section 6: what
-SocialPerks sells), then the blocks of 22 and 24 December at the top of `SOCIAL_MARKET_RULES.md`. A prompt may still ask for
+SocialPerks says), then the blocks of 22 and 24 December at the top of `SOCIAL_MARKET_RULES.md`. A prompt may still ask for
 older things. What the owner wants now:
 
 | | Now | No longer |
@@ -12,7 +12,7 @@ older things. What the owner wants now:
 | Carousel | A list that gives something: 3 to 8 points, better 5 to 8, each with its real photo, `"layout": "native"` | `punch` slides, typographic slides, one-line jokes, "no 5 reasons decks" |
 | Reel | Real moving footage, English voice, 7 to 20 seconds (a Sowld story up to 35). Jokes and POV live here | Still photos, paper background, 3D scenes, Spanish synthetic voice |
 | How many | 6 a day for each account (8 places until 6 January), about half Reels, 14 days ahead | Two items a day, fewer than 4 days ahead |
-| SocialPerks | @trysocialperks, trysocialperks.com, "we take 10% of the gifts you sell" | @socialperks.es, "the venue pays only for new customers" |
+| SocialPerks | @trysocialperks, trysocialperks.com, the idea only: the terms are being rewritten | @socialperks.es, any price, percentage or free trial ("10% of the gifts", "try it free") |
 
 GitHub Actions publishes what `queue.json` holds. Never post by hand, never change a post that is already out.
 
@@ -89,7 +89,7 @@ Add one row at the end of `VIDEO_FILM_TASKS.md` (brand, date, slots, who, UTC ti
 
 One carousel speaks to whoever runs a bar, a restaurant, a salon or a gym: a list they can use today, and our gift on the cover or on the last slide
 (`editorial/sources/2026-12-gifts/`, free ones in `PHOTOS.md`). It never teaches our own method. Words approved: "Tu cliente te paga en el momento y la otra
-persona viene con todo pagado. Nos quedamos el 10 % de los regalos que vendas. Empezar son 290 €: ese 10 % por adelantado."
+persona viene con todo pagado. Móntalo: trysocialperks.com". No price, percentage or free trial until section 6 of `AUTOMATION_RULES.md` says so: the tools refuse them.
 
 It leaves before dinner: 19:47 until 6 January, **17:47 from 7 January**, when a day has six posts. A slot number is not an hour (Reels and carousels alternate, a
 Reel first), so look, and if it is not the third carousel (until 6 January) or the second (from 7 January), give the carousels of that day a `"publish_order"` in `queue.json`:
@@ -113,6 +113,7 @@ $P editor-kit/europe_photo_item.py reel "Stills and sound of the final cut check
 ```
 
 Every shot shows what the voice says, the hook is readable in the first frame, no caption on a face. A synthetic voice is declared as AI by itself.
+A queued Reel that needs a new cut goes back with the same two commands: it keeps its place, and one that is already out is refused.
 
 ## 5. When the tool says no
 
