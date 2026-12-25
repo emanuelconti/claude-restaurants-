@@ -1,23 +1,55 @@
 {
  "date": "2026-12-27",
+ "layout": "list",
  "slot": 2,
- "format": 7,
- "layout": "film",
- "title": "Nobody talks about the week after Christmas.",
- "hook": "It goes very quiet.",
- "points": [],
- "cards": [
-  "you-are-not-alone-3"
- ],
- "cta_card": "you-are-not-alone-3",
- "cta_title": "Text the friend who went quiet.",
- "cta_line": "One 'you okay?' is enough.",
+ "format": 15,
+ "title": "Always texting first? Try these 5 things",
+ "hook": "She may love you and hate texting.",
  "accent": [
-  "Nobody",
-  "quiet"
+  "first?"
  ],
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who did you think of first?",
- "close": "Text them now, not in January.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #CheckIn #Singapore #Australia"
+ "points": [
+  [
+   "Ask for one tiny thing",
+   "'Which shoes? You have two minutes.'",
+   "Easy questions get answers."
+  ],
+  [
+   "Hand her the next move",
+   "'Your turn to pick the café.'",
+   "Now it's on her."
+  ],
+  [
+   "Change the channel",
+   "Some people hate typing. Try a call.",
+   "Or a voice note."
+  ],
+  [
+   "Say it once, kindly",
+   "'I love it when you text me first.'",
+   "No blame. No test."
+  ],
+  [
+   "Count the other things",
+   "Does she listen? Remember? Come over?",
+   "Texts aren't everything."
+  ]
+ ],
+ "cta_title": "Send her number one now.",
+ "cta_line": "Two minutes. Go.",
+ "body": "Five things to try before you decide she doesn't care. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Who texts first in your friendship?",
+ "close": "Save it for the next silent chat.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
+ "gives": "Has five things to try, two of them texts to copy, when she is always the one who writes first.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "you-are-not-alone-3#crop=0.08,0.12,0.92,1",
+  "you-are-not-alone-3#crop=0.1,0.1,0.9,0.9",
+  "you-are-not-alone-3#crop=0.14,0.2,0.86,0.92",
+  "you-are-not-alone-3#crop=0.06,0.08,0.86,0.88",
+  "you-are-not-alone-3#crop=0.12,0.16,0.9,0.94",
+  "you-are-not-alone-3#crop=0.04,0.06,0.88,0.9"
+ ],
+ "cta_card": "you-are-not-alone-3"
 }

@@ -1,26 +1,55 @@
 {
  "date": "2026-12-27",
+ "layout": "list",
  "slot": 4,
- "format": 11,
- "layout": "film",
- "title": "Tell me you're peopled out without telling me.",
- "hook": "Three family lunches in three days.",
- "points": [
-  "'Sorry, my phone was on silent.'"
- ],
- "cards": [
-  "dwmyh-pink",
-  "bekind-white"
- ],
- "cta_card": "dwmyh-pink",
- "cta_title": "Staying home is a plan.",
- "cta_line": "Send this to your hermit friend.",
+ "format": 16,
+ "title": "How to leave a party early in 5 steps",
+ "hook": "No fake headache needed.",
  "accent": [
-  "peopled",
-  "plan"
+  "early"
  ],
- "body": "On her: the Do What Makes You Happy hoodie. https://goodmessagestudio.com/",
- "ask": "What's your best excuse this week?",
- "close": "No excuse needed. Stay in.",
- "tags": "#GoodMessageStudio #Introvert #StayHome #Singapore #Australia"
+ "points": [
+  [
+   "Say your time at the door",
+   "'I'm here till ten.' No surprises later.",
+   "This one does the work."
+  ],
+  [
+   "Stay for the good part",
+   "Eat. Laugh. Get in one group photo.",
+   "One happy hour counts."
+  ],
+  [
+   "Tell the host, not everyone",
+   "The goodbye tour takes an hour.",
+   "One hug. Then shoes."
+  ],
+  [
+   "Say thank you, not sorry",
+   "'I loved this. I'm going to bed.'",
+   "True, and kind."
+  ],
+  [
+   "Text her the next day",
+   "Name one thing you really enjoyed.",
+   "It takes one minute."
+  ]
+ ],
+ "cta_title": "Send this to your early leaver.",
+ "cta_line": "You can share the taxi.",
+ "body": "Five steps to go home early and stay kind. In the photos: the Be Kind hoodie. https://goodmessagestudio.com/",
+ "ask": "What time do you really want to leave?",
+ "close": "Save it for New Year's Eve.",
+ "tags": "#GoodMessageStudio #BeKind #NewYearsEve #Singapore #Australia",
+ "gives": "Can leave a party early in five steps, with the words to say, and nobody is hurt.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "bekind-white#crop=0.06,0.14,0.94,1",
+  "bekind-white#crop=0.08,0.06,0.92,0.9",
+  "bekind-white#crop=0.12,0.18,0.88,0.94",
+  "bekind-white#crop=0.04,0.04,0.9,0.9",
+  "bekind-white#crop=0.1,0.12,0.94,0.96",
+  "bekind-white#crop=0.05,0.1,0.89,0.94"
+ ],
+ "cta_card": "bekind-white"
 }

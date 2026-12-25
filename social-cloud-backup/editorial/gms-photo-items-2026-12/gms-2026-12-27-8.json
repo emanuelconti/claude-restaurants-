@@ -1,26 +1,55 @@
 {
  "date": "2026-12-27",
+ "layout": "list",
  "slot": 8,
- "format": 6,
- "layout": "film",
- "title": "Send this to the friend working today.",
- "hook": "Everyone's off. She isn't.",
- "points": [
-  "It's Sunday. It's the 27th. Respect."
- ],
- "cards": [
-  "everything-will-be-okay-1",
-  "everything-will-be-okay-2"
- ],
- "cta_card": "everything-will-be-okay-1",
- "cta_title": "You've got this. Coffee's on me.",
- "cta_line": "Then really buy her the coffee.",
+ "format": 15,
+ "title": "5 ways to help a friend working tomorrow",
+ "hook": "Not everyone gets a holiday week.",
  "accent": [
-  "working",
-  "Coffee's"
+  "help"
  ],
- "body": "On her: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
- "ask": "Who is on shift today?",
- "close": "Tag them. They need a laugh.",
- "tags": "#GoodMessageStudio #EverythingWillBeOkay #WorkingSunday #Singapore #Australia"
+ "points": [
+  [
+   "Beat her alarm",
+   "'You've got this. Dinner is on me.'",
+   "Send it tonight."
+  ],
+  [
+   "Send lunch to her desk",
+   "A snack and one line. That's all.",
+   "No occasion needed."
+  ],
+  [
+   "Take one job off her list",
+   "Groceries, laundry, the dog. Pick one.",
+   "Say 'I'll do it.'"
+  ],
+  [
+   "Save the funny photo",
+   "Send it at three, when work drags.",
+   "One photo. Not forty."
+  ],
+  [
+   "Book something for after",
+   "One easy dinner. You choose the place.",
+   "She just turns up."
+  ]
+ ],
+ "cta_title": "Pick one. Do it tonight.",
+ "cta_line": "Or send this to the friend who works.",
+ "body": "Five small ways to help the friend who works this week. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Who do you know that works tomorrow?",
+ "close": "Save it for her next long week.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
+ "gives": "Can pick one small favour and do it tonight for a friend who works while others are off.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-1#crop=0.06,0.16,0.88,0.98",
+  "reviewed-dec05-1#crop=0.08,0.12,0.84,0.88",
+  "reviewed-dec05-1#crop=0.12,0.2,0.8,0.88",
+  "reviewed-dec05-1#crop=0.04,0.08,0.82,0.86",
+  "reviewed-dec05-1#crop=0.1,0.18,0.86,0.94",
+  "reviewed-dec05-1#crop=0.02,0.1,0.8,0.88"
+ ],
+ "cta_card": "reviewed-dec05-1"
 }
