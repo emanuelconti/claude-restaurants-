@@ -1,31 +1,59 @@
 {
-  "title": "Quiet mornings, already sold.",
+  "title": "5 ways to eat well in Spain for less",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Quiet mornings, already sold.\n\nSomebody in your club has a friend who keeps saying \"I should start\". Let them give the lessons as a present.\n\nThe club is paid at once. The friend opens the gift on the phone, with the club's name on the ribbon, and books a morning.\n\nWe take 10% of the gifts you sell. Nothing else.\n\n#padel #tennis #padelclub #coach #socialperks",
+  "caption": "5 ways to eat well in Spain for less\n\nSame food the neighbours eat, smaller bill.\n\nThe menú del día is usually starter, main, dessert, bread and a drink, on weekdays. 14.70 is the 2026 average for the whole country. If yours costs much more, walk two corners.\n\nWhich city feeds you best?\n\nSources: Hostelería de España; Ley 7/2022; OCU; The Local.\n\n#spain #tapas #travelspain #foodie #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/en-club-open.jpg#crop=0.0425,0.038,0.9575,0.681",
-    "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=1600&q=85",
-    "editorial/sources/2026-12-gifts/es-club-rise.jpg#crop=0.0425,0.03,0.9575,0.673",
-    "editorial/sources/2026-12-gifts/en-club-closed.jpg#crop=0.0425,0,0.9575,0.643"
+    "https://images.pexels.com/photos/14009278/pexels-photo-14009278.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "https://images.pexels.com/photos/13647484/pexels-photo-13647484.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/2101147/pexels-photo-2101147.jpeg?auto=compress&w=1600#crop=0.22,0,0.78,1",
+    "https://images.pexels.com/photos/21327980/pexels-photo-21327980.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/37894575/pexels-photo-37894575.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/36877722/pexels-photo-36877722.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/14009279/pexels-photo-14009279.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence); SocialPerks, our own 3D gift (own work)",
+  "photo_credits": "Pexels (Pexels licence)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 7,
-  "format": 12,
+  "format": 15,
   "layout": "native",
-  "box": "white",
+  "box": "black",
   "points": [
-    "Five lessons, wrapped as a gift.",
-    "The player pays you this week.",
-    "A new pupil turns up in January."
+    [
+      "Eat big at lunch.",
+      "Menú del día: €14.70 on average."
+    ],
+    [
+      "Ask for tap water.",
+      "“Agua del grifo.” By law, it is free."
+    ],
+    [
+      "Stand at the bar.",
+      "Some terraces charge extra."
+    ],
+    [
+      "Find the free tapa.",
+      "Granada, Jaén, León: with your drink."
+    ],
+    [
+      "Order half a plate.",
+      "Say “media ración”."
+    ]
   ],
-  "sources": []
+  "gives": "Knows five ways to pay less for a good meal in Spain, and the two words to say in each case.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
+  "sources": [
+    "Hostelería de España",
+    "Ley 7/2022",
+    "OCU",
+    "The Local"
+  ]
 }

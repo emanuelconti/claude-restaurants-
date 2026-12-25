@@ -1,33 +1,56 @@
 {
-  "title": "Find the bean, you pay for the cake.",
+  "title": "5 pistas para elegir un buen roscón",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Find the bean, you pay for the cake.\n\nRoscón de Reyes, every 6 January. Nobody has ever found the bean and stayed quiet about it. Or have you?\n\nSource: NPR.\n\nPhotos: Tamorlan; Juan Emilio Prades Bel.\n\n#roscondereyes #spain #spanishfood #threekings #socialperks",
+  "caption": "5 pistas para elegir un buen roscón\n\nQuedan tres días y toca encargarlo. Con las pistas de la OCU no pagas pan dulce a precio de roscón.\n\nEl haba no es una pista: es la cuenta.\n\n¿Nata, trufa, crema o solo?\n\nFuente: OCU.\n\nFotos: Tamorlan; Juan Emilio Prades Bel.\n\n#roscondereyes #reyesmagos #postres #barcelona #socialperks",
   "photo_sources": [
-    "editorial/sources/2027-01-03/roscon-1.jpg",
-    "editorial/sources/2027-01-03/roscon-3.jpg",
-    "editorial/sources/2027-01-03/roscon-1.jpg#crop=0.1,0,0.95,0.62",
-    "editorial/sources/2027-01-03/roscon-4.jpg",
-    "editorial/sources/2027-01-03/roscon-1.jpg"
+    "editorial/sources/2027-01-03/roscon-1.jpg#crop=0.15,0,0.809,1",
+    "https://images.pexels.com/photos/4182680/pexels-photo-4182680.jpeg?auto=compress&w=1600#crop=0,0.0625,1,1",
+    "https://images.pexels.com/photos/6641182/pexels-photo-6641182.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
+    "https://images.pexels.com/photos/2661834/pexels-photo-2661834.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
+    "editorial/sources/2027-01-03/roscon-4.jpg#crop=0.2,0,0.8,1",
+    "https://images.pexels.com/photos/6802627/pexels-photo-6802627.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "editorial/sources/2027-01-03/roscon-3.jpg#crop=0.25,0,0.783,1"
   ],
-  "photo_credits": "Tamorlan (CC BY 3.0); Juan Emilio Prades Bel (CC BY 4.0); Aleksandr Batrakov (CC0)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence); Александр Батраков (CC0); Tamorlan (CC BY 3.0); Juan Emilio Prades Bel (CC BY 4.0)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 2,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 14,
+  "layout": "native",
+  "box": "black",
   "points": [
-    "Spain hides two things in this cake.",
-    "The little king: you wear the crown.",
-    "The dry bean: you pay."
+    [
+      "Lleva mantequilla.",
+      "Ni girasol ni palma: mira la lista."
+    ],
+    [
+      "La nata es nata.",
+      "Si pone «mix vegetal», no lo es."
+    ],
+    [
+      "Huele a azahar.",
+      "Y a naranja y limón. Van en la masa."
+    ],
+    [
+      "La fruta es fruta.",
+      "Lo verde suele ser calabaza teñida."
+    ],
+    [
+      "Prueba una almendra.",
+      "¿Blanda y rancia? Estuvo congelado."
+    ]
   ],
+  "gives": "Knows how to tell a good roscón from a bad one before paying for it.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
   "sources": [
-    "NPR"
+    "OCU"
   ]
 }

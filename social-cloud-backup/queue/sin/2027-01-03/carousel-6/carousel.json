@@ -1,28 +1,54 @@
 {
-  "title": "Unpopular opinion: a robot should fall more.",
+  "title": "5 mistakes in every first robot",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Unpopular opinion: a robot should fall more.\n\nNobody posts the video where it falls. That is the one we would learn from.\n\nWhat did your last failure teach you?\n\n#robotics #startups #engineering #robot #buildinpublic",
+  "caption": "5 mistakes in every first robot\n\nA first robot never works the first time. These five are the classics.\n\nTwo batteries, one switch, one test per part. Then make it pretty.\n\nWhat did yours do first: move or smoke?\n\n#robotics #makers #arduino #diy #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/8294606/pexels-photo-8294606.jpeg?w=1800",
-    "https://images.pexels.com/photos/8294553/pexels-photo-8294553.jpeg?w=1800",
-    "https://images.pexels.com/photos/8294559/pexels-photo-8294559.jpeg?w=1800",
-    "https://images.pexels.com/photos/8294606/pexels-photo-8294606.jpeg?w=1800"
+    "https://images.pexels.com/photos/35673074/pexels-photo-35673074.jpeg?auto=compress&w=1600#crop=0,0,1,0.957",
+    "https://images.pexels.com/photos/35673121/pexels-photo-35673121.jpeg?auto=compress&w=1600#crop=0,0.15,1,0.983",
+    "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/20688553/pexels-photo-20688553.jpeg?auto=compress&w=1600#crop=0.18,0,0.713,1",
+    "https://images.pexels.com/photos/4398314/pexels-photo-4398314.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/7869043/pexels-photo-7869043.jpeg?auto=compress&w=1600#crop=0.42,0,0.953,1",
+    "https://images.pexels.com/photos/35673088/pexels-photo-35673088.jpeg?auto=compress&w=1600#crop=0,0.16,1,0.993"
   ],
-  "photo_credits": "Pexels, photo 8294606 (Pexels licence); Pexels, photo 8294553 (Pexels licence); Pexels, photo 8294559 (Pexels licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 6,
-  "format": 1,
-  "layout": "punch",
+  "format": 17,
+  "layout": "native",
   "box": "white",
   "points": [
-    "A perfect demo teaches nobody.",
-    "Every crash is a free lesson."
+    [
+      "One battery for all.",
+      "Motors pull, the brain restarts."
+    ],
+    [
+      "No off switch.",
+      "Until it runs off the table."
+    ],
+    [
+      "Pretty case first.",
+      "Then nothing fits inside."
+    ],
+    [
+      "One big final test.",
+      "Test each part alone first."
+    ],
+    [
+      "Too big, too soon.",
+      "A small one fails for less money."
+    ]
   ],
+  "gives": "Avoids the five mistakes that stop most first robots, with the simple fix for each.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": []
 }
