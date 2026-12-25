@@ -34,3 +34,36 @@ No views, saves or shares from Instagram. Samples are tiny: one or two likes are
 - 7 January complete: SocialPerks 6 and Sowld 6, three Reels and three lists each. Both brands now hold 14 days, 25 December to 7 January, with at least 6 items a day.
 - Good Message Studio holds 16 items on 25 and on 26 December.
 - Next free date: 8 January (6 slots a day). The old one-line posts of 4 to 6 January are being replaced by row 97.
+
+## 08:00 UTC
+
+Numbers from `performance/sp.json` and `sin.json` (07:49 UTC), `gms.json` (08:44 UTC) and `OPTIMISATION.md` (08:44 UTC).
+No views, saves or shares from Instagram. Samples are tiny: a direction, not a proof.
+
+### SocialPerks (1,055 followers, unchanged)
+- Since the last section: no new post in the numbers and no change on the old ones. No best, no worst.
+- Best of the last 7 days: "“I only had a salad.” Every group has one." (Reel of real footage, format 6), still 12 likes. Likely why: everybody has said it or heard it. Worst: no single one, 21 of 28 posts are at 0.
+- MORE: a line everybody has said, then the truth. LESS: rate it and send it in one line, still at 0.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“Just one drink.” It's 3 a.m." and "“Five minutes away.” Still at home." (Reels of real footage, for the next new date).
+
+### Sowld (13 followers, unchanged)
+- Since the last section: no new post in the numbers and no change. No best, no worst.
+- Best of the last 7 days: "This snake was built to look for alien life." (Reel of NASA film, format 7), still 6 likes. Likely why: a real machine that looks strange at once. Worst: no single one, 23 of 26 posts are at 0.
+- MORE: real film of one strange machine. LESS: questions about robots with no film.
+- REPLICA: "This snake was built to look for alien life." -> "This robot climbs cliffs with fishhooks." and "This drone will fly on Saturn's moon." (NASA film, for the next new date; check the facts and that the footage exists first).
+
+### Good Message Studio (20 followers, unchanged)
+- Since the last section: eight new Instagram posts, all at 0, from minutes to seven hours old. Same on Facebook (no counters there) and Threads. No worst.
+- On YouTube, best of the new ones: "5 questions for the friend who's always strong", 2 views; the other four are at 0. "Nobody tells you this about old friends." went from 2 to 4 views.
+- Best of 7 days: "'I'm fine.' She's not fine." (Reel of real footage, 2 likes), the only one of 46 Instagram posts with a like. On YouTube "3 questions to ask a friend before the year ends" (carousel, 7 views). Likely why: something to use the same day.
+- MORE: questions and words to copy. LESS: Christmas choices ("dog friend or cat friend", "Christmas lunch won"), at 0 on every channel so far, though only hours old.
+- REPLICA: "3 questions to ask a friend before the year ends" -> "5 questions to ask her on New Year's Eve" and "4 questions for a friend you haven't seen lately" (for the GMS producers).
+
+### Formats and trend
+- Nothing is paused by the numbers: the Instagram median is 0 on every account, so no format can be below it.
+- Trend: no measured trend this run; the date hooks already queued stay as they are.
+
+### Queue
+- SocialPerks and Sowld hold 14 days, 25 December to 7 January, with at least 6 items a day: no date added in this run.
+- Good Message Studio holds 16 items on 25, 26, 27 and 28 December, 4 on 29 December.
+- Next free date for SocialPerks and Sowld: 8 January (6 slots a day).
