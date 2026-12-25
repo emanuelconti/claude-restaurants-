@@ -1,0 +1,40 @@
+{
+ "brand": "sin",
+ "date": "2026-12-25",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "title": "NASA is about to drop this. With passengers.",
+ "points": [
+  "The passengers|are crash test dummies.",
+  "Lifted 11 metres.|Then let go.",
+  "The floor crumples,|so the people don't."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-25/taxi-1.jpg",
+  "editorial/sources/2026-12-25/taxi-2.jpg",
+  "editorial/sources/2026-12-25/taxi-3.jpg",
+  "editorial/sources/2026-12-25/taxi-4.jpg",
+  "editorial/sources/2026-12-25/taxi-5.jpg"
+ ],
+ "cta": {
+  "title": "Would you get in?",
+  "line": "Honest answers only."
+ },
+ "body": "NASA Langley, June 2025. A full-size air taxi body, lifted about 35 feet (11 metres) with weighted test dummies inside, then let go. The floor crushed as planned, to protect the seats.\n\nBetter to learn it with them than with us.\n\nWould you get in?",
+ "tags": "#engineering #nasa #robotics #aviation #crashtest",
+ "credits": [
+  {
+   "by": "NASA: LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Langley Research Center"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050"
+ ]
+}

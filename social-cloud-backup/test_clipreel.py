@@ -68,6 +68,21 @@ class ClipReel(unittest.TestCase):
             self.assertEqual([at for at, _ in seen], [0.13, 0.4, 0.67])
             self.assertTrue(all(fr.getpixel((180, 100))[0] > 200 and fr.getpixel((180, 500))[2] > 200 for _, fr in seen))
 
+    @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
+    def test_a_logo_can_be_filled_from_what_is_around_it(self):
+        with tempfile.TemporaryDirectory() as t:
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'color=red:s=640x360:r=30:d=0.5', '-vf',
+                            'drawbox=x=300:y=160:w=40:h=40:color=blue:t=fill', '-pix_fmt', 'yuv444p', f'{t}/a.mp4'], check=True)
+            shot = {'clip': f'{t}/a.mp4', 'from': 0, 'crop': [220, 0, 200, 360]}
+            path = {'clip': f'{t}/a.mp4', 'from': 0, 'path': [[0, 0.5, 0.5, 1], [1, 0.5, 0.5, 1]]}
+            box = {'hide': [[290, 150, 60, 60]]}
+            middle = lambda s: [int(v) for v in C.read_clip(s, 2)[1, C.H // 2, C.W // 2]]
+            seen = lambda s: next(C.clip_frames(s, 1)).getpixel((320, 180))
+            for before, after in ((middle(shot), middle(dict(shot, **box))), (seen(path), seen(dict(path, **box)))):
+                self.assertGreater(before[2], 200)
+                self.assertGreater(after[0], 200)
+                self.assertLess(after[2], 60)
+
     @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed: the publisher runs these tests without soundfile')
     def test_two_people_talk_each_with_a_voice_and_a_colour(self):
         import numpy as np

@@ -1,0 +1,205 @@
+{
+ "brand": "sin",
+ "title": "“One more slice won't hurt.”",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.5,
+ "caps_y": 0.72,
+ "hook": {
+  "text": "“One more slice|won't hurt.”",
+  "to": "say:1+1.75",
+  "y": 0.6,
+  "size": 112
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "tankh2.mp4",
+   "from": 25.08,
+   "path": [
+    [
+     0,
+     0.5,
+     0.47,
+     1.02
+    ],
+    [
+     1.87,
+     0.5,
+     0.47,
+     1.06
+    ],
+    [
+     1.95,
+     0.53,
+     0.47,
+     1.02
+    ],
+    [
+     4,
+     0.53,
+     0.47,
+     1.02
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "tankh2.mp4",
+   "from": 26.92,
+   "path": [
+    [
+     0,
+     0.57,
+     0.47,
+     1.45
+    ],
+    [
+     3,
+     0.57,
+     0.42,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "tankh2.mp4",
+   "from": 6.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.35,
+     1.5
+    ],
+    [
+     4,
+     0.5,
+     0.47,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "tankfull.mp4",
+   "from": 2.75,
+   "path": [
+    [
+     0,
+     0.435,
+     0.48,
+     1.02
+    ],
+    [
+     4,
+     0.435,
+     0.48,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "tankfull.mp4",
+   "from": 8.35,
+   "path": [
+    [
+     0,
+     0.435,
+     0.48,
+     1.02
+    ],
+    [
+     6,
+     0.435,
+     0.48,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "say": [
+  {
+   "text": "One more slice won't hurt.",
+   "pause": 1.75,
+   "show": false,
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  {
+   "text": "That was the biggest rocket fuel tank in the world.",
+   "pause": 0.3,
+   "caps": [
+    "That was the biggest|rocket fuel tank",
+    "in the world."
+   ]
+  },
+  {
+   "text": "NASA loaded it until it broke. At two point six times a real flight.",
+   "pause": 0.35,
+   "caps": [
+    "NASA loaded it|until it broke.",
+    "At 2.6 times|a real flight."
+   ]
+  },
+  {
+   "text": "Then they did it again.",
+   "pause": 2.6,
+   "caps": [
+    "Then they did it again."
+   ],
+   "y": 0.79
+  },
+  {
+   "text": "My jeans? One Christmas dinner.",
+   "pause": 0.2,
+   "caps": [
+    "My jeans?",
+    "One Christmas dinner."
+   ],
+   "y": 0.1,
+   "style": "accent"
+  }
+ ],
+ "texts": [
+  {
+   "text": "How many plates|did you have?",
+   "at": "say:5+1.9",
+   "to": 99,
+   "y": 0.1,
+   "size": 96
+  }
+ ],
+ "sound": [
+  {
+   "clip": "tankh2.mp4",
+   "from": 26.08,
+   "to": 28.6,
+   "at": 1.87,
+   "gain": 0.9,
+   "fade": 1.4
+  },
+  {
+   "clip": "tankfull.mp4",
+   "from": 3.4,
+   "to": 4.4,
+   "at": "say:4+0.62",
+   "gain": 1.6,
+   "fade": 0.3
+  },
+  {
+   "clip": "tankfull.mp4",
+   "from": 7.4,
+   "to": 8.0,
+   "at": "say:4+4.62",
+   "gain": 2.5,
+   "fade": 0.2
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 103,
+  "gain": 0.3
+ }
+}

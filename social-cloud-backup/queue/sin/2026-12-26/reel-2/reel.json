@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "title": "“One more slice won't hurt.”",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.72,
+  "caption": "“One more slice won't hurt.”\n\nAlabama, December 2019. NASA loaded a test version of its Moon rocket's hydrogen tank to more than 260% of a real flight, until it tore open. In June 2020 it broke the oxygen tank too, filled with water. That's how you find the limit before launch day.\n\nWhere was yours yesterday?\n\nSource: NASA Marshall Space Flight Center.\n\n#engineering #nasa #rocket #christmas #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural and en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 11,
+  "slot": 2,
+  "sources": [
+    "NASA Marshall Space Flight Center"
+  ],
+  "footage": [
+    "NASA/MSFC: PD003-Test-Case-13B-4693-SE-12-05-2019",
+    "NASA/MSFC: ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20"
+  ],
+  "credits": [
+    {
+      "by": "NASA/MSFC: PD003-Test-Case-13B-4693-SE-12-05-2019",
+      "license": "NASA media, public domain"
+    },
+    {
+      "by": "NASA/MSFC: ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

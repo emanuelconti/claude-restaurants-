@@ -10,6 +10,7 @@ spec.json:
    "shots": [{"at": 0, "clip": "edl.mp4", "from": 13.0, "speed": 1, "crop": [x, y, w, h]},   fills the frame
              {"at": 2.4, "clip": "edl.mp4", "from": 171, "stack": [[x,y,w,h], [x,y,w,h]]},   two views, one above the other;
                  a view of another clip or moment is {"clip": "b.mp4", "from": 3, "speed": 1, "crop": [x,y,w,h]}
+                 "hide": [[x, y, w, h]] on a clip fills those boxes (pixels of the clip) from what is around them: a logo on a shirt
              {"at": 5, "photo": "tio.jpg", "move": "in|out|left|right|up|down", "focus": [0.5, 0.4], "zoom": 1.12},
              {"at": 8, "photo": "panorama.jpg", "path": [[0, 0.3, 0.5, 1], [4, 0.6, 0.5, 1]]}],   the camera travels: at second
                  0 it looks at 30 % of the width, at second 4 at 60 %; the last number is the zoom. Clips take "path" too
@@ -81,6 +82,11 @@ def boxes(text, brand, style, size, y):
     return layer
 
 
+def hidden(shot):
+    """The filter that fills the boxes of "hide", for the start of a chain."""
+    return ''.join('delogo=x={}:y={}:w={}:h={},'.format(*b) for b in shot.get('hide', []))
+
+
 def views(shot):
     """The views of a clip shot, top to bottom; each knows its own clip, moment, speed and crop."""
     return [dict(shot, **(v if isinstance(v, dict) else {'crop': v})) for v in shot.get('stack') or [shot['crop']]]
@@ -100,7 +106,7 @@ def read_clip(shot, frames):
         inputs += ['-ss', str(v['from']), '-t', f'{frames / FPS * speed + 0.5:.3f}', '-i', str(find(v['clip']))]
         soft = ',unsharp=9:9:0.7:9:9:0' if W / cw > 2 else ''  # old, small footage: a little of its edge back
         time = f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1' if speed < 0.7 else f'fps={FPS}'  # slow motion without steps
-        chains.append(f'[{k}:v]crop={cw}:{ch}:{cx}:{cy},setpts=(PTS-STARTPTS)/{speed},{time},scale={W}:{h}:flags=lanczos{soft},tpad=stop=-1:stop_mode=clone[o{k}]')
+        chains.append(f'[{k}:v]{hidden(v)}crop={cw}:{ch}:{cx}:{cy},setpts=(PTS-STARTPTS)/{speed},{time},scale={W}:{h}:flags=lanczos{soft},tpad=stop=-1:stop_mode=clone[o{k}]')
         labels.append(f'[o{k}]')
     join = ''.join(labels) + (f'vstack=inputs={len(parts)}' if len(parts) > 1 else 'null') + (',' + GRADES[shot['grade']] if shot.get('grade') else '') + '[v]'
     raw = subprocess.run(['ffmpeg', '-v', 'error', *inputs, '-an',
@@ -152,7 +158,7 @@ def clip_frames(shot, n):
     w, h = int(v[0]), int(v[1])
     grade = ',' + GRADES[shot['grade']] if shot.get('grade') else ''
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(shot['from']), '-i', str(find(shot['clip'])), '-an', '-vf',
-                          f"setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}{grade}", '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                          f"{hidden(shot)}setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}{grade}", '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                          stdout=subprocess.PIPE)
     last = None
     for _ in range(n):

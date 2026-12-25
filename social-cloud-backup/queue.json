@@ -30784,5 +30784,57 @@
     },
     "qa": "25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
     "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sin-2026-12-25-2",
+    "brand": "sin",
+    "date": "2026-12-25",
+    "slot": 2,
+    "title": "NASA is about to drop this. With passengers.",
+    "folder": "queue/sin/2026-12-25/carousel-2",
+    "sha256": {
+      "carousel.json": "4c2691c7eb42f5055001f90367a62d302fdea4a2b6676fd73b1855526fa65b5d",
+      "slide-01.jpg": "f19d897f2eda77c4346030d8ec6a81be057dbd470173ac5c5513206295c05e2f",
+      "slide-02.jpg": "9f9af70aaf882155e41747007855e2b00cf787fb26727c507f9cfa5b27562e34",
+      "slide-03.jpg": "a7bd25a46bb7b2f77307b6a9740d7b9063bf3c3d716c49a31ba8cad8dcb42188",
+      "slide-04.jpg": "66ff57c52a26911d84e99913024bb2e8353b7c57e44d22c0cf41a8144424f43c",
+      "slide-05.jpg": "fc22b9503317fe12396b2c01569bd7005b92c23cf3ce27530ab56f760668f623"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at twice as a strip of frames (25 December 2026): no word on a face at work, the logo on one shirt is covered, the countdown and the crash are the film's own sound, the last question is readable.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "95fba2067a2db1705d31cecb7c845ea6ac6fae5b73ba5abfb54146422b0dded9",
+      "reel.json": "240505eb0cb5110ec6bafe7c57b62d004a50ab8618580bd3c48c77c8ff21c918",
+      "cover.jpg": "c07748bf05802b0c712838a56a118f4641f49610b51365af316349a3c41c8cb6"
+    },
+    "reel_qa": "Every shot looked at twice as a strip of frames (25 December 2026): no word on a face at work, the logo on one shirt is covered, the countdown and the crash are the film's own sound, the last question is readable. 16.7 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sin-2026-12-26-2",
+    "brand": "sin",
+    "date": "2026-12-26",
+    "slot": 2,
+    "title": "“One more slice won't hurt.”",
+    "folder": "queue/sin/2026-12-26/carousel-2",
+    "sha256": {
+      "carousel.json": "2aaca80d4b17784e8956a51d528389d00d1603f76d82b3b87882de982d04989e",
+      "slide-01.jpg": "f72183fb2f660a39b331b78a05f62e00169a7245b6d7f164dc4b482066f70ad3",
+      "slide-02.jpg": "626bb4e7c15425bc49959e60d819c7fb48939c5b39d03a5e4d87b414421d39f7",
+      "slide-03.jpg": "0590301035277c419305aa6d8b87308da90da892e48bdcac6295177bc47ea51d",
+      "slide-04.jpg": "cd782ae0d9c5e2d031136b1a2f073fce464d7395a4c6fa0356e6d486af3860f2",
+      "slide-05.jpg": "da9b3b9d0d046d6c328d0df84580cbd20dd579d5a20bb2cd0edd1b7f26ff2046"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at twice as a strip of frames (25 December 2026): the tank tears where the voice stops, words stay off the torn part, the two bangs are the films' own sound, the last question is readable.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "cd41be44a609d01f932234f690def33f16c628caa14eb422614b383c38635ffa",
+      "reel.json": "53bde8046ebc157a1444750f64649dc8c7224c5f67620df2b2f2470da4271393",
+      "cover.jpg": "c9e528d288352e708b7608e71d6c505a8fef528da7b13ebf3be8e1138cb41681"
+    },
+    "reel_qa": "Every shot looked at twice as a strip of frames (25 December 2026): the tank tears where the voice stops, words stay off the torn part, the two bangs are the films' own sound, the last question is readable. 17.7 s 1080x1920 30 fps, mean -19.9 dB, peak -4.5 dB."
   }
 ]
