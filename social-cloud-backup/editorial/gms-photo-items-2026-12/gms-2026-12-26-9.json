@@ -1,23 +1,55 @@
 {
  "date": "2026-12-26",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 9,
- "format": 1,
- "title": "Unpopular opinion: a late reply beats no reply.",
- "hook": "Three weeks late still counts.",
- "cards": [
-  "reviewed-dec05-4"
- ],
- "cta_card": "reviewed-dec05-4",
- "cta_title": "Reply to her now.",
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who is still waiting for your reply?",
- "close": "Open that chat. Say hi.",
- "tags": "#GoodMessageStudio #UnpopularOpinion #BestFriends #Singapore #Australia",
- "cta_line": "'Sorry, I'm slow' is enough.",
+ "format": 15,
+ "title": "Replied three weeks late? 5 texts that fix it",
+ "hook": "Late is fine. Silence isn't.",
  "accent": [
-  "late",
-  "now"
- ]
+  "late"
+ ],
+ "points": [
+  [
+   "'I read it, then I vanished'",
+   "Say what happened. No long excuse.",
+   "Honest beats perfect."
+  ],
+  [
+   "'You deserved a real reply'",
+   "Now answer the thing she actually asked.",
+   "One real answer is enough."
+  ],
+  [
+   "'I waited for a good moment'",
+   "'There wasn't one. So, hi. How are you?'",
+   "She knows the feeling."
+  ],
+  [
+   "'I'm late, I'm not gone'",
+   "For the friend who thinks you're upset.",
+   "Five words. Big relief."
+  ],
+  [
+   "'Can I call you Sunday?'",
+   "Name the hour too. Never just 'soon'.",
+   "Then really call."
+  ]
+ ],
+ "cta_title": "Pick one. Send it before you overthink.",
+ "cta_line": "She'd rather hear from you late.",
+ "body": "Five texts to copy when you forgot to reply. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Who is still waiting for your reply?",
+ "close": "Save it for the next unread message.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
+ "gives": "Can copy a text that answers a friend's old message without a long excuse.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-4#crop=0.1,0.2,0.9,1",
+  "reviewed-dec05-4#crop=0.14,0.2,0.86,0.92",
+  "reviewed-dec05-4#crop=0.17,0.24,0.83,0.9",
+  "reviewed-dec05-4#crop=0.12,0.22,0.84,0.94",
+  "reviewed-dec05-4#crop=0.16,0.18,0.88,0.9",
+  "reviewed-dec05-4#crop=0.13,0.25,0.85,0.97"
+ ],
+ "cta_card": "reviewed-dec05-4"
 }

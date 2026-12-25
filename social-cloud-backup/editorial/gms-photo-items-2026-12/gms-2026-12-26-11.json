@@ -1,22 +1,56 @@
 {
  "date": "2026-12-26",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 11,
- "format": 11,
- "title": "Tell me Christmas went wrong without telling me.",
- "hook": "Pizza counts as an answer.",
- "cards": [
-  "imperfection-is-natural-0"
- ],
- "cta_card": "imperfection-is-natural-0",
- "cta_title": "The best stories start with 'it went wrong'.",
- "body": "On her: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
- "ask": "So, what went wrong at yours?",
- "close": "Tag whoever burned it.",
- "tags": "#GoodMessageStudio #ChristmasFail #BoxingDay #Singapore #Malaysia",
- "cta_line": "Tell us yours in the comments.",
+ "format": 15,
+ "title": "5 honest ways to say you're not fine",
+ "hook": "Easier than 'I'm fine'. And true.",
  "accent": [
-  "wrong"
- ]
+  "not",
+  "fine"
+ ],
+ "points": [
+  [
+   "'I'm a four out of ten'",
+   "A number is easier than a speech.",
+   "No details needed."
+  ],
+  [
+   "'No advice, please, just listen'",
+   "Now she knows what to do.",
+   "Say it first."
+  ],
+  [
+   "'Tell me about your day'",
+   "Add: 'I need to hear something else.'",
+   "That counts as help."
+  ],
+  [
+   "'Not fine, but safe'",
+   "Only if it's true. It calms her.",
+   "Not safe? Call someone now."
+  ],
+  [
+   "Send one agreed emoji",
+   "Choose it together on a good day.",
+   "It means: call me."
+  ]
+ ],
+ "cta_title": "Pick your emoji with her today.",
+ "cta_line": "Send her this and ask: 'Which one?'",
+ "body": "Small sentences for heavy days. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you really send?",
+ "close": "Save it for a day when words are hard.",
+ "tags": "#GoodMessageStudio #ImperfectionIsNatural #ItsOkayNotToBeOkay #Singapore #Australia",
+ "gives": "Can tell a friend she is not fine with a ready sentence instead of hiding it.",
+ "model": "'I'm fine.' She's not fine.: 153 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "imperfection-is-natural-0#crop=0,0.15,1,1",
+  "imperfection-is-natural-0#crop=0.04,0.04,0.96,0.96",
+  "imperfection-is-natural-0#crop=0.1,0.1,0.9,0.9",
+  "imperfection-is-natural-0#crop=0.05,0.12,0.95,0.98",
+  "imperfection-is-natural-0#crop=0.08,0.05,0.92,0.9",
+  "imperfection-is-natural-0#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "imperfection-is-natural-0"
 }

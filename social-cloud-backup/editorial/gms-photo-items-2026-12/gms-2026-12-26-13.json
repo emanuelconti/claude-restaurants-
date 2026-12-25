@@ -1,23 +1,55 @@
 {
  "date": "2026-12-26",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 13,
- "format": 6,
- "title": "Send this to the friend who drove everyone home.",
- "hook": "She had one lemonade. You had a nap.",
- "cards": [
-  "reviewed-dec05-10"
- ],
- "cta_card": "reviewed-dec05-10",
- "cta_title": "She gets the last slice. Forever.",
- "cta_line": "Tag her. She earned it.",
- "body": "On her: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
- "ask": "Who was your driver this Christmas?",
- "close": "Say thanks before New Year's Eve.",
- "tags": "#GoodMessageStudio #BestFriends #BoxingDay #Singapore #Australia",
+ "format": 15,
+ "title": "5 ways to thank the friend who drives",
+ "hook": "She never asks for petrol money.",
  "accent": [
-  "drove",
-  "Forever"
- ]
+  "drives"
+ ],
+ "points": [
+  [
+   "Pay for petrol before she asks",
+   "Send it that night, not 'next time'.",
+   "She won't remind you."
+  ],
+  [
+   "Stay awake in the front seat",
+   "Your job: music, directions, good stories.",
+   "No sleeping."
+  ],
+  [
+   "Be downstairs on time",
+   "'Two minutes' means two minutes.",
+   "Shoes on already."
+  ],
+  [
+   "Take your rubbish with you",
+   "Cups, wrappers, that one lonely chip.",
+   "Check under the seat."
+  ],
+  [
+   "Text her: 'Home safe?'",
+   "She drops everyone, then drives alone.",
+   "Wait for her answer."
+  ]
+ ],
+ "cta_title": "Send this to everyone in her car.",
+ "cta_line": "Number 5 is tonight's job.",
+ "body": "For the friend who takes everyone home. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
+ "ask": "Who is the driver in your group?",
+ "close": "Tag her. Then pay for the petrol.",
+ "tags": "#GoodMessageStudio #FriendGroup #BestFriends #Singapore #Australia",
+ "gives": "Knows five small things to do for the friend who always drives, starting tonight.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-10#crop=0,0.15,1,1",
+  "reviewed-dec05-10#crop=0.04,0.04,0.96,0.96",
+  "reviewed-dec05-10#crop=0.1,0.1,0.9,0.9",
+  "reviewed-dec05-10#crop=0.05,0.12,0.95,0.98",
+  "reviewed-dec05-10#crop=0.08,0.05,0.92,0.9",
+  "reviewed-dec05-10#crop=0.03,0.1,0.93,1"
+ ],
+ "cta_card": "reviewed-dec05-10"
 }
