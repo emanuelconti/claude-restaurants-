@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T09:42:26+00:00",
+ "written": "2026-12-25T10:42:34+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 45,
+    "posts": 46,
     "total": 4,
-    "median": 0,
-    "at_zero": 42,
+    "median": 0.0,
+    "at_zero": 43,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -61,8 +61,8 @@
      },
      {
       "name": "1",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -140,8 +140,8 @@
      },
      {
       "name": "footage",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -198,8 +198,8 @@
      },
      {
       "name": "17",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -284,10 +284,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 20,
+    "posts": 21,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 20,
+    "median": 0,
+    "at_zero": 21,
     "best": [],
     "kind": [],
     "format": [],
@@ -344,8 +344,8 @@
      },
      {
       "name": "17",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -620,10 +620,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 32,
+    "posts": 33,
     "total": 20,
-    "median": 0.0,
-    "at_zero": 24,
+    "median": 0,
+    "at_zero": 25,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -653,8 +653,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -682,16 +682,16 @@
       "few_posts": true
      },
      {
-      "name": "1",
+      "name": "14",
       "posts": 1,
       "median": 1,
       "best": 1,
       "few_posts": true
      },
      {
-      "name": "14",
-      "posts": 1,
-      "median": 1,
+      "name": "1",
+      "posts": 2,
+      "median": 0.5,
       "best": 1,
       "few_posts": true
      },
@@ -733,17 +733,17 @@
     ],
     "layout": [
      {
-      "name": "footage",
-      "posts": 4,
-      "median": 0.5,
-      "best": 12,
-      "few_posts": true
-     },
-     {
       "name": "punch",
       "posts": 8,
       "median": 0.5,
       "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "footage",
+      "posts": 5,
+      "median": 0,
+      "best": 12,
       "few_posts": true
      },
      {
@@ -827,8 +827,8 @@
      },
      {
       "name": "10",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -866,9 +866,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 29,
-    "total": 8,
-    "median": 0,
+    "posts": 30,
+    "total": 9,
+    "median": 0.0,
     "at_zero": 26,
     "best": [
      {
@@ -899,8 +899,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 6,
       "few_posts": false
      },
@@ -915,8 +915,8 @@
     "format": [
      {
       "name": "7",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 6,
       "few_posts": true
      },
@@ -966,8 +966,8 @@
      },
      {
       "name": "footage",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 6,
       "few_posts": true
      },
@@ -1013,6 +1013,13 @@
       "posts": 3,
       "median": 1,
       "best": 6,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
       "few_posts": true
      },
      {
