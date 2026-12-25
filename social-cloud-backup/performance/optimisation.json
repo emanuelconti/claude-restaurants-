@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T00:21:08+00:00",
+ "written": "2026-12-25T01:13:09+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 37,
+    "posts": 38,
     "total": 4,
-    "median": 0,
-    "at_zero": 34,
+    "median": 0.0,
+    "at_zero": 35,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -61,8 +61,8 @@
      },
      {
       "name": "1",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -119,8 +119,8 @@
      },
      {
       "name": "footage",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -170,8 +170,8 @@
      },
      {
       "name": "08",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -346,10 +346,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 29,
+    "posts": 30,
     "total": 54,
-    "median": 0,
-    "at_zero": 17,
+    "median": 0.0,
+    "at_zero": 18,
     "best": [
      {
       "title": "How to write a Christmas card she'll keep",
@@ -386,8 +386,8 @@
      },
      {
       "name": "Reel",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 6,
       "few_posts": false
      }
@@ -405,6 +405,13 @@
       "posts": 3,
       "median": 3,
       "best": 6,
+      "few_posts": true
+     },
+     {
+      "name": "1",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
       "few_posts": true
      },
      {
@@ -467,8 +474,8 @@
      },
      {
       "name": "footage",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 3,
       "few_posts": true
      }
@@ -518,8 +525,8 @@
      },
      {
       "name": "08",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 7,
       "few_posts": true
      },
