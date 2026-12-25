@@ -1,14 +1,14 @@
 {
- "written": "2026-12-25T15:00:57+00:00",
+ "written": "2026-12-25T16:00:22+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 50,
-    "total": 4,
+    "posts": 48,
+    "total": 3,
     "median": 0.0,
-    "at_zero": 47,
+    "at_zero": 46,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -25,28 +25,20 @@
       "id": "gms-2026-12-15-3",
       "format": null,
       "layout": "other"
-     },
-     {
-      "title": "Texts that bring a friend back",
-      "score": 1,
-      "url": "https://www.instagram.com/reel/Dg0AlD0Oe22/",
-      "id": "gms-2026-12-12-1",
-      "format": null,
-      "layout": "voicestory3d"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 24,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 26,
-      "median": 0.0,
+      "posts": 25,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -139,13 +131,6 @@
     ],
     "layout": [
      {
-      "name": "voicestory3d",
-      "posts": 2,
-      "median": 0.5,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "footage",
       "posts": 16,
       "median": 0.0,
@@ -154,8 +139,8 @@
      },
      {
       "name": "other",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -186,16 +171,16 @@
       "median": 0.0,
       "best": 0,
       "few_posts": true
+     },
+     {
+      "name": "voicestory3d",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      }
     ],
     "hour": [
-     {
-      "name": "23",
-      "posts": 2,
-      "median": 0.5,
-      "best": 1,
-      "few_posts": true
-     },
      {
       "name": "08",
       "posts": 4,
@@ -298,10 +283,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 21,
+    "posts": 20,
     "total": 0,
-    "median": 0,
-    "at_zero": 21,
+    "median": 0.0,
+    "at_zero": 20,
     "best": [],
     "kind": [],
     "format": [],
@@ -369,22 +354,15 @@
       "median": 0.0,
       "best": 0,
       "few_posts": true
-     },
-     {
-      "name": "23",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
      }
     ]
    },
    "youtube": {
     "measure": "views",
-    "posts": 35,
-    "total": 61,
+    "posts": 33,
+    "total": 60,
     "median": 0,
-    "at_zero": 21,
+    "at_zero": 20,
     "best": [
      {
       "title": "How to write a Christmas card she'll keep",
@@ -414,15 +392,15 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 21,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
      {
       "name": "Reel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 6,
       "few_posts": false
      }
@@ -509,15 +487,15 @@
      },
      {
       "name": "voicestory3d",
-      "posts": 2,
-      "median": 0.5,
+      "posts": 1,
+      "median": 1,
       "best": 1,
       "few_posts": true
      },
      {
       "name": "other",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -563,13 +541,6 @@
       "posts": 5,
       "median": 1,
       "best": 6,
-      "few_posts": true
-     },
-     {
-      "name": "23",
-      "posts": 2,
-      "median": 0.5,
-      "best": 1,
       "few_posts": true
      },
      {

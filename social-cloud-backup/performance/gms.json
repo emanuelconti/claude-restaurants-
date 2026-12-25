@@ -1,13 +1,23 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 352,
-  "insights_error": "GET 18579168301077090/insights: (#10) Application does not have permission for this action",
+  "media_count": 355,
+  "insights_error": "GET 18158361088532222/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "5 texts for when you need a friend",
+          "stamp": "2026-12-25T16:00:14+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1485767760377685"
+        },
+        {
+          "title": "5 easy plans for two tired friends",
+          "stamp": "2026-12-25T14:44:57+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1485699177051210"
+        },
         {
           "title": "5 dinner questions better than 'how's work?'",
           "stamp": "2026-12-25T13:27:14+0000",
@@ -122,16 +132,6 @@
           "title": "3 signs you're the group's mum",
           "stamp": "2026-12-24T03:43:58+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1484130087208119"
-        },
-        {
-          "title": "You've been doing Christmas toasts wrong.",
-          "stamp": "2026-12-24T02:51:34+0000",
-          "url": "https://www.facebook.com/reel/1955435982286625/"
-        },
-        {
-          "title": "What to text a friend on Christmas Eve",
-          "stamp": "2026-12-24T01:45:48+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1484052923882502"
         }
       ]
     },
@@ -259,7 +259,7 @@
           "title": "Send this to the friend who laughs at everything. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-23T05:25:32Z",
           "visibility": "public",
-          "views": "3",
+          "views": "2",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/5ZyW3qEeLns"
@@ -641,6 +641,45 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "Forgot her Christmas text? Send one of these",
+      "stamp": "2026-12-25T23:59:36+08:00",
+      "local_hour": 23,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhYJ9A8JDZO/"
+    },
+    {
+      "title": "5 texts for when you need a friend",
+      "stamp": "2026-12-25T22:44:26+08:00",
+      "local_hour": 22,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhYBXD6EUlr/"
+    },
+    {
+      "title": "5 easy plans for two tired friends",
+      "stamp": "2026-12-25T21:49:04+08:00",
+      "local_hour": 21,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhX7BM6pWWx/"
+    },
+    {
       "title": "5 dinner questions better than 'how's work?'",
       "stamp": "2026-12-25T21:26:49+08:00",
       "local_hour": 21,
@@ -650,7 +689,7 @@
       "saves": null,
       "shares": null,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://www.instagram.com/p/DhX4eTbJUZH/"
     },
     {
@@ -1250,50 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhKWWJZyhLw/"
-    },
-    {
-      "title": "How to make a friend feel remembered at Christmas",
-      "stamp": "2026-12-20T10:20:45+08:00",
-      "local_hour": 10,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhJ0R2fgG4x/"
-    },
-    {
-      "title": "What to write when you don't know what to say",
-      "stamp": "2026-12-19T13:06:16+08:00",
-      "local_hour": 13,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhHibQZII8M/"
-    },
-    {
-      "title": "Your friend always hosts? Do this.",
-      "stamp": "2026-12-19T09:39:57+08:00",
-      "local_hour": 9,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhHKxrAz820/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2026-12-25",
-  "taken_at": "2026-12-25T13:27:20+00:00",
+  "market_date": "2026-12-26",
+  "taken_at": "2026-12-25T16:00:22+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1302,13 +1302,13 @@
     },
     {
       "local_hour": 9,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 10,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 11,
@@ -1322,8 +1322,8 @@
     },
     {
       "local_hour": 13,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,
@@ -1362,8 +1362,8 @@
     },
     {
       "local_hour": 21,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     }
   ],
   "view_cohorts": [],
