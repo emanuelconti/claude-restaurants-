@@ -9,7 +9,7 @@ allowance is per person, and it would put at risk the owner's Google account, wh
 0. **Chrome first.** No Chrome of the owner in the session: claim nothing, say it in one line, stop.
 1. **Claim.** `git fetch`; read `flowkit/daily.json` (`{"2026-12-25": {"script": "gms-pick-her-up", "by": "...", "status": "..."}}`).
    If today (Paris) has an entry younger than 3 hours or `queued`, stop. Otherwise write yours with status `claimed` and push first.
-   Script: the newest `flowkit/scripts/<date>.md`, or the unused `"style": "magic"` one of today's brand (24 December sp, 25 gms, then in turn).
+   Script: `flowkit/scripts/<today, Paris>.md`, never the newest file (tomorrow's is written at 17:43); if today's is missing, the unused `"style": "magic"` one of today's brand (24 December sp, 25 gms, then in turn).
 2. **Frames** (free): flow.google.com, already signed in. Project named like the script, if it exists (gms-pick-her-up:
    flow.google.com/project/32f16dcf-0eae-425a-b6cf-18288f856424, frames A, B, D, E, F, G, H, C in this order in the history column).
    Otherwise "Crea immagine", 9:16, frame A; then "Modifica" on the right version for each next frame. Look at hands, faces, poses.
