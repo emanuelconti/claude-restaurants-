@@ -67,3 +67,36 @@ No views, saves or shares from Instagram. Samples are tiny: a direction, not a p
 - SocialPerks and Sowld hold 14 days, 25 December to 7 January, with at least 6 items a day: no date added in this run.
 - Good Message Studio holds 16 items on 25, 26, 27 and 28 December, 4 on 29 December.
 - Next free date for SocialPerks and Sowld: 8 January (6 slots a day).
+
+## 16:00 UTC
+
+Numbers from `performance/sp.json` and `sin.json` (12:32 UTC), `gms.json` (16:00 UTC) and `OPTIMISATION.md` (16:09 UTC).
+No views, saves or shares from Instagram. Samples are tiny: a direction, not a proof. There is no 12:00 section in this file: "since the last section" means since 08:00.
+
+### SocialPerks (1,055 followers, unchanged)
+- Since the last section: today's posts are not in the numbers yet (the newest one there is of 24 December, 23:35 Madrid). No best, no worst.
+- Best of the last 7 days: "“I only had a salad.” Every group has one." (Reel of real footage, format 6), still 12 likes. Likely why: a line everybody has heard. Worst: no single one, 19 of 26 posts are at 0.
+- MORE: a line everybody has said, then the truth. LESS: rate it, green flag and send it in one line, still at 0 after 18 to 22 hours.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“Just one drink.” It's 3 a.m." and "“Five minutes away.” Still at home." (still to make, Reels of real footage, for 8 January).
+
+### Sowld (13 followers, unchanged)
+- Since the last section: "This is what Mars sounds like." (Reel), "5 robots that won't be home for Christmas" (carousel) and "NASA is about to drop this. With passengers." (Reel) were at 0, but only one to four hours old when counted. No best, no worst.
+- Best of the last 7 days: "This snake was built to look for alien life." (Reel of NASA film, format 7), still 6 likes. Likely why: a strange real machine, clear at once. Worst: no single one, 25 of 28 posts are at 0.
+- MORE: real film of one strange machine. LESS: questions and choices about robots ("Would you let this robot in your house?", "Pick 3 parts"), 0 after a day.
+- REPLICA: "This snake was built to look for alien life." -> "This robot climbs cliffs with fishhooks." and "This drone will fly on Saturn's moon." (still to make, for 8 January; check the facts and the footage first).
+
+### Good Message Studio (20 followers, unchanged)
+- Since the last section, best: "5 dinner questions better than 'how's work?'" (carousel, a list of five), 1 like in about three hours. Likely why: something to use at tonight's table. The other new posts are at 0, all less than nine hours old. No worst.
+- Best of the last 7 days: "'I'm fine.' She's not fine." (Reel of real footage, format 6), 2 likes. Worst: no single one, 48 of the 50 Instagram posts observed are at 0. On YouTube "3 questions to ask a friend before the year ends", 7 views. Threads: 20 posts, 0 reactions.
+- MORE: questions and words to copy. LESS: Christmas choices and "3 signs Christmas lunch won.", still at 0 on Instagram and YouTube.
+- REPLICA: "5 dinner questions better than 'how's work?'" -> "5 birthday questions better than 'how old now?'" and "5 road trip questions better than small talk" (for the GMS producers).
+
+### Formats and trend
+- Nothing is paused by the numbers: the Instagram median is 0 on every account, so no format can be below it.
+- Trend: no measured trend this run; New Year and Reyes posts are already queued.
+
+### Queue
+- SocialPerks and Sowld hold 14 days, 25 December to 7 January, with at least 6 items a day: no date added in this run.
+- Good Message Studio holds 16 items on 25, 26, 27 and 28 December, 4 on 29 December.
+- Next free date for SocialPerks and Sowld: 8 January (6 slots a day). It is due from 26 December.
+- Publisher: `sp-2026-12-25-1` did not go out (503 from the image host at 11:34 UTC, recorded as absent by the automatic check); the later posts of the day did.
