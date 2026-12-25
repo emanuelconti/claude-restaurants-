@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-25 07:49 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-25 08:44 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -19,14 +19,14 @@ Followers: 20 (was 20 on 2026-12-22).
 
 **threads** (likes, comments, shares): 20 posts, 0 in all, median 0, 20 at zero.
 
-**youtube** (views): 35 posts, 59 in all, median 0, 21 at zero.
+**youtube** (views): 35 posts, 61 in all, median 0, 21 at zero.
 - best: 11 · How to write a Christmas card she'll keep
 - best: 9 · Five texts for the friend who's quiet this December
 - best: 7 · 3 questions to ask a friend before the year ends
 - median by kind: carousel 0 (n=21, best 11), Reel 0 (n=14, best 6)
-- median by format: 3* 5 (n=1, best 5), 6* 3 (n=4, best 6), 7* 2 (n=1, best 2), 1* 0 (n=1, best 0), 14* 0 (n=1, best 0), 4* 0 (n=1, best 0)
-- median by layout: bold* 2 (n=3, best 5), list* 1.5 (n=4, best 6), voicestory3d* 0.5 (n=2, best 1), other 0 (n=14, best 11), voicepaper* 0 (n=6, best 6), footage* 0 (n=6, best 3)
-- median by hour: 15* 5.5 (n=2, best 11), 16* 3 (n=1, best 3), 13* 2 (n=5, best 9), 10* 1 (n=5, best 6), 23* 0.5 (n=2, best 1), 08* 0 (n=4, best 7)
+- median by format: 3* 5 (n=1, best 5), 7* 4 (n=1, best 4), 6* 3 (n=4, best 6), 1* 0 (n=1, best 0), 14* 0 (n=1, best 0), 4* 0 (n=1, best 0)
+- median by layout: bold* 4 (n=3, best 5), list* 1.5 (n=4, best 6), voicestory3d* 0.5 (n=2, best 1), other 0 (n=14, best 11), voicepaper* 0 (n=6, best 6), footage* 0 (n=6, best 3)
+- median by hour: 15* 5.5 (n=2, best 11), 13* 3 (n=5, best 9), 16* 3 (n=1, best 3), 10* 1 (n=5, best 6), 23* 0.5 (n=2, best 1), 08* 0 (n=4, best 7)
 
 ## sp
 
