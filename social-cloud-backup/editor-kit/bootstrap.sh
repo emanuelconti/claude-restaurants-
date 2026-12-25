@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Rebuilds the social editor's workspace from git alone, in any fresh session.
+# Photo posts and Reels of real footage only need the fonts (10 seconds):
+#   bash social-cloud-backup/editor-kit/bootstrap.sh fonts
+# Everything the older typographic days used, in any fresh session:
 #   bash social-cloud-backup/editor-kit/bootstrap.sh [/tmp/edk]
 # Needs: this repository checked out on codex/social-cloud-backup (the script
 # fetches the branches that hold the fonts and logos), python3, node, ffmpeg.
@@ -11,19 +13,23 @@ set -euo pipefail
 SCR="${1:-/tmp/edk}"
 KIT="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(cd "$KIT/../.." && pwd)"
+# Fonts and logos the renderers read (kept out of this branch; restored from
+# the branches that track them, byte for byte). $1: only paths that hold it.
+assets() {
+  cd "$REPO"
+  for br in $(grep "$1" "$KIT/assets.manifest" | awk '{print $2}' | sort -u); do git fetch -q --depth 1 origin "$br:refs/remotes/origin/$br" || true; done
+  grep "$1" "$KIT/assets.manifest" | while read -r dest br src; do
+    [ -f "$dest" ] && continue
+    mkdir -p "$(dirname "$dest")"
+    git show "origin/$br:$src" > "$dest"
+  done
+}
+if [ "$SCR" = fonts ]; then assets /fonts/; echo "fonts ready"; exit 0; fi
 mkdir -p "$SCR"/{spgen,cache/sp,cache/sin,cache/gms,cache/rk}
 ln -sfn "$REPO" "$SCR/social"
 cp "$KIT"/*.py "$KIT"/*.txt "$KIT"/*.json "$KIT"/days/*.py "$SCR/spgen/"
 cp "$KIT/publish.sh" "$SCR/spgen/"
-# Fonts and logos the renderers read (kept out of this branch; restored from
-# the branches that track them, byte for byte).
-cd "$REPO"
-for br in $(awk '{print $2}' "$KIT/assets.manifest" | sort -u); do git fetch -q --depth 1 origin "$br:refs/remotes/origin/$br" || true; done
-while read -r dest br src; do
-  [ -f "$dest" ] && continue
-  mkdir -p "$(dirname "$dest")"
-  git show "origin/$br:$src" > "$dest"
-done < "$KIT/assets.manifest"
+assets .
 [ -x "$SCR/pyenv/bin/python" ] || python3 -m venv "$SCR/pyenv"
 "$SCR/pyenv/bin/pip" install -q numpy pillow
 bash "$REPO/social-cloud-backup/videokit3d/setup.sh" "$SCR/vk3" >/dev/null
