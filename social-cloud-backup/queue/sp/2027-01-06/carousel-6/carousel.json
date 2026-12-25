@@ -1,28 +1,62 @@
 {
-  "title": "Dime que hoy es 6 sin decirlo.",
+  "title": "¿Mala reseña? 6 pasos antes de contestar",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Dime que hoy es 6 sin decirlo.\n\nY el tíquet regalo, que nadie sabe dónde está.\n\nTe leemos en los comentarios. Pista: si has desayunado roscón, comido roscón y vas a cenar roscón, ya tienes la tuya.\n\n#reyesmagos #6deenero #roscon #humor #socialperks",
+  "caption": "¿Mala reseña? 6 pasos antes de contestar\n\nUna reseña mala la lee mucha gente. Tu respuesta, también.\n\nMientras, vende tu cena para dos con un enlace. Tu cliente te paga en el momento y la otra persona viene con todo pagado. Nos quedamos el 10 % de los regalos que vendas. Empezar son 290 €: ese 10 % por adelantado.\n\nFuente: Google.\n\n#hosteleria #restaurantes #barcelona #reseñas #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=1600&q=85",
-    "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=1600&q=85",
-    "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=1600&q=85",
-    "https://images.unsplash.com/photo-1530325553241-4f6e7690cf36?w=1600&q=85"
+    "https://images.pexels.com/photos/7534382/pexels-photo-7534382.jpeg?auto=compress&w=1600#crop=0,0,1,0.9375",
+    "https://images.pexels.com/photos/6672308/pexels-photo-6672308.jpeg?auto=compress&w=1600#crop=0,0.1667,1,1",
+    "https://images.pexels.com/photos/3570235/pexels-photo-3570235.jpeg?auto=compress&w=2400#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/29546587/pexels-photo-29546587.jpeg?auto=compress&w=1600#crop=0,0.08,1,0.913",
+    "https://images.pexels.com/photos/4349778/pexels-photo-4349778.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/10375889/pexels-photo-10375889.jpeg?auto=compress&w=1600#crop=0,0.1667,1,1",
+    "https://images.pexels.com/photos/16695380/pexels-photo-16695380.jpeg?auto=compress&w=2400#crop=0.08,0,0.613,1",
+    "editorial/sources/2026-12-gifts/es-leo-open.jpg#crop=0.0425,0.038,0.9575,0.681"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence); SocialPerks, our own 3D gift (own work)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-06",
   "slot": 6,
-  "format": 11,
-  "layout": "punch",
+  "format": 16,
+  "layout": "native",
   "box": "white",
   "points": [
-    "Papel de regalo hasta en el baño.",
-    "Juguete montado. Sobran tres tornillos."
+    [
+      "Espera una hora.",
+      "Nadie escribe bien enfadado."
+    ],
+    [
+      "Mira el tique.",
+      "Día, mesa y plato: quizá tiene razón."
+    ],
+    [
+      "Da las gracias.",
+      "Te lee quien vendrá mañana."
+    ],
+    [
+      "Di qué has cambiado.",
+      "Una frase. Sin excusas."
+    ],
+    [
+      "Invítale a volver.",
+      "Con tu nombre y tu teléfono."
+    ],
+    [
+      "Nunca pagues por borrarla.",
+      "Google lo prohíbe."
+    ]
   ],
-  "sources": []
+  "gives": "A venue owner has six steps to answer a bad review without making it worse.",
+  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
+  "sources": [
+    "Google"
+  ]
 }

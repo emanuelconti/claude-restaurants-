@@ -1,28 +1,60 @@
 {
-  "title": "Red flag: “We just need money.”",
+  "title": "5 things robot startups can get free",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
   ],
-  "caption": "Red flag: “We just need money.”\n\nMoney is not a plan. \"Three tests, four months, then we know if it holds\" is one.\n\nIt also makes the next question easier, because everybody knows what done looks like.\n\nGeneral advice, no magic. So: what is your next test?\n\n#startups #founders #hardware #fundraising #europe",
+  "caption": "5 things robot startups can get free\n\nEach has its rules: how old your company is, how many you are, which country. Read them first.\n\nOnshape wants new customers building their own product. The NASA licence is for US companies. AWS can go higher than $1,000.\n\nSave this for the day you start.\n\nSources: Onshape; NVIDIA; AWS; Würth Elektronik; NASA.\n\n#robotics #startup #hardware #engineering #founders",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1554768804-50c1e2b50a6e?w=1600&q=85",
-    "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=85",
-    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1600&q=85",
-    "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1600&q=85"
+    "https://images.pexels.com/photos/8719576/pexels-photo-8719576.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
+    "https://images.pexels.com/photos/30415869/pexels-photo-30415869.jpeg?auto=compress&w=2400#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/6704966/pexels-photo-6704966.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
+    "https://images.pexels.com/photos/17489160/pexels-photo-17489160.jpeg?auto=compress&w=2400#crop=0.1,0,0.633,1",
+    "https://images.pexels.com/photos/41145578/pexels-photo-41145578.jpeg?auto=compress&w=2400#crop=0.15,0,0.683,1",
+    "https://images-assets.nasa.gov/image/iss072e593717/iss072e593717~large.jpg#crop=0.18,0,0.713,1",
+    "https://images.pexels.com/photos/9242921/pexels-photo-9242921.jpeg?auto=compress&w=2400#crop=0.1,0,0.633,1"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
+  "photo_credits": "Pexels (Pexels licence); NASA, NASA/JPL-Caltech (NASA media)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-06",
   "slot": 3,
-  "format": 3,
+  "format": 15,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    "Money for what? Say it.",
-    "Green flag: “We need three tests.”"
+    [
+      "CAD software.",
+      "Onshape: five seats for one year."
+    ],
+    [
+      "An AI programme.",
+      "NVIDIA Inception: no fee, no equity."
+    ],
+    [
+      "Cloud credits.",
+      "AWS Activate: from $1,000."
+    ],
+    [
+      "Electronic parts.",
+      "Würth: free samples in 24 to 48 hours."
+    ],
+    [
+      "NASA patents.",
+      "US startups: nothing up front."
+    ]
   ],
-  "sources": []
+  "gives": "A robot startup finds five free things to ask for this week, with the main condition of each.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "sources": [
+    "Onshape",
+    "NVIDIA",
+    "AWS",
+    "Würth Elektronik",
+    "NASA"
+  ]
 }

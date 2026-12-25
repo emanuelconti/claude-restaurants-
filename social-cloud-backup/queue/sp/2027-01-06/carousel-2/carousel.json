@@ -1,28 +1,60 @@
 {
-  "title": "Rebajas mañana: ¿centro comercial o tu calle?",
+  "title": "6 frases para un regalo que no te gusta",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
-    "slide-04.jpg"
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "Rebajas mañana: ¿centro comercial o tu calle?\n\nEn la tienda de tu calle nadie te dice «te queda ideal» si no es verdad. Porque mañana te vuelven a ver.\n\n¿Dónde vas tú este año? Y si tienes una tienda favorita, déjale aquí el nombre, que en enero se agradece.\n\n#rebajas #tiendasdebarrio #barrio #enero #socialperks",
+  "caption": "6 frases para un regalo que no te gusta\n\nPara hoy, cuando abras el paquete y te miren todos.\n\nUna cena nunca hay que cambiarla de talla.\n\n¿Cuál has dicho ya esta mañana?\n\n#reyesmagos #regalos #humor #familia #socialperks",
   "photo_sources": [
-    "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=85",
-    "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600&q=85",
-    "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=1600&q=85",
-    "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=1600&q=85"
+    "https://images.pexels.com/photos/6691678/pexels-photo-6691678.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
+    "https://images.pexels.com/photos/9659293/pexels-photo-9659293.jpeg?auto=compress&w=1600#crop=0,0,1,0.9375",
+    "https://images.pexels.com/photos/9169327/pexels-photo-9169327.jpeg?auto=compress&w=2400#crop=0.33,0,0.863,1",
+    "https://images.pexels.com/photos/6690988/pexels-photo-6690988.jpeg?auto=compress&w=2400#crop=0.1,0.2,0.9,0.867",
+    "https://images.pexels.com/photos/6533910/pexels-photo-6533910.jpeg?auto=compress&w=1600#crop=0,0.1667,1,1",
+    "https://images.pexels.com/photos/6699463/pexels-photo-6699463.jpeg?auto=compress&w=1600#crop=0,0.1667,1,1",
+    "https://images.pexels.com/photos/6691251/pexels-photo-6691251.jpeg?auto=compress&w=2400#crop=0.27,0,0.803,1",
+    "https://images.pexels.com/photos/6691278/pexels-photo-6691278.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
   ],
-  "photo_credits": "Unsplash (Unsplash licence)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "Pexels (Pexels licence)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-06",
   "slot": 2,
-  "format": 9,
-  "layout": "punch",
+  "format": 15,
+  "layout": "native",
   "box": "white",
   "points": [
-    "Centro comercial: 40 minutos para aparcar.",
-    "Tu calle: «Esa talla no, cariño»."
+    [
+      "«¡Qué original!»",
+      "Vale para todo. Hasta para esto."
+    ],
+    [
+      "«¿Dónde lo has comprado?»",
+      "Así sabrás dónde cambiarlo."
+    ],
+    [
+      "«Me lo pongo luego.»",
+      "En diciembre, por ejemplo."
+    ],
+    [
+      "«No hacía falta.»",
+      "Dicho muy en serio."
+    ],
+    [
+      "«Has pensado en mí.»",
+      "Esta siempre es cierta."
+    ],
+    [
+      "«¿Guardas el tique?»",
+      "Solo con mucha confianza."
+    ]
   ],
+  "gives": "Has six kind phrases ready for the moment everybody watches you open a present you don't like.",
+  "model": "“I only had a salad.” Every group has one: best SocialPerks post in OPTIMISATION.md on 24 December (12 likes); same table, same argument",
   "sources": []
 }

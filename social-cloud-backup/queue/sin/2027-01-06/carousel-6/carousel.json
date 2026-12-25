@@ -1,33 +1,63 @@
 {
-  "title": "A broken wheel made this robot famous.",
+  "title": "6 space accidents that became discoveries",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
   ],
-  "caption": "A broken wheel made this robot famous.\n\nSpirit, on Mars. Its front right wheel quit in 2006, so it drove backwards and pulled it along like a suitcase. In 2007 that trench showed almost pure silica.\n\nA perfect rover would have rolled right over it.\n\nSource: NASA/JPL, Spirit rover.\n\n#mars #nasa #robotics #science #engineering",
+  "caption": "6 space accidents that became discoveries\n\nSpirit 2007, Curiosity 2024, Voyager 1 1979, Kepler 2013, Opportunity and Genesis 2004.\n\nThe wreck on the cover is Perseverance's landing gear: that crash was planned. Io is seen by Voyager 2, four months later. The torn wing is the Space Station's, 2007; the cufflinks were homemade.\n\nWhat went wrong for you and turned out well?\n\nSources: NASA; JPL.\n\n#space #robotics #mars #nasa #science",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/KSC-03pd1051/KSC-03pd1051~orig.JPG",
-    "https://images-assets.nasa.gov/image/PIA11990/PIA11990~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA09491/PIA09491~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA12002/PIA12002~orig.jpg",
-    "https://images-assets.nasa.gov/image/KSC-03pd1058/KSC-03pd1058~orig.JPG"
+    "https://images-assets.nasa.gov/image/PIA25217/PIA25217~orig.jpg#crop=0,0,0.745,1",
+    "https://images-assets.nasa.gov/image/PIA09491/PIA09491~orig.jpg#crop=0.1,0,0.9,1",
+    "https://images-assets.nasa.gov/image/PIA26309/PIA26309~orig.jpg#crop=0.13,0,0.845,1",
+    "https://images-assets.nasa.gov/image/ARC-1979-A79-7094/ARC-1979-A79-7094~orig.jpg#crop=0,0.085,1,0.915",
+    "https://images-assets.nasa.gov/image/PIA14446/PIA14446~large.jpg#crop=0,0,1,0.833",
+    "https://images-assets.nasa.gov/image/PIA05460/PIA05460~orig.jpg#crop=0.13,0.03,0.63,0.941",
+    "https://images-assets.nasa.gov/image/jsc2005e06106/jsc2005e06106~orig.jpg#crop=0.2,0.417,0.9,1",
+    "https://images-assets.nasa.gov/image/s120e008242/s120e008242~large.jpg#crop=0.25,0,0.783,1"
   ],
-  "photo_credits": "NASA: KSC-03pd1051, PIA11990, PIA09491, PIA12002, KSC-03pd1058 (NASA media, public domain)",
-  "look": "punch (owner 21 December 2026)",
+  "photo_credits": "NASA, NASA/JPL-Caltech, NASA/JPL/Cornell (NASA media)",
+  "look": "native (owner 21 December 2026)",
   "date": "2027-01-06",
   "slot": 6,
-  "format": 12,
-  "layout": "punch",
-  "box": "white",
+  "format": 15,
+  "layout": "native",
+  "box": "bare",
   "points": [
-    "One wheel died. It dragged it.",
-    "The dirt underneath was white.",
-    "A clue to ancient water."
+    [
+      "A wheel broke.",
+      "Spirit dragged it and dug up almost pure silica."
+    ],
+    [
+      "It broke a rock.",
+      "Curiosity found crystals of pure sulfur inside."
+    ],
+    [
+      "A boring photo.",
+      "Voyager 1 checked its route and found a volcano on Io."
+    ],
+    [
+      "It lost its aim.",
+      "Sunlight kept Kepler finding worlds."
+    ],
+    [
+      "A lucky bounce.",
+      "Opportunity rolled into a crater with proof of water."
+    ],
+    [
+      "No parachute.",
+      "Genesis crashed. Its broken pieces still read the Sun."
+    ]
   ],
+  "gives": "Six true stories to tell when something breaks in the lab.",
+  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
   "sources": [
-    "NASA/JPL, Spirit rover"
+    "NASA",
+    "JPL"
   ]
 }
