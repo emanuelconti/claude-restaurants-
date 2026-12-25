@@ -1,5 +1,5 @@
 {
- "written": "2026-12-25T13:49:15+00:00",
+ "written": "2026-12-25T14:45:03+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -634,9 +634,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 35,
-    "total": 21,
-    "median": 0,
+    "posts": 34,
+    "total": 20,
+    "median": 0.0,
     "at_zero": 26,
     "best": [
      {
@@ -667,8 +667,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -768,13 +768,6 @@
       "few_posts": true
      },
      {
-      "name": "voicestory3d",
-      "posts": 3,
-      "median": 0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "native",
       "posts": 2,
       "median": 0.0,
@@ -784,6 +777,13 @@
      {
       "name": "other",
       "posts": 8,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "voicestory3d",
+      "posts": 2,
       "median": 0.0,
       "best": 0,
       "few_posts": true
@@ -840,13 +840,6 @@
       "few_posts": true
      },
      {
-      "name": "15",
-      "posts": 3,
-      "median": 0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "10",
       "posts": 3,
       "median": 0,
@@ -857,6 +850,13 @@
       "name": "13",
       "posts": 9,
       "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
