@@ -198,6 +198,8 @@ Search and files: `https://images-api.nasa.gov/search?q=...&media_type=video` an
 | rassor2 | KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | Moon digger, driven with a game controller, used by Sowld on 29 December (flat: `"grade": "clean"`) |
 | climb, clues, gpix, change | JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023, JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past, JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama, JPL-20210816-MSLf-0001-2160 | Curiosity: real drives seen from the wheels (climb 53 to 56), mission control in 2012 (climb 152.8 to 154.4), wide views of Mars |
 | viper, puff | VIPERMoonRoverEgressTest, JPL-20220401-M2020f-0001-Puff Whir Zap New Sounds from Mars | rover on its ramps; laser hitting a rock, with its real sound |
+| taxi | LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050 | air taxi body dropped with four test dummies (June 2025), 4K with real sound: spoken countdown 74 to 79, crash 81.5 (wide), 93.1 (closer), 115.2 (closest), cabin 99 to 106. Used by Sowld on 25 December slot 2 |
+| tankh2, tankfull | PD003-Test-Case-13B-4693-SE-12-05-2019, ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20 | two rocket tanks broken on purpose: the golden one tears at 26.95 (real bang), the grey one bursts at 3.6 with a wall of water. Used by Sowld on 26 December slot 2 |
 | ng25hi | iss075m263350609, from 6096 s | the station arm catches the cargo ship Cygnus NG-25 on 1 December 2026, clean picture, no text (crop from y = 8) |
 | ng12hi | iss061m263080744, from 4990 s | the arm reaches for Cygnus NG-12, 4 November 2019, "Canada" readable on the arm |
 | htvhi | iss073m263021355, from 3316 s | the arm and the Japanese HTV-X1, 29 October 2025 |
@@ -251,3 +253,21 @@ waiter's hand puts down a plate, 2.4 to 5 s). 1080p test only: the clip pages we
 Licence read on each clip's own page on 24 December, free and still unused: 3323 (snowy street), 3201, 3207 and 42981 (couples asleep), 40482 and
 40485 (bar, vertical), 4915 and 144 (hands typing), 2737 (hot chocolate), 3317 (look at it first). Free as well, already used by Good Message
 Studio: 4102, 4130. Restricted, never use: 14669, 24839, 33550, 48732.
+
+### NASA films looked at on 25 December and still unused (clean seconds; avoid faces and printed text)
+| NASA id | What |
+|---|---|
+| Surprisingly_STEM_1080 (no sound) | metal net wheel that needs no air: over rocks 27 to 30.9 and 64.4 to 67.9, a fist pushes it in 102.95 to 105.3, wheels side by side 97 to 100.4, net up close 100.5 to 102.9, in sand 134.6 to 138. |
+| jsc2021m000811_WSTF-Hypervelocity_Impact_Testing | beads fired at 7 km/s: shadow films 11.4 to 18.3, 55.9 to 60.4, 69.4 to 73.1; amber impact 75.4 to 79.1; gun 19 to 24.5, 38.4 to 41.4; clean hole 74.6 and 80.6 to 82.9; torn plates 83.6 to 88 |
+| jsc2021m000794_JSC_NBL | space station modules at the bottom of a pool: 8.7, 12.2, 15.7, 19.2, suits lowered 26.1 to 36.6, 85 to 107, 144.5 to 172 |
+| KSC-20250108-VP-CDC01-001-CLPS-EDS-TOTH-M10574 | dust jumps off a plate: 8.8 to 11.3, 41 to 46.5, 127 to 135 |
+| LPV Operation | real film on the Moon, March 2025: hazy until 5, a gas blast lifts the dust at 6.6, clear from 12 (4000x3000, no sound) |
+| GP011149 | window of a capsule falling home from the Moon: glowing 5 to 44, Earth 54 to 200, parachutes 478 to 705 |
+| PN068 HF-12-hd 09-27-2023 | rocket engine that runs on one detonation: ignites at 6.2 |
+| KSC-20190810-MH-JBP01_0001-IOPSS_Water_Flow_Pad_39B_UAS_Drone-3228688 | water that softens a launch's noise: 20 to 50, best 97 to 122 |
+| AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT | quiet supersonic plane: 134 to 156, 257 to 337, trails 344 to 402, landing 489 to 518 |
+| JPL-20231206-CLIPPRf-0001-Spacecraft_Makers_Episode_03 | a spacecraft's coat being sewn: machine 20.4, 91 to 94, 142.7; hands 80 to 83, 102, 121 to 124, 150.9 to 153.6 |
+| JPL-20200713-M2020f-0001-MOXIE Media Reel | gold box that made oxygen on Mars: 51.8 to 60, carried 62 to 76, lowered in 78 to 115 (the rest is animation) |
+| KSC-20201210-MH-GEB01_0001-Astrobotic_CubeRover_Testing-3264785 | small rover climbs towards the camera 103 to 115.3 |
+| ROVER CHALLENGE-VOY_UHD-H264 | students in pedal Moon cars: 61.5, 73 to 79, 94.7 to 102.5, 108 to 112 |
+| JPL-20211213-TECHf-0001-POINTER_A_Beacon_In_The_Dark | firefighters in smoke: 9.8 to 18, 38 to 46, 80 to 88, 114 to 117 |

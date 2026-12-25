@@ -1,0 +1,45 @@
+{
+ "brand": "sin",
+ "date": "2026-12-26",
+ "slot": 2,
+ "format": 11,
+ "layout": "native",
+ "title": "“One more slice won't hurt.”",
+ "points": [
+  "NASA loaded this tank|until it broke.",
+  "At 2.6 times|a real flight.",
+  "Then they broke|another one."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-26/burst-1.jpg",
+  "editorial/sources/2026-12-26/burst-2.jpg",
+  "editorial/sources/2026-12-26/burst-3.jpg",
+  "editorial/sources/2026-12-26/burst-4.jpg",
+  "editorial/sources/2026-12-26/burst-5.jpg"
+ ],
+ "cta": {
+  "title": "How many plates did you have?",
+  "line": "Count the dessert too."
+ },
+ "body": "Alabama, December 2019. NASA loaded a test version of its Moon rocket's hydrogen tank to more than 260% of a real flight, until it tore open. In June 2020 it broke the oxygen tank too, filled with water. That's how you find the limit before launch day.\n\nWhere was yours yesterday?",
+ "tags": "#engineering #nasa #rocket #christmas #robotics",
+ "credits": [
+  {
+   "by": "NASA/MSFC: PD003-Test-Case-13B-4693-SE-12-05-2019",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA/MSFC: ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Marshall Space Flight Center"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural and en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA/MSFC: PD003-Test-Case-13B-4693-SE-12-05-2019",
+  "NASA/MSFC: ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20"
+ ]
+}
