@@ -1,22 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 18,
- "format": 6,
- "layout": "film",
- "title": "Send this to the friend you'd call at 3am.",
- "hook": "She would pick up.",
- "points": [],
- "cards": [
-  "reviewed-dec20-1"
+ "format": 15,
+ "layout": "list",
+ "title": "5 texts for when you need a friend",
+ "hook": "You are not a burden. Copy one.",
+ "points": [
+  [
+   "\"Can you just listen tonight?\"",
+   "Now she knows you don't need advice.",
+   "No fixing."
+  ],
+  [
+   "\"Not urgent. Just a hard day.\"",
+   "She won't panic. She won't ignore it.",
+   "Say how you are."
+  ],
+  [
+   "\"Distract me. Send your worst photo.\"",
+   "You can need her without explaining why.",
+   "Laughing helps too."
+  ],
+  [
+   "\"Can I come over? Explain later.\"",
+   "Sometimes a sofa is enough.",
+   "Bring nothing."
+  ],
+  [
+   "\"Are you awake? Call me?\"",
+   "Five words are plenty.",
+   "You can ask."
+  ]
  ],
- "cta_card": "reviewed-dec20-1",
- "cta_title": "You'd pick up too.",
- "cta_line": "That's the whole friendship.",
+ "cta_title": "Who is your 3am friend? Send her this.",
+ "cta_line": "Tell her she can text you too.",
  "accent": [
-  "3am"
+  "need"
  ],
- "body": "On her: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who is your 3am person?",
- "close": "Send it, no explanation.",
- "tags": "#GoodMessageStudio #BestFriends #3am #Singapore #Australia"
+ "body": "Asking is the hard part, so the words are ready. If you are in danger, call your local emergency number first. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you send?",
+ "close": "Save it for a hard night.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
+ "gives": "Can ask a friend for support on a hard day with a sentence ready to copy.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec20-1",
+  "reviewed-dec20-1#crop=0.04,0.04,0.96,0.96",
+  "reviewed-dec20-1#crop=0.08,0.06,0.94,0.92",
+  "reviewed-dec20-1#crop=0.05,0.1,0.95,1",
+  "reviewed-dec20-1#crop=0.02,0.05,0.93,0.96",
+  "reviewed-dec20-1#crop=0.06,0.02,0.98,0.94"
+ ],
+ "cta_card": "reviewed-dec20-1"
 }

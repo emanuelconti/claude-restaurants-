@@ -1,38 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 2,
- "format": 14,
+ "format": 15,
  "layout": "list",
- "title": "3 questions for Christmas dinner, not \"how's work?\"",
- "hook": "Ask one before dessert.",
+ "title": "5 dinner questions better than 'how's work?'",
+ "hook": "Ask one before dessert arrives.",
  "points": [
   [
    "What made you laugh this year?",
-   "The best stories start with a laugh.",
-   "Then tell yours."
+   "It is hard to answer with 'fine'.",
+   "You go first."
   ],
   [
    "Who should we call right now?",
-   "Put them on speaker. Everyone says hi.",
-   "Two minutes, big smile."
+   "Someone is missing from this table.",
+   "Put them on speaker."
   ],
   [
    "What did nobody thank you for?",
-   "Someone at the table has an answer.",
-   "Then say thank you."
+   "Then thank them, in front of everyone.",
+   "Yes, right now."
+  ],
+  [
+   "What was your best small day?",
+   "Not the big trip. An ordinary Tuesday.",
+   "Small days count."
+  ],
+  [
+   "What should we do again?",
+   "Pick the date before the plates go.",
+   "Write it down."
   ]
  ],
- "cards": [
-  "you-are-not-alone-3",
-  "everything-will-be-okay-2",
-  "reviewed-dec05-5",
-  "reviewed-dec05-8"
+ "cta_title": "Which one are you asking tonight?",
+ "cta_line": "Send it to whoever sits next to you.",
+ "accent": [
+  "better"
  ],
- "cta_card": "you-are-not-alone-3#crop=0.1,0.1,0.9,0.9",
- "cta_title": "Send this to whoever sits next to you.",
- "cta_line": "One question each. No phones until dessert.",
- "body": "Message hoodies in the photos: You Are Not Alone, Everything Will Be Okay, Imperfection Is Natural. https://goodmessagestudio.com/",
- "ask": "Which one will you ask first?",
- "close": "Save it for the table.",
- "tags": "#GoodMessageStudio #ChristmasDinner #BestFriends #Singapore #Australia"
+ "body": "For the table that goes quiet after the first plate. In the photos: the Imperfection Is Natural and You Are Not Alone hoodies. https://goodmessagestudio.com/",
+ "ask": "What do you ask instead of 'how's work?'",
+ "close": "Save it for the next long dinner.",
+ "tags": "#GoodMessageStudio #Christmas #FriendsAndFamily #Singapore #Australia",
+ "gives": "Has five questions ready that start a real conversation at dinner.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-8",
+  "reviewed-dec05-5#crop=0.04,0.04,0.96,0.96",
+  "reviewed-dec05-8#crop=0.08,0.06,0.94,0.92",
+  "reviewed-dec05-5#crop=0.05,0.1,0.95,1",
+  "reviewed-dec05-8#crop=0.02,0.05,0.93,0.96",
+  "reviewed-dec05-5#crop=0.06,0.02,0.98,0.94"
+ ],
+ "cta_card": "reviewed-dec05-8"
 }

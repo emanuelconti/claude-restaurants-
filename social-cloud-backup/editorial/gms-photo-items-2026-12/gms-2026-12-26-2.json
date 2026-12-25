@@ -1,32 +1,55 @@
 {
  "date": "2026-12-26",
- "layout": "film",
  "slot": 2,
- "format": 14,
+ "format": 15,
+ "layout": "list",
+ "title": "5 Boxing Day games you already have at home",
+ "hook": "No shopping. No batteries. Just friends.",
  "points": [
-  "Swap your worst presents. No crying.",
-  "Leftovers picnic. Everyone brings one box.",
-  "One film. All phones in a bowl."
+  [
+   "Worst present swap",
+   "Everyone brings one. The funniest story wins.",
+   "No crying."
+  ],
+  [
+   "Guess the baby photo",
+   "One old photo each, all on one phone.",
+   "Loser makes tea."
+  ],
+  [
+   "Phones in a bowl",
+   "First to touch theirs does the dishes.",
+   "That includes you."
+  ],
+  [
+   "Who said it?",
+   "Read old group chat messages out loud.",
+   "Only the kind ones."
+  ],
+  [
+   "Leftovers cook-off",
+   "Two teams, one fridge, twenty minutes.",
+   "Everybody eats."
+  ]
  ],
- "title": "What to do on Boxing Day with friends",
- "hook": "Three plans. None of them costs a thing.",
+ "cta_title": "Which one are you playing first?",
+ "cta_line": "Send this to the group chat.",
+ "accent": [
+  "games"
+ ],
+ "body": "Five ideas for a slow day with your people. In the photos: the Be Kind, Peace Starts With Us and You Are Not Alone hoodies. https://goodmessagestudio.com/",
+ "ask": "Who would win the present swap?",
+ "close": "Save it for any rainy Sunday.",
+ "tags": "#GoodMessageStudio #BoxingDay #GameNight #Singapore #Australia",
+ "gives": "Can start a free game with friends at home on Boxing Day in five minutes.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
  "cards": [
   "bekind-pink",
-  "peace",
-  "reviewed-dec05-15",
-  "you-are-not-alone-0"
+  "you-are-not-alone-0#crop=0.04,0.04,0.96,0.96",
+  "peace#crop=0.08,0.06,0.94,0.92",
+  "bekind-pink#crop=0.05,0.1,0.95,1",
+  "you-are-not-alone-0#crop=0.02,0.05,0.93,0.96",
+  "peace#crop=0.06,0.02,0.98,0.94"
  ],
- "cta_card": "bekind-pink",
- "cta_title": "Send it to the group. First reply hosts.",
- "body": "On her: the Be Kind hoodie. https://goodmessagestudio.com/",
- "ask": "Which one are you doing today?",
- "close": "Send it to the group. First reply hosts.",
- "tags": "#GoodMessageStudio #BoxingDay #BestFriends #Singapore #Australia",
- "accent": [
-  "Boxing Day",
-  "worst",
-  "leftovers",
-  "phones",
-  "hosts"
- ]
+ "cta_card": "bekind-pink"
 }

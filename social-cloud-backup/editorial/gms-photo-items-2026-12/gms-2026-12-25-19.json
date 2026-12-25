@@ -1,22 +1,55 @@
 {
  "date": "2026-12-25",
  "slot": 19,
- "format": 7,
- "layout": "film",
- "title": "The best present today is a five-minute call.",
- "hook": "No wrapping needed.",
- "points": [],
- "cards": [
-  "everything-will-be-okay-5"
+ "format": 15,
+ "layout": "list",
+ "title": "Forgot her Christmas text? Send one of these",
+ "hook": "It's not too late. Pick one.",
+ "points": [
+  [
+   "\"Last one awake. Merry Christmas.\"",
+   "A late text feels like a small secret.",
+   "No excuse needed."
+  ],
+  [
+   "\"I forgot. I still love you.\"",
+   "The truth is shorter than an excuse.",
+   "She'll laugh."
+  ],
+  [
+   "\"How was today, really?\"",
+   "Everyone else asked for photos.",
+   "Then read the answer."
+  ],
+  [
+   "\"Too loud here. I missed you.\"",
+   "Tell her when you thought of her.",
+   "One detail is enough."
+  ],
+  [
+   "\"Boxing Day call? Five minutes.\"",
+   "A plan is better than a sorry.",
+   "Pick the hour."
+  ]
  ],
- "cta_card": "everything-will-be-okay-5",
- "cta_title": "Who are you calling?",
- "cta_line": "Put the phone to your ear.",
+ "cta_title": "Who did you forget today?",
+ "cta_line": "Text her before you fall asleep.",
  "accent": [
-  "five-minute call"
+  "forgot"
  ],
- "body": "On her: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
- "ask": "Who would love to hear you?",
- "close": "Call before the day ends.",
- "tags": "#GoodMessageStudio #Christmas #Friendship #Singapore #Australia"
+ "body": "It happens to everyone on a long day. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Who are you texting first?",
+ "close": "Send it to the friend who always forgets.",
+ "tags": "#GoodMessageStudio #MerryChristmas #BestFriends #Singapore #Australia",
+ "gives": "Can fix a forgotten Christmas message tonight with a text ready to copy.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "you-are-not-alone-3",
+  "you-are-not-alone-3#crop=0.04,0.04,0.96,0.96",
+  "you-are-not-alone-3#crop=0.08,0.06,0.94,0.92",
+  "you-are-not-alone-3#crop=0.05,0.1,0.95,1",
+  "you-are-not-alone-3#crop=0.02,0.05,0.93,0.96",
+  "you-are-not-alone-3#crop=0.06,0.02,0.98,0.94"
+ ],
+ "cta_card": "you-are-not-alone-3"
 }
