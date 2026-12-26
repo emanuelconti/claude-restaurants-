@@ -273,7 +273,7 @@ mani = """<section class="sx-mani" aria-labelledby="sx-mani-t">
 <div class="sx-wrap sx-mani-grid">
 <div class="sx-mani-l sx-rv"><p class="sx-eyebrow">Why it grows</p><h2 class="sx-h2" id="sx-mani-t">Not a robot <em>for one job.</em></h2><p class="sx-p">Sowld builds the physical knowledge every robot needs, whoever makes the robot.</p></div>
 <div class="sx-mani-r">
-<p class="sx-hl">An object is <b>measured once.</b> Every robot that meets it can use the answer.</p>
+<p class="sx-hl">An object is <b>measured once.</b> Every robot that meets it can use the answer, so nobody pays to learn it twice.</p>
 <p class="sx-hl">Others scale by recording more people. <b>Sowld scales by running more experiments,</b> day and night.</p>
 <p class="sx-hl">Every failure is kept. <b>That library is what we will own.</b></p>
 <p class="sx-hl">Our bet: the companies that build robots are <b>the customers, not the competition.</b></p>
@@ -295,16 +295,16 @@ cell = """<section class="sx-cell" id="cell" aria-labelledby="sx-cell-t">%s
   ''.join('<li class="sx-pin sx-pin-%s" style="--x:%.1f%%;--y:%.1f%%;--xp:%.1f%%;--yp:%.1f"><i aria-hidden="true">%d</i><span><b>%s</b><small>%s</small></span></li>' % (sd, x, y, xp, yp, n, t, d) for n, (t, d, x, y, xp, yp, sd) in enumerate(PINS, 1)))
 records = """<div class="sx-night-sec sp-night sx-records"><div class="mx-auto w-full max-w-5xl">%s</div></div>""" % B5
 
-STEPS = [('First half of 2027', 'The first cell runs', 'Built in Barcelona. It learns when things slip, tip, bend and break. Two research partners send the objects their robots struggle with.'),
-         ('Second half of 2027', 'Someone pays for it', 'Five paid pilots and three cells. One test set is published, so that anyone can check how well the models predict.'),
-         ('2028', 'Others build on it', 'Eight cells and fifteen partners. A robot maker asks our models a question through an API, before its robot touches the object.')]
-EARN = [('Pilots', 'One family of objects, a few weeks of experiments, the data and a written report.'),
-        ('Licences', 'The recordings and the models, to train and test robots. Measured once, licensed many times.'),
-        ('Tests', 'How a pack, a part or a material behaves when a robot handles it.')]
+STEPS = [('First half of 2027', 'The first cell runs', 'Built in Barcelona around one question: when does a grasp slip? It is judged on objects it has never met, sent by two research partners.'),
+         ('Second half of 2027', 'Someone pays for it', 'Paid pilots on slip, from that one cell. A test set is published, so that anyone can check the predictions. A second cell only when demand asks for it.'),
+         ('2028', 'Others build on it', 'Pilots turn into yearly licences and an API: a robot maker asks our models before its robot touches the object. Tip, deform and break come next.')]
+EARN = [('Pilots', 'Your objects, slip first: a few weeks of experiments, the data and a written report.'),
+        ('Licences', 'Yearly licences for the recordings and the models, to train and test robots. Measured once, licensed many times.'),
+        ('API', 'Ask the models how an object will behave, before a robot touches it.')]
 plan = """<section class="sx-paper sx-plan" id="plan" aria-labelledby="sx-plan-t">%s
 <div class="sx-box">
 <div class="sx-plan-head"><div class="sx-rv"><p class="sx-eyebrow">The plan</p><h2 class="sx-h2" id="sx-plan-t">One cell first. <em>Then a library.</em></h2></div>
-<div class="sx-today sx-rv"><p><b>Today</b> there is a thesis, the design of the cell, and the method you can run on this page.</p><p><b>Not yet:</b> a built cell, a customer, revenue. Every number below is a target.</p></div></div>
+<div class="sx-today sx-rv"><p><b>Today</b> there is a thesis, the design of the cell, and the method you can run on this page.</p><p><b>Not yet:</b> a built cell, a customer, revenue. Every date and number below is a target.</p></div></div>
 <ol class="sx-steps">%s</ol>
 <div class="sx-earn"><div class="sx-rv"><h3>How it earns</h3><p>Who pays is still a hypothesis: robot makers and AI labs first, then packaging and materials. The first pilots are there to prove it or to kill it.</p></div><dl>%s</dl></div>
 </div>
@@ -379,6 +379,7 @@ FAQ = [('What is Sowld building?', 'An experiment cell: a robot arm with force, 
        ('Why won\u2019t the big robot companies do this themselves?', 'Some will test their own objects. But a robot company is paid for the jobs its robot can do, and breaking ten thousand packs is not one of them. A measured object is worth the same to every robot, so one shared library costs each of them less than building its own. That is our bet, and the first partners are there to test it.'),
        ('Can\u2019t simulation do this?', 'Simulation is fast and cheap, and we will use it to plan experiments. It is weakest where robots fail: friction, soft materials and breaking. Those numbers have to come from real objects.'),
        ('How is it different from other robotics companies?', 'Most robot learning copies people: demonstrations, teleoperation, video of human hands. That teaches what people do, not how the world responds. Sowld lets the machine run its own experiments, including the failures nobody would demonstrate.'),
+       ('Haven\u2019t robots learned from their own tries before?', 'Yes. In 2016 <a href="https://arxiv.org/abs/1509.06825" target="_blank" rel="noopener">Carnegie Mellon</a> taught a robot to grasp from 50,000 of its own tries, and <a href="https://arxiv.org/abs/1603.02199" target="_blank" rel="noopener">Google</a> gathered more than 800,000 grasp attempts with up to 14 arms. Both made one robot grasp better. Sowld keeps what each try reveals about the object, such as the force at which it slips, so the next robot does not learn it again. Reusable physical knowledge is the new part, and our bet is that it costs a fraction of recording people.'),
        ('Who would pay for it?', 'Our working hypothesis: robot makers and AI labs that need real physical data and models, and companies that need to know how their objects and materials behave when robots handle them. None of these are customers yet.'),
        ('Who owns the data?', 'Data recorded on a partner\u2019s objects is governed by the agreement with that partner. Data from our own experiments is ours, and part of it will be published as open test sets.')]
 faq = """<section class="sx-faq" id="faq" aria-labelledby="sx-faq-t"><p class="sx-eyebrow">Questions</p><h2 class="sx-h2" id="sx-faq-t">Asked before <em>the first call.</em></h2><div>%s</div></section>""" % ''.join('<details name="faq"><summary>%s</summary><p>%s</p></details>' % x for x in FAQ)
