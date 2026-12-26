@@ -6,10 +6,12 @@
 
 It needs a clip whose camera does not move at all (compare its first and last frame) and people who stand apart. No AI picture:
 the people are the ones of the film; the place without them is the film too, where they were not standing at some moment, and only
-what they always cover is filled in (LaMa). Models: "cut_people.py models". Ready: pilates (Mixkit 48544, three women in a studio).
+what they always cover is filled in (LaMa). Models: "cut_people.py models". Ready in videokit3d/vanish/: pilates (Mixkit 48544, three women in a studio).
 
 SHOT.json   {"name": "pilates", "clip": "m48544.mp4", "box": [480, 90, 760, 760],     the square of the clip that holds everybody, in pixels
-             "people": [[95, 150, 185, 500], [470, 230, 540, 500], [625, 300, 690, 430]]}      the trunk of each one, inside the box: left, top, right, bottom
+             "people": [[95, 150, 185, 500], [470, 230, 540, 500], [625, 300, 690, 430]],      the trunk of each one, inside the box: left, top, right, bottom
+             "also": [[3, 630, 410, 708, 520, [205, 60, 75]]],     a bit the mask forgets (a leg behind a machine): whose, where, its colour
+             "wipe": [[496, 176, 712, 340]]}                       what the wall would show only by halves, such as a sign: always taken away
 SCENE.json  {"shot": "pilates", "seconds": 2.6, "start": 0, "speed": 1, "crop": [547, 0, 607, 1080], "grade": "bright",
              "people": [[[0, 1.35]], [[0, 1.65]], [[0, 1.95]]],        for each one, from and to which second of the scene it is there
              "camera": [[0, 0.5, 0.5, 1], [2.6, 0.5, 0.45, 1.1]]}      second, x, y, zoom, inside the crop
@@ -32,6 +34,11 @@ import clones  # noqa: E402
 
 W, H, FPS, SR = clones.W, clones.H, clones.FPS, clones.SR
 HOME = Path(os.environ.get('FILM', '/tmp/film')) / 'vanish'
+
+
+def folder(name):
+    """Where the masks of a shot are: in the workspace, or ready in the repository."""
+    return next((d for d in (HOME / name, clones.KIT / 'vanish' / name) if (d / 'who.npz').exists()), HOME / name)
 
 
 def clip(name):
@@ -102,6 +109,11 @@ def finish(shot, film, fps):
     d = HOME / shot['name']
     seen = sorted(int(p.stem) for p in d.glob('[0-9]*.png'))
     who = {i: whose(np.asarray(Image.open(d / f'{i:04d}.png').convert('L')) > 90, shot['people']) for i in seen}
+    for k, x0, y0, x1, y1, colour in shot.get('also', []):
+        for i in seen:
+            far = np.abs(film[i][y0:y1, x0:x1].astype(np.int16) - colour).sum(axis=2)
+            part = who[i][y0:y1, x0:x1]
+            part[(part == 0) & grown(far < 105, 2)] = k
     # the place: what was seen of it in the frames where nobody stood there, and LaMa for what was never seen
     covered = {i: grown(who[i] > 0, 7) for i in seen}
     stack = np.stack([film[i] for i in seen]).astype(np.float32)
@@ -113,6 +125,8 @@ def finish(shot, film, fps):
             warnings.simplefilter('ignore')
             place = np.nanmedian(stack, axis=0)
     never = hidden.all(axis=0)
+    for x0, y0, x1, y1 in shot.get('wipe', []):
+        never[y0:y1, x0:x1] = True
     place = Image.fromarray(np.where(np.isnan(place), film[seen[0]], place).astype(np.uint8))
     import cut_people as cp
     cp.empty_place(place, Image.fromarray(grown(never, 3).astype(np.uint8) * 255)).save(d / 'place.png')
@@ -128,11 +142,11 @@ def there(spans, t):
 def stretch(job):
     """The frames a to b of a scene, on their own core."""
     scene, a, b, out, only = job
-    d = HOME / scene['shot']
+    d = folder(scene['shot'])
     shot = json.loads((d / 'shot.json').read_text())
     x, y, w, h = shot['box']
     fw, fh, fps = about(clip(shot['clip']))
-    who, place = np.load(d / 'who.npz'), np.asarray(Image.open(d / 'place.png').convert('RGB'))
+    who, place = np.load(d / 'who.npz'), np.asarray(Image.open(next(iter(sorted(d.glob('place.*'))))).convert('RGB'))
     ready = sorted(int(k) for k in who.files)
     n = shot['frames']
 
@@ -156,10 +170,13 @@ def stretch(job):
         near = [k for k in ready if abs(k - j) <= 1] or [min(ready, key=lambda k: abs(k - j))]
         labels = [who[str(k)] for k in near]
         absent = [p + 1 for p, spans in enumerate(scene['people']) if not there(spans, t)]
-        if absent:
-            gone = np.any([np.isin(m, absent) for m in labels], axis=0)
+        if absent or shot.get('wipe'):
+            around = [who[str(k)] for k in ready if abs(k - j) <= 2] or labels        # a hand that runs is wider than its mask
+            gone = np.any([np.isin(m, absent) for m in around], axis=0)
             stay = np.any([(m > 0) & ~np.isin(m, absent) for m in labels], axis=0)
             hole = grown(gone, 9) & ~(grown(stay, 2) & ~gone)
+            for x0, y0, x1, y1 in shot.get('wipe', []):
+                hole[y0:y1, x0:x1] |= ~grown(stay, 3)[y0:y1, x0:x1]
             soft = np.asarray(Image.fromarray(hole.astype(np.uint8) * 255).filter(ImageFilter.GaussianBlur(1.8)), np.float32)[..., None] / 255
             fr = fr.copy()
             box = fr[y:y + h, x:x + w].astype(np.float32)

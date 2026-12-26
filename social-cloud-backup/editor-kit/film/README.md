@@ -83,7 +83,7 @@ $C all $FILM/gms-<name>.scenes.json                                 # the clips:
 ### People who disappear and come back, in a real shot: `vanish.py`
 
 For SocialPerks above all: an hour that empties and fills up again is what we sell. The film must be shot with a camera that does not move at all, with people who stand apart.
-`disappear.json` with `disappear.scenes.json` is the example (a Pilates studio, three women; one goes, then the other two, then the place is empty, and it is the real place).
+`disappear.json` with `disappear.scenes.json` and `pilates.shot.json` is the example (a Pilates studio, three women; one goes, then the other two, then the place is empty, and it is the real place).
 
 ```bash
 $P editor-kit/film/cut_people.py models                             # once, 1.2 GB

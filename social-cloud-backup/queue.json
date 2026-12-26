@@ -25720,20 +25720,26 @@
     "brand": "sp",
     "date": "2026-12-28",
     "slot": 6,
-    "title": "5 trucos para acabar las 12 uvas",
+    "title": "Watch this class disappear.",
     "folder": "queue/sp/2026-12-28/carousel-6",
     "sha256": {
-      "carousel.json": "a80fe6eafdb866568adb7018903077512b5f3e6b1e1abed1fa43a353e6eeaf6d",
-      "slide-01.jpg": "b0aea544ead2a679dcbddae17e8b5c4d3f56f4d46f04b2e12a86a78215737607",
-      "slide-02.jpg": "f06167e679149ff20a2bf898e3269eae9be9959392f243a7ebec40f5cd051c4f",
-      "slide-03.jpg": "3d5499e8f094a5f26a445f88e4d1aab230d5bcc1dc40d504bd1152abfa65ca93",
-      "slide-04.jpg": "a36b5a4b1c6d221deb042cb13725e38ce538faeadd6df1c2902af2c1935e1b7c",
-      "slide-05.jpg": "4ab1171c9fa548ba4063dc8416f67a5f0a7275f49531d5bb1c77ed02cd1a1803",
-      "slide-06.jpg": "c778ad50dad24d83ad5a5f6bc9cd6ab4773b995f58b7d382045492adcce55d52",
-      "slide-07.jpg": "54b339020b6fed08467b7ce3185dc309cd2b75f31c84aa6631dc8332782c2630"
+      "carousel.json": "a7c9bcfe978910fe539cf1c8f34215f2d1ffde0c35d8fcff277dcef5782787a5",
+      "slide-01.jpg": "6f83c78dff2f7d3a484c24fbf70117268f3abcf4f75b14696bacce6ac93c083b",
+      "slide-02.jpg": "77b736f14463337d10d4726782fc3bcb338127b14c028bf249f6035604701094",
+      "slide-03.jpg": "0aa2848e6736ea5dee087614c6b559b876e3b969cd8409355c45a7fe35031ea4",
+      "slide-04.jpg": "ffa549629ff03f826f0c2923505ea6390ccfbf9f7b4949d7f4cffae7070120e3",
+      "slide-05.jpg": "039b9b5e2f174f5effc64480e7d488a4f7b022c80c610a44b3502a545cb7731c"
     },
-    "qa": "Replaces 'Nadie te cuenta esto de las 12 uvas' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Read the whole sheet and 22 frames around every pop: nobody leaves a hand or a leg behind, the empty studio is the real one, no words on a face, the invitation is our own site and says Example, no real studio or number named, levels measured (mean -18.1 dB, peak -4.4 dB) Takes the slot of the list '5 trucos para acabar las 12 uvas' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "ce6113e28bf4fb0656db208d6a5acdbdabd505132f55106b197dbfa19c55b5ce",
+      "reel.json": "cd591402eb75c5cb39719355a908237dac28b802d25d5ee128ecbee2eeeb2754",
+      "cover.jpg": "19b38a5a66cd38b56be35f5608ca0f197d45432b6de8e88d9dfa962f7d79815b"
+    },
+    "reel_qa": "Read the whole sheet and 22 frames around every pop: nobody leaves a hand or a leg behind, the empty studio is the real one, no words on a face, the invitation is our own site and says Example, no real studio or number named, levels measured (mean -18.1 dB, peak -4.4 dB) Takes the slot of the list '5 trucos para acabar las 12 uvas' (owner, 26 December 2026: Reels like the ones people watched). 17.0 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-27-2",

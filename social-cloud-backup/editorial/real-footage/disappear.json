@@ -1,0 +1,243 @@
+{
+ "brand": "sp",
+ "title": "Watch this class disappear.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Watch this class|disappear.",
+  "to": "say:2-0.35",
+  "y": 0.665,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Watch this class disappear.",
+   "pause": 1.15,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Tuesday. Eleven a.m.",
+   "pause": 0.35,
+   "y": 0.14,
+   "caps": [
+    "Tuesday,|11:00 a.m."
+   ]
+  },
+  {
+   "text": "You pay for the lights anyway.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Now watch one private invitation.",
+   "pause": 1.0,
+   "show": false
+  },
+  {
+   "text": "One client.",
+   "pause": 0.42,
+   "show": false
+  },
+  {
+   "text": "Two friends.",
+   "pause": 0.55,
+   "show": false
+  },
+  {
+   "text": "Full class.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "Nobody saw an ad.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Turn your customers into your marketing team.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "sp-disappear-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m48563.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.36,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 16.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "sp-disappear-G.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.12",
+   "clip": "sp-disappear-B.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7+0.02",
+   "clip": "m48558.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.4,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m48552.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 4.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:9-0.08",
+   "clip": "sp-disappear-C.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 64,
+  "gain": 0.34
+ },
+ "sound": [
+  {
+   "clip": "sp-disappear-A.mp4",
+   "from": 0,
+   "to": 2.6,
+   "at": 0,
+   "gain": 0.8,
+   "fade": 0.1
+  },
+  {
+   "clip": "sp-disappear-B.mp4",
+   "from": 0,
+   "to": 3.4,
+   "at": "say:5-0.12",
+   "gain": 0.8,
+   "fade": 0.1
+  }
+ ],
+ "texts": [
+  {
+   "text": "Turn your customers|into your marketing team.",
+   "at": "say:9+0.1",
+   "to": "say:9+4",
+   "y": 0.665,
+   "size": 84
+  },
+  {
+   "text": "trysocialperks.com",
+   "at": "say:9+1.1",
+   "to": "say:9+4",
+   "y": 0.815,
+   "size": 76,
+   "style": "accent"
+  }
+ ]
+}
