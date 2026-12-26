@@ -26,7 +26,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `topo.py` | Draws the contour lines behind the team. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
 | `posters.py` | Encodes the posters (AVIF and WebP) into `getsowld-site/img` and refreshes `parts/lqip.txt`. With `--lqip-only` it refreshes only the preview. |
-| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-globe.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
+| `og.html`, `brand.js`, `brand.py` | The link preview that WhatsApp, LinkedIn, iMessage and Slack show (`img/og-logo.jpg`, 1200×630) and the icons (browser tab, Google, iPhone home screen). `brand.js` renders them, `brand.py` writes them into `getsowld-site`. |
 | `textures.py` | Rebuilds the six Earth textures in `getsowld-site/img`. Its output is byte-identical to what is online. |
 | `outline.py` | Prints the tag outline of `orig.html`, to find a block: `python3 outline.py 44 3`. |
 | `qa/` | The checks to run before pushing (below). |
@@ -68,6 +68,8 @@ The pictures are 53 frames on one sheet, 8 to a row (`img/pouch-l`, `img/pouch-s
 ## Look
 
 It must never look like SocialPerks again: no violet, no neon green, no pink glow, no loyalty icons.
+
+The one exception is the mark itself: the blue S, each stroke from `#1f6bff` at its top to `#5a2df0` at its bottom, with its two dots. It is the owner's logo (26 December 2026), on the page, in the link preview and in every icon. Nothing else on the page takes those colours.
 
 - **Type.** Libre Baskerville for headings, with the italic for accents. Jost for text. Geist Mono for small labels. All three are served from `getsowld-site/fonts`, with fallback fonts sized to match, so the text does not jump when the fonts arrive. There is no Google Fonts call.
 - **Colours.** Night `#04070d`, ink `#0d0f12`, mist `#bcc4c4`, paper `#f2f0e8`. One signal red, `#e5533d` (dark `#b33a26`), used sparingly. The old greens become sea green `#4f8a7b`. `remap_rgb` in `build.py` applies these rules to the kept blocks.

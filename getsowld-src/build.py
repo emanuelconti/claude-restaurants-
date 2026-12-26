@@ -123,7 +123,7 @@ ABOUT = 'Sowld is developing autonomous robotic systems that learn through physi
 head_meta += '\n<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [
     {'@type': 'WebSite', '@id': 'https://getsowld.com/#site', 'url': 'https://getsowld.com/', 'name': 'Sowld', 'inLanguage': 'en', 'publisher': {'@id': 'https://getsowld.com/#company'}},
     {'@type': 'Organization', '@id': 'https://getsowld.com/#company', 'name': 'Sowld', 'url': 'https://getsowld.com/', 'logo': {'@type': 'ImageObject', 'url': 'https://getsowld.com/img/icon-512.png', 'width': 512, 'height': 512},
-     'image': 'https://getsowld.com/img/og-globe.jpg', 'slogan': 'Engineering machines that discover physical reality.', 'description': ABOUT, 'email': 'sowld.team@gmail.com',
+     'image': 'https://getsowld.com/img/og-logo.jpg', 'slogan': 'Engineering machines that discover physical reality.', 'description': ABOUT, 'email': 'sowld.team@gmail.com',
      'location': {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Barcelona', 'addressCountry': 'ES'}},
      'knowsAbout': ['Robotics', 'Robot learning', 'Physical intelligence', 'Tactile sensing']}]}, ensure_ascii=False, separators=(',', ':')) + '</script>'
 
@@ -164,8 +164,14 @@ head = '''<!doctype html>
 </head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + mini(P('open.css')).replace('LQIP', P('lqip.txt').strip()), detect + '\n<script>' + P('viewport.js').strip() + '</script>\n<script>' + P('fonts.js').strip() + '</script>', lite_css, head_meta)
 
 # ---------------------------------------------------------------- new header
-MARK = '<svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="currentColor"/><circle cx="15" cy="72.5" r="5.3" fill="currentColor"/></svg>'
-LOGO = '<a class="sx-logo" href="#top" aria-label="Sowld, back to the top">%s<b><span>SOWLD</span><span>PHYSICAL INTELLIGENCE</span></b></a>' % MARK
+# The mark in its blue, the owner's logo (26 December 2026): each stroke runs from #1f6bff at its top to #5a2df0 at its bottom.
+# The header and the footer each draw it, so each gets its own gradient id.
+def mark(gid):
+    return ('<svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false">'
+            '<defs><linearGradient id="%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6bff"/><stop offset="1" stop-color="#5a2df0"/></linearGradient></defs>'
+            '<g fill="none" stroke="url(#%s)" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="#2a63ff"/><circle cx="15" cy="72.5" r="5.3" fill="#5a2df0"/></svg>') % (gid, gid)
+LOGO_A = '<a class="sx-logo" href="#top" aria-label="Sowld, back to the top">%s<b><span>SOWLD</span><span>PHYSICAL INTELLIGENCE</span></b></a>'
+LOGO = LOGO_A % mark('sx-mk-hd')
 header = '''<header class="sx-hd"><div class="sx-hd-in">%s<nav class="sx-nav" aria-label="Main"><a href="#film">The film</a><a href="#learn">Watch it learn</a><a href="#cell">The first cell</a><a href="#plan">The plan</a><a href="#team">Team</a><a href="#faq">Questions</a></nav><a class="sx-pill sx-pill-l sx-hd-cta" href="#invest">Investors</a><button class="sx-burger" type="button" aria-label="Open menu"><i aria-hidden="true"></i></button></div></header>''' % LOGO
 
 # ---------------------------------------------------------------- hero
@@ -393,7 +399,7 @@ footer = """<footer class="sx-ft">
 <div><h3>Credits</h3><ul><li><span>Earth: NASA Visible Earth, Blue Marble</span></li><li><span>Night lights and clouds: Solar System Scope, CC BY 4.0</span></li><li><span>Robot and objects: our own renders</span></li><li><span>Three photographs: Pexels</span></li></ul></div>
 </div>
 <div class="sx-ft-base"><p>© 2026 Sowld. All rights reserved.</p><p>Sowld is in development. Numbers on this site are design targets or illustrations, not results.</p></div>
-</footer>""" % LOGO
+</footer>""" % (LOGO_A % mark('sx-mk-ft'))
 
 body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, film, gap, tri, learn, mani, cell, records, plan, team, invest, night2, '</main>', footer])
 

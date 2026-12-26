@@ -77,7 +77,7 @@ a.sp-press.rounded-full.bg-accent:hover,a.sp-press.rounded-full.bg-ink:hover{bac
 .sx-hd.sx-solid{background:#04070d}   /* opaque, and no line under it: the page's words showed through (the owner, 24 December 2026) */
 .sx-hd.sx-away{transform:translate3d(0,-101%,0)}
 .sx-logo{display:inline-flex;align-items:center;gap:11px;color:#f2f0e8;text-decoration:none;min-height:44px;flex:none}
-.sx-logo svg{display:block;flex:none;width:26px;height:26px;opacity:.95}
+.sx-logo svg{display:block;flex:none;width:26px;height:26px}
 .sx-logo b{display:flex;flex-direction:column;line-height:1}
 .sx-logo b span:first-child{font-family:var(--sx-serif);font-weight:400;font-size:19px;letter-spacing:.14em}
 .sx-logo b span+span{margin-top:5px;font-family:var(--sx-sans);font-weight:500;font-size:7.5px;letter-spacing:.42em;color:rgba(242,240,232,.62)}
@@ -492,7 +492,7 @@ html.sw-lite .sx-team .sx-topo{display:none}
 .sx-ft-in{position:relative;max-width:1200px;margin:0 auto;display:grid;gap:44px}
 @media (min-width:900px){.sx-ft-in{grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px}}
 .sx-ft .sx-logo{color:#0d0f12}
-.sx-ft .sx-logo svg{opacity:.9}
+
 .sx-ft .sx-logo b span+span{color:rgba(13,15,18,.6)}
 .sx-ft h3{margin:0 0 16px;font-family:var(--sx-sans);font-size:10.5px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:rgba(13,15,18,.6)}
 .sx-ft ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
