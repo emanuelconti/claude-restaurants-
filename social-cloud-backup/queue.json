@@ -31269,5 +31269,51 @@
       "cover.jpg": "dcd3f25ea955490895be045e666de52cb79ecb57f26ba57d04b4a72d5143d576"
     },
     "reel_qa": "Frames of the final cut and companion slides looked at, sound levels measured, 26 December 17.2 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-09-2",
+    "brand": "sp",
+    "date": "2027-01-09",
+    "slot": 2,
+    "title": "5 trucos para cenar un sábado sin reserva",
+    "folder": "queue/sp/2027-01-09/carousel-2",
+    "sha256": {
+      "carousel.json": "7651170b21e0c1bb07038b04799d77217f995c266694a93c4d2a78575fb1cb45",
+      "slide-01.jpg": "ccf4fee3c578925fbc182b1a8fb64a2e46798baf7500e06725967fa9b1e64456",
+      "slide-02.jpg": "2751cbe17fc3a6c0936a4f67019b7cd06e77cb426f1c5ab5f2dfdf88e06e2bf5",
+      "slide-03.jpg": "9e1bb60819e0f293723b11a27207125bbd2877e702cc03736b3c8471ecf37ed2",
+      "slide-04.jpg": "34b6a944aed9edbdfd7d7939307004288e0de0a17c9a294de14efa2e4b179c1a",
+      "slide-05.jpg": "bcdc3106740259a738770be97c4d687f872b90c3c8383bac7e6d09bdc6cd830f",
+      "slide-06.jpg": "a157707497332a1840a2fec9631cc75bb0384be8ece78d9874c350ffb3b0e6fb",
+      "slide-07.jpg": "4c4223ba6e065834590d5d057bf568680ab355af031203b93137ed5672a6ad21"
+    },
+    "qa": "All 7 slides looked at twice on contact sheets, 26 December: words clear of faces and hands",
+    "market_timezone": "Europe/Madrid"
+  },
+  {
+    "id": "sp-2027-01-09-1",
+    "brand": "sp",
+    "date": "2027-01-09",
+    "slot": 1,
+    "title": "“Early night tonight.” They're already downstairs.",
+    "folder": "queue/sp/2027-01-09/carousel-1",
+    "sha256": {
+      "carousel.json": "97a80bc2c207ca8b93647fe01906ab9c967e0f263c9e483dc957776429abf80b",
+      "slide-01.jpg": "b4c0144b807c4bb649ed0162474419a4c428fe3d6079325e27b74239f0a98545",
+      "slide-02.jpg": "2e98dcb66525329d239384e942ee7869333780a6b7e36376ce11876222e4be41",
+      "slide-03.jpg": "1a77171800b2c488f52c1665a4ba35799531dde81bf8d4bfcb0db0bca0e339c2",
+      "slide-04.jpg": "1cce34736c2caf0413108e3f82ca15052d353e2e514090bae34426f3f4efe9a0",
+      "slide-05.jpg": "0d55a0068190b23193a2a2e57e9c831f51672a1799af6ff2b8c338b279747f8a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Real footage (Mixkit, licence read on each page), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words. Every shot on a sheet, 21 frames of a full cut and 30 of the final one looked at on 26 December; 19.6 s 1080x1920 30 fps, decoded AAC mean -17.7 dB, peak -4.4 dB; the club's flashing lights slowed down. Nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "e68a1a4f509b1ad95b0885694bc9c848693f850f452d68f25d9b249af5264044",
+      "reel.json": "5d1cced0a648f34cf2a3bb65e9b0b8e0bd69201bec4455af5836a6da3a6f0c66",
+      "cover.jpg": "7b382b8ffa62b0de88557ffe1a8b5ee29924ad8389628d78a57b953daf9d5601"
+    },
+    "reel_qa": "Real footage (Mixkit, licence read on each page), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words. Every shot on a sheet, 21 frames of a full cut and 30 of the final one looked at on 26 December; 19.6 s 1080x1920 30 fps, decoded AAC mean -17.7 dB, peak -4.4 dB; the club's flashing lights slowed down. Nobody listened by ear. 19.6 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   }
 ]
