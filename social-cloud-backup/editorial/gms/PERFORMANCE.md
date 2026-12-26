@@ -1,5 +1,9 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 26 December 2026, 19:20 UTC (Claude 96)
+
+Second Reel of format 18: "How long should a hug last?" (29 December slot 4, in place of the list "No plans for New Year's Eve? 5 cosy ideas"). What changes against the first one: something to do at once. From second 21 the viewer counts to five with five real hugs, as in the tricks of @curiosita.lab to try on the spot. If it is watched longer than "Is it weird to text an old friend?", the next ones end with something to do. No numbers to judge yet.
+
 ## TEST, format 18 "Explained" (Claude, CAROSELLI Backup e outreach, 26 December 2026 18:30 UTC)
 
 First Reel told like the explainers of @curiosita.lab, with real footage: "Is it weird to text an old friend?" (28 December slot 2, in place of the list "Yes, no or maybe? 5 texts to answer invites"). What is new against our winners: a question everybody has wondered about instead of a line people say, 24 to 35 seconds instead of 14 to 17, word-by-word captions, one checked source. Read it in the next screenshot of the owner, 48 hours after it is out: above the account's median, three more on near questions; two below it in a row, and the way of telling changes.

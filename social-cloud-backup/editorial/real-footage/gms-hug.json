@@ -1,0 +1,423 @@
+{
+ "brand": "gms",
+ "title": "How long should a hug last?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "caps_style": "karaoke",
+ "caps_y": 0.72,
+ "hold": 0.6,
+ "hook": {
+  "text": "How long should|a hug last?",
+  "to": "say:2",
+  "y": 0.43,
+  "size": 124
+ },
+ "say": [
+  {
+   "text": "How long should a hug last?",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "Scientists asked forty-five women to cover their eyes.",
+   "caps": [
+    "Scientists asked",
+    "45 women",
+    "to cover their eyes."
+   ],
+   "y": 0.1,
+   "pause": 0.15
+  },
+  {
+   "text": "Then they hugged them.",
+   "pause": 0.25
+  },
+  {
+   "text": "One second. Five. Ten.",
+   "show": false,
+   "pause": 0.35
+  },
+  {
+   "text": "The one-second hug? Worst of all.",
+   "caps": [
+    "The one-second hug?",
+    "Worst of all."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Five and ten felt the same.",
+   "caps": [
+    "Five and ten",
+    "felt the same."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "But even champions let go after three.",
+   "caps": [
+    "But even champions",
+    "let go after three."
+   ],
+   "pause": 0.2,
+   "y": 0.5
+  },
+  {
+   "text": "So maybe we all let go too soon.",
+   "caps": [
+    "So maybe we all",
+    "let go too soon."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Try it today. Hug somebody, and count.",
+   "caps": [
+    "Try it today.",
+    "Hug somebody,",
+    "and count."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "One.",
+   "show": false,
+   "pause": 0.32
+  },
+  {
+   "text": "Two.",
+   "show": false,
+   "pause": 0.32
+  },
+  {
+   "text": "Three.",
+   "show": false,
+   "pause": 0.32
+  },
+  {
+   "text": "Four.",
+   "show": false,
+   "pause": 0.32
+  },
+  {
+   "text": "Five.",
+   "show": false,
+   "pause": 0.5
+  },
+  {
+   "text": "Now you can let go.",
+   "pause": 0.45,
+   "y": 0.1
+  },
+  {
+   "text": "Send this to someone you owe a long hug.",
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "1 second",
+   "at": "say:4",
+   "to": "say:4+0.95",
+   "y": 0.74,
+   "size": 150,
+   "style": "accent"
+  },
+  {
+   "text": "5 seconds",
+   "at": "say:4+0.95",
+   "to": "say:4+1.65",
+   "y": 0.74,
+   "size": 150,
+   "style": "accent"
+  },
+  {
+   "text": "10 seconds",
+   "at": "say:4+1.65",
+   "to": "say:5-0.05",
+   "y": 0.74,
+   "size": 150,
+   "style": "accent"
+  },
+  {
+   "text": "1",
+   "at": "say:10-0.03",
+   "to": "say:11-0.03",
+   "y": 0.71,
+   "size": 240,
+   "style": "accent"
+  },
+  {
+   "text": "2",
+   "at": "say:11-0.03",
+   "to": "say:12-0.03",
+   "y": 0.71,
+   "size": 240,
+   "style": "accent"
+  },
+  {
+   "text": "3",
+   "at": "say:12-0.03",
+   "to": "say:13-0.03",
+   "y": 0.71,
+   "size": 240,
+   "style": "accent"
+  },
+  {
+   "text": "4",
+   "at": "say:13-0.03",
+   "to": "say:14-0.03",
+   "y": 0.71,
+   "size": 240,
+   "style": "accent"
+  },
+  {
+   "text": "5",
+   "at": "say:14-0.03",
+   "to": "say:15-0.05",
+   "y": 0.09,
+   "size": 240,
+   "style": "accent"
+  },
+  {
+   "text": "Send this to someone|you owe a long hug.",
+   "at": "say:16",
+   "to": 99,
+   "y": 0.68,
+   "size": 104
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "stack": [
+    {
+     "clip": "m42237.mp4",
+     "from": 2.4,
+     "crop": [
+      560,
+      0,
+      1215,
+      1080
+     ],
+     "grade": "clean"
+    },
+    {
+     "clip": "m4709.mp4",
+     "from": 4.6,
+     "crop": [
+      330,
+      0,
+      1215,
+      1080
+     ],
+     "grade": "clean"
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m32641.mp4",
+   "from": 0.4,
+   "crop": [
+    690,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42268.mp4",
+   "from": 1.95,
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m4694.mp4",
+   "from": 11.3,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+0.9",
+   "clip": "m4643.mp4",
+   "from": 4.6,
+   "crop": [
+    980,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+1.6",
+   "clip": "m42717.mp4",
+   "from": 3.4,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.04
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4694.mp4",
+   "from": 13.9,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42508.mp4",
+   "from": 3.4,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright",
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m4709.mp4",
+   "from": 2.4,
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m4694.mp4",
+   "from": 28.3,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m12125.mp4",
+   "from": 0.0,
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "speed": 0.72
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m4694.mp4",
+   "from": 26.25,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "m4643.mp4",
+   "from": 12.2,
+   "crop": [
+    980,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:12-0.05",
+   "clip": "m42268.mp4",
+   "from": 3.1,
+   "crop": [
+    860,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:13-0.05",
+   "clip": "m4709.mp4",
+   "from": 6.2,
+   "crop": [
+    900,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:14-0.05",
+   "clip": "m42237.mp4",
+   "from": 7.0,
+   "crop": [
+    1060,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:16-0.05",
+   "clip": "m4764.mp4",
+   "from": 1.0,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "grade": "clean",
+   "punch": 0.05
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 29,
+  "gain": 0.3,
+  "beat": 0.6
+ }
+}

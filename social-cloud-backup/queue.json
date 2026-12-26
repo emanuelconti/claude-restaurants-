@@ -30661,22 +30661,24 @@
     "brand": "gms",
     "date": "2026-12-29",
     "slot": 4,
-    "title": "No plans for New Year's Eve? 5 cosy ideas",
+    "title": "How long should a hug last?",
     "folder": "queue/gms/2026-12-29/carousel-4",
     "sha256": {
-      "carousel.json": "b8931da6c8e2d0b71120e6e6fce7061f72ff6098dd56218d5c35de3f37f8a1f0",
-      "slide-01.jpg": "2708a695c0c32e1115f0f151e7fbcbf764f6d54647dfd8f15916fb3ddf52db3b",
-      "slide-02.jpg": "7ba6da23fd03fb02f056196e974d77fa93931c7995a761a13c11e090cf51825a",
-      "slide-03.jpg": "76e00115bfda8a4facafe70e6594461fa05b74e85e5aa845ec44dd690a11ed14",
-      "slide-04.jpg": "e362fbc8b8116b5fdb1783236ebeeab8f3d4f13f9465149c66023f479a7dc203",
-      "slide-05.jpg": "70ea8c515a7e9a5440407dcb11676af99ee1b4986b7fa05b75e49e236528a398",
-      "slide-06.jpg": "5068da268f4d3bc9254c4aaa1a21f23e1adfc3bffdac0c1c5ac7b5a744a2ac69",
-      "slide-07.jpg": "bac95f9822545078dbcf8e9f55628fb2216952ff54b7ea2a260f08f0b487b1f5",
-      "tiktok.mp4": "9de4f3233e25e71bef31833bff14b82b371c60434f8c707b084e91eab918c274"
+      "carousel.json": "619b2c4570413df030efe5078016e0f3f139b7be3fc531abfe1217202d2fd1b4",
+      "slide-01.jpg": "ecc540de3c387204f7cee56f6ecebb533a994b7bde7c0505b62561e17ead79a3",
+      "slide-02.jpg": "74070d34c3178dc328fa584169de6c7ee716bbbc011d5a099b9c663cf6d813f0"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-29-4.json; cards you-are-not-alone-2, dwmyh-pink. Every slide and six frames of the short film looked at on 24 December 2026: whole message readable, few words, no text on the print. Redrawn 2026-12-26 08:10 UTC, cards you-are-not-alone-2#crop=0.035,0.16,0.965,0.965, you-are-not-alone-2#crop=0.035,0.1,0.965,0.94, you-are-not-alone-2#crop=0.05,0.12,0.95,0.96, you-are-not-alone-2#crop=0.035,0.08,0.94,0.93, you-are-not-alone-2#crop=0.06,0.1,0.965,0.95, you-are-not-alone-2#crop=0.04,0.13,0.96,0.965, you-are-not-alone-2: one-line photo post replaced by a list of five ideas for New Year's Eve at home; looked at all seven slides and seven frames of the video, print readable on every slide, video and audio decoded without errors (not listened to).",
+    "qa": "Companion of the Reel, never posted on its own. Preview sheet of 51 pictures, forty frames of the second cut and the key moments of the final one looked at on 26 December: no words on a face, no brand, nobody in underwear, no child; the number on screen is the one the voice says; the study of Goldsmiths read in full (45 women, 1, 5 and 10 seconds, 5 and 10 not rated differently, 3 seconds between athletes from the same paper)",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 4
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "dc6f60475893ac0f65f745ee0daa3f0ac67a8ee1264838642963e994573e490e",
+      "reel.json": "59bb179b18f7a085103abcd85370ed3faae2045727436a9846c61f5bf76bad22",
+      "reel.mp4": "d47842f538913243039b9415880bf119a4f226b23f83cf3eb636738f82aa387b"
+    },
+    "reel_qa": "Preview sheet of 51 pictures, forty frames of the second cut and the key moments of the final one looked at on 26 December: no words on a face, no brand, nobody in underwear, no child; the number on screen is the one the voice says; the study of Goldsmiths read in full (45 women, 1, 5 and 10 seconds, 5 and 10 not rated differently, 3 seconds between athletes from the same paper) 30.7 s 1080x1920 30 fps, mean -18.0 dB, peak -4.1 dB."
   },
   {
     "id": "sp-2027-01-03-8",
