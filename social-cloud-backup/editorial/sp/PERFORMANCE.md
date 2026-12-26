@@ -1,5 +1,14 @@
 # sp: editorial performance journal
 
+## OTTIMIZZAZIONE sp 2026-12-26 07:00 UTC (Reel con voce)
+
+Numbers: `performance/sp.json`, 26 December 03:51 UTC, and `performance/OPTIMISATION.md`, 05:55 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: seven of the eight items of 25 December confirmed on Instagram; slot 1 marked not published by the automatic check and not resent.
+- Best Reel of 25 December, and the only one measured: "Every group has one friend who knows the bartender.", 1 like; best of the last 14 days still "“I only had a salad.” Every group has one.", 12 likes.
+- Worst of the newest Reels: "Nobody eats until there's a photo." and "In Spain, leaving takes an hour." (24 December), both still at 0 likes and 0 comments: no single worst.
+- Likely cause, a guess and not a proof (one like proves little): the ones that got something show one friend everybody has; the two at 0 describe a habit.
+- The one thing changed: the ending. The Reel closes on the sentence it opened with, so it can be watched as a loop, and one person is followed from start to finish. Quoted hook, real footage (the owner's rule of 22 December wins over the paper brief), Andrew's voice and 20 s stay.
+- REPLICA: "“I only had a salad.” Every group has one." -> "“Early night tonight.” They're already downstairs." (9 January slot 1: 26 December to 8 January had no free slot). Slot 2 is a list, because the day needs a carousel.
+
 ## OTTIMIZZAZIONE sp 2026-12-25 07:00 UTC (Reel con voce)
 
 Numbers: `performance/sp.json` and `performance/OPTIMISATION.md`, 25 December 06:02 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: all eight items of 24 December confirmed on Instagram.
