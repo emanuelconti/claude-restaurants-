@@ -121,7 +121,6 @@ class ClipReel(unittest.TestCase):
         self.assertIn('states the terms', str(stop.exception))
         self.assertEqual(C.content_review.offer_words(C.spoken_and_written(dict(spec, say=[{'text': 'Set it up before dinner.'}]))), '')
 
-    @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed: the publisher runs these tests without soundfile')
     def test_karaoke_has_a_layer_for_every_word_and_the_line_never_moves(self):
         ls = C.said_words(['You push', 'forward.'], [(0.0, 'You'), (0.3, 'push'), (0.7, 'forward')], 1.2, 2.0, 9.0, 0.66)
         self.assertEqual([(x['text'], x['style']) for x in ls], [('You push', 'karaoke:0'), ('You push', 'karaoke:1'), ('forward.', 'karaoke:0')])
@@ -137,6 +136,7 @@ class ClipReel(unittest.TestCase):
         self.assertEqual(at, sorted(at))
         self.assertLess(at[-1], 2.4)
 
+    @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed: the publisher runs these tests without soundfile')
     def test_two_people_talk_each_with_a_voice_and_a_colour(self):
         import numpy as np
         from voicestory import SR
