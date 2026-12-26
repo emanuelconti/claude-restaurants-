@@ -1,0 +1,42 @@
+{
+ "brand": "sin",
+ "date": "2027-01-08",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "title": "This is how falling from the Moon looks.",
+ "points": [
+  "That glow is air.|Burning hot.",
+  "First, 2 small|parachutes.",
+  "Then, 3 big ones."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-08/fall-1.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-08/fall-2.jpg#crop=0.15,0,0.65,1",
+  "editorial/sources/2027-01-08/fall-3.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-08/fall-4.jpg#crop=0.1,0,0.6,1",
+  "editorial/sources/2027-01-08/fall-5.jpg#crop=0,0,0.5,1"
+ ],
+ "cta": {
+  "title": "Window seat, or aisle?",
+  "line": "Four people had the window."
+ },
+ "body": "10 April 2026. Artemis II comes home from the Moon with four astronauts, at almost 40,000 km/h. This is the real view from the pilot's window.\n\nThe film lasts about twelve minutes. We kept the best seconds.\n\nWould you look, or close your eyes?",
+ "tags": "#artemis #nasa #moon #space #engineering",
+ "credits": [
+  {
+   "by": "NASA: GP011149",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "AP"
+ ],
+ "text_y": 0.76,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: GP011149"
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "brand": "sp",
+ "title": "“I've got news.” Then she drinks her coffee.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I've got news.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41863.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m41814.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12.2
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m41849.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m41864.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m41846.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12.4
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m41813.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m41811.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6
+  }
+ ],
+ "say": [
+  {
+   "text": "I've got news.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "Then she drinks her coffee. Slowly.",
+   "pause": 0.3,
+   "caps": [
+    "Then she drinks|her coffee.",
+    "Slowly."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "A job? A baby? Are you moving?",
+   "pause": 0.3,
+   "caps": [
+    "“A job?”",
+    "“A baby?”",
+    "“Are you moving?”"
+   ],
+   "voice": "en-US-EmmaMultilingualNeural"
+  },
+  {
+   "text": "Wait. She has an egg.",
+   "pause": 0.6,
+   "caps": [
+    "Wait.",
+    "She has an egg."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Okay. So.",
+   "pause": 0.5,
+   "caps": [
+    "“Okay. So...”"
+   ]
+  },
+  {
+   "text": "I bought a plant.",
+   "pause": 0.7,
+   "caps": [
+    "“I bought a plant.”"
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Tag the friend who does this.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tag the friend|who does this.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 223,
+  "gain": 0.35
+ }
+}

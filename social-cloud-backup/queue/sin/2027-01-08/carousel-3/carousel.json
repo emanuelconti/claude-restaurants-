@@ -1,0 +1,35 @@
+{
+  "title": "This robot drills the Moon by blowing.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This robot drills the Moon by blowing.\n\nMarch 2025, Mare Crisium. The lander Blue Ghost carries LISTER, a NASA drill that works with gas: it blows the dust away and a thin probe goes down.\n\nWhen NASA showed this film it was about one metre deep. It was designed to reach three.\n\nVideo courtesy of Firefly Aerospace.\n\nSource: NASA.\n\n#moon #nasa #robotics #space #engineering",
+  "photo_sources": [
+    "editorial/sources/2027-01-08/drill-1.jpg#crop=0,0,0.8,1",
+    "editorial/sources/2027-01-08/drill-2.jpg#crop=0.1,0,0.9,1",
+    "editorial/sources/2027-01-08/drill-3.jpg#crop=0,0,0.8,1",
+    "editorial/sources/2027-01-08/drill-4.jpg#crop=0.2,0,1,1",
+    "editorial/sources/2027-01-08/drill-5.jpg#crop=0,0,0.8,1"
+  ],
+  "photo_credits": "NASA / Firefly Aerospace: vns_argus_9_lister-video-dynamic.0013, LMS_CLPS_BROLL (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-08",
+  "slot": 3,
+  "format": 7,
+  "layout": "native",
+  "box": "bare",
+  "points": [
+    "That's its shadow. And that dot is Earth.",
+    "It blows gas. The dust flies away.",
+    "It takes the Moon's temperature."
+  ],
+  "gives": "",
+  "model": "",
+  "sources": [
+    "NASA"
+  ]
+}

@@ -274,3 +274,8 @@ Studio: 4102, 4130. Restricted, never use: 14669, 24839, 33550, 48732.
 Used by Sowld, not again before the date: Surprisingly_STEM_1080 (metal net wheel) and the torn wheel of Curiosity in "JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023" at 65.0 to 66.0 (27 December slot 7, not before 11 January);
 jsc2021m000811_WSTF-Hypervelocity_Impact_Testing (27 December slot 8, not before 11 January); jsc2021m000794_JSC_NBL, pool, clean seconds of the 1080p file: 11.3 to 14.0, 14.1 to 18.0, 18.1 to 22.3, 27.0 to 28.3, 142.4 to 144.0, 105.0 to 107.8 (28 December slot 7, not before 12 January).
 The seconds of a film's small copy can be half a second off the 1080p one: choose the cut on the 1080p file.
+
+Used by SocialPerks on 8 January, not again before 23 January: 42715, 42719, 42722, 42725, 42727, 42735 (friends with a black dog, `"grade": "clean"`; 42735 is vertical); 41811, 41813, 41814, 41846, 41849, 41863 and 41864 (vertical) (coffee and
+brunch of two friends, warm already); 51235, 51236, 51245, 51247, 51248, 51250, 51254 (vertical) (same ramen bar, photos of each other, `"clean"`). All passed the 1080p test only: the clip pages were not read.
+Used by Sowld on 8 January, not again before 23 January: GP011149 (Artemis II window: streaks 1 to 11, a burst of light at 20.8, glow 50 to 52, two small parachutes 484, three big ones open from 563, 640 to 660); vns_argus_9_lister-video-dynamic.0013 (best 20 to 22 and 27 to 36) and LMS_CLPS_BROLL
+(both courtesy of Firefly Aerospace: credit it); JPL-20231206-CLIPPRf-0001-Spacecraft_Makers_Episode_03 (a blue name strip slides in from 21.9: stop before it).

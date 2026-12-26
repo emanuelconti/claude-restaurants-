@@ -1,0 +1,226 @@
+{
+ "brand": "sp",
+ "title": "“Just one photo.” She took forty.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Just one photo.”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51248.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m51235.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m51254.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m51245.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m51236.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.4
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m51250.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m51247.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.4
+  }
+ ],
+ "say": [
+  {
+   "text": "Just one photo!",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "That was number one. Of forty.",
+   "pause": 0.3,
+   "caps": [
+    "That was number 1.",
+    "Of 40."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Wait. My eyes were closed.",
+   "pause": 0.3,
+   "caps": [
+    "“Wait.”",
+    "“My eyes were closed.”"
+   ]
+  },
+  {
+   "text": "Now a funny one.",
+   "pause": 0.3,
+   "caps": [
+    "“Now a funny one.”"
+   ]
+  },
+  {
+   "text": "The soup is cold.",
+   "pause": 0.5,
+   "caps": [
+    "The soup is cold."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "And she posts the first one.",
+   "pause": 0.5,
+   "caps": [
+    "And she posts...",
+    "the first one."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent"
+  },
+  {
+   "text": "Send this to your photographer.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|your photographer.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 225,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

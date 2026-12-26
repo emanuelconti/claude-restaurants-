@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-08",
+  "title": "This robot drills the Moon by blowing.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.65,
+  "caption": "This robot drills the Moon by blowing.\n\nMarch 2025, Mare Crisium. The lander Blue Ghost carries LISTER, a NASA drill that works with gas: it blows the dust away and a thin probe goes down.\n\nWhen NASA showed this film it was about one metre deep. It was designed to reach three.\n\nVideo courtesy of Firefly Aerospace.\n\nSource: NASA.\n\n#moon #nasa #robotics #space #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 7,
+  "slot": 3,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA / Firefly Aerospace: vns_argus_9_lister-video-dynamic.0013, LMS_CLPS_BROLL"
+  ],
+  "credits": [
+    {
+      "by": "NASA / Firefly Aerospace: vns_argus_9_lister-video-dynamic.0013, LMS_CLPS_BROLL",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

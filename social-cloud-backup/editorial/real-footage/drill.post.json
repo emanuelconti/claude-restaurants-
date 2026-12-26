@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-08",
+ "slot": 3,
+ "format": 7,
+ "layout": "native",
+ "title": "This robot drills the Moon by blowing.",
+ "points": [
+  "That's its shadow.|And that dot is Earth.",
+  "It blows gas.|The dust flies away.",
+  "It takes|the Moon's temperature."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-08/drill-1.jpg#crop=0,0,0.8,1",
+  "editorial/sources/2027-01-08/drill-2.jpg#crop=0.1,0,0.9,1",
+  "editorial/sources/2027-01-08/drill-3.jpg#crop=0,0,0.8,1",
+  "editorial/sources/2027-01-08/drill-4.jpg#crop=0.2,0,1,1",
+  "editorial/sources/2027-01-08/drill-5.jpg#crop=0,0,0.8,1"
+ ],
+ "cta": {
+  "title": "Warm, or cold? Take a guess.",
+  "line": "Write it before you look it up."
+ },
+ "body": "March 2025, Mare Crisium. The lander Blue Ghost carries LISTER, a NASA drill that works with gas: it blows the dust away and a thin probe goes down.\n\nWhen NASA showed this film it was about one metre deep. It was designed to reach three.\n\nVideo courtesy of Firefly Aerospace.",
+ "tags": "#moon #nasa #robotics #space #engineering",
+ "credits": [
+  {
+   "by": "NASA / Firefly Aerospace: vns_argus_9_lister-video-dynamic.0013, LMS_CLPS_BROLL",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA"
+ ],
+ "text_y": 0.76,
+ "box": "bare",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "NASA / Firefly Aerospace: vns_argus_9_lister-video-dynamic.0013, LMS_CLPS_BROLL"
+ ]
+}

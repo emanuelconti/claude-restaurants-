@@ -1,0 +1,228 @@
+{
+ "brand": "sp",
+ "title": "“I missed you!” She means the dog.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I missed you!”",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42715.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m42727.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.36,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m42719.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 17.2
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m42722.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m42735.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.4
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m42725.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m42735.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  }
+ ],
+ "say": [
+  {
+   "text": "I missed you so much!",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "She means the dog.",
+   "pause": 0.3,
+   "caps": [
+    "She means|the dog."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "y": 0.83
+  },
+  {
+   "text": "You? You got a nod.",
+   "pause": 0.3,
+   "caps": [
+    "You?",
+    "You got a nod."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "He gets a massage.",
+   "pause": 0.3,
+   "caps": [
+    "He gets a massage."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural"
+  },
+  {
+   "text": "Who's the best boy?",
+   "pause": 0.3,
+   "caps": [
+    "“Who's the|best boy?”"
+   ],
+   "y": 0.83
+  },
+  {
+   "text": "Not you.",
+   "pause": 0.6,
+   "caps": [
+    "Not you."
+   ],
+   "voice": "en-US-AndrewMultilingualNeural",
+   "style": "accent",
+   "y": 0.83
+  },
+  {
+   "text": "Send this to the friend who visits your dog.",
+   "pause": 0.3,
+   "show": false,
+   "voice": "en-US-AndrewMultilingualNeural"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to the friend|who visits your dog.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 221,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

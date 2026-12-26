@@ -1,0 +1,222 @@
+{
+ "brand": "sin",
+ "title": "Someone sewed this spaceship's coat.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Someone sewed|this spaceship's coat.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 88
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "sew.mp4",
+   "speed": 0.8,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 19.95
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "sew.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 17.55
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "sew.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 79.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "sew.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 91.4
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "sew.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 121.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "sew.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 151.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "sew.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 143.0
+  }
+ ],
+ "say": [
+  {
+   "text": "Someone sewed this spaceship's coat.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "It's going to Jupiter. It's cold there.",
+   "pause": 0.3,
+   "caps": [
+    "It's going to Jupiter.",
+    "It's cold there."
+   ]
+  },
+  {
+   "text": "So first, paper patterns. Like a dress.",
+   "pause": 0.3,
+   "caps": [
+    "First, paper patterns.",
+    "Like a dress."
+   ]
+  },
+  {
+   "text": "Then a sewing machine. A normal one.",
+   "pause": 0.3,
+   "caps": [
+    "Then a sewing machine."
+   ]
+  },
+  {
+   "text": "Then they dress it. By hand.",
+   "pause": 0.3,
+   "caps": [
+    "Then they dress it.",
+    "By hand."
+   ]
+  },
+  {
+   "text": "Your grandma's job. Bigger client.",
+   "pause": 0.5,
+   "caps": [
+    "Your grandma's job.",
+    "Bigger client."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Send this to someone who sews.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|someone who sews.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 231,
+  "gain": 0.35
+ }
+}

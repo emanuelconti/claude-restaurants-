@@ -1,0 +1,249 @@
+{
+ "brand": "sin",
+ "title": "This is how falling from the Moon looks.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This is how falling|from the Moon looks.",
+  "to": "say:2-0.03",
+  "y": 0.1,
+  "size": 88
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 19.9
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 60.0
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 50.0
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.16,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.16,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.35,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 484.0
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "fall.mp4",
+   "speed": 2,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 563.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 640.0
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "fall.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 655.0
+  }
+ ],
+ "say": [
+  {
+   "text": "This is how falling from the Moon looks.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Real window. Four people inside.",
+   "pause": 0.3,
+   "caps": [
+    "Real window.",
+    "4 people inside."
+   ]
+  },
+  {
+   "text": "That glow is air, burning hot.",
+   "pause": 0.3,
+   "caps": [
+    "That glow is air.",
+    "Burning hot."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Almost forty thousand kilometres an hour.",
+   "pause": 0.3,
+   "caps": [
+    "Almost 40,000 km/h."
+   ]
+  },
+  {
+   "text": "First, two small parachutes.",
+   "pause": 0.3,
+   "caps": [
+    "First, 2 small|parachutes."
+   ]
+  },
+  {
+   "text": "Then, three big ones.",
+   "pause": 0.7,
+   "caps": [
+    "Then, 3 big ones."
+   ]
+  },
+  {
+   "text": "Ten days. Then the Pacific.",
+   "pause": 0.4,
+   "caps": [
+    "10 days.",
+    "Then the Pacific."
+   ]
+  },
+  {
+   "text": "Window seat, or aisle?",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Window seat,|or aisle?",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 227,
+  "gain": 0.35
+ },
+ "grade": "clean"
+}

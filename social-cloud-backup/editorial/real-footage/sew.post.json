@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2027-01-08",
+ "slot": 5,
+ "format": 7,
+ "layout": "native",
+ "title": "Someone sewed this spaceship's coat.",
+ "points": [
+  "It's going to Jupiter.|It's cold there.",
+  "Paper patterns.|Like a dress.",
+  "Your grandma's job.|Bigger client."
+ ],
+ "photos": [
+  "editorial/sources/2027-01-08/sew-1.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-08/sew-2.jpg#crop=0.4,0,0.9,1",
+  "editorial/sources/2027-01-08/sew-3.jpg#crop=0,0,0.5,1",
+  "editorial/sources/2027-01-08/sew-4.jpg#crop=0.25,0,0.75,1",
+  "editorial/sources/2027-01-08/sew-5.jpg#crop=0.25,0,0.75,1"
+ ],
+ "cta": {
+  "title": "Send this to someone who sews.",
+  "line": "They could work in space."
+ },
+ "body": "Europa Clipper is on its way to Jupiter, wearing blankets cut and sewn at NASA's Jet Propulsion Laboratory. The room is called the Shield Shop.\n\nThin shiny layers, paper patterns, a sewing machine and very patient hands.\n\nWho taught you to sew on a button?",
+ "tags": "#nasa #sewing #europaclipper #space #engineering",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: JPL-20231206-CLIPPRf-0001",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA/JPL"
+ ],
+ "text_y": 0.76,
+ "box": "black",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20231206-CLIPPRf-0001"
+ ]
+}

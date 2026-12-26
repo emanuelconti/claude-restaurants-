@@ -119,6 +119,11 @@ python3 editor-kit/photo_desk.py zoom  /tmp/b.jpg <id>:0,0,0.5,0.5   # brands, n
 - **Sizes that do not exist answer 403 or 404:** no "large" for PIA00124, PIA00063, PIA00234, PIA00703, PIA09491, PIA12007, PIA14111, PIA14944, PIA17170, PIA17751, PIA17945, PIA18536, PIA18566, PIA19400, PIA20012, PIA23622, PIA23896, PIA24178, PIA26309, EARTH_DAY_2019_WEB, jsc2004e03468;
   only "large" for PIA26716. `photo_desk.py sizes <id>` says which files there are
 
+## New on 26 December (all used on 8 January, not again before 23 January)
+- **SocialPerks:** tortilla sandwich 25049048 (cut the right: words on a cup), eggs in a bowl 4110237, potato and knife 6636764, oil into a pan 4910221 and 10432636, onions 872400, phone and laptop on a terrace 7803363, Barcelona's driverless metro 13082273
+- **Sowld:** multimeter 6349399 (small maker's name), soldering iron 7639432 (right half), man in safety glasses 9242279, wire cutters 6412540, caliper 36003972, phone cameras 41268579, hand on a mattress 7298235, baby with a bottle 17677950, glasses 12353761, foil blanket 6144433
+- **Looked at and refused:** 10600087 (a brand on the mattress), 28231807 (a brand on the caliper), 14883747 (pitta and pomegranate, not Spanish), 5206950 (an otoscope, not a thermometer), 5098043 (Stockholm's metro)
+
 ## Never use
 - **Another country or place:** the whale skeletons 16230735, 28798491, 10276022, 13384500 and 28002463 are in London; metro 8250380 is Izmir and 19167804 Ankara; 30811284 is Valencia; 19479354 looks like Hamburg; 12831606 and 12831608 are a coal plant
 - **Words that give it away:** 29307537 (Turkish prices), 9809603 (Russian), 6892906 (Chinese), 14647295 (a receipt with GST 7%), 2451622 (posters with city names), 6917037 (a name and an address), 15681085 and 14250841 (shop signs), 12935076

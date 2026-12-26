@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-08",
+  "title": "This is how falling from the Moon looks.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.4,
+  "caption": "This is how falling from the Moon looks.\n\n10 April 2026. Artemis II comes home from the Moon with four astronauts, at almost 40,000 km/h. This is the real view from the pilot's window.\n\nThe film lasts about twelve minutes. We kept the best seconds.\n\nWould you look, or close your eyes?\n\nSources: NASA; AP.\n\n#artemis #nasa #moon #space #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA",
+    "AP"
+  ],
+  "footage": [
+    "NASA: GP011149"
+  ],
+  "credits": [
+    {
+      "by": "NASA: GP011149",
+      "license": "NASA media, public domain"
+    }
+  ]
+}
