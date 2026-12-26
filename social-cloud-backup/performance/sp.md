@@ -4,8 +4,8 @@ Instagram views requested separately for SocialPerks when granted; other insight
 Observed posts: 50.
 Timing: insufficient comparable samples.
 Hour 10:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
-Hour 11:00: n=5, median public likes+comments=0 (posts 24h to 7d old).
-Hour 13:00: n=4, median public likes+comments=0.0 (posts 24h to 7d old).
+Hour 11:00: n=4, median public likes+comments=0.0 (posts 24h to 7d old).
+Hour 13:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 14:00: n=2, median public likes+comments=0.5 (posts 24h to 7d old).
 Hour 15:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 17:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
@@ -14,6 +14,6 @@ Hour 19:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 20:00: n=2, median public likes+comments=1.0 (posts 24h to 7d old).
 Hour 21:00: n=2, median public likes+comments=1.0 (posts 24h to 7d old).
 Hour 23:00: n=2, median public likes+comments=0.5 (posts 24h to 7d old).
-Instagram insights unavailable: GET 18033517370873176/insights: (#10) Application does not have permission for this action
+Instagram insights unavailable: GET 17920798365590849/insights: (#10) Application does not have permission for this action
 Instagram views, reach, saves and shares remain null when unavailable. Do not compare Reel views with static-post views or treat missing permission as zero performance.
 Primary editor adapts future reviewed themes, captions and local windows from this evidence. Do not infer purchase conversion, causality or demographic targeting from these counters.

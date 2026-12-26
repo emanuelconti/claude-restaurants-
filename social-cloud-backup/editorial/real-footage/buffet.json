@@ -1,0 +1,244 @@
+{
+ "brand": "sp",
+ "title": "“I don't eat breakfast.” Then: hotel buffet.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I don't eat|breakfast.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "I don't eat breakfast.",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "At home: one coffee. Standing up.",
+   "pause": 0.25,
+   "caps": [
+    "At home: one coffee.",
+    "Standing up."
+   ]
+  },
+  {
+   "text": "At a hotel? First in line.",
+   "pause": 0.2,
+   "caps": [
+    "At a hotel?",
+    "First in line."
+   ]
+  },
+  {
+   "text": "Cereal. She's thirty-four.",
+   "pause": 0.2,
+   "caps": [
+    "Cereal.",
+    "She's 34."
+   ]
+  },
+  {
+   "text": "Toast. With both jams.",
+   "pause": 0.2,
+   "caps": [
+    "Toast.",
+    "With both jams."
+   ]
+  },
+  {
+   "text": "Strawberries. For health.",
+   "pause": 0.2,
+   "caps": [
+    "Strawberries.",
+    "For health."
+   ]
+  },
+  {
+   "text": "And bread in a napkin. For later.",
+   "pause": 0.3,
+   "caps": [
+    "And bread in a napkin.",
+    "For later."
+   ]
+  },
+  {
+   "text": "Send this to whoever sets an alarm for the buffet.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to whoever sets|an alarm for the buffet."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52215.mp4",
+   "from": 0.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.6,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41865.mp4",
+   "from": 1.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.55,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41848.mp4",
+   "from": 3.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.34,
+     0.55,
+     1.0
+    ],
+    [
+     1.9,
+     0.3,
+     0.55,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41131.mp4",
+   "from": 0.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.55,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4824.mp4",
+   "from": 10.4,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.53,
+     0.5,
+     1.1
+    ],
+    [
+     1.9,
+     0.53,
+     0.5,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m52205.mp4",
+   "from": 1.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.45,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m4824.mp4",
+   "from": 18.3,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.58,
+     0.55,
+     1.05
+    ],
+    [
+     2.0,
+     0.58,
+     0.55,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m52220.mp4",
+   "from": 0.8,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.42,
+     0.5,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 86,
+  "gain": 0.35
+ }
+}

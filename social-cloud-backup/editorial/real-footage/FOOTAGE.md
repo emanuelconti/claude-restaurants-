@@ -363,3 +363,18 @@ game 42667 to 42691 (never the television screen); 43855 (a scared face); friend
 0.5 to 4, confetti and a scream from 7), 44602 (the goal from 1.2), 44603, 44604 (she stands and gestures from 5.6): the strongest faces of the week, all `"clean"`; the shirts carry real crests, so crop on the faces. Licence read on 44594, 44597 and 44604. Free, same set: 44588, 44590, 44593, 44594, 44597, 44598.
 Cocktail bar: 43964 (a flame bursts at 0.8), 43972, 43973, 43974, 43978, 43979 (shaker; a painting at x above 0.6), 43980, 43982 (his face steady only from 9.5), 43984, 43987, 43988. Garlic: 43041, 43042, 43043, 43050, 43055 (licence read), 4501 (her disgusted face from 7), 4508 (wide eyes, hands on his head).
 43057, 43058 and 43061 are bacon, butter and mushrooms, not garlic. 4504 is a real shouting match: not for a joke.
+
+## 26 December, afternoon: eight more Reels (session "Accesso GitHub")
+
+**Mixkit used by Good Message Studio** (not before 20 January): 44745, 44751, 44752, 44753 (a man and a woman, each on the phone in an office: keep the first 9 s of 44752, a logo shows in 44750 at 10 s); 42573, 42582, 42583 (two friends on a night bus, neon light); 51385, 51391, 51399 (a woman awake at night, then asleep: very dark, use the new grade `"night"`); 50651, 50654, 50655, 50664, 50668, 50675, 50676, 50678, 50682 (three dogs in a white studio; 50664 has a bowl that says EAT UP); 39968, 39971, 39973, 39974, 39976, 39977, 39981, 39984 (a woman with balloons, bubbles, confetti and champagne on red); 28900 (a red clock: 11:59 turns into 12:00 at 4.3 s).
+**Mixkit used by SocialPerks** (not before 20 January): 40608, 40611, 40615, 40619, 40620, 40623, 40625 (a barber and his client, coloured light; 40619 has the word PALACIO on the wall, crop it out; 40606 from 2 to 7 s, 40613 and 40626 show smoking: never); 4824 (a breakfast table from above: jam 10 to 12 s), 41131, 41848, 41865, 52205, 52215, 52220 (cereal, coffee, eggs).
+**NASA, Sowld:** inflatable heat shield LOFTID, 31 December slot 6 (clean seconds: film A 0 to 3 and 46 to 48, film B 5 to 8, 28 to 31, 36 to 38, 42 to 45, 52 to 54, film C 8 to 11, 14 to 17, 37 to 39); super pressure balloon, 1 January slot 3 (clean seconds 0 to 2.6, 16.2 to 19, 24.2 to 27, 31.6 to 34, 40 to 43, 45.0 to 45.85, 48.2 to 51, 52.4 to 55, 68 to 69; the film prints captions, so crop them out). Full ids in `editorial/real-footage/shield.post.json` and `balloon.post.json`.
+
+**Free, still unused, and good for venues** (all with a 1080 file):
+- a gym, dark with neon tubes: 52108 to 52118, 52102 to 52107 (a woman: dumbbells, lunges, squats, medicine ball, kettlebell; 52102 out of breath, hands on hips), 52083, 52084, 52086 to 52101 (a man: bike, ropes, barbell; bare chest, so close on the face). 52085 shows a brand on the bike, 52114 one on the ball from 11 s;
+- a facial in a beauty clinic, bright: 52141 to 52172 (hands on the face 52144, 52150, 52165; mask with a brush 52148, 52149; two yellow balls 52160; red light mask 52163, 52164);
+- a make-up artist and a red-haired woman: 39669, 39671, 39672 (brush on the eye, very close), 39674, 39678 (vertical), 39681 (lips and blue eyes), 39687 (mirror with bulbs); the same woman on pink: 39670, 39673, 39676, 39677, 39680, 39688;
+- three women at podcast microphones: 52173 to 52199 except 52195 (52183 cries with laughter, 52193 explains with her hands, 52196 cannot stop laughing, 52197 suspicious);
+- a woman in bed, morning, bright: 42896, a clock at 7:00 in 42897, exercises at home 42898, 42899;
+- 1544 (vertical, a woman with a white cat), 4812 (a bulldog asleep), 4814 (a woman and a dog at sunset).
+**Restricted (no 1080 file):** 5620, 28980, 46570, and 222 of 268 numbers tried between 9210 and 39699: that range is nearly all closed.

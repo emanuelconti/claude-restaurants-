@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T12:03:28+00:00",
+ "written": "2026-12-26T12:59:47+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -81,8 +81,8 @@
      },
      {
       "name": "15",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -160,8 +160,8 @@
      },
      {
       "name": "other",
-      "posts": 13,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      },
@@ -181,8 +181,8 @@
      },
      {
       "name": "list",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 0,
       "few_posts": false
      },
@@ -380,10 +380,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 39,
+    "posts": 38,
     "total": 67,
-    "median": 0,
-    "at_zero": 25,
+    "median": 0.0,
+    "at_zero": 24,
     "best": [
      {
       "title": "How to write a Christmas card she'll keep",
@@ -413,8 +413,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 23,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -515,8 +515,8 @@
      },
      {
       "name": "other",
-      "posts": 13,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -615,13 +615,6 @@
      },
      {
       "name": "18",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "20",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -893,10 +886,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 34,
+    "posts": 35,
     "total": 8,
-    "median": 0.0,
-    "at_zero": 31,
+    "median": 0,
+    "at_zero": 32,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -926,8 +919,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 6,
       "few_posts": false
      },
@@ -963,8 +956,8 @@
      },
      {
       "name": "12",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -1000,8 +993,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 6,
       "few_posts": true
      },
@@ -1072,8 +1065,8 @@
      },
      {
       "name": "13",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },

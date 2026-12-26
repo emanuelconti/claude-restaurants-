@@ -28809,20 +28809,26 @@
     "brand": "sp",
     "date": "2026-12-30",
     "slot": 6,
-    "title": "5 cosas que tu local puede dejar listas hoy",
+    "title": "“Just a trim.” Your barber heard: art.",
     "folder": "queue/sp/2026-12-30/carousel-6",
     "sha256": {
-      "carousel.json": "6d1f1ae6b8ae4916d448ce3f75858f094be6db24e942ae7580075f90fb71922a",
-      "slide-01.jpg": "fbd954f19e5351e0db6cda8ba32a028039f15de2d15a7578eee1dda320c7e145",
-      "slide-02.jpg": "8815c4beedea64010aae51c65a5f65e1fd4c465684bab654db3a37471ba1a51d",
-      "slide-03.jpg": "245af98b2f82cc39df61b58b177a41639158582399ab721bc9e21de0ceee9a85",
-      "slide-04.jpg": "e7a24b4109f033bd2bae10263fadb5cad8f99a1e68a7ab2e2dfcdde822a7f741",
-      "slide-05.jpg": "e1a66f1a6999bf29dbb950bb9efb4a6ca2b7ca7aeb47fcc4135ee7f3256114c8",
-      "slide-06.jpg": "6b9df1511801e190636171dd0af25ffbec9e058b15e268d56f38b3d406ec3aae",
-      "slide-07.jpg": "af437ca0e47d046d4459540be6a866ce522f2f1ccd8b96551bbd4f8ec6d8fcd6"
+      "carousel.json": "9dd4294990e125fe309d2b152b0044b876dbe51bcb9b19b230cc1ed45dba91d7",
+      "slide-01.jpg": "c853fd8d4966c802b97c82fa920a20e3d5a24cc1c9fa20cf3b410cd8522ec777",
+      "slide-02.jpg": "2e14b633b44d2b7773381bc5dd9b02fe36312173f5f65bb37b164bf50ba9756c",
+      "slide-03.jpg": "d3d8282a87d7726b9e8fa5d47575c504d0889391f48302e34d06a471784eb401",
+      "slide-04.jpg": "2c38a3bf05cc14f59cebda13b4398efc1df8c5b79e9ffb5b1c93f7236cd68615",
+      "slide-05.jpg": "48a580b13f6bf03881c50c2f3eb24467677052bb4e37e13ce2a4cfbac6b5131a"
     },
-    "qa": "Replaces '5 cosas que tu local puede dejar listas hoy' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Cover and 12 stills of the finished film looked at: title whole in the grid, no cigarette in any second used, the wall text PALACIO left out, faces whole Takes the slot of the list '5 cosas que tu local puede dejar listas hoy' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "0adba156bbc50a77d62a00d265a50b3b6d9fb3b6e6ee81cee5e6487f8e525d6a",
+      "reel.json": "150da628d6d1fd18718b1a3e5aa0c2d8098b7829c0570c8c8f1cd9de0308f31d",
+      "cover.jpg": "15476e3e1627a4497fca75ac844f72ff2aab911a48086e4f95fe263c3b0a4244"
+    },
+    "reel_qa": "Cover and 12 stills of the finished film looked at: title whole in the grid, no cigarette in any second used, the wall text PALACIO left out, faces whole Takes the slot of the list '5 cosas que tu local puede dejar listas hoy' (owner, 26 December 2026: Reels like the ones people watched). 15.2 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-30-2",
@@ -29270,20 +29276,26 @@
     "brand": "sin",
     "date": "2026-12-31",
     "slot": 6,
-    "title": "5 resolutions for people who build robots",
+    "title": "This heat shield was built to be blown up.",
     "folder": "queue/sin/2026-12-31/carousel-6",
     "sha256": {
-      "carousel.json": "8f5f3cf9226901d0636020a93ae414281eda344868d5c3069016c82ca66a907b",
-      "slide-01.jpg": "5894723a7ed73a790e24d0a057011384e377948584b7d02709eafbdb13f70148",
-      "slide-02.jpg": "df1cefd22645ca9b10eda92e1da6dce829ebc2f21691a3fb0bcb09682dff93b6",
-      "slide-03.jpg": "a084c9ea3a8b0e3c9b93f5d9ac35bf1c18482f90f803f6e8c1e3ea40235de1e4",
-      "slide-04.jpg": "3e754ace823dda9687254335791e97264cad1c272e81f5029acc7ba27b1cff76",
-      "slide-05.jpg": "ea2608a89a74df2aabdac0597c43b55100149faa95ab414168bab2d4242e0724",
-      "slide-06.jpg": "d8fcc6271b960cfd0e036c57e5e8a053712a7dab931e0169d7e0c552ca3b5f34",
-      "slide-07.jpg": "e2ea7055d755100810cffc4642bb495f4bab05b3f8d660a84d1f92727a61b92b"
+      "carousel.json": "99bab78d609952d9f3fd8c49878e4dc37346b8ab2852cf1b1ee953c079b759cc",
+      "slide-01.jpg": "d9cddd8d7884d5550f26ba465df2bf2cdd69e1949762e039e91847375c9983d4",
+      "slide-02.jpg": "b5bc36e236911e3c25bd44f58b6097aeb1be97a5e84cca4f625a2dbd419edac9",
+      "slide-03.jpg": "b5d768bd2a9043f2673da758b90f144716b81a11b29807d3ae12af6be59afa1a",
+      "slide-04.jpg": "22160ff62ace933136ea12be3d08cebd7feeeca354fded96e4429941391a7059",
+      "slide-05.jpg": "cd355b542261a261ea3bad4b11b44b40532e181c1c18b5c8983d37ab8d1c414a"
     },
-    "qa": "Replaces 'Your 2026 in one error message. Go.' (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Cover, 12 stills and big frames of the finished film looked at: NASA's own printed captions left out, every number checked on NASA pages, no face Takes the slot of the list '5 resolutions for people who build robots' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "e78a72dd845f07bc0e7065dcf5ffcef90cec79a1a1189ed5ee7e1e9c259d87a2",
+      "reel.json": "42d6c092c54ddd430371ba3f1007cffbe085a86629a80db5f9c02ee1a47e07d5",
+      "cover.jpg": "c21266e3bcc52971da3ea930df957965419669e480bc8915d9657d6c31ecd4b3"
+    },
+    "reel_qa": "Cover, 12 stills and big frames of the finished film looked at: NASA's own printed captions left out, every number checked on NASA pages, no face Takes the slot of the list '5 resolutions for people who build robots' (owner, 26 December 2026: Reels like the ones people watched). 17.4 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2026-12-31-1",
@@ -29906,20 +29918,26 @@
     "brand": "sp",
     "date": "2027-01-01",
     "slot": 4,
-    "title": "5 propósitos que puedes cumplir hoy mismo",
+    "title": "“I don't eat breakfast.” Then: hotel buffet.",
     "folder": "queue/sp/2027-01-01/carousel-4",
     "sha256": {
-      "carousel.json": "91972b7530741dcbbb3e0f80d8802b1c00b93758e44b550b5f2fce52e446cd4a",
-      "slide-01.jpg": "aa8d866ba29d180f447d6003c7ac1ed9605ecf65e7645a74bb9cd9d7c4dd3e2b",
-      "slide-02.jpg": "96a6b25be48087eb9402f9e2c382272dc6d80df6962fa325af904fcbd11adbb1",
-      "slide-03.jpg": "7222bd012d343444896e7b6ce69c12a4bfb4c37480be36636a38d4c56b64b283",
-      "slide-04.jpg": "db99e2c2fab07847e034487bb8e9baeea209ef6dc935610c2c1c5210521a52bf",
-      "slide-05.jpg": "f572a5f8a42b332e7bde048bd59b5ed69ca63534803bf47fa7752f31fe34f081",
-      "slide-06.jpg": "8b5808879d4fc5eeb20073fa1963e1dd539642ee7b56f388add007cbbbc4d0c4",
-      "slide-07.jpg": "ff09482f197f4eccbe7aec11c496051041d5aa026d817d9b9d930a2294ee5449"
+      "carousel.json": "55b3f90bf2a5000353c2962e25fe78d721f4ac6af947df14efe56ce80f89d804",
+      "slide-01.jpg": "3111cd3c5d39dc3635aaa398a9cf7035752132bcf7911115c96a094b8e1d4f00",
+      "slide-02.jpg": "1e4f7bb74766e459967c8eee2e337ad74c86110f76fde140f7414e54bbee655e",
+      "slide-03.jpg": "a4bf9a002d7bb623884d9d348dfa587aeafff16c23e61ff20af35bc8772cfbaa",
+      "slide-04.jpg": "bbbf5a92a73fe53d4879a96a1f708c2f14712269e46a1430036c5224ca320621",
+      "slide-05.jpg": "798a472a16ac8e98e754d12da2e036cf36e36b484557e6d5951d8861b477ec8e"
     },
-    "qa": "Replaces '¿Qué superviviente de Nochevieja eres?' (owner, 24 December 2026: posts that give something). Every slide of the seven posts drawn, looked at large and looked at again after each change on 24 December: words off faces, hands and the thing shown; hours, dates and names checked on the official pages the same day.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Cover and 12 stills of the finished film looked at: no brand on any plate or cup, all three replaced clips pass the 1080p test, captions under the food Takes the slot of the list '5 propósitos que puedes cumplir hoy mismo' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "cfe616f0a790bf9b2d18e0a72ae521d41bc894b1bd40614f71cc1e99c346a7f9",
+      "reel.json": "ee9fbfd609c67116071d983c057ce325ccc63b90cbe5e89c460e48aa0481092b",
+      "cover.jpg": "7549c5acd498230c66b2df49bb12ff1655fc66125fd8f230b975ba523cbdafe5"
+    },
+    "reel_qa": "Cover and 12 stills of the finished film looked at: no brand on any plate or cup, all three replaced clips pass the 1080p test, captions under the food Takes the slot of the list '5 propósitos que puedes cumplir hoy mismo' (owner, 26 December 2026: Reels like the ones people watched). 17.6 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-01-6",
@@ -29972,20 +29990,26 @@
     "brand": "sin",
     "date": "2027-01-01",
     "slot": 3,
-    "title": "January belongs to robots: 5 dates",
+    "title": "This balloon was built to go around the world.",
     "folder": "queue/sin/2027-01-01/carousel-3",
     "sha256": {
-      "carousel.json": "340dac6ac08a210f91e44963e5861bd318e842e1e45fde93389601fb0cf11946",
-      "slide-01.jpg": "78463ff186941f7cac0b5f413bea8c9ee696a2cb41691eb5c3b2fe4a0e19ffd8",
-      "slide-02.jpg": "cdb87239c297135ad7f5b5d9927c9b9cb9c7739e988b4ad4fe4c68d9cf80b687",
-      "slide-03.jpg": "f83a0d47e44ef752b1824ae0ee14213872badf89e37cf1378635b07899f701ca",
-      "slide-04.jpg": "a071dd047ff76f37748e36244fdc08efc44787d046f50fc7ae6e0dda51a001f4",
-      "slide-05.jpg": "9d08285af05d4191d21ab33fcfd9710f8586024437b5f68ad69067782d7bda9a",
-      "slide-06.jpg": "214da952075648089bf7599f58be0c8b49fa4d6d13eedb7cb17f0fb7dce015ed",
-      "slide-07.jpg": "b5c397920a6d9fa56ee9d8f07b37ab61e779a1f72e7a0ee5a32c7e662f8ec195"
+      "carousel.json": "60f2442942c35be0e938bb55860fcbc8bcbc47eff95ce9070c82c7277a2d7126",
+      "slide-01.jpg": "39c1c7d076fe2a7b0847b5caf25bf60231ea1eff9a8449843795923656113f92",
+      "slide-02.jpg": "00990d425190ae9820c38910e3170b68ac059ae438090fb7b6573e05440767c9",
+      "slide-03.jpg": "54c93a4d390dd15cef8b0d5ce55a7b5840bef1e27699ec8210314ca8a4d4f63a",
+      "slide-04.jpg": "2bcc273f15e25e9b43fdae2c88de3abf098b577112b15d035a9da3a3e6c3e6c6",
+      "slide-05.jpg": "933dc74a63a234e94d247824d86da617d8640cbec55cb9b109188517b2f39ce1"
     },
-    "qa": "Replaces \"A robot spent New Year's Day with a snowman.\" (owner, 24 December 2026: posts that give something). Every slide of the seven posts drawn, looked at large and looked at again after each change on 24 December: words off faces, hands and the thing shown; hours, dates and names checked on the official pages the same day.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Cover, 12 stills and big frames of the finished film looked at: NASA's printed captions cropped out, numbers from NASA's own film and page, one man far away from behind Takes the slot of the list 'January belongs to robots: 5 dates' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "01071d3d29ec56dc0fe3b4c7e79dfb57d5a617ab5ba7a5acde5db676017ff7a4",
+      "reel.json": "db22da0f740bd5af70c55dd7000b06e6e958b584f885a3b62e86b4e2001e73fc",
+      "cover.jpg": "b00c1d19c2443a6f260126403424c5742b33718f0f7b5a35ba4bd911c6d7b7a3"
+    },
+    "reel_qa": "Cover, 12 stills and big frames of the finished film looked at: NASA's printed captions cropped out, numbers from NASA's own film and page, one man far away from behind Takes the slot of the list 'January belongs to robots: 5 dates' (owner, 26 December 2026: Reels like the ones people watched). 16.6 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-01-6",
@@ -31710,5 +31734,101 @@
       "reel.mp4": "01ff92ec3351db679ef683ca0321b0962034bdde6325e92244cb8f919015fdd3"
     },
     "reel_qa": "Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of mouths, eyes and working hands, title inside the profile grid; audio level measured, nobody listened by ear. 17.0 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-29-14",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 14,
+    "title": "“Text me when you're home.” It means love.",
+    "folder": "queue/gms/2026-12-29/carousel-14",
+    "sha256": {
+      "carousel.json": "85f9dfc0a21e98fc340ebe29af8844cb273bea0bfb61a421b248485090a93d94",
+      "slide-01.jpg": "43edf2c1c22bb11a874cc7bcd3505623e0a5464e0a014e8eaab28a9a8715163b",
+      "slide-02.jpg": "b038c95ac4a9b75f238dea67f12002dacbe709d190e2f8809786d1d469cc41d7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover, 12 stills and big frames of the finished film looked at: title whole in the grid, night faces readable after the night grade, no text cut",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "cover.jpg": "466ca118b2f097e13dbc5feccb664fdec8a51ddb3478c1b1d82cc05d7630442b",
+      "reel.json": "39be3e2ca1a34f8b9835e164b6a4148a8f2e3ea71c62b62d7b50a0836c1a70ea",
+      "reel.mp4": "a971a0d976bea965ad916a21b95169f07181bec6feb832ae6c5d546a5bce04aa"
+    },
+    "reel_qa": "Cover, 12 stills and big frames of the finished film looked at: title whole in the grid, night faces readable after the night grade, no text cut 16.5 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-29-9",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 9,
+    "title": "“I'll be quick.” He was not quick.",
+    "folder": "queue/gms/2026-12-29/carousel-9",
+    "sha256": {
+      "carousel.json": "25fb1f8ae2b329151f9934ad153989367d22db472a514fbd75293686e634f610",
+      "slide-01.jpg": "7e7a68c27e01ab8181070c24e75f149f274edbeaf72e6c31a2c7c9d89b632798",
+      "slide-02.jpg": "041eff09a2728b30aebe6ad0df3a03282e8bdb845ce02add5ae47ce9d559c49e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover, 12 stills and big frames of the finished film looked at: faces whole, captions under the face, both people on the phone never look at a brand",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "7b66a4ada6a6766d22f2da81785f21fa3b3259c4b53ae5b094dabb21116c2fd0",
+      "reel.json": "e531f74066bb93d8bb29125a385cf25c2b133764b1fae95600d264a5b48feaf3",
+      "reel.mp4": "4614270df9fea8f85b5b070d97d65771d099aa565bf77f462d9c7d18d9487a3a"
+    },
+    "reel_qa": "Cover, 12 stills and big frames of the finished film looked at: faces whole, captions under the face, both people on the phone never look at a brand 17.3 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-31-10",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 10,
+    "title": "“I won't text him tonight.” Every group has one.",
+    "folder": "queue/gms/2026-12-31/carousel-10",
+    "sha256": {
+      "carousel.json": "8138c452de64c9406d09359a4b32f5c2a92734e4ee932ac63b933beecaf8aa5e",
+      "slide-01.jpg": "ddf8a49a5c25816e72966b465e09109e1f83bcf6e1a87d94efc686b57e591435",
+      "slide-02.jpg": "7a298eda89052d55a1f484fd4cef3e26039733a71541e7c24e99eedbcb0922ac"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover and 12 stills of the finished film looked at: split shot with the 11:59 clock and the phone readable, faces whole, captions never over the face",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "90ab31dc6ca98df2aa86cdc04c0e8cd8d336b6836c9a6b2438add5bdf1e14c30",
+      "reel.json": "87b56b08560133ff792bf3326396b53a253d9cc5281f6056a834f299eca1a7d1",
+      "reel.mp4": "c320453aa1f23d82ca878f2b549dd9192c9011ede740cc99c56defd7956e5474"
+    },
+    "reel_qa": "Cover and 12 stills of the finished film looked at: split shot with the 11:59 clock and the phone readable, faces whole, captions never over the face 17.5 s 1080x1920 30 fps, mean -18.3 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-31-5",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 5,
+    "title": "Your friends on New Year's Eve. But dogs.",
+    "folder": "queue/gms/2026-12-31/carousel-5",
+    "sha256": {
+      "carousel.json": "5771beb08402f96bdd13ceb70230bd25608d5cc9b37ac34cc0120b520ef9b69c",
+      "slide-01.jpg": "e593341b7c5167d53edc6e6229efd2b7b1f7062676f63bb64a67c7068466846a",
+      "slide-02.jpg": "6ccf05dbb8b65e1e4c76e6403d302d672ccb433747d6a2662ecdc115f75c7db9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover and 12 stills of the finished film looked at: three-line title whole in the grid, muzzles inside the frame, bowl text EAT UP belongs to the joke",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "a42a99e954bd5aec991617aede48d722e5aa112af94e8c1fd40c75dc39e44b5d",
+      "reel.json": "7d16709987ac6f256a98f7309c3ff62b5bfdec7b4081f8a0dcd75be587e7d801",
+      "reel.mp4": "b29d05d65e444ce5e91659bf69b1973ca63540df2ba0358732ec1c9409c41e67"
+    },
+    "reel_qa": "Cover and 12 stills of the finished film looked at: three-line title whole in the grid, muzzles inside the frame, bowl text EAT UP belongs to the joke 16.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.2 dB."
   }
 ]

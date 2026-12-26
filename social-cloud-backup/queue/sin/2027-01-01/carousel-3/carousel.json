@@ -1,58 +1,35 @@
 {
-  "title": "January belongs to robots: 5 dates",
+  "title": "This balloon was built to go around the world.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "January belongs to robots: 5 dates\n\nIt is the month when nobody wants to go to work. They did.\n\nThe last date is our favourite: a word from a Czech play, and we still use it for everything with a motor.\n\nWhich January date is missing here?\n\nSources: NASA/JPL; ESA; MIT Press Reader.\n\nPhotos: NASA/JPL, NASA/JHUAPL/SwRI, ESA/NASA/JPL/University of Arizona.\n\n#space #robots #nasa #history #robotics",
+  "caption": "This balloon was built to go around the world.\n\nA NASA super pressure balloon, filmed in Wanaka, New Zealand, in May 2016. It floats about 33 km up and carries instruments instead of passengers.\n\nIn 2025 one like it went round the world in 16 days. In the book, Phileas Fogg needed eighty.\n\nSend this to whoever missed their flight.\n\nSource: NASA.\n\n#space #nasa #balloon #travel #engineering",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA04928/PIA04928~large.jpg#crop=0,0.05,1,0.969",
-    "editorial/sources/2027-01-01/arrokoth-1.jpg#crop=0.2,0,0.7625,1",
-    "https://images-assets.nasa.gov/image/PIA05040/PIA05040~orig.jpg#crop=0.1,0,0.9,1",
-    "https://images-assets.nasa.gov/image/PIA08113/PIA08113~large.jpg#crop=0.4,0,0.9775,1",
-    "https://images-assets.nasa.gov/image/PIA00346/PIA00346~orig.jpg",
-    "https://images.pexels.com/photos/13331292/pexels-photo-13331292.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
-    "https://images-assets.nasa.gov/image/PIA21120/PIA21120~orig.jpg#crop=0.2,0,0.8256,1"
+    "editorial/sources/2027-01-01-balloon/balloon-1.jpg",
+    "editorial/sources/2027-01-01-balloon/balloon-2.jpg",
+    "editorial/sources/2027-01-01-balloon/balloon-3.jpg",
+    "editorial/sources/2027-01-01-balloon/balloon-4.jpg",
+    "editorial/sources/2027-01-01-balloon/balloon-5.jpg"
   ],
-  "photo_credits": "NASA/JPL, NASA/JHUAPL/SwRI, ESA/NASA/JPL/University of Arizona (NASA media); Pexels (Pexels licence)",
+  "photo_credits": "NASA Goddard Space Flight Center, launch of a super pressure balloon from Wanaka, New Zealand, 17 May 2016 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 3,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "Arrokoth, 1 January 2019.",
-      "New Horizons passes the farthest world ever visited."
-    ],
-    [
-      "Spirit, 4 January 2004.",
-      "It lands on Mars for 90 days. It works for six years."
-    ],
-    [
-      "Titan, 14 January 2005.",
-      "The farthest landing ever. Huygens saw this on the way down."
-    ],
-    [
-      "Uranus, 24 January 1986.",
-      "Voyager 2 flies past. Nobody has been back."
-    ],
-    [
-      "“Robot”, 25 January 1921.",
-      "A play opens in Prague. The word never leaves."
-    ]
+    "No engine. No pilot.",
+    "Up there, a stadium would fit inside.",
+    "One like it went round in 16 days."
   ],
-  "gives": "Knows five January dates that changed what robots can do, from Prague in 1921 to the edge of the solar system.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how big a balloon gets at the top of the sky, what it carries, and how long one took to go round the Earth",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "NASA/JPL",
-    "ESA",
-    "MIT Press Reader"
+    "NASA"
   ]
 }

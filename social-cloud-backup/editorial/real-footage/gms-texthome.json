@@ -1,0 +1,248 @@
+{
+ "brand": "gms",
+ "title": "“Text me when you're home.” It means I love you.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Text me|when you're home.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "Text me when you're home.",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "It means: I love you.",
+   "pause": 0.25,
+   "caps": [
+    "It means:",
+    "I love you."
+   ]
+  },
+  {
+   "text": "You're laughing on the bus.",
+   "pause": 0.12,
+   "caps": [
+    "You're laughing|on the bus."
+   ]
+  },
+  {
+   "text": "She should be asleep. She's not.",
+   "pause": 0.25,
+   "caps": [
+    "She should be asleep.",
+    "She's not."
+   ]
+  },
+  {
+   "text": "Eleven forty. Still nothing.",
+   "pause": 0.35,
+   "caps": [
+    "11:40.",
+    "Still nothing."
+   ]
+  },
+  {
+   "text": "Then, one word: home.",
+   "pause": 0.35,
+   "caps": [
+    "Then, one word:",
+    "“Home.”"
+   ]
+  },
+  {
+   "text": "Now she can sleep.",
+   "pause": 0.35,
+   "caps": [
+    "Now she can sleep."
+   ]
+  },
+  {
+   "text": "Send this to whoever waits for your text.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to whoever|waits for your text."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42573.mp4",
+   "from": 0.25,
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.0,
+     0.62,
+     0.45,
+     1.03
+    ],
+    [
+     1.9,
+     0.68,
+     0.45,
+     1.06
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42582.mp4",
+   "from": 1.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.42,
+     1.0
+    ],
+    [
+     1.7,
+     0.62,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42583.mp4",
+   "from": 2.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.75,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.75,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m51385.mp4",
+   "from": 2.4,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.7,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m51385.mp4",
+   "from": 18.0,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51391.mp4",
+   "from": 1.7,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.58,
+     0.45,
+     1.0
+    ],
+    [
+     2.1,
+     0.58,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m51399.mp4",
+   "from": 4.7,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.68,
+     0.55,
+     1.35
+    ],
+    [
+     1.8,
+     0.68,
+     0.55,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m42583.mp4",
+   "from": 7.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.75,
+     0.45,
+     1.02
+    ],
+    [
+     2.6,
+     0.75,
+     0.45,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 82,
+  "gain": 0.35
+ }
+}

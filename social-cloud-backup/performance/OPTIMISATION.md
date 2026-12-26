@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-26 12:03 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-26 12:59 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -12,19 +12,19 @@ Followers: 20 (was 20 on 2026-12-22).
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 1 · When she says she's fine, but she isn't
 - median by kind: Reel 0 (n=27, best 2), carousel 0 (n=32, best 1)
-- median by format: 6* 0 (n=5, best 2), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0), 12* 0 (n=3, best 0), 14* 0 (n=4, best 0), 15* 0 (n=4, best 0)
-- median by layout: footage 0 (n=20, best 2), other 0 (n=13, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), list 0 (n=12, best 0), voicepaper* 0 (n=6, best 0)
+- median by format: 6* 0 (n=5, best 2), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0), 12* 0 (n=3, best 0), 14* 0 (n=4, best 0), 15* 0 (n=5, best 0)
+- median by layout: footage 0 (n=20, best 2), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), list 0 (n=13, best 0), voicepaper* 0 (n=6, best 0)
 - median by hour: 08* 0 (n=5, best 2), 17* 0 (n=5, best 1), 09* 0 (n=6, best 0), 10* 0 (n=6, best 0), 11* 0 (n=4, best 0), 12* 0 (n=4, best 0)
 
 **threads** (likes, comments, shares): 21 posts, 0 in all, median 0, 21 at zero.
 
-**youtube** (views): 39 posts, 67 in all, median 0, 25 at zero.
+**youtube** (views): 38 posts, 67 in all, median 0, 24 at zero.
 - best: 11 · How to write a Christmas card she'll keep
 - best: 10 · 3 questions to ask a friend before the year ends
 - best: 9 · Five texts for the friend who's quiet this December
-- median by kind: carousel 0 (n=23, best 11), Reel 0 (n=16, best 6)
+- median by kind: carousel 0 (n=22, best 11), Reel 0 (n=16, best 6)
 - median by format: 3* 5 (n=1, best 5), 7* 5 (n=1, best 5), 6* 3 (n=4, best 6), 15* 1.5 (n=2, best 3), 1* 0 (n=1, best 0), 14* 0 (n=3, best 0)
-- median by layout: bold* 5 (n=3, best 5), voicestory3d* 1 (n=1, best 1), other 0 (n=13, best 11), list* 0 (n=7, best 6), voicepaper* 0 (n=6, best 6), footage* 0 (n=9, best 3)
+- median by layout: bold* 5 (n=3, best 5), voicestory3d* 1 (n=1, best 1), other 0 (n=12, best 11), list* 0 (n=7, best 6), voicepaper* 0 (n=6, best 6), footage* 0 (n=9, best 3)
 - median by hour: 15* 5.5 (n=2, best 11), 13* 3 (n=6, best 9), 16* 3 (n=1, best 3), 10* 0.5 (n=6, best 6), 08* 0 (n=5, best 10), 12* 0 (n=4, best 5)
 
 ## sp
@@ -44,11 +44,11 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 Followers: 13 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 34 posts, 8 in all, median 0, 31 at zero.
+**instagram** (likes, comments, shares): 35 posts, 8 in all, median 0, 32 at zero.
 - best: 6 · This snake was built to look for alien life. (format 7)
 - best: 1 · WABOT-1, the 1973 humanoid that walked and talked
 - best: 1 · This robot touched an asteroid. It almost sank. (format 7)
-- median by kind: Reel 0 (n=11, best 6), carousel 0 (n=23, best 1)
-- median by format: 7* 0 (n=7, best 6), 10* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0), 14* 0 (n=2, best 0), 4* 0 (n=1, best 0)
-- median by layout: footage* 0 (n=6, best 6), other* 0 (n=6, best 1), native* 0 (n=4, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 10* 1 (n=1, best 1), 18* 0.5 (n=4, best 6), 09* 0 (n=2, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0), 13* 0 (n=4, best 0)
+- median by kind: Reel 0 (n=12, best 6), carousel 0 (n=23, best 1)
+- median by format: 7* 0 (n=7, best 6), 10* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=8, best 0), 14* 0 (n=2, best 0), 4* 0 (n=1, best 0)
+- median by layout: footage* 0 (n=7, best 6), other* 0 (n=6, best 1), native* 0 (n=4, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 10* 1 (n=1, best 1), 18* 0.5 (n=4, best 6), 09* 0 (n=2, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0), 13* 0 (n=5, best 0)
