@@ -93,6 +93,9 @@ class GmsPhotoItemChecks(unittest.TestCase):
         G.QUEUE.write_text(json.dumps(near))
         s = self.spec(date=day, slot=4, layout='film', points=[], cards=['a'], cta_card='a', cta_title='Tag her.', voice='en-US-AvaMultilingualNeural', footage=['clip'])
         (G.ROOT / 's.json').write_text(json.dumps(s))
+        with self.assertRaises(SystemExit):
+            G.queue_reel(G.ROOT / 's.json', made, 'The list that leaves is not named: nothing happens.')
+        (G.ROOT / 's.json').write_text(json.dumps(dict(s, instead_of='Post 4')))
 
         def drawn(spec, short=True):
             comp.mkdir(parents=True, exist_ok=True)

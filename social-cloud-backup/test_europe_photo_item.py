@@ -196,16 +196,40 @@ class Reels(unittest.TestCase):
                 self.assertEqual([x['id'] for x in items], ['sp-2099-01-10-3', 'sp-2099-01-10-4'])
                 self.assertEqual((items[0]['title'], items[0]['publish_order'], len(items[0]['reel_sha256'])), (GOOD['title'], 2, 3))
                 self.assertEqual(items[1], old[1])
-                # Owner, 26 December 2026: videos only. A Reel takes the place of a queued carousel.
-                (root / 'queue/sp/2099-01-10/carousel-4').mkdir()
-                for n in ('carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))):
-                    (root / 'queue/sp/2099-01-10/carousel-4' / n).write_text('x')
-                E.queue_reel(dict(spec, slot=4), made, 'Contact sheet looked at, every shot and every line of text.')
-                items = json.loads((root / 'queue.json').read_text())
-                self.assertEqual([(x['id'], x.get('kind'), x['reel_dir']) for x in items], [('sp-2099-01-10-3', 'reel', 'reel-3'), ('sp-2099-01-10-4', 'reel', 'reel-4')])
+                with self.assertRaises(AssertionError):
+                    E.queue_reel(dict(spec, slot=4), made, 'the list that leaves is not named')
                 (root / 'state.json').write_text(json.dumps({'sp-2099-01-10-3:ig': 'success'}))
                 with self.assertRaises(AssertionError):
                     E.queue_reel(spec, made, 'already out')
+
+    def test_a_reel_takes_the_slot_of_a_queued_list_by_its_name(self):
+        # Owner, 26 December 2026: replicate the videos people watch, not the lists that stay at 0.
+        import media_checks as M
+        spec = dict(copy.deepcopy(GOOD), voice='recording')
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            comp, made = root / 'queue/sp/2099-01-10/carousel-3', root / 'made'
+            comp.mkdir(parents=True), made.mkdir()
+            for n in ('carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))):
+                (comp / n).write_text('x')
+            (made / 'reel.mp4').write_text('video')
+            Image.new('RGB', (1080, 1920)).save(made / 'cover.jpg')
+            lists = [dict(id=f'sp-2099-01-10-{n}', brand='sp', date='2099-01-10', slot=n, title=t, publish_order=n) for n, t in ((3, '5 trucos'), (4, '5 señales'))]
+            path = root / 'queue.json'
+            path.write_text(json.dumps(lists))
+            with patch.object(E, 'ROOT', root), patch.object(M, 'check_video', return_value=dict(seconds=12.0, mean_db=-17.0, peak_db=-3.0)):
+                for wrong in (spec, dict(spec, instead_of='5 señales')):
+                    with self.assertRaises(AssertionError):
+                        E.queue_reel(wrong, made, 'the list that leaves is named, or nothing happens')
+                E.queue_reel(dict(spec, instead_of='5 trucos'), made, 'Contact sheet looked at, every shot and every line of text.')
+                items = json.loads(path.read_text())
+                self.assertEqual([(x['id'], x.get('kind')) for x in items], [('sp-2099-01-10-3', 'reel'), ('sp-2099-01-10-4', None)])
+                self.assertEqual((items[0]['title'], 'publish_order' in items[0], '5 trucos' in items[0]['qa']), (GOOD['title'], False, True))
+                (root / 'queue/sp/2099-01-10/carousel-4').mkdir()
+                for n in ('carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))):
+                    (root / 'queue/sp/2099-01-10/carousel-4' / n).write_text('x')
+                E.queue_reel(dict(spec, slot=4, instead_of='5 señales'), made, 'Videos only: the last list of a day leaves like the others.')
+                self.assertEqual([x.get('kind') for x in json.loads(path.read_text())], ['reel', 'reel'])
 
 
 class NativeLook(unittest.TestCase):

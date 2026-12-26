@@ -53,6 +53,20 @@ class ClipReel(unittest.TestCase):
             frame = C.path_frame(levels, img.size, dict(path=path), t)
             self.assertEqual((frame.size, frame.getpixel((0, 0)), frame.getpixel((C.W - 1, C.H - 1))), ((C.W, C.H), (180, 90, 40), (180, 90, 40)))
 
+    def test_the_title_stays_inside_the_profile_grid(self):
+        # The owner's screenshots of 26 December: titles at the top of the cover were cut in the grid.
+        hook = dict(text='“I only had a salad.”|Every group has one.', size=96)
+        self.assertIsNone(C.grid_cut(dict(hook, y=0.3), 'sp'))
+        for y in (0.04, 0.1, 0.8):
+            low, high = map(float, C.grid_cut(dict(hook, y=y), 'sp').split(' to '))
+            self.assertTrue(0.12 < low < 0.16 < 0.6 < high < 0.85, (y, low, high))
+            self.assertIsNone(C.grid_cut(dict(hook, y=low), 'sp'))
+            self.assertIsNone(C.grid_cut(dict(hook, y=high), 'sp'))
+
+    def test_two_grades_can_be_joined(self):
+        self.assertEqual(C.graded({'grade': 'bright+grey'}), f",{C.GRADES['bright']},{C.GRADES['grey']}")
+        self.assertEqual((C.graded({}), C.graded({'grade': None})), ('', ''))
+
     @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
     def test_two_clips_one_above_the_other(self):
         with tempfile.TemporaryDirectory() as t:
@@ -104,7 +118,7 @@ class ClipReel(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t, patch.object(C, 'ask_voice', say), \
                 patch.object(C, 'spoken', side_effect=lambda *a: seen.append(a[4]) or []):
             Image.new('RGB', (900, 1200), (200, 30, 30)).save(f'{t}/p.jpg')
-            spec = {'brand': 'sp', 'title': 'x', 'voice': 'narrator', 'rate': '+4%', 'hook': {'text': 'Pizza?', 'to': 0.5}, 'shots': [{'at': 0, 'photo': f'{t}/p.jpg'}],
+            spec = {'brand': 'sp', 'title': 'x', 'voice': 'narrator', 'rate': '+4%', 'hook': {'text': 'Pizza?', 'to': 0.5, 'y': 0.2}, 'shots': [{'at': 0, 'photo': f'{t}/p.jpg'}],
                     'say': [{'text': 'Pizza?'}, {'text': 'Had it yesterday.', 'voice': 'friend', 'rate': '+9%', 'style': 'accent'}]}
             Path(t, 's.json').write_text(json.dumps(spec))
             C.main(f'{t}/s.json', f'{t}/out', sheet=True)
@@ -118,7 +132,7 @@ class ClipReel(unittest.TestCase):
             t = Path(t)
             Image.new('RGB', (900, 1200), (200, 120, 60)).save(t / 'a.jpg')
             subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc=s=640x360:r=30:d=1', '-f', 'lavfi', '-i', 'sine=440:d=1', '-shortest', str(t / 'c.mp4')], check=True)
-            spec = dict(brand='sin', title='A title', seconds=0.8, hook=dict(text='A title', to=0.4),
+            spec = dict(brand='sin', title='A title', seconds=0.8, hook=dict(text='A title', to=0.4, y=0.2),
                         shots=[dict(at=0, clip=str(t / 'c.mp4'), **{'from': 0}, crop=[100, 0, 200, 360]), dict(at=0.4, photo=str(t / 'a.jpg'), move='in')],
                         sound=[dict(clip=str(t / 'c.mp4'), **{'from': 0}, to=0.8, at=0)])
             (t / 's.json').write_text(json.dumps(spec))

@@ -1,5 +1,9 @@
 # sp: editorial performance journal
 
+## VIEWS, owner screenshots, 26 December 2026 11:10 (read this before ranking)
+
+Views are the score, not likes: `../../performance/VIEWS.md` has every number. On all three accounts every Reel of real footage got 57 to 1,550 views and every carousel 0 to 15. Replicate the winning Reels as Reels (same hook shape, same kind of footage), replace queued lists with them, nearest day first (SOCIAL_MARKET_RULES.md, block of 26 December).
+
 ## OTTIMIZZAZIONE sp 2026-12-26 07:00 UTC (Reel con voce)
 
 Numbers: `performance/sp.json`, 26 December 03:51 UTC, and `performance/OPTIMISATION.md`, 05:55 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: seven of the eight items of 25 December confirmed on Instagram; slot 1 marked not published by the automatic check and not resent.

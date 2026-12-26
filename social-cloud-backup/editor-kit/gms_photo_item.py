@@ -444,6 +444,8 @@ def queue_reel(spec_path, source, qa):
     p = problems(spec, folder_must_be_free=old is None, companion=True)
     if old and published(me):
         p.append(f'{me} has a publishing receipt in state.json: a published post is not changed')
+    if old and old.get('kind') != 'reel' and spec.get('instead_of') != old['title']:
+        p.append(f'{me} is a queued list: to take its place write "instead_of": "{old["title"]}"')
     if spec.get('layout') != 'film':
         p.append('the companion of a Reel uses layout film')
     if not spec.get('voice') or not spec.get('footage'):
