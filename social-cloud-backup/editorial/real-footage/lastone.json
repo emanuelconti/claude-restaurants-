@@ -1,0 +1,266 @@
+{
+ "brand": "sp",
+ "title": "“Last one!” It was not the last one.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Last one!”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 124
+ },
+ "say": [
+  {
+   "text": "Last one!",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "It was not the last one.",
+   "pause": 0.25,
+   "caps": [
+    "It was not|the last one."
+   ]
+  },
+  {
+   "text": "And five more!",
+   "pause": 0.2,
+   "caps": [
+    "“And 5 more!”"
+   ]
+  },
+  {
+   "text": "Five? In what language?",
+   "pause": 0.25,
+   "caps": [
+    "5? In what language?"
+   ]
+  },
+  {
+   "text": "Now smile!",
+   "pause": 0.15,
+   "caps": [
+    "“Now smile!”"
+   ]
+  },
+  {
+   "text": "Nobody smiled.",
+   "pause": 0.3,
+   "caps": [
+    "Nobody smiled."
+   ]
+  },
+  {
+   "text": "Tomorrow: stairs. Sideways.",
+   "pause": 0.3,
+   "caps": [
+    "Tomorrow: stairs.",
+    "Sideways."
+   ]
+  },
+  {
+   "text": "And on Thursday, you're back.",
+   "pause": 0.3,
+   "caps": [
+    "And on Thursday,|you're back."
+   ]
+  },
+  {
+   "text": "Send this to whoever can't count.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to whoever|can't count."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52109.mp4",
+   "from": 3.9,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.44,
+     0.42,
+     1.0
+    ],
+    [
+     1.3,
+     0.44,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m52105.mp4",
+   "from": 2.6,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.58,
+     0.42,
+     1.0
+    ],
+    [
+     1.7,
+     0.58,
+     0.42,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m52099.mp4",
+   "from": 8.2,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.59,
+     0.36,
+     1.15
+    ],
+    [
+     1.2,
+     0.59,
+     0.36,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m52107.mp4",
+   "from": 3.2,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.56,
+     0.38,
+     1.2
+    ],
+    [
+     1.8,
+     0.56,
+     0.38,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m52083.mp4",
+   "from": 1.0,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.52,
+     0.42,
+     1.1
+    ],
+    [
+     1.1,
+     0.52,
+     0.42,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m52083.mp4",
+   "from": 5.6,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.52,
+     0.36,
+     1.5
+    ],
+    [
+     1.4,
+     0.52,
+     0.36,
+     1.62
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m52110.mp4",
+   "from": 4.0,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.57,
+     0.6,
+     1.35
+    ],
+    [
+     2.6,
+     0.57,
+     0.6,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m52087.mp4",
+   "from": 2.6,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m52116.mp4",
+   "from": 0.6,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.54,
+     0.45,
+     1.1
+    ],
+    [
+     2.5,
+     0.54,
+     0.45,
+     1.16
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 94,
+  "gain": 0.36
+ }
+}

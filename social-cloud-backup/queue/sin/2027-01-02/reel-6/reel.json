@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "This basket was built to leave work fast.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.2,
+  "caption": "This basket was built to leave work fast.\n\nThe escape baskets at launch pad 39B in Florida, beside the rocket that goes to the Moon. Four of them, up to five people each.\n\nSomething wrong? Jump in, slide down about 400 metres of wire, brake with magnets like a roller coaster. An armoured truck waits at the bottom.\n\nBest way home ever?\n\nSource: NASA.\n\n#space #nasa #artemis #work #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: KSC-20240220-MH-FMX01_0001-Emergency_Egress_Basket_Installation-M1746 (seconds 31 to 34, 53 to 57)",
+    "NASA: KSC-20240712-VP-MWC01-001-ARTEMIS-360-BASKET-REFRAME-M7145 (seconds 0 to 4, 7 to 10, 11 to 14, 17 to 19, 36 to 40)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, emergency egress baskets at launch pad 39B, Kennedy Space Center, 20 February and 12 July 2024",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+ "brand": "sin",
+ "title": "This basket was built to leave work fast.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This basket|was built|to leave work fast.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 106
+ },
+ "say": [
+  {
+   "text": "This basket was built to leave work fast.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "It hangs next to a Moon rocket. A hundred metres up.",
+   "pause": 0.2,
+   "caps": [
+    "It hangs next to|a Moon rocket.",
+    "100 metres up."
+   ]
+  },
+  {
+   "text": "Something wrong? Five people jump in.",
+   "pause": 0.25,
+   "caps": [
+    "Something wrong?",
+    "5 people jump in."
+   ]
+  },
+  {
+   "text": "Four hundred metres of wire.",
+   "pause": 0.2,
+   "caps": [
+    "400 metres of wire."
+   ]
+  },
+  {
+   "text": "Roller coaster brakes.",
+   "pause": 0.25,
+   "caps": [
+    "Roller coaster brakes."
+   ]
+  },
+  {
+   "text": "No goodbye email.",
+   "pause": 0.35,
+   "caps": [
+    "No goodbye email."
+   ]
+  },
+  {
+   "text": "Send this to whoever leaves at five sharp.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to whoever|leaves at 5 sharp."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "egC.mp4",
+   "from": 24.1,
+   "path": [
+    [
+     0,
+     0.61,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.61,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "egD.mp4",
+   "from": 1.5,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:2+1.65",
+   "clip": "egD.mp4",
+   "from": 0.5,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.55,
+     0.5,
+     1.08
+    ]
+   ],
+   "speed": 0.6
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "egD.mp4",
+   "from": 7.0,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "egD.mp4",
+   "from": 11.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "speed": 1.5
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "egD.mp4",
+   "from": 17.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "egC.mp4",
+   "from": 46.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "speed": 2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "egD.mp4",
+   "from": 36.6,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 98,
+  "gain": 0.36
+ }
+}

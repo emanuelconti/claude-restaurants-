@@ -1,59 +1,35 @@
 {
-  "title": "5 robot tricks from your kitchen drawer",
+  "title": "This basket was built to leave work fast.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 robot tricks from your kitchen drawer\n\nUniversity labs built the second one: a balloon of ground coffee that picks up almost any shape.\n\nThe marshmallows are the astronauts. The lemons are the battery, so don't eat them afterwards.\n\nWhat else is in your drawer?\n\nSources: NASA/JPL; University of Chicago; Science Buddies; Panasonic.\n\n#robotics #stem #kids #makers #diy",
+  "caption": "This basket was built to leave work fast.\n\nThe escape baskets at launch pad 39B in Florida, beside the rocket that goes to the Moon. Four of them, up to five people each.\n\nSomething wrong? Jump in, slide down about 400 metres of wire, brake with magnets like a roller coaster. An armoured truck waits at the bottom.\n\nBest way home ever?\n\nSource: NASA.\n\n#space #nasa #artemis #work #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/37067674/pexels-photo-37067674.jpeg?auto=compress&w=1600#crop=0.13,0,0.663,1",
-    "https://images.pexels.com/photos/15049105/pexels-photo-15049105.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
-    "https://images.pexels.com/photos/2847764/pexels-photo-2847764.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/7965992/pexels-photo-7965992.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/7054722/pexels-photo-7054722.jpeg?auto=compress&w=1600#crop=0.3,0,0.75,1",
-    "https://images.pexels.com/photos/5794871/pexels-photo-5794871.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
-    "https://images.pexels.com/photos/7869087/pexels-photo-7869087.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1"
+    "editorial/sources/2027-01-02-basket/basket-1.jpg",
+    "editorial/sources/2027-01-02-basket/basket-2.jpg",
+    "editorial/sources/2027-01-02-basket/basket-3.jpg",
+    "editorial/sources/2027-01-02-basket/basket-4.jpg",
+    "editorial/sources/2027-01-02-basket/basket-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, emergency egress baskets at launch pad 39B, Kennedy Space Center, 20 February and 12 July 2024 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 6,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Straws and string: a hand.",
-      "Pull the string and a finger bends."
-    ],
-    [
-      "Coffee and a balloon: a gripper.",
-      "Suck the air out and it goes hard."
-    ],
-    [
-      "Lemons: a battery.",
-      "Four or five, copper and zinc: a small LED lights up."
-    ],
-    [
-      "Rubber bands: a rover.",
-      "Add cardboard. NASA's plans are free."
-    ],
-    [
-      "Marshmallows and a cup: a lander.",
-      "Two astronauts, one drop. Nobody may fall out."
-    ]
+    "It hangs 100 metres up, next to a Moon rocket.",
+    "400 metres of wire. Roller coaster brakes.",
+    "Five people. No goodbye email."
   ],
-  "gives": "Can build five working robot parts this weekend with things that are already in the kitchen.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how the crew and the pad team get away from a Moon rocket in a hurry",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "NASA/JPL",
-    "University of Chicago",
-    "Science Buddies",
-    "Panasonic"
+    "NASA"
   ]
 }

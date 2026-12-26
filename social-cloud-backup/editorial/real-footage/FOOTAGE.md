@@ -378,3 +378,23 @@ Cocktail bar: 43964 (a flame bursts at 0.8), 43972, 43973, 43974, 43978, 43979 (
 - a woman in bed, morning, bright: 42896, a clock at 7:00 in 42897, exercises at home 42898, 42899;
 - 1544 (vertical, a woman with a white cat), 4812 (a bulldog asleep), 4814 (a woman and a dog at sunset).
 **Restricted (no 1080 file):** 5620, 28980, 46570, and 222 of 268 numbers tried between 9210 and 39699: that range is nearly all closed.
+
+## 26 December, 15:20 UTC: ten more Reels (row 115)
+**NASA films used by Sowld on 2 January** (not before 22 January). Clean seconds of the 1080p file:
+| NASA id | Clean, and what to avoid |
+|---|---|
+| PD003-Test-Case-13B-4693-SE-12-05-2019 | the golden tank that tears: 3 to 29, the tear at 26.95 |
+| ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20 | the water tank bursting: 2 to 11 |
+| MSFC_2020_XP_SLS_V_0130_PD002-Test-Case-TTF-4697 LOX Tank Test-to-Failure color-1_06242020_timelapse | the same, green and in steam: 9 to 28 |
+| JPL-20210222-M2020f-0001-Perseverance Rover's Descent and Touchdown on Mars | the flying crane seen by the rover, the rover seen by the crane: 170 to 185. The film is two pictures side by side with captions: crop on one of them |
+| KSC-20190702-MH-NAS01-0001-Ascent_Abort-2_Test_Launch_ISO_B-Roll-3218294 | the rocket that escapes a rocket: 188 to 204, 869 to 871, 1103 to 1106, 1427 to 1430, 1441 to 1443, 1460 to 1471 |
+| KSC-20240220-MH-FMX01_0001-Emergency_Egress_Basket_Installation-M1746 | the escape basket close up: 31 to 34, 53 to 57; the first second of 31 is empty sky |
+| KSC-20240712-VP-MWC01-001-ARTEMIS-360-BASKET-REFRAME-M7145 | the ride down the wire: 0 to 20, 36 to 40 |
+
+**Looked at on 26 December, not usable for a Reel:** KSC-20250108-VP-CDC01-001-CLPS-EDS-TOTH-M10574 (the dust shield: an interview, eight good seconds in all); KSC-20191004-MH-JBS01_0001-Simultaneous_Arm_Swing_Test-3229666 (too far away); the four "Core-Seperation_SAW" films of Artemis II (the Earth, almost still).
+
+**Mixkit used by Good Message Studio on 30 and 31 December** (free by the 1080p test, not before 20 January): 52183, 52187, 52188, 52191, 52193, 52194, 52196, 52197 (three women at podcast microphones); 1538 (a white cat with blue eyes, straight in the camera), 1544 (a woman with a white cat);
+42672, 42675, 42681, 42690, 42691 (friends with popcorn and a video game; 42690 shows the television from 0.9 to 5.3), 51406 (awake in bed with a phone), 4151 (fireworks), 4812 (a bulldog asleep), 42896, 42897 (she sleeps; an alarm clock at 7:00), 51389 (eyes closing on the sofa).
+**Mixkit used by SocialPerks on 31 December and 1 January** (not before 20 January): 39671, 39672, 39673, 39677, 39680, 39681 (a make-up session, red hair); 52141, 52142, 52144, 52148, 52150, 52160, 52163, 52164, 52170 (a facial with yellow balls and a light mask); 52083, 52087, 52099, 52105, 52107, 52109, 52110, 52116 (gym, weights and rope).
+**Avoid:** 52103 (a brand printed on the ball), 52085 and 52114 from second 11 (a brand), 51387 (her eyes are open, she is not asleep), 51398 (half open).
+**Free and still unused:** gym 52100, 52101, 52104, 52106, 52108, 52113, 52117, 52118; by night at the window or in bed 51386, 51388, 51391, 51393, 51397, 51399, 51401 to 51405; animals 1545 (a cat's eye), 1547 (two cats at one bowl, a printed bowl), 1549 (a dog on a log), 1552 (a collie, straight in the camera).

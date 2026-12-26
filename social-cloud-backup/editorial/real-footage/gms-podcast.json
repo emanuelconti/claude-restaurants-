@@ -1,0 +1,259 @@
+{
+ "brand": "gms",
+ "title": "“I don't want to talk about it.” Episode one.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+13%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I don't want|to talk about it.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "I don't want to talk about it.",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Episode one: what he said.",
+   "pause": 0.2,
+   "caps": [
+    "Episode 1:|what he said."
+   ]
+  },
+  {
+   "text": "Episode two: what he meant.",
+   "pause": 0.2,
+   "caps": [
+    "Episode 2:|what he meant."
+   ]
+  },
+  {
+   "text": "Episode three: his horoscope.",
+   "pause": 0.25,
+   "caps": [
+    "Episode 3:|his horoscope."
+   ]
+  },
+  {
+   "text": "Special guest: his sister.",
+   "pause": 0.3,
+   "caps": [
+    "Special guest:|his sister."
+   ]
+  },
+  {
+   "text": "Anyway! Enough about me.",
+   "pause": 0.3,
+   "caps": [
+    "“Anyway!",
+    "Enough about me.”"
+   ]
+  },
+  {
+   "text": "It was not enough.",
+   "pause": 0.35,
+   "caps": [
+    "It was not enough."
+   ]
+  },
+  {
+   "text": "Send this to the host.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to the host."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52197.mp4",
+   "from": 0.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.57,
+     0.42,
+     1.0
+    ],
+    [
+     1.9,
+     0.57,
+     0.42,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m52191.mp4",
+   "from": 3.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.54,
+     0.42,
+     1.25
+    ],
+    [
+     1.8,
+     0.54,
+     0.42,
+     1.32
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m52193.mp4",
+   "from": 2.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.57,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.57,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m52187.mp4",
+   "from": 2.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.42,
+     1.05
+    ],
+    [
+     2.0,
+     0.56,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m52183.mp4",
+   "from": 1.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.63,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.7,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m52188.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.42,
+     1.0
+    ],
+    [
+     0.9,
+     0.6,
+     0.42,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:6+0.85",
+   "clip": "m52194.mp4",
+   "from": 4.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.1
+    ],
+    [
+     1.4,
+     0.5,
+     0.42,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m52197.mp4",
+   "from": 8.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.53,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.53,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m52196.mp4",
+   "from": 13.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.54,
+     0.4,
+     1.0
+    ],
+    [
+     2.6,
+     0.54,
+     0.4,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 89,
+  "gain": 0.36
+ }
+}

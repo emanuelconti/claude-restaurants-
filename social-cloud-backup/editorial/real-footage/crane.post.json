@@ -1,0 +1,43 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "title": "This crane was built to fly on Mars.",
+ "points": [
+  "Its only job:|put down a car.",
+  "On ropes.|Above another planet.",
+  "It cuts the ropes,|then crashes. On purpose."
+ ],
+ "gives": "how NASA put a car-size rover on Mars with a flying crane, filmed from above and from below",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Who helped you move?",
+  "line": "Send this to them."
+ },
+ "body": "Perseverance lands on Mars, 18 February 2021. About 20 metres up, a flying crane lowers the rover on cables.\n\nWheels touch. The cables are cut. The crane flies off and crashes far away, so it never falls on the rover.\n\nCameras on board filmed both sides. No animation.",
+ "tags": "#space #nasa #mars #perseverance #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02-crane/crane-1.jpg",
+  "editorial/sources/2027-01-02-crane/crane-2.jpg",
+  "editorial/sources/2027-01-02-crane/crane-3.jpg",
+  "editorial/sources/2027-01-02-crane/crane-4.jpg",
+  "editorial/sources/2027-01-02-crane/crane-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, descent and touchdown of the Perseverance rover on Mars, 18 February 2021",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars (seconds 170 to 185)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 weather reports from other worlds"
+}

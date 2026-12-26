@@ -1,0 +1,45 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "title": "This rocket tank was built to be broken.",
+ "points": [
+  "They squeezed it|for 5 hours.",
+  "It held more than twice|what a launch does.",
+  "Then it broke.|On purpose."
+ ],
+ "gives": "why NASA breaks a rocket part on purpose, and what it looks like when it finally gives up",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Who sits on their suitcase?",
+  "line": "Send this to them."
+ },
+ "body": "NASA's Marshall Space Flight Center, December 2019. A copy of the Moon rocket's hydrogen tank, pushed and pulled until it split.\n\nIt took more than 260% of the expected flight loads, over five hours. In June 2020 they did it again with the oxygen tank, full of water.\n\nBreak the copy, trust the real one.",
+ "tags": "#space #nasa #rocket #artemis #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02-tank/tank-1.jpg",
+  "editorial/sources/2027-01-02-tank/tank-2.jpg",
+  "editorial/sources/2027-01-02-tank/tank-3.jpg",
+  "editorial/sources/2027-01-02-tank/tank-4.jpg",
+  "editorial/sources/2027-01-02-tank/tank-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Marshall Space Flight Center, tests to failure of the SLS hydrogen tank (5 December 2019) and oxygen tank (24 June 2020)",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: PD003-Test-Case-13B-4693-SE-12-05-2019 (seconds 3 to 5, 10 to 12, 26 to 29)",
+  "NASA: ORIGINAL _PD002-Test-Case-TTF-4697-Ground-FillDrain-06-24-20 (seconds 2 to 11)",
+  "NASA: MSFC_2020_XP_SLS_V_0130_PD002-Test-Case-TTF-4697 LOX Tank Test-to-Failure color-1_06242020_timelapse (seconds 9 to 28)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "Spy on a space robot: 5 free pages"
+}

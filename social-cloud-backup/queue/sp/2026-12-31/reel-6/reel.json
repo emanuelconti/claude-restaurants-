@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "title": "“Something natural.” Two hours later.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.0,
+  "caption": "“Something natural.” Two hours later.\n\nIt takes two hours and one very still face to look like you did nothing.\n\nTo every make-up artist who hears “something natural” and knows exactly what it means: thank you.\n\nWho always says “I just woke up”? Tag them.\n\n#makeup #makeupartist #beauty #friends #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 6,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 39671, 39672, 39673, 39677, 39680, 39681"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 39671, 39672, 39673, 39677, 39680, 39681",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

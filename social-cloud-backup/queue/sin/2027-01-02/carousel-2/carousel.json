@@ -1,57 +1,35 @@
 {
-  "title": "Spy on a space robot: 5 free pages",
+  "title": "This rocket tank was built to be broken.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "Spy on a space robot: 5 free pages\n\nNo app, no account, no money. Type these names into any search engine:\n\nMars 2020 raw images. Perseverance location map. DSN Now. Where are Voyager 1 and 2 now. NASA's Eyes.\n\nTell us what you saw.\n\nSources: NASA; NASA/JPL.\n\n#space #nasa #mars #voyager #robots",
+  "caption": "This rocket tank was built to be broken.\n\nNASA's Marshall Space Flight Center, December 2019. A copy of the Moon rocket's hydrogen tank, pushed and pulled until it split.\n\nIt took more than 260% of the expected flight loads, over five hours. In June 2020 they did it again with the oxygen tank, full of water.\n\nBreak the copy, trust the real one.\n\nSource: NASA.\n\n#space #nasa #rocket #artemis #engineering",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA25136/PIA25136~large.jpg#crop=0.2,0,0.8,1",
-    "https://images-assets.nasa.gov/image/PIA26479/PIA26479~large.jpg#crop=0.4,0,1,1",
-    "https://images-assets.nasa.gov/image/PIA26402/PIA26402~large.jpg#crop=0.1,0,0.843,1",
-    "https://images-assets.nasa.gov/image/PIA24163/PIA24163~large.jpg#crop=0.2,0,0.8,1",
-    "https://images-assets.nasa.gov/image/PIA14111/PIA14111~orig.jpg#crop=0.2,0,0.8,1",
-    "https://images-assets.nasa.gov/image/PIA10969/PIA10969~orig.jpg#crop=0.05,0,0.85,1",
-    "https://images-assets.nasa.gov/image/PIA25137/PIA25137~large.jpg#crop=0.2,0,0.8,1"
+    "editorial/sources/2027-01-02-tank/tank-1.jpg",
+    "editorial/sources/2027-01-02-tank/tank-2.jpg",
+    "editorial/sources/2027-01-02-tank/tank-3.jpg",
+    "editorial/sources/2027-01-02-tank/tank-4.jpg",
+    "editorial/sources/2027-01-02-tank/tank-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "photo_credits": "NASA Marshall Space Flight Center, tests to failure of the SLS hydrogen tank (5 December 2019) and oxygen tank (24 June 2020) (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 2,
-  "format": 15,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "Perseverance's newest photos.",
-      "Straight from Mars. You can vote for the best one."
-    ],
-    [
-      "The rover's map.",
-      "Every dot is where a drive ended."
-    ],
-    [
-      "DSN Now.",
-      "Who is talking to Earth right now."
-    ],
-    [
-      "The Voyager counter.",
-      "Both probes, counted live."
-    ],
-    [
-      "NASA's Eyes.",
-      "The whole solar system in 3D."
-    ]
+    "They squeezed it for 5 hours.",
+    "It held more than twice what a launch does.",
+    "Then it broke. On purpose."
   ],
-  "gives": "Can follow working space robots tonight on five free NASA pages, and knows what to type to find them.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "why NASA breaks a rocket part on purpose, and what it looks like when it finally gives up",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "NASA",
-    "NASA/JPL"
+    "NASA"
   ]
 }

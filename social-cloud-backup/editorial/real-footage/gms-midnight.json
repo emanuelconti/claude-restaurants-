@@ -1,0 +1,268 @@
+{
+ "brand": "gms",
+ "title": "“I'll stay up till midnight.” It's 9:40.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+12%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'll stay up|till midnight.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "I'll stay up till midnight.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Nine pm. I'm wide awake!",
+   "pause": 0.2,
+   "caps": [
+    "9 pm:|“I'm wide awake!”"
+   ]
+  },
+  {
+   "text": "Nine twenty. Just resting my eyes.",
+   "pause": 0.25,
+   "caps": [
+    "9:20.",
+    "“Just resting|my eyes.”"
+   ]
+  },
+  {
+   "text": "Nine forty. Gone.",
+   "pause": 0.35,
+   "caps": [
+    "9:40.",
+    "Gone."
+   ]
+  },
+  {
+   "text": "Midnight: fireworks.",
+   "pause": 0.2,
+   "caps": [
+    "Midnight: fireworks."
+   ]
+  },
+  {
+   "text": "Her: nothing.",
+   "pause": 0.35,
+   "y": 0.5,
+   "caps": [
+    "Her: nothing."
+   ]
+  },
+  {
+   "text": "Seven am. Did I miss it?",
+   "pause": 0.3,
+   "caps": [
+    "7 am:|“Did I miss it?”"
+   ]
+  },
+  {
+   "text": "Send this to her. She'll see it tomorrow.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to her.",
+    "She'll see it tomorrow."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m51389.mp4",
+   "from": 6.7,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.74,
+     0.42,
+     1.25
+    ],
+    [
+     1.8,
+     0.74,
+     0.42,
+     1.34
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m51389.mp4",
+   "from": 3.2,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.71,
+     0.42,
+     1.5
+    ],
+    [
+     2.0,
+     0.71,
+     0.42,
+     1.56
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51389.mp4",
+   "from": 11.2,
+   "grade": "night",
+   "path": [
+    [
+     0,
+     0.8,
+     0.45,
+     1.2
+    ],
+    [
+     2.6,
+     0.8,
+     0.45,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m4812.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.43,
+     0.55,
+     1.0
+    ],
+    [
+     2.1,
+     0.43,
+     0.55,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4151.mp4",
+   "from": 0.6,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "grade": "bright",
+   "stack": [
+    {
+     "clip": "m4151.mp4",
+     "from": 2.4,
+     "crop": [
+      352,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "m4812.mp4",
+     "from": 3.0,
+     "crop": [
+      440,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m42897.mp4",
+   "from": 2.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.432,
+     0.55,
+     1.35
+    ],
+    [
+     2.0,
+     0.374,
+     0.55,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m42896.mp4",
+   "from": 1.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.58,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.58,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:8+1.35",
+   "clip": "m42896.mp4",
+   "from": 11.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.38,
+     0.45,
+     1.1
+    ],
+    [
+     2.2,
+     0.38,
+     0.45,
+     1.16
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 90,
+  "gain": 0.36
+ }
+}

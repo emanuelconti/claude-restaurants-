@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This rocket was built to escape a rocket.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.83,
+  "caption": "This rocket was built to escape a rocket.\n\nAscent Abort-2, Florida, 2 July 2019. NASA tested Orion's way out: a small rocket on top that pulls the capsule away from the big one.\n\nIt fired about 9 km up, at around 1,200 km/h. Three minutes, nobody on board, no parachute: only the escape mattered.\n\nIt worked.\n\nSource: NASA.\n\n#space #nasa #orion #rocket #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: KSC-20190702-MH-NAS01-0001-Ascent_Abort-2_Test_Launch_ISO_B-Roll-3218294 (seconds 188 to 191, 201 to 204, 869 to 871, 1103 to 1106, 1427 to 1430, 1441 to 1443, 1460 to 1471)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Ascent Abort-2, flight test of the launch abort system of Orion, Florida, 2 July 2019",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -28361,20 +28361,26 @@
     "brand": "sp",
     "date": "2027-01-01",
     "slot": 7,
-    "title": "Christmas isn't over in Spain: 5 things left",
+    "title": "“Last one!” It was not the last one.",
     "folder": "queue/sp/2027-01-01/carousel-7",
     "sha256": {
-      "carousel.json": "b99e2d3b3f0e565fae557f9f4057e0750f6c979e439652c0114ab123fac6cf3a",
-      "slide-01.jpg": "5cdd1be81de4754544a64afb8b30753a974040750ff4d28ebfacd1a5d0c47ee1",
-      "slide-02.jpg": "3cf53c69ae6fe296410dc8ba233f0f0b779c8a0ecb55433a561b426d2fd65b7b",
-      "slide-03.jpg": "35ba59438622abfe6652e8f757ba2f52af87e811dd39a04d46b3137033955226",
-      "slide-04.jpg": "d349d61c5bd3e9d947f866e6fc85cd1db9688ae136fb6427733b93c497e1007c",
-      "slide-05.jpg": "ac2c1c6372de622634d67655a266482590d1298b95fd952c8bfe6565e4b37a1e",
-      "slide-06.jpg": "4165f1fb003e771a7a76c288683fa174a49d16a8e07bc599bc0f1061b5fcd58c",
-      "slide-07.jpg": "afc0ba78a81e87e4ee68df8d0f39724d7bcb955208a2131f759b7d9273da9c7c"
+      "carousel.json": "afab76b008c4b9d926a8ebf257f3636fe9684711396f051be84b686e5e0ed45a",
+      "slide-01.jpg": "3732cbbc4a996050498356fde45d09b88ccf635851604621ffc55949e0835dee",
+      "slide-02.jpg": "8b320fb4b03d9560f2be27bffed6882bbd15f42e275507eb281daea1758a4774",
+      "slide-03.jpg": "826e4d9afd2406fa8e1985e81eee037b25bc071bf92a2d3e97216214ab3b4a4b",
+      "slide-04.jpg": "73da85eb4feaceacf5f29aa99f670c82cb6dcde7115263d8327d62dafbcd263b",
+      "slide-05.jpg": "b611f6fdb78d00407294a01ed37e5887c3313def97c013a5393e6c8af11a2af7"
     },
-    "qa": "Replaces \"New Year's resolution for your bar.\" (owner, 24 December 2026: posts that give something). Every slide of the seven posts drawn, looked at large and looked at again after each change on 24 December: words off faces, hands and the thing shown; hours, dates and names checked on the official pages the same day.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: gym film with two people training, the ball with a printed brand was left out Takes the slot of the list \"Christmas isn't over in Spain: 5 things left\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "bd8bc1ec280111db10a77d6aae2cf3d23c2eedc13fe611ce3fe7b757f15a6c89",
+      "reel.json": "4435841181ed12fd3df395d1578120360a10934a380a52ba06446d91aa123fba",
+      "cover.jpg": "c308fe0e70466ac1e59537f0859c54454b1cee1902e6e6de32971cb1c070bb7d"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: gym film with two people training, the ball with a printed brand was left out Takes the slot of the list \"Christmas isn't over in Spain: 5 things left\" (owner, 26 December 2026: Reels like the ones people watched). 14.8 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-02-7",
@@ -29203,21 +29209,26 @@
     "brand": "sp",
     "date": "2026-12-31",
     "slot": 6,
-    "title": "6 words you need tonight in Spain",
+    "title": "“Something natural.” Two hours later.",
     "folder": "queue/sp/2026-12-31/carousel-6",
     "sha256": {
-      "carousel.json": "6c13470db7115d059aadf64213bfe7d0caa4667c00f4feefe1fefaa14c3902b6",
-      "slide-01.jpg": "cf075e0862f33cdf9f8f488ce3c7678eb52a60c2e18f683f51a0a6025d1cbaee",
-      "slide-02.jpg": "81fbef370858c8108ad6f40d631383df09a0e2e26998f1a95322b539eb1bb893",
-      "slide-03.jpg": "2e335b344e70701a030ea8dedc2760c7559efea200a11fae212c02588ceb4cc3",
-      "slide-04.jpg": "028504f60054eeaa1faaf0f5e087f7c577afaf320f6d9d07580524eedd29524b",
-      "slide-05.jpg": "a91ee8cb9fd94facecbf720fbdeb9e39e7af9e9272a35b493860b42fbd8b5fc1",
-      "slide-06.jpg": "fe1e3fd545b1e668389ddb986147435663005201052a2dcfcb9adb3878980ea6",
-      "slide-07.jpg": "f57bc1574fe77d81874d52975eb3ba714f00e5aa8f08f0ee45a230bc134a5e09",
-      "slide-08.jpg": "0c685aa728e39e2296655dec79bd34338e22fda06690899ef1de88edf6cc8928"
+      "carousel.json": "2fa7583da96787acbd3591d1e905d9c3c843cceede397da81b70f2d636c90e00",
+      "slide-01.jpg": "65b8395e1f6043a79502c9d733c66b0dbfeb0b718260df5014fbbcf546e31791",
+      "slide-02.jpg": "e377ea5eabc7bc2a692fb7ff36e610ab2ad6abb4d58ba4ec84eed4d2e08ebeaf",
+      "slide-03.jpg": "f6236b6a41042d1291b880860a87ceb90b4f56cf150bcf35cddeee70edc7fc1c",
+      "slide-04.jpg": "8af403b0090162cf8ee0b0ec8be42825bc8794517517ac78bd7b7c13cbad57d0",
+      "slide-05.jpg": "ac73aed33256d9add9f15fd08a74889fa64aad18b2405675cb395d8c21f1b3ce"
     },
-    "qa": "Replaces 'Tu 2026 en un solo bar: ¿cuál?' (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: one model in a make-up session, no brand readable, titles inside the profile grid Takes the slot of the list '6 words you need tonight in Spain' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "b278875f0fc24847d1bb5d01e54e8e0bdf16bfb0ac13f3b1f8850c43707d0c10",
+      "reel.json": "a7ae0894bf1eac3a9e15d4b0cbc1ba59903ad1279e25844ee9967afa7e2aa926",
+      "cover.jpg": "cf4dc54bc0e6010dc0e40197994bdaccc988361e00f3c8d18efb203b93b88856"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: one model in a make-up session, no brand readable, titles inside the profile grid Takes the slot of the list '6 words you need tonight in Spain' (owner, 26 December 2026: Reels like the ones people watched). 14.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
   },
   {
     "id": "sin-2026-12-31-2",
@@ -29944,20 +29955,26 @@
     "brand": "sp",
     "date": "2027-01-01",
     "slot": 6,
-    "title": "5 cosas que hacer con las fotos de anoche",
+    "title": "“I'll just relax.” Your brain: no.",
     "folder": "queue/sp/2027-01-01/carousel-6",
     "sha256": {
-      "carousel.json": "2054c0e0e0e5dfdb9c4170db9fff1fe9de19d2b516c4d58d6b1b9d1647c4b831",
-      "slide-01.jpg": "cbdb841b11061fb90e1dd28c79b893e42d7e9bc8925d4f6971b8dadb0c061388",
-      "slide-02.jpg": "dc44a589bf20486a861e62b3c3ad50cf1a24e65ad7d310323eacc2fb48a6662b",
-      "slide-03.jpg": "e8855c5f490aff1d4a938e4246a2f4e9215b5543aba86269d69a6ac9160f970e",
-      "slide-04.jpg": "798a36f9f667199d71545e03dc50ffd8f5fd859c6c03d163069a6c785550a4e2",
-      "slide-05.jpg": "55a4d5db9b65a11338904801cb481cef8a73405d2711db0c54c3aeacd4eede69",
-      "slide-06.jpg": "b7caa9ad9e780cc561f2411d6564a923fe675f10d6b09645300670eb136916df",
-      "slide-07.jpg": "fa64c1697c4449202a935d789db70c35a7eb9df48d837e3a54e59df1b8a1f843"
+      "carousel.json": "a45020b027d1995d467e01f45ea20704446facba82acfb59887f515c0e0af5d0",
+      "slide-01.jpg": "aaf72d5987cdf5ca24aa772980d04e313ebb9ce050501cd6b70c4df338291c2f",
+      "slide-02.jpg": "a2f70b1c414eb8bc8c76061271bb5894d833a4d65a26da612a7199dc94890a02",
+      "slide-03.jpg": "5d1ed2c5b447b18737bc97d8f2a6df4131fe2e02eb6e6ffae3a2897edae4cb68",
+      "slide-04.jpg": "a745bca285d3700334db675299721c37e41d3a3bc7b8691c6c12f7fde652fd27",
+      "slide-05.jpg": "bba64d1d0ffafb6a81ae5bf8d9310f13a64215fb675fa4281aa64ad00ed1af90"
     },
-    "qa": "Replaces 'Mándaselo a tu primer plan de 2027.' (owner, 24 December 2026: posts that give something). Every slide of the seven posts drawn, looked at large and looked at again after each change on 24 December: words off faces, hands and the thing shown; hours, dates and names checked on the official pages the same day.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: a facial with gloves, eyes closed, no brand readable, caption never over the eyes Takes the slot of the list '5 cosas que hacer con las fotos de anoche' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "3da348adc29cb9180d51e5f67f5fb583aba9f422f2457972384b3fa48a87ce58",
+      "reel.json": "234015bf23bbb2f63e0edd13d2358951a09bdb9d20defd044f6b2db4d0af028c",
+      "cover.jpg": "bcb993fa40963e9de792aa7c0c18625fdb26b20964c476ebecb0a6e8c751a03d"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: a facial with gloves, eyes closed, no brand readable, caption never over the eyes Takes the slot of the list '5 cosas que hacer con las fotos de anoche' (owner, 26 December 2026: Reels like the ones people watched). 17.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-01-2",
@@ -30334,80 +30351,104 @@
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 2,
-    "title": "Spy on a space robot: 5 free pages",
+    "title": "This rocket tank was built to be broken.",
     "folder": "queue/sin/2027-01-02/carousel-2",
     "sha256": {
-      "carousel.json": "9caf775da010bb746ff73901cbec0618bc6e2fd86f5d39bff203be441d1f0955",
-      "slide-01.jpg": "c3efb5c5154efbab51f6758fd962b3f4a15c868b3d1e26fb73fa0ebf65f4a8ea",
-      "slide-02.jpg": "a549b6c01d0cae8895f9d43b05d1926be3974fc1be1a3541ec25c34edcb8bb68",
-      "slide-03.jpg": "c6e664ac48c9a5dc91d5fe9f4bb808366e3f3045ccb5594e8148a83c12e91401",
-      "slide-04.jpg": "52a1d7b079949876e2deae8b15311165fea725f389ef58dd1c693a4faabb5204",
-      "slide-05.jpg": "0360313be3d12047b350c09742b65d15e078d38ce578b13e1e1892709c8eb1ed",
-      "slide-06.jpg": "a60b63261cff0a55b05f5394a293c4b3b9a1d735573aed3b8033ee130d28c553",
-      "slide-07.jpg": "375ca4e1cf4c194d15f631d68a63861489508ff477d63ee76671e230c37dfb01"
+      "carousel.json": "c9b5fa7cb314c8713797769cc36f09005f927c6750f1f350231f2bd3773b4012",
+      "slide-01.jpg": "00d1575baa1a0c3cc79347d61380b813da9fbdcaa95c12e3b97dc538045bd697",
+      "slide-02.jpg": "67b1340763467d59adb3f62c203295cbca74f084c3018742c6f47e575096a4aa",
+      "slide-03.jpg": "42e9e413304ee536d8b360177dcf507eb02eff6b6f45703a5de10061269aa357",
+      "slide-04.jpg": "38c9e7dfae7007fe39f5589a59f593ff0a150aa0e405a6e6399ec88dc99af607",
+      "slide-05.jpg": "91789acec32805da9b46b8e28c5cff2a451b2539e44368a1263012f800b25bfc"
     },
-    "qa": "Replaces 'Spy on a space robot: 5 free pages' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot of the light copy: the tank breaks half a second in, no faces, no printed captions, facts read on nasa.gov Takes the slot of the list 'Spy on a space robot: 5 free pages' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "fe5f756be031e97b7801da37e83a459508b710a3fbba9500f8ebaa0710fbc1a6",
+      "reel.json": "02714d1ff231a5590dae1f62889d153e7fa237c03d721b7561837634c775f19c",
+      "cover.jpg": "9956cf2bf296b19803cda4f2254dc24faabff02f7d0528a992d6b9df9f502ce8"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot of the light copy: the tank breaks half a second in, no faces, no printed captions, facts read on nasa.gov Takes the slot of the list 'Spy on a space robot: 5 free pages' (owner, 26 December 2026: Reels like the ones people watched). 16.6 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-02-3",
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 3,
-    "title": "5 weather reports from other worlds",
+    "title": "This crane was built to fly on Mars.",
     "folder": "queue/sin/2027-01-02/carousel-3",
     "sha256": {
-      "carousel.json": "d025a39245a50630051e5f27f9fe2797e1b9c6f8fe830cbeb2c6b5d753fff39a",
-      "slide-01.jpg": "0512e27c7af6a360701667175c1e6c5d94d663eb284ff6dd34b63877f80ec037",
-      "slide-02.jpg": "ab215ea114850b40be583de177e9c7d88da6cef127899eb5d4078a8d8a36587c",
-      "slide-03.jpg": "dfed2bd52f9d92e5d7695c018ca47a8951bb2c37b4d13b50a6ef551a39ccf283",
-      "slide-04.jpg": "211c6a501db3bed2d3958a1d47656dd25c83926faab1279c89c5b2a9679e73a6",
-      "slide-05.jpg": "fde9ac6d4b616fbc38eddf2c4c58a49aea3f11468e374f95ab60738cdd56c78a",
-      "slide-06.jpg": "462f604a9a3ed349c49f1bf6aa497519049388dbf403c4ae7d0cf0cc58624c66",
-      "slide-07.jpg": "2ac78c5107ee03e460ebb6572de631a5135a4b9104dad7e99ad60208f2297877"
+      "carousel.json": "e29f0c6336cff4c48d5d6f442f8525e175fc670306d4c4ce2eebd3a2721b32c7",
+      "slide-01.jpg": "c6a9103cada0311da3f9fccab52764c202afa4815c0a74595ce29d1962cab663",
+      "slide-02.jpg": "2d3088377db349e67f5ed3c52c1a186b2341da43a8ce45c9c0a0c5ca4e60784d",
+      "slide-03.jpg": "c17856b7f866ea5ec4c22a7926d77e4bb21e176dc38be2a130b316becdd4f63f",
+      "slide-04.jpg": "f469834bf144adfb51679843623e46f920867e247061e6146f7dd7efbec1904f",
+      "slide-05.jpg": "b32af4713e04ec67560a455d11d0b5bc11f5ed6f4b19e1df837b616142c8a8a5"
     },
-    "qa": "Replaces '5 weather reports from other worlds' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: real descent cameras of Perseverance from above and from below, no NASA captions in the crop, facts read on science.nasa.gov and jpl.nasa.gov Takes the slot of the list '5 weather reports from other worlds' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "7d9d25cd7ae59e228925adbd5e595761deef763924dfc61ebb7ee1fa884415c9",
+      "reel.json": "8317aecf0f8eb0494d6e6739204000ee041b66bc73cf46d50a3eb061a3781601",
+      "cover.jpg": "a053eb61ab64755cebc8122f1e8388d57b84ac6567327756757d0fabaa35c214"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: real descent cameras of Perseverance from above and from below, no NASA captions in the crop, facts read on science.nasa.gov and jpl.nasa.gov Takes the slot of the list '5 weather reports from other worlds' (owner, 26 December 2026: Reels like the ones people watched). 15.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-02-5",
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 5,
-    "title": "5 free programs to design a robot",
+    "title": "This rocket was built to escape a rocket.",
     "folder": "queue/sin/2027-01-02/carousel-5",
     "sha256": {
-      "carousel.json": "c394eb175605bad0f6fb6cca20224cbc982ff98ae0cfb54eb56ed13eece60fa9",
-      "slide-01.jpg": "fcdaea0407e842e4f81f1c8e1801ebb88ec632cd3b838f1f90a9274913a27df1",
-      "slide-02.jpg": "60794a5dffcf458fefd1267c7747ad3518be00bfade917d266b8e754e186c180",
-      "slide-03.jpg": "b4a1d30bf2563118317ef6b6e3821f8925d1997f40b342a9a3ab1f87ffdb27e7",
-      "slide-04.jpg": "dc2d08100bbca1de35f52fa93094d1054d27e794a4392f12d59ba3b56068a18e",
-      "slide-05.jpg": "01f07b3ec8be6a33ad17aa3e058dadceb180c98a7717ff5446920902662b73e3",
-      "slide-06.jpg": "78f8d30d6718ededf7facc9c56857dd21e4a23c686dc8f7174f56b49594c0b76",
-      "slide-07.jpg": "644244bca0ed0220c6472755653d6a01c5e7da152f80353f5cb1381bb385baa4"
+      "carousel.json": "c27e19528ff8e30e8dd42b840e5cfd2f3737316445103a798ae41d214b679203",
+      "slide-01.jpg": "28018a6daa0233d0c022bcfcc77161b948eed26b10320afd77e3ff1c28f9e093",
+      "slide-02.jpg": "6d8b68f44882fc91a0ee6b42392e0cdd86d59e905c7c185464cde558a5139584",
+      "slide-03.jpg": "e8f9a19600fafb2ed3c3b5e4e8f18fb4d2e2c816c9d296586d4c2434dc6093eb",
+      "slide-04.jpg": "e68a5b01c45340c2a4b2256cd2099a271e181541b19fe041ae42ed1f04a8e514",
+      "slide-05.jpg": "193596878523b9c83b450ba5d15fde638305f6d1fd0c0439fd9b4edc0a285837"
     },
-    "qa": "Replaces 'A robot left ten parcels on Mars.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: launch, abort and capsule falling are all from the same test of 2 July 2019, facts read on nasa.gov Takes the slot of the list '5 free programs to design a robot' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "05045a2cefa2a4899e0efbfd4c762bc3fae63fd01ffae3cb60caf33d28c380b7",
+      "reel.json": "4acf4527a2999c45e278e55ab115b62bc2b6f4283d95de80ba8b7ce91df1b5e2",
+      "cover.jpg": "3044f38f3e1c2ca00207abd9fa13e717e5315a5732be93297b8f84714de523e5"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: launch, abort and capsule falling are all from the same test of 2 July 2019, facts read on nasa.gov Takes the slot of the list '5 free programs to design a robot' (owner, 26 December 2026: Reels like the ones people watched). 16.8 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
   },
   {
     "id": "sin-2027-01-02-6",
     "brand": "sin",
     "date": "2027-01-02",
     "slot": 6,
-    "title": "5 robot tricks from your kitchen drawer",
+    "title": "This basket was built to leave work fast.",
     "folder": "queue/sin/2027-01-02/carousel-6",
     "sha256": {
-      "carousel.json": "79e55795f387bbbedc51caaa02016776dbc84f5c4ddfdefab5ed104e334c3f26",
-      "slide-01.jpg": "23f07cc5f0ae3f946c92894fc7db95cf52726bf920176695cc7cab0202a19b4e",
-      "slide-02.jpg": "8991c16ff1f27e4a798a4e0f81aca004a1bfa22a56e87a6fc701508e6af7f8eb",
-      "slide-03.jpg": "6384f0e7c22540bd809a5f3f0f028792024a70a1ac4435307eafca895ad22420",
-      "slide-04.jpg": "0e0fb6d374eb2d14b9ed649146ca6be37b985475295ffff303450e4b64b1bcd2",
-      "slide-05.jpg": "66eff0a47e7f7f97ba78020d1a41190081ec4b681769a1d7f8f81fbcb066b8e5",
-      "slide-06.jpg": "4cb53402cf383d36e74bd652d1646fdd3e9dd06552ec545b099e7843098c380b",
-      "slide-07.jpg": "af1829c1f087e23dbf4173783b3183d8030cd76121204491c80e76db55201c47"
+      "carousel.json": "f8a525095d37fc32dbabd4aa65713d232480e6a737f58b3970536f58f25996fb",
+      "slide-01.jpg": "cb2669cd4553202e70173707960459f0504c7f9844560500c122ebe06fe5db9c",
+      "slide-02.jpg": "3b21d7edfdba406004de45c2764b87b481a7e731902ceb2d37f76ce2179b4c70",
+      "slide-03.jpg": "151ce0c838d292d6e0fe2b11973529096da0ae9ae3f7d30208d24e78981ea5b0",
+      "slide-04.jpg": "f5931512b6e429d2bd22cfe38bc888b94738a4bc004d0f8290c7cc986929a231",
+      "slide-05.jpg": "eead9ea9e6bd61540784a91d391c6cedf4798300a36d655b857ea3c4774e2c0a"
     },
-    "qa": "Replaces 'Saturday, 2 January: laptop or sofa?' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "137e2881e8f1155c32a20c8db8245260ae0dbb0ba059084b8aacdc96cdcb98ac",
+      "reel.json": "7dc8a9f485e93f2a5a4cd680f405287ac5f85c495182ee1ac5296595c905ebd5",
+      "cover.jpg": "7436955540f54114dc9e9fbc11ddf7a10370e1374084176338c3f8efa2200844"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched). 16.2 s 1080x1920 30 fps, mean -17.2 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-02-3",
@@ -31830,5 +31871,77 @@
       "reel.mp4": "b29d05d65e444ce5e91659bf69b1973ca63540df2ba0358732ec1c9409c41e67"
     },
     "reel_qa": "Cover and 12 stills of the finished film looked at: three-line title whole in the grid, muzzles inside the frame, bowl text EAT UP belongs to the joke 16.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-30-5",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 5,
+    "title": "“I don't want to talk about it.” Episode one.",
+    "folder": "queue/gms/2026-12-30/carousel-5",
+    "sha256": {
+      "carousel.json": "59a6f3a84ba917e7d1c804910418f4fcd4c51596ed76ce3c0c36932cdb1588a0",
+      "slide-01.jpg": "d45007917ca0c1b19e463a38c557c0b91adc4c52d192a9e197c66b5e841443a3",
+      "slide-02.jpg": "60db9a063d80d92d1808bee9c3e823ab48363dc9054512b203c3bb4539284c86"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: three women in a podcast studio, no printed brand, cup without a name",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "d4eb8ba1593e9e36b3d1dd71cc15167a5267ac3902f4682bfe59827e398d7423",
+      "reel.json": "679ca73f5caf52c5f8a3db5c75921795a13def95514111b03e559fbc991a2ded",
+      "reel.mp4": "f935c921a4b34ca768b74dcd0096048a394a72031dfdd2fb2588b658f9b19210"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: three women in a podcast studio, no printed brand, cup without a name 15.6 s 1080x1920 30 fps, mean -18.2 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-30-10",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 10,
+    "title": "If your friend is alone on New Year's Eve",
+    "folder": "queue/gms/2026-12-30/carousel-10",
+    "sha256": {
+      "carousel.json": "e2e0c4059940493900b169b771161501c5742532673553157c74497a1eeb1bcc",
+      "slide-01.jpg": "e0a1c9c600cf88568192f7d6645dd6f3ac89d82884a1a626aca75785de429d17",
+      "slide-02.jpg": "c76a645a1ef92f513e568ddcf954d07cd9e654aff3656b09d7351c4ac3c740cc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: woman with a white cat, popcorn, three friends; the magazine under the bowl is upside down and cut",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "1d13076dd4d3b760c920c7d93a6746d5fd83bfaf88a8893264d0435e703e3e40",
+      "reel.json": "31fbc79b19447ef48c75e6de3e3d48e8a103012019f1dc3cf30c6a0454d19404",
+      "reel.mp4": "c60c56b9c9ef3ea0833b26ad7a999d972bf3f76979d554d509256b60aad09286"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: woman with a white cat, popcorn, three friends; the magazine under the bowl is upside down and cut 15.4 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-31-2",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 2,
+    "title": "“I'll stay up till midnight.” It's 9:40.",
+    "folder": "queue/gms/2026-12-31/carousel-2",
+    "sha256": {
+      "carousel.json": "571a869d34a82b83a573c8e3eeb9592adfb078db06974aa70eba4c20dc0dca24",
+      "slide-01.jpg": "3441def438803c717ca869ce6699e238fb0e7ef18226fea1a0034b4b33e2bc94",
+      "slide-02.jpg": "6c5278d4f24c9a018022d215099dd181b8165ec142c9b8a3d6984561069f7863"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: she is really asleep on the last line, the clock says 7:00 as the voice does",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "ce823a2bde12fdc35cd493d62b3eaa0c6b420c43da79a1ba19633267b73b45e1",
+      "reel.json": "e8016702e966c53ba201df9ea7e7b93d40ef446229959dc0547b3688f3a3a219",
+      "reel.mp4": "a6cac75cfa3d04087ef0a18d6b4aab289b9eb3ee528ed12c524b6c316f966907"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: she is really asleep on the last line, the clock says 7:00 as the voice does 16.4 s 1080x1920 30 fps, mean -18.3 dB, peak -4.3 dB."
   }
 ]

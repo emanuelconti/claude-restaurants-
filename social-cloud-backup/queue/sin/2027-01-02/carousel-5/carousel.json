@@ -1,57 +1,35 @@
 {
-  "title": "5 free programs to design a robot",
+  "title": "This rocket was built to escape a rocket.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 free programs to design a robot\n\nA robot can be drawn, crashed and repaired before you buy a single screw. All five are free, and their code is open.\n\nStart with the body: draw a wheel today, print it tomorrow.\n\nWhat do you use that is missing here?\n\nSources: the five projects; Google DeepMind.\n\n#robotics #opensource #makers #engineering #stem",
+  "caption": "This rocket was built to escape a rocket.\n\nAscent Abort-2, Florida, 2 July 2019. NASA tested Orion's way out: a small rocket on top that pulls the capsule away from the big one.\n\nIt fired about 9 km up, at around 1,200 km/h. Three minutes, nobody on board, no parachute: only the escape mattered.\n\nIt worked.\n\nSource: NASA.\n\n#space #nasa #orion #rocket #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/3913016/pexels-photo-3913016.jpeg?auto=compress&w=1600#crop=0.02,0,0.553,1",
-    "https://images.pexels.com/photos/3520679/pexels-photo-3520679.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/19871842/pexels-photo-19871842.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/29393022/pexels-photo-29393022.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
-    "https://images.pexels.com/photos/8295061/pexels-photo-8295061.jpeg?auto=compress&w=1600#crop=0,0.04,1,0.873",
-    "https://images.pexels.com/photos/8982662/pexels-photo-8982662.jpeg?auto=compress&w=1600#crop=0.2,0,0.8,1",
-    "https://images.pexels.com/photos/35673128/pexels-photo-35673128.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883"
+    "editorial/sources/2027-01-02-escape/escape-1.jpg",
+    "editorial/sources/2027-01-02-escape/escape-2.jpg",
+    "editorial/sources/2027-01-02-escape/escape-3.jpg",
+    "editorial/sources/2027-01-02-escape/escape-4.jpg",
+    "editorial/sources/2027-01-02-escape/escape-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, Ascent Abort-2, flight test of the launch abort system of Orion, Florida, 2 July 2019 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 5,
-  "format": 15,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "KiCad, for the circuit board.",
-      "Then send the file to a factory."
-    ],
-    [
-      "FreeCAD, for the body.",
-      "Change one size, the rest follows."
-    ],
-    [
-      "Gazebo, to crash it safely.",
-      "Break the simulated one first."
-    ],
-    [
-      "MuJoCo, to teach it to walk.",
-      "DeepMind opened its code in 2022."
-    ],
-    [
-      "OpenCV, to give it eyes.",
-      "It finds faces, lines and colours."
-    ]
+    "The small one on top pulls the crew away.",
+    "At over 1,000 km/h.",
+    "Nobody on board. No parachute either."
   ],
-  "gives": "Has the five free programs that cover the board, the body, the tests, the walk and the eyes of a robot.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how a crew gets away if the big rocket goes wrong, tested at over 1,000 km/h with nobody on board",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "the five projects",
-    "Google DeepMind"
+    "NASA"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This crane was built to fly on Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.84,
+  "caption": "This crane was built to fly on Mars.\n\nPerseverance lands on Mars, 18 February 2021. About 20 metres up, a flying crane lowers the rover on cables.\n\nWheels touch. The cables are cut. The crane flies off and crashes far away, so it never falls on the rover.\n\nCameras on board filmed both sides. No animation.\n\nSource: NASA.\n\n#space #nasa #mars #perseverance #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars (seconds 170 to 185)"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech, descent and touchdown of the Perseverance rover on Mars, 18 February 2021",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

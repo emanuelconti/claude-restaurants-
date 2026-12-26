@@ -1,0 +1,43 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "title": "This rocket was built to escape a rocket.",
+ "points": [
+  "The small one on top|pulls the crew away.",
+  "At over|1,000 km/h.",
+  "Nobody on board.|No parachute either."
+ ],
+ "gives": "how a crew gets away if the big rocket goes wrong, tested at over 1,000 km/h with nobody on board",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Who leaves without saying goodbye?",
+  "line": "Send this to them."
+ },
+ "body": "Ascent Abort-2, Florida, 2 July 2019. NASA tested Orion's way out: a small rocket on top that pulls the capsule away from the big one.\n\nIt fired about 9 km up, at around 1,200 km/h. Three minutes, nobody on board, no parachute: only the escape mattered.\n\nIt worked.",
+ "tags": "#space #nasa #orion #rocket #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-02-escape/escape-1.jpg",
+  "editorial/sources/2027-01-02-escape/escape-2.jpg",
+  "editorial/sources/2027-01-02-escape/escape-3.jpg",
+  "editorial/sources/2027-01-02-escape/escape-4.jpg",
+  "editorial/sources/2027-01-02-escape/escape-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Ascent Abort-2, flight test of the launch abort system of Orion, Florida, 2 July 2019",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: KSC-20190702-MH-NAS01-0001-Ascent_Abort-2_Test_Launch_ISO_B-Roll-3218294 (seconds 188 to 191, 201 to 204, 869 to 871, 1103 to 1106, 1427 to 1430, 1441 to 1443, 1460 to 1471)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 free programs to design a robot"
+}

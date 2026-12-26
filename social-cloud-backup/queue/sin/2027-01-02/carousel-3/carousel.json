@@ -1,58 +1,35 @@
 {
-  "title": "5 weather reports from other worlds",
+  "title": "This crane was built to fly on Mars.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 weather reports from other worlds\n\nEvery one of these reports came from a robot. Nobody has ever stood in this weather.\n\nOn the cover, a hurricane at Saturn's north pole. Its colours and those of Venus are added. On the last slide, one of ours, seen from the space station.\n\nWhere would you take an umbrella?\n\nSources: NASA; BIRA-IASB; UPC.\n\n#space #planets #nasa #weather #robots",
+  "caption": "This crane was built to fly on Mars.\n\nPerseverance lands on Mars, 18 February 2021. About 20 metres up, a flying crane lowers the rover on cables.\n\nWheels touch. The cables are cut. The crane flies off and crashes far away, so it never falls on the rover.\n\nCameras on board filmed both sides. No animation.\n\nSource: NASA.\n\n#space #nasa #mars #perseverance #engineering",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA14944/PIA14944~orig.jpg#crop=0.1,0,0.9,1",
-    "https://images-assets.nasa.gov/image/PIA22463/PIA22463~orig.jpg#crop=0.35,0,0.85,1",
-    "https://images-assets.nasa.gov/image/PIA00124/PIA00124~orig.jpg#crop=0.2,0,1,1",
-    "https://images-assets.nasa.gov/image/PIA21615/PIA21615~orig.jpg#crop=0.12,0,0.879,1",
-    "https://images-assets.nasa.gov/image/PIA02210/PIA02210~orig.jpg#crop=0.14,0.1,0.86,1",
-    "https://images-assets.nasa.gov/image/PIA01384/PIA01384~large.jpg#crop=0.32,0,0.995,1",
-    "https://images-assets.nasa.gov/image/iss056e150297/iss056e150297~large.jpg#crop=0.15,0,0.6,1"
+    "editorial/sources/2027-01-02-crane/crane-1.jpg",
+    "editorial/sources/2027-01-02-crane/crane-2.jpg",
+    "editorial/sources/2027-01-02-crane/crane-3.jpg",
+    "editorial/sources/2027-01-02-crane/crane-4.jpg",
+    "editorial/sources/2027-01-02-crane/crane-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "photo_credits": "NASA/JPL-Caltech, descent and touchdown of the Perseverance rover on Mars, 18 February 2021 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 3,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Mars: cube-shaped snow.",
-      "Dry ice, each cube thinner than a hair."
-    ],
-    [
-      "Venus: acid rain that never lands.",
-      "It evaporates about 30 km up. The ground is at 467 °C."
-    ],
-    [
-      "Titan: showers of methane.",
-      "They fill rivers, lakes and seas. Minus 179 °C."
-    ],
-    [
-      "Neptune: winds over 2,000 km/h.",
-      "Earth's strongest: about 400."
-    ],
-    [
-      "Jupiter: a storm as wide as Earth.",
-      "Blowing for at least 190 years."
-    ]
+    "Its only job: put down a car.",
+    "On ropes. Above another planet.",
+    "It cuts the ropes, then crashes. On purpose."
   ],
-  "gives": "Knows five real weather facts from Mars, Venus, Titan, Neptune and Jupiter that make our rain look kind.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how NASA put a car-size rover on Mars with a flying crane, filmed from above and from below",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "NASA",
-    "BIRA-IASB",
-    "UPC"
+    "NASA"
   ]
 }
