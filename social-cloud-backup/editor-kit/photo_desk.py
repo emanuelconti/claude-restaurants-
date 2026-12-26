@@ -172,7 +172,7 @@ def said(brand, first, last):
     for folder, c in posts(brand, first, last):
         print(folder.removeprefix('queue/'), '|', c.get('title'))
         for x in c.get('points') or []:
-            print('    ', x if isinstance(x, str) else ' / '.join(x))
+            print('    ', x if isinstance(x, str) else ' / '.join(y if isinstance(y, str) else ' '.join(map(str, y)) for y in x))
 
 
 GOAL = dict(sp=6, sin=6, gms=10)  # good Reels a day (owner, 26 December 2026: videos only); the hours of the day are the ceiling

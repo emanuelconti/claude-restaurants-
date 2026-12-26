@@ -1,55 +1,24 @@
 {
  "date": "2026-12-26",
- "layout": "list",
+ "layout": "film",
  "slot": 9,
- "format": 15,
- "title": "Replied three weeks late? 5 texts that fix it",
- "hook": "Late is fine. Silence isn't.",
- "accent": [
-  "late"
- ],
- "points": [
-  [
-   "'I read it, then I vanished'",
-   "Say what happened. No long excuse.",
-   "Honest beats perfect."
-  ],
-  [
-   "'You deserved a real reply'",
-   "Now answer the thing she actually asked.",
-   "One real answer is enough."
-  ],
-  [
-   "'I waited for a good moment'",
-   "'There wasn't one. So, hi. How are you?'",
-   "She knows the feeling."
-  ],
-  [
-   "'I'm late, I'm not gone'",
-   "For the friend who thinks you're upset.",
-   "Five words. Big relief."
-  ],
-  [
-   "'Can I call you Sunday?'",
-   "Name the hour too. Never just 'soon'.",
-   "Then really call."
-  ]
- ],
- "cta_title": "Pick one. Send it before you overthink.",
- "cta_line": "She'd rather hear from you late.",
- "body": "Five texts to copy when you forgot to reply. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who is still waiting for your reply?",
- "close": "Save it for the next unread message.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Singapore #Australia",
- "gives": "Can copy a text that answers a friend's old message without a long excuse.",
- "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "format": 12,
+ "points": [],
+ "title": "“Five minutes!” Every group has one.",
+ "hook": "She said that at seven.",
  "cards": [
-  "reviewed-dec05-4#crop=0.1,0.2,0.9,1",
-  "reviewed-dec05-4#crop=0.14,0.2,0.86,0.92",
-  "reviewed-dec05-4#crop=0.17,0.24,0.83,0.9",
-  "reviewed-dec05-4#crop=0.12,0.22,0.84,0.94",
-  "reviewed-dec05-4#crop=0.16,0.18,0.88,0.9",
-  "reviewed-dec05-4#crop=0.13,0.25,0.85,0.97"
+  "dwmyh-pink"
  ],
- "cta_card": "reviewed-dec05-4"
+ "cta_card": "dwmyh-pink",
+ "cta_title": "Send this to her. She's still not ready.",
+ "body": "The fastest outfit we know is a hoodie. Ours says Do What Makes You Happy. https://goodmessagestudio.com/",
+ "ask": "What takes her longest: eyes, outfit or photos?",
+ "close": "Send this to her. She's still not ready.",
+ "tags": "#GoodMessageStudio #GetReadyWithMe #BestFriends #Singapore #Australia",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 43570, 43571, 43574, 43576, 43579, 43584, 43587, 43592, 43593, 43594: passed the 1080p test for the Mixkit Stock Video Free License; the clip pages were not read (26 December 2026)"
+ ],
+ "model": "salad.json (977 views): a quote everybody knows, \"Every group has one.\", one short line a cut, send it to her",
+ "instead_of": "Replied three weeks late? 5 texts that fix it"
 }

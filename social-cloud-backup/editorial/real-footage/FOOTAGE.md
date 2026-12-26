@@ -286,3 +286,8 @@ Used by SocialPerks on 9 January slot 1 (early), not again before 24 January: 31
 clock that does not show a morning hour: say no time), 31416 (lies down, light off at 3.5 s, eye mask), 46893 (she dances, face from 6.6 to 7.6 s), 4344 (club: its lights flash 4 to 5 times a second,
 use it only slowed down, `"speed": 0.3`; a poster on the right). Licence read on every page. Free by the 1080p test, still unused: 31411 (same man), 31402 (woman and alarm), 28899 (hand on an alarm clock), 41222 (two friends at a counter).
 Never 51524 and 51525: balloons with the year 2026.
+
+Used by Good Message Studio on 26 December (evening) and 27 December, not again before 15 January: 43570, 43571, 43574, 43576, 43579, 43584, 43587, 43592 to 43594 (two friends getting ready, pink and blue jackets, coloured glasses: the
+strongest series seen so far, faces close and moving); 43812, 43813, 43818, 43819, 43822 to 43825, 43828 to 43830 (a man in a plain yellow hoodie and a woman in a pink jacket on plain colours; on red his face needs `"bright"`, not `"clean"`);
+43363 to 43366 (an actress rehearsing: 43366 only at 6 and 9.2, it goes too close); 42280, 42284, 42290, 42291, 42293, 42296, 42299, 43383 (two friends in a colourful museum: no grade on 42280, 42293, 42296, 42299, `"bright"` crushes the dark hair; never
+42278, 42283, 42307, 42310, logos of social networks, nor 42281 and 42289, brands on the wall). All passed the 1080p test only.
