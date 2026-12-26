@@ -1,56 +1,35 @@
 {
-  "title": "5 ways robots move, and when each wins",
+  "title": "Can you drive a Mars rover with a joystick?",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 ways robots move, and when each wins\n\nLegs look better. Floors are usually flat.\n\nLook at the ground first, then at the hours it has to work, then at the price.\n\nWhich one would you pick for a supermarket?\n\nSource: Boston Dynamics, Spot specifications.\n\n#robotics #engineering #robots #drones #design",
+  "caption": "Can you drive a Mars rover with a joystick?\n\nNo. A command takes 3 to 22 minutes to reach Mars, and the picture as long to come back. So the team sends a list of orders, and Perseverance drives itself around the rocks.\n\nWould you press the button?\n\nSource: NASA, Mars 2020 mission.\n\n#mars #nasa #robotics #perseverance #space",
   "photo_sources": [
-    "https://images.pexels.com/photos/9026299/pexels-photo-9026299.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8566532/pexels-photo-8566532.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8566471/pexels-photo-8566471.jpeg?auto=compress&w=1600#crop=0.37,0,0.97,1",
-    "https://images.pexels.com/photos/9026286/pexels-photo-9026286.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/2100075/pexels-photo-2100075.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/16544056/pexels-photo-16544056.jpeg?auto=compress&w=1600#crop=0.35,0,0.95,1",
-    "https://images.pexels.com/photos/8566623/pexels-photo-8566623.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-27-joystick/joystick-1.jpg",
+    "editorial/sources/2026-12-27-joystick/joystick-2.jpg",
+    "editorial/sources/2026-12-27-joystick/joystick-3.jpg",
+    "editorial/sources/2026-12-27-joystick/joystick-4.jpg",
+    "editorial/sources/2026-12-27-joystick/joystick-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA/JPL-Caltech: How Perseverance Drives on Mars (2022), Curiosity Rover Operations Media Reel (2020), Curiosity Challenging Climb (2023); PIA18033, PIA00407 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 5,
-  "format": 14,
+  "format": 18,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Wheels.",
-      "Flat ground. Fast, cheap, and the battery lasts longest."
-    ],
-    [
-      "Tracks.",
-      "Mud, snow and rubble. Slower, and hungrier than wheels."
-    ],
-    [
-      "Legs.",
-      "Stairs and rocks. Spot walks about 90 minutes on a battery."
-    ],
-    [
-      "Propellers.",
-      "When the ground is the problem. Minutes, not hours."
-    ],
-    [
-      "No movement at all.",
-      "A fixed arm, if the work can come to it."
-    ]
+    "The signal needs up to 22 minutes to get there.",
+    "And 22 more to show you the rock.",
+    "So the rover drives itself."
   ],
-  "gives": "Can choose how a robot should move by looking at the ground and at the hours of work.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "why nobody drives a Mars rover live, told so that anybody can explain it at dinner, and a line to send to the friend who can't wait for a reply",
+  "model": "@curiosita.lab on Instagram (110K followers; its site gives 2.5 million views to the question about falling from a plane): one question everybody has wondered about, then the answer. Structure only",
   "sources": [
-    "Boston Dynamics, Spot specifications"
+    "NASA, Mars 2020 mission"
   ]
 }

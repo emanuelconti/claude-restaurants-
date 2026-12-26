@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "title": "Can you drive a Mars rover with a joystick?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 35.15,
+  "caption": "Can you drive a Mars rover with a joystick?\n\nNo. A command takes 3 to 22 minutes to reach Mars, and the picture as long to come back. So the team sends a list of orders, and Perseverance drives itself around the rocks.\n\nWould you press the button?\n\nSource: NASA, Mars 2020 mission.\n\n#mars #nasa #robotics #perseverance #space",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 18,
+  "slot": 5,
+  "sources": [
+    "NASA, Mars 2020 mission"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech: JPL-20220405-M2020f-0001-How Perseverance Drives on Mars, JPL-20200612-MSLf-0001-MSL Operations Team Media Reel, JPL-20230803-MARSf-0001; the scene of the signal is our own drawing over PIA18033 and PIA00407"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech: How Perseverance Drives on Mars (2022), Curiosity Rover Operations Media Reel (2020), Curiosity Challenging Climb (2023); PIA18033, PIA00407",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

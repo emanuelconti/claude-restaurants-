@@ -1,0 +1,1 @@
+Frames of Mixkit clips 42487, 26098, 41231, 303 and 26084 (Mixkit Stock Video Free License, 1080p test), cropped to 4:5 for the companion post of the Reel "Why do you always eat more with friends?" (SocialPerks, 27 December 2026, slot 4).

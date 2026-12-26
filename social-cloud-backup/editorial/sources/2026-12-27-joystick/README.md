@@ -1,0 +1,1 @@
+Frames of the NASA films and of the Reel "Can you drive a Mars rover with a joystick?" (Sowld, 27 December 2026, slot 5): JPL-20200612-MSLf-0001 (1), JPL-20230803-MARSf-0001 (2), JPL-20220405-M2020f-0001 (3, 4, 5). NASA media, public domain.

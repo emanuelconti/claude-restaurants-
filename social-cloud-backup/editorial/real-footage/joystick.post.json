@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2026-12-27",
+ "slot": 5,
+ "format": 18,
+ "layout": "native",
+ "instead_of": "5 ways robots move, and when each wins",
+ "title": "Can you drive a Mars rover with a joystick?",
+ "points": [
+  "The signal needs up to|22 minutes to get there.",
+  "And 22 more|to show you the rock.",
+  "So the rover drives|itself."
+ ],
+ "gives": "why nobody drives a Mars rover live, told so that anybody can explain it at dinner, and a line to send to the friend who can't wait for a reply",
+ "model": "@curiosita.lab on Instagram (110K followers; its site gives 2.5 million views to the question about falling from a plane): one question everybody has wondered about, then the answer. Structure only",
+ "photos": [
+  "editorial/sources/2026-12-27-joystick/joystick-1.jpg",
+  "editorial/sources/2026-12-27-joystick/joystick-2.jpg",
+  "editorial/sources/2026-12-27-joystick/joystick-3.jpg",
+  "editorial/sources/2026-12-27-joystick/joystick-4.jpg",
+  "editorial/sources/2026-12-27-joystick/joystick-5.jpg"
+ ],
+ "cta": {
+  "title": "Can't wait 5 minutes?",
+  "line": "Send this to that friend."
+ },
+ "body": "No. A command takes 3 to 22 minutes to reach Mars, and the picture as long to come back. So the team sends a list of orders, and Perseverance drives itself around the rocks.\n\nWould you press the button?",
+ "tags": "#mars #nasa #robotics #perseverance #space",
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech: How Perseverance Drives on Mars (2022), Curiosity Rover Operations Media Reel (2020), Curiosity Challenging Climb (2023); PIA18033, PIA00407",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA, Mars 2020 mission"
+ ],
+ "text_y": 0.08,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA/JPL-Caltech: JPL-20220405-M2020f-0001-How Perseverance Drives on Mars, JPL-20200612-MSLf-0001-MSL Operations Team Media Reel, JPL-20230803-MARSf-0001; the scene of the signal is our own drawing over PIA18033 and PIA00407"
+ ],
+ "facts": [
+  "NASA, science.nasa.gov, Speaking Percy's Language: between 3 and 22 minutes for commands to reach Perseverance",
+  "NASA/JPL, How Perseverance Drives on Mars"
+ ]
+}

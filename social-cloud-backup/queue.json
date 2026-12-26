@@ -25544,20 +25544,26 @@
     "brand": "sp",
     "date": "2026-12-27",
     "slot": 4,
-    "title": "5 señales de que necesitas salir hoy",
+    "title": "Why do you always eat more with friends?",
     "folder": "queue/sp/2026-12-27/carousel-4",
     "sha256": {
-      "carousel.json": "13c8b8addf359b888b0c38b20b6a9a99ee9ad99da2df46e2dfb88ec0e851226d",
-      "slide-01.jpg": "4a976c61420e68bbcd6f4669f08a1c9067d81184b07df0a4099cd1e5fc790683",
-      "slide-02.jpg": "14bf1c26b123405c2e893e0bfa7abd41e6617c0b9bd3ca4d56b362ff8545945e",
-      "slide-03.jpg": "35206f74a31e517065d4bcb990dd0b1fbc5bfea3c05b414949ee7d13d677cf19",
-      "slide-04.jpg": "f3a10964cbf8e222e8b31f96a4cb2b5f841d26f05650a4d3d84d81584ab93d39",
-      "slide-05.jpg": "e09b7c100f37c6acda58e6309150f62780a9cc74da006bc143146a03096e0abf",
-      "slide-06.jpg": "ed2e2bd42a818fb027d9e2693e2d1bdd84c0405f293c84a7933bdc76051978a4",
-      "slide-07.jpg": "e3c94ec7a74b58bf2bf66e3e2f2ae379540e59ef0717b1e94b2a65ad9caa35e8"
+      "carousel.json": "28fb1f35e6b4bbd488a91ef88e6ebcbf89d83d71fc4014ae93e6ef1fee34c4f0",
+      "slide-01.jpg": "107550037752782b3a0ecf3cbc0cc94202726d46f89f063cef817bf71f18ae07",
+      "slide-02.jpg": "595f6b16a3ace31a951a08a6c4aeca42520de4153ed5e477de7858ef02493cd9",
+      "slide-03.jpg": "fcdb5287fd9bf9a97e51cace8845b65da9bdaa0c8493767e34d180884c655e79",
+      "slide-04.jpg": "63d39769320a2e0030ca1e31580a71167df0224d42dd0a5d441275026898e9ff",
+      "slide-05.jpg": "9bcb6550c282b93ce0b4fccb360fb9b33f88ce79f9e0d59f2ef529ed7f406117"
     },
-    "qa": "Replaces '¿Sofá y manta o bajar al bar?' (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Shot sheet, twelve stills of the final cut and the five companion slides looked at on 26 December: numbers read in the original study, no caption on a face, voice in sync Takes the slot of the list '5 señales de que necesitas salir hoy' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "2cdad9430a4bdeea3af1564c7a7e5d9ed5db14614df9d14a038ada9dc7ed1933",
+      "reel.json": "a3f085589452ac4051dbbe5566f4a8943b6a533012265f6b204865d2a1017dbb",
+      "cover.jpg": "d5d1e4fcd628ac47ba7326f33761ab099bb61864fb8d16e0a05e1ff5f563a522"
+    },
+    "reel_qa": "Shot sheet, twelve stills of the final cut and the five companion slides looked at on 26 December: numbers read in the original study, no caption on a face, voice in sync Takes the slot of the list '5 señales de que necesitas salir hoy' (owner, 26 December 2026: Reels like the ones people watched). 24.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2026-12-27-5",
@@ -25783,20 +25789,26 @@
     "brand": "sin",
     "date": "2026-12-27",
     "slot": 5,
-    "title": "5 ways robots move, and when each wins",
+    "title": "Can you drive a Mars rover with a joystick?",
     "folder": "queue/sin/2026-12-27/carousel-5",
     "sha256": {
-      "carousel.json": "51694074dd6cd8a218be7db53ef078bf04fd4153c37f9687666f9802621b77d4",
-      "slide-01.jpg": "2fd07d4dab89530f1dffb7bc7c6b4c05a51b330ffebcf8a8353280184d1cb262",
-      "slide-02.jpg": "7ae2e79d5006812ff580439eb8ffd415020d79952e101e5311956a8fb7a019e6",
-      "slide-03.jpg": "9a01266ac82f19d06225414349ab3bc99a2d35212df51a1b9a1a9354ebd76fe9",
-      "slide-04.jpg": "037c806473dd1e19a25274f9872be2773233f98c34c8f67d53e521a8c9c046d2",
-      "slide-05.jpg": "9a4388ee9956d389377ec722308224b8d60aab02ea4623945ca6b66d7691b4d1",
-      "slide-06.jpg": "2a20572d5b6cf0539579f54245e27d058dbe738de59a93373d82fa268c9fcc4d",
-      "slide-07.jpg": "761979eafcd44b75e50784a13d8b664d02bf1b4dd9220d7994e7be62bbdea40b"
+      "carousel.json": "c1f9142b4f4c39b8f367e8345153d5fd2a4828125bc8119b455ff722aa4dbf18",
+      "slide-01.jpg": "9cef86107cdf41011b4631ba1ec5439c9bc047560657df07bcde86013c094d8b",
+      "slide-02.jpg": "c53cec951c16f01ab81e35d4684cf9874a2fbb91f7b31db0417ed4933cfd0856",
+      "slide-03.jpg": "39f3f4891237fd989018999628de696c1a00445a864ae6f2e39b6062deef3f5c",
+      "slide-04.jpg": "6f0dff96998b9d3effc5ecf6c701444dd93676bdca49fc37011ff8eafbd9c381",
+      "slide-05.jpg": "cc943a5d48a40db6a419b5639a1884bc13e00af035da93a78173b646c2d7b293"
     },
-    "qa": "Replaces \"Unpopular opinion: most robots don't need legs.\" (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Shot sheets, twelve stills of the final cut and the five companion slides looked at on 26 December: every shot shows what the voice says, no caption on a face, facts read on the NASA page, voice in sync Takes the slot of the list '5 ways robots move, and when each wins' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "fb4951a4885f8e86974c122f8f98d7119cfe85ddd7060e07d45324c18cde721c",
+      "reel.json": "2eb2c7f3cc8c6d87a7549f8cb42a89c56f8174d226cb82e7c33a938c6c46aa19",
+      "cover.jpg": "a5a4a555a8fa16467f3b055335a4d93d7d35408d70912bd7330a871a73bcc242"
+    },
+    "reel_qa": "Shot sheets, twelve stills of the final cut and the five companion slides looked at on 26 December: every shot shows what the voice says, no caption on a face, facts read on the NASA page, voice in sync Takes the slot of the list '5 ways robots move, and when each wins' (owner, 26 December 2026: Reels like the ones people watched). 35.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.2 dB."
   },
   {
     "id": "sin-2026-12-27-6",
@@ -29511,22 +29523,24 @@
     "brand": "gms",
     "date": "2026-12-28",
     "slot": 2,
-    "title": "Yes, no or maybe? 5 texts to answer invites",
+    "title": "Is it weird to text an old friend?",
     "folder": "queue/gms/2026-12-28/carousel-2",
     "sha256": {
-      "carousel.json": "c2d98c8c221d85ff22962538c2e27026b0859541b1ae4f133a0af87cbbdfde30",
-      "slide-01.jpg": "589cddf115370dbc40bce61fb5e359902b9d159e8662b715a1ce41409518560f",
-      "slide-02.jpg": "40e8b5565d0efe4c5902ab45b1e1146aada16da5e05142c3a6186bedf507020a",
-      "slide-03.jpg": "85623a5c5fbf2e17377c3e794ff9a7b4fd38c556b7c1d8f493203d6837a0cb39",
-      "slide-04.jpg": "76453979bf15c5a13c46432e465be7cc90c59bd0981b716e0b2eb13078bace7a",
-      "slide-05.jpg": "b96b0fa5a7671d20ff5a9beee89971258f320004da23800809e0232e35c0bf90",
-      "slide-06.jpg": "5f1d41628ff8cbf793e30235c184150b5ce6293fe9a8a91e1649884120ae7269",
-      "slide-07.jpg": "5722a59290d0051c354d9feb0e96a7b7d94ae42287f5c6a4d298c641ac618391",
-      "tiktok.mp4": "0b937ed3ae16af6544a019eaf9f9c780986275066137dc8876d953bc41f3db44"
+      "carousel.json": "08b1a7c9f0c5a2a77a161df2bdb9212380ea85c91e5020dcfbad68113fd325a8",
+      "slide-01.jpg": "f866a77c3e95711e207689a4df75cb47e86b1e50b31c2c5f01f4ff5406d20b18",
+      "slide-02.jpg": "5f452bd9c8c2b54470e4e77d925daa04b536898357e39e17f764242c3dcbfe81"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-2.json; cards bekind-pink. Both slides and eight frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print Redrawn 2026-12-26 00:10 UTC, cards bekind-pink#crop=0.06,0.16,0.9,1, bekind-pink#crop=0.1,0.2,0.86,0.96, bekind-pink#crop=0.14,0.22,0.84,0.92, bekind-pink#crop=0.04,0.12,0.88,0.96, bekind-pink#crop=0.12,0.16,0.92,0.96, bekind-pink#crop=0.08,0.24,0.8,0.96, bekind-pink: Old one-line photo post replaced by a list of five that gives something; all seven slides and eight frames of the video looked at, print readable, audio levels measured, nobody listened by ear.",
+    "qa": "Companion of the Reel, never posted on its own. Shot sheet and twelve stills of the final cut looked at on 26 December: every shot shows what the voice says, no caption on a face, the contact name of the chat is cropped out, facts from the press release of the American Psychological Association",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 2
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "4be97f664b7b0920767dc7288f97aee39f709310939ce43b2ae489b2691dfdae",
+      "reel.json": "4a600cb32eb1653e0fe19161cbc1556bc79509d6d2562892ff1523b4570ddc49",
+      "reel.mp4": "869c537f7a6be58b9be3fdb8a2f6c25055ddc3b2a165425ef8fbc948085c339f"
+    },
+    "reel_qa": "Shot sheet and twelve stills of the final cut looked at on 26 December: every shot shows what the voice says, no caption on a face, the contact name of the chat is cropped out, facts from the press release of the American Psychological Association 28.2 s 1080x1920 30 fps, mean -18.3 dB, peak -4.3 dB."
   },
   {
     "id": "gms-2026-12-28-3",

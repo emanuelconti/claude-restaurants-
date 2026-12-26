@@ -1,5 +1,9 @@
 # GMS editorial performance journal
 
+## TEST, format 18 "Explained" (Claude, CAROSELLI Backup e outreach, 26 December 2026 18:30 UTC)
+
+First Reel told like the explainers of @curiosita.lab, with real footage: "Is it weird to text an old friend?" (28 December slot 2, in place of the list "Yes, no or maybe? 5 texts to answer invites"). What is new against our winners: a question everybody has wondered about instead of a line people say, 24 to 35 seconds instead of 14 to 17, word-by-word captions, one checked source. Read it in the next screenshot of the owner, 48 hours after it is out: above the account's median, three more on near questions; two below it in a row, and the way of telling changes.
+
 ## VIEWS, owner screenshots, 26 December 2026 11:10 (read this before ranking)
 
 Views are the score, not likes: `../../performance/VIEWS.md` has every number. On all three accounts every Reel of real footage got 57 to 1,550 views and every carousel 0 to 15. Replicate the winning Reels as Reels (same hook shape, same kind of footage), replace queued lists with them, nearest day first (SOCIAL_MARKET_RULES.md, block of 26 December).
