@@ -1,13 +1,28 @@
 {
   "schema_version": 5,
   "followers": 1055,
-  "media_count": 334,
-  "insights_error": "GET 17920798365590849/insights: (#10) Application does not have permission for this action",
+  "media_count": 335,
+  "insights_error": "GET 18114120230571259/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "trysocialperks",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "18114120230571259",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "Your January tables. Paid today.",
+      "stamp": "2026-12-26T17:56:15+01:00",
+      "local_hour": 17,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dha1MlVIPOa/"
+    },
     {
       "media_id": "17920798365590849",
       "format": "REELS",
@@ -742,26 +757,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DgxXSW1iGaA/"
-    },
-    {
-      "media_id": "18175591111478920",
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Clubes de p\u00e1del: llenar las pistas vac\u00edas entre semana",
-      "stamp": "2026-12-09T20:53:33+01:00",
-      "local_hour": 20,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DgvYArUF3dB/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
   "market_date": "2026-12-26",
-  "taken_at": "2026-12-26T12:59:47+00:00",
+  "taken_at": "2026-12-26T16:57:19+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 10,
@@ -785,12 +785,17 @@
     },
     {
       "local_hour": 15,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 16,
+      "posts": 1,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 17,
-      "posts": 3,
+      "posts": 5,
       "median_public_interactions": 0
     },
     {
