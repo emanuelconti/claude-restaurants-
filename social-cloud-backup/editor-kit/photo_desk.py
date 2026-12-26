@@ -9,7 +9,7 @@
     python3 photo_desk.py nasa  <NASA id>                      date, author and official caption, to check a fact
     python3 photo_desk.py look  out.jpg <carousel folders>     every slide of drawn posts, big enough to read
     python3 photo_desk.py said  sp 2026-12-25 2027-01-07       titles and points already used, so that a list does not repeat
-    python3 photo_desk.py days  [15]                           Reels and carousels of each account day by day: what is missing
+    python3 photo_desk.py days  [15]                           Reels of each account day by day, how many are missing, which slots to take
     python3 photo_desk.py order sp 2027-01-08 [2027-01-09]     at what hour each post of a day leaves, and its text box
     python3 photo_desk.py sums  "sp-2027-01-08-[1-8]" [HEAD]   before pushing from a small clone: the files staged (or in a commit)
                                                                are those of queue.json, no id or title twice, every day complete
@@ -175,8 +175,11 @@ def said(brand, first, last):
             print('    ', x if isinstance(x, str) else ' / '.join(x))
 
 
+GOAL = dict(sp=6, sin=6, gms=10)  # good Reels a day (owner, 26 December 2026: videos only); the hours of the day are the ceiling
+
+
 def days(n=15):
-    """From today in each market: Reels + carousels queued. The goal is 6 a day (Good Message Studio 16); the holidays have room for 8."""
+    """From today in each market: the Reels queued and how many are missing. Carousels do not go out any more: each one is a slot to fill."""
     import policy
     now, items = dt.datetime.now(dt.timezone.utc), queued()
     for k in range(int(n)):
@@ -184,9 +187,9 @@ def days(n=15):
         for b in ('sp', 'sin', 'gms'):
             day = str(policy.local_now(now, b).date() + dt.timedelta(k))
             mine = [x.get('kind') == 'reel' for x in items if x['brand'] == b and x['date'] == day]
-            hours, goal = len(policy.post_hours(b, day)), 16 if b == 'gms' else 6
-            row.append(f'{b} {day}: {sum(mine)} Reels + {len(mine) - sum(mine)}' + (f', {goal - len(mine)} MISSING' if len(mine) < goal else f', room for {hours - len(mine)}' if len(mine) < hours else ''))
-        print(' | '.join(f'{x:<42}' for x in row).rstrip())
+            goal = min(GOAL[b], len(policy.post_hours(b, day)))
+            row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := len(policy.post_hours(b, day)) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else ''))
+        print(' | '.join(f'{x:<62}' for x in row).rstrip())
 
 
 def order(brand, first, last=None):
@@ -195,12 +198,18 @@ def order(brand, first, last=None):
     box = {f: c.get('box', '') for f, c in posts(brand, first, last or first)}
     for day in sorted({x['date'] for x in items if x['brand'] == brand and first <= x['date'] <= (last or first)}):
         mine, state, hours = [x for x in items if x['brand'] == brand and x['date'] == day], {}, policy.post_hours(brand, day)
-        print(f'{day}: {len(mine)} posts, {len(hours)} hours')
+        total = policy.planned(mine, brand, 'ig', day, {}) if day >= policy.VIDEO_FROM else len(mine)
+        print(f'{day}: {len(mine)} posts, {total} go out, {len(hours)} hours')
         for k in range(len(mine)):
             x = policy.next_item(mine, brand, 'ig', day, state)
+            if not x:
+                break
             state[x['id'] + ':ig'] = 1
+            slot = policy.leaves(k, total, len(hours)) if day >= policy.VIDEO_FROM else k
             reel = x.get('kind') == 'reel'
-            print(f"  {hours[k]:02d}:{MINUTE[brand]}" if k < len(hours) else '  no hour', 'Reel    ' if reel else 'carousel', x['slot'], '-' if reel else box.get(x['folder'], ''), x['title'])
+            print(f"  {hours[slot]:02d}:{MINUTE[brand]}" if slot < len(hours) else '  no hour', 'Reel    ' if reel else 'carousel', x['slot'], '-' if reel else box.get(x['folder'], ''), x['title'])
+        for x in sorted((x for x in mine if x['id'] + ':ig' not in state), key=lambda x: x['slot']):
+            print('  stays in carousel', x['slot'], box.get(x['folder'], ''), x['title'])
 
 
 def sums(pattern, tree=''):
@@ -212,7 +221,7 @@ def sums(pattern, tree=''):
         bad += [f'{what} used twice: {k}' for k, n in Counter(map(key, whole)).items() if n > 1]
     for b, day in sorted({(x['brand'], x['date']) for x in whole}):
         if not policy.daily_inventory_complete([x for x in whole if x['brand'] == b and x['date'] == day], day):
-            bad.append(f'{b} {day}: the day needs a Reel, a carousel and different slots')
+            bad.append(f'{b} {day}: the day needs a Reel and different slots, up to its ceiling')
     items, want = [x for x in whole if re.fullmatch(pattern, x['id'])], {}
     if not items:
         sys.exit(f'no post of queue.json is called {pattern}')

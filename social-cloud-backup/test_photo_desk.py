@@ -48,12 +48,23 @@ class PhotoDesk(unittest.TestCase):
                 D.look(f'{tmp}/empty.jpg', [tmp])
 
     def test_the_order_of_a_day_is_the_publishers_one(self):
+        """Owner, 26 December 2026: videos only, spread over the day; a carousel stays in the queue."""
         day = [item(1, True), item(2), item(3, True), item(4, publish_order=6), item(5, True), item(6, publish_order=4)]
         with mock.patch.object(D, 'queued', lambda: day), mock.patch.object(D, 'posts', lambda *a: [(day[5]['folder'], {'box': 'bare'})]):
             rows = printed(D.order, 'sp', '2027-01-08').splitlines()
-        self.assertEqual([r.split()[0] for r in rows[1:]], ['10:47', '12:47', '14:47', '17:47', '20:47', '22:47'])
-        self.assertEqual(rows[4].split(), '17:47 carousel 6 bare Post 6'.split())
-        self.assertTrue(rows[6].endswith('Post 4'))
+        self.assertEqual(rows[0], '2027-01-08: 6 posts, 3 go out, 6 hours')
+        self.assertEqual([r.split()[:3] for r in rows[1:4]], [['12:47', 'Reel', '1'], ['17:47', 'Reel', '3'], ['22:47', 'Reel', '5']])
+        self.assertEqual([r.split()[3] for r in rows[4:]], ['2', '4', '6'])
+        self.assertIn('6 bare Post 6', rows[6])
+
+    def test_days_counts_the_reels_that_are_missing(self):
+        import policy
+        day = str(policy.local_now(D.dt.datetime.now(D.dt.timezone.utc), 'sp').date())
+        mine = [dict(item(n, n < 3), date=day) for n in range(1, 6)]
+        with mock.patch.object(D, 'queued', lambda: mine):
+            first = printed(D.days, 1)
+        goal = min(D.GOAL['sp'], len(policy.post_hours('sp', day)))
+        self.assertIn(f'sp {day}: 2 Reels, {goal - 2} MISSING (3 carousels to replace)', first)
 
     def test_used_names_the_posts_that_show_a_photo(self):
         with mock.patch.object(D, 'posts', lambda b, since: [('queue/sp/2027-01-08/carousel-2', {'photo_sources': [

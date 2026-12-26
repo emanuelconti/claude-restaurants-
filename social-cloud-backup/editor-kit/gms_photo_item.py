@@ -423,37 +423,46 @@ def queue(spec_path, qa):
     day_items = [i for i in items if i.get('brand') == 'gms' and i.get('date') == day]
     policy = _load('policy_for_gms_item', CODE / 'policy.py')
     if not policy.daily_inventory_complete(day_items, day):
-        print(f'NOT YET A COMPLETE DAY: GMS {day} needs at least one voiced Reel and one carousel '
-              '(policy.daily_inventory_complete); controller.py --validate fails until it has them.')
+        print(f'NOT YET A COMPLETE DAY: GMS {day} needs at least one voiced Reel '
+              '(policy.daily_inventory_complete); controller.py --validate fails until it has one.')
 
 
 def reel_folder_for(day, slot):
-    """The publisher accepts reel-1 to reel-8 only (controller.reel_folder), while a GMS slot goes up to 20: a higher
-    slot takes the first free number, and queue.json says which in reel_dir."""
+    """reel-<slot>: the publisher accepts reel-1 to reel-20 (controller.reel_folder, owner 26 December 2026: videos
+    only, so a GMS day may be twenty Reels). A folder already taken gives the first free number; queue.json says which."""
     base = ROOT / 'queue' / 'gms' / day
-    return next((base / f'reel-{n}' for n in [slot, *range(2, 9), 1] if n <= 8 and not (base / f'reel-{n}').exists()), None)
+    return next((base / f'reel-{n}' for n in [slot, *range(1, gms_slots() + 1)] if not (base / f'reel-{n}').exists()), None)
 
 
 def queue_reel(spec_path, source, qa):
-    """A clipreel.py Reel with its companion; a synthetic voice is declared in reel.json, a real recording is not AI."""
+    """A clipreel.py Reel with its companion; a synthetic voice is declared in reel.json, a real recording is not AI.
+    A slot that holds a carousel not yet out, or an older cut of the Reel, is taken in place with its publish_order
+    (owner, 26 December 2026: videos only). A published post is never changed."""
     spec = json.loads(Path(spec_path).read_text())
-    p = problems(spec, companion=True)
+    me = f"gms-{spec.get('date')}-{spec.get('slot')}"
+    old = next((i for i in queue_items() if i.get('id') == me), None)
+    p = problems(spec, folder_must_be_free=old is None, companion=True)
+    if old and published(me):
+        p.append(f'{me} has a publishing receipt in state.json: a published post is not changed')
     if spec.get('layout') != 'film':
         p.append('the companion of a Reel uses layout film')
     if not spec.get('voice') or not spec.get('footage'):
         p.append('a Reel needs "voice" and "footage" (clips and licence)')
     if len(qa.strip()) < 40:
         p.append('qa: say what you inspected (every shot, the words, the sound), at least 40 characters')
-    out = reel_folder_for(spec['date'], spec['slot'])
+    base = ROOT / 'queue' / 'gms' / str(spec.get('date'))
+    out = base / old['reel_dir'] if old and old.get('kind') == 'reel' else reel_folder_for(spec['date'], spec['slot'])
     if not out:
-        p.append('the day already has eight Reel folders')
+        p.append(f'the day already has {gms_slots()} Reel folders')
     if p:
         sys.exit('not queued:\n- ' + '\n- '.join(p))
     sys.path.insert(0, str(CODE))
     import media_checks as M
     day, slot = spec['date'], spec['slot']
-    draw(spec, short=False)
     comp = ROOT / 'queue' / 'gms' / day / f'carousel-{slot}'
+    for folder in (comp, out) if old else ():  # nothing of the post that leaves its place stays behind
+        shutil.rmtree(folder, ignore_errors=True)
+    draw(spec, short=False)
     out.mkdir()
     for n in ('reel.mp4', 'cover.jpg'):
         shutil.copyfile(Path(source) / n, out / n)
@@ -467,13 +476,14 @@ def queue_reel(spec_path, source, qa):
     M.check_reel_folder(out, spec['title'])
     items, raw = queue_items(), QUEUE.read_text()
     sha = lambda folder: {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(folder.iterdir()) if f.is_file()}
-    items.append(dict(id=f'gms-{day}-{slot}', brand='gms', date=day, slot=slot, title=spec['title'], folder=f'queue/gms/{day}/carousel-{slot}',
+    at = next((n for n, i in enumerate(items) if i.get('id') == me), len(items))
+    items[at:at + 1] = [dict(id=me, brand='gms', date=day, slot=slot, title=spec['title'], folder=f'queue/gms/{day}/carousel-{slot}',
                       sha256=sha(comp), qa='Companion of the Reel, never posted on its own. ' + qa.strip(), market_timezone='Asia/Singapore',
-                      publish_order=1 + max([i.get('publish_order', 0) for i in items if i.get('brand') == 'gms' and i.get('date') == day] + [0]),
+                      publish_order=old['publish_order'] if old else 1 + max([i.get('publish_order', 0) for i in items if i.get('brand') == 'gms' and i.get('date') == day] + [0]),
                       kind='reel', reel_dir=out.name, reel_sha256=sha(out),
-                      reel_qa=f"{qa.strip()} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB."))
+                      reel_qa=f"{qa.strip()} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB.")]
     QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''))
-    print('Reel queued', items[-1]['id'], 'publish_order', items[-1]['publish_order'])
+    print('Reel queued', me, 'publish_order', items[at]['publish_order'], *([f"in place of {old['title']!r}"] if old else []))
 
 
 def free_cards(day):

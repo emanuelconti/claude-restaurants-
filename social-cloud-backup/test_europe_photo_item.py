@@ -196,8 +196,13 @@ class Reels(unittest.TestCase):
                 self.assertEqual([x['id'] for x in items], ['sp-2099-01-10-3', 'sp-2099-01-10-4'])
                 self.assertEqual((items[0]['title'], items[0]['publish_order'], len(items[0]['reel_sha256'])), (GOOD['title'], 2, 3))
                 self.assertEqual(items[1], old[1])
-                with self.assertRaises(AssertionError):
-                    E.queue_reel(dict(spec, slot=4), made, 'a carousel is not a Reel')
+                # Owner, 26 December 2026: videos only. A Reel takes the place of a queued carousel.
+                (root / 'queue/sp/2099-01-10/carousel-4').mkdir()
+                for n in ('carousel.json', *(f'slide-0{k}.jpg' for k in range(1, 6))):
+                    (root / 'queue/sp/2099-01-10/carousel-4' / n).write_text('x')
+                E.queue_reel(dict(spec, slot=4), made, 'Contact sheet looked at, every shot and every line of text.')
+                items = json.loads((root / 'queue.json').read_text())
+                self.assertEqual([(x['id'], x.get('kind'), x['reel_dir']) for x in items], [('sp-2099-01-10-3', 'reel', 'reel-3'), ('sp-2099-01-10-4', 'reel', 'reel-4')])
                 (root / 'state.json').write_text(json.dumps({'sp-2099-01-10-3:ig': 'success'}))
                 with self.assertRaises(AssertionError):
                     E.queue_reel(spec, made, 'already out')

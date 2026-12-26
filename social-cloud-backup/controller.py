@@ -2,7 +2,7 @@
 import datetime as dt,hashlib,json,os,re,subprocess,sys,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete
+from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due
 from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired,text_only_carousel_issues,wordy_issues,useful_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
@@ -10,7 +10,7 @@ now=dt.datetime.now(TZ)
 manifest=json.loads((R/'queue.json').read_text())
 def reel_folder(item):
  name=item.get('reel_dir','reel')
- assert Path(name).name==name and re.fullmatch(r'reel(-[1-8])?',name),name
+ assert Path(name).name==name and re.fullmatch(r'reel(-([1-9]|1\d|20))?',name),name
  return R/'queue'/item['brand']/item['date']/name
 def made_with_ai(folder):
  """A Reel with a synthetic voice or generated footage must carry each network's AI label (not a real recording)."""
@@ -194,7 +194,9 @@ def process_channel(b,channel):
    print(f'::warning::{tag}: an earlier publication is still being checked; this channel waits, nothing resent.',flush=True)
    return False
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
-  if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
+  # Owner, 26 December: videos only; a day with fewer posts than hours spreads them up to the evening (policy.paced).
+  day=brand_now.date().isoformat();due=slots_due(brand_now,b,channel,[x for x in manifest if not x.get('_broken')],state)
+  if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,due,day,b)):return False
   # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.
   fb_gap=50 if b=='gms' else 60
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,fb_gap):
@@ -217,7 +219,7 @@ def process_channel(b,channel):
   fresh_now=local_now(dt.datetime.now(dt.timezone.utc),b)
   if fresh_now.date()!=brand_now.date():
    print(tag+': local date changed while checking; skipped.');return False
-  if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,target(brand_now,b),brand_now.date().isoformat(),b)):return False
+  if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,due,day,b)):return False
   if seen(item,channel,latest):state[key]='confirmed remotely';save();return False
   if channel=='facebook' and not gap_ok(latest+receipt_stamps(tag),fresh_now,fb_gap):return False
   if channel=='threads' and not gap_ok(latest+receipt_stamps(tag),fresh_now,150 if fresh_now.date().isoformat()>='2026-12-05' else 1200):return False

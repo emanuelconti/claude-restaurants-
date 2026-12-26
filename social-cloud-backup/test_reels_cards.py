@@ -50,7 +50,9 @@ class FormatPlan(unittest.TestCase):
         scope = {'re': re, 'Path': P, 'R': P('/r')}
         exec(compile(ast.Module(body=[controller_fn('reel_folder')], type_ignores=[]), 'c', 'exec'), scope)
         self.assertEqual(scope['reel_folder'](dict(brand='sp', date='2099-01-01', reel_dir='reel-3')), P('/r/queue/sp/2099-01-01/reel-3'))
-        for bad in ('../x', 'reel-9', 'carousel-1'):
+        # Owner, 26 December 2026: videos only, so a GMS day may be twenty Reels
+        self.assertEqual(scope['reel_folder'](dict(brand='gms', date='2099-01-01', reel_dir='reel-20')).name, 'reel-20')
+        for bad in ('../x', 'reel-0', 'reel-21', 'carousel-1'):
             with self.assertRaises(AssertionError):
                 scope['reel_folder'](dict(brand='sp', date='2099-01-01', reel_dir=bad))
 

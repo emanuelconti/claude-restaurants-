@@ -30,6 +30,36 @@ GMS_CHANNEL_CAPS = {'threads': 6, 'pinterest': 4, 'youtube': 6}
 HOLIDAY_FROM, HOLIDAY_TO = '2026-12-22', '2027-01-06'
 HOLIDAY_HOURS = {'sp': (10, 12, 13, 14, 17, 19, 20, 22), 'sin': (9, 11, 13, 15, 17, 18, 20, 21)}
 
+# Owner, 26 December 2026: "prendi i video che fanno piu' views, sempre, ogni giorno, e replica quelli, non quelli che
+# fanno 0". His screenshots of the three grids that morning: Reels 57 to 1,550 views, photo carousels 0 to 15. From
+# VIDEO_FROM only Reels go out where a Reel can go; a carousel still in the queue stays there unpublished until a Reel
+# takes its slot. Pinterest takes no Reels and Threads shows the words, so both keep what they had. No cap changes.
+VIDEO_FROM = '2026-12-26'
+VIDEO_CHANNELS = ('ig', 'facebook', 'youtube')
+
+def video_only(channel, day): return bool(day) and day >= VIDEO_FROM and channel in VIDEO_CHANNELS
+
+def paced(slots_due, posts, slots):
+ """How many of the day's posts may be out by now: fewer posts than slots are spread over the whole day, the evening
+ included, instead of leaving one after the other in the morning. Never more than the slots already due."""
+ if not 0 < posts < slots: return slots_due
+ return sum(leaves(k, posts, slots) < slots_due for k in range(posts))
+
+def leaves(k, posts, slots):
+ """The slot (from 0) at which post k (from 0) of a day leaves."""
+ return int((k + 0.5) * slots / posts) if posts < slots else k
+
+def planned(items, brand, channel, day, state):
+ """The posts of a day that go out on a channel: those already out and those that still may."""
+ return sum(x['brand'] == brand and x['date'] == day and (bool(state.get(x['id'] + ':' + channel)) or
+            (x.get('kind') == 'reel' if video_only(channel, day) else channel != 'pinterest' or x.get('kind') != 'reel')) for x in items)
+
+def slots_due(now, brand, channel, items, state):
+ """The posts that may be out by now on one channel, before the daily cap of that channel."""
+ day = local_now(now, brand).date().isoformat()
+ due = target(now, brand)
+ return due if day < VIDEO_FROM else paced(due, planned(items, brand, channel, day, state), len(post_hours(brand, day)))
+
 def post_hours(brand, day=None):
  """The publishing hours of one account on one market day."""
  if brand == 'gms' and day and day >= GMS_MAX_FROM: return GMS_MAX_HOURS
@@ -89,7 +119,7 @@ def next_item(items, brand, channel, day, state):
   mine = [x for x in items if x['brand'] == brand and x['date'] == day]
   order = lambda x: x.get('publish_order', x.get('slot', 0))
   reels = sorted((x for x in mine if x.get('kind') == 'reel'), key=order)
-  others = sorted((x for x in mine if x.get('kind') != 'reel'), key=order)
+  others = [] if video_only(channel, day) else sorted((x for x in mine if x.get('kind') != 'reel'), key=order)
   ordered = []
   while reels or others:
    if reels: ordered.append(reels.pop(0))
@@ -148,6 +178,10 @@ def daily_cap(channel, slots_due, day=None, brand=None):
 def daily_inventory_complete(items, day):
  """Keep old approved days; a new compact day needs a Reel and a carousel (GMS days may add a third item)."""
  if len({x['slot'] for x in items}) != len(items):return False
+ # Owner, 26 December: videos only. A day needs Reels, a carousel is not asked for any more; the ceilings are the same.
+ if day >= VIDEO_FROM:
+  gms = bool(items) and all(x.get('brand') == 'gms' for x in items)
+  return 1 <= sum(x.get('kind') == 'reel' for x in items) and len(items) <= (20 if gms else 8 if day <= HOLIDAY_TO else 6)
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)
  # Owner, 20 December: a GMS day may hold up to 20 items (15-20 posts a day), still at least one Reel and one carousel.

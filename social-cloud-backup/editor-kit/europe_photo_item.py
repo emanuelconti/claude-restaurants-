@@ -252,14 +252,14 @@ def reel_meta(spec, seconds):
 
 
 def queue_reel(spec, source, qa):
-    """A new Reel, or a queued one cut again: it keeps its place, and one that is already out is never changed."""
+    """A new Reel, a queued one cut again, or one that takes the place of a queued carousel (owner, 26 December 2026:
+    videos only). It keeps the place of the old post, and one that is already out is never changed."""
     import shutil
     import media_checks as M
     comp, me, path = folder(spec), f"{spec['brand']}-{spec['date']}-{spec['slot']}", ROOT / 'queue.json'
     raw = path.read_text(encoding='utf-8')
     items = json.loads(raw)
     at = next((i for i, x in enumerate(items) if x['id'] == me), len(items))
-    assert at == len(items) or items[at].get('kind') == 'reel', f'{me} is a queued carousel'
     assert not published(me), f'{me} is already out: a published post is not changed'
     out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
     assert 1 <= spec['slot'] <= 8 and spec.get('voice'), 'a Reel needs a slot from 1 to 8 and "voice"'
@@ -293,7 +293,7 @@ def main(argv):
         me = f"{spec.get('brand')}-{spec.get('date')}-{spec.get('slot')}"
         film, old = bool(spec.get('voice')), next((x for x in items if x['id'] == me), None)
         last = 'reel' if film else 'replace'
-        swap = what in ('check', 'render', last) and old is not None and (old.get('kind') == 'reel') == film
+        swap = what in ('check', 'render', last) and old is not None and (film or old.get('kind') != 'reel')
         issues = problems(spec, items, new=not swap) + ([f'{me} is already out'] if swap and published(me) else [])
         if swap and what != last:
             print(f'{me} is queued: this draws over it, finish with "{last}"')

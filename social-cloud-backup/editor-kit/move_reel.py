@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""A queued Reel goes out earlier (owner, 26 December 2026: "prendi i video che fanno piu' views ... non quelli che fanno 0").
+
+    python3 move_reel.py sp-2027-01-07-5 sp-2026-12-26-4 "why this one goes first, and what you looked at"
+
+The Reel leaves its day and takes a free slot, or the slot of a carousel that is not out yet (that post leaves the queue;
+git keeps it). Nothing published is ever touched, and the day it leaves keeps at least one Reel. Before moving, read the caption
+and the words for a date or a day of the week that would be wrong on the new day. The two specs in editorial/ follow the Reel.
+"""
+import hashlib
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+SLOTS = {'sp': 8, 'sin': 8, 'gms': 20}
+
+
+def parts(item_id):
+    m = re.fullmatch(r'(sp|sin|gms)-(\d{4}-\d\d-\d\d)-(\d{1,2})', item_id)
+    if not m or not 1 <= int(m.group(3)) <= SLOTS[m.group(1)]:
+        sys.exit(f'{item_id}: write brand-date-slot, slot 1 to {SLOTS.get(item_id.split("-")[0], 8)}')
+    return m.group(1), m.group(2), int(m.group(3))
+
+
+def bring(folders):
+    """A small clone keeps queue/ out of the disk: these folders come to it first, or git would not see them leave."""
+    git = lambda *a: subprocess.run(['git', '-C', str(ROOT.parent), *a], capture_output=True, text=True)
+    if git('config', 'core.sparseCheckout').stdout.strip() == 'true':
+        git('sparse-checkout', 'add', *(f'/{ROOT.name}/{f}/' for f in folders))
+
+
+def sha(folder):
+    return {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(folder.iterdir()) if f.is_file()}
+
+
+def rewrite(path, **new):
+    d = json.loads(path.read_text(encoding='utf-8'))
+    d.update({k: v for k, v in new.items() if k in d})
+    path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
+
+def move(src, dst, why):
+    (brand, day, slot), (brand2, day2, slot2) = parts(src), parts(dst)
+    path, state = ROOT / 'queue.json', ROOT / 'state.json'
+    raw = path.read_text(encoding='utf-8')
+    items = json.loads(raw)
+    out = {k.split(':')[0] for k in json.loads(state.read_text(encoding='utf-8'))} if state.exists() else set()
+    item, old = (next((x for x in items if x['id'] == i), None) for i in (src, dst))
+    p = []
+    if brand != brand2:
+        p.append('a Reel stays on its account')
+    if not item or item.get('kind') != 'reel':
+        p.append(f'{src} is not a queued Reel')
+    if old and old.get('kind') == 'reel':
+        p.append(f'{dst} is a Reel already: choose the slot of a carousel or a free one')
+    p += [f'{i} is already out: a published post is not changed' for i in (src, dst) if i in out]
+    if day != day2 and not any(x['brand'] == brand and x['date'] == day and x.get('kind') == 'reel' and x['id'] != src for x in items):
+        p.append(f'{brand} {day} would stay without a Reel')
+    if len(why.strip()) < 40:
+        p.append('say why this one goes first and what you looked at (40 characters at least)')
+    if p:
+        sys.exit('not moved:\n- ' + '\n- '.join(p))
+    base, base2 = ROOT / 'queue' / brand / day, ROOT / 'queue' / brand / day2
+    comp, reel, comp2 = ROOT / item['folder'], base / item['reel_dir'], base2 / f'carousel-{slot2}'
+    bring([str(f.relative_to(ROOT)) for f in (comp, reel, *([comp2] if old else []))])
+    if old:
+        shutil.rmtree(comp2, ignore_errors=True)
+    reel2 = next(base2 / f'reel-{n}' for n in [slot2, *range(1, SLOTS[brand] + 1)] if not (base2 / f'reel-{n}').exists() or base2 / f'reel-{n}' == reel)
+    comp2.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(comp), str(comp2))
+    if reel != reel2:
+        shutil.move(str(reel), str(reel2))
+    rewrite(comp2 / 'carousel.json', date=day2, slot=slot2)
+    rewrite(reel2 / 'reel.json', date=day2, slot=slot2)
+    new = dict(item, id=dst, date=day2, slot=slot2, folder=str(comp2.relative_to(ROOT)), sha256=sha(comp2), reel_dir=reel2.name, reel_sha256=sha(reel2),
+               reel_qa=f"{item.get('reel_qa', '').rstrip()} Moved from {src}" + (f", in place of {old['title']!r}" if old else '') + f" (owner, 26 December 2026: videos only). {why.strip()}")
+    order = [x.get('publish_order', 0) for x in items if x['brand'] == brand and x['date'] == day2 and x['id'] != src]
+    if brand == 'gms':
+        new['publish_order'] = old['publish_order'] if old else 1 + max(order + [0])
+    else:
+        new.pop('publish_order', None)
+        if old and 'publish_order' in old:
+            new['publish_order'] = old['publish_order']
+    kept = [x for x in items if x['id'] not in (src, dst)]
+    kept.insert(items.index(old) - (items.index(item) < items.index(old)) if old else len(kept), new)
+    if brand == 'gms':  # the posts of a GMS day are numbered 1, 2, 3... with no gap (test_policy)
+        for k, x in enumerate(sorted((x for x in kept if x['brand'] == 'gms' and x['date'] == day), key=lambda x: x['publish_order']), 1):
+            x['publish_order'] = k
+    path.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
+    follow(brand, (day, slot), (day2, slot2), item['title'])
+    print(f'{dst}: {item["title"]!r}' + (f' in place of {old["title"]!r}' if old else ''))
+
+
+def follow(brand, was, now, title):
+    """The specs the Reel was made from say the new day and slot, so a new cut lands where the Reel is."""
+    for f in [*(ROOT / 'editorial' / 'real-footage').glob('*.post.json'), *(ROOT / 'editorial').glob(f'gms-photo-items-{was[0][:7]}/gms-{was[0]}-{was[1]}.json')]:
+        d = json.loads(f.read_text(encoding='utf-8'))
+        if d.get('title') == title and (d.get('date'), d.get('slot')) == was and d.get('brand', 'gms') == brand:
+            text = f.read_text(encoding='utf-8')
+            text = re.sub(r'("date":\s*")[^"]*"', rf'\g<1>{now[0]}"', text, count=1)
+            text = re.sub(r'("slot":\s*)\d+', rf'\g<1>{now[1]}', text, count=1)
+            to = f if f.name.endswith('.post.json') else ROOT / 'editorial' / f'gms-photo-items-{now[0][:7]}' / f'gms-{now[0]}-{now[1]}.json'
+            to.parent.mkdir(parents=True, exist_ok=True)
+            to.write_text(text, encoding='utf-8')
+            if to != f:
+                f.unlink()
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != 4:
+        sys.exit(__doc__)
+    move(*sys.argv[1:])

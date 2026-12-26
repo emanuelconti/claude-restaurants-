@@ -69,11 +69,46 @@ class GmsPhotoItemChecks(unittest.TestCase):
         self.assertTrue(any('already used' in p for p in G.problems(dict(s, title='An old title'), companion=True)))
 
     def test_a_reel_of_a_high_slot_gets_a_folder_the_publisher_accepts(self):
-        self.assertEqual(G.reel_folder_for('2026-12-21', 5).name, 'reel-5')
-        self.assertEqual(G.reel_folder_for('2026-12-21', 9).name, 'reel-2')
-        for n in range(1, 9):
+        self.assertEqual(G.reel_folder_for('2026-12-21', 16).name, 'reel-16')
+        (G.ROOT / 'queue/gms/2026-12-21/reel-16').mkdir()
+        self.assertEqual(G.reel_folder_for('2026-12-21', 16).name, 'reel-1')
+        for n in [*range(1, 16), *range(17, 21)]:
             (G.ROOT / f'queue/gms/2026-12-21/reel-{n}').mkdir()
-        self.assertIsNone(G.reel_folder_for('2026-12-21', 9))
+        self.assertIsNone(G.reel_folder_for('2026-12-21', 16))
+
+    def test_a_reel_takes_the_place_of_a_queued_carousel_and_never_of_a_published_one(self):
+        """Owner, 26 December 2026: videos only."""
+        import sys
+        from unittest.mock import patch
+        from PIL import Image
+        sys.path.insert(0, str(HERE))
+        import media_checks as M
+        day, made, comp = '2026-12-27', G.ROOT / 'made', G.ROOT / 'queue/gms/2026-12-27/carousel-4'
+        made.mkdir(), comp.mkdir(parents=True)
+        (made / 'reel.mp4').write_text('video')
+        Image.new('RGB', (1080, 1920)).save(made / 'cover.jpg')
+        for n in ('slide-05.jpg', 'tiktok.mp4'):
+            (comp / n).write_text('the old post')
+        near = [dict(id=f'gms-{day}-{n}', brand='gms', date=day, slot=n, title=f'Post {n}', publish_order=k) for k, n in enumerate((3, 4, 5), 1)]
+        G.QUEUE.write_text(json.dumps(near))
+        s = self.spec(date=day, slot=4, layout='film', points=[], cards=['a'], cta_card='a', cta_title='Tag her.', voice='en-US-AvaMultilingualNeural', footage=['clip'])
+        (G.ROOT / 's.json').write_text(json.dumps(s))
+
+        def drawn(spec, short=True):
+            comp.mkdir(parents=True, exist_ok=True)
+            (comp / 'slide-01.jpg').write_text('new')
+        with patch.object(G, 'draw', drawn), patch.object(M, 'check_video', return_value=dict(seconds=12.0, mean_db=-17.0, peak_db=-3.0)):
+            G.queue_reel(G.ROOT / 's.json', made, 'Every shot of the final cut looked at, words and sound.')
+            items = json.loads(G.QUEUE.read_text())
+            self.assertEqual([(x['id'], x['publish_order'], x.get('kind')) for x in items],
+                             [(f'gms-{day}-3', 1, None), (f'gms-{day}-4', 2, 'reel'), (f'gms-{day}-5', 3, None)])
+            self.assertEqual(sorted(items[1]['sha256']), ['slide-01.jpg'])   # nothing of the old post is left
+            self.assertEqual(items[1]['reel_dir'], 'reel-4')
+            G.queue_reel(G.ROOT / 's.json', made, 'A second cut of the same Reel, every shot looked at again.')
+            self.assertEqual(json.loads(G.QUEUE.read_text())[1]['reel_dir'], 'reel-4')
+            (G.ROOT / 'state.json').write_text(json.dumps({f'gms-{day}-4:threads': 'success'}))
+            with self.assertRaises(SystemExit):
+                G.queue_reel(G.ROOT / 's.json', made, 'It is already out on one network: never changed.')
 
     def test_avoided_cards_repeats_and_six_tags_are_refused(self):
         self.assertTrue(any('marked avoid' in p for p in G.problems(self.spec(cards=['car', 'c', 'd', 'e'], cta_card='car'))))
