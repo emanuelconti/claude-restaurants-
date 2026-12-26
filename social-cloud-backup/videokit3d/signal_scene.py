@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """A drawn scene for "Explained" Reels: a message travels between two places while a clock runs, and comes back.
 
-    python3 signal_scene.py scene.json out.mp4
+    python3 signal_scene.py scene.json out.mp4 [out.wav]
 
 scene.json: {"from": "earth.jpg", "to": "mars.jpg",     photos cut as discs (from $CLIPS or this repository)
              "minutes": 22, "up": 4.4, "hold": 0.5, "back": 3.2,   seconds for the way there, on arrival, and back
-             "labels": ["on the way", "and the same way back"], "tint_from": [90,150,255], "tint_to": [255,120,70]}
-The clip is 1080x1920, 30 frames a second, silent, for a "clip" shot of clipreel.py. Our own drawing: no AI label.
+             "labels": ["on the way", "and the same way back"], "tint_from": [90,150,255], "tint_to": [255,120,70],
+             "clock": [[0, 0], [1.9, 1], [2.7, 5], [4.4, 22]]}     only if the voice counts: second of the scene, minutes shown
+The clip is 1080x1920, 30 frames a second, silent, for a "clip" shot of clipreel.py. With a third name it writes the sound
+too, for "sound" in the spec: a ping when the message leaves and arrives, ticks that follow the clock, a low hum on the way.
+Our own drawing and our own sound: no AI label. A ready scene: examples/signal-mars.json (the Reel of 27 December 2026).
 """
 import json
 import math
 import os
 import subprocess
 import sys
+import wave
 from pathlib import Path
 
 import numpy as np
@@ -54,6 +58,17 @@ def bezier(p0, p1, p2, t):
     return (a * a * p0[0] + 2 * a * b * p1[0] + b * b * p2[0], a * a * p0[1] + 2 * a * b * p1[1] + b * b * p2[1])
 
 
+def minutes_at(keys, t):
+    """The minutes on the clock at second t: from key to key without a jolt, so that it says what the voice says."""
+    if t <= keys[0][0]:
+        return keys[0][1]
+    for (t0, a), (t1, b) in zip(keys, keys[1:]):
+        if t < t1:
+            q = (t - t0) / (t1 - t0)
+            return a + (b - a) * q * q * (3 - 2 * q)
+    return keys[-1][1]
+
+
 def main(scene, out):
     s = json.loads(Path(scene).read_text())
     up, hold, back, mins = s.get('up', 4.4), s.get('hold', 0.5), s.get('back', 3.2), s.get('minutes', 22)
@@ -75,7 +90,10 @@ def main(scene, out):
     for k in range(n):
         t = k / FPS
         ease = lambda u: u * u * (3 - 2 * u) if u < 1 else 1.0  # noqa: E731
-        if t < up:
+        if t < up and s.get('clock'):
+            shown = minutes_at(s['clock'], t)
+            u, way, clock = shown / mins, 1, shown * 60
+        elif t < up:
             u, way, clock = ease(t / up), 1, mins * 60 * (t / up) ** 1.25
         elif t < up + hold:
             u, way, clock = 1.0, 0, mins * 60
@@ -124,7 +142,47 @@ def main(scene, out):
     print(json.dumps(dict(seconds=round(total, 2), up=up, back_from=round(up + hold, 2), clock_width=round(wtxt))))
 
 
+def sound(scene, out, rate=44100):
+    """The sound of the same scene, second by second with the picture."""
+    s = json.loads(Path(scene).read_text(encoding='utf-8'))
+    up, hold, back = (float(s.get(k, v)) for k, v in (('up', 4.4), ('hold', 0.5), ('back', 3.2)))
+    x, rng = np.zeros(int((up + hold + back + 0.6) * rate), np.float32), np.random.default_rng(3)
+
+    def add(at, wave_, gain):
+        i = int(at * rate)
+        x[i:i + len(wave_)] += (wave_[:max(0, len(x) - i)] * gain).astype(np.float32)
+
+    def tick(hz):
+        t = np.arange(int(0.035 * rate)) / rate
+        return np.sin(2 * np.pi * hz * t) * np.exp(-t * 160) + 0.25 * rng.standard_normal(len(t)) * np.exp(-t * 420)
+
+    def ping(hz):
+        t = np.arange(int(0.9 * rate)) / rate
+        return (np.sin(2 * np.pi * hz * t) + 0.4 * np.sin(2 * np.pi * 2.01 * hz * t)) * np.exp(-t * 5.2) * np.minimum(1, t * 200)
+
+    def hum(seconds, a, b):
+        t = np.arange(int(seconds * rate)) / rate
+        return np.sin(2 * np.pi * np.cumsum(a + (b - a) * (t / seconds) ** 1.4) / rate) * np.sin(np.pi * np.minimum(1, t / seconds)) ** 1.2
+
+    add(0, ping(880), 0.28)
+    for t in np.arange(0.4, up - 0.1, 0.35):
+        add(t, tick(1900), 0.20)
+    add(0, hum(up, 70, 190), 0.10)
+    add(up, ping(1318), 0.42)
+    for t in np.arange(up + hold + 0.15, up + hold + back - 0.05, 0.15):
+        add(t, tick(1500), 0.17)
+    add(up + hold, hum(back, 190, 75), 0.09)
+    add(up + hold + back - 0.02, ping(880), 0.30)
+    with wave.open(str(out), 'wb') as f:
+        f.setnchannels(1)
+        f.setsampwidth(2)
+        f.setframerate(rate)
+        f.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes())
+
+
 if __name__ == '__main__':
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
-    main(*sys.argv[1:])
+    main(*sys.argv[1:3])
+    if len(sys.argv) == 4:
+        sound(sys.argv[1], sys.argv[3])

@@ -160,29 +160,30 @@
      ]
     },
     {
-     "clip": "msops.mp4",
-     "from": 204.6,
+     "clip": "m44721.mp4",
+     "from": 3.0,
      "crop": [
-      40,
-      20,
-      788,
-      700
-     ]
+      0,
+      400,
+      1080,
+      960
+     ],
+     "grade": "bright"
     }
    ]
   },
   {
    "at": "say:2-0.05",
-   "clip": "drives.mp4",
-   "from": 30.4,
+   "clip": "m44721.mp4",
+   "from": 9.2,
    "crop": [
-    560,
-    216,
-    486,
-    864
+    473,
+    420,
+    607,
+    1080
    ],
-   "punch": 0.05,
-   "grade": "clean"
+   "grade": "bright",
+   "punch": 0.05
   },
   {
    "at": "say:3-0.05",
@@ -209,16 +210,16 @@
   },
   {
    "at": "say:7-0.05",
-   "clip": "drives.mp4",
-   "from": 28.3,
+   "clip": "msops.mp4",
+   "from": 182.3,
    "crop": [
-    430,
-    20,
+    540,
+    0,
     405,
     720
    ],
-   "punch": 0.04,
-   "grade": "clean"
+   "speed": 0.75,
+   "grade": "bright"
   },
   {
    "at": "say:8-0.05",
@@ -246,52 +247,64 @@
   },
   {
    "at": "say:10-0.03",
-   "clip": "msops.mp4",
-   "from": 200.6,
+   "clip": "m44721.mp4",
+   "from": 0.1,
    "crop": [
-    330,
-    0,
-    405,
-    720
+    216,
+    440,
+    810,
+    1440
    ],
-   "punch": 0.05,
-   "grade": "clean"
+   "speed": 0.8,
+   "grade": "bright"
   },
   {
    "at": "say:11-0.05",
    "clip": "msops.mp4",
-   "from": 145.6,
+   "from": 151.0,
    "crop": [
-    330,
+    585,
     0,
     405,
     720
    ],
-   "punch": 0.05
+   "punch": 0.04
   },
   {
    "at": "say:12-0.05",
    "clip": "msops.mp4",
-   "from": 232.4,
+   "from": 228.75,
    "crop": [
-    600,
+    640,
     0,
     405,
     720
    ],
-   "punch": 0.05
+   "punch": 0.06
+  },
+  {
+   "at": "say:12+1.35",
+   "clip": "msops.mp4",
+   "from": 169.75,
+   "crop": [
+    215,
+    0,
+    405,
+    720
+   ]
   },
   {
    "at": "say:13-0.05",
    "clip": "drives.mp4",
-   "from": 32.95,
+   "from": 30.2,
    "crop": [
-    600,
+    560,
     0,
     607,
     1080
    ],
-   "speed": 0.78
+   "punch": 0.05,
+   "grade": "clean"
   },
   {
    "at": "say:14-0.05",
@@ -327,15 +340,16 @@
   },
   {
    "at": "say:16-0.05",
-   "clip": "climb.mp4",
-   "from": 57.6,
+   "clip": "m44721.mp4",
+   "from": 12.5,
    "crop": [
-    620,
-    0,
+    473,
+    380,
     607,
     1080
    ],
-   "punch": 0.04
+   "grade": "bright",
+   "punch": 0.05
   },
   {
    "at": "say:16+1.55",

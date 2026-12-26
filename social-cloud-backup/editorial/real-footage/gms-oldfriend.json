@@ -76,7 +76,8 @@
     "the surprise,",
     "the more it meant."
    ],
-   "pause": 0.4
+   "pause": 0.4,
+   "y": 0.72
   },
   {
    "text": "So that text you keep deleting?",
@@ -151,7 +152,7 @@
   {
    "at": "say:3+1.35",
    "clip": "m8739.mp4",
-   "from": 10.2,
+   "from": 11.2,
    "crop": [
     1350,
     0,
@@ -236,14 +237,14 @@
   {
    "at": "say:8-0.05",
    "clip": "m41175.mp4",
-   "from": 0.4,
+   "from": 0.9,
    "crop": [
     0,
-    0,
-    1080,
-    1920
+    180,
+    979,
+    1740
    ],
-   "punch": 0.05
+   "speed": 0.8
   },
   {
    "at": "say:9-0.05",

@@ -85,6 +85,18 @@ class ClipReel(unittest.TestCase):
             self.assertEqual([fr.getpixel((180, 500)) for _, fr in C.preview((alone, 0, 24, [], ''))], [fr.getpixel((180, 500)) for _, fr in seen])
 
     @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
+    def test_each_of_two_stacked_clips_has_its_own_grade(self):
+        with tempfile.TemporaryDirectory() as t:
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'color=0x505050:s=640x360:r=30:d=0.5', f'{t}/a.mp4'], check=True)
+            view = {'clip': f'{t}/a.mp4', 'from': 0, 'crop': [100, 0, 400, 360]}
+            level = lambda shot: [int(C.read_clip(shot, 2)[1, y, 500, 1]) for y in (300, 1500)]
+            top, bottom = level({'stack': [view, dict(view, grade='bright')]})
+            self.assertGreater(bottom, top + 15)  # only the view that asks for it
+            both = level({'stack': [view, view], 'grade': 'bright'})
+            self.assertLess(abs(both[0] - both[1]), 3)  # the grade of the shot goes over the whole picture, once
+            self.assertLess(abs(both[0] - bottom), 3)
+
+    @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
     def test_a_logo_can_be_filled_from_what_is_around_it(self):
         with tempfile.TemporaryDirectory() as t:
             subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'color=red:s=640x360:r=30:d=0.5', '-vf',

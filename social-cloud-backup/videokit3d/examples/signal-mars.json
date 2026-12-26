@@ -1,0 +1,53 @@
+{
+ "for": "editorial/real-footage/joystick.json, which names signal.mp4 and signal.wav",
+ "photos": [
+  "https://images-assets.nasa.gov/image/PIA18033/PIA18033~large.jpg",
+  "https://images-assets.nasa.gov/image/PIA00407/PIA00407~large.jpg"
+ ],
+ "rights": "NASA media, public domain; save the two photos as PIA18033.jpg and PIA00407.jpg in $CLIPS",
+ "from": "PIA18033.jpg",
+ "to": "PIA00407.jpg",
+ "crop_from": 0.075,
+ "minutes": 22,
+ "up": 5.35,
+ "hold": 0.75,
+ "back": 1.75,
+ "labels": [
+  "on the way",
+  "there and back"
+ ],
+ "clock": [
+  [
+   0,
+   0
+  ],
+  [
+   1.7,
+   0.92
+  ],
+  [
+   2.15,
+   1.08
+  ],
+  [
+   2.55,
+   4.93
+  ],
+  [
+   2.85,
+   5.17
+  ],
+  [
+   3.27,
+   9.93
+  ],
+  [
+   3.6,
+   10.3
+  ],
+  [
+   5.35,
+   22
+  ]
+ ]
+}

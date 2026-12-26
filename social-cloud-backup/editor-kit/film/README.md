@@ -74,6 +74,20 @@ $F preview sin-basket sp-lastone                                    # up to five
 
 Look at every sheet with a stranger's eyes: does the first picture stop a thumb? Is each line true for the picture behind it? Correct, preview again.
 
+### The "Explained" one, one a day for each account
+
+Same kit, another way of telling (format 18 of `../VIRAL_FORMATS.md`): one question, 75 to 110 words, 14 to 17 shots, 25 to 40 seconds.
+
+```python
+reel('sin-joystick', 'sin', title='Can you drive a Mars rover with a joystick?', hook='Can you drive|a Mars rover|with a joystick?',
+     caps_style='karaoke', caps_y=.66, hold=.5, say=[...], shots=[...])      # the whole line pale, the word being said in white
+```
+
+- The first frame shows both halves of the question (`two()`: the rover above, the thumbs on the sticks below), and the first line does it: "You push forward."
+- What no camera can film is drawn: `videokit3d/signal_scene.py` (a message that travels while a clock runs), with its sound. Scene of 27 December: `videokit3d/examples/signal-mars.json`.
+- Every number read on the original source, the source in the caption. A study you could not open stays out.
+- The end gives a line to send to one precise person.
+
 ## 4. The real thing and the queue
 
 ```bash
@@ -91,5 +105,7 @@ of `VIDEO_FILM_TASKS.md`, the tests, `photo_desk.py sums`, `publish.sh` (section
 - An asteroid, a tank, a crane: the first cut always opened too far away. Zoom until the thing fills the picture.
 - The same boom, the same doughnut joke, the same dog in two Reels made by two sessions on the same day: the claim and `used` exist for this.
 - A plain copy of a stretch of film starts at another second than the one asked for: `cut` encodes it again on purpose.
+- Twelve stills are not the Reel: on 26 December two faces of NASA employees and a caption on a mouth were not among them. Read the whole sheet, three
+  pictures of every shot, before `post`. NASA people: from behind, their hands, their screens.
 - She "sleeps" with her eyes open; the clock says 6:40 and the voice says seven: only the big pictures show it.
 - One picture made of two (`two()`) cannot be one of the `frames` of the companion.

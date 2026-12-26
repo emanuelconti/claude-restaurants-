@@ -159,8 +159,9 @@ def hidden(shot):
 
 
 def views(shot):
-    """The views of a clip shot, top to bottom; each knows its own clip, moment, speed and crop."""
-    return [dict(shot, **(v if isinstance(v, dict) else {'crop': v})) for v in shot.get('stack') or [shot['crop']]]
+    """The views of a clip shot, top to bottom; each knows its own clip, moment, speed and crop, and in a stack its own
+    "grade" (the one of the shot goes over the whole picture, in read_clip)."""
+    return [{**shot, 'grade': None, **(v if isinstance(v, dict) else {'crop': v})} for v in shot.get('stack') or [shot['crop']]]
 
 
 def moving(shot):
@@ -182,7 +183,7 @@ def read_clip(shot, frames):
         inputs += ['-ss', str(v['from']), '-t', f'{frames / FPS * speed + 0.5:.3f}', '-i', str(find(v['clip']))]
         soft = ',unsharp=9:9:0.7:9:9:0' if W / cw > 2 else ''  # old, small footage: a little of its edge back
         time = f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1' if speed < 0.7 else f'fps={FPS}'  # slow motion without steps
-        chains.append(f'[{k}:v]{hidden(v)}crop={cw}:{ch}:{cx}:{cy},setpts=(PTS-STARTPTS)/{speed},{time},scale={W}:{h}:flags=lanczos{soft},tpad=stop=-1:stop_mode=clone[o{k}]')
+        chains.append(f'[{k}:v]{hidden(v)}crop={cw}:{ch}:{cx}:{cy},setpts=(PTS-STARTPTS)/{speed},{time},scale={W}:{h}:flags=lanczos{soft}{graded(v)},tpad=stop=-1:stop_mode=clone[o{k}]')
         labels.append(f'[o{k}]')
     join = ''.join(labels) + (f'vstack=inputs={len(parts)}' if len(parts) > 1 else 'null') + graded(shot) + '[v]'
     raw = subprocess.run(['ffmpeg', '-v', 'error', *inputs, '-an',
