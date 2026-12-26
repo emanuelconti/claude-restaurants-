@@ -95,3 +95,27 @@ No views, saves or shares from Instagram. Samples are tiny: a direction, not a p
 - SocialPerks and Sowld hold 14 days, 26 December to 8 January, with at least 6 items a day: no date added in this run.
 - Good Message Studio holds 16 items on 26, 27 and 28 December, 4 on 29 December, none from 30 December.
 - Next: 9 January, SocialPerks slots 3 to 6 (the post for venues included) and Sowld slots 1 to 6, due from the first run of 27 December.
+
+## 13:00 UTC
+
+Views from the owner's screenshots of 11:10 (`performance/VIEWS.md`), the only ones we have; likes from `performance/sp.json` and `sin.json` (08:51 UTC), `gms.json` (10:02 UTC) and `OPTIMISATION.md` (12:03 UTC). The API reads no views on Instagram: unknown, not zero. Two winners are a direction, not a proof.
+
+### SocialPerks
+- Today's model: "“I only had a salad.” Every group has one.", 977 views. Likely why: a line everybody has heard, a face or a dish close up, a cut every 1.3 seconds.
+- What the last variations did: only one is out, "Every group has one friend who knows the bartender." (25 December), 1 like, views unknown. The others are still in the queue: nothing to judge yet.
+- The one thing changed now: the first shot. The salad opened on a calm table; the three new ones open on something already happening: a woman screaming under confetti, a flame over a glass, a knife on a garlic clove. Same voice, same length (15 to 16 seconds), same ending.
+- Made: "“I don't even like football.” Every group has one." (30 December slot 7), "“Surprise me.” Never say it to a bartender." (31 December slot 4), "“Just a little garlic.” Every group has one." (31 December slot 7), in place of three lists.
+
+### Sowld
+- Today's model: "This snake was built to look for alien life.", 1,550 views. Likely why: a strange real machine fills the first frame and moves.
+- What the last variations did: the "was built to" Reels start going out from tonight, so there is no number yet. "That dot is a helicopter. On Mars." had 0 likes when counted minutes after it went out: too early.
+- The one thing changed now: nothing. The variations already queued must be seen first.
+
+### Good Message Studio
+- Today's model: "If your friend has been quiet lately", 225 views, then "How to spot a friend for life", about 117 on Instagram and 1 like (the same idea made 197 on YouTube).
+- What the last variations did: "POV: you call her after the family Christmas." about 57, under the ordinary level of 100. One post, a few hours old: a warning, not a verdict.
+- The one thing changed now: nothing from this run; its own producers are at work on it.
+
+### Queue
+- Counting 27 to 29 December SocialPerks has 10 Reels and Sowld 11, so this run worked for SocialPerks. Those days are claimed by row 114, the first free lists were on 30 and 31 December.
+- The list for venues of 31 December (slot 2) is untouched. Next free: SocialPerks 31 December slot 6, 1 January slots 6 and 7; Sowld 1 January slot 6, 2 January slots 2, 3, 5 and 6.

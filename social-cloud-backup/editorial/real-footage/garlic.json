@@ -1,0 +1,341 @@
+{
+ "brand": "sp",
+ "title": "“Just a little garlic.” Every group has one.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Just a|little garlic.”|Every group|has one.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Just a little garlic. Every group has one.",
+   "pause": 0.2,
+   "show": false,
+   "at": 0.1
+  },
+  {
+   "text": "The recipe says one clove.",
+   "pause": 0.2,
+   "caps": [
+    "The recipe says|one clove."
+   ]
+  },
+  {
+   "text": "He says it's a typo.",
+   "pause": 0.2,
+   "caps": [
+    "He says|it's a typo."
+   ]
+  },
+  {
+   "text": "So he adds six. And one for luck.",
+   "pause": 0.2,
+   "caps": [
+    "So he adds six.",
+    "And one for luck."
+   ]
+  },
+  {
+   "text": "The neighbours already know.",
+   "pause": 0.25,
+   "caps": [
+    "The neighbours|already know."
+   ],
+   "y": 0.83
+  },
+  {
+   "text": "He leans in for a kiss.",
+   "pause": 0.2,
+   "caps": [
+    "He leans in|for a kiss."
+   ]
+  },
+  {
+   "text": "Happy new year! From over there.",
+   "pause": 0.3,
+   "caps": [
+    "“Happy new year!”",
+    "“From over there.”"
+   ]
+  },
+  {
+   "text": "Send this to your garlic friend.",
+   "pause": 0.5,
+   "caps": [
+    "Send this to your|garlic friend."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43055.mp4",
+   "from": 0.6,
+   "path": [
+    [
+     0,
+     0.55,
+     0.55,
+     1.1
+    ],
+    [
+     1.8,
+     0.55,
+     0.55,
+     1.1700000000000002
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:1+1.35",
+   "clip": "m43055.mp4",
+   "from": 10.6,
+   "path": [
+    [
+     0,
+     0.62,
+     0.55,
+     1.0
+    ],
+    [
+     1.8,
+     0.62,
+     0.55,
+     1.07
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43041.mp4",
+   "from": 9.6,
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.1
+    ],
+    [
+     1.8,
+     0.42,
+     0.45,
+     1.1700000000000002
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43050.mp4",
+   "from": 5.0,
+   "path": [
+    [
+     0,
+     0.66,
+     0.4,
+     1.5
+    ],
+    [
+     1.8,
+     0.66,
+     0.4,
+     1.57
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43041.mp4",
+   "from": 1.0,
+   "path": [
+    [
+     0,
+     0.45,
+     0.7,
+     1.2
+    ],
+    [
+     1.8,
+     0.45,
+     0.7,
+     1.27
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+0.75",
+   "clip": "m43055.mp4",
+   "from": 4.4,
+   "path": [
+    [
+     0,
+     0.6,
+     0.6,
+     1.35
+    ],
+    [
+     1.8,
+     0.6,
+     0.6,
+     1.4200000000000002
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+1.45",
+   "clip": "m43042.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.52,
+     0.95,
+     1.6
+    ],
+    [
+     1.8,
+     0.52,
+     0.95,
+     1.6700000000000002
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4508.mp4",
+   "from": 0.2,
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.4,
+     1.07
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43043.mp4",
+   "from": 1.0,
+   "path": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.1
+    ],
+    [
+     1.8,
+     0.6,
+     0.4,
+     1.1700000000000002
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m4501.mp4",
+   "from": 2.7,
+   "path": [
+    [
+     0,
+     0.62,
+     0.45,
+     1.0
+    ],
+    [
+     1.8,
+     0.62,
+     0.45,
+     1.07
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:7+0.95",
+   "clip": "m4501.mp4",
+   "from": 8.6,
+   "path": [
+    [
+     0,
+     0.62,
+     0.42,
+     1.15
+    ],
+    [
+     1.8,
+     0.62,
+     0.42,
+     1.22
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43055.mp4",
+   "from": 7.0,
+   "path": [
+    [
+     0,
+     0.6,
+     0.6,
+     1.2
+    ],
+    [
+     1.8,
+     0.6,
+     0.6,
+     1.27
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:8+1.2",
+   "clip": "m43041.mp4",
+   "from": 4.4,
+   "path": [
+    [
+     0,
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     1.8,
+     0.42,
+     0.55,
+     1.07
+    ]
+   ],
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 63,
+  "gain": 0.35
+ }
+}

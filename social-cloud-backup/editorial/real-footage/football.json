@@ -1,0 +1,341 @@
+{
+ "brand": "sp",
+ "title": "“I don't even like football.” Every group has one.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I don't even|like football.”|Every group|has one.",
+  "to": "say:2-0.05",
+  "y": 0.57,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "I don't even like football. Every group has one.",
+   "pause": 0.2,
+   "show": false,
+   "at": 0.1
+  },
+  {
+   "text": "She only came for the snacks.",
+   "pause": 0.2,
+   "caps": [
+    "She only came|for the snacks."
+   ]
+  },
+  {
+   "text": "Minute ten. Which team is ours?",
+   "pause": 0.2,
+   "caps": [
+    "Minute 10.",
+    "“Which team|is ours?”"
+   ]
+  },
+  {
+   "text": "Minute sixty. She's stopped blinking.",
+   "pause": 0.2,
+   "caps": [
+    "Minute 60.",
+    "She's stopped|blinking."
+   ]
+  },
+  {
+   "text": "Goal!",
+   "pause": 0.45,
+   "caps": [
+    "GOAL!"
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Now she's explaining offside.",
+   "pause": 0.15,
+   "caps": [
+    "Now she's|explaining offside."
+   ]
+  },
+  {
+   "text": "To the referee.",
+   "pause": 0.25,
+   "caps": [
+    "To the referee."
+   ]
+  },
+  {
+   "text": "Send this to your new biggest fan.",
+   "pause": 0.5,
+   "caps": [
+    "Send this to your|new biggest fan."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44601.mp4",
+   "from": 7.5,
+   "path": [
+    [
+     0,
+     0.87,
+     0.45,
+     1.1
+    ],
+    [
+     1.8,
+     0.87,
+     0.45,
+     1.1700000000000002
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:1+1.5",
+   "clip": "m44603.mp4",
+   "from": 3.6,
+   "path": [
+    [
+     0,
+     0.87,
+     0.5,
+     1.3
+    ],
+    [
+     1.8,
+     0.87,
+     0.5,
+     1.37
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m44586.mp4",
+   "from": 5.3,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44604.mp4",
+   "from": 8.6,
+   "path": [
+    [
+     0,
+     0.9,
+     0.55,
+     1.7
+    ],
+    [
+     1.8,
+     0.9,
+     0.55,
+     1.77
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+0.95",
+   "clip": "m44600.mp4",
+   "from": 0.4,
+   "path": [
+    [
+     0,
+     0.5,
+     0.3,
+     1.45
+    ],
+    [
+     1.8,
+     0.5,
+     0.3,
+     1.52
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44601.mp4",
+   "from": 1.0,
+   "path": [
+    [
+     0,
+     0.86,
+     0.42,
+     1.3
+    ],
+    [
+     1.8,
+     0.86,
+     0.42,
+     1.37
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+1.0",
+   "clip": "m44601.mp4",
+   "from": 2.8,
+   "path": [
+    [
+     0,
+     0.86,
+     0.4,
+     1.7
+    ],
+    [
+     1.8,
+     0.86,
+     0.4,
+     1.9
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44602.mp4",
+   "from": 1.3,
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.72,
+     0.5,
+     1.07
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+0.55",
+   "clip": "m44601.mp4",
+   "from": 9.8,
+   "path": [
+    [
+     0,
+     0.86,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.86,
+     0.5,
+     1.07
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44604.mp4",
+   "from": 5.6,
+   "path": [
+    [
+     0,
+     0.9,
+     0.35,
+     1.3
+    ],
+    [
+     1.8,
+     0.9,
+     0.35,
+     1.37
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m44599.mp4",
+   "from": 9.2,
+   "path": [
+    [
+     0,
+     0.5,
+     0.25,
+     1.5
+    ],
+    [
+     1.8,
+     0.5,
+     0.25,
+     1.57
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m44596.mp4",
+   "from": 7.4,
+   "path": [
+    [
+     0,
+     0.92,
+     0.3,
+     1.5
+    ],
+    [
+     1.8,
+     0.92,
+     0.3,
+     1.57
+    ]
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:8+1.2",
+   "clip": "m44602.mp4",
+   "from": 7.0,
+   "path": [
+    [
+     0,
+     0.82,
+     0.36,
+     1.35
+    ],
+    [
+     1.8,
+     0.82,
+     0.36,
+     1.4200000000000002
+    ]
+   ],
+   "grade": "clean"
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 61,
+  "gain": 0.35
+ }
+}

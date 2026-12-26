@@ -358,3 +358,8 @@ to 2.3 s; 43273 shows the plate too.
 game 42667 to 42691 (never the television screen); 43855 (a scared face); friends in vertical 42313, 42321, 42325; 44742 to 44754 (a man and a woman in an office, on the phone); 51122, 51128 (a phone in two hands); 4103 (kitten in a hat); 1545 (a cat's blue eye).
 **Never:** 42310 (a video site's button), 42316, 42317, 42319, 42322 to 42324 (a wall of branded cereal boxes), 43883 to 43894 (cigarettes), 219 (a cup with a logo).
 **Restricted (no 1080p file):** 96 numbers tried between 44860 and 49730 (45695 to 45705, 45824 to 45836, 45996 to 46006, 46376 to 46384, 48126 to 48134, 48446 to 48454, 48796 to 48806, 48944 to 48954, 48995 to 49006). They look good: do not try them again.
+
+**Mixkit used by SocialPerks on 30 and 31 December (row 117), not before 20 January.** Football at home, four friends with painted faces: 44586 (hands in the popcorn), 44596, 44599 (vertical, he laughs), 44600 (vertical, deadpan until 5 s), 44601 (she bites her nails
+0.5 to 4, confetti and a scream from 7), 44602 (the goal from 1.2), 44603, 44604 (she stands and gestures from 5.6): the strongest faces of the week, all `"clean"`; the shirts carry real crests, so crop on the faces. Licence read on 44594, 44597 and 44604. Free, same set: 44588, 44590, 44593, 44594, 44597, 44598.
+Cocktail bar: 43964 (a flame bursts at 0.8), 43972, 43973, 43974, 43978, 43979 (shaker; a painting at x above 0.6), 43980, 43982 (his face steady only from 9.5), 43984, 43987, 43988. Garlic: 43041, 43042, 43043, 43050, 43055 (licence read), 4501 (her disgusted face from 7), 4508 (wide eyes, hands on his head).
+43057, 43058 and 43061 are bacon, butter and mushrooms, not garlic. 4504 is a real shouting match: not for a joke.
