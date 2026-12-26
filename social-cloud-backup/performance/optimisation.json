@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T17:55:07+00:00",
+ "written": "2026-12-26T18:06:52+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -915,10 +915,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 37,
+    "posts": 38,
     "total": 9,
-    "median": 0,
-    "at_zero": 33,
+    "median": 0.0,
+    "at_zero": 34,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -955,8 +955,8 @@
      },
      {
       "name": "carousel",
-      "posts": 24,
-      "median": 0.0,
+      "posts": 25,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -1001,6 +1001,13 @@
       "name": "14",
       "posts": 2,
       "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -1050,8 +1057,8 @@
      },
      {
       "name": "native",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -1143,8 +1150,8 @@
      },
      {
       "name": "19",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
