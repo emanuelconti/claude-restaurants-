@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "title": "This engine was built to explode. Non-stop.",
+ "points": [
+  "Normal rockets just burn.",
+  "In this one, the explosion|runs in circles.",
+  "And that's a traffic light.|It says stop."
+ ],
+ "gives": "how a rocket engine can run on one explosion that never ends",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Fireworks, but useful.",
+  "line": "Send this to whoever bought the fireworks."
+ },
+ "body": "NASA Marshall, 2023: a 3D-printed rotating detonation rocket engine ran for 251 seconds, with more than 5,800 pounds (2.6 tonnes) of push.\n\nThe burning travels faster than sound, round and round. NASA says it gives more power with less fuel than today's engines.\n\nWould you stand next to it?",
+ "tags": "#nasa #engineering #rocket #fireworks #newyearseve",
+ "sources": [
+  "https://www.nasa.gov/centers-and-facilities/marshall/nasas-3d-printed-rotating-detonation-rocket-engine-test-a-success/"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-31-explode/explode-1.jpg",
+  "editorial/sources/2026-12-31-explode/explode-2.jpg",
+  "editorial/sources/2026-12-31-explode/explode-3.jpg",
+  "editorial/sources/2026-12-31-explode/explode-4.jpg",
+  "editorial/sources/2026-12-31-explode/explode-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA",
+   "license": "Public domain (NASA media guidelines)"
+  }
+ ],
+ "footage": [
+  "NASA PN068 HF-12-hd 09-27-2023",
+  "NASA PSI_Test-ID_28",
+  "NASA SSC_2023-04-05_RS-25_Engine_Test",
+  "NASA This Week @NASA, 29 December 2023"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 robots that work through New Year's Eve"
+}

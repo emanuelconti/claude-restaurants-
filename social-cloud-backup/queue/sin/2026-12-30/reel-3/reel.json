@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "This robot was built to dig the Moon.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.74,
+  "caption": "This robot was built to dig the Moon.\n\nIPEx is NASA's digger for the Moon: 30 kilos, and up to 10 tonnes of Moon soil to move in one lunar day.\n\nUp there it is too light to push down. So its drums dig in opposite directions, and the forces cancel out.\n\nIts big brother RASSOR was driven with a game controller. Who would you give it to?\n\nSource: NASA.\n\n#robotics #nasa #moon #gaming #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: KSC-20240830-MH-GEB01-0001-IPEx_Testbed_Filming-M8845 (seconds 34 to 68, 84 to 130, 230 to 300)",
+    "NASA: KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 (seconds 24 to 64, 82 to 124, 148 to 162)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Kennedy Space Center, films of the tests of IPEx and RASSOR",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

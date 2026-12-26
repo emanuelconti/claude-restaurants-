@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "title": "This telescope was built to be folded.",
+ "points": [
+  "No rocket|was wide enough.",
+  "On New Year's Eve,|a team was still at work.",
+  "Nothing|got stuck."
+ ],
+ "gives": "the New Year's Eve on which a team opened the biggest space telescope, a million chances to get stuck and no repair man",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Working tonight?",
+  "line": "This one's for you."
+ },
+ "body": "The Webb telescope left Earth on Christmas Day 2021, folded up to fit its rocket.\n\nOn New Year's Eve a team was opening its sunshield, as big as a tennis court: the second side was out at 10:13 pm. If a piece got stuck, nobody could fix it.\n\nWorking tonight? Happy New Year. Send this to someone on shift.",
+ "tags": "#space #nasa #webb #newyearseve #engineering",
+ "sources": [
+  "NASA",
+  "Spaceflight Now"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-31-folded/folded-1.jpg",
+  "editorial/sources/2026-12-31-folded/folded-2.jpg",
+  "editorial/sources/2026-12-31-folded/folded-3.jpg",
+  "editorial/sources/2026-12-31-folded/folded-4.jpg",
+  "editorial/sources/2026-12-31-folded/folded-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Goddard Space Flight Center, films of the Webb telescope being tested on Earth",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: Webb_Telescope_Mirror_Beauty_Shot_Resource_Reel (seconds 14 to 100)",
+  "NASA: GSFC_201908006_JWST_m13273_SMS_Deploy (seconds 0 to 46)",
+  "NASA: Webb_Beauty_Last Sunshield Deploy on Earth (from second 12)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 things to delete from your pitch deck"
+}

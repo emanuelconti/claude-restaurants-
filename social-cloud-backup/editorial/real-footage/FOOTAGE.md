@@ -319,3 +319,36 @@ Seconds of the 1080p file. In `clipreel.py` a `"crop"` is `[left edge, top, widt
 
 Mixkit, 26 December: `-1080.mp4` answers (free) and nobody has used them yet: cocktail bar 43960 to 43983 and 43986 to 43989 (fire over a glass 43964 at 0.8, shaker 43978, 43979, 43981, foam and raspberries 43973, a sip and a doubtful face 43987), birthday cakes 5101 to 5115 (candles out 5104 at 4.2,
 people clap 5105 and 5112), burgers and fries 3532 to 3553 (ketchup falls 3535), a couple cooking 40515 to 40536, fires 42767, 42768, 42782, a waitress with coffee 219 and 222. Restricted: 39535, 24405, 13875, 14708, 22314, 46661.
+
+### Used on 26 December for the days from 30 December to 1 January (row 115), not again on the same account for 20 days
+**NASA films used by Sowld** (not before 20 January). Clean seconds of the 1080p file:
+| NASA id | Clean, and what to avoid |
+|---|---|
+| AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25 | the plane without a front window: 0 to 10, 106 to 130, 204 to 228, 364 to 412 |
+| AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT | 64 to 84, 128 to 150, 400 to 464 |
+| AFRC-2026-14579-X-59_Flight2_B-Roll_V2_3-20-26 | 76 to 96 |
+| Webb_Telescope_Mirror_Beauty_Shot_Resource_Reel | gold mirrors 14 to 100 |
+| GSFC_201908006_JWST_m13273_SMS_Deploy | 0 to 46 |
+| Webb_Beauty_Last Sunshield Deploy on Earth | from 12; a maker's signs at x 0.38 to 0.45 and 0.63 to 0.72 from 44 to 56 |
+| KSC-20240830-MH-GEB01-0001-IPEx_Testbed_Filming-M8845 | the Moon digger: 34 to 68, 84 to 130, 230 to 300 |
+| KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 | 24 to 64, 82 to 124, 148 to 162 (a face on the left in the last) |
+| ARC-20190417-AAV3192-SOFIA-HeHMolecule-ResourceReel-NASAWeb | the jumbo with the open door: 5 to 60, 78 to 86. The crew's faces can be recognised from 46 to 55: use only 55.5 to 60, people from behind |
+| ARC-20201026-AAV3259-SOFIA-MoonWater-ResourceReel-NASAWeb | 18 to 40, 62 to 114 (both SOFIA films start with a title card) |
+| LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050 | dummies in a flying taxi: 18 to 133. Workers' faces around 25 to 27, 42 to 44, 54 to 64. Used on 25 December too, by "NASA is about to drop this": the second Reel waits until 8 January |
+| 2022-H1_V_Lift&CruiseDropTest-5 | the first drop: 12 to 30, 44 to 108, 107 to 136 |
+| KSC-20231024-MH-CSH01-0001-Artemis_II_Water_Deluge_Test_39_B-M1718 | the launch pad's waterfall, ten angles: 28 to 102 (title card before 14); the best close ones 48 to 52 and 72 to 78 |
+| KSC-20231024-RV-JBP01-0001 and -0002-Artemis_II_Water_Deluge_Test_Drone_Direct-M1718 | the same from the drone, with a rainbow: 14 to 40, biggest at 24 to 34 |
+| PN068 HF-12-hd 09-27-2023 | the engine that detonates: ignition at 6.1, orange until 6.4, then blue and pink; a red traffic light behind it (x 0.77). No grade: `"bright"` washes it out |
+| A New Name and New Journey for an Asteroid Mission on This Week @NASA, 29 December 2023 | the same engine in black and white, cone and shock diamonds: 73.2 to 77.8, then it changes subject |
+| PSI_Test-ID_28 | a small motor's orange flame: 2.2 to 8 |
+| SSC_2023-04-05_RS-25_Engine_Test | a rocket engine from below 52 to 62 (small camera text at the bottom right and a counter at the top right), steam 320 to 350 |
+
+**Mixkit used by Good Message Studio** (free by the 1080p test, not before 20 January): 44081, 44085, 44086, 44088, 44094, 44105 (doughnuts on pink: a woman with two buns, the strongest colours of the week); 51740 to 51745, 51751 (dance with
+cat-ear headphones on lilac: the top opens on the chest, crop on the face); 43373, 43375, 43376, 43379, 43380 (she cleans and sings; 43376 shows records with readable titles at x below 0.35); 39945 to 39948 (she waits by a wall of flowers with a giant bear);
+51532 to 51536, 51538, 51540 (New Year's night on a terrace, no year written); 42311, 44009, 44013, 51252, 51254, 43276, 43277, 42320 (friend for life, part three). 43277 has a number plate on the windscreen from about 3.2 s and a pillar over the picture from 1.3
+to 2.3 s; 43273 shows the plate too.
+**Mixkit used by SocialPerks** (not before 20 January): 5104, 5107, 5109, 5111, 5112, 43810, 43811 (birthday); 43067 to 43070, 43073, 43089 (friends by a pool).
+**Free and still unused:** the mint-jacket set of the doughnuts 44082, 44083, 44084, 44087, 44089; a man who dances on orange and red 51753 to 51762; cakes 5101 to 5118 (5101 has a printed banner); a couple on a garden swing 42593 to 42618; three teenagers with a video
+game 42667 to 42691 (never the television screen); 43855 (a scared face); friends in vertical 42313, 42321, 42325; 44742 to 44754 (a man and a woman in an office, on the phone); 51122, 51128 (a phone in two hands); 4103 (kitten in a hat); 1545 (a cat's blue eye).
+**Never:** 42310 (a video site's button), 42316, 42317, 42319, 42322 to 42324 (a wall of branded cereal boxes), 43883 to 43894 (cigarettes), 219 (a cup with a logo).
+**Restricted (no 1080p file):** 96 numbers tried between 44860 and 49730 (45695 to 45705, 45824 to 45836, 45996 to 46006, 46376 to 46384, 48126 to 48134, 48446 to 48454, 48796 to 48806, 48944 to 48954, 48995 to 49006). They look good: do not try them again.

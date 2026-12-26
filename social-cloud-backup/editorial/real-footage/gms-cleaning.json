@@ -1,0 +1,261 @@
+{
+ "brand": "gms",
+ "title": "“I'm cleaning before New Year.” It's a concert now.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+15%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'm cleaning|before New Year.”",
+  "to": "say:2-0.05",
+  "y": 0.66,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "I'm cleaning before New Year.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "It's a concert now.",
+   "pause": 0.25,
+   "caps": [
+    "It's a concert now."
+   ]
+  },
+  {
+   "text": "On vocals: the duster.",
+   "pause": 0.2,
+   "caps": [
+    "On vocals:",
+    "the duster."
+   ]
+  },
+  {
+   "text": "The neighbours know every song.",
+   "pause": 0.15,
+   "caps": [
+    "The neighbours|know every song."
+   ]
+  },
+  {
+   "text": "The plants got front row.",
+   "pause": 0.2,
+   "caps": [
+    "The plants|got front row."
+   ]
+  },
+  {
+   "text": "The flat? Not clean.",
+   "pause": 0.25,
+   "caps": [
+    "The flat?",
+    "Not clean."
+   ]
+  },
+  {
+   "text": "Best show of the year, though.",
+   "pause": 0.25,
+   "caps": [
+    "Best show|of the year, though."
+   ]
+  },
+  {
+   "text": "Send this to her. Ask for an encore.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to her.",
+    "Ask for an encore."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43376.mp4",
+   "from": 8.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.4,
+     1.0
+    ],
+    [
+     1.8,
+     0.52,
+     0.4,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43373.mp4",
+   "from": 14.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.64,
+     0.55,
+     1.32
+    ],
+    [
+     1.6,
+     0.64,
+     0.55,
+     1.42
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43376.mp4",
+   "from": 16.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.57,
+     0.4,
+     1.05
+    ],
+    [
+     1.7,
+     0.57,
+     0.4,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43376.mp4",
+   "from": 11.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.42,
+     1.0
+    ],
+    [
+     1.8,
+     0.62,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43380.mp4",
+   "from": 1.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.44,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43379.mp4",
+   "from": 6.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.53,
+     0.4,
+     1.0
+    ],
+    [
+     1.6,
+     0.42,
+     0.4,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43376.mp4",
+   "from": 21.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.35,
+     1.05
+    ],
+    [
+     1.8,
+     0.56,
+     0.35,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43375.mp4",
+   "from": 10.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     1.2,
+     0.46,
+     0.4,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:8+1.15",
+   "clip": "m43373.mp4",
+   "from": 10.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.64,
+     0.55,
+     1.35
+    ],
+    [
+     1.8,
+     0.64,
+     0.55,
+     1.45
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 63,
+  "gain": 0.35
+ }
+}

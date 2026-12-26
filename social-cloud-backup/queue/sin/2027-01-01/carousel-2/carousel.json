@@ -1,59 +1,36 @@
 {
-  "title": "5 robots to watch in 2027",
+  "title": "This waterfall was built to save a rocket.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 robots to watch in 2027\n\nFive robots, five dates, all in one year.\n\nEvery one of these left Earth, or will, to answer one question that no person can go and check.\n\nWhich answer do you want first?\n\nSources: JAXA; ESA; NASA; SwRI.\n\n#space #robots #2027 #nasa #esa",
+  "caption": "This waterfall was built to save a rocket.\n\nNASA, Kennedy Space Center, October 2023: the launch pad without a rocket, and about 400,000 gallons (1.5 million litres) of water.\n\nThe water shields the rocket, and the crew on top, from the sound and the heat of their own launch.\n\nWho needs a glass today?\n\nSources: https://www.nasa.gov/blogs/missions/2024/07/19/nasa-kennedy-teams-complete-water-flow-tests-for-artemis-ii-mission/; https://www.nasa.gov/humans-in-space/exploration-ground-systems/launch-pad-39b/.\n\n#nasa #engineering #rocket #space #newyear",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA26680/PIA26680~large.jpg#crop=0.4,0,0.85,1",
-    "https://images-assets.nasa.gov/image/PIA25329/PIA25329~orig.jpg#crop=0.03,0,0.48,1",
-    "https://images-assets.nasa.gov/image/PIA10359/PIA10359~orig.jpg",
-    "https://images-assets.nasa.gov/image/KSC-20210901-PH-GEB01_0002/KSC-20210901-PH-GEB01_0002~large.jpg#crop=0.3,0,0.833,1",
-    "https://images-assets.nasa.gov/image/PIA10368/PIA10368~large.jpg",
-    "https://images-assets.nasa.gov/image/GRC-2019-C-09937/GRC-2019-C-09937~large.jpg#crop=0.38,0,0.913,1",
-    "https://images-assets.nasa.gov/image/PIA13277/PIA13277~orig.jpg#crop=0.23,0,0.68,1"
+    "editorial/sources/2027-01-01-waterfall/waterfall-1.jpg",
+    "editorial/sources/2027-01-01-waterfall/waterfall-2.jpg",
+    "editorial/sources/2027-01-01-waterfall/waterfall-3.jpg",
+    "editorial/sources/2027-01-01-waterfall/waterfall-4.jpg",
+    "editorial/sources/2027-01-01-waterfall/waterfall-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "photo_credits": "NASA (Public domain (NASA media guidelines))",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 2,
-  "format": 15,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "Hera drops two probes.",
-      "16 and 30 January, by the asteroid NASA hit."
-    ],
-    [
-      "BepiColombo gets to work.",
-      "At Mercury, from April. The trip took eight years."
-    ],
-    [
-      "Lucy meets a Trojan.",
-      "11 August. No robot has ever seen one up close."
-    ],
-    [
-      "MMX reaches Mars.",
-      "In summer. Japan wants a piece of its moon Phobos."
-    ],
-    [
-      "VIPER hunts for ice.",
-      "On the Moon, late in the year, if its lander passes a first test."
-    ]
+    "From what? Its own noise.",
+    "So they drown it. 1.5 million litres.",
+    "This is the rehearsal. No rocket yet."
   ],
-  "gives": "Has five space robots to follow in 2027, each one with its date and what it will do.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "why a launch pad pours a lake of water under a rocket: to swallow the noise",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "JAXA",
-    "ESA",
-    "NASA",
-    "SwRI"
+    "https://www.nasa.gov/blogs/missions/2024/07/19/nasa-kennedy-teams-complete-water-flow-tests-for-artemis-ii-mission/",
+    "https://www.nasa.gov/humans-in-space/exploration-ground-systems/launch-pad-39b/"
   ]
 }

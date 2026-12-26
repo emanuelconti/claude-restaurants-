@@ -1,0 +1,361 @@
+{
+ "brand": "gms",
+ "title": "“From January, I'm healthy.” Every group has one.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+15%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“From January,|I'm healthy.”",
+  "to": "say:2-0.05",
+  "y": 0.62,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "From January, I'm healthy.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Every group has one.",
+   "pause": 0.2,
+   "caps": [
+    "Every group has one."
+   ]
+  },
+  {
+   "text": "It's the thirtieth. She has two days left.",
+   "pause": 0.2,
+   "caps": [
+    "It's the 30th.",
+    "She has|two days left."
+   ]
+  },
+  {
+   "text": "One for breakfast.",
+   "pause": 0.12,
+   "caps": [
+    "One for breakfast."
+   ]
+  },
+  {
+   "text": "One in each hand. For balance.",
+   "pause": 0.15,
+   "caps": [
+    "One in each hand.",
+    "For balance."
+   ]
+  },
+  {
+   "text": "These six? Research.",
+   "pause": 0.2,
+   "caps": [
+    "These six?",
+    "Research."
+   ]
+  },
+  {
+   "text": "In January, she'll be a new person.",
+   "pause": 0.15,
+   "caps": [
+    "In January, she'll be|a new person."
+   ]
+  },
+  {
+   "text": "Until about the fourth.",
+   "pause": 0.3,
+   "caps": [
+    "Until about the 4th."
+   ]
+  },
+  {
+   "text": "Send this to her. She's chewing.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to her.",
+    "She's chewing."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44086.mp4",
+   "from": 5.5,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.55,
+     0.42,
+     1.0
+    ],
+    [
+     1.7,
+     0.55,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m44086.mp4",
+   "from": 10.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.36,
+     1.12
+    ],
+    [
+     1.5,
+     0.56,
+     0.36,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44088.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.44,
+     0.5,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": "say:3+1.15",
+   "clip": "m44085.mp4",
+   "from": 5.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.485,
+     0.35,
+     1.05
+    ],
+    [
+     1.6,
+     0.485,
+     0.35,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44081.mp4",
+   "from": 11.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.44,
+     0.38,
+     1.05
+    ],
+    [
+     1.4,
+     0.44,
+     0.38,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44085.mp4",
+   "from": 6.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.53,
+     0.4,
+     1.0
+    ],
+    [
+     1.2,
+     0.53,
+     0.4,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:5+1.05",
+   "clip": "m44085.mp4",
+   "from": 8.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.3,
+     1.0
+    ],
+    [
+     1.4,
+     0.52,
+     0.3,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44094.mp4",
+   "from": 1.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.05
+    ],
+    [
+     1.1,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6+0.95",
+   "clip": "m44105.mp4",
+   "from": 0.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.51,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.51,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m44086.mp4",
+   "from": 2.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.4,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m44088.mp4",
+   "from": 8.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     0.45,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     1.1,
+     0.8,
+     0.46,
+     1.0
+    ],
+    [
+     1.6,
+     0.8,
+     0.46,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m44086.mp4",
+   "from": 12.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.35,
+     1.1
+    ],
+    [
+     1.3,
+     0.52,
+     0.35,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:9+1.2",
+   "clip": "m44086.mp4",
+   "from": 6.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.53,
+     0.42,
+     1.1
+    ],
+    [
+     1.8,
+     0.53,
+     0.42,
+     1.25
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 61,
+  "gain": 0.35
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "title": "This telescope was built to be folded.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.93,
+  "caption": "This telescope was built to be folded.\n\nThe Webb telescope left Earth on Christmas Day 2021, folded up to fit its rocket.\n\nOn New Year's Eve a team was opening its sunshield, as big as a tennis court: the second side was out at 10:13 pm. If a piece got stuck, nobody could fix it.\n\nWorking tonight? Happy New Year. Send this to someone on shift.\n\nSources: NASA; Spaceflight Now.\n\n#space #nasa #webb #newyearseve #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "NASA",
+    "Spaceflight Now"
+  ],
+  "footage": [
+    "NASA: Webb_Telescope_Mirror_Beauty_Shot_Resource_Reel (seconds 14 to 100)",
+    "NASA: GSFC_201908006_JWST_m13273_SMS_Deploy (seconds 0 to 46)",
+    "NASA: Webb_Beauty_Last Sunshield Deploy on Earth (from second 12)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Goddard Space Flight Center, films of the Webb telescope being tested on Earth",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

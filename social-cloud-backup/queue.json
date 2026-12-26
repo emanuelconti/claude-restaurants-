@@ -28771,20 +28771,26 @@
     "brand": "sp",
     "date": "2026-12-30",
     "slot": 4,
-    "title": "5 lucky rules for New Year's Eve in Spain",
+    "title": "“It's her birthday!” It was not her birthday.",
     "folder": "queue/sp/2026-12-30/carousel-4",
     "sha256": {
-      "carousel.json": "1bc5a7d776b0c09fdab1e7225bbbc196cc26c020b299c44f1abf736065e441c5",
-      "slide-01.jpg": "c7d066c6c6befe728db0af2a5362c4b28a587e5aa2a1bb3a7ff4381f3066afac",
-      "slide-02.jpg": "0f111e2be766023d71ce6cdd123b25c8aa10354b75dae5affbc7dd134a9da3a5",
-      "slide-03.jpg": "50827009748fc809f8e9a76cfdd5f9716bf211bec211b4e7c3e11eefef61fb83",
-      "slide-04.jpg": "7c5261545e77a1b50ef2a56d3e2efa3abf4e83522d564f1d75b61ce8e4515f18",
-      "slide-05.jpg": "e492f7bf6518f1faaa776a2ce2e3b398db6285156180fb874a917a1bdee33c30",
-      "slide-06.jpg": "22fcd54bd2a25e8bbbdc3b8dae471785491d7bf52ff39de0708f3f5f6a3e9f2e",
-      "slide-07.jpg": "808bb0c8a7ee643251a0a0366fad80b5014065ab59e617e6ebf53bc203016116"
+      "carousel.json": "119000bc2bf95cb156a174a000e81df491ddc95d06b75002b048fd848ae9b68c",
+      "slide-01.jpg": "b3b6b2bfe598b9f615ceda5ce6d91b597ae1f1ce96bc0833e7eba17ea0eacdee",
+      "slide-02.jpg": "0804bb0288d51bc41d51c804f51c3b774f7294d47a4768ae4d5a021926616242",
+      "slide-03.jpg": "1a665f297a1f7bc3c17166af5d2e2101e85252892edf631a534235a44fbc1f72",
+      "slide-04.jpg": "43a5330ba6f03d2f156ad84c6d05349b48d07258f73ae60136d02191ac6e28af",
+      "slide-05.jpg": "2b84bcc80c404906304df58e11e1e8e49d85c3d7068f9b33ad00f8c3fc45ca63"
     },
-    "qa": "Replaces 'Spain wears red underwear tomorrow night.' (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: candles, clapping hands, her surprised face, the slice; no brand or readable sign, no known face, words off the faces Takes the slot of the list \"5 lucky rules for New Year's Eve in Spain\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "49d090f8c23f2c4f255ceb41aac9fcd366f65e4d5e714bda23154d06c880a22c",
+      "reel.json": "4dd0ab3a9d9f16b02d3b2afa594c23b91a07d5e03435e425809ac60bb632d13a",
+      "cover.jpg": "2c2d200e7136312c12357f83075e766629b2625e7f66716d232f49ab408029ab"
+    },
+    "reel_qa": "looked at the final film one frame per shot: candles, clapping hands, her surprised face, the slice; no brand or readable sign, no known face, words off the faces Takes the slot of the list \"5 lucky rules for New Year's Eve in Spain\" (owner, 26 December 2026: Reels like the ones people watched). 12.0 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-30-6",
@@ -28811,60 +28817,78 @@
     "brand": "sin",
     "date": "2026-12-30",
     "slot": 2,
-    "title": "5 lines for your year-end investor update",
+    "title": "This plane was built without a front window.",
     "folder": "queue/sin/2026-12-30/carousel-2",
     "sha256": {
-      "carousel.json": "2ccae13d7876464f6cb4c408b402d9c0aef6c93aa469f7d3cbcde9062ba303a5",
-      "slide-01.jpg": "d655e1d262dc4f5c276510e5f6bf86cbfb0a3385297502e44d93af7b231939c2",
-      "slide-02.jpg": "d376fca3070032159d1dc2c7139550625623740d68af052e5f7499e792d21f22",
-      "slide-03.jpg": "97788d53d439b15ab9616bf2d126a72d7eedbe19c48bc08e63850f08e66c7fb9",
-      "slide-04.jpg": "6f6915888f77773c620ae1072d1e112c43243ddc0c42c7df240a2ef6c33c35df",
-      "slide-05.jpg": "cd2c321606661ef5f8266b2631265eab8a81b152825a884c9721f9f46eb3464a",
-      "slide-06.jpg": "1949a1ac1e4d15e92f1f9ec7f1bc7ddc13025581d7458d711000a99213e84ba2",
-      "slide-07.jpg": "7590634bdc120be18fd672289ae47cfc4b2307bca1cb62cf4f228922aee178c0"
+      "carousel.json": "8b3eea6e3e86856042da3f1de220e8c0fd965dd950e911fcef6f82070dcb03ff",
+      "slide-01.jpg": "627afbf8a4096a9476e7e2ad58ee3e284fad2fcb34174a39a16ff449e7cb7d70",
+      "slide-02.jpg": "3ff91948ef7f02ae5ca724e0e909916ab16c8782d3ef47d88fbe32cedf2cbc4e",
+      "slide-03.jpg": "6feca5d155a3f9ab37910aabcc2de59bb1ef6e0be03f5b872154fa506f4de3b0",
+      "slide-04.jpg": "bd638a321b51196a3a80a3075cc5fc67600c7ce7058221dd77e6ddcf43b598bb",
+      "slide-05.jpg": "6614a4281244b44b675a185ec4f6c700e78fabb458bb555008073b22a9aef478"
     },
-    "qa": "Replaces \"Founders: don't email investors today.\" (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. whole film looked at frame by frame at one second steps: cover, plane, nose, cockpit, the pilot's screen, shadows, two planes flying, engine; words read against NASA's pages; no recognisable face Takes the slot of the list '5 lines for your year-end investor update' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "45c0ca5beecbccd6ff160bd23eae76f6b42e75203a3807940db1113190d69380",
+      "reel.json": "94328f0a00ea277e5bdef4390d49703f8032ed85594dcc45cf15ec316df10bf1",
+      "cover.jpg": "d734c7c21fadd4771d027645d6054b519b55c445c0c20b7bbaaed42e2ae30376"
+    },
+    "reel_qa": "whole film looked at frame by frame at one second steps: cover, plane, nose, cockpit, the pilot's screen, shadows, two planes flying, engine; words read against NASA's pages; no recognisable face Takes the slot of the list '5 lines for your year-end investor update' (owner, 26 December 2026: Reels like the ones people watched). 16.5 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-30-3",
     "brand": "sin",
     "date": "2026-12-30",
     "slot": 3,
-    "title": "5 rules for driving on Mars",
+    "title": "This robot was built to dig the Moon.",
     "folder": "queue/sin/2026-12-30/carousel-3",
     "sha256": {
-      "carousel.json": "7a32d8cc76023f4408c6b2c7943056be5302a33cb5fab023b517c1a2b65d4ca5",
-      "slide-01.jpg": "d4fb082360de3de4f5f16c071ceb79a09153f1254362adb6aa54047f0a58cb20",
-      "slide-02.jpg": "6d15d5f0f79428ee7d759f6c89d630ca87e87bfafc7f8542982ce818f6b23c77",
-      "slide-03.jpg": "e8c38a0cd6e1a44eff4478600792b6edc6447adf3c0cbab57ec198fddd5effcb",
-      "slide-04.jpg": "14cba275f85805cb36fc471779ca37ad989f4667672b8f4bd5e0b26927608e55",
-      "slide-05.jpg": "3147c033079729a79bf73e0cbdba9ccabe5ae0ee21d8729a272f722e72225ca2",
-      "slide-06.jpg": "83f7b61dcabf131411c5b5c36a13681af6e19cebe86b2028a35476bf301d966f",
-      "slide-07.jpg": "7adf80da82e89cbe699a1da4457d81c17e1befc6fdd7a108af2ea1d46bf780ce"
+      "carousel.json": "477fb36f2ee52c7fdd2333f43bbae4d0014274d654b99af5cd55b981f79b9990",
+      "slide-01.jpg": "4a6e8ad57c73ec4cf74d252800b0cb3da797311ceff184896535b4c0ed0233b6",
+      "slide-02.jpg": "4ddd0d584155eead7920f7dcf734e831d373e48489e102331875013c1ca9934b",
+      "slide-03.jpg": "0e036e74de81cee2c0370b80bc04ecc4a8556f0dc8b19a8b545f05f5e2b739f7",
+      "slide-04.jpg": "aacaeb88f3d932f5681a967212bdb97bf670e073e44321f17684928c0e791d59",
+      "slide-05.jpg": "d078a9c73d450729bd46f63b2b3bccd50abe538e7bf678f99e10a3bea90bed20"
     },
-    "qa": "Replaces \"There's a 1909 penny on Mars.\" (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. whole film looked at frame by frame at one second steps: robot's camera, wheels, drums, controller in two hands, no face; 30 kilos, 10 tonnes and opposite drums read on NASA's pages Takes the slot of the list '5 rules for driving on Mars' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "b7073a37accba39dbc1caf225caf966ff1395306a97d486d2c54857d99e3f054",
+      "reel.json": "bc644227ba70d28f70581f626f57003869b021e0bc1054fe72887d47aa883622",
+      "cover.jpg": "8a5d77f1f21519a674f1d259139a821d69aaaed66c42dff3dfe2e133ac010af0"
+    },
+    "reel_qa": "whole film looked at frame by frame at one second steps: robot's camera, wheels, drums, controller in two hands, no face; 30 kilos, 10 tonnes and opposite drums read on NASA's pages Takes the slot of the list '5 rules for driving on Mars' (owner, 26 December 2026: Reels like the ones people watched). 16.7 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB."
   },
   {
     "id": "sin-2026-12-30-5",
     "brand": "sin",
     "date": "2026-12-30",
     "slot": 5,
-    "title": "Closing the lab? 5 things to do first",
+    "title": "This jumbo jet flew with the door open.",
     "folder": "queue/sin/2026-12-30/carousel-5",
     "sha256": {
-      "carousel.json": "20dd9e048fc9d1e8d88197106c9bb1b7d84dd02f19f4074f23b5bbb9997502a2",
-      "slide-01.jpg": "bb848841ae81f2ca38308ce151d7d0096f13596252b1a617ce70d3c86958cc80",
-      "slide-02.jpg": "8927566999ee535b8f4661a301e14b583e9cc532f28f5d1dbd6758b795c78b3c",
-      "slide-03.jpg": "781a48410f186b4ebe005511ea9a487579cf34b3d0409842d76cfde3265cf085",
-      "slide-04.jpg": "5092711a137416c84287abe881797a01c05ee08e8dafd6b151aea97b8856fbc3",
-      "slide-05.jpg": "e54d0eacfa5b035b38b7667eade8d506a7ad1868c31debdbe4d355bbd60eac2d",
-      "slide-06.jpg": "9fb812ffa579ca6b9c45d0f2ab80971f866901cca82883981a6c6ae05f54459b",
-      "slide-07.jpg": "9a83cd56f8159f57499e27ba5b6b538367a777b1c053eb7387c51a4d3eb27e5c"
+      "carousel.json": "0b19f1bfa633270f31e526525fb5ea5d9e16177d306664ddce0e02564b20c92f",
+      "slide-01.jpg": "9ca12c8ae4a0b509ae449c339d72ced6df7a35a81ca2f875e4ccdc9df2ed5998",
+      "slide-02.jpg": "7a6b05931df079b8c10da4ae0f2091588c1c3aeda2879e580de767ca8d25bfa7",
+      "slide-03.jpg": "1a93365730fa63ec6d0de08ea5f0792924b88a46496ccff3cc1164ebd3778b81",
+      "slide-04.jpg": "1c6557f85450954b80b3f7e153ce0f69b1f7f5e5d5bff4129b3d119b44b1bf4c",
+      "slide-05.jpg": "23b824a57cc79f05d472b4219995931ed0eb01b2be8e3049385ca14c6426dc50"
     },
-    "qa": "Replaces \"POV: only you're in the office on 30 December.\" (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film two frames per second: the door open in flight, the crew only from behind, the telescope, the Moon; the aircraft's own small name on the nose, no word on a face Takes the slot of the list 'Closing the lab? 5 things to do first' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "ea523d3476365a5ea99eb3aad734ac34ae1a48f3f2d29defa481232ce6c56ddb",
+      "reel.json": "55d15971d55a7cf9118e230f05983ce49c6c3a1d04c9fc37873ff6b196de9b95",
+      "cover.jpg": "bc313aec053d70f30d690f707782d3e91b8ebc809de49818cfaaa948e53717e2"
+    },
+    "reel_qa": "looked at the final film two frames per second: the door open in flight, the crew only from behind, the telescope, the Moon; the aircraft's own small name on the nose, no word on a face Takes the slot of the list 'Closing the lab? 5 things to do first' (owner, 26 December 2026: Reels like the ones people watched). 17.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-30-6",
@@ -29177,40 +29201,52 @@
     "brand": "sin",
     "date": "2026-12-31",
     "slot": 2,
-    "title": "5 things to delete from your pitch deck",
+    "title": "This telescope was built to be folded.",
     "folder": "queue/sin/2026-12-31/carousel-2",
     "sha256": {
-      "carousel.json": "d1d399ef28acc6e661cc5a77606b3205233567e23132175035787798b73fc2aa",
-      "slide-01.jpg": "bae65737433416daae6865c0a92c176f584d8150bd2797d124abea0828805e2b",
-      "slide-02.jpg": "40fc00ea8b6a2ecc091908b11ce983b0bbcfe2a432cb781f1facaa626c1ec8f8",
-      "slide-03.jpg": "044124a5db9a6d45598c49bb6fe9f7cf30e4ac14b7e26fe7ad1bb3dd0dd6a910",
-      "slide-04.jpg": "8d0692705ba488d791324bcc53a587366280455af6340d5b5e3f4e08bd2644c0",
-      "slide-05.jpg": "3a96ac4efa71e07eb85ca4a1e94c37f632f826c2082742d1d8eb32d9d019c15b",
-      "slide-06.jpg": "2820a04075b011ffd6bb48d1a5b5c0a0c8690855f14ad887ed2740abfd15c79b",
-      "slide-07.jpg": "1c68f3cf8c59cd0bfedbefdfb707dadc471e3ce19b8fdec2f596abd11d2f7533"
+      "carousel.json": "9bb7936a2ea35865d73893317878e26dabdc6eee55034f711f09933571bb8706",
+      "slide-01.jpg": "5365e50731a8c376c6cc289291d21230d507639366be17625a5ba47498c271e6",
+      "slide-02.jpg": "7ae60b663e7371279141f89cff2da0ace1f626cbb1ff881273d140d465296ed4",
+      "slide-03.jpg": "449efd97e3f6704b529a7f8f7f03671552ae30c33e93fb2ffc93730d9d4c1749",
+      "slide-04.jpg": "853d50f823761e5086ec0992dcd31c4bcdf3549d90edd8585ad54fbc827f98e6",
+      "slide-05.jpg": "82d028611922ff64b510bb2aaf3198ed3e7375e712214b7ef537ab5f35dc1578"
     },
-    "qa": "Replaces '3 things to delete from your deck tonight.' (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. whole film looked at frame by frame at one second steps: mirror from behind two people in white, folded arm, team in white far away, no recognisable face; New Year's Eve and 10:13 pm read on NASA's blog Takes the slot of the list '5 things to delete from your pitch deck' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "b89ff2ffb12aff69f860b9cefaa5118fb519152de60aeef2451aecb85d98c75a",
+      "reel.json": "b0389d2c28ee76a0af054ebc2c6bcf3811574bfafeef117989757a655a76f7b9",
+      "cover.jpg": "746c33c9ab2cb6c5634fb6f70990473b6a4df3346244384158d116515638a1ad"
+    },
+    "reel_qa": "whole film looked at frame by frame at one second steps: mirror from behind two people in white, folded arm, team in white far away, no recognisable face; New Year's Eve and 10:13 pm read on NASA's blog Takes the slot of the list '5 things to delete from your pitch deck' (owner, 26 December 2026: Reels like the ones people watched). 15.9 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
   },
   {
     "id": "sin-2026-12-31-3",
     "brand": "sin",
     "date": "2026-12-31",
     "slot": 3,
-    "title": "5 robots that work through New Year's Eve",
+    "title": "This engine was built to explode. Non-stop.",
     "folder": "queue/sin/2026-12-31/carousel-3",
     "sha256": {
-      "carousel.json": "2ce38bc30a3c79e93403bb13b91e84adc7ea077a00945dafd8d9207b62932640",
-      "slide-01.jpg": "fd20e022bb0922b880014b5ac934e77d8231785dc32666fe27562f631a42614c",
-      "slide-02.jpg": "499a52ca3ba37560031f27b6b0ef66cfe2668721bbfc9ae8e85e3e9a816e5261",
-      "slide-03.jpg": "af7d5bf203056181522fe05189ae16d54a0757673c51ba20129de5a420bd21bb",
-      "slide-04.jpg": "cf6ae4d9345bd5d2bdaf8a28c290da3ce719844dd73a966698e95d9af90577c1",
-      "slide-05.jpg": "cbd94cc6e3e197c2fac68360df9baa5f8d12be860dee85697c3cef4dc4a50305",
-      "slide-06.jpg": "0f4045641a15c83ce2a8431370400c6175ae81f02183fe1b0b1b3539054a098d",
-      "slide-07.jpg": "1eccb0605bd1d18b35ad010202c90a0f214f3531a61e7fde9023b0b5ada0b37b"
+      "carousel.json": "368cbf3b97df0c5624dc26d65c6cd1f46ac936c39611ea9a73574d9443567923",
+      "slide-01.jpg": "ba4f3691f06c52cb18cf3360ddf6d10faa690d2747584b16ebf1e49c13707a5c",
+      "slide-02.jpg": "894ecf70bb4f4fa7228a2416d392a3913c90928509e913af30f561c9b9d026b3",
+      "slide-03.jpg": "ece93d4898c22dfcb21a32bb951df0048fcc558cb849ecce019c809c712e00ff",
+      "slide-04.jpg": "20add8d70b0736559c08a7e7851b24a7aea98b4283fb273c9d4a15756a564217",
+      "slide-05.jpg": "2ccff5f608f2c09d07105594dabe9879dde928a6948dfe0acf100b9bd4e4a0c6"
     },
-    "qa": "Replaces 'This robot gets 16 sunrises a day.' (owner, 24 December 2026: posts that give something). Every slide of the fifteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: the flame, the cone in black and white, the red traffic light, the orange motor; the badge on the panel and the camera's own text are outside the frame Takes the slot of the list \"5 robots that work through New Year's Eve\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "93080d184b5eeed3ef99c031a8cc9de8a9957ebfd1a70b4319a5011fb33fda36",
+      "reel.json": "05a1f14ed7071d0fc24919390145ea9efb45307c435c80307e3a5b6037de4bc4",
+      "cover.jpg": "ee39f050ea29057cfb6089ca164a5de612a6cfd8d526ef969f9056d443f58fbe"
+    },
+    "reel_qa": "looked at the final film one frame per shot: the flame, the cone in black and white, the red traffic light, the orange motor; the badge on the panel and the camera's own text are outside the frame Takes the slot of the list \"5 robots that work through New Year's Eve\" (owner, 26 December 2026: Reels like the ones people watched). 18.7 s 1080x1920 30 fps, mean -17.9 dB, peak -4.2 dB."
   },
   {
     "id": "sin-2026-12-31-6",
@@ -29827,20 +29863,26 @@
     "brand": "sp",
     "date": "2027-01-01",
     "slot": 2,
-    "title": "Barcelona on 1 January: 5 things open today",
+    "title": "“This year, we're all going.” Every group says it.",
     "folder": "queue/sp/2027-01-01/carousel-2",
     "sha256": {
-      "carousel.json": "ec60c1b9c3eef1bafa093b7235691e21c91148c94e60ea956b474f25376ddefd",
-      "slide-01.jpg": "28b719c5356059c42fa24301cfbecb009852b069f7fe5c4461f27b4abb6c2edd",
-      "slide-02.jpg": "1944d32eae1dac01be414177560021e6aed0e68ec4b763d62544d404189805fc",
-      "slide-03.jpg": "93c116adfe1651871b7174e4263f30c706cc9f237311c692c6d590cdf65d2192",
-      "slide-04.jpg": "a49d805954f7da7c579a3a76ccfda240f2022100a615748037ce1d27578aff3f",
-      "slide-05.jpg": "b88137bd6fc595a08609c7c1075716d5e1ebaa0dc37319b1f68f6c86a7e33f8b",
-      "slide-06.jpg": "f0e3bf2da7195c8d3bcbf72ec09df1947c12debd055cd480ca544c9f53e737cb",
-      "slide-07.jpg": "d8e6078c285c4193c4a939ffbedda36b2f4a8b75bfe4091c01e282568fba743b"
+      "carousel.json": "9cc7432ba4f43aa6373ba5d92f3d65002f4848d719f21dd9e3e2dcac5b79644f",
+      "slide-01.jpg": "772d53a0c780d25beec3168f9c3cc19e486ffc8726d9e48a51164a1e3e3152d4",
+      "slide-02.jpg": "f2d883a145aa17d9235fb3c670881ccdb6e94265058775646e3d70422cb11e4b",
+      "slide-03.jpg": "4118ff1f0d5b0e16a4b39b5ab2720a8b555934330ce805c3bf587f98d95c6d13",
+      "slide-04.jpg": "c03f2b2c0bb566a68460d9c004b0a4cad49b3ac754e1f4e681ca4d29cadc9442",
+      "slide-05.jpg": "44becf326857b978a2e8feb4950c01a9cf66ba11bf5512a53a675ba934c1d1d7"
     },
-    "qa": "Replaces 'Hoy solo abre el bar que te quiere.' (owner, 24 December 2026: posts that give something). Every slide of the seven posts drawn, looked at large and looked at again after each change on 24 December: words off faces, hands and the thing shown; hours, dates and names checked on the official pages the same day.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per second: friends by a pool, sunglasses, two drinks without a brand; no readable sign, no known face, words off the eyes Takes the slot of the list 'Barcelona on 1 January: 5 things open today' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "3c37340e3b07a6e6aa7b19a74520d5494094dea94705036fabe3828f82295c02",
+      "reel.json": "9582b4725b926fc3edc6e77103e8e0933b03abfd7d21c7beef87caf399aa4fe3",
+      "cover.jpg": "a8cc421063a7645ce1d842061daf344447a3ff156dfb75058a4ecbab44b947b5"
+    },
+    "reel_qa": "looked at the final film one frame per second: friends by a pool, sunglasses, two drinks without a brand; no readable sign, no known face, words off the eyes Takes the slot of the list 'Barcelona on 1 January: 5 things open today' (owner, 26 December 2026: Reels like the ones people watched). 17.3 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-01-4",
@@ -29887,20 +29929,26 @@
     "brand": "sin",
     "date": "2027-01-01",
     "slot": 2,
-    "title": "5 robots to watch in 2027",
+    "title": "This waterfall was built to save a rocket.",
     "folder": "queue/sin/2027-01-01/carousel-2",
     "sha256": {
-      "carousel.json": "dcd0fe1c21283b58ca5124e820d32cf5c28360121b01031dbd1e503cfbc83900",
-      "slide-01.jpg": "757b5237d832baca222113934d58c93f14e4baa1ed47af76bdd54f95ccbffaf9",
-      "slide-02.jpg": "caa8f4bb086e6e2523581e624cf5a9f7216de9b5a0a94dca131069f32ef50a71",
-      "slide-03.jpg": "4c98d8858f576a6b966aafc85431ded22796c83bc4c425805bec7df4356f47c6",
-      "slide-04.jpg": "e56ab981ebeef413c9ab1d13855e70a3f038d2b7eca9231955db37edd713e273",
-      "slide-05.jpg": "28fae82d3d9cd367cb20b8a844ffd100db65502fe20a128b47b3127d419d88c4",
-      "slide-06.jpg": "3259ee879e6dc909027eab9d4890c08fd412bdba31502e5ff880d08f8eb644bd",
-      "slide-07.jpg": "36db6e967ce124c81fa7067e4297f7541622a31eb18669891a12b921deda2123"
+      "carousel.json": "d154b49e4cf49807ec160cd1bad34a6a8e6cddba779ebafd6a5653236be9cb96",
+      "slide-01.jpg": "8bfbbb542e3747547d856ff7062225de0be385d1a3e1dc433cb5275645d3936b",
+      "slide-02.jpg": "9e698c4e6501406b529e0c46cd31516b4e67a1ec5736666c011ffa9118751121",
+      "slide-03.jpg": "ed30722f9dfd45862fa70c7ba48fb0bb09a69d8af2419eecf0b88fc4c428b18b",
+      "slide-04.jpg": "4c2f77a369511d643b57a05097eee920b5e5b6286563f6a536da8f5bce43729b",
+      "slide-05.jpg": "061709cb12e59fbfdf733ad7556ed9aed0911d451b03fec4818b94c834ca1462"
     },
-    "qa": "Replaces 'Founders: pick one promise for 2027.' (owner, 24 December 2026: posts that give something). Every slide of the seven posts drawn, looked at large and looked at again after each change on 24 December: words off faces, hands and the thing shown; hours, dates and names checked on the official pages the same day.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: water over an empty launch pad from ten angles, no person, no readable sign, words clear of the water's edge Takes the slot of the list '5 robots to watch in 2027' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "c8114a46fa56182c58bcacf0ff5cd0aa334d8713bcabc90dc865ca6d010b3f1c",
+      "reel.json": "11ad8d6b434f477061b1a5a3076b26e42573527c022eda3c5c431c38e8092cc5",
+      "cover.jpg": "c07b892530ff9646ad3a7c4797072dc02a72d8570a7842e0b7df813b6af4fc74"
+    },
+    "reel_qa": "looked at the final film one frame per shot: water over an empty launch pad from ten angles, no person, no readable sign, words clear of the water's edge Takes the slot of the list '5 robots to watch in 2027' (owner, 26 December 2026: Reels like the ones people watched). 17.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-01-3",
@@ -31137,20 +31185,26 @@
     "brand": "sin",
     "date": "2027-01-08",
     "slot": 4,
-    "title": "5 signs your pilot customer will never buy",
+    "title": "This flying taxi was built to be dropped.",
     "folder": "queue/sin/2027-01-08/carousel-4",
     "sha256": {
-      "carousel.json": "abf22eea72aa1a4d7120d4bb6e52e4293375ca19516411523c90cc05177e9840",
-      "slide-01.jpg": "77878dbc28a7c3d3d954eb87fb2f0c2e5fc55f7bdfe6b63b2c0a9462dcc35c0d",
-      "slide-02.jpg": "04dd88cf667416657abfd464ec96d9e86ee48248ed778d131b9d8283c92e0e7c",
-      "slide-03.jpg": "066d78c2a003a5d1037e43b5dc0d04225d40b2e998a3604731955931cb88e87e",
-      "slide-04.jpg": "d05f91f741c4b1d858a073f426e941620b042ef5952affbbf96702b758f36d09",
-      "slide-05.jpg": "2eb407c2b0a97cb62105f686008bd917cf7186d90976f854a16f7c21ac5d89d7",
-      "slide-06.jpg": "0d01ceea6428d51b065853327d446b6fac84ef44d9330dbab4be9bb92f5adc01",
-      "slide-07.jpg": "a8be2de45ea40c80fb8fc994c05d397fa26e17e38462f8b2bfa23f10a2f8f295"
+      "carousel.json": "09543d028677eaadd62d8d725d387646f8797d64655e7f32c74d9e5aa63f267d",
+      "slide-01.jpg": "894d7fa35d68984e2403f9e63b8c09c5dfef70b3ecc475d68b368889b12bcfd6",
+      "slide-02.jpg": "8be88333b7385af60791667419e202c710602baed01fc252e5f818df473d941e",
+      "slide-03.jpg": "3a66b2c7a7d8c7597075db6a5a048adc7d3d8b7910f5beeb13efbf7154a0cec7",
+      "slide-04.jpg": "090ffc126159832f44acb9d06c1ac1dee7783263dd593bdc8041acb41620041c",
+      "slide-05.jpg": "a5d8d1566f669435abe9bad7f93dd2b9f798abff0ed4f209d9cdee65918c76ac"
     },
-    "qa": "Every slide looked at twice on contact sheets, 26 December: words clear of faces and of the subject, facts checked at the source",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per second: the cabin falls, the dummies in their seats, the wreck; no worker's face, the NASA badge only on a dummy's shirt, words off the dummies' faces Takes the slot of the list '5 signs your pilot customer will never buy' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "40377e3516f112306bbd49690cdaab0f3d094bd24998716b57cf859293dd5d43",
+      "reel.json": "4736930de6607a191abb6a23f21e829306227ef53a4b937500af7b1b38c1bfa4",
+      "cover.jpg": "67988fa9a19f3026a9cfe528908bf2a9c462f28f2f8089e877af6c72f8343e74"
+    },
+    "reel_qa": "looked at the final film one frame per second: the cabin falls, the dummies in their seats, the wreck; no worker's face, the NASA badge only on a dummy's shirt, words off the dummies' faces Takes the slot of the list '5 signs your pilot customer will never buy' (owner, 26 December 2026: Reels like the ones people watched). 20.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-08-6",
@@ -31423,5 +31477,149 @@
       "reel.mp4": "f8f55a7abe1bdd8a75901c70db26599756bd4a5fb1e8f22363eae9847ba46532"
     },
     "reel_qa": "Every shot of the finished film looked at large, one frame a second: one woman in retro rooms, no brand, the doll on the fridge kept out of the crop, captions clear of the face 16.6 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-30-14",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 14,
+    "title": "“I'm outside!” He was not.",
+    "folder": "queue/gms/2026-12-30/carousel-14",
+    "sha256": {
+      "carousel.json": "a24c31b0d4ebca25f78b1784dce75ffdbbd94fa13e57600cdb9c263333c5ff99",
+      "slide-01.jpg": "e2b4984c49e834dc87dec6c9c4a599a71c1a09a59166a1e545eba52883bc8943",
+      "slide-02.jpg": "a85b57f65e21ba622984f1c2f040fd5d6f6b74d2b5cf24ad2c7a830807e74f66"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: her arms crossed by the flowers, the bear alone at the table, the bouquet, the hug; no readable sign, words off the faces",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "cover.jpg": "2e33f62781ae057965d4e5811f230c6c085c73c71c2d3892f4d26f46038824eb",
+      "reel.json": "d98354741e7e722e503be2ab694ad90fcef62171c4a4e62f2ca5ffc2f84c97e9",
+      "reel.mp4": "91f3751bad2ec941af0203f3825b2f41ab2ef7b71ff1210dc86dba4a5e3203dc"
+    },
+    "reel_qa": "looked at the final film one frame per shot: her arms crossed by the flowers, the bear alone at the table, the bouquet, the hug; no readable sign, words off the faces 15.5 s 1080x1920 30 fps, mean -18.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-31-14",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 14,
+    "title": "It's 11:58. Where is she?",
+    "folder": "queue/gms/2026-12-31/carousel-14",
+    "sha256": {
+      "carousel.json": "4449463944ff18425dc5d640e969150d99f774c8b1befcb5950b34db15d3d763",
+      "slide-01.jpg": "c0d7c9b1149ada32ba84ff24b76ae650af8aea924142530dfdd5df979073f898",
+      "slide-02.jpg": "48b9e2ae79e315e84b7142680b065da0cb5dbe7581f416a755c2dda4bea43478"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: worried faces, the countdown, sparklers and Happy New Year hairbands without a year, laughing faces; no bottle in evidence, words off the faces",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "cover.jpg": "f090185f34016a578cdb7fb96537d6377aaec9694a3a91e6db3a3c593e8f32ae",
+      "reel.json": "c9f633dfb2009b8a95f92e3b7226daab6f31573baddd98df0d06d8879414fcb4",
+      "reel.mp4": "1b2c0d09e4fb1653dd98af3e903f77dcfb5f7c748c4fc6dd073bd5f9707910e2"
+    },
+    "reel_qa": "looked at the final film one frame per shot: worried faces, the countdown, sparklers and Happy New Year hairbands without a year, laughing faces; no bottle in evidence, words off the faces 18.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2026-12-30-12",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 12,
+    "title": "“From January, I'm healthy.” Every group has one.",
+    "folder": "queue/gms/2026-12-30/carousel-12",
+    "sha256": {
+      "carousel.json": "f65c5500fe61fb50025b9f7431441c5e4624679e6771648a14f16c7a2dd3bd4e",
+      "slide-01.jpg": "bb96fbcd2db589ff4b7a732009fd156d7b0587d297a834b10654c9a032e9dc29",
+      "slide-02.jpg": "675ad7536996bf57657d82e26721f3beffb33b8888208c3ebaa4adb83f8af290"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per second: doughnuts in close-up, her face, the tray; no brand or readable sign, no known face, words off the eyes and the mouth",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "4134810f4c4bc7a232e46a82994877365486291a90d197d9b6b0d3186cf047fd",
+      "reel.json": "58acdf1f069486dfedbf5ee3dd23da6516e8b8bf062ddae7f4512f55d17201d8",
+      "reel.mp4": "9ef7605f3ae4b80a5d894a7b9b8fac2aab16c508392e60ba3eaaa93d38799584"
+    },
+    "reel_qa": "looked at the final film one frame per second: doughnuts in close-up, her face, the tray; no brand or readable sign, no known face, words off the eyes and the mouth 17.6 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-31-8",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 8,
+    "title": "“I'm too tired.” Then her song came on.",
+    "folder": "queue/gms/2026-12-31/carousel-8",
+    "sha256": {
+      "carousel.json": "e9a892cbfcba2bc52afb7b51fa4b37a680ab614c1f27894107bad690cc570db8",
+      "slide-01.jpg": "a94a775c45603d0277d210be55ca2bd7f888599db61e5f4e9dce9f418fb63618",
+      "slide-02.jpg": "9869eafa2db920d9ad78174cd59f9a1b6eb83bc5591eff11224a6a388d621bc9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per second: her face with the headphones, the dance; no brand readable, face crops instead of the open top, words off the eyes",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "faee6d4c50d9cc6477bcfb54ba2720fa8e8c4e0ce4f0eeacb760cab08833bc12",
+      "reel.json": "9de040e4768d3d01ff771f4df5201ebb84adadbd8109637379b3df311aa27b6e",
+      "reel.mp4": "1ef852f1c9e6c288c2b4e7e10d2682688c92c9c180a5a79ac6f5cf905239bd8a"
+    },
+    "reel_qa": "looked at the final film one frame per second: her face with the headphones, the dance; no brand readable, face crops instead of the open top, words off the eyes 15.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-30-8",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 8,
+    "title": "“I'm cleaning before New Year.” It's a concert now.",
+    "folder": "queue/gms/2026-12-30/carousel-8",
+    "sha256": {
+      "carousel.json": "1c9a19cb09b41ad9bfc1cf523bae8ca08c94decae9d7ce6efed7d9d1f5ec07e1",
+      "slide-01.jpg": "18316b9721383b55045d283d9de74fad27fb31d3dcf8788ce4a69e592eadc196",
+      "slide-02.jpg": "629ef8e12e9e2295618a8391d8f38cf060ca4ba8ad6ae86c0bd72f673e91e2d4"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: headphones, the rainbow duster, orange gloves, the plants; small art prints on the wall, no readable title, no brand, words off the face",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "3a19028d76cfff45044eea405f982ba024f8b002b435ea3e7e0dd9014b15ee5a",
+      "reel.json": "c4e013fbda133ede9b332e887de808356a0ca454355441f3c7080f82fb06ca2f",
+      "reel.mp4": "9c41d5d6b9dfa2ffc40cb1e7ed5bae4cd5ac733d1513c047291cfa03f7617ca2"
+    },
+    "reel_qa": "looked at the final film one frame per shot: headphones, the rainbow duster, orange gloves, the plants; small art prints on the wall, no readable title, no brand, words off the face 15.0 s 1080x1920 30 fps, mean -18.1 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2026-12-31-11",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 11,
+    "title": "How to spot a friend for life, part three",
+    "folder": "queue/gms/2026-12-31/carousel-11",
+    "sha256": {
+      "carousel.json": "dd6e5731c5f6e79858707f9088786e11c0af26e8cd161ca6158fdac19c8d5c36",
+      "slide-01.jpg": "9d91c62dd8ff4fd1e6d73b6c01d798d8ffaf3351be6efa70e1fa1bf7be5da530",
+      "slide-02.jpg": "06f4cda90cd8558594819fe816a4bcc7e61b36fd0da77f9dcd2f711844fd38fc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per shot: two friends by the flower wall, the car singer cut before the plate and the pillar, pizza, the ramen photo; no plate, no readable brand, words off the faces",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "cover.jpg": "d50be763a3dfe42f99efcfc9889b7d9572b7554fc240bdc4362a8e46a84ca6c4",
+      "reel.json": "eee24bac09a0613fb277970964dc83a118b18610926a3e13ef0ff6bed870368d",
+      "reel.mp4": "fcc3b1c4aa235bc120621bdc665019e7da5d6a9f03643a4e77f728e4bec3996a"
+    },
+    "reel_qa": "looked at the final film one frame per shot: two friends by the flower wall, the car singer cut before the plate and the pillar, pizza, the ramen photo; no plate, no readable brand, words off the faces 17.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
   }
 ]

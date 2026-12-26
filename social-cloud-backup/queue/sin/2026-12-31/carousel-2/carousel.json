@@ -1,54 +1,36 @@
 {
-  "title": "5 things to delete from your pitch deck",
+  "title": "This telescope was built to be folded.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 things to delete from your pitch deck\n\nNobody has ever asked for a longer pitch deck.\n\nOpen yours, delete these five things and read it once out loud. It gets better every time something leaves.\n\nWhat did you cut from yours?\n\n#startups #pitchdeck #robotics #founders #hardware",
+  "caption": "This telescope was built to be folded.\n\nThe Webb telescope left Earth on Christmas Day 2021, folded up to fit its rocket.\n\nOn New Year's Eve a team was opening its sunshield, as big as a tennis court: the second side was out at 10:13 pm. If a piece got stuck, nobody could fix it.\n\nWorking tonight? Happy New Year. Send this to someone on shift.\n\nSources: NASA; Spaceflight Now.\n\n#space #nasa #webb #newyearseve #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/9432955/pexels-photo-9432955.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/32267578/pexels-photo-32267578.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/3862372/pexels-photo-3862372.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/8374286/pexels-photo-8374286.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5591860/pexels-photo-5591860.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/17846111/pexels-photo-17846111.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/6234107/pexels-photo-6234107.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-31-folded/folded-1.jpg",
+    "editorial/sources/2026-12-31-folded/folded-2.jpg",
+    "editorial/sources/2026-12-31-folded/folded-3.jpg",
+    "editorial/sources/2026-12-31-folded/folded-4.jpg",
+    "editorial/sources/2026-12-31-folded/folded-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA Goddard Space Flight Center, films of the Webb telescope being tested on Earth (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 2,
-  "format": 17,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "The word “revolutionary”.",
-      "Put a number there instead."
-    ],
-    [
-      "The render.",
-      "A shaky video of the real robot says more."
-    ],
-    [
-      "The trillion-dollar market.",
-      "Say who pays first, and how much."
-    ],
-    [
-      "“We have no competitors.”",
-      "You do. Sometimes it's a person with a broom."
-    ],
-    [
-      "The file name final_v9_REAL.",
-      "Company, month, year. That's all."
-    ]
+    "No rocket was wide enough.",
+    "On New Year's Eve, a team was still at work.",
+    "Nothing got stuck."
   ],
-  "gives": "A founder can make the pitch deck clearer today by deleting five precise things.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "the New Year's Eve on which a team opened the biggest space telescope, a million chances to get stuck and no repair man",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Spaceflight Now"
+  ]
 }

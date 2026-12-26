@@ -1,0 +1,288 @@
+{
+ "brand": "sin",
+ "title": "This plane was built without a front window.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This plane was built|without|a front window.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This plane was built without a front window.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Almost a third of it is nose.",
+   "pause": 0.15,
+   "caps": [
+    "Almost a third of it|is nose."
+   ]
+  },
+  {
+   "text": "So the pilot looks at a screen. Like this.",
+   "pause": 0.3,
+   "caps": [
+    "So the pilot|looks at a screen.",
+    "Like this."
+   ]
+  },
+  {
+   "text": "Why? To break the sound barrier without the boom.",
+   "pause": 0.15,
+   "caps": [
+    "Why?",
+    "To break the sound barrier",
+    "without the boom."
+   ]
+  },
+  {
+   "text": "Just a thump, like a car door.",
+   "pause": 0.2,
+   "caps": [
+    "Just a thump,",
+    "like a car door."
+   ]
+  },
+  {
+   "text": "In June, it flew faster than sound.",
+   "pause": 0.2,
+   "y": 0.8,
+   "caps": [
+    "In June, it flew|faster than sound."
+   ]
+  },
+  {
+   "text": "Would you get in? Yes or no.",
+   "pause": 0.5,
+   "caps": [
+    "Would you get in?",
+    "Yes or no."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "xa1.mp4",
+   "from": 1.2,
+   "path": [
+    [
+     0,
+     0.522,
+     0.5,
+     1.75
+    ],
+    [
+     1.6,
+     0.522,
+     0.5,
+     1.45
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:1+1.55",
+   "clip": "xb2.mp4",
+   "from": 7.0,
+   "path": [
+    [
+     0,
+     0.8,
+     0.42,
+     1.0
+    ],
+    [
+     1.2,
+     0.86,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "xa2.mp4",
+   "from": 10.0,
+   "path": [
+    [
+     0,
+     0.34,
+     0.36,
+     1.55
+    ],
+    [
+     1.7,
+     0.2,
+     0.36,
+     1.55
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "xc1.mp4",
+   "from": 13.4,
+   "path": [
+    [
+     0,
+     0.335,
+     0.39,
+     1.5
+    ],
+    [
+     1.5,
+     0.35,
+     0.39,
+     1.65
+    ]
+   ]
+  },
+  {
+   "at": "say:3+1.35",
+   "clip": "xa3.mp4",
+   "from": 14.0,
+   "path": [
+    [
+     0,
+     0.49,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.49,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "xb2.mp4",
+   "from": 12.6,
+   "path": [
+    [
+     0,
+     0.7,
+     0.46,
+     1.15
+    ],
+    [
+     1.6,
+     0.64,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:4+1.5",
+   "clip": "xb2.mp4",
+   "from": 14.6,
+   "path": [
+    [
+     0,
+     0.66,
+     0.55,
+     1.1
+    ],
+    [
+     1.5,
+     0.66,
+     0.55,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "xa5.mp4",
+   "from": 16.0,
+   "path": [
+    [
+     0,
+     0.48,
+     0.45,
+     1.1
+    ],
+    [
+     2.0,
+     0.52,
+     0.45,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "xb3.mp4",
+   "from": 50.2,
+   "path": [
+    [
+     0,
+     0.6,
+     0.46,
+     1.0
+    ],
+    [
+     2.2,
+     0.57,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "xb1.mp4",
+   "from": 16.2,
+   "path": [
+    [
+     0,
+     0.36,
+     0.52,
+     1.05
+    ],
+    [
+     1.5,
+     0.47,
+     0.52,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:7+1.15",
+   "clip": "xa1.mp4",
+   "from": 2.4,
+   "path": [
+    [
+     0,
+     0.522,
+     0.5,
+     1.45
+    ],
+    [
+     1.8,
+     0.522,
+     0.5,
+     1.8
+    ]
+   ],
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 54,
+  "gain": 0.36
+ }
+}

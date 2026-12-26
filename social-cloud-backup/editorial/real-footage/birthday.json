@@ -1,0 +1,280 @@
+{
+ "brand": "sp",
+ "title": "“It's her birthday!” It was not her birthday.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“It's her birthday!”",
+  "to": "say:2-0.05",
+  "y": 0.7,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "It's her birthday!",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "It was not her birthday.",
+   "pause": 0.3,
+   "caps": [
+    "It was not|her birthday."
+   ]
+  },
+  {
+   "text": "The lights go down.",
+   "pause": 0.12,
+   "caps": [
+    "The lights go down."
+   ]
+  },
+  {
+   "text": "The whole place sings.",
+   "pause": 0.2,
+   "caps": [
+    "The whole place sings."
+   ]
+  },
+  {
+   "text": "She looks surprised. She is.",
+   "pause": 0.25,
+   "caps": [
+    "She looks surprised.",
+    "She is."
+   ]
+  },
+  {
+   "text": "She even makes a wish.",
+   "pause": 0.2,
+   "caps": [
+    "She even|makes a wish."
+   ]
+  },
+  {
+   "text": "The wish was cake.",
+   "pause": 0.3,
+   "caps": [
+    "The wish was cake."
+   ]
+  },
+  {
+   "text": "Send this to her. Happy birthday.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to her.",
+    "Happy birthday."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m5111.mp4",
+   "from": 0.5,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.49,
+     0.45,
+     1.05
+    ],
+    [
+     1.5,
+     0.49,
+     0.45,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43811.mp4",
+   "from": 14.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.465,
+     0.35,
+     1.05
+    ],
+    [
+     1.6,
+     0.465,
+     0.35,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m5109.mp4",
+   "from": 0.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m5112.mp4",
+   "from": 6.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.51,
+     0.42,
+     1.0
+    ],
+    [
+     1.6,
+     0.51,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43810.mp4",
+   "from": 6.1,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.4,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5+1.1",
+   "clip": "m43811.mp4",
+   "from": 5.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.38,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.38,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m5112.mp4",
+   "from": 1.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.44,
+     0.4,
+     1.0
+    ],
+    [
+     1.6,
+     0.44,
+     0.4,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m5107.mp4",
+   "from": 1.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m5104.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.49,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.49,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:8+1.1",
+   "clip": "m43810.mp4",
+   "from": 8.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.49,
+     0.38,
+     1.05
+    ],
+    [
+     1.8,
+     0.49,
+     0.38,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 66,
+  "gain": 0.35
+ }
+}

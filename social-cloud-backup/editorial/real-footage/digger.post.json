@@ -1,0 +1,44 @@
+{
+ "brand": "sin",
+ "date": "2026-12-30",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "title": "This robot was built to dig the Moon.",
+ "points": [
+  "It weighs 30 kilos.|It has to move 10 tonnes.",
+  "On the Moon, it weighs|as much as a cat.",
+  "They drove its big brother|with a game controller."
+ ],
+ "gives": "how a robot that weighs as much as a cat can dig without lifting itself off the ground",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Who gets the controller?",
+  "line": "Send this to your gamer friend."
+ },
+ "body": "IPEx is NASA's digger for the Moon: 30 kilos, and up to 10 tonnes of Moon soil to move in one lunar day.\n\nUp there it is too light to push down. So its drums dig in opposite directions, and the forces cancel out.\n\nIts big brother RASSOR was driven with a game controller. Who would you give it to?",
+ "tags": "#robotics #nasa #moon #gaming #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-30-digger/digger-1.jpg",
+  "editorial/sources/2026-12-30-digger/digger-2.jpg",
+  "editorial/sources/2026-12-30-digger/digger-3.jpg",
+  "editorial/sources/2026-12-30-digger/digger-4.jpg",
+  "editorial/sources/2026-12-30-digger/digger-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Kennedy Space Center, films of the tests of IPEx and RASSOR",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: KSC-20240830-MH-GEB01-0001-IPEx_Testbed_Filming-M8845 (seconds 34 to 68, 84 to 130, 230 to 300)",
+  "NASA: KSC-20190605-MH-GEB01_0001-RASSOR_testing_B-roll_and_photos-3222817 (seconds 24 to 64, 82 to 124, 148 to 162)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 rules for driving on Mars"
+}

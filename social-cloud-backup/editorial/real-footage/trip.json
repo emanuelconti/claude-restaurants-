@@ -1,0 +1,307 @@
+{
+ "brand": "sp",
+ "title": "“This year, we're all going.” Every group says it.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“This year,|we're all going.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "This year, we're all going.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Every group says it.",
+   "pause": 0.2,
+   "caps": [
+    "Every group says it."
+   ]
+  },
+  {
+   "text": "In January, nine people are in.",
+   "pause": 0.15,
+   "caps": [
+    "In January,|9 people are in."
+   ]
+  },
+  {
+   "text": "In March: so, who's booking?",
+   "pause": 0.2,
+   "caps": [
+    "In March:|“So, who's booking?”"
+   ]
+  },
+  {
+   "text": "In April: silence.",
+   "pause": 0.35,
+   "caps": [
+    "In April: silence."
+   ]
+  },
+  {
+   "text": "In June: wait, how much?",
+   "pause": 0.2,
+   "caps": [
+    "In June:|“Wait, how much?”"
+   ]
+  },
+  {
+   "text": "In August, two people went.",
+   "pause": 0.2,
+   "caps": [
+    "In August,|2 people went."
+   ]
+  },
+  {
+   "text": "Best trip of their lives. They mention it daily.",
+   "pause": 0.25,
+   "caps": [
+    "Best trip of their lives.",
+    "They mention it daily."
+   ]
+  },
+  {
+   "text": "Send this to the group. See who answers.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to the group.",
+    "See who answers."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43069.mp4",
+   "from": 2.75,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.69,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.67,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43068.mp4",
+   "from": 3.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.45,
+     0.28,
+     1.12
+    ],
+    [
+     1.4,
+     0.45,
+     0.28,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43089.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.42,
+     1.12
+    ],
+    [
+     1.8,
+     0.52,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43068.mp4",
+   "from": 5.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.35,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.35,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43073.mp4",
+   "from": 0.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.7,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43070.mp4",
+   "from": 1.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.4,
+     1.0
+    ],
+    [
+     1.7,
+     0.47,
+     0.4,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43067.mp4",
+   "from": 1.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.4,
+     1.0
+    ],
+    [
+     1.7,
+     0.4,
+     0.4,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43067.mp4",
+   "from": 5.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.57,
+     0.36,
+     1.1
+    ],
+    [
+     1.4,
+     0.57,
+     0.36,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:8+1.4",
+   "clip": "m43069.mp4",
+   "from": 5.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.4,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m43069.mp4",
+   "from": 3.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.42,
+     1.0
+    ],
+    [
+     1.2,
+     0.6,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:9+1.15",
+   "clip": "m43068.mp4",
+   "from": 7.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.34,
+     0.4,
+     1.15
+    ],
+    [
+     1.8,
+     0.34,
+     0.4,
+     1.28
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 70,
+  "gain": 0.35
+ }
+}

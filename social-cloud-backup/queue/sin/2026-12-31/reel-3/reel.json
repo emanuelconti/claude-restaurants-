@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "title": "This engine was built to explode. Non-stop.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.67,
+  "caption": "This engine was built to explode. Non-stop.\n\nNASA Marshall, 2023: a 3D-printed rotating detonation rocket engine ran for 251 seconds, with more than 5,800 pounds (2.6 tonnes) of push.\n\nThe burning travels faster than sound, round and round. NASA says it gives more power with less fuel than today's engines.\n\nWould you stand next to it?\n\nSource: https://www.nasa.gov/centers-and-facilities/marshall/nasas-3d-printed-rotating-detonation-rocket-engine-test-a-success/.\n\n#nasa #engineering #rocket #fireworks #newyearseve",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "https://www.nasa.gov/centers-and-facilities/marshall/nasas-3d-printed-rotating-detonation-rocket-engine-test-a-success/"
+  ],
+  "footage": [
+    "NASA PN068 HF-12-hd 09-27-2023",
+    "NASA PSI_Test-ID_28",
+    "NASA SSC_2023-04-05_RS-25_Engine_Test",
+    "NASA This Week @NASA, 29 December 2023"
+  ],
+  "credits": [
+    {
+      "by": "NASA",
+      "license": "Public domain (NASA media guidelines)"
+    }
+  ]
+}

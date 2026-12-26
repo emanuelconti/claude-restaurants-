@@ -272,7 +272,7 @@ class InstagramReelAllBrands(unittest.TestCase):
             self.assertIn(token, source)
 
     def test_future_days_carry_the_reels_per_brand(self):
-        from policy import post_hours
+        from policy import VIDEO_FROM, post_hours
         # Owner, 4 December: compact days replace the old eight-topic format.
         # They retain a Reel and a carousel within the current brand cap;
         # historical eight-topic days retain their original format checks.
@@ -295,7 +295,8 @@ class InstagramReelAllBrands(unittest.TestCase):
                     self.assertGreaterEqual(len(daily), 2, (brand, day))
                     self.assertLessEqual(len(daily), len(post_hours(brand, day)), (brand, day))
                     self.assertGreaterEqual(len(reels), 1, (brand, day))
-                    self.assertLess(len(reels), len(daily), (brand, day))
+                    if day < VIDEO_FROM:   # owner, 26 December: videos only, so a day may hold Reels and nothing else
+                        self.assertLess(len(reels), len(daily), (brand, day))
                     self.assertEqual(len({x['slot'] for x in daily}), len(daily), (brand, day))
                 elif day >= '2026-11-07':
                     self.assertEqual(orders, four[brand], (brand, day))

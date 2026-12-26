@@ -1,0 +1,281 @@
+{
+ "brand": "gms",
+ "title": "“I'm outside!” He was not.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+13%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'm outside!”",
+  "to": "say:2-0.05",
+  "y": 0.66,
+  "size": 120
+ },
+ "say": [
+  {
+   "text": "I'm outside!",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "He was not.",
+   "pause": 0.3,
+   "caps": [
+    "He was not."
+   ]
+  },
+  {
+   "text": "She's been ready since six.",
+   "pause": 0.15,
+   "caps": [
+    "She's been ready|since six."
+   ]
+  },
+  {
+   "text": "She looked left. She looked right.",
+   "pause": 0.15,
+   "caps": [
+    "She looked left.",
+    "She looked right."
+   ]
+  },
+  {
+   "text": "Even the bear was on time.",
+   "pause": 0.3,
+   "caps": [
+    "Even the bear|was on time."
+   ]
+  },
+  {
+   "text": "Then, twenty minutes later: flowers.",
+   "pause": 0.3,
+   "caps": [
+    "Then, 20 minutes later:",
+    "flowers."
+   ]
+  },
+  {
+   "text": "Fine. He's forgiven.",
+   "pause": 0.3,
+   "caps": [
+    "Fine.",
+    "He's forgiven."
+   ]
+  },
+  {
+   "text": "Send this to someone who's always late.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to someone|who's always late."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m39945.mp4",
+   "from": 20.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.45,
+     0.38,
+     1.0
+    ],
+    [
+     1.4,
+     0.45,
+     0.38,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m39945.mp4",
+   "from": 4.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.05
+    ],
+    [
+     1.3,
+     0.46,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m39945.mp4",
+   "from": 21.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.43,
+     0.36,
+     1.15
+    ],
+    [
+     1.6,
+     0.43,
+     0.36,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m39945.mp4",
+   "from": 9.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.47,
+     0.35,
+     1.3
+    ],
+    [
+     1.1,
+     0.47,
+     0.35,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:4+1.05",
+   "clip": "m39945.mp4",
+   "from": 14.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.35,
+     1.25
+    ],
+    [
+     1.2,
+     0.56,
+     0.35,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m39948.mp4",
+   "from": 0.15,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.22,
+     0.55,
+     1.05
+    ],
+    [
+     1.7,
+     0.22,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m39946.mp4",
+   "from": 0.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.55,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.55,
+     0.42,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6+1.45",
+   "clip": "m39946.mp4",
+   "from": 1.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.74,
+     0.5,
+     1.15
+    ],
+    [
+     1.2,
+     0.74,
+     0.5,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m39947.mp4",
+   "from": 8.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.42,
+     1.0
+    ],
+    [
+     1.6,
+     0.7,
+     0.42,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m39947.mp4",
+   "from": 10.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.4,
+     1.0
+    ],
+    [
+     2.4,
+     0.52,
+     0.4,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 64,
+  "gain": 0.35
+ }
+}

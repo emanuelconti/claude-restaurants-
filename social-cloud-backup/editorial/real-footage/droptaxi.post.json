@@ -1,0 +1,44 @@
+{
+ "brand": "sin",
+ "date": "2027-01-08",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "title": "This flying taxi was built to be dropped.",
+ "points": [
+  "These are|the passengers.",
+  "The seats did their job.|The roof didn't.",
+  "Before you get in, somebody|has already crashed it."
+ ],
+ "gives": "how NASA finds out what a crash does to the people in a flying taxi before anybody gets in",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "They're dummies.|That's the job.",
+  "line": "Send this to whoever says: you go first."
+ },
+ "body": "In June 2025, NASA lifted this full-size air taxi body about 11 metres up, with weighted dummies inside, and let go.\n\nA first drop, in 2022, had taught them something: the seats and the floor softened the hit, then the roof came down.\n\nThe tests help designers build safer air taxis. Would you get in the first one?",
+ "tags": "#nasa #aviation #engineering #airtaxi #robotics",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-08-droptaxi/droptaxi-1.jpg",
+  "editorial/sources/2027-01-08-droptaxi/droptaxi-2.jpg",
+  "editorial/sources/2027-01-08-droptaxi/droptaxi-3.jpg",
+  "editorial/sources/2027-01-08-droptaxi/droptaxi-4.jpg",
+  "editorial/sources/2027-01-08-droptaxi/droptaxi-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Langley Research Center, films of the drop tests of 2022 and 2025",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050 (seconds 18 to 72, 72 to 133)",
+  "NASA: 2022-H1_V_Lift&CruiseDropTest-5 (seconds 12 to 30, 44 to 108, 107 to 136)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 signs your pilot customer will never buy"
+}

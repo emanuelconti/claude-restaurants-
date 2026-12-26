@@ -1,0 +1,44 @@
+{
+ "brand": "sin",
+ "date": "2026-12-30",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "title": "This jumbo jet flew with the door open.",
+ "points": [
+  "On board,|nobody felt it.",
+  "Behind the door:|a 17-tonne telescope.",
+  "It found water|on the Moon."
+ ],
+ "gives": "why a jumbo jet was rebuilt to open a door in flight, and what it found",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Window seat,|or door seat?",
+  "line": "Tell us which one."
+ },
+ "body": "SOFIA was a Boeing 747 with a big door in its side and a telescope behind it. It opened in flight, and the crew sensed nothing.\n\nHigh up, almost all the water in the air is below you. So it could look for water out there. It found some on the sunlit Moon.\n\nWindow seat, or door seat?",
+ "tags": "#nasa #aviation #space #moon #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-30-opendoor/opendoor-1.jpg",
+  "editorial/sources/2026-12-30-opendoor/opendoor-2.jpg",
+  "editorial/sources/2026-12-30-opendoor/opendoor-3.jpg",
+  "editorial/sources/2026-12-30-opendoor/opendoor-4.jpg",
+  "editorial/sources/2026-12-30-opendoor/opendoor-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA and DLR, films of the flying observatory SOFIA",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: ARC-20190417-AAV3192-SOFIA-HeHMolecule-ResourceReel-NASAWeb (seconds 5 to 60, 78 to 86)",
+  "NASA: ARC-20201026-AAV3259-SOFIA-MoonWater-ResourceReel-NASAWeb (seconds 18 to 40, 62 to 114)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "Closing the lab? 5 things to do first"
+}

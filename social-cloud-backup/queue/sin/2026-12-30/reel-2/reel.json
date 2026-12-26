@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "title": "This plane was built without a front window.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.53,
+  "caption": "This plane was built without a front window.\n\nNASA's X-59. The nose takes up almost a third of the plane, so there is no window at the front: cameras show the pilot the way on a screen.\n\nThe long nose breaks up the shock waves, so the boom should become a thump. On 5 June 2026 it first flew faster than sound.\n\nWould you get in?\n\nSource: NASA.\n\n#aviation #nasa #x59 #engineering #space",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25 (seconds 0 to 10, 106 to 130, 204 to 228, 364 to 412)",
+    "NASA: AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT (seconds 64 to 84, 128 to 150, 400 to 464)",
+    "NASA: AFRC-2026-14579-X-59_Flight2_B-Roll_V2_3-20-26 (seconds 76 to 96)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, films of the first, second and seventeenth flight of the X-59",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

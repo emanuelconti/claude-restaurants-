@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "This jumbo jet flew with the door open.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.01,
+  "caption": "This jumbo jet flew with the door open.\n\nSOFIA was a Boeing 747 with a big door in its side and a telescope behind it. It opened in flight, and the crew sensed nothing.\n\nHigh up, almost all the water in the air is below you. So it could look for water out there. It found some on the sunlit Moon.\n\nWindow seat, or door seat?\n\nSource: NASA.\n\n#nasa #aviation #space #moon #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: ARC-20190417-AAV3192-SOFIA-HeHMolecule-ResourceReel-NASAWeb (seconds 5 to 60, 78 to 86)",
+    "NASA: ARC-20201026-AAV3259-SOFIA-MoonWater-ResourceReel-NASAWeb (seconds 18 to 40, 62 to 114)"
+  ],
+  "credits": [
+    {
+      "by": "NASA and DLR, films of the flying observatory SOFIA",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

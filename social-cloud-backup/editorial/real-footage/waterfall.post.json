@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "title": "This waterfall was built to save a rocket.",
+ "points": [
+  "From what?|Its own noise.",
+  "So they drown it.|1.5 million litres.",
+  "This is the rehearsal.|No rocket yet."
+ ],
+ "gives": "why a launch pad pours a lake of water under a rocket: to swallow the noise",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Loud night? Same cure.",
+  "line": "Water. Send this to whoever needs some."
+ },
+ "body": "NASA, Kennedy Space Center, October 2023: the launch pad without a rocket, and about 400,000 gallons (1.5 million litres) of water.\n\nThe water shields the rocket, and the crew on top, from the sound and the heat of their own launch.\n\nWho needs a glass today?",
+ "tags": "#nasa #engineering #rocket #space #newyear",
+ "sources": [
+  "https://www.nasa.gov/blogs/missions/2024/07/19/nasa-kennedy-teams-complete-water-flow-tests-for-artemis-ii-mission/",
+  "https://www.nasa.gov/humans-in-space/exploration-ground-systems/launch-pad-39b/"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01-waterfall/waterfall-1.jpg",
+  "editorial/sources/2027-01-01-waterfall/waterfall-2.jpg",
+  "editorial/sources/2027-01-01-waterfall/waterfall-3.jpg",
+  "editorial/sources/2027-01-01-waterfall/waterfall-4.jpg",
+  "editorial/sources/2027-01-01-waterfall/waterfall-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA",
+   "license": "Public domain (NASA media guidelines)"
+  }
+ ],
+ "footage": [
+  "NASA KSC-20231024-MH-CSH01-0001-Artemis_II_Water_Deluge_Test_39_B-M1718",
+  "NASA KSC-20231024-RV-JBP01-0001-Artemis_II_Water_Deluge_Test_Drone_Direct-M1718",
+  "NASA KSC-20231024-RV-JBP01-0002-Artemis_II_Water_Deluge_Test_Drone_Direct-M1718"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 robots to watch in 2027"
+}

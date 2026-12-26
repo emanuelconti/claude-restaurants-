@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-08",
+  "title": "This flying taxi was built to be dropped.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 20.0,
+  "caption": "This flying taxi was built to be dropped.\n\nIn June 2025, NASA lifted this full-size air taxi body about 11 metres up, with weighted dummies inside, and let go.\n\nA first drop, in 2022, had taught them something: the seats and the floor softened the hit, then the roof came down.\n\nThe tests help designers build safer air taxis. Would you get in the first one?\n\nSource: NASA.\n\n#nasa #aviation #engineering #airtaxi #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050 (seconds 18 to 72, 72 to 133)",
+    "NASA: 2022-H1_V_Lift&CruiseDropTest-5 (seconds 12 to 30, 44 to 108, 107 to 136)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Langley Research Center, films of the drop tests of 2022 and 2025",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

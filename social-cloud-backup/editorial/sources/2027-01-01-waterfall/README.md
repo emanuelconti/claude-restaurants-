@@ -1,0 +1,1 @@
+Frames of NASA films of the Artemis II water deluge test (24 October 2023, public domain), cropped to 4:5 for the companion post of the Reel "This waterfall was built to save a rocket." (Sowld, 1 January 2027).

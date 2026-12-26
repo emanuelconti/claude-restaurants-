@@ -1,0 +1,304 @@
+{
+ "brand": "sin",
+ "title": "This robot was built to dig the Moon.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This robot|was built|to dig the Moon.",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "This robot was built to dig the Moon.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "It weighs thirty kilos.",
+   "pause": 0.12,
+   "caps": [
+    "It weighs 30 kilos."
+   ]
+  },
+  {
+   "text": "It has to move ten tonnes.",
+   "pause": 0.2,
+   "caps": [
+    "It has to move|10 tonnes."
+   ]
+  },
+  {
+   "text": "On the Moon, it weighs as much as a cat.",
+   "pause": 0.2,
+   "caps": [
+    "On the Moon,",
+    "it weighs as much|as a cat."
+   ]
+  },
+  {
+   "text": "So the drums dig in opposite directions, to stay put.",
+   "pause": 0.2,
+   "caps": [
+    "So the drums dig|in opposite directions,",
+    "to stay put."
+   ]
+  },
+  {
+   "text": "Its big brother? They drove it with a game controller.",
+   "pause": 0.25,
+   "caps": [
+    "Its big brother?",
+    "They drove it with|a game controller."
+   ]
+  },
+  {
+   "text": "Send this to your gamer friend.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to your|gamer friend."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "ip1.mp4",
+   "from": 21.0,
+   "path": [
+    [
+     0,
+     0.575,
+     0.42,
+     1.12
+    ],
+    [
+     1.6,
+     0.575,
+     0.42,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:1+1.6",
+   "clip": "ip2.mp4",
+   "from": 24.0,
+   "path": [
+    [
+     0,
+     0.46,
+     0.55,
+     1.0
+    ],
+    [
+     1.2,
+     0.46,
+     0.55,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "ip2.mp4",
+   "from": 28.0,
+   "path": [
+    [
+     0,
+     0.58,
+     0.55,
+     1.0
+    ],
+    [
+     1.3,
+     0.64,
+     0.55,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "ip2.mp4",
+   "from": 42.0,
+   "path": [
+    [
+     0,
+     0.62,
+     0.58,
+     1.05
+    ],
+    [
+     1.6,
+     0.66,
+     0.58,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "ip1.mp4",
+   "from": 13.0,
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.5
+    ],
+    [
+     1.4,
+     0.46,
+     0.5,
+     1.62
+    ]
+   ]
+  },
+  {
+   "at": "say:4+1.3",
+   "clip": "ip3.mp4",
+   "from": 48.2,
+   "path": [
+    [
+     0,
+     0.47,
+     0.45,
+     1.45
+    ],
+    [
+     1.5,
+     0.415,
+     0.45,
+     1.6
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "ip2.mp4",
+   "from": 38.0,
+   "path": [
+    [
+     0,
+     0.62,
+     0.55,
+     1.0
+    ],
+    [
+     1.8,
+     0.62,
+     0.55,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:5+1.8",
+   "clip": "ip3.mp4",
+   "from": 57.0,
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "ra2.mp4",
+   "from": 34.0,
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     1.2,
+     0.52,
+     0.45,
+     1.08
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:6+1.1",
+   "clip": "ra1.mp4",
+   "from": 21.6,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.1
+    ],
+    [
+     1.6,
+     0.52,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "ra3.mp4",
+   "from": 10.8,
+   "path": [
+    [
+     0,
+     0.8,
+     0.42,
+     1.1
+    ],
+    [
+     1.5,
+     0.84,
+     0.42,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:7+1.3",
+   "clip": "ip3.mp4",
+   "from": 59.0,
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.05
+    ],
+    [
+     1.8,
+     0.6,
+     0.45,
+     1.15
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 56,
+  "gain": 0.36
+ }
+}

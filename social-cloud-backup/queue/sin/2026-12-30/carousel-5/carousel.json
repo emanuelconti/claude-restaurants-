@@ -1,56 +1,35 @@
 {
-  "title": "Closing the lab? 5 things to do first",
+  "title": "This jumbo jet flew with the door open.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "Closing the lab? 5 things to do first\n\nThe robot will be fine until January. The batteries, the code and the mug on the bench, maybe not.\n\nSave this and walk round the lab once before you lock the door.\n\nWhat else is on your list?\n\nSource: Battery University.\n\n#robotics #engineering #lab #makers #holidays",
+  "caption": "This jumbo jet flew with the door open.\n\nSOFIA was a Boeing 747 with a big door in its side and a telescope behind it. It opened in flight, and the crew sensed nothing.\n\nHigh up, almost all the water in the air is below you. So it could look for water out there. It found some on the sunlit Moon.\n\nWindow seat, or door seat?\n\nSource: NASA.\n\n#nasa #aviation #space #moon #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/35280311/pexels-photo-35280311.jpeg?auto=compress&w=1600#crop=0.08,0,0.613,1",
-    "https://images.pexels.com/photos/698485/pexels-photo-698485.jpeg?auto=compress&w=1600#crop=0.22,0,0.722,1",
-    "https://images.pexels.com/photos/18358118/pexels-photo-18358118.jpeg?auto=compress&w=1600#crop=0.2,0,0.9,0.583",
-    "https://images.pexels.com/photos/34194562/pexels-photo-34194562.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
-    "https://images.pexels.com/photos/19895773/pexels-photo-19895773.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/5310564/pexels-photo-5310564.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/34578079/pexels-photo-34578079.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-30-opendoor/opendoor-1.jpg",
+    "editorial/sources/2026-12-30-opendoor/opendoor-2.jpg",
+    "editorial/sources/2026-12-30-opendoor/opendoor-3.jpg",
+    "editorial/sources/2026-12-30-opendoor/opendoor-4.jpg",
+    "editorial/sources/2026-12-30-opendoor/opendoor-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA and DLR, films of the flying observatory SOFIA (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-30",
   "slot": 5,
-  "format": 16,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Leave batteries at about 40%.",
-      "Not full, not empty. Somewhere cool and dry."
-    ],
-    [
-      "Unplug the chargers.",
-      "Nobody will be there to smell the smoke."
-    ],
-    [
-      "Rest the arm on something.",
-      "Without power, some arms fall under their own weight."
-    ],
-    [
-      "Push your code.",
-      "If the only copy is on the robot, it isn't a copy."
-    ],
-    [
-      "Write down where you stopped.",
-      "One line on the whiteboard. In January you won't remember."
-    ]
+    "On board, nobody felt it.",
+    "Behind the door: a 17-tonne telescope.",
+    "It found water on the Moon."
   ],
-  "gives": "Can close a robotics lab for the holidays in ten minutes without finding dead batteries or lost code in January.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "why a jumbo jet was rebuilt to open a door in flight, and what it found",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "Battery University"
+    "NASA"
   ]
 }
