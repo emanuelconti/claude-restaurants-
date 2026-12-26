@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 355,
-  "insights_error": "GET 18158361088532222/insights: (#10) Application does not have permission for this action",
+  "media_count": 356,
+  "insights_error": "GET 18105160124422955/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
@@ -139,10 +139,19 @@
       "availability": "available",
       "posts": [
         {
+          "title": "Pool or bed today? No middle. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-26T00:56:34Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/rm0tdTFPzqw"
+        },
+        {
           "title": "5 questions for the friend who's always strong | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-25T05:39:46Z",
           "visibility": "public",
-          "views": "2",
+          "views": "3",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/qJ4TnKzCnuw"
@@ -398,21 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/SoBc7PX3dbA"
-        },
-        {
-          "title": "How to check on a quiet friend | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-18T01:40:34Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/CAEU2aKHoLQ"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Team pool came armed.",
+          "stamp": "2026-12-26T00:56:24+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhZHWlphBZG",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Copy one. Send it today. \"This made me think of you.\". \"I miss us. Coffee this week?\". \"No need to reply. Just hi.\". \"What did I miss? Tell me.\".",
           "stamp": "2026-12-25T08:43:38+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "A friendship can go quiet without anyone meaning it. One text changes that. Saw this and thought of you. No need to reply. I am proud of you. I miss you.",
-          "stamp": "2026-12-11T15:05:55+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg0AqD9OK-V",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,19 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Pool or bed today? No middle.",
+      "stamp": "2026-12-26T08:55:38+08:00",
+      "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhZHRP8Rk5i/"
+    },
     {
       "title": "Forgot her Christmas text? Send one of these",
       "stamp": "2026-12-25T23:59:36+08:00",
@@ -1276,29 +1289,16 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhMN7ecm0iB/"
-    },
-    {
-      "title": "A text for a friend spending Christmas alone",
-      "stamp": "2026-12-20T15:18:49+08:00",
-      "local_hour": 15,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhKWWJZyhLw/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-26",
-  "taken_at": "2026-12-25T20:49:00+00:00",
+  "taken_at": "2026-12-26T00:56:46+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 5,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 9,
@@ -1332,8 +1332,8 @@
     },
     {
       "local_hour": 15,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 16,
