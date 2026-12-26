@@ -1,26 +1,55 @@
 {
  "date": "2026-12-29",
+ "layout": "list",
  "slot": 4,
- "format": 13,
- "layout": "film",
- "title": "My day before one text from her.",
- "hook": "Same day. Same weather. One text.",
- "points": [
-  "My day after."
- ],
- "cards": [
-  "you-are-not-alone-2",
-  "dwmyh-pink"
- ],
- "cta_card": "you-are-not-alone-2",
- "cta_title": "Be somebody's one text today.",
+ "format": 15,
+ "title": "No plans for New Year's Eve? 5 cosy ideas",
+ "hook": "No ticket, no queue, no heels.",
  "accent": [
-  "before",
-  "after.",
-  "one"
+  "cosy"
  ],
- "body": "Slide one: before. Slide two: she sent one silly photo. On the hoodies: You Are Not Alone, and Do What Makes You Happy. https://goodmessagestudio.com/",
- "ask": "Whose text does this to you?",
- "close": "Send this to her. Then send the silly photo.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #DoWhatMakesYouHappy #BestFriends #Singapore"
+ "points": [
+  [
+   "Cook the same dish on video",
+   "Two kitchens, one recipe, at least one disaster.",
+   "Eat at the same time."
+  ],
+  [
+   "Read your oldest chats out loud",
+   "Go back to the very first message.",
+   "Do the voices."
+  ],
+  [
+   "Write to yourself next December",
+   "One thing you hope. One you're proud of.",
+   "Open it in a year."
+  ],
+  [
+   "Try twelve grapes at midnight",
+   "In Spain they eat one for each bell.",
+   "Make a wish with each."
+  ],
+  [
+   "Be asleep by ten",
+   "The new year comes in pyjamas too.",
+   "Text her in the morning."
+  ]
+ ],
+ "cta_title": "Who are you staying in with?",
+ "cta_line": "Send her this. Pick one together.",
+ "body": "Staying in is a plan too, alone or with your best friend. Five ideas, almost free. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one is your New Year?",
+ "close": "Save it for the 31st.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #NewYearsEve #BestFriends #Singapore",
+ "gives": "Can pick one of five easy, almost free plans for New Year's Eve at home, alone or with a friend.",
+ "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "you-are-not-alone-2#crop=0.035,0.16,0.965,0.965",
+  "you-are-not-alone-2#crop=0.035,0.1,0.965,0.94",
+  "you-are-not-alone-2#crop=0.05,0.12,0.95,0.96",
+  "you-are-not-alone-2#crop=0.035,0.08,0.94,0.93",
+  "you-are-not-alone-2#crop=0.06,0.1,0.965,0.95",
+  "you-are-not-alone-2#crop=0.04,0.13,0.96,0.965"
+ ],
+ "cta_card": "you-are-not-alone-2"
 }

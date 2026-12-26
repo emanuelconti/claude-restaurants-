@@ -1,23 +1,56 @@
 {
  "date": "2026-12-29",
+ "layout": "list",
  "slot": 2,
- "format": 7,
- "layout": "film",
- "title": "Your quiet friend probably misses you too.",
- "hook": "Someone has to text first.",
- "points": [],
- "cards": [
-  "bekind-white"
- ],
- "cta_card": "bekind-white",
- "cta_title": "Go first. One text is enough.",
+ "format": 15,
+ "title": "Friend gone quiet? 5 texts with zero pressure",
+ "hook": "She doesn't owe you an answer.",
  "accent": [
-  "quiet",
-  "misses",
-  "first."
+  "zero",
+  "pressure"
  ],
- "body": "No long speech. \"I thought of you today\" does the job. On the hoodie: Words Don't Rewind, Be Kind. https://goodmessagestudio.com/",
- "ask": "Who came to mind just now?",
- "close": "Send this to that one friend.",
- "tags": "#GoodMessageStudio #BeKind #BestFriends #CheckOnYourFriends #Singapore"
+ "points": [
+  [
+   "'Thinking of you. No reply needed'",
+   "She can read it and owe you nothing.",
+   "That's the whole text."
+  ],
+  [
+   "'This dog has your face'",
+   "A silly photo asks for nothing serious.",
+   "A laugh is a start."
+  ],
+  [
+   "'At the shop. Need anything?'",
+   "Small help is easier to say yes to.",
+   "Milk counts."
+  ],
+  [
+   "'Walk on Sunday? No talking required'",
+   "Company first. The words can come later.",
+   "Bring her a coffee."
+  ],
+  [
+   "'Bad week or just busy?'",
+   "Two choices are easier than 'how are you?'",
+   "Then just listen."
+  ]
+ ],
+ "cta_title": "Who went quiet this month?",
+ "cta_line": "Pick one text. Send it now.",
+ "body": "Quiet can mean tired, busy or sad. You don't have to guess. Five small texts to copy. In the photos: the Be Kind hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one would you answer first?",
+ "close": "Save it for the friend on your mind.",
+ "tags": "#GoodMessageStudio #BeKind #CheckOnYourFriends #BestFriends #Singapore",
+ "gives": "Has five texts to copy for a friend who went quiet, each easy to answer in one word or leave for later.",
+ "model": "If your friend has been quiet lately (Be Kind hoodie in view): 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "bekind-white#crop=0,0.14,1,1",
+  "bekind-white#crop=0,0.1,0.96,0.96",
+  "bekind-white#crop=0.04,0.12,1,0.98",
+  "bekind-white#crop=0.02,0.08,0.98,0.94",
+  "bekind-white#crop=0,0.12,0.94,0.97",
+  "bekind-white#crop=0.03,0.1,0.97,0.96"
+ ],
+ "cta_card": "bekind-white"
 }
