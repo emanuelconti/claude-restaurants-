@@ -32,22 +32,43 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi�
 - The only push allowed: a social network itself blocks or limits an account (a new `platform_block:` in `social-cloud-backup/state.json`), or a login token of a network has expired and only the owner can renew it. One push per event, sent by the daily check only, never repeated.
 - After a usage limit nobody catches up in bulk: the next run does its normal work.
 
-## 3. Who does what
-| Job | Who |
+## 3. Who does what: everybody makes videos (owner, 26 December 2026, evening; wins over every older split, also inside a routine's own prompt)
+
+"Perché stanno facendo tutto gli altri? Tutti dovete fare, tutto impeccabile, mettete regole." On 26 December two chats held whole days with two claims, so the others found nothing free and made nothing. From now on nobody waits for anybody: each of the four has its own slots.
+
+| Who (the address your session shows for its user tells which one you are) | Its part, every day | Reels a day |
+|---|---|---|
+| **Claude 96** (scheduled task "GMS A MANETTA" and the chat with the outreach) | Good Message Studio, slots 1 to 8 | 5 |
+| **Claude 879** | SocialPerks, slots 1 to 8 (the post for venues of section 6 included) | 6 |
+| **Claude mim** | Sowld, slots 1 to 8 | 6 |
+| **Codex** | Good Message Studio, slots 9 to 16 | 5 |
+
+- If the SocialPerks scheduled tasks ("Editor social: tre mercati", "Reel SocialPerks") live in the mim account, the first of the two sessions that reads this swaps the two names here and in `SHARE` of `editor-kit/photo_desk.py`, in one commit.
+- **First command of every run: `python3 social-cloud-backup/editor-kit/photo_desk.py turns`.** It says what each one still owes for today and the next three days, and which slots. Your part comes first, nearest day first. Inside your own slots no claim is needed.
+- **Your part is done when today and the next three days have all their Reels,** one of them "Explained" (section 0). Then go on up to seven days ahead, then help: take the nearest hole of somebody else.
+- **"Nothing to do" is not an answer while `turns` shows a hole of yours.** A run that adds no Reel writes why in `VIDEO_FILM_TASKS.md`, in one line, and what it tried.
+- **A claim is only for a slot of somebody else:** one row, at most 4 slots, the ones you make in this run, pushed before you start. Three hours without a commit and it is free. No claims of whole days or "from here on": what rows 114 and 115 had not delivered by 26 December, 20:00 UTC, goes back to the parts above.
+- **Nobody leaves a hole:** at 18:00 Madrid, whoever is working takes the empty slots of tomorrow, whoever they belong to. The nightly "BACKUP EDITOR social" does the same.
+
+**Impeccable: a Reel that misses one of these is corrected or left out, never queued.**
+1. The first frame shows the very thing the title names, already moving.
+2. The whole sheet read, three pictures of every shot, not twelve stills: no words on a face, on hands or on the thing shown; no empty or black shot.
+3. Every fact read on its original source, the source in the caption; the number on screen is the number the voice says, at the same moment.
+4. Nobody recognisable in NASA films, no brand, no private name on a phone or a sheet of paper.
+5. A new title, clips that have rested (`film.py used`), a purpose in `"gives"`.
+6. `photo_desk.py sums` says 0 wrong.
+7. **Push with `editor-kit/publish.sh`:** it runs `editor-kit/check_clean.sh`, all the tests with only what the publisher has, and refuses to push if one fails. Whoever pushes in another way runs `check_clean.sh` first. After pushing code, look at the next publisher run (`gh run list --workflow social-cloud-backup.yml`): if it is red, correct or revert before anything else. On 26 December from 17:52 to 18:55 UTC a test that needed `soundfile` stopped every account: it had been run only where `soundfile` exists.
+
+| Other jobs | Who |
 |---|---|
 | Publishing on the networks | Only GitHub Actions ("Social publisher by market"). No session publishes by hand |
-| Filling the queue for SocialPerks and Sowld, topping up Good Message Studio, optimisation | Scheduled task "Editor social: tre mercati", every 4 hours |
-| SocialPerks Reels, variations of the most watched | Scheduled task "Reel SocialPerks: repliche dei più visti", twice a day |
-| Good Message Studio queue, up to 4 items a run | Scheduled task "GMS A MANETTA" (second Claude account), every 4 hours |
-| Backup when a brand has gaps today or tomorrow, up to 4 items | Scheduled task "BACKUP EDITOR social" (second Claude account), once a night |
 | Script of the daily magic Reel | Scheduled task "Copione video Flow", once a day |
 | The daily magic Reel, one a day in all, Good Message Studio and SocialPerks in turn | Scheduled task "Video magico del giorno" on the owner's Mac; if `flowkit/daily.json` has no entry for today, any Claude or Codex session that has his Chrome, following `social-cloud-backup/flowkit/PRODUCE.md` |
-| Reels in place of the carousels still queued, and gaps (section 0) | Codex and any free Claude session |
 | Daily check, the only one that may send the push of section 2 | Scheduled task "RIPARTENZA AUTOMATICA" |
 
-- Before working: `git fetch`, read the open rows of `social-cloud-backup/VIDEO_FILM_TASKS.md` and the newest `queue.json`. Claim brand, day and slots in one row, push the row, then work. A claimed slot is never redone; a claim older than 24 hours without a commit is free.
+- Before working: `git fetch`, read the open rows of `social-cloud-backup/VIDEO_FILM_TASKS.md` and the newest `queue.json`. Outside your own part, claim brand, day and slots in one row, push the row, then work (at most 4 slots, free again after 3 hours without a commit). A claimed slot is never redone.
 - One commit carries the item, its media and its queue entry together. An item whose files are missing or changed is set aside with a warning and not published (the rest still goes out), so check with `controller.py --validate` before pushing (in a small clone, which lacks the old slides: `editor-kit/photo_desk.py sums`).
-- A failing test stops every post on every account. The publisher has only `pillow`, `numpy`, `certifi` and ffmpeg: a test that needs anything else (`soundfile`, `edge_tts`, playwright) is skipped when it is missing (22 December: one did not, and the 18:17 run published nothing). Before pushing code, run the tests in a clean environment: `python3 -m venv /tmp/v && /tmp/v/bin/pip install pillow numpy certifi && /tmp/v/bin/python -m unittest discover -s social-cloud-backup -p "test_*.py"`.
+- A failing test stops every post on every account. The publisher has only `pillow`, `numpy`, `certifi` and ffmpeg: a test that needs anything else (`soundfile`, `edge_tts`, playwright) is skipped when it is missing (22 December: one did not, and the 18:17 run published nothing). Before pushing, `editor-kit/check_clean.sh` runs them all in the same clean environment in about a minute; `editor-kit/publish.sh` does it by itself.
 - Always merge, never force-push, never touch receipts in `state.json`.
 - What has already gone out, on which network: `social-cloud-backup/state.json` (receipts). What is ready for the next seven days: `social-cloud-backup/health.json`. Read both before filling a slot.
 - Every Claude account and Codex starts from this file: `CLAUDE.md` and `AGENTS.md` on the default branch of `claude-restaurants-`, and those of `socialperks` and `sowld`, point here.

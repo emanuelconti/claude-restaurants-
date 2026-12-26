@@ -41,7 +41,7 @@ tail -5 VIDEO_FILM_TASKS.md                      # who is working on what
 ```
 
 Add one row at the end of `VIDEO_FILM_TASKS.md` (brand, date, slots, who, UTC time, "in progress") and push it before you draw
-(section 6). Never take a claimed slot; a claim older than 24 hours without a commit is free. One date a run is enough.
+(section 6). First `photo_desk.py turns`: your own part needs no claim (section 3 of `AUTOMATION_RULES.md`). Outside it, never take a claimed slot; a claim holds at most 4 slots and is free after 3 hours without a commit. One date a run is enough.
 
 ## 2. A list that gives something
 

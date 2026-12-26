@@ -10,6 +10,7 @@
     python3 photo_desk.py look  out.jpg <carousel folders>     every slide of drawn posts, big enough to read
     python3 photo_desk.py said  sp 2026-12-25 2027-01-07       titles and points already used, so that a list does not repeat
     python3 photo_desk.py days  [15]                           Reels of each account day by day, how many are missing, which slots to take
+    python3 photo_desk.py turns [4]                            who makes what: the Reels each of the four still owes, and the slots to take
     python3 photo_desk.py order sp 2027-01-08 [2027-01-09]     at what hour each post of a day leaves, and its text box
     python3 photo_desk.py sums  "sp-2027-01-08-[1-8]" [HEAD]   before pushing from a small clone: the files staged (or in a commit)
                                                                are those of queue.json, no id or title twice, every day complete
@@ -176,6 +177,8 @@ def said(brand, first, last):
 
 
 GOAL = dict(sp=6, sin=6, gms=10)  # good Reels a day (owner, 26 December 2026: videos only); the hours of the day are the ceiling
+# Everybody makes videos, each one its own part (owner, 26 December 2026, evening; AUTOMATION_RULES.md, section 3): brand, first and last slot.
+SHARE = {'Claude 96': ('gms', 1, 8), 'Claude 879': ('sp', 1, 8), 'Claude mim': ('sin', 1, 8), 'Codex': ('gms', 9, 16)}
 
 
 def days(n=15):
@@ -190,6 +193,21 @@ def days(n=15):
             goal = min(GOAL[b], len(policy.post_hours(b, day)))
             row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := len(policy.post_hours(b, day)) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else ''))
         print(' | '.join(f'{x:<62}' for x in row).rstrip())
+
+
+def turns(n=4):
+    """What each of the four owes from today on: its Reels already queued, how many are missing and in which slots. A list is an empty slot."""
+    import policy
+    now, items = dt.datetime.now(dt.timezone.utc), queued()
+    for who, (b, first, last) in SHARE.items():
+        for k in range(int(n)):
+            day = str(policy.local_now(now, b).date() + dt.timedelta(k))
+            hours = len(policy.post_hours(b, day))
+            slots = range(first, min(last, hours) + 1)
+            made = {x['slot'] for x in items if x['brand'] == b and x['date'] == day and x.get('kind') == 'reel' and x['slot'] in slots}
+            goal = min(len(slots), round(GOAL[b] * len(slots) / hours))
+            owes = max(0, goal - len(made))
+            print(f'{who:<11} {b:<3} {day}: {len(made)} of {goal} Reels' + (f', {owes} MISSING, slots free {", ".join(str(x) for x in slots if x not in made)}' if owes else ''))
 
 
 def order(brand, first, last=None):
@@ -246,8 +264,8 @@ def sums(pattern, tree=''):
 
 def main(argv):
     does = dict(used=lambda *a: used(a), sheet=lambda out, *a: sheet(out, a), zoom=lambda out, *a: zoom(out, a), sizes=lambda *a: sizes(a),
-                nasa=nasa, look=lambda out, *a: look(out, a), said=said, days=days, order=order, sums=sums)
-    if not argv or argv[0] not in does or (len(argv) < 2 and argv[0] != 'days'):
+                nasa=nasa, look=lambda out, *a: look(out, a), said=said, days=days, turns=turns, order=order, sums=sums)
+    if not argv or argv[0] not in does or (len(argv) < 2 and argv[0] not in ('days', 'turns')):
         sys.exit(__doc__)
     does[argv[0]](*argv[1:])
 

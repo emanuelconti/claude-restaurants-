@@ -66,6 +66,18 @@ class PhotoDesk(unittest.TestCase):
         goal = min(D.GOAL['sp'], len(policy.post_hours('sp', day)))
         self.assertIn(f'sp {day}: 2 Reels, {goal - 2} MISSING (3 carousels to replace)', first)
 
+    def test_turns_tells_each_of_the_four_what_it_still_owes(self):
+        import policy
+        day = str(policy.local_now(D.dt.datetime.now(D.dt.timezone.utc), 'gms').date())
+        mine = [dict(item(n, n in (1, 3, 9, 10, 11, 12, 13)), date=day, brand='gms', slot=n) for n in range(1, 17)]
+        with mock.patch.object(D, 'queued', lambda: mine):
+            rows = printed(D.turns, 1).splitlines()
+        self.assertEqual([r.split(' gms ')[0].split(' sp ')[0].split(' sin ')[0].strip() for r in rows], list(D.SHARE))
+        self.assertIn(f'gms {day}: 2 of 5 Reels, 3 MISSING, slots free 2, 4, 5, 6, 7, 8', rows[0])
+        self.assertTrue(rows[3].endswith(f'gms {day}: 5 of 5 Reels'), rows[3])
+        parts = [(b, n) for b, a, z in D.SHARE.values() for n in range(a, z + 1)]
+        self.assertEqual(len(parts), len(set(parts)))  # nobody waits for anybody: no slot belongs to two
+
     def test_used_names_the_posts_that_show_a_photo(self):
         with mock.patch.object(D, 'posts', lambda b, since: [('queue/sp/2027-01-08/carousel-2', {'photo_sources': [
                 'https://images.pexels.com/photos/111/pexels-photo-111.jpeg?w=1600#crop=0,0,1,1', 'https://images-assets.nasa.gov/image/PIA1/PIA1~orig.jpg']})] if b == 'sp' else []):
