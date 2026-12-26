@@ -70,7 +70,7 @@ Model: "This hole was built to switch off gravity." (Sowld, almost 30,000 views 
 3. **The old original beats any stock clip:** a patent drawing, a letter, a first photo (public domain) on paper, with a camera that travels to the point. `paperwork.json` shows how to turn a patent PDF into paper (`P` with a `path`).
 4. Near the end the fact becomes a reason to act: the sentence printed on the hoodie, "“Who did that one?”" for a studio, "Would you ride it?" for a machine.
 5. 14 to 20 seconds, 9 to 14 shots, no caption under the sentences (section 0b of `AUTOMATION_RULES.md`): the hook, at most three words or numbers, the last line.
-- Subjects to check and make. *SocialPerks* (places people cannot stop talking about): This hotel was built to melt. (the ice hotel in Jukkasjärvi, rebuilt every winter) · This bar was built to be hard to find. (the doors hidden behind phone booths) · This drink was built to be thrown while it burns. (the blue blazer) · This pool was built to switch off your body. (the floating tank). *Good Message Studio:* This hoodie was sent by you, from a parallel universe. ("You Are Not Alone") · You asked for a sign. Here are six. ("Everything Will Be Okay") · This sweatshirt was built for the person behind you in the queue. *Sowld:* every machine with a job that sounds impossible.
+- Subjects to check and make. *SocialPerks* (places people cannot stop talking about): This hotel was built to melt. (the ice hotel in Jukkasjärvi, rebuilt every winter) · This bar was built to be hard to find. (the doors hidden behind phone booths) · This drink was built to be thrown while it burns. (the blue blazer) · This pool was built to switch off your body. (the floating tank). *Good Message Studio:* This hoodie was sent by you, from a parallel universe. ("You Are Not Alone") · (made: You asked for a sign. Here are six., 28 December) · This sweatshirt was built for the person behind you in the queue. *Sowld:* every machine with a job that sounds impossible.
 
 ## Format 20, "Clones": the same person six times (owner, 26 December 2026, night: "clonare persone con le felpe", "quelli dove apparivano e sparivano persone")
 Good Message Studio's own photos, cut out, put into real film: `editor-kit/film/clones.py`, people in `videokit3d/people/`. No AI service, nothing generated. What it can do, and when it is worth it:
@@ -79,6 +79,8 @@ Good Message Studio's own photos, cut out, put into real film: `editor-kit/film/
 - **The print stands still and the world changes:** the same `x`, `y` and `print` from one scene to the next, cut every 0.22 s; the words stay in place while colours and cities change around them. The strongest of all, once in a Reel, for two seconds.
 - **The colour changes on her while she walks** (`"in": "glitch"`): only for "which colour would you wear?", at the end, and it is the comment we want.
 - **The voice reads the print** (`"read"`): the line that is being read stays in the light.
+- **They all vanish but one** (`"out": "pop"`, one every 0.2 s) and the last frame is the first again: the Reel loops by itself (`gms-sixsigns.scenes.json`).
+- **Real people of a real shot** who go and come back one by one: `editor-kit/film/vanish.py`, for SocialPerks above all (an hour that empties and fills up again).
 - Only colours that are on sale (they are the ones in `people.json`), never a mirrored print, never a car. The sheet of `clones.py` says when the edge of a photo shows.
 
 ## Provocative, not offensive

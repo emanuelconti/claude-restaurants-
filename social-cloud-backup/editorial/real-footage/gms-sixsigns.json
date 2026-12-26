@@ -1,0 +1,220 @@
+{
+ "brand": "gms",
+ "title": "You asked for a sign. Here are six.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "You asked|for a sign.",
+  "to": "say:2-0.02",
+  "y": 0.133,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "You asked for a sign.",
+   "pause": 0.35,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Here.",
+   "pause": 0.42,
+   "show": false
+  },
+  {
+   "text": "And here.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "And here, here, and here.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Everything will be okay.",
+   "pause": 0.5,
+   "rate": "-8%",
+   "show": false
+  },
+  {
+   "text": "Six colours. Which one is yours?",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gms-sixsigns-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "gms-sixsigns-B.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.06",
+   "clip": "gms-sixsigns-C0.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+0.20",
+   "clip": "gms-sixsigns-C1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+0.38",
+   "clip": "gms-sixsigns-C2.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+0.60",
+   "clip": "gms-sixsigns-C3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.08",
+   "clip": "gms-sixsigns-D.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 83,
+  "gain": 0.36
+ },
+ "sound": [
+  {
+   "clip": "gms-sixsigns-B.mp4",
+   "from": 0,
+   "to": 3.4,
+   "at": "say:2-0.05",
+   "gain": 0.75,
+   "fade": 0.1
+  },
+  {
+   "clip": "gms-sixsigns-D.mp4",
+   "from": 0,
+   "to": 4.0,
+   "at": "say:6-0.08",
+   "gain": 0.7,
+   "fade": 0.1
+  }
+ ],
+ "texts": [
+  {
+   "text": "Which one is yours?",
+   "at": "say:6+1.0",
+   "to": "say:7+1.0",
+   "y": 0.15,
+   "size": 96
+  }
+ ]
+}

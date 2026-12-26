@@ -1,0 +1,371 @@
+{
+ "A": {
+  "seconds": 1.7,
+  "back": {
+   "plate": "okay-black",
+   "blur": 2.5
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    1.7,
+    1.1
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.6
+  ],
+  "people": [
+   {
+    "who": "okay-black",
+    "x": 0.48,
+    "y": 0.665,
+    "print": 0.45
+   }
+  ]
+ },
+ "B": {
+  "seconds": 4.45,
+  "back": {
+   "plate": "okay-black",
+   "blur": 2.5
+  },
+  "camera": [
+   [
+    0,
+    1.16
+   ],
+   [
+    1.0,
+    1.14
+   ],
+   [
+    3.4,
+    1.0
+   ],
+   [
+    4.45,
+    1.0
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.64
+  ],
+  "people": [
+   {
+    "who": "okay-white",
+    "x": 0.52,
+    "y": 0.405,
+    "print": 0.185,
+    "at": 3.56,
+    "in": "split",
+    "of": 5,
+    "light": 0.88,
+    "hidden": [
+     "bottom",
+     "right"
+    ]
+   },
+   {
+    "who": "okay-blue",
+    "x": 0.27,
+    "y": 0.505,
+    "print": 0.225,
+    "at": 2.26,
+    "in": "split",
+    "of": 5,
+    "light": 0.94,
+    "hidden": [
+     "bottom"
+    ]
+   },
+   {
+    "who": "okay-grey",
+    "x": 0.74,
+    "y": 0.505,
+    "print": 0.225,
+    "at": 2.91,
+    "in": "split",
+    "of": 5,
+    "light": 0.94,
+    "hidden": [
+     "bottom"
+    ]
+   },
+   {
+    "who": "okay-red",
+    "x": 0.1,
+    "y": 0.735,
+    "print": 0.36,
+    "at": 0.07,
+    "in": "split",
+    "of": 5
+   },
+   {
+    "who": "okay-navy",
+    "x": 0.88,
+    "y": 0.735,
+    "print": 0.36,
+    "at": 1.12,
+    "in": "split",
+    "of": 5
+   },
+   {
+    "who": "okay-black",
+    "x": 0.48,
+    "y": 0.745,
+    "print": 0.38
+   }
+  ]
+ },
+ "C0": {
+  "seconds": 0.35,
+  "back": {
+   "plate": "okay-blue",
+   "blur": 1.5
+  },
+  "camera": [
+   [
+    0,
+    1.02
+   ],
+   [
+    0.35,
+    1.041
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.5
+  ],
+  "people": [
+   {
+    "who": "okay-blue",
+    "x": 0.5,
+    "y": 0.5,
+    "print": 0.74,
+    "read": [
+     [
+      0,
+      0.35,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "C1": {
+  "seconds": 0.3,
+  "back": {
+   "plate": "okay-red",
+   "blur": 1.5
+  },
+  "camera": [
+   [
+    0,
+    1.02
+   ],
+   [
+    0.3,
+    1.038
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.5
+  ],
+  "people": [
+   {
+    "who": "okay-red",
+    "x": 0.5,
+    "y": 0.5,
+    "print": 0.74,
+    "read": [
+     [
+      0,
+      0.3,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "C2": {
+  "seconds": 0.35,
+  "back": {
+   "plate": "okay-black",
+   "blur": 1.5
+  },
+  "camera": [
+   [
+    0,
+    1.02
+   ],
+   [
+    0.35,
+    1.041
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.5
+  ],
+  "people": [
+   {
+    "who": "okay-black",
+    "x": 0.5,
+    "y": 0.5,
+    "print": 0.74,
+    "read": [
+     [
+      0,
+      0.35,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "C3": {
+  "seconds": 1.05,
+  "back": {
+   "plate": "okay-white",
+   "blur": 1.5
+  },
+  "camera": [
+   [
+    0,
+    1.02
+   ],
+   [
+    1.05,
+    1.083
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.5
+  ],
+  "people": [
+   {
+    "who": "okay-white",
+    "x": 0.5,
+    "y": 0.5,
+    "print": 0.74,
+    "read": [
+     [
+      0,
+      0.5,
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ "D": {
+  "seconds": 4.9,
+  "back": {
+   "plate": "okay-black",
+   "blur": 2.5
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.8,
+    1.03
+   ],
+   [
+    4.0,
+    1.16
+   ],
+   [
+    4.9,
+    1.17
+   ]
+  ],
+  "towards": [
+   0.48,
+   0.64
+  ],
+  "people": [
+   {
+    "who": "okay-white",
+    "x": 0.52,
+    "y": 0.405,
+    "print": 0.185,
+    "at": 0,
+    "in": "cut",
+    "light": 0.88,
+    "hidden": [
+     "bottom",
+     "right"
+    ],
+    "to": 2.95,
+    "out": "pop"
+   },
+   {
+    "who": "okay-blue",
+    "x": 0.27,
+    "y": 0.505,
+    "print": 0.225,
+    "at": 0,
+    "in": "cut",
+    "light": 0.94,
+    "hidden": [
+     "bottom"
+    ],
+    "to": 3.15,
+    "out": "pop"
+   },
+   {
+    "who": "okay-grey",
+    "x": 0.74,
+    "y": 0.505,
+    "print": 0.225,
+    "at": 0,
+    "in": "cut",
+    "light": 0.94,
+    "hidden": [
+     "bottom"
+    ],
+    "to": 3.35,
+    "out": "pop"
+   },
+   {
+    "who": "okay-red",
+    "x": 0.1,
+    "y": 0.735,
+    "print": 0.36,
+    "at": 0,
+    "in": "cut",
+    "to": 3.55,
+    "out": "pop"
+   },
+   {
+    "who": "okay-navy",
+    "x": 0.88,
+    "y": 0.735,
+    "print": 0.36,
+    "at": 0,
+    "in": "cut",
+    "to": 3.75,
+    "out": "pop"
+   },
+   {
+    "who": "okay-black",
+    "x": 0.48,
+    "y": 0.745,
+    "print": 0.38,
+    "in": "cut"
+   }
+  ]
+ }
+}

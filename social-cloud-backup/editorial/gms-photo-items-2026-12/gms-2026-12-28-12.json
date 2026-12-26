@@ -1,55 +1,28 @@
 {
  "date": "2026-12-28",
- "layout": "list",
+ "layout": "film",
  "slot": 12,
- "format": 16,
- "title": "New city, no friends? Start with 5 steps",
- "hook": "Everybody there was new once.",
- "accent": [
-  "friends?"
- ],
- "points": [
-  [
-   "Join one weekly class",
-   "Pottery, running, Korean. You see the same people again.",
-   "Faces become friends."
-  ],
-  [
-   "Learn one name each time",
-   "Write it in your phone before you go home.",
-   "Use it next week."
-  ],
-  [
-   "Invite first, and keep it small",
-   "'I'm getting a coffee after. Want to come?'",
-   "Small is easy to accept."
-  ],
-  [
-   "Go three times before you quit",
-   "The first time is awkward for almost everyone.",
-   "Give it a real chance."
-  ],
-  [
-   "Text an old friend tonight",
-   "New friends take time. She already knows you.",
-   "You don't start from zero."
-  ]
- ],
- "cta_title": "Know someone who just moved?",
- "cta_line": "Send her this. Then call her.",
- "body": "Close friends take about 200 hours together, says a University of Kansas study (Jeffrey Hall, 2018). Hour one can be this week. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Which city were you new in?",
- "close": "Save it for your first week.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #NewInTown #MakingFriends #Singapore",
- "gives": "Can start making friends in a new city with five small steps, beginning this week.",
- "model": "Texts that bring a friend back / 200 hours to make a friend: 135 views on our Instagram, read 24 December 2026",
+ "format": 20,
+ "points": [],
+ "instead_of": "New city, no friends? Start with 5 steps",
+ "title": "You asked for a sign. Here are six.",
+ "hook": "Big letters, on the back, impossible to miss.",
  "cards": [
-  "reviewed-dec05-5#crop=0.14,0.16,0.96,0.98",
-  "reviewed-dec05-5#crop=0.2,0.18,0.94,0.92",
-  "reviewed-dec05-5#crop=0.24,0.2,1,0.96",
-  "reviewed-dec05-5#crop=0.1,0.18,0.92,1",
-  "reviewed-dec05-5#crop=0.28,0.2,0.98,0.9",
-  "reviewed-dec05-5#crop=0.18,0.14,1,0.96"
+  "everything-will-be-okay-3"
  ],
- "cta_card": "reviewed-dec05-5"
+ "cta_card": "everything-will-be-okay-3",
+ "cta_title": "Everything will be okay.",
+ "gives": "a smile and a sentence to hold on to for whoever is waiting for a sign, and the choice of a colour for whoever wants to be the sign",
+ "model": "This hole was built to switch off gravity. (Sowld, 26 December, almost 30,000 views as the owner read them) for the pictures nobody has seen and the few words; “If your friend has been quiet lately” (225 views, the best of Good Message Studio) for the feeling",
+ "body": "The Everything Will Be Okay sweatshirt, for the friend who had a long year, or for you. Six colours, sizes XS to 3XL: https://goodmessagestudio.com/ (link in bio)",
+ "ask": "Which one is yours?",
+ "close": "Send this to someone who is waiting for a sign.",
+ "tags": "#GoodMessageStudio #EverythingWillBeOkay #Sweatshirt #Singapore #Australia",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Our own shop photos of the Everything Will Be Okay sweatshirt in its six colours, people cut out with editor-kit/film/cut_people.py"
+ ],
+ "facts": [
+  "Six colours (Black, Blue, Grey, Navy Blue, Red, White), sizes XS to 3XL: the variants of the product in the shop, read on 26 December 2026"
+ ]
 }

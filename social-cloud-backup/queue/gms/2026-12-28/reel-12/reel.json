@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "title": "You asked for a sign. Here are six.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.43,
+  "caption": "You asked for a sign. Here are six.\n\nBig letters, on the back, impossible to miss.\n\nThe Everything Will Be Okay sweatshirt, for the friend who had a long year, or for you. Six colours, sizes XS to 3XL: https://goodmessagestudio.com/ (link in bio)\n\nWhich one is yours?\n\nSend this to someone who is waiting for a sign.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #EverythingWillBeOkay #Sweatshirt #Singapore #Australia",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 20,
+  "slot": 12,
+  "sources": [],
+  "footage": [
+    "Our own shop photos of the Everything Will Be Okay sweatshirt in its six colours, people cut out with editor-kit/film/cut_people.py"
+  ]
+}

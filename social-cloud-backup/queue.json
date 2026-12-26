@@ -30238,22 +30238,24 @@
     "brand": "gms",
     "date": "2026-12-28",
     "slot": 12,
-    "title": "New city, no friends? Start with 5 steps",
+    "title": "You asked for a sign. Here are six.",
     "folder": "queue/gms/2026-12-28/carousel-12",
     "sha256": {
-      "carousel.json": "e4ff491e7a3c5b18f85dba1982a97a1e89d0c442fd5d834a6f0a11c5e8bf175b",
-      "slide-01.jpg": "a027f913cf802bc7d16827d893b38653702624c29b2fa8df5f1771b84361396e",
-      "slide-02.jpg": "eaad3a2b9877dab95e7f5aa5d370a0eeca2d1f980024aeec2656a8b1038e7217",
-      "slide-03.jpg": "7e5b6fb33851ea576564b2263ead4a4f2c112fe4dea5824b049df7f35723db7f",
-      "slide-04.jpg": "a8c0d6f4d4f05e7d30c20d72691a7f85decf64e173e77a79aea38de5a9dc317a",
-      "slide-05.jpg": "73ba71c8ab7777f0c8c528ddfaad95ffad81190e195a8a697a1043139fb55ab5",
-      "slide-06.jpg": "ab17c4495113894a9b607c20daeda85ea57452b4f28ac5d51ac8bc8dc29a20b1",
-      "slide-07.jpg": "6a567d462485772f58692961f8671b211e0009dface58c2ae35a74f8978b4134",
-      "tiktok.mp4": "fbae29d37036e225ca02accf423baf30527cc3d2e8e39183747bd8bc769ab1ea"
+      "carousel.json": "eae1b6ff56ef046187306e529e28dff875c3b302ee900d25b3ffbc1d4f6c8de9",
+      "slide-01.jpg": "161a635687d28531556197d4bff450a29e161374c3eb6d2385e2ec501b7bacf3",
+      "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-12.json; cards reviewed-dec05-5. Both slides and six frames of the film looked at: whole message visible, no text over the photo. Redrawn 2026-12-26 04:11 UTC, cards reviewed-dec05-5#crop=0.14,0.16,0.96,0.98, reviewed-dec05-5#crop=0.2,0.18,0.94,0.92, reviewed-dec05-5#crop=0.24,0.2,1,0.96, reviewed-dec05-5#crop=0.1,0.18,0.92,1, reviewed-dec05-5#crop=0.28,0.2,0.98,0.9, reviewed-dec05-5#crop=0.18,0.14,1,0.96, reviewed-dec05-5: Old one-line post replaced by a list of five that gives something (owner, 24 December). All seven slides and frames of the video looked at: whole message of the hoodie readable on the cover and every point, no word on a face; video decoded, 18.2 s, audio levels measured, nobody listened by ear.",
+    "qa": "Companion of the Reel, never posted on its own. Read the whole sheet: the first frame shows the sign the title names, the print is readable in every scene, the light follows the words of the voice, six colours all on sale, no car, no edge of a photo in sight, levels measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 12
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "3c9b50d86f5e531b5835034ef147c2ee7f230cb4cf025dcc601d09bdee726f0c",
+      "reel.json": "2923b77e7ca6043a9ded9886b2bf1dbbdbac370667c1adab3bec4f872cb6e736",
+      "reel.mp4": "f5692d57b865e3e72b0008c4b91a4c3bd7c8a44f0bf6cb0a7162b17c6caf1f7d"
+    },
+    "reel_qa": "Read the whole sheet: the first frame shows the sign the title names, the print is readable in every scene, the light follows the words of the voice, six colours all on sale, no car, no edge of a photo in sight, levels measured 12.4 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
   },
   {
     "id": "gms-2026-12-28-13",

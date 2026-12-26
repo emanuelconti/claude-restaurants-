@@ -80,6 +80,25 @@ $C all $FILM/gms-<name>.scenes.json                                 # the clips:
 - A photo ends at the thighs: put the print low (`y` .64 with `print` .43) or big, or somebody in front.
 - A new hoodie photo: `cut_people.py` (the shop's own photos only).
 
+### People who disappear and come back, in a real shot: `vanish.py`
+
+For SocialPerks above all: an hour that empties and fills up again is what we sell. The film must be shot with a camera that does not move at all, with people who stand apart.
+`disappear.json` with `disappear.scenes.json` is the example (a Pilates studio, three women; one goes, then the other two, then the place is empty, and it is the real place).
+
+```bash
+$P editor-kit/film/cut_people.py models                             # once, 1.2 GB
+(nohup $P editor-kit/film/vanish.py prepare SHOT.json > $FILM/vanish.txt 2>&1 &)     # once for each clip, 15 minutes for 4 seconds of film: do the rest meanwhile
+$P editor-kit/film/vanish.py play SCENE.json $FILM/w/v.jpg 12       # look, then the same with OUT.mp4
+```
+
+- Everybody has their own seconds: `"people": [[[0, 1.35]], [[0, 1.62]], [[0, 1.9]]]` empties the room in three beats, `[[[0, 9]], [[1.1, 9]], [[1.4, 9]]]` fills it. Each one makes its pop.
+- Empty places of other kinds to look for: a salon, a bar counter, a row of treatment beds, tables on a terrace seen from above.
+
+### Our own site as a clip
+
+The gift that opens on trysocialperks.com is a scene too: a phone-sized page in Chromium, time slowed down fifty times (`performance.now`, `requestAnimationFrame` and `Animation.setPlaybackRate`), one
+screenshot after the other, then the frames at normal speed. The clip is `editorial/sources/2026-12-gifts/invitation-gym.mp4`.
+
 ### Old documents
 
 A patent, a letter, a first photo in the public domain is worth ten stock clips: `$F paper edison1 patent.pdf 1 .02 .06 .885 .94` makes paper of a scan (Google Patents has the PDF of
