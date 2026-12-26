@@ -1,5 +1,9 @@
 # sin: editorial performance journal
 
+## VIEWS, owner screenshots, 26 December 2026 11:10 (read this before ranking)
+
+Views are the score, not likes: `../../performance/VIEWS.md` has every number. On all three accounts every Reel of real footage got 57 to 1,550 views and every carousel 0 to 15. Replicate the winning Reels as Reels (same hook shape, same kind of footage), replace queued lists with them, nearest day first (SOCIAL_MARKET_RULES.md, block of 26 December).
+
 Cloud outcome,22December08:56UTC: validate51014825141/job157499881068 executedfff37cf on the937-item queue.176tests pass with three known dependency skips;727actualMP4checks and manifest hashes pass. Full approval correctly refuses16existing editorial holds, printing only the first five historic reasons. Health, receipt persistence and normal45-minute rearm succeed; no publication or actual listening in validate, no further unchanged revalidation. SP23-2 remains the exact reviewed carousel admitted by primary; the NASA Sowld alternative stays an unused draft. This is technical/admission evidence, not measured engagement growth.
 
 ## Delivery follow-up,22 December08:50UTC

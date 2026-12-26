@@ -1,0 +1,45 @@
+# Views read by the owner in the Instagram app
+
+Instagram does not let our tools read views for SocialPerks and Sowld (likes and comments only), so these numbers come
+from the owner's screenshots of the three profile grids. **Views are the score, not likes**: "Nobody eats until
+there's a photo." had 0 likes and 130 views. Every run that ranks posts reads this file first; a newer block wins.
+
+## 26 December 2026, 11:10-11:11 (Madrid), screenshots of the three grids
+
+### SocialPerks (@socialperks.es)
+| Views | Kind | Post (date, slot) |
+|---|---|---|
+| **977** | Reel, real footage | "I only had a salad." Every group has one. (23 Dec, 1) |
+| 130 | Reel, real footage | Nobody eats until there's a photo. (24 Dec, 1) |
+| 120 | Reel, real footage | POV: you booked dinner at 7 in Barcelona. (23 Dec, 5) |
+| 117 | Reel, real footage | Nobody in Spain orders "the last drink". (23 Dec, 6) |
+| 112 | Reel, real footage | The question that ruins every Christmas lunch. (25 Dec, 1) |
+| 15 | carousel | POV: tu amiga dice «yo no tengo hambre» |
+| 12 | carousel | No nos ha tocado el Gordo. |
+| 7 | carousel | 3 signs you found a real Barcelona bar |
+| 0-2 | carousels | Nadie te cuenta esto de la cena de Navidad; Opinión impopular: las rondas se pagan por turnos; ¿Reservar o improvisar? Elige a tu cómplice.; Pick a drink. It says a lot about you.; ¿Quién eres en la cena de empresa?; two lemon-drink posts |
+
+### Sowld
+| Views | Kind | Post (date, slot) |
+|---|---|---|
+| **1,550** | Reel, NASA footage | This snake was built to look for alien life. (23 Dec, 2) |
+| 171 | Reel | top right of the screenshot, title cut off (probably "This robot touched an asteroid. It almost sank.", 24 Dec, 1) |
+| 156 | Reel, NASA footage | This is not CGI. (22 Dec, 7) |
+| 126 | Reel, NASA footage | The first humanoid robot in space skipped leg day. (23 Dec, 1) |
+| 111 | Reel, NASA footage | Today, this robot breaks a record on Mars. (23 Dec, 6) |
+| 0 | carousels, every one | Wheels or legs? No middle.; The Moon landing ran on 4KB of memory.; POV: you asked a robot to wrap gifts; Robot with a face, or without? Pick one.; AI won at chess. Socks are harder.; Easy for you. A nightmare for robots.; Tell me you build robots without telling me.; A robot sang itself happy birthday.; This parachute hides a secret message.; This marathon took 11 years. |
+
+### Good Message Studio (2.6K views in the last 30 days)
+| Views | Kind | Post (date, slot) |
+|---|---|---|
+| 225 | Reel | If your friend has been quiet lately (read by hand on 24 Dec) |
+| about 117 | Reel, real footage | How to spot a friend for life (26 Dec, 1; number half hidden by the caption) |
+| about 57 | Reel, real footage | POV: you call her after the family Christmas. (26 Dec, 7; half hidden) |
+| 0 | Reel, just out | POV: it's 1am. Your brain wants to talk. (26 Dec, 12) |
+| 5, 3, 3, 2, 0 | carousels | 5 thank-you texts she'll actually keep; Stop inventing excuses. 5 honest texts to cancel; Broke after Christmas? 5 free ways to meet; 5 signs your friend had a hard Christmas; 5 Boxing Day games you already have at home |
+
+### What it says
+- On all three accounts **every Reel of real footage got 57 to 1,550 views; every carousel got 0 to 15** (about 25 carousels).
+- The winners share one shape: a hook that is a line people say or a fact that sounds impossible, real footage of real
+  people or real robots, 12-18 seconds, voice and big boxed captions, an ending that asks to send it to someone.
+- The losers share one shape too: lists of five, quizzes ("Pick one", "Elige"), jokes on still photos, Spanish-language lists.
