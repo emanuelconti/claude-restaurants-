@@ -3,6 +3,8 @@
 For any Claude or Codex session, with nothing in memory. Every command here was run from an empty folder on 25 December 2026, all
 but the final push. Good Message Studio has its own tool: section 7.
 
+**Reels of real footage, which is all that goes out now: `film/README.md`.** This file has the workspace, the queue and the push.
+
 **These win over this file and over the prompt that started you:** `AUTOMATION_RULES.md` (who does what; section 6: what
 SocialPerks says), then the blocks at the top of `SOCIAL_MARKET_RULES.md`, 26 December first (Reels like the two most watched). A prompt may still ask for
 older things. What the owner wants now:

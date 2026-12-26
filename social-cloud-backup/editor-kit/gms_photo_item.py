@@ -8,6 +8,7 @@ every 3-4 hours; "voi tutti Claude e GPT vi organizzate tra di voi").
     python3 gms_photo_item.py redraw spec.json              # a queued post not yet published, drawn again in place
     python3 gms_photo_item.py requeue spec.json "what changed, what you inspected"   # same id and publish_order
 
+    python3 gms_photo_item.py check spec.json               # the companion and caption of a Reel, nothing drawn
     python3 gms_photo_item.py reel spec.json <folder with reel.mp4 and cover.jpg> "what you inspected"
 
 "reel" queues a Reel of real footage made with videokit3d/clipreel.py. Its spec is a film spec (below) plus "voice" (a
@@ -434,6 +435,21 @@ def reel_folder_for(day, slot):
     return next((base / f'reel-{n}' for n in [slot, *range(1, gms_slots() + 1)] if not (base / f'reel-{n}').exists()), None)
 
 
+def check(spec_path):
+    """The checks of a Reel's companion and caption: nothing is drawn, nothing is queued."""
+    spec = json.loads(Path(spec_path).read_text())
+    me = f"gms-{spec.get('date')}-{spec.get('slot')}"
+    old = next((i for i in queue_items() if i.get('id') == me), None)
+    p = problems(spec, folder_must_be_free=old is None, companion=True)
+    if old and published(me):
+        p.append(f'{me} has a publishing receipt in state.json: a published post is not changed')
+    if old and old.get('kind') != 'reel' and spec.get('instead_of') != old['title']:
+        p.append(f'{me} is a queued list: to take its place write "instead_of": "{old["title"]}"')
+    if p:
+        sys.exit('not ready:\n- ' + '\n- '.join(p))
+    print(me, 'ok')
+
+
 def queue_reel(spec_path, source, qa):
     """A clipreel.py Reel with its companion; a synthetic voice is declared in reel.json, a real recording is not AI.
     A slot that holds a carousel not yet out, or an older cut of the Reel, is taken in place with its publish_order
@@ -517,6 +533,8 @@ if __name__ == '__main__':
         redraw(sys.argv[2])
     elif len(sys.argv) >= 4 and sys.argv[1] == 'requeue':
         requeue(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 3 and sys.argv[1] == 'check':
+        check(sys.argv[2])
     elif len(sys.argv) >= 5 and sys.argv[1] == 'reel':
         queue_reel(sys.argv[2], sys.argv[3], sys.argv[4])
     else:

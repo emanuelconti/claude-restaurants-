@@ -1,0 +1,66 @@
+"""The film kit (editor-kit/film): only what needs nothing but Python, because the publisher runs every test before every post."""
+import importlib.util
+import datetime
+import json
+import os
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+KIT = HERE / 'editor-kit' / 'film'
+
+
+def load(name):
+    spec = importlib.util.spec_from_file_location(f'film_kit_{name}', KIT / f'{name}.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+class FilmKit(unittest.TestCase):
+    def test_a_plan_becomes_a_spec(self):
+        plan, before = load('plan'), os.environ.get('FILM')
+        with tempfile.TemporaryDirectory() as d:
+            os.environ['FILM'] = d
+            try:
+                plan.reel('sp-x', 'sp', 'Title.', 'Hook', [plan.L('One two.', ['One two.'], y=.5)],
+                          [plan.S(0, 52109, 3.9, .44, .42), plan.V('say:1', 'egC', 2, x1=.6, speed=.5, grade='clean'),
+                           plan.two('say:1+1', (4151, 2.4, [0, 0, 10, 10]), ('egC', 3, [0, 0, 10, 10])), plan.W(4, 7, 1, [[0, .5, .5, 1]])])
+                spec = json.loads((Path(d) / 'r' / 'sp-x.json').read_text())
+            finally:
+                os.environ.pop('FILM') if before is None else os.environ.__setitem__('FILM', before)
+        self.assertEqual([s.get('clip') for s in spec['shots']], ['m52109.mp4', 'egC.mp4', None, 'm7.mp4'])
+        self.assertEqual(spec['shots'][1]['path'], [[0, .5, .5, 1.0], [2.0, .6, .5, 1.06]])
+        self.assertEqual(spec['shots'][1]['speed'], .5)
+        self.assertEqual(load('film').clips_of(spec), ['4151', '52109', '7', 'egC'])
+
+    def test_a_clip_rests_on_its_own_account_only(self):
+        film, day = load('film'), datetime.date(2026, 12, 26)
+        uses = [('sp', '2026-12-20', 'salad'), ('gms', '2026-12-25', 'gms-dog'), ('sp', 'rest until 2027-01-20', 'FOOTAGE.md'), ('sp', '2026-11-20', 'old'), ('sp', '', 'no date')]
+        self.assertEqual(film.resting(uses, 'sp', day), [('2026-12-20', 'salad'), ('rest until 2027-01-20', 'FOOTAGE.md')])
+        self.assertEqual(film.resting(uses, 'sin', day), [])
+        self.assertEqual(film.resting(uses, 'sp', datetime.date(2027, 1, 20)), [])
+
+    def test_the_guide_and_the_program_agree(self):
+        film = load('film')
+        listed = set(re.findall(r'^  ([a-z]+)\b', film.__doc__, re.M)) - {'post'} | {'post'}
+        self.assertEqual(listed, set(film.COMMANDS))
+        used = set(re.findall(r'\$F ([a-z]+)', (KIT / 'README.md').read_text()))
+        self.assertLessEqual(used, set(film.COMMANDS))
+
+    def test_the_example_captions_are_complete(self):
+        sys.path.insert(0, str(KIT))
+        try:
+            posts = load('captions').EXAMPLES
+        finally:
+            sys.path.remove(str(KIT))
+        for name, p in posts.items():
+            self.assertTrue(p['title'] and p['body'] and p['tags'] and p['model'], name)
+            self.assertNotIn('\u2014', json.dumps(p, ensure_ascii=False), name)
+
+
+if __name__ == '__main__':
+    unittest.main()

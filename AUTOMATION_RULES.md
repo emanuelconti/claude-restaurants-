@@ -16,7 +16,7 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
   5. the last line turns to whoever watches: someone to send it to, or a side to take.
 - **The title stays inside the picture of the profile:** the grid shows the middle of the cover, from 240 to 1,680 pixels of 1,920. `clipreel.py` refuses a hook outside it.
 - **How many:** good Reels first, then many. The goal is 6 a day for SocialPerks and Sowld and 10 for Good Message Studio, up to the hours of the day (8, 8 and 16); a day with fewer spreads them up to the evening by itself (`policy.paced`). Caps do not change. `editor-kit/photo_desk.py days` shows what is missing.
-- **How:** make the Reel, then `europe_photo_item.py reel` or `gms_photo_item.py reel` with the date and slot of a queued carousel: it takes its place. A strong Reel queued far away goes out earlier with `editor-kit/move_reel.py`.
+- **How:** `social-cloud-backup/editor-kit/film/README.md`: one kit for the whole way, from the idea to the queue (find the clips, cut them, plan, voice, preview, render, caption, slot of a queued list). Example plans of the three accounts are inside. A Reel takes the place of the list queued in its slot. A strong Reel queued far away goes out earlier with `editor-kit/move_reel.py`.
 - **Every day:** whoever opens the queue first reads `VIEWS.md` and `OPTIMISATION.md`, writes in `editorial/optimisation-<date>.md` which video won and which three versions of it are being made, and makes them. When the owner sends new screenshots, whoever reads them adds the numbers to `VIEWS.md` the same minute.
 
 ## 1. Nothing waits for the owner
@@ -71,7 +71,8 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 | How a day of SocialPerks and Sowld is made, from an empty folder to the push | `social-cloud-backup/editor-kit/README.md` (rewritten and tried on 25 December) |
 | What is missing, where a photo was already used, candidates on one sheet, brands and years up close, points already said, the hour of each post, the last check before a push | `social-cloud-backup/editor-kit/photo_desk.py` |
 | About 600 photos already looked at, by subject, and those never to use | `social-cloud-backup/editor-kit/PHOTOS.md` |
-| Reel from real clips and photos, full screen, words as typed in the app, real recordings or a Microsoft voice | `social-cloud-backup/videokit3d/clipreel.py` |
+| **Everything around a Reel of real footage**: NASA and Mixkit clips found, looked at and cut, clips that must rest, plans in 15 lines, voice, previews, caption, queue | `social-cloud-backup/editor-kit/film/film.py` (guide: `README.md` beside it; 26 December) |
+| Reel from real clips and photos, full screen, words as typed in the app, real recordings or a Microsoft voice (the kit above calls it) | `social-cloud-backup/videokit3d/clipreel.py` |
 | Fast Reel of 7 to 12 s from still photos: stopped, its Reels were rejected by the owner on 22 December | `social-cloud-backup/editor-kit/punch_reel.py` |
 | A Reel of SocialPerks or Sowld into the queue, also in place of a carousel (`reel`; it draws the companion too) | `social-cloud-backup/editor-kit/europe_photo_item.py` |
 | The same for Good Message Studio (`reel`) | `social-cloud-backup/editor-kit/gms_photo_item.py` |

@@ -1,0 +1,50 @@
+"""What goes with a Reel: the companion post (never published on its own) and the caption. In the workspace, posts.py:
+
+    from captions import SNAKE, SALAD, FRIEND, gms
+    POSTS = {'sin-basket': dict(...), 'sp-lastone': dict(...), 'gms-forlife3': gms(...)}
+
+SocialPerks and Sowld: title at most 9 words, three points of at most 10, caption at most 70 words with the title and before the
+hashtags, 5 hashtags. Good Message Studio: title, hook and cta at most 9 words, 4 hashtags (the brand's own is added). No dashes.
+SocialPerks never states its terms: no price, no percentage, no trial, no promise.
+"""
+SNAKE = 'Sowld Reel "This snake was built to look for alien life." (1,550 views, the best of all three accounts: performance/VIEWS.md)'
+SALAD = 'SocialPerks Reel “I only had a salad.” Every group has one. (23 December 2026, 977 views, the best of the account: performance/VIEWS.md)'
+FRIEND = 'gms-forlife.json, "How to spot a friend for life" (117 views on Instagram, 197 on YouTube): performance/VIEWS.md'
+QUIET = '“If your friend has been quiet lately” (225 views, the best of Good Message Studio): one small thing to do for a friend, no pressure'
+SHOP = 'https://goodmessagestudio.com/'
+
+
+def gms(title, hook, cta, body, ask, close, tags, card, model=FRIEND, **k):
+    """card: a key of videokit3d/gms_cards.json, the hoodie photo of the companion ("gms_photo_item.py cards <date>" lists the free ones)."""
+    return dict(title=title, hook=hook, cta_title=cta, body=f'{body} {SHOP}', ask=ask, close=close, tags=f'#GoodMessageStudio {tags}',
+                cards=[card], cta_card=card, model=model, **k)
+
+
+EXAMPLES = {
+    'sin-basket': dict(
+        title='This basket was built to leave work fast.', format=12, model=SNAKE,
+        points=['It hangs 100 metres up,|next to a Moon rocket.', '400 metres of wire.|Roller coaster brakes.', 'Five people.|No goodbye email.'],
+        gives='how the crew and the pad team get away from a Moon rocket in a hurry',
+        frames=[0, 2, 4, 6, 7],                    # the shots of the plan, from 0, that become the five pictures: cover, three points, last
+        cta=dict(title='Who leaves at five sharp?', line='Send this to them.'),
+        body='The escape baskets at launch pad 39B in Florida, beside the rocket that goes to the Moon. Four of them, up to five people each.\n\n'
+             'Something wrong? Jump in, slide down about 400 metres of wire, brake with magnets like a roller coaster. An armoured truck waits at the bottom.\n\n'
+             'Best way home ever?',
+        tags='#space #nasa #artemis #work #engineering', sources=['NASA'],
+        footage=['NASA: KSC-20240220-MH-FMX01_0001-Emergency_Egress_Basket_Installation-M1746 (seconds 31 to 34, 53 to 57)',
+                 'NASA: KSC-20240712-VP-MWC01-001-ARTEMIS-360-BASKET-REFRAME-M7145 (seconds 0 to 4, 7 to 10, 11 to 14, 17 to 19, 36 to 40)'],
+        credits=[dict(by='NASA, emergency egress baskets at launch pad 39B, Kennedy Space Center, 20 February and 12 July 2024', license='NASA media, public domain')]),
+    'sp-lastone': dict(                            # Mixkit clips: footage and credits are filled in by themselves
+        title='“Last one!” It was not the last one.', model=SALAD,
+        points=['“And 5 more!”|In what language?', '“Now smile!”|Nobody smiled.', 'Tomorrow: stairs.|Sideways.'],
+        gives='a laugh to send to the trainer who says “last one” and then asks for five more', frames=[0, 2, 5, 6, 7],
+        cta=dict(title="Who can't count?", line='Send this to your trainer.'),
+        body='Every trainer knows how to count. They just choose not to.\n\nYou said never again. You were back on Thursday. That is how you know they are good.\n\n'
+             'How many “last ones” does yours give you?',
+        tags='#gym #personaltrainer #workout #friends #socialperks'),
+    'gms-forlife3': gms(
+        'How to spot a friend for life, part three', 'She sings the wrong words. Loudly.', 'Got one? Send her this.',
+        'She orders nothing, then eats yours. She tells you before the photo, not after. On our hoodie: You Are Not Alone.',
+        'Which one is yours: one, two or three?', 'Got one? Send her this. And let her sing.',
+        '#FriendForLife #BestFriends #Singapore #Australia', 'you-are-not-alone-4', format=14),
+}

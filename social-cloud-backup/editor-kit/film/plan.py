@@ -1,0 +1,85 @@
+"""How a Reel is written: a plan in a few lines becomes the spec that videokit3d/clipreel.py renders.
+
+    from plan import *
+    reel('sp-lastone', 'sp', title='“Last one!” It was not the last one.', hook='“Last one!”',
+         say=[L('Last one!', at=.15, pause=.3, show=False),            the hook is already written big: show=False
+              L('It was not the last one.', ['It was not|the last one.'], pause=.25), ...],
+         shots=[S(0, 52109, 3.9, .44, .42, 1.0, 1.06, dur=1.3), S('say:2-0.05', 52105, 2.6, .58, .42), ...],
+         voice=ANDREW, rate='+8%', hook_y=.68, seed=94)
+
+Times: 0 is the first frame; 'say:3' is when the third sentence starts, 'say:3-0.05' a moment before, 'say:3+1.2' later.
+x and y are the centre of the picture, 0 to 1 (read them with "film.py marks"); a zoom of 1 is the whole height.
+"|" in a caption starts a new line. A sentence without captions is said and not written.
+"""
+import json
+import os
+from pathlib import Path
+
+AVA = 'en-US-AvaMultilingualNeural'        # Good Message Studio, rate +8% to +17%
+ANDREW = 'en-US-AndrewMultilingualNeural'  # SocialPerks +6% to +8%, Sowld +4% to +5%
+MADE = []                                  # names written by this run
+
+
+def workspace():
+    return Path(os.environ.get('FILM', '/tmp/film'))
+
+
+def L(text, caps=None, pause=.1, **k):
+    """One sentence of the voice and the captions it shows. show=False: said, not written. y=.45 moves its captions."""
+    line = dict(text=text, pause=pause, **k)
+    if caps:
+        line['caps'] = caps
+    return line
+
+
+def V(at, clip, start, x=.5, y=.5, z0=1.0, z1=1.06, dur=2.0, x1=None, y1=None, speed=1, grade=None, **k):
+    """A shot of a clip cut with "film.py cut" (its name): from second `start`, the camera goes from (x, y, z0) to (x1, y1, z1) in `dur`."""
+    shot = dict(at=at, clip=f'{clip}.mp4', path=[[0, x, y, z0], [dur, x if x1 is None else x1, y if y1 is None else y1, z1]], **k)
+    shot['from'] = start
+    if speed != 1:
+        shot['speed'] = speed
+    if grade:
+        shot['grade'] = grade
+    return shot
+
+
+def S(at, number, start, x=.5, y=.5, z0=1.0, z1=1.06, grade='bright', **k):
+    """The same for a Mixkit clip, by its number."""
+    return V(at, f'm{number}', start, x, y, z0, z1, grade=grade, **k)
+
+
+def W(at, clip, start, path, grade=None, **k):
+    """A shot whose camera makes several moves: path=[[second, x, y, zoom], ...]. `clip` is a name or a Mixkit number."""
+    shot = dict(at=at, clip=f'm{clip}.mp4' if isinstance(clip, int) else f'{clip}.mp4', path=path, **k)
+    shot['from'] = start
+    if grade:
+        shot['grade'] = grade
+    return shot
+
+
+def P(at, photo, path, **k):
+    """A still photo (in clips/), only where no footage exists: the two winners have none."""
+    return dict(at=at, photo=f'{photo}.jpg', path=path, **k)
+
+
+def two(at, above, below, grade='bright'):
+    """Two pictures, one above the other. Each is (clip name or Mixkit number, second, [x, y, width, height] in pixels of the clip)."""
+    def one(v):
+        return {'clip': f'm{v[0]}.mp4' if isinstance(v[0], int) else f'{v[0]}.mp4', 'from': v[1], 'crop': v[2]}
+    return dict(at=at, grade=grade, stack=[one(above), one(below)])
+
+
+def reel(name, brand, title, hook, say, shots, voice=ANDREW, rate='+6%', hook_to='say:2-0.05', hook_y=.61, size=108,
+         caps_y=.7, hold=.7, seed=1, gain=.36, texts=(), **k):
+    """Writes r/<name>.json in the workspace. hook_y: at most .61 with three lines, .68 with two, .70 with one (or .13, at the top)."""
+    spec = dict(brand=brand, title=title, voice=voice, rate=rate, hold=hold, caps_y=caps_y,
+                hook=dict(text=hook, to=hook_to, y=hook_y, size=size), say=say, shots=shots,
+                music=dict(brand=brand, seed=seed, gain=gain), **k)
+    if texts:
+        spec['texts'] = list(texts)
+    out = workspace() / 'r' / f'{name}.json'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(spec, indent=1, ensure_ascii=False) + '\n')
+    MADE.append(name)
+    print(name, len(shots), 'shots,', sum(len(s['text'].split()) for s in say), 'words')
+    return spec
