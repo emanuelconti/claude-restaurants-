@@ -1,0 +1,400 @@
+{
+ "brand": "sp",
+ "title": "“I used to play.” Every group has one.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I used to play.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 124
+ },
+ "say": [
+  {
+   "text": "I used to play.",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "When?",
+   "pause": 0.2,
+   "caps": [
+    "When?"
+   ]
+  },
+  {
+   "text": "At school.",
+   "pause": 0.3,
+   "caps": [
+    "“At school.”"
+   ]
+  },
+  {
+   "text": "First shot.",
+   "pause": 0.45,
+   "caps": [
+    "First shot."
+   ]
+  },
+  {
+   "text": "The ball's flat.",
+   "pause": 0.2,
+   "caps": [
+    "“The ball's flat.”"
+   ]
+  },
+  {
+   "text": "Second shot.",
+   "pause": 0.4,
+   "caps": [
+    "Second shot."
+   ]
+  },
+  {
+   "text": "The floor's wet.",
+   "pause": 0.2,
+   "caps": [
+    "“The floor's wet.”"
+   ]
+  },
+  {
+   "text": "Third shot. Wrong shoes.",
+   "pause": 0.3,
+   "caps": [
+    "Third shot.",
+    "“Wrong shoes.”"
+   ]
+  },
+  {
+   "text": "Eleven, zero.",
+   "pause": 0.35,
+   "caps": [
+    "11 - 0"
+   ]
+  },
+  {
+   "text": "Best of three?",
+   "pause": 0.3,
+   "caps": [
+    "“Best of 3?”"
+   ]
+  },
+  {
+   "text": "Send this to whoever used to play.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to whoever|“used to play”."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44457.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.45,
+     1.0
+    ],
+    [
+     1.4,
+     0.47,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 1.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m44458.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.45,
+     1.1
+    ],
+    [
+     0.8,
+     0.48,
+     0.45,
+     1.16
+    ]
+   ],
+   "from": 5.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44457.mp4",
+   "path": [
+    [
+     0,
+     0.53,
+     0.33,
+     1.45
+    ],
+    [
+     1.0,
+     0.53,
+     0.33,
+     1.55
+    ]
+   ],
+   "from": 8.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44452.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.6,
+     0.45,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 3.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+0.7",
+   "clip": "m44453.mp4",
+   "path": [
+    [
+     0,
+     0.57,
+     0.5,
+     1.0
+    ],
+    [
+     0.9,
+     0.57,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 2.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44457.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.33,
+     1.45
+    ],
+    [
+     1.1,
+     0.47,
+     0.33,
+     1.55
+    ]
+   ],
+   "from": 9.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44468.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.4,
+     1.2
+    ],
+    [
+     0.7,
+     0.4,
+     0.4,
+     1.2
+    ]
+   ],
+   "from": 3.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6+0.7",
+   "clip": "m44452.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     0.8,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 13.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m44469.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.4
+    ],
+    [
+     1.2,
+     0.52,
+     0.5,
+     1.5
+    ]
+   ],
+   "from": 3.9,
+   "grade": "clean"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m44471.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.6,
+     1.2
+    ],
+    [
+     1.0,
+     0.55,
+     0.6,
+     1.2
+    ]
+   ],
+   "from": 1.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:8+0.95",
+   "clip": "m44452.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.1,
+     0.42,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 9.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m44458.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.45,
+     1.0
+    ],
+    [
+     1.3,
+     0.4,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 2.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m44457.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     1.1,
+     0.45,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 6.8,
+   "grade": "clean"
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "m44460.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 8.1,
+   "grade": "clean"
+  },
+  {
+   "at": "say:11+1.15",
+   "clip": "m44465.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.2
+    ],
+    [
+     1.5,
+     0.52,
+     0.5,
+     1.3
+    ]
+   ],
+   "from": 1.8,
+   "grade": "clean"
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 123,
+  "gain": 0.36
+ }
+}

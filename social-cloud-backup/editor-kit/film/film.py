@@ -577,6 +577,13 @@ def clean_frame(shot):
     return i.crop((int(x0), int(y0), int(x0 + w), int(y0 + h))).resize((1080, 1350), Image.LANCZOS)
 
 
+def item_words(tool, step, spec, folder, *said):
+    """The two item tools want the words of "reel" in a different order: what was looked at comes first in europe_photo_item.py, last in gms_photo_item.py."""
+    if step != 'reel':
+        return [step, spec]
+    return [step, spec, folder, *said] if tool.startswith('gms') else [step, *said, spec, folder]
+
+
 def post(name, day, slot, *words):
     said = ' '.join(words)
     if not said:
@@ -635,7 +642,7 @@ def post(name, day, slot, *words):
     text = json.dumps(spec, indent=1, ensure_ascii=False) + '\n'
     write(where, text)
     for step, *rest in steps:
-        r = subprocess.run([sys.executable, f'editor-kit/{tool}', step, str(where), *([str(W / 'r' / name), *rest] if step == 'reel' else [])], cwd=BACKUP, capture_output=True, text=True)
+        r = subprocess.run([sys.executable, f'editor-kit/{tool}', *item_words(tool, step, str(where), str(W / 'r' / name), *rest)], cwd=BACKUP, capture_output=True, text=True)
         print(name, step, 'ok' if r.returncode == 0 else 'REFUSED', (r.stdout + r.stderr).strip()[-900:])
         if r.returncode or step == 'check':
             undo()

@@ -51,6 +51,12 @@ class FilmKit(unittest.TestCase):
         used = set(re.findall(r'\$F ([a-z]+)', (KIT / 'README.md').read_text()))
         self.assertLessEqual(used, set(film.COMMANDS))
 
+    def test_each_item_tool_gets_its_words_in_its_own_order(self):
+        words = load('film').item_words
+        self.assertEqual(words('europe_photo_item.py', 'reel', 'a.json', 'r/a', 'looked at'), ['reel', 'looked at', 'a.json', 'r/a'])
+        self.assertEqual(words('gms_photo_item.py', 'reel', 'a.json', 'r/a', 'looked at'), ['reel', 'a.json', 'r/a', 'looked at'])
+        self.assertEqual(words('europe_photo_item.py', 'render', 'a.json', 'r/a'), ['render', 'a.json'])
+
     def test_the_example_captions_are_complete(self):
         sys.path.insert(0, str(KIT))
         try:

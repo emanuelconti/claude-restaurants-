@@ -119,3 +119,27 @@ Views from the owner's screenshots of 11:10 (`performance/VIEWS.md`), the only o
 ### Queue
 - Counting 27 to 29 December SocialPerks has 10 Reels and Sowld 11, so this run worked for SocialPerks. Those days are claimed by row 114, the first free lists were on 30 and 31 December.
 - The list for venues of 31 December (slot 2) is untouched. Next free: SocialPerks 31 December slot 6, 1 January slots 6 and 7; Sowld 1 January slot 6, 2 January slots 2, 3, 5 and 6.
+
+## 16:00 UTC
+
+Views: still the owner's screenshots of 11:10 (`performance/VIEWS.md`), nothing newer. Likes from `performance/sp.json` and `sin.json` (12:59 UTC), `gms.json` (16:01 UTC) and `OPTIMISATION.md` (16:01 UTC). The API reads no views on Instagram: unknown, not zero. The samples are tiny.
+
+### SocialPerks
+- Today's model: "“I only had a salad.” Every group has one.", 977 views. Why: a line everybody has heard, a cut every 1.3 seconds, a friend to send it to.
+- What the last variations did: "Every group has one friend who knows the bartender." stays at 1 like, views unknown. "Barcelona has a public holiday for leftovers." had 0 likes three hours after it went out. No variation of the salad has a view count yet.
+- The one thing changed now: the subject leaves the table. After the 13:00 test on the first shot, these three keep a face close up in frame 1 and tell one small story each, with a single cast from start to end.
+- Made, 3 January: slot 2 "“It's not even spicy.” Look behind the sunglasses.", slot 3 "“I know a shortcut.” Then we met the cows.", slot 6 "“I used to play.” Every group has one." (14 to 15 seconds, 12 to 15 shots).
+
+### Sowld
+- Today's model: "This snake was built to look for alien life.", 1,550 views.
+- What the last variations did: "That dot is a helicopter. On Mars." 0 likes three hours after it went out; the first "was built to" Reels are going out today, so there is no number yet.
+- The one thing changed now: nothing. 11 Reels wait between 27 and 29 December.
+
+### Good Message Studio
+- Today's model: "If your friend has been quiet lately", 225 views, then "How to spot a friend for life", about 117 and 1 like.
+- What the last variations did: "“Five minutes!” Every group has one." and "“Can I borrow your hoodie?” Say goodbye." at 0 likes, a few hours old: too early.
+- The one thing changed now: nothing from this run. 27 December holds 16 items, 12 of them Reels.
+
+### Queue
+- Reels from 27 to 29 December: SocialPerks 10, Sowld 11, so this run worked for SocialPerks. Those days belong to row 114 and 30 December to 2 January to row 115: the first free lists were on 3 January, which now has 6 Reels.
+- Next free for SocialPerks: 4 January slots 2 and 4, 5 January slots 2, 4 and 6. "“I know the owner.” The owner disagrees." is still to be made.

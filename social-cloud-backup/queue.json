@@ -26285,40 +26285,52 @@
     "brand": "sp",
     "date": "2027-01-03",
     "slot": 2,
-    "title": "5 pistas para elegir un buen roscón",
+    "title": "“It's not even spicy.” Look behind the sunglasses.",
     "folder": "queue/sp/2027-01-03/carousel-2",
     "sha256": {
-      "carousel.json": "3f05bfed449625041f2c5dee5d1f5b17b0315e38ae2b639a306d5f549ac99bb1",
-      "slide-01.jpg": "985f5f0d215442fbda8f568fb075c61b8db359d6fefb718717d4b3dd8db71bfb",
-      "slide-02.jpg": "2c8369b04f11936aa58c65de3cfe9f90f9aa3478684663f4723cde883475e44b",
-      "slide-03.jpg": "70efbc711b1fe92d77c6a45852a86673b19d7ea70d0e7a7e36c83ce3f907bd9b",
-      "slide-04.jpg": "36dd81490bc7ecd73efd4dd0aad70aae7d72883a0993f3842485c1a277762fc3",
-      "slide-05.jpg": "ce54729b9f9491ae5ce4f79dc4e1a90927c956e34c9632251f23047fdd5e349e",
-      "slide-06.jpg": "692e0563b50ec492e7b0b4c675a753071787458cc01b877bea8a57c9d838fa8b",
-      "slide-07.jpg": "31b447ea3e6d9beba6e2418720da08073d6691356e3e3da9e00529b086cd4910"
+      "carousel.json": "1c6d3f605a749424206e9d6984b763dd60810f2135904d9682fd36d10be32284",
+      "slide-01.jpg": "7bf43225e60db0d6082d2ac0c3bed70b7fbbc9db3552a3f1934dcdb20b93b4ab",
+      "slide-02.jpg": "fb9dbb8a17d714a1bc252dea02250b89327bd5cd66d8103f7c0cbac86c7c2195",
+      "slide-03.jpg": "6ece175fdde65ec928d0b4f048b54897dcd0583443d627d2f41710f2dc9cf8af",
+      "slide-04.jpg": "3f9707b38fdf083fb1f65eaab7b7cc62af7698578baac59ba217c9fd97990197",
+      "slide-05.jpg": "61d15c7e948c9526680f0908e2ced894431e57bb31d3a0052fea8e6d3a3ad040"
     },
-    "qa": "Replaces 'Find the bean, you pay for the cake.' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 pistas para elegir un buen roscón' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "67cde7cda2965d75a50544c5c097c2ab62ad8815d284a51c5086d9529fee2166",
+      "reel.json": "798fa0cf0b4b849d7f27517a04eea9f17a65aa684b7e24cad63941977d1ba9df",
+      "cover.jpg": "2094974e872805c44deec5b37b00b6b87abe252cf4077171b2d690df491e5338"
+    },
+    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 pistas para elegir un buen roscón' (owner, 26 December 2026: Reels like the ones people watched). 15.3 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-03-3",
     "brand": "sp",
     "date": "2027-01-03",
     "slot": 3,
-    "title": "5 frases que salvan un corte de pelo",
+    "title": "“I know a shortcut.” Then we met the cows.",
     "folder": "queue/sp/2027-01-03/carousel-3",
     "sha256": {
-      "carousel.json": "17b6f9685557a84e03d87e7931b5c58ae3765b91aeac8bec17be806ac25ee448",
-      "slide-01.jpg": "c680602d9a4089fb9d897cfc4e514d31bd0d808445ce540d31b6317541a9fd18",
-      "slide-02.jpg": "026ed43a3a23cc46341143dbe61cd425f59cdfb437692601fa8d6663bd7f7f50",
-      "slide-03.jpg": "6119c95aa4ebebfbaba7770de9ecb5e3052f9e92a6b186c238c14cd1099c057f",
-      "slide-04.jpg": "c198d95740fd7ee0f5059e6221908a3a30e1d205a7bfa4e65aa509b1ecc7a8fe",
-      "slide-05.jpg": "0756bba524f4cd7d49792de3bcf70bf5c3d2f9cdc2e8b6151a2285921b9d3def",
-      "slide-06.jpg": "e0041e7944ff052f4491ceb941bc1acbf905a3f40867bbe808c808be031ebb6e",
-      "slide-07.jpg": "ec111ddcebce1ba064ffaab305556e453f3410ae805eee5df5f8d62e21a1a9ec"
+      "carousel.json": "e2b924edce205c51f4e920b5b6cf3741d597767790b6fcaf3d9a9f67158fdb61",
+      "slide-01.jpg": "978c4f7fedc5b7655ea9f7e45a0dcf02652785d796e37eeb1d154fa444b24a65",
+      "slide-02.jpg": "b46d50a761da03295762d3f0b902882a3d9794587d041c4dd5061b69a3df86a4",
+      "slide-03.jpg": "1b5ee9a9614eb3a64815b5353fc31b5bdb3c0a0e313477eee8bc56ecf7984fde",
+      "slide-04.jpg": "3f5b29326f1bcb7a39a06a564fe0e4e4cf2a37001df46cc9f3baf7139fef367f",
+      "slide-05.jpg": "c9c9e59cabe641515b621ead4273c60f15a8e69d47c8c643eb7f11c4a7615df7"
     },
-    "qa": "Replaces 'POV: dijiste «solo las puntas»' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 frases que salvan un corte de pelo' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "f3c7633ff11b86627b05ff6372cf9a1092b7ca547d026ca66341afb809080bf7",
+      "reel.json": "180b7428aea3e500dd5004afc182c36333f05f9a0e3031ddfb5e6c116d9d5eae",
+      "cover.jpg": "ca3d55eb92a974000f9b777378c903cca874815c481f45f7cce37e864ff729bf"
+    },
+    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 frases que salvan un corte de pelo' (owner, 26 December 2026: Reels like the ones people watched). 14.2 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-03-5",
@@ -26345,20 +26357,26 @@
     "brand": "sp",
     "date": "2027-01-03",
     "slot": 6,
-    "title": "5 signs you're the friend who plans everything",
+    "title": "“I used to play.” Every group has one.",
     "folder": "queue/sp/2027-01-03/carousel-6",
     "sha256": {
-      "carousel.json": "a1a9bc4f18d6ea717260165c42e155b4114a44867297ce54242e0eeb2b07b48d",
-      "slide-01.jpg": "591c3a628f85e83c1529e8f3adc725829f09f3d763c1bc4465747602721caf53",
-      "slide-02.jpg": "01fb6e598c44eca5c9b3bde02da36b3ed6cb84455f032395d7d17ecbf9068837",
-      "slide-03.jpg": "c2f88efb7dd7a36f78c8d35031b32f170708772c266bdffe022b6346ccb22380",
-      "slide-04.jpg": "b201363ec2cfd8b5d94eb69eb87d0ca4becd2a3d6c19c3334002560947b06cd8",
-      "slide-05.jpg": "7bbfe030fec61752d13101b6439e60a2b464c1f74b51be948a6805cf296285f6",
-      "slide-06.jpg": "7a1dab9fdec787241877a7cdb1cd4b028ae53c1f6a4ff30a0ceae8b95d176716",
-      "slide-07.jpg": "f419f533ed147111a1da6550221f55553fb66f7b45b1ed64c7bb566bf2db016d"
+      "carousel.json": "33595e73b7830d821095401a161fbd2226075616f7d80239b20c49bb2cec8f54",
+      "slide-01.jpg": "813fab5e6bb84df74e4cca57595cbb60401ec943b201963db6dd8d3f7efae389",
+      "slide-02.jpg": "c8fb2ae3a1895024401edea4c9432da0278e72dd58851ce0ec4e11b4faf3bf3e",
+      "slide-03.jpg": "17ab05dcc4f41d150cad771cebb66b67d5e77a693d00d35bc68d23d63c34ecb2",
+      "slide-04.jpg": "937e4099971703ded15c61d40a4e7a3512db6d796985ba98b139b927ea68da0b",
+      "slide-05.jpg": "9a53f0f23a85186d066b7d79c4b05f3adf410a34fa8620779cfd45e923c1a0d2"
     },
-    "qa": "Replaces 'Opinión impopular: enero no tiene la culpa.' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list \"5 signs you're the friend who plans everything\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "bec37879cd75eed5ba74bfb8489f05a52886c1b492121ad2125cbda1d86a30d4",
+      "reel.json": "43db9d73980d2693b1644df5d295923897712ca90b5312b154d9caeb09ed1efb",
+      "cover.jpg": "b43de603495a1b4b19312ce781081045225cb986e4a6931df436b390820a2bea"
+    },
+    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list \"5 signs you're the friend who plans everything\" (owner, 26 December 2026: Reels like the ones people watched). 14.0 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
   },
   {
     "id": "gms-2026-12-25-3",
