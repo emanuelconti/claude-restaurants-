@@ -1,0 +1,337 @@
+{
+ "brand": "gms",
+ "title": "“I'll stay calm.” Rehearsal number nine.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+17%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'll stay calm.”|Rehearsal|number nine.",
+  "to": "say:3-0.05",
+  "y": 0.6,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "I'll stay calm.",
+   "pause": 0.15,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Rehearsal number nine.",
+   "pause": 0.18,
+   "show": false
+  },
+  {
+   "text": "Version one. Polite.",
+   "pause": 0.1,
+   "caps": [
+    "Version one.",
+    "Polite."
+   ]
+  },
+  {
+   "text": "Version two. Less polite.",
+   "pause": 0.1,
+   "caps": [
+    "Version two.",
+    "Less polite."
+   ]
+  },
+  {
+   "text": "Version three. Never mind version three.",
+   "pause": 0.1,
+   "caps": [
+    "Version three.",
+    "Never mind|version three."
+   ]
+  },
+  {
+   "text": "You do her voice, too.",
+   "pause": 0.1,
+   "caps": [
+    "You do her voice,",
+    "too."
+   ]
+  },
+  {
+   "text": "She says sorry. You win.",
+   "pause": 0.18,
+   "caps": [
+    "She says sorry.",
+    "You win."
+   ]
+  },
+  {
+   "text": "Then she calls.",
+   "pause": 0.22,
+   "caps": [
+    "Then she calls."
+   ]
+  },
+  {
+   "text": "Hey! Me? I'm fine!",
+   "pause": 0.22,
+   "style": "accent",
+   "caps": [
+    "“Hey!",
+    "Me? I'm fine!”"
+   ]
+  },
+  {
+   "text": "Send this to your calm friend.",
+   "pause": 0.45,
+   "caps": [
+    "Send this to|your calm friend."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43364.mp4",
+   "from": 3.25,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.36,
+     0.44,
+     1.35
+    ],
+    [
+     2.0,
+     0.36,
+     0.44,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43363.mp4",
+   "from": 6.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.27,
+     0.42,
+     1.15
+    ],
+    [
+     2.0,
+     0.27,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43365.mp4",
+   "from": 5.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.05
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43364.mp4",
+   "from": 5.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.36,
+     0.44,
+     1.45
+    ],
+    [
+     2.0,
+     0.36,
+     0.44,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43365.mp4",
+   "from": 11.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.1
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:5+0.9",
+   "clip": "m43366.mp4",
+   "from": 9.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43365.mp4",
+   "from": 8.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.05
+    ],
+    [
+     2.0,
+     0.58,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43363.mp4",
+   "from": 4.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.3,
+     0.42,
+     1.2
+    ],
+    [
+     2.0,
+     0.3,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:7+0.95",
+   "clip": "m43363.mp4",
+   "from": 14.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.3,
+     0.42,
+     1.25
+    ],
+    [
+     2.0,
+     0.3,
+     0.42,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43365.mp4",
+   "from": 13.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.1
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m43365.mp4",
+   "from": 1.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.05
+    ],
+    [
+     2.0,
+     0.56,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m43364.mp4",
+   "from": 9.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.34,
+     0.45,
+     1.2
+    ],
+    [
+     2.0,
+     0.34,
+     0.45,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 31,
+  "gain": 0.35
+ }
+}

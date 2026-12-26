@@ -1,0 +1,300 @@
+{
+ "brand": "sp",
+ "title": "“Notes of cherry.” Every group has one.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Notes of cherry.”|Every group|has one.",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "Notes of cherry. Every group has one.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "She swirls it.",
+   "pause": 0.2,
+   "caps": [
+    "She swirls it."
+   ]
+  },
+  {
+   "text": "She smells it.",
+   "pause": 0.2,
+   "caps": [
+    "She smells it."
+   ]
+  },
+  {
+   "text": "She thinks about it.",
+   "pause": 0.2,
+   "caps": [
+    "She thinks about it."
+   ]
+  },
+  {
+   "text": "South side of the hill. Rainy year.",
+   "pause": 0.25,
+   "style": "accent",
+   "caps": [
+    "“South side of the hill.",
+    "Rainy year.”"
+   ]
+  },
+  {
+   "text": "Your glass is still empty.",
+   "pause": 0.2,
+   "caps": [
+    "Your glass|is still empty."
+   ]
+  },
+  {
+   "text": "It's the house white.",
+   "pause": 0.3,
+   "caps": [
+    "It's the house white."
+   ]
+  },
+  {
+   "text": "Send this to your wine expert.",
+   "pause": 0.5,
+   "caps": [
+    "Send this to your|wine expert."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43885.mp4",
+   "from": 4.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.38,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.38,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:1+1.4",
+   "clip": "m43891.mp4",
+   "from": 0.7,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43890.mp4",
+   "from": 4.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.43,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.43,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43885.mp4",
+   "from": 3.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.05
+    ],
+    [
+     2.0,
+     0.42,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43885.mp4",
+   "from": 9.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.05
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43885.mp4",
+   "from": 10.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.15
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": "say:5+1.5",
+   "clip": "m43885.mp4",
+   "from": 8.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.42,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43888.mp4",
+   "from": 0.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.55,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.55,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43887.mp4",
+   "from": 5.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43885.mp4",
+   "from": 5.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.38,
+     0.45,
+     1.05
+    ],
+    [
+     2.0,
+     0.38,
+     0.45,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:8+1.2",
+   "clip": "m43885.mp4",
+   "from": 11.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 53,
+  "gain": 0.35
+ }
+}

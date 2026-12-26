@@ -1,55 +1,24 @@
 {
  "date": "2026-12-28",
- "layout": "list",
+ "layout": "film",
  "slot": 14,
- "format": 15,
- "title": "Leave these 5 things in 2026",
- "hook": "Your bag for 2027 is already heavy.",
- "accent": [
-  "Leave"
- ],
- "points": [
-  [
-   "The jeans that don't fit",
-   "You changed. That's what bodies do.",
-   "Give them to a friend."
-  ],
-  [
-   "Saying sorry for crying",
-   "You never say sorry for laughing.",
-   "Say 'thanks for staying.'"
-  ],
-  [
-   "Comparing your day to her photos",
-   "She posted one good minute of it.",
-   "You had good minutes too."
-  ],
-  [
-   "Keeping the nice cup for guests",
-   "The special day is often a Tuesday.",
-   "Use it tomorrow morning."
-  ],
-  [
-   "That old mistake, every night",
-   "You did your best with what you knew.",
-   "Let it stay here."
-  ]
- ],
- "cta_title": "What are you leaving in 2026?",
- "cta_line": "Ask your best friend too.",
- "body": "Everyone makes a list of things to start. This is a list of things to put down. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
- "ask": "Which one is the hardest to leave?",
- "close": "Save it for New Year's Eve.",
- "tags": "#GoodMessageStudio #ImperfectionIsNatural #NewYear2027 #SelfCare #Singapore",
- "gives": "Can pick five heavy habits to drop before the new year, each with a small thing to do instead.",
- "model": "Things I'm taking to 2027 / leaving in 2026, carousel trend of December week 4: https://yoursocial.team/blog/trend-drops-december-week-four (structure only, the page shows no numbers)",
+ "format": 12,
+ "points": [],
+ "title": "If your friend says “I'm just tired”",
+ "hook": "Don't ask “Are you okay?” Get the car.",
  "cards": [
-  "imperfection-is-natural-0#crop=0.1,0.04,0.96,0.98",
-  "imperfection-is-natural-0#crop=0.18,0.08,0.94,0.92",
-  "imperfection-is-natural-0#crop=0.12,0.14,0.92,0.96",
-  "imperfection-is-natural-0#crop=0.22,0.06,0.98,0.94",
-  "imperfection-is-natural-0#crop=0.16,0.18,0.9,0.92",
-  "imperfection-is-natural-0#crop=0.06,0.06,0.94,0.96"
+  "reviewed-dec20-1#crop=0.04,0.035,0.96,0.965"
  ],
- "cta_card": "imperfection-is-natural-0"
+ "cta_card": "reviewed-dec20-1#crop=0.04,0.035,0.96,0.965",
+ "cta_title": "Send this to the friend who'd drive.",
+ "body": "No advice, no questions, the long way home. On our hoodie: You Are Not Alone. https://goodmessagestudio.com/",
+ "ask": "Who would drive for you tonight?",
+ "close": "Send this to the friend who'd drive.",
+ "tags": "#GoodMessageStudio #CheckOnYourFriends #BestFriends #Singapore #Australia",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 43179, 43180, 43181, 43184, 43188, 43191, 43192, 43196: passed the 1080p test for the Mixkit Stock Video Free License; the clip pages were not read (26 December 2026)"
+ ],
+ "model": "“If your friend has been quiet lately” (225 views): one small thing to do for a friend, no pressure",
+ "instead_of": "Leave these 5 things in 2026"
 }

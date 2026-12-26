@@ -1,56 +1,36 @@
 {
-  "title": "New robot vacuum? Do these 5 things",
+  "title": "This spacecraft was built to crash.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "New robot vacuum? Do these 5 things\n\nIt isn't broken. It probably met a cable, a dark room or a full bin.\n\nTen minutes before the first run save you an afternoon under the sofa.\n\nDoes yours have a name yet?\n\nSource: iRobot, care and dock guides.\n\n#robotvacuum #smarthome #robots #cleaning #robotics",
+  "caption": "This spacecraft was built to crash.\n\nNASA's DART hit Dimorphos at 22,530 km/h on 26 September 2022. The asteroid was no danger to us: it was a test. Its lap got 33 minutes shorter.\n\nLast month ESA's Hera arrived to look at the crater. It is as big as a stadium.\n\nCould you build something just to crash it?\n\nSources: NASA; CNN.\n\n#space #nasa #dart #robotics #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/8566448/pexels-photo-8566448.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5691500/pexels-photo-5691500.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8566450/pexels-photo-8566450.jpeg?auto=compress&w=1600#crop=0.1,0,0.7,1",
-    "https://images.pexels.com/photos/4112723/pexels-photo-4112723.jpeg?auto=compress&w=1600#crop=0.3,0,0.9,1",
-    "https://images.pexels.com/photos/15094232/pexels-photo-15094232.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8566426/pexels-photo-8566426.jpeg?auto=compress&w=1600#crop=0.27,0,0.87,1",
-    "https://images.pexels.com/photos/8566446/pexels-photo-8566446.jpeg?auto=compress&w=1600#crop=0.18,0,0.78,1"
+    "editorial/sources/2026-12-27-crash/crash-1.jpg",
+    "editorial/sources/2026-12-27-crash/crash-2.jpg",
+    "editorial/sources/2026-12-27-crash/crash-3.jpg",
+    "editorial/sources/2026-12-27-crash/crash-4.jpg",
+    "editorial/sources/2026-12-27-crash/crash-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA/Johns Hopkins APL, broadcast and recap of the DART impact (NASA media, public domain); USSF 30th Space Wing/Aaron Taubman and NASA/Johns Hopkins APL/Ed Whitman, photos of the spacecraft (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 2,
-  "format": 16,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Pick up the cables first.",
-      "One charger stops it faster than any wall."
-    ],
-    [
-      "Let it map with the lights on.",
-      "Many see with a camera. In the dark they guess."
-    ],
-    [
-      "Empty it after every run.",
-      "A full bin only moves the dust around."
-    ],
-    [
-      "Cut the hair off the brush.",
-      "Scissors, once a week. More often if there is a dog."
-    ],
-    [
-      "Give the dock some space.",
-      "Half a metre each side. It has to see home."
-    ]
+    "It flew ten months, straight at an asteroid.",
+    "This is the last thing it saw.",
+    "They had just moved an asteroid."
   ],
-  "gives": "Can set up a new robot vacuum so that it gets stuck less: five checks, ten minutes.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "the story of the first asteroid ever pushed, with the real last pictures, and what is there now",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "iRobot, care and dock guides"
+    "NASA",
+    "CNN"
   ]
 }

@@ -1,56 +1,24 @@
 {
  "date": "2026-12-27",
- "layout": "list",
+ "layout": "film",
  "slot": 14,
- "format": 14,
- "title": "5 signs the funny friend isn't okay",
- "hook": "She checks on you. Check on her.",
- "accent": [
-  "funny",
-  "friend"
- ],
- "points": [
-  [
-   "The jokes are about herself",
-   "Every joke. And they got meaner.",
-   "Ask: 'Do you mean that?'"
-  ],
-  [
-   "She answers with a meme",
-   "You asked how she is. She dodged.",
-   "Ask one more time."
-  ],
-  [
-   "Loud, then suddenly gone",
-   "Life of the party. Left without goodbye.",
-   "Text: 'Home? How are you?'"
-  ],
-  [
-   "She says 'enough about me'",
-   "But she told you nothing.",
-   "Say: 'No, go on.'"
-  ],
-  [
-   "The group chat got quiet",
-   "She always sends the first joke.",
-   "Call her. Don't wait."
-  ]
- ],
- "cta_title": "Ask her tonight.",
- "cta_line": "Then ask again. The second answer is often truer.",
- "body": "Five small signs, and what to say for each one. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
- "ask": "Who makes everybody laugh in your group?",
- "close": "Save it, then text her.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #CheckOnYourFriends #Singapore #Australia",
- "gives": "Can notice when the friend who jokes is having a hard time, and knows what to say.",
- "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "format": 12,
+ "points": [],
+ "title": "“I won't tell anyone.” Every group has one.",
+ "hook": "You told her at six.",
  "cards": [
-  "reviewed-dec05-3#crop=0.08,0.2,0.92,1",
-  "reviewed-dec05-3#crop=0.12,0.18,0.9,0.94",
-  "reviewed-dec05-3#crop=0.16,0.24,0.94,0.96",
-  "reviewed-dec05-3#crop=0.06,0.14,0.86,0.92",
-  "reviewed-dec05-3#crop=0.14,0.2,0.96,0.98",
-  "reviewed-dec05-3#crop=0.1,0.12,0.88,0.9"
+  "bekind-pink"
  ],
- "cta_card": "reviewed-dec05-3"
+ "cta_card": "bekind-pink",
+ "cta_title": "Send this to her. She already told two people.",
+ "body": "She tried. She really tried. Some things are meant to be said out loud: ours are on hoodies. https://goodmessagestudio.com/",
+ "ask": "How long does yours last: an hour or a minute?",
+ "close": "Send this to her. She already told two people.",
+ "tags": "#GoodMessageStudio #Secrets #BestFriends #Singapore #Australia",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 43181, 43195, 43271: passed the 1080p test for the Mixkit Stock Video Free License; the clip pages were not read (26 December 2026)"
+ ],
+ "model": "salad.json (977 views): a quote everybody knows, \"Every group has one.\", one short line a cut, send it to her",
+ "instead_of": "5 signs the funny friend isn't okay"
 }

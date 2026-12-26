@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-27",
+  "title": "This spacecraft was built to crash.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.64,
+  "caption": "This spacecraft was built to crash.\n\nNASA's DART hit Dimorphos at 22,530 km/h on 26 September 2022. The asteroid was no danger to us: it was a test. Its lap got 33 minutes shorter.\n\nLast month ESA's Hera arrived to look at the crater. It is as big as a stadium.\n\nCould you build something just to crash it?\n\nSources: NASA; CNN.\n\n#space #nasa #dart #robotics #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "NASA",
+    "CNN"
+  ],
+  "footage": [
+    "NASA: 20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a (official broadcast, seconds 4430 to 4600)",
+    "NASA: DART Recap Video",
+    "NASA photos KSC-20211004-PH-ANT01_0044, KSC-20211004-PH-ANT01_0057, KSC-20211116-PH-EGW01_0002"
+  ],
+  "credits": [
+    {
+      "by": "NASA/Johns Hopkins APL, broadcast and recap of the DART impact",
+      "license": "NASA media, public domain"
+    },
+    {
+      "by": "USSF 30th Space Wing/Aaron Taubman and NASA/Johns Hopkins APL/Ed Whitman, photos of the spacecraft",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

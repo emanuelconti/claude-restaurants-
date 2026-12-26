@@ -1,0 +1,305 @@
+{
+ "brand": "gms",
+ "title": "“I'm staying in on New Year's Eve.”",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+13%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'm staying in|on New Year's Eve.”|Best party in town.",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "I'm staying in on New Year's Eve.",
+   "pause": 0.15,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Don't feel sorry for her.",
+   "pause": 0.2,
+   "caps": [
+    "Don't feel sorry|for her."
+   ]
+  },
+  {
+   "text": "The food: perfect.",
+   "pause": 0.1,
+   "caps": [
+    "The food: perfect."
+   ]
+  },
+  {
+   "text": "The DJ: great taste.",
+   "pause": 0.1,
+   "caps": [
+    "The DJ: great taste."
+   ]
+  },
+  {
+   "text": "The guest list: one.",
+   "pause": 0.1,
+   "caps": [
+    "The guest list: one."
+   ]
+  },
+  {
+   "text": "No queue for the toilet.",
+   "pause": 0.15,
+   "caps": [
+    "No queue|for the toilet."
+   ]
+  },
+  {
+   "text": "Photos by: herself.",
+   "pause": 0.1,
+   "caps": [
+    "Photos by: herself."
+   ]
+  },
+  {
+   "text": "In bed by ten past twelve.",
+   "pause": 0.25,
+   "caps": [
+    "In bed by|ten past twelve."
+   ]
+  },
+  {
+   "text": "Send this to whoever's staying in, too.",
+   "pause": 0.5,
+   "caps": [
+    "Send this to whoever's|staying in, too."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41358.mp4",
+   "from": 2.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41358.mp4",
+   "from": 6.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41359.mp4",
+   "from": 2.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41338.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4+0.8",
+   "clip": "m41353.mp4",
+   "from": 0.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41342.mp4",
+   "from": 2.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.48,
+     0.42,
+     1.1
+    ],
+    [
+     2.0,
+     0.48,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41348.mp4",
+   "from": 4.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.42,
+     1.15
+    ],
+    [
+     2.0,
+     0.56,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m41351.mp4",
+   "from": 1.5,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m41353.mp4",
+   "from": 6.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.36,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.36,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m41355.mp4",
+   "from": 11.95,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.55,
+     0.42,
+     1.1
+    ],
+    [
+     2.0,
+     0.55,
+     0.42,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": "say:9+1.2",
+   "clip": "m41358.mp4",
+   "from": 7.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 45,
+  "gain": 0.35
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "brand": "sp",
+ "title": "“I'm not angry.” She was hungry.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'm not angry.”|She was|hungry.",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "I'm not angry. She was hungry.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "He said sorry. Wrong.",
+   "pause": 0.15,
+   "caps": [
+    "He said sorry.",
+    "Wrong."
+   ]
+  },
+  {
+   "text": "He asked what's wrong. Very wrong.",
+   "pause": 0.15,
+   "y": 0.78,
+   "caps": [
+    "He asked what's wrong.",
+    "Very wrong."
+   ]
+  },
+  {
+   "text": "He told a joke. No.",
+   "pause": 0.2,
+   "y": 0.78,
+   "caps": [
+    "He told a joke.",
+    "No."
+   ]
+  },
+  {
+   "text": "Then the food arrived.",
+   "pause": 0.25,
+   "y": 0.75,
+   "caps": [
+    "Then the food arrived."
+   ]
+  },
+  {
+   "text": "I love you.",
+   "pause": 0.15,
+   "style": "accent",
+   "caps": [
+    "“I love you.”"
+   ]
+  },
+  {
+   "text": "Me, or the food?",
+   "pause": 0.2,
+   "y": 0.75,
+   "caps": [
+    "“Me or the food?”"
+   ]
+  },
+  {
+   "text": "Yes.",
+   "pause": 0.35,
+   "style": "accent",
+   "y": 0.8,
+   "caps": [
+    "“Yes.”"
+   ]
+  },
+  {
+   "text": "Send this to whoever gets hungry first.",
+   "pause": 0.5,
+   "y": 0.8,
+   "caps": [
+    "Send this to whoever|gets hungry first."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m39960.mp4",
+   "from": 0.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.2,
+     0.45,
+     1.05
+    ],
+    [
+     2.0,
+     0.2,
+     0.45,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:1+1.3",
+   "clip": "m39960.mp4",
+   "from": 1.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.57,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.57,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m39960.mp4",
+   "from": 2.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.42,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m39958.mp4",
+   "from": 6.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.76,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.7,
+     0.45,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m39956.mp4",
+   "from": 8.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.68,
+     0.42,
+     1.05
+    ],
+    [
+     2.0,
+     0.68,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:4+0.95",
+   "clip": "m39958.mp4",
+   "from": 8.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.7,
+     0.45,
+     1.08
+    ],
+    [
+     2.0,
+     0.7,
+     0.45,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m39955.mp4",
+   "from": 0.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.74,
+     0.6,
+     1.0
+    ],
+    [
+     2.0,
+     0.74,
+     0.6,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:5+0.9",
+   "clip": "m39959.mp4",
+   "from": 0.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.32,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.32,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m39960.mp4",
+   "from": 5.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.43,
+     0.5,
+     1.05
+    ],
+    [
+     2.0,
+     0.43,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m39956.mp4",
+   "from": 3.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.67,
+     0.42,
+     1.05
+    ],
+    [
+     2.0,
+     0.67,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m39958.mp4",
+   "from": 9.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.65,
+     0.45,
+     1.0
+    ],
+    [
+     1.0,
+     0.57,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m39962.mp4",
+   "from": 9.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.24,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.24,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:9+1.3",
+   "clip": "m39959.mp4",
+   "from": 2.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.33,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.33,
+     0.45,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 54,
+  "gain": 0.35
+ }
+}

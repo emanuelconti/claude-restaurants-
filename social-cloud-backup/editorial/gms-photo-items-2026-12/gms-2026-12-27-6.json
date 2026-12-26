@@ -1,56 +1,24 @@
 {
  "date": "2026-12-27",
- "layout": "list",
+ "layout": "film",
  "slot": 6,
- "format": 15,
- "title": "5 resolutions to make with your best friend",
- "hook": "No gym. No diet. Just you two.",
- "accent": [
-  "best",
-  "friend"
- ],
- "points": [
-  [
-   "One call every month",
-   "First Sunday. Put it in both phones.",
-   "'Soon' is not a date."
-  ],
-  [
-   "One new place each month",
-   "She picks January. You pick February.",
-   "No more 'I don't mind'."
-  ],
-  [
-   "Say the nice thing out loud",
-   "You thought it. Tell her that day.",
-   "She can't hear thoughts."
-  ],
-  [
-   "Remember her big days",
-   "Interview, exam, doctor. Save the date.",
-   "Text her that morning."
-  ],
-  [
-   "Quit one thing together",
-   "The one you both hate. You choose.",
-   "Imperfection is natural."
-  ]
- ],
- "cta_title": "Send it. Pick two each.",
- "cta_line": "Two you keep beat five you forget.",
- "body": "Five small promises for two friends. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
- "ask": "Which one would you two really keep?",
- "close": "Save it for the first of January.",
- "tags": "#GoodMessageStudio #ImperfectionIsNatural #NewYear #Singapore #Australia",
- "gives": "Can choose with her best friend small promises for the new year, each with its first step.",
- "model": "How to plan December catch ups with friends: 149 views on our Instagram, read 24 December 2026",
+ "format": 12,
+ "points": [],
+ "title": "He called. Without texting first.",
+ "hook": "Is he okay? Is the house on fire?",
  "cards": [
-  "imperfection-is-natural-3#crop=0.1,0.22,0.92,1",
-  "imperfection-is-natural-3#crop=0.14,0.14,0.94,0.94",
-  "imperfection-is-natural-3#crop=0.18,0.2,0.92,0.94",
-  "imperfection-is-natural-3#crop=0.1,0.08,0.92,0.9",
-  "imperfection-is-natural-3#crop=0.2,0.18,0.94,0.92",
-  "imperfection-is-natural-3#crop=0.08,0.14,0.9,0.96"
+  "you-are-not-alone-4"
  ],
- "cta_card": "imperfection-is-natural-3"
+ "cta_card": "you-are-not-alone-4",
+ "cta_title": "Send this to someone who still calls.",
+ "body": "Some people still call just to hear your voice. Keep them. On our hoodie: You Are Not Alone. https://goodmessagestudio.com/",
+ "ask": "Who still calls you without texting first?",
+ "close": "Send this to someone who still calls.",
+ "tags": "#GoodMessageStudio #PhoneCalls #BestFriends #Singapore #Australia",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 41336, 41339, 41346, 41350, 41352, 41355: passed the 1080p test for the Mixkit Stock Video Free License; the clip pages were not read (26 December 2026)"
+ ],
+ "model": "salad.json (977 views): a quote everybody knows, \"Every group has one.\", one short line a cut, send it to her",
+ "instead_of": "5 resolutions to make with your best friend"
 }

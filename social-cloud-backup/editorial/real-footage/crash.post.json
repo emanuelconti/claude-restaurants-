@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2026-12-27",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "title": "This spacecraft was built to crash.",
+ "points": [
+  "It flew ten months,|straight at an asteroid.",
+  "This is the last thing|it saw.",
+  "They had just moved|an asteroid."
+ ],
+ "gives": "the story of the first asteroid ever pushed, with the real last pictures, and what is there now",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Could you build something just to crash it?",
+  "line": "Yes or no."
+ },
+ "body": "NASA's DART hit Dimorphos at 22,530 km/h on 26 September 2022. The asteroid was no danger to us: it was a test. Its lap got 33 minutes shorter.\n\nLast month ESA's Hera arrived to look at the crater. It is as big as a stadium.\n\nCould you build something just to crash it?",
+ "tags": "#space #nasa #dart #robotics #engineering",
+ "sources": [
+  "NASA",
+  "CNN"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-27-crash/crash-1.jpg",
+  "editorial/sources/2026-12-27-crash/crash-2.jpg",
+  "editorial/sources/2026-12-27-crash/crash-3.jpg",
+  "editorial/sources/2026-12-27-crash/crash-4.jpg",
+  "editorial/sources/2026-12-27-crash/crash-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA/Johns Hopkins APL, broadcast and recap of the DART impact",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "USSF 30th Space Wing/Aaron Taubman and NASA/Johns Hopkins APL/Ed Whitman, photos of the spacecraft",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: 20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a (official broadcast, seconds 4430 to 4600)",
+  "NASA: DART Recap Video",
+  "NASA photos KSC-20211004-PH-ANT01_0044, KSC-20211004-PH-ANT01_0057, KSC-20211116-PH-EGW01_0002"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "New robot vacuum? Do these 5 things"
+}

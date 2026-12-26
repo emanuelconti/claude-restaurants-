@@ -107,7 +107,7 @@ def edge_say(text, voice, rate, tries=10):
     for k in range(tries):
         with tempfile.TemporaryDirectory() as td:
             try:
-                ws = asyncio.run(run(f'{td}/a.mp3'))
+                ws = asyncio.run(asyncio.wait_for(run(f'{td}/a.mp3'), 12))  # the service can also hang without an answer (26 December): ask again
                 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{td}/a.mp3', '-ac', '1', '-ar', str(SR), f'{td}/a.wav'], check=True)
                 a, _ = sf.read(f'{td}/a.wav', dtype='float32')
                 return a, ws

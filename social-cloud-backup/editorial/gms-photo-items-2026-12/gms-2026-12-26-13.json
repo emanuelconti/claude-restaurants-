@@ -1,55 +1,24 @@
 {
  "date": "2026-12-26",
- "layout": "list",
+ "layout": "film",
  "slot": 13,
- "format": 15,
- "title": "5 ways to thank the friend who drives",
- "hook": "She never asks for petrol money.",
- "accent": [
-  "drives"
- ],
- "points": [
-  [
-   "Pay for petrol before she asks",
-   "Send it that night, not 'next time'.",
-   "She won't remind you."
-  ],
-  [
-   "Stay awake in the front seat",
-   "Your job: music, directions, good stories.",
-   "No sleeping."
-  ],
-  [
-   "Be downstairs on time",
-   "'Two minutes' means two minutes.",
-   "Shoes on already."
-  ],
-  [
-   "Take your rubbish with you",
-   "Cups, wrappers, that one lonely chip.",
-   "Check under the seat."
-  ],
-  [
-   "Text her: 'Home safe?'",
-   "She drops everyone, then drives alone.",
-   "Wait for her answer."
-  ]
- ],
- "cta_title": "Send this to everyone in her car.",
- "cta_line": "Number 5 is tonight's job.",
- "body": "For the friend who takes everyone home. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
- "ask": "Who is the driver in your group?",
- "close": "Tag her. Then pay for the petrol.",
- "tags": "#GoodMessageStudio #FriendGroup #BestFriends #Singapore #Australia",
- "gives": "Knows five small things to do for the friend who always drives, starting tonight.",
- "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "format": 12,
+ "points": [],
+ "title": "“I'll stay calm.” Rehearsal number nine.",
+ "hook": "You do her voice, too.",
  "cards": [
-  "reviewed-dec05-10#crop=0,0.15,1,1",
-  "reviewed-dec05-10#crop=0.04,0.04,0.96,0.96",
-  "reviewed-dec05-10#crop=0.1,0.1,0.9,0.9",
-  "reviewed-dec05-10#crop=0.05,0.12,0.95,0.98",
-  "reviewed-dec05-10#crop=0.08,0.05,0.92,0.9",
-  "reviewed-dec05-10#crop=0.03,0.1,0.93,1"
+  "everything-will-be-okay-5"
  ],
- "cta_card": "reviewed-dec05-10"
+ "cta_card": "everything-will-be-okay-5",
+ "cta_title": "Send this to your calm friend.",
+ "body": "Nine rehearsals. Then she calls: “Hey! Me? I'm fine!” On our hoodie: Everything Will Be Okay. https://goodmessagestudio.com/",
+ "ask": "Where do you rehearse: shower, mirror or bus?",
+ "close": "Send this to your calm friend.",
+ "tags": "#GoodMessageStudio #Overthinking #BestFriends #Singapore #Australia",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 43363, 43364, 43365, 43366: passed the 1080p test for the Mixkit Stock Video Free License; the clip pages were not read (26 December 2026)"
+ ],
+ "model": "gms-forlife.json: a sign everybody knows, one short line a cut, send it to her",
+ "instead_of": "5 ways to thank the friend who drives"
 }

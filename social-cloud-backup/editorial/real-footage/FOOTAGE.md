@@ -291,3 +291,15 @@ Used by Good Message Studio on 26 December (evening) and 27 December, not again 
 strongest series seen so far, faces close and moving); 43812, 43813, 43818, 43819, 43822 to 43825, 43828 to 43830 (a man in a plain yellow hoodie and a woman in a pink jacket on plain colours; on red his face needs `"bright"`, not `"clean"`);
 43363 to 43366 (an actress rehearsing: 43366 only at 6 and 9.2, it goes too close); 42280, 42284, 42290, 42291, 42293, 42296, 42299, 43383 (two friends in a colourful museum: no grade on 42280, 42293, 42296, 42299, `"bright"` crushes the dark hair; never
 42278, 42283, 42307, 42310, logos of social networks, nor 42281 and 42289, brands on the wall). All passed the 1080p test only.
+
+Used by Good Message Studio on 27 to 29 December, not again before 18 January: 41336, 41338 to 41344, 41346 to 41348, 41350 to 41353, 41355, 41356, 41358, 41359 (retro rooms, a deadpan woman in big sunglasses, a man on a yellow phone: funny
+without a word). **On the red fridge of that kitchen sits a black doll's head with painted red lips: it must never be in the frame.** Seen in 41332, 41333, 41344 (x 0.30 to 0.40), 41346 (x under 0.28) and 41355 (x under 0.13, gone after 11.4 s):
+crop to the right of it. Posters of old brands behind the phone (41336: from 5 to 6.5 s and after 10.8, a drinks tray at the right after 2.9 s). Never 41334, 41335, 41337, 41354 (smoking), 41349, 41357 (a soda bottle);
+43179 to 43181, 43184, 43188, 43191, 43192, 43195, 43196, 43271 (two friends and a pink car; 43271 is one long gum bubble that bursts at 11 s). Never 43190 (a stick that reads as a cigarette). All passed the 1080p test only.
+
+Used by SocialPerks on 27 and 30 December, not again before 18 January: 39949 to 39953 (a couple and a giant teddy bear at a pink café table), 39955, 39956, 39958 to 39960, 39962 (the same two, she is cross, then she is not: the best faces of the
+library for a couple's joke), 43885, 43887, 43888, 43890, 43891 (a woman tasting wine on red velvet, an empty glass, a hand with rings; an ashtray at the right of 43890 from x 0.65, a cigarette in 43889 and 43896). All passed the 1080p test only.
+
+Used by Sowld on 27 December, not again before 11 January: NASA `20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a`, the official broadcast (94 minutes, 1080p, 3.6 GB: read only the part you need, `ffmpeg -ss 4430 -t 170 -i <address>~large.mp4 -c copy`).
+In that part: the asteroid grows from 0 to 79 s, the last picture breaks off in red from 80 to 86, a woman claps from 86.7, two high fives at 88.8 and 89.5, hugs at 149.9 and 161. Also `DART Recap Video` (night launch 36 to 43 s; the rest has titles
+burnt in) and the photos KSC-20211004-PH-ANT01_0044, _0057, KSC-20211116-PH-EGW01_0002 (the gold spacecraft and its technicians).

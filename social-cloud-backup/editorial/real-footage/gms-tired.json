@@ -1,0 +1,309 @@
+{
+ "brand": "gms",
+ "title": "If your friend says “I'm just tired”",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+15%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "If your friend says|“I'm just tired,”|get the car.",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "If your friend says: I'm just tired. Get the car.",
+   "pause": 0.2,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "She said it last week, too.",
+   "pause": 0.2,
+   "caps": [
+    "She said it|last week, too."
+   ]
+  },
+  {
+   "text": "Don't ask: are you okay?",
+   "pause": 0.15,
+   "caps": [
+    "Don't ask:",
+    "“Are you okay?”"
+   ]
+  },
+  {
+   "text": "Say: get in.",
+   "pause": 0.15,
+   "style": "accent",
+   "caps": [
+    "Say: “Get in.”"
+   ]
+  },
+  {
+   "text": "Windows down. Music up.",
+   "pause": 0.12,
+   "caps": [
+    "Windows down.",
+    "Music up."
+   ]
+  },
+  {
+   "text": "No advice. No questions.",
+   "pause": 0.15,
+   "caps": [
+    "No advice.",
+    "No questions."
+   ]
+  },
+  {
+   "text": "Wait for the second red light.",
+   "pause": 0.15,
+   "caps": [
+    "Wait for the second|red light."
+   ]
+  },
+  {
+   "text": "That's when she tells you.",
+   "pause": 0.35,
+   "caps": [
+    "That's when|she tells you."
+   ]
+  },
+  {
+   "text": "Send this to the friend who'd drive.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to the friend|who'd drive."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43180.mp4",
+   "from": 1.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43192.mp4",
+   "from": 3.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43184.mp4",
+   "from": 4.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.78,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.78,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43181.mp4",
+   "from": 1.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.665,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.665,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43191.mp4",
+   "from": 6.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.73,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.68,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:5+0.85",
+   "clip": "m43179.mp4",
+   "from": 0.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.45,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43191.mp4",
+   "from": 9.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m43188.mp4",
+   "from": 3.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.38,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.38,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m43180.mp4",
+   "from": 7.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.05
+    ],
+    [
+     2.0,
+     0.6,
+     0.45,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m43196.mp4",
+   "from": 9.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.62,
+     0.45,
+     1.1
+    ],
+    [
+     2.0,
+     0.62,
+     0.45,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": "say:9+1.1",
+   "clip": "m43196.mp4",
+   "from": 11.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.15
+    ],
+    [
+     2.0,
+     0.6,
+     0.45,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 44,
+  "gain": 0.35
+ }
+}
