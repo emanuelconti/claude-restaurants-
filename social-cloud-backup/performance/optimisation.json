@@ -1,14 +1,14 @@
 {
- "written": "2026-12-26T04:44:56+00:00",
+ "written": "2026-12-26T05:38:42+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 52,
+    "posts": 54,
     "total": 3,
     "median": 0.0,
-    "at_zero": 50,
+    "at_zero": 52,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -30,15 +30,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 25,
-      "median": 0,
+      "posts": 26,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 27,
-      "median": 0,
+      "posts": 28,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -81,8 +81,8 @@
      },
      {
       "name": "15",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -109,8 +109,8 @@
      },
      {
       "name": "5",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -139,8 +139,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -167,8 +167,8 @@
      },
      {
       "name": "list",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -225,15 +225,15 @@
      },
      {
       "name": "12",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
      {
       "name": "13",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -366,10 +366,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 37,
-    "total": 62,
-    "median": 0,
-    "at_zero": 24,
+    "posts": 38,
+    "total": 63,
+    "median": 0.0,
+    "at_zero": 25,
     "best": [
      {
       "title": "How to write a Christmas card she'll keep",
@@ -381,7 +381,7 @@
      },
      {
       "title": "3 questions to ask a friend before the year ends",
-      "score": 9,
+      "score": 10,
       "url": "https://www.youtube.com/shorts/QxxLsgfsv-s",
       "id": "gms-2026-12-21-2",
       "format": null,
@@ -406,8 +406,8 @@
      },
      {
       "name": "Reel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 6,
       "few_posts": false
      }
@@ -464,8 +464,8 @@
      },
      {
       "name": "5",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -522,8 +522,8 @@
      },
      {
       "name": "footage",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 3,
       "few_posts": true
      }
@@ -561,13 +561,13 @@
       "name": "08",
       "posts": 5,
       "median": 0,
-      "best": 9,
+      "best": 10,
       "few_posts": true
      },
      {
       "name": "12",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 5,
       "few_posts": true
      },
