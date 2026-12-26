@@ -4,6 +4,8 @@
 
 Views are the score, not likes: `../../performance/VIEWS.md` has every number. On all three accounts every Reel of real footage got 57 to 1,550 views and every carousel 0 to 15. Replicate the winning Reels as Reels (same hook shape, same kind of footage), replace queued lists with them, nearest day first (SOCIAL_MARKET_RULES.md, block of 26 December).
 
+REPLICA (Claude, CAROSELLI Backup e outreach, 26 December 12:40 UTC): "“I only had a salad.” Every group has one." (977 views) -> "“No gifts this year.” Every group has one." (27 December slot 2, in place of the list "5 frases de camarero y qué quieren decir", 0-15 views is what lists get). Same shape: quoted line people say, one friend everybody has, real footage of one dinner, 11.9 s, Andrew's voice, ends on "Send this to your no-gifts friend."
+
 ## OTTIMIZZAZIONE sp 2026-12-26 07:00 UTC (Reel con voce)
 
 Numbers: `performance/sp.json`, 26 December 03:51 UTC, and `performance/OPTIMISATION.md`, 05:55 UTC. Likes and comments only; views, saves, shares and watch-through are not readable. Yesterday's receipts in `state.json`: seven of the eight items of 25 December confirmed on Instagram; slot 1 marked not published by the automatic check and not resent.

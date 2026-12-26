@@ -25508,26 +25508,6 @@
     "reel_qa": "Finished file looked at on 22 December 2026, two frames a second: every shot, every line of text, no words on a face, dates and numbers checked against NASA and the Canadian Space Agency. English synthetic voice read back word for word by an offline recogniser, levels measured; nobody listened to it by ear. 18.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   },
   {
-    "id": "sp-2026-12-27-2",
-    "brand": "sp",
-    "date": "2026-12-27",
-    "slot": 2,
-    "title": "5 frases de camarero y qué quieren decir",
-    "folder": "queue/sp/2026-12-27/carousel-2",
-    "sha256": {
-      "carousel.json": "cb9dd68cbc561fdeb62fb2024e220a0b14b313a894e110c0a0bc04c43e7c1479",
-      "slide-01.jpg": "f44ed11ed270edcd0850d0b133208253fb3303de4ca4bcf5f2893d69644cf819",
-      "slide-02.jpg": "60852f7384fa2f1c44014fc8bee5e3b8fc65118b2fa9e693f299b30738d134d5",
-      "slide-03.jpg": "8f6aa4b5394990cbac848990bc6be154f82b6ad4b6dcc85fedb370303f85ed60",
-      "slide-04.jpg": "f90c9965927d51e3b7a56f04da01516b3618ed268457c7c454b06ae86b509a7a",
-      "slide-05.jpg": "bd64a2a1feeeeaeff522acbbef1f230e2fdc0d095cf35e63ff1c122e111ffa83",
-      "slide-06.jpg": "d06f1589f1ff26941f8e2026562619ad620223d0d035abed19f9a5dd9b21191b",
-      "slide-07.jpg": "868fec4404f8d18892d0421ec31bfb518ad3543278c5d0a43470ac79f9ace795"
-    },
-    "qa": "Replaces 'Dime que eres camarero sin decir que eres camarero' (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Madrid"
-  },
-  {
     "id": "sp-2026-12-27-3",
     "brand": "sp",
     "date": "2026-12-27",
@@ -31324,5 +31304,31 @@
       "cover.jpg": "7b382b8ffa62b0de88557ffe1a8b5ee29924ad8389628d78a57b953daf9d5601"
     },
     "reel_qa": "Real footage (Mixkit, licence read on each page), Microsoft neural voice en-US-AndrewMultilingualNeural, captions on the spoken words. Every shot on a sheet, 21 frames of a full cut and 30 of the final one looked at on 26 December; 19.6 s 1080x1920 30 fps, decoded AAC mean -17.7 dB, peak -4.4 dB; the club's flashing lights slowed down. Nobody listened by ear. 19.6 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-27-2",
+    "brand": "sp",
+    "date": "2026-12-27",
+    "slot": 2,
+    "title": "“No gifts this year.” Every group has one.",
+    "folder": "queue/sp/2026-12-27/carousel-2",
+    "sha256": {
+      "carousel.json": "460471b79f6199de199fdb2a67f6ec3199194e9bf2be1036b23a7d659835affc",
+      "slide-01.jpg": "afaa78af2258956797eef17f68467ea79b967efdab96fd16041812ce9609073c",
+      "slide-02.jpg": "6f26f18ca626b81a727a0a7a155d73d2f170c3f89c197d62d370fd0292a354a2",
+      "slide-03.jpg": "f8e8a4baf18b0377a60db4ae5c4e291968310dce213a0c72fb3f42d89a2c3b3d",
+      "slide-04.jpg": "71dcbf7afd805da4c84e77193c60ab644f57b05dd6bb42025b1018e24334a0e4",
+      "slide-05.jpg": "316eb380fabf8f39b9af0f7bdc83bed4b3e1387cfad65565217da09f63ee300b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Shot sheet, 12 stills and the five companion slides looked at on 26 December: faces clear of captions, hook readable in the first frame, voice in sync, the list of slot 2 replaced by a replica of the 977-view Reel",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "eff3ac5c3e2681c59693e65cc9d66b2f3ac69349a537b88520476df803a48d47",
+      "reel.json": "a0000552dce9ea197bace6e427b50e0286a7872aabf37ab6bebd9c9264ba13f2",
+      "cover.jpg": "55a954949886639306ea7510486d627a1e20b7c55b1905644ea36f8fcf61bf67"
+    },
+    "reel_qa": "Shot sheet, 12 stills and the five companion slides looked at on 26 December: faces clear of captions, hook readable in the first frame, voice in sync, the list of slot 2 replaced by a replica of the 977-view Reel 11.9 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
   }
 ]

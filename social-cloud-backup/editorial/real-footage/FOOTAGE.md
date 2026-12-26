@@ -171,6 +171,8 @@ smiles from 6.5), 51645 (he kneels at 3 s, they hug from 18), 51647 (ring box fr
 at the table), 42158, 42162 (big smile until 1.5 s; from 4 s the camera drops), 44019 (waiter with a pizza, 1.7 to 3 s), 40526 (she talks with her hands from 5 s, he listens). 1080p test only: the clip
 pages were not read. Free by the same test and still unused: 51635, 51646 (same couple), 42142, 42146, 42149, 42154 (Christmas hats), 42163 (a present is handed over), 2428, 2438 (dishes), 43990, 43993 (cocktail bar), 42723.
 
+Used by SocialPerks on 27 December slot 2 (nogifts), not again before 11 January: 42154 (deadpan in a Santa hat, crop x 520, clean from 4.6 s; before 4 s a woman leans into the frame), 42142 (raises his glass 2.3 to 3.3, glasses meet 4.6 to 5.6), 42149 (talks 0.3 to 2.9, cuts his food 3.8 to 5), 42163 (a box with a bow is handed over 5.2 to 6.4; she opens it 7.6 to 8.8), 42146 (white shirt: looks aside 7.95, looks down 8.8), all `"grade": "warm"`, the 2160 files. 1080p test only.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`

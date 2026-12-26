@@ -1,0 +1,173 @@
+{
+ "brand": "sp",
+ "title": "“No gifts this year.” Every group has one.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.68,
+ "grade": "warm",
+ "hook": {
+  "text": "“No gifts this year.”",
+  "to": "say:2",
+  "y": 0.585,
+  "size": 116
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42154.mp4",
+   "from": 4.6,
+   "crop": [
+    520,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:2",
+   "clip": "m42142.mp4",
+   "from": 2.3,
+   "crop": [
+    1230,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:2+1.0",
+   "clip": "m42142.mp4",
+   "from": 4.6,
+   "crop": [
+    2000,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:3",
+   "clip": "m42149.mp4",
+   "from": 3.8,
+   "crop": [
+    1230,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4",
+   "clip": "m42163.mp4",
+   "from": 5.2,
+   "crop": [
+    250,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:5",
+   "clip": "m42163.mp4",
+   "from": 7.6,
+   "crop": [
+    500,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:6",
+   "clip": "m42146.mp4",
+   "from": 7.95,
+   "crop": [
+    1340,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:7",
+   "clip": "m42149.mp4",
+   "from": 0.3,
+   "crop": [
+    1150,
+    0,
+    1215,
+    2160
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Every group has one.",
+   "at": 0,
+   "to": "say:2",
+   "y": 0.757,
+   "size": 84
+  },
+  {
+   "text": "Send this to your no-gifts friend.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.62,
+   "size": 112
+  }
+ ],
+ "say": [
+  {
+   "text": "No gifts this year. Every group has one.",
+   "show": false
+  },
+  {
+   "text": "Everyone agrees. No gifts.",
+   "caps": [
+    "Everyone agrees.",
+    "No gifts."
+   ]
+  },
+  {
+   "text": "Then dinner starts.",
+   "caps": [
+    "Then dinner starts."
+   ]
+  },
+  {
+   "text": "And he pulls out a box.",
+   "caps": [
+    "And he pulls out",
+    "a box."
+   ]
+  },
+  {
+   "text": "With a bow.",
+   "caps": [
+    "With a bow."
+   ]
+  },
+  {
+   "text": "Now the rest of us look terrible.",
+   "caps": [
+    "Now the rest of us",
+    "look terrible."
+   ]
+  },
+  {
+   "text": "Send this to your no-gifts friend.",
+   "show": false
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 29,
+  "gain": 0.35,
+  "beat": 0.5
+ }
+}
