@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-26 10:02 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-26 11:08 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -16,7 +16,7 @@ Followers: 20 (was 20 on 2026-12-22).
 - median by layout: footage 0 (n=20, best 2), other 0 (n=13, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), list 0 (n=11, best 0), voicepaper* 0 (n=6, best 0)
 - median by hour: 08* 0 (n=5, best 2), 17* 0 (n=5, best 1), 09* 0 (n=6, best 0), 10* 0 (n=6, best 0), 11* 0 (n=4, best 0), 12* 0 (n=4, best 0)
 
-**threads** (likes, comments, shares): 22 posts, 0 in all, median 0, 22 at zero.
+**threads** (likes, comments, shares): 21 posts, 0 in all, median 0, 21 at zero.
 
 **youtube** (views): 39 posts, 67 in all, median 0, 25 at zero.
 - best: 11 · How to write a Christmas card she'll keep

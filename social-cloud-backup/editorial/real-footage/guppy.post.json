@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-26",
+ "slot": 6,
+ "instead_of": "6 robot words, explained in one line",
+ "format": 12,
+ "layout": "native",
+ "title": "This plane was built to swallow rockets.",
+ "points": [
+  "The door?|Its whole face.",
+  "There’s room inside|for a whole spaceship.",
+  "It looks like|it can’t fly. It can."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-26/guppy-1.jpg",
+  "editorial/sources/2026-12-26/guppy-2.jpg",
+  "editorial/sources/2026-12-26/guppy-3.jpg",
+  "editorial/sources/2026-12-26/guppy-4.jpg",
+  "editorial/sources/2026-12-26/guppy-5.jpg"
+ ],
+ "cta": {
+  "title": "Would you get on?",
+  "line": "Send it to someone scared of flying."
+ },
+ "body": "It’s called the Super Guppy, like the fish. The nose opens 110 degrees on hinges, cockpit included, and rocket parts go in from the front. In 2019 it carried a whole Orion spacecraft to Ohio.\n\nWould you get on?",
+ "tags": "#aviation #engineering #nasa #planes #robotics",
+ "credits": [
+  {
+   "by": "NASA: NASA_MSFC_2023_Super_Guppy_Arrival",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA: MSFC_MSA_STA_Super_Guppy_B_roll_2022_CC",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA, Super Guppy fact page; Flying Magazine"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: NASA_MSFC_2023_Super_Guppy_Arrival",
+  "NASA: MSFC_MSA_STA_Super_Guppy_B_roll_2022_CC"
+ ]
+}

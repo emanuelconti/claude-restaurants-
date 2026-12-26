@@ -1,0 +1,191 @@
+{
+ "brand": "sin",
+ "title": "This hole was built to switch off gravity.",
+ "rate": "+10%",
+ "hold": 0.9,
+ "cover": 0.95,
+ "caps_y": 0.7,
+ "music": {
+  "brand": "sin",
+  "seed": 51,
+  "gain": 0.36
+ },
+ "hook": {
+  "text": "This hole was built to switch off gravity.",
+  "to": "say:2",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This hole was built to switch off gravity.",
+   "show": false,
+   "pause": 0.22,
+   "at": 0.12
+  },
+  {
+   "text": "They drop a one-tonne capsule, 132 metres down.",
+   "caps": [
+    "They drop",
+    "a one-tonne capsule,",
+    "132 metres down."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "For five seconds, everything inside floats.",
+   "caps": [
+    "For 5 seconds,",
+    "everything inside floats."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Even fire turns into a ball.",
+   "caps": [
+    "Even fire",
+    "turns into a ball."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Then it lands. At 180 kilometres an hour.",
+   "caps": [
+    "Then it lands.",
+    "At 180 km/h."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "The brakes? Foam beads, like in a beanbag.",
+   "caps": [
+    "The brakes?",
+    "Foam beads,",
+    "like in a beanbag."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Would you ride it?",
+   "caps": [
+    "Would you ride it?"
+   ],
+   "pause": 0.22
+  }
+ ],
+ "texts": [
+  {
+   "text": "Fire filmed on the Space Station",
+   "at": "say:4",
+   "to": "say:5-0.05",
+   "y": 0.1,
+   "size": 50
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "drop.mp4",
+   "from": 133.16,
+   "crop": [
+    637,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "drop.mp4",
+   "from": 72.7,
+   "crop": [
+    680,
+    0,
+    607,
+    1080
+   ],
+   "speed": 1.6
+  },
+  {
+   "at": "say:2+1.05",
+   "clip": "drop.mp4",
+   "from": 126.75,
+   "crop": [
+    285,
+    70,
+    567,
+    1008
+   ]
+  },
+  {
+   "at": "say:2+1.8",
+   "clip": "drop.mp4",
+   "from": 135.75,
+   "crop": [
+    610,
+    0,
+    607,
+    1080
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "drop.mp4",
+   "from": 128.98,
+   "crop": [
+    800,
+    0,
+    607,
+    1080
+   ],
+   "speed": 0.62
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "flame.mp4",
+   "from": 1.0,
+   "crop": [
+    490,
+    0,
+    405,
+    720
+   ],
+   "speed": 2.4
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "drop.mp4",
+   "from": 141.05,
+   "crop": [
+    656,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "drop.mp4",
+   "from": 145.4,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "drop.mp4",
+   "from": 133.16,
+   "crop": [
+    637,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}

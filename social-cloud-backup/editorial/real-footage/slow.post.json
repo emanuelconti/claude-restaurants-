@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-27",
+ "slot": 3,
+ "instead_of": "Buying a home robot? Check 5 things first",
+ "format": 12,
+ "layout": "native",
+ "title": "This truck was built to be slower than you.",
+ "points": [
+  "Top speed: 1.6 km/h.",
+  "Each shoe weighs|almost a tonne.",
+  "1 litre of fuel|takes it 3 metres."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-27/slow-1.jpg",
+  "editorial/sources/2026-12-27/slow-2.jpg",
+  "editorial/sources/2026-12-27/slow-3.jpg",
+  "editorial/sources/2026-12-27/slow-4.jpg",
+  "editorial/sources/2026-12-27/slow-5.jpg"
+ ],
+ "cta": {
+  "title": "Would you pass|the driving test?",
+  "line": "No overtaking."
+ },
+ "body": "It’s called the crawler-transporter, and it has been taking Moon rockets to the launch pad since the sixties. It weighs about 3,000 tonnes and runs on eight tracks with 57 shoes each.\n\nHow long would you last behind it before honking?",
+ "tags": "#engineering #nasa #rockets #machines #robotics",
+ "credits": [
+  {
+   "by": "NASA: KSC-20190403-MH-CMS01_0001-Crawler_Move",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA: KSC-01172026-Artemis II_Rollout_B Roll_Package",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Kennedy, Crawler-Transporters fact sheets"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: KSC-20190403-MH-CMS01_0001-Crawler_Move",
+  "NASA: KSC-01172026-Artemis II_Rollout_B Roll_Package"
+ ]
+}

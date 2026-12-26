@@ -1,59 +1,35 @@
 {
-  "title": "5 jobs robots do while you sleep",
+  "title": "This pool was built to crash spaceships.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 jobs robots do while you sleep\n\nCows, floors, shelves, stars and medicines. Somebody always had to stay awake for them.\n\nThe drones at IKEA work without anybody holding a remote.\n\nWhich night job should be next?\n\nSources: Ingka Group (IKEA); Avidbots; Aethon; University of Maryland Extension.\n\n#robots #automation #nightshift #drones #robotics",
+  "caption": "This pool was built to crash spaceships.\n\nA NASA pool in Virginia, 6 metres deep, made to test how a capsule hits the water. This Orion was a test version. In April 2026 a real one came back from the Moon with four people inside.\n\nWould you have tested it from inside?\n\nSource: NASA Langley, Orion water impact tests.\n\n#engineering #nasa #artemis #space #robotics",
   "photo_sources": [
-    "https://images.pexels.com/photos/4881678/pexels-photo-4881678.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/4910769/pexels-photo-4910769.jpeg?auto=compress&w=1600#crop=0.24,0,0.77,1",
-    "https://images.pexels.com/photos/35254758/pexels-photo-35254758.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/38195854/pexels-photo-38195854.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/36054429/pexels-photo-36054429.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/18311941/pexels-photo-18311941.jpeg?auto=compress&w=1600#crop=0.23,0,0.76,1",
-    "https://images.pexels.com/photos/16816328/pexels-photo-16816328.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-27/splash-1.jpg",
+    "editorial/sources/2026-12-27/splash-2.jpg",
+    "editorial/sources/2026-12-27/splash-3.jpg",
+    "editorial/sources/2026-12-27/splash-4.jpg",
+    "editorial/sources/2026-12-27/splash-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA: ORION10ftSwingDrop_Documentation (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 4,
-  "format": 14,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "Milk the cows.",
-      "The cow walks in when she wants. Even at 3 a.m."
-    ],
-    [
-      "Scrub the airport floor.",
-      "Cincinnati's airport no longer closes at night. Robots help."
-    ],
-    [
-      "Count the boxes at IKEA.",
-      "Drones fly the aisles once the store has closed."
-    ],
-    [
-      "Watch the sky.",
-      "Some telescopes work a whole night with nobody there."
-    ],
-    [
-      "Carry the hospital's medicines.",
-      "A cart calls the lift and rolls down the corridor."
-    ]
+    "A crane lifts a 6-tonne capsule.",
+    "Then they let go.",
+    "If it survives here, people can ride it home."
   ],
-  "gives": "Can name five real jobs that robots already do at night, and where.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "",
+  "model": "",
   "sources": [
-    "Ingka Group (IKEA)",
-    "Avidbots",
-    "Aethon",
-    "University of Maryland Extension"
+    "NASA Langley, Orion water impact tests"
   ]
 }

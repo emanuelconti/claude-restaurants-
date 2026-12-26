@@ -24795,20 +24795,26 @@
     "brand": "sin",
     "date": "2026-12-26",
     "slot": 6,
-    "title": "6 robot words, explained in one line",
+    "title": "This plane was built to swallow rockets.",
     "folder": "queue/sin/2026-12-26/carousel-6",
-    "qa": "Replaces \"This robot builds cars. It can't fold laundry.\" (owner, 24 December 2026: posts that give something). Looked at all 8 slides at 480 px wide and read the NASA captions: every face free, the wheels of both rovers and the drums visible.",
+    "qa": "Companion of the Reel, never posted on its own. Replica of the snake Reel (1,550 views): 9 shots in 14.5 s, real NASA film with the real engine sound at the start and at the end. Contact sheets and final stills looked at twice: title under the plane and inside the profile picture, no recognisable face. It says NASA has one, not that it is the only one flying. -15.4 LUFS. Not listened to by ear. Takes the slot of the list '6 robot words, explained in one line' (owner, 26 December 2026: Reels like the ones people watched).",
     "sha256": {
-      "carousel.json": "5dbc8a64cd8000a6c359b915e8df998d00d051d2c1ac5d487a44c806a8ea8162",
-      "slide-01.jpg": "474eecfb89562d3e833358f3b7dcd8399abbcba034475a4ad592ea218945a27b",
-      "slide-02.jpg": "92d4c346fd3deffefeedaa46a2cbc6a0cf08bf41067303e71c452c0b7cf84770",
-      "slide-03.jpg": "a9a38be245ac839b65aa77f8334e94004354e83f24424747bfab65de9ecee756",
-      "slide-04.jpg": "73e85cb7aeef207783581a20867010ad3f5f6aebe25d8b74ce8beea70b539f79",
-      "slide-05.jpg": "21228921d06683bf0bcbe962c430d05d6721e23643f8b3f5c7bb03d89b3cbb5e",
-      "slide-06.jpg": "b189a4f2c7fad05e9df40f97fe398632526d16f7a094577aaca0b1208aeea270",
-      "slide-07.jpg": "e751935289b83f7a663e5566714a7ac17a37ec698950e63f7bdded713d3dbd50",
-      "slide-08.jpg": "ea770d294bda63145229b7e207f120d457b3554a6eca1af00fae868d78899b26"
-    }
+      "carousel.json": "9a1da98ba30ef52dcc85d4a0e7795ed3feaeaf392db492ece7199a7820de9c82",
+      "slide-01.jpg": "411108ba38b1b0a87c578abbf1c4efb2e1713a4c6ae55dec1f6191289263b539",
+      "slide-02.jpg": "9905398f488052aea3916c32f138405723bb9b5dd9663bfd70b900e2a3c6d1d6",
+      "slide-03.jpg": "0e95ba623dbf1ce4b0219d1798f498ea7577a1e8fd0c9bebf1b072d485800cbe",
+      "slide-04.jpg": "798517928f9e75fdecac24c797819d45da6f6a4322bb39e344e2ff7cc40fd8bd",
+      "slide-05.jpg": "e050680d21e8b88c0554f057012e0980b008396f5838d80f246b721bb071aa21"
+    },
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "cbddf2bbea0efde1cb9d908daf71e8dc3bd50cff0eb2d0ed893e27ea85d99222",
+      "reel.json": "dfa42c69c2dcb09d2ebf1ee5b900ac95e8397ac700ad7ad43391d89e01b824f4",
+      "cover.jpg": "cf500828666a2552049b8a026afeb181d3d0509a22a392d046f99548ff890dc1"
+    },
+    "reel_qa": "Replica of the snake Reel (1,550 views): 9 shots in 14.5 s, real NASA film with the real engine sound at the start and at the end. Contact sheets and final stills looked at twice: title under the plane and inside the profile picture, no recognisable face. It says NASA has one, not that it is the only one flying. -15.4 LUFS. Not listened to by ear. Takes the slot of the list '6 robot words, explained in one line' (owner, 26 December 2026: Reels like the ones people watched). 14.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2026-12-22-7",
@@ -25725,40 +25731,52 @@
     "brand": "sin",
     "date": "2026-12-27",
     "slot": 3,
-    "title": "Buying a home robot? Check 5 things first",
+    "title": "This truck was built to be slower than you.",
     "folder": "queue/sin/2026-12-27/carousel-3",
     "sha256": {
-      "carousel.json": "67c64682d40ede12e2fbab075ac8610bcd35c4a56c5eb09bfd6a41bab94b78f8",
-      "slide-01.jpg": "790bf9940853a84828a788c9742a81076d71e621f23dfad44a50657cf78d8f1c",
-      "slide-02.jpg": "091c7e506451e34ac49160ccdac19ce54d9541000d6e661d90b27209e59ef823",
-      "slide-03.jpg": "712a9a7a72adbcc7ad1b8737ede30717ced21e4b0746e6d44efc6aee2c999638",
-      "slide-04.jpg": "b233ba44f2df46e7a28e565578a4a5b9d7865b79e0b5ebace955293a26fe1b5b",
-      "slide-05.jpg": "e5c582ad494e43117391feda7dcd377f7cceaf9b666d7ec9a648edc90715312e",
-      "slide-06.jpg": "8378a5caaea768e08e3ae211447ed82aef5eec88c69b7ad2f4843082246623fc",
-      "slide-07.jpg": "5e0cbc692c5b4a1bc2aa4f55b1ede3a7f47fc2a3e7f37f264061a55f9a6c3bf6"
+      "carousel.json": "1147d9d5b331409c230d6518a1209bbc632a59bca5eeb67352f8abeaa07473e6",
+      "slide-01.jpg": "78f51be564a69d05805baa3cd65d9d8821c04a62fce0eb8f98316989ea266961",
+      "slide-02.jpg": "cf07f07b4f9d4f6c67c283aaa81438bbdc2354e1b3b67fa25de452d80875bacc",
+      "slide-03.jpg": "466d7416a757ffe08facdb5f694598029ce95fa065115e2992fcd3f24aad2c74",
+      "slide-04.jpg": "0545ab0485ec90d92b0a854a06a5692dd704f25560cb153d5055a9d93a1d0770",
+      "slide-05.jpg": "5511c08bfdd2e9b76aac63057b5e9c52c788c600c8120289d558f5fae72ceb27"
     },
-    "qa": "Replaces 'One robot at home: cooks or cleans?' (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Replica of the snake Reel (1,550 views): 8 shots in 16.9 s, real NASA film with the real sound of the machine. Contact sheets and final stills looked at twice: people only from behind or without a face, title inside the profile picture. Weight of a shoe, 456 shoes, 1 mph loaded and fuel read on NASA sheets. -15.2 LUFS. Not listened to by ear. Takes the slot of the list 'Buying a home robot? Check 5 things first' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "7362858a10a13174f1952aa0dea8db2fe6297747949eb61d6547ee1b7be57ab1",
+      "reel.json": "78d28f5139012ffb7a7e60fe7e662786712e3a7aa802ccb0eee98b01066a7daf",
+      "cover.jpg": "11e7df46e585ea9f838f34937c6049985b852c54ac779e34b67dc0a1649f6067"
+    },
+    "reel_qa": "Replica of the snake Reel (1,550 views): 8 shots in 16.9 s, real NASA film with the real sound of the machine. Contact sheets and final stills looked at twice: people only from behind or without a face, title inside the profile picture. Weight of a shoe, 456 shoes, 1 mph loaded and fuel read on NASA sheets. -15.2 LUFS. Not listened to by ear. Takes the slot of the list 'Buying a home robot? Check 5 things first' (owner, 26 December 2026: Reels like the ones people watched). 16.9 s 1080x1920 30 fps, mean -17.1 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-27-4",
     "brand": "sin",
     "date": "2026-12-27",
     "slot": 4,
-    "title": "5 jobs robots do while you sleep",
+    "title": "This pool was built to crash spaceships.",
     "folder": "queue/sin/2026-12-27/carousel-4",
     "sha256": {
-      "carousel.json": "3d4fa5268f786c074f3c7f3391e7fb0f271d49f74cdac60a401fa5cad02fafda",
-      "slide-01.jpg": "d19164277732b712c996a3f90d6bdb3c93daa2d931301a4e650fe2d075d19648",
-      "slide-02.jpg": "38650f792daf71a746dd3f0698ae43c043c2c3865fee96de02f015689f2de71d",
-      "slide-03.jpg": "ec83dfe87795ee2c2c07d4ce18385d1266fa921a77d85ce4298d2305564638bf",
-      "slide-04.jpg": "e3799d2b46089705aec2f36d3708adde817eb98ec5f557121760e9c558ed7830",
-      "slide-05.jpg": "e0f16ce7953753804cdb9d9dd0e74597296bbeeccb2413d3dd01642302ccea02",
-      "slide-06.jpg": "c07e805d1a356b35e5fc5b62446b7c06fedfe382a8039f5a8fa830a35e353b42",
-      "slide-07.jpg": "69aaf56c75e3b1a2b51018aba111efde9ab2bd35170366f72a33f2c2aa4a9f93"
+      "carousel.json": "d376babd13e272f31bcd51a6cbe9591c572defb65f24749ffc580558a7fc88d8",
+      "slide-01.jpg": "332041de8c13cad9c271d1a91958c73cf0c353b548a29bbafe42a6b1071435ff",
+      "slide-02.jpg": "fb24b0e00ca1cd654b4c2c743dc868ec44f58ff2b5117465893c613c3c0f80a0",
+      "slide-03.jpg": "242a6afe0c58772ca0c9dc34daa9a1ce4e56660f7198fcf53ba2ee9b88020c0f",
+      "slide-04.jpg": "fb8a93a9cbbc31fa7566639b6628d38c00a0ddde7ff812bff5a767725780cf0e",
+      "slide-05.jpg": "5092efdd6a1265ec5638abef33a280230b5547f83ff2780a1f24a99c7d61db60"
     },
-    "qa": "Replaces '3 jobs robots do while you sleep' (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Replica of the snake Reel (1,550 views): 10 shots in 14.0 s, real NASA film with the real thump and water. Contact sheets and three versions of the final stills looked at: the face of the person in the dinghy is behind the hand and the paddle, title clear of the falling capsule and inside the profile picture. -15.4 LUFS. Not listened to by ear. Takes the slot of the list '5 jobs robots do while you sleep' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "0cd64439625e7e49ae7e26108b8628ff28d075a8a3c6686eb322c3c2770b8c05",
+      "reel.json": "75d3f0c64d8c799532b86007eb716000d2f3a5dfa719b41e333b6ec863febfc3",
+      "cover.jpg": "ac655b025cea56d51b3404d673ec97fca236bdf4918f5edc8b063a822ffdd2f1"
+    },
+    "reel_qa": "Replica of the snake Reel (1,550 views): 10 shots in 14.0 s, real NASA film with the real thump and water. Contact sheets and three versions of the final stills looked at: the face of the person in the dinghy is behind the hand and the paddle, title clear of the falling capsule and inside the profile picture. -15.4 LUFS. Not listened to by ear. Takes the slot of the list '5 jobs robots do while you sleep' (owner, 26 December 2026: Reels like the ones people watched). 14.0 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-27-5",
@@ -28583,40 +28601,52 @@
     "brand": "sin",
     "date": "2026-12-26",
     "slot": 5,
-    "title": "5 things to check before blaming the code",
+    "title": "This hole was built to switch off gravity.",
     "folder": "queue/sin/2026-12-26/carousel-5",
     "sha256": {
-      "carousel.json": "d1afefc1e31147ac336e6cbebd7647b23535a53cc20c4d3e60d9e6e7043fb012",
-      "slide-01.jpg": "fa213820541e7be0154005d8a991b1848226aef1d18a45aaad036d03945b038a",
-      "slide-02.jpg": "4ac6149aac7ae98a9c88b3a353866bc6256a49de79ad8e8645866e198b0002db",
-      "slide-03.jpg": "0da2e1ddd24cfcee7f630574ab7dc099d3ea0a2bdbeb4ea519d637dafb1a5c15",
-      "slide-04.jpg": "4bc528295ebcc78cf1259415eff80ad40b0498cd9e271407610d652a660dc53e",
-      "slide-05.jpg": "a3584e6cb934a45d72aa4188732cf2b3ecbf8b5f986408545960f64ed53c8493",
-      "slide-06.jpg": "ab4d9cde2566cc6591a0daa2998928adedf498ddcc8634ade6fa5bf2752dec45",
-      "slide-07.jpg": "b87397e35168f5df6ef16911089e4fd1947071a0c2fc855dcc0075920435c7c2"
+      "carousel.json": "55277649aa0fd7f81ec721dc1f147e5914b5a10c765f51b3a091ab96a080927c",
+      "slide-01.jpg": "1d121894f74fcfa42999dade2325848e0c2d6330905bbebb97b6f8a2768b8c80",
+      "slide-02.jpg": "c2243bac8c9a321e389af7bed8e872659443d93cfb20c6e59c68635d17381594",
+      "slide-03.jpg": "0c2df572073309dd4e17c33f4bcf9dd6b50157ce07adcec2457979a077813c48",
+      "slide-04.jpg": "ae517dd0f50b950e0333a0c38ded6e94e8035e764e45813beb04cf53235ca5a7",
+      "slide-05.jpg": "2b89c4cba0060285a7d529d178c4c2e583d31caad095d48d48fbb1e8699e8c38"
     },
-    "qa": "Replaces 'Find the loose wire. You have five seconds.' (owner, 24 December 2026: posts that give something). Looked at all 7 slides at 480 px wide: both faces free, the meter's display, the cables and the drill visible, no line alone.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Replica of the snake Reel (1,550 views): 9 shots in 18.1 s, all real NASA film. Contact sheet of three versions and the final stills looked at frame by frame: no face, no logo, no printed time; the fire is labelled as filmed on the Space Station; title inside the profile picture; -15.5 LUFS, peak -4.4 dB. Facts read on NASA Glenn pages. Not listened to by ear. Takes the slot of the list '5 things to check before blaming the code' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "01f9931fa662212ca6867380f9ae51b96442ac3a6abc3dd71214f5d6b6ad85d1",
+      "reel.json": "398fba26ca69dfc49ff77b5c7a88612cd3f4de3c9028d8ad602247665d27b1fb",
+      "cover.jpg": "a65ff7ec3fc245c064c718c5e6570fef861116939e550041cab3366f25d8f291"
+    },
+    "reel_qa": "Replica of the snake Reel (1,550 views): 9 shots in 18.1 s, all real NASA film. Contact sheet of three versions and the final stills looked at frame by frame: no face, no logo, no printed time; the fire is labelled as filmed on the Space Station; title inside the profile picture; -15.5 LUFS, peak -4.4 dB. Facts read on NASA Glenn pages. Not listened to by ear. Takes the slot of the list '5 things to check before blaming the code' (owner, 26 December 2026: Reels like the ones people watched). 18.1 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-26-7",
     "brand": "sin",
     "date": "2026-12-26",
     "slot": 7,
-    "title": "5 things to say instead of “it should work”",
+    "title": "This jumbo jet was rebuilt to carry a spaceship.",
     "folder": "queue/sin/2026-12-26/carousel-7",
     "sha256": {
-      "carousel.json": "7121f5b8686812d39cff654f562c3744461fd60a309c5a91a42485966374e6fd",
-      "slide-01.jpg": "46429af37e37c608dd6cf19769fffdfa90c7b8dfe9ab4fb0a477d3f00a17ce83",
-      "slide-02.jpg": "b78fbeabaacee798d3c595c9804a44e8bcbda38c26d64f5da17cc125ad429d7e",
-      "slide-03.jpg": "3a7e03ccee69ee0b59e5683532186c68089a5367809eb7adb4afef308cc8e721",
-      "slide-04.jpg": "7a6ac965e0c980d47d7fd9c0226d7c56efcf6445c1b2869826f86079a1fad0bc",
-      "slide-05.jpg": "ed0b552adcfd6a84b98115f551548ff72f19115e5e686a0675a03bdac5efd7a1",
-      "slide-06.jpg": "5fdf7efb3b07d974ab76b25bfed612737b95deec6e90b3d889ca130f54ebad3f",
-      "slide-07.jpg": "a34168b50a8c997039a78572634c883f18fd7ac7b64dd833853e1c959e306628"
+      "carousel.json": "a599c6aa51568191e8ec43176c228e1d5701de46bec6f9a728c56c3499f1190a",
+      "slide-01.jpg": "150ad29e7feff234263277cc6b4400ab1636cc58643e6f51047ca935234c0714",
+      "slide-02.jpg": "59149805f2722618da088d0d54b75f4f63989426b5e919ffcc7526d2eed61d96",
+      "slide-03.jpg": "9f98de56395dc53517ea62ffe973351573e87c233b14ff50912dae7b0a541f8d",
+      "slide-04.jpg": "38eac55a556fa63bc05579a3de0cb3af147139960d394a9768ee429e83141020",
+      "slide-05.jpg": "1f4b783bb04209e3ea10cd3191ebb583689ec46b06ea694c329066aa082585fa"
     },
-    "qa": "Replaces 'Three words every engineer hates.' (owner, 24 December 2026: posts that give something). Looked at all 7 slides at 480 px wide: every face and the robot on the bench visible, the words sit on the dark lower part.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Replica of the snake Reel (1,550 views): 10 shots in 16.4 s, real NASA film of the last ferry flight over Los Angeles. Contact sheets and final stills looked at twice: double exposures and the logo on the tail cut out, only the small marks painted on the vehicles stay, photographer seen from behind; title inside the profile picture. -15.3 LUFS. Not listened to by ear. Takes the slot of the list '5 things to say instead of “it should work”' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "43c62d501b1372e571f233f3897e615ab476df78785a07e4ee23aa4691fb8ffd",
+      "reel.json": "8a6db8f076344888f9c7497c8add1b38b405ce62bbbf1e2c6e8e5e48f14c1cc1",
+      "cover.jpg": "0b8752b70f2b6e2cfef961cdf36694459302c2f063a2683cd6f0a8c3a9297b3f"
+    },
+    "reel_qa": "Replica of the snake Reel (1,550 views): 10 shots in 16.4 s, real NASA film of the last ferry flight over Los Angeles. Contact sheets and final stills looked at twice: double exposures and the logo on the tail cut out, only the small marks painted on the vehicles stay, photographer seen from behind; title inside the profile picture. -15.3 LUFS. Not listened to by ear. Takes the slot of the list '5 things to say instead of “it should work”' (owner, 26 December 2026: Reels like the ones people watched). 16.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.5 dB."
   },
   {
     "id": "gms-2026-12-27-11",

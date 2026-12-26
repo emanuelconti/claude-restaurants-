@@ -1,54 +1,35 @@
 {
-  "title": "5 things to check before blaming the code",
+  "title": "This hole was built to switch off gravity.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 things to check before blaming the code\n\nThe robot moved yesterday. Today it stares at you.\n\nBefore you rewrite anything, check these five. They take ten minutes and one multimeter.\n\nWhat would you put at number six?\n\n#robotics #arduino #electronics #engineering #maker",
+  "caption": "This hole was built to switch off gravity.\n\nA real NASA test tower in Ohio: a vacuum chamber 132 metres deep. Gravity is still there, but in a falling capsule everything falls together, so everything floats.\n\nNobody rides it: the stop peaks at about 65 g.\n\nWhat would you drop in first?\n\nSource: NASA Glenn, Zero Gravity Research Facility.\n\n#engineering #physics #nasa #zerogravity #robotics",
   "photo_sources": [
-    "https://images.pexels.com/photos/5023563/pexels-photo-5023563.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5806812/pexels-photo-5806812.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5023565/pexels-photo-5023565.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/32894960/pexels-photo-32894960.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5023567/pexels-photo-5023567.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5023561/pexels-photo-5023561.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5023562/pexels-photo-5023562.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-26/gravity-1.jpg",
+    "editorial/sources/2026-12-26/gravity-2.jpg",
+    "editorial/sources/2026-12-26/gravity-3.jpg",
+    "editorial/sources/2026-12-26/gravity-4.jpg",
+    "editorial/sources/2026-12-26/gravity-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA: GRC-2024-CM-0121.1 (NASA media, public domain); NASA: jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 5,
-  "format": 15,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "The battery.",
-      "Low voltage looks exactly like a software bug. Measure it."
-    ],
-    [
-      "The loose cable.",
-      "Wiggle every connector while it runs. The bad one confesses."
-    ],
-    [
-      "The shared ground.",
-      "Two boards without a common ground don't hear each other."
-    ],
-    [
-      "The units.",
-      "Degrees or radians? Millimetres or metres? Say them out loud."
-    ],
-    [
-      "The last thing you changed.",
-      "Undo it. If it works again, you found it."
-    ]
+    "For 5 seconds, everything inside floats.",
+    "Even fire turns into a ball.",
+    "The brakes? Foam beads."
   ],
-  "gives": "Can find a common robot fault in ten minutes, before touching the code.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "",
+  "model": "",
+  "sources": [
+    "NASA Glenn, Zero Gravity Research Facility"
+  ]
 }

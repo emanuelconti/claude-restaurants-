@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "title": "This hole was built to switch off gravity.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.14,
+  "caption": "This hole was built to switch off gravity.\n\nA real NASA test tower in Ohio: a vacuum chamber 132 metres deep. Gravity is still there, but in a falling capsule everything falls together, so everything floats.\n\nNobody rides it: the stop peaks at about 65 g.\n\nWhat would you drop in first?\n\nSource: NASA Glenn, Zero Gravity Research Facility.\n\n#engineering #physics #nasa #zerogravity #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA Glenn, Zero Gravity Research Facility"
+  ],
+  "footage": [
+    "NASA: GRC-2024-CM-0121.1",
+    "NASA: jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station"
+  ],
+  "credits": [
+    {
+      "by": "NASA: GRC-2024-CM-0121.1",
+      "license": "NASA media, public domain"
+    },
+    {
+      "by": "NASA: jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

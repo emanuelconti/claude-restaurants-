@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-26",
+  "title": "This jumbo jet was rebuilt to carry a spaceship.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.37,
+  "caption": "This jumbo jet was rebuilt to carry a spaceship.\n\nWhen a shuttle landed in California, somebody had to take it back to Florida. It rode on a Boeing 747 that used to belong to American Airlines. This was the last tour over Los Angeles, 21 September 2012.\n\nThe sign on the mount was real.\n\nDid you see it that day?\n\nSource: NASA Armstrong, Shuttle Carrier Aircraft fact sheet.\n\n#spaceshuttle #aviation #nasa #engineering #boeing747",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "NASA Armstrong, Shuttle Carrier Aircraft fact sheet"
+  ],
+  "footage": [
+    "NASA: AFRC-2022-13856-4-SCA-Endeavour LAX Anniversary"
+  ],
+  "credits": [
+    {
+      "by": "NASA: AFRC-2022-13856-4-SCA-Endeavour LAX Anniversary",
+      "license": "NASA media, public domain"
+    }
+  ]
+}
