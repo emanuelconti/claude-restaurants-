@@ -148,8 +148,8 @@ def problems(spec, items, new=True):
         p.append('slot must be 1 to 20')
     if any(x['brand'] == b and x['title'].strip().lower() == spec['title'].strip().lower() and x['id'] != f'{b}-{day}-{slot}' for x in items):
         p.append('this account already used the title')
-    if spec['format'] not in range(1, 18):
-        p.append('format must be 1 to 17')
+    if spec['format'] not in range(1, 19):
+        p.append('format must be 1 to 18')
     if spec.get('layout', 'native') not in ('native', 'punch'):
         p.append('layout must be native or punch')
     if spec.get('box', 'white') not in ('white', 'black', 'bare') or '|' in spec['title']:

@@ -164,7 +164,7 @@ class GmsPhotoItemChecks(unittest.TestCase):
     def test_from_22_december_a_post_names_its_format_and_keeps_to_few_words(self):
         # owner, 21 December 2026: "facili e comprensibili da chiunque, poche parole, provocativi"
         self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format='how-to'))))
-        self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format=18))))
+        self.assertTrue(any('format must be the number' in p for p in G.problems(self.spec(format=19))))
         self.assertTrue(any('title has 10 words' in p for p in G.problems(self.spec(title='Ten words is far too many for a cover, really'))))
         long_point = ['Say a warm thank you to people by name.', 'It takes one second.', 'Do it.']
         self.assertTrue(any('point 1 heading has 9 words' in p for p in G.problems(self.spec(points=[long_point] + self.spec()['points'][1:]))))

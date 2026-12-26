@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""A drawn scene for "Explained" Reels: a message travels between two places while a clock runs, and comes back.
+
+    python3 signal_scene.py scene.json out.mp4
+
+scene.json: {"from": "earth.jpg", "to": "mars.jpg",     photos cut as discs (from $CLIPS or this repository)
+             "minutes": 22, "up": 4.4, "hold": 0.5, "back": 3.2,   seconds for the way there, on arrival, and back
+             "labels": ["on the way", "and the same way back"], "tint_from": [90,150,255], "tint_to": [255,120,70]}
+The clip is 1080x1920, 30 frames a second, silent, for a "clip" shot of clipreel.py. Our own drawing: no AI label.
+"""
+import json
+import math
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'editor-kit'))
+import photo_carousel as pc  # noqa: E402
+
+W, H, FPS = 1080, 1920, 30
+CLIPS = Path(os.environ.get('CLIPS', '.'))
+
+
+def disc(path, r, crop=0.0):
+    im = Image.open(next(p for p in (Path(path), HERE.parent / path, CLIPS / path) if p.exists())).convert('RGB')
+    s = min(im.size)
+    im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2))
+    if crop:
+        c = int(s * crop)
+        im = im.crop((c, c, s - c, s - c))
+    im = im.resize((2 * r, 2 * r), Image.LANCZOS)
+    m = Image.new('L', (2 * r, 2 * r), 0)
+    ImageDraw.Draw(m).ellipse((1, 1, 2 * r - 2, 2 * r - 2), fill=255)
+    im.putalpha(m.filter(ImageFilter.GaussianBlur(1.2)))
+    return im
+
+
+def glow(size, center, r, color, power):
+    yy, xx = np.mgrid[0:size[1], 0:size[0]]
+    d = np.sqrt((xx - center[0]) ** 2 + (yy - center[1]) ** 2)
+    a = np.clip(1 - (d - r) / (r * power), 0, 1) ** 2.2 * (d > r * 0.9)
+    layer = np.zeros((size[1], size[0], 3), np.float32)
+    layer[:] = color
+    return layer * a[..., None] * 0.55
+
+
+def bezier(p0, p1, p2, t):
+    a, b = 1 - t, t
+    return (a * a * p0[0] + 2 * a * b * p1[0] + b * b * p2[0], a * a * p0[1] + 2 * a * b * p1[1] + b * b * p2[1])
+
+
+def main(scene, out):
+    s = json.loads(Path(scene).read_text())
+    up, hold, back, mins = s.get('up', 4.4), s.get('hold', 0.5), s.get('back', 3.2), s.get('minutes', 22)
+    total = up + hold + back
+    r0, r1, c0, c1 = 330, 165, (540, 1745), (540, 372)
+    A, C, B = (585, 1425), (1015, 930), (600, 540)
+    rng = np.random.default_rng(4)
+    base = np.zeros((H, W, 3), np.float32)
+    g = np.linspace(0, 1, H)[:, None]
+    base[..., 0], base[..., 1], base[..., 2] = 5 + 7 * g, 7 + 10 * g, 20 + 26 * g
+    base += glow((W, H), c0, r0, s.get('tint_from', [90, 150, 255]), 0.55) + glow((W, H), c1, r1, s.get('tint_to', [255, 120, 70]), 0.7)
+    stars = [(rng.integers(0, W), rng.integers(0, H), rng.uniform(0.5, 1.8), rng.uniform(60, 220), rng.uniform(0, 6.3)) for _ in range(260)]
+    e, m = disc(s['from'], r0, s.get('crop_from', 0)), disc(s['to'], r1, s.get('crop_to', 0))
+    big, small = pc.font(pc.BRANDS['sowld']['display'], 190, 800), pc.font(pc.BRANDS['sowld']['body'], 46, 600)
+    labels = s.get('labels', ['on the way', 'and the same way back'])
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', str(out)], stdin=subprocess.PIPE)
+    n = round(total * FPS)
+    for k in range(n):
+        t = k / FPS
+        ease = lambda u: u * u * (3 - 2 * u) if u < 1 else 1.0  # noqa: E731
+        if t < up:
+            u, way, clock = ease(t / up), 1, mins * 60 * (t / up) ** 1.25
+        elif t < up + hold:
+            u, way, clock = 1.0, 0, mins * 60
+        else:
+            v = (t - up - hold) / back
+            u, way, clock = 1 - ease(v), -1, mins * 60 * (1 + v ** 1.1)
+        fr = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
+        d = ImageDraw.Draw(fr)
+        for x, y, r, b, ph in stars:
+            v = int(b * (0.7 + 0.3 * math.sin(2.2 * t + ph)))
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(v, v, min(255, v + 18)))
+        for q in range(0, 100, 2):
+            x, y = bezier(A, C, B, q / 100)
+            d.ellipse((x - 2.4, y - 2.4, x + 2.4, y + 2.4), fill=(74, 84, 124))
+        fr.paste(e, (c0[0] - r0, c0[1] - r0), e)
+        beat = 1 + 0.05 * math.exp(-max(0, t - up) * 7) * (t >= up)
+        mm = m if beat < 1.002 else m.resize((round(2 * r1 * beat),) * 2, Image.BICUBIC)
+        fr.paste(mm, (c1[0] - mm.width // 2, c1[1] - mm.height // 2), mm)
+        light = Image.new('RGB', (W, H), 0)
+        ld = ImageDraw.Draw(light)
+        for j in range(26):  # the tail
+            p = u - way * j * 0.0085
+            if 0 <= p <= 1:
+                x, y = bezier(A, C, B, p)
+                a = (1 - j / 26) ** 1.6
+                rr = 15 * a + 2
+                ld.ellipse((x - rr, y - rr, x + rr, y + rr), fill=tuple(int(c * a) for c in (150, 200, 255)))
+        if t >= up and t < up + 0.45:  # it arrives: a ring opens
+            z = (t - up) / 0.45
+            rr = r1 + 150 * z
+            ld.ellipse((c1[0] - rr, c1[1] - rr, c1[0] + rr, c1[1] + rr), outline=tuple(int(c * (1 - z)) for c in (255, 180, 130)), width=9)
+        fr = ImageChops.add(fr, light.filter(ImageFilter.GaussianBlur(9)))
+        x, y = bezier(A, C, B, u)
+        d = ImageDraw.Draw(fr)
+        if 0 < u < 1:
+            d.ellipse((x - 10, y - 10, x + 10, y + 10), fill=(255, 255, 255))
+        clock = int(clock)
+        txt = f'{clock // 60:02d}:{clock % 60:02d}'
+        wtxt = big.getlength('00:00')
+        d.text((70, 742), txt, font=big, fill=(255, 255, 255))
+        d.text((78, 952), 'minutes ' + labels[0 if t < up + hold else 1], font=small, fill=(176, 188, 226))
+        enc.stdin.write(np.asarray(fr).tobytes())
+    enc.stdin.close()
+    if enc.wait():
+        sys.exit('ffmpeg could not write ' + str(out))
+    print(json.dumps(dict(seconds=round(total, 2), up=up, back_from=round(up + hold, 2), clock_width=round(wtxt))))
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != 3:
+        sys.exit(__doc__)
+    main(*sys.argv[1:])

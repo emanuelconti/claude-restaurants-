@@ -1,0 +1,331 @@
+{
+ "brand": "sp",
+ "title": "Why do you always eat more with friends?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "caps_style": "karaoke",
+ "caps_y": 0.66,
+ "hold": 0.5,
+ "hook": {
+  "text": "Why do you always|eat more|with friends?",
+  "to": "say:2",
+  "y": 0.14,
+  "size": 118
+ },
+ "say": [
+  {
+   "text": "Why do you always eat more with friends?",
+   "show": false,
+   "pause": 0.22
+  },
+  {
+   "text": "Home alone, you stop when you're full.",
+   "caps": [
+    "Home alone,",
+    "you stop when",
+    "you're full."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Add one friend, and the meal grows by a third.",
+   "caps": [
+    "Add one friend,",
+    "and the meal",
+    "grows by a third."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Fill the table, and it almost doubles.",
+   "caps": [
+    "Fill the table,",
+    "and it almost doubles."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Scientists read the food diaries of seven hundred people.",
+   "caps": [
+    "Scientists read",
+    "the food diaries",
+    "of 700 people."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Was it the wine? No.",
+   "caps": [
+    "Was it the wine?",
+    "No."
+   ],
+   "pause": 0.18
+  },
+  {
+   "text": "The restaurant? No.",
+   "caps": [
+    "The restaurant?",
+    "No."
+   ],
+   "pause": 0.18
+  },
+  {
+   "text": "Saturday night? Still no.",
+   "caps": [
+    "Saturday night?",
+    "Still no."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Here's the strange part. You don't eat faster.",
+   "caps": [
+    "Here's the",
+    "strange part.",
+    "You don't eat faster."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "You just don't want to leave.",
+   "caps": [
+    "You just",
+    "don't want to leave."
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "Send this to the friend who only had a salad.",
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42487.mp4",
+   "from": 2.35,
+   "speed": 0.95,
+   "crop": [
+    1700,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m26099.mp4",
+   "from": 6.2,
+   "crop": [
+    0,
+    0,
+    760,
+    1351
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+0.85",
+   "clip": "m26098.mp4",
+   "from": 2.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m12134.mp4",
+   "from": 6.6,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:3+1.35",
+   "clip": "m41231.mp4",
+   "from": 2.5,
+   "crop": [
+    330,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m42148.mp4",
+   "from": 1.0,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "warm"
+  },
+  {
+   "at": "say:4+1.1",
+   "clip": "m42143.mp4",
+   "from": 1.4,
+   "crop": [
+    1900,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "warm",
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4953.mp4",
+   "from": 2.4,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41257.mp4",
+   "from": 0.9,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m42480.mp4",
+   "from": 2.5,
+   "crop": [
+    1750,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05,
+   "grade": "warm"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m303.mp4",
+   "from": 4.0,
+   "crop": [
+    1500,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.06
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m42153.mp4",
+   "from": 1.4,
+   "crop": [
+    650,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "warm"
+  },
+  {
+   "at": "say:9+1.35",
+   "clip": "m41231.mp4",
+   "from": 8.0,
+   "crop": [
+    2420,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m51655.mp4",
+   "from": 2.0,
+   "speed": 1.4,
+   "crop": [
+    60,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:10+1.2",
+   "clip": "m42143.mp4",
+   "from": 5.4,
+   "crop": [
+    1650,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "warm",
+   "punch": 0.04
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "m26084.mp4",
+   "from": 4.8,
+   "crop": [
+    1450,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "clean"
+  }
+ ],
+ "texts": [
+  {
+   "text": "+33%",
+   "at": "say:3+1.35",
+   "to": "say:4-0.05",
+   "y": 0.47,
+   "size": 190,
+   "style": "accent"
+  },
+  {
+   "text": "+96%",
+   "at": "say:4+1.1",
+   "to": "say:5-0.05",
+   "y": 0.2,
+   "size": 190,
+   "style": "accent"
+  },
+  {
+   "text": "Send this to the friend|who “only had a salad”.",
+   "at": "say:11",
+   "to": 99,
+   "y": 0.3,
+   "size": 96
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 31,
+  "gain": 0.33,
+  "beat": 0.5
+ }
+}

@@ -25,7 +25,9 @@ spec.json:
 it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
 "|" in a text or a caption starts a new line where the writer wants it,
 "loudspeaker": true (for one line or for the whole Reel) makes the voice an announcement on a plane,
-"voice", "rate" and "style" (white, accent, bare) may differ for each line, so two people can talk to each other, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
+"voice", "rate" and "style" (white, accent, bare, karaoke) may differ for each line, so two people can talk to each other, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "caps_style": "karaoke" is for a Reel that explains something: no box, the whole
+line in pale letters and the word being said in full white, as in the explainers people watch to the end.
+"sound" is a real recording: reel.json
 "voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
 """
 import json
@@ -35,11 +37,11 @@ import re
 import subprocess
 import sys
 import tempfile
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -82,6 +84,8 @@ def boxes(text, brand, style, size, y):
     else:
         f, ls = pc.fit(text, b['display'], size, 50, W - 170, 4, 780)
         ls = pc.balanced(text, f, len(ls), W - 170)
+    if style.startswith('karaoke'):
+        return karaoke(layer, text, b, int(style.split(':')[1]), size, y)
     asc, desc = f.getmetrics()
     top = int(y * H)
     if style == 'bare':
@@ -93,6 +97,50 @@ def boxes(text, brand, style, size, y):
     ink, paper = ((14, 14, 18, 255), (255, 255, 255, 255)) if style == 'white' else ((255, 255, 255, 255), b['accent'] + (255,))
     pc.text_boxes(layer, ls, f, top, ink, paper)
     return layer
+
+
+def karaoke(layer, text, b, said, size, y):
+    """One caption, its word number `said` in full white: every word keeps the room of its heavy self, so nothing jumps."""
+    ws = text.replace('|', ' ').split()
+    face = b['body'] if b['serif'] else b['display']  # a serif in pale letters is lost on a film
+    for z in range(size, 50, -4):
+        heavy, light, gap = pc.font(face, z, 850), pc.font(face, z, 600), z * 0.27
+        rows, line = [], []
+        for i, w in enumerate(ws):
+            if line and sum(heavy.getlength(ws[j]) for j in line) + gap * len(line) + heavy.getlength(w) > W - 190:
+                rows, line = rows + [line], []
+            line = line + [i]
+        rows += [line]
+        if len(rows) <= 2 and max(heavy.getlength(w) for w in ws) <= W - 190:
+            break
+    ink, shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)), Image.new('L', (W, H), 0)
+    d, ds = ImageDraw.Draw(ink), ImageDraw.Draw(shade)
+    for r, row in enumerate(rows):
+        x = (W - sum(heavy.getlength(ws[i]) for i in row) - gap * (len(row) - 1)) / 2
+        for i in row:
+            room, f = heavy.getlength(ws[i]), heavy if i == said else light
+            at = (x + (room - f.getlength(ws[i])) / 2, y * H + r * z * 1.16)
+            ds.text(at, ws[i], font=f, fill=255, stroke_width=7)
+            d.text(at, ws[i], font=f, fill=(255, 255, 255, 255 if i == said else 196))
+            x += room + gap
+    soft = shade.filter(ImageFilter.GaussianBlur(14)).point(lambda v: min(225, int(v * 1.9)))
+    near = shade.filter(ImageFilter.GaussianBlur(3)).point(lambda v: int(v * 0.5))
+    dark = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    dark.putalpha(ImageChops.lighter(soft, near))
+    return Image.alpha_composite(Image.alpha_composite(layer, dark), ink)
+
+
+def said_words(caps, words, length_s, at, stop, y, size=104):
+    """The layers of a karaoke caption: one for every word, from the moment it is said to the next one."""
+    flat = [(k, i) for k, c in enumerate(caps) for i in range(len(c.replace('|', ' ').split()))]
+    chars = lambda ws: np.cumsum([0] + [max(1, len(re.sub(r'\W', '', w))) for w in ws])  # noqa: E731
+    mine = chars([w for c in caps for w in c.replace('|', ' ').split()])
+    theirs = chars([w for _, w in words]) if words else mine
+    begins = [w for w, _ in words] + [length_s] if words else list(np.linspace(0, length_s, len(mine)))
+    ts = [at + float(np.interp(m / mine[-1] * theirs[-1], theirs, begins)) for m in mine[:-1]]
+    ends = ts[1:] + [min(at + length_s + 0.15, stop)]
+    ys = y if isinstance(y, list) else [y] * len(caps)
+    return [dict(text=caps[k], at=a, to=max(b, a + 0.04), y=ys[k], style=f'karaoke:{i}', size=size) for (k, i), a, b in zip(flat, ts, ends)]
 
 
 def grid_cut(hook, brand):
@@ -220,7 +268,7 @@ def words(fr, t, layers, cache):
         if j not in cache:
             cache[j] = boxes(*spec)
         layer, age = cache[j], t - a
-        if a > 0 and age < 0.1:
+        if a > 0 and age < 0.1 and not (spec[2].startswith('karaoke') and spec[2] != 'karaoke:0'):
             z = 0.9 + age
             small = layer.resize((round(W * z), round(H * z)), Image.BILINEAR)
             layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
@@ -386,8 +434,10 @@ def main(spec_path, out_dir, stills=False, sheet=False):
     starts, t = [], spec.get('say_from', 0.12)
     if spec.get('say'):
         from voicestory import align_caps, SR as VSR
-        for s in spec['say']:
-            a, words = ask_voice(s['text'], s.get('voice') or spec.get('voice', 'en-US-AndrewMultilingualNeural'), s.get('rate') or spec.get('rate', '+4%'))
+        of = lambda s: (s['text'], s.get('voice') or spec.get('voice', 'en-US-AndrewMultilingualNeural'), s.get('rate') or spec.get('rate', '+4%'))  # noqa: E731
+        with ThreadPoolExecutor(5) as ex:  # the service takes seconds for each sentence: ask for all of them together
+            said = list(ex.map(lambda s: ask_voice(*of(s)), spec['say']))
+        for s, (a, words) in zip(spec['say'], said):
             nz = np.where(np.abs(a) > 0.01)[0]
             cut = max(0, nz[0] - 500)
             a = a[cut:nz[-1] + 1000]
@@ -400,7 +450,11 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             caps = s.get('caps') or chunks(s['text'])
             t = at + len(a) / VSR + s.get('pause', 0.18)
             if s.get('show', True):
-                texts += spoken(caps, align_caps([c.replace('|', ' ') for c in caps], words, len(a) / VSR, at), t, s.get('y', spec.get('caps_y', 0.66)), s.get('style') or spec.get('caps_style', 'white'))
+                look, h = s.get('style') or spec.get('caps_style', 'white'), s.get('y', spec.get('caps_y', 0.66))
+                if look == 'karaoke':
+                    texts += said_words(caps, words, len(a) / VSR, at, t, h)
+                else:
+                    texts += spoken(caps, align_caps([c.replace('|', ' ') for c in caps], words, len(a) / VSR, at), t, h, look)
 
     def when(v):
         if isinstance(v, str):

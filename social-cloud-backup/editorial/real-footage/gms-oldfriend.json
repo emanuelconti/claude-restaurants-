@@ -1,0 +1,299 @@
+{
+ "brand": "gms",
+ "title": "Is it weird to text an old friend?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "caps_style": "karaoke",
+ "caps_y": 0.66,
+ "hold": 0.6,
+ "hook": {
+  "text": "Is it weird|to text|an old friend?",
+  "to": "say:2",
+  "y": 0.56,
+  "size": 122
+ },
+ "say": [
+  {
+   "text": "Is it weird to text an old friend?",
+   "show": false,
+   "pause": 0.3
+  },
+  {
+   "text": "You write it. You delete it.",
+   "caps": [
+    "You write it.",
+    "You delete it."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "After all this time, they'd think it's strange.",
+   "caps": [
+    "After all this time,",
+    "they'd think",
+    "it's strange."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Scientists tested exactly that. On almost six thousand people.",
+   "caps": [
+    "Scientists tested",
+    "exactly that.",
+    "On almost",
+    "6,000 people."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Some had to write to a friend, and guess how happy it would make them.",
+   "caps": [
+    "Some had to write",
+    "to a friend,",
+    "and guess",
+    "how happy it would",
+    "make them."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "They guessed wrong.",
+   "pause": 0.4
+  },
+  {
+   "text": "Again and again, the friend was happier than they thought.",
+   "caps": [
+    "Again and again,",
+    "the friend was happier",
+    "than they thought."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "And the bigger the surprise, the more it meant.",
+   "caps": [
+    "And the bigger",
+    "the surprise,",
+    "the more it meant."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "So that text you keep deleting?",
+   "caps": [
+    "So that text",
+    "you keep deleting?"
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "Somebody would love to get it.",
+   "caps": [
+    "Somebody would",
+    "love to get it."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Send them this. It counts.",
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m8739.mp4",
+   "from": 2.6,
+   "crop": [
+    1000,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m31405.mp4",
+   "from": 1.4,
+   "crop": [
+    900,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:2+1.0",
+   "clip": "m4915.mp4",
+   "from": 1.6,
+   "crop": [
+    1350,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4511.mp4",
+   "from": 1.2,
+   "crop": [
+    500,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:3+1.35",
+   "clip": "m8739.mp4",
+   "from": 10.2,
+   "crop": [
+    1350,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "bright",
+   "punch": 0.04
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m4953.mp4",
+   "from": 2.4,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+1.7",
+   "clip": "m4519.mp4",
+   "from": 3.0,
+   "crop": [
+    1150,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4915.mp4",
+   "from": 6.0,
+   "crop": [
+    1300,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+1.7",
+   "clip": "m31405.mp4",
+   "from": 6.4,
+   "crop": [
+    820,
+    0,
+    1215,
+    2160
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41173.mp4",
+   "from": 8.8,
+   "crop": [
+    216,
+    330,
+    864,
+    1536
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m41174.mp4",
+   "from": 0.2,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m41175.mp4",
+   "from": 0.4,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m31405.mp4",
+   "from": 3.6,
+   "crop": [
+    900,
+    0,
+    1215,
+    2160
+   ]
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m41174.mp4",
+   "from": 3.8,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "m8739.mp4",
+   "from": 3.4,
+   "crop": [
+    1000,
+    0,
+    1215,
+    2160
+   ],
+   "grade": "bright"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send them this.|It counts.",
+   "at": "say:11",
+   "to": 99,
+   "y": 0.56,
+   "size": 122
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 17,
+  "gain": 0.3,
+  "beat": 0.6
+ }
+}

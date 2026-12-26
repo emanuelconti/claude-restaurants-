@@ -110,6 +110,21 @@ class ClipReel(unittest.TestCase):
         self.assertEqual(C.content_review.offer_words(C.spoken_and_written(dict(spec, say=[{'text': 'Set it up before dinner.'}]))), '')
 
     @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed: the publisher runs these tests without soundfile')
+    def test_karaoke_has_a_layer_for_every_word_and_the_line_never_moves(self):
+        ls = C.said_words(['You push', 'forward.'], [(0.0, 'You'), (0.3, 'push'), (0.7, 'forward')], 1.2, 2.0, 9.0, 0.66)
+        self.assertEqual([(x['text'], x['style']) for x in ls], [('You push', 'karaoke:0'), ('You push', 'karaoke:1'), ('forward.', 'karaoke:0')])
+        self.assertEqual([round(x['at'], 2) for x in ls], [2.0, 2.3, 2.7])
+        self.assertTrue(all(a['to'] == b['at'] for a, b in zip(ls, ls[1:])))
+        a, b = (C.boxes('You push', 'sp', f'karaoke:{i}', 104, 0.66).getbbox() for i in (0, 1))
+        self.assertLessEqual(max(abs(p - q) for p, q in zip(a, b)), 12)   # only the weight of a word changes
+
+    def test_numbers_written_in_figures_keep_the_time_of_the_words(self):
+        ls = C.said_words(['the food diaries', 'of 700 people.'], [(0, 'the'), (.2, 'food'), (.5, 'diaries'), (1, 'of'), (1.2, 'seven'), (1.5, 'hundred'), (1.9, 'people')], 2.4, 0, 9, 0.66)
+        at = [x['at'] for x in ls]
+        self.assertEqual(len(ls), 6)
+        self.assertEqual(at, sorted(at))
+        self.assertLess(at[-1], 2.4)
+
     def test_two_people_talk_each_with_a_voice_and_a_colour(self):
         import numpy as np
         from voicestory import SR

@@ -73,8 +73,8 @@ def problems(batch):
         miss = [k for k in ('brand', 'date', 'slot', 'format', 'title', 'accent', 'points', 'photos', 'cta_title', 'body', 'tags') if k not in x]
         if miss:
             p.append(f'{me}: missing {miss}'); continue
-        if x['brand'] not in PILL or not 1 <= x['slot'] <= 8 or x['format'] not in range(1, 18):
-            p.append(f'{me}: brand, slot 1 to 8 or format 1 to 17 is wrong')
+        if x['brand'] not in PILL or not 1 <= x['slot'] <= 8 or x['format'] not in range(1, 19):
+            p.append(f'{me}: brand, slot 1 to 8 or format 1 to 18 is wrong')
         import content_review
         if x['date'] >= content_review.USEFUL_FROM:
             p += [f'{me}: {i}' for i in content_review.useful_problems(x)]

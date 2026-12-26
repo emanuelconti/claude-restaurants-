@@ -1,0 +1,385 @@
+{
+ "brand": "sin",
+ "title": "Can you drive a Mars rover with a joystick?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "caps_style": "karaoke",
+ "caps_y": 0.66,
+ "hold": 0.5,
+ "hook": {
+  "text": "Can you drive|a Mars rover|with a joystick?",
+  "to": "say:2",
+  "y": 0.395,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "Can you drive a Mars rover with a joystick?",
+   "show": false,
+   "pause": 0.22
+  },
+  {
+   "text": "You push forward.",
+   "pause": 0.2
+  },
+  {
+   "text": "The signal leaves Earth.",
+   "y": 0.6,
+   "pause": 0.3
+  },
+  {
+   "text": "One minute. Five. Ten.",
+   "y": 0.6,
+   "caps": [
+    "One minute.",
+    "Five.",
+    "Ten."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "It can take twenty-two minutes, just to get there.",
+   "y": 0.6,
+   "caps": [
+    "It can take",
+    "twenty-two minutes,",
+    "just to get there."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then the wheels move.",
+   "pause": 0.2
+  },
+  {
+   "text": "But you can't see it yet.",
+   "pause": 0.2,
+   "caps": [
+    "But you can't",
+    "see it yet."
+   ]
+  },
+  {
+   "text": "The picture needs the same trip back.",
+   "y": 0.6,
+   "caps": [
+    "The picture needs",
+    "the same trip back."
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "So if there was a rock in the way,",
+   "caps": [
+    "So if there was",
+    "a rock in the way,"
+   ],
+   "pause": 0.08
+  },
+  {
+   "text": "you find out up to forty-four minutes too late.",
+   "caps": [
+    "you find out up to",
+    "forty-four minutes",
+    "too late."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "That's why nobody drives it live.",
+   "caps": [
+    "That's why nobody",
+    "drives it live."
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "They study the last photos in 3D,",
+   "caps": [
+    "They study",
+    "the last photos",
+    "in 3D,"
+   ],
+   "pause": 0.08
+  },
+  {
+   "text": "and write a list of orders.",
+   "caps": [
+    "and write",
+    "a list of orders."
+   ],
+   "pause": 0.25
+  },
+  {
+   "text": "The rover wakes up, reads it, and drives alone.",
+   "caps": [
+    "The rover",
+    "wakes up,",
+    "reads it,",
+    "and drives alone."
+   ],
+   "pause": 0.2
+  },
+  {
+   "text": "It even picks its own way around the rocks.",
+   "caps": [
+    "It even picks",
+    "its own way",
+    "around the rocks."
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "You're not the driver. You're the one who wrote the letter.",
+   "caps": [
+    "You're not",
+    "the driver.",
+    "You're the one",
+    "who wrote",
+    "the letter."
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Send this to someone who can't wait five minutes for a reply.",
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "stack": [
+    {
+     "clip": "drives.mp4",
+     "from": 142.0,
+     "crop": [
+      60,
+      130,
+      1069,
+      950
+     ]
+    },
+    {
+     "clip": "msops.mp4",
+     "from": 204.6,
+     "crop": [
+      40,
+      20,
+      788,
+      700
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "drives.mp4",
+   "from": 30.4,
+   "crop": [
+    560,
+    216,
+    486,
+    864
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "signal.mp4",
+   "from": 0,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "climb.mp4",
+   "from": 53.5,
+   "crop": [
+    450,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.06
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "drives.mp4",
+   "from": 28.3,
+   "crop": [
+    430,
+    20,
+    405,
+    720
+   ],
+   "punch": 0.04,
+   "grade": "clean"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "signal.mp4",
+   "from": 6.1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "drives.mp4",
+   "from": 63.0,
+   "crop": [
+    1180,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.06,
+   "grade": "clean"
+  },
+  {
+   "at": "say:10-0.03",
+   "clip": "msops.mp4",
+   "from": 200.6,
+   "crop": [
+    330,
+    0,
+    405,
+    720
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "msops.mp4",
+   "from": 145.6,
+   "crop": [
+    330,
+    0,
+    405,
+    720
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:12-0.05",
+   "clip": "msops.mp4",
+   "from": 232.4,
+   "crop": [
+    600,
+    0,
+    405,
+    720
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:13-0.05",
+   "clip": "drives.mp4",
+   "from": 32.95,
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ],
+   "speed": 0.78
+  },
+  {
+   "at": "say:14-0.05",
+   "clip": "drives.mp4",
+   "from": 46.2,
+   "crop": [
+    690,
+    14,
+    585,
+    1040
+   ],
+   "punch": 0.05,
+   "grade": "clean"
+  },
+  {
+   "at": "say:15-0.05",
+   "clip": "drives.mp4",
+   "from": 89.4,
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:16-0.05",
+   "clip": "climb.mp4",
+   "from": 57.6,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.04
+  },
+  {
+   "at": "say:16+1.55",
+   "clip": "drives.mp4",
+   "from": 142.2,
+   "crop": [
+    700,
+    0,
+    607,
+    1080
+   ],
+   "speed": 0.7
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to someone|who can't wait 5 minutes|for a reply.",
+   "at": "say:17",
+   "to": 99,
+   "y": 0.3,
+   "size": 92
+  }
+ ],
+ "sound": [
+  {
+   "clip": "signal.wav",
+   "from": 0,
+   "to": 6.1,
+   "at": "say:3-0.05",
+   "gain": 0.55,
+   "fade": 0.3
+  },
+  {
+   "clip": "signal.wav",
+   "from": 6.1,
+   "to": 8.1,
+   "at": "say:8-0.05",
+   "gain": 0.5,
+   "fade": 0.3
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 43,
+  "gain": 0.3
+ }
+}
