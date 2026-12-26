@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "title": "“I don't eat breakfast.” Then: hotel buffet.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.57,
+  "caption": "“I don't eat breakfast.” Then: hotel buffet.\n\nAt home: nothing before noon. At a hotel: three plates, two juices and a plan.\n\nTo everybody who sets an alarm for the buffet: we see you, and we are right behind you.\n\nWhat goes on your plate first?\n\n#hotel #breakfast #travel #friends #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 4,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 41131, 41848, 41865, 4824, 52205, 52215, 52220"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41131, 41848, 41865, 4824, 52205, 52215, 52220",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

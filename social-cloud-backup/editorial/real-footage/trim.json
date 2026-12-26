@@ -1,0 +1,306 @@
+{
+ "brand": "sp",
+ "title": "“Just a trim.” Your barber heard: art.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Just a trim.”",
+  "to": "say:2-0.05",
+  "y": 0.7,
+  "size": 124
+ },
+ "say": [
+  {
+   "text": "Just a trim.",
+   "pause": 0.35,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Your barber heard: art.",
+   "pause": 0.25,
+   "caps": [
+    "Your barber heard:|art."
+   ]
+  },
+  {
+   "text": "Minute one: the cape.",
+   "pause": 0.15,
+   "caps": [
+    "Minute 1: the cape."
+   ]
+  },
+  {
+   "text": "Minute five: he knows about your ex.",
+   "pause": 0.2,
+   "caps": [
+    "Minute 5: he knows|about your ex."
+   ]
+  },
+  {
+   "text": "Minute twenty: nobody breathes.",
+   "pause": 0.35,
+   "caps": [
+    "Minute 20:|nobody breathes."
+   ]
+  },
+  {
+   "text": "Then he turns the chair.",
+   "pause": 0.25,
+   "caps": [
+    "Then he turns the chair."
+   ]
+  },
+  {
+   "text": "And now every window is a mirror.",
+   "pause": 0.25,
+   "caps": [
+    "And now every window|is a mirror."
+   ]
+  },
+  {
+   "text": "Send this to whoever needs a trim.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to whoever|needs a trim."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m40620.mp4",
+   "from": 1.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m40620.mp4",
+   "from": 5.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     1.7,
+     0.42,
+     0.45,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m40615.mp4",
+   "from": 1.7,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.42,
+     0.45,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m40608.mp4",
+   "from": 6.9,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.31,
+     0.45,
+     1.0
+    ],
+    [
+     1.2,
+     0.31,
+     0.45,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": "say:4+1.05",
+   "clip": "m40625.mp4",
+   "from": 8.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.33,
+     0.45,
+     1.05
+    ],
+    [
+     1.4,
+     0.33,
+     0.45,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m40611.mp4",
+   "from": 5.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.72,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.72,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m40623.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.61,
+     0.45,
+     1.0
+    ],
+    [
+     1.4,
+     0.66,
+     0.45,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m40619.mp4",
+   "from": 0.5,
+   "path": [
+    [
+     0,
+     0.46,
+     0.45,
+     1.0
+    ],
+    [
+     0.9,
+     0.48,
+     0.45,
+     1.0
+    ],
+    [
+     1.7,
+     0.58,
+     0.45,
+     1.0
+    ],
+    [
+     2.4,
+     0.52,
+     0.45,
+     1.0
+    ]
+   ],
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m40623.mp4",
+   "from": 5.1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     0.45,
+     1.0
+    ],
+    [
+     0.9,
+     0.28,
+     0.45,
+     1.0
+    ],
+    [
+     1.7,
+     0.4,
+     0.45,
+     1.0
+    ],
+    [
+     2.1,
+     0.47,
+     0.45,
+     1.0
+    ],
+    [
+     2.5,
+     0.58,
+     0.45,
+     1.0
+    ],
+    [
+     2.9,
+     0.68,
+     0.45,
+     1.0
+    ],
+    [
+     3.2,
+     0.7,
+     0.45,
+     1.0
+    ]
+   ],
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 85,
+  "gain": 0.35
+ }
+}

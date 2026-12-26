@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "title": "“Just a trim.” Your barber heard: art.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.24,
+  "caption": "“Just a trim.” Your barber heard: art.\n\nHe sat down for five minutes. He got up a new man, with a new walk.\n\nTo every barber who hears “just a trim” and gives it everything: thank you.\n\nWho is your barber? Tag them.\n\n#barber #barbershop #haircut #friends #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 6,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 40608, 40611, 40615, 40619, 40620, 40623, 40625"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 40608, 40611, 40615, 40619, 40620, 40623, 40625",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

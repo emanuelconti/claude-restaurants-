@@ -1,0 +1,43 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "title": "This balloon was built to go around the world.",
+ "points": [
+  "No engine.|No pilot.",
+  "Up there, a stadium|would fit inside.",
+  "One like it went round|in 16 days."
+ ],
+ "gives": "how big a balloon gets at the top of the sky, what it carries, and how long one took to go round the Earth",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Ever missed a flight?",
+  "line": "Take this one."
+ },
+ "body": "A NASA super pressure balloon, filmed in Wanaka, New Zealand, in May 2016. It floats about 33 km up and carries instruments instead of passengers.\n\nIn 2025 one like it went round the world in 16 days. In the book, Phileas Fogg needed eighty.\n\nSend this to whoever missed their flight.",
+ "tags": "#space #nasa #balloon #travel #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2027-01-01-balloon/balloon-1.jpg",
+  "editorial/sources/2027-01-01-balloon/balloon-2.jpg",
+  "editorial/sources/2027-01-01-balloon/balloon-3.jpg",
+  "editorial/sources/2027-01-01-balloon/balloon-4.jpg",
+  "editorial/sources/2027-01-01-balloon/balloon-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Goddard Space Flight Center, launch of a super pressure balloon from Wanaka, New Zealand, 17 May 2016",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: GSFC_20160519_SPB_m12262_Balloons (seconds 0 to 3, 16 to 26, 31 to 34, 40 to 46, 48 to 54, 68 to 69)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "January belongs to robots: 5 dates"
+}

@@ -19,7 +19,7 @@ spec.json:
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
    "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
-   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|clean|bright|grey" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
+   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|clean|bright|night|grey" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
 it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
@@ -53,9 +53,10 @@ GRID = (240, 1680)
 Image.MAX_IMAGE_PIXELS = None  # NASA panoramas go past Pillow's default ceiling
 CLIPS = Path(os.environ.get('CLIPS', '.'))
 # Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room, "clean" only a
-# little contrast for clips that are warm already (faces keep their colour), "bright" lifts footage filmed in the dark, "grey"
-# takes the pink cast of the cameras on the Moon away. Two can be joined: "bright+grey".
+# little contrast for clips that are warm already (faces keep their colour), "bright" lifts footage filmed in the dark, "night"
+# lifts a dark bedroom twice as much, "grey" takes the pink cast of the cameras on the Moon away. Two can be joined: "bright+grey".
 GRADES = {'bright': "curves=all='0/0 0.18/0.27 0.45/0.63 0.75/0.88 1/1',eq=saturation=1.25", 'grey': 'eq=saturation=0.2',
+          'night': "curves=all='0/0 0.08/0.20 0.22/0.50 0.5/0.82 1/1',eq=saturation=1.15",
           'clean': "curves=all='0/0 0.22/0.17 0.5/0.53 0.78/0.84 1/1',eq=saturation=1.12",
           'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
 LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}

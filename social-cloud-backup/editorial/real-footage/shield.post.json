@@ -1,0 +1,43 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "title": "This heat shield was built to be blown up.",
+ "points": [
+  "It opens in orbit,|like a balloon.",
+  "It hits the air|at Mach 30.",
+  "It came back|looking nearly new."
+ ],
+ "gives": "how to fit a heat shield six metres wide inside a rocket, and what it looked like after the fall",
+ "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+ "cta": {
+  "title": "Who blows up the balloons tonight?",
+  "line": "Send this to them."
+ },
+ "body": "NASA's LOFTID, November 2022. It travels folded, then gas fills it in orbit until it is 6 metres wide.\n\nOn the way down it took about 1,500 °C. Then a parachute, a soft splash in the Pacific, and a crew to pick it up.\n\nOne day a shield like this could land big things on Mars.",
+ "tags": "#space #nasa #loftid #newyearseve #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-31-shield/shield-1.jpg",
+  "editorial/sources/2026-12-31-shield/shield-2.jpg",
+  "editorial/sources/2026-12-31-shield/shield-3.jpg",
+  "editorial/sources/2026-12-31-shield/shield-4.jpg",
+  "editorial/sources/2026-12-31-shield/shield-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, live pictures of the inflatable heat shield LOFTID in orbit and landing at sea, 10 November 2022",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: KSC-20221110-MH-AJN01-JPSS_2_LOFTID_Live_Launch_Coverage_ISO_Broll_String-3315926 (seconds 911 to 978, 980 to 1052, 1176 to 1231)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "instead_of": "5 resolutions for people who build robots"
+}

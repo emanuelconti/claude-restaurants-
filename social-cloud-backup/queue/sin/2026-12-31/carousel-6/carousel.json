@@ -1,54 +1,35 @@
 {
-  "title": "5 resolutions for people who build robots",
+  "title": "This heat shield was built to be blown up.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 resolutions for people who build robots\n\nPick one. Changing five habits at once breaks rule number three.\n\nWrite it on a piece of tape and stick it on the bench, where you will see it in March.\n\nWhich one did you already promise last year?\n\n#robotics #makers #engineering #hardware #newyear",
+  "caption": "This heat shield was built to be blown up.\n\nNASA's LOFTID, November 2022. It travels folded, then gas fills it in orbit until it is 6 metres wide.\n\nOn the way down it took about 1,500 °C. Then a parachute, a soft splash in the Pacific, and a crew to pick it up.\n\nOne day a shield like this could land big things on Mars.\n\nSource: NASA.\n\n#space #nasa #loftid #newyearseve #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/9242166/pexels-photo-9242166.jpeg?auto=compress&w=1600#crop=0.24,0,0.773,1",
-    "https://images.pexels.com/photos/4480525/pexels-photo-4480525.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/10217696/pexels-photo-10217696.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
-    "https://images.pexels.com/photos/7869033/pexels-photo-7869033.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/9242178/pexels-photo-9242178.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/9242175/pexels-photo-9242175.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
-    "https://images.pexels.com/photos/7927357/pexels-photo-7927357.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1"
+    "editorial/sources/2026-12-31-shield/shield-1.jpg",
+    "editorial/sources/2026-12-31-shield/shield-2.jpg",
+    "editorial/sources/2026-12-31-shield/shield-3.jpg",
+    "editorial/sources/2026-12-31-shield/shield-4.jpg",
+    "editorial/sources/2026-12-31-shield/shield-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, live pictures of the inflatable heat shield LOFTID in orbit and landing at sea, 10 November 2022 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 6,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Label every cable.",
-      "In March you won't remember which one is which."
-    ],
-    [
-      "Film every test.",
-      "The strange fault always happens off camera."
-    ],
-    [
-      "Change one thing at a time.",
-      "Change three and you learn nothing."
-    ],
-    [
-      "Read the datasheet before you plug it in.",
-      "The magic smoke only comes out once."
-    ],
-    [
-      "Show it before it's ready.",
-      "A stranger finds the problem in a minute."
-    ]
+    "It opens in orbit, like a balloon.",
+    "It hits the air at Mach 30.",
+    "It came back looking nearly new."
   ],
-  "gives": "Has five working habits that save hours on the next robot, and picks one for January.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "how to fit a heat shield six metres wide inside a rocket, and what it looked like after the fall",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+  "sources": [
+    "NASA"
+  ]
 }

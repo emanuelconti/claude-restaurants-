@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "This balloon was built to go around the world.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.58,
+  "caption": "This balloon was built to go around the world.\n\nA NASA super pressure balloon, filmed in Wanaka, New Zealand, in May 2016. It floats about 33 km up and carries instruments instead of passengers.\n\nIn 2025 one like it went round the world in 16 days. In the book, Phileas Fogg needed eighty.\n\nSend this to whoever missed their flight.\n\nSource: NASA.\n\n#space #nasa #balloon #travel #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: GSFC_20160519_SPB_m12262_Balloons (seconds 0 to 3, 16 to 26, 31 to 34, 40 to 46, 48 to 54, 68 to 69)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Goddard Space Flight Center, launch of a super pressure balloon from Wanaka, New Zealand, 17 May 2016",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+ "brand": "gms",
+ "title": "“I'll be quick.” He was not quick.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+13%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'll be quick.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 120
+ },
+ "say": [
+  {
+   "text": "I'll be quick.",
+   "pause": 0.3,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "He was not quick.",
+   "pause": 0.25,
+   "caps": [
+    "He was not quick."
+   ]
+  },
+  {
+   "text": "Minute two: the weather. Day by day.",
+   "pause": 0.2,
+   "caps": [
+    "Minute 2: the weather.",
+    "Day by day."
+   ]
+  },
+  {
+   "text": "Minute nine: his neighbour's new car.",
+   "pause": 0.2,
+   "caps": [
+    "Minute 9: his|neighbour's new car."
+   ]
+  },
+  {
+   "text": "Minute twenty: a joke. He laughs first.",
+   "pause": 0.25,
+   "caps": [
+    "Minute 20: a joke.",
+    "He laughs first."
+   ]
+  },
+  {
+   "text": "Minute thirty: oh! Why I called!",
+   "pause": 0.35,
+   "caps": [
+    "Minute 30: “Oh!|Why I called!”"
+   ]
+  },
+  {
+   "text": "He forgot.",
+   "pause": 0.35,
+   "caps": [
+    "He forgot."
+   ]
+  },
+  {
+   "text": "Send this to him. He'll call.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to him.",
+    "He'll call."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44745.mp4",
+   "from": 0.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.4,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m44752.mp4",
+   "from": 1.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44751.mp4",
+   "from": 0.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44753.mp4",
+   "from": 12.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.56,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.56,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44751.mp4",
+   "from": 2.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.08
+    ],
+    [
+     2.2,
+     0.5,
+     0.4,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44745.mp4",
+   "from": 3.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.36,
+     0.42,
+     1.0
+    ],
+    [
+     1.9,
+     0.36,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m44752.mp4",
+   "from": 6.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.47,
+     0.42,
+     1.05
+    ],
+    [
+     1.4,
+     0.47,
+     0.42,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m44745.mp4",
+   "from": 7.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.36,
+     0.42,
+     1.0
+    ],
+    [
+     2.2,
+     0.36,
+     0.42,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 84,
+  "gain": 0.35
+ }
+}

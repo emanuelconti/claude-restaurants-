@@ -1,0 +1,248 @@
+{
+ "brand": "gms",
+ "title": "“I won't text him tonight.” Every group has one.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+13%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I won't text him|tonight.”",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "I won't text him tonight.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Every group has one.",
+   "pause": 0.2,
+   "caps": [
+    "Every group has one."
+   ]
+  },
+  {
+   "text": "At ten, she's unstoppable.",
+   "pause": 0.15,
+   "caps": [
+    "10 pm: unstoppable."
+   ]
+  },
+  {
+   "text": "At eleven: who's he?",
+   "pause": 0.2,
+   "caps": [
+    "11 pm: “Who's he?”"
+   ]
+  },
+  {
+   "text": "Eleven fifty-nine. Where's her phone?",
+   "pause": 0.3,
+   "caps": [
+    "11:59.",
+    "Where's her phone?"
+   ]
+  },
+  {
+   "text": "Too late. She texted.",
+   "pause": 0.35,
+   "caps": [
+    "Too late.",
+    "She texted."
+   ]
+  },
+  {
+   "text": "Not him. Us. I love you all!",
+   "pause": 0.3,
+   "caps": [
+    "Not him. Us.",
+    "“I love you all!”"
+   ]
+  },
+  {
+   "text": "Send this to her. Before midnight.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to her.",
+    "Before midnight."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m39981.mp4",
+   "from": 0.2,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m39971.mp4",
+   "from": 2.1,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.45,
+     0.42,
+     1.0
+    ],
+    [
+     1.5,
+     0.45,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m39976.mp4",
+   "from": 6.5,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.37,
+     0.42,
+     1.0
+    ],
+    [
+     1.6,
+     0.37,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m39974.mp4",
+   "from": 2.9,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.53,
+     0.42,
+     1.0
+    ],
+    [
+     1.6,
+     0.53,
+     0.42,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "grade": "clean",
+   "stack": [
+    {
+     "clip": "m28900.mp4",
+     "from": 1.1,
+     "crop": [
+      640,
+      130,
+      900,
+      800
+     ]
+    },
+    {
+     "clip": "m39973.mp4",
+     "from": 0.8,
+     "crop": [
+      330,
+      60,
+      1150,
+      1020
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m39968.mp4",
+   "from": 1.0,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.45,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m39984.mp4",
+   "from": 4.3,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m39977.mp4",
+   "from": 5.8,
+   "grade": "clean",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     2.4,
+     0.47,
+     0.45,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 83,
+  "gain": 0.35
+ }
+}
