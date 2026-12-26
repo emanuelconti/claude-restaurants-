@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 361,
-  "insights_error": "GET 18171577141490635/insights: (#10) Application does not have permission for this action",
+  "media_count": 365,
+  "insights_error": "GET 18110812079371564/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Stop inventing excuses. 5 honest texts to cancel",
+          "stamp": "2026-12-26T10:02:47+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1486480310306430"
+        },
+        {
+          "title": "You've been catching up with friends wrong.",
+          "stamp": "2026-12-26T08:50:52+0000",
+          "url": "https://www.facebook.com/reel/1508609758001756/"
+        },
+        {
+          "title": "Broke after Christmas? 5 free ways to meet",
+          "stamp": "2026-12-26T07:45:11+0000",
+          "url": "https://www.facebook.com/1429179606036501/posts/1486389400315521"
+        },
+        {
+          "title": "How to spot a friend for life",
+          "stamp": "2026-12-26T06:50:17+0000",
+          "url": "https://www.facebook.com/reel/1761489815605094/"
+        },
         {
           "title": "5 signs your friend had a hard Christmas",
           "stamp": "2026-12-26T05:38:35+0000",
@@ -112,26 +132,6 @@
           "title": "Rate your Christmas tree from 1 to 10.",
           "stamp": "2026-12-24T12:40:10+0000",
           "url": "https://www.facebook.com/reel/1839798297249343/"
-        },
-        {
-          "title": "POV: your song came on in public.",
-          "stamp": "2026-12-24T11:40:38+0000",
-          "url": "https://www.facebook.com/reel/1660570661873451/"
-        },
-        {
-          "title": "Unpopular opinion: burnt cookies taste better.",
-          "stamp": "2026-12-24T10:47:54+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1484414147179713"
-        },
-        {
-          "title": "Unpopular opinion: they came for your dog.",
-          "stamp": "2026-12-24T09:54:51+0000",
-          "url": "https://www.facebook.com/reel/1197741096092877/"
-        },
-        {
-          "title": "Stop cleaning. They came to see you.",
-          "stamp": "2026-12-24T07:48:19+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1484288570525604"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "title": "5 thank-you texts she'll actually keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-26T02:48:22Z",
           "visibility": "public",
-          "views": "1",
+          "views": "3",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/sdH96wzLaC0"
@@ -250,7 +250,7 @@
           "title": "Nobody tells you this about old friends. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-24T05:28:46Z",
           "visibility": "public",
-          "views": "4",
+          "views": "5",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/h9_aQmCp6EU"
@@ -414,9 +414,9 @@
       "availability": "available",
       "posts": [
         {
-          "title": "Copy one. Send it today. \"This made me think of you.\". \"I miss us. Coffee this week?\". \"No need to reply. Just hi.\". \"What did I miss? Tell me.\".",
-          "stamp": "2026-12-25T08:43:38+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DhXYEH_FiF7",
+          "title": "She won't say it. Look for these. 'It was fine.' Full stop. She's online at 3am. She only talks about the food. 'Next year will be better.'.",
+          "stamp": "2026-12-26T10:02:23+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhaF3wbnDBM",
           "public_interactions": {
             "likes": 0,
             "replies": 0,
@@ -640,6 +640,58 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "5 Boxing Day games you already have at home",
+      "stamp": "2026-12-26T18:01:42+08:00",
+      "local_hour": 18,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhaFzKvjkOo/"
+    },
+    {
+      "title": "POV: it's 1am. Your brain wants to talk.",
+      "stamp": "2026-12-26T16:50:12+08:00",
+      "local_hour": 16,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhZ9kwlRVRI/"
+    },
+    {
+      "title": "Stop inventing excuses. 5 honest texts to cancel",
+      "stamp": "2026-12-26T15:44:47+08:00",
+      "local_hour": 15,
+      "format": "FEED",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhZ2IOajwEk/"
+    },
+    {
+      "title": "You've been catching up with friends wrong.",
+      "stamp": "2026-12-26T14:48:48+08:00",
+      "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhZvr0HBt5e/"
+    },
     {
       "title": "Broke after Christmas? 5 free ways to meet",
       "stamp": "2026-12-26T13:38:10+08:00",
@@ -1237,67 +1289,15 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhRxq9PjTQc/"
-    },
-    {
-      "title": "POV: the group chat finally became a dinner.",
-      "stamp": "2026-12-23T11:36:22+08:00",
-      "local_hour": 11,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhRrRT-qmk0/"
-    },
-    {
-      "title": "3 texts for the friend who moved away",
-      "stamp": "2026-12-23T10:43:15+08:00",
-      "local_hour": 10,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhRlO58ICYN/"
-    },
-    {
-      "title": "'I'm fine.' She's not fine.",
-      "stamp": "2026-12-23T08:58:38+08:00",
-      "local_hour": 8,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhRZOnHAWFY/"
-    },
-    {
-      "title": "Which one are you today?",
-      "stamp": "2026-12-22T08:34:19+08:00",
-      "local_hour": 8,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhOxrpKmo6B/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-26",
-  "taken_at": "2026-12-26T05:38:42+00:00",
+  "taken_at": "2026-12-26T10:02:55+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 4,
+      "posts": 2,
       "median_public_interactions": 0.0
     },
     {
@@ -1307,13 +1307,13 @@
     },
     {
       "local_hour": 10,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 11,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 12,
@@ -1327,23 +1327,23 @@
     },
     {
       "local_hour": 14,
+      "posts": 4,
+      "median_public_interactions": 0.0
+    },
+    {
+      "local_hour": 15,
       "posts": 3,
       "median_public_interactions": 0
     },
     {
-      "local_hour": 15,
+      "local_hour": 16,
       "posts": 2,
       "median_public_interactions": 0.0
-    },
-    {
-      "local_hour": 16,
-      "posts": 1,
-      "median_public_interactions": 0
     },
     {
       "local_hour": 17,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 18,

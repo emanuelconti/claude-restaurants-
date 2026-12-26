@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-26 09:07 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-26 10:02 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,23 +8,23 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 20 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 57 posts, 3 in all, median 0, 55 at zero.
+**instagram** (likes, comments, shares): 58 posts, 3 in all, median 0, 56 at zero.
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 1 · When she says she's fine, but she isn't
-- median by kind: Reel 0 (n=27, best 2), carousel 0 (n=30, best 1)
+- median by kind: Reel 0 (n=27, best 2), carousel 0 (n=31, best 1)
 - median by format: 6* 0 (n=5, best 2), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0), 12* 0 (n=3, best 0), 14* 0 (n=4, best 0), 15* 0 (n=3, best 0)
-- median by layout: footage 0 (n=20, best 2), other 0 (n=13, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), list 0 (n=10, best 0), voicepaper* 0 (n=6, best 0)
-- median by hour: 08* 0 (n=5, best 2), 17* 0 (n=4, best 1), 09* 0 (n=6, best 0), 10* 0 (n=6, best 0), 11* 0 (n=4, best 0), 12* 0 (n=4, best 0)
+- median by layout: footage 0 (n=20, best 2), other 0 (n=13, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), list 0 (n=11, best 0), voicepaper* 0 (n=6, best 0)
+- median by hour: 08* 0 (n=5, best 2), 17* 0 (n=5, best 1), 09* 0 (n=6, best 0), 10* 0 (n=6, best 0), 11* 0 (n=4, best 0), 12* 0 (n=4, best 0)
 
 **threads** (likes, comments, shares): 22 posts, 0 in all, median 0, 22 at zero.
 
-**youtube** (views): 39 posts, 66 in all, median 0, 25 at zero.
+**youtube** (views): 39 posts, 67 in all, median 0, 25 at zero.
 - best: 11 · How to write a Christmas card she'll keep
 - best: 10 · 3 questions to ask a friend before the year ends
 - best: 9 · Five texts for the friend who's quiet this December
 - median by kind: carousel 0 (n=23, best 11), Reel 0 (n=16, best 6)
-- median by format: 3* 5 (n=1, best 5), 7* 4 (n=1, best 4), 6* 3 (n=4, best 6), 15* 1.5 (n=2, best 3), 1* 0 (n=1, best 0), 14* 0 (n=3, best 0)
-- median by layout: bold* 4 (n=3, best 5), voicestory3d* 1 (n=1, best 1), other 0 (n=13, best 11), list* 0 (n=7, best 6), voicepaper* 0 (n=6, best 6), footage* 0 (n=9, best 3)
+- median by format: 3* 5 (n=1, best 5), 7* 5 (n=1, best 5), 6* 3 (n=4, best 6), 15* 1.5 (n=2, best 3), 1* 0 (n=1, best 0), 14* 0 (n=3, best 0)
+- median by layout: bold* 5 (n=3, best 5), voicestory3d* 1 (n=1, best 1), other 0 (n=13, best 11), list* 0 (n=7, best 6), voicepaper* 0 (n=6, best 6), footage* 0 (n=9, best 3)
 - median by hour: 15* 5.5 (n=2, best 11), 13* 3 (n=6, best 9), 16* 3 (n=1, best 3), 10* 0.5 (n=6, best 6), 08* 0 (n=5, best 10), 12* 0 (n=4, best 5)
 
 ## sp
