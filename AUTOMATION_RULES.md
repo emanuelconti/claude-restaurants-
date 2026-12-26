@@ -38,11 +38,12 @@ Owner, 22 December 2026: "deve sempre tutto automatico, non mi deve chiedere pi√
 
 | Who (the address your session shows for its user tells which one you are) | Its part, every day | Reels a day |
 |---|---|---|
-| **Claude 96** (scheduled task "GMS A MANETTA" and the chat with the outreach) | Good Message Studio, slots 1 to 8 | 5 |
+| **Claude 96** (scheduled task "A MANETTA", every 4 hours, and the chat with the outreach) | Good Message Studio, slots 1 to 8, **and every hole the other three leave** | 5, and what is missing |
 | **Claude 879** | SocialPerks, slots 1 to 8 (the post for venues of section 6 included) | 6 |
 | **Claude mim** | Sowld, slots 1 to 8 | 6 |
 | **Codex** | Good Message Studio, slots 9 to 16 | 5 |
 
+- **Owner, 26 December, night: "fai tutto tu".** Claude 96 does not wait for anybody: after its own part its scheduled task fills the nearest holes of all three accounts, four Reels a run, with a row for the slots that are not its own. Whoever of the other three is at work keeps its own part as it is written here: `turns` and the open rows show what is left, so nobody makes the same slot twice. Nobody asks the owner to start or paste anything.
 - If the SocialPerks scheduled tasks ("Editor social: tre mercati", "Reel SocialPerks") live in the mim account, the first of the two sessions that reads this swaps the two names here and in `SHARE` of `editor-kit/photo_desk.py`, in one commit.
 - **First command of every run: `python3 social-cloud-backup/editor-kit/photo_desk.py turns`.** It says what each one still owes for today and the next three days, and which slots. Your part comes first, nearest day first. Inside your own slots no claim is needed.
 - **Your part is done when today and the next three days have all their Reels,** one of them "Explained" (section 0). Then go on up to seven days ahead, then help: take the nearest hole of somebody else.
