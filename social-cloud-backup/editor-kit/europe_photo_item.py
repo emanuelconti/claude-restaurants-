@@ -6,10 +6,14 @@
     python3 europe_photo_item.py queue  "what you looked at" spec.json ...   # after looking at every slide
     python3 europe_photo_item.py replace "what you looked at" spec.json ...  # a queued post, not yet out, with a better one
     python3 europe_photo_item.py reel   "what you looked at" spec.json <folder with reel.mp4 and cover.jpg>   # new, or a queued one cut again
+                                                             # it may also take the slot of a queued list: "instead_of": "<title of that list>"
 
 "reel" queues a Reel made with videokit3d/clipreel.py: the post drawn from the same spec is its companion (never posted
 on its own), and the spec adds "voice": a Microsoft voice name, or "recording" when the voices are real people, plus an
 optional "music". Slot 1 to 8. It measures the video, writes reel.json with the AI flag and adds the queue entry.
+Owner, 26 December 2026: Reels like the ones people watched take the slots of the queued lists. The spec names the list
+that leaves ("instead_of", its exact title), so nobody removes the wrong one; a published post is never touched, and a day
+keeps one list (for SocialPerks the one for venues).
 
 spec.json, one post:
     {"brand": "sp", "date": "2026-12-22", "slot": 4, "format": 6, "layout": "native",
@@ -252,14 +256,20 @@ def reel_meta(spec, seconds):
 
 
 def queue_reel(spec, source, qa):
-    """A new Reel, or a queued one cut again: it keeps its place, and one that is already out is never changed."""
+    """A new Reel, a queued one cut again, or one that takes the slot of a queued list ("instead_of"). Never a post already out."""
     import shutil
     import media_checks as M
     comp, me, path = folder(spec), f"{spec['brand']}-{spec['date']}-{spec['slot']}", ROOT / 'queue.json'
     raw = path.read_text(encoding='utf-8')
     items = json.loads(raw)
     at = next((i for i, x in enumerate(items) if x['id'] == me), len(items))
-    assert at == len(items) or items[at].get('kind') == 'reel', f'{me} is a queued carousel'
+    before = items[at] if at < len(items) else {}
+    assert not before or before.get('kind') == 'reel' or before['title'] == spec.get('instead_of'), f'{me} is a queued list: to take its place write "instead_of": "{before.get("title")}"'
+    if before and before.get('kind') != 'reel':
+        day = [x for x in items if x['brand'] == spec['brand'] and x['date'] == spec['date'] and x.get('kind') != 'reel']
+        assert len(day) > 1, f'{me} is the last list of the day: a day keeps one'
+        qa = f"{qa} Takes the slot of the list {before['title']!r} (owner, 26 December 2026: Reels like the ones people watched)."
+        before = {k: v for k, v in before.items() if k != 'publish_order'}
     assert not published(me), f'{me} is already out: a published post is not changed'
     out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
     assert 1 <= spec['slot'] <= 8 and spec.get('voice'), 'a Reel needs a slot from 1 to 8 and "voice"'
@@ -270,7 +280,7 @@ def queue_reel(spec, source, qa):
     info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)
     (out / 'reel.json').write_text(json.dumps(reel_meta(spec, info['seconds']), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     M.check_reel_folder(out, spec['title'])
-    items[at:at + 1] = [{**(items[at] if at < len(items) else {}), **entry(spec, 'Companion of the Reel, never posted on its own. ' + qa),
+    items[at:at + 1] = [{**before, **entry(spec, 'Companion of the Reel, never posted on its own. ' + qa),
                          'kind': 'reel', 'reel_dir': name, 'reel_sha256': {n: hashlib.sha256((out / n).read_bytes()).hexdigest() for n in ('reel.mp4', 'reel.json', 'cover.jpg')},
                          'reel_qa': f"{qa} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB."}]
     path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
@@ -293,7 +303,7 @@ def main(argv):
         me = f"{spec.get('brand')}-{spec.get('date')}-{spec.get('slot')}"
         film, old = bool(spec.get('voice')), next((x for x in items if x['id'] == me), None)
         last = 'reel' if film else 'replace'
-        swap = what in ('check', 'render', last) and old is not None and (old.get('kind') == 'reel') == film
+        swap = what in ('check', 'render', last) and old is not None and ((old.get('kind') == 'reel') == film or film and spec.get('instead_of') == old['title'])
         issues = problems(spec, items, new=not swap) + ([f'{me} is already out'] if swap and published(me) else [])
         if swap and what != last:
             print(f'{me} is queued: this draws over it, finish with "{last}"')

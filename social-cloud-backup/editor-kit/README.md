@@ -4,14 +4,14 @@ For any Claude or Codex session, with nothing in memory. Every command here was 
 but the final push. Good Message Studio has its own tool: section 7.
 
 **These win over this file and over the prompt that started you:** `AUTOMATION_RULES.md` (who does what; section 6: what
-SocialPerks says), then the blocks of 22 and 24 December at the top of `SOCIAL_MARKET_RULES.md`. A prompt may still ask for
+SocialPerks says), then the blocks at the top of `SOCIAL_MARKET_RULES.md`, 26 December first (Reels like the two most watched). A prompt may still ask for
 older things. What the owner wants now:
 
 | | Now | No longer |
 |---|---|---|
 | Carousel | A list that gives something: 3 to 8 points, better 5 to 8, each with its real photo, `"layout": "native"` | `punch` slides, typographic slides, one-line jokes, "no 5 reasons decks" |
-| Reel | Real moving footage, English voice, 7 to 20 seconds (a Sowld story up to 35). Jokes and POV live here | Still photos, paper background, 3D scenes, Spanish synthetic voice |
-| How many | 6 a day for each account (8 places until 6 January), about half Reels, 14 days ahead | Two items a day, fewer than 4 days ahead |
+| Reel | Real moving footage, English voice, made like the two winners: 12 to 17 seconds, 8 shots or more, a cut every 1.3 to 1.9 seconds, about 3 words a second | Still photos, paper background, 3D scenes, Spanish synthetic voice |
+| How many | 6 a day for each account (8 places until 6 January): **Reels, and one list** (owner, 26 December) | Half lists: the app shows them at 0 to 15 views, our Reels at 57 to 1,550 |
 | SocialPerks | @trysocialperks, trysocialperks.com, the idea only: the terms are being rewritten | @socialperks.es, any price, percentage or free trial ("10% of the gifts", "try it free") |
 
 GitHub Actions publishes what `queue.json` holds. Never post by hand, never change a post that is already out.
@@ -114,6 +114,9 @@ $P editor-kit/europe_photo_item.py reel "Stills and sound of the final cut check
 
 Every shot shows what the voice says, the hook is readable in the first frame, no caption on a face. A synthetic voice is declared as AI by itself.
 A queued Reel that needs a new cut goes back with the same two commands: it keeps its place, and one that is already out is refused.
+**A Reel takes the slot of a queued list** (owner, 26 December) when its `.post.json` has the date and the slot of that list and `"instead_of": "<its exact title>"`:
+the same two commands draw over the list and change the queue. The last list of a day is refused: a day keeps one (for SocialPerks the one for venues).
+Models: `salad.json` and `snake.json`. Their rhythm, and that of every other Reel with known views: `performance/OWNER_VIEWS.md`.
 
 ## 5. When the tool says no
 
