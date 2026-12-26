@@ -1,23 +1,55 @@
 {
  "date": "2026-12-28",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 10,
- "format": 2,
- "title": "Stop texting 'we need to talk'.",
+ "format": 15,
+ "title": "5 texts better than 'we need to talk'",
  "hook": "Nobody breathes until you explain.",
- "cards": [
-  "reviewed-dec05-17"
- ],
- "cta_card": "reviewed-dec05-17",
- "cta_title": "Say what it's about. Let her sleep.",
- "body": "It was about the restaurant booking. She had already planned a new life. On the sweatshirt: Everything Will Be Okay. https://goodmessagestudio.com/",
- "ask": "Who does this to you?",
- "close": "Send this to them. No context.",
- "tags": "#GoodMessageStudio #EverythingWillBeOkay #BestFriends #Texting #Singapore",
  "accent": [
-  "need",
-  "talk.",
-  "sleep."
- ]
+  "better"
+ ],
+ "points": [
+  [
+   "'Nothing bad, just call me later'",
+   "Start with the good news: nobody is in trouble.",
+   "She can breathe now."
+  ],
+  [
+   "'Can we talk about Saturday?'",
+   "Name the topic. The mystery is the scary part.",
+   "One topic, one text."
+  ],
+  [
+   "'That hurt. Can we talk?'",
+   "Honest, and still not an attack.",
+   "Then listen too."
+  ],
+  [
+   "'Free at seven? Ten minutes'",
+   "A time and a length make it smaller.",
+   "Keep to the ten minutes."
+  ],
+  [
+   "'We're okay. I just miss you'",
+   "Sometimes that's all you wanted to say.",
+   "So say that."
+  ]
+ ],
+ "cta_title": "Who sends you 'we need to talk'?",
+ "cta_line": "Send them this. Nothing bad.",
+ "body": "Five texts that say what it's about, so nobody waits all day with a knot in the stomach. In the photos: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
+ "ask": "Which one would calm you down?",
+ "close": "Save it for the next hard talk.",
+ "tags": "#GoodMessageStudio #EverythingWillBeOkay #Texting #BestFriends #Singapore",
+ "gives": "Has five texts to copy that open a hard talk without scaring the friend who reads them.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-17#crop=0,0.33,1,0.95",
+  "reviewed-dec05-17#crop=0,0.21,0.94,0.95",
+  "reviewed-dec05-17#crop=0,0.16,0.9,0.92",
+  "reviewed-dec05-17#crop=0.04,0.15,0.98,0.92",
+  "reviewed-dec05-17#crop=0.02,0.2,0.88,0.9",
+  "reviewed-dec05-17#crop=0.02,0.2,0.97,0.95"
+ ],
+ "cta_card": "reviewed-dec05-17"
 }

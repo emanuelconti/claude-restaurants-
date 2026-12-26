@@ -1,23 +1,55 @@
 {
  "date": "2026-12-28",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 14,
- "format": 1,
- "title": "Unpopular opinion: clap when the food arrives.",
- "hook": "Every single time. Even for toast.",
- "cards": [
-  "imperfection-is-natural-0"
- ],
- "cta_card": "imperfection-is-natural-0",
- "cta_title": "Send this to her before lunch.",
- "body": "Some people clap at the end of a show. She claps at a plate of noodles. On the hoodie: Imperfection Is Natural. https://goodmessagestudio.com/",
- "ask": "What does your best friend get excited about?",
- "close": "Send this to her before lunch.",
- "tags": "#GoodMessageStudio #ImperfectionIsNatural #UnpopularOpinion #BestFriends #Singapore",
+ "format": 15,
+ "title": "Leave these 5 things in 2026",
+ "hook": "Your bag for 2027 is already heavy.",
  "accent": [
-  "clap",
-  "toast.",
-  "lunch."
- ]
+  "Leave"
+ ],
+ "points": [
+  [
+   "The jeans that don't fit",
+   "You changed. That's what bodies do.",
+   "Give them to a friend."
+  ],
+  [
+   "Saying sorry for crying",
+   "You never say sorry for laughing.",
+   "Say 'thanks for staying.'"
+  ],
+  [
+   "Comparing your day to her photos",
+   "She posted one good minute of it.",
+   "You had good minutes too."
+  ],
+  [
+   "Keeping the nice cup for guests",
+   "The special day is often a Tuesday.",
+   "Use it tomorrow morning."
+  ],
+  [
+   "That old mistake, every night",
+   "You did your best with what you knew.",
+   "Let it stay here."
+  ]
+ ],
+ "cta_title": "What are you leaving in 2026?",
+ "cta_line": "Ask your best friend too.",
+ "body": "Everyone makes a list of things to start. This is a list of things to put down. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one is the hardest to leave?",
+ "close": "Save it for New Year's Eve.",
+ "tags": "#GoodMessageStudio #ImperfectionIsNatural #NewYear2027 #SelfCare #Singapore",
+ "gives": "Can pick five heavy habits to drop before the new year, each with a small thing to do instead.",
+ "model": "Things I'm taking to 2027 / leaving in 2026, carousel trend of December week 4: https://yoursocial.team/blog/trend-drops-december-week-four (structure only, the page shows no numbers)",
+ "cards": [
+  "imperfection-is-natural-0#crop=0.1,0.04,0.96,0.98",
+  "imperfection-is-natural-0#crop=0.18,0.08,0.94,0.92",
+  "imperfection-is-natural-0#crop=0.12,0.14,0.92,0.96",
+  "imperfection-is-natural-0#crop=0.22,0.06,0.98,0.94",
+  "imperfection-is-natural-0#crop=0.16,0.18,0.9,0.92",
+  "imperfection-is-natural-0#crop=0.06,0.06,0.94,0.96"
+ ],
+ "cta_card": "imperfection-is-natural-0"
 }

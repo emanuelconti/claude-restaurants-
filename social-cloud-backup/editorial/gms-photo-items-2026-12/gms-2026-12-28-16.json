@@ -1,23 +1,55 @@
 {
  "date": "2026-12-28",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 16,
- "format": 5,
- "title": "Early, or ‘sorry, sorry, sorry’? Which are you?",
- "hook": "You can't be both. She checked.",
- "cards": [
-  "everything-will-be-okay-3"
- ],
- "cta_card": "everything-will-be-okay-3",
- "cta_title": "Send this to the other one.",
- "body": "Every friendship has one who books the table and one who runs to it. On the hoodie: Everything Will Be Okay. https://goodmessagestudio.com/",
- "ask": "How late is too late?",
- "close": "Send this to the other one.",
- "tags": "#GoodMessageStudio #EverythingWillBeOkay #BestFriends #AlwaysLate #Singapore",
+ "format": 2,
+ "title": "5 things not to say after her breakup",
+ "hook": "You mean well. Say this instead.",
  "accent": [
-  "sorry,",
-  "both.",
-  "other"
- ]
+  "not"
+ ],
+ "points": [
+  [
+   "'I never liked him'",
+   "They may be back together by Friday.",
+   "Say 'I'm on your side.'"
+  ],
+  [
+   "'Plenty of fish in the sea'",
+   "She doesn't want a fish tonight.",
+   "Say 'I'm coming over.'"
+  ],
+  [
+   "'At least it was short'",
+   "Short can still hurt a lot.",
+   "Say 'that really hurts.'"
+  ],
+  [
+   "'I told you so'",
+   "She knows. She was there.",
+   "Say 'have you eaten today?'"
+  ],
+  [
+   "'Just get over it'",
+   "Nobody heals on a schedule.",
+   "Say 'take your time.'"
+  ]
+ ],
+ "cta_title": "Send this to her other friends.",
+ "cta_line": "Number four is always tempting.",
+ "body": "A friend with a broken heart doesn't need the perfect speech. Five sentences to skip, and what to say. In the photos: the Everything Will Be Okay sweatshirt. https://goodmessagestudio.com/",
+ "ask": "What did a friend say that helped you?",
+ "close": "Save it. One day she'll call.",
+ "tags": "#GoodMessageStudio #EverythingWillBeOkay #Breakup #FriendshipAdvice #Singapore",
+ "gives": "Knows which five sentences hurt after a breakup and has a kinder one to say for each.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "everything-will-be-okay-3#crop=0,0.23,1,0.9",
+  "everything-will-be-okay-3#crop=0.04,0.14,0.92,0.84",
+  "everything-will-be-okay-3#crop=0,0.18,0.92,0.88",
+  "everything-will-be-okay-3#crop=0.04,0.06,1,0.86",
+  "everything-will-be-okay-3#crop=0.02,0.16,0.9,0.86",
+  "everything-will-be-okay-3#crop=0,0.1,0.94,0.9"
+ ],
+ "cta_card": "everything-will-be-okay-3"
 }

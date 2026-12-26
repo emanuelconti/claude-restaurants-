@@ -1,23 +1,55 @@
 {
  "date": "2026-12-28",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 12,
- "format": 3,
- "title": "Green flag: silence with her feels easy.",
- "hook": "No advice. No phones. Just there.",
- "cards": [
-  "reviewed-dec05-5"
- ],
- "cta_card": "reviewed-dec05-5",
- "cta_title": "Send this. Then say nothing.",
- "body": "You sit, you look at the sea, nobody fills the gap. That's a rare friend. On the hoodie: You Are Not Alone. https://goodmessagestudio.com/",
- "ask": "Who can you be quiet with?",
- "close": "Send this. Then say nothing.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #GreenFlag #BestFriends #Singapore",
+ "format": 16,
+ "title": "New city, no friends? Start with 5 steps",
+ "hook": "Everybody there was new once.",
  "accent": [
-  "green",
-  "flag:",
-  "nothing."
- ]
+  "friends?"
+ ],
+ "points": [
+  [
+   "Join one weekly class",
+   "Pottery, running, Korean. You see the same people again.",
+   "Faces become friends."
+  ],
+  [
+   "Learn one name each time",
+   "Write it in your phone before you go home.",
+   "Use it next week."
+  ],
+  [
+   "Invite first, and keep it small",
+   "'I'm getting a coffee after. Want to come?'",
+   "Small is easy to accept."
+  ],
+  [
+   "Go three times before you quit",
+   "The first time is awkward for almost everyone.",
+   "Give it a real chance."
+  ],
+  [
+   "Text an old friend tonight",
+   "New friends take time. She already knows you.",
+   "You don't start from zero."
+  ]
+ ],
+ "cta_title": "Know someone who just moved?",
+ "cta_line": "Send her this. Then call her.",
+ "body": "Close friends take about 200 hours together, says a University of Kansas study (Jeffrey Hall, 2018). Hour one can be this week. In the photos: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which city were you new in?",
+ "close": "Save it for your first week.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #NewInTown #MakingFriends #Singapore",
+ "gives": "Can start making friends in a new city with five small steps, beginning this week.",
+ "model": "Texts that bring a friend back / 200 hours to make a friend: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-5#crop=0.14,0.16,0.96,0.98",
+  "reviewed-dec05-5#crop=0.2,0.18,0.94,0.92",
+  "reviewed-dec05-5#crop=0.24,0.2,1,0.96",
+  "reviewed-dec05-5#crop=0.1,0.18,0.92,1",
+  "reviewed-dec05-5#crop=0.28,0.2,0.98,0.9",
+  "reviewed-dec05-5#crop=0.18,0.14,1,0.96"
+ ],
+ "cta_card": "reviewed-dec05-5"
 }
