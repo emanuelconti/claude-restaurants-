@@ -18,11 +18,12 @@ spec.json:
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
    "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
-   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|clean|bright" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
+   "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|clean|bright|grey" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
 it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
 "|" in a text or a caption starts a new line where the writer wants it,
+"loudspeaker": true (for one line or for the whole Reel) makes the voice an announcement on a plane,
 "voice", "rate" and "style" (white, accent, bare) may differ for each line, so two people can talk to each other, and shots or texts may start on it with "at": "say:2" (or "say:2+0.4"). "sound" is a real recording: reel.json
 "voiced": true with "voice_source": "recording" when it holds a real voice. Clips live in the folder $CLIPS.
 """
@@ -50,8 +51,9 @@ W, H, FPS, SR = 1080, 1920, 30, 44100
 Image.MAX_IMAGE_PIXELS = None  # NASA panoramas go past Pillow's default ceiling
 CLIPS = Path(os.environ.get('CLIPS', '.'))
 # Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room, "clean" only a
-# little contrast for clips that are warm already (faces keep their colour), "bright" lifts footage filmed in the dark.
-GRADES = {'bright': "curves=all='0/0 0.18/0.27 0.45/0.63 0.75/0.88 1/1',eq=saturation=1.25",
+# little contrast for clips that are warm already (faces keep their colour), "bright" lifts footage filmed in the dark, "grey"
+# takes the pink cast of the cameras on the Moon away. Two can be joined: "bright+grey".
+GRADES = {'bright': "curves=all='0/0 0.18/0.27 0.45/0.63 0.75/0.88 1/1',eq=saturation=1.25", 'grey': 'eq=saturation=0.2',
           'clean': "curves=all='0/0 0.22/0.17 0.5/0.53 0.78/0.84 1/1',eq=saturation=1.12",
           'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
 LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
@@ -60,6 +62,11 @@ LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
 def find(name):
     """A file as it is named, or in this repository (editorial/sources/...), or in $CLIPS."""
     return next((p for p in (Path(name), HERE.parent / name) if p.exists()), CLIPS / name)
+
+
+def graded(shot):
+    """The filters of the shot's "grade", ready to follow another filter."""
+    return ''.join(',' + GRADES[g] for g in (shot.get('grade') or '').split('+') if g)
 
 
 def boxes(text, brand, style, size, y):
@@ -116,7 +123,7 @@ def read_clip(shot, frames):
         time = f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1' if speed < 0.7 else f'fps={FPS}'  # slow motion without steps
         chains.append(f'[{k}:v]{hidden(v)}crop={cw}:{ch}:{cx}:{cy},setpts=(PTS-STARTPTS)/{speed},{time},scale={W}:{h}:flags=lanczos{soft},tpad=stop=-1:stop_mode=clone[o{k}]')
         labels.append(f'[o{k}]')
-    join = ''.join(labels) + (f'vstack=inputs={len(parts)}' if len(parts) > 1 else 'null') + (',' + GRADES[shot['grade']] if shot.get('grade') else '') + '[v]'
+    join = ''.join(labels) + (f'vstack=inputs={len(parts)}' if len(parts) > 1 else 'null') + graded(shot) + '[v]'
     raw = subprocess.run(['ffmpeg', '-v', 'error', *inputs, '-an',
                           '-filter_complex', ';'.join(chains + [join]), '-map', '[v]', '-frames:v', str(frames),
                           '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], check=True, capture_output=True).stdout
@@ -164,7 +171,7 @@ def clip_frames(shot, n):
     v = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', str(find(shot['clip']))],
                        check=True, capture_output=True, text=True).stdout.strip().split(',')
     w, h = int(v[0]), int(v[1])
-    grade = ',' + GRADES[shot['grade']] if shot.get('grade') else ''
+    grade = graded(shot)
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(shot['from']), '-i', str(find(shot['clip'])), '-an', '-vf',
                           f"{hidden(shot)}setpts=(PTS-STARTPTS)/{shot.get('speed', 1)},fps={FPS}{grade}", '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                          stdout=subprocess.PIPE)
@@ -338,6 +345,16 @@ def audio_of(clip, a, b, gain, fade=0.04):
     return x
 
 
+def announced(x, rate):
+    """A voice from the loudspeakers of a plane or a station: only its middle, pressed, with a short echo of the room."""
+    f = np.maximum(np.fft.rfftfreq(len(x), 1 / rate), 1)
+    y = np.fft.irfft(np.fft.rfft(x) / (1 + (420 / f) ** 6) / (1 + (f / 3100) ** 8), len(x))
+    y = np.tanh(3 * y / max(1e-6, np.abs(y).max()))
+    d = min(len(y) - 1, int(0.055 * rate))
+    y[d:] += 0.2 * y[:-d].copy()
+    return (y / max(1e-6, np.abs(y).max()) * np.abs(x).max()).astype(np.float32)
+
+
 def spoken_and_written(spec):
     """Every word a Reel says or shows."""
     hook = spec.get('hook') or {}
@@ -362,6 +379,8 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             cut = max(0, nz[0] - 500)
             a = a[cut:nz[-1] + 1000]
             words = [(max(0.0, w - cut / VSR), x) for w, x in words]
+            if s.get('loudspeaker', spec.get('loudspeaker')):
+                a = announced(a, VSR)
             at = s.get('at', t)
             starts.append(at)
             voice.append((at, a))

@@ -53,6 +53,10 @@ class ClipReel(unittest.TestCase):
             frame = C.path_frame(levels, img.size, dict(path=path), t)
             self.assertEqual((frame.size, frame.getpixel((0, 0)), frame.getpixel((C.W - 1, C.H - 1))), ((C.W, C.H), (180, 90, 40), (180, 90, 40)))
 
+    def test_two_grades_can_be_joined(self):
+        self.assertEqual(C.graded({'grade': 'bright+grey'}), f",{C.GRADES['bright']},{C.GRADES['grey']}")
+        self.assertEqual((C.graded({}), C.graded({'grade': None})), ('', ''))
+
     @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is needed')
     def test_two_clips_one_above_the_other(self):
         with tempfile.TemporaryDirectory() as t:

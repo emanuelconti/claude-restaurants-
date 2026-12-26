@@ -13,7 +13,7 @@ there's a photo." had 0 likes and 130 views. Every run that ranks posts reads th
 | 130 | Reel, real footage | Nobody eats until there's a photo. (24 Dec, 1) |
 | 120 | Reel, real footage | POV: you booked dinner at 7 in Barcelona. (23 Dec, 5) |
 | 117 | Reel, real footage | Nobody in Spain orders "the last drink". (23 Dec, 6) |
-| 112 | Reel, real footage | The question that ruins every Christmas lunch. (25 Dec, 1) |
+| 112 | Reel, real footage | There's no English word for this. (22 Dec, 7; the cover, a man laughing in a Santa hat, compared with the file) |
 | 15 | carousel | POV: tu amiga dice «yo no tengo hambre» |
 | 12 | carousel | No nos ha tocado el Gordo. |
 | 7 | carousel | 3 signs you found a real Barcelona bar |
@@ -23,7 +23,7 @@ there's a photo." had 0 likes and 130 views. Every run that ranks posts reads th
 | Views | Kind | Post (date, slot) |
 |---|---|---|
 | **1,550** | Reel, NASA footage | This snake was built to look for alien life. (23 Dec, 2) |
-| 171 | Reel | top right of the screenshot, title cut off (probably "This robot touched an asteroid. It almost sank.", 24 Dec, 1) |
+| 171 | Reel, NASA footage | This robot touched an asteroid. It almost sank. (24 Dec, 1; recognised by its picture) |
 | 156 | Reel, NASA footage | This is not CGI. (22 Dec, 7) |
 | 126 | Reel, NASA footage | The first humanoid robot in space skipped leg day. (23 Dec, 1) |
 | 111 | Reel, NASA footage | Today, this robot breaks a record on Mars. (23 Dec, 6) |
@@ -43,3 +43,24 @@ there's a photo." had 0 likes and 130 views. Every run that ranks posts reads th
 - The winners share one shape: a hook that is a line people say or a fact that sounds impossible, real footage of real
   people or real robots, 12-18 seconds, voice and big boxed captions, an ending that asks to send it to someone.
 - The losers share one shape too: lists of five, quizzes ("Pick one", "Elige"), jokes on still photos, Spanish-language lists.
+
+### The rhythm of the winners (measured on their specs)
+| Views | Reel | Seconds | Shots | Seconds a shot | Still photos | Words a second |
+|---|---|---|---|---|---|---|
+| **1,550** | This snake was built to look for alien life. | 16.7 | 9 | 1.9 | 0 | 2.8 |
+| **977** | "I only had a salad." Every group has one. | 14.3 | 11 | 1.3 | 0 | 3.1 |
+| 171 | This robot touched an asteroid. It almost sank. | 15.3 | 6 | 2.6 | 1 | 2.75 |
+| 156 | This is not CGI. | 17.0 | 7 | 2.4 | 0 | real sound |
+| 130 | Nobody eats until there's a photo. | 12.1 | 6 | 2.0 | 0 | 2.3 |
+| 126 | The first humanoid robot in space skipped leg day. | 20.5 | 10 | 2.1 | 4 | 2.7 |
+| 120 | POV: you booked dinner at 7 in Barcelona. | 12.1 | 7 | 1.7 | 0 | 2.4 |
+| 117 | How to spot a friend for life | 18.1 | 5 | 3.6 | 0 | 2.5 |
+| 117 | Nobody in Spain orders "the last drink". | 14.7 | 8 | 1.8 | 0 | 2.6 |
+| 112 | There's no English word for this. | 12.1 | 6 | 2.0 | 0 | 2.7 |
+| 111 | Today, this robot breaks a record on Mars. | 18.9 | 7 | 2.7 | 0 | 2.65 |
+| 57 | POV: you call her after the family Christmas. | 15.1 | 6 | 2.5 | 0 | 2.3 |
+
+- The two winners are the two fastest in words and among the fastest in cuts; no still photo; the thing itself fills the first frame and already
+  moves; each line is a new small turn; the end sends it to somebody ("Send this to your salad friend.") or asks something you want to answer ("Would you follow it down there?").
+- Medians: Reel 120 (SocialPerks), 156 (Sowld); list 2, 0 and 3 (SocialPerks, Sowld, Good Message Studio). One ordinary Reel is watched more than all the lists in the pictures together.
+- Two winners in a dozen are a direction, not a proof.
