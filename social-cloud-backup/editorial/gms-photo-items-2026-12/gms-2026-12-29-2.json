@@ -1,56 +1,25 @@
 {
  "date": "2026-12-29",
- "layout": "list",
+ "layout": "film",
  "slot": 2,
- "format": 15,
- "title": "Friend gone quiet? 5 texts with zero pressure",
- "hook": "She doesn't owe you an answer.",
- "accent": [
-  "zero",
-  "pressure"
+ "format": 6,
+ "points": [],
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Mixkit clips 42718, 42759, 42765, 42771, 42774, 42776, 42777, 42779, 42780: they have the 1080p file of the Mixkit Stock Video Free License (tried on 26 December 2026)"
  ],
- "points": [
-  [
-   "'Thinking of you. No reply needed'",
-   "She can read it and owe you nothing.",
-   "That's the whole text."
-  ],
-  [
-   "'This dog has your face'",
-   "A silly photo asks for nothing serious.",
-   "A laugh is a start."
-  ],
-  [
-   "'At the shop. Need anything?'",
-   "Small help is easier to say yes to.",
-   "Milk counts."
-  ],
-  [
-   "'Walk on Sunday? No talking required'",
-   "Company first. The words can come later.",
-   "Bring her a coffee."
-  ],
-  [
-   "'Bad week or just busy?'",
-   "Two choices are easier than 'how are you?'",
-   "Then just listen."
-  ]
- ],
- "cta_title": "Who went quiet this month?",
- "cta_line": "Pick one text. Send it now.",
- "body": "Quiet can mean tired, busy or sad. You don't have to guess. Five small texts to copy. In the photos: the Be Kind hoodie. https://goodmessagestudio.com/",
- "ask": "Which one would you answer first?",
- "close": "Save it for the friend on your mind.",
- "tags": "#GoodMessageStudio #BeKind #CheckOnYourFriends #BestFriends #Singapore",
- "gives": "Has five texts to copy for a friend who went quiet, each easy to answer in one word or leave for later.",
- "model": "If your friend has been quiet lately (Be Kind hoodie in view): 225 views on our Instagram, read 24 December 2026",
+ "title": "“We should do this more often.” Nobody ever does.",
+ "hook": "You said that last year, too.",
+ "cta_title": "Send this to the group. With a date.",
+ "body": "Everybody says it at the door. Nobody opens a calendar. Pick one evening in January now, before you all go home. On our hoodie: Everything Will Be Okay. https://goodmessagestudio.com/",
+ "ask": "Which day works for your group?",
+ "close": "Send this to the group. With a date.",
+ "tags": "#GoodMessageStudio #GroupChat #BestFriends #Singapore #Australia",
  "cards": [
-  "bekind-white#crop=0,0.14,1,1",
-  "bekind-white#crop=0,0.1,0.96,0.96",
-  "bekind-white#crop=0.04,0.12,1,0.98",
-  "bekind-white#crop=0.02,0.08,0.98,0.94",
-  "bekind-white#crop=0,0.12,0.94,0.97",
-  "bekind-white#crop=0.03,0.1,0.97,0.96"
+  "everything-will-be-okay-2"
  ],
- "cta_card": "bekind-white"
+ "cta_card": "everything-will-be-okay-2",
+ "model": "SocialPerks Reel “I only had a salad.” Every group has one. (23 December 2026, 977 views, the best of the account: performance/VIEWS.md)",
+ "gives": "she picks a real date and sends it to her friends instead of saying we should do this more often",
+ "instead_of": "Friend gone quiet? 5 texts with zero pressure"
 }

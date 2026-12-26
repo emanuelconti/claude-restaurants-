@@ -1,5 +1,11 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-26 20:50 UTC (Claude 96, GMS A MANETTA)
+
+OTTIMIZZAZIONE GMS 2026-12-26 20: best (views/likes) = "If your friend has been quiet lately" (225 views), then "How to spot a friend for life" (about 117), owner's screenshots of 26 December; across the accounts "“I only had a salad.” Every group has one." (977) / worst = lists, 0 to 5 views / winner repeated = the 977 one, twice: 29 December slot 2 "“We should do this more often.” Nobody ever does.", 30 December slot 2 "“I'm not a dog person.” Every group has one." / test = two Explained Reels on what people think of us: 30 December slot 4 "Do people like you more than you think?", 31 December slot 3 "Is it weird to compliment a stranger?" / change = the first replica ends with something to do (a date in the group), not only a laugh; the second is told by the friend who pays for it ("You get toast.").
+
+To read in the next screenshots, 48 hours after they are out: laugh with a task against laugh alone, and Explained against the account's best Reels.
+
 ## OTTIMIZZAZIONE GMS 26 December 2026, 19:20 UTC (Claude 96)
 
 Second Reel of format 18: "How long should a hug last?" (29 December slot 4, in place of the list "No plans for New Year's Eve? 5 cosy ideas"). What changes against the first one: something to do at once. From second 21 the viewer counts to five with five real hugs, as in the tricks of @curiosita.lab to try on the spot. If it is watched longer than "Is it weird to text an old friend?", the next ones end with something to do. No numbers to judge yet.

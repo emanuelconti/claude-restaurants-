@@ -30615,22 +30615,24 @@
     "brand": "gms",
     "date": "2026-12-29",
     "slot": 2,
-    "title": "Friend gone quiet? 5 texts with zero pressure",
+    "title": "“We should do this more often.” Nobody ever does.",
     "folder": "queue/gms/2026-12-29/carousel-2",
     "sha256": {
-      "carousel.json": "836759835f6d272606ae6b523cb4ba04a243f4878df2ca6fd4d8b97dc7ba6207",
-      "slide-01.jpg": "1173445f0f46c3f2652960c1761aa4eb93eb87d68c4e4a583dab9fb50762ef11",
-      "slide-02.jpg": "cee0aa8a7b48d6dc8a38342b3ac2ec3d07c23a58250def9a1dc46fe73850e24b",
-      "slide-03.jpg": "5ef77d4777398c2fb5d795cb2101fe38958ab0019a2b17cefccfb4d5d14c1517",
-      "slide-04.jpg": "b32bfefb598eb97f9183a59c3210d92a00531c6a74cec9f937871af20e1748f1",
-      "slide-05.jpg": "b699f1ee62a48b245f0d83c0c1384750473e2f5fb67c1f110f7bf6e0e63ceb13",
-      "slide-06.jpg": "9b7966e7e419f46c1ba0ad3b307f88ba9095dcdced32d6e5a41af7354d6fc2e2",
-      "slide-07.jpg": "01119feadb5ce4395cf3cc3b74e26bacf65c02a6aa9e21310d5d71e202bc24e7",
-      "tiktok.mp4": "f9c744fc6cd59b34ff5391ec67b13c7d92e6e70c16ae30550cb001358d93fa53"
+      "carousel.json": "b622f07c60eaa255bc1e7e20aa96a96e12607e8699f2dd3e289dd65cad579d84",
+      "slide-01.jpg": "e14a335e68df70f86b74388b3b2918e41d153f02f7ec41572803991a790c2c39",
+      "slide-02.jpg": "583803ab2999fdd6405e83d63f91cd468bd34196004d0a9e9d9716353c988ef9"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-29-2.json; cards bekind-white. Every slide and six frames of the short film looked at on 24 December 2026: whole message readable, few words, no text on the print. Redrawn 2026-12-26 08:10 UTC, cards bekind-white#crop=0,0.14,1,1, bekind-white#crop=0,0.1,0.96,0.96, bekind-white#crop=0.04,0.12,1,0.98, bekind-white#crop=0.02,0.08,0.98,0.94, bekind-white#crop=0,0.12,0.94,0.97, bekind-white#crop=0.03,0.1,0.97,0.96, bekind-white: one-line photo post replaced by a list of five texts to copy; looked at all seven slides and seven frames of the video, print readable on every slide, video and audio decoded without errors (not listened to).",
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at on the sheets (three pictures each), then cover and stills of the final cut and one picture a second of the cut before it (only the first shot changed): words clear of faces, no brand, no name; audio level measured, nobody listened by ear",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 2
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "2d8d84bd3e36b723ae0bd59fca6d2e0519f90bca594a620421e60085829f227a",
+      "reel.json": "e733087df5d99566df18d4bdb18f41477bc2a92dd0d8aa26d936aa135c938eeb",
+      "reel.mp4": "4c7531aae007a2b17771f579389327a89ff91862283b3e9d17937d5c1aaac4f5"
+    },
+    "reel_qa": "Every shot looked at on the sheets (three pictures each), then cover and stills of the final cut and one picture a second of the cut before it (only the first shot changed): words clear of faces, no brand, no name; audio level measured, nobody listened by ear 17.0 s 1080x1920 30 fps, mean -18.1 dB, peak -4.1 dB."
   },
   {
     "id": "gms-2026-12-29-3",
@@ -31977,5 +31979,77 @@
       "reel.mp4": "a6cac75cfa3d04087ef0a18d6b4aab289b9eb3ee528ed12c524b6c316f966907"
     },
     "reel_qa": "Looked at the cover, twelve stills and every shot: she is really asleep on the last line, the clock says 7:00 as the voice does 16.4 s 1080x1920 30 fps, mean -18.3 dB, peak -4.3 dB."
+  },
+  {
+    "id": "gms-2026-12-30-2",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 2,
+    "title": "“I'm not a dog person.” Every group has one.",
+    "folder": "queue/gms/2026-12-30/carousel-2",
+    "sha256": {
+      "carousel.json": "457817c91080737b0617215900453e14244782fb8fc79eaf96b903e6a5b190db",
+      "slide-01.jpg": "e51b97361ae9fe81d37c2f2a93d73ee64a7039bedc8558293903224eb9c0bf4e",
+      "slide-02.jpg": "0b22d692ed677bc20367acec4b02d1a57d14cb65422ba6fa64ae87fe442a1998"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "b98bb59ed6330d17f9c69209275f34145896da991d09797e3db869178c498e75",
+      "reel.json": "b2a6c3f16bff1b985a57fb9a3a5dcbac90ac29631c2f551b150a9be292487d3e",
+      "reel.mp4": "f2fb08687ae03100a5cae9dd0f98d59d7ffecd4bcd610a889bb24e531a7b15e6"
+    },
+    "reel_qa": "Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear 16.6 s 1080x1920 30 fps, mean -18.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-30-4",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 4,
+    "title": "Do people like you more than you think?",
+    "folder": "queue/gms/2026-12-30/carousel-4",
+    "sha256": {
+      "carousel.json": "e0105a28406c439fce71703954d57bceb4ed4615fc484d791e4f5788e8c302f0",
+      "slide-01.jpg": "ad3474ca6eeb1fe50f424fc24b947f0a5a7e241a3748981747d2c7bde020ad95",
+      "slide-02.jpg": "49375f1485ef2cea059d98ce4a0af8ea6f7d945e5431d618dda9859e20fd1116"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear. Study read in full",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "b0ccc986001c425d808e8f0d6fa862c84eb057dd66ee2725e7b1e93166ae858f",
+      "reel.json": "39fb4e16878d5ac3f28737905b23fee545eda06f12cf8f3bc75e72a2d27328de",
+      "reel.mp4": "ade576b4c660cdaad2905c9aed1f0b297ac5ddbe578ea5e352885a0cc403aa35"
+    },
+    "reel_qa": "Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear. Study read in full 31.6 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
+  },
+  {
+    "id": "gms-2026-12-31-3",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 3,
+    "title": "Is it weird to compliment a stranger?",
+    "folder": "queue/gms/2026-12-31/carousel-3",
+    "sha256": {
+      "carousel.json": "28f0cb92681e28e7ece90508e79bcda8dc16bb2d0c0590e8082d768578f6c993",
+      "slide-01.jpg": "dca0b2d3b6eefe2db59774eca88aecd07e56a85d307587b158a3fa10aac5cef5",
+      "slide-02.jpg": "0e828f1fca7b70ba9dd30a117a6514e1f24f916f054641c56a2db7e06cd36c1f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear. Study read in full",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "2d923eed4344490d53e594aab12a0d732cbed504cf36d68c0131b77122e291b1",
+      "reel.json": "314464ff2e4f1173799e1defdde9e2d265a4a7a0a53bf19d3349ed9327dd402f",
+      "reel.mp4": "50f394f9305f7bec307f3ca7301787321a6c646d750ee29d28da31f8cfcf9c51"
+    },
+    "reel_qa": "Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear. Study read in full 28.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
   }
 ]
