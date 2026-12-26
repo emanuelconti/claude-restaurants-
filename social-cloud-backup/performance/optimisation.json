@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T01:53:32+00:00",
+ "written": "2026-12-26T02:48:46+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -359,10 +359,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 34,
+    "posts": 35,
     "total": 62,
-    "median": 0.0,
-    "at_zero": 21,
+    "median": 0,
+    "at_zero": 22,
     "best": [
      {
       "title": "How to write a Christmas card she'll keep",
@@ -392,8 +392,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -436,8 +436,8 @@
      },
      {
       "name": "14",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -479,13 +479,6 @@
       "few_posts": true
      },
      {
-      "name": "list",
-      "posts": 4,
-      "median": 1.5,
-      "best": 6,
-      "few_posts": true
-     },
-     {
       "name": "voicestory3d",
       "posts": 1,
       "median": 1,
@@ -498,6 +491,13 @@
       "median": 0,
       "best": 11,
       "few_posts": false
+     },
+     {
+      "name": "list",
+      "posts": 5,
+      "median": 0,
+      "best": 6,
+      "few_posts": true
      },
      {
       "name": "voicepaper",
@@ -559,8 +559,8 @@
      },
      {
       "name": "09",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 3,
       "few_posts": true
      },
