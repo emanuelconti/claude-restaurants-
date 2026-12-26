@@ -4,6 +4,14 @@ Instagram does not let our tools read views for SocialPerks and Sowld (likes and
 from the owner's screenshots of the three profile grids. **Views are the score, not likes**: "Nobody eats until
 there's a photo." had 0 likes and 130 views. Every run that ranks posts reads this file first; a newer block wins.
 
+## 26 December 2026, about 23:00 (Madrid), Sowld, told by the owner
+| Views | Kind | Post (date, slot) |
+|---|---|---|
+| **almost 30,000** | Reel, real footage of a drop tower | This hole was built to switch off gravity. (26 Dec, 5; 26 likes and 2 comments read by our tools the same evening) |
+
+- It is the best video of the three accounts by far, in less than a day. Skeleton: `editorial/real-footage/gravity.json` (18.1 s, 9 shots, 7 sentences, voice +10%). What it has in common with the plane (7 likes) and the snake (1,550 views): "This <thing> was built to <what nobody expects>.", the thing already doing it in the first frame, no people smiling, no generic shot.
+- The number was told by the owner in a message, not read on a screenshot: the next screenshot corrects it if needed. Sowld followers that day: 13, then 16.
+
 ## 26 December 2026, 11:10-11:11 (Madrid), screenshots of the three grids
 
 ### SocialPerks (@socialperks.es)
