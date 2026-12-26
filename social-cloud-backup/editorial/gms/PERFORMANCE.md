@@ -1,5 +1,13 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-26 00:15 UTC (GMS A MANETTA)
+
+OTTIMIZZAZIONE GMS 2026-12-26 00: best (views/likes) = Instagram baseline read by hand on 24 December: "If your friend has been quiet lately" with the Be Kind hoodie in view (225 views); most liked in OPTIMISATION.md (26 December 00:02 UTC) "'I'm fine.' She's not fine." (2); YouTube "How to write a Christmas card she'll keep" (11 views) / worst = 20 of the 33 YouTube Shorts counted at 0 views, 46 of 48 Instagram posts at 0 likes, Threads 0 on all 20 posts / median = 13 views on Instagram (baseline), 0 likes on Instagram, 0 views on YouTube / winner repeated = see REPLICA / test = "5 questions for your 2026 recap with her" (28-4) / change = nothing added, because 26 and 27 December are full: four old one-line photo posts of 28 December became lists of five, same slots. Instagram views are still missing from `gms.json` (insights refused: no permission), so nothing newer is claimed. No format is dropped: the median is 0, so none can be under it.
+
+REPLICA: "Texts that bring a friend back" -> "Yes, no or maybe? 5 texts to answer invites" (28-2) and "Don't delete these 5 photos of you two" (28-6); "If your friend has been quiet lately" -> "5 mistakes that slowly end a good friendship" (28-8).
+
+TEST: 28-4 joins the year-end recap, first in the New Engen trend list updated on 4 December (https://newengen.com/insights/instagram-trends/; seen in a search summary, page not opened), but as questions for two friends instead of numbers. After 24 hours compare it with the other question list, 25-2 "5 dinner questions better than 'how's work?'": a hint, not a result.
+
 ## OTTIMIZZAZIONE GMS 2026-12-25 16:15 UTC (GMS A MANETTA)
 
 OTTIMIZZAZIONE GMS 2026-12-25 16: best (views/likes) = Instagram baseline read by hand on 24 December: "If your friend has been quiet lately" with the Be Kind hoodie in view (225 views); most liked in OPTIMISATION.md (25 December 16:00 UTC) "'I'm fine.' She's not fine." (2); YouTube "How to write a Christmas card she'll keep" (11 views) / worst = 20 of the 33 YouTube Shorts counted at 0 views, Threads 0 on all 20 posts / median = 13 views on Instagram (baseline), 0 likes on Instagram, 0 views on YouTube / winner repeated = see REPLICA / test = "5 red flags that are actually green flags" (27-12) / change = nothing added, because 26 to 28 December are full: the last four old one-line photo posts of 27 December became lists of five, same slots, same hoodies. Instagram views are still missing from `gms.json` (insights refused: no permission), so nothing newer is claimed. No format is dropped: the median is 0, so none can be under it.

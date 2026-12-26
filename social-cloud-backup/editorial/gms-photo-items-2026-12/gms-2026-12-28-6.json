@@ -1,23 +1,55 @@
 {
  "date": "2026-12-28",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 6,
- "format": 8,
- "title": "You've been deleting your best photos.",
- "hook": "The ones where you're laughing too hard.",
- "cards": [
-  "reviewed-dec05-8"
- ],
- "cta_card": "reviewed-dec05-8",
- "cta_title": "Send her the worst one you kept.",
- "body": "Blurry, eyes closed, mouth open. Those are the ones you'll look for in ten years. On the hoodie: Imperfection Is Natural. https://goodmessagestudio.com/",
- "ask": "Which photo did she beg you to delete?",
- "close": "Send her the worst one you kept.",
- "tags": "#GoodMessageStudio #ImperfectionIsNatural #BestFriends #CameraRoll #Singapore",
+ "format": 15,
+ "title": "Don't delete these 5 photos of you two",
+ "hook": "You'll look for them in ten years.",
  "accent": [
-  "best",
-  "laughing",
-  "worst"
- ]
+  "delete"
+ ],
+ "points": [
+  [
+   "The one with eyes closed",
+   "She was laughing. That's why.",
+   "Keep it."
+  ],
+  [
+   "The blurry one",
+   "Nobody stood still that night.",
+   "A good night looks like that."
+  ],
+  [
+   "The one with bad hair",
+   "In ten years you'll love that hair.",
+   "Really."
+  ],
+  [
+   "The boring one",
+   "The sofa, the bus, her kitchen.",
+   "That was your real life."
+  ],
+  [
+   "The one she hates",
+   "Keep it. Never post it.",
+   "Send it on her birthday."
+  ]
+ ],
+ "cta_title": "Send her the worst one now.",
+ "cta_line": "Only to her. Not the group.",
+ "body": "Clean your camera roll, but keep these five. In the photos: the Imperfection Is Natural hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one is on your phone right now?",
+ "close": "Save it before you clean your phone.",
+ "tags": "#GoodMessageStudio #ImperfectionIsNatural #CameraRoll #Singapore #Australia",
+ "gives": "Knows which five kinds of photos to keep when cleaning the phone, and one to send today.",
+ "model": "Texts that bring a friend back: 135 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec05-8#crop=0.1,0.2,0.9,1",
+  "reviewed-dec05-8#crop=0.14,0.22,0.9,0.98",
+  "reviewed-dec05-8#crop=0.18,0.26,0.9,0.98",
+  "reviewed-dec05-8#crop=0.06,0.16,0.88,0.98",
+  "reviewed-dec05-8#crop=0.16,0.18,0.94,0.96",
+  "reviewed-dec05-8#crop=0.12,0.24,0.86,0.98"
+ ],
+ "cta_card": "reviewed-dec05-8"
 }

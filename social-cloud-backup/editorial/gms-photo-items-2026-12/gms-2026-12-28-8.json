@@ -1,23 +1,55 @@
 {
  "date": "2026-12-28",
- "layout": "film",
- "points": [],
+ "layout": "list",
  "slot": 8,
- "format": 7,
- "title": "Nobody tells you a friend can be your soulmate.",
- "hook": "Some love stories are two best friends.",
- "cards": [
-  "reviewed-dec20-1"
- ],
- "cta_card": "reviewed-dec20-1",
- "cta_title": "Send this. She already knows.",
- "body": "No flowers, no anniversary. The same jokes for years. On the hoodie: You Are Not Alone. https://goodmessagestudio.com/",
- "ask": "How long have you known yours?",
- "close": "Send this. She already knows.",
- "tags": "#GoodMessageStudio #YouAreNotAlone #BestFriends #Soulmates #Singapore",
+ "format": 17,
+ "title": "5 mistakes that slowly end a good friendship",
+ "hook": "No fight. Just silence. Here's the fix.",
  "accent": [
-  "friend",
-  "soulmate.",
-  "knows."
- ]
+  "slowly"
+ ],
+ "points": [
+  [
+   "Waiting for her to text first",
+   "She may be waiting for you.",
+   "Text her today."
+  ],
+  [
+   "Saying 'we should meet soon'",
+   "Soon is not a day.",
+   "Say 'Saturday at eleven?'"
+  ],
+  [
+   "Calling only with bad news",
+   "She needs your good days too.",
+   "Share one small win."
+  ],
+  [
+   "Hiding that she hurt you",
+   "She can't fix what she can't see.",
+   "Tell her, gently."
+  ],
+  [
+   "Thinking it's too late",
+   "A late text is still a text.",
+   "'I miss you' is enough."
+  ]
+ ],
+ "cta_title": "Thinking of someone? Text her now.",
+ "cta_line": "Three words: I miss you.",
+ "body": "Friends often drift apart without a fight. Five small mistakes, and what to do instead. In the photo: the You Are Not Alone hoodie. https://goodmessagestudio.com/",
+ "ask": "Which one do you do the most?",
+ "close": "Save it, then text one friend.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #FriendshipAdvice #Singapore #Australia",
+ "gives": "Can spot five habits that make friends drift apart and knows what to do instead of each.",
+ "model": "If your friend has been quiet lately: 225 views on our Instagram, read 24 December 2026",
+ "cards": [
+  "reviewed-dec20-1#crop=0.04,0.12,0.96,0.96",
+  "reviewed-dec20-1#crop=0.1,0.18,0.96,0.96",
+  "reviewed-dec20-1#crop=0.06,0.16,0.96,0.92",
+  "reviewed-dec20-1#crop=0.04,0.08,0.96,0.9",
+  "reviewed-dec20-1#crop=0.12,0.14,0.96,0.9",
+  "reviewed-dec20-1#crop=0.08,0.2,0.96,0.965"
+ ],
+ "cta_card": "reviewed-dec20-1"
 }
