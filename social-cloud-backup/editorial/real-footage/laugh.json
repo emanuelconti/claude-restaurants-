@@ -1,0 +1,539 @@
+{
+ "brand": "sp",
+ "title": "Why do you laugh so much more with friends?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.5,
+ "caps_y": 0.68,
+ "hook": {
+  "text": "Why do you laugh|so much more|with friends?",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Why do you laugh so much more with friends?",
+   "pause": 0.22,
+   "at": 0.1,
+   "show": false
+  },
+  {
+   "text": "A funny video, home alone. Not a sound.",
+   "pause": 0.25,
+   "caps": [
+    "A funny video,",
+    "home alone.",
+    "Not a sound."
+   ]
+  },
+  {
+   "text": "The same video with friends. You can't breathe.",
+   "pause": 0.3,
+   "caps": [
+    "The same video",
+    "with friends.",
+    "You can't breathe."
+   ]
+  },
+  {
+   "text": "We laugh thirty times more in company than alone.",
+   "pause": 0.3,
+   "caps": [
+    "We laugh",
+    "30 times more",
+    "in company",
+    "than alone."
+   ]
+  },
+  {
+   "text": "So, are your friends that funny? No.",
+   "pause": 0.35,
+   "y": 0.82,
+   "caps": [
+    "So, are your friends",
+    "that funny?",
+    "No."
+   ]
+  },
+  {
+   "text": "A scientist and his students observed twelve hundred people laughing.",
+   "pause": 0.25,
+   "caps": [
+    "A scientist",
+    "and his students",
+    "observed 1,200 people",
+    "laughing."
+   ]
+  },
+  {
+   "text": "At most two laughs in ten came after a joke.",
+   "pause": 0.35,
+   "y": 0.8,
+   "caps": [
+    "At most",
+    "2 laughs in 10",
+    "came after a joke."
+   ]
+  },
+  {
+   "text": "Here's the strange part. The rest came after lines like: where have you been?",
+   "pause": 0.35,
+   "caps": [
+    "Here's the",
+    "strange part.",
+    "The rest came",
+    "after lines like:",
+    "“Where have you been?”"
+   ]
+  },
+  {
+   "text": "And whoever is talking laughs the most.",
+   "pause": 0.3,
+   "caps": [
+    "And whoever is talking",
+    "laughs the most."
+   ]
+  },
+  {
+   "text": "It's rarely about the joke. It's about who's there.",
+   "pause": 0.45,
+   "caps": [
+    "It's rarely",
+    "about the joke.",
+    "It's about",
+    "who's there."
+   ]
+  },
+  {
+   "text": "Send this to the friend who laughs before the punchline.",
+   "pause": 0.1,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m52196.mp4",
+   "path": [
+    [
+     0,
+     0.57,
+     0.45,
+     1.0
+    ],
+    [
+     2.4,
+     0.57,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 5.0,
+   "grade": "night"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m50768.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.05
+    ],
+    [
+     1.5,
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 5.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+1.45",
+   "clip": "m50770.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 6.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m52194.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.6,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 0.2,
+   "grade": "night"
+  },
+  {
+   "at": "say:3+1.45",
+   "clip": "m52183.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.45,
+     1.0
+    ],
+    [
+     1.4,
+     0.7,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 3.6,
+   "grade": "night"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m52193.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.52,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 0.2,
+   "grade": "night"
+  },
+  {
+   "at": "say:4+1.5",
+   "clip": "m50767.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.1
+    ],
+    [
+     1.6,
+     0.48,
+     0.5,
+     1.16
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44524.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.7,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 4.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+1.65",
+   "clip": "m52197.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     1.2,
+     0.52,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 2.6,
+   "grade": "night"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44523.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.3
+    ],
+    [
+     1.8,
+     0.46,
+     0.5,
+     1.38
+    ]
+   ],
+   "from": 3.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6+1.75",
+   "clip": "m51057.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.45,
+     1.1
+    ],
+    [
+     1.9,
+     0.55,
+     0.45,
+     1.16
+    ]
+   ],
+   "from": 4.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m52188.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.52,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 2.4,
+   "grade": "night"
+  },
+  {
+   "at": "say:7+1.35",
+   "clip": "m52179.mp4",
+   "path": [
+    [
+     0,
+     0.44,
+     0.45,
+     1.1
+    ],
+    [
+     1.5,
+     0.44,
+     0.45,
+     1.16
+    ]
+   ],
+   "from": 6.2,
+   "grade": "night"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m51060.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.36,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 2.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8+1.45",
+   "clip": "m44521.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.36,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 8.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:8+2.95",
+   "clip": "m44524.mp4",
+   "path": [
+    [
+     0,
+     0.72,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.72,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 12.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m52193.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.45,
+     1.0
+    ],
+    [
+     2.2,
+     0.62,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 2.1,
+   "grade": "night"
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m44521.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.4,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 4.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:10+1.6",
+   "clip": "m51060.mp4",
+   "path": [
+    [
+     0,
+     0.37,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.37,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 3.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "m52196.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.45,
+     1.0
+    ],
+    [
+     3.2,
+     0.55,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 13.4,
+   "grade": "night"
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 144,
+  "gain": 0.33
+ },
+ "caps_style": "karaoke",
+ "texts": [
+  {
+   "text": "30×",
+   "at": "say:4+0.4",
+   "to": "say:4+1.45",
+   "y": 0.84,
+   "size": 200,
+   "style": "accent"
+  },
+  {
+   "text": "Send this to the friend who|laughs before the punchline.",
+   "at": "say:11",
+   "to": 99,
+   "y": 0.72,
+   "size": 78
+  }
+ ]
+}

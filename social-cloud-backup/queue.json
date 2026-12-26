@@ -25570,21 +25570,26 @@
     "brand": "sp",
     "date": "2026-12-27",
     "slot": 5,
-    "title": "6 words that feed you well in Spain",
+    "title": "“I'm not competitive.” Every group has one.",
     "folder": "queue/sp/2026-12-27/carousel-5",
     "sha256": {
-      "carousel.json": "c286430eb12b4aefa6a814fb0d205349a4de5cf42f1b64bbe7eb3383902a90c4",
-      "slide-01.jpg": "e8a502de4311127f7b000cdc5ea7f74f13611c3533bee0c165bf865cc828da44",
-      "slide-02.jpg": "8497a75e0d856fa6674392b1979cfcb795b7d8254ce1e60a851def530ec241d0",
-      "slide-03.jpg": "23065b0cbb0b52a6060db7422b2b945062b2c86b7585380a354a4202d929b41f",
-      "slide-04.jpg": "28632d0af029bcf69fa456719bc93547e7019017bfd8a644091b7dedc3f95f61",
-      "slide-05.jpg": "8c6a8c3a9825f1ad4643a719dfc65f5a4125a2da6b29e1dd273d5b448f9e2677",
-      "slide-06.jpg": "1467c5ff1c7efd9f7bd04db0e9633efa7625a77b8211dfd1cf0aa1082d945d7d",
-      "slide-07.jpg": "840648d4eb451751a346365659b54a6ec6617cc3d73490ae42b74512b96898bf",
-      "slide-08.jpg": "444f94afb01b5a13d7d1ceb16407265f368b792fcf2c4979925ff78deae9e5f7"
+      "carousel.json": "8437185561540c7c1689d3deadc186afb5bb2f25ca7c81fb4fd41e6a5c97d62c",
+      "slide-01.jpg": "7bccdc620c81da502789d6067116d89b59366fe23cf35336fb1b4f278d931519",
+      "slide-02.jpg": "03f3693e0165013ba169ed4916a00530dc2117cb2c20f045a9a8a651a87b56dd",
+      "slide-03.jpg": "033b09cdab9850f0a83b1f7033ff2fcaaa74a774a3f0c93ec2065bd0162e3ab9",
+      "slide-04.jpg": "38dec30cdef6df7d25b797a86200631e1d16a9c67a7baaafba8c50fed89fdfde",
+      "slide-05.jpg": "cac2f36764dac0c33408a424c8b6df51682e52d8b623c0a91702eb9603b2d89f"
     },
-    "qa": "Replaces 'Rate these leftovers from 1 to 10' (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the sheet and one picture every 0.8 s of the final file looked at: brands on the clothes cropped out, captions clear of faces, nothing about our terms Takes the slot of the list '6 words that feed you well in Spain' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "617efceb0db8b4c75a3238e4086fabf9ecf7a2ba9228855443c8381f87daf53e",
+      "reel.json": "a0dbf1de3011abc7f8430f096b0e4170c9b482826a343d96c1891638968188c8",
+      "cover.jpg": "0b3be7fcf529beb41169935c2ab68efbed634497641c658427daf7c4466f90ef"
+    },
+    "reel_qa": "Every shot of the sheet and one picture every 0.8 s of the final file looked at: brands on the clothes cropped out, captions clear of faces, nothing about our terms Takes the slot of the list '6 words that feed you well in Spain' (owner, 26 December 2026: Reels like the ones people watched). 16.6 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-27-6",
@@ -25611,60 +25616,78 @@
     "brand": "sp",
     "date": "2026-12-28",
     "slot": 2,
-    "title": "5 inocentadas que no enfadan a nadie",
+    "title": "“I'll help you cook.” He cut one cucumber.",
     "folder": "queue/sp/2026-12-28/carousel-2",
     "sha256": {
-      "carousel.json": "d1a8989e87b76073525d2d8b5ca0e8392fc82bf062ff30ea932abeedf88e81c6",
-      "slide-01.jpg": "b2176c5b706f7591fb84e2b02a3bef3b131c9b3f671d5bea5530aedd5b90a34b",
-      "slide-02.jpg": "84c6ce4fddb22ee11183b06469660a28a54f4755499fa72478beefb16ad782f1",
-      "slide-03.jpg": "7f4f7632d641b8ca1f74940c4327da33baaa1348f9358cb08bc0617c3fbf22cc",
-      "slide-04.jpg": "0117157433dd61e640d5d4b25e513ea565647bd3331ff84ef4654514d7eb07e2",
-      "slide-05.jpg": "de09ab27b6560cab31ee4b8e1a6b8cfcdd8cfb1bca17fcee0dc0333fa6dc5fd1",
-      "slide-06.jpg": "8eb9174c04f63e391fa49adf179983e2826324ed9cf3e294df55e461510712b5",
-      "slide-07.jpg": "613d5cdad415d2d93d209cc4ba47b05cce7543c3a765fce34d7621c1b663f391"
+      "carousel.json": "b99d1861da8eac525548dd614f4f6650e481c0a4caa525ab691dc6a72f1e42b4",
+      "slide-01.jpg": "097093c94dd6a7a1e0fbf9d6d469054691533bef23c0a0a57b439e8b2a2c2b19",
+      "slide-02.jpg": "1dad41aabaee3b739e4bbcaa44209b6abc267f0a102e0bc2c243a093c9666918",
+      "slide-03.jpg": "f34cdafdbb32fced891aa6a3834501193af59c14b72c4b773f0acefe19bf8fe9",
+      "slide-04.jpg": "8a047429e0078d68c81cbae09aed20915acc2ea5212c38f0c57ec9c34296d441",
+      "slide-05.jpg": "64e0de8492400629529981a1eab42ee9ad85bf055d739aa78089052f56900631"
     },
-    "qa": "Replaces 'Hoy es 28. No te fíes de nadie.' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the sheet and one picture every 0.7 s of the final file looked at: wine label cropped out, captions clear of faces and of hands at work, nothing about our terms Takes the slot of the list '5 inocentadas que no enfadan a nadie' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "5d5c903db25cbf21f6553cbb25eefe10b9e1fba579a264b9110a9875063250ee",
+      "reel.json": "77eac87a6db4c0dea946b7083c055e081e3d29406d7d1a2414fd0c95f796c8c7",
+      "cover.jpg": "2bd7a9794c7d0d9f233665693f6ead20326bbd58126627736b92740e8efbde52"
+    },
+    "reel_qa": "Every shot of the sheet and one picture every 0.7 s of the final file looked at: wine label cropped out, captions clear of faces and of hands at work, nothing about our terms Takes the slot of the list '5 inocentadas que no enfadan a nadie' (owner, 26 December 2026: Reels like the ones people watched). 14.0 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-28-3",
     "brand": "sp",
     "date": "2026-12-28",
     "slot": 3,
-    "title": "Spain's prank day is today: 5 things to know",
+    "title": "Why do you laugh so much more with friends?",
     "folder": "queue/sp/2026-12-28/carousel-3",
     "sha256": {
-      "carousel.json": "3cd9ecdbbae4da4104594c6e868eb4b8b7f39045123854730892ad21f80c9cf3",
-      "slide-01.jpg": "bd48581bca8e92eb8b5a7b3c7336e4ab358e1790ca4f18c07c5a5c5d499554eb",
-      "slide-02.jpg": "5f2bff57f3c0660ca3818dfafd70b4e15caa8604b87c5b98227038dcff302aa1",
-      "slide-03.jpg": "64a71d8a106e74f46eb6237a48b67d437974f6d25eb34d34d491033a2ed9eb8a",
-      "slide-04.jpg": "38304e06c15674df8e2c2fbeb48bb223b82ed312c48075bbf7d0f80ca36b29c2",
-      "slide-05.jpg": "f8e156ff9ed5bdfe06212b271c53ebfe1a02245b59a6e16576865f3ba055abc7",
-      "slide-06.jpg": "8aa83bfd8052bab2fb6ed90cdc526ab9a82a4cc3f665cde5ab4853ba9a01a684",
-      "slide-07.jpg": "34d58837f02167ac62a7274f98b4776b1a257c3b8459eb735bcbde891a2980d8"
+      "carousel.json": "e7fc004e2ed14709b92baa9f7a2b94481d512eda57bc6c634e24277acc1750a1",
+      "slide-01.jpg": "77ab5ec81ed90207d77951b46e54eb4468d6e8d0d6c6c5fdb5197db477f75e53",
+      "slide-02.jpg": "a9d9d13e03eb73438b40268a91a8c97919430104b9839bc2e9010dcaf4407bfc",
+      "slide-03.jpg": "e05e8a3eb38d9bd046949fabb799f536c1fce8b4c4b8ca565865bddeaba92511",
+      "slide-04.jpg": "8e9faebe384f16dd806d9332685ca0a21199bd87908fcaf4c01083f83d49af30",
+      "slide-05.jpg": "8202a55a29f9a23fc59e0e2c13141a54c3acb45452bdd5212b5051262bff8bb4"
     },
-    "qa": "Replaces 'In Spain, everyone lies today.' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the sheet and one picture every 0.9 s of the final file looked at: no brand, captions clear of faces, numbers read in the scientist's own article, on screen when the voice says them Takes the slot of the list \"Spain's prank day is today: 5 things to know\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "c7af86c80e22efc7df70bdf58137c518384704a1a819ee0a7f6047dbf1ac5850",
+      "reel.json": "1d1ac4bd5bb16c0340e14a8d3ea353a01bdab62f88af2abbb234a5c12766f91a",
+      "cover.jpg": "ff21da3325cd81fb5f424c5617eefec77f252dc2a9ff100fd6678cf6949acf0d"
+    },
+    "reel_qa": "Every shot of the sheet and one picture every 0.9 s of the final file looked at: no brand, captions clear of faces, numbers read in the scientist's own article, on screen when the voice says them Takes the slot of the list \"Spain's prank day is today: 5 things to know\" (owner, 26 December 2026: Reels like the ones people watched). 32.6 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-28-4",
     "brand": "sp",
     "date": "2026-12-28",
     "slot": 4,
-    "title": "5 preguntas antes de reservar la Nochevieja",
+    "title": "“I barely play.” Every bar has one.",
     "folder": "queue/sp/2026-12-28/carousel-4",
     "sha256": {
-      "carousel.json": "eb035c59d4b819f1df0522d3eb57b58636d1e0d2531159b072e9125ae742fd7f",
-      "slide-01.jpg": "da1284c7c36ee6452b67725bd2b8cac63790f5fd7a50e40bac3adc4e85f480da",
-      "slide-02.jpg": "0cd8f1e9a9ef77ae45d34b80478375bc11451d7451b5530c814c089ecac6401b",
-      "slide-03.jpg": "4a1e7eba746de2b0f51131d9ddd185827ff984172cc313fc033ea42eeb67eb72",
-      "slide-04.jpg": "e1eea8b6e5ae25954f8ee57c0dc531bf6cbcd4d624c373d5d6bce0c5275bb58b",
-      "slide-05.jpg": "3197ed1c85d3ccfd90265936aef22d0d61cacc6a92b39ad141689d14f237df22",
-      "slide-06.jpg": "561a5be342881090134908297aa6cc1f0de4c316b3fd7b429bd7919961338ef4",
-      "slide-07.jpg": "6795c3782854bdb51dbc2457bec61a82fe99d59b0d0c5d6bb4577dd23a684f5d"
+      "carousel.json": "c7d1d4af3b37f78ea083ec5ac991b5da52c2021d1600843a6065064be48af887",
+      "slide-01.jpg": "4f24b79499a2682536b794250b20701a66e321991b2d24d6e6be91354cf9e634",
+      "slide-02.jpg": "729e98717b1697876ec49c404f9fbcf0619fb5ab19311cdd6f89c784471cf8de",
+      "slide-03.jpg": "b117905afcf511c4dbbe7b8f321fc9b6125bb585cc8d1777ea4a8d08655d2fbb",
+      "slide-04.jpg": "b6a8d7a0438f51f21fda85614071bcd523fcbac65dd85de65d098f00570f7a3d",
+      "slide-05.jpg": "89a59c03e857ea4881e2744db4032181226b4a2f6765dcd4e8dbd1261ac48ebf"
     },
-    "qa": "Replaces 'Opinión impopular: en Nochevieja se cena fuera' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the sheet and one picture every 0.8 s of the final file looked at, then the recut shots again: names on the arcade cropped out, captions clear of eyes, mouth and balls, nothing about our terms Takes the slot of the list '5 preguntas antes de reservar la Nochevieja' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "ef6d144aa419c00a702677e79afa26621502090116dfe5c6dcc4ebd8c2e1e1df",
+      "reel.json": "c9c8b9903b4e12c65dddeeda32d734c53daa437edbdce1728da8ae745477eaad",
+      "cover.jpg": "3a4a8eca76d57848a1761492d1ce3797cca80c4572ef3721afb35c62b819f8bb"
+    },
+    "reel_qa": "Every shot of the sheet and one picture every 0.8 s of the final file looked at, then the recut shots again: names on the arcade cropped out, captions clear of eyes, mouth and balls, nothing about our terms Takes the slot of the list '5 preguntas antes de reservar la Nochevieja' (owner, 26 December 2026: Reels like the ones people watched). 15.9 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-28-5",

@@ -143,3 +143,7 @@ Views: still the owner's screenshots of 11:10 (`performance/VIEWS.md`), nothing 
 ### Queue
 - Reels from 27 to 29 December: SocialPerks 10, Sowld 11, so this run worked for SocialPerks. Those days belong to row 114 and 30 December to 2 January to row 115: the first free lists were on 3 January, which now has 6 Reels.
 - Next free for SocialPerks: 4 January slots 2 and 4, 5 January slots 2, 4 and 6. "“I know the owner.” The owner disagrees." is still to be made.
+
+### SocialPerks, extra run of 21:35 UTC (Claude 96)
+- Copied: `salad.json`, 977 views, in "“I'm not competitive.” Every group has one." (27 December, 5), "“I'll help you cook.” He cut one cucumber." (28 December, 2) and "“I barely play.” Every bar has one." (28 December, 4). Explained of the 28th: "Why do you laugh so much more with friends?" (slot 3).
+- The one thing changed: the first frame is an action already under way (a climb, a knife, a cue), and captions move with each short sentence.

@@ -174,3 +174,5 @@ Review: two items per day (slot 1 Reel and carousel, slot 2 carousel). Every sli
 
 
 13December12:25UTC follow-up: the owner-queued paper Reel sp-2026-12-13-3 actually published through the existing guarded workflow49108830002: https://www.instagram.com/reel/Dg43zQsBBuC/. This proves delivery after the test repair, not a layout/engagement winner. No comparable equal-age views, watch-through or follows are available yet. Primary media, source rights and QA are not re-approved by the monitor.
+
+OTTIMIZZAZIONE sp 26 December 2026 23:00 (Madrid): best "“I only had a salad.” Every group has one." (977 views, 12 likes) / worst: the lists, 0 to 15 views / winner repeated: “I'm not competitive.” (27 December, 5), “I'll help you cook.” (28 December, 2), “I barely play.” (28 December, 4) / test: Explained "Why do you laugh so much more with friends?" (28 December, 3) / change: the first frame is an action already under way (a climb, a knife, a cue), one short sentence per shot.

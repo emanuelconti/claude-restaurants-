@@ -1,0 +1,343 @@
+{
+ "brand": "sp",
+ "title": "“I'll help you cook.” He cut one cucumber.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“I'll help|you cook.”",
+  "to": "say:2-0.05",
+  "y": 0.14,
+  "size": 128
+ },
+ "say": [
+  {
+   "text": "I'll help you cook.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "He cut one cucumber.",
+   "pause": 0.25,
+   "caps": [
+    "He cut one cucumber."
+   ]
+  },
+  {
+   "text": "Slowly.",
+   "pause": 0.35,
+   "y": 0.2,
+   "caps": [
+    "Slowly."
+   ]
+  },
+  {
+   "text": "She washed.",
+   "pause": 0.12,
+   "caps": [
+    "She washed."
+   ]
+  },
+  {
+   "text": "She chopped.",
+   "pause": 0.12,
+   "y": 0.2,
+   "caps": [
+    "She chopped."
+   ]
+  },
+  {
+   "text": "She did everything else.",
+   "pause": 0.25,
+   "caps": [
+    "She did|everything else."
+   ]
+  },
+  {
+   "text": "He opened the wine.",
+   "pause": 0.25,
+   "y": 0.5,
+   "caps": [
+    "He opened the wine."
+   ]
+  },
+  {
+   "text": "He tasted it. Twice.",
+   "pause": 0.3,
+   "caps": [
+    "He tasted it.",
+    "Twice."
+   ]
+  },
+  {
+   "text": "And at the table?",
+   "pause": 0.2,
+   "caps": [
+    "And at the table?"
+   ]
+  },
+  {
+   "text": "We made this.",
+   "pause": 0.4,
+   "caps": [
+    "“We made this.”"
+   ]
+  },
+  {
+   "text": "Send this to your kitchen helper.",
+   "pause": 0.6,
+   "caps": [
+    "Send this to|your kitchen helper."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m40520.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.55,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 8.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m40530.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.55,
+     1.0
+    ],
+    [
+     1.5,
+     0.62,
+     0.55,
+     1.06
+    ]
+   ],
+   "from": 5.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m40520.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.6,
+     1.2
+    ],
+    [
+     1.1,
+     0.4,
+     0.6,
+     1.3
+    ]
+   ],
+   "from": 11.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m40522.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.0,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m40513.mp4",
+   "path": [
+    [
+     0,
+     0.38,
+     0.5,
+     1.0
+    ],
+    [
+     1.0,
+     0.38,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m40515.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.52,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 0.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m40533.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.44,
+     1.12
+    ],
+    [
+     1.4,
+     0.56,
+     0.44,
+     1.13
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m40532.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     1.1,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8+0.95",
+   "clip": "m40532.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.1
+    ],
+    [
+     1.2,
+     0.42,
+     0.45,
+     1.18
+    ]
+   ],
+   "from": 16.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m40533.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m40535.mp4",
+   "path": [
+    [
+     0,
+     0.72,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.72,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "m40536.mp4",
+   "path": [
+    [
+     0,
+     0.27,
+     0.45,
+     1.0
+    ],
+    [
+     2.8,
+     0.27,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 2.6,
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 142,
+  "gain": 0.36
+ }
+}
