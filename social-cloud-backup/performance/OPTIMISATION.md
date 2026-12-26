@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-26 22:17 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-26 23:04 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -43,7 +43,7 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 ## sin
 
-Followers: 16 (was 13 on 2026-12-22).
+Followers: 18 (was 13 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 40 posts, 9 in all, median 0, 36 at zero.
 - best: 6 · This snake was built to look for alien life. (format 7)
