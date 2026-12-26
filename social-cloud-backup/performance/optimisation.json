@@ -1,14 +1,14 @@
 {
- "written": "2026-12-26T15:35:08+00:00",
+ "written": "2026-12-26T16:01:00+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 62,
+    "posts": 63,
     "total": 4,
-    "median": 0.0,
-    "at_zero": 59,
+    "median": 0,
+    "at_zero": 60,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 35,
-      "median": 0,
+      "posts": 36,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -61,8 +61,8 @@
      },
      {
       "name": "15",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -168,8 +168,8 @@
      },
      {
       "name": "list",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -310,6 +310,13 @@
      },
      {
       "name": "22",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "23",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -641,9 +648,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 38,
-    "total": 20,
-    "median": 0.0,
+    "posts": 39,
+    "total": 21,
+    "median": 0,
     "at_zero": 30,
     "best": [
      {
@@ -674,8 +681,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -689,17 +696,17 @@
     ],
     "format": [
      {
+      "name": "6",
+      "posts": 5,
+      "median": 1,
+      "best": 12,
+      "few_posts": true
+     },
+     {
       "name": "7",
       "posts": 3,
       "median": 1,
       "best": 2,
-      "few_posts": true
-     },
-     {
-      "name": "6",
-      "posts": 4,
-      "median": 0.5,
-      "best": 12,
       "few_posts": true
      },
      {
@@ -776,8 +783,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.5,
       "best": 12,
       "few_posts": true
      },
@@ -827,8 +834,8 @@
      },
      {
       "name": "16",
-      "posts": 1,
-      "median": 1,
+      "posts": 2,
+      "median": 1.0,
       "best": 1,
       "few_posts": true
      },

@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 368,
-  "insights_error": "GET 18163321966518747/insights: (#10) Application does not have permission for this action",
+  "media_count": 369,
+  "insights_error": "GET 18149968825611431/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "\u201cI'll stay calm.\u201d Rehearsal number nine.",
+          "stamp": "2026-12-26T15:22:19+0000",
+          "url": "https://www.facebook.com/reel/2603907140109812/"
+        },
         {
           "title": "POV: it's 1am. Your brain wants to talk.",
           "stamp": "2026-12-26T14:10:23+0000",
@@ -127,11 +132,6 @@
           "title": "3 signs Christmas lunch won.",
           "stamp": "2026-12-25T02:58:50+0000",
           "url": "https://www.facebook.com/reel/2268278930396226/"
-        },
-        {
-          "title": "5 signs her 'I'm fine' isn't fine",
-          "stamp": "2026-12-25T01:54:13+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485093687111759"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "title": "5 thank-you texts she'll actually keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-26T02:48:22Z",
           "visibility": "public",
-          "views": "3",
+          "views": "4",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/sdH96wzLaC0"
@@ -640,6 +640,19 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "'I'm never eating again.' Day one.",
+      "stamp": "2026-12-26T23:21:31+08:00",
+      "local_hour": 23,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhaqWo-Oomn/"
+    },
     {
       "title": "\u201cI'll stay calm.\u201d Rehearsal number nine.",
       "stamp": "2026-12-26T22:09:45+08:00",
@@ -1276,24 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhSGIaYDRFj/"
-    },
-    {
-      "title": "She said 'I'm not hungry'. Then the cake came.",
-      "stamp": "2026-12-23T14:36:52+08:00",
-      "local_hour": 14,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhR_7sjIjwc/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2026-12-26",
-  "taken_at": "2026-12-26T14:10:36+00:00",
+  "market_date": "2026-12-27",
+  "taken_at": "2026-12-26T16:01:00+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1327,8 +1327,8 @@
     },
     {
       "local_hour": 14,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 15,
@@ -1363,6 +1363,16 @@
     {
       "local_hour": 21,
       "posts": 5,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 22,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 23,
+      "posts": 1,
       "median_public_interactions": 0
     }
   ],
