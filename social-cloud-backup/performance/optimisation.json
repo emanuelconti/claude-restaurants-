@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T05:38:42+00:00",
+ "written": "2026-12-26T05:55:52+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -366,9 +366,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 38,
-    "total": 63,
-    "median": 0.0,
+    "posts": 39,
+    "total": 66,
+    "median": 0,
     "at_zero": 25,
     "best": [
      {
@@ -399,8 +399,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 22,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -435,6 +435,13 @@
       "few_posts": true
      },
      {
+      "name": "15",
+      "posts": 2,
+      "median": 1.5,
+      "best": 3,
+      "few_posts": true
+     },
+     {
       "name": "1",
       "posts": 1,
       "median": 0,
@@ -444,13 +451,6 @@
      {
       "name": "14",
       "posts": 3,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "15",
-      "posts": 1,
       "median": 0,
       "best": 0,
       "few_posts": true
@@ -508,8 +508,8 @@
      },
      {
       "name": "list",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 6,
       "few_posts": true
      },
@@ -538,8 +538,8 @@
      },
      {
       "name": "13",
-      "posts": 5,
-      "median": 3,
+      "posts": 6,
+      "median": 3.0,
       "best": 9,
       "few_posts": true
      },
