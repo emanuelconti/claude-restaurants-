@@ -1,0 +1,297 @@
+{
+ "brand": "sp",
+ "title": "“Early night tonight.” They're already downstairs.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“Early night|tonight.”",
+  "to": "say:2-0.03",
+  "y": 0.72,
+  "size": 96
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m31410.mp4",
+   "speed": 0.5,
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:2-0.03",
+   "clip": "m31410.mp4",
+   "speed": 0.7,
+   "path": [
+    [
+     0,
+     0.0,
+     0.8,
+     1.25
+    ],
+    [
+     4,
+     0.0,
+     0.8,
+     1.3
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": "say:2+1.15",
+   "clip": "m31416.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.24,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.1
+  },
+  {
+   "at": "say:3-0.03",
+   "clip": "m31413.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.38,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.38,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": "say:4-0.03",
+   "clip": "m31413.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.44,
+     0.2,
+     1.3
+    ],
+    [
+     4,
+     0.44,
+     0.2,
+     1.35
+    ]
+   ],
+   "from": 7.6
+  },
+  {
+   "at": "say:5-0.03",
+   "clip": "m4344.mp4",
+   "speed": 0.3,
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.55
+  },
+  {
+   "at": "say:5+1.2",
+   "clip": "m46893.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.4
+  },
+  {
+   "at": "say:6-0.03",
+   "clip": "m31414.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.36,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": "say:7-0.03",
+   "clip": "m31416.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.6
+  },
+  {
+   "at": "say:8-0.03",
+   "clip": "m31412.mp4",
+   "speed": 1,
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.68,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.4
+  }
+ ],
+ "say": [
+  {
+   "text": "Early night tonight.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Alarm set. Lights off.",
+   "pause": 0.3,
+   "caps": [
+    "Alarm set.",
+    "Lights off."
+   ],
+   "y": [
+    0.2,
+    0.7
+   ]
+  },
+  {
+   "text": "Ten minutes later. One message. We're downstairs.",
+   "pause": 0.3,
+   "caps": [
+    "10 minutes later.",
+    "One message.",
+    "“We're downstairs.”"
+   ]
+  },
+  {
+   "text": "He could say no.",
+   "pause": 0.5,
+   "caps": [
+    "He could say no."
+   ]
+  },
+  {
+   "text": "Three a.m. He knows the DJ.",
+   "pause": 0.3,
+   "caps": [
+    "3 a.m.",
+    "He knows the DJ."
+   ],
+   "style": "accent"
+  },
+  {
+   "text": "Then, the alarm. He remembers everything.",
+   "pause": 0.5,
+   "caps": [
+    "Then, the alarm.",
+    "He remembers|everything."
+   ],
+   "y": 0.1
+  },
+  {
+   "text": "Okay. Tonight. Early night.",
+   "pause": 0.5,
+   "caps": [
+    "“Okay. Tonight.”",
+    "“Early night.”"
+   ]
+  },
+  {
+   "text": "Send this to whoever's downstairs.",
+   "pause": 0.3,
+   "show": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to|whoever's downstairs.",
+   "at": "say:8",
+   "to": 99,
+   "y": 0.7,
+   "size": 88
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 233,
+  "gain": 0.35
+ },
+ "grade": "bright"
+}

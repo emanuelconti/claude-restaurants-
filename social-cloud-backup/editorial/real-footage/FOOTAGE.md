@@ -279,3 +279,8 @@ Used by SocialPerks on 8 January, not again before 23 January: 42715, 42719, 427
 brunch of two friends, warm already); 51235, 51236, 51245, 51247, 51248, 51250, 51254 (vertical) (same ramen bar, photos of each other, `"clean"`). All passed the 1080p test only: the clip pages were not read.
 Used by Sowld on 8 January, not again before 23 January: GP011149 (Artemis II window: streaks 1 to 11, a burst of light at 20.8, glow 50 to 52, two small parachutes 484, three big ones open from 563, 640 to 660); vns_argus_9_lister-video-dynamic.0013 (best 20 to 22 and 27 to 36) and LMS_CLPS_BROLL
 (both courtesy of Firefly Aerospace: credit it); JPL-20231206-CLIPPRf-0001-Spacecraft_Makers_Episode_03 (a blue name strip slides in from 21.9: stop before it).
+
+Used by SocialPerks on 9 January slot 1 (early), not again before 24 January: 31410 (man with an alarm clock in his hands until second 1), 31412, 31413 (phone in bed), 31414 (asleep behind an alarm
+clock that does not show a morning hour: say no time), 31416 (lies down, light off at 3.5 s, eye mask), 46893 (she dances, face from 6.6 to 7.6 s), 4344 (club: its lights flash 4 to 5 times a second,
+use it only slowed down, `"speed": 0.3`; a poster on the right). Licence read on every page. Free by the 1080p test, still unused: 31411 (same man), 31402 (woman and alarm), 28899 (hand on an alarm clock), 41222 (two friends at a counter).
+Never 51524 and 51525: balloons with the year 2026.
