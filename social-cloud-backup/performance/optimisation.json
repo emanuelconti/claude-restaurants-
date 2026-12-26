@@ -1,14 +1,14 @@
 {
- "written": "2026-12-26T13:08:43+00:00",
+ "written": "2026-12-26T14:26:18+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 59,
-    "total": 3,
+    "posts": 61,
+    "total": 4,
     "median": 0,
-    "at_zero": 57,
+    "at_zero": 58,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -25,6 +25,14 @@
       "id": "gms-2026-12-15-3",
       "format": null,
       "layout": "other"
+     },
+     {
+      "title": "5 dinner questions better than 'how's work?'",
+      "score": 1,
+      "url": "https://www.instagram.com/p/DhX4eTbJUZH/",
+      "id": "gms-2026-12-25-2",
+      "format": 15,
+      "layout": "list"
      }
     ],
     "kind": [
@@ -37,7 +45,7 @@
      },
      {
       "name": "carousel",
-      "posts": 32,
+      "posts": 34,
       "median": 0.0,
       "best": 1,
       "few_posts": false
@@ -49,6 +57,13 @@
       "posts": 5,
       "median": 0,
       "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 7,
+      "median": 0,
+      "best": 1,
       "few_posts": true
      },
      {
@@ -76,13 +91,6 @@
       "name": "14",
       "posts": 4,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "15",
-      "posts": 5,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -159,6 +167,13 @@
       "few_posts": false
      },
      {
+      "name": "list",
+      "posts": 15,
+      "median": 0,
+      "best": 1,
+      "few_posts": false
+     },
+     {
       "name": "other",
       "posts": 12,
       "median": 0.0,
@@ -178,13 +193,6 @@
       "median": 0.0,
       "best": 0,
       "few_posts": true
-     },
-     {
-      "name": "list",
-      "posts": 13,
-      "median": 0,
-      "best": 0,
-      "few_posts": false
      },
      {
       "name": "voicepaper",
@@ -211,6 +219,13 @@
      },
      {
       "name": "17",
+      "posts": 5,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "21",
       "posts": 5,
       "median": 0,
       "best": 1,
@@ -288,13 +303,6 @@
      },
      {
       "name": "20",
-      "posts": 3,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "21",
       "posts": 3,
       "median": 0,
       "best": 0,
@@ -626,10 +634,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 38,
+    "posts": 37,
     "total": 20,
-    "median": 0.0,
-    "at_zero": 30,
+    "median": 0,
+    "at_zero": 29,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -659,8 +667,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -789,8 +797,8 @@
      },
      {
       "name": "voicestory3d",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -861,8 +869,8 @@
      },
      {
       "name": "15",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },

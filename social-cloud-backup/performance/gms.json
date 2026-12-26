@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 365,
-  "insights_error": "GET 18110812079371564/insights: (#10) Application does not have permission for this action",
+  "media_count": 368,
+  "insights_error": "GET 18163321966518747/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "POV: it's 1am. Your brain wants to talk.",
+          "stamp": "2026-12-26T14:10:23+0000",
+          "url": "https://www.facebook.com/reel/1108293358933148/"
+        },
+        {
+          "title": "\u201cCan I borrow your hoodie?\u201d Say goodbye.",
+          "stamp": "2026-12-26T12:59:45+0000",
+          "url": "https://www.facebook.com/reel/2437684990335939/"
+        },
+        {
+          "title": "\u201cFive minutes!\u201d Every group has one.",
+          "stamp": "2026-12-26T12:03:19+0000",
+          "url": "https://www.facebook.com/reel/1962574565107315/"
+        },
         {
           "title": "Stop inventing excuses. 5 honest texts to cancel",
           "stamp": "2026-12-26T10:02:47+0000",
@@ -117,21 +132,6 @@
           "title": "5 signs her 'I'm fine' isn't fine",
           "stamp": "2026-12-25T01:54:13+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1485093687111759"
-        },
-        {
-          "title": "POV: it's Christmas and it's 30 degrees.",
-          "stamp": "2026-12-25T00:20:52+0000",
-          "url": "https://www.facebook.com/reel/1719172786470973/"
-        },
-        {
-          "title": "Santa read your best friend's letter.",
-          "stamp": "2026-12-24T13:34:08+0000",
-          "url": "https://www.facebook.com/reel/1679351036996521/"
-        },
-        {
-          "title": "Rate your Christmas tree from 1 to 10.",
-          "stamp": "2026-12-24T12:40:10+0000",
-          "url": "https://www.facebook.com/reel/1839798297249343/"
         }
       ]
     },
@@ -640,6 +640,45 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "\u201cI'll stay calm.\u201d Rehearsal number nine.",
+      "stamp": "2026-12-26T22:09:45+08:00",
+      "local_hour": 22,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhaiJbBB02J/"
+    },
+    {
+      "title": "\u201cCan I borrow your hoodie?\u201d Say goodbye.",
+      "stamp": "2026-12-26T20:58:27+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhaZ_bIha34/"
+    },
+    {
+      "title": "\u201cFive minutes!\u201d Every group has one.",
+      "stamp": "2026-12-26T20:02:36+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhaTmHOMnnr/"
+    },
     {
       "title": "5 Boxing Day games you already have at home",
       "stamp": "2026-12-26T18:01:42+08:00",
@@ -1250,50 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhR_7sjIjwc/"
-    },
-    {
-      "title": "Voice note or long text? No middle.",
-      "stamp": "2026-12-23T14:03:38+08:00",
-      "local_hour": 14,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhR8K70FAyV/"
-    },
-    {
-      "title": "Send this to the friend who laughs at everything.",
-      "stamp": "2026-12-23T13:24:59+08:00",
-      "local_hour": 13,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhR3tUqys0o/"
-    },
-    {
-      "title": "Green flags in a best friend",
-      "stamp": "2026-12-23T12:31:56+08:00",
-      "local_hour": 12,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhRxq9PjTQc/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-26",
-  "taken_at": "2026-12-26T10:02:55+00:00",
+  "taken_at": "2026-12-26T14:10:36+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1317,18 +1317,18 @@
     },
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 13,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 14,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 15,
@@ -1352,17 +1352,17 @@
     },
     {
       "local_hour": 19,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 20,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 21,
-      "posts": 3,
+      "posts": 5,
       "median_public_interactions": 0
     }
   ],
