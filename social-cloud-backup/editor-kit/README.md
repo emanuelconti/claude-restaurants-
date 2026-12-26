@@ -116,7 +116,7 @@ Every shot shows what the voice says, the hook is readable in the first frame, n
 A queued Reel that needs a new cut goes back with the same two commands: it keeps its place, and one that is already out is refused.
 **A Reel takes the slot of a queued list** (owner, 26 December) when its `.post.json` has the date and the slot of that list and `"instead_of": "<its exact title>"`:
 the same two commands draw over the list and change the queue. The last list of a day is refused: a day keeps one (for SocialPerks the one for venues).
-Models: `salad.json` and `snake.json`. Their rhythm, and that of every other Reel with known views: `performance/OWNER_VIEWS.md`.
+Models: `salad.json` and `snake.json`. Their rhythm, and that of every other Reel with known views: `performance/VIEWS.md`.
 
 ## 5. When the tool says no
 

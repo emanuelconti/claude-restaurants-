@@ -1,5 +1,9 @@
 # GMS editorial performance journal
 
+## VIEWS, owner screenshots, 26 December 2026 11:10 (read this before ranking)
+
+Views are the score, not likes: `../../performance/VIEWS.md` has every number. On all three accounts every Reel of real footage got 57 to 1,550 views and every carousel 0 to 15. Replicate the winning Reels as Reels (same hook shape, same kind of footage), replace queued lists with them, nearest day first (SOCIAL_MARKET_RULES.md, block of 26 December).
+
 ## OTTIMIZZAZIONE GMS 2026-12-26 08:20 UTC (GMS A MANETTA)
 
 OTTIMIZZAZIONE GMS 2026-12-26 08: best (views/likes) = Instagram baseline read by hand on 24 December: "If your friend has been quiet lately" with the Be Kind hoodie in view (225 views); most liked in OPTIMISATION.md (26 December 07:45 UTC) "'I'm fine.' She's not fine." (2); YouTube "How to write a Christmas card she'll keep" (11 views) / worst = 25 of the 39 YouTube Shorts counted at 0 views, 53 of 55 Instagram posts at 0 likes, Threads 0 on all 21 posts / median = 13 views on Instagram (baseline), 0 likes on Instagram, 0 views on YouTube / winner repeated = see REPLICA / test = "No plans for New Year's Eve? 5 cosy ideas" (29-4) / change = nothing added, because 26 and 27 December are full: the last two old one-line photo posts of 29 December became lists of five, same slots, same first hoodies. Instagram views are still missing from `gms.json` (insights refused: no permission), so nothing newer is claimed. No format is dropped: the median is 0, so none can be under it.
