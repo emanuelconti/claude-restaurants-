@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "title": "This pool was built to crash spaceships.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.01,
+  "caption": "This pool was built to crash spaceships.\n\nA NASA pool in Virginia, 6 metres deep, made to test how a capsule hits the water. This Orion was a test version. In April 2026 a real one came back from the Moon with four people inside.\n\nWould you have tested it from inside?\n\nSource: NASA Langley, Orion water impact tests.\n\n#engineering #nasa #artemis #space #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA Langley, Orion water impact tests"
+  ],
+  "footage": [
+    "NASA: ORION10ftSwingDrop_Documentation"
+  ],
+  "credits": [
+    {
+      "by": "NASA: ORION10ftSwingDrop_Documentation",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,57 +1,35 @@
 {
-  "title": "Buying a home robot? Check 5 things first",
+  "title": "This truck was built to be slower than you.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "Buying a home robot? Check 5 things first\n\nSome home robots call a human for the hard chores: a person sees your kitchen through the robot's camera and moves its arms. The maker of NEO says it openly.\n\nNothing wrong with that. You just want to know before you pay.\n\nSources: Engadget; Axios, 10 December 2024.\n\n#robots #homerobot #smarthome #privacy #robotics",
+  "caption": "This truck was built to be slower than you.\n\nIt’s called the crawler-transporter, and it has been taking Moon rockets to the launch pad since the sixties. It weighs about 3,000 tonnes and runs on eight tracks with 57 shoes each.\n\nHow long would you last behind it before honking?\n\nSource: NASA Kennedy, Crawler-Transporters fact sheets.\n\n#engineering #nasa #rockets #machines #robotics",
   "photo_sources": [
-    "https://images.pexels.com/photos/8294758/pexels-photo-8294758.jpeg?auto=compress&w=1600#crop=0.1,0,0.63,1",
-    "https://images.pexels.com/photos/8294749/pexels-photo-8294749.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8294562/pexels-photo-8294562.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/4195333/pexels-photo-4195333.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8294742/pexels-photo-8294742.jpeg?auto=compress&w=1600#crop=0.05,0,0.58,1",
-    "https://images.pexels.com/photos/6755075/pexels-photo-6755075.jpeg?auto=compress&w=1600#crop=0.25,0,0.78,1",
-    "https://images.pexels.com/photos/8294677/pexels-photo-8294677.jpeg?auto=compress&w=1600#crop=0.1,0,0.63,1"
+    "editorial/sources/2026-12-27/slow-1.jpg",
+    "editorial/sources/2026-12-27/slow-2.jpg",
+    "editorial/sources/2026-12-27/slow-3.jpg",
+    "editorial/sources/2026-12-27/slow-4.jpg",
+    "editorial/sources/2026-12-27/slow-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA: KSC-20190403-MH-CMS01_0001-Crawler_Move (NASA media, public domain); NASA: KSC-01172026-Artemis II_Rollout_B Roll_Package (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 3,
-  "format": 14,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "Who controls it?",
-      "On its own, or a person watching through its camera?"
-    ],
-    [
-      "What if the company closes?",
-      "In 2024 the maker of Moxie closed. Its robots needed the cloud."
-    ],
-    [
-      "How long does the battery last?",
-      "And how long it takes to charge."
-    ],
-    [
-      "Where do its pictures go?",
-      "It carries a camera through your bedroom."
-    ],
-    [
-      "Who repairs it?",
-      "In your country, in your language."
-    ]
+    "Top speed: 1.6 km/h.",
+    "Each shoe weighs almost a tonne.",
+    "1 litre of fuel takes it 3 metres."
   ],
-  "gives": "Can ask a seller five questions that separate a useful home robot from an expensive ornament.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "",
+  "model": "",
   "sources": [
-    "Engadget",
-    "Axios, 10 December 2024"
+    "NASA Kennedy, Crawler-Transporters fact sheets"
   ]
 }

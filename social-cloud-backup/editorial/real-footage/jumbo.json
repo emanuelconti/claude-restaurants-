@@ -1,0 +1,203 @@
+{
+ "brand": "sin",
+ "title": "This jumbo jet was rebuilt to carry a spaceship.",
+ "rate": "+8%",
+ "hold": 1.1,
+ "cover": 0.8,
+ "caps_y": 0.7,
+ "music": {
+  "brand": "sin",
+  "seed": 53,
+  "gain": 0.36
+ },
+ "hook": {
+  "text": "This jumbo jet was rebuilt|to carry a spaceship.",
+  "to": "say:2",
+  "y": 0.655,
+  "size": 80
+ },
+ "say": [
+  {
+   "text": "This jumbo jet was rebuilt to carry a spaceship.",
+   "show": false,
+   "pause": 0.22,
+   "at": 0.12
+  },
+  {
+   "text": "The shuttle could land like a plane. It couldn't take off like one.",
+   "caps": [
+    "The shuttle could land",
+    "like a plane.",
+    "It couldn’t take off",
+    "like one."
+   ],
+   "pause": 0.22,
+   "y": 0.05
+  },
+  {
+   "text": "So NASA bought a used airliner and took out the seats.",
+   "caps": [
+    "So NASA bought",
+    "a used airliner",
+    "and took out the seats."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "On the mount, someone wrote: attach orbiter here. Black side down.",
+   "caps": [
+    "On the mount, someone wrote:",
+    "“Attach orbiter here.”",
+    "“Black side down.”"
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Imagine this outside your window.",
+   "caps": [
+    "Imagine this",
+    "outside your window."
+   ],
+   "pause": 0.22
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "sca.mp4",
+   "from": 8.6,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.59,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:1+1.5",
+   "clip": "sca.mp4",
+   "from": 280.8,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "sca.mp4",
+   "from": 291.0,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.66,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:2+1.65",
+   "clip": "sca.mp4",
+   "from": 139.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ],
+   "punch": 0.05
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "sca.mp4",
+   "from": 195.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3+1.45",
+   "clip": "sca.mp4",
+   "from": 168.4,
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "sca.mp4",
+   "from": 142.1,
+   "crop": [
+    420,
+    120,
+    450,
+    800
+   ],
+   "punch": 0.08
+  },
+  {
+   "at": "say:4+2.2",
+   "clip": "sca.mp4",
+   "from": 134.4,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "sca.mp4",
+   "from": 233.6,
+   "crop": [
+    640,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5+0.95",
+   "clip": "sca.mp4",
+   "from": 107.0,
+   "crop": [
+    707,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}

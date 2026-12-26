@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-26",
+ "slot": 5,
+ "instead_of": "5 things to check before blaming the code",
+ "format": 12,
+ "layout": "native",
+ "title": "This hole was built to switch off gravity.",
+ "points": [
+  "For 5 seconds,|everything inside floats.",
+  "Even fire|turns into a ball.",
+  "The brakes?|Foam beads."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-26/gravity-1.jpg",
+  "editorial/sources/2026-12-26/gravity-2.jpg",
+  "editorial/sources/2026-12-26/gravity-3.jpg",
+  "editorial/sources/2026-12-26/gravity-4.jpg",
+  "editorial/sources/2026-12-26/gravity-5.jpg"
+ ],
+ "cta": {
+  "title": "Would you ride it?",
+  "line": "Nobody does. It stops at 65 g."
+ },
+ "body": "A real NASA test tower in Ohio: a vacuum chamber 132 metres deep. Gravity is still there, but in a falling capsule everything falls together, so everything floats.\n\nNobody rides it: the stop peaks at about 65 g.\n\nWhat would you drop in first?",
+ "tags": "#engineering #physics #nasa #zerogravity #robotics",
+ "credits": [
+  {
+   "by": "NASA: GRC-2024-CM-0121.1",
+   "license": "NASA media, public domain"
+  },
+  {
+   "by": "NASA: jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Glenn, Zero Gravity Research Facility"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: GRC-2024-CM-0121.1",
+  "NASA: jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station"
+ ]
+}

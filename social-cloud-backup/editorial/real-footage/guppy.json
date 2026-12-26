@@ -1,0 +1,210 @@
+{
+ "brand": "sin",
+ "title": "This plane was built to swallow rockets.",
+ "rate": "+6%",
+ "hold": 1.1,
+ "cover": 0.8,
+ "caps_y": 0.7,
+ "music": {
+  "brand": "sin",
+  "seed": 52,
+  "gain": 0.36
+ },
+ "hook": {
+  "text": "This plane was built|to swallow rockets.",
+  "to": "say:2",
+  "y": 0.655,
+  "size": 90
+ },
+ "texts": [
+  {
+   "text": "Send this to someone|scared of flying.",
+   "at": "say:7",
+   "to": 99,
+   "y": 0.63,
+   "size": 88
+  }
+ ],
+ "say": [
+  {
+   "text": "This plane was built to swallow rockets.",
+   "show": false,
+   "pause": 0.22,
+   "at": 0.12
+  },
+  {
+   "text": "The door? Its whole face. Cockpit included.",
+   "caps": [
+    "The door?",
+    "Its whole face.",
+    "Cockpit included."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "There's room inside for a whole spaceship.",
+   "caps": [
+    "There's room inside",
+    "for a whole spaceship."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "It looks like it can't fly.",
+   "caps": [
+    "It looks like",
+    "it can’t fly."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "It can.",
+   "caps": [
+    "It can."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "NASA only has one.",
+   "caps": [
+    "NASA only has one."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Send this to someone scared of flying.",
+   "show": false,
+   "pause": 0.22
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "guppy2.mp4",
+   "from": 29.9,
+   "crop": [
+    600,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:1+1.1",
+   "clip": "guppy2.mp4",
+   "from": 88,
+   "path": [
+    [
+     0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.36,
+     0.52,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "guppy.mp4",
+   "from": 84,
+   "crop": [
+    160,
+    280,
+    450,
+    800
+   ],
+   "speed": 24
+  },
+  {
+   "at": "say:2+1.75",
+   "clip": "guppy.mp4",
+   "from": 166.2,
+   "crop": [
+    430,
+    0,
+    607,
+    1080
+   ],
+   "speed": 6
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "guppy2.mp4",
+   "from": 130.4,
+   "crop": [
+    330,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "guppy2.mp4",
+   "from": 42.6,
+   "crop": [
+    1225,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "guppy2.mp4",
+   "from": 5.6,
+   "crop": [
+    780,
+    150,
+    400,
+    711
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "guppy2.mp4",
+   "from": 47.6,
+   "crop": [
+    760,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "guppy2.mp4",
+   "from": 34.6,
+   "crop": [
+    740,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "sound": [
+  {
+   "clip": "guppy2.mp4",
+   "from": 29.9,
+   "to": 31.3,
+   "at": 0,
+   "gain": 0.26,
+   "fade": 0.4
+  },
+  {
+   "clip": "guppy2.mp4",
+   "from": 34.6,
+   "to": 37.9,
+   "at": "say:7-0.05",
+   "gain": 0.26,
+   "fade": 0.8
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}
