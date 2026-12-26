@@ -173,6 +173,12 @@ pages were not read. Free by the same test and still unused: 51635, 51646 (same 
 
 Used by SocialPerks on 27 December slot 2 (nogifts), not again before 11 January: 42154 (deadpan in a Santa hat, crop x 520, clean from 4.6 s; before 4 s a woman leans into the frame), 42142 (raises his glass 2.3 to 3.3, glasses meet 4.6 to 5.6), 42149 (talks 0.3 to 2.9, cuts his food 3.8 to 5), 42163 (a box with a bow is handed over 5.2 to 6.4; she opens it 7.6 to 8.8), 42146 (white shirt: looks aside 7.95, looks down 8.8), all `"grade": "warm"`, the 2160 files. 1080p test only.
 
+Used by Good Message Studio on 1 January 2027 slots 2 to 4, not again before 21 January; all passed the 1080p test only, the clip pages were not read. 49100 (deadpan with a pink bowling ball, blinks at 1.2: the best
+first frame of the set), 49101, 49102, 49106, 49109, 49110, 49112, 49113, 49115, 49116 (bowling, three friends); 42236, 42249, 42251, 42257, 42262, 42266, 42272 (a couple with wine, dancing; no grade, `"clean"` turns the skin orange, only 42251 needs
+`"bright"`); 40010, 40012 to 40014, 40016 to 40019, 40021, 40026 to 40028 (two friends in a pottery class, `"bright"`). Free by the same test and still unused: 43899, 43900, 43902 (slices fruit), 43903, 43905 (blender), 43906, 43909, 43911 (fruit bowl), 43913, 43914, 43917, 43919, 43920,
+43922, 43925, 43929 (one kitchen, hands in a pink zip hoodie; never 43915: a milk brand), 49098, 49103 to 49105, 49107, 49108, 49111, 49114, 49117 (bowling), 40009, 40011, 40015, 40020, 40022 to 40025 (pottery), 42244, 42248, 42253, 42256, 42260, 42267, 42271 (the same couple in a loud, theatrical fight). Previews (`--sheet`) are twice as
+fast on the 1080p files: with `"path"` the positions are fractions, so only the final cut needs the 2160 ones.
+
 ## Our own film: the 3D gift
 In `../sources/2026-12-gifts/film/`, 1080 x 1920, 30 frames a second, no sound, free for every SocialPerks Reel (own work, not an AI picture:
 it is the gift a friend opens on the site). `bar-closed` (Your Bar, red), `bar-open` (opens at 0.5 s, "Dinner for two"), `gym-open`

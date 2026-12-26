@@ -1,0 +1,379 @@
+{
+ "brand": "gms",
+ "title": "Stop meeting for coffee. Make an ugly bowl.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+20%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Stop meeting|for coffee.|Make an ugly bowl.",
+  "to": "say:3-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Stop meeting for coffee.",
+   "pause": 0.14,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Make an ugly bowl.",
+   "pause": 0.18,
+   "show": false
+  },
+  {
+   "text": "One class. Two friends.",
+   "pause": 0.14,
+   "caps": [
+    "One class.",
+    "Two friends."
+   ]
+  },
+  {
+   "text": "No phones. Look at your hands.",
+   "pause": 0.14,
+   "y": [
+    0.48,
+    0.4
+   ],
+   "caps": [
+    "No phones.",
+    "Look at your hands."
+   ]
+  },
+  {
+   "text": "Ten minutes: very serious.",
+   "pause": 0.14,
+   "caps": [
+    "Ten minutes:|very serious."
+   ]
+  },
+  {
+   "text": "Then it collapses.",
+   "pause": 0.2,
+   "y": 0.2,
+   "caps": [
+    "Then it collapses."
+   ]
+  },
+  {
+   "text": "And you laugh like you're twelve.",
+   "pause": 0.14,
+   "caps": [
+    "And you laugh|like you're twelve."
+   ]
+  },
+  {
+   "text": "Yours is worse.",
+   "pause": 0.18,
+   "y": 0.46,
+   "caps": [
+    "Yours is worse."
+   ]
+  },
+  {
+   "text": "You keep it forever.",
+   "pause": 0.2,
+   "caps": [
+    "You keep it forever."
+   ]
+  },
+  {
+   "text": "Send her this. Just add: Saturday?",
+   "pause": 0.45,
+   "caps": [
+    "Send her this.",
+    "Just add: “Saturday?”"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m40018.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m40018.mp4",
+   "from": 3.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.15
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.23
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m40010.mp4",
+   "from": 9.8,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.65,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.65,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m40027.mp4",
+   "from": 0.5,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:4+0.75",
+   "clip": "m40026.mp4",
+   "from": 1.5,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m40012.mp4",
+   "from": 5.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:5+0.9",
+   "clip": "m40014.mp4",
+   "from": 5.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m40013.mp4",
+   "from": 3.0,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m40019.mp4",
+   "from": 8.4,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:7+1.0",
+   "clip": "m40021.mp4",
+   "from": 6.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m40016.mp4",
+   "from": 7.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m40017.mp4",
+   "from": 0.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.45,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "m40028.mp4",
+   "from": 0.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:10+0.9",
+   "clip": "m40017.mp4",
+   "from": 2.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.45,
+     0.5,
+     1.07
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 81,
+  "gain": 0.35
+ }
+}

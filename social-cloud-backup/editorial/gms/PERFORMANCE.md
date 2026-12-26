@@ -4,6 +4,14 @@
 
 Views are the score, not likes: `../../performance/VIEWS.md` has every number. On all three accounts every Reel of real footage got 57 to 1,550 views and every carousel 0 to 15. Replicate the winning Reels as Reels (same hook shape, same kind of footage), replace queued lists with them, nearest day first (SOCIAL_MARKET_RULES.md, block of 26 December).
 
+## OTTIMIZZAZIONE GMS 2026-12-26 12:15 UTC (GMS A MANETTA)
+
+OTTIMIZZAZIONE GMS 2026-12-26 12: best (views/likes) = "If your friend has been quiet lately" (225 views), then "How to spot a friend for life" (about 117 on Instagram, 197 on YouTube for its first version), VIEWS.md; across the accounts "This snake was built to look for alien life." (1,550) and "I only had a salad. Every group has one." (977) / worst = the photo lists, 0 to 5 views each / median = list 3 views on Instagram; the three Reels of real footage out for some hours: 117, 57, 0 (just out) / winner repeated = see REPLICA / test = 1 January slot 4 / change = no list any more, only Reels of real footage. 26 and 27 December hold 16 items each and row 115 keeps the slots of 26 to 31 December, so these three Reels open 1 January.
+
+REPLICA of the 977-view model ("a line everybody has heard", "Every group has one.", the excuses, send it to her), two versions: 1-2 "It's just for fun." (topic changed: the friend who always plays to win), 1-3 "We're just friends." Every group has two. (one thing changed: two people instead of one).
+
+TEST: 1-4 "Stop meeting for coffee. Make an ugly bowl." gives a plan to do together instead of a character to recognise (format 1). After 24 hours compare it with 1-2 and 1-3 of the same day: a hint, not a result. No trend search was made in this run, so no format is called popular this week. No hoodie is seen in the three Reels (no cleared moving footage of one exists): the message is only in the caption.
+
 ## OTTIMIZZAZIONE GMS 2026-12-26 08:20 UTC (GMS A MANETTA)
 
 OTTIMIZZAZIONE GMS 2026-12-26 08: best (views/likes) = Instagram baseline read by hand on 24 December: "If your friend has been quiet lately" with the Be Kind hoodie in view (225 views); most liked in OPTIMISATION.md (26 December 07:45 UTC) "'I'm fine.' She's not fine." (2); YouTube "How to write a Christmas card she'll keep" (11 views) / worst = 25 of the 39 YouTube Shorts counted at 0 views, 53 of 55 Instagram posts at 0 likes, Threads 0 on all 21 posts / median = 13 views on Instagram (baseline), 0 likes on Instagram, 0 views on YouTube / winner repeated = see REPLICA / test = "No plans for New Year's Eve? 5 cosy ideas" (29-4) / change = nothing added, because 26 and 27 December are full: the last two old one-line photo posts of 29 December became lists of five, same slots, same first hoodies. Instagram views are still missing from `gms.json` (insights refused: no permission), so nothing newer is claimed. No format is dropped: the median is 0, so none can be under it.

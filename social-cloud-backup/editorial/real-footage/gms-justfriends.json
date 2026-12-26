@@ -1,0 +1,359 @@
+{
+ "brand": "gms",
+ "title": "“We're just friends.” Every group has two.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+20%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "“We're just friends.”|Every group|has two.",
+  "to": "say:3-0.05",
+  "y": 0.6,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "We're just friends.",
+   "pause": 0.14,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Every group has two.",
+   "pause": 0.18,
+   "show": false
+  },
+  {
+   "text": "One quick drink. Four hours.",
+   "pause": 0.14,
+   "caps": [
+    "One quick drink.",
+    "Four hours."
+   ]
+  },
+  {
+   "text": "He laughs at all her jokes.",
+   "pause": 0.14,
+   "caps": [
+    "He laughs|at all her jokes."
+   ]
+  },
+  {
+   "text": "She fixed her hair. For a friend.",
+   "pause": 0.14,
+   "caps": [
+    "She fixed her hair.",
+    "For a friend."
+   ]
+  },
+  {
+   "text": "They dance. There's no music.",
+   "pause": 0.14,
+   "caps": [
+    "They dance.",
+    "There's no music."
+   ]
+  },
+  {
+   "text": "But sure. Just friends.",
+   "pause": 0.2,
+   "caps": [
+    "But sure.",
+    "“Just friends.”"
+   ]
+  },
+  {
+   "text": "Everyone knows. Except them.",
+   "pause": 0.2,
+   "caps": [
+    "Everyone knows.",
+    "Except them."
+   ]
+  },
+  {
+   "text": "Send this to both. Separately.",
+   "pause": 0.45,
+   "y": 0.77,
+   "caps": [
+    "Send this to both.",
+    "Separately."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42251.mp4",
+   "from": 0.6,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.7,
+     0.66,
+     1.13
+    ],
+    [
+     2.0,
+     0.7,
+     0.66,
+     1.209
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42249.mp4",
+   "from": 0.2,
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.8,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42249.mp4",
+   "from": 1.5,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:3+1.0",
+   "clip": "m42249.mp4",
+   "from": 3.6,
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.8,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m42266.mp4",
+   "from": 7.35,
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:4+0.7",
+   "clip": "m42266.mp4",
+   "from": 9.4,
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.54,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42272.mp4",
+   "from": 8.9,
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m42236.mp4",
+   "from": 0.3,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:6+0.85",
+   "clip": "m42262.mp4",
+   "from": 11.0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m42266.mp4",
+   "from": 1.9,
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.85,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:7+0.8",
+   "clip": "m42257.mp4",
+   "from": 3.6,
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "m42272.mp4",
+   "from": 2.7,
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.58,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:8+0.8",
+   "clip": "m42251.mp4",
+   "from": 12.2,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.07
+    ]
+   ]
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "m42251.mp4",
+   "from": 17.3,
+   "grade": "bright",
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.44,
+     0.5,
+     1.07
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 71,
+  "gain": 0.35
+ }
+}

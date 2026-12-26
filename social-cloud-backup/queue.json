@@ -31621,5 +31621,77 @@
       "reel.mp4": "fcc3b1c4aa235bc120621bdc665019e7da5d6a9f03643a4e77f728e4bec3996a"
     },
     "reel_qa": "looked at the final film one frame per shot: two friends by the flower wall, the car singer cut before the plate and the pillar, pizza, the ramen photo; no plate, no readable brand, words off the faces 17.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2027-01-01-2",
+    "brand": "gms",
+    "date": "2027-01-01",
+    "slot": 2,
+    "title": "“It's just for fun.” Every group has one.",
+    "folder": "queue/gms/2027-01-01/carousel-2",
+    "sha256": {
+      "carousel.json": "c5b70b5220b3a7eedb89cce8b4b0aec873bb7e30efce4c59901d52c5fac46c2b",
+      "slide-01.jpg": "409e77dad2093feccbc6af72eb69424bfaebe9ce7eff037efd108f50f42e92cc",
+      "slide-02.jpg": "d74f62d930a50db1f3554150c146d8a313ba8ea6ccfa6df863b023e233012574"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of mouths, eyes and working hands, title inside the profile grid; audio level measured, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "43285cc3ffe9331a97d9ea1f6e71a0d3613906eee60c6898dbd70c0c70c5e31a",
+      "reel.json": "036cd75293a4df4f0e930947ed2d1cdfde61562ca9a83a2e0fe518082dfbc64c",
+      "reel.mp4": "6b9fef332d946a8525c8df2ddffac0e0440d1ad36c4c87fdaa1ae2181d16c559"
+    },
+    "reel_qa": "Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of mouths, eyes and working hands, title inside the profile grid; audio level measured, nobody listened by ear. 17.2 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-01-4",
+    "brand": "gms",
+    "date": "2027-01-01",
+    "slot": 4,
+    "title": "Stop meeting for coffee. Make an ugly bowl.",
+    "folder": "queue/gms/2027-01-01/carousel-4",
+    "sha256": {
+      "carousel.json": "d4247f25304344f831f1ecdc3d41c8284afc46534ab5ce9c1f5fb30867552310",
+      "slide-01.jpg": "7fa38fe974a4d7b6fec3ffa024146afb6e9221dcfc403f1e74d9df091de6b15b",
+      "slide-02.jpg": "d57267ea6888aebeb2056418cf0efae586a7ff3cd80ca4c369112349ff37b5be"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of faces and working hands, title inside the profile grid; audio level measured, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "4cdde83109699655924306eab864db52752d0970ea949aa13d2307c4f44186b9",
+      "reel.json": "eaa2a8716a5c98f5c06cfde2128234795acfb0d563e53d29c7a4ac9a94ce0cba",
+      "reel.mp4": "7b6f71e1f01616c3be0bca7d8405638be994fb62114d59a90ee25f045650de35"
+    },
+    "reel_qa": "Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of faces and working hands, title inside the profile grid; audio level measured, nobody listened by ear. 17.1 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-01-3",
+    "brand": "gms",
+    "date": "2027-01-01",
+    "slot": 3,
+    "title": "“We're just friends.” Every group has two.",
+    "folder": "queue/gms/2027-01-01/carousel-3",
+    "sha256": {
+      "carousel.json": "6374657d1490e162ba93b5eb3e8bc93bbcaff1e8d9c3eb91a1218fc1f5467b60",
+      "slide-01.jpg": "5f19869e4792eec103ec78ce6aa029a265655c8e9c22a50889db7760abc5f1fb",
+      "slide-02.jpg": "f9b913c15ac77d81778324851df8fa28b110da313ca347fb5ebc5387302cd4fa"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of mouths, eyes and working hands, title inside the profile grid; audio level measured, nobody listened by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "ea2fac68d8ab150a17a82eed51b49014dd08eb418e6e09c56f25ac6d4504a95a",
+      "reel.json": "567cd934d515b23033bbf5c8dc39fd0cf509aa5222f007be0f2c81e0888bf8fd",
+      "reel.mp4": "01ff92ec3351db679ef683ca0321b0962034bdde6325e92244cb8f919015fdd3"
+    },
+    "reel_qa": "Every shot of the finished cut looked at, two frames a second, 26 December: no brand, captions clear of mouths, eyes and working hands, title inside the profile grid; audio level measured, nobody listened by ear. 17.0 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
   }
 ]
