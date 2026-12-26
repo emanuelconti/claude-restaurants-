@@ -21,6 +21,29 @@ def load(name):
 
 
 class FilmKit(unittest.TestCase):
+    def test_a_sentence_without_captions_is_said_and_not_written(self):
+        plan, before = load('plan'), os.environ.get('FILM')
+        with tempfile.TemporaryDirectory() as d:
+            os.environ['FILM'] = d
+            try:
+                spec = plan.reel('sp-x', 'sp', 'Title.', 'Hook', [plan.L('One.'), plan.L('Two.', ['Two.']), plan.L('Three.', show=True)], [plan.S(0, 1, 0)])
+            finally:
+                os.environ.pop('FILM') if before is None else os.environ.update(FILM=before)
+        self.assertEqual([s.get('show') for s in spec['say']], [False, None, True])
+
+    def test_an_old_document_becomes_paper(self):
+        from PIL import Image
+        film = load('film')
+        with tempfile.TemporaryDirectory() as d:
+            film.W = Path(d)
+            (Path(d) / 'clips').mkdir()
+            Image.new('L', (200, 300), 255).save(Path(d) / 'scan.png')
+            film.paper('old', 'scan.png', '1', '0', '0', '1', '.5')
+            with Image.open(Path(d) / 'clips' / 'old.jpg') as im:
+                self.assertEqual(im.size, (200, 150))
+                r, g, b = im.getpixel((100, 75))
+        self.assertTrue(r > g > b > 150)                 # warm paper, not white
+
     def test_a_plan_becomes_a_spec(self):
         plan, before = load('plan'), os.environ.get('FILM')
         with tempfile.TemporaryDirectory() as d:

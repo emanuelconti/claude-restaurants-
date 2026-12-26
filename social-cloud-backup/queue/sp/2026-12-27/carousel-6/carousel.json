@@ -1,54 +1,35 @@
 {
-  "title": "5 preguntas para tu abuela antes de irte",
+  "title": "This machine was built for paperwork.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 preguntas para tu abuela antes de irte\n\nMañana cada uno vuelve a su casa y las preguntas se quedan en la mesa.\n\nPon el móvil a grabar, haz una y no interrumpas. Dentro de unos años no la cambias por ningún regalo.\n\n¿Qué le preguntarías tú?\n\n#abuelas #familia #navidad #recuerdos #socialperks",
+  "caption": "This machine was built for paperwork.\n\nEdison patented an electric pen in 1876: a needle that punched holes in paper, to copy letters. In 1891 Samuel O’Reilly patented a tattooing machine with the same idea, plus ink.\n\nThe best advert of a studio is still a stranger asking: “Who did that one?”\n\nTurn your customers into your marketing team: trysocialperks.com\n\nSource: US patents 180,857 and 464,801.\n\n#tattoo #tattoostudio #wordofmouth #barcelona #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/5585289/pexels-photo-5585289.jpeg?auto=compress&w=1600#crop=0.23,0,0.76,1",
-    "https://images.pexels.com/photos/8791256/pexels-photo-8791256.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8153963/pexels-photo-8153963.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/17450216/pexels-photo-17450216.png?auto=compress&w=1600#crop=0.2,0,0.73,1",
-    "https://images.pexels.com/photos/28941717/pexels-photo-28941717.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/7653163/pexels-photo-7653163.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/5638644/pexels-photo-5638644.jpeg?auto=compress&w=1600#crop=0.18,0,0.71,1"
+    "editorial/sources/2026-12-27-paperwork/paperwork-1.jpg",
+    "editorial/sources/2026-12-27-paperwork/paperwork-2.jpg",
+    "editorial/sources/2026-12-27-paperwork/paperwork-3.jpg",
+    "editorial/sources/2026-12-27-paperwork/paperwork-4.jpg",
+    "editorial/sources/2026-12-27-paperwork/paperwork-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "Mixkit clips 394, 505, 396, 388, 393, 373, 397 (Mixkit Stock Video Free License); US patents 180,857 and 464,801 (public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-27",
   "slot": 6,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "«¿Cómo os conocisteis?»",
-      "Hay una versión oficial. Pide la otra."
-    ],
-    [
-      "«¿Dónde quedabais a mi edad?»",
-      "Siempre sale un bar. A veces sigue abierto."
-    ],
-    [
-      "«¿Cuánto es un poco de harina?»",
-      "La receta no está escrita. Grábala cocinando."
-    ],
-    [
-      "«¿Quién sale en esta foto?»",
-      "Apunta los nombres detrás. Solo los sabe ella."
-    ],
-    [
-      "«¿Dónde te llevo a comer?»",
-      "Elige ella. Ponle fecha antes de irte."
-    ]
+    "Edison, 1876: a needle that copied letters.",
+    "New York, 1891: the same idea, with ink.",
+    "Today: “Who did that one?”"
   ],
-  "gives": "Can start five conversations with a grandparent today and keep the answers.",
-  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
-  "sources": []
+  "gives": "where the tattoo machine comes from, and what every studio owner knows: the best advert is a stranger who asks who did yours",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "US patents 180,857 and 464,801"
+  ]
 }

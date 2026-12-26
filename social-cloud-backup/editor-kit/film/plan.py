@@ -9,7 +9,8 @@
 
 Times: 0 is the first frame; 'say:3' is when the third sentence starts, 'say:3-0.05' a moment before, 'say:3+1.2' later.
 x and y are the centre of the picture, 0 to 1 (read them with "film.py marks"); a zoom of 1 is the whole height.
-"|" in a caption starts a new line. A sentence without captions is said and not written.
+"|" in a caption starts a new line. A sentence without captions is said and not written, and that is how most sentences are
+since 26 December 2026 (AUTOMATION_RULES.md, section 0b): the hook, three key words or numbers, the last line, nothing else.
 """
 import json
 import os
@@ -72,6 +73,10 @@ def two(at, above, below, grade='bright'):
 def reel(name, brand, title, hook, say, shots, voice=ANDREW, rate='+6%', hook_to='say:2-0.05', hook_y=.61, size=108,
          caps_y=.7, hold=.7, seed=1, gain=.36, texts=(), **k):
     """Writes r/<name>.json in the workspace. hook_y: at most .61 with three lines, .68 with two, .70 with one (or .13, at the top)."""
+    say = [s if 'caps' in s or 'show' in s else dict(s, show=False) for s in say]
+    written = sum(len(s.get('caps') or [1]) for s in say if s.get('show', True))
+    if written > 3:
+        print(f'{name}: {written} captions. The picture tells it (section 0b): keep the three words or numbers that cannot be filmed')
     spec = dict(brand=brand, title=title, voice=voice, rate=rate, hold=hold, caps_y=caps_y,
                 hook=dict(text=hook, to=hook_to, y=hook_y, size=size), say=say, shots=shots,
                 music=dict(brand=brand, seed=seed, gain=gain), **k)

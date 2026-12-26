@@ -38,6 +38,11 @@ Search the titles of `queue.json` first: the same joke twice in a month is a was
 nasa.gov works), write numbers a child understands ("400 metres of wire"), and name the source in the caption. Never a price, a percentage or a trial of
 ours; never "bring a friend"; Sowld never says it has customers or working robots.
 
+**Since the night of 26 December the first model for all three accounts is another one** (section 0b of `AUTOMATION_RULES.md`, formats 19 and 20 of
+`../VIRAL_FORMATS.md`): "This <thing on the screen> was built to <what nobody expects>.", after the hole that switches off gravity (almost 30,000 views in a day).
+Pictures nobody has seen, almost no words on them, and an end where one can buy or ask. Models to open before planning:
+`gravity.json` (Sowld), `paperwork.json` (SocialPerks: a real patent of 1876 on paper, then a needle), `gms-strangers.json` with `gms-strangers.scenes.json` (Good Message Studio: the hoodie is the story).
+
 ## 2. The clips: this decides the views
 
 ```bash
@@ -55,6 +60,31 @@ $F strip w/a.jpg 52083 52087 egC  &&  $F marks w/b.jpg 4 52083:1.2,3.0     # wha
   screens; no face of a NASA employee close enough to be recognised, no printed text of theirs.
 - A clip rests 20 days on the same account: `$F used <name>` tells, after the plan is written.
 
+### The people of our hoodies, cut out, one or six times: `clones.py`
+
+Free, nothing generated: the photos of our own shop, without their background, inside a real film. 25 people are ready (`videokit3d/people/`), only in colours on sale.
+
+```bash
+C="$P editor-kit/film/clones.py"; export CLIPS=$FILM/clips
+$C people $FILM/w/people.jpg                                        # who there is, the size of each print, the sides where the photo ends
+cp editorial/real-footage/gms-strangers.scenes.json $FILM/gms-<name>.scenes.json      # start from it: every trick is inside
+$C all $FILM/gms-<name>.scenes.json $FILM/w/scenes.jpg 3            # three moments of every scene; it says when the end of a photo shows
+$C all $FILM/gms-<name>.scenes.json                                 # the clips: clips/gms-<name>-A.mp4, -B.mp4 ... ten seconds each
+```
+
+- In the plan a scene is a clip like the others, without zoom: `V('say:3-0.05', 'gms-<name>-C', 0, z0=1, z1=1)`; its sounds (rain, thunder, pops): `sound=[dict(clip='gms-<name>-C.mp4', at='say:3-0.05', gain=.5, **{'from': 0, 'to': 2})]`.
+- The print is the measure of everything: `x`, `y` where its middle goes, `print` how wide it is in the frame. The same three numbers in all the scenes of a quick
+  sequence and the words stand still while the hoodies change.
+- She stands still, the crowd behind runs (`"speed": 2`), out of focus (`"blur": 5` or 6): that is what makes it a film. Good crowds, free: 4332 (Times Square in the rain, by night), 4454 (long hall in Tokyo),
+  4180 (Grand Central), 4401 (the big crossing from above), 4390 (station, trails of people), 2386 (yellow leaves).
+- A photo ends at the thighs: put the print low (`y` .64 with `print` .43) or big, or somebody in front.
+- A new hoodie photo: `cut_people.py` (the shop's own photos only).
+
+### Old documents
+
+A patent, a letter, a first photo in the public domain is worth ten stock clips: `$F paper edison1 patent.pdf 1 .02 .06 .885 .94` makes paper of a scan (Google Patents has the PDF of
+every US patent), then `P('say:2-0.05', 'edison1', [[0, .52, .12, 1.4], [2.3, .29, .40, 2.5]])` travels on it. Read the document before saying what it is.
+
 ## 3. The plan
 
 Copy the nearest one of `examples.py` into `$FILM/today.py` (what each helper does is at the top of `plan.py`), then:
@@ -68,6 +98,7 @@ $F preview sin-basket sp-lastone                                    # up to five
 - 12 to 17 seconds, about 3 words a second, a cut every 1.3 to 1.9 seconds: a sentence longer than 2 seconds gets two shots.
 - One thing a sentence. Numbers are said in words and written in digits. The hook is written big, so its sentence has `show=False`.
 - The profile shows only the middle of the cover: `hook_y` at most .61 with three lines, .68 with two, .70 with one, or .13 at the top. Choose the place that leaves the thing free.
+- **Almost no captions** (26 December, night): in a plan a sentence without captions is said and not written. The hook, at most three words or numbers, the last line.
 - Captions never on eyes, mouth or hands at work: `y=` moves the ones of a sentence.
 - Dark clips: `grade='night'` or `'bright'`; faces in warm light: `'clean'`. An empty or dark shot is changed, not corrected.
 - The voice is English, always; `"voiced": false` never on a Reel with a synthetic voice.
@@ -83,6 +114,7 @@ reel('sin-joystick', 'sin', title='Can you drive a Mars rover with a joystick?',
      caps_style='karaoke', caps_y=.66, hold=.5, say=[...], shots=[...])      # the whole line pale, the word being said in white
 ```
 
+- From the night of 26 December without the pale line under every sentence: the question, up to three numbers or words, the last line.
 - The first frame shows both halves of the question (`two()`: the rover above, the thumbs on the sticks below), and the first line does it: "You push forward."
 - What no camera can film is drawn: `videokit3d/signal_scene.py` (a message that travels while a clock runs), with its sound. Scene of 27 December: `videokit3d/examples/signal-mars.json`.
 - Every number read on the original source, the source in the caption. A study you could not open stays out.

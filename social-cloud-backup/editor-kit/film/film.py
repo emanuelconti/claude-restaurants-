@@ -10,6 +10,7 @@
   series OUT 52083-52118 ...              the clips of a series that are free (they have a 1080p file), with their picture
   strip OUT.jpg 52083 52087 ...           ten moments of each clip
   marks OUT.jpg COLS 52083:1.2,3.0 a:4    those moments big, a mark every tenth of the width: the x of a crop
+  paper NAME FILE PAGE [X0 Y0 X1 Y1]      an old document (patent, letter; PDF or picture) as paper: clips/NAME.jpg, cut to those shares
   plans FILE.py                           writes the specs (examples.py shows how)
   used NAME ...                           clips of these plans the same account showed in the last 20 days
   voices NAME ...                         the voice, cut sentence by sentence and kept
@@ -300,6 +301,30 @@ def look(film, out, step, cols='10', start='0', stop=None):
                         f'select=isnan(prev_selected_t)+gte(t-prev_selected_t\\,{step - .001}),scale=240:-2', '-vsync', 'vfr', d + '/%04d.jpg'], check=True)
         pictures = [(f'{start + k * step:.1f}', Image.open(f).convert('RGB').copy()) for k, f in enumerate(sorted(Path(d).glob('*.jpg')))]
     wall(pictures, int(cols), out)
+
+
+def paper(name, source, page='1', *box):
+    """Black ink on warm paper from the scan of an old document in the public domain. A camera then travels on it: P() with a path."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    if str(source).lower().endswith('.pdf'):
+        with tempfile.TemporaryDirectory(dir=W) as d:
+            subprocess.run(['pdftoppm', '-r', '300', '-f', page, '-l', page, '-gray', '-png', str(here(source)), d + '/p'], check=True)
+            im = Image.open(next(iter(sorted(Path(d).glob('*.png'))))).convert('L').copy()
+    else:
+        im = Image.open(here(source)).convert('L')
+    x0, y0, x1, y1 = [float(v) for v in box] or (0, 0, 1, 1)
+    im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height))).filter(ImageFilter.GaussianBlur(.8))
+    ink, r = 1 - np.asarray(im, np.float32) / 255, np.random.default_rng(3)
+    h, w = ink.shape
+
+    def cloud(step, size):
+        small = Image.fromarray(r.normal(128, size, (h // step + 2, w // step + 2)).clip(0, 255).astype(np.uint8))
+        return np.asarray(small.resize((w, h), Image.BICUBIC), np.float32) / 255 - .5
+    sheet = np.array([243, 232, 208], np.float32) * (1 + .05 * cloud(3, 26) + .09 * cloud(160, 40))[..., None]
+    out = W / 'clips' / f'{name}.jpg'
+    Image.fromarray((sheet * (1 - ink[..., None]) + np.array([28, 24, 22]) * ink[..., None]).clip(0, 255).astype(np.uint8)).save(out, quality=92)
+    print(out, (w, h))
 
 
 # ---------------------------------------------------------------- plans
@@ -651,7 +676,7 @@ def post(name, day, slot, *words):
     (REAL / f'{short}.post.json').write_text(text)
 
 
-COMMANDS = dict(setup=setup, nasa=nasa, fetch=fetch, look=look, cut=cut, scan=scan, series=series, strip=strip, marks=marks, plans=plans, used=used,
+COMMANDS = dict(setup=setup, nasa=nasa, fetch=fetch, look=look, cut=cut, scan=scan, series=series, strip=strip, marks=marks, paper=paper, plans=plans, used=used,
                 voices=voices, preview=preview, render=render, finals=finals, big=big, post=post)
 
 if __name__ == '__main__':

@@ -25596,20 +25596,26 @@
     "brand": "sp",
     "date": "2026-12-27",
     "slot": 6,
-    "title": "5 preguntas para tu abuela antes de irte",
+    "title": "This machine was built for paperwork.",
     "folder": "queue/sp/2026-12-27/carousel-6",
     "sha256": {
-      "carousel.json": "6d237f0de72060c74b7d9f199bfa08ee51cc7d72578d018698d55f4a76ae9b88",
-      "slide-01.jpg": "244b2c182cb726e310a4b81836d34064b1bc913a23b76da390e606e108ef1362",
-      "slide-02.jpg": "d40f39e22fc83dc63e2b813822eedea81f0fa934368e366bddacf80cf6fcb456",
-      "slide-03.jpg": "609cfadff455c517e379bb5cad6e94c3e878eb2268eb2db2408308e91fc1a0df",
-      "slide-04.jpg": "9e78defd0616e9ec5d244f977749b95a847473c2115409a05265284a0658d9bb",
-      "slide-05.jpg": "59992a8201823f5f364dd938388c37c362dd8f9be9287753eaf289cd849bd8d8",
-      "slide-06.jpg": "792d40ad69fe7eccf815fdd4f16ba2ec966420e1be4bc853ef7ed543458407aa",
-      "slide-07.jpg": "1319a0fb6c545fbead98185fd522727270e041a03e971c90c9b994f7d4e75a73"
+      "carousel.json": "8c495c05fbd26b1ad4eced8df4660302f48f9b03175eb25d0f6c60a410d50547",
+      "slide-01.jpg": "576347434469dba39100fd593cb16dc360611a13fa6bc96d91c0bee7319a3f62",
+      "slide-02.jpg": "292676c54af56feb2a67eec616808a5d26f0e4ee8178237109328641d613bf3b",
+      "slide-03.jpg": "5c54141b93fcb32bbb4fd2539094d44762b6d0dbbd0c30dcca96ab0de7a5dda3",
+      "slide-04.jpg": "25a48306c4f28b2799744e8eedf9fbc70d8ee3d3184a665bf6c6442a76fe8b52",
+      "slide-05.jpg": "1dcde6c10a0143754eb8914c68f6fea2fa76bc826d0347d8feeac36cbfbd5c2b"
     },
-    "qa": "Replaces 'POV: vuelves de casa de mamá' (owner, 24 December 2026: posts that give something). Every slide of the twelve posts looked at in full: words clear of faces and objects, crops, accents, numbers match the titles, no third-party logo on a cover, sources open and read.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Read the whole sheet and 24 frames: both patents opened and read, dates on the drawings match the voice, no brand in the shots used, words never on the needle or the hands, levels measured (mean -17.8 dB, peak -4.4 dB) Takes the slot of the list '5 preguntas para tu abuela antes de irte' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "62b9ac1bbb72b8bbfa3a7b4d5d37bdc5dbe0b1098208058f7f3462d7f0610d68",
+      "reel.json": "a32ba35e89c584cca3a59e11633e75719a4de4ac6cfc7e922d31cb85b19fcfe4",
+      "cover.jpg": "1e7981d1ec9e835fda81ca35561fda6fe4180da2c2d0199febb654fcedc42bb6"
+    },
+    "reel_qa": "Read the whole sheet and 24 frames: both patents opened and read, dates on the drawings match the voice, no brand in the shots used, words never on the needle or the hands, levels measured (mean -17.8 dB, peak -4.4 dB) Takes the slot of the list '5 preguntas para tu abuela antes de irte' (owner, 26 December 2026: Reels like the ones people watched). 20.3 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-28-2",
@@ -28746,22 +28752,24 @@
     "brand": "gms",
     "date": "2026-12-27",
     "slot": 12,
-    "title": "5 red flags that are actually green flags",
+    "title": "This hoodie was built to talk to strangers.",
     "folder": "queue/gms/2026-12-27/carousel-12",
     "sha256": {
-      "carousel.json": "29cd79ecc5124a61122ae3cf26a41ec255a377958e7caf8b309968333625a547",
-      "slide-01.jpg": "7230f4725ed3a07859a2bd4180b1eb565e6600a7e8b53e82b618f67f4f88a0d4",
-      "slide-02.jpg": "b6f40e4145629dab12d326bf4d216f28ebdf256c0ed6e81d089d4104e583724f",
-      "slide-03.jpg": "896d9011370fe7906d85cc085987bd91e8eee91bcfd6efab76ee0b6bfd14d884",
-      "slide-04.jpg": "e50996afcce1690020de5de92e51cc94e57a73c9ea4ff875c9f4ed17389863dd",
-      "slide-05.jpg": "b7593c5acd072bb0e571ef12c2aee0a2501d3850cfdff5f1311cbf5741c87bdd",
-      "slide-06.jpg": "44f959d31ec16939f39ff37fa0053f8e48f99396210fa36821054ab2bccd76d3",
-      "slide-07.jpg": "502ec1d6db88e2f505efdc9039c8cbdbf8d2ae11f5647a8f0cbe4a79f0bb6948",
-      "tiktok.mp4": "3188b1d23ae163debe4d5c4522a7447f46bb4e9bf97f3118cb0f8ff13b56de16"
+      "carousel.json": "2c68d614c047c1a3d5ac13fcc276add2eb500a31de08d7f8163ab8dd5a7bd0b5",
+      "slide-01.jpg": "0e7855408165130ce2c6f11a67f7a25ea91f58bb6999ebc7da2bc32d74774aea",
+      "slide-02.jpg": "88aae22c7eaed10e002a3bad9a75796995ecf8141ea69b75578579d6117d684d"
     },
-    "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-27-12.json; cards imperfection-is-natural-1. Both slides and five frames of the short film looked at: the whole message on the hoodie reads, no word cut, nothing over the print Redrawn 2026-12-25 16:12 UTC, cards imperfection-is-natural-1#crop=0.04,0.14,0.92,1, imperfection-is-natural-1#crop=0.08,0.12,0.9,0.92, imperfection-is-natural-1#crop=0.12,0.2,0.88,0.94, imperfection-is-natural-1#crop=0.02,0.06,0.86,0.88, imperfection-is-natural-1#crop=0.1,0.18,0.94,1, imperfection-is-natural-1#crop=0.06,0.1,0.84,0.88, imperfection-is-natural-1: old one-line film post replaced by a list of five that gives something (owner, 24 December); every slide and seven frames of the video looked at: print whole and readable, words clear of it. Audio not listened to.",
+    "qa": "Companion of the Reel, never posted on its own. Read the whole sheet and 18 big frames: the print is readable in every scene, words of the voice compared with the print, nine colours all on sale in the shop, no face recognisable in the crowd, no car, levels measured (mean -18 dB, peak -4.3 dB)",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 10
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "cc9c2dcbd4d1fa6dd31aa4ab3d7351cad0c5e80e05c90f752f2a11fdd8777440",
+      "reel.json": "e06cf6119fa3ea25e1a79c5e49f74ed2506c943a61d1d02b8e406871d513704b",
+      "reel.mp4": "7d2b2bcbc889dc5c319e3beec8860d630731ba7c5dfbe9e41dd00cea8863a585"
+    },
+    "reel_qa": "Read the whole sheet and 18 big frames: the print is readable in every scene, words of the voice compared with the print, nine colours all on sale in the shop, no face recognisable in the crowd, no car, levels measured (mean -18 dB, peak -4.3 dB) 20.6 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
   },
   {
     "id": "gms-2026-12-27-9",

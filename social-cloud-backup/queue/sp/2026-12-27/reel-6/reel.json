@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "title": "This machine was built for paperwork.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 20.33,
+  "caption": "This machine was built for paperwork.\n\nEdison patented an electric pen in 1876: a needle that punched holes in paper, to copy letters. In 1891 Samuel O’Reilly patented a tattooing machine with the same idea, plus ink.\n\nThe best advert of a studio is still a stranger asking: “Who did that one?”\n\nTurn your customers into your marketing team: trysocialperks.com\n\nSource: US patents 180,857 and 464,801.\n\n#tattoo #tattoostudio #wordofmouth #barcelona #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 6,
+  "sources": [
+    "US patents 180,857 and 464,801"
+  ],
+  "footage": [
+    "Mixkit clips 394, 505, 396, 388, 393, 373, 397",
+    "Drawings of US patents 180,857 (Edison, 8 August 1876) and 464,801 (O’Reilly, 8 December 1891), public domain"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 394, 505, 396, 388, 393, 373, 397",
+      "license": "Mixkit Stock Video Free License"
+    },
+    {
+      "by": "US patents 180,857 and 464,801",
+      "license": "public domain"
+    }
+  ]
+}

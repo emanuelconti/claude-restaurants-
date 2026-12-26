@@ -63,6 +63,24 @@ One question, answered. Models: `editorial/real-footage/joystick.json` (Sowld), 
 | SocialPerks | why we behave the way we do at a table, in a bar, with friends | Why do you order something you didn't want? · Why do you laugh more in a group? · Why does food taste of nothing on a plane? · Why does the loud bar feel more fun? · Why do you remember the last ten minutes of a dinner? |
 | Good Message Studio | what is known about friendship and kind words, so that she does something kind now | Why does one mean comment beat ten nice ones? · How many hours does it take to make a friend? · Why do you cry when someone is kind to you? · Why does "I'm proud of you" feel so big? |
 
+## Format 19, "Built for": the thing that was made for what nobody expects (owner, 26 December 2026, night)
+Model: "This hole was built to switch off gravity." (Sowld, almost 30,000 views in a day). Examples: `editorial/real-footage/gravity.json` (Sowld), `paperwork.json` (SocialPerks, a tattoo machine that was born to copy letters), `gms-strangers.json` (Good Message Studio, a hoodie that talks).
+1. **First line, at most 7 words: "This <thing on the screen> was built to <what nobody expects>."** True, checked on the original source. The thing is already doing it in frame 1, close and bright.
+2. Then six or seven short sentences, each fact bigger than the last. One number the body can feel, one comparison from everyday life.
+3. **The old original beats any stock clip:** a patent drawing, a letter, a first photo (public domain) on paper, with a camera that travels to the point. `paperwork.json` shows how to turn a patent PDF into paper (`P` with a `path`).
+4. Near the end the fact becomes a reason to act: the sentence printed on the hoodie, "“Who did that one?”" for a studio, "Would you ride it?" for a machine.
+5. 14 to 20 seconds, 9 to 14 shots, no caption under the sentences (section 0b of `AUTOMATION_RULES.md`): the hook, at most three words or numbers, the last line.
+- Subjects to check and make. *SocialPerks* (places people cannot stop talking about): This hotel was built to melt. (the ice hotel in Jukkasjärvi, rebuilt every winter) · This bar was built to be hard to find. (the doors hidden behind phone booths) · This drink was built to be thrown while it burns. (the blue blazer) · This pool was built to switch off your body. (the floating tank). *Good Message Studio:* This hoodie was sent by you, from a parallel universe. ("You Are Not Alone") · You asked for a sign. Here are six. ("Everything Will Be Okay") · This sweatshirt was built for the person behind you in the queue. *Sowld:* every machine with a job that sounds impossible.
+
+## Format 20, "Clones": the same person six times (owner, 26 December 2026, night: "clonare persone con le felpe", "quelli dove apparivano e sparivano persone")
+Good Message Studio's own photos, cut out, put into real film: `editor-kit/film/clones.py`, people in `videokit3d/people/`. No AI service, nothing generated. What it can do, and when it is worth it:
+- **Somebody still in a crowd that runs** (a film at double speed behind her): the first frame of a story about a message.
+- **She splits into five, each in another colour** (`"in": "split"`, one every 0.35 s, on the beat): "the stranger in front of you", "you, from a parallel universe".
+- **The print stands still and the world changes:** the same `x`, `y` and `print` from one scene to the next, cut every 0.22 s; the words stay in place while colours and cities change around them. The strongest of all, once in a Reel, for two seconds.
+- **The colour changes on her while she walks** (`"in": "glitch"`): only for "which colour would you wear?", at the end, and it is the comment we want.
+- **The voice reads the print** (`"read"`): the line that is being read stays in the light.
+- Only colours that are on sale (they are the ones in `people.json`), never a mirrored print, never a car. The sheet of `clones.py` says when the edge of a photo shows.
+
 ## Provocative, not offensive
 Bold claims and mild teasing are fine. Never insult groups, never health or money promises, never fake
 numbers, never clickbait that the post does not pay off. GMS: never the excluded hoodies.

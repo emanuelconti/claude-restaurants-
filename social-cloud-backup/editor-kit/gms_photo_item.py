@@ -79,7 +79,7 @@ CTA = dict(title='A good message, every day.', line='Follow for small reminders 
 # editor-kit/VIRAL_FORMATS.md and keeps the word ceilings of that guide (content_review.wordy_issues checks the same in
 # --validate); older items keep the look they were reviewed with.
 VIRAL_FROM = '2026-12-22'
-FORMATS = range(1, 19)
+FORMATS = range(1, 21)
 MAX_WORDS = dict(title=9, hook=9, heading=6, line=10, punch=6, cta_title=9, cta_line=10, caption=70)
 CROP = re.compile(r'^[a-z0-9-]+(#crop=(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?),(0(\.\d+)?|1(\.0+)?))?$')
 
@@ -108,7 +108,7 @@ def viral_problems(spec):
     """The 21 December rules a writer can fix: a named format, a short hook, few words on every slide."""
     p = []
     if spec.get('format') not in FORMATS or isinstance(spec.get('format'), bool):
-        p.append(f'format must be the number (1 to 18) of a format in editor-kit/VIRAL_FORMATS.md, got {spec.get("format")!r}')
+        p.append(f'format must be the number (1 to 20) of a format in editor-kit/VIRAL_FORMATS.md, got {spec.get("format")!r}')
     if spec.get('layout', 'bold') not in ('bold', 'list', 'punch', 'film'):
         p.append('layout must be bold (few big words above the photo), list (the same, numbered) or punch; the small '
                  'classic print is for items before ' + VIRAL_FROM)

@@ -32,6 +32,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import carousels as C  # noqa: E402
 import channel_guard as G  # noqa: E402
+import shop_link  # noqa: E402
 
 
 def open_text(path: str) -> str:
@@ -115,7 +116,9 @@ def main():
         if not os.path.exists(os.path.join(folder, s)):
             sys.exit(f"slide missing: {s}: nothing published")
     title, description = pin_text(meta)
-    print(f"plan: 1 carousel Pin, {len(slides)} images, title {title!r}, link {SHOP}")
+    # A pin is a door to the shop: it opens the hoodie it shows and carries its id, so Shopify shows what it brings (26 December 2026).
+    door = shop_link.link(meta.get("cards"), f"gms-{args.date}-{args.slot}", "pinterest", "pin")
+    print(f"plan: 1 carousel Pin, {len(slides)} images, title {title!r}, link {door}")
 
     gaps = G.missing(*NEEDED)
     if not os.environ.get("PINTEREST_TOKEN_GMS", "").strip():
@@ -144,9 +147,9 @@ def main():
         else:
             urls = slide_urls(slides, os.environ.get("GMS_PUBLIC_ASSET_BASE", ""))
         source = ({"source_type": "image_url", "url": urls[0]} if len(urls) == 1 else
-                  {"source_type": "multiple_image_urls", "items": [{"url": u, "title": title[:100], "link": SHOP} for u in urls]})
+                  {"source_type": "multiple_image_urls", "items": [{"url": u, "title": title[:100], "link": door} for u in urls]})
         pin = G.http("POST", f"{API}/pins", token, body={"board_id": board, "title": title, "description": description,
-                                                         "link": SHOP, "alt_text": title, "media_source": source})
+                                                         "link": door, "alt_text": title, "media_source": source})
         print(f"published: https://www.pinterest.com/pin/{pin.get('id')}/")
     except G.Stop as stop:
         sys.exit(str(stop))

@@ -33,6 +33,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import fb_publish as F  # noqa: E402
 import mp4info as M4  # noqa: E402
+import shop_link as S  # noqa: E402
 
 RUPLOAD = "https://rupload.facebook.com/video-upload/v27.0/"
 
@@ -129,8 +130,8 @@ def main():
         if stamps and (now - max(stamps)).total_seconds() < F.MIN_GAP * 60:
             sys.exit(f"too soon: the last post went out {int((now - max(stamps)).total_seconds() // 60)} min ago (minimum {F.MIN_GAP}), nothing published")
         message = meta["caption"].replace("(link in bio)", "").replace("  ", " ")
-        if "https://goodmessagestudio.com" not in message:
-            message += "\n\nShop now: https://goodmessagestudio.com"
+        # The link opens the hoodie of the Reel and carries its id: Shopify shows which Reel brings people (26 December 2026).
+        message = S.with_link(message, S.link(S.companion(args.out, args.date, meta.get("slot")), f"gms-{args.date}-{meta.get('slot')}", "facebook", "reel"))
         start = F.call("POST", f"{page}/video_reels", token, {"upload_phase": "start"})
         video_id = start.get("video_id")
         if not video_id:
