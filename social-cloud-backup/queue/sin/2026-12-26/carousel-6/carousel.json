@@ -1,60 +1,35 @@
 {
-  "title": "6 robot words, explained in one line",
+  "title": "This plane was built to swallow rockets.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 robot words, explained in one line\n\nEvery robot video uses these words. Almost nobody explains them.\n\nSix lines and you can follow the whole conversation.\n\nWrite a word in the comments and we explain it in one line too.\n\n#robotics #robots #engineering #ai #learnrobotics",
+  "caption": "This plane was built to swallow rockets.\n\nIt’s called the Super Guppy, like the fish. The nose opens 110 degrees on hinges, cockpit included, and rocket parts go in from the front. In 2019 it carried a whole Orion spacecraft to Ohio.\n\nWould you get on?\n\nSource: NASA, Super Guppy fact page; Flying Magazine.\n\n#aviation #engineering #nasa #planes #robotics",
   "photo_sources": [
-    "https://images.pexels.com/photos/8439006/pexels-photo-8439006.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/34207359/pexels-photo-34207359.jpeg?auto=compress&w=1600",
-    "https://images-assets.nasa.gov/image/iss073e0657546/iss073e0657546~large.jpg",
-    "https://images-assets.nasa.gov/image/s119e006589/s119e006589~large.jpg#crop=0,0,1,0.95",
-    "https://images-assets.nasa.gov/image/PIA26168/PIA26168~large.jpg",
-    "https://images-assets.nasa.gov/image/iss035e030794/iss035e030794~large.jpg#crop=0.07,0,0.601,1",
-    "https://images-assets.nasa.gov/image/KSC-20190605-PH_KLS02_0091/KSC-20190605-PH_KLS02_0091~large.jpg",
-    "https://images.pexels.com/photos/8439009/pexels-photo-8439009.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-26/guppy-1.jpg",
+    "editorial/sources/2026-12-26/guppy-2.jpg",
+    "editorial/sources/2026-12-26/guppy-3.jpg",
+    "editorial/sources/2026-12-26/guppy-4.jpg",
+    "editorial/sources/2026-12-26/guppy-5.jpg"
   ],
-  "photo_credits": "NASA (NASA media, public domain); Pexels (Pexels licence)",
+  "photo_credits": "NASA: NASA_MSFC_2023_Super_Guppy_Arrival (NASA media, public domain); NASA: MSFC_MSA_STA_Super_Guppy_B_roll_2022_CC (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 6,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Actuator.",
-      "The muscle. It turns power into movement."
-    ],
-    [
-      "Degrees of freedom.",
-      "How many ways it can move. Your arm has seven."
-    ],
-    [
-      "Payload.",
-      "How much it can carry. Ask for it with the arm stretched out."
-    ],
-    [
-      "SLAM.",
-      "It draws the map and finds itself on it, at the same time."
-    ],
-    [
-      "Teleoperation.",
-      "A person is driving it from somewhere else. Always ask."
-    ],
-    [
-      "Sim to real.",
-      "It learns in a simulator first. Real floors are ruder."
-    ]
+    "The door? Its whole face.",
+    "There’s room inside for a whole spaceship.",
+    "It looks like it can’t fly. It can."
   ],
-  "gives": "Can follow a conversation about robots after six words, one line each.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "",
+  "model": "",
+  "sources": [
+    "NASA, Super Guppy fact page; Flying Magazine"
+  ]
 }

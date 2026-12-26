@@ -291,3 +291,19 @@ Used by Good Message Studio on 26 December (evening) and 27 December, not again 
 strongest series seen so far, faces close and moving); 43812, 43813, 43818, 43819, 43822 to 43825, 43828 to 43830 (a man in a plain yellow hoodie and a woman in a pink jacket on plain colours; on red his face needs `"bright"`, not `"clean"`);
 43363 to 43366 (an actress rehearsing: 43366 only at 6 and 9.2, it goes too close); 42280, 42284, 42290, 42291, 42293, 42296, 42299, 43383 (two friends in a colourful museum: no grade on 42280, 42293, 42296, 42299, `"bright"` crushes the dark hair; never
 42278, 42283, 42307, 42310, logos of social networks, nor 42281 and 42289, brands on the wall). All passed the 1080p test only.
+
+### Machines built to... (Sowld, 26 and 27 December, on the snake's model; not again before 11 January)
+Seconds of the 1080p file. In `clipreel.py` a `"crop"` is `[left edge, top, width, height]`: 607 wide for a vertical cut of 1920x1080.
+| NASA id | What is clean, and what to avoid |
+|---|---|
+| GRC-2024-CM-0121.1 | a capsule dropped in a 132 m vacuum shaft: falls 133.1 to 135.4, dark shaft 135.7 to 137.4, white lid 72.2 to 76, connector 126.7 to 127.5 (time printed at the top left: crop from y 70), seen from the capsule 128.8 to 130.9 (faces from 131.0), foam beads 139.6 to 143.5, impact 145.3 to 148.7. Avoid 59 to 66 (logo), 86.6, 100 to 115 |
+| jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station (1280x720) | a flame that is a ball, 1.0 to 9.75 |
+| MSFC_MSA_STA_Super_Guppy_B_roll_2022_CC | the nose of the Super Guppy opens 81 to 143 (speed it up), barrel behind the turned nose 166 to 176 |
+| NASA_MSFC_2023_Super_Guppy_Arrival | landing 5.6, taxiing towards the camera 28 to 46 with the real engine, side 42.6, face close 47.5 to 53.5, open mouth 82 to 97, cargo inside 130.4 to 137. Never write "the only one still flying": it was damaged in 2026 |
+| AFRC-2022-13856-4-SCA-Endeavour LAX Anniversary - FINAL-40mbs | the shuttle on its jumbo over Los Angeles: 8.6, 107 to 108.5 (sign on the hill), 134.4, 139.6, 142.1, 168.4, 195.6, 233.6, runway 280.8, landing with photographers 291 to 295.5. Double exposures at 5.9 to 6.4, 23, 133.2, 138.3 to 139.2, 194, 214.3, 231.7. Its sound has voices |
+| KSC-20190403-MH-CMS01_0001 (the full id holds a person's name: do not write it) | the crawler, with its real sound at 149 to 158: tracks 37.5 to 45, 80 to 87, 127.9 to 133, hand on SPEED CONTROL 66 to 70, person beside the track 135 to 139.7, shoes 140.6 to 148, wheels 168 to 174. Faces 20 to 23, 46 to 51, 62 to 65, 71 to 79, 103 to 113 |
+| KSC-01172026-Artemis II_Rollout_B Roll_Package | the rocket on its way to the pad: road with yellow lines 343 to 356, bend 446 to 472, whole rocket 158 to 172, against the sun 536 to 552 |
+| ORION10ftSwingDrop_Documentation | a test capsule dropped in a pool: in the sky 62 to 68, wide drop 73.6 to 78 (real thump at 75.75), splash 88 to 90, falls in front of the lens 96.5 to 98, at water level 110 to 117.5, floats 120.7 to 124, close 128 to 131.5, dinghy 133.6 to 135.4 only (before that the face shows) |
+
+Mixkit, 26 December: `-1080.mp4` answers (free) and nobody has used them yet: cocktail bar 43960 to 43983 and 43986 to 43989 (fire over a glass 43964 at 0.8, shaker 43978, 43979, 43981, foam and raspberries 43973, a sip and a doubtful face 43987), birthday cakes 5101 to 5115 (candles out 5104 at 4.2,
+people clap 5105 and 5112), burgers and fries 3532 to 3553 (ketchup falls 3535), a couple cooking 40515 to 40536, fires 42767, 42768, 42782, a waitress with coffee 219 and 222. Restricted: 39535, 24405, 13875, 14708, 22314, 46661.

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "title": "This truck was built to be slower than you.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.88,
+  "caption": "This truck was built to be slower than you.\n\nIt’s called the crawler-transporter, and it has been taking Moon rockets to the launch pad since the sixties. It weighs about 3,000 tonnes and runs on eight tracks with 57 shoes each.\n\nHow long would you last behind it before honking?\n\nSource: NASA Kennedy, Crawler-Transporters fact sheets.\n\n#engineering #nasa #rockets #machines #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA Kennedy, Crawler-Transporters fact sheets"
+  ],
+  "footage": [
+    "NASA: KSC-20190403-MH-CMS01_0001-Crawler_Move",
+    "NASA: KSC-01172026-Artemis II_Rollout_B Roll_Package"
+  ],
+  "credits": [
+    {
+      "by": "NASA: KSC-20190403-MH-CMS01_0001-Crawler_Move",
+      "license": "NASA media, public domain"
+    },
+    {
+      "by": "NASA: KSC-01172026-Artemis II_Rollout_B Roll_Package",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

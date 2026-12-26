@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2026-12-27",
+ "slot": 4,
+ "instead_of": "5 jobs robots do while you sleep",
+ "format": 12,
+ "layout": "native",
+ "title": "This pool was built to crash spaceships.",
+ "points": [
+  "A crane lifts|a 6-tonne capsule.",
+  "Then they let go.",
+  "If it survives here,|people can ride it home."
+ ],
+ "photos": [
+  "editorial/sources/2026-12-27/splash-1.jpg",
+  "editorial/sources/2026-12-27/splash-2.jpg",
+  "editorial/sources/2026-12-27/splash-3.jpg",
+  "editorial/sources/2026-12-27/splash-4.jpg",
+  "editorial/sources/2026-12-27/splash-5.jpg"
+ ],
+ "cta": {
+  "title": "Would you test it|from inside?",
+  "line": "Someone has to check if it floats."
+ },
+ "body": "A NASA pool in Virginia, 6 metres deep, made to test how a capsule hits the water. This Orion was a test version. In April 2026 a real one came back from the Moon with four people inside.\n\nWould you have tested it from inside?",
+ "tags": "#engineering #nasa #artemis #space #robotics",
+ "credits": [
+  {
+   "by": "NASA: ORION10ftSwingDrop_Documentation",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Langley, Orion water impact tests"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: ORION10ftSwingDrop_Documentation"
+ ]
+}

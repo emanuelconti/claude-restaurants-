@@ -1,0 +1,41 @@
+{
+ "brand": "sin",
+ "date": "2026-12-26",
+ "slot": 7,
+ "instead_of": "5 things to say instead of “it should work”",
+ "format": 12,
+ "layout": "native",
+ "title": "This jumbo jet was rebuilt to carry a spaceship.",
+ "points": [
+  "The shuttle could land|like a plane.",
+  "So NASA bought|a used airliner.",
+  "“Black side down.”"
+ ],
+ "photos": [
+  "editorial/sources/2026-12-26/jumbo-1.jpg",
+  "editorial/sources/2026-12-26/jumbo-2.jpg",
+  "editorial/sources/2026-12-26/jumbo-3.jpg",
+  "editorial/sources/2026-12-26/jumbo-4.jpg",
+  "editorial/sources/2026-12-26/jumbo-5.jpg"
+ ],
+ "cta": {
+  "title": "Imagine this|outside your window.",
+  "line": "Did you ever see it fly?"
+ },
+ "body": "When a shuttle landed in California, somebody had to take it back to Florida. It rode on a Boeing 747 that used to belong to American Airlines. This was the last tour over Los Angeles, 21 September 2012.\n\nThe sign on the mount was real.\n\nDid you see it that day?",
+ "tags": "#spaceshuttle #aviation #nasa #engineering #boeing747",
+ "credits": [
+  {
+   "by": "NASA: AFRC-2022-13856-4-SCA-Endeavour LAX Anniversary",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "sources": [
+  "NASA Armstrong, Shuttle Carrier Aircraft fact sheet"
+ ],
+ "text_y": 0.72,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "footage": [
+  "NASA: AFRC-2022-13856-4-SCA-Endeavour LAX Anniversary"
+ ]
+}

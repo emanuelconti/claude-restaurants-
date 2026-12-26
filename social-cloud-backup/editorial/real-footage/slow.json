@@ -1,0 +1,174 @@
+{
+ "brand": "sin",
+ "title": "This truck was built to be slower than you.",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "music": {
+  "brand": "sin",
+  "seed": 54,
+  "gain": 0.36
+ },
+ "hook": {
+  "text": "This truck was built|to be slower than you.",
+  "to": "say:2",
+  "y": 0.13,
+  "size": 86
+ },
+ "say": [
+  {
+   "text": "This truck was built to be slower than you.",
+   "show": false,
+   "pause": 0.22,
+   "at": 0.12
+  },
+  {
+   "text": "Top speed with a rocket on top: 1.6 kilometres an hour.",
+   "caps": [
+    "Top speed",
+    "with a rocket on top:",
+    "1.6 km/h."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "You walk three times faster.",
+   "caps": [
+    "You walk",
+    "three times faster."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Each shoe weighs almost a tonne. It wears 456.",
+   "caps": [
+    "Each shoe weighs",
+    "almost a tonne.",
+    "It wears 456."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "One litre of fuel takes it three metres.",
+   "caps": [
+    "1 litre of fuel",
+    "takes it 3 metres."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Would you pass the driving test?",
+   "caps": [
+    "Would you pass",
+    "the driving test?"
+   ],
+   "pause": 0.22
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "crawl.mp4",
+   "from": 135.1,
+   "crop": [
+    590,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "rolld.mp4",
+   "from": 9.6,
+   "crop": [
+    480,
+    0,
+    607,
+    1080
+   ],
+   "speed": 1.6
+  },
+  {
+   "at": "say:2+1.75",
+   "clip": "rolla.mp4",
+   "from": 1.0,
+   "crop": [
+    790,
+    0,
+    607,
+    1080
+   ],
+   "speed": 2,
+   "punch": 0.12
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "crawl.mp4",
+   "from": 115.85,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "crawl.mp4",
+   "from": 142.6,
+   "crop": [
+    330,
+    0,
+    607,
+    1080
+   ],
+   "speed": 1.5
+  },
+  {
+   "at": "say:4+1.75",
+   "clip": "crawl.mp4",
+   "from": 168.3,
+   "crop": [
+    700,
+    215,
+    486,
+    865
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "crawl.mp4",
+   "from": 152.4,
+   "crop": [
+    1000,
+    0,
+    607,
+    1080
+   ],
+   "speed": 1.4
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "crawl.mp4",
+   "from": 66.2,
+   "crop": [
+    500,
+    0,
+    607,
+    1080
+   ]
+  }
+ ],
+ "sound": [
+  {
+   "clip": "crawl.mp4",
+   "from": 150.5,
+   "to": 158.5,
+   "at": 0,
+   "gain": 0.22,
+   "fade": 0.4
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}

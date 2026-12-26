@@ -1,54 +1,35 @@
 {
-  "title": "5 things to say instead of “it should work”",
+  "title": "This jumbo jet was rebuilt to carry a spaceship.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 things to say instead of “it should work”\n\n“It should work” is what we say when we are not sure.\n\nThese five say what you know and what you need, so somebody can help.\n\nWhat does your team say?\n\n#engineering #startup #teamwork #robotics #founders",
+  "caption": "This jumbo jet was rebuilt to carry a spaceship.\n\nWhen a shuttle landed in California, somebody had to take it back to Florida. It rode on a Boeing 747 that used to belong to American Airlines. This was the last tour over Los Angeles, 21 September 2012.\n\nThe sign on the mount was real.\n\nDid you see it that day?\n\nSource: NASA Armstrong, Shuttle Carrier Aircraft fact sheet.\n\n#spaceshuttle #aviation #nasa #engineering #boeing747",
   "photo_sources": [
-    "https://images.pexels.com/photos/9242848/pexels-photo-9242848.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242849/pexels-photo-9242849.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242852/pexels-photo-9242852.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242850/pexels-photo-9242850.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242834/pexels-photo-9242834.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242856/pexels-photo-9242856.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242842/pexels-photo-9242842.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-26/jumbo-1.jpg",
+    "editorial/sources/2026-12-26/jumbo-2.jpg",
+    "editorial/sources/2026-12-26/jumbo-3.jpg",
+    "editorial/sources/2026-12-26/jumbo-4.jpg",
+    "editorial/sources/2026-12-26/jumbo-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA: AFRC-2022-13856-4-SCA-Endeavour LAX Anniversary (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-26",
   "slot": 7,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "“It worked nine times out of ten.”",
-      "Now people know what to expect. And what to fix."
-    ],
-    [
-      "“It works on this floor.”",
-      "Say where it works. Nobody gets a surprise on carpet."
-    ],
-    [
-      "“I don't know. I'll know by Tuesday.”",
-      "A date calms people down more than a guess."
-    ],
-    [
-      "“Here's the video of it failing.”",
-      "Ten seconds of video replace an hour of meeting."
-    ],
-    [
-      "“I need one part: this one.”",
-      "Name it. Somebody has it in a drawer."
-    ]
+    "The shuttle could land like a plane.",
+    "So NASA bought a used airliner.",
+    "“Black side down.”"
   ],
-  "gives": "Can replace a vague promise with one of five sentences that say what is known.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "",
+  "model": "",
+  "sources": [
+    "NASA Armstrong, Shuttle Carrier Aircraft fact sheet"
+  ]
 }

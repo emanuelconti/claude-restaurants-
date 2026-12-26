@@ -1,0 +1,207 @@
+{
+ "brand": "sin",
+ "title": "This pool was built to crash spaceships.",
+ "rate": "+6%",
+ "hold": 1.0,
+ "cover": 0.72,
+ "caps_y": 0.7,
+ "music": {
+  "brand": "sin",
+  "seed": 55,
+  "gain": 0.36
+ },
+ "hook": {
+  "text": "This pool was built to crash spaceships.",
+  "to": "say:2",
+  "y": 0.56,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This pool was built to crash spaceships.",
+   "show": false,
+   "pause": 0.22,
+   "at": 0.12
+  },
+  {
+   "text": "A crane lifts a capsule of over six tonnes.",
+   "caps": [
+    "A crane lifts",
+    "a 6-tonne capsule."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "Then they let go.",
+   "caps": [
+    "Then they let go."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "If it survives here, people can ride it home from the Moon.",
+   "caps": [
+    "If it survives here,",
+    "people can ride it home",
+    "from the Moon."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "In April, four people did.",
+   "caps": [
+    "In April,",
+    "four people did."
+   ],
+   "pause": 0.22
+  },
+  {
+   "text": "And yes, someone has to check if it floats.",
+   "caps": [
+    "And yes, someone has to check",
+    "if it floats."
+   ],
+   "pause": 0.22
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "swingdrop.mp4",
+   "from": 96.85,
+   "crop": [
+    656,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:1+1.4",
+   "clip": "swingdrop.mp4",
+   "from": 75.95,
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     1.1,
+     0.33,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "swingdrop.mp4",
+   "from": 36.6,
+   "crop": [
+    560,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "swingdrop.mp4",
+   "from": 110.1,
+   "crop": [
+    1010,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "swingdrop.mp4",
+   "from": 88.0,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4+1.2",
+   "clip": "swingdrop.mp4",
+   "from": 113.6,
+   "crop": [
+    300,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:4+2.4",
+   "clip": "swingdrop.mp4",
+   "from": 116.0,
+   "crop": [
+    620,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "swingdrop.mp4",
+   "from": 120.7,
+   "crop": [
+    520,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "swingdrop.mp4",
+   "from": 129.6,
+   "crop": [
+    384,
+    0,
+    607,
+    1080
+   ]
+  },
+  {
+   "at": "say:6+1.2",
+   "clip": "swingdrop.mp4",
+   "from": 133.58,
+   "crop": [
+    440,
+    0,
+    607,
+    1080
+   ],
+   "speed": 0.76
+  }
+ ],
+ "sound": [
+  {
+   "clip": "swingdrop.mp4",
+   "from": 75.7,
+   "to": 76.4,
+   "at": 1.0,
+   "gain": 1.1,
+   "fade": 0.25
+  },
+  {
+   "clip": "swingdrop.mp4",
+   "from": 75.9,
+   "to": 80.0,
+   "at": "say:1+1.35",
+   "gain": 0.8,
+   "fade": 1.2
+  }
+ ],
+ "voice": "en-US-AndrewMultilingualNeural"
+}
