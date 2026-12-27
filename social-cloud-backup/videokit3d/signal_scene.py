@@ -7,6 +7,7 @@ scene.json: {"from": "earth.jpg", "to": "mars.jpg",     photos cut as discs (fro
              "minutes": 22, "up": 4.4, "hold": 0.5, "back": 3.2,   seconds for the way there, on arrival, and back
              "labels": ["on the way", "and the same way back"], "tint_from": [90,150,255], "tint_to": [255,120,70],
              "clock": [[0, 0], [1.9, 1], [2.7, 5], [4.4, 22]]}     only if the voice counts: second of the scene, minutes shown
+For the silent pigment schematic use examples/pigment-cycle.json and no WAV argument.
 The clip is 1080x1920, 30 frames a second, silent, for a "clip" shot of clipreel.py. With a third name it writes the sound
 too, for "sound" in the spec: a ping when the message leaves and arrives, ticks that follow the clock, a low hum on the way.
 Our own drawing and our own sound: no AI label. A ready scene: examples/signal-mars.json (the Reel of 27 December 2026).
@@ -71,6 +72,8 @@ def minutes_at(keys, t):
 
 def main(scene, out):
     s = json.loads(Path(scene).read_text())
+    if s.get('kind') == 'pigment_cycle':
+        return pigment_cycle(s, out)
     up, hold, back, mins = s.get('up', 4.4), s.get('hold', 0.5), s.get('back', 3.2), s.get('minutes', 22)
     total = up + hold + back
     r0, r1, c0, c1 = 330, 165, (540, 1745), (540, 372)
@@ -140,6 +143,72 @@ def main(scene, out):
     if enc.wait():
         sys.exit('ffmpeg could not write ' + str(out))
     print(json.dumps(dict(seconds=round(total, 2), up=up, back_from=round(up + hold, 2), clock_width=round(wtxt))))
+
+
+def pigment_cycle(s, out):
+    """Original schematic: pigment stays in place as one cell fades and another arrives.
+
+    This illustrates a capture/release/recapture model, not microscopy, scale or a
+    time-lapse of a human tattoo. No figures or imagery from the research are used.
+    """
+    total = float(s.get('seconds', 18))
+    release, arrive, captured = (float(s.get(k, v)) for k, v in
+                                 (('release', 5), ('arrive', 8), ('captured', 13)))
+    if not 0 < release < arrive < captured < total:
+        raise ValueError("Expected release < arrive < captured within the duration")
+    yy = np.arange(H)[:, None]
+    rng = np.random.default_rng(21608)
+    noise = rng.normal(0, 1.4, (H, W, 1))
+    base = np.empty((H, W, 3), np.float32)
+    for k, (a, b) in enumerate(((230, 160), (187, 111), (167, 107))):
+        base[..., k] = a + (b - a) * yy / H
+    base += noise
+    base = Image.fromarray(np.clip(base, 0, 255).astype('uint8')).convert('RGBA')
+    particles = [(float(rng.uniform(365, 705)), float(rng.uniform(765, 1135)),
+                  float(rng.uniform(12, 27))) for _ in range(32)]
+
+    def cell(frame, x, y, radius, alpha, phase, colour):
+        if alpha <= 0:
+            return frame
+        layer = Image.new('RGBA', (W, H))
+        d = ImageDraw.Draw(layer)
+        points = []
+        for a in np.linspace(0, math.tau, 100):
+            rr = radius * (1 + .055 * math.sin(5 * a + phase) + .025 * math.sin(9 * a - phase))
+            points.append((x + rr * math.cos(a), y + rr * 1.16 * math.sin(a)))
+        d.polygon(points, fill=(*colour, round(75 * alpha)))
+        d.line(points + points[:1], fill=(*colour, round(195 * alpha)), width=13, joint='curve')
+        d.ellipse((x - 190, y - 70, x - 40, y + 100), fill=(*colour, round(100 * alpha)))
+        return Image.alpha_composite(frame, layer.filter(ImageFilter.GaussianBlur(2)))
+
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
+                            '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264',
+                            '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', str(out)],
+                           stdin=subprocess.PIPE)
+    for n in range(round(total * FPS)):
+        t = n / FPS
+        fr = base.copy()
+        # Soft tissue cells move throughout; the pigment below does not follow them.
+        for j, (cx, cy) in enumerate(((90, 370), (1000, 1500), (90, 1640), (1000, 250))):
+            fr = cell(fr, cx + 14 * math.sin(t * .45 + j), cy, 250, .24, t * .3 + j, (120, 79, 107))
+        old = max(0, min(1, (arrive - t) / (arrive - release)))
+        q = max(0, min(1, (t - arrive) / (captured - arrive)))
+        q = q * q * (3 - 2 * q)
+        fr = cell(fr, 540, 970, 330, old, t * .35, (49, 91, 126))
+        fr = cell(fr, 1490 - 950 * q, 970, 330, 1, t * .35 + 2, (50, 106, 128))
+        d = ImageDraw.Draw(fr)
+        for i, (x, y, r) in enumerate(particles):
+            # Tiny in-place drift keeps the drawing alive, with no pigment transport.
+            x += 2 * math.sin(t * .7 + i)
+            y += 2 * math.cos(t * .5 + i)
+            d.ellipse((x-r, y-r, x+r, y+r), fill=(31, 99, 69, 255))
+            d.ellipse((x-r*.4, y-r*.55, x+r*.2, y-r*.05), fill=(87, 141, 89, 255))
+        enc.stdin.write(np.asarray(fr.convert('RGB')).tobytes())
+    enc.stdin.close()
+    if enc.wait():
+        sys.exit('ffmpeg could not write ' + str(out))
+    print(json.dumps(dict(kind='pigment_cycle', seconds=total, release=release,
+                          arrive=arrive, captured=captured, schematic=True)))
 
 
 def sound(scene, out, rate=44100):

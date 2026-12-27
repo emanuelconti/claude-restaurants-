@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-30",
+  "title": "She packed her sister in a hoodie.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.67,
+  "caption": "She packed her sister in a hoodie.\n\nOne ticket. Two sisters.\n\nFor the sister who just moved away, give her the words you whispered at the gate. Find the You Are Not Alone Hoodie at https://goodmessagestudio.com/\n\nWhat did you tell her before she left?\n\nSend this to your sister. Link in bio.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #YouAreNotAlone #Sisters #LongDistance #Singapore",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py with editor-kit/film/clones.py, composited shop cutouts over moving film",
+  "music": "videokit3d/music3d.py, original GMS code composition, seed 231",
+  "format": 20,
+  "slot": 11,
+  "sources": [],
+  "footage": [
+    {
+      "source": "Own shop photo animated in film/clones.py",
+      "person": "companion-brown",
+      "url": "https://goodmessagestudio.com/cdn/shop/files/01453b2a-20ce-45cd-aa91-a5a000d8744b.jpg",
+      "product": "You Are Not Alone Hoodie",
+      "colour": "Brown"
+    },
+    {
+      "source": "Own shop photo animated in film/clones.py",
+      "person": "companion-white",
+      "url": "https://goodmessagestudio.com/cdn/shop/files/f390a1c6-024b-48a3-9687-f6a83396ec24.jpg",
+      "product": "You Are Not Alone Hoodie",
+      "colour": "White"
+    },
+    {
+      "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+      "url": "https://assets.mixkit.co/videos/4394/4394-1080.mp4"
+    },
+    {
+      "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+      "url": "https://assets.mixkit.co/videos/4389/4389-1080.mp4"
+    },
+    {
+      "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+      "url": "https://assets.mixkit.co/videos/1093/1093-1080.mp4"
+    },
+    {
+      "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+      "url": "https://assets.mixkit.co/videos/4404/4404-1080.mp4"
+    }
+  ]
+}

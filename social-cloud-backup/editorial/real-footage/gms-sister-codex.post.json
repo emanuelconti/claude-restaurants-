@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-30",
+ "slot": 11,
+ "layout": "film",
+ "format": 20,
+ "points": [],
+ "title": "She packed her sister in a hoodie.",
+ "hook": "One ticket. Two sisters.",
+ "cards": [
+  "reviewed-dec05-1"
+ ],
+ "cta_card": "reviewed-dec05-1",
+ "cta_title": "You are not alone.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "engine": "videokit3d/clipreel.py with editor-kit/film/clones.py, composited shop cutouts over moving film",
+ "music": "videokit3d/music3d.py, original GMS code composition, seed 231",
+ "footage": [
+  {
+   "source": "Own shop photo animated in film/clones.py",
+   "person": "companion-brown",
+   "url": "https://goodmessagestudio.com/cdn/shop/files/01453b2a-20ce-45cd-aa91-a5a000d8744b.jpg",
+   "product": "You Are Not Alone Hoodie",
+   "colour": "Brown"
+  },
+  {
+   "source": "Own shop photo animated in film/clones.py",
+   "person": "companion-white",
+   "url": "https://goodmessagestudio.com/cdn/shop/files/f390a1c6-024b-48a3-9687-f6a83396ec24.jpg",
+   "product": "You Are Not Alone Hoodie",
+   "colour": "White"
+  },
+  {
+   "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+   "url": "https://assets.mixkit.co/videos/4394/4394-1080.mp4"
+  },
+  {
+   "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+   "url": "https://assets.mixkit.co/videos/4389/4389-1080.mp4"
+  },
+  {
+   "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+   "url": "https://assets.mixkit.co/videos/1093/1093-1080.mp4"
+  },
+  {
+   "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+   "url": "https://assets.mixkit.co/videos/4404/4404-1080.mp4"
+  }
+ ],
+ "gives": "A goodbye gift for a sister leaving home. When one sister disappears, the words on the real hoodie bring her back beside the one who moved away.",
+ "model": "Sowld gravity, almost 30,000 views reported by the owner on 26 Dec. A visible impossibility in the opening, solved by the print. GMS quiet friend (225 views) for the personal send. Change: a two-sister disappearance and return instead of identical copies.",
+ "body": "For the sister who just moved away, give her the words you whispered at the gate. Find the You Are Not Alone Hoodie at https://goodmessagestudio.com/",
+ "ask": "What did you tell her before she left?",
+ "close": "Send this to your sister. Link in bio.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #Sisters #LongDistance #Singapore",
+ "sources": [
+  "https://goodmessagestudio.com/products/you-are-not-alone-hoodie",
+  "https://mixkit.co/license/"
+ ],
+ "facts": [
+  "Fiction, not customer footage. Product and colours checked against the public Shopify listing on 27 December 2026. Facebook shop_link resolves the last card to https://goodmessagestudio.com/products/you-are-not-alone-hoodie."
+ ]
+}

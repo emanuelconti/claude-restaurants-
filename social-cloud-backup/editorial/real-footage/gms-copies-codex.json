@@ -1,0 +1,310 @@
+{
+ "brand": "gms",
+ "title": "The world wants copies. This hoodie refuses.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 2.4,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "The world wants copies.|This hoodie refuses.",
+  "to": 2.3,
+  "y": 0.13,
+  "size": 90
+ },
+ "say": [
+  {
+   "text": "The world wants copies. This hoodie refuses.",
+   "pause": 0.32,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "One becomes two.",
+   "pause": 0.32,
+   "show": false
+  },
+  {
+   "text": "Then three.",
+   "pause": 0.32,
+   "show": false
+  },
+  {
+   "text": "Same pose.",
+   "pause": 0.32,
+   "show": false
+  },
+  {
+   "text": "Same rush.",
+   "pause": 0.32,
+   "show": false
+  },
+  {
+   "text": "One stops matching.",
+   "pause": 0.32,
+   "show": false
+  },
+  {
+   "text": "Imperfection is natural.",
+   "pause": 0.32,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.32,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "clip": "gms-copies-codex-A.mp4",
+   "at": 0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.82,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-B.mp4",
+   "at": 1.73,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.98,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-C.mp4",
+   "at": 3.62,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.55,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-D.mp4",
+   "at": 5.08,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.33,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-E.mp4",
+   "at": 6.32,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.33,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-F.mp4",
+   "at": 7.56,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.2,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-G.mp4",
+   "at": 8.67,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.68,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-H.mp4",
+   "at": 10.26,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.08,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-I.mp4",
+   "at": 12.25,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.89,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-copies-codex-J.mp4",
+   "at": 14.05,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.943,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 229,
+  "gain": 0.36
+ },
+ "format": 20,
+ "gives": "An impossible crowd of identical hoodies is interrupted by one different colour. The actual Imperfection Is Natural print resolves the story: you need not become another copy, with a direct route to that product.",
+ "model": "Sowld gravity, almost30,000views reported by owner26Dec; skeleton: unexpected visible action fromframe1, escalation, sparse text. One concrete change: a real rushing station becomes a crowd of copies, then the actual printed message breaks the pattern. No measured improvement or sales claimed.",
+ "sources": [
+  "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie",
+  "https://mixkit.co/license/"
+ ],
+ "footage": [
+  "Own approved shop photos stranger-rose/white animated with canonical clones.py over free Mixkit4390. Composited fiction, not a filmed customer or product-performance claim."
+ ],
+ "sound": [
+  {
+   "clip": "gms-copies-codex-A.mp4",
+   "at": 0,
+   "from": 0,
+   "to": 1.73,
+   "gain": 0.39
+  },
+  {
+   "clip": "gms-copies-codex-B.mp4",
+   "at": 1.73,
+   "from": 0,
+   "to": 1.89,
+   "gain": 0.39
+  },
+  {
+   "clip": "gms-copies-codex-C.mp4",
+   "at": 3.62,
+   "from": 0,
+   "to": 1.46,
+   "gain": 0.39
+  },
+  {
+   "clip": "gms-copies-codex-D.mp4",
+   "at": 5.08,
+   "from": 0,
+   "to": 1.24,
+   "gain": 0.39
+  },
+  {
+   "clip": "gms-copies-codex-G.mp4",
+   "at": 8.67,
+   "from": 0,
+   "to": 1.59,
+   "gain": 0.39
+  }
+ ],
+ "texts": [
+  {
+   "at": 12.32,
+   "to": 15.85,
+   "text": "Link in bio.",
+   "size": 84,
+   "y": 0.17
+  }
+ ]
+}

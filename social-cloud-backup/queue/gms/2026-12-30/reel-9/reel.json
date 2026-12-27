@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "title": "The world wants copies. This hoodie refuses.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.9,
+  "caption": "The world wants copies. This hoodie refuses.\n\nDid you catch the first flash of pink?\n\nOne commuter breaks the pattern. The line on her back says why. Find the Imperfection Is Natural Hoodie at https://goodmessagestudio.com/\n\nWho would turn up in pink on purpose?\n\nSend this to the one who never matches. Link in bio.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #ImperfectionIsNatural #Hoodie #Friendship #Singapore",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py with editor-kit/film/clones.py, composited shop cutouts over moving film",
+  "music": "videokit3d/music3d.py, original GMS code composition, seed 229",
+  "format": 20,
+  "slot": 9,
+  "sources": [],
+  "footage": [
+    {
+      "source": "Own shop photo animated in film/clones.py",
+      "person": "stranger-white",
+      "url": "https://goodmessagestudio.com/cdn/shop/files/0881b24e-15ad-4059-a961-673675df8bf3.jpg",
+      "product": "Imperfection Is Natural Hoodie",
+      "colour": "White"
+    },
+    {
+      "source": "Own shop photo animated in film/clones.py",
+      "person": "stranger-rose",
+      "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg?v=1796374279",
+      "product": "Imperfection Is Natural Hoodie",
+      "colour": "Pink"
+    },
+    {
+      "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+      "url": "https://assets.mixkit.co/videos/4390/4390-1080.mp4"
+    }
+  ]
+}

@@ -27,6 +27,29 @@ class SignalScene(unittest.TestCase):
         self.assertLess(loud(2.45, 2.55), loud(2.0, 2.1) / 2)  # quiet again before it leaves
         self.assertLessEqual(float(np.abs(x).max()), 1.0)
 
+    def test_pigment_cannot_be_recaptured_before_the_new_cell_arrives(self):
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t, 'scene.json')
+            path.write_text(json.dumps(dict(kind='pigment_cycle', release=5, arrive=8, captured=7)))
+            with self.assertRaisesRegex(ValueError, 'release < arrive < captured'):
+                S.main(path, Path(t, 'bad.mp4'))
+            self.assertFalse(Path(t, 'bad.mp4').exists())
+
+    def test_pigment_clip_lasts_through_every_cut(self):
+        film = HERE / 'editorial/real-footage/tattoo-relay-codex.json'
+        if not film.exists():
+            self.skipTest('the specs are not in this small clone')
+        scene = json.loads((HERE / 'videokit3d/examples/pigment-cycle.json').read_text())
+        spec = json.loads(film.read_text())
+        shots = spec['shots']
+        ends = [s['at'] for s in shots[1:]] + [spec['texts'][-1]['to'] + .05]
+        cuts = [(s['from'], s['from'] + (end - s['at']) * s.get('speed', 1))
+                for s, end in zip(shots, ends) if s.get('clip') == 'pigment-cycle.mp4']
+        self.assertTrue(cuts)
+        self.assertTrue(all(0 <= start < end <= scene['seconds'] for start, end in cuts))
+        for phase in ('release', 'arrive', 'captured'):
+            self.assertTrue(any(start <= scene[phase] <= end for start, end in cuts), phase)
+
     def test_the_clock_says_what_the_voice_says(self):
         keys = json.loads((HERE / 'videokit3d/examples/signal-mars.json').read_text(encoding='utf-8'))['clock']
         for second, minutes in ((0, 0), (1.92, 1), (2.7, 5), (3.35, 10), (5.35, 22), (9, 22)):

@@ -22,3 +22,13 @@
 - Winner copied: `gravity.json` in all four. SocialPerks "This pole was built to advertise blood." (29 December, slot 2) and "These masks were built for champagne." (slot 4); Good Message Studio "Everything is on fire. Now read her back." (29 December, slot 11) and "This hoodie was built to ignore advice." (30 December, slot 1).
 - The one thing changed: SocialPerks shows prints of the time that move, not only film; Good Message Studio keeps her still while the world behind her changes at every sentence.
 - To compare on the 30th and 31st, after 24 hours: prints against film (the tattoo machine of the 27th); advice against fire, by visits to the shop.
+
+### Codex, 27 December. Three stories from the drop tower
+
+The owner reported almost 30,000 views for Sowld’s drop tower on 26 December. The shared idea is to show something surprising in motion before explaining it. Good Message Studio’s quiet friend (225 views) and SocialPerks’ salad (977 views) are the local comparisons. The public Instagram snapshot at 14:06 UTC counts interactions, with a median of zero on each account. Those counts cannot fill in missing views.
+
+- GMS 30 December, slot 9. Watch the white commuters multiply. The test is a break in the repeated colour, resolved by the real pink Imperfection Is Natural print. The earlier still scene and the rain treatment were rejected.
+- GMS 30 December, slot 11. One sister vanishes at the gate and rejoins the other across the ocean. The test is whether a goodbye gift makes a stronger reason to visit the You Are Not Alone page. Both Facebook campaign destinations were checked using the publisher’s own link builder.
+- SocialPerks 2 January, slot 6. The test is a close-up that crosses below the skin to answer a question a tattoo client might ask, then returns to the artist. Compare it to the 27 December tattoo-machine history story. The claim is explicitly limited to the mouse study.
+
+When readings are available, record comparable views, then GMS visits and carts for each campaign ID separately. For SP check actual enquiries if attributable. No results yet. A missing reading stays missing. Use the best observed result for the next variations and change direction after three ordinary results.

@@ -20,7 +20,9 @@ if [[ -f "$ubuntu_sources" ]]; then
 fi
 
 from_ubuntu() {  # seconds allowed for the update and for the install (they usually take 16 to 52 in all)
-  sudo timeout "$1" apt-get "${apt[@]}" update -qq && sudo timeout "$2" apt-get "${apt[@]}" install -y -qq ffmpeg
+  # Bash 3.2 treats an empty array as unset under nounset. Preserve zero arguments
+  # on legacy images while keeping each configured Ubuntu option separately quoted.
+  sudo timeout "$1" apt-get ${apt[@]+"${apt[@]}"} update -qq && sudo timeout "$2" apt-get ${apt[@]+"${apt[@]}"} install -y -qq ffmpeg
 }
 
 # Second source, about 10 seconds: on 22, 24 and 25 December 2026 the Ubuntu mirror did not answer and each time a whole

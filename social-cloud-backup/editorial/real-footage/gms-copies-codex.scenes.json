@@ -1,0 +1,450 @@
+{
+ "A": {
+  "seconds": 1.82,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.1,
+   "speed": 1.85,
+   "x": 0.47,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.82,
+    1.05
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-white",
+    "x": 0.5,
+    "y": 0.73,
+    "print": 0.75,
+    "walk": 0.65
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.12,
+    "y": 0.77,
+    "print": 0.39,
+    "at": 0.06,
+    "in": "split",
+    "of": 0
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.88,
+    "y": 0.77,
+    "print": 0.39,
+    "at": 0.24,
+    "in": "split",
+    "of": 0
+   }
+  ],
+  "grain": 0.009
+ },
+ "B": {
+  "seconds": 1.98,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.6,
+   "speed": 1.85,
+   "x": 0.56,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.98,
+    1.04
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-rose",
+    "x": 0.5,
+    "y": 0.72,
+    "print": 0.72,
+    "walk": 0.8
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.5,
+    "y": 0.72,
+    "print": 0.72,
+    "at": 0.69,
+    "in": "left"
+   }
+  ],
+  "grain": 0.009
+ },
+ "C": {
+  "seconds": 1.55,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.25,
+   "speed": 1.85,
+   "x": 0.52,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.55,
+    1.05
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-white",
+    "x": 0.26,
+    "y": 0.77,
+    "print": 0.43
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.76,
+    "y": 0.77,
+    "print": 0.39,
+    "at": 0.28,
+    "in": "split",
+    "of": 0
+   }
+  ],
+  "grain": 0.009
+ },
+ "D": {
+  "seconds": 1.33,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.5,
+   "speed": 1.85,
+   "x": 0.52,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.33,
+    1.04
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-white",
+    "x": 0.26,
+    "y": 0.77,
+    "print": 0.43
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.76,
+    "y": 0.77,
+    "print": 0.43
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.5,
+    "y": 0.82,
+    "print": 0.56,
+    "at": 0.12,
+    "in": "pop"
+   }
+  ],
+  "grain": 0.009
+ },
+ "E": {
+  "seconds": 1.33,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.75,
+   "speed": 1.85,
+   "x": 0.55,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.33,
+    1.2
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-white",
+    "x": 0.18,
+    "y": 0.79,
+    "print": 0.39
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.82,
+    "y": 0.79,
+    "print": 0.39
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.5,
+    "y": 0.82,
+    "print": 0.53
+   }
+  ],
+  "grain": 0.009
+ },
+ "F": {
+  "seconds": 1.2,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.9,
+   "speed": 1.85,
+   "x": 0.49,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1.2
+   ],
+   [
+    1.2,
+    1.04
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-white",
+    "x": 0.18,
+    "y": 0.79,
+    "print": 0.39,
+    "walk": 1.3
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.82,
+    "y": 0.79,
+    "print": 0.39,
+    "walk": 1.3
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.5,
+    "y": 0.82,
+    "print": 0.53,
+    "walk": 1.3
+   }
+  ],
+  "grain": 0.009
+ },
+ "G": {
+  "seconds": 1.68,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.13,
+   "speed": 1.85,
+   "x": 0.5,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.68,
+    1.06
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-white",
+    "x": 0.18,
+    "y": 0.79,
+    "print": 0.39
+   },
+   {
+    "who": "stranger-white",
+    "x": 0.82,
+    "y": 0.79,
+    "print": 0.39
+   },
+   {
+    "who": "stranger-rose",
+    "x": 0.5,
+    "y": 0.82,
+    "print": 0.55,
+    "at": 0.02,
+    "in": "split",
+    "of": 0
+   }
+  ],
+  "grain": 0.009
+ },
+ "H": {
+  "seconds": 2.08,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.06,
+   "speed": 1.12,
+   "x": 0.5,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    2.08,
+    1.055
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-rose",
+    "x": 0.5,
+    "y": 0.67,
+    "print": 0.77,
+    "read": [
+     [
+      0,
+      3,
+      4
+     ]
+    ]
+   }
+  ],
+  "grain": 0.009
+ },
+ "I": {
+  "seconds": 1.89,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 2.4,
+   "speed": 1.12,
+   "x": 0.5,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1.055
+   ],
+   [
+    1.89,
+    1.095
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-rose",
+    "x": 0.5,
+    "y": 0.67,
+    "print": 0.77,
+    "read": [
+     [
+      0,
+      3,
+      4
+     ]
+    ]
+   }
+  ],
+  "grain": 0.009
+ },
+ "J": {
+  "seconds": 1.943,
+  "back": {
+   "clip": "m4390.mp4",
+   "from": 0.15,
+   "speed": 1.12,
+   "x": 0.51,
+   "blur": 5,
+   "light": 1.09
+  },
+  "camera": [
+   [
+    0,
+    1.095
+   ],
+   [
+    1.943,
+    1.055
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.67
+  ],
+  "people": [
+   {
+    "who": "stranger-rose",
+    "x": 0.5,
+    "y": 0.67,
+    "print": 0.77,
+    "walk": 0.22
+   }
+  ],
+  "grain": 0.009
+ }
+}

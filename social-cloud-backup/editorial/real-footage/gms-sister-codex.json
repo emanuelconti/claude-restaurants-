@@ -1,0 +1,307 @@
+{
+ "brand": "gms",
+ "title": "She packed her sister in a hoodie.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+10%",
+ "hold": 1.05,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "She packed her sister|in a hoodie.",
+  "to": 2.3,
+  "y": 0.14,
+  "size": 87
+ },
+ "say": [
+  {
+   "text": "She packed her sister in a hoodie.",
+   "pause": 0.43,
+   "show": false
+  },
+  {
+   "text": "One ticket.",
+   "pause": 0.62,
+   "show": false
+  },
+  {
+   "text": "Two sisters.",
+   "pause": 0.56,
+   "show": false
+  },
+  {
+   "text": "At the gate, one disappears.",
+   "pause": 0.43,
+   "show": false
+  },
+  {
+   "text": "A whole ocean later,",
+   "pause": 0.43,
+   "show": false
+  },
+  {
+   "text": "guess who\u2019s still walking beside her?",
+   "pause": 0.43,
+   "show": false
+  },
+  {
+   "text": "Read the back.",
+   "pause": 0.43,
+   "show": false
+  },
+  {
+   "text": "You are not alone.",
+   "pause": 0.43,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.43,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "clip": "gms-sister-codex-A.mp4",
+   "at": 0,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.07,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-B.mp4",
+   "at": 1.98,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.43,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-C.mp4",
+   "at": 3.32,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.56,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-D.mp4",
+   "at": 4.79,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.42,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-E.mp4",
+   "at": 6.12,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.33,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-F.mp4",
+   "at": 7.36,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.58,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-G.mp4",
+   "at": 8.85,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.96,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-H.mp4",
+   "at": 10.72,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.37,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-I.mp4",
+   "at": 12,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.59,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "clip": "gms-sister-codex-J.mp4",
+   "at": 13.5,
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.253,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 231,
+  "gain": 0.36
+ },
+ "format": 20,
+ "gives": "A goodbye gift for a sister leaving home. When one sister disappears, the words on the real hoodie bring her back beside the one who moved away.",
+ "model": "Sowld gravity, almost 30,000 views reported by the owner on 26 Dec. A visible impossibility in the opening, solved by the print. GMS quiet friend (225 views) for the personal send. Change: a two-sister disappearance and return instead of identical copies.",
+ "sources": [
+  "https://goodmessagestudio.com/products/you-are-not-alone-hoodie",
+  "https://mixkit.co/license/"
+ ],
+ "footage": [
+  "Fictional animated cutouts of the shop\u2019s real You Are Not Alone Hoodie in White and Brown with travel footage. No filmed customers."
+ ],
+ "sound": [
+  {
+   "clip": "gms-sister-codex-A.mp4",
+   "at": 0,
+   "from": 0,
+   "to": 1.98,
+   "gain": 0.41
+  },
+  {
+   "clip": "gms-sister-codex-C.mp4",
+   "at": 3.32,
+   "from": 0,
+   "to": 1.47,
+   "gain": 0.41
+  },
+  {
+   "clip": "gms-sister-codex-D.mp4",
+   "at": 4.79,
+   "from": 0,
+   "to": 1.33,
+   "gain": 0.41
+  },
+  {
+   "clip": "gms-sister-codex-G.mp4",
+   "at": 8.85,
+   "from": 0,
+   "to": 1.87,
+   "gain": 0.41
+  }
+ ],
+ "texts": [
+  {
+   "at": 13.42,
+   "to": 15.63,
+   "text": "Link in bio.",
+   "size": 84,
+   "y": 0.17
+  }
+ ]
+}

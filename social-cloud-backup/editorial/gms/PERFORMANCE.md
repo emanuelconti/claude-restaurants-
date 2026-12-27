@@ -286,3 +286,5 @@ ONE optimisation: test a concrete action in the opening line (send one personal 
 Trend watch, 5 December: no timely theme adopted. Evergreen friendship and ordinary evenings work across the five markets. No viral-trend finding, search-volume statistic, holiday opening hour or seasonal claim is invented.
 
 All 24 slides and the twelve-frame sheet for each of three canonical videokit3d films were inspected. The white garment crop and story3d-2 finale contrast were corrected and re-inspected. Original in-code music was checked through its source and complete native-stereo audio decoding, finite/clipping checks and loudness windows; no subjective listening claim. See ../review-gms-2026-12-08.md.
+
+27 December 2026. Sowld gravity (almost 30,000 views reported by owner) and quiet friend (225 views). 30 December 9 tests colour disruption in the station crowd, 11 a sister disappearing and returning. Checked the exact Facebook product paths for gms-2026-12-30-9 and gms-2026-12-30-11. Compare campaign visits and carts separately from views when available. No campaign results yet.

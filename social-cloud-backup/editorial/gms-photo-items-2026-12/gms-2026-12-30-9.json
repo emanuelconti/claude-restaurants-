@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-30",
+ "slot": 9,
+ "layout": "film",
+ "format": 20,
+ "points": [],
+ "title": "The world wants copies. This hoodie refuses.",
+ "hook": "Did you catch the first flash of pink?",
+ "cards": [
+  "imperfection-is-natural-5"
+ ],
+ "cta_card": "imperfection-is-natural-5",
+ "cta_title": "Imperfection is natural.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "engine": "videokit3d/clipreel.py with editor-kit/film/clones.py, composited shop cutouts over moving film",
+ "music": "videokit3d/music3d.py, original GMS code composition, seed 229",
+ "footage": [
+  {
+   "source": "Own shop photo animated in film/clones.py",
+   "person": "stranger-white",
+   "url": "https://goodmessagestudio.com/cdn/shop/files/0881b24e-15ad-4059-a961-673675df8bf3.jpg",
+   "product": "Imperfection Is Natural Hoodie",
+   "colour": "White"
+  },
+  {
+   "source": "Own shop photo animated in film/clones.py",
+   "person": "stranger-rose",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg?v=1796374279",
+   "product": "Imperfection Is Natural Hoodie",
+   "colour": "Pink"
+  },
+  {
+   "source": "Mixkit Stock Video Free License, public HD file checked 27 December 2026",
+   "url": "https://assets.mixkit.co/videos/4390/4390-1080.mp4"
+  }
+ ],
+ "gives": "An impossible crowd of identical hoodies is interrupted by one different colour. The actual Imperfection Is Natural print resolves the story: you need not become another copy, with a direct route to that product.",
+ "model": "Sowld gravity, almost30,000views reported by owner26Dec; skeleton: unexpected visible action fromframe1, escalation, sparse text. One concrete change: a real rushing station becomes a crowd of copies, then the actual printed message breaks the pattern. No measured improvement or sales claimed.",
+ "body": "One commuter breaks the pattern. The line on her back says why. Find the Imperfection Is Natural Hoodie at https://goodmessagestudio.com/",
+ "ask": "Who would turn up in pink on purpose?",
+ "close": "Send this to the one who never matches. Link in bio.",
+ "tags": "#GoodMessageStudio #ImperfectionIsNatural #Hoodie #Friendship #Singapore",
+ "sources": [
+  "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie",
+  "https://mixkit.co/license/"
+ ],
+ "facts": [
+  "Fiction, not customer footage. Product and colours checked against the public Shopify listing on 27 December 2026. Facebook shop_link resolves the last card to https://goodmessagestudio.com/products/imperfection-is-natural-hoodie."
+ ]
+}

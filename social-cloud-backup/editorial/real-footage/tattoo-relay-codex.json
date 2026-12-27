@@ -1,0 +1,482 @@
+{
+ "brand": "sp",
+ "title": "Why don't tattoos die with your cells?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.65,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Why don't tattoos|die with your cells?",
+  "to": 2.3,
+  "y": 0.13,
+  "size": 87
+ },
+ "say": [
+  {
+   "text": "Why don't tattoos die with your cells?",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Watch that needle.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "It leaves ink under the surface.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "In mice, immune cells swallowed the pigment.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Then scientists removed those cells.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "The tattoo barely changed.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Look at the green dots.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "For a while, they sat outside cells.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Then new cells moved in.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "They swallowed the same pigment again.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Ninety days later, the tattoo still looked the same.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Different cells. Same drawing.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "That’s one explanation from a mouse study.",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "And the question your artist wants to hear?",
+   "pause": 0.14,
+   "show": false
+  },
+  {
+   "text": "Who did your tattoo?",
+   "pause": 0.54,
+   "show": false
+  },
+  {
+   "text": "Turn your customers into your marketing team.",
+   "pause": 0.14,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m395.mp4",
+   "path": [
+    [
+     0,
+     0.422,
+     0.41,
+     1.3
+    ],
+    [
+     2.0,
+     0.422,
+     0.41,
+     1.56
+    ]
+   ],
+   "from": 3.8,
+   "grade": "bright"
+  },
+  {
+   "at": 1.82,
+   "clip": "m395.mp4",
+   "path": [
+    [
+     0,
+     0.421,
+     0.45,
+     1.95
+    ],
+    [
+     2.0,
+     0.421,
+     0.45,
+     1.7
+    ]
+   ],
+   "from": 10.45,
+   "grade": "bright"
+  },
+  {
+   "at": 3.43,
+   "clip": "m395.mp4",
+   "path": [
+    [
+     0,
+     0.43,
+     0.424,
+     1.2
+    ],
+    [
+     2.0,
+     0.43,
+     0.424,
+     1.35
+    ]
+   ],
+   "from": 19,
+   "grade": "bright"
+  },
+  {
+   "at": 5.14,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": 7.63,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.48
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 4.93,
+   "speed": 1.28
+  },
+  {
+   "at": 10.08,
+   "clip": "m395.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "from": 0.04,
+   "grade": "bright"
+  },
+  {
+   "at": 11.98,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     2.1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.65
+    ]
+   ],
+   "from": 7.9,
+   "speed": 0.33
+  },
+  {
+   "at": 13.54,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.18
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 8.4,
+   "speed": 0.46
+  },
+  {
+   "at": 15.07,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 9.1,
+   "speed": 1.4
+  },
+  {
+   "at": 16.6,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.53
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "from": 11.24,
+   "speed": 1.2
+  },
+  {
+   "at": 18.14,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 13.1
+  },
+  {
+   "at": 19.77,
+   "clip": "m395.mp4",
+   "path": [
+    [
+     0,
+     0.505,
+     0.48,
+     1.35
+    ],
+    [
+     2.0,
+     0.505,
+     0.48,
+     1.42
+    ]
+   ],
+   "from": 26.83,
+   "grade": "bright"
+  },
+  {
+   "at": 21.54,
+   "clip": "m391.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.57,
+     1.38
+    ],
+    [
+     2.0,
+     0.55,
+     0.57,
+     1.46
+    ]
+   ],
+   "from": 8,
+   "grade": "bright"
+  },
+  {
+   "at": 23.45,
+   "clip": "m395.mp4",
+   "path": [
+    [
+     0,
+     0.49,
+     0.5,
+     1.22
+    ],
+    [
+     2.0,
+     0.49,
+     0.5,
+     1.38
+    ]
+   ],
+   "from": 21.5,
+   "grade": "bright"
+  },
+  {
+   "at": 25.51,
+   "clip": "m392.mp4",
+   "path": [
+    [
+     0,
+     0.24,
+     0.64,
+     1.3
+    ],
+    [
+     2.0,
+     0.24,
+     0.64,
+     1.42
+    ]
+   ],
+   "from": 9,
+   "grade": "bright"
+  },
+  {
+   "at": 27.3,
+   "clip": "m391.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.56,
+     1.45
+    ],
+    [
+     2.0,
+     0.54,
+     0.56,
+     1.52
+    ]
+   ],
+   "from": 5,
+   "grade": "bright"
+  },
+  {
+   "at": 28.94,
+   "clip": "pigment-cycle.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.09
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 15.11
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 230,
+  "gain": 0.36
+ },
+ "format": 18,
+ "gives": "See a possible explanation for a familiar tattoo paradox in a mouse study, then remember the artist whose work you would recommend by name. A direct route for studios to SocialPerks.",
+ "model": "Sowld drop tower, almost 30,000 views reported by the owner on 26 Dec. Close-up of a surprising process, this time revealed below the skin in an original diagram. SocialPerks salad, 977 views, for the familiar final question.",
+ "sources": [
+  "https://doi.org/10.1084/jem.20171608",
+  "https://pubmed.ncbi.nlm.nih.gov/29511065/",
+  "https://mixkit.co/license/"
+ ],
+ "footage": [
+  "Mixkit Free stock 391, 392 and 395, illustrative tattoo work. Original signal_scene.py schematic of pigment capture and recapture in mice, not microscopy or researchers’ images."
+ ],
+ "texts": [
+  {
+   "at": 5.2,
+   "to": 7.6,
+   "text": "Mice",
+   "y": 0.18,
+   "size": 90
+  },
+  {
+   "at": 18.16,
+   "to": 19.75,
+   "text": "90 days",
+   "y": 0.18,
+   "size": 90
+  },
+  {
+   "at": 28.94,
+   "to": 31.42,
+   "text": "Turn your customers|into your marketing team.",
+   "y": 0.14,
+   "size": 80
+  },
+  {
+   "at": 29.03,
+   "to": 31.42,
+   "text": "trysocialperks.com",
+   "style": "accent",
+   "y": 0.775,
+   "size": 73
+  }
+ ]
+}

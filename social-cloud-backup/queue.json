@@ -30466,20 +30466,26 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 6,
-    "title": "5 fechas de enero para llenar tu local",
+    "title": "Why don't tattoos die with your cells?",
     "folder": "queue/sp/2027-01-02/carousel-6",
     "sha256": {
-      "carousel.json": "97b83dc577ebf5a19eef1f5eab435355af03070a2327c038d1926bd7f63a1f12",
-      "slide-01.jpg": "0e0625b1ee19ca56783b45d92ad6e931f2826988854a14a3c3c55d2d5dee4457",
-      "slide-02.jpg": "b3fca5edf21aa310a4c0e6d242f543782d0a66005b120a91bb3dad23abe8b8a7",
-      "slide-03.jpg": "5f9cd4bca47517a97c376cd882cb565c8e0c4fc1290b89d396a70f7180b60d2b",
-      "slide-04.jpg": "a49687a41ea7f4526ed3882bf7a95c9049dd0792f557fc6f6374fa8f96e821be",
-      "slide-05.jpg": "b78fa3cc7716afd0a3af995dc2586751a21a059453dfbb65ee9d4424ec3eb1d4",
-      "slide-06.jpg": "398b0351c16d30afb70f52eedb0382c07dd1697e978b7e0c3e6df797e4793b8f",
-      "slide-07.jpg": "7e17479b1687cb8fd29d9cb9e69c7834de9b6e3aefbde191c99e9fa93de83321"
+      "carousel.json": "9f6819a595d64d7242fba2f9f453d04f302d928a31d503bb316fe630ecbfc2b0",
+      "slide-01.jpg": "eddbd7caa721133ff0480d120eb93ecffa3c7feab7da666fadf2cee97911ae1c",
+      "slide-02.jpg": "60e878eaa4c5314fecb18aae82eec82d7c2d62578bb4f1781628b25b7009c102",
+      "slide-03.jpg": "b3927e87013c5832d6d28cc14b3e593222f17a919a020d38775890c2a94d2f98",
+      "slide-04.jpg": "b489e55d1b6b647b7d036735739fde6e3022bfbd5f15d196ba400f549d4b81c4",
+      "slide-05.jpg": "a3485643cd3e8b2e2d0618748c1820878028ea80569107b9967f0cd0295e2078"
     },
-    "qa": "Replaces '5 fechas de enero para llenar tu local' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. All 17 shots checked at three moments each in preview and again from the final video, plus the cover and cuts. Reframed needle close-ups and moved the studio CTA off the working hands. Original schematic, mouse study and 90-day limit explicit, source in caption. Full AV decode and finite stereo PCM checks, no listening by ear. Synthetic English narration, original code music. Replaces the 2 January venue list in slot 6.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "ebdb2d4a6ca54c8ee64f67a3235656b6f1021782e22bca284e950f4d834eabf9",
+      "reel.json": "e6bcae3ab6e07cff9cc3e94767550b20f58b329da90ea945e80c29adca04a989",
+      "cover.jpg": "a233ed6e1a0c007925322409be6594da14ba3abbd4dd15c2afba091479a500ca"
+    },
+    "reel_qa": "All 17 shots checked at three moments each in preview and again from the final video, plus the cover and cuts. Reframed needle close-ups and moved the studio CTA off the working hands. Original schematic, mouse study and 90-day limit explicit, source in caption. Full AV decode and finite stereo PCM checks, no listening by ear. Synthetic English narration, original code music. Replaces the 2 January venue list in slot 6. 31.4 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-02-2",
@@ -32276,5 +32282,53 @@
       "reel.mp4": "71852ef99a1e8bc6b41b9ce4836243dcf3e186edde321b44a5ab5ce034140649"
     },
     "reel_qa": "Looked at three pictures of every shot, the cover, and the finished Reel every 0.7 s: no words on a face or on the print, no brand, no edge of a cut photo, audio level measured 16.6 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-30-9",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 9,
+    "title": "The world wants copies. This hoodie refuses.",
+    "folder": "queue/gms/2026-12-30/carousel-9",
+    "sha256": {
+      "carousel.json": "ed3e6db35de8009b7375f355a8f0f5ae093e83fe031d093630a899d80633c867",
+      "slide-01.jpg": "7e8321a7eaced11f9847e7fa23077a6e16d2e1cfc30545daccad77f97a482392",
+      "slide-02.jpg": "80a4f054a4a8fd4ee4609eff8bc18403752ac2d0d611ec47fa6fb3b5a91d2efa"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reviewed all 10 scenes, three frames per shot in preview and again from the encoded video, the cover and ten cut starts. Corrected clone edges and kept the final printed line visible over two seconds. Full AV decode and finite stereo PCM checks, no listening by ear. White and Pink verified against the shop. Synthetic English narration, original code music.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "34a7c4c369ebc7edd1e0df4c5ad5a6903af622d92ebe7f92f68da15545abee2f",
+      "reel.json": "d0e62f36b31944117b44f6f64516015cde6a82aa90a14f30464fc8e3a3a6c506",
+      "reel.mp4": "30c89224a0deb5f11dff9f73458d6264f2ed0bd35d53c97e84dfce24115e65ee"
+    },
+    "reel_qa": "Reviewed all 10 scenes, three frames per shot in preview and again from the encoded video, the cover and ten cut starts. Corrected clone edges and kept the final printed line visible over two seconds. Full AV decode and finite stereo PCM checks, no listening by ear. White and Pink verified against the shop. Synthetic English narration, original code music. 15.9 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-30-11",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 11,
+    "title": "She packed her sister in a hoodie.",
+    "folder": "queue/gms/2026-12-30/carousel-11",
+    "sha256": {
+      "carousel.json": "e33b78a12eaa6053547068d626b8cb707619d31ff899b89bef0d12ac925d1d08",
+      "slide-01.jpg": "d855317a8855f12fc36cbddeda43e342496cc6c4a2cc2f9241cc06cd98e34364",
+      "slide-02.jpg": "26806e1915bf36f9ac3409bcd8dba752f964979f56a19e5744557e0b130be487"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reviewed all 10 scenes, three frames per shot in preview and again from the encoded video, cover and cut starts. Reframed the gate to remove discernible airline marks. Read the final You are not alone line for more than two seconds. Full AV decode and finite stereo PCM checks, no listening by ear. White and Brown verified against the shop. Synthetic English narration, original code music.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "cover.jpg": "faf3b43a7e17680d740601cdb81718c7d1724b7bb9024d26273706f4723f902f",
+      "reel.json": "3b7860d403bfaba74694fbbf49736f38649070badfddbd165a0cae03b594a55f",
+      "reel.mp4": "06b1f6a191ab51ebde5dcb08ff1d21f29fb928f256fc948051c84c3a10bd73f9"
+    },
+    "reel_qa": "Reviewed all 10 scenes, three frames per shot in preview and again from the encoded video, cover and cut starts. Reframed the gate to remove discernible airline marks. Read the final You are not alone line for more than two seconds. Full AV decode and finite stereo PCM checks, no listening by ear. White and Brown verified against the shop. Synthetic English narration, original code music. 15.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.5 dB."
   }
 ]
