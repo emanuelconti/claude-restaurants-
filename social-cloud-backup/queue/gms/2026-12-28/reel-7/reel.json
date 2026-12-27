@@ -1,20 +1,21 @@
 {
   "date": "2026-12-28",
-  "title": "POV: you’re the friend who plans everything.",
+  "title": "This is not the sea at sunset.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 15.9,
-  "caption": "POV: you’re the friend who plans everything.\n\n‘What time again?’ It’s in the group.\n\nYou made the group. You booked the table. They just turn up, looking great. On the hoodie: Peace Starts With Us. https://goodmessagestudio.com/\n\nWho plans something for you?\n\nSend this to the group. Then wait.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #PeaceStartsWithUs #BestFriends #GroupChat #Singapore",
+  "seconds": 31.25,
+  "caption": "This is not the sea at sunset.\n\nTwo thousand penguins, minus forty.\n\nEvery minute, a tiny step runs through the huddle like a wave.\n\nOn the back: You Are Not Alone, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nStudy and film: Zitterbart, Wienecke, Butler and Fabry, PLOS ONE, CC BY.\n\nWho makes room for you?\n\nSend it to them.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #YouAreNotAlone #Penguins #Nature #Singapore",
   "layout": "footage",
   "voiced": true,
   "voice_source": "synthetic",
   "voice": "en-US-AvaMultilingualNeural",
   "engine": "videokit3d/clipreel.py (real footage full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "format": 4,
+  "format": 21,
   "slot": 7,
   "sources": [],
   "footage": [
-    "Mixkit clips 43269, 43280, 43266, 43272, 43265: passed the 1080p test for the Mixkit Stock Video Free License (24 December 2026)"
+    "Movies S1, S2 and S3 of Zitterbart DP, Wienecke B, Butler JP, Fabry B (2011), Coordinated Movements Prevent Jamming in an Emperor Penguin Huddle, PLOS ONE 6(6): e20260, doi 10.1371/journal.pone.0020260, licence CC BY 4.0, cut and made sharp with editor-kit/film/past.py",
+    "Our own shop photo of the You Are Not Alone hoodie, person cut out with editor-kit/film/cut_people.py"
   ]
 }

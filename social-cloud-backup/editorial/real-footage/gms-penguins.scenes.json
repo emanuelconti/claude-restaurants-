@@ -1,0 +1,11 @@
+{
+ "A": {
+  "seconds": 3.6,
+  "back": {"clip": "peng11.mp4", "from": 0, "speed": 1.5, "x": 0.5, "blur": 0, "light": 1.0},
+  "camera": [[0, 1.0], [3.6, 1.13]],
+  "towards": [0.5, 0.6],
+  "people": [{"who": "companion-white", "x": 0.5, "y": 0.665, "print": 0.52, "at": 0, "in": "cut", "light": 0.96, "warm": 0.04, "walk": 0, "shadow": 0.3}],
+  "grain": 0.02,
+  "quiet": true
+ }
+}
