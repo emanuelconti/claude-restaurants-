@@ -70,7 +70,7 @@ class PhotoDesk(unittest.TestCase):
         import policy
         day = str(policy.local_now(D.dt.datetime.now(D.dt.timezone.utc), 'gms').date())
         mine = [dict(item(n, n in (1, 3, 9, 10, 11, 12, 13)), date=day, brand='gms', slot=n) for n in range(1, 17)]
-        with mock.patch.object(D, 'queued', lambda: mine):
+        with mock.patch.object(D, 'queued', lambda: mine), mock.patch.dict(D.GOAL, gms=10):  # the number a day changes, the counting does not
             rows = printed(D.turns, 1).splitlines()
         self.assertEqual([r.split(' gms ')[0].split(' sp ')[0].split(' sin ')[0].strip() for r in rows], list(D.SHARE))
         self.assertIn(f'gms {day}: 2 of 5 Reels, 3 MISSING, slots free 2, 4, 5, 6, 7, 8', rows[0])
