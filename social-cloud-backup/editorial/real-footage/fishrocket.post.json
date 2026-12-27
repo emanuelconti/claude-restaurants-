@@ -1,0 +1,45 @@
+{
+ "brand": "sin",
+ "date": "2026-12-29",
+ "slot": 8,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-29-fishrocket/fishrocket-1.jpg",
+  "editorial/sources/2026-12-29-fishrocket/fishrocket-2.jpg",
+  "editorial/sources/2026-12-29-fishrocket/fishrocket-3.jpg",
+  "editorial/sources/2026-12-29-fishrocket/fishrocket-4.jpg",
+  "editorial/sources/2026-12-29-fishrocket/fishrocket-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, recovery of the Space Shuttle boosters, 2011, and launch of Artemis II, 1 April 2026",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA, Shuttle's Boosters Recovered in HD, STS-133, 2011 (archive.org nasa_tv-Shuttle_s_Boosters_Recovered_in_HD; seconds 182 to 185, 202 to 204, 438 to 466, 530 to 533)",
+  "NASA Kennedy, Solid Rocket Booster Recovery Divers, 2011 (archive.org NASAKennedy-_5td92FfgHk; seconds 28 to 30, 39 to 41, 45 to 48, 147 to 149, 181 to 193)",
+  "NASA: KSC-20260401-MH-CSH01-0001-Artemis_III_Launch-M19183 (Artemis II, seconds 27 to 40)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This ship was built to fish for rockets.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
+ "points": [
+  "It hits the sea|at 80 km/h.",
+  "Pump in air.|It falls like a log.",
+  "Its parts flew again,|towards the Moon."
+ ],
+ "gives": "how the boosters of the Space Shuttle came home from the sea, and that parts of them flew again in 2026 with Artemis II",
+ "cta": {
+  "title": "Would you swim under it?",
+  "line": "The plug goes in from below."
+ },
+ "body": "Liberty Star, one of two NASA ships built in 1980 to bring the Space Shuttle boosters home. Divers plug the nozzle, the ship pumps in air, the rocket lies down.\n\nOn 1 April 2026, Artemis II flew with booster parts from 84 Shuttle missions.\n\nThe fall is sped up.",
+ "tags": "#space #nasa #artemis #engineering #ocean",
+ "sources": [
+  "NASA",
+  "collectSPACE, 31 March 2026"
+ ]
+}

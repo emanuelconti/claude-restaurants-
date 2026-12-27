@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "title": "This ship was built to fish for rockets.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 20.41,
+  "caption": "This ship was built to fish for rockets.\n\nLiberty Star, one of two NASA ships built in 1980 to bring the Space Shuttle boosters home. Divers plug the nozzle, the ship pumps in air, the rocket lies down.\n\nOn 1 April 2026, Artemis II flew with booster parts from 84 Shuttle missions.\n\nThe fall is sped up.\n\nSources: NASA; collectSPACE, 31 March 2026.\n\n#space #nasa #artemis #engineering #ocean",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 8,
+  "sources": [
+    "NASA",
+    "collectSPACE, 31 March 2026"
+  ],
+  "footage": [
+    "NASA, Shuttle's Boosters Recovered in HD, STS-133, 2011 (archive.org nasa_tv-Shuttle_s_Boosters_Recovered_in_HD; seconds 182 to 185, 202 to 204, 438 to 466, 530 to 533)",
+    "NASA Kennedy, Solid Rocket Booster Recovery Divers, 2011 (archive.org NASAKennedy-_5td92FfgHk; seconds 28 to 30, 39 to 41, 45 to 48, 147 to 149, 181 to 193)",
+    "NASA: KSC-20260401-MH-CSH01-0001-Artemis_III_Launch-M19183 (Artemis II, seconds 27 to 40)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, recovery of the Space Shuttle boosters, 2011, and launch of Artemis II, 1 April 2026",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

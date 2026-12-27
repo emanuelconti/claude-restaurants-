@@ -32330,5 +32330,31 @@
       "reel.mp4": "06b1f6a191ab51ebde5dcb08ff1d21f29fb928f256fc948051c84c3a10bd73f9"
     },
     "reel_qa": "Reviewed all 10 scenes, three frames per shot in preview and again from the encoded video, cover and cut starts. Reframed the gate to remove discernible airline marks. Read the final You are not alone line for more than two seconds. Full AV decode and finite stereo PCM checks, no listening by ear. White and Brown verified against the shop. Synthetic English narration, original code music. 15.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.5 dB."
+  },
+  {
+    "id": "sin-2026-12-29-8",
+    "brand": "sin",
+    "date": "2026-12-29",
+    "slot": 8,
+    "title": "This ship was built to fish for rockets.",
+    "folder": "queue/sin/2026-12-29/carousel-8",
+    "sha256": {
+      "carousel.json": "b7837aea6a3a4ca44c5cd8713403cff018233a5c3033c4c053efdbea72d148c2",
+      "slide-01.jpg": "900f1d809d925d3dbcc0ec157e17e0159973aca10de50f0244cf1b4283a8cc38",
+      "slide-02.jpg": "64e147a02070e70df304e99126ca55a6b0c0e2132b84b77ee2f9c07b93ad6766",
+      "slide-03.jpg": "05d0f2c3f5ee5a38825b1f2ef6e51fa5edbd6c95fe1f057934320f7f9c61c1a7",
+      "slide-04.jpg": "4cf4c3704135c46038b52ec375c3845eca166d02a118cbf8e2664250b097fd8f",
+      "slide-05.jpg": "332bdc0406f574e20207112bce3ef55342857559634d86e70ecc26e515ddeab0"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Sheet of every shot, cover, stills and pictures of the finished cut looked at: no recognisable faces, words clear of faces and hands; facts read in NASA's own documents; sound decoded and level measured, nobody listened by ear",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "3927135662da03ea84ad301d4700af990215dcf8b4edb57b421cccbb81b7b643",
+      "reel.json": "02afd620280161de079aa0389bd2f2bab221692176be247ca10305b5a549096d",
+      "cover.jpg": "6511cc47c67578a001064ec28a4362e9780397e15049dfd4d0ef2077aa79ec1c"
+    },
+    "reel_qa": "Sheet of every shot, cover, stills and pictures of the finished cut looked at: no recognisable faces, words clear of faces and hands; facts read in NASA's own documents; sound decoded and level measured, nobody listened by ear 20.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   }
 ]
