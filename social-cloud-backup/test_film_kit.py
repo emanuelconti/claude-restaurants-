@@ -40,6 +40,13 @@ class FilmKit(unittest.TestCase):
             self.assertTrue(0 <= left and left + w <= 640 and 0 <= top and top + h <= 480)
             self.assertAlmostEqual(w / h, 9 / 16, delta=.01)
 
+    def test_a_public_domain_tag_counts_only_when_the_archive_gave_it(self):
+        past, tag = load('past'), 'http://creativecommons.org/licenses/publicdomain/'
+        self.assertTrue(past.free(dict(identifier='tupperware_3', collection=['prelinger'], licenseurl=tag)))
+        self.assertTrue(past.free(dict(identifier='gov.archives.arc.65508', collection='FedFlix')))
+        self.assertFalse(past.free(dict(identifier='a-perfect-planet', collection=['opensource_movies'], licenseurl=tag)))
+        self.assertFalse(past.free(dict(identifier='6164Wonderful', collection=['prelinger'])))
+
     def test_an_old_document_becomes_paper(self):
         from PIL import Image
         film = load('film')

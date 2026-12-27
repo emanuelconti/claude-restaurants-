@@ -1,0 +1,492 @@
+{
+ "brand": "gms",
+ "title": "This plane bombed Berlin. With chocolate.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This plane bombed Berlin.|With chocolate.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 88
+ },
+ "say": [
+  {
+   "text": "This plane bombed Berlin. With chocolate.",
+   "pause": 0.22,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Nineteen forty-eight. The city is cut off, and children watch the planes through barbed wire.",
+   "pause": 0.16,
+   "rate": "+10%",
+   "show": false
+  },
+  {
+   "text": "A pilot walks over. Not one of them asks for anything.",
+   "pause": 0.16,
+   "show": false
+  },
+  {
+   "text": "He has two sticks of gum. They tear them so small that everyone gets a piece.",
+   "pause": 0.18,
+   "rate": "+10%",
+   "show": false
+  },
+  {
+   "text": "“I'll be back,” he says. “Watch for the plane that wiggles its wings.”",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "He ties chocolate to handkerchiefs. It's against the rules.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "Six months later: two hundred and fifty thousand tiny parachutes.",
+   "pause": 0.22,
+   "show": false
+  },
+  {
+   "text": "All because of two sticks of gum.",
+   "pause": 0.35,
+   "rate": "+4%",
+   "show": false
+  },
+  {
+   "text": "Be kind.",
+   "pause": 0.5,
+   "rate": "-4%",
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "choc01.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.33,
+   "speed": 0.85
+  },
+  {
+   "at": 1.62,
+   "clip": "choc02.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.55,
+     1.08
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "choc03.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+1.35",
+   "clip": "choc18.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.15
+  },
+  {
+   "at": "say:2+2.75",
+   "clip": "choc04.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0,
+   "speed": 0.72
+  },
+  {
+   "at": "say:3-0.08",
+   "clip": "choc05.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+1.55",
+   "clip": "choc06.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0,
+   "speed": 0.54
+  },
+  {
+   "at": "say:4-0.08",
+   "clip": "choc07.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+1.5",
+   "clip": "choc08.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0,
+   "speed": 0.62,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.08",
+   "clip": "choc09.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.17
+  },
+  {
+   "at": "say:5+1.4",
+   "clip": "choc10.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ],
+   "from": 0,
+   "speed": 0.8
+  },
+  {
+   "at": "say:6-0.06",
+   "clip": "choc11.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6+1.1",
+   "clip": "choc02.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.62,
+     1.25
+    ],
+    [
+     1.0,
+     0.5,
+     0.62,
+     1.4
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": "say:6+2.05",
+   "clip": "choc12.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.72,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.06",
+   "clip": "choc13.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.43
+  },
+  {
+   "at": "say:7+0.78",
+   "clip": "choc14.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7+2.4",
+   "clip": "choc19.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": "say:8-0.1",
+   "clip": "choc16.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:9-0.2",
+   "clip": "gms-chocolate-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 112,
+  "gain": 0.34
+ },
+ "sound": [
+  {
+   "clip": "plane.wav",
+   "from": 0,
+   "to": 1.75,
+   "at": 0,
+   "gain": 0.34,
+   "fade": 0.12
+  },
+  {
+   "clip": "plane.wav",
+   "from": 2.8,
+   "to": 5.3,
+   "at": "say:5+1.4",
+   "gain": 0.3,
+   "fade": 0.2
+  },
+  {
+   "clip": "plane.wav",
+   "from": 5.6,
+   "to": 7.4,
+   "at": "say:7+2.4",
+   "gain": 0.22,
+   "fade": 0.3
+  }
+ ],
+ "cover": 0.35,
+ "texts": [
+  {
+   "text": "Berlin, 1948",
+   "at": "say:2",
+   "to": "say:2+1.5",
+   "y": 0.12,
+   "size": 92
+  },
+  {
+   "text": "250,000",
+   "at": "say:7+0.95",
+   "to": "say:7+2.38",
+   "y": 0.77,
+   "size": 150,
+   "style": "accent"
+  }
+ ]
+}

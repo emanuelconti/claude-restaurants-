@@ -29782,24 +29782,24 @@
     "brand": "gms",
     "date": "2026-12-28",
     "slot": 5,
-    "title": "She said ‘do whatever you want’. Don’t.",
+    "title": "This plane bombed Berlin. With chocolate.",
     "folder": "queue/gms/2026-12-28/carousel-5",
     "sha256": {
-      "carousel.json": "4a1ed8631338072a8278839a66b40b1c888bb080fd8e2a2e127110be341298b5",
-      "slide-01.jpg": "9ede47c8838f704c14a288098d5f13ebec62a2eef34110bc4af8e3fe5823ad8c",
-      "slide-02.jpg": "4cf620a16ee3d39311c5978cbf4c9d2303b8d874a70644c32e0ef37b080f3ba3"
+      "carousel.json": "11cf6362a6d99df22032978c5bc7ad13b254c19a06997e6489267f28ca99031f",
+      "slide-01.jpg": "cbf6b8483468a14efdc09d5e5d6dcc45795adbeb929e35ccd20b6ce900d9aafd",
+      "slide-02.jpg": "82ffaf07112ab61321d664400c17b21f868fd0fef2594c438de60a1f8b3fc63e"
     },
-    "qa": "Companion of the Reel, never posted on its own. Whole Reel looked at frame by frame: her face with the quote, his worried face, the pizza landing on the table, her laugh; captions never cover a face, no logos; two voices checked for level (-15.3 LUFS), 12.2 s",
+    "qa": "Companion of the Reel, never posted on its own. Whole sheet read twice, three pictures of each of the 19 shots, and the finished film every 1.6 seconds: the title is over the sky, no words on a face, the number on grass, the drop and the wings on their words; print of the hoodie readable for three seconds; sound measured at -15.4 LUFS; facts read on PBS and Air & Space Forces Magazine",
     "market_timezone": "Asia/Singapore",
     "publish_order": 5,
     "kind": "reel",
     "reel_dir": "reel-5",
     "reel_sha256": {
-      "cover.jpg": "be784e845e1a9c65bc68de1c187eb65d4ceb45773b4042f0cb7420b8cf46aefd",
-      "reel.json": "0f95283f5709ff59815f075de821ff1fdb80f3657363561839ba38269de6dc78",
-      "reel.mp4": "e0464116fcea653af96bb2545123d5ebbe52d84403b3ea758a2ffd14b5a53063"
+      "cover.jpg": "1b0b609fe54258f085c99b0a5742f3353ccbed3354b8f158b91ae49d6612a776",
+      "reel.json": "aa5968e3ec4e882b7b094900b5723f2036a17b7b193ed1766fff7322d5ca36c3",
+      "reel.mp4": "18f4422b9aed24cbaf48dff92abde55d3b0d4d8a1f894e52d5833fa56e86d496"
     },
-    "reel_qa": "Whole Reel looked at frame by frame: her face with the quote, his worried face, the pizza landing on the table, her laugh; captions never cover a face, no logos; two voices checked for level (-15.3 LUFS), 12.2 s 12.2 s 1080x1920 30 fps, mean -18.0 dB, peak -4.1 dB."
+    "reel_qa": "Whole sheet read twice, three pictures of each of the 19 shots, and the finished film every 1.6 seconds: the title is over the sky, no words on a face, the number on grass, the drop and the wings on their words; print of the hoodie readable for three seconds; sound measured at -15.4 LUFS; facts read on PBS and Air & Space Forces Magazine 33.4 s 1080x1920 30 fps, mean -18.0 dB, peak -4.2 dB."
   },
   {
     "id": "gms-2026-12-28-6",

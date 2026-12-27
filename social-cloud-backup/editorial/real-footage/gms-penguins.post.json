@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-28",
+ "layout": "film",
+ "slot": 7,
+ "format": 21,
+ "points": [],
+ "instead_of": "POV: you’re the friend who plans everything.",
+ "title": "This is not the sea at sunset.",
+ "hook": "Two thousand penguins, minus forty.",
+ "cards": [
+  "you-are-not-alone-2"
+ ],
+ "cta_card": "you-are-not-alone-2",
+ "cta_title": "You are not alone.",
+ "gives": "wonder first, then a thought for whoever feels left outside: even in the coldest place on Earth everybody gets a turn in the warm; the last line of the story is the print of the hoodie",
+ "model": "Format 21, true story: a picture nobody can name in the first second, like \"This snake was built to look for alien life.\"; the product only in the last scene (owner, 27 December 2026)",
+ "body": "Every minute, a tiny step runs through the huddle like a wave.\n\nOn the back: You Are Not Alone, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nStudy and film: Zitterbart, Wienecke, Butler and Fabry, PLOS ONE, CC BY.",
+ "ask": "Who makes room for you?",
+ "close": "Send it to them.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #Penguins #Nature #Singapore",
+ "voice": "en-US-AvaMultilingualNeural",
+ "footage": [
+  "Movies S1, S2 and S3 of Zitterbart DP, Wienecke B, Butler JP, Fabry B (2011), Coordinated Movements Prevent Jamming in an Emperor Penguin Huddle, PLOS ONE 6(6): e20260, doi 10.1371/journal.pone.0020260, licence CC BY 4.0, cut and made sharp with editor-kit/film/past.py",
+  "Our own shop photo of the You Are Not Alone hoodie, person cut out with editor-kit/film/cut_people.py"
+ ],
+ "facts": [
+  "PLOS ONE 6(6): e20260, read: a colony of about 2,000 emperor penguins near Neumayer Station, 3 August 2008, -33 to -43 degrees C during the film; about 21 animals per square metre; inside a huddle up to 37 degrees C; the stillness is broken every 30 to 60 seconds by small steps of 5 to 10 cm that travel through the entire huddle as a wave",
+  "Gilbert, Robertson, Le Maho, Naito and Ancel (2006), Physiology and Behavior 88: 479-488, abstract: birds had equal access to the warmth of the huddles",
+  "EurekAlert, PLOS, 1 June 2011: this movement allows animals from the outside to enter the tightly packed huddle and to warm up"
+ ]
+}

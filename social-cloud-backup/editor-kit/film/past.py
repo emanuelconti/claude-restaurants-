@@ -12,8 +12,9 @@ height and how much of the height it takes (.8 = closer), and `.8>.45` follows s
 of work for each frame, 24 frames a second: a shot of two seconds takes less than a minute with four processors, so run `cut` in
 the background and cut only what the plan needs.
 
-Rights: only what says public domain (Prelinger Archives, US National Archives, films made by the US government) or CC BY with the
-authors in the caption. A film of a museum, a broadcaster or a news agency uploaded by somebody is not free because it is there.
+Rights: only what `find` calls public domain (Prelinger Archives with their licence, US National Archives, films made by the US
+government) or CC BY with the authors in the caption. A film of a museum, a broadcaster or a company uploaded by somebody is not
+free because it is there, and a newer scan of the Prelinger Archives without a licence on its page is not free either.
 The model is realesr-general-x4v3 (Real-ESRGAN, Xintao Wang and others, BSD 3-Clause licence), three parts sharp and seven soft.
 """
 import json
@@ -30,11 +31,20 @@ HERE = Path(__file__).resolve().parent
 MODEL = HERE.parents[1] / 'videokit3d' / 'models' / 'enlarge.onnx'
 W = Path(os.environ.get('FILM', '/tmp/film'))
 FPS, LINES = 24, int(os.environ.get('LINES_IN', 360))
-FREE = '(collection:prelinger OR collection:FedFlix OR collection:newsandpublicaffairs OR title:"US National Archives" OR licenseurl:*publicdomain*)'
+FREE = '(collection:prelinger OR collection:FedFlix OR identifier:gov.* OR title:"US National Archives" OR subject:"National Archives and Records Administration")'
 
 
 def curl(url, seconds=40):
     return subprocess.run(['curl', '-sL', '--max-time', str(seconds), url], capture_output=True, text=True).stdout
+
+
+def free(d):
+    """The archive itself says it, not whoever uploaded it: series of the BBC and recordings of children's channels are there with the
+    same "public domain" tag. The Prelinger Archives give their films away with that licence; what the US government filmed is free."""
+    where = d.get('collection') or []
+    where = where if isinstance(where, list) else [where]
+    ours = 'prelinger' in where and 'publicdomain' in str(d.get('licenseurl'))
+    return ours or 'FedFlix' in where or str(d.get('identifier')).startswith('gov.') or 'US National Archives' in str(d.get('title'))
 
 
 def find(*queries):
@@ -52,7 +62,7 @@ def find(*queries):
             for d in found:
                 text = d.get('description') or ''
                 text = re.sub(r'<[^>]+>', ' ', ' '.join(text) if isinstance(text, list) else text)
-                sure = 'public domain' if 'publicdomain' in str(d.get('licenseurl')) else 'READ ITS PAGE for the rights'
+                sure = 'public domain' if free(d) else 'READ ITS PAGE for the rights'
                 print(f"{d['identifier']} | {d.get('title', '')} | {d.get('year', '')} | {sure} | {' '.join(text.split())[:160]}")
 
 

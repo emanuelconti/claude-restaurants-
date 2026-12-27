@@ -1,20 +1,21 @@
 {
   "date": "2026-12-28",
-  "title": "She said ‘do whatever you want’. Don’t.",
+  "title": "This plane bombed Berlin. With chocolate.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 12.24,
-  "caption": "She said ‘do whatever you want’. Don’t.\n\nThe right answer is food.\n\n‘It's up to you’ also means don’t. On the hoodie: Do What Makes You Happy. https://goodmessagestudio.com/\n\nWhat does your best friend say when she's not fine?\n\nSend this to someone about to get it wrong.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #DoWhatMakesYouHappy #BestFriends #Pizza #Singapore",
+  "seconds": 33.4,
+  "caption": "This plane bombed Berlin. With chocolate.\n\nIt started with two sticks of gum.\n\nBerlin, 1948: a promise, and six months later 250,000 little parachutes.\n\nThe last word is printed on the Be Kind Rainbow Hoodie: https://goodmessagestudio.com/ (link in bio)\n\nSource: PBS. Film: US National Archives.\n\nWho would you drop one on today?\n\nSend it to someone kind.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #BeKind #Kindness #History #Singapore",
   "layout": "footage",
   "voiced": true,
   "voice_source": "synthetic",
   "voice": "en-US-AvaMultilingualNeural",
   "engine": "videokit3d/clipreel.py (real footage full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "format": 12,
+  "format": 21,
   "slot": 5,
   "sources": [],
   "footage": [
-    "Mixkit clips 44000, 44018, 44019, 43999: passed the 1080p test for the Mixkit Stock Video Free License (24 December 2026)"
+    "Operation Vittles, 1948, clip \"Little Vittles\", US National Archives, identifier 24076, a film of the US government, public domain (archive.org yt__CEoQYQgXnA), made sharp with editor-kit/film/past.py",
+    "Our own shop photo of the Be Kind Rainbow Hoodie, person cut out with editor-kit/film/cut_people.py"
   ]
 }
