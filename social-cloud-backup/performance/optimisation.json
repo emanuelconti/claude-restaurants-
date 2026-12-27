@@ -1,14 +1,14 @@
 {
- "written": "2026-12-27T05:14:23+00:00",
+ "written": "2026-12-27T05:45:37+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 67,
+    "posts": 68,
     "total": 5,
-    "median": 0,
-    "at_zero": 63,
+    "median": 0.0,
+    "at_zero": 64,
     "best": [
      {
       "title": "'I'm fine.' She's not fine.",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 38,
-      "median": 0.0,
+      "posts": 39,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -68,8 +68,8 @@
      },
      {
       "name": "15",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -168,8 +168,8 @@
      },
      {
       "name": "list",
-      "posts": 19,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      },
@@ -254,8 +254,8 @@
      },
      {
       "name": "13",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -395,10 +395,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 42,
+    "posts": 43,
     "total": 76,
-    "median": 0.0,
-    "at_zero": 28,
+    "median": 0,
+    "at_zero": 29,
     "best": [
      {
       "title": "How to write a Christmas card she'll keep",
@@ -428,8 +428,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 24,
-      "median": 0.0,
+      "posts": 25,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -457,17 +457,17 @@
       "few_posts": true
      },
      {
-      "name": "15",
-      "posts": 3,
-      "median": 3,
-      "best": 9,
-      "few_posts": true
-     },
-     {
       "name": "6",
       "posts": 4,
       "median": 3.0,
       "best": 7,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 4,
+      "median": 1.5,
+      "best": 9,
       "few_posts": true
      },
      {
@@ -530,10 +530,10 @@
      },
      {
       "name": "list",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 9,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "voicepaper",
@@ -560,8 +560,8 @@
      },
      {
       "name": "13",
-      "posts": 6,
-      "median": 3.0,
+      "posts": 7,
+      "median": 3,
       "best": 9,
       "few_posts": true
      },
