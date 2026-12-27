@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 379,
-  "insights_error": "GET 18215504110373946/insights: (#10) Application does not have permission for this action",
+  "media_count": 380,
+  "insights_error": "GET 18665858215015593/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "\u201cI won't tell anyone.\u201d Every group has one.",
+          "stamp": "2026-12-27T15:39:05+0000",
+          "url": "https://www.facebook.com/reel/1989337389142177/"
+        },
         {
           "title": "'Quick voice note!' It's nine minutes.",
           "stamp": "2026-12-27T13:02:06+0000",
@@ -127,11 +132,6 @@
           "title": "5 texts for when you need a friend",
           "stamp": "2026-12-25T16:00:14+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1485767760377685"
-        },
-        {
-          "title": "5 easy plans for two tired friends",
-          "stamp": "2026-12-25T14:44:57+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485699177051210"
         }
       ]
     },
@@ -169,7 +169,7 @@
           "title": "Your 2026 friendship, wrapped. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T03:28:11Z",
           "visibility": "public",
-          "views": "1",
+          "views": "2",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/d6sr0BRxZ40"
@@ -641,6 +641,19 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "Your New Year's resolution, in one bubble.",
+      "stamp": "2026-12-27T22:00:39+08:00",
+      "local_hour": 22,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhdF6czv2J7/"
+    },
+    {
       "title": "\u201cI won't tell anyone.\u201d Every group has one.",
       "stamp": "2026-12-27T21:15:07+08:00",
       "local_hour": 21,
@@ -649,7 +662,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhdAr6_B4K_/"
     },
@@ -662,7 +675,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhc_HznRuJk/"
     },
@@ -701,7 +714,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhcrqB6pAJe/"
     },
@@ -779,7 +792,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhaqWo-Oomn/"
     },
@@ -1276,24 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhUWzt-BBgD/"
-    },
-    {
-      "title": "3 signs you're the group's mum",
-      "stamp": "2026-12-24T11:42:49+08:00",
-      "local_hour": 11,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhUQ1_TkSRP/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2026-12-27",
-  "taken_at": "2026-12-27T13:15:24+00:00",
+  "market_date": "2026-12-28",
+  "taken_at": "2026-12-27T16:38:23+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1312,8 +1312,8 @@
     },
     {
       "local_hour": 11,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 12,
@@ -1367,13 +1367,13 @@
     },
     {
       "local_hour": 22,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 23,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 1.0
     }
   ],
   "view_cohorts": [],
