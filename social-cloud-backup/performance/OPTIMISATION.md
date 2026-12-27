@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-27 06:40 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-27 07:32 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,13 +8,13 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 20 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 68 posts, 5 in all, median 0, 64 at zero.
+**instagram** (likes, comments, shares): 69 posts, 5 in all, median 0, 65 at zero.
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 1 · When she says she's fine, but she isn't
 - best: 1 · 5 dinner questions better than 'how's work?' (format 15)
-- median by kind: Reel 0 (n=29, best 2), carousel 0 (n=39, best 1)
+- median by kind: Reel 0 (n=30, best 2), carousel 0 (n=39, best 1)
 - median by format: 6* 0 (n=5, best 2), 14* 0 (n=6, best 1), 15 0 (n=11, best 1), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0), 12* 0 (n=3, best 0)
-- median by layout: footage 0 (n=23, best 2), list 0 (n=20, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
+- median by layout: footage 0 (n=24, best 2), list 0 (n=20, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
 - median by hour: 08* 0 (n=6, best 2), 12* 0 (n=5, best 1), 17* 0 (n=5, best 1), 21* 0 (n=5, best 1), 09* 0 (n=5, best 0), 10* 0 (n=8, best 0)
 
 **threads** (likes, comments, shares): 21 posts, 0 in all, median 0, 21 at zero.
@@ -43,7 +43,7 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 ## sin
 
-Followers: 19 (was 13 on 2026-12-22).
+Followers: 20 (was 13 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 40 posts, 9 in all, median 0, 36 at zero.
 - best: 6 · This snake was built to look for alien life. (format 7)
