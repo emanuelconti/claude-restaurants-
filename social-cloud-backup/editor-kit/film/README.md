@@ -160,3 +160,6 @@ of `VIDEO_FILM_TASKS.md`, the tests, `photo_desk.py sums`, `publish.sh` (section
   pictures of every shot, before `post`. NASA people: from behind, their hands, their screens.
 - She "sleeps" with her eyes open; the clock says 6:40 and the voice says seven: only the big pictures show it.
 - One picture made of two (`two()`) cannot be one of the `frames` of the companion.
+- A list with seven slides, replaced by a companion with five, leaves its last two behind: `photo_desk.py sums` calls them "not in queue.json" (28 and 29 December). Take them away with
+  `git rm --sparse --cached queue/<brand>/<date>/carousel-<slot>/slide-0{6,7}.jpg` before `publish.sh`.
+- The labels of `film.py look` can be 0.4 s early: a cover showed the shot before the right one. Look at `cover.jpg` of the finished Reel, and start 0.1 s after the cut.

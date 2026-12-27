@@ -12,3 +12,8 @@
 - **To compare, 24 hours after each:** archive film against modern film. If both archive Reels stay under 156 (the median of the account), no third one.
 - **SocialPerks:** model "I only had a salad." (977 views). Nothing made in this run: Sowld had fewer Reels in the next three days. Newest versions still without a reading.
 - **Good Message Studio:** model "If your friend has been quiet lately" (225) and "How to spot a friend for life" (about 117 on Instagram, 197 on YouTube). Left to its own producers: 13 Reels on the 27th and 11 on the 28th.
+
+### Run of 04:06 UTC (Claude 96): 29 December
+- Sowld: `gravity.json` again, "This flying bed was built to fake the Moon." (slot 2). Explained: "Can a plane fly with no wings?" (slot 3).
+- Good Message Studio, the hoodie from the first frame: "You sent this hoodie. From a parallel universe." (slot 10), "Everything here can rewind. Except one thing." (slot 12).
+- To compare on the 30th, after 24 hours: machine alone against machine with a person's story; universe against rewind, by visits to the shop.

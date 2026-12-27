@@ -475,3 +475,21 @@ Seconds of the original film.
 | NDTV000111ab-Aeronautics_and_Space_Report_69_71-75_77-79 | film of about 1970, 4:3, faded to magenta: crop `1408:1048:256:16`, then `normalize` and `colorbalance` bring the sky back. Sam, the robot with the driver's arms: 81 to 95; its claw 49 to 63; claw with a flower 72 to 80; driver's straps 106 to 110; claw in the bushes 133.3 to 143; fist and claw together 112 to 122 (crop on the left, his face is at x 0.52 to 0.6). Walking truck: 150 to 167 (a maker's mark on the white coat until 150.8, dissolve from 166.8). Faces 64 to 69, 100 to 105, 123 to 125, 129 to 133 |
 
 Looked at and left out: the icing tunnel (SIDRM Ice Build-up, Rotor Test High Speed Video of Ice Shed): pictures too small and dark for a first frame.
+
+### Sowld, 29 December slots 2 and 3 (bed, nowings), not again before 19 January
+Seconds of the original film. **The labels of `film.py look` run up to 0.4 s early on these montages: check the cuts on the full clip before planning.** The twelve films "AFRC-2021-13626-<n>-AFRC75th_Episode<n>..." are a mine of old test flights; big words appear over many shots, the first 100 seconds are the same in all of them, and the talking heads are staff: never use them.
+| NASA id | Clean, and what to avoid |
+|---|---|
+| AFRC-2021-13626-7-AFRC75th_Episode7Spaceflight | the flying bedstead: against the sunset 355 to 359, on blue sky, very close, 360 to 375 (**the best first frame**); the round wooden M2-F1: towed far away 454.2 to 454.9, taking off close with its little rocket 455 to 455.7, behind the C-47 455.8 to 456.4, by night 456.5 to 457; wedge with arrows 445.4 to 447; B-52 460.5 to 461, the drop 462.7 to 463.1, rocket on 465.4 to 465.9, X-24B from below 467.4 to 468, landing 472.5 to 475; Shuttle Enterprise 549 to 550.5, 554 to 555.6 |
+| AFRC-2021-13626-11-AFRC75th_Episode11Sims | the bedstead on its tractor 258 to 261, very close 261.5 to 264.5 |
+| AFRC-2021-13626-3-AFRC75th_Episode3Maneuverability | the bedstead a metre from the ground 36.5 to 38.3 |
+| KSC-19940705-MH-NAS01-0001-Apollo_11_25th_Historical_Footage_and_Broll-B_0905 | 4:3 with a black edge (zoom 1.15 or more); last metres above the Moon 1222 to 1234, two astronauts and the flag 1457 to 1475, the lander over the craters 1734 to 1752 |
+
+Photos: 6 May 1968 on nasa.gov ("Astronaut Armstrong Survives LLRV Crash"): before, the ejection, parachute with smoke, wreck. EC63-229 (M2-F1 in flight), E-16731 (M2-F2 after the crash). Still free and seen: the Shuttle tyre test with fire (Episode 7, 660 to 668), the airliner crashed on purpose (Episode 5, 348 to 358), the plane with the crooked wing AD-1 (Episode 4, 186 to 222), the kite with wheels Paresev (Episode 7, 335 to 349).
+
+### Good Message Studio, 29 December slots 10 and 12 (gms-parallel, gms-rewind), not again before 19 January
+All with the 1080p file of the free licence (the 1080p test, clip pages not read).
+- **Skies behind the cut-out people:** 30073 (nebula, vertical, the best), 30031 (galaxy), 4038 (green aurora), 4401 (the big crossing, out of focus). Free: 1610 (stars), 4036. Restricted: 18791, 14145, 14185, 31549, 46101, 46119.
+- **Things that run backwards** (0.75 s forward, 0.95 s back, colours torn apart): 5246 (dominoes, x .72), 51506 (sea from above, vertical, 3 to 8.6), 505 (black stain, 0.5 to 5.5), 4180 (Grand Central in time lapse, behind her). Free: 22734 (wine), 44763 (ice cubes, vertical), 4064 (fireworks), 677 (pink powder), 52299 (fire). Restricted: 28413, 48338 (a bottle that breaks), 7194.
+- An argument: 4501 (she shouts, from 8.3, x .62), 4504 (he shouts, from 7.6, x .62).
+- New trick of `clones.py`: the camera goes into the print (`"camera"` up to 2.5 in the last 0.4 s) and the next scene is another universe.

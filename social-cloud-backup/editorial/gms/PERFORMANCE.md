@@ -1,5 +1,9 @@
 # GMS editorial performance journal
 
+## OTTIMIZZAZIONE GMS 2026-12-27 04:40 UTC (Claude 96, A MANETTA)
+
+OTTIMIZZAZIONE GMS 2026-12-27 04: best (views/likes) = "If your friend has been quiet lately" (225 views) / worst = lists, 0 to 5 views / winner repeated = the picture first, few words, of "This hole was built to switch off gravity." (Sowld, almost 30,000) / test = two Reels with the hoodie as the hero on 29 December: "You sent this hoodie. From a parallel universe." (slot 10, the camera dives into the print and comes out in another world) and "Everything here can rewind. Except one thing." (slot 12, dominoes, sea and stain run backwards, words do not) / change = first Reel for the Be Kind Rainbow hoodie, and the print is the answer to the first line.
+
 ## OTTIMIZZAZIONE GMS 2026-12-26 20:50 UTC (Claude 96, GMS A MANETTA)
 
 OTTIMIZZAZIONE GMS 2026-12-26 20: best (views/likes) = "If your friend has been quiet lately" (225 views), then "How to spot a friend for life" (about 117), owner's screenshots of 26 December; across the accounts "“I only had a salad.” Every group has one." (977) / worst = lists, 0 to 5 views / winner repeated = the 977 one, twice: 29 December slot 2 "“We should do this more often.” Nobody ever does.", 30 December slot 2 "“I'm not a dog person.” Every group has one." / test = two Explained Reels on what people think of us: 30 December slot 4 "Do people like you more than you think?", 31 December slot 3 "Is it weird to compliment a stranger?" / change = the first replica ends with something to do (a date in the group), not only a laugh; the second is told by the friend who pays for it ("You get toast.").

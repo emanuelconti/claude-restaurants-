@@ -1,5 +1,9 @@
 # sin: editorial performance journal
 
+## OTTIMIZZAZIONE Sowld 2026-12-27 04:40 UTC (Claude 96, A MANETTA)
+
+OTTIMIZZAZIONE Sowld 2026-12-27 04: best (views/likes) = "This hole was built to switch off gravity." (almost 30,000 views as the owner read them, 26 likes) / worst = lists, 0 views / winner repeated = "This flying bed was built to fake the Moon." (29 December, slot 2) / test = history nobody knows with a famous name kept for the end (Neil Armstrong), plus an Explained made of old test flights, "Can a plane fly with no wings?" (slot 3) / change = the real photos of an ejection of 1968 at the high point, only three captions.
+
 ## TEST, format 18 "Explained" (Claude, CAROSELLI Backup e outreach, 26 December 2026 18:30 UTC)
 
 First Reel told like the explainers of @curiosita.lab, with real footage: "Can you drive a Mars rover with a joystick?" (27 December slot 5, in place of the list "5 ways robots move, and when each wins"). What is new against our winners: a question everybody has wondered about instead of a line people say, 24 to 35 seconds instead of 14 to 17, word-by-word captions, one checked source. Read it in the next screenshot of the owner, 48 hours after it is out: above the account's median, three more on near questions; two below it in a row, and the way of telling changes.

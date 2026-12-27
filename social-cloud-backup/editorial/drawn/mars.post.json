@@ -1,0 +1,53 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 8,
+ "format": 18,
+ "layout": "native",
+ "title": "How long would you survive on Mars?",
+ "points": [
+  "You don't explode.|You don't freeze.",
+  "But the water on|your tongue boils.",
+  "And after 14 seconds,|lights out."
+ ],
+ "gives": "what really happens to a body without a suit on Mars, told so that anybody can repeat it at dinner, and a question to answer: would you still go?",
+ "model": "@curiosita.lab on Instagram (110K followers; its site gives 2.5 million views to the question about falling from a plane): a question about you, then a clock. Structure only, everything drawn and written by us. Subject from our own best ones: Mars, the snake (1,550 views)",
+ "photos": [
+  "editorial/sources/2026-12-27-drawn/mars-1.jpg",
+  "editorial/sources/2026-12-27-drawn/mars-2.jpg",
+  "editorial/sources/2026-12-27-drawn/mars-3.jpg",
+  "editorial/sources/2026-12-27-drawn/mars-4.jpg",
+  "editorial/sources/2026-12-27-drawn/mars-5.jpg"
+ ],
+ "cta": {
+  "title": "Would you still go?",
+  "line": "Send this to someone who would."
+ },
+ "body": "Two minutes at most, and you would be awake for only 14 seconds of them. We know from a real accident: in the 1960s a NASA suit leaked inside a vacuum chamber. The man passed out, the air came back, and he woke up.\n\nWould you still go?",
+ "tags": "#mars #space #nasa #didyouknow #robotics",
+ "credits": [
+  {
+   "by": "Sowld, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "sources": [
+  "NASA Goddard, Ask an Astrophysicist",
+  "NASA, Mars Fact Sheet"
+ ],
+ "text_y": 0.08,
+ "box": "white",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "music": "drawkit/soundtrack.py, written in code",
+ "engine": "drawkit/drawkit.py (drawn and animated in code, scenes/mars.js)",
+ "scene": "drawn",
+ "footage": [
+  "No footage and no photo: every picture is our own drawing"
+ ],
+ "facts": [
+  "NASA Goddard, imagine.gsfc.nasa.gov/ask_astro/space_travel.html: a test subject whose suit leaked in a vacuum chamber (less than 1 psi) stayed conscious for about 14 seconds, about the time blood without oxygen takes from the lungs to the brain; his last memory was the water on his tongue beginning to boil; the chamber was repressurised within 15 seconds and he regained consciousness",
+  "The same page: you do not explode, your blood does not boil, you do not freeze; after perhaps one or two minutes you are dying",
+  "NASA, Mars Fact Sheet (nssdc.gsfc.nasa.gov): surface pressure 6.36 mb, about 0.09 psi; on Earth 1,014 mb",
+  "The NASA page says 1965, other sources 14 December 1966: the voice and the caption say the sixties"
+ ]
+}
