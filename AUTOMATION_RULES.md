@@ -55,6 +55,16 @@ The owner repeated that both accounts must be as interesting and visually except
 8. **Strangers first (SocialPerks, from 28 December, one story a day):** `"trial": true` in the post sends the Reel as a trial Reel: Instagram shows it only to people who do not follow us and gives it to the followers by itself if it does well (Meta, IG User Media reference, `trial_params`). Its first viewers decide how far a Reel goes, and the thousand followers of SocialPerks do not react. A trial Reel is not in the grid of the profile until then. If the account cannot do it, the publisher sends the same Reel as an ordinary one. After a week compare the views of the two kinds in VIEWS.md, then all of them or none.
 9. **The films of the Prelinger Archives have their words already written** (`<id>.asr.srt` in the files of archive.org): read them before choosing a film, half of the stories are in there.
 
+### 0e. SocialPerks: the 3D people, and only the problem of a venue (owner, 27 December 2026, 21:13; for SocialPerks it wins over 0, 0b, 0c and 0d)
+
+"Prima stavi facendo dei Reel fighi con umanoidi, dei personaggi. Ora che cosa stai postando? Perche' posti cose con l'inchiostro o gente che arrampica che non c'entra? Ne va della mia carriera. Devi fare video che davvero attirino l'attenzione, che mi facciano guadagnare clienti."
+
+1. **The test, before anything is made: a person who owns a bar, a gym, a studio or a salon sees their own problem in the first three seconds** (an empty room, a quiet hour, ads nobody looks at, a queue in front of the place next door). If the first sentence fits a joke between friends, a museum or a history book, it is not for this account, however good it is.
+2. **The look is one world, always the same:** faceless 3D people, one of them in the pink of SocialPerks, in real places at night: a street, a restaurant, a gym, a salon. One person in pink changes the whole room. The tool is `videokit3d/venue3d/` (its README says how); the first one is "Same street. Same food. One is empty."
+3. **The end is always for the owner of a place:** what their clients can do for them, "Turn your customers into your marketing team.", `trysocialperks.com`.
+4. **Not made any more on SocialPerks:** lines between friends, holidays, travel, Spanish words, tattoos, sport, stock people with a sentence on top, old films of objects. On 27 December 80 of them were set aside in `editorial_holds.json`: nobody clears one of these holds, and nobody fills the empty slot with the same kind. An empty slot is fine.
+5. Two to four good ones a day. Every fact with its source in the caption; what is only an example says so ("picture this"), never "our clients".
+
 ## 1. Nothing waits for the owner
 - No Reel, carousel or post waits for the owner's OK or for his listening. Never write a hold whose reason is "waiting for the owner". The rule of 12-13 December (complete listening by the owner) is cancelled.
 - Whoever makes an item checks it and decides: look at the finished frames, decode the audio, `controller.py --validate`. Good: it goes in the queue and is published. Not good: fix it or replace it, then publish. Record in `reel_qa` / `qa` what was really checked, never a listening that did not happen.
