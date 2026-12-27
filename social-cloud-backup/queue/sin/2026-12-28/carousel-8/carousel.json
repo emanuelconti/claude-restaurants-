@@ -1,0 +1,36 @@
+{
+  "title": "How long would you survive on Mars?",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "How long would you survive on Mars?\n\nTwo minutes at most, and you would be awake for only 14 seconds of them. We know from a real accident: in the 1960s a NASA suit leaked inside a vacuum chamber. The man passed out, the air came back, and he woke up.\n\nWould you still go?\n\nSources: NASA Goddard, Ask an Astrophysicist; NASA, Mars Fact Sheet.\n\n#mars #space #nasa #didyouknow #robotics",
+  "photo_sources": [
+    "editorial/sources/2026-12-27-drawn/mars-1.jpg",
+    "editorial/sources/2026-12-27-drawn/mars-2.jpg",
+    "editorial/sources/2026-12-27-drawn/mars-3.jpg",
+    "editorial/sources/2026-12-27-drawn/mars-4.jpg",
+    "editorial/sources/2026-12-27-drawn/mars-5.jpg"
+  ],
+  "photo_credits": "Sowld, drawn and animated in code (drawkit) (Our own work)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2026-12-28",
+  "slot": 8,
+  "format": 18,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "You don't explode. You don't freeze.",
+    "But the water on your tongue boils.",
+    "And after 14 seconds, lights out."
+  ],
+  "gives": "what really happens to a body without a suit on Mars, told so that anybody can repeat it at dinner, and a question to answer: would you still go?",
+  "model": "@curiosita.lab on Instagram (110K followers; its site gives 2.5 million views to the question about falling from a plane): a question about you, then a clock. Structure only, everything drawn and written by us. Subject from our own best ones: Mars, the snake (1,550 views)",
+  "sources": [
+    "NASA Goddard, Ask an Astrophysicist",
+    "NASA, Mars Fact Sheet"
+  ]
+}

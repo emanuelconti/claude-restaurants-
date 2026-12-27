@@ -32114,5 +32114,31 @@
       "reel.mp4": "50f394f9305f7bec307f3ca7301787321a6c646d750ee29d28da31f8cfcf9c51"
     },
     "reel_qa": "Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear. Study read in full 28.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sin-2026-12-28-8",
+    "brand": "sin",
+    "date": "2026-12-28",
+    "slot": 8,
+    "title": "How long would you survive on Mars?",
+    "folder": "queue/sin/2026-12-28/carousel-8",
+    "sha256": {
+      "carousel.json": "0fa182f46e1ed5ed04ec01b03733b79aee781758f4ebf1ea0aabdc9e6a24bfcc",
+      "slide-01.jpg": "02489181d6e91f1698ac4b65c58ba66ebd55abe95cf1957ebc54d4b83ffa081c",
+      "slide-02.jpg": "45bed13d35a71e78a62e2686d7e98fc47705479410affad44f750cfdda5bbc75",
+      "slide-03.jpg": "674943de972189f3b1cf0d8cde9e93900d412e5a4d35766d511c88533d4e8841",
+      "slide-04.jpg": "d4d7ed377851da60130368d2886ce1d558e2ba0c853dd82168d2adf8340edbf4",
+      "slide-05.jpg": "b46fcfd2c18dd222c7e0126ed75c3087e8de119aab220733040d704e20503cb4"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drawn in code, first Reel of this kind. The whole finished film looked at, 2.6 pictures a second, then 30 moments close together where things run and five frames at full size; no words on a face or on the thing shown; the clock says what the voice says; facts read on the NASA pages. Sound measured (voice 10 dB or more above the rest in the band of speech), nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "1c6cd73f7901e4abe9fe385ed7fb427de1264b152f7b62a8f4208136922303a4",
+      "reel.json": "9df612c22871d9be6d136935d7e45010639d3a3d0ee5e6032d3ef0eab41f870c",
+      "cover.jpg": "e74f00807913ea20663cf455301a00fd0392e72b0d1b7c3fe564b17c81325319"
+    },
+    "reel_qa": "Drawn in code, first Reel of this kind. The whole finished film looked at, 2.6 pictures a second, then 30 moments close together where things run and five frames at full size; no words on a face or on the thing shown; the clock says what the voice says; facts read on the NASA pages. Sound measured (voice 10 dB or more above the rest in the band of speech), nobody listened by ear. 34.9 s 1080x1920 30 fps, mean -16.8 dB, peak -1.5 dB."
   }
 ]

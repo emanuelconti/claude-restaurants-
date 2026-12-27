@@ -488,8 +488,8 @@ def queue_reel(spec_path, source, qa):
     real = spec['voice'] == 'recording'
     meta = dict(date=day, title=spec['title'], video='reel.mp4', cover='cover.jpg', seconds=round(info['seconds'], 2), caption=caption(spec),
                 layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
-                engine='videokit3d/clipreel.py (real footage full screen)', music='videokit3d/music3d.py, original track written in code',
-                format=spec['format'], slot=slot, sources=[], footage=spec['footage'])
+                engine=spec.get('engine', 'videokit3d/clipreel.py (real footage full screen)'), music=spec.get('music', 'videokit3d/music3d.py, original track written in code'),
+                format=spec['format'], slot=slot, sources=[], footage=spec['footage'], **({'scene': spec['scene']} if spec.get('scene') else {}))   # "drawn": ranked apart from real footage
     (out / 'reel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
     M.check_reel_folder(out, spec['title'])
     items, raw = queue_items(), QUEUE.read_text()

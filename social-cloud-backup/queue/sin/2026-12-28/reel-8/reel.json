@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "title": "How long would you survive on Mars?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 34.87,
+  "caption": "How long would you survive on Mars?\n\nTwo minutes at most, and you would be awake for only 14 seconds of them. We know from a real accident: in the 1960s a NASA suit leaked inside a vacuum chamber. The man passed out, the air came back, and he woke up.\n\nWould you still go?\n\nSources: NASA Goddard, Ask an Astrophysicist; NASA, Mars Fact Sheet.\n\n#mars #space #nasa #didyouknow #robotics",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "drawkit/drawkit.py (drawn and animated in code, scenes/mars.js)",
+  "music": "drawkit/soundtrack.py, written in code",
+  "format": 18,
+  "slot": 8,
+  "sources": [
+    "NASA Goddard, Ask an Astrophysicist",
+    "NASA, Mars Fact Sheet"
+  ],
+  "footage": [
+    "No footage and no photo: every picture is our own drawing"
+  ],
+  "credits": [
+    {
+      "by": "Sowld, drawn and animated in code (drawkit)",
+      "license": "Our own work"
+    }
+  ],
+  "scene": "drawn"
+}
