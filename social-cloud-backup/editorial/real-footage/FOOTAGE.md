@@ -445,3 +445,24 @@ All with the 1080p file of the free licence (the 1080p test, clip pages not read
 - **Ink:** 505 (a black stain that grows on white, from 0.5). Still free: 41999 (red), 105 (pink and yellow under water), 152, 203, 487, 510 (black).
 - Typewriter 10395, 10396 (letters hit the paper); a sewing needle 51012, 51013. Not used.
 - **A Pilates studio in peach colours, three women and a teacher** (48544 to 48567, all free, the most beautiful place seen so far; used by SocialPerks on 28 December slot 6: 48544, 48563, 48557, 48552): 48544 (**camera perfectly still, the three in a row**, 4 s: made for `vanish.py`), 48563 (empty machines at the left from 15.5), 48557 (plank, very close, 1 to 9), 48552 (heads in a row), 48561 (arms open, wide), 48558 (from behind, with the teacher), 48556, 48553 (the teacher), 48549, 48554, 48562. Yoga in a light room: 43721, 43733, 43736, 43737. Spa and facial treatments: 52143 to 52171. A bar full by night: 4043; tables from above: 4385.
+
+### NASA, Sowld, 28 December slots 2 to 5 (nowhere, trash, wind, carchase), not again before 18 January
+Seconds of the original film. Some films are too heavy to cut in one long piece ("too slow"): ask `cut` for 5 to 15 seconds at a time.
+| NASA id | Clean, and what to avoid |
+|---|---|
+| MSFC_XP01_V_0133_FSB1_4K_DRONEBROLL | a booster tied down in the Utah desert, 2020: burning from the side 167 to 174 (**the best first frame**), empty nozzle 58 to 80, from above 186 to 191, end of the fire 209 to 217 |
+| MSFC_XP01_V_0133_FSB1_BROLL | the same: head on 26 to 32, far with the long flame 40 to 46, side 68 to 73, the flame alone in the dark 96 to 103 |
+| MSFC-NG-06262025_DM-1_Static Test at Northrop Grumman | a second booster, 2025: ignition at the nozzle 109.6 to 111, flame 119 to 120.5. Presenters' faces before 104 and after 184 |
+| iss070m263561244 (Cygnus NG-19 departs, 22 December 2023) | the ship on the arm 1364 to 1384 and 1436 to 1528, over the desert 1580 to 1690; the rest is a control room and portraits |
+| iss072m260871029 (Cygnus NG-21 departs, 28 March 2025) | the grapple from the hand of the arm 1700 to 1765, the ship head on with both round wings 1794 to 1930, small over the Earth 2040 to 2090. A thin black line at the top: zoom 1.06 |
+| Saf-VI S8C3+C4 1-sided PMMA_unmapped_jpeg-20x no text | fire inside Cygnus, Saffire-VI: low 5 to 20, high 23 to 45, dark after 48 |
+| GRC-2021-CN-00008 | the same, green, Saffire-V: 4 to 40 |
+| GOPR1149 | re-entry from Orion's window, Artemis II: hazy; yellow streaks 674 to 690. Say on the picture that it is Orion |
+| ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb | arc jet: hand on the panel 157 to 163 (crop x .80, her face is on the left), blue glow on orange 170 to 185, the beam 186 to 189 and the sample in it 189.5 to 205; the rest before 130 is animation |
+| ARC-20200526-AAV3274-SpaceX-Demo2-AmesContributions-NASAWeb | arc jet: samples in purple gloves 103.8 to 108.5 (then a face), pink glow 121 to 129.5 (**the best first frame**) |
+| KSC-20190710-MH-CSH01_0001-Artemis_2_Heat_Shield_Arrival-3220923 | Orion's heat shield on a truck 308 to 316 |
+| AFRC_2025_14498_Reflections_AVAIL (2.39 to 1) | the ER-2 seen from the car that follows it: beside it 118.6 to 125, wing with its spare wheel 133 to 137, take-off 140 to 150, landing 160.5 to 175, crew 176.2 to 178. The driver with the radio 153.5 to 156.2: only his hands (crop from x 1100 of 2580). Faces: 99 to 101, 180 to 184 |
+| AFRC_2023_13906_01_ER2_IMPACTS_BROLL_4KMASTER | dark visor in flight 487.5 to 496.5 (**the pilot's surname is printed on the rim and the neck of the helmet**: keep only the top 60% of the picture), the plane from the front and from below 508 to 518. Faces in many other places |
+| ARC-20131028-AAV3505-Pilot-Soars-to-70000-Ft | wing over the clouds 57 to 60 and 81.5 to 83, 89 to 93, the cockpit 84 to 86, a wheel left on the runway 42.8 to 43.6. The pilot's face shows from 51.5 to 80 |
+
+Seen and still free: NHQ20260731FDRFBROLL has no wind in it (a ceremony); JPL-20201110-M2020f-0001 (a parachute that opens in a wind tunnel 64 to 74, a rover wheel dropped on a rock 104 to 126, in slow motion); jsc2021m000801 (the round door of a vacuum chamber 10 to 18); SSC2026m000163 (a wall of water, text on the left until 53).

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "title": "Why is a car chasing this plane?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 36.1,
+  "caption": "Why is a car chasing this plane?\n\nIt is NASA's ER-2. The pilot sits in a spacesuit and lands on two wheels in a row, so a second pilot drives behind and reads the last metres out loud on the radio.\n\nWould you rather fly it or drive the car?\n\nSource: NASA.\n\n#aviation #nasa #plane #pilot #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 18,
+  "slot": 5,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: AFRC_2025_14498_Reflections_AVAIL",
+    "NASA: AFRC_2023_13906_01_ER2_IMPACTS_BROLL_4KMASTER",
+    "NASA: ARC-20131028-AAV3505-Pilot-Soars-to-70000-Ft"
+  ],
+  "credits": [
+    {
+      "by": "NASA Armstrong Flight Research Center and NASA Ames Research Center, ER-2",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

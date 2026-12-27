@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 4,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-28-wind/wind-1.jpg",
+  "editorial/sources/2026-12-28-wind/wind-2.jpg",
+  "editorial/sources/2026-12-28-wind/wind-3.jpg",
+  "editorial/sources/2026-12-28-wind/wind-4.jpg",
+  "editorial/sources/2026-12-28-wind/wind-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Ames Research Center and Kennedy Space Center",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "NASA: ARC-20200526-AAV3274-SpaceX-Demo2-AmesContributions-NASAWeb",
+  "NASA: KSC-20190710-MH-CSH01_0001-Artemis_2_Heat_Shield_Arrival-3220923"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This wind was built to torture spaceships.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views, the best of all three accounts: performance/VIEWS.md)",
+ "points": [
+  "Plain air,|hit by lightning.",
+  "5,000 °C|on a heat shield.",
+  "If it fails here,|it is only a test."
+ ],
+ "gives": "how a heat shield is tested before people fly behind it, with a number the body can feel",
+ "cta": {
+  "title": "Would you trust it?",
+  "line": "With your life, on the way home?"
+ },
+ "body": "The arc jets at NASA Ames in California. Air, an electric arc like lightning, and a wind as hot as coming home from space, blown at a piece of heat shield.\n\nBetter to fail here than up there. Would you fly behind it?",
+ "tags": "#space #nasa #engineering #physics #heatshield",
+ "sources": [
+  "NASA Ames"
+ ],
+ "facts": [
+  "ntrs.nasa.gov 20210018075, NASA Ames Arc Jet Complex: the arc is compared to a lightning bolt, dissociated air above 9000 F"
+ ],
+ "instead_of": "5 senses a robot needs, and what gives them"
+}

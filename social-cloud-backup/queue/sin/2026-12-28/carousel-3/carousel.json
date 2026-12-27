@@ -1,58 +1,35 @@
 {
-  "title": "5 tech words with a strange origin",
+  "title": "This spaceship was built to burn.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 tech words with a strange origin\n\nThe moth is real: in 1947 engineers found one inside a Harvard computer and taped it into the logbook. But the word was already old.\n\nWhich tech word would you like to trace back?\n\nSources: IEEE Spectrum; Guinness World Records; The Encyclopedia of Science Fiction.\n\n#robotics #words #technology #robots #etymology",
+  "caption": "This spaceship was built to burn.\n\nCygnus brings the shopping to the Space Station, leaves full of trash and burns up in the atmosphere. In January 2024, before the end, NASA lit fires inside one, with nobody on board, to learn how flames behave on a spaceship.\n\nWhat goes in first?\n\nSource: NASA.\n\n#space #nasa #spacestation #fire #science",
   "photo_sources": [
-    "https://images.pexels.com/photos/8294568/pexels-photo-8294568.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/713149/pexels-photo-713149.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/27563118/pexels-photo-27563118.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/12341611/pexels-photo-12341611.jpeg?auto=compress&w=1600#crop=0.25,0,0.85,1",
-    "https://images-assets.nasa.gov/image/S84-27562/S84-27562~large.jpg#crop=0.1,0,0.9,1",
-    "https://images.pexels.com/photos/1126785/pexels-photo-1126785.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8294555/pexels-photo-8294555.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-28-trash/trash-1.jpg",
+    "editorial/sources/2026-12-28-trash/trash-2.jpg",
+    "editorial/sources/2026-12-28-trash/trash-3.jpg",
+    "editorial/sources/2026-12-28-trash/trash-4.jpg",
+    "editorial/sources/2026-12-28-trash/trash-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence); NASA (NASA media, public domain)",
+  "photo_credits": "NASA, departures of Cygnus NG-19 and NG-21, Saffire-V and Saffire-VI, Artemis II re-entry (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 3,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "Robot, 1920.",
-      "From a Czech play. “Robota” meant forced work."
-    ],
-    [
-      "Robotics, 1941.",
-      "Isaac Asimov wrote it in a short story."
-    ],
-    [
-      "Android, 1728.",
-      "Greek for “man-like”, almost three centuries before the phone."
-    ],
-    [
-      "Cyborg, 1960.",
-      "Invented for astronauts, not for films."
-    ],
-    [
-      "Bug, 1878.",
-      "Edison already had bugs. The famous moth came in 1947."
-    ]
+    "First, it brings the shopping.",
+    "Then it leaves, full of trash.",
+    "19 fires inside. On purpose."
   ],
-  "gives": "Knows where five words of technology come from and has a story to tell with each.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "where the trash of the Space Station goes, and why NASA lights fires inside an empty spaceship; a question everybody wants to answer",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views, the best of all three accounts: performance/VIEWS.md)",
   "sources": [
-    "IEEE Spectrum",
-    "Guinness World Records",
-    "The Encyclopedia of Science Fiction"
+    "NASA"
   ]
 }

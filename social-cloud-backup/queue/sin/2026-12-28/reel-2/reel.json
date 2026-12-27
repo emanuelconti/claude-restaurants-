@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "title": "This rocket was built to go nowhere.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.73,
+  "caption": "This rocket was built to go nowhere.\n\nA booster of the Moon rocket, tied down in the Utah desert and lit on purpose. About six tons of fuel a second, more thrust than 14 jumbo jets, two minutes of fire. Then everybody goes home.\n\nTests of 2020 and 2025.\n\nSource: NASA.\n\n#space #nasa #rocket #artemis #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 2,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: MSFC_XP01_V_0133_FSB1_4K_DRONEBROLL",
+    "NASA: MSFC_XP01_V_0133_FSB1_BROLL",
+    "NASA: MSFC-NG-06262025_DM-1_Static Test at Northrop Grumman (seconds 109 to 124)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, booster tests FSB-1 (2 September 2020) and DM-1 (26 June 2025), Promontory, Utah",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

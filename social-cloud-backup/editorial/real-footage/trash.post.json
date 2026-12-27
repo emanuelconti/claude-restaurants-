@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 3,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-28-trash/trash-1.jpg",
+  "editorial/sources/2026-12-28-trash/trash-2.jpg",
+  "editorial/sources/2026-12-28-trash/trash-3.jpg",
+  "editorial/sources/2026-12-28-trash/trash-4.jpg",
+  "editorial/sources/2026-12-28-trash/trash-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, departures of Cygnus NG-19 and NG-21, Saffire-V and Saffire-VI, Artemis II re-entry",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: iss070m263561244_Expedition_70_Northrop_Grumman_CRS-19_Cygnus_Cargo_Craft_Departs_Space_Station_231222",
+  "NASA: iss072m260871029, Cygnus NG-21 departure, 28 March 2025",
+  "NASA: Saf-VI S8C3+C4 1-sided PMMA_unmapped_jpeg-20x no text; GRC-2021-CN-00008 (Saffire-V)",
+  "NASA: GOPR1149, the re-entry seen from the window of Orion, labelled on the picture"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This spaceship was built to burn.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views, the best of all three accounts: performance/VIEWS.md)",
+ "points": [
+  "First, it brings|the shopping.",
+  "Then it leaves,|full of trash.",
+  "19 fires inside.|On purpose."
+ ],
+ "gives": "where the trash of the Space Station goes, and why NASA lights fires inside an empty spaceship; a question everybody wants to answer",
+ "cta": {
+  "title": "What would you put in it?",
+  "line": "Tell us in the comments."
+ },
+ "body": "Cygnus brings the shopping to the Space Station, leaves full of trash and burns up in the atmosphere. In January 2024, before the end, NASA lit fires inside one, with nobody on board, to learn how flames behave on a spaceship.\n\nWhat goes in first?",
+ "tags": "#space #nasa #spacestation #fire #science",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, NASA to Cover Northrop Grumman Cygnus Departure from Space Station (December 2023): more than 8,200 pounds of cargo delivered; filled with trash packed by the station crew, burns up in the atmosphere",
+  "nasa.gov, Flame Burns Out on NASA’s Long-Running Spacecraft Fire Experiment: 19 Saffire-VI experiment runs, ended on 9 January 2024"
+ ],
+ "instead_of": "5 tech words with a strange origin"
+}

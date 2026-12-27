@@ -1,54 +1,35 @@
 {
-  "title": "5 robot films worth your evening",
+  "title": "This rocket was built to go nowhere.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 robot films worth your evening\n\nFive evenings sorted, until New Year.\n\nEach one asks a better question about robots than most headlines do.\n\nWhich one made you cry? Be honest.\n\n#robots #movies #thewildrobot #walle #robotics",
+  "caption": "This rocket was built to go nowhere.\n\nA booster of the Moon rocket, tied down in the Utah desert and lit on purpose. About six tons of fuel a second, more thrust than 14 jumbo jets, two minutes of fire. Then everybody goes home.\n\nTests of 2020 and 2025.\n\nSource: NASA.\n\n#space #nasa #rocket #artemis #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/9807271/pexels-photo-9807271.jpeg?auto=compress&w=1600#crop=0,0.12,1,0.953",
-    "https://images.pexels.com/photos/128421/pexels-photo-128421.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
-    "https://images.pexels.com/photos/4272085/pexels-photo-4272085.jpeg?auto=compress&w=1600#crop=0.3,0,0.94,1",
-    "https://images.pexels.com/photos/18672597/pexels-photo-18672597.jpeg?auto=compress&w=1600#crop=0,0.03,1,0.863",
-    "https://images.pexels.com/photos/4021565/pexels-photo-4021565.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
-    "https://images.pexels.com/photos/4013157/pexels-photo-4013157.jpeg?auto=compress&w=1600#crop=0,0.02,1,0.77",
-    "https://images.pexels.com/photos/3853993/pexels-photo-3853993.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1"
+    "editorial/sources/2026-12-28-nowhere/nowhere-1.jpg",
+    "editorial/sources/2026-12-28-nowhere/nowhere-2.jpg",
+    "editorial/sources/2026-12-28-nowhere/nowhere-3.jpg",
+    "editorial/sources/2026-12-28-nowhere/nowhere-4.jpg",
+    "editorial/sources/2026-12-28-nowhere/nowhere-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, booster tests FSB-1 (2 September 2020) and DM-1 (26 June 2025), Promontory, Utah (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 2,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "WALL·E (2008).",
-      "A robot alone with our rubbish. Almost no words at first."
-    ],
-    [
-      "The Wild Robot (2024).",
-      "Lost on an island, she raises an orphan gosling."
-    ],
-    [
-      "Robot Dreams (2023).",
-      "A dog builds a friend in New York. No dialogue at all."
-    ],
-    [
-      "Robot & Frank (2012).",
-      "A retired thief plans one more break-in, with his care robot."
-    ],
-    [
-      "The Iron Giant (1999).",
-      "A boy hides a giant robot. A flop then, a classic now."
-    ]
+    "It burns about 6 tons of fuel a second.",
+    "More push than 14 jumbo jets.",
+    "Two minutes later: still here."
   ],
-  "gives": "Has five good films about robots to choose from tonight, with one reason for each.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "how a Moon rocket is tried out without letting it fly, and a joke to send to the friend who is all noise and never leaves",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views, the best of all three accounts: performance/VIEWS.md)",
+  "sources": [
+    "NASA"
+  ]
 }

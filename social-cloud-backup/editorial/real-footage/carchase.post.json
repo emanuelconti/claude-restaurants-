@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 5,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-28-carchase/carchase-1.jpg",
+  "editorial/sources/2026-12-28-carchase/carchase-2.jpg",
+  "editorial/sources/2026-12-28-carchase/carchase-3.jpg",
+  "editorial/sources/2026-12-28-carchase/carchase-4.jpg",
+  "editorial/sources/2026-12-28-carchase/carchase-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Armstrong Flight Research Center and NASA Ames Research Center, ER-2",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: AFRC_2025_14498_Reflections_AVAIL",
+  "NASA: AFRC_2023_13906_01_ER2_IMPACTS_BROLL_4KMASTER",
+  "NASA: ARC-20131028-AAV3505-Pilot-Soars-to-70000-Ft"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "Why is a car chasing this plane?",
+ "model": "@curiosita.lab on Instagram (110K followers): one question everybody has wondered about, then the answer. Structure only",
+ "points": [
+  "It flies 21 km up.|The pilot wears a spacesuit.",
+  "It lands on two wheels,|like a bicycle.",
+  "So a car follows it|and reads the height."
+ ],
+ "gives": "why a car races behind this plane at every landing, told so that anybody can explain it, and a line to send to whoever helps you park",
+ "cta": {
+  "title": "Who helps you park?",
+  "line": "Send this to them."
+ },
+ "body": "It is NASA's ER-2. The pilot sits in a spacesuit and lands on two wheels in a row, so a second pilot drives behind and reads the last metres out loud on the radio.\n\nWould you rather fly it or drive the car?",
+ "tags": "#aviation #nasa #plane #pilot #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, ER-2 With Charger Safety Chase: the mobile pilot follows the aircraft calling out the proximity of the wheels to the runway",
+  "essp.nasa.gov, 5 August 2021: wingspan 31.5 m, up to 70,000 feet, about twice the altitude of commercial airplanes, spacesuit",
+  "science.nasa.gov, Notes from the Field, 27 March 2011: two wheels one behind the other, pogos that fall off, it tilts and rests on a wing tip"
+ ],
+ "instead_of": "5 first robots to build in January"
+}

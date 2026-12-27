@@ -25218,80 +25218,104 @@
     "brand": "sin",
     "date": "2026-12-28",
     "slot": 2,
-    "title": "5 robot films worth your evening",
+    "title": "This rocket was built to go nowhere.",
     "folder": "queue/sin/2026-12-28/carousel-2",
     "sha256": {
-      "carousel.json": "cfde776c8fb5251ff3da1b81297ab43fab73174d971851567377f6e03eae1eb0",
-      "slide-01.jpg": "df3efa73e913e8d7b0b7d58a25e0bcf010944923d6a7cea006f15a9b7cbb3b40",
-      "slide-02.jpg": "074a8505bf59d6b93f3660aec5fb296e56c847d07b692689770a63e2a2cc3ac8",
-      "slide-03.jpg": "c992651347e39c8e55a5b7e951451ab9b504e0b56ee7b6644a51fb2686b2a243",
-      "slide-04.jpg": "c1ab0c30852f059e0fea69f1eb2771356597de2dae04060f85d7d374e3dde8ee",
-      "slide-05.jpg": "9e870cfa174b0bccab049222399d7c38cc46b62af58dd560a7aca06aba3074f7",
-      "slide-06.jpg": "d2329206833e98a8ed07979d72879e2989e691ee008f2c1a1fd988c48da86cfa",
-      "slide-07.jpg": "f9b05f70f0e3b7e6c4272784ed6811ee71010a27dbdddd40fb98044774108af5"
+      "carousel.json": "56f2a74c952ce43cf8f431b4800d8142e06b5978074d8ac46874654bcadb4d08",
+      "slide-01.jpg": "9180cb57660ec542d1cb50430fdc55fb71f2f69db2851d897b50fe050c75c21d",
+      "slide-02.jpg": "abf886ea0ddd0a36575854ca6db3dc6421ea6b4e59a3788270d3791c9994abc6",
+      "slide-03.jpg": "091bad27f1d6cf261ee302aabc960181638b1465c0714e5747b7a6bcb9ba499f",
+      "slide-04.jpg": "d9ccc351b61f6a2fc292fee713e36079dbecc262972cdd320e5567dc672a950d",
+      "slide-05.jpg": "e1ea131d80d1557ece943c3cd201e1cabd5f47ef0b9802130cba03d8a8cad957"
     },
-    "qa": "Replaces '3 red flags in a robot video' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at three pictures of every shot, the cover and one picture a second of the final cut: no faces, no private names, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 robot films worth your evening' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "e6ac07899800843caa962fe673208bb0f6eeb920801e506a01ef090b7c25f804",
+      "reel.json": "28e3b79c07dbac675a85e9631f75627cc61b09066e3744c9618d854a3dee8a7d",
+      "cover.jpg": "c452af8adf50dd8a0d338dbfc590b69cd2dbbe65b64f78f91476a50cd80779ef"
+    },
+    "reel_qa": "Looked at three pictures of every shot, the cover and one picture a second of the final cut: no faces, no private names, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 robot films worth your evening' (owner, 26 December 2026: Reels like the ones people watched). 17.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-28-3",
     "brand": "sin",
     "date": "2026-12-28",
     "slot": 3,
-    "title": "5 tech words with a strange origin",
+    "title": "This spaceship was built to burn.",
     "folder": "queue/sin/2026-12-28/carousel-3",
     "sha256": {
-      "carousel.json": "aaef724eaa89c71fe297c9b3f317b653602c58f03c70de1611a95512613aaab6",
-      "slide-01.jpg": "6e2917923868107e79b0a49b022d4d08b20e940e6209f0bbaaf188abdd9ec1cb",
-      "slide-02.jpg": "b27bc56c52580f863c5cd46e6036b0109cff97a81eee9284196a4ac022058f56",
-      "slide-03.jpg": "850cadc7bebb863276ecca7bd988e7f2b802825d200996066d3b845b854d062d",
-      "slide-04.jpg": "c1635f9ca0bc6ac3e11a19836657f726e835960d1b14f3b8d7511949d61dc95f",
-      "slide-05.jpg": "58059e0989d8a80a8daa96340b6f3ba9346f470e7cac57e480dc04fb4f5d3b74",
-      "slide-06.jpg": "562cbe8de6ce7eb6a38e911b540f878496b5876100234255d07417690dc1800f",
-      "slide-07.jpg": "787cf6ef3d8e5f91106244e9d97d49282776cbf0e9ea250796e5898c99eeca6b"
+      "carousel.json": "aa5cf06faaa9947939dcc670d344ff568b1cfd017641a4c48d973a071d9ad5e8",
+      "slide-01.jpg": "7357ec0a78b687024a7653a9d8972192cb03e4fa681223e423857e50817da893",
+      "slide-02.jpg": "ac419f1efbc9fbe5d0865f5d098dec7604f9fb351dead1ccfef0e5bb374bc062",
+      "slide-03.jpg": "524634e6e2be385e327a4f04a0d18aeab044cd2628e87b2477d7fe63832e38b8",
+      "slide-04.jpg": "dba5f9291dcf9006f845ed4fd40367b0f078cf187624774cef00eac4c26414cd",
+      "slide-05.jpg": "5dfc091c098973b768fd24717bf0071248a6c23e62342858a86cf61e59a44c07"
     },
-    "qa": "Replaces \"The word 'robot' was born in a play.\" (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at three pictures of every shot, the cover and one picture a second of the final cut: no recognisable face, no private name, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 tech words with a strange origin' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "6a3c745be194c24ac0cc9d491110ba8db85870c4a8577ed1d18c38a2f8b009d0",
+      "reel.json": "bebc3c2d5805cf0862cc6c919b51a5889992fa5b32f52e182b8726b1547766b7",
+      "cover.jpg": "762399a99fd0f4d2c45911fae8d5fa37ba377566ee41fa545acf149c257d7c6b"
+    },
+    "reel_qa": "Looked at three pictures of every shot, the cover and one picture a second of the final cut: no recognisable face, no private name, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 tech words with a strange origin' (owner, 26 December 2026: Reels like the ones people watched). 18.6 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
   },
   {
     "id": "sin-2026-12-28-4",
     "brand": "sin",
     "date": "2026-12-28",
     "slot": 4,
-    "title": "5 senses a robot needs, and what gives them",
+    "title": "This wind was built to torture spaceships.",
     "folder": "queue/sin/2026-12-28/carousel-4",
     "sha256": {
-      "carousel.json": "4ba9790c0385779587786fdd17e516108ba2349778c86d790e09417a306ee95e",
-      "slide-01.jpg": "01c3f4834110c7f611d422c3c81bca6e5cedb943494bd4efff3aaa4d282a186a",
-      "slide-02.jpg": "66b1884a5e99875ecb7d35a140061044e4f5fa1624175dc8f5ba12097cfcaa6f",
-      "slide-03.jpg": "d5b887bcb6de806bd80af222b30309fc96436a35d292ce87158f5af60033bd53",
-      "slide-04.jpg": "5916bbe883bc1f3aaaab673002a60b289e92fba7141f8cd9e24f3cd996462675",
-      "slide-05.jpg": "477b19162ae36cb7b2b9ef04f7ad7af07d8efa0b336e661d90b022946b037b34",
-      "slide-06.jpg": "65813addf87b915a3cde868c4b2d026b093433ba028b786854af78672e9a880b",
-      "slide-07.jpg": "06d378bb84da4fad652c5827102b9e3256abcdfa54f1dd8203852d0264bef653"
+      "carousel.json": "7c698ba4e49edef7dce15c7acc5255db4afc4aaf650090bbcb3c17696cf0e0b8",
+      "slide-01.jpg": "9c92df1792eb134017028c05f1788ddbaf098cb2bd931f8cf352ae9d9eb3ee42",
+      "slide-02.jpg": "51ca9499d35da0c69e31a700f0b96a200a5d380286d009e253c5c42bd59aa384",
+      "slide-03.jpg": "4e30b5b5fd4655f62b3ec021187ace9147c1133d9c71b03937a0bb77f63c89c9",
+      "slide-04.jpg": "cd296db9f2964ac49f14d5c182a344f039b27187a64c151e37be9bcae361a4b6",
+      "slide-05.jpg": "4fa7c18de684754f88520562994ae00b8e21932d938ed91bc438cdbd8e5a67de"
     },
-    "qa": "Replaces 'Nobody tells you: your hand has 17,000 sensors.' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at three pictures of every shot, the cover and one picture a second of the final cut: no recognisable face, no private name, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 senses a robot needs, and what gives them' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "1f8ebc56c208eee41b47e0fac37ed1857a27759902119f192a19c72c63b625d9",
+      "reel.json": "cd0304aea2d895c1042bf8215a5e8d43d1a71805b9da0ba129d3bd9479348655",
+      "cover.jpg": "9f25b890044b014fe64358a7d87c494529903d68ad4d11105d479023ea6c06c0"
+    },
+    "reel_qa": "Looked at three pictures of every shot, the cover and one picture a second of the final cut: no recognisable face, no private name, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 senses a robot needs, and what gives them' (owner, 26 December 2026: Reels like the ones people watched). 19.9 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2026-12-28-5",
     "brand": "sin",
     "date": "2026-12-28",
     "slot": 5,
-    "title": "5 first robots to build in January",
+    "title": "Why is a car chasing this plane?",
     "folder": "queue/sin/2026-12-28/carousel-5",
     "sha256": {
-      "carousel.json": "aa04c0f82e13c9580551d7f8ca2bbccdd397bf0630c778baeed3f74c54fc2dad",
-      "slide-01.jpg": "55a15dc783cc0d378c870be54b56b398efb3b35b7e0ef0d27a083978afbc2a26",
-      "slide-02.jpg": "ebd376a660e692a88ccf5eb8f452987dfcb7ee7ef98e79be10139ea7e0deceda",
-      "slide-03.jpg": "5ce3c22a779a037def40daa2ad16e8cd84c3d9339cc8ce60a7a1fe76dcd23afb",
-      "slide-04.jpg": "2f7c0a67d27389c08fe77cb853006658a22427fb3eb3bc5530b3de798046acfc",
-      "slide-05.jpg": "d18222c59e3295e5d9f7ce6d20fdae22a2f7e996227f91797f45a705c9c99092",
-      "slide-06.jpg": "776a7ea86d6f9de2176130c7a57be4013d1bad70288446a502f9bc9fa0ecd013",
-      "slide-07.jpg": "843b46dad35b0a8f8bbe3af52e52a058bf38b8f4a824cf5fcfed6f12c1948d8e"
+      "carousel.json": "109b7a8d34924b96bedaa2a28e17dd9190ba1846699c045eb2d8ca00fab1dc04",
+      "slide-01.jpg": "a8d94c1f28745013af845e23dc89b359e514d1f979609ed855d59e7f75ea8a99",
+      "slide-02.jpg": "3799b6c3b6f3c54261b1c603c3c04b414e45ee1c8128978744a9299c6b77afb1",
+      "slide-03.jpg": "566ff0e2664642aa997a0e7b986d4164d44dfaa8f0d8a1727f28483df4bb7163",
+      "slide-04.jpg": "ff4a8fb99e05fc4e0d246a4ea702a29e7c371104441979c6ae7bac355f686275",
+      "slide-05.jpg": "db6b9b4e74aac704039a0d3804b5f94574e4c9fcb87c07563d4ba40e17cd23f6"
     },
-    "qa": "Replaces 'Ice, butter or soap: which slides first?' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at three pictures of every shot, the cover and one picture a second of the final cut: no recognisable face, the pilot's name cropped out, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 first robots to build in January' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "70e902f5ddc8665932e01ae36fb3e07cb3ede808557a410a264f85d7d194ebd8",
+      "reel.json": "afaa4941094c5f3647f3e46addca86acfbfe2baa0cd6b908465ddb10243331f4",
+      "cover.jpg": "97d4df346a951c524b0f5e4a80240f07bbf3ab9dded7acd1bade9f26c7a9c377"
+    },
+    "reel_qa": "Looked at three pictures of every shot, the cover and one picture a second of the final cut: no recognisable face, the pilot's name cropped out, words clear of the thing shown; facts read on nasa.gov; audio level measured, nobody listened by ear Takes the slot of the list '5 first robots to build in January' (owner, 26 December 2026: Reels like the ones people watched). 36.1 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
   },
   {
     "id": "sin-2026-12-28-6",

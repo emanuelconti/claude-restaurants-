@@ -1,0 +1,317 @@
+{
+ "brand": "sin",
+ "title": "This spaceship was built to burn.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This spaceship was|built to burn.",
+  "to": "say:2-0.05",
+  "y": 0.44,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This spaceship was built to burn.",
+   "pause": 0.22,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "First, it brings the shopping. Nearly four tonnes.",
+   "pause": 0.22,
+   "show": false
+  },
+  {
+   "text": "Then the astronauts fill it with trash.",
+   "pause": 0.22,
+   "show": false
+  },
+  {
+   "text": "And let it go.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Now NASA lights fires inside it. On purpose.",
+   "pause": 0.22,
+   "show": false
+  },
+  {
+   "text": "Nineteen of them. With nobody on board.",
+   "pause": 0.22,
+   "caps": [
+    "19 fires."
+   ]
+  },
+  {
+   "text": "Then it falls out of the sky, and burns up, trash and all.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "What would you put in it?",
+   "pause": 0.6,
+   "y": 0.83,
+   "caps": [
+    "What would you|put in it?"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "grade": null,
+   "stack": [
+    {
+     "clip": "cH1.mp4",
+     "from": 2,
+     "crop": [
+      420,
+      0,
+      1080,
+      960
+     ]
+    },
+    {
+     "clip": "sB3.mp4",
+     "from": 1,
+     "crop": [
+      900,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "cArm.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.52,
+     1.06
+    ],
+    [
+     1.6,
+     0.62,
+     0.52,
+     1.14
+    ]
+   ],
+   "from": 5
+  },
+  {
+   "at": "say:2+1.5",
+   "clip": "cGo.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.1
+    ],
+    [
+     1.8,
+     0.62,
+     0.5,
+     1.16
+    ]
+   ],
+   "from": 4
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "cLock.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.55,
+     1.08
+    ],
+    [
+     2.4,
+     0.42,
+     0.55,
+     1.08
+    ]
+   ],
+   "from": 8,
+   "speed": 4
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "cH2.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.52,
+     1.1
+    ],
+    [
+     1.4,
+     0.45,
+     0.52,
+     1.1
+    ]
+   ],
+   "from": 0,
+   "speed": 8
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "sB2.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.7,
+     1.2
+    ],
+    [
+     1.5,
+     0.62,
+     0.7,
+     1.3
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:5+1.4",
+   "clip": "sB3.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.6,
+     1.0
+    ],
+    [
+     1.8,
+     0.3,
+     0.6,
+     1.1
+    ]
+   ],
+   "from": 2.5
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "sfA.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     1.3,
+     0.45,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 4
+  },
+  {
+   "at": "say:6+1.2",
+   "clip": "sfA.mp4",
+   "path": [
+    [
+     0,
+     0.35,
+     0.45,
+     1.0
+    ],
+    [
+     1.6,
+     0.35,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 22
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "cEdge.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.6,
+     1.2
+    ],
+    [
+     1.7,
+     0.3,
+     0.6,
+     1.2
+    ]
+   ],
+   "from": 5,
+   "speed": 5
+  },
+  {
+   "at": "say:7+1.6",
+   "clip": "oG2.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.0
+    ],
+    [
+     1.5,
+     0.6,
+     0.45,
+     1.1
+    ]
+   ],
+   "from": 0.8
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "cH1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.48,
+     1.06
+    ],
+    [
+     2.6,
+     0.5,
+     0.48,
+     1.12
+    ]
+   ],
+   "from": 8,
+   "speed": 2
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 62,
+  "gain": 0.36
+ },
+ "texts": [
+  {
+   "text": "Re-entry seen from Orion",
+   "at": "say:7+1.6",
+   "to": "say:8-0.05",
+   "y": 0.1,
+   "size": 50
+  }
+ ]
+}

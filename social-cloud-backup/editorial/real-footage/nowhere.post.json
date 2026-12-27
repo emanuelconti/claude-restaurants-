@@ -1,0 +1,49 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 2,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-28-nowhere/nowhere-1.jpg",
+  "editorial/sources/2026-12-28-nowhere/nowhere-2.jpg",
+  "editorial/sources/2026-12-28-nowhere/nowhere-3.jpg",
+  "editorial/sources/2026-12-28-nowhere/nowhere-4.jpg",
+  "editorial/sources/2026-12-28-nowhere/nowhere-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, booster tests FSB-1 (2 September 2020) and DM-1 (26 June 2025), Promontory, Utah",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: MSFC_XP01_V_0133_FSB1_4K_DRONEBROLL",
+  "NASA: MSFC_XP01_V_0133_FSB1_BROLL",
+  "NASA: MSFC-NG-06262025_DM-1_Static Test at Northrop Grumman (seconds 109 to 124)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This rocket was built to go nowhere.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views, the best of all three accounts: performance/VIEWS.md)",
+ "points": [
+  "It burns about|6 tons of fuel a second.",
+  "More push than|14 jumbo jets.",
+  "Two minutes later:|still here."
+ ],
+ "gives": "how a Moon rocket is tried out without letting it fly, and a joke to send to the friend who is all noise and never leaves",
+ "cta": {
+  "title": "Know somebody like that?",
+  "line": "Send this to them."
+ },
+ "body": "A booster of the Moon rocket, tied down in the Utah desert and lit on purpose. About six tons of fuel a second, more thrust than 14 jumbo jets, two minutes of fire. Then everybody goes home.\n\nTests of 2020 and 2025.",
+ "tags": "#space #nasa #rocket #artemis #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, Space Launch System Solid Rocket Booster: approximately six tons of propellant every second, more thrust than 14 four-engine jumbo airliners, 126 seconds",
+  "nasa.gov, NASA Conducts SLS Booster Test for Future Artemis Missions, 2 September 2020: a little over two minutes in the Utah desert"
+ ],
+ "instead_of": "5 robot films worth your evening"
+}

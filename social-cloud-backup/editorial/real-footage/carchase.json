@@ -1,0 +1,501 @@
+{
+ "brand": "sin",
+ "title": "Why is a car chasing this plane?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.5,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Why is a car|chasing this plane?",
+  "to": "say:2-0.05",
+  "y": 0.44,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "Why is a car chasing this plane?",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "It's not a race. It's the landing.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "This NASA plane works twenty-one kilometres up. Twice as high as a holiday flight.",
+   "pause": 0.2,
+   "caps": [
+    "21 km up."
+   ]
+  },
+  {
+   "text": "The air there is so thin, the pilot wears a spacesuit.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "But in that helmet, you can hardly see the runway.",
+   "pause": 0.22,
+   "show": false
+  },
+  {
+   "text": "And it lands on two wheels, like a bicycle. With wings thirty-one metres wide.",
+   "pause": 0.22,
+   "caps": [
+    "31 metres of wings."
+   ]
+  },
+  {
+   "text": "It did have wheels under the wings. They fall off at takeoff. On purpose.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "So another pilot races behind it in a car, reading the height out loud.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "Three feet. Two. One.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Then it stops, and tips over onto one wing.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Send this to whoever helps you park.",
+   "pause": 0.6,
+   "y": 0.44,
+   "caps": [
+    "Send this to whoever|helps you park."
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "grade": "bright",
+   "stack": [
+    {
+     "clip": "eCar.mp4",
+     "from": 77.7,
+     "crop": [
+      560,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "eCar.mp4",
+     "from": 70.2,
+     "crop": [
+      1190,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.15
+    ]
+   ],
+   "from": 80.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "eRun.mp4",
+   "path": [
+    [
+     0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.25,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 33.5
+  },
+  {
+   "at": "say:3+1.7",
+   "clip": "eRun.mp4",
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.2,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 57.6
+  },
+  {
+   "at": "say:3+3.1",
+   "clip": "eRun.mp4",
+   "path": [
+    [
+     0,
+     0.75,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.75,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 65.5
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "eSky.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.32,
+     1.55
+    ],
+    [
+     1.6,
+     0.51,
+     0.32,
+     1.6
+    ]
+   ],
+   "from": 2.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+1.6",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.47,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "eSky.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.3,
+     1.65
+    ],
+    [
+     1.5,
+     0.66,
+     0.3,
+     1.75
+    ]
+   ],
+   "from": 8.1,
+   "speed": 0.45,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+1.4",
+   "clip": "eRun.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.45,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 60.5
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.4
+    ],
+    [
+     1.9,
+     0.5,
+     0.52,
+     1.6
+    ]
+   ],
+   "from": 85,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6+1.8",
+   "grade": "clean",
+   "stack": [
+    {
+     "clip": "eSky.mp4",
+     "from": 25.6,
+     "crop": [
+      460,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "eCar.mp4",
+     "from": 89,
+     "crop": [
+      680,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:6+3.2",
+   "clip": "eSky.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 29.8
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.61,
+     0.6,
+     1.6
+    ],
+    [
+     1.7,
+     0.41,
+     0.6,
+     1.7
+    ]
+   ],
+   "from": 50.1,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7+1.7",
+   "clip": "eRun.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.57,
+     2.2
+    ],
+    [
+     2.4,
+     0.83,
+     0.57,
+     2.4
+    ]
+   ],
+   "from": 18.8,
+   "speed": 0.3
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 34.8,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8+1.5",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.3,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 39.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8+2.7",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.55,
+     1.0
+    ],
+    [
+     1.7,
+     0.52,
+     0.55,
+     1.04
+    ]
+   ],
+   "from": 70.6,
+   "speed": 0.8,
+   "grade": "bright"
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "from": 88,
+   "grade": "bright"
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "eCar.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 92.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:11-0.05",
+   "grade": "bright",
+   "stack": [
+    {
+     "clip": "eCar.mp4",
+     "from": 77.0,
+     "crop": [
+      500,
+      0,
+      1215,
+      1080
+     ]
+    },
+    {
+     "clip": "eCar.mp4",
+     "from": 69.8,
+     "crop": [
+      1190,
+      0,
+      1215,
+      1080
+     ]
+    }
+   ]
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 64,
+  "gain": 0.36
+ }
+}

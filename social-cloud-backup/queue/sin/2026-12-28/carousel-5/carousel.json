@@ -1,54 +1,35 @@
 {
-  "title": "5 first robots to build in January",
+  "title": "Why is a car chasing this plane?",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 first robots to build in January\n\nA new year, a free table and a few cheap parts. Each one teaches you what the next one needs: motors, sensors, then decisions.\n\nNobody has to buy a big kit for this.\n\nWhich one would you build with a child?\n\n#robotics #arduino #maker #diy #stem",
+  "caption": "Why is a car chasing this plane?\n\nIt is NASA's ER-2. The pilot sits in a spacesuit and lands on two wheels in a row, so a second pilot drives behind and reads the last metres out loud on the radio.\n\nWould you rather fly it or drive the car?\n\nSource: NASA.\n\n#aviation #nasa #plane #pilot #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/7869047/pexels-photo-7869047.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
-    "https://images.pexels.com/photos/7868836/pexels-photo-7868836.jpeg?auto=compress&w=1600#crop=0.27,0,0.803,1",
-    "https://images.pexels.com/photos/7263032/pexels-photo-7263032.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9028873/pexels-photo-9028873.jpeg?auto=compress&w=1600#crop=0.4,0,1,1",
-    "https://images.pexels.com/photos/11579194/pexels-photo-11579194.jpeg?auto=compress&w=1600#crop=0.27,0,0.803,1",
-    "https://images.pexels.com/photos/7219566/pexels-photo-7219566.jpeg?auto=compress&w=1600#crop=0,0.15,1,0.983",
-    "https://images.pexels.com/photos/39712877/pexels-photo-39712877.jpeg?auto=compress&w=1600"
+    "editorial/sources/2026-12-28-carchase/carchase-1.jpg",
+    "editorial/sources/2026-12-28-carchase/carchase-2.jpg",
+    "editorial/sources/2026-12-28-carchase/carchase-3.jpg",
+    "editorial/sources/2026-12-28-carchase/carchase-4.jpg",
+    "editorial/sources/2026-12-28-carchase/carchase-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA Armstrong Flight Research Center and NASA Ames Research Center, ER-2 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 5,
-  "format": 16,
+  "format": 18,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "A car that follows a line.",
-      "Two motors, two light sensors and black tape on the floor."
-    ],
-    [
-      "A brush that walks.",
-      "A toothbrush head, a phone motor and a small battery."
-    ],
-    [
-      "An arm that pours.",
-      "Four small motors. Cut it from cardboard, print it later."
-    ],
-    [
-      "A car that avoids walls.",
-      "One ultrasonic sensor. It listens for its own echo."
-    ],
-    [
-      "A plant that asks for water.",
-      "A moisture sensor and a light. Small, and useful every day."
-    ]
+    "It flies 21 km up. The pilot wears a spacesuit.",
+    "It lands on two wheels, like a bicycle.",
+    "So a car follows it and reads the height."
   ],
-  "gives": "Can choose a first robot to build in January and knows the few parts it takes.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "why a car races behind this plane at every landing, told so that anybody can explain it, and a line to send to whoever helps you park",
+  "model": "@curiosita.lab on Instagram (110K followers): one question everybody has wondered about, then the answer. Structure only",
+  "sources": [
+    "NASA"
+  ]
 }
