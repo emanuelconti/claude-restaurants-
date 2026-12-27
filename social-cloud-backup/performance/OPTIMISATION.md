@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-27 11:06 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-27 12:07 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,13 +8,13 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 20 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 72 posts, 8 in all, median 0, 67 at zero.
+**instagram** (likes, comments, shares): 73 posts, 8 in all, median 0, 68 at zero.
 - best: 3 · POV: it's 1am. Your brain wants to talk. (format 4)
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 1 · When she says she's fine, but she isn't
-- median by kind: Reel 0 (n=31, best 3), carousel 0 (n=41, best 1)
+- median by kind: Reel 0 (n=32, best 3), carousel 0 (n=41, best 1)
 - median by format: 4* 0 (n=7, best 3), 6* 0 (n=5, best 2), 14* 0 (n=6, best 1), 15 0 (n=12, best 1), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0)
-- median by layout: footage 0 (n=25, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
+- median by layout: footage 0 (n=26, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
 - median by hour: 16* 0 (n=4, best 3), 08* 0 (n=6, best 2), 12* 0 (n=5, best 1), 17* 0 (n=5, best 1), 21* 0 (n=5, best 1), 09* 0 (n=5, best 0)
 
 **threads** (likes, comments, shares): 22 posts, 0 in all, median 0, 22 at zero.
@@ -30,7 +30,7 @@ Followers: 20 (was 20 on 2026-12-22).
 
 ## sp
 
-Followers: 1055 (was 1055 on 2026-12-22).
+Followers: 1056 (was 1055 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 44 posts, 21 in all, median 0, 35 at zero.
 - best: 12 · “I only had a salad.” Every group has one. (format 6)
@@ -43,13 +43,13 @@ Followers: 1055 (was 1055 on 2026-12-22).
 
 ## sin
 
-Followers: 20 (was 13 on 2026-12-22).
+Followers: 21 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 41 posts, 9 in all, median 0, 37 at zero.
-- best: 6 · This snake was built to look for alien life. (format 7)
+**instagram** (likes, comments, shares): 41 posts, 10 in all, median 0, 37 at zero.
+- best: 7 · This snake was built to look for alien life. (format 7)
 - best: 1 · WABOT-1, the 1973 humanoid that walked and talked
 - best: 1 · This robot touched an asteroid. It almost sank. (format 7)
-- median by kind: Reel 0 (n=14, best 6), carousel 0 (n=27, best 1)
-- median by format: 6* 1 (n=1, best 1), 7* 0 (n=8, best 6), 10* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=8, best 0), 14* 0 (n=2, best 0)
-- median by layout: footage* 0 (n=9, best 6), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 10* 1 (n=1, best 1), 18* 0.5 (n=4, best 6), 17* 0 (n=7, best 1), 09* 0 (n=3, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0)
+- median by kind: Reel 0 (n=14, best 7), carousel 0 (n=27, best 1)
+- median by format: 6* 1 (n=1, best 1), 7* 0 (n=8, best 7), 10* 0 (n=1, best 0), 11* 0 (n=1, best 0), 12* 0 (n=8, best 0), 14* 0 (n=2, best 0)
+- median by layout: footage* 0 (n=9, best 7), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 10* 1 (n=1, best 1), 18* 0.5 (n=4, best 7), 17* 0 (n=7, best 1), 09* 0 (n=3, best 0), 11* 0 (n=1, best 0), 12* 0 (n=7, best 0)
