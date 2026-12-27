@@ -161,7 +161,7 @@ head = '''<!doctype html>
 %s
 %s
 %s
-</head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + mini(P('open.css')).replace('LQIP', P('lqip.txt').strip()), detect + '\n<script>' + P('viewport.js').strip() + '</script>\n<script>' + P('fonts.js').strip() + '</script>', lite_css, head_meta)
+</head>''' % (L[6], L[7], big_css, mini(P('sx.css')) + mini(P('stage.css')) + mini(P('open.css')).replace('LQIP', P('lqip.txt').strip()), detect + '\n<script>' + P('viewport.js').strip() + '</script>\n<script>' + P('fonts.js').strip() + '</script>', lite_css, head_meta)
 
 # ---------------------------------------------------------------- new header
 # The mark in its blue, the owner's logo (26 December 2026): each stroke runs from #1f6bff at its top to #5a2df0 at its bottom.
@@ -268,12 +268,22 @@ def side(kind, title):
 <div class="sxl-know"><p class="sxl-why"></p><p class="sxl-num"><b>0%%</b><span>of grips it can predict</span></p>
 %s<div class="sxl-gauge"><canvas class="sxl-strip" aria-hidden="true"></canvas>%s<p class="sxl-ax" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20 N</span></p></div></div>
 </article>""" % ((kind, pic('pouch', '', 960, 540), title) + (('<p class="sxl-you"><output>8.0 N</output><button class="sx-pill sx-pill-l" type="button">Grip</button></p>', '<input class="sxl-drag" type="range" min="0" max="20" step="0.1" value="8" aria-label="Your grip, in newtons">') if kind == 'copy' else ('', '')))
+def stage():
+    """second half of the demo: the physics layer between any grasp model and a robot (stage/stage.js, parts/stage.*)"""
+    still = lambda n, alt, head, text: '<figure>%s<figcaption><b>%s</b>%s</figcaption></figure>' % (pic(n, alt, 1200, 900), head, text)
+    h = P('stage.html').replace('stage/stage.js"', 'stage/stage.js?v=13d4edce"')
+    h = h.replace('MARK', mark('sxs-mk')).replace('POSTER', pic('stage', '', 1600, 762, (900, 1125)))
+    return h.replace('STILLS', still('stage-1', 'A robot hand loses a pouch: the forces on the fingers are drawn in red', 'The grasp model alone', 'It says where to hold the pouch. One squeeze for everything, and the pouch slips.')
+      + still('stage-2', 'The same hand holds the pouch inside the friction cones, drawn in blue', 'With Sowld in between', 'A light touch and a small tug find the friction. The grip then follows the weight.')
+      + still('stage-3', 'The hand holds a taller bag of the same film', 'A new object, first try', 'Same slippery film, another shape. What it learned carries over. All of it simulated.')).strip()
 learn = """<section class="sx-learn" id="learn" aria-labelledby="sx-learn-t" data-sheet="img/pouch-l" data-small="img/pouch-s">%s
 <div class="sx-wrap sx-learn-head sx-rv"><p class="sx-eyebrow">Watch it learn</p><h2 class="sx-h2" id="sx-learn-t">One copies the person. <em>One learns the object.</em></h2><p class="sx-p">A soft pouch nobody has held before. Too light a grip and it slips, too hard and it is crushed. Both get ten tries. Which one can tell you what the next grip will do?</p></div>
 <div class="sx-wrap"><div class="sxl">%s%s</div>
 <div class="sxl-foot"><p class="sxl-res" aria-live="polite"></p><p class="sxl-acts"><button class="sx-pill sx-pill-l" type="button" data-you>Your turn</button><button class="sx-pill sx-pill-o" type="button" data-again>Another object</button></p></div>
-<p class="sx-note">It runs in your browser, live. The method is real: Bayesian experimental design, each try the one expected to teach the most. The pouch is simulated and the pictures are renders. The first cell will do this with real objects.</p></div>
-</section>""" % (at('experiment'), side('copy', 'It copies a careful person'), side('try', 'It runs its own experiments'))
+<p class="sx-note">It runs in your browser, live. The method is real: Bayesian experimental design, each try the one expected to teach the most. The pouch is simulated and the pictures are renders. The first cell will do this with real objects.</p>
+STAGE
+<p class="sx-note">The robot, the objects and the numbers are simulated too, with the friction we set for each surface. Sensing slip by touch is known science. The bet is to turn it into knowledge that any robot can reuse.</p></div>
+</section>""".replace('STAGE', stage().replace('%', '%%')) % (at('experiment'), side('copy', 'It copies a careful person'), side('try', 'It runs its own experiments'))
 
 mani = """<section class="sx-mani" aria-labelledby="sx-mani-t">
 <div class="sx-wrap sx-mani-grid">
@@ -322,13 +332,7 @@ plan = """<section class="sx-paper sx-plan" id="plan" aria-labelledby="sx-plan-t
 # 24 December 2026: Nexans' sales (its 2025 results: 6.1 billion euros at standard metal prices) and Ridwaan's post with the
 # size of the team (marsworks.sites.sheffield.ac.uk). The engineers' present employers are not named here. Only the three
 # founders are on the page, nobody else (the owner, 24 December 2026). In each card: what one remembers, where it was done, what the person does here.
-PEOPLE = [('emanuel', 'Emanuel Conti', 'Co-founder &amp; CEO', 'Barcelona',
-           'Went from M&amp;A at a \u20ac6&nbsp;billion industrial group to building and launching a product alone.',
-           [('Nexans, Paris', 'M&amp;A at the headquarters of the listed cable group, which sold more than \u20ac6&nbsp;billion in 2025.'),
-            ('Esade and CEMS', 'MSc Fellow at Esade and part of its eWorks accelerator in 2026. Studied at WU Vienna through CEMS.'),
-            ('SocialPerks', 'Built alone: the product, an AI agent that works in eight languages, an iPhone app on the App Store and a network of venues in Spain and Italy.')],
-           'Leads fundraising and defines the first pilots with robotics labs.'),
-          ('kanishk', 'Kanishk', 'Co-founder &amp; CTO', 'Precision robotics',
+PEOPLE = [('kanishk', 'Kanishk', 'Co-founder &amp; CTO', 'Precision robotics',
            'Automated the assembly of medical optics to under a thousandth of a millimetre.',
            [('Georgia Tech', 'MS in Robotics. Trained controllers by imitation and reinforcement learning, for a soft arm and for Cassie, a robot that walks on two legs.'),
             ('Medical devices', 'The assembly runs on Stewart platforms, with a patent application on file. Also built real-time vision for an FDA-regulated product.'),
@@ -339,7 +343,13 @@ PEOPLE = [('emanuel', 'Emanuel Conti', 'Co-founder &amp; CEO', 'Barcelona',
            [('Project MarsWorks', 'Led the work on the rover\u2019s mapping, navigation and path planning, then became Chief Engineer.'),
             ('Computer vision', 'Built a visual tracking system in Python and ROS&nbsp;2.'),
             ('University of Sheffield', 'Studies mechatronic and robotic engineering. Has won three hackathons.')],
-           'Brings motion planning and visual tracking together, so that the cell can reset itself between trials.')]
+           'Brings motion planning and visual tracking together, so that the cell can reset itself between trials.'),
+          ('emanuel', 'Emanuel Conti', 'Co-founder &amp; CEO', 'Barcelona',
+           'Went from M&amp;A at a \u20ac6&nbsp;billion industrial group to building and launching a product alone.',
+           [('Nexans, Paris', 'M&amp;A at the headquarters of the listed cable group, which sold more than \u20ac6&nbsp;billion in 2025.'),
+            ('Esade and CEMS', 'MSc Fellow at Esade and part of its eWorks accelerator in 2026. Studied at WU Vienna through CEMS.'),
+            ('SocialPerks', 'Built alone: the product, an AI agent that works in eight languages, an iPhone app on the App Store and a network of venues in Spain and Italy.')],
+           'Leads fundraising and defines the first pilots with robotics labs.')]
 def person(i, pic_name, name, role, field, best, record, does):
     return """<article class="sx-rv" style="--i:%d"><div class="sx-who">%s<div><p class="sx-role">%s<span>%s</span></p><h3>%s</h3></div></div><p class="sx-best">%s</p><dl>%s</dl><p class="sx-does"><b>At Sowld</b>%s</p></article>""" % (
         i, pic('face-' + pic_name, 'Portrait of ' + name, 432, 432, cls='sx-face'), role, field, name, best, ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % x for x in record), does)
@@ -386,6 +396,8 @@ FAQ = [('What is Sowld building?', 'An experiment cell: a robot arm with force, 
        ('Can\u2019t simulation do this?', 'Simulation is fast and cheap, and we will use it to plan experiments. It is weakest where robots fail: friction, soft materials and breaking. Those numbers have to come from real objects.'),
        ('How is it different from other robotics companies?', 'Most robot learning copies people: demonstrations, teleoperation, video of human hands. That teaches what people do, not how the world responds. Sowld lets the machine run its own experiments, including the failures nobody would demonstrate.'),
        ('Haven\u2019t robots learned from their own tries before?', 'Yes. In 2016 <a href="https://arxiv.org/abs/1509.06825" target="_blank" rel="noopener">Carnegie Mellon</a> taught a robot to grasp from 50,000 of its own tries, and <a href="https://arxiv.org/abs/1603.02199" target="_blank" rel="noopener">Google</a> gathered more than 800,000 grasp attempts with up to 14 arms. Both made one robot grasp better. Sowld keeps what each try reveals about the object, such as the force at which it slips, so the next robot does not learn it again. Reusable physical knowledge is the new part, and our bet is that it costs a fraction of recording people.'),
+       ('Does a line have to stop while a robot learns?', 'It should not have to. The slow part, trying things out, is the job of our cell. On the line the robot would only need a light touch and a small tug, inside a normal pick. <a href="downtime/">What each way costs, with sources</a>.'),
+       ('Why not just buy a special gripper?', 'Often you should. For a few known objects, all year, a special gripper wins. It stops being enough when new objects keep arriving, or when things that look alike weigh or slide differently. <a href="downtime/#g">When it is enough, and when it is not</a>.'),
        ('Who would pay for it?', 'Our working hypothesis: robot makers and AI labs that need real physical data and models, and companies that need to know how their objects and materials behave when robots handle them. None of these are customers yet.'),
        ('Who owns the data?', 'Data recorded on a partner\u2019s objects is governed by the agreement with that partner. Data from our own experiments is ours, and part of it will be published as open test sets.')]
 faq = """<section class="sx-faq" id="faq" aria-labelledby="sx-faq-t"><p class="sx-eyebrow">Questions</p><h2 class="sx-h2" id="sx-faq-t">Asked before <em>the first call.</em></h2><div>%s</div></section>""" % ''.join('<details name="faq"><summary>%s</summary><p>%s</p></details>' % x for x in FAQ)
@@ -460,7 +472,7 @@ main_js = main_js.replace("'.sw-dlg h2{font-family:var(--font-heading,inherit);f
 
 earth_js = open(os.path.join(B, 'earth.js'), encoding='utf-8').read()
 assert main_js.startswith('<script>') and main_js.rstrip().endswith('</script>')
-scripts = main_js + '\n<script>' + earth_js + '\n' + P('sx.js') + '\n' + P('learn.js') + '</script>'
+scripts = main_js + '\n<script>' + earth_js + '\n' + P('sx.js') + '\n' + P('learn.js') + '\n' + P('stage.js') + '</script>'
 
 html = head + '\n' + body + '\n' + scripts + '\n</body>\n</html>\n'
 # the old stylesheet keeps only the rules that can apply to this page (about 300 KB -> 67 KB): see purge.py

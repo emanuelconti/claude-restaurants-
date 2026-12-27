@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should your line stop while the robot learns? | Sowld</title>
+<meta name="description" content="What it costs to let a robot learn on your line, what it costs to record people instead, and when a special gripper is all you need. With sources.">
+<link rel="canonical" href="https://getsowld.com/downtime/">
+<link rel="icon" href="../img/mark.svg" type="image/svg+xml">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="../fonts/libre-baskerville.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Jost";src:url(../fonts/jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Libre Baskerville";src:url(../fonts/libre-baskerville.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Libre Baskerville";src:url(../fonts/libre-baskerville-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:95.7%;ascent-override:111.8%;descent-override:39.2%;line-gap-override:0%}
+@font-face{font-family:"LB Fallback";src:local("Times New Roman"),local("Liberation Serif"),local("Times");size-adjust:128.3%;ascent-override:75.6%;descent-override:21%;line-gap-override:0%}
+:root{--night:#04070d;--card:#0a0f17;--ink:#0d0f12;--paper:#f2f0e8;--mist:#bcc4c4;--red:#e5533d;--blue:#5b8dff;--serif:"Libre Baskerville","LB Fallback",Georgia,serif;--sans:"Jost","Jost Fallback",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--paper);font:400 18px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(34px,4.7vw,66px);line-height:1.14}
+h2{font-size:clamp(28px,3.4vw,46px);line-height:1.2}
+em{font-style:italic}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:rgba(188,196,196,.5)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+.w{width:min(1104px,100% - 48px);margin:0 auto}
+header{position:absolute;z-index:2;top:0;left:0;right:0}
+header .in{display:flex;align-items:center;gap:12px;height:76px;max-width:1440px;margin:0 auto;padding:0 clamp(20px,3vw,40px)}
+.logo{display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.2em}
+header .back{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
+/* top: the picture, the question, the short answer */
+.top{position:relative;isolation:isolate;overflow:hidden}
+.top picture{position:absolute;inset:0;z-index:-1}
+.top img{width:100%;height:100%;object-fit:cover;object-position:78% 50%;display:block}
+.top:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,7,13,.9),rgba(4,7,13,.62) 38%,rgba(4,7,13,0) 66%),linear-gradient(0deg,#04070d,rgba(4,7,13,0) 22%)}
+.top .w{padding:clamp(150px,17vw,230px) 0 clamp(90px,10vw,150px)}
+.top h1{max-width:12.5em}
+.top p{max-width:31em;margin-top:26px;font-size:clamp(19px,1.55vw,22px);line-height:1.5;color:rgba(242,240,232,.88)}
+.sim{position:absolute;right:20px;bottom:14px;font-size:13px!important;margin:0!important;color:rgba(188,196,196,.85)!important}
+section{padding:clamp(72px,8vw,120px) 0}
+.lead{max-width:36em;text-wrap:pretty;margin-top:18px;color:rgba(242,240,232,.82)}
+/* the three ways */
+.cost{display:grid;gap:clamp(28px,4vw,64px);margin-top:44px}
+@media (min-width:940px){.cost{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}}
+.ways{display:grid;gap:14px;list-style:none}
+.ways li{padding:22px 24px 24px;border-radius:14px;background:var(--card);box-shadow:0 0 0 1px rgba(242,240,232,.09)}
+.ways h3{font:500 18px/1.4 var(--sans)}
+.ways .v{margin-top:6px;font-family:var(--serif);font-size:clamp(26px,2.7vw,36px);line-height:1.3;font-variant-numeric:tabular-nums}
+.ways .v small{font:400 16px/1.4 var(--sans);color:rgba(188,196,196,.95)}
+.bar{height:10px;margin:14px 0 12px;border-radius:5px;background:rgba(242,240,232,.07);overflow:hidden}
+.bar i{display:block;height:100%;width:100%;border-radius:0 4px 4px 0;background:var(--paper);transform-origin:0 50%}
+.ways li:last-child .bar i{background:var(--blue)}
+.ways p:last-child{font-size:16px;line-height:1.5;color:rgba(188,196,196,.95)}
+.dials{display:grid;gap:22px}
+.dials label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;font-size:16.5px;line-height:1.4}
+.dials output{font-variant-numeric:tabular-nums;font-weight:500}
+.dials input{grid-column:1/-1;appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:-6px 0 -8px;background:none;cursor:pointer}
+.dials input::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:rgba(242,240,232,.28)}
+.dials input::-moz-range-track{height:3px;border-radius:2px;background:rgba(242,240,232,.28)}
+.dials input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10.5px;border-radius:50%;border:0;background:var(--paper);box-shadow:0 0 0 6px rgba(242,240,232,.12)}
+.dials input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;border:0;background:var(--paper);box-shadow:0 0 0 6px rgba(242,240,232,.12)}
+.dials small{grid-column:1/-1;font-size:14.5px;line-height:1.45;color:rgba(188,196,196,.92)}
+.so{margin-top:clamp(36px,4vw,56px);max-width:26em;font-family:var(--serif);font-size:clamp(21px,2.1vw,29px);line-height:1.45;text-wrap:pretty}
+.so b{font-weight:400;border-bottom:2px solid var(--blue)}
+.fact{display:grid;gap:26px 48px;margin-top:48px}
+@media (min-width:820px){.fact{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.fact dt{font-family:var(--serif);font-size:clamp(30px,3vw,42px);line-height:1.2}
+.fact dd{margin-top:10px;font-size:16.5px;line-height:1.5;color:rgba(242,240,232,.82)}
+/* grippers, on paper */
+.grip{background:var(--paper);color:var(--ink)}
+.grip a{text-decoration-color:rgba(13,15,18,.4)}
+.grip .lead{color:#3a4347}
+.two{display:grid;gap:16px;margin-top:42px}
+@media (min-width:820px){.two{grid-template-columns:1fr 1fr}}
+.two div{padding:28px 30px 32px;border-radius:14px;background:#fbfaf6}
+.two div+div{background:var(--ink);color:var(--paper)}
+.two h3{font:400 23px/1.35 var(--serif)}
+.two ul{display:grid;gap:12px;margin-top:20px;list-style:none;font-size:17px;line-height:1.45}
+.two li{display:grid;grid-template-columns:18px 1fr;gap:12px}
+.two li:before{content:"";width:8px;height:8px;margin-top:9px;border-radius:50%;background:currentColor;opacity:.75}
+.study{display:grid;gap:28px 64px;margin-top:clamp(56px,6vw,88px)}
+@media (min-width:940px){.study{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:center}}
+.study h3{font:400 clamp(23px,2.3vw,31px)/1.35 var(--serif);text-wrap:balance}
+.study p{margin-top:16px;font-size:17px;color:#3a4347}
+table{width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.35}
+caption{text-align:left;padding-bottom:14px;font-size:15px;color:#3a4347}
+th{font-weight:500;text-align:left;vertical-align:bottom;padding:0 18px 12px 0}
+tbody th,td{padding:15px 18px 15px 0;border-top:1px solid rgba(13,15,18,.14);vertical-align:middle}
+td{width:36%}
+td span{display:block;margin-bottom:7px;font-variant-numeric:tabular-nums}
+td i{display:block;height:10px;border-radius:0 4px 4px 0;background:#9aa3a4;width:max(2px,calc(var(--p)*1%))}
+tr.us i{background:#1f5fe0}
+.more{display:grid;gap:22px 48px;margin-top:clamp(48px,5vw,72px)}
+@media (min-width:820px){.more{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.more p{font-size:17px;line-height:1.5}
+.end .in{display:grid;gap:40px 72px}
+@media (min-width:900px){.end .in{grid-template-columns:1fr 1.1fr}}
+.end ul{display:grid;gap:18px;list-style:none;font-size:18px}
+.end li{padding-bottom:18px;border-bottom:1px solid rgba(242,240,232,.14)}
+.end li:last-child{border:0}
+.ask{display:inline-flex;align-items:center;min-height:50px;margin-top:28px;padding:0 24px;border-radius:99px;background:var(--paper);color:var(--ink);font-weight:500;font-size:17px;text-decoration:none}
+.src{padding-top:0}
+.src h2{font-size:22px}
+.src ol{display:grid;gap:10px;margin-top:18px;padding-left:22px;font-size:15.5px;line-height:1.5;color:rgba(242,240,232,.78)}
+.src p{margin-top:22px;font-size:15px;color:rgba(188,196,196,.9)}
+footer{padding:28px 0 40px;font-size:15px;color:rgba(188,196,196,.9)}
+sup a{text-decoration:none;font-size:.72em;padding:0 2px}
+sup{line-height:0}
+@media (max-width:760px){
+ body{font-size:17px}.w{width:calc(100% - 40px)}
+ .top .w{padding:112px 0 calc(min(100vw,460px) + 8px)}
+ .top picture{inset:auto 0 0;height:min(100vw,460px)}
+ .top img{object-position:88% 50%}
+ .top:after{inset:auto 0 0;height:min(100vw,460px);background:linear-gradient(180deg,#04070d,rgba(4,7,13,0) 20%,rgba(4,7,13,0) 78%,#04070d)}
+ table{font-size:15px}td{width:33%}th,td{padding-right:12px}
+ .two div{padding:24px 22px 26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="../" aria-label="Sowld, home"><svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true"><defs><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6bff"/><stop offset="1" stop-color="#5a2df0"/></linearGradient></defs><g fill="none" stroke="url(#m)" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="#2a63ff"/><circle cx="15" cy="72.5" r="5.3" fill="#5a2df0"/></svg>SOWLD</a>
+<a class="back" href="../#learn">Watch it learn</a>
+</div></header>
+<main>
+<div class="top">
+<picture><source srcset="../img/downtime.avif" type="image/avif"><img src="../img/downtime.webp" alt="A robot hand holding a paper cup without crushing it" width="2000" height="940" fetchpriority="high"></picture>
+<div class="w"><h1>Should your line stop <em>while the robot learns?</em></h1>
+<p>No. Trying things out on the line costs production. Recording people costs their time, again for every new task. The trying should happen somewhere else.</p></div>
+<p class="sim">Our own render</p>
+</div>
+
+<section aria-labelledby="c"><div class="w">
+<h2 id="c">What each way <em>costs you.</em></h2>
+<p class="lead">Move the handles to your own numbers. The starting values are examples, not a quote.</p>
+<div class="cost">
+<ul class="ways">
+<li><h3>The robot tries things out on your line</h3><p class="v"><span id="a"></span> <small>a year</small></p><div class="bar"><i id="ab"></i></div><p>You pay in lost production.</p></li>
+<li><h3>People show it, then the model is fine‑tuned</h3><p class="v"><span id="b"></span> <small>a year</small></p><div class="bar"><i id="bb"></i></div><p>You pay for their hours. The computers, and checking that it works, come on top.</p></li>
+<li><h3>A cell of its own does the trying</h3><p class="v">0 hours <small>of your line</small></p><div class="bar"><i style="transform:scaleX(0)"></i></div><p>You pay for the answer. There is no price yet: the first paid pilots will set it.</p></li>
+</ul>
+<div class="dials">
+<label for="h">An hour of your line<output id="ho" for="h"></output><input id="h" type="range" min="0" max="1000" value="464"><small>A lost hour costs $36,000 in consumer goods and $2.3 million in a large car plant.<sup><a href="#s1">1</a></sup></small></label>
+<label for="n">New objects a year<output id="no" for="n"></output><input id="n" type="range" min="1" max="500" value="50"></label>
+<label for="t">Trying on the line, per object<output id="to" for="t"></output><input id="t" type="range" min="1" max="120" value="10"></label>
+<label for="r">Recording people, per object<output id="ro" for="r"></output><input id="r" type="range" min="1" max="100" value="5"><small>One leading model needed 5 hours of data for its simplest tasks, and 100 or more for the hardest.<sup><a href="#s2">2</a></sup></small></label>
+<label for="p">An hour of recording, all included<output id="po" for="p"></output><input id="p" type="range" min="20" max="400" step="10" value="100"></label>
+</div>
+</div>
+<p class="so" id="so" aria-live="polite"></p>
+<p class="lead">So the slow part belongs in a cell of its own, day and night. On the line, only a light touch and a small tug, inside a normal pick. In our simulation that check takes 0.1 to 0.2 seconds on average. On a real robot we have not measured it yet.</p>
+<dl class="fact">
+<div><dt>0.1 seconds</dt><dd>is about how long it takes a person, after touching something, to adjust their grip to how slippery it is. They keep only a small margin, and remember it for the next lift.<sup><a href="#s3">3</a></sup></dd></div>
+<div><dt>350 hours</dt><dd>of robot recordings took 50 people at 13 institutions a year to collect.<sup><a href="#s4">4</a></sup></dd></div>
+<div><dt>“Brittle”</dt><dd>is the word the makers of a leading open robot model use for robots facing a task untrained. Even after fine-tuning, they write, success falls well below what dependable use needs.<sup><a href="#s5">5</a></sup></dd></div>
+</dl>
+</div></section>
+
+<section class="grip" aria-labelledby="g"><div class="w">
+<h2 id="g">When a special gripper <em>is enough.</em></h2>
+<p class="lead">Often it is. If the left side sounds like your line, buy the gripper. You do not need us.</p>
+<div class="two">
+<div><h3>Buy the gripper</h3><ul><li>The same few objects, all year.</li><li>You know their weight and surface in advance.</li><li>They are rigid, or a suction cup seals on them.</li><li>There are enough of them to pay for the tool.</li></ul></div>
+<div><h3>The gripper will not be enough</h3><ul><li>New objects arrive more often than new tools.</li><li>They look alike, but weigh or slide differently.</li><li>They dent, leak or tear when held too hard.</li><li>Changing tools eats the time you have for a pick.</li></ul></div>
+</div>
+<div class="study">
+<div><h3>Same fingers, made for delicate things. What changes is knowing how hard to hold.</h3>
+<p>Always firm damaged every soft, fragile object. Always gentle dropped most of the slippery ones. Feeling force and slip handled both. On sturdy everyday objects the firm grip was best: 80 of 80, against 68 of 80.<sup><a href="#s6">6</a></sup></p></div>
+<table>
+<caption>Objects held, out of all tries, on a real robot. Research by others, not by Sowld.</caption>
+<thead><tr><th scope="col">The same fingers</th><th scope="col">Soft and fragile</th><th scope="col">Slippery</th></tr></thead>
+<tbody>
+<tr><th scope="row">Always firm</th><td title="0 of 70"><span>0 of 70</span><i style="--p:0"></i></td><td title="80 of 90, 89%"><span>80 of 90</span><i style="--p:88.9"></i></td></tr>
+<tr><th scope="row">Always gentle</th><td title="70 of 70"><span>70 of 70</span><i style="--p:100"></i></td><td title="28 of 90, 31%"><span>28 of 90</span><i style="--p:31.1"></i></td></tr>
+<tr class="us"><th scope="row">Feels force and slip</th><td title="70 of 70"><span>70 of 70</span><i style="--p:100"></i></td><td title="80 of 90, 89%"><span>80 of 90</span><i style="--p:88.9"></i></td></tr>
+</tbody></table>
+</div>
+<div class="more">
+<p>Two standard grippers go far: one with fingers and one with suction cleared bins of up to 25 new objects, with over 95% of picks held at more than 300 an hour. Transparent, porous and soft things were the limit.<sup><a href="#s7">7</a></sup></p>
+<p>A quick changer swaps a tool in under five seconds.<sup><a href="#s8">8</a></sup> At 300 picks an hour, you have twelve seconds for each.</p>
+<p>Amazon designed a special gripper for its Vulcan robot, and still gave it sensors that tell it how firmly it is holding.<sup><a href="#s9">9</a></sup></p>
+</div>
+</div></section>
+
+<section class="end" aria-labelledby="e"><div class="w in">
+<div><h2 id="e">What we do not know <em>yet.</em></h2><a class="ask" href="mailto:sowld.team@gmail.com?subject=Our%20line%20cannot%20stop">Tell us about your line</a><p class="lead" style="font-size:16px">sowld.team@gmail.com</p></div>
+<ul><li>What it will cost. The first paid pilots will tell.</li><li>How well it works on real objects. Our own tests so far are simulated. The first cell is planned for the first half of 2027.</li><li>How far an answer travels: whether the friction one finger measures helps a different gripper too.</li></ul>
+</div></section>
+
+<section class="src" aria-labelledby="s"><div class="w">
+<h2 id="s">Sources</h2>
+<ol>
+<li id="s1"><a href="https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf" target="_blank" rel="noopener">Siemens, The True Cost of Downtime 2024</a>. Unplanned stops, from surveys.</li>
+<li id="s2"><a href="https://arxiv.org/abs/2410.24164" target="_blank" rel="noopener">Physical Intelligence, π0: A Vision-Language-Action Flow Model for General Robot Control</a>, 2024, section V. The hours are per task, not per object. To fine-tune it, <a href="https://github.com/Physical-Intelligence/openpi" target="_blank" rel="noopener">their code</a> asks for a graphics card with more than 22.5 GB of memory, or more than 70 GB for the full version.</li>
+<li id="s3"><a href="https://doi.org/10.1007/BF00237997" target="_blank" rel="noopener">Johansson and Westling, Experimental Brain Research</a>, 1984.</li>
+<li id="s4"><a href="https://arxiv.org/abs/2403.12945" target="_blank" rel="noopener">DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset</a>, 2024.</li>
+<li id="s5"><a href="https://arxiv.org/abs/2605.02881" target="_blank" rel="noopener">MolmoAct2, Allen Institute for AI</a>, 2026, introduction.</li>
+<li id="s6"><a href="https://arxiv.org/abs/2506.18960" target="_blank" rel="noopener">Shang, Seo, Zhu and Chin, FORTE</a>, 2025, table II.</li>
+<li id="s7"><a href="https://goldberg.berkeley.edu/pubs/Ambidextrous-Grasping-Science-Robotics-Jan-2019.pdf" target="_blank" rel="noopener">Mahler and others, Learning ambidextrous robot grasping policies, Science Robotics</a>, 2019.</li>
+<li id="s8"><a href="https://onrobot.com/en/products/quick-changer" target="_blank" rel="noopener">OnRobot, Quick Changer</a>. The maker’s own figure.</li>
+<li id="s9"><a href="https://www.aboutamazon.com/news/operations/amazon-vulcan-robot-pick-stow-touch" target="_blank" rel="noopener">Amazon, Introducing Vulcan</a>, 2025.</li>
+</ol>
+<p>Checked on 27 December 2026.</p>
+</div></section>
+</main>
+<footer><div class="w">Sowld, Barcelona. <a href="../">getsowld.com</a></div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);}, ids=['h','n','t','r','p'];
+function money(v){ if(v>=1e6){ var m=v/1e6; return '$'+(m>=100?Math.round(m).toLocaleString('en-US'):m.toFixed(m<10?1:0))+' million'; } return '$'+(v>=1000?Math.round(v/ (v<1e5?100:1000))*(v<1e5?100:1000):Math.round(v)).toLocaleString('en-US'); }
+function line(){ return 1000*Math.pow(2300,$('h').value/1000); }   // from $1,000 to $2.3 million, evenly on a log scale
+function show(){ var L=line(), n=+$('n').value, t=+$('t').value, r=+$('r').value, p=+$('p').value, a=L/60*t*n, b=r*p*n, m=Math.max(a,b), s=r*p/L*3600;
+  if(L>35000&&L<37200) L=36000, a=L/60*t*n, m=Math.max(a,b), s=r*p/L*3600;
+  $('ho').textContent=money(L); $('no').textContent=n; $('to').textContent=t+(t===1?' minute':' minutes'); $('ro').textContent=r+(r===1?' hour':' hours'); $('po').textContent='$'+p;
+  $('a').textContent=money(a); $('b').textContent=money(b); $('ab').style.transform='scaleX('+a/m+')'; $('bb').style.transform='scaleX('+b/m+')';
+  var q=s<1.5?'about one second':s<90?Math.round(s)+' seconds':s<5400?Math.round(s/60)+' minutes':(s/3600).toFixed(1)+' hours';
+  $('so').innerHTML='With these numbers, learning on the line pays only if it takes less than <b>'+q+'</b> per object.'; }
+ids.forEach(function(i){ $(i).addEventListener('input',show); }); show();
+})();
+</script>
+</body>
+</html>

@@ -19,6 +19,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `parts/rail.js` | The rail of instruments: one animation the browser runs by itself, that a finger or a mouse can take hold of. |
 | `earth.js` | The WebGL 1 Earth: day, night lights, clouds, the sun on the sea and atmosphere, all in one ray-traced sphere, and the cities' lights (`sxCities`) lying on its surface. |
 | `parts/learn.js` | `#learn`, the live experiment (see below). |
+| `parts/stage.html`, `parts/stage.css`, `parts/stage.js` | The second half of `#learn`: the words, buttons and fingertip panel around the 3D scene (see below). |
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
 | `parts/open.css`, `parts/fonts.js` | The opening: the poster fades in over the preview, and header and hero text wait for their fonts, so nothing jumps. |
 | `purge.py` | Drops the rules of the old Tailwind stylesheet that can never apply to this page (about 300 KB down to 67 KB). `build.py` runs it. |
@@ -56,7 +57,7 @@ Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point
 - That we are raising a first round, from whom, and what it pays for. **Never an amount, a valuation or terms:** they are in the investor materials, shared in confidence with whoever asks for access. The page never says "we send you the deck": the owner wants this part to read like a company's investor relations (24 December 2026). The line "For information only, not an offer of securities" stays.
 - That nothing is built yet: no cell, no customer, no revenue. The plan's numbers are called targets.
 - A fact about the market only with a link to its source, checked before it is written (`FACTS` in `build.py`).
-- **People:** the three founders, with facts from their business plan and deck only: Emanuel Conti, Kanishk (first name only, without the present employer) and Ridwaan Joomun. A card opens with the strongest true thing, then the names (Nexans, Esade, Georgia Tech, MarsWorks), then what the person does here. All three are here because the owner asked (24 December 2026). If one of them or the owner says so, take the card away at once, and the answer `team:` of the chat with it. Only the three founders are on the page, nobody else, not even with their consent (the owner, 24 December 2026). SocialPerks belongs in Emanuel's profile and nowhere else on the page.
+- **People:** the three founders, with facts from their business plan and deck only: Kanishk (first name only, without the present employer), Ridwaan Joomun and Emanuel Conti, in this order: the owner does not want to come first (27 December 2026). A card opens with the strongest true thing, then the names (Nexans, Esade, Georgia Tech, MarsWorks), then what the person does here. All three are here because the owner asked (24 December 2026). If one of them or the owner says so, take the card away at once, and the answer `team:` of the chat with it. Only the three founders are on the page, nobody else, not even with their consent (the owner, 24 December 2026). SocialPerks belongs in Emanuel's profile and nowhere else on the page.
 - The form sends through `sowldSend` in `orig.html`, the same service as the contact dialog. Open the page with `?sowldtest` to send a message marked as a test.
 
 ### The live experiment (`#learn`)
@@ -64,6 +65,17 @@ Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point
 Two sides get ten tries to learn how hard a soft pouch may be held. One copies a careful person, the other chooses each grip by itself. The arithmetic is real and runs in the visitor's browser: a probability for every pair of edges (where it slips, where it is crushed), corrected after every try, and the next grip is the one expected to teach the most (Bayesian experimental design). The pouch is simulated, and the note under it says so: keep that note. `node getsowld-src/qa/learn.mjs` repeats the check on 300 random objects: about 90% of grips predicted against about 33%.
 
 The pictures are 53 frames on one sheet, 8 to a row (`img/pouch-l`, `img/pouch-s`), rendered from the film's own scene, like every other picture of the robot. The scene is in the private repository, `docs/sowld/video`. The sheet is fetched once the page is up and quiet, or when the section is near on a slow line, the canvas sizes come from a `ResizeObserver`, it stops off the screen, and with less motion asked for it shows the ten tries at once.
+
+**The second half (27 December 2026): “Then it plugs into any grasp model.”** A real-time 3D scene, `getsowld-site/stage/stage.js`. A grasp model says where to hold an object. Alone, it squeezes everything with the same 8 N: the pouch slips and the cup is crushed. With the Sowld physics layer in between, a light touch and a small tug find the friction, and the grip follows the weight. What it learned on one film goes to a new bag of the same film.
+
+- `stage/stage.js` is a bundle: never edit it here. Its sources are in the private repository, `docs/sowld/site-next/stage`, because they are built from the film's own scene. Build it there, copy it here and run `build.py`, which gives its address a new `?v=`.
+- It is fetched only when the section is near, never on save-data or a slow line. Phones get a lighter version, and it lowers its own sharpness if frames come late. With less motion asked for, or without WebGL, the page shows three pictures with captions (`img/stage-1` to `-3`).
+- Everything in it is simulated and says so, on the scene and in the note under it. Keep both.
+- The friction cones and the moving dots take a lighter blue of the mark, by the owner's wish. Red stays for what slips or breaks.
+
+### The page about downtime (`/downtime/`)
+
+`getsowld-site/downtime/index.html` is written by hand, not by `build.py`. It answers two questions from the FAQ: what it costs to teach a robot a new object in three ways, and when a special gripper is enough. Every number has a source at the foot of the page, read on 27 December 2026. The handles start on examples and say so. Do not add a number without a source.
 
 ## Look
 
