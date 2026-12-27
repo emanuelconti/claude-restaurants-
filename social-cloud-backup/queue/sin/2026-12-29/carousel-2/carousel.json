@@ -1,56 +1,35 @@
 {
-  "title": "5 messages hidden on NASA's Mars rovers",
+  "title": "This flying bed was built to fake the Moon.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 messages hidden on NASA's Mars rovers\n\nThe first one is on Curiosity, the other four travel on Perseverance.\n\nEngineers hide small things where only people who look will find them. Some do a job too: the marks of the wheels help the rover measure how far it has driven.\n\nSource: NASA/JPL-Caltech.\n\n#mars #nasa #space #robotics #perseverance",
+  "caption": "This flying bed was built to fake the Moon.\n\nNASA pilots called it the flying bedstead. Its jet engine carried five sixths of the weight, so the rest felt like the Moon.\n\nOn 6 May 1968 Neil Armstrong lost control and ejected, seconds before it crashed. In July 1969 he landed the real one.\n\nWould you get on?\n\nSource: NASA.\n\n#space #nasa #apollo11 #moon #engineering",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA24542/PIA24542~large.jpg#crop=0.413,0,1,1",
-    "https://images-assets.nasa.gov/image/PIA16111/PIA16111~orig.jpg#crop=0.2,0,1,1",
-    "https://images-assets.nasa.gov/image/PIA24261/PIA24261~large.jpg#crop=0.02,0,0.457,1",
-    "https://images-assets.nasa.gov/image/PIA23769/PIA23769~large.jpg#crop=0.2,0,0.8,1",
-    "https://images-assets.nasa.gov/image/PIA24178/PIA24178~orig.jpg#crop=0.12,0,0.877,1",
-    "https://images-assets.nasa.gov/image/PIA23921/PIA23921~large.jpg#crop=0.18,0,0.82,1",
-    "https://images-assets.nasa.gov/image/PIA23828/PIA23828~large.jpg#crop=0.27,0,0.72,1"
+    "editorial/sources/2026-12-29-bed/bed-1.jpg",
+    "editorial/sources/2026-12-29-bed/bed-2.jpg",
+    "editorial/sources/2026-12-29-bed/bed-3.jpg",
+    "editorial/sources/2026-12-29-bed/bed-4.jpg",
+    "editorial/sources/2026-12-29-bed/bed-5.jpg"
   ],
-  "photo_credits": "NASA/JPL-Caltech, MSSS (NASA media)",
+  "photo_credits": "NASA, Lunar Landing Research Vehicle, 1964 to 1968, and Apollo 11, 1969 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-29",
   "slot": 2,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Curiosity signs the ground.",
-      "Holes in its wheels print JPL in Morse code."
-    ],
-    [
-      "Sherlock Holmes's address.",
-      "It's on a piece of astronaut visor. It doubles as a geocache."
-    ],
-    [
-      "Almost 11 million names.",
-      "On three chips, each the size of a fingernail. Maybe yours."
-    ],
-    [
-      "A dinosaur on the colour chart.",
-      "Around it, the motto: “Two worlds, one beginning.”"
-    ],
-    [
-      "A plate for health workers.",
-      "Earth, held up by a staff and a snake. Added in 2020."
-    ]
+    "A jet engine holds up five sixths of its weight.",
+    "1968: the pilot ejects just in time.",
+    "14 months later he lands on the Moon."
   ],
-  "gives": "Can find five small messages in photos of the Mars rovers and tell what each one says.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how astronauts practised landing on the Moon without leaving Earth, and who almost died doing it",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December, almost 30,000 views as the owner read them: performance/VIEWS.md)",
   "sources": [
-    "NASA/JPL-Caltech"
+    "NASA"
   ]
 }

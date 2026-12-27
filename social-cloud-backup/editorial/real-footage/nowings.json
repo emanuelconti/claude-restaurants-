@@ -1,0 +1,558 @@
+{
+ "brand": "sin",
+ "title": "Can a plane fly with no wings?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.8,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Can a plane fly|with no wings?",
+  "to": "say:2-0.05",
+  "y": 0.15,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "Can a plane fly with no wings?",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "NASA called this one the flying bathtub.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "Its skin was plywood.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "To test it, they tied it to a Pontiac, and raced across the desert.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "Then a plane pulled it up. And let go.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "It flew.",
+   "pause": 0.2,
+   "y": 0.16,
+   "caps": [
+    "It flew."
+   ]
+  },
+  {
+   "text": "The belly does the work of the wings.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "They added rockets, and dropped them from a bomber.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "The fastest did almost two thousand kilometres an hour.",
+   "pause": 0.25,
+   "y": 0.2,
+   "caps": [
+    "1,976 km/h"
+   ]
+  },
+  {
+   "text": "One crashed. The pilot lived.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "His crash opened a TV hit: The Six Million Dollar Man.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "But why bother?",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "To come back from space, and land like a plane.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "With no engine. Like the Space Shuttle did.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Would you fly in a bathtub?",
+   "pause": 0.2,
+   "y": 0.17,
+   "caps": [
+    "Would you fly|in a bathtub?"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.32,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.62,
+   "speed": 0.24
+  },
+  {
+   "at": "say:2-0.05",
+   "photo": "EC63-229.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.62,
+     1.0
+    ],
+    [
+     1.4,
+     0.6,
+     0.63,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:3-0.05",
+   "photo": "EC63-229.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.66,
+     2.6
+    ],
+    [
+     1.3,
+     0.52,
+     0.62,
+     2.9
+    ]
+   ]
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.28,
+     0.6,
+     1.8
+    ],
+    [
+     2.0,
+     0.28,
+     0.6,
+     2.2
+    ]
+   ],
+   "from": 13.7,
+   "speed": 0.33
+  },
+  {
+   "at": "say:4+1.8",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.75,
+     1.5
+    ],
+    [
+     2.0,
+     0.45,
+     0.75,
+     1.5
+    ]
+   ],
+   "from": 14.62,
+   "speed": 0.22
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.32,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.32,
+     0.45,
+     1.1
+    ]
+   ],
+   "from": 15.22,
+   "speed": 0.25
+  },
+  {
+   "at": "say:5+1.3",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.38,
+     1.5
+    ],
+    [
+     2.0,
+     0.45,
+     0.38,
+     1.7
+    ]
+   ],
+   "from": 15.55,
+   "speed": 0.3
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.42,
+     0.5,
+     1.15
+    ]
+   ],
+   "from": 16.04,
+   "speed": 0.6
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 4.96,
+   "speed": 0.55
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.55,
+     1.1
+    ]
+   ],
+   "from": 2.5,
+   "speed": 0.2
+  },
+  {
+   "at": "say:8+0.85",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.9,
+   "speed": 0.6
+  },
+  {
+   "at": "say:8+1.7",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.36,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 4.68,
+   "speed": 0.6
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.56,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 7.5,
+   "speed": 0.25
+  },
+  {
+   "at": "say:9+1.5",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.45,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 5.78,
+   "speed": 0.16
+  },
+  {
+   "at": "say:10-0.05",
+   "photo": "m2wreck.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.55,
+     0.6,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": "say:11-0.05",
+   "photo": "m2wreck.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.62,
+     2.2
+    ],
+    [
+     2.0,
+     0.35,
+     0.62,
+     2.0
+    ]
+   ]
+  },
+  {
+   "at": "say:11+2",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 8.75,
+   "speed": 0.4
+  },
+  {
+   "at": "say:12-0.05",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 9.44,
+   "speed": 0.3
+  },
+  {
+   "at": "say:13-0.05",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.75,
+   "speed": 0.9
+  },
+  {
+   "at": "say:13+1.4",
+   "clip": "lbB.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 16.2,
+   "speed": 0.9
+  },
+  {
+   "at": "say:14-0.05",
+   "clip": "shA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 13.0
+  },
+  {
+   "at": "say:14+1.1",
+   "clip": "shA.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.1
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.25
+    ]
+   ],
+   "from": 18.0
+  },
+  {
+   "at": "say:15-0.05",
+   "clip": "lbA.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.32,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.62,
+   "speed": 0.22
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 64,
+  "gain": 0.36
+ }
+}

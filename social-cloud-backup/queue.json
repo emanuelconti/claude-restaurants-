@@ -28214,40 +28214,52 @@
     "brand": "sin",
     "date": "2026-12-29",
     "slot": 2,
-    "title": "5 messages hidden on NASA's Mars rovers",
+    "title": "This flying bed was built to fake the Moon.",
     "folder": "queue/sin/2026-12-29/carousel-2",
     "sha256": {
-      "carousel.json": "dc4e2b12fea7062bb7ffbaaeeac6f2444dba41932f1284a0cfdf6dfcb8bab001",
-      "slide-01.jpg": "edad86b9bf718f23a88aefb3b2a1c5f499183223414a14bde1245c8921b3a250",
-      "slide-02.jpg": "f51d79ed052abd5738f5a6871e6a1e6f39029f036cbe49f38508181e9bd7d32b",
-      "slide-03.jpg": "a98004c3454e20e98da65229cefc16cfb9b7d4e1a3610f3df6b223164d0fb8fb",
-      "slide-04.jpg": "59505d0fed7597244c4adfbf952ecf86cf890c649145d22d4fa90862fbdf842b",
-      "slide-05.jpg": "b356a1022743517bb022377b5a4ee9da57cfdf6c6d2553b985f25cf58d14e2f8",
-      "slide-06.jpg": "5d941bbe16353048a1f0f41bbfa44ab86e7b9a8fb92f1ec83fd0beba7badb8d7",
-      "slide-07.jpg": "7a8a031417a6eac7b8f23a30d471c1373299e60a347984ade1a13ef3a31af0de"
+      "carousel.json": "c0dac2c3be926855906e52eb6fdb668348f9ad991b062ae09dba49845e71cc0c",
+      "slide-01.jpg": "230fc23fb01bbd6579049d925f23031464ee558ccf366ca891166567f36ac1a2",
+      "slide-02.jpg": "7b28d6a6d4313c040822b8508207bc510a2df61722876fe43a97be8e210dc902",
+      "slide-03.jpg": "52ec6298a4f4e306c5b4b58fa6579c5a4cbaa55ad9711ca41859a306ceb9502f",
+      "slide-04.jpg": "0795aa44c32fa901ef88274f339ca541ae01d8c4ff80983868b5fc51961f8c63",
+      "slide-05.jpg": "7745f57158001d82a971e04455cf09f2ace3d4b9e69dceaccdcc9702d179bc69"
     },
-    "qa": "Replaces 'This robot writes Morse code on Mars.' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the stills and two pictures a second of the finished Reel: no face to recognise, no brand, words clear of the machine; weight, date and height of the ejection read on nasa.gov Takes the slot of the list \"5 messages hidden on NASA's Mars rovers\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "7f9a05e191280295122d73eac7153d23d5e46132d61f979abceaa0d7eaae378f",
+      "reel.json": "2b048cd0a8fbe049e3756e2411f47084d9f690f710da12fcea947f0ea311876d",
+      "cover.jpg": "3512a4dcab339a889ebb16a2b745baade24d6889d8c073a137e1fc8b719c043c"
+    },
+    "reel_qa": "Looked at the cover, the stills and two pictures a second of the finished Reel: no face to recognise, no brand, words clear of the machine; weight, date and height of the ejection read on nasa.gov Takes the slot of the list \"5 messages hidden on NASA's Mars rovers\" (owner, 26 December 2026: Reels like the ones people watched). 19.0 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB."
   },
   {
     "id": "sin-2026-12-29-3",
     "brand": "sin",
     "date": "2026-12-29",
     "slot": 3,
-    "title": "5 numbers to read on a robot's spec sheet",
+    "title": "Can a plane fly with no wings?",
     "folder": "queue/sin/2026-12-29/carousel-3",
     "sha256": {
-      "carousel.json": "f471ef454b4e3e0537d379f9c671c2851ffe05b5970ceab64b61070993035866",
-      "slide-01.jpg": "29e5dcafc615ebcbc7f466a3cee5307d3491ee3705d08a57de1c48a6a2ee3381",
-      "slide-02.jpg": "4d48d505f1ed845868f2551bc7624ddcf5335217c1af7bfbe5fe68ef6b7d84b4",
-      "slide-03.jpg": "be2c962f7618c266815dc3babdba71d74802351fe6666e24ec4910ff8cf1cbc8",
-      "slide-04.jpg": "fbf2954287093996d0c68c3c19760d0f83b428acb437d31d8b64dbc28a5fb658",
-      "slide-05.jpg": "af1392738aec013dcf675d2e5471ef89821766e70077a87e6b8d7d3783f3a861",
-      "slide-06.jpg": "ecb62d55a9a8b1dc602c5eb545b783009d00e7e0c6d26e995a451fa845f85138",
-      "slide-07.jpg": "811c15478ceed913e5e4d27f73673dd9f98ebad4a7d189cd22bf478479611995"
+      "carousel.json": "3661f85ae74db5f09fff840032528f2cd1d0153fba88f5b4db27d0d04fe3e4bc",
+      "slide-01.jpg": "c02e736a67dead8d01ff1f6c8e587542fe76a830bd6689c2b1975db657e9a138",
+      "slide-02.jpg": "347132143ed8eacf627dbe02e85f803fb32efb46b019bca83fdace3cd8db4ecb",
+      "slide-03.jpg": "919d22d539dee3e3befe0aa66ffb3099757c428af28d3e924f0afe96510449c7",
+      "slide-04.jpg": "f696bb2d48f18b4f1ece5d2893eb4439016401315c01a1b465ade0b279cdd158",
+      "slide-05.jpg": "cad20605c061b04e9b73dae3c1639ff8958b7354f08c7f6485bd1cec3078d726"
     },
-    "qa": "Replaces 'Stop saying “AI-powered”. Say what it does.' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the stills and two pictures a second of the finished Reel, first frame and one stray shot corrected: no face, no brand; speeds, crash and the television show read on nasa.gov",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "139d4b1a668e0c6949030b528cbc09401381ef3c20d0d8b2510e0d0e30871b60",
+      "reel.json": "c930bd90e560ea423e224c7ae77b4b435b8b9bdc18a9f8664380fe29c71e71b9",
+      "cover.jpg": "2c964bd93efec52206fb9a72002f2c5da099454c3886398cbcd304f78d91e6dd"
+    },
+    "reel_qa": "Looked at the cover, the stills and two pictures a second of the finished Reel, first frame and one stray shot corrected: no face, no brand; speeds, crash and the television show read on nasa.gov 34.5 s 1080x1920 30 fps, mean -17.5 dB, peak -3.8 dB."
   },
   {
     "id": "sin-2026-12-29-4",
@@ -32114,5 +32126,53 @@
       "reel.mp4": "50f394f9305f7bec307f3ca7301787321a6c646d750ee29d28da31f8cfcf9c51"
     },
     "reel_qa": "Every shot looked at on the sheets (three pictures each), then cover, stills and one picture a second of the final cut: words clear of faces and hands, no brand, no name; audio level measured, nobody listened by ear. Study read in full 28.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2026-12-29-12",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 12,
+    "title": "Everything here can rewind. Except one thing.",
+    "folder": "queue/gms/2026-12-29/carousel-12",
+    "sha256": {
+      "carousel.json": "361084f1cfd38f9db285d7c7dac82e1e3fcc5ff4a70ba7a8987c306ee7dae407",
+      "slide-01.jpg": "bf6dc7ac979e0d8b744ac4fe7cdd455d976f536efde83b17b121498a40b764c2",
+      "slide-02.jpg": "c3a95ce3944d9394726d795967dbc04f0ef1c02ce579b0d59bc99ae9d31055ee"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the stills and two pictures a second of the finished Reel: no words on her face, the print readable for two seconds, no brand, no edge of a photo in the frame",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "21a96b1223e8b066bc1264b74371a7206a323fdbf29a67b9559a67f8fff56584",
+      "reel.json": "61e016d2f7944f4bc9c547b005e175475e8cb2b8e2a651b3cf097814bd8deba6",
+      "reel.mp4": "e3ffdd484d8261d23456f6073750e2cc55f8ea743d38a1941f69a8428f1b17b2"
+    },
+    "reel_qa": "Looked at the cover, the stills and two pictures a second of the finished Reel: no words on her face, the print readable for two seconds, no brand, no edge of a photo in the frame 16.0 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-29-10",
+    "brand": "gms",
+    "date": "2026-12-29",
+    "slot": 10,
+    "title": "You sent this hoodie. From a parallel universe.",
+    "folder": "queue/gms/2026-12-29/carousel-10",
+    "sha256": {
+      "carousel.json": "2929e287879d11da87f3a839a80a99f51652dbad2717ca74dee23a409d950cc3",
+      "slide-01.jpg": "cc85c9ff6350ef8961c1a82e02bcb8b37c800fccb92d11ff5438cf7914f4cfc1",
+      "slide-02.jpg": "95222121aeb10faf31e69ccefc02535743e21267bbd261ed3caea8faad36f6ca"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the stills and three pictures a second of the finished Reel: the letter on the back is bright and readable, nobody recognisable, no edge of a photo in the frame, no brand",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "1ccd4626d1843b9463d3765c81302095d450e68d5138438c79a1d349659fe73b",
+      "reel.json": "0b7f669cddc0663d7d2fb7226f9764a657e72581af65eeeaabf85ad2f5b2c83d",
+      "reel.mp4": "14b3d9213c1c5ab5926b6ee2711c650827aac3bc2d493487957f985a938a287f"
+    },
+    "reel_qa": "Looked at the cover, the stills and three pictures a second of the finished Reel: the letter on the back is bright and readable, nobody recognisable, no edge of a photo in the frame, no brand 20.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
   }
 ]

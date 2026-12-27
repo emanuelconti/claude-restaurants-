@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-29",
+  "title": "Can a plane fly with no wings?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 34.54,
+  "caption": "Can a plane fly with no wings?\n\nNASA called them lifting bodies. The first, the M2-F1, was the \"flying bathtub\". The HL-10 reached 1,228 mph.\n\nIn 1967 the M2-F2 crashed at about 250 mph. The pilot survived, and the film opened The Six Million Dollar Man.\n\nWhat would you fly in: bathtub or bed?\n\nSource: NASA.\n\n#aviation #nasa #planes #spaceshuttle #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 18,
+  "slot": 3,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: AFRC-2021-13626-7-AFRC75th_Episode7Spaceflight",
+    "NASA photos EC63-229 and E-16731"
+  ],
+  "credits": [
+    {
+      "by": "NASA Armstrong Flight Research Center, lifting bodies, 1963 to 1975",
+      "license": "NASA media, public domain"
+    }
+  ]
+}
