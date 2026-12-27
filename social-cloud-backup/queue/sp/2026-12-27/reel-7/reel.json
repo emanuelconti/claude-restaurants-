@@ -1,25 +1,35 @@
 {
   "date": "2026-12-27",
-  "title": "“Notes of cherry.” Every group has one.",
+  "title": "This bowl disappeared from every shop. On purpose.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 13.15,
-  "caption": "“Notes of cherry.” Every group has one.\n\nFour minutes of swirling. One sniff. A full weather report.\n\nIt was the house white.\n\nWhat does your wine expert always say? Comment their line.\n\n#wine #friends #winelovers #dinner #socialperks",
+  "seconds": 29.91,
+  "caption": "This bowl disappeared from every shop. On purpose.\n\nIn 1951 a company took its bowls out of every shop and sold them only at parties in people’s homes. Seven years later it was sold for 16 million dollars.\n\nYour customers have living rooms too: trysocialperks.com\n\nSources: PBS American Experience, EBSCO. Film: Prelinger Archives.\n\nSources: PBS American Experience; EBSCO Research Starters.\n\n#wordofmouth #smallbusiness #marketinghistory #barcelona #socialperks",
   "layout": "footage",
   "voiced": true,
   "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "format": 6,
+  "format": 21,
   "slot": 7,
-  "sources": [],
+  "sources": [
+    "PBS American Experience",
+    "EBSCO Research Starters"
+  ],
   "footage": [
-    "Mixkit clips 43885, 43887, 43888, 43890, 43891"
+    "Tupperware Commercial #3 and #1, 1960s, Prelinger Archives, public domain (archive.org tupperware_3, tupperware)",
+    "Shopping Can Be Fun, 1957, and Dollar Store, Prelinger Archives, public domain (archive.org Shopping1957, dollar_store)",
+    "Mixkit clip 40028",
+    "The invitation of our own site, recorded on 26 December 2026"
   ],
   "credits": [
     {
-      "by": "Mixkit clips 43885, 43887, 43888, 43890, 43891",
+      "by": "Tupperware Commercial #3 and #1; Shopping Can Be Fun (1957); Dollar Store: Prelinger Archives",
+      "license": "public domain"
+    },
+    {
+      "by": "Mixkit clip 40028",
       "license": "Mixkit Stock Video Free License"
     }
   ]
