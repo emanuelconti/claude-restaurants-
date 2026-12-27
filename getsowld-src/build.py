@@ -271,7 +271,7 @@ def side(kind, title):
 def stage():
     """second half of the demo: the physics layer between any grasp model and a robot (stage/stage.js, parts/stage.*)"""
     still = lambda n, alt, head, text: '<figure>%s<figcaption><b>%s</b>%s</figcaption></figure>' % (pic(n, alt, 1200, 900), head, text)
-    h = P('stage.html').replace('stage/stage.js"', 'stage/stage.js?v=13d4edce"')
+    h = P('stage.html').replace('stage/stage.js"', 'stage/stage.js?v=6468e67f"')
     h = h.replace('MARK', mark('sxs-mk')).replace('POSTER', pic('stage', '', 1600, 762, (900, 1125)))
     return h.replace('STILLS', still('stage-1', 'A robot hand loses a pouch: the forces on the fingers are drawn in red', 'The grasp model alone', 'It says where to hold the pouch. One squeeze for everything, and the pouch slips.')
       + still('stage-2', 'The same hand holds the pouch inside the friction cones, drawn in blue', 'With Sowld in between', 'A light touch and a small tug find the friction. The grip then follows the weight.')

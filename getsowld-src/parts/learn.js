@@ -41,10 +41,10 @@ var RES=['slipped','held','crushed'], INK=[13,15,18], RED=[229,83,61], PAPER=[24
 var res=sec.querySelector('.sxl-res'), again=sec.querySelector('[data-again]'), you=sec.querySelector('[data-you]'), acts=sec.querySelector('.sxl-acts');
 var range=sec.querySelector('.sxl-drag'), go=sec.querySelector('.sxl-you button'), read=sec.querySelector('.sxl-you output');
 
-/* the pictures: 53 frames of a render on one sheet, 8 to a row */
+/* the pictures: 56 frames of a render on one sheet, 8 to a row. 33-41 and 53-55 are one fall: it slides out, lands on an edge, tips over */
 var COLS=8, sheet=null, fw=0, fh=0;
 function run(a,b){ var r=[]; for(;a<b;a++) r.push(a); return r; }
-function clip(n,o,ob){ var f=run(0,6); if(o===0) return f.concat(run(6,10),run(33,42)); if(o===2) return f.concat(run(23,26),run(42,53));
+function clip(n,o,ob){ var f=run(0,6); if(o===0) return f.concat(run(6,10),run(33,42),run(53,56)); if(o===2) return f.concat(run(23,26),run(42,53));
   return f.concat(n<ob.b*.42?run(6,14):n<ob.b*.74?run(14,23):run(23,33)); }
 function put(x,w,h,k,al){ if(!sheet) return; var sx=(k%COLS)*fw+1, sy=Math.floor(k/COLS)*fh+1, sw=fw-2, sh=fh-2, r=w/h; if(sw/sh>r){ var nw=sh*r; sx+=(sw-nw)*.34; sw=nw; } else { var nh=sw/r; sy+=(sh-nh)*.6; sh=nh; } x.globalAlpha=al; x.drawImage(sheet,sx,sy,sw,sh,0,0,w,h); x.globalAlpha=1; }
 
@@ -107,10 +107,10 @@ both.forEach(function(s){ ro.observe(s.pic); ro.observe(s.str); });
 
 /* the sheet is fetched when the section is a screen away, or before */
 var late=false;
-function fetchSheet(){ if(near) return; near=true; var u=sec.getAttribute(PHONE?'data-small':'data-sheet'); setTimeout(function(){ late=true; play(); },6000);
+function fetchSheet(){ if(near) return; near=true; var u=sec.getAttribute(PHONE?'data-small':'data-sheet'), V='?v=2'; setTimeout(function(){ late=true; play(); },6000);
   function got(im){ sheet=im; fw=im.width/COLS; fh=im.height/7; both.forEach(function(s){ s.paint(s.k,-1,1); s.el.classList.add('sxl-ready'); }); play(); }
-  function plain(s){ var i=new Image(); i.onload=function(){ (i.decode?i.decode():Promise.resolve()).then(function(){ got(i); },function(){ got(i); }); }; i.onerror=function(){ if(s!==u+'.webp') plain(u+'.webp'); }; i.src=s; }
-  plain(u+'.avif'); }
+  function plain(s){ var i=new Image(); i.onload=function(){ (i.decode?i.decode():Promise.resolve()).then(function(){ got(i); },function(){ got(i); }); }; i.onerror=function(){ if(s!==u+'.webp'+V) plain(u+'.webp'+V); }; i.src=s; }
+  plain(u+'.avif'+V); }
 new IntersectionObserver(function(es){ if(es[0].isIntersecting) fetchSheet(); },{rootMargin:'100% 0px'}).observe(sec);
 /* or earlier, once the page is up and quiet: it is a big sheet, and unpacking it while the three pictures above slide open
    was one of the things that made them stutter. On a slow line it waits for the section */

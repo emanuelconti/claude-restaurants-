@@ -120,7 +120,7 @@ Promise.all(F.map(function(x){return f.load(x)})).then(u,u);setTimeout(u,1000)})
 </article></div>
 <div class="sxl-foot"><p class="sxl-res" aria-live="polite"></p><p class="sxl-acts"><button class="sx-pill sx-pill-l" type="button" data-you>Your turn</button><button class="sx-pill sx-pill-o" type="button" data-again>Another object</button></p></div>
 <p class="sx-note">It runs in your browser, live. The method is real: Bayesian experimental design, each try the one expected to teach the most. The pouch is simulated and the pictures are renders. The first cell will do this with real objects.</p>
-<div class="sxs" data-src="stage/stage.js?v=13d4edce">
+<div class="sxs" data-src="stage/stage.js?v=6468e67f">
 <h3 class="sxs-h">Then it plugs into <em>any grasp model.</em></h3>
 <div class="sxs-live">
 <ol class="sxs-chain"><li data-n="where"><b>Any grasp model</b><span>says where</span></li><li data-n="how"><svg viewBox="0 0 100 90" width="26" height="26" aria-hidden="true" focusable="false"><defs><linearGradient id="sxs-mk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6bff"/><stop offset="1" stop-color="#5a2df0"/></linearGradient></defs><g fill="none" stroke="url(#sxs-mk)" stroke-width="10.5" stroke-linecap="round"><path d="M66 17.5H35a18.5 18.5 0 0 0 0 37h20"/><path d="M39 36h19a18 18 0 0 1 0 36H28"/></g><circle cx="79" cy="17.5" r="5.3" fill="#2a63ff"/><circle cx="15" cy="72.5" r="5.3" fill="#5a2df0"/></svg><b>Sowld physics layer</b><span>finds how hard</span></li><li data-n="do"><b>Any robot</b><span>holds it</span></li></ol>
@@ -1136,10 +1136,10 @@ var RES=['slipped','held','crushed'], INK=[13,15,18], RED=[229,83,61], PAPER=[24
 var res=sec.querySelector('.sxl-res'), again=sec.querySelector('[data-again]'), you=sec.querySelector('[data-you]'), acts=sec.querySelector('.sxl-acts');
 var range=sec.querySelector('.sxl-drag'), go=sec.querySelector('.sxl-you button'), read=sec.querySelector('.sxl-you output');
 
-/* the pictures: 53 frames of a render on one sheet, 8 to a row */
+/* the pictures: 56 frames of a render on one sheet, 8 to a row. 33-41 and 53-55 are one fall: it slides out, lands on an edge, tips over */
 var COLS=8, sheet=null, fw=0, fh=0;
 function run(a,b){ var r=[]; for(;a<b;a++) r.push(a); return r; }
-function clip(n,o,ob){ var f=run(0,6); if(o===0) return f.concat(run(6,10),run(33,42)); if(o===2) return f.concat(run(23,26),run(42,53));
+function clip(n,o,ob){ var f=run(0,6); if(o===0) return f.concat(run(6,10),run(33,42),run(53,56)); if(o===2) return f.concat(run(23,26),run(42,53));
   return f.concat(n<ob.b*.42?run(6,14):n<ob.b*.74?run(14,23):run(23,33)); }
 function put(x,w,h,k,al){ if(!sheet) return; var sx=(k%COLS)*fw+1, sy=Math.floor(k/COLS)*fh+1, sw=fw-2, sh=fh-2, r=w/h; if(sw/sh>r){ var nw=sh*r; sx+=(sw-nw)*.34; sw=nw; } else { var nh=sw/r; sy+=(sh-nh)*.6; sh=nh; } x.globalAlpha=al; x.drawImage(sheet,sx,sy,sw,sh,0,0,w,h); x.globalAlpha=1; }
 
@@ -1202,10 +1202,10 @@ both.forEach(function(s){ ro.observe(s.pic); ro.observe(s.str); });
 
 /* the sheet is fetched when the section is a screen away, or before */
 var late=false;
-function fetchSheet(){ if(near) return; near=true; var u=sec.getAttribute(PHONE?'data-small':'data-sheet'); setTimeout(function(){ late=true; play(); },6000);
+function fetchSheet(){ if(near) return; near=true; var u=sec.getAttribute(PHONE?'data-small':'data-sheet'), V='?v=2'; setTimeout(function(){ late=true; play(); },6000);
   function got(im){ sheet=im; fw=im.width/COLS; fh=im.height/7; both.forEach(function(s){ s.paint(s.k,-1,1); s.el.classList.add('sxl-ready'); }); play(); }
-  function plain(s){ var i=new Image(); i.onload=function(){ (i.decode?i.decode():Promise.resolve()).then(function(){ got(i); },function(){ got(i); }); }; i.onerror=function(){ if(s!==u+'.webp') plain(u+'.webp'); }; i.src=s; }
-  plain(u+'.avif'); }
+  function plain(s){ var i=new Image(); i.onload=function(){ (i.decode?i.decode():Promise.resolve()).then(function(){ got(i); },function(){ got(i); }); }; i.onerror=function(){ if(s!==u+'.webp'+V) plain(u+'.webp'+V); }; i.src=s; }
+  plain(u+'.avif'+V); }
 new IntersectionObserver(function(es){ if(es[0].isIntersecting) fetchSheet(); },{rootMargin:'100% 0px'}).observe(sec);
 /* or earlier, once the page is up and quiet: it is a big sheet, and unpacking it while the three pictures above slide open
    was one of the things that made them stutter. On a slow line it waits for the section */
