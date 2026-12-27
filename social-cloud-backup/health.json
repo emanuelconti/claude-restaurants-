@@ -79,8 +79,8 @@
         },
         {
           "date": "2026-12-29",
-          "queued_items": 6,
-          "approved_items": 6,
+          "queued_items": 7,
+          "approved_items": 7,
           "complete": true,
           "review_required": []
         },
@@ -118,21 +118,14 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-28",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 5,
       "coverage": [
         {
           "date": "2026-12-28",
           "queued_items": 16,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "gms-2026-12-28-1: Owner, 27 December 2026: the ordinary Reels of Good Message Studio and SocialPerks are \"stupidissimi\", fewer and none of them ordinary (AUTOMATION_RULES.md, section 0d). \"New Year texts for your best friend\" is a line over stock people: it stays out until a true story (format 21) takes its slot.",
-            "gms-2026-12-28-3: Owner, 27 December 2026: the ordinary Reels of Good Message Studio and SocialPerks are \"stupidissimi\", fewer and none of them ordinary (AUTOMATION_RULES.md, section 0d). \"Red flag: \u2018just one bite.\u2019 It wasn\u2019t.\" is a line over stock people: it stays out until a true story (format 21) takes its slot.",
-            "gms-2026-12-28-9: Owner, 27 December 2026: the ordinary Reels of Good Message Studio and SocialPerks are \"stupidissimi\", fewer and none of them ordinary (AUTOMATION_RULES.md, section 0d). \"3 signs nobody is working today.\" is a line over stock people: it stays out until a true story (format 21) takes its slot.",
-            "gms-2026-12-28-11: Owner, 27 December 2026: the ordinary Reels of Good Message Studio and SocialPerks are \"stupidissimi\", fewer and none of them ordinary (AUTOMATION_RULES.md, section 0d). \"'I'll cook tonight!' He knows one recipe.\" is a line over stock people: it stays out until a true story (format 21) takes its slot.",
-            "gms-2026-12-28-13: Owner, 27 December 2026: the ordinary Reels of Good Message Studio and SocialPerks are \"stupidissimi\", fewer and none of them ordinary (AUTOMATION_RULES.md, section 0d). \"\u2018Not one to gossip, but\u2026\u2019 Two hours later.\" is a line over stock people: it stays out until a true story (format 21) takes its slot.",
-            "gms-2026-12-28-15: Owner, 27 December 2026: the ordinary Reels of Good Message Studio and SocialPerks are \"stupidissimi\", fewer and none of them ordinary (AUTOMATION_RULES.md, section 0d). \"3 texts for the friend flying home tomorrow\" is a line over stock people: it stays out until a true story (format 21) takes its slot."
-          ]
+          "approved_items": 16,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-29",

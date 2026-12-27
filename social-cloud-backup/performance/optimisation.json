@@ -1,5 +1,5 @@
 {
- "written": "2026-12-27T20:15:15+00:00",
+ "written": "2026-12-27T21:07:56+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -634,10 +634,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 43,
+    "posts": 44,
     "total": 20,
-    "median": 0,
-    "at_zero": 35,
+    "median": 0.0,
+    "at_zero": 36,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -667,8 +667,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -725,8 +725,8 @@
      },
      {
       "name": "12",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -769,8 +769,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -841,8 +841,8 @@
      },
      {
       "name": "21",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -894,14 +894,14 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 44,
-    "total": 71,
-    "median": 0.0,
-    "at_zero": 37,
+    "posts": 45,
+    "total": 73,
+    "median": 0,
+    "at_zero": 38,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
-      "score": 52,
+      "score": 54,
       "url": "https://www.instagram.com/reel/DhakBmTh7yC/",
       "id": "sin-2026-12-26-5",
       "format": 12,
@@ -927,9 +927,9 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 17,
-      "median": 0,
-      "best": 52,
+      "posts": 18,
+      "median": 0.0,
+      "best": 54,
       "few_posts": false
      },
      {
@@ -957,9 +957,9 @@
      },
      {
       "name": "12",
-      "posts": 10,
-      "median": 0.0,
-      "best": 52,
+      "posts": 11,
+      "median": 0,
+      "best": 54,
       "few_posts": false
      },
      {
@@ -1022,9 +1022,9 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 12,
-      "median": 0.5,
-      "best": 52,
+      "posts": 13,
+      "median": 0,
+      "best": 54,
       "few_posts": false
      },
      {
@@ -1075,7 +1075,7 @@
       "name": "15",
       "posts": 4,
       "median": 0.0,
-      "best": 52,
+      "best": 54,
       "few_posts": true
      },
      {
@@ -1143,8 +1143,8 @@
      },
      {
       "name": "21",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
