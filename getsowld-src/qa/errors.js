@@ -2,7 +2,7 @@
 // SITE=http://localhost:8765/ node getsowld-src/qa/errors.js        (expected: "errors: none" twice)
 const {chromium,devices}=require('playwright');
 const SITE=process.env.SITE||'http://localhost:8765/';
-const SKIP=/sowld-agent|ERR_TUNNEL|GPU stall/;   // the chat agent lives on another host, blocked in some sandboxes
+const SKIP=/ERR_TUNNEL|GPU stall/;
 (async()=>{const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 for (const [name,opt] of [['desktop 1440',{viewport:{width:1440,height:900}}],['Pixel 7',{...devices['Pixel 7']}]]){
  const ctx=await b.newContext(opt); const p=await ctx.newPage(); const errs=[];

@@ -47,7 +47,7 @@ Since 24 December 2026 the page speaks to angels and funds first (the owner's re
 9. On paper: the plan (`#plan`), what exists today and what does not, and how it earns
 10. On mist: the founders (`#team`): three people and the open seat
 11. Investor relations (`#invest`): the three steps (materials, call, technical session) and the request for access
-12. On night: the chat (`#agent`), questions (`#faq`)
+12. On night: the chat (`#agent`), questions (`#faq`). The chat gives its ready answers: its assistant (`sowld-agent/`) is not online. The address in `<meta name="sowld-agent">` (`orig.html`) is empty on purpose: a page that points to a free name on Render would hand its visitors' messages to whoever takes that name. Put the address there only once the service is running
 13. Footer
 
 Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point`) land on the section that took their place (`.sx-at`).
