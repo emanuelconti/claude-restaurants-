@@ -1,5 +1,5 @@
 {
- "written": "2026-12-27T13:02:17+00:00",
+ "written": "2026-12-27T13:15:24+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -396,10 +396,18 @@
    "youtube": {
     "measure": "views",
     "posts": 43,
-    "total": 77,
+    "total": 79,
     "median": 0,
     "at_zero": 29,
     "best": [
+     {
+      "title": "5 thank-you texts she'll actually keep",
+      "score": 12,
+      "url": "https://www.youtube.com/shorts/sdH96wzLaC0",
+      "id": "gms-2026-12-26-6",
+      "format": 15,
+      "layout": "list"
+     },
      {
       "title": "How to write a Christmas card she'll keep",
       "score": 11,
@@ -415,14 +423,6 @@
       "id": "gms-2026-12-21-2",
       "format": null,
       "layout": "other"
-     },
-     {
-      "title": "5 thank-you texts she'll actually keep",
-      "score": 10,
-      "url": "https://www.youtube.com/shorts/sdH96wzLaC0",
-      "id": "gms-2026-12-26-6",
-      "format": 15,
-      "layout": "list"
      }
     ],
     "kind": [
@@ -430,7 +430,7 @@
       "name": "carousel",
       "posts": 25,
       "median": 0,
-      "best": 11,
+      "best": 12,
       "few_posts": false
      },
      {
@@ -467,7 +467,7 @@
       "name": "15",
       "posts": 4,
       "median": 1.5,
-      "best": 10,
+      "best": 12,
       "few_posts": true
      },
      {
@@ -522,17 +522,17 @@
       "few_posts": true
      },
      {
+      "name": "list",
+      "posts": 10,
+      "median": 0.0,
+      "best": 12,
+      "few_posts": false
+     },
+     {
       "name": "other",
       "posts": 12,
       "median": 0.0,
       "best": 11,
-      "few_posts": false
-     },
-     {
-      "name": "list",
-      "posts": 10,
-      "median": 0.0,
-      "best": 10,
       "few_posts": false
      },
      {
@@ -576,7 +576,7 @@
       "name": "10",
       "posts": 8,
       "median": 0.5,
-      "best": 10,
+      "best": 12,
       "few_posts": true
      },
      {

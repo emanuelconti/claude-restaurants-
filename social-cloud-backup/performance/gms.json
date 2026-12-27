@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 374,
-  "insights_error": "GET 18136526119864043/insights: (#10) Application does not have permission for this action",
+  "media_count": 379,
+  "insights_error": "GET 18215504110373946/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "'Quick voice note!' It's nine minutes.",
+          "stamp": "2026-12-27T13:02:06+0000",
+          "url": "https://www.facebook.com/reel/1177504704980859/"
+        },
+        {
+          "title": "Her texts, translated.",
+          "stamp": "2026-12-27T12:07:03+0000",
+          "url": "https://www.facebook.com/reel/2626954277803206/"
+        },
+        {
+          "title": "She texted 'call me'. Nothing else.",
+          "stamp": "2026-12-27T11:06:32+0000",
+          "url": "https://www.facebook.com/reel/2729424130832441/"
+        },
         {
           "title": "This hoodie was built to talk to strangers.",
           "stamp": "2026-12-27T09:18:23+0000",
@@ -117,21 +132,6 @@
           "title": "5 easy plans for two tired friends",
           "stamp": "2026-12-25T14:44:57+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1485699177051210"
-        },
-        {
-          "title": "5 dinner questions better than 'how's work?'",
-          "stamp": "2026-12-25T13:27:14+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485631567057971"
-        },
-        {
-          "title": "Miss her? Send one of these 5 photos",
-          "stamp": "2026-12-25T12:32:50+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485586817062446"
-        },
-        {
-          "title": "5 texts for the friend alone this Christmas",
-          "stamp": "2026-12-25T11:38:26+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485543377066790"
         }
       ]
     },
@@ -142,7 +142,7 @@
           "title": "Stop asking 'any plans for New Year's?' | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T06:34:42Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/0ef26hghsRg"
@@ -232,7 +232,7 @@
           "title": "5 thank-you texts she'll actually keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-26T02:48:22Z",
           "visibility": "public",
-          "views": "10",
+          "views": "12",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/sdH96wzLaC0"
@@ -641,6 +641,71 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "\u201cI won't tell anyone.\u201d Every group has one.",
+      "stamp": "2026-12-27T21:15:07+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhdAr6_B4K_/"
+    },
+    {
+      "title": "'Quick voice note!' It's nine minutes.",
+      "stamp": "2026-12-27T21:01:27+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhc_HznRuJk/"
+    },
+    {
+      "title": "Her texts, translated.",
+      "stamp": "2026-12-27T20:05:43+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhc4wwOpwmB/"
+    },
+    {
+      "title": "She texted 'call me'. Nothing else.",
+      "stamp": "2026-12-27T19:05:54+08:00",
+      "local_hour": 19,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhcx5riuMYv/"
+    },
+    {
+      "title": "This hoodie was built to talk to strangers.",
+      "stamp": "2026-12-27T18:11:18+08:00",
+      "local_hour": 18,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhcrqB6pAJe/"
+    },
+    {
       "title": "\u201cI'm not dramatic.\u201d Every group has one.",
       "stamp": "2026-12-27T17:17:11+08:00",
       "local_hour": 17,
@@ -649,7 +714,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhcldZNBkXj/"
     },
@@ -714,7 +779,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhaqWo-Oomn/"
     },
@@ -1224,91 +1289,26 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhUQ1_TkSRP/"
-    },
-    {
-      "title": "You've been doing Christmas toasts wrong.",
-      "stamp": "2026-12-24T10:50:53+08:00",
-      "local_hour": 10,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhUK3JWBkMG/"
-    },
-    {
-      "title": "What to text a friend on Christmas Eve",
-      "stamp": "2026-12-24T09:45:17+08:00",
-      "local_hour": 9,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhUDZb9j9ux/"
-    },
-    {
-      "title": "Unpopular opinion: the card beats the gift.",
-      "stamp": "2026-12-24T08:51:02+08:00",
-      "local_hour": 8,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhT9JvaBbhL/"
-    },
-    {
-      "title": "Unpopular opinion: memes are love letters.",
-      "stamp": "2026-12-23T21:50:44+08:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhSxlO_hm0U/"
-    },
-    {
-      "title": "POV: she said 'home by ten'. It's 2am.",
-      "stamp": "2026-12-23T21:05:38+08:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhSsbAbhG8S/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-27",
-  "taken_at": "2026-12-27T09:18:33+00:00",
+  "taken_at": "2026-12-27T13:15:24+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 3,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 9,
       "posts": 2,
       "median_public_interactions": 0.0
     },
     {
+      "local_hour": 9,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
       "local_hour": 10,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 11,
@@ -1347,8 +1347,8 @@
     },
     {
       "local_hour": 18,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 19,
@@ -1357,12 +1357,12 @@
     },
     {
       "local_hour": 20,
-      "posts": 2,
+      "posts": 4,
       "median_public_interactions": 0.0
     },
     {
       "local_hour": 21,
-      "posts": 5,
+      "posts": 3,
       "median_public_interactions": 0
     },
     {
