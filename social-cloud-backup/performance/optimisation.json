@@ -1,14 +1,14 @@
 {
- "written": "2026-12-27T12:07:13+00:00",
+ "written": "2026-12-27T13:02:17+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 73,
+    "posts": 74,
     "total": 8,
-    "median": 0,
-    "at_zero": 68,
+    "median": 0.0,
+    "at_zero": 69,
     "best": [
      {
       "title": "POV: it's 1am. Your brain wants to talk.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 33,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -96,8 +96,8 @@
      },
      {
       "name": "12",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -161,8 +161,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 26,
-      "median": 0.0,
+      "posts": 27,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -296,8 +296,8 @@
      },
      {
       "name": "20",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -634,10 +634,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 44,
+    "posts": 43,
     "total": 21,
-    "median": 0.0,
-    "at_zero": 35,
+    "median": 0,
+    "at_zero": 34,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -667,8 +667,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -783,8 +783,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -862,8 +862,8 @@
      },
      {
       "name": "13",
-      "posts": 9,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -894,9 +894,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 41,
-    "total": 10,
-    "median": 0,
+    "posts": 42,
+    "total": 11,
+    "median": 0.0,
     "at_zero": 37,
     "best": [
      {
@@ -927,8 +927,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 7,
       "few_posts": false
      },
@@ -949,6 +949,13 @@
       "few_posts": true
      },
      {
+      "name": "11",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "7",
       "posts": 8,
       "median": 0.0,
@@ -957,13 +964,6 @@
      },
      {
       "name": "10",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "11",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -1022,10 +1022,10 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 7,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "other",
@@ -1072,6 +1072,13 @@
       "few_posts": true
      },
      {
+      "name": "13",
+      "posts": 6,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "17",
       "posts": 7,
       "median": 0,
@@ -1095,13 +1102,6 @@
      {
       "name": "12",
       "posts": 7,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "13",
-      "posts": 5,
       "median": 0,
       "best": 0,
       "few_posts": true
