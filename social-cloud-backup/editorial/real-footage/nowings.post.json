@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2026-12-29",
+ "slot": 3,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-29-nowings/nowings-1.jpg",
+  "editorial/sources/2026-12-29-nowings/nowings-2.jpg",
+  "editorial/sources/2026-12-29-nowings/nowings-3.jpg",
+  "editorial/sources/2026-12-29-nowings/nowings-4.jpg",
+  "editorial/sources/2026-12-29-nowings/nowings-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Armstrong Flight Research Center, lifting bodies, 1963 to 1975",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: AFRC-2021-13626-7-AFRC75th_Episode7Spaceflight",
+  "NASA photos EC63-229 and E-16731"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.72,
+ "title": "Can a plane fly with no wings?",
+ "model": "@curiosita.lab on Instagram (110K followers): one question everybody has wondered about, then the answer. Structure only",
+ "points": [
+  "The first was plywood,|towed by a Pontiac.",
+  "The belly does|the work of the wings.",
+  "The fastest:|1,976 km/h."
+ ],
+ "gives": "how a plane can fly without wings and why the Space Shuttle could land without an engine, told so that anybody can explain it",
+ "cta": {
+  "title": "Would you fly in a bathtub?",
+  "line": "Somebody did. For years."
+ },
+ "body": "NASA called them lifting bodies. The first, the M2-F1, was the \"flying bathtub\". The HL-10 reached 1,228 mph.\n\nIn 1967 the M2-F2 crashed at about 250 mph. The pilot survived, and the film opened The Six Million Dollar Man.\n\nWhat would you fly in: bathtub or bed?",
+ "tags": "#aviation #nasa #planes #spaceshuttle #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, Lifting Bodies fact sheet FS-011: plywood shell, Pontiac tow up to 120 mph, C-47 air tow, B-52 drops, HL-10 1,228 mph, unpowered landings and the Shuttle",
+  "nasa.gov, May 10, 1967 and Aftermath of M2-F2 Accident: crash, pilot recovered, footage in The Six Million Dollar Man"
+ ]
+}

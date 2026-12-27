@@ -1,0 +1,266 @@
+{
+ "brand": "gms",
+ "title": "You sent this hoodie. From a parallel universe.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+9%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "You sent|this hoodie.",
+  "to": "say:2-0.02",
+  "y": 0.133,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "You sent this hoodie.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "From a parallel universe.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "There, you live in another city.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "Or under another sky.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "Or somewhere with no name.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "But every one of you wrote the same thing.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "I am right here, walking with you.",
+   "pause": 0.25,
+   "rate": "-4%",
+   "show": false
+  },
+  {
+   "text": "You are not alone.",
+   "pause": 0.55,
+   "rate": "-8%",
+   "show": false
+  },
+  {
+   "text": "Always. You, from a parallel universe.",
+   "pause": 0.4,
+   "rate": "-4%",
+   "show": false
+  },
+  {
+   "text": "So, which one is you?",
+   "pause": 0.3,
+   "y": 0.16,
+   "caps": [
+    "Which one is you?"
+   ]
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gms-parallel-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "gms-parallel-B.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "gms-parallel-C.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "gms-parallel-D.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gms-parallel-G.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gms-parallel-E.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "gms-parallel-E2.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "gms-parallel-F.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "gms-parallel-G.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.7
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 88,
+  "gain": 0.36
+ },
+ "sound": [
+  {
+   "clip": "gms-parallel-G.mp4",
+   "at": "say:6-0.05",
+   "gain": 0.7,
+   "to": 2.2,
+   "fade": 0.1,
+   "from": 0
+  }
+ ]
+}

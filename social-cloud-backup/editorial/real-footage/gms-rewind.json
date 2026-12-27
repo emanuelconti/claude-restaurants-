@@ -1,0 +1,248 @@
+{
+ "brand": "gms",
+ "title": "Everything here can rewind. Except one thing.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Everything here|can rewind.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "Everything in this video can rewind.",
+   "pause": 0.75,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Dominoes.",
+   "pause": 0.95,
+   "show": false
+  },
+  {
+   "text": "The sea.",
+   "pause": 0.95,
+   "show": false
+  },
+  {
+   "text": "Even a stain.",
+   "pause": 0.95,
+   "show": false
+  },
+  {
+   "text": "Now try it with the last thing you shouted.",
+   "pause": 0.55,
+   "show": false
+  },
+  {
+   "text": "Words don't rewind.",
+   "pause": 0.75,
+   "rate": "-6%",
+   "show": false
+  },
+  {
+   "text": "So be kind the first time.",
+   "pause": 0.4,
+   "y": 0.135,
+   "caps": [
+    "Be kind|the first time."
+   ]
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gms-rewind-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "rwDomino.mp4",
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.72,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "rwSea.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "rwInk.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4501.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.1
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.2
+    ]
+   ],
+   "from": 8.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+1.4",
+   "clip": "m4504.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.1
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.25
+    ]
+   ],
+   "from": 7.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.1",
+   "clip": "gms-rewind-B.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gms-rewind-C.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 92,
+  "gain": 0.36
+ },
+ "sound": [
+  {
+   "clip": "rwDomino.mp4",
+   "at": "say:2-0.05",
+   "gain": 0.6,
+   "to": 1.7,
+   "fade": 0.1,
+   "from": 0
+  },
+  {
+   "clip": "rwSea.mp4",
+   "at": "say:3-0.05",
+   "gain": 0.6,
+   "to": 1.7,
+   "fade": 0.1,
+   "from": 0
+  },
+  {
+   "clip": "rwInk.mp4",
+   "at": "say:4-0.05",
+   "gain": 0.6,
+   "to": 1.7,
+   "fade": 0.1,
+   "from": 0
+  }
+ ]
+}
