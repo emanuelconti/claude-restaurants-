@@ -1,54 +1,36 @@
 {
-  "title": "Got a robot kit? 5 things to do first",
+  "title": "This robot was built for a radioactive desert.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "Got a robot kit? 5 things to do first\n\nThe box is open, the parts are on the sofa and somebody has already lost a screw.\n\nTwenty minutes of this today, and tomorrow it moves on the first try. Or the second.\n\nWhat was in your box this year?\n\n#robotics #stem #makers #electronics #diy",
+  "caption": "This robot was built for a radioactive desert.\n\nMeet Sam, 1969. It checked places in Nevada that could be radioactive, where nuclear rocket engines were tested.\n\nThe driver wore the controls: he moved, Sam moved. Its arms came from work done at Rancho Los Amigos Hospital for patients.\n\nWhat would you make it pick up?\n\nSources: NASA film; Cybernetic Zoo.\n\n#robotics #robot #nasa #history #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/7868892/pexels-photo-7868892.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
-    "https://images.pexels.com/photos/17301204/pexels-photo-17301204.jpeg?auto=compress&w=1600#crop=0.28,0,0.776,1",
-    "https://images.pexels.com/photos/5805485/pexels-photo-5805485.jpeg?auto=compress&w=1600#crop=0,0.12,1,0.953",
-    "https://images.pexels.com/photos/19810747/pexels-photo-19810747.jpeg?auto=compress&w=1600#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/7869045/pexels-photo-7869045.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
-    "https://images.pexels.com/photos/9242803/pexels-photo-9242803.jpeg?auto=compress&w=1600#crop=0.42,0,0.953,1",
-    "https://images.pexels.com/photos/7869134/pexels-photo-7869134.jpeg?auto=compress&w=1600#crop=0.46,0,0.993,1"
+    "editorial/sources/2027-01-01-sam/sam-1.jpg",
+    "editorial/sources/2027-01-01-sam/sam-2.jpg",
+    "editorial/sources/2027-01-01-sam/sam-3.jpg",
+    "editorial/sources/2027-01-01-sam/sam-4.jpg",
+    "editorial/sources/2027-01-01-sam/sam-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, Aeronautics and Space Report, teleoperators, about 1970 (faded print, colours corrected) (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-01",
   "slot": 6,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Count the parts.",
-      "Do it now. The shop can still help."
-    ],
-    [
-      "Read the last page first.",
-      "See what you're building before the first screw."
-    ],
-    [
-      "Charge the batteries tonight.",
-      "Tomorrow you build. You don't wait."
-    ],
-    [
-      "Spin every motor on its own.",
-      "Before it's buried under six other parts."
-    ],
-    [
-      "Take a photo at every step.",
-      "For the day you take it apart."
-    ]
+    "Nevada, 1969. Nuclear rockets.",
+    "The driver wears the controls.",
+    "Arms designed for patients."
   ],
-  "gives": "Can start a robot kit without losing parts, wasting a day or burying a dead motor.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "a robot of 1969 that copies a human arm from far away, and where its arms came from",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
+  "sources": [
+    "NASA film",
+    "Cybernetic Zoo"
+  ]
 }

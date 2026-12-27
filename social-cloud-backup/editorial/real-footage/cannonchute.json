@@ -1,0 +1,300 @@
+{
+ "brand": "sin",
+ "title": "This parachute was built for a cannon.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This parachute|was built|for a cannon.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "This parachute was built for a cannon.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "It's packed so tight, it's as dense as oak.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "Then, boom. A hundred miles an hour.",
+   "pause": 0.2,
+   "caps": [
+    "100 miles an hour."
+   ]
+  },
+  {
+   "text": "They tried it in the biggest wind tunnel on Earth.",
+   "pause": 0.12,
+   "show": false
+  },
+  {
+   "text": "That's a person, down there.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "On Mars, it has half a second to open.",
+   "pause": 0.2,
+   "caps": [
+    "Half a second."
+   ]
+  },
+  {
+   "text": "With a one-tonne rover hanging from it. And no spare.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Would you trust whoever packed it?",
+   "pause": 0.6,
+   "caps": [
+    "Would you trust|whoever packed it?"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.53,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.53,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 12.1
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.55
+  },
+  {
+   "at": "say:2+0.75",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 15.2
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 32.45,
+   "speed": 1.3
+  },
+  {
+   "at": "say:3+1.15",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 14.0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 21.6
+  },
+  {
+   "at": "say:4+1.3",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.41,
+     1.25
+    ],
+    [
+     1.2,
+     0.62,
+     0.41,
+     1.3
+    ]
+   ],
+   "from": 23.75
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.4,
+     1.3
+    ],
+    [
+     1.7,
+     0.58,
+     0.4,
+     1.36
+    ]
+   ],
+   "from": 25.3,
+   "speed": 0.65
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 38.55
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     1.1,
+     0.66,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 42.3
+  },
+  {
+   "at": "say:7+1.1",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.68,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.68,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 43.4
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "chute.mp4",
+   "path": [
+    [
+     0,
+     0.53,
+     0.5,
+     1.05
+    ],
+    [
+     2.6,
+     0.53,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 12.1
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 131,
+  "gain": 0.36
+ }
+}

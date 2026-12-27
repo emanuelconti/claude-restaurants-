@@ -1,0 +1,44 @@
+{
+ "brand": "sin",
+ "date": "2026-12-28",
+ "slot": 6,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-28-cannonchute/cannonchute-1.jpg",
+  "editorial/sources/2026-12-28-cannonchute/cannonchute-2.jpg",
+  "editorial/sources/2026-12-28-cannonchute/cannonchute-3.jpg",
+  "editorial/sources/2026-12-28-cannonchute/cannonchute-4.jpg",
+  "editorial/sources/2026-12-28-cannonchute/cannonchute-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, Preparing to Land Perseverance, 10 November 2020",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: JPL-20201110-M2020f-0001-Preparing to Land Perseverance (seconds 38 to 47, 51 to 56, 62 to 75)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This parachute was built for a cannon.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
+ "points": [
+  "Packed as dense|as oak.",
+  "Fired at 100 miles|an hour.",
+  "On Mars: half a second|to open."
+ ],
+ "gives": "how a parachute for Mars leaves the spacecraft, and why one person packing it well matters so much",
+ "cta": {
+  "title": "Would you trust whoever packed it?",
+  "line": "There was no spare."
+ },
+ "body": "The parachute that took the Perseverance rover to Mars: 21.5 metres wide, packed as dense as oak, then fired out by a mortar at about 100 miles an hour.\n\nReal NASA tests, 2017 to 2020. On the day, it opened in under a second.\n\nWould you trust whoever packed it?",
+ "tags": "#space #nasa #mars #engineering #perseverance",
+ "sources": [
+  "NASA/JPL",
+  "Spaceflight Now, 22 February 2021"
+ ],
+ "instead_of": "5 questions kids ask about robots, answered"
+}

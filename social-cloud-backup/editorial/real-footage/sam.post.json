@@ -1,0 +1,44 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 6,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-sam/sam-1.jpg",
+  "editorial/sources/2027-01-01-sam/sam-2.jpg",
+  "editorial/sources/2027-01-01-sam/sam-3.jpg",
+  "editorial/sources/2027-01-01-sam/sam-4.jpg",
+  "editorial/sources/2027-01-01-sam/sam-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Aeronautics and Space Report, teleoperators, about 1970 (faded print, colours corrected)",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: NDTV000111ab-Aeronautics_and_Space_Report_69_71-75_77-79 (seconds 49 to 53, 60 to 62, 72 to 96, 106 to 116, 133 to 144)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This robot was built for a radioactive desert.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
+ "points": [
+  "Nevada, 1969.|Nuclear rockets.",
+  "The driver|wears the controls.",
+  "Arms designed|for patients."
+ ],
+ "gives": "a robot of 1969 that copies a human arm from far away, and where its arms came from",
+ "cta": {
+  "title": "What would you make it pick up?",
+  "line": "It already has flowers."
+ },
+ "body": "Meet Sam, 1969. It checked places in Nevada that could be radioactive, where nuclear rocket engines were tested.\n\nThe driver wore the controls: he moved, Sam moved. Its arms came from work done at Rancho Los Amigos Hospital for patients.\n\nWhat would you make it pick up?",
+ "tags": "#robotics #robot #nasa #history #engineering",
+ "sources": [
+  "NASA film",
+  "Cybernetic Zoo"
+ ],
+ "instead_of": "Got a robot kit? 5 things to do first"
+}

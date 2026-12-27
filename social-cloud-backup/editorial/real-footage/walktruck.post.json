@@ -1,0 +1,45 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 2,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-walktruck/walktruck-1.jpg",
+  "editorial/sources/2027-01-03-walktruck/walktruck-2.jpg",
+  "editorial/sources/2027-01-03-walktruck/walktruck-3.jpg",
+  "editorial/sources/2027-01-03-walktruck/walktruck-4.jpg",
+  "editorial/sources/2027-01-03-walktruck/walktruck-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Aeronautics and Space Report, teleoperators, about 1970 (faded print, colours corrected)",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: NDTV000111ab-Aeronautics_and_Space_Report_69_71-75_77-79 (seconds 150 to 167)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This truck was built to walk.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
+ "points": [
+  "No wheels.|Four legs.",
+  "Arms: front legs.|Legs: back ones.",
+  "15 minutes,|then exhausted."
+ ],
+ "gives": "how people made a machine walk before computers could, and why it was given up",
+ "cta": {
+  "title": "Would you walk it to work?",
+  "line": "Fifteen minutes. Then a nap."
+ },
+ "body": "Built by General Electric for the US Army, tested in 1969. No computer: the driver moved the front legs with his arms and the back ones with his legs.\n\nIt could push a jeep or touch a light bulb without breaking it. Fifteen minutes and the driver was done.\n\nWould you walk it to work?",
+ "tags": "#robotics #robot #history #engineering #machines",
+ "sources": [
+  "US National Archives",
+  "GE",
+  "NASA film"
+ ],
+ "instead_of": "5 brutal tests before a robot goes to Mars"
+}

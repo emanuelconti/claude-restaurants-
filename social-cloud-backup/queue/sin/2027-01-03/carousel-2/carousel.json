@@ -1,56 +1,37 @@
 {
-  "title": "5 brutal tests before a robot goes to Mars",
+  "title": "This truck was built to walk.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 brutal tests before a robot goes to Mars\n\nPerseverance did all five before it left Earth, between 2017 and 2019. It is still driving on Mars today.\n\nOn the cover, the first drive of another rover: Curiosity, in 2010.\n\nWhich one would finish you first?\n\nSource: NASA/JPL.\n\n#mars #perseverance #nasa #robots #space",
+  "caption": "This truck was built to walk.\n\nBuilt by General Electric for the US Army, tested in 1969. No computer: the driver moved the front legs with his arms and the back ones with his legs.\n\nIt could push a jeep or touch a light bulb without breaking it. Fifteen minutes and the driver was done.\n\nWould you walk it to work?\n\nSources: US National Archives; GE; NASA film.\n\n#robotics #robot #history #engineering #machines",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA13307/PIA13307~large.jpg#crop=0,0.099,1,1",
-    "https://images-assets.nasa.gov/image/PIA23160/PIA23160~large.jpg#crop=0,0,1,0.833",
-    "https://images-assets.nasa.gov/image/PIA23262/PIA23262~large.jpg#crop=0.2,0,0.733,1",
-    "https://images-assets.nasa.gov/image/PIA23469/PIA23469~large.jpg#crop=0.17,0,0.727,1",
-    "https://images-assets.nasa.gov/image/PIA23916/PIA23916~large.jpg#crop=0.285,0,0.826,1",
-    "https://images-assets.nasa.gov/image/PIA23499/PIA23499~large.jpg#crop=0.2,0,0.733,1",
-    "https://images-assets.nasa.gov/image/PIA24467/PIA24467~large.jpg#crop=0.34,0,0.94,1"
+    "editorial/sources/2027-01-03-walktruck/walktruck-1.jpg",
+    "editorial/sources/2027-01-03-walktruck/walktruck-2.jpg",
+    "editorial/sources/2027-01-03-walktruck/walktruck-3.jpg",
+    "editorial/sources/2027-01-03-walktruck/walktruck-4.jpg",
+    "editorial/sources/2027-01-03-walktruck/walktruck-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "photo_credits": "NASA, Aeronautics and Space Report, teleoperators, about 1970 (faded print, colours corrected) (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 2,
-  "format": 15,
+  "format": 19,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "Louder than a jet engine.",
-      "143 decibels, to see what shakes loose."
-    ],
-    [
-      "A week of deep cold.",
-      "Minus 129 °C, almost no air."
-    ],
-    [
-      "A fake Sun.",
-      "Xenon lamps and a mirror, a full day."
-    ],
-    [
-      "The parachute.",
-      "In the biggest wind tunnel on Earth."
-    ],
-    [
-      "Its first drive.",
-      "Over ten hours, a metre at a time."
-    ]
+    "No wheels. Four legs.",
+    "Arms: front legs. Legs: back ones.",
+    "15 minutes, then exhausted."
   ],
-  "gives": "Knows what a robot goes through before it is allowed to leave for Mars.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how people made a machine walk before computers could, and why it was given up",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
   "sources": [
-    "NASA/JPL"
+    "US National Archives",
+    "GE",
+    "NASA film"
   ]
 }

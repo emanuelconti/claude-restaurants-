@@ -466,3 +466,12 @@ Seconds of the original film. Some films are too heavy to cut in one long piece 
 | ARC-20131028-AAV3505-Pilot-Soars-to-70000-Ft | wing over the clouds 57 to 60 and 81.5 to 83, 89 to 93, the cockpit 84 to 86, a wheel left on the runway 42.8 to 43.6. The pilot's face shows from 51.5 to 80 |
 
 Seen and still free: NHQ20260731FDRFBROLL has no wind in it (a ceremony); JPL-20201110-M2020f-0001 (a parachute that opens in a wind tunnel 64 to 74, a rover wheel dropped on a rock 104 to 126, in slow motion); jsc2021m000801 (the round door of a vacuum chamber 10 to 18); SSC2026m000163 (a wall of water, text on the left until 53).
+
+### NASA, Sowld, 28 December slot 6, 1 January slot 6, 3 January slot 2 (cannonchute, sam, walktruck), not again before 23 January
+Seconds of the original film.
+| NASA id | Clean, and what to avoid |
+|---|---|
+| JPL-20201110-M2020f-0001-Preparing to Land Perseverance | a parachute fired from its mortar in slow motion 41.8 to 45.4 (**the best first frame**) and 45.4 to 47.2, the same from the side 38.6 to 39.2 (then a wide landscape), hand on the firing button 62 to 62.4, blast in black and white 62.5 to 65, biggest wind tunnel from outside 51.5 to 53, inside with a person for scale 53.7 to 56.3 (printed text at the bottom left: keep the crop above 0.82 of the height), canopy 68.4 to 72, opening 72.3 to 75. Faces 40 to 41.5, 47.5 to 51, 56.5 to 61.5. Still free: centrifuge 21 to 28, rover wheel dropped on a rock 104 to 126 |
+| NDTV000111ab-Aeronautics_and_Space_Report_69_71-75_77-79 | film of about 1970, 4:3, faded to magenta: crop `1408:1048:256:16`, then `normalize` and `colorbalance` bring the sky back. Sam, the robot with the driver's arms: 81 to 95; its claw 49 to 63; claw with a flower 72 to 80; driver's straps 106 to 110; claw in the bushes 133.3 to 143; fist and claw together 112 to 122 (crop on the left, his face is at x 0.52 to 0.6). Walking truck: 150 to 167 (a maker's mark on the white coat until 150.8, dissolve from 166.8). Faces 64 to 69, 100 to 105, 123 to 125, 129 to 133 |
+
+Looked at and left out: the icing tunnel (SIDRM Ice Build-up, Rotor Test High Speed Video of Ice Shed): pictures too small and dark for a first frame.

@@ -1,54 +1,36 @@
 {
-  "title": "5 questions kids ask about robots, answered",
+  "title": "This parachute was built for a cannon.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 questions kids ask about robots, answered\n\nIf somebody under ten got a robot this Christmas, these are coming.\n\nShort answers, true ones, ready for the back seat of the car.\n\nWhich question left you without words?\n\n#robots #kids #parenting #robotics #stem",
+  "caption": "This parachute was built for a cannon.\n\nThe parachute that took the Perseverance rover to Mars: 21.5 metres wide, packed as dense as oak, then fired out by a mortar at about 100 miles an hour.\n\nReal NASA tests, 2017 to 2020. On the day, it opened in under a second.\n\nWould you trust whoever packed it?\n\nSources: NASA/JPL; Spaceflight Now, 22 February 2021.\n\n#space #nasa #mars #engineering #perseverance",
   "photo_sources": [
-    "https://images.pexels.com/photos/8832849/pexels-photo-8832849.jpeg?auto=compress&w=1600#crop=0.17,0,0.703,1",
-    "https://images.pexels.com/photos/8294691/pexels-photo-8294691.jpeg?auto=compress&w=1600#crop=0,0,0.533,1",
-    "https://images.pexels.com/photos/8294556/pexels-photo-8294556.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/8294790/pexels-photo-8294790.jpeg?auto=compress&w=1600#crop=0.33,0,0.863,1",
-    "https://images.pexels.com/photos/8294806/pexels-photo-8294806.jpeg?auto=compress&w=1600#crop=0.45,0,0.983,1",
-    "https://images.pexels.com/photos/8294811/pexels-photo-8294811.jpeg?auto=compress&w=1600#crop=0.28,0,0.813,1",
-    "https://images.pexels.com/photos/8294815/pexels-photo-8294815.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1"
+    "editorial/sources/2026-12-28-cannonchute/cannonchute-1.jpg",
+    "editorial/sources/2026-12-28-cannonchute/cannonchute-2.jpg",
+    "editorial/sources/2026-12-28-cannonchute/cannonchute-3.jpg",
+    "editorial/sources/2026-12-28-cannonchute/cannonchute-4.jpg",
+    "editorial/sources/2026-12-28-cannonchute/cannonchute-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA/JPL-Caltech, Preparing to Land Perseverance, 10 November 2020 (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-28",
   "slot": 6,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "“Does it get tired?”",
-      "No. But its battery does."
-    ],
-    [
-      "“Does it hurt when it falls?”",
-      "No. It can notice the bump. It cannot feel pain."
-    ],
-    [
-      "“Does it know my name?”",
-      "It can store it. Knowing you is something else."
-    ],
-    [
-      "“Can it be my friend?”",
-      "You can like it a lot. It can't like you back."
-    ],
-    [
-      "“Will robots take over the world?”",
-      "Not on their own. People decide what they are for."
-    ]
+    "Packed as dense as oak.",
+    "Fired at 100 miles an hour.",
+    "On Mars: half a second to open."
   ],
-  "gives": "A parent has a short, true answer to five questions children ask about robots.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "how a parachute for Mars leaves the spacecraft, and why one person packing it well matters so much",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (almost 30,000 views in a day, told by the owner: performance/VIEWS.md)",
+  "sources": [
+    "NASA/JPL",
+    "Spaceflight Now, 22 February 2021"
+  ]
 }
