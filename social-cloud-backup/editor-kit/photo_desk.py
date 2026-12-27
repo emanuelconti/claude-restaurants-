@@ -176,7 +176,7 @@ def said(brand, first, last):
             print('    ', x if isinstance(x, str) else ' / '.join(y if isinstance(y, str) else ' '.join(map(str, y)) for y in x))
 
 
-GOAL = dict(sp=6, sin=6, gms=10)  # good Reels a day (owner, 26 December 2026: videos only); the hours of the day are the ceiling
+GOAL = dict(sp=4, sin=6, gms=6)  # good Reels a day (owner, 27 December 2026: quality first, section 0d); the hours of the day are the ceiling
 # Everybody makes videos, each one its own part (owner, 26 December 2026, evening; AUTOMATION_RULES.md, section 3): brand, first and last slot.
 SHARE = {'Claude 96': ('gms', 1, 8), 'Claude 879': ('sp', 1, 8), 'Claude mim': ('sin', 1, 8), 'Codex': ('gms', 9, 16)}
 

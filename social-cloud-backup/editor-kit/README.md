@@ -13,7 +13,7 @@ older things. What the owner wants now:
 |---|---|---|
 | Carousel | None. The publisher sends no list on Instagram, Facebook and YouTube since 26 December (`policy.VIDEO_FROM`): sections 2 and 3 stay only for the drawing of a Reel's companion | Lists, quizzes, jokes on photos: the app shows them at 0 to 15 views |
 | Reel | Real moving footage, English voice, made like the two winners: 12 to 17 seconds, 8 shots or more, a cut every 1.3 to 1.9 seconds, about 3 words a second | Still photos, paper background, 3D scenes, Spanish synthetic voice |
-| How many | Reels only: 6 a day for each account (8 places until 6 January). A day with fewer spreads them up to the evening by itself | Half lists |
+| How many | Reels only, from 27 December: SocialPerks 4 a day, Good Message Studio 6, Sowld 6, none of them ordinary (section 0d of `AUTOMATION_RULES.md`). A day with fewer spreads them up to the evening by itself | Half lists |
 | SocialPerks | @trysocialperks, trysocialperks.com, the idea only: the terms are being rewritten | @socialperks.es, any price, percentage or free trial ("10% of the gifts", "try it free") |
 
 GitHub Actions publishes what `queue.json` holds. Never post by hand, never change a post that is already out.

@@ -94,6 +94,24 @@ $P editor-kit/film/vanish.py play SCENE.json $FILM/w/v.jpg 12       # look, then
 - Everybody has their own seconds: `"people": [[[0, 1.35]], [[0, 1.62]], [[0, 1.9]]]` empties the room in three beats, `[[[0, 9]], [[1.1, 9]], [[1.4, 9]]]` fills it. Each one makes its pop.
 - Empty places of other kinds to look for: a salon, a bar counter, a row of treatment beds, tables on a terrace seen from above.
 
+### Films of the past, sharp on a whole phone: `past.py`
+
+For the true stories of SocialPerks and Good Message Studio (section 0d of `AUTOMATION_RULES.md`, format 21). An old film has 480 lines: blown up it is mud, so a small model draws it again at 1080x1920. It needs `pip install onnxruntime`; the model is in the repository (`videokit3d/models/enlarge.onnx`).
+
+```bash
+P="python3 social-cloud-backup/editor-kit/film/past.py"
+$P find "airlift candy" "supermarket 1950"            # public domain on archive.org: id, year, rights, what they show
+$P fetch airlift=ID                                   # the light copy, then film.py look / strip to read it
+$P try w/t.jpg "a=ID@61.2@.6" "b=ID@4.5@.66"          # single frames, enlarged: the second and the x
+$P cut "choc01=ID@59.5-61.2@.66>.68" "choc02=ID@4.3-5.6@.66" &   # 1080x1920, clips/choc01.mp4; one second of work a frame
+```
+
+- In the plan they are clips like the others (`V(at, 'choc01', 0, z1=1.04)`), already upright: `x` .5.
+- Faces smaller than a thumb come out like masks: take a closer cut (`.6,.4,.6`) or another second. Read the enlarged frames, not the originals.
+- An MPEG-2 copy (`.mpeg`) is better than the `.mp4` made from it, and `past.py` takes it by itself.
+- Films of science come as files in few lines too (PLOS: `journals.plos.org/plosone/article/file?type=supplementary&id=...`): download, then `cut name=/path/file.mov@...`; licence CC BY, authors in the caption.
+- Tried and closed from here: pexels, pixabay, peerj, voyager.jpl.nasa.gov, Commons after a few requests. Coverr is full of generated clips.
+
 ### Our own site as a clip
 
 The gift that opens on trysocialperks.com is a scene too: a phone-sized page in Chromium, time slowed down fifty times (`performance.now`, `requestAnimationFrame` and `Animation.setPlaybackRate`), one

@@ -83,6 +83,19 @@ Good Message Studio's own photos, cut out, put into real film: `editor-kit/film/
 - **Real people of a real shot** who go and come back one by one: `editor-kit/film/vanish.py`, for SocialPerks above all (an hour that empties and fills up again).
 - Only colours that are on sale (they are the ones in `people.json`), never a mirrored print, never a car. The sheet of `clones.py` says when the edge of a photo shows.
 
+## Format 21, "True story": the product is the last turn (owner, 27 December 2026: "contenuti super interessanti che poi portano ad acquistare, ma non parlare del prodotto subito")
+For SocialPerks and Good Message Studio, every day; section 0d of `AUTOMATION_RULES.md` says why. Models: `editorial/real-footage/gms-chocolate.json` (the pilot who dropped chocolate on Berlin) and `sp-bowl.json` (the bowl that left every shop).
+1. **0 to 3 s: the strangest true sentence, at most 7 words,** over the strangest picture of the story: "This plane bombed Berlin. With chocolate." "This bowl disappeared from every shop. On purpose." No date, no name, no "did you know".
+2. **3 to 8 s: where we are, in one breath,** then the problem of one person. A date only here.
+3. **The small human detail nobody knows** (the children tore two sticks of gum so small that everyone got a piece). It is what people remember and repeat; it is only in the long articles, so read one to the end.
+4. **The turn:** what that person did, against the rule or against common sense, and one number that shows how big it became.
+5. **Back to the beginning in one short line** ("All because of two sticks of gum."), then the product: the hoodie whose print says it, or "People don't trust a shelf. They trust a friend. Turn your customers into your marketing team."
+6. 24 to 33 seconds, 85 to 95 words, a new shot every 1 to 2 seconds, nearly all of them from films of that very story (`editor-kit/film/past.py`). Words on the picture: the hook, one or two numbers, the last line.
+- Every fact on two pages, one of them a museum, an archive, a university, a space agency or a public broadcaster; both named in the caption ("Source: ...; film: US National Archives, public domain"). A brand named in a story is history, not a partner: say nothing that sounds like an agreement.
+- Stories checked or to check, first the ones with a film in the public domain:
+  - *SocialPerks:* the shopping cart nobody wanted until models pushed it around the shop (Oklahoma, 1937: History.com, NPR) · fifteen people staring at a window, 86 % of the passers-by look up (Milgram, Bickman and Berkowitz, 1969: 1,424 people in New York) · the tyre maker and his restaurant guide · the doctors who invented bacon and eggs · the fish that runs a spa and treats new clients first.
+  - *Good Message Studio:* "Be kind.": the chocolate pilot (made). "You are not alone.": emperor penguins at minus 50 (PLOS ONE, CC BY) · Opportunity, the rover NASA called more than a thousand times · the greeting in Hokkien on the Voyager record, one light-day away since 18 November 2026. "Everything will be okay.": the cone that opens in a fire. "Imperfection is natural.": the leaning tower and its four earthquakes. "Do what makes you happy.": animals that slide in the snow.
+
 ## Provocative, not offensive
 Bold claims and mild teasing are fine. Never insult groups, never health or money promises, never fake
 numbers, never clickbait that the post does not pay off. GMS: never the excluded hoodies.

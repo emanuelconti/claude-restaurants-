@@ -31,6 +31,15 @@ class FilmKit(unittest.TestCase):
                 os.environ.pop('FILM') if before is None else os.environ.update(FILM=before)
         self.assertEqual([s.get('show') for s in spec['say']], [False, None, True])
 
+    def test_a_cut_of_an_old_film_is_read_and_stays_inside_it(self):
+        past = load('past')
+        self.assertEqual(past.parse('a=ID@12.4-15.2'), ('a', 'ID', 12.4, 15.2, (.5, .5), .5, 1.0))
+        self.assertEqual(past.parse('a=https://x/y.mp4@1-2@.8>.4,.3,.6'), ('a', 'https://x/y.mp4', 1.0, 2.0, (.8, .4), .3, .6))
+        for x in (0, .5, 1):
+            left, top, w, h = past.box(640, 480, x, .5, 1)
+            self.assertTrue(0 <= left and left + w <= 640 and 0 <= top and top + h <= 480)
+            self.assertAlmostEqual(w / h, 9 / 16, delta=.01)
+
     def test_an_old_document_becomes_paper(self):
         from PIL import Image
         film = load('film')
