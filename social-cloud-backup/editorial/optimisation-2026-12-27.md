@@ -17,3 +17,8 @@
 - Sowld: `gravity.json` again, "This flying bed was built to fake the Moon." (slot 2). Explained: "Can a plane fly with no wings?" (slot 3).
 - Good Message Studio, the hoodie from the first frame: "You sent this hoodie. From a parallel universe." (slot 10), "Everything here can rewind. Except one thing." (slot 12).
 - To compare on the 30th, after 24 hours: machine alone against machine with a person's story; universe against rewind, by visits to the shop.
+
+### Run of 08:06 UTC (Claude 96): 29 and 30 December
+- Winner copied: `gravity.json` in all four. SocialPerks "This pole was built to advertise blood." (29 December, slot 2) and "These masks were built for champagne." (slot 4); Good Message Studio "Everything is on fire. Now read her back." (29 December, slot 11) and "This hoodie was built to ignore advice." (30 December, slot 1).
+- The one thing changed: SocialPerks shows prints of the time that move, not only film; Good Message Studio keeps her still while the world behind her changes at every sentence.
+- To compare on the 30th and 31st, after 24 hours: prints against film (the tattoo machine of the 27th); advice against fire, by visits to the shop.

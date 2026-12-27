@@ -1,0 +1,230 @@
+{
+ "brand": "gms",
+ "title": "This hoodie was built to ignore advice.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 0.9,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This hoodie was built|to ignore advice.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This hoodie was built to ignore advice.",
+   "pause": 0.3,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Act your age.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Be realistic.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Go home early.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "What will people think?",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "She heard every word.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "And turned her back.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Do what makes you happy.",
+   "pause": 0.8,
+   "rate": "-8%",
+   "show": false
+  },
+  {
+   "text": "Whose advice are you ignoring?",
+   "pause": 0.3,
+   "y": 0.16,
+   "caps": [
+    "Whose advice|are you ignoring?"
+   ]
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gms-advice-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "gms-advice-B.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "gms-advice-C.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "gms-advice-D.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "gms-advice-E.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gms-advice-G.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "gms-advice-H.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "gms-advice-I.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 95,
+  "gain": 0.36
+ }
+}

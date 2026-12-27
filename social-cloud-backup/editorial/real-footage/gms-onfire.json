@@ -1,0 +1,276 @@
+{
+ "brand": "gms",
+ "title": "Everything is on fire. Now read her back.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.1,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Everything|is on fire.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "Everything is on fire.",
+   "pause": 0.3,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "The sky is falling.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Everybody is running.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "And she just stands there.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Read her back.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Everything will be okay.",
+   "pause": 1.3,
+   "rate": "-8%",
+   "show": false
+  },
+  {
+   "text": "Who needs to walk behind her today?",
+   "pause": 0.3,
+   "y": 0.16,
+   "caps": [
+    "Who needs to walk|behind her today?"
+   ]
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gms-onfire-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "gms-onfire-B.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "gms-onfire-C.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "gms-onfire-D0.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+0.30",
+   "clip": "gms-onfire-D1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+0.65",
+   "clip": "gms-onfire-D2.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+1.0",
+   "clip": "gms-onfire-D3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "gms-onfire-G.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gms-onfire-E.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gms-onfire-F.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 91,
+  "gain": 0.36
+ },
+ "sound": [
+  {
+   "clip": "gms-onfire-B.mp4",
+   "at": "say:2-0.05",
+   "gain": 0.6,
+   "fade": 0.1,
+   "from": 0,
+   "to": 1.7
+  },
+  {
+   "clip": "gms-onfire-F.mp4",
+   "at": "say:7-0.05",
+   "gain": 0.6,
+   "fade": 0.1,
+   "from": 0,
+   "to": 2
+  }
+ ]
+}

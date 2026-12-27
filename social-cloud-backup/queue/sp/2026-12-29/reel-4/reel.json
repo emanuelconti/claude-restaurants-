@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "title": "These masks were built for champagne.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 21.21,
+  "caption": "These masks were built for champagne.\n\nChampagne bottles used to blow up in the cellars. A book of 1879 tells of a well-known house that lost 120,000 bottles out of 200,000, and of men with wire masks.\n\nToday we do it on purpose, and the whole bar turns around: trysocialperks.com\n\nSource: Henry Vizetelly, Facts about Champagne, 1879.\n\nSource: Henry Vizetelly, Facts about Champagne and Other Sparkling Wines, 1879.\n\n#champagne #cocktailbar #newyearseve #history #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 4,
+  "sources": [
+    "Henry Vizetelly, Facts about Champagne and Other Sparkling Wines, 1879"
+  ],
+  "footage": [
+    "Mixkit clips 51550, 51553, 4064, 51554, 51555",
+    "Henry Vizetelly, Facts about Champagne, 1879, pages 54 and 57 (Internet Archive, b21528317), public domain"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 51550, 51553, 4064, 51554, 51555",
+      "license": "Mixkit Stock Video Free License"
+    },
+    {
+      "by": "Henry Vizetelly, Facts about Champagne, 1879, pages 54 and 57",
+      "license": "public domain"
+    }
+  ]
+}

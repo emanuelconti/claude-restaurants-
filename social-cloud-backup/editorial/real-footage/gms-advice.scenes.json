@@ -1,0 +1,267 @@
+{
+ "A": {
+  "seconds": 2.6,
+  "back": {
+   "clip": "m3748.mp4",
+   "from": 1,
+   "speed": 1.5,
+   "x": 0.5,
+   "blur": 0.8,
+   "light": 1.0
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.6,
+    1.1
+   ]
+  ],
+  "towards": [
+   0.55,
+   0.72
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ },
+ "B": {
+  "seconds": 1.9,
+  "back": {
+   "clip": "m3750.mp4",
+   "from": 1,
+   "speed": 1.5,
+   "x": 0.5,
+   "blur": 0.8
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    1.9,
+    1.06
+   ]
+  ],
+  "towards": [
+   0.55,
+   0.72
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ },
+ "C": {
+  "seconds": 1.9,
+  "back": {
+   "clip": "m4053.mp4",
+   "from": 1,
+   "speed": 1.5,
+   "x": 0.35,
+   "blur": 7
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    1.9,
+    1.06
+   ]
+  ],
+  "towards": [
+   0.55,
+   0.72
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ },
+ "D": {
+  "seconds": 1.9,
+  "back": {
+   "clip": "m4064.mp4",
+   "from": 2,
+   "speed": 1,
+   "x": 0.4,
+   "blur": 0.8,
+   "light": 1.0
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    1.9,
+    1.06
+   ]
+  ],
+  "towards": [
+   0.55,
+   0.72
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ },
+ "E": {
+  "seconds": 2.2,
+  "back": {
+   "clip": "m351.mp4",
+   "from": 1,
+   "speed": 1,
+   "x": 0.5,
+   "blur": 2,
+   "light": 1.1
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.2,
+    1.06
+   ]
+  ],
+  "towards": [
+   0.55,
+   0.72
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ },
+ "G": {
+  "seconds": 3.4,
+  "back": {
+   "clip": "m4048.mp4",
+   "from": 1,
+   "speed": 1.5,
+   "x": 0.5,
+   "blur": 1,
+   "light": 1.0
+  },
+  "camera": [
+   [
+    0,
+    1
+   ],
+   [
+    1.5,
+    1.05
+   ],
+   [
+    3.4,
+    1.32
+   ]
+  ],
+  "towards": [
+   0.56,
+   0.7
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ },
+ "H": {
+  "seconds": 3.2,
+  "back": {
+   "clip": "m4048.mp4",
+   "from": 4,
+   "speed": 1.5,
+   "x": 0.5,
+   "blur": 3,
+   "light": 1.0
+  },
+  "camera": [
+   [
+    0,
+    1.0
+   ],
+   [
+    3.2,
+    1.06
+   ]
+  ],
+  "towards": [
+   0.5,
+   0.5
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.52,
+    "y": 0.5,
+    "print": 0.36
+   }
+  ]
+ },
+ "I": {
+  "seconds": 5.0,
+  "back": {
+   "clip": "m3748.mp4",
+   "from": 6,
+   "speed": 1.5,
+   "x": 0.5,
+   "blur": 0.8
+  },
+  "camera": [
+   [
+    0,
+    1.12
+   ],
+   [
+    5,
+    1.04
+   ]
+  ],
+  "towards": [
+   0.55,
+   0.72
+  ],
+  "people": [
+   {
+    "who": "happy-pink",
+    "x": 0.56,
+    "y": 0.8,
+    "print": 0.17
+   }
+  ]
+ }
+}
