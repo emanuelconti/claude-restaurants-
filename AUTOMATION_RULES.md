@@ -55,6 +55,16 @@ The owner repeated that both accounts must be as interesting and visually except
 8. **Strangers first (SocialPerks, from 28 December, one story a day):** `"trial": true` in the post sends the Reel as a trial Reel: Instagram shows it only to people who do not follow us and gives it to the followers by itself if it does well (Meta, IG User Media reference, `trial_params`). Its first viewers decide how far a Reel goes, and the thousand followers of SocialPerks do not react. A trial Reel is not in the grid of the profile until then. If the account cannot do it, the publisher sends the same Reel as an ordinary one. After a week compare the views of the two kinds in VIEWS.md, then all of them or none.
 9. **The films of the Prelinger Archives have their words already written** (`<id>.asr.srt` in the files of archive.org): read them before choosing a film, half of the stories are in there.
 
+### 0e. SocialPerks: videos that bring clients, alternated with what is already there; nothing is thrown away (owner, 27 December 2026, 21:13 to 21:20; it wins over 0, 0b, 0c and 0d)
+
+"Che cosa stai postando? Perche' posti cose con l'inchiostro o gente che arrampica che non c'entra? Ne va della mia carriera. Devi fare video che davvero attirino l'attenzione, che mi facciano guadagnare clienti." Then: "postali, pero' mettine altri e li alterni", "mai buttare niente!!!", and about the figures of light on black of 11 to 13 December: "non quegli omini di led".
+
+1. **Nothing in the queue is thrown away, on any account.** A post that is ready goes out. When a better video needs its slot, the old one is moved to a free slot later (`editor-kit/move_reel.py`), never set aside for being ordinary and never overwritten.
+2. **One and one:** on SocialPerks a new video about a venue, then one of those already in the queue, all day long. Never two of the old kind in a row when a new one exists.
+3. **The test for every NEW video, before anything is made:** a person who owns a bar, a gym, a studio or a salon sees their own problem in the first three seconds (an empty room, a quiet hour, ads nobody looks at, a queue in front of the place next door). A joke between friends, a tattoo, a climber or a history lesson does not pass, however good it is.
+4. **With characters**, as the other Claude was making them (`drawkit`, `flowkit`), not with the mannequins of light on black.
+5. **The end is always for the owner of a place:** what their clients can do for them, "Turn your customers into your marketing team.", `trysocialperks.com`. Every fact with its source in the caption; what is only an example says so, never "our clients".
+
 ## 1. Nothing waits for the owner
 - No Reel, carousel or post waits for the owner's OK or for his listening. Never write a hold whose reason is "waiting for the owner". The rule of 12-13 December (complete listening by the owner) is cancelled.
 - Whoever makes an item checks it and decides: look at the finished frames, decode the audio, `controller.py --validate`. Good: it goes in the queue and is published. Not good: fix it or replace it, then publish. Record in `reel_qa` / `qa` what was really checked, never a listening that did not happen.
