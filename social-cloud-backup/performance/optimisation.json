@@ -1,5 +1,5 @@
 {
- "written": "2026-12-27T14:25:51+00:00",
+ "written": "2026-12-27T14:46:17+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -894,11 +894,19 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 42,
-    "total": 11,
-    "median": 0.0,
+    "posts": 43,
+    "total": 61,
+    "median": 0,
     "at_zero": 37,
     "best": [
+     {
+      "title": "This hole was built to switch off gravity.",
+      "score": 50,
+      "url": "https://www.instagram.com/reel/DhakBmTh7yC/",
+      "id": "sin-2026-12-26-5",
+      "format": 12,
+      "layout": "footage"
+     },
      {
       "title": "This snake was built to look for alien life.",
       "score": 7,
@@ -914,22 +922,14 @@
       "id": "sin-2026-12-18-2",
       "format": null,
       "layout": "other"
-     },
-     {
-      "title": "This robot touched an asteroid. It almost sank.",
-      "score": 1,
-      "url": "https://www.instagram.com/reel/DhU7LYcPQvv/",
-      "id": "sin-2026-12-24-1",
-      "format": 7,
-      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 15,
-      "median": 0,
-      "best": 7,
+      "posts": 16,
+      "median": 0.0,
+      "best": 50,
       "few_posts": false
      },
      {
@@ -956,6 +956,13 @@
       "few_posts": true
      },
      {
+      "name": "12",
+      "posts": 9,
+      "median": 0,
+      "best": 50,
+      "few_posts": true
+     },
+     {
       "name": "7",
       "posts": 8,
       "median": 0.0,
@@ -966,13 +973,6 @@
       "name": "10",
       "posts": 1,
       "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "12",
-      "posts": 8,
-      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -1022,9 +1022,9 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 10,
-      "median": 0.0,
-      "best": 7,
+      "posts": 11,
+      "median": 0,
+      "best": 50,
       "few_posts": false
      },
      {
@@ -1072,6 +1072,13 @@
       "few_posts": true
      },
      {
+      "name": "15",
+      "posts": 4,
+      "median": 0.0,
+      "best": 50,
+      "few_posts": true
+     },
+     {
       "name": "13",
       "posts": 6,
       "median": 0.0,
@@ -1109,13 +1116,6 @@
      {
       "name": "14",
       "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "15",
-      "posts": 3,
       "median": 0,
       "best": 0,
       "few_posts": true
