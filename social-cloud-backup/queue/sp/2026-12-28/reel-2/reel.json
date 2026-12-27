@@ -1,25 +1,34 @@
 {
   "date": "2026-12-28",
-  "title": "“I'll help you cook.” He cut one cucumber.",
+  "title": "Nobody wanted this. So he hired actors.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 13.97,
-  "caption": "“I'll help you cook.” He cut one cucumber.\n\nOne cucumber. A glass of wine. Two tastings. Then, at the table: “We made this.”\n\nWe love them anyway.\n\nWhat is the only thing yours knows how to do in a kitchen?\n\n#cooking #dinner #couple #funny #socialperks",
+  "seconds": 30.23,
+  "caption": "Nobody wanted this. So he hired actors.\n\nMen said the shopping cart made them look weak. Women had pushed enough prams. So a grocer in Oklahoma paid people to push carts around his shops, and within weeks everybody did.\n\nYou don’t need actors: trysocialperks.com\n\nSources: History.com, NPR. Film: Prelinger Archives.\n\nSources: History.com; NPR.\n\n#wordofmouth #smallbusiness #marketinghistory #barcelona #socialperks",
   "layout": "footage",
   "voiced": true,
   "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "format": 6,
+  "format": 21,
   "slot": 2,
-  "sources": [],
+  "sources": [
+    "History.com",
+    "NPR"
+  ],
   "footage": [
-    "Mixkit clips 40513, 40515, 40520, 40522, 40530, 40532, 40533, 40535, 40536"
+    "The Front Line, 1965; American Thrift, part I, 1962; In the Suburbs, 1957; Out of This World, 1954: Prelinger Archives, public domain (archive.org FrontLin1965, American1962, IntheSub1957, OutofThi1954)",
+    "Mixkit clips 43997, 43996",
+    "The invitation of our own site, recorded on 26 December 2026"
   ],
   "credits": [
     {
-      "by": "Mixkit clips 40513, 40515, 40520, 40522, 40530, 40532, 40533, 40535, 40536",
+      "by": "The Front Line (1965), American Thrift (1962), In the Suburbs (1957), Out of This World (1954): Prelinger Archives",
+      "license": "public domain"
+    },
+    {
+      "by": "Mixkit clips 43997, 43996",
       "license": "Mixkit Stock Video Free License"
     }
   ]

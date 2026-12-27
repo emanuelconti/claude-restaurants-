@@ -252,7 +252,8 @@ def reel_meta(spec, seconds):
                 layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
                 engine=spec.get('engine', 'videokit3d/clipreel.py (real footage and photos full screen)'), music=spec.get('music', 'videokit3d/music3d.py, original track written in code'),
                 format=spec['format'], slot=spec['slot'], sources=spec.get('sources', []), footage=spec.get('footage', []),
-                credits=spec['credits'], **({'scene': spec['scene']} if spec.get('scene') else {}))   # "drawn": optimise.py ranks it apart from real footage
+                credits=spec['credits'], **({'trial': True} if spec.get('trial') is True else {}),       # shown first to strangers: publishers/reel_common.py
+                **({'scene': spec['scene']} if spec.get('scene') else {}))   # "drawn": optimise.py ranks it apart from real footage
 
 
 def queue_reel(spec, source, qa):

@@ -109,6 +109,8 @@ $P cut "choc01=ID@59.5-61.2@.66>.68" "choc02=ID@4.3-5.6@.66" &   # 1080x1920, cl
 - In the plan they are clips like the others (`V(at, 'choc01', 0, z1=1.04)`), already upright: `x` .5.
 - Faces smaller than a thumb come out like masks: take a closer cut (`.6,.4,.6`) or another second. Read the enlarged frames, not the originals.
 - An MPEG-2 copy (`.mpeg`) is better than the `.mp4` made from it, and `past.py` takes it by itself.
+- What a Prelinger film says is already written: `https://archive.org/download/<id>/<id>.asr.srt`. Films of JPL that are not in the NASA library: open their page on `jpl.nasa.gov/videos/`, the file is in it (`cloudfront.net/media/...m4v`).
+- On a title card or a face with little light raise nothing: a colour cast is corrected once on the cut clip (`ffmpeg -vf colorbalance`), as for the green shop of `bowl.json`.
 - Films of science come as files in few lines too (PLOS: `journals.plos.org/plosone/article/file?type=supplementary&id=...`): download, then `cut name=/path/file.mov@...`; licence CC BY, authors in the caption.
 - Tried and closed from here: pexels, pixabay, peerj, voyager.jpl.nasa.gov, Commons after a few requests. Coverr is full of generated clips.
 

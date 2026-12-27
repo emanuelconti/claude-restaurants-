@@ -53,6 +53,36 @@ class AiLabel(unittest.TestCase):
         self.assertEqual(self.shared_params(voiced=True)['is_ai_generated'], 'true')
         self.assertNotIn('is_ai_generated', self.shared_params())
 
+    def sent_when(self, answer, **meta):
+        """Every container asked of Instagram when the first one gets this answer."""
+        class ApiError(RuntimeError):
+            pass
+        asked = []
+        def call(method, path, token, params=None):
+            if method == 'POST' and path.endswith('/media'):
+                asked.append(dict(params))
+                if len(asked) == 1 and answer:
+                    raise ApiError(answer)
+            return {'data': []} if method == 'GET' and path.endswith('/media') else {'id': 'x', 'permalink': 'https://instagram.com/x'}
+        ig = types.SimpleNamespace(call=call, wait_ready=lambda *a: None, ApiError=ApiError)
+        with tempfile.TemporaryDirectory() as root, patch.dict(os.environ, REEL_PUBLIC_VIDEO_URL=RAW, REEL_PUBLIC_COVER_URL=''), \
+             patch.object(RC, 'check_url'), contextlib.redirect_stdout(io.StringIO()):
+            try:
+                RC.publish(ig, 'user', 'handle', 'unit-test-only', str(self.folder(root, **meta)), 'Europe/Madrid', 8)
+            except ApiError:
+                asked.append('stopped')
+        return asked
+
+    def test_a_trial_reel_goes_to_strangers_first_and_never_gets_lost(self):
+        first = self.sent_when('', voiced=True, trial=True)
+        self.assertEqual(json.loads(first[0]['trial_params']), {'graduation_strategy': 'SS_PERFORMANCE'})
+        self.assertNotIn('trial_params', self.sent_when('', voiced=True)[0])
+        refused = self.sent_when('POST user/media: Trial reels are not available for this account', trial=True)
+        self.assertEqual(['trial_params' in x for x in refused], [True, False])         # the same Reel, for everybody
+        for answer in ('Application request limit reached', 'Action is blocked: trial', 'temporarily restricted'):
+            self.assertEqual(len(self.sent_when(answer, trial=True)), 2)                 # one request, then it stops
+            self.assertEqual(self.sent_when(answer, trial=True)[1], 'stopped')
+
     def gms_params(self, **meta):
         sent = []
         def call(method, path, token, params=None):

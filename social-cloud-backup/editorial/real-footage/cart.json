@@ -1,0 +1,461 @@
+{
+ "brand": "sp",
+ "title": "Nobody wanted this. So he hired actors.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.05,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Nobody wanted this.|So he hired actors.",
+  "to": "say:2-0.05",
+  "y": 0.7,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "Nobody wanted this. So he hired actors.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Oklahoma, 1937. A grocer puts wheels on a basket, and calls it a shopping cart.",
+   "pause": 0.18,
+   "rate": "+9%",
+   "show": false
+  },
+  {
+   "text": "Men say it makes them look weak. Women say they've pushed enough prams.",
+   "pause": 0.2,
+   "rate": "+9%",
+   "show": false
+  },
+  {
+   "text": "So the carts just stand there.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Then he has an idea. He pays good-looking people to push them around his shop, and pretend to buy.",
+   "pause": 0.2,
+   "rate": "+9%",
+   "show": false
+  },
+  {
+   "text": "And everybody else does what people always do.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "They copy.",
+   "pause": 0.3,
+   "rate": "+4%",
+   "show": false
+  },
+  {
+   "text": "Within weeks, all his shops are full of them.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "You don't need actors. You already have customers.",
+   "pause": 0.25,
+   "rate": "+6%",
+   "show": false
+  },
+  {
+   "text": "Turn them into your marketing team.",
+   "pause": 0.2,
+   "rate": "+6%",
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "cart01.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.72
+  },
+  {
+   "at": 1.27,
+   "clip": "cart02.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.25
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "cart03.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+1.8",
+   "clip": "cart04.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+3.85",
+   "clip": "cart05.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "cart06.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+1.75",
+   "clip": "cart07.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "cart08.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "cart09.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+1.3",
+   "clip": "cart10.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+3.6",
+   "clip": "cart12.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "cart11.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6+1.25",
+   "clip": "cart16.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "cart13.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "cart14.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8+1.2",
+   "clip": "cart15.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:9-0.08",
+   "clip": "m43997.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.66,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:9+1.3",
+   "clip": "m43996.mp4",
+   "path": [
+    [
+     0,
+     0.655,
+     0.7,
+     1.4
+    ],
+    [
+     1.4,
+     0.655,
+     0.7,
+     1.5
+    ]
+   ],
+   "from": 3.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:10-0.12",
+   "clip": "invitation.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 207,
+  "gain": 0.34
+ },
+ "cover": 0.2,
+ "texts": [
+  {
+   "text": "Oklahoma, 1937",
+   "at": "say:2+0.1",
+   "to": "say:2+1.75",
+   "y": 0.14,
+   "size": 92
+  },
+  {
+   "text": "trysocialperks.com",
+   "at": "say:10+1.0",
+   "to": "say:10+4",
+   "y": 0.245,
+   "size": 76,
+   "style": "accent"
+  }
+ ]
+}

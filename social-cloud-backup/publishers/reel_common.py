@@ -42,6 +42,16 @@ def made_with_ai(meta: dict) -> bool:
     return synthetic or meta.get("ai_generated") is True
 
 
+def trial_refused(message: str) -> bool:
+    """A Reel with "trial": true is shown first to people who do not follow the account; Instagram shares it with the
+    followers by itself when it does well (Meta, IG User Media reference, trial_params, read on 27 December 2026). It is
+    meant for an account whose followers do not react: its first viewers decide how far a Reel goes. Only an answer about
+    the parameter itself is tried again without it: a block, a limit or a spam warning always stops the run."""
+    text = message.lower()
+    stop = any(word in text for word in ("block", "limit", "spam", "restrict", "temporar"))
+    return not stop and ("trial" in text or "graduation" in text or "invalid parameter" in text)
+
+
 def publish(IG, user: str, username: str, token: str, folder: str, timezone: str, daily_cap: int) -> None:
     meta = json.load(open(os.path.join(folder, "reel.json"), encoding="utf-8"))
     video_url = os.environ.get("REEL_PUBLIC_VIDEO_URL", "")
@@ -69,7 +79,16 @@ def publish(IG, user: str, username: str, token: str, folder: str, timezone: str
     if cover_url:
         check_url(cover_url, lambda h: h[:3] == b"\xff\xd8\xff")
         params["cover_url"] = cover_url
-    item = IG.call("POST", f"{user}/media", token, params)
+    if meta.get("trial") is True:
+        params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+    try:
+        item = IG.call("POST", f"{user}/media", token, params)
+    except IG.ApiError as error:
+        if "trial_params" not in params or not trial_refused(str(error)):
+            raise
+        params.pop("trial_params")  # nothing was published: the same Reel goes out for everybody
+        print("trial not available on this account: sent as an ordinary Reel")
+        item = IG.call("POST", f"{user}/media", token, params)
     IG.wait_ready(item["id"], token, 900)
     media = IG.call("POST", f"{user}/media_publish", token, {"creation_id": item["id"]})
     info = IG.call("GET", media["id"], token, {"fields": "permalink,media_type,media_product_type"})
