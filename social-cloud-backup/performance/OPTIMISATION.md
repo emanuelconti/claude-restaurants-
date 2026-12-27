@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-27 09:18 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-27 10:11 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,16 +8,16 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 20 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 71 posts, 8 in all, median 0, 66 at zero.
+**instagram** (likes, comments, shares): 72 posts, 8 in all, median 0, 67 at zero.
 - best: 3 · POV: it's 1am. Your brain wants to talk. (format 4)
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 1 · When she says she's fine, but she isn't
-- median by kind: Reel 0 (n=31, best 3), carousel 0 (n=40, best 1)
-- median by format: 4* 0 (n=7, best 3), 6* 0 (n=5, best 2), 14* 0 (n=6, best 1), 15 0 (n=11, best 1), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0)
-- median by layout: footage 0 (n=25, best 3), list 0 (n=21, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
+- median by kind: Reel 0 (n=31, best 3), carousel 0 (n=41, best 1)
+- median by format: 4* 0 (n=7, best 3), 6* 0 (n=5, best 2), 14* 0 (n=6, best 1), 15 0 (n=12, best 1), 1* 0 (n=5, best 0), 10* 0 (n=1, best 0)
+- median by layout: footage 0 (n=25, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
 - median by hour: 16* 0 (n=4, best 3), 08* 0 (n=6, best 2), 12* 0 (n=5, best 1), 17* 0 (n=5, best 1), 21* 0 (n=5, best 1), 09* 0 (n=5, best 0)
 
-**threads** (likes, comments, shares): 21 posts, 0 in all, median 0, 21 at zero.
+**threads** (likes, comments, shares): 22 posts, 0 in all, median 0, 22 at zero.
 
 **youtube** (views): 43 posts, 77 in all, median 0, 29 at zero.
 - best: 11 · How to write a Christmas card she'll keep
@@ -32,14 +32,14 @@ Followers: 20 (was 20 on 2026-12-22).
 
 Followers: 1055 (was 1055 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 44 posts, 21 in all, median 0, 35 at zero.
+**instagram** (likes, comments, shares): 45 posts, 21 in all, median 0, 36 at zero.
 - best: 12 · “I only had a salad.” Every group has one. (format 6)
 - best: 2 · Nadie te cuenta esto de la cena de Navidad (format 7)
 - best: 1 · 3 signs you found a real Barcelona bar (format 14)
-- median by kind: Reel 0 (n=16, best 12), carousel 0 (n=28, best 2)
-- median by format: 6* 1 (n=5, best 12), 7* 1 (n=3, best 2), 1* 0 (n=3, best 1), 14* 0 (n=4, best 1), 5* 0 (n=3, best 1), 10* 0 (n=1, best 0)
-- median by layout: footage* 0.5 (n=8, best 12), punch 0 (n=13, best 2), voicepaper* 0 (n=7, best 1), native* 0 (n=8, best 0), other* 0 (n=7, best 0), voicestory3d* 0 (n=1, best 0)
-- median by hour: 16* 1 (n=2, best 1), 20* 1 (n=2, best 1), 14* 0.5 (n=2, best 1), 23* 0.5 (n=2, best 1), 11* 0 (n=8, best 12), 21* 0 (n=3, best 2)
+- median by kind: Reel 0 (n=17, best 12), carousel 0 (n=28, best 2)
+- median by format: 6* 1 (n=5, best 12), 7* 0.5 (n=4, best 2), 1* 0 (n=3, best 1), 14* 0 (n=4, best 1), 5* 0 (n=3, best 1), 10* 0 (n=1, best 0)
+- median by layout: footage* 0 (n=9, best 12), punch 0 (n=13, best 2), voicepaper* 0 (n=7, best 1), native* 0 (n=8, best 0), other* 0 (n=7, best 0), voicestory3d* 0 (n=1, best 0)
+- median by hour: 16* 1 (n=2, best 1), 20* 1 (n=2, best 1), 14* 0.5 (n=2, best 1), 23* 0.5 (n=2, best 1), 11* 0 (n=9, best 12), 21* 0 (n=3, best 2)
 
 ## sin
 
