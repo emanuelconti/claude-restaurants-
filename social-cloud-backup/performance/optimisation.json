@@ -1,15 +1,23 @@
 {
- "written": "2026-12-27T08:24:05+00:00",
+ "written": "2026-12-27T09:18:33+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 70,
-    "total": 5,
-    "median": 0.0,
+    "posts": 71,
+    "total": 8,
+    "median": 0,
     "at_zero": 66,
     "best": [
+     {
+      "title": "POV: it's 1am. Your brain wants to talk.",
+      "score": 3,
+      "url": "https://www.instagram.com/reel/DhZ9kwlRVRI/",
+      "id": "gms-2026-12-26-12",
+      "format": 4,
+      "layout": "footage"
+     },
      {
       "title": "'I'm fine.' She's not fine.",
       "score": 2,
@@ -25,22 +33,14 @@
       "id": "gms-2026-12-15-3",
       "format": null,
       "layout": "other"
-     },
-     {
-      "title": "5 dinner questions better than 'how's work?'",
-      "score": 1,
-      "url": "https://www.instagram.com/p/DhX4eTbJUZH/",
-      "id": "gms-2026-12-25-2",
-      "format": 15,
-      "layout": "list"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 30,
-      "median": 0.0,
-      "best": 2,
+      "posts": 31,
+      "median": 0,
+      "best": 3,
       "few_posts": false
      },
      {
@@ -52,6 +52,13 @@
      }
     ],
     "format": [
+     {
+      "name": "4",
+      "posts": 7,
+      "median": 0,
+      "best": 3,
+      "few_posts": true
+     },
      {
       "name": "6",
       "posts": 5,
@@ -123,13 +130,6 @@
       "few_posts": true
      },
      {
-      "name": "4",
-      "posts": 6,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
       "name": "5",
       "posts": 3,
       "median": 0,
@@ -161,9 +161,9 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 24,
-      "median": 0.0,
-      "best": 2,
+      "posts": 25,
+      "median": 0,
+      "best": 3,
       "few_posts": false
      },
      {
@@ -203,6 +203,13 @@
      }
     ],
     "hour": [
+     {
+      "name": "16",
+      "posts": 4,
+      "median": 0.0,
+      "best": 3,
+      "few_posts": true
+     },
      {
       "name": "08",
       "posts": 6,
@@ -270,13 +277,6 @@
       "name": "15",
       "posts": 6,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "16",
-      "posts": 3,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -396,7 +396,7 @@
    "youtube": {
     "measure": "views",
     "posts": 43,
-    "total": 76,
+    "total": 77,
     "median": 0,
     "at_zero": 29,
     "best": [
@@ -417,12 +417,12 @@
       "layout": "other"
      },
      {
-      "title": "Five texts for the friend who's quiet this December",
-      "score": 9,
-      "url": "https://www.youtube.com/shorts/SoBc7PX3dbA",
-      "id": "gms-2026-12-18-2",
-      "format": null,
-      "layout": "other"
+      "title": "5 thank-you texts she'll actually keep",
+      "score": 10,
+      "url": "https://www.youtube.com/shorts/sdH96wzLaC0",
+      "id": "gms-2026-12-26-6",
+      "format": 15,
+      "layout": "list"
      }
     ],
     "kind": [
@@ -467,7 +467,7 @@
       "name": "15",
       "posts": 4,
       "median": 1.5,
-      "best": 9,
+      "best": 10,
       "few_posts": true
      },
      {
@@ -532,7 +532,7 @@
       "name": "list",
       "posts": 10,
       "median": 0.0,
-      "best": 9,
+      "best": 10,
       "few_posts": false
      },
      {
@@ -576,7 +576,7 @@
       "name": "10",
       "posts": 8,
       "median": 0.5,
-      "best": 9,
+      "best": 10,
       "few_posts": true
      },
      {
@@ -901,10 +901,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 40,
+    "posts": 41,
     "total": 9,
-    "median": 0.0,
-    "at_zero": 36,
+    "median": 0,
+    "at_zero": 37,
     "best": [
      {
       "title": "This snake was built to look for alien life.",
@@ -934,8 +934,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 6,
       "few_posts": false
      },
@@ -957,8 +957,8 @@
      },
      {
       "name": "7",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 6,
       "few_posts": true
      },
@@ -1029,8 +1029,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 6,
       "few_posts": true
      },
@@ -1087,8 +1087,8 @@
      },
      {
       "name": "09",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },

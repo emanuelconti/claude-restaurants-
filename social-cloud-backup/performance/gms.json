@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 371,
-  "insights_error": "GET 18116097506462259/insights: (#10) Application does not have permission for this action",
+  "media_count": 374,
+  "insights_error": "GET 18136526119864043/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "This hoodie was built to talk to strangers.",
+          "stamp": "2026-12-27T09:18:23+0000",
+          "url": "https://www.facebook.com/reel/1902320144344579/"
+        },
+        {
+          "title": "\u201cI'm not dramatic.\u201d Every group has one.",
+          "stamp": "2026-12-27T08:23:54+0000",
+          "url": "https://www.facebook.com/reel/2233260944741915/"
+        },
+        {
+          "title": "Stop asking 'any plans for New Year's?'",
+          "stamp": "2026-12-27T06:40:22+0000",
+          "url": "https://www.facebook.com/reel/1934567651314979/"
+        },
+        {
+          "title": "He called. Without texting first.",
+          "stamp": "2026-12-27T05:45:33+0000",
+          "url": "https://www.facebook.com/reel/1739455940862145/"
+        },
         {
           "title": "'I'm on my way!' She was not.",
           "stamp": "2026-12-27T04:23:37+0000",
@@ -112,32 +132,30 @@
           "title": "5 texts for the friend alone this Christmas",
           "stamp": "2026-12-25T11:38:26+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1485543377066790"
-        },
-        {
-          "title": "5 mistakes we make when a friend cries",
-          "stamp": "2026-12-25T09:34:56+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485447950409666"
-        },
-        {
-          "title": "5 replies when she says 'I'm just tired'",
-          "stamp": "2026-12-25T08:44:00+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485410977080030"
-        },
-        {
-          "title": "Group chat to real dinner in 5 steps",
-          "stamp": "2026-12-25T07:49:15+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485370323750762"
-        },
-        {
-          "title": "6,300 km apart. Still best friends.",
-          "stamp": "2026-12-25T06:55:42+0000",
-          "url": "https://www.facebook.com/reel/1175386868209310/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Stop asking 'any plans for New Year's?' | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-27T06:34:42Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/0ef26hghsRg"
+        },
+        {
+          "title": "He called. Without texting first. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-27T05:45:17Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/mvi-TxyfZn8"
+        },
         {
           "title": "'I'm on my way!' She was not. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T04:23:15Z",
@@ -151,7 +169,7 @@
           "title": "Your 2026 friendship, wrapped. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T03:28:11Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/d6sr0BRxZ40"
@@ -214,7 +232,7 @@
           "title": "5 thank-you texts she'll actually keep | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-26T02:48:22Z",
           "visibility": "public",
-          "views": "9",
+          "views": "10",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/sdH96wzLaC0"
@@ -389,30 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/qq6E0gaqIXY"
-        },
-        {
-          "title": "Which one are you today? | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-22T00:35:25Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/l7Kx1jQsE9w"
-        },
-        {
-          "title": "3 things to stop apologising for | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-21T05:06:16Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/PXTK0P3n9Kw"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "Late is okay. Silence isn't. Tell her before she notices. Don't blame the courier. Give a date, not 'soon'. Write one real line.",
+          "stamp": "2026-12-27T09:17:52+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhclkkRkZUe",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "She won't say it. Look for these. 'It was fine.' Full stop. She's online at 3am. She only talks about the food. 'Next year will be better.'.",
           "stamp": "2026-12-26T10:02:23+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "A friendship can go quiet without anyone meaning it. One text changes that. Saw this and thought of you. No need to reply. I am proud of you. I miss you.",
-          "stamp": "2026-12-11T15:05:55+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg0AqD9OK-V",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,45 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "\u201cI'm not dramatic.\u201d Every group has one.",
+      "stamp": "2026-12-27T17:17:11+08:00",
+      "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhcldZNBkXj/"
+    },
+    {
+      "title": "Stop asking 'any plans for New Year's?'",
+      "stamp": "2026-12-27T16:23:06+08:00",
+      "local_hour": 16,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhcfRr0NuXZ/"
+    },
+    {
+      "title": "He called. Without texting first.",
+      "stamp": "2026-12-27T15:31:56+08:00",
+      "local_hour": 15,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhcZaskNjwr/"
+    },
     {
       "title": "Your 2026 friendship, wrapped.",
       "stamp": "2026-12-27T12:22:47+08:00",
@@ -662,7 +701,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhb9Xdbq_TP/"
     },
@@ -1250,50 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhSsbAbhG8S/"
-    },
-    {
-      "title": "Send this to the friend who saved your year.",
-      "stamp": "2026-12-23T20:05:59+08:00",
-      "local_hour": 20,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhSlo1zjs6j/"
-    },
-    {
-      "title": "Every friend group has these three. Which are you?",
-      "stamp": "2026-12-23T19:08:40+08:00",
-      "local_hour": 19,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhSfCvYs6Dd/"
-    },
-    {
-      "title": "POV: it's the 23rd and nothing is wrapped.",
-      "stamp": "2026-12-23T17:19:17+08:00",
-      "local_hour": 17,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhSSkBFnokm/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-27",
-  "taken_at": "2026-12-27T05:14:23+00:00",
+  "taken_at": "2026-12-27T09:18:33+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1322,28 +1322,28 @@
     },
     {
       "local_hour": 13,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 15,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 16,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 1.5
     },
     {
       "local_hour": 17,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 18,
@@ -1352,13 +1352,13 @@
     },
     {
       "local_hour": 19,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 20,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 21,
