@@ -1,5 +1,5 @@
 {
- "written": "2026-12-27T16:38:23+00:00",
+ "written": "2026-12-27T17:31:36+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -634,10 +634,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 42,
+    "posts": 43,
     "total": 20,
-    "median": 0.0,
-    "at_zero": 34,
+    "median": 0,
+    "at_zero": 35,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -667,8 +667,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -725,8 +725,8 @@
      },
      {
       "name": "12",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -769,10 +769,10 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 12,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "punch",
@@ -848,8 +848,8 @@
      },
      {
       "name": "17",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -894,9 +894,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 43,
-    "total": 63,
-    "median": 0,
+    "posts": 44,
+    "total": 71,
+    "median": 0.0,
     "at_zero": 37,
     "best": [
      {
@@ -908,27 +908,27 @@
       "layout": "footage"
      },
      {
+      "title": "This plane was built to swallow rockets.",
+      "score": 8,
+      "url": "https://www.instagram.com/reel/Dha1SlEB6FJ/",
+      "id": "sin-2026-12-26-6",
+      "format": 12,
+      "layout": "footage"
+     },
+     {
       "title": "This snake was built to look for alien life.",
       "score": 7,
       "url": "https://www.instagram.com/reel/DhTHlOkyzt6/",
       "id": "sin-2026-12-23-2",
       "format": 7,
       "layout": "footage"
-     },
-     {
-      "title": "WABOT-1, the 1973 humanoid that walked and talked",
-      "score": 1,
-      "url": "https://www.instagram.com/p/DhGRBAJGs6a/",
-      "id": "sin-2026-12-18-2",
-      "format": null,
-      "layout": "other"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 52,
       "few_posts": false
      },
@@ -957,10 +957,10 @@
      },
      {
       "name": "12",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 52,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "7",
@@ -1022,8 +1022,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.5,
       "best": 52,
       "few_posts": false
      },
@@ -1079,16 +1079,16 @@
       "few_posts": true
      },
      {
-      "name": "13",
-      "posts": 6,
+      "name": "17",
+      "posts": 8,
       "median": 0.0,
-      "best": 1,
+      "best": 8,
       "few_posts": true
      },
      {
-      "name": "17",
-      "posts": 7,
-      "median": 0,
+      "name": "13",
+      "posts": 6,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
