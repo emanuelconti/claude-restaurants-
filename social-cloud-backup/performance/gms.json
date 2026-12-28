@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 19,
-  "media_count": 384,
-  "insights_error": "GET 18067252001639474/insights: (#10) Application does not have permission for this action",
+  "media_count": 387,
+  "insights_error": "GET 18050927021836595/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "'I'll cook tonight!' He knows one recipe.",
+          "stamp": "2026-12-28T10:39:10+0000",
+          "url": "https://www.facebook.com/reel/2388088715315288/"
+        },
+        {
+          "title": "3 signs nobody is working today.",
+          "stamp": "2026-12-28T09:13:31+0000",
+          "url": "https://www.facebook.com/reel/1561897399132891/"
+        },
+        {
+          "title": "This is not the sea at sunset.",
+          "stamp": "2026-12-28T07:21:41+0000",
+          "url": "https://www.facebook.com/reel/1485981396999414/"
+        },
         {
           "title": "This plane bombed Berlin. With chocolate.",
           "stamp": "2026-12-28T05:57:41+0000",
@@ -117,27 +132,30 @@
           "title": "You've been catching up with friends wrong.",
           "stamp": "2026-12-26T08:50:52+0000",
           "url": "https://www.facebook.com/reel/1508609758001756/"
-        },
-        {
-          "title": "Broke after Christmas? 5 free ways to meet",
-          "stamp": "2026-12-26T07:45:11+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1486389400315521"
-        },
-        {
-          "title": "How to spot a friend for life",
-          "stamp": "2026-12-26T06:50:17+0000",
-          "url": "https://www.facebook.com/reel/1761489815605094/"
-        },
-        {
-          "title": "5 signs your friend had a hard Christmas",
-          "stamp": "2026-12-26T05:38:35+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1486304206990707"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "3 signs nobody is working today. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-28T09:13:14Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/zugwFvLJQTs"
+        },
+        {
+          "title": "This is not the sea at sunset. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-28T06:26:48Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/RsNNsrj5GcM"
+        },
         {
           "title": "This plane bombed Berlin. With chocolate. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T05:57:22Z",
@@ -160,7 +178,7 @@
           "title": "Is it weird to text an old friend? | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T03:02:55Z",
           "visibility": "public",
-          "views": "0",
+          "views": "2",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/dq3pQJgofPk"
@@ -389,30 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/abVePraeFlg"
-        },
-        {
-          "title": "Voice note or long text? No middle. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-23T06:04:07Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/tC_9fEH-4zk"
-        },
-        {
-          "title": "Send this to the friend who laughs at everything. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-23T05:25:32Z",
-          "visibility": "public",
-          "views": "2",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/5ZyW3qEeLns"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "You'll look for them in ten years. The one with eyes closed. The blurry one. The one with bad hair. The one she hates.",
+          "stamp": "2026-12-28T10:38:30+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DhfTl4QFutg",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Late is okay. Silence isn't. Tell her before she notices. Don't blame the courier. Give a date, not 'soon'. Write one real line.",
           "stamp": "2026-12-27T09:17:52+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "Sorry is for mistakes, not for having needs. Saying no. Needing rest. Changing your mind. Taking up space.",
-          "stamp": "2026-12-12T10:06:54+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg2DQh9FYWt",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,45 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "'I'll cook tonight!' He knows one recipe.",
+      "stamp": "2026-12-28T18:37:49+08:00",
+      "local_hour": 18,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhfTe3Th2YO/"
+    },
+    {
+      "title": "3 signs nobody is working today.",
+      "stamp": "2026-12-28T17:12:42+08:00",
+      "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhfJuuozDqi/"
+    },
+    {
+      "title": "This is not the sea at sunset.",
+      "stamp": "2026-12-28T14:25:56+08:00",
+      "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhe2qIcBXcO/"
+    },
     {
       "title": "This plane bombed Berlin. With chocolate.",
       "stamp": "2026-12-28T13:56:49+08:00",
@@ -1250,50 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhVOHFHoj4v/"
-    },
-    {
-      "title": "POV: your song came on in public.",
-      "stamp": "2026-12-24T19:40:01+08:00",
-      "local_hour": 19,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhVHbXHCi0-/"
-    },
-    {
-      "title": "Unpopular opinion: burnt cookies taste better.",
-      "stamp": "2026-12-24T18:47:41+08:00",
-      "local_hour": 18,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhVBeRLGqU0/"
-    },
-    {
-      "title": "Unpopular opinion: they came for your dog.",
-      "stamp": "2026-12-24T17:53:32+08:00",
-      "local_hour": 17,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhU7PojpLMc/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-28",
-  "taken_at": "2026-12-28T05:57:46+00:00",
+  "taken_at": "2026-12-28T10:39:15+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1332,28 +1332,28 @@
     },
     {
       "local_hour": 15,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 16,
-      "posts": 2,
-      "median_public_interactions": 1.5
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 17,
       "posts": 2,
-      "median_public_interactions": 0.0
+      "median_public_interactions": 0.5
     },
     {
       "local_hour": 18,
       "posts": 2,
-      "median_public_interactions": 0.0
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 19,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 20,

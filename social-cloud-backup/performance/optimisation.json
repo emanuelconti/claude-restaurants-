@@ -1,13 +1,13 @@
 {
- "written": "2026-12-28T09:44:53+00:00",
+ "written": "2026-12-28T10:39:15+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 81,
-    "total": 13,
-    "median": 0,
+    "posts": 82,
+    "total": 15,
+    "median": 0.0,
     "at_zero": 72,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 40,
-      "median": 0.0,
+      "posts": 41,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -52,6 +52,13 @@
      }
     ],
     "format": [
+     {
+      "name": "19",
+      "posts": 1,
+      "median": 2,
+      "best": 2,
+      "few_posts": true
+     },
      {
       "name": "4",
       "posts": 7,
@@ -161,8 +168,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 34,
-      "median": 0.0,
+      "posts": 35,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -225,6 +232,13 @@
       "few_posts": true
      },
      {
+      "name": "18",
+      "posts": 3,
+      "median": 0,
+      "best": 2,
+      "few_posts": true
+     },
+     {
       "name": "11",
       "posts": 6,
       "median": 0.0,
@@ -283,13 +297,6 @@
      {
       "name": "14",
       "posts": 6,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "18",
-      "posts": 2,
       "median": 0.0,
       "best": 0,
       "few_posts": true
@@ -648,10 +655,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 44,
+    "posts": 45,
     "total": 20,
-    "median": 0.0,
-    "at_zero": 36,
+    "median": 0,
+    "at_zero": 37,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -681,8 +688,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -697,8 +704,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 5,
-      "median": 1,
+      "posts": 6,
+      "median": 0.5,
       "best": 12,
       "few_posts": true
      },
@@ -783,8 +790,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -848,8 +855,8 @@
      },
      {
       "name": "11",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 12,
       "few_posts": true
      },
