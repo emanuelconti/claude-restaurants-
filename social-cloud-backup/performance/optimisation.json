@@ -1,5 +1,5 @@
 {
- "written": "2026-12-28T06:26:17+00:00",
+ "written": "2026-12-28T07:21:50+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -395,9 +395,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 48,
-    "total": 82,
-    "median": 0.0,
+    "posts": 49,
+    "total": 83,
+    "median": 0,
     "at_zero": 33,
     "best": [
      {
@@ -435,8 +435,8 @@
      },
      {
       "name": "Reel",
-      "posts": 23,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 6,
       "few_posts": false
      }
@@ -468,6 +468,13 @@
       "posts": 4,
       "median": 1.5,
       "best": 12,
+      "few_posts": true
+     },
+     {
+      "name": "2",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
       "few_posts": true
      },
      {
@@ -551,8 +558,8 @@
      },
      {
       "name": "footage",
-      "posts": 17,
-      "median": 0,
+      "posts": 18,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      }
@@ -616,9 +623,9 @@
      },
      {
       "name": "14",
-      "posts": 2,
-      "median": 0.0,
-      "best": 0,
+      "posts": 3,
+      "median": 0,
+      "best": 1,
       "few_posts": true
      },
      {
