@@ -1,13 +1,13 @@
 {
- "written": "2026-12-28T10:39:15+00:00",
+ "written": "2026-12-28T11:33:23+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 82,
-    "total": 15,
-    "median": 0.0,
+    "posts": 83,
+    "total": 17,
+    "median": 0,
     "at_zero": 72,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 41,
-      "median": 0,
+      "posts": 42,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -168,8 +168,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 35,
-      "median": 0,
+      "posts": 36,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      },
@@ -239,6 +239,13 @@
       "few_posts": true
      },
      {
+      "name": "19",
+      "posts": 4,
+      "median": 0.0,
+      "best": 2,
+      "few_posts": true
+     },
+     {
       "name": "11",
       "posts": 6,
       "median": 0.0,
@@ -298,13 +305,6 @@
       "name": "14",
       "posts": 6,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "19",
-      "posts": 3,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -915,10 +915,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 47,
+    "posts": 48,
     "total": 73,
-    "median": 0,
-    "at_zero": 40,
+    "median": 0.0,
+    "at_zero": 41,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -948,8 +948,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 54,
       "few_posts": false
      },
@@ -978,8 +978,8 @@
      },
      {
       "name": "12",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -1043,8 +1043,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -1129,8 +1129,8 @@
      },
      {
       "name": "12",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },

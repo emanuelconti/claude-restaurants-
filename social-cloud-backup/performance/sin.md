@@ -4,7 +4,7 @@ Likes, comments and followers are public counters. Views, reach, saves and share
 Observed posts: 50.
 Timing: editor review required before changing schedule.
 Hour 09:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
-Hour 10:00: n=1, median public likes+comments=1 (posts 24h to 7d old).
+Hour 10:00: n=2, median public likes+comments=0.5 (posts 24h to 7d old).
 Hour 11:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
 Hour 12:00: n=4, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 13:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
@@ -17,6 +17,6 @@ Hour 19:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 20:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 21:00: n=4, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 22:00: n=1, median public likes+comments=0 (posts 24h to 7d old).
-Instagram insights unavailable: GET 18229741588337292/insights: (#10) Application does not have permission for this action
+Instagram insights unavailable: GET 18072923003523730/insights: (#10) Application does not have permission for this action
 Instagram views, reach, saves and shares remain null when unavailable. Do not compare Reel views with static-post views or treat missing permission as zero performance.
 Primary editor adapts future reviewed themes, captions and local windows from this evidence. Do not infer purchase conversion, causality or demographic targeting from these counters.
