@@ -1,14 +1,14 @@
 {
- "written": "2026-12-28T08:14:39+00:00",
+ "written": "2026-12-28T09:13:43+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 79,
+    "posts": 80,
     "total": 12,
-    "median": 0,
-    "at_zero": 71,
+    "median": 0.0,
+    "at_zero": 72,
     "best": [
      {
       "title": "POV: it's 1am. Your brain wants to talk.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 38,
-      "median": 0.0,
+      "posts": 39,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -117,8 +117,8 @@
      },
      {
       "name": "2",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -161,8 +161,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 33,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -212,8 +212,8 @@
      },
      {
       "name": "16",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 3,
       "few_posts": true
      },
