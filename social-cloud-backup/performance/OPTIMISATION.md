@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-28 04:12 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-28 05:04 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,25 +8,25 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 19 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 77 posts, 11 in all, median 0, 70 at zero.
+**instagram** (likes, comments, shares): 78 posts, 11 in all, median 0, 71 at zero.
 - best: 3 · POV: it's 1am. Your brain wants to talk. (format 4)
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 2 · 'I'm never eating again.' Day one. (format 12)
-- median by kind: Reel 0 (n=36, best 3), carousel 0 (n=41, best 1)
-- median by format: 4* 0 (n=7, best 3), 12* 0 (n=7, best 2), 6* 0 (n=5, best 2), 14* 0 (n=7, best 1), 15 0 (n=12, best 1), 1* 0 (n=5, best 0)
-- median by layout: footage 0 (n=30, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
-- median by hour: 23* 1 (n=2, best 2), 16* 0 (n=4, best 3), 08* 0 (n=6, best 2), 11* 0 (n=6, best 1), 12* 0 (n=5, best 1), 17* 0 (n=5, best 1)
+- median by kind: Reel 0 (n=37, best 3), carousel 0 (n=41, best 1)
+- median by format: 4* 0 (n=7, best 3), 12* 0 (n=8, best 2), 6* 0 (n=5, best 2), 14* 0 (n=7, best 1), 15 0 (n=12, best 1), 1* 0 (n=5, best 0)
+- median by layout: footage 0 (n=31, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
+- median by hour: 23* 1 (n=2, best 2), 16* 0 (n=4, best 3), 08* 0 (n=6, best 2), 11* 0 (n=6, best 1), 12* 0 (n=6, best 1), 17* 0 (n=5, best 1)
 
 **threads** (likes, comments, shares): 23 posts, 0 in all, median 0, 23 at zero.
 
-**youtube** (views): 46 posts, 81 in all, median 0, 31 at zero.
+**youtube** (views): 47 posts, 81 in all, median 0, 32 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
 - best: 11 · How to write a Christmas card she'll keep
 - best: 10 · 3 questions to ask a friend before the year ends
-- median by kind: carousel 0 (n=25, best 12), Reel 0 (n=21, best 6)
-- median by format: 3* 5 (n=1, best 5), 7* 5 (n=1, best 5), 6* 3 (n=4, best 7), 12* 2 (n=1, best 2), 15* 1.5 (n=4, best 12), 1* 0 (n=1, best 0)
-- median by layout: bold* 5 (n=3, best 5), list 0 (n=10, best 12), other 0 (n=12, best 11), voicepaper* 0 (n=6, best 6), footage 0 (n=15, best 3)
-- median by hour: 15* 5.5 (n=2, best 11), 13* 3 (n=7, best 9), 16* 3 (n=1, best 3), 10* 0.5 (n=8, best 12), 08* 0 (n=7, best 10), 12* 0 (n=5, best 5)
+- median by kind: carousel 0 (n=25, best 12), Reel 0 (n=22, best 6)
+- median by format: 3* 5 (n=1, best 5), 7* 5 (n=1, best 5), 6* 3 (n=4, best 7), 15* 1.5 (n=4, best 12), 12* 1 (n=2, best 2), 1* 0 (n=1, best 0)
+- median by layout: bold* 5 (n=3, best 5), list 0 (n=10, best 12), other 0 (n=12, best 11), voicepaper* 0 (n=6, best 6), footage 0 (n=16, best 3)
+- median by hour: 15* 5.5 (n=2, best 11), 13* 3 (n=7, best 9), 16* 3 (n=1, best 3), 10* 0.5 (n=8, best 12), 08* 0 (n=7, best 10), 12* 0 (n=6, best 5)
 
 ## sp
 
