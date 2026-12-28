@@ -1,13 +1,28 @@
 {
   "schema_version": 5,
   "followers": 1056,
-  "media_count": 348,
-  "insights_error": "GET 18135699092475062/insights: (#10) Application does not have permission for this action",
+  "media_count": 349,
+  "insights_error": "GET 18115414129908894/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "trysocialperks",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "18115414129908894",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "A new member. First month paid by someone else.",
+      "stamp": "2026-12-28T23:15:16+01:00",
+      "local_hour": 23,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhgjTRrOngD/"
+    },
     {
       "media_id": "18135699092475062",
       "format": "REELS",
@@ -742,26 +757,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhFu32kGqY1/"
-    },
-    {
-      "media_id": "17916519810576993",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Why fewer choices sell more",
-      "stamp": "2026-12-18T11:07:26+01:00",
-      "local_hour": 11,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhFgDIUsT-L/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
-  "market_date": "2026-12-28",
-  "taken_at": "2026-12-28T20:27:15+00:00",
+  "market_date": "2026-12-29",
+  "taken_at": "2026-12-28T23:02:37+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 10,
@@ -820,8 +820,8 @@
     },
     {
       "local_hour": 23,
-      "posts": 2,
-      "median_public_interactions": 0.5
+      "posts": 3,
+      "median_public_interactions": 0
     }
   ],
   "view_cohorts": [],

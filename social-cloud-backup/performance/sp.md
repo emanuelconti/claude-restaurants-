@@ -1,5 +1,5 @@
 # sp: daily measured results
-Market date: 2026-12-28. Timezone: Europe/Madrid.
+Market date: 2026-12-29. Timezone: Europe/Madrid.
 Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.
 Observed posts: 50.
 Timing: editor review required before changing schedule.
@@ -14,7 +14,7 @@ Hour 18:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 19:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 20:00: n=3, median public likes+comments=1 (posts 24h to 7d old).
 Hour 21:00: n=5, median public likes+comments=0 (posts 24h to 7d old).
-Hour 23:00: n=2, median public likes+comments=0.5 (posts 24h to 7d old).
-Instagram insights unavailable: GET 18135699092475062/insights: (#10) Application does not have permission for this action
+Hour 23:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
+Instagram insights unavailable: GET 18115414129908894/insights: (#10) Application does not have permission for this action
 Instagram views, reach, saves and shares remain null when unavailable. Do not compare Reel views with static-post views or treat missing permission as zero performance.
 Primary editor adapts future reviewed themes, captions and local windows from this evidence. Do not infer purchase conversion, causality or demographic targeting from these counters.
