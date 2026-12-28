@@ -32356,5 +32356,29 @@
       "cover.jpg": "6511cc47c67578a001064ec28a4362e9780397e15049dfd4d0ef2077aa79ec1c"
     },
     "reel_qa": "Sheet of every shot, cover, stills and pictures of the finished cut looked at: no recognisable faces, words clear of faces and hands; facts read in NASA's own documents; sound decoded and level measured, nobody listened by ear 20.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-01-9",
+    "brand": "gms",
+    "date": "2027-01-01",
+    "slot": 9,
+    "title": "It rains on the Sun.",
+    "folder": "queue/gms/2027-01-01/carousel-9",
+    "sha256": {
+      "carousel.json": "dc2e082e532fd1df8bea6a237c183835c2b1b848c51af11c8951b2656a0b0fd9",
+      "slide-01.jpg": "bb3afe3a27d08f4e5443e38dee95263e167ab201baf650fac510cb5f3b88245e",
+      "slide-02.jpg": "c3622f430a539c58b4c906d84536bdfaa0a04e2ad654929882ae67035e43be55"
+    },
+    "qa": "Companion of the Reel, never posted on its own. All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "8ea5a7484342ca4e8aed290e01eeb3bdae1e12664dad0f5341f929befe03fb6b",
+      "reel.json": "de318fe9ed8d1fee28052d268d651d1a6c49f7a6737579b1575d4daa0a1603f7",
+      "reel.mp4": "047c67a6a2ba3d261bbc089633f07598be43b87402b8eb24f1b9b1cf27a3a242"
+    },
+    "reel_qa": "All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear. 28.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   }
 ]
