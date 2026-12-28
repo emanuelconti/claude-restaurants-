@@ -1,12 +1,12 @@
 {
- "written": "2026-12-28T12:35:41+00:00",
+ "written": "2026-12-28T13:29:25+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 84,
-    "total": 18,
+    "posts": 86,
+    "total": 20,
     "median": 0.0,
     "at_zero": 72,
     "best": [
@@ -38,7 +38,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 43,
+      "posts": 45,
       "median": 0,
       "best": 3,
       "few_posts": false
@@ -68,7 +68,7 @@
      },
      {
       "name": "12",
-      "posts": 11,
+      "posts": 13,
       "median": 0,
       "best": 2,
       "few_posts": false
@@ -168,7 +168,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 37,
+      "posts": 39,
       "median": 0,
       "best": 3,
       "few_posts": false
@@ -282,7 +282,7 @@
      },
      {
       "name": "21",
-      "posts": 5,
+      "posts": 7,
       "median": 0,
       "best": 1,
       "few_posts": true
@@ -655,9 +655,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 46,
-    "total": 20,
-    "median": 0.0,
+    "posts": 47,
+    "total": 21,
+    "median": 0,
     "at_zero": 38,
     "best": [
      {
@@ -688,8 +688,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -703,17 +703,17 @@
     ],
     "format": [
      {
+      "name": "6",
+      "posts": 8,
+      "median": 0.5,
+      "best": 12,
+      "few_posts": true
+     },
+     {
       "name": "7",
       "posts": 4,
       "median": 0.5,
       "best": 2,
-      "few_posts": true
-     },
-     {
-      "name": "6",
-      "posts": 7,
-      "median": 0,
-      "best": 12,
       "few_posts": true
      },
      {
@@ -790,8 +790,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -868,6 +868,13 @@
       "few_posts": true
      },
      {
+      "name": "13",
+      "posts": 10,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": false
+     },
+     {
       "name": "17",
       "posts": 6,
       "median": 0.0,
@@ -877,13 +884,6 @@
      {
       "name": "10",
       "posts": 3,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "13",
-      "posts": 9,
       "median": 0,
       "best": 0,
       "few_posts": true
@@ -915,9 +915,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 48,
-    "total": 73,
-    "median": 0.0,
+    "posts": 49,
+    "total": 86,
+    "median": 0,
     "at_zero": 41,
     "best": [
      {
@@ -929,27 +929,27 @@
       "layout": "footage"
      },
      {
+      "title": "This truck was built to be slower than you.",
+      "score": 13,
+      "url": "https://www.instagram.com/reel/Dhc_A4dtZrv/",
+      "id": "sin-2026-12-27-3",
+      "format": 12,
+      "layout": "footage"
+     },
+     {
       "title": "This plane was built to swallow rockets.",
       "score": 8,
       "url": "https://www.instagram.com/reel/Dha1SlEB6FJ/",
       "id": "sin-2026-12-26-6",
       "format": 12,
       "layout": "footage"
-     },
-     {
-      "title": "This snake was built to look for alien life.",
-      "score": 7,
-      "url": "https://www.instagram.com/reel/DhTHlOkyzt6/",
-      "id": "sin-2026-12-23-2",
-      "format": 7,
-      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 21,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -978,8 +978,8 @@
      },
      {
       "name": "12",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 54,
       "few_posts": false
      },
@@ -1043,8 +1043,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 54,
       "few_posts": false
      },
@@ -1078,6 +1078,13 @@
      }
     ],
     "hour": [
+     {
+      "name": "14",
+      "posts": 2,
+      "median": 6.5,
+      "best": 13,
+      "few_posts": true
+     },
      {
       "name": "18",
       "posts": 4,
@@ -1131,13 +1138,6 @@
       "name": "12",
       "posts": 8,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "14",
-      "posts": 1,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
