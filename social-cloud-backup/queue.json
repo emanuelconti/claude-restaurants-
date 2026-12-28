@@ -32380,5 +32380,29 @@
       "reel.mp4": "047c67a6a2ba3d261bbc089633f07598be43b87402b8eb24f1b9b1cf27a3a242"
     },
     "reel_qa": "All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear. 28.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-01-10",
+    "brand": "gms",
+    "date": "2027-01-01",
+    "slot": 10,
+    "title": "The Moon photobombed Earth.",
+    "folder": "queue/gms/2027-01-01/carousel-10",
+    "sha256": {
+      "carousel.json": "1696ece4e80816d4d33d66ca6ba050c642fb1d34a81616a9f9d77fc9272ce09d",
+      "slide-01.jpg": "92d0af3d824f15ffdad418371f4dfe2b592716062c69ba73a3200dcaa1667bf2",
+      "slide-02.jpg": "a4a794747d46943ed4767cd250d76df5ce3feb3530f6b472f8aa4cf9ccdf2ad1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "d53fbddec1c1dc943f9e8cdcd39c25add049db7ac3cf02447ec24ca115a652c0",
+      "reel.json": "b0060f0b60ef567482051dbc241006995b17195690bb7268fe86bac8ddde5c54",
+      "reel.mp4": "822c79e3db27af8fc734207af76fca0e52686a044c3ba41e843a37a9c7961f7b"
+    },
+    "reel_qa": "Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed. 21.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
   }
 ]

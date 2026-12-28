@@ -1,0 +1,48 @@
+{
+ "date": "2027-01-01",
+ "slot": 10,
+ "layout": "film",
+ "format": 21,
+ "points": [],
+ "title": "The Moon photobombed Earth.",
+ "hook": "That’s the far side, in daylight.",
+ "cards": [
+  "bekind-pink"
+ ],
+ "cta_card": "bekind-pink",
+ "cta_title": "Be kind.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "engine": "videokit3d/clipreel.py and editor-kit/film/clones.py for our product",
+ "music": "Original GMS music in code, seed 263",
+ "footage": [
+  {
+   "source": "NASA Goddard EPIC / DSCOVR, July 16, 2015. Actual satellite observations in time-lapse. Recut and reframed, including a wide view of the same transit. No NASA audio or endorsement.",
+   "url": "https://svs.gsfc.nasa.gov/11971/",
+   "files": [
+    "YOUTUBE_HQ_DSCOVR_Earth_Moon_Dark_Side_youtube_hq.mov"
+   ]
+  },
+  {
+   "source": "Own shop photo, original print, animated with film/clones.py",
+   "person": "kind-pink",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/cca0712a-b748-49ee-abf9-976097c16398.jpg?v=1795871018",
+   "product": "Be Kind Rainbow Hoodie",
+   "colour": "Pink"
+  }
+ ],
+ "gives": "See the illuminated far side of the Moon cross Earth. A reminder to be kind to someone whose unseen side you can only guess at.",
+ "model": "Sowld drop tower, nearly 30,000 views reported by owner 26 Dec. GMS quiet friend, 225 views from owner grid. Change the reveal from a hidden physical force to the unexpected daylight on an apparently dark face.",
+ "body": "Even someone you see every day has a side you never see. The Be Kind Rainbow Hoodie puts that reminder on your back. https://goodmessagestudio.com/\n\nImages and source: NASA EPIC/DSCOVR, 16 July 2015, SVS 11971. Time-lapse.",
+ "ask": "Who comes to mind?",
+ "close": "Link in bio.",
+ "tags": "#GoodMessageStudio #BeKind #Moon #Singapore",
+ "sources": [
+  "https://svs.gsfc.nasa.gov/11971/",
+  "https://goodmessagestudio.com/products/be-kind-rainbow-hoodie",
+  "https://www.nasa.gov/solar-system/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth/"
+ ],
+ "facts": [
+  "NASA SVS 11971 and the NASA release of 5 August 2015 document the illuminated lunar far side, Pacific crossing and camera distance of about one million miles. The personal turn is an analogy.",
+  "Pink Be Kind Rainbow Hoodie matches the approved shop photo and product key. No availability or sales claim."
+ ]
+}
