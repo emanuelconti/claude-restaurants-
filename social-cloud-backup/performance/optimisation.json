@@ -1,5 +1,5 @@
 {
- "written": "2026-12-28T20:27:15+00:00",
+ "written": "2026-12-28T21:23:43+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -929,10 +929,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 52,
+    "posts": 53,
     "total": 91,
-    "median": 0.0,
-    "at_zero": 42,
+    "median": 0,
+    "at_zero": 43,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -962,8 +962,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 25,
-      "median": 0,
+      "posts": 26,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -999,8 +999,8 @@
      },
      {
       "name": "12",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -1064,8 +1064,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 54,
       "few_posts": false
      },
@@ -1192,8 +1192,8 @@
      },
      {
       "name": "22",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }

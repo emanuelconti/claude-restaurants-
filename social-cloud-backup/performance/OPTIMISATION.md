@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-28 20:27 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-28 21:23 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -45,11 +45,11 @@ Followers: 1056 (was 1055 on 2026-12-22).
 
 Followers: 25 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 52 posts, 91 in all, median 0, 42 at zero.
+**instagram** (likes, comments, shares): 53 posts, 91 in all, median 0, 43 at zero.
 - best: 54 · This hole was built to switch off gravity. (format 12)
 - best: 13 · This truck was built to be slower than you. (format 12)
 - best: 8 · This plane was built to swallow rockets. (format 12)
-- median by kind: Reel 0 (n=25, best 54), carousel 0 (n=27, best 1)
-- median by format: 18* 3 (n=1, best 3), 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=15, best 54), 7* 0 (n=8, best 7), 10* 0 (n=1, best 0)
-- median by layout: footage 0 (n=20, best 54), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
+- median by kind: Reel 0 (n=26, best 54), carousel 0 (n=27, best 1)
+- median by format: 18* 3 (n=1, best 3), 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=16, best 54), 7* 0 (n=8, best 7), 10* 0 (n=1, best 0)
+- median by layout: footage 0 (n=21, best 54), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
 - median by hour: 14* 6.5 (n=2, best 13), 18* 1 (n=5, best 7), 10* 0.5 (n=2, best 1), 15* 0 (n=4, best 54), 17* 0 (n=9, best 8), 13* 0 (n=6, best 1)
