@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-28 09:13 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-28 09:44 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,16 +8,16 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 19 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 80 posts, 12 in all, median 0, 72 at zero.
+**instagram** (likes, comments, shares): 81 posts, 13 in all, median 0, 72 at zero.
 - best: 3 · POV: it's 1am. Your brain wants to talk. (format 4)
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
 - best: 2 · 'I'm never eating again.' Day one. (format 12)
-- median by kind: Reel 0 (n=39, best 3), carousel 0 (n=41, best 1)
-- median by format: 4* 0 (n=7, best 3), 12* 0 (n=9, best 2), 6* 0 (n=5, best 2), 14* 0 (n=7, best 1), 15 0 (n=12, best 1), 1* 0 (n=5, best 0)
-- median by layout: footage 0 (n=33, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
+- median by kind: Reel 0 (n=40, best 3), carousel 0 (n=41, best 1)
+- median by format: 4* 0 (n=7, best 3), 12 0 (n=10, best 2), 6* 0 (n=5, best 2), 14* 0 (n=7, best 1), 15 0 (n=12, best 1), 1* 0 (n=5, best 0)
+- median by layout: footage 0 (n=34, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=6, best 0)
 - median by hour: 23* 1 (n=2, best 2), 16* 0 (n=5, best 3), 08* 0 (n=6, best 2), 11* 0 (n=6, best 1), 12* 0 (n=6, best 1), 15* 0 (n=7, best 1)
 
-**threads** (likes, comments, shares): 23 posts, 0 in all, median 0, 23 at zero.
+**threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
 
 **youtube** (views): 49 posts, 83 in all, median 0, 33 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
@@ -45,11 +45,11 @@ Followers: 1056 (was 1055 on 2026-12-22).
 
 Followers: 24 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 46 posts, 73 in all, median 0, 39 at zero.
+**instagram** (likes, comments, shares): 47 posts, 73 in all, median 0, 40 at zero.
 - best: 54 · This hole was built to switch off gravity. (format 12)
 - best: 8 · This plane was built to swallow rockets. (format 12)
 - best: 7 · This snake was built to look for alien life. (format 7)
-- median by kind: Reel 0 (n=19, best 54), carousel 0 (n=27, best 1)
+- median by kind: Reel 0 (n=20, best 54), carousel 0 (n=27, best 1)
 - median by format: 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=11, best 54), 7* 0 (n=8, best 7), 10* 0 (n=1, best 0), 14* 0 (n=3, best 0)
-- median by layout: footage 0 (n=14, best 54), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 10* 1 (n=1, best 1), 18* 0.5 (n=4, best 7), 15* 0 (n=4, best 54), 17* 0 (n=8, best 8), 13* 0 (n=6, best 1), 09* 0 (n=3, best 0)
+- median by layout: footage 0 (n=15, best 54), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 18* 0.5 (n=4, best 7), 10* 0.5 (n=2, best 1), 15* 0 (n=4, best 54), 17* 0 (n=8, best 8), 13* 0 (n=6, best 1), 09* 0 (n=3, best 0)
