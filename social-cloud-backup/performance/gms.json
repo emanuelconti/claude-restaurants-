@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 19,
-  "media_count": 387,
-  "insights_error": "GET 18050927021836595/insights: (#10) Application does not have permission for this action",
+  "media_count": 390,
+  "insights_error": "GET 18090408005710564/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "If your friend says \u201cI'm just tired\u201d",
+          "stamp": "2026-12-28T13:29:20+0000",
+          "url": "https://www.facebook.com/reel/1197867206076230/"
+        },
+        {
+          "title": "\u2018Not one to gossip, but\u2026\u2019 Two hours later.",
+          "stamp": "2026-12-28T12:28:15+0000",
+          "url": "https://www.facebook.com/reel/1600680726453325/"
+        },
+        {
+          "title": "You asked for a sign. Here are six.",
+          "stamp": "2026-12-28T11:33:09+0000",
+          "url": "https://www.facebook.com/reel/1578207554169873/"
+        },
         {
           "title": "'I'll cook tonight!' He knows one recipe.",
           "stamp": "2026-12-28T10:39:10+0000",
@@ -117,21 +132,6 @@
           "title": "\u201cCan I borrow your hoodie?\u201d Say goodbye.",
           "stamp": "2026-12-26T12:59:45+0000",
           "url": "https://www.facebook.com/reel/2437684990335939/"
-        },
-        {
-          "title": "\u201cFive minutes!\u201d Every group has one.",
-          "stamp": "2026-12-26T12:03:19+0000",
-          "url": "https://www.facebook.com/reel/1962574565107315/"
-        },
-        {
-          "title": "Stop inventing excuses. 5 honest texts to cancel",
-          "stamp": "2026-12-26T10:02:47+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1486480310306430"
-        },
-        {
-          "title": "You've been catching up with friends wrong.",
-          "stamp": "2026-12-26T08:50:52+0000",
-          "url": "https://www.facebook.com/reel/1508609758001756/"
         }
       ]
     },
@@ -160,7 +160,7 @@
           "title": "This plane bombed Berlin. With chocolate. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T05:57:22Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/yDh5g8xHh68"
@@ -414,17 +414,6 @@
       "availability": "available",
       "posts": [
         {
-          "title": "You'll look for them in ten years. The one with eyes closed. The blurry one. The one with bad hair. The one she hates.",
-          "stamp": "2026-12-28T10:38:30+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DhfTl4QFutg",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
-        },
-        {
           "title": "Late is okay. Silence isn't. Tell her before she notices. Don't blame the courier. Give a date, not 'soon'. Write one real line.",
           "stamp": "2026-12-27T09:17:52+0000",
           "url": "https://www.threads.com/@goodmessage_studio/post/DhclkkRkZUe",
@@ -632,6 +621,17 @@
             "reposts": 0,
             "quotes": 0
           }
+        },
+        {
+          "title": "Sorry is for mistakes, not for having needs. Saying no. Needing rest. Changing your mind. Taking up space.",
+          "stamp": "2026-12-12T10:06:54+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dg2DQh9FYWt",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
         }
       ]
     }
@@ -641,6 +641,45 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "If your friend says \u201cI'm just tired\u201d",
+      "stamp": "2026-12-28T21:27:54+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhfm8GyisT8/"
+    },
+    {
+      "title": "\u2018Not one to gossip, but\u2026\u2019 Two hours later.",
+      "stamp": "2026-12-28T20:27:34+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhfgDRkBh-_/"
+    },
+    {
+      "title": "You asked for a sign. Here are six.",
+      "stamp": "2026-12-28T19:32:25+08:00",
+      "local_hour": 19,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhfZu6ST93F/"
+    },
+    {
       "title": "'I'll cook tonight!' He knows one recipe.",
       "stamp": "2026-12-28T18:37:49+08:00",
       "local_hour": 18,
@@ -649,7 +688,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhfTe3Th2YO/"
     },
@@ -714,7 +753,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhefWZ0NC_5/"
     },
@@ -1250,55 +1289,16 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhWpIXYCRpq/"
-    },
-    {
-      "title": "POV: it's Christmas and it's 30 degrees.",
-      "stamp": "2026-12-25T08:19:42+08:00",
-      "local_hour": 8,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhWeXPzBlbM/"
-    },
-    {
-      "title": "Santa read your best friend's letter.",
-      "stamp": "2026-12-24T21:33:27+08:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhVUZ9vwaNs/"
-    },
-    {
-      "title": "Rate your Christmas tree from 1 to 10.",
-      "stamp": "2026-12-24T20:38:33+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhVOHFHoj4v/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-28",
-  "taken_at": "2026-12-28T10:39:15+00:00",
+  "taken_at": "2026-12-28T15:16:08+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 9,
@@ -1352,8 +1352,8 @@
     },
     {
       "local_hour": 19,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 20,
@@ -1362,13 +1362,13 @@
     },
     {
       "local_hour": 21,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 22,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 23,
