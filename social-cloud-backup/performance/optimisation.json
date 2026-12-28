@@ -1,13 +1,13 @@
 {
- "written": "2026-12-28T03:20:37+00:00",
+ "written": "2026-12-28T04:12:53+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 76,
-    "total": 10,
-    "median": 0.0,
+    "posts": 77,
+    "total": 11,
+    "median": 0,
     "at_zero": 70,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 35,
-      "median": 0,
+      "posts": 36,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      },
@@ -75,8 +75,8 @@
      },
      {
       "name": "14",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -161,8 +161,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 29,
-      "median": 0,
+      "posts": 30,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      },
@@ -225,6 +225,13 @@
       "few_posts": true
      },
      {
+      "name": "11",
+      "posts": 6,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "12",
       "posts": 5,
       "median": 0,
@@ -256,13 +263,6 @@
       "name": "10",
       "posts": 8,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "11",
-      "posts": 5,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -395,9 +395,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 45,
-    "total": 79,
-    "median": 0,
+    "posts": 46,
+    "total": 81,
+    "median": 0.0,
     "at_zero": 31,
     "best": [
      {
@@ -435,8 +435,8 @@
      },
      {
       "name": "Reel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 6,
       "few_posts": false
      }
@@ -461,6 +461,13 @@
       "posts": 4,
       "median": 3.0,
       "best": 7,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 1,
+      "median": 2,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -544,8 +551,8 @@
      },
      {
       "name": "footage",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 3,
       "few_posts": false
      }
@@ -602,9 +609,9 @@
      },
      {
       "name": "11",
-      "posts": 5,
-      "median": 0,
-      "best": 0,
+      "posts": 6,
+      "median": 0.0,
+      "best": 2,
       "few_posts": true
      },
      {
