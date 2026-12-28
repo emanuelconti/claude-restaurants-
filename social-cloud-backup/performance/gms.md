@@ -13,7 +13,7 @@ Hour 14:00: n=2, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 15:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 16:00: n=3, median public likes+comments=0 (posts 24h to 7d old).
 Hour 17:00: n=2, median public likes+comments=0.5 (posts 24h to 7d old).
-Hour 18:00: n=2, median public likes+comments=1.0 (posts 24h to 7d old).
+Hour 18:00: n=2, median public likes+comments=1.5 (posts 24h to 7d old).
 Hour 19:00: n=2, median public likes+comments=1.0 (posts 24h to 7d old).
 Hour 20:00: n=4, median public likes+comments=0.0 (posts 24h to 7d old).
 Hour 21:00: n=4, median public likes+comments=1.0 (posts 24h to 7d old).
