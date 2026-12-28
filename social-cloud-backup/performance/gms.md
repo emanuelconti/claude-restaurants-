@@ -1,5 +1,5 @@
 # gms: daily measured results
-Market date: 2026-12-28. Timezone: Asia/Singapore.
+Market date: 2026-12-29. Timezone: Asia/Singapore.
 Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.
 Observed posts: 50.
 Timing: editor review required before changing schedule.
