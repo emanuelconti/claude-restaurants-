@@ -1,5 +1,5 @@
 {
- "written": "2026-12-28T00:21:51+00:00",
+ "written": "2026-12-28T01:18:11+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -319,10 +319,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 22,
+    "posts": 23,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 22,
+    "median": 0,
+    "at_zero": 23,
     "best": [],
     "kind": [],
     "format": [],
@@ -330,8 +330,8 @@
     "hour": [
      {
       "name": "08",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -395,10 +395,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 43,
+    "posts": 44,
     "total": 79,
-    "median": 0,
-    "at_zero": 29,
+    "median": 0.0,
+    "at_zero": 30,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -435,8 +435,8 @@
      },
      {
       "name": "Reel",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 6,
       "few_posts": false
      }
@@ -486,8 +486,8 @@
      },
      {
       "name": "4",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -544,8 +544,8 @@
      },
      {
       "name": "footage",
-      "posts": 12,
-      "median": 0.0,
+      "posts": 13,
+      "median": 0,
       "best": 3,
       "few_posts": false
      }
@@ -581,8 +581,8 @@
      },
      {
       "name": "08",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 10,
       "few_posts": true
      },

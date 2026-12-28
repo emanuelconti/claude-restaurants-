@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
-  "followers": 20,
-  "media_count": 380,
-  "insights_error": "GET 18665858215015593/insights: (#10) Application does not have permission for this action",
+  "followers": 19,
+  "media_count": 381,
+  "insights_error": "GET 18147128449714482/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "New Year texts for your best friend",
+          "stamp": "2026-12-28T01:18:02+0000",
+          "url": "https://www.facebook.com/reel/1881858252860972/"
+        },
         {
           "title": "\u201cI won't tell anyone.\u201d Every group has one.",
           "stamp": "2026-12-27T15:39:05+0000",
@@ -127,17 +132,21 @@
           "title": "Pool or bed today? No middle.",
           "stamp": "2026-12-26T02:48:33+0000",
           "url": "https://www.facebook.com/reel/942380315630260/"
-        },
-        {
-          "title": "5 texts for when you need a friend",
-          "stamp": "2026-12-25T16:00:14+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1485767760377685"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "New Year texts for your best friend | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-28T01:18:05Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/BoPnIJoG-90"
+        },
         {
           "title": "Stop asking 'any plans for New Year's?' | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T06:34:42Z",
@@ -398,21 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/OvK6Rdxc69I"
-        },
-        {
-          "title": "'I'm fine.' She's not fine. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-23T00:59:58Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/qq6E0gaqIXY"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "\u201cSame chaos next year?\u201d.",
+          "stamp": "2026-12-28T01:17:23+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/DheTWN9hAXu",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Late is okay. Silence isn't. Tell her before she notices. Don't blame the courier. Give a date, not 'soon'. Write one real line.",
           "stamp": "2026-12-27T09:17:52+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "Sorry is for mistakes, not for having needs. Saying no. Needing rest. Changing your mind. Taking up space.",
-          "stamp": "2026-12-12T10:06:54+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg2DQh9FYWt",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,19 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "New Year texts for your best friend",
+      "stamp": "2026-12-28T09:16:43+08:00",
+      "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DheTRahpJAn/"
+    },
     {
       "title": "Your New Year's resolution, in one bubble.",
       "stamp": "2026-12-27T22:00:39+08:00",
@@ -714,7 +727,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhcrqB6pAJe/"
     },
@@ -1276,24 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhUc6JnCVrJ/"
-    },
-    {
-      "title": "Big party or small table? Pick one.",
-      "stamp": "2026-12-24T12:35:10+08:00",
-      "local_hour": 12,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhUWzt-BBgD/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-28",
-  "taken_at": "2026-12-27T21:07:56+00:00",
+  "taken_at": "2026-12-28T01:18:11+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1317,8 +1317,8 @@
     },
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.5
     },
     {
       "local_hour": 13,
