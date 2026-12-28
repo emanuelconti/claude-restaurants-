@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 19,
-  "media_count": 381,
-  "insights_error": "GET 18147128449714482/insights: (#10) Application does not have permission for this action",
+  "media_count": 384,
+  "insights_error": "GET 18067252001639474/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "This plane bombed Berlin. With chocolate.",
+          "stamp": "2026-12-28T05:57:41+0000",
+          "url": "https://www.facebook.com/reel/1860104635210130/"
+        },
+        {
+          "title": "Red flag: \u2018just one bite.\u2019 It wasn\u2019t.",
+          "stamp": "2026-12-28T04:12:42+0000",
+          "url": "https://www.facebook.com/reel/1523580079866334/"
+        },
+        {
+          "title": "Is it weird to text an old friend?",
+          "stamp": "2026-12-28T03:03:08+0000",
+          "url": "https://www.facebook.com/reel/1645556423537214/"
+        },
         {
           "title": "New Year texts for your best friend",
           "stamp": "2026-12-28T01:18:02+0000",
@@ -117,27 +132,39 @@
           "title": "5 signs your friend had a hard Christmas",
           "stamp": "2026-12-26T05:38:35+0000",
           "url": "https://www.facebook.com/1429179606036501/posts/1486304206990707"
-        },
-        {
-          "title": "POV: you call her after the family Christmas.",
-          "stamp": "2026-12-26T04:44:47+0000",
-          "url": "https://www.facebook.com/reel/1814554760670454/"
-        },
-        {
-          "title": "5 thank-you texts she'll actually keep",
-          "stamp": "2026-12-26T03:50:51+0000",
-          "url": "https://www.facebook.com/1429179606036501/posts/1486234543664340"
-        },
-        {
-          "title": "Pool or bed today? No middle.",
-          "stamp": "2026-12-26T02:48:33+0000",
-          "url": "https://www.facebook.com/reel/942380315630260/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "This plane bombed Berlin. With chocolate. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-28T05:57:22Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/yDh5g8xHh68"
+        },
+        {
+          "title": "Red flag: \u2018just one bite.\u2019 It wasn\u2019t. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-28T03:20:55Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/m-joG160JLQ"
+        },
+        {
+          "title": "Is it weird to text an old friend? | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-28T03:02:55Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/dq3pQJgofPk"
+        },
         {
           "title": "New Year texts for your best friend | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T01:18:05Z",
@@ -178,7 +205,7 @@
           "title": "Your 2026 friendship, wrapped. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T03:28:11Z",
           "visibility": "public",
-          "views": "2",
+          "views": "3",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/d6sr0BRxZ40"
@@ -380,50 +407,12 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/5ZyW3qEeLns"
-        },
-        {
-          "title": "Green flags in a best friend | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-23T04:32:27Z",
-          "visibility": "public",
-          "views": "5",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/C74RxagtfZ8"
-        },
-        {
-          "title": "POV: the group chat finally became a dinner. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-23T03:37:38Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/J0mqXopaAxU"
-        },
-        {
-          "title": "3 texts for the friend who moved away | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-23T02:43:46Z",
-          "visibility": "public",
-          "views": "7",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/OvK6Rdxc69I"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
-        {
-          "title": "\u201cSame chaos next year?\u201d.",
-          "stamp": "2026-12-28T01:17:23+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DheTWN9hAXu",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
-        },
         {
           "title": "Late is okay. Silence isn't. Tell her before she notices. Don't blame the courier. Give a date, not 'soon'. Write one real line.",
           "stamp": "2026-12-27T09:17:52+0000",
@@ -632,6 +621,17 @@
             "reposts": 0,
             "quotes": 0
           }
+        },
+        {
+          "title": "Sorry is for mistakes, not for having needs. Saying no. Needing rest. Changing your mind. Taking up space.",
+          "stamp": "2026-12-12T10:06:54+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dg2DQh9FYWt",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
         }
       ]
     }
@@ -640,6 +640,45 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "This plane bombed Berlin. With chocolate.",
+      "stamp": "2026-12-28T13:56:49+08:00",
+      "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhezUl4xjEW/"
+    },
+    {
+      "title": "Red flag: \u2018just one bite.\u2019 It wasn\u2019t.",
+      "stamp": "2026-12-28T11:20:19+08:00",
+      "local_hour": 11,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhehamthvat/"
+    },
+    {
+      "title": "Is it weird to text an old friend?",
+      "stamp": "2026-12-28T11:02:16+08:00",
+      "local_hour": 11,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhefWZ0NC_5/"
+    },
     {
       "title": "New Year texts for your best friend",
       "stamp": "2026-12-28T09:16:43+08:00",
@@ -1250,50 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhU7PojpLMc/"
-    },
-    {
-      "title": "Stop cleaning. They came to see you.",
-      "stamp": "2026-12-24T15:48:06+08:00",
-      "local_hour": 15,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhUs698oQWO/"
-    },
-    {
-      "title": "3 signs she's family, not just a friend",
-      "stamp": "2026-12-24T14:55:43+08:00",
-      "local_hour": 14,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhUm45SPmdQ/"
-    },
-    {
-      "title": "Nobody tells you this about old friends.",
-      "stamp": "2026-12-24T13:28:15+08:00",
-      "local_hour": 13,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhUc6JnCVrJ/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-28",
-  "taken_at": "2026-12-28T01:18:11+00:00",
+  "taken_at": "2026-12-28T05:57:46+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1312,28 +1312,28 @@
     },
     {
       "local_hour": 11,
+      "posts": 3,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 12,
+      "posts": 3,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 13,
       "posts": 2,
       "median_public_interactions": 0.0
     },
     {
-      "local_hour": 12,
-      "posts": 2,
-      "median_public_interactions": 0.5
-    },
-    {
-      "local_hour": 13,
-      "posts": 3,
-      "median_public_interactions": 0
-    },
-    {
       "local_hour": 14,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 15,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 16,

@@ -1,5 +1,5 @@
 {
- "written": "2026-12-28T05:04:08+00:00",
+ "written": "2026-12-28T05:57:46+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -395,10 +395,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 47,
-    "total": 81,
-    "median": 0,
-    "at_zero": 32,
+    "posts": 48,
+    "total": 82,
+    "median": 0.0,
+    "at_zero": 33,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -435,8 +435,8 @@
      },
      {
       "name": "Reel",
-      "posts": 22,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 6,
       "few_posts": false
      }
@@ -472,9 +472,9 @@
      },
      {
       "name": "12",
-      "posts": 2,
-      "median": 1.0,
-      "best": 2,
+      "posts": 3,
+      "median": 0,
+      "best": 3,
       "few_posts": true
      },
      {
@@ -551,8 +551,8 @@
      },
      {
       "name": "footage",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 3,
       "few_posts": false
      }
@@ -566,17 +566,17 @@
       "few_posts": true
      },
      {
-      "name": "13",
-      "posts": 7,
-      "median": 3,
-      "best": 9,
-      "few_posts": true
-     },
-     {
       "name": "16",
       "posts": 1,
       "median": 3,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 8,
+      "median": 2.0,
+      "best": 9,
       "few_posts": true
      },
      {
@@ -611,7 +611,7 @@
       "name": "11",
       "posts": 6,
       "median": 0.0,
-      "best": 2,
+      "best": 3,
       "few_posts": true
      },
      {
