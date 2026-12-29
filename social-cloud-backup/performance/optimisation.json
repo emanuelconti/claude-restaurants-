@@ -1,14 +1,14 @@
 {
- "written": "2026-12-29T11:35:06+00:00",
+ "written": "2026-12-29T12:30:07+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 92,
+    "posts": 93,
     "total": 30,
-    "median": 0.0,
-    "at_zero": 73,
+    "median": 0,
+    "at_zero": 74,
     "best": [
      {
       "title": "You asked for a sign. Here are six.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 53,
-      "median": 0,
+      "posts": 54,
+      "median": 0.0,
       "best": 4,
       "few_posts": false
      },
@@ -96,8 +96,8 @@
      },
      {
       "name": "12",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 2,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 48,
-      "median": 0.0,
+      "posts": 49,
+      "median": 0,
       "best": 4,
       "few_posts": false
      },
@@ -303,8 +303,8 @@
      },
      {
       "name": "20",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -958,9 +958,9 @@
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 55,
-    "total": 93,
+    "total": 94,
     "median": 0,
-    "at_zero": 44,
+    "at_zero": 43,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1026,6 +1026,13 @@
       "few_posts": true
      },
      {
+      "name": "19",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "12",
       "posts": 17,
       "median": 0,
@@ -1068,13 +1075,6 @@
       "few_posts": true
      },
      {
-      "name": "19",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
       "name": "4",
       "posts": 2,
       "median": 0.0,
@@ -1099,8 +1099,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 23,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -1127,8 +1127,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -1171,8 +1171,8 @@
      },
      {
       "name": "13",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -1192,8 +1192,8 @@
      },
      {
       "name": "12",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
