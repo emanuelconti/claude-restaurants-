@@ -140,7 +140,7 @@ def draw(which):
         a.text(50, 17, 'Dinner tonight', size=11, font=ITAL, gap=.0)
         a.line([(12, 29), (88, 29)], at=None, ink=GREY, width=.35)
         a.text(50, 40, 'Wear: white', size=5.8, gap=.02).text(50, 51, 'Bring: a table, chairs, food', size=5.8, gap=.02).text(50, 62, 'Where:', size=5.8, gap=.02)
-        a.write(50, 78, 'we tell you at the end', at=.7, size=9.6, ink=RED, turn=1.5, dur=.7)
+        a.write(50, 78, "we won't say", at=.7, size=12, ink=RED, turn=1.5, dur=.7)
         scene('whiteA', 5.0, 43970, 3.0, .478, [a.stand(540, 1500)], look=BAR, speed=.5)
 
     if which == 'bookA':         # Tuesday, and nobody

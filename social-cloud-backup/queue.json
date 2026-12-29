@@ -33173,5 +33173,135 @@
       "reel.mp4": "8591ccf2124031473e40426d5aa5e78addcb1204dc66fe00f30ade6d1be8a1fa"
     },
     "reel_qa": "Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan 23.8 s 1080x1920 30 fps, mean -17.6 dB, peak -4.2 dB."
+  },
+  {
+    "id": "sp-2026-12-31-12",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 12,
+    "title": "This hotel has a phone just for popsicles.",
+    "folder": "queue/sp/2026-12-31/carousel-12",
+    "sha256": {
+      "carousel.json": "ff33a1a157df1160b61cb12e731bf621d22cedfb670884ecc92bfed0b43e46ee",
+      "slide-01.jpg": "8bfd167cf33caa6f8cd928d36bc8759e11cc036e189cad7dafda4539efc69c4e",
+      "slide-02.jpg": "0078f824100ed6ea4155cf462cd4571023b014d528d95db02b41cb49d0eb965c",
+      "slide-03.jpg": "ae65be3a85f750c3bea503d462cc2c7d381163fa7006701f9c3f6d3ef0245db3",
+      "slide-04.jpg": "d62133e9efe70d2e12a484d860145acd41f893cc585c724fa889ecf534897632",
+      "slide-05.jpg": "8dcc423c1b8e8aa237a2a3b89baedafa3d451d879b8e7a4d1fe9b1b1f4fbdda2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: he answers the yellow telephone in the first frame, the red telephone lifts its handset, the tray fills, she eats the ice cream, the gift opens, the name is written on Sunday; levels measured; facts read in five travel pages",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "f1217183c3c75389660b87141e7013f9b73ffd2020673bd5b1cd622209258775",
+      "reel.json": "264d6cd8a23c5ef0ee3f57bbb3b6cf503243fdec63b0dc5dc75dd260677a6f9e",
+      "cover.jpg": "34d82141d4b26913345e74e5ad7e1300ebb6a8e510646332ae9aa5c82dca6b71"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: he answers the yellow telephone in the first frame, the red telephone lifts its handset, the tray fills, she eats the ice cream, the gift opens, the name is written on Sunday; levels measured; facts read in five travel pages 30.5 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-31-14",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 14,
+    "title": "Two chocolates raised the tips by 21%.",
+    "folder": "queue/sp/2026-12-31/carousel-14",
+    "sha256": {
+      "carousel.json": "f3e25313b7558727ffd3d375f423c0368e284a22aef38d9a64c06a92b50a5def",
+      "slide-01.jpg": "fdfd87781cc62f8cb6e94e0960d84a77aff3a9cb1e0f5bbc77a22ba1168cb464",
+      "slide-02.jpg": "768ea8bc96cb7f22c247d1f361383c208f8e1de9249fe6cf848ff38d9f268b74",
+      "slide-03.jpg": "61fa8d39bfeda4b42e52a8e56b17a03080a728d4913faeb7b9cfbc702d3cec9f",
+      "slide-04.jpg": "094be0bdda368933aac0f3503f93f2c8b0c9b7d6ac1f26984d8542cd4fa8e1c7",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments and again second by second round the last number: two chocolates on the card, her face, the three rows that fill up with the voice, plus 21 per cent readable before the cut, the gift, the name on Monday; levels measured; numbers read in the abstract of the study",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "c57defb214c4a4559d0dbebfa576f6be51ffbc948e8b7d41b0ba6c9af181347d",
+      "reel.json": "64bb8f557a7737b4077fdbbad8fada336b6e51e1cbfbfd469cc3ba703856724d",
+      "cover.jpg": "aefde5d5228df8abe5767d6e89bbc322e34e7e248812061047e5311516396631"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments and again second by second round the last number: two chocolates on the card, her face, the three rows that fill up with the voice, plus 21 per cent readable before the cut, the gift, the name on Monday; levels measured; numbers read in the abstract of the study 30.6 s 1080x1920 30 fps, mean -17.5 dB, peak -4.2 dB."
+  },
+  {
+    "id": "sp-2026-12-31-13",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 13,
+    "title": "This vacuum came with two flights to New York.",
+    "folder": "queue/sp/2026-12-31/carousel-13",
+    "sha256": {
+      "carousel.json": "15f5857b6f13149ecba08b561e25dee8ddb534d77571b6d12fd78b4c4d32a630",
+      "slide-01.jpg": "512fccdd26ae021fcef4c620647f4fb085aa5613939d5eb888eb2892333b88b1",
+      "slide-02.jpg": "7bb313f429dbdc4808cb7e9df2406ae735c7b98f71b5154ffbb464b8b125bbb5",
+      "slide-03.jpg": "7305ff235457b45ef18b2cbee243442f3cb9a82000226b82cf83ab124a6e023e",
+      "slide-04.jpg": "7e3c05bba287e920e9ca5c4e8b1331051ba628fc43e41fb5be32744c4e7d157a",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the vacuum cleaner flies in the first frame, he points at you, the number climbs to 300,000, the cartons fill the paper, he drinks and dances, the gift opens, the name on Monday; levels measured; facts read in several articles",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "ce789797ca133b45004e2405f81bae09eaa6c8225041c906b233b8ef18110d16",
+      "reel.json": "52ac3f6f78ee7ae3ad8cf5bca4664f1400a5962e6b72a4ced30c08ff5547dab7",
+      "cover.jpg": "6cd96a0cb0671102661f4419bb87d8155d118b77100b451831d150e502722061"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the vacuum cleaner flies in the first frame, he points at you, the number climbs to 300,000, the cartons fill the paper, he drinks and dances, the gift opens, the name on Monday; levels measured; facts read in several articles 32.3 s 1080x1920 30 fps, mean -17.4 dB, peak -4.1 dB."
+  },
+  {
+    "id": "sp-2026-12-31-15",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 15,
+    "title": "24,000 people waited for a dinner with no address.",
+    "folder": "queue/sp/2026-12-31/carousel-15",
+    "sha256": {
+      "carousel.json": "e6751c3c7e4bf0555fd735b3330fd20ef83e760bd83dd1a1fd3725f7f6ff26c6",
+      "slide-01.jpg": "ab041ee26c7c3c4a1efd6c5db86cf9bbe285bfacac85883cfa7a5da622a3cfe2",
+      "slide-02.jpg": "21d60099e1b824023035c690a9fb6543830426d48cccd49d7a5433c77df09838",
+      "slide-03.jpg": "001e7bca72c47bf351ec547661ace048290ba71779117ecd89f921443cf93973",
+      "slide-04.jpg": "c17478904c9e3cdcde84a3bf9033b5fa6d11d77d9d90c4775cfb0048f516ab74",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the invitation that does not say where, the laid table, the address blacked out, who gets in line by line with the voice, her face and then his, the gift, the name on Monday; levels measured; numbers read in the local paper",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "7d829720eeffef34d25d0bee83f80c5e9d345f3f172abf524b2c7c7f2744ee8f",
+      "reel.json": "c1a74b64f62d5e74b992a04ccf809757e4bbc31f7503896eb7f24af561e72935",
+      "cover.jpg": "d4e7e5fc574776545616c3b38f6803f0e00b448489686688f2ec5012f67256a6"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the invitation that does not say where, the laid table, the address blacked out, who gets in line by line with the voice, her face and then his, the gift, the name on Monday; levels measured; numbers read in the local paper 28.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-01-9",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 9,
+    "title": "London's number one restaurant was a garden shed.",
+    "folder": "queue/sp/2027-01-01/carousel-9",
+    "sha256": {
+      "carousel.json": "d696623d87ef28966fe4035e8e5a5d9aef4b36ea7955ce7ccdd05d1602446751",
+      "slide-01.jpg": "1e30c88431bd7a7068db829016bb6a99111ec60c514402656afeb910a5e62822",
+      "slide-02.jpg": "c143a483332b26a5e17c77fbf5720089f642037e7e698441e660bdc24d8625bd",
+      "slide-03.jpg": "0953aa0d3ac891581caa04748b70afa69fe3572465f790f0928fbcb530675029",
+      "slide-04.jpg": "4c8622104255bd3c07af632adbd3080dcd13134a1c87089155b803aa69780114",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the shed at number one circled in red, no kitchen and no tables written with the voice, the calls, from last to first of 18,101, her at the table, the gift, the name on Monday; levels measured; facts read in several articles",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "9ba213f640427501e456414957364e302c25be2deb9bbacf6a6129048a0a0282",
+      "reel.json": "e1e80caea61f0fff3e9c4712eba7d3dccf8357bf27b99a9acc1d33425ca0da97",
+      "cover.jpg": "259ac751430b99bffce970e14a5e28bdd4ddc8bf2e4e933d5223c1299ede5f6c"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the shed at number one circled in red, no kitchen and no tables written with the voice, the calls, from last to first of 18,101, her at the table, the gift, the name on Monday; levels measured; facts read in several articles 34.7 s 1080x1920 30 fps, mean -17.4 dB, peak -4.3 dB."
   }
 ]

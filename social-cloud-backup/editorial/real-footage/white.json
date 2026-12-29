@@ -1,0 +1,256 @@
+{
+ "brand": "sp",
+ "title": "24,000 people waited for a dinner with no address.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "24,000 people waited for|a dinner with no address.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 94
+ },
+ "say": [
+  {
+   "text": "Twenty-four thousand people waited for a dinner with no address.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "You bring the table. You bring the chairs. You bring the food. And you dress in white.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "They tell you where a few hours before.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So who gets in? First, whoever came last year. Then, somebody they bring. Everybody else waits.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You can't just buy your way in. A guest has to bring you.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Do the same: let your best client bring one friend, in the hours you'd like to fill.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "whiteA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42151.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+2.1",
+   "clip": "m42151.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "whereA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "whoA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41338.mp4",
+   "path": [
+    [
+     0,
+     0.57,
+     0.5,
+     1.0
+    ],
+    [
+     1.55,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.5,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+1.45",
+   "clip": "m41330.mp4",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.2
+  },
+  {
+   "at": "say:6+3.3",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 146,
+  "gain": 0.36
+ },
+ "cover": 1.4
+}

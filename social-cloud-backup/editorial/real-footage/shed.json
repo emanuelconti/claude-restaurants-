@@ -1,0 +1,256 @@
+{
+ "brand": "sp",
+ "title": "London's number one restaurant was a garden shed.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "London's number one restaurant|was a garden shed.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "London's number one restaurant was a garden shed.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Twenty seventeen. A journalist puts his shed on the biggest review site. No kitchen. No tables. By appointment only.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "The phone rings. His answer is always the same: sorry, we're full.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So even more people call. Seven months later, it's number one.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Nobody had ever eaten there. They wanted in, because they couldn't get in.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You have a real kitchen. Send a private invitation: from your best client, to one friend, for your quiet hours.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "shedA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "shedB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m234.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+1.2",
+   "clip": "m233.mp4",
+   "path": [
+    [
+     0,
+     0.57,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.57,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 5.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m232.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+1.4",
+   "clip": "shedC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41349.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.2
+  },
+  {
+   "at": "say:6+3.6",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 147,
+  "gain": 0.36
+ },
+ "cover": 1.4
+}

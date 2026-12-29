@@ -1,0 +1,258 @@
+{
+ "brand": "sp",
+ "title": "This vacuum came with two flights to New York.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This vacuum cleaner came with|two flights to New York.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "This vacuum cleaner came with two free flights to New York.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Britain, nineteen ninety-two. Spend a hundred pounds in the shop, and fly to America for free.",
+   "pause": 0.3,
+   "caps": [
+    "Britain, 1992."
+   ]
+  },
+  {
+   "text": "They expected fifty thousand people. Three hundred thousand asked.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The papers filled up with vacuum cleaners for sale. New. Still in the box.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The flights cost more than everything it sold. People came for the prize, not for the shop.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "A good gift brings the right person: a friend of your best client. In the hours you're empty.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "vacA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41333.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+2.1",
+   "clip": "m41332.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "flightsB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "boxesA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41323.mp4",
+   "path": [
+    [
+     0,
+     0.74,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.71,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12.9,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+2.3",
+   "clip": "m41320.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.2
+  },
+  {
+   "at": "say:6+3.3",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 144,
+  "gain": 0.36
+ },
+ "cover": 1.4
+}

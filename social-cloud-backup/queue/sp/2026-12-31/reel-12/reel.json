@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "title": "This hotel has a phone just for popsicles.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 30.54,
+  "caption": "This hotel has a phone just for popsicles.\n\nA small hotel in Los Angeles, a red phone by the pool. A guest timed it: about a minute, and the tray was there.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Be Back by Dinner, MapQuest.\n\nSources: Be Back by Dinner; MapQuest.\n\n#hotel #hotelmarketing #hospitality #guestexperience #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 12,
+  "sources": [
+    "Be Back by Dinner",
+    "MapQuest"
+  ],
+  "footage": [
+    "Mixkit clips 41319, 41336, 41346, 41348, 4197"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41319, 41336, 41346, 41348, 4197",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

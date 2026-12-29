@@ -1,0 +1,47 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 9,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-shed/shed-1.jpg",
+  "editorial/sources/2027-01-01-shed/shed-2.jpg",
+  "editorial/sources/2027-01-01-shed/shed-3.jpg",
+  "editorial/sources/2027-01-01-shed/shed-4.jpg",
+  "editorial/sources/2027-01-01-shed/shed-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Mixkit clips 232, 233, 234, 41349",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "footage": [
+  "Mixkit clips 232, 233, 234, 41349"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "London's number one restaurant was a garden shed.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "No kitchen. No tables.|By appointment only.",
+  "“Sorry, we are full.”|Always.",
+  "A private invitation,|for a real kitchen."
+ ],
+ "gives": "why people want the place they cannot get into, and what a real one can learn from a fake",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "His friends wrote the reviews. We do not recommend that part.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: NPR, Fortune.",
+ "tags": "#restaurant #restaurantowner #marketing #london #socialperks",
+ "sources": [
+  "NPR",
+  "Fortune"
+ ],
+ "facts": [
+  "npr.org, 9 December 2017: the shed in Dulwich, the reviews written by friends, callers told it was booked for weeks",
+  "fortune.com, 10 December 2017: number one in London on 1 November 2017, seven months after the start, for two weeks"
+ ]
+}

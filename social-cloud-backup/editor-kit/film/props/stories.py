@@ -12,6 +12,36 @@ CREAM = (246, 236, 216)
 PHOTO = dict(colour=(252, 251, 247), shade=(226, 222, 212), radius=3)
 
 
+def mint(name, seconds, rows, left, look, k=1.0):
+    """The tips, line after line: rows = [(chocolates [(x, second)], words, second, path?)]."""
+    def show(im, t, u):
+        for n, (chocs, words, at, path) in enumerate(rows):
+            y = (40 + n * 25) * u
+            if path and t > path[0]:                      # the waiter walks away, turns round and comes back
+                q = min(1, (t - path[0]) / (path[1] - path[0]))
+                pts = [(24 * u + 18 * u * (1 - math.cos(a)) / 1.0 * .5 + 0, y - 0 + 6.0 * u * math.sin(a)) for a in [2 * math.pi * i / 60 for i in range(int(60 * q) + 1)]]
+                pts = [(x + 6 * u, b) for x, b in pts]
+                d = ImageDraw.Draw(im); run = 0
+                for i in range(1, len(pts)):
+                    if i % 4 < 2:
+                        d.line([pts[i - 1], pts[i]], fill=BLUE, width=int(.8 * u))
+            for x, s in chocs:
+                q = pop(t, s) if s is not None else 1
+                if q:
+                    put(im, piece, x * u, y - 9 * u * (1 - min(1, q)), turn=4 if x > 20 else -5, k=q)
+    a = Toon(900, 1.12, show)
+    piece = choc(a.u * .98)
+    a.text(50, 13, 'The tips', size=12, font=ITAL)
+    a.line([(9, 23), (91, 23)], at=None, ink=INK, width=.35)
+    for n, (chocs, words, at, path) in enumerate(rows):
+        y = 40 + n * 25
+        if n:
+            a.line([(9, y - 12.6), (91, y - 12.6)], at=None, ink=RULE, width=.35)
+        if words:
+            a.write(76, y - .6, words, at=at, size=14.5, ink=RED if n == 2 else INK, turn=1.4, dur=.3)
+    scene(name, seconds, 43970, 3.0, left, [a.stand(540, 1510)], look=look, speed=.5)
+
+
 def draw(which):
     if which == 'shrimpA':       # the offer that cost eleven million
         a = Paper(900, .98)
@@ -272,9 +302,174 @@ def draw(which):
         box_ = box(a.u)
         a.text(50, 11, 'For sale: vacuum cleaner', size=6.7, font=ITAL)
         scene('boxesA', 4.6, 43970, 3.0, .30, [a.stand(540, 1510)], look=WARM, speed=.5)
-    # NEXT
+    if which == 'mintA':
+        def show(im, t, u):
+            put(im, piece, 33 * u, 45 * u, turn=-7 + 1.2 * math.sin(t * 3)); put(im, piece, 60 * u, 46 * u, turn=8 + 1.2 * math.sin(t * 3 + 1))
+        a = Toon(900, 1.04, show)
+        piece = choc(a.u * 1.62)
+        a.text(50, 14, 'with the bill', size=10.6, font=ITAL)
+        a.line([(9, 23), (91, 23)], at=None, ink=INK, width=.35)
+        a.write(48, 83, '+21% tips', at=1.35, size=19, ink=RED, turn=1.6, dur=.5)
+        scene('mintA', 5.0, 43970, 3.0, .30, [a.stand(540, 1510)], look=WARM, speed=.5)
+    if which == 'mintB':
+        mint('mintB', 5.8, [([(19, 2.6)], '+3%', 4.15, None), ([], '', 0, None), ([], '', 0, None)], .478, BAR)
+    if which == 'mintC':
+        mint('mintC', 2.8, [([(19, None)], '+3%', None, None), ([(19, .1), (37, .35)], '+14%', 1.05, None), ([], '', 0, None)], .478, BAR)
+    if which == 'mintD':
+        mint('mintD', 6.6, [([(19, None)], '+3%', None, None), ([(19, None), (37, None)], '+14%', None, None), ([(19, .75), (37, 4.0)], '+21%', 5.1, (1.5, 3.95))], .478, BAR)
+    if which == 'whereA':
+        a = Paper(900, .92, colour=(252, 250, 244), shade=(222, 216, 204))
+        a.text(50, 16, 'The address', size=12, font=ITAL)
+        a.line([(9, 27), (91, 27)], at=None, ink=INK, width=.35)
+        for y, w in ((41, 72), (54, 50)):
+            a.line([(13, y), (13 + w, y)], at=None, ink=(38, 34, 32), width=6.4)
+        a.write(50, 76, "we'll tell you today", at=.7, size=8.8, ink=BLUE, turn=1.4, dur=.6)
+        scene('whereA', 4.0, 43970, 3.0, .478, [a.stand(540, 1490)], look=BAR, speed=.5)
+    if which == 'whoA':
+        a = Paper(900, 1.08, colour=(252, 250, 244), shade=(222, 216, 204))
+        a.text(50, 13, 'Who gets in', size=12, font=ITAL)
+        a.line([(9, 23), (91, 23)], at=None, ink=INK, width=.35)
+        for k, (w, at, ok) in enumerate((('who came last year', 1.6, 1), ('a friend they bring', 3.5, 1), ('everybody else', 4.9, 0))):
+            y = 40 + k * 24
+            a.text(24, y, w, 6.3, HAND, BLUE, gap=0, at=at, dur=.45, anchor='lm', bold=4)
+            a.line([(9, y + 11), (91, y + 11)], at=None, ink=RULE, width=.35)
+            if ok:
+                a.line([(10, y + .6), (13, y + 4.4), (19, y - 4.6)], at=at + .45, ink=GREEN, width=1.8, dur=.14)
+            else:
+                a.line([(10.4, y - 4), (18.4, y + 4)], at=at + .45, ink=RED, width=1.8, dur=.1); a.line([(18.4, y - 4), (10.4, y + 4)], at=at + .55, ink=RED, width=1.8, dur=.1)
+        scene('whoA', 6.4, 43970, 3.0, .30, [a.stand(540, 1510)], look=WARM, speed=.5)
+    if which == 'shedA':
+        def show(im, t, u):
+            put(im, hut, 62 * u, (45 + .5 * math.sin(t * 3)) * u)
+        a = Toon(920, 1.12, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        hut = shed(a.u * 1.06)
+        a.text(50, 13, 'Best restaurants in London', size=6.1, font=ITAL)
+        a.line([(9, 21.5), (91, 21.5)], at=None, ink=INK, width=.35)
+        a.text(21, 46, '1', size=26, ink=RED)
+        a.write(54, 77, 'The Shed', at=None, size=13, turn=1.4)
+        for y, n in ((92, '2'), (103, '3')):
+            a.text(21, y, n, size=7, ink=GREY); a.line([(31, y + 2), (86, y + 2)], at=None, ink=RULE, width=1.6)
+        a.ring(21, 46, 15, at=1.0, ink=RED, width=1.1)
+        scene('shedA', 4.6, 43970, 3.0, .03, [a.stand(540, 1520)], look=WARM, speed=.5)
+    if which == 'shedB':
+        a = Paper(900, 1.12, colour=(252, 250, 244), shade=(222, 216, 204))
+        a.text(50, 13, 'The Shed, London, 2017', size=7.4, font=ITAL)
+        a.line([(9, 22), (91, 22)], at=None, ink=INK, width=.35)
+        for k, (q, w, at) in enumerate((('Kitchen', 'none', 5.2), ('Tables', 'none', 6.1), ('Bookings', 'full', 7.0))):
+            y = 41 + k * 25
+            a.text(11, y, q, size=8.2, ink=INK, anchor='lm')
+            a.line([(48, y + 6), (91, y + 6)], at=None, ink=RULE, width=.4)
+            a.write(70, y - 1, w, at=at, size=11.6, ink=RED, turn=1.4, dur=.32)
+        scene('shedB', 8.6, 43970, 3.0, .478, [a.stand(540, 1510)], look=BAR, speed=.5)
+    if which == 'shedC':
+        a = Paper(900, .98, colour=(252, 250, 244), shade=(222, 216, 204))
+        a.text(50, 14, 'The Shed', size=12, font=ITAL)
+        a.line([(9, 24), (91, 24)], at=None, ink=INK, width=.35)
+        a.text(50, 38, 'its place in London', size=6.4, ink=GREY)
+        a.change(50, 60, [(0, 'last'), (1.35, '1')], size=24, ink=RED)
+        a.text(50, 86, 'of 18,101 restaurants', size=6.4, ink=GREY)
+        a.ring(50, 60, 16, at=1.7, ink=RED, width=1.1)
+        scene('shedC', 3.4, 43970, 3.0, .478, [a.stand(540, 1500)], look=BAR, speed=.5)
+    if which == 'liftA':
+        def show(im, t, u):
+            lift(im, u, 20, 89, min(1, .75 + t * .3))
+            for i in range(5):                                  # the drake first, then the four hens
+                x = 82 - i * 16.6 + 2.6 * t
+                n = int(t * 11 + i * 3) % 8
+                put(im, walk[i == 0][n], x * u, (84.6 - .45 * abs(math.sin((t * 11 + i * 3) / 8 * 2 * math.pi))) * u, k=.86)
+        a = Toon(940, 1.06, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        walk = {q: [mallard(a.u, q, n) for n in range(8)] for q in (True, False)}
+        a.text(60, 20, '11 a.m.', size=17, font=ITAL)
+        a.write(60, 37, 'every day', at=.55, size=11, ink=RED, turn=1.6, dur=.45)
+        carpet(a, 93)
+        scene('liftA', 5.2, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'liftB':
+        rnd = random.Random(5)
+        def show(im, t, u):
+            d = ImageDraw.Draw(im)
+            E = lambda x, y, rx, ry, **q: d.ellipse(((x - rx) * u, (y - ry) * u, (x + rx) * u, (y + ry) * u), **q)
+            W, MAR, SH = (150, 206, 226), (240, 232, 220), (206, 194, 178)
+            d.rectangle((11 * u, 84 * u, 89 * u, 92 * u), fill=SH); E(50, 92, 39, 7, fill=SH, outline=OUT, width=int(.6 * u))
+            d.rectangle((11.3 * u, 84 * u, 88.7 * u, 91.6 * u), fill=SH)
+            d.line((11 * u, 84 * u, 11 * u, 92 * u), fill=OUT, width=int(.6 * u)); d.line((89 * u, 84 * u, 89 * u, 92 * u), fill=OUT, width=int(.6 * u))
+            E(50, 84, 39, 8, fill=MAR, outline=OUT, width=int(.6 * u)); E(50, 84, 35.4, 6.2, fill=W, outline=(110, 160, 184), width=int(.4 * u))
+            d.polygon([(46 * u, 84 * u), (47.4 * u, 60 * u), (52.6 * u, 60 * u), (54 * u, 84 * u)], fill=MAR); d.line([(46 * u, 84 * u), (47.4 * u, 60 * u)], fill=OUT, width=int(.5 * u)); d.line([(54 * u, 84 * u), (52.6 * u, 60 * u)], fill=OUT, width=int(.5 * u))
+            d.pieslice((37 * u, 50 * u, 63 * u, 68 * u), 0, 180, fill=MAR, outline=OUT, width=int(.6 * u)); E(50, 59, 13, 2.4, fill=W, outline=OUT, width=int(.5 * u))
+            for sgn in (-1, 1):                                  # the water, drop after drop
+                for j in range(9):
+                    q = ((t * .95 + j / 9) % 1)
+                    x, y = 50 + sgn * (12 + 13 * q), 59 - 9 * q + 33 * q * q
+                    E(x, y, .75, 1.1, fill=(120, 186, 214))
+            for j in range(7):
+                q = ((t * 1.2 + j / 7) % 1); E(50 + 3.2 * math.sin(j * 2.1), 58 - 17 * q + 17 * q * q * 1.02, .7, 1.0, fill=(120, 186, 214))
+            for i, (x, y, q, f) in enumerate(((24, 79, True, 0), (41, 83, False, 0), (76, 79, False, 1), (60, 83.6, False, 1), (31, 86.6, False, 0))):
+                p = swim[q].transpose(Image.FLIP_LEFT_RIGHT) if f else swim[q]
+                put(im, p, (x + 1.2 * math.sin(t * 1.3 + i)) * u, (y - 1.2 + .55 * math.sin(t * 3 + i * 1.7)) * u, turn=2.4 * math.sin(t * 2.4 + i), k=.78)
+        a = Toon(940, 1.06, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        swim = {}
+        for q in (True, False):
+            p = mallard(a.u, q, 0, legs=False); h = int(p.height * 14.6 / 21); p.paste((0, 0, 0, 0), (0, h, p.width, p.height)); swim[q] = p
+        a.text(50, 16, 'Office hours', size=12.6, font=ITAL)
+        a.write(50, 33, '11 to 5', at=.7, size=13, ink=RED, turn=1.6, dur=.45)
+        scene('liftB', 5.2, 43970, 3.0, .478, [a.stand(540, 1530)], look=BAR, speed=.5)
+    if which == 'roastA':        # every Sunday of a year, sold in eleven minutes
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); n = 0 if t < .35 else min(52, int((t - .35) / 1.55 * 52) + 1)
+            for i in range(52):
+                x, y = 9 + (i % 9) * 9.2, 33 + (i // 9) * 9.2
+                gone = i < n
+                d.rounded_rectangle((x * u, y * u, (x + 7.6) * u, (y + 7.6) * u), 1.2 * u, fill=(206, 52, 44) if gone else (255, 253, 248), outline=(150, 40, 34) if gone else (176, 160, 136), width=int(.45 * u))
+                if gone:
+                    d.line([((x + 2.0) * u, (y + 4.0) * u), ((x + 3.4) * u, (y + 5.5) * u), ((x + 5.8) * u, (y + 2.2) * u)], fill=(255, 255, 255), width=int(.85 * u), joint='curve')
+        a = Toon(920, 1.12, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        a.text(50, 13, 'Sundays, 2026', size=11.4, font=ITAL)
+        a.line([(9, 23.5), (91, 23.5)], at=None, ink=INK, width=.35)
+        a.change(50, 98, [(0, '10:00')] + [(.35 + .141 * m, f'10:{m:02d}') for m in range(1, 12)], size=15, ink=RED)
+        scene('roastA', 4.8, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'roastB':        # the alarm that everybody sets
+        def show(im, t, u):
+            q = math.sin(t * 46) * (1 if t % 1.1 < .8 else .12)
+            put(im, clock, (50 + .5 * q) * u, 66 * u, turn=5.5 * q)
+            d = ImageDraw.Draw(im)
+            if t % 1.1 < .8:
+                for sg in (-1, 1):
+                    for r in (27, 32, 37):
+                        d.arc(((50 - r) * u, (60 - r) * u, (50 + r) * u, (60 + r) * u), *((-24, 8) if sg > 0 else (172, 204)), fill=(214, 58, 48), width=int(1.1 * u))
+        a = Toon(920, 1.06, show, colour=(208, 230, 240), shade=(176, 206, 220))
+        clock = alarm(a.u)
+        a.text(50, 15, '1 January, 10:00', size=9.6, font=ITAL)
+        scene('roastB', 5.0, 43970, 3.0, .478, [a.stand(540, 1510)], look=BAR, speed=.5)
+    if which == 'roastC':        # and nobody sets for the other days
+        def show(im, t, u):
+            put(im, clock, 50 * u, (68 + .5 * math.sin(t * 2.2)) * u, k=1 + .014 * math.sin(t * 2.2))
+            for i in range(3):
+                q = (t * .42 + i / 3) % 1
+                a.f = ImageFont.truetype(str(HERE / 'fonts' / HAND), int((5 + 6 * q) * u))
+                ImageDraw.Draw(im).text(((66 + 15 * q + 2 * math.sin(q * 9)) * u, (48 - 22 * q) * u), 'z', font=a.f, fill=(70, 86, 150), anchor='mm')
+        a = Toon(920, 1.06, show, colour=(222, 222, 238), shade=(192, 192, 214))
+        clock = alarm(a.u, 'asleep')
+        a.text(40, 15, 'Monday', size=12.6, font=ITAL)
+        scene('roastC', 5.0, 43970, 3.0, .30, [a.stand(540, 1510)], look=WARM, speed=.5)
+
+
+def look(out, *wanted):
+    """stories.py look OUT.jpg liftA:0,1.5 roastB:2 -> those papers at those seconds on one picture; nothing is filmed."""
+    ims, kept, was, stand = [], [], globals()['scene'], Paper.stand
+    globals()['scene'] = lambda *a, **k: None
+    Paper.stand = lambda self, *a, **k: (kept.append(self), stand(self, *a, **k))[1]
+    for w in wanted:
+        name, _, at = w.partition(':'); draw(name)
+        for t in (at or '0,2').split(','):
+            im = kept[-1].face(float(t)).convert('RGB'); im.thumbnail((470, 540)); ims.append(im)
+    Paper.stand, globals()['scene'] = stand, was
+    sheet = Image.new('RGB', (sum(i.width + 6 for i in ims), max(i.height for i in ims)), (90, 90, 90)); x = 0
+    for im in ims:
+        sheet.paste(im, (x, 0)); x += im.width + 6
+    sheet.save(out, quality=90)
 
 
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['look']:
+        look(*sys.argv[2:]); sys.exit()
     for name in sys.argv[1:]:
         draw(name)

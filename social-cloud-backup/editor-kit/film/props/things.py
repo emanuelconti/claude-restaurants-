@@ -1,7 +1,7 @@
 """The things already drawn, each one a see-through tile (toon.put) or lines on a paper. u is a hundredth of the paper's width in pixels (a.u), times how big.
 
-tiles:  phone(u) handset(u) lolly(u, colour, colour) vacuum(u) wing(u) cloud(u) box(u, 'NEW') choc(u) shed(u); toon.shrimp(pixels)
-lines:  giraffe(a, x, y, k) oldcar(a, x, y, k, at=) with x, y the ground under it; fill() and wave() colour a photo drawn by hand"""
+tiles:  phone(u) handset(u) lolly(u, colour, colour) vacuum(u) wing(u) cloud(u) box(u, 'NEW') choc(u) shed(u) mallard(u, drake, step 0 to 7) alarm(u, 'awake' or 'asleep'); toon.shrimp(pixels)
+lines:  giraffe(a, x, y, k) oldcar(a, x, y, k, at=) with x, y the ground under it; fill() and wave() colour a photo drawn by hand; carpet(a, y); lift(im, u, x, y, how open) goes inside show()"""
 from toon import *
 
 CRAYON, SPOT = (214, 120, 30), (150, 78, 26)
@@ -171,3 +171,80 @@ def fill(a, x0, y0, x1, y1, ink):
 
 def wave(a, y, x0, x1, ink, width=1.1, up=1.2, step=5):
     a.line([(x0 + (x1 - x0) * n / 80, y + up * math.sin(n / 80 * (x1 - x0) / step * math.pi)) for n in range(81)], at=None, ink=ink, width=width)
+
+
+def mallard(u, drake=False, step=0, legs=True):
+    """A duck that walks to the right: step 0 to 7 is where its feet are. drake: the green head."""
+    im, d, s = tile(22 * u, 21 * u); k = u * s; w = int(.62 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    HEAD, BODY, WING, CHEST, BILL = ((26, 104, 74), (206, 200, 190), (160, 150, 140), (122, 76, 52), (240, 190, 60)) if drake else ((190, 146, 100), (198, 152, 104), (156, 112, 72), (180, 132, 86), (236, 150, 60))
+    a = math.sin(step / 8 * 2 * math.pi)
+    if legs:
+        for x, q in ((8.4, -a), (10.6, a)):                       # the far foot first
+            lift = max(0, q) * .8
+            hx, hy = x + 2.0 * q, 18.6 - lift
+            d.line(P([(x, 14.2), (hx, hy)]), fill=(214, 116, 40), width=int(1.0 * k))
+            d.polygon(P([(hx - .7, hy + .2), (hx + 2.4, hy + .9), (hx - .3, hy + 1.0)]), fill=(236, 138, 48)); d.line(P([(hx - .7, hy + .2), (hx + 2.4, hy + .9), (hx - .3, hy + 1.0), (hx - .7, hy + .2)]), fill=OUT, width=int(.35 * k))
+    body = smooth([(.6, 6.6), (4.4, 7.8), (9, 7.2), (13.4, 7.8), (16.2, 10), (15.6, 13.4), (11, 15.6), (5, 15.0), (1.9, 11.4)], closed=True)
+    d.polygon(P(body), fill=BODY); d.line(P(body), fill=OUT, width=w, joint='curve')
+    ch = smooth([(12.2, 8.2), (15.6, 9.4), (15.7, 13), (12.6, 14.6), (11.4, 11.4)], closed=True); d.polygon(P(ch), fill=CHEST)
+    neck = smooth([(11.8, 9.6), (12.3, 4.6), (16.6, 4.4), (16.0, 10.4)], closed=False, n=2)
+    d.polygon(P(neck), fill=HEAD); d.line(P(neck), fill=OUT, width=w, joint='curve')
+    if drake:
+        d.line(P([(12.3, 8.2), (16.0, 8.4)]), fill=(250, 248, 242), width=int(.9 * k))
+    d.polygon(P(smooth([(17.0, 2.9), (19.4, 3.6), (21.4, 4.5), (20.6, 5.6), (17.0, 5.5)], closed=True)), fill=BILL)
+    d.line(P(smooth([(17.0, 2.9), (19.4, 3.6), (21.4, 4.5), (20.6, 5.6), (17.0, 5.5)], closed=True)), fill=OUT, width=int(.45 * k), joint='curve')
+    d.ellipse((11.7 * k, .9 * k, 17.7 * k, 6.7 * k), fill=HEAD, outline=OUT, width=w)
+    d.pieslice((12.3 * k, 1.5 * k, 17.1 * k, 7.6 * k), 40, 150, fill=HEAD)
+    d.ellipse((15.0 * k, 2.6 * k, 16.4 * k, 4.0 * k), fill=(255, 255, 255)); d.ellipse((15.5 * k, 2.9 * k, 16.3 * k, 3.7 * k), fill=(30, 26, 24))
+    wing = smooth([(3.2, 9.0), (8.6, 8.8), (12.2, 10.8), (9.4, 13.2), (4.8, 12.6)], closed=True)
+    d.polygon(P(wing), fill=WING); d.line(P(wing), fill=OUT, width=int(.5 * k), joint='curve')
+    d.line(P([(5.0, 11.8), (8.4, 12.2)]), fill=(56, 92, 190), width=int(.9 * k))
+    return im
+
+
+def lift(im, u, x, y, open_):
+    """A golden lift, its doors open_ from 0 to 1; x, y the middle of its foot."""
+    d = ImageDraw.Draw(im); R = lambda a, b, c, e: ((x + a) * u, (y + b) * u, (x + c) * u, (y + e) * u)
+    d.rounded_rectangle(R(-14.5, -46, 14.5, 0), .8 * u, fill=(206, 162, 84), outline=OUT, width=int(.6 * u))
+    d.rectangle(R(-11, -40, 11, 0), fill=(70, 52, 44))
+    d.rectangle(R(-11, -40, 11, -22), fill=(92, 70, 58))
+    k = 11 * (1 - open_ * .86)
+    for a, b in ((-11, -11 + k), (11 - k, 11)):
+        d.rectangle(R(a, -40, b, 0), fill=(236, 206, 140), outline=OUT, width=int(.45 * u))
+    d.rectangle(R(-11, -40, 11, 0), outline=OUT, width=int(.55 * u))
+    d.polygon([((x - 2) * u, (y - 41.6) * u), ((x + 2) * u, (y - 41.6) * u), (x * u, (y - 44.6) * u)], fill=(196, 44, 40))
+
+
+def carpet(a, y, x0=4, x1=96):
+    a.line([(x0, y), (x1, y)], at=None, ink=(178, 34, 44), width=8.4)
+    for q in (-3.9, 3.9):
+        a.line([(x0, y + q), (x1, y + q)], at=None, ink=(222, 178, 92), width=.8)
+
+
+def alarm(u, face='awake'):
+    """A red alarm clock with a face: awake (it is ten o'clock) or asleep."""
+    im, d, s = tile(44 * u, 46 * u); k = u * s; w = int(.8 * k)
+    for x, q in ((12, -34), (32, 34)):                              # the feet, the bells, the hammer
+        d.line((x * k, 38 * k, (x + (-3 if q < 0 else 3)) * k, 44 * k), fill=OUT, width=int(2.2 * k))
+    for x, a in ((12.6, 205), (31.4, 245)):
+        d.pieslice(((x - 7) * k, 1.6 * k, (x + 7) * k, 15.6 * k), a - 60, a + 120, fill=(240, 190, 72), outline=OUT, width=w)
+    d.line((22 * k, 8 * k, 22 * k, 3.4 * k), fill=OUT, width=int(1.2 * k)); d.ellipse((20.2 * k, 1.2 * k, 23.8 * k, 4.8 * k), fill=(240, 190, 72), outline=OUT, width=int(.6 * k))
+    d.ellipse((5 * k, 7.6 * k, 39 * k, 41.6 * k), fill=(214, 58, 48), outline=OUT, width=w)
+    d.ellipse((9.2 * k, 11.8 * k, 34.8 * k, 37.4 * k), fill=(255, 252, 244), outline=OUT, width=int(.6 * k))
+    for h in range(12):
+        a = math.radians(h * 30); r0 = 10.4 if h % 3 else 9.4
+        d.line(((22 + r0 * math.sin(a)) * k, (24.6 - r0 * math.cos(a)) * k, (22 + 11.6 * math.sin(a)) * k, (24.6 - 11.6 * math.cos(a)) * k), fill=(150, 132, 108), width=int(.6 * k))
+    if face == 'awake':
+        for a, r in ((300, 5.6), (0, 8.4)):                         # ten o'clock
+            q = math.radians(a); d.line((22 * k, 24.6 * k, (22 + r * math.sin(q)) * k, (24.6 - r * math.cos(q)) * k), fill=OUT, width=int(1.1 * k))
+        for x in (17.4, 26.6):
+            d.ellipse(((x - 1.7) * k, 25.6 * k, (x + 1.7) * k, 29.4 * k), fill=(30, 26, 24)); d.ellipse(((x - .2) * k, 26.2 * k, (x + 1.0) * k, 27.4 * k), fill=(255, 255, 255))
+        d.ellipse((19.8 * k, 30.4 * k, 24.2 * k, 35 * k), fill=(120, 34, 30), outline=OUT, width=int(.5 * k))
+    else:
+        for x in (17.2, 26.8):
+            d.arc(((x - 2.4) * k, 22.4 * k, (x + 2.4) * k, 27 * k), 15, 165, fill=OUT, width=int(.9 * k))
+        d.arc((20 * k, 28.4 * k, 24 * k, 32 * k), 20, 160, fill=OUT, width=int(.8 * k))
+        for x in (14.6, 29.4):
+            d.ellipse(((x - 1.6) * k, 27.6 * k, (x + 1.6) * k, 30 * k), fill=(250, 196, 180))
+    return im
