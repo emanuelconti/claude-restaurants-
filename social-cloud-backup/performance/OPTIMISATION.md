@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-29 08:55 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-29 09:48 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,14 +8,14 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 19 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 91 posts, 25 in all, median 0, 74 at zero.
+**instagram** (likes, comments, shares): 91 posts, 26 in all, median 0, 73 at zero.
 - best: 3 · POV: it's 1am. Your brain wants to talk. (format 4)
 - best: 3 · This hoodie was built to talk to strangers. (format 19)
 - best: 2 · 'I'm fine.' She's not fine. (format 6)
-- median by kind: Reel 0 (n=50, best 3), carousel 0 (n=41, best 1)
+- median by kind: Reel 0 (n=51, best 3), carousel 0 (n=40, best 1)
 - median by format: 19* 3 (n=1, best 3), 21* 1 (n=2, best 2), 18* 1 (n=1, best 1), 3* 0.5 (n=2, best 1), 4* 0 (n=7, best 3), 12 0 (n=14, best 2)
-- median by layout: footage 0 (n=45, best 3), list 0 (n=22, best 1), other 0 (n=12, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 23* 1 (n=2, best 2), 16* 0 (n=4, best 3), 18* 0 (n=3, best 3), 08* 0 (n=6, best 2), 14* 0 (n=7, best 2), 19* 0 (n=4, best 2)
+- median by layout: footage 0 (n=46, best 3), list 0 (n=22, best 1), other 0 (n=11, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 23* 1 (n=2, best 2), 17* 0.5 (n=6, best 1), 16* 0 (n=4, best 3), 18* 0 (n=3, best 3), 08* 0 (n=6, best 2), 14* 0 (n=7, best 2)
 
 **threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
 
@@ -23,9 +23,9 @@ Followers: 19 (was 20 on 2026-12-22).
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
 - best: 11 · How to write a Christmas card she'll keep
 - best: 10 · 3 questions to ask a friend before the year ends
-- median by kind: carousel 0 (n=25, best 12), Reel 0 (n=28, best 7)
+- median by kind: carousel 0 (n=24, best 12), Reel 0 (n=29, best 7)
 - median by format: 7* 5 (n=1, best 5), 6* 3 (n=5, best 7), 3* 2.5 (n=2, best 5), 18* 2 (n=1, best 2), 15* 1.5 (n=4, best 12), 2* 1 (n=1, best 1)
-- median by layout: bold* 5 (n=3, best 5), list 0 (n=10, best 12), other 0 (n=12, best 11), footage 0 (n=23, best 7), voicepaper* 0 (n=5, best 6)
+- median by layout: bold* 5 (n=3, best 5), list 0 (n=10, best 12), other 0 (n=11, best 11), footage 0 (n=24, best 7), voicepaper* 0 (n=5, best 6)
 - median by hour: 15* 5.5 (n=2, best 11), 13* 1 (n=9, best 9), 10* 0.5 (n=8, best 12), 08* 0 (n=7, best 10), 09* 0 (n=7, best 7), 12* 0 (n=6, best 5)
 
 ## sp
@@ -45,11 +45,11 @@ Followers: 1056 (was 1055 on 2026-12-22).
 
 Followers: 25 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 53 posts, 91 in all, median 0, 43 at zero.
+**instagram** (likes, comments, shares): 54 posts, 93 in all, median 0, 43 at zero.
 - best: 54 · This hole was built to switch off gravity. (format 12)
 - best: 13 · This truck was built to be slower than you. (format 12)
 - best: 8 · This plane was built to swallow rockets. (format 12)
-- median by kind: Reel 0 (n=26, best 54), carousel 0 (n=27, best 1)
-- median by format: 18* 3 (n=1, best 3), 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=16, best 54), 7* 0 (n=8, best 7), 10* 0 (n=1, best 0)
-- median by layout: footage 0 (n=21, best 54), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 14* 6.5 (n=2, best 13), 18* 1 (n=5, best 7), 10* 0.5 (n=2, best 1), 15* 0 (n=4, best 54), 17* 0 (n=9, best 8), 13* 0 (n=6, best 1)
+- median by kind: Reel 0 (n=27, best 54), carousel 0 (n=27, best 1)
+- median by format: 18* 3 (n=1, best 3), 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=17, best 54), 7* 0 (n=8, best 7), 10* 0 (n=1, best 0)
+- median by layout: footage 0 (n=22, best 54), other* 0 (n=6, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 14* 6.5 (n=2, best 13), 18* 1 (n=5, best 7), 10* 1 (n=3, best 2), 15* 0 (n=4, best 54), 17* 0 (n=9, best 8), 13* 0 (n=6, best 1)
