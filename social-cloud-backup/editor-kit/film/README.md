@@ -6,6 +6,8 @@ workshop: 33 Reels were made with its first version on 26 December, and every co
 
 One Reel takes one look for clips, one plan of 15 lines, two looks at the result. Make them in batches of 5 to 10.
 
+**SocialPerks and Good Message Studio: follow [EVERY_DAY.md](EVERY_DAY.md), one page from an empty folder to the queue. Since 29 December the first lines below (salad, "how to spot a friend") are no longer the model for them.**
+
 ## Every day, in this order
 
 1. `git fetch`, then `performance/VIEWS.md` (views, from the owner's screenshots), `performance/OPTIMISATION.md` (likes, every hour) and the

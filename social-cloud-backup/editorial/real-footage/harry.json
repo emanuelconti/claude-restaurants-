@@ -1,0 +1,261 @@
+{
+ "brand": "sp",
+ "title": "A barman lent a client money. He got a bar.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "A barman lent a client|money. He got a bar.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "A barman lent a client money. He got a bar back.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Venice, almost a century ago. Harry, a young American, stops ordering. His family has cut him off.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "The barman lends him ten thousand lire.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Two years later, Harry walks back in, and puts fifty thousand on the counter.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Ten to pay you back. Forty to open a bar. And we'll call it Harry's.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Harry's Bar is still open. One client, treated well.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You have clients like Harry. Let each one invite a friend, with a gift from you.",
+   "pause": 0.8,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43977.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4470.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+2.5",
+   "clip": "m43961.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     3.8,
+     0.4,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "harryA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "harryB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+2.0",
+   "clip": "harryC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6+1.5",
+   "clip": "m49902.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 13.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:7+3.5",
+   "clip": "bookB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 152,
+  "gain": 0.36
+ },
+ "cover": 1.6
+}

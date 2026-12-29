@@ -1,0 +1,240 @@
+{
+ "brand": "sp",
+ "title": "This hotel serves dinner to a wooden cat.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This hotel serves dinner|to a wooden cat.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This hotel serves dinner to a wooden cat.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "At the Savoy, in London, thirteen at a table is bad luck. So Kaspar sits down as number fourteen.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "He gets a chair, a napkin, and every single course.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "He has been a regular since nineteen twenty-seven.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Winston Churchill wanted him at every dinner of his club.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "One empty chair, and they carved a cat. How many do you have on a Tuesday?",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Fill one with a friend of your best client. With a gift from you.",
+   "pause": 1.0,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "catA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+1.2",
+   "clip": "catB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "catA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 1.9
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "catC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m50309.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.3,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41328.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4.6,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:7+3.5",
+   "clip": "bookB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 150,
+  "gain": 0.36
+ },
+ "cover": 1.0
+}

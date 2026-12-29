@@ -1,0 +1,48 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 11,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-lift/lift-1.jpg",
+  "editorial/sources/2027-01-01-lift/lift-2.jpg",
+  "editorial/sources/2027-01-01-lift/lift-3.jpg",
+  "editorial/sources/2027-01-01-lift/lift-4.jpg",
+  "editorial/sources/2027-01-01-lift/lift-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Mixkit clips 51064, 51119",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "footage": [
+  "Mixkit clips 51064, 51119"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "Five ducks fill this hotel lobby twice a day.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Every day at eleven,|the lift opens.",
+  "People get there early,|to sit in a lobby.",
+  "A reason to come|at your quiet hour."
+ ],
+ "gives": "how a hotel fills its lobby at two fixed hours a day, with something people want to see",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "It began in the thirties, in Memphis, with three ducks in the fountain.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Atlas Obscura, Audubon.",
+ "tags": "#hotel #hotelmanager #hospitality #memphis #socialperks",
+ "sources": [
+  "Atlas Obscura",
+  "Audubon"
+ ],
+ "facts": [
+  "atlasobscura.com: every day at 11 and at 17 five ducks walk between the lift and the fountain of the lobby, on a red carpet",
+  "audubon.org: the ducks live on the roof of the hotel and stay about three months each; the custom goes back to the thirties",
+  "costar.com, July 2025: hundreds of people a day come to watch"
+ ]
+}

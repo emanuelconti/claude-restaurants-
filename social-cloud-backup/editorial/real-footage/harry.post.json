@@ -1,0 +1,48 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 12,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-harry/harry-1.jpg",
+  "editorial/sources/2027-01-01-harry/harry-2.jpg",
+  "editorial/sources/2027-01-01-harry/harry-3.jpg",
+  "editorial/sources/2027-01-01-harry/harry-4.jpg",
+  "editorial/sources/2027-01-01-harry/harry-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Mixkit clips 43961, 43977, 4470, 49902",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "footage": [
+  "Mixkit clips 43961, 43977, 4470, 49902"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "He lent a client money. He got a bar.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "He lent him|ten thousand lire.",
+  "Two years later,|fifty thousand came back.",
+  "One good client|can change your place."
+ ],
+ "gives": "what one client, treated well, can bring back to a bar",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "The barman was Giuseppe Cipriani. This is how the family tells it: the sums and the years vary from book to book. Harry's Bar opened in Venice on 13 May 1931.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Difford's Guide, Falstaff.",
+ "tags": "#bar #barowner #cocktailbar #venice #socialperks",
+ "sources": [
+  "Difford's Guide",
+  "Falstaff"
+ ],
+ "facts": [
+  "diffordsguide.com: Giuseppe Cipriani lent money to Harry Pickering, who came back in 1931 with that sum and 40,000 lire more to open a bar",
+  "falstaff.com: two years later Pickering returned with 50,000 lire; Harry's Bar opened on 13 May 1931",
+  "wikipedia.org, Harry's Bar: Pickering had been cut off by his family and stopped ordering; 10,000 lire lent, 50,000 returned"
+ ]
+}

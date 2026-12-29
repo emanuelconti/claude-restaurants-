@@ -1,0 +1,47 @@
+{
+ "brand": "sp",
+ "date": "2027-01-01",
+ "slot": 15,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-picasso/picasso-1.jpg",
+  "editorial/sources/2027-01-01-picasso/picasso-2.jpg",
+  "editorial/sources/2027-01-01-picasso/picasso-3.jpg",
+  "editorial/sources/2027-01-01-picasso/picasso-4.jpg",
+  "editorial/sources/2027-01-01-picasso/picasso-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Mixkit clips 42147, 43892, 51061",
+   "license": "Mixkit Stock Video Free License"
+  }
+ ],
+ "footage": [
+  "Mixkit clips 42147, 43892, 51061"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "At this inn, you have dinner under a Picasso.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "The bill could be paid|with a painting.",
+  "Matisse, Chagall, Picasso:|one table after another.",
+  "Your best clients know|the right people too."
+ ],
+ "gives": "how an inn filled its tables with the right people, without lowering a price",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "La Colombe d'Or, in Saint-Paul-de-Vence: a café in 1920, then an inn. The pictures drawn here are ours, not copies.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: CNN, Côte d'Azur France.",
+ "tags": "#restaurant #restaurantowner #hotel #provence #socialperks",
+ "sources": [
+  "CNN",
+  "Côte d'Azur France"
+ ],
+ "facts": [
+  "cnn.com: Paul Roux, a farmer's son, opened a café in 1920 and took paintings in exchange for meals and rooms; a Picasso hangs in the dining room",
+  "cotedazurfrance.fr: Matisse, Miró, Picasso, Léger and others ate there and left works that still hang in the house; the sign: lodgings for men, horses and painters"
+ ]
+}

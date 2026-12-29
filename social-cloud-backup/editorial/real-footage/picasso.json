@@ -1,0 +1,260 @@
+{
+ "brand": "sp",
+ "title": "At this inn, you have dinner under a Picasso.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Here, you have dinner|under a Picasso.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 106
+ },
+ "say": [
+  {
+   "text": "At this inn, you have dinner under a Picasso.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "South of France, a century ago. A farmer's son opens a café, and lets painters pay with paintings.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "His sign says: lodgings for men, horses, and painters.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Matisse came. Chagall came. Picasso came.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Their work still hangs there, right above the tables.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "No discount. Just the right people, at the right table.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Your best clients know them too. Let each one invite a friend, with a gift from you.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "painterD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43892.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 4.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+3.1",
+   "clip": "painterA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "painterB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "painterC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42147.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51061.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.42,
+     1.2
+    ],
+    [
+     3.6,
+     0.47,
+     0.42,
+     1.26
+    ]
+   ],
+   "from": 3.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:7+3.5",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 151,
+  "gain": 0.36
+ },
+ "cover": 1.6
+}

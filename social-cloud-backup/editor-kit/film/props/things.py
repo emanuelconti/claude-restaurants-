@@ -1,6 +1,7 @@
 """The things already drawn, each one a see-through tile (toon.put) or lines on a paper. u is a hundredth of the paper's width in pixels (a.u), times how big.
 
-tiles:  phone(u) handset(u) lolly(u, colour, colour) vacuum(u) wing(u) cloud(u) box(u, 'NEW') choc(u) shed(u) mallard(u, drake, step 0 to 7) alarm(u, 'awake' or 'asleep'); toon.shrimp(pixels)
+tiles:  phone(u) handset(u) lolly(u, colour, colour) vacuum(u) wing(u) cloud(u) box(u, 'NEW') choc(u) shed(u) mallard(u, drake, step 0 to 7) alarm(u, 'awake' or 'asleep')
+        cat(u, napkin, eyes, look) dish(u, 'soup' 'fish' 'cake') picture(u, 0 to 7) owl(u, eyes) note(u, '10,000') granny(u, 'Italy' 'Japan' 'Argentina' 'Syria' 'Brazil', spoon) mask(u, 'cry' 'laugh' 'shout', seconds) clap(u, skin, sleeve, open 0 to 1) guest(u, 0 to 5, 'flat' 'smile' 'open' 'worry', look -1 to 1, blink); toon.shrimp(pixels)
 lines:  giraffe(a, x, y, k) oldcar(a, x, y, k, at=) with x, y the ground under it; fill() and wave() colour a photo drawn by hand; carpet(a, y); lift(im, u, x, y, how open) goes inside show()"""
 from toon import *
 
@@ -247,4 +248,263 @@ def alarm(u, face='awake'):
         d.arc((20 * k, 28.4 * k, 24 * k, 32 * k), 20, 160, fill=OUT, width=int(.8 * k))
         for x in (14.6, 29.4):
             d.ellipse(((x - 1.6) * k, 27.6 * k, (x + 1.6) * k, 30 * k), fill=(250, 196, 180))
+    return im
+
+
+def cat(u, napkin=True, eyes='open', look=0):
+    """A black wooden cat that sits up straight, with a napkin round its neck. look: where the eyes go, -1 to 1."""
+    im, d, s = tile(44 * u, 54 * u); k = u * s; w = int(.7 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    BLACK, HI = (38, 36, 42), (74, 72, 84)
+    tail = smooth([(29, 47), (38, 46), (41, 38), (36, 31), (39, 25)], n=3)
+    d.line(P(tail), fill=OUT, width=int(5.4 * k), joint='curve'); d.line(P(tail), fill=BLACK, width=int(4.2 * k), joint='curve')
+    d.ellipse((36.9 * k, 22.9 * k, 41.1 * k, 27.1 * k), fill=BLACK)
+    body = smooth([(14, 20), (26, 20), (31, 34), (32, 52), (8, 52), (9, 34)], closed=True)
+    d.polygon(P(body), fill=BLACK); d.line(P(body), fill=OUT, width=w, joint='curve')
+    d.line(P(smooth([(12.4, 32), (11.6, 40), (12.2, 47)], n=2)), fill=HI, width=int(.9 * k))
+    for a, b, c in (((10.6, 10.4), (10.2, .8), (18, 5.4)), ((29.4, 10.4), (29.8, .8), (22, 5.4))):
+        poly(d, P([a, b, c]), BLACK, w=w)
+    for a, b, c in (((12.0, 8.6), (11.7, 3.4), (15.8, 5.9)), ((28.0, 8.6), (28.3, 3.4), (24.2, 5.9))):
+        d.polygon(P([a, b, c]), fill=(196, 116, 120))
+    d.ellipse((9.6 * k, 4.2 * k, 30.4 * k, 22.6 * k), fill=BLACK, outline=OUT, width=w)
+    for x in (15.4, 24.6):
+        if eyes == 'open':
+            d.ellipse(((x - 2.9) * k, 10.0 * k, (x + 2.9) * k, 15.4 * k), fill=(246, 206, 74), outline=OUT, width=int(.35 * k))
+            d.ellipse(((x + 1.3 * look - .8) * k, 10.4 * k, (x + 1.3 * look + .8) * k, 15.0 * k), fill=(20, 18, 20)); d.ellipse(((x + 1.3 * look - .1) * k, 11.1 * k, (x + 1.3 * look + .7) * k, 11.9 * k), fill=(255, 255, 255))
+        else:
+            d.arc(((x - 2.6) * k, 9.6 * k, (x + 2.6) * k, 14.4 * k), 20, 160, fill=(246, 206, 74), width=int(.7 * k))
+    d.polygon(P([(18.7, 16.0), (21.3, 16.0), (20, 17.6)]), fill=(222, 130, 134))
+    for sg in (-1, 1):
+        d.arc(((20 + sg * 1.6 - 1.7) * k, 16.0 * k, (20 + sg * 1.6 + 1.7) * k, 19.2 * k), 10, 170, fill=(190, 186, 196), width=int(.4 * k))
+        for y in (16.0, 17.4, 18.8):
+            d.line(P([(20 + sg * 5.0, 16.9 + (y - 17.4) * .4), (20 + sg * 12.4, y)]), fill=(214, 210, 218), width=max(1, int(.28 * k)))
+    if napkin:
+        for sg in (-1, 1):
+            poly(d, P([(20 + sg * 6.0, 21.2), (20 + sg * 15.0, 18.2), (20 + sg * 14.2, 24.2)]), (252, 252, 250), w=int(.45 * k))
+        nap = smooth([(10.2, 20.4), (29.8, 20.4), (28.6, 29), (20, 40), (11.4, 29)], closed=True, n=2)
+        d.polygon(P(nap), fill=(253, 253, 251)); d.line(P(nap), fill=OUT, width=int(.55 * k), joint='curve')
+        d.line(P([(17, 25), (18.6, 34)]), fill=(206, 204, 200), width=int(.4 * k)); d.line(P([(23.4, 25), (21.6, 34)]), fill=(206, 204, 200), width=int(.4 * k))
+    return im
+
+
+def dish(u, what):
+    """What the waiter brings: soup, fish, cake or nothing, on a white plate."""
+    im, d, s = tile(30 * u, 16 * u); k = u * s; w = int(.55 * k)
+    d.ellipse((1 * k, 7 * k, 29 * k, 15.4 * k), fill=(250, 250, 248), outline=OUT, width=w); d.ellipse((5 * k, 8.4 * k, 25 * k, 13.6 * k), fill=(238, 236, 230), outline=(190, 184, 174), width=int(.3 * k))
+    if what == 'soup':
+        d.ellipse((6 * k, 8.4 * k, 24 * k, 13.4 * k), fill=(232, 128, 52), outline=(176, 84, 30), width=int(.4 * k)); d.ellipse((12 * k, 9.6 * k, 16 * k, 11 * k), fill=(250, 214, 160))
+    if what == 'fish':
+        d.polygon([(23 * k, 9.6 * k), (27.6 * k, 6.4 * k), (27.0 * k, 13.0 * k)], fill=(112, 164, 196), outline=OUT); d.ellipse((5 * k, 6.4 * k, 24 * k, 13 * k), fill=(134, 186, 214), outline=OUT, width=w)
+        d.arc((8.6 * k, 6.8 * k, 13 * k, 12.6 * k), 290, 70, fill=OUT, width=int(.4 * k)); d.ellipse((7.4 * k, 8.4 * k, 9.2 * k, 10.2 * k), fill=(255, 255, 255)); d.ellipse((7.8 * k, 8.8 * k, 8.8 * k, 9.8 * k), fill=(20, 20, 20))
+        for x in (15, 18, 21):
+            d.arc(((x - 1.6) * k, 8.2 * k, (x + 1.4) * k, 11.2 * k), 270, 90, fill=(84, 132, 164), width=int(.35 * k))
+    if what == 'cake':
+        poly(d, [(7 * k, 10.8 * k), (22 * k, 7.0 * k), (24 * k, 9.0 * k), (24 * k, 12.4 * k), (8 * k, 13.2 * k)], (246, 214, 150), w=w); poly(d, [(7 * k, 10.8 * k), (22 * k, 5.6 * k), (24 * k, 8.0 * k), (9.4 * k, 11.6 * k)], (252, 240, 240), w=int(.4 * k))
+        d.ellipse((18.4 * k, 2.6 * k, 21.8 * k, 6.2 * k), fill=(206, 40, 52), outline=OUT, width=int(.4 * k))
+    return im
+
+
+def picture(u, n=0, w=22, h=17):
+    """A little painting of ours in a golden frame, never a copy of a real one. n: which of the eight."""
+    im, d, s = tile((w + 5) * u, (h + 5) * u); k = u * s; W = lambda *a: [v * k for v in a]
+    d.rounded_rectangle(W(.4, .4, w + 4.6, h + 4.6), .8 * k, fill=(206, 160, 78), outline=OUT, width=int(.5 * k)); d.rectangle(W(1.6, 1.6, w + 3.4, h + 3.4), outline=(246, 214, 140), width=int(.4 * k))
+    x0, y0, x1, y1 = W(2.5, 2.5, w + 2.5, h + 2.5); c = Image.new('RGB', (int(x1 - x0), int(y1 - y0)), ((236, 206, 148), (150, 196, 214), (232, 150, 120), (246, 236, 214), (120, 156, 130), (248, 214, 96), (206, 180, 214), (232, 226, 218))[n % 8]); q = ImageDraw.Draw(c); a, b = c.size
+    Q = lambda pts: [(x * a, y * b) for x, y in pts]; O = (40, 34, 32); f = max(2, int(.018 * a))
+    if n % 8 == 0:                                         # a face with both eyes on the same side
+        q.polygon(Q([(.0, .0), (.42, .0), (.2, 1), (0, 1)]), fill=(196, 84, 60)); q.polygon(Q([(.34, .1), (.74, .06), (.82, .62), (.56, .96), (.3, .7)]), fill=(250, 232, 206), outline=O, width=f); q.polygon(Q([(.52, .08), (.74, .06), (.82, .62), (.6, .5)]), fill=(96, 140, 190), outline=O, width=f)
+        for x, y in ((.42, .32), (.5, .47)):
+            q.ellipse((x * a - .07 * a, y * b - .07 * b, x * a + .07 * a, y * b + .07 * b), fill=(255, 255, 255), outline=O, width=f); q.ellipse((x * a - .02 * a, y * b - .035 * b, x * a + .025 * a, y * b + .035 * b), fill=O)
+        q.line(Q([(.56, .3), (.66, .58), (.54, .6)]), fill=O, width=f); q.line(Q([(.44, .76), (.62, .72)]), fill=(196, 40, 50), width=f * 2)
+    elif n % 8 == 1:                                       # boats
+        q.rectangle((0, .62 * b, a, b), fill=(46, 104, 150))
+        for x in (.28, .68):
+            q.polygon(Q([(x - .14, .7), (x + .14, .7), (x + .09, .8), (x - .09, .8)]), fill=(196, 60, 46), outline=O); q.polygon(Q([(x, .2), (x + .12, .66), (x, .66)]), fill=(255, 255, 250), outline=O)
+    elif n % 8 == 2:                                       # a jug and two lemons
+        q.rectangle((0, .7 * b, a, b), fill=(250, 236, 210)); q.polygon(Q([(.24, .3), (.44, .3), (.5, .78), (.18, .78)]), fill=(60, 96, 140), outline=O); [q.ellipse((x * a, .62 * b, (x + .17) * a, .82 * b), fill=(250, 210, 60), outline=O, width=f) for x in (.56, .72)]
+    elif n % 8 == 3:                                       # leaves cut out of paper
+        for x, y, z in ((.24, .4, (206, 60, 50)), (.52, .56, (40, 110, 160)), (.78, .36, (60, 140, 90))):
+            q.polygon(Q([(x, y - .3), (x + .09, y - .05), (x + .05, y), (x + .1, y + .2), (x, y + .3), (x - .1, y + .2), (x - .05, y), (x - .09, y - .05)]), fill=z)
+    elif n % 8 == 4:                                       # hills and a sun
+        q.ellipse((.62 * a, .1 * b, .84 * a, .42 * b), fill=(250, 200, 70)); q.polygon(Q([(0, .7), (.3, .4), (.62, .8), (1, .5), (1, 1), (0, 1)]), fill=(70, 104, 76))
+    elif n % 8 == 5:                                       # wires and discs that hang
+        q.line(Q([(.5, 0), (.5, .3)]), fill=O, width=f); q.line(Q([(.16, .36), (.84, .26)]), fill=O, width=f)
+        for x, y, r, z in ((.16, .56, .1, (206, 50, 44)), (.5, .66, .13, (30, 30, 34)), (.84, .48, .09, (40, 100, 180))):
+            q.line(Q([(x, .34 if x < .4 else .3), (x, y)]), fill=O, width=f); q.ellipse(((x - r) * a, y * b - r * a, (x + r) * a, y * b + r * a), fill=z)
+    elif n % 8 == 6:                                       # an upside-down dreamer over the roofs
+        q.polygon(Q([(0, 1), (0, .74), (.14, .6), (.28, .74), (.42, .6), (.56, .74), (.7, .6), (.84, .74), (1, .6), (1, 1)]), fill=(120, 70, 110)); q.ellipse((.42 * a, .12 * b, .56 * a, .32 * b), fill=(250, 226, 200), outline=O); q.polygon(Q([(.3, .34), (.7, .24), (.74, .4), (.36, .5)]), fill=(60, 90, 170), outline=O)
+    else:                                                  # tubes and wheels
+        [q.rectangle((x * a, .16 * b, (x + .11) * a, .86 * b), fill=z, outline=O, width=f) for x, z in ((.16, (206, 60, 50)), (.44, (246, 200, 70)), (.72, (50, 110, 170)))]; q.ellipse((.28 * a, .32 * b, .66 * a, .74 * b), outline=O, width=f * 3)
+    im.paste(c, (int(x0), int(y0))); d.rectangle((x0, y0, x1, y1), outline=OUT, width=int(.3 * k))
+    return im
+
+
+def owl(u, eyes=1., wing=0):
+    """An owl on a shelf. eyes: 0 shut, 1 wide open."""
+    im, d, s = tile(26 * u, 32 * u); k = u * s; w = int(.6 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    for a, b, c in (((4.6, 9.4), (4.0, 1.0), (11, 5)), ((21.4, 9.4), (22, 1.0), (15, 5))):
+        poly(d, P([a, b, c]), (150, 98, 56), w=w)
+    d.ellipse((3 * k, 4 * k, 23 * k, 30.4 * k), fill=(172, 116, 68), outline=OUT, width=w)
+    d.ellipse((7 * k, 15 * k, 19 * k, 29.4 * k), fill=(238, 212, 168))
+    for y in (18.4, 21.8, 25.2):
+        for x in (10, 13, 16):
+            d.arc(((x - 1.6) * k, (y - 1.8) * k, (x + 1.6) * k, (y + 1.0) * k), 10, 170, fill=(172, 116, 68), width=int(.55 * k))
+    for sg in (-1, 1):
+        d.polygon(P(smooth([(13 + sg * 9.6, 13), (13 + sg * 11.6, 20 - wing), (13 + sg * 7.0, 27 - wing)], closed=True)), fill=(126, 80, 46))
+        x = 13 + sg * 4.9
+        d.ellipse(((x - 4.9) * k, 6.4 * k, (x + 4.9) * k, 16.2 * k), fill=(246, 226, 188), outline=OUT, width=int(.5 * k))
+        if eyes > .12:
+            d.ellipse(((x - 3.5) * k, (11.3 - 3.5 * eyes) * k, (x + 3.5) * k, (11.3 + 3.5 * eyes) * k), fill=(252, 190, 40), outline=OUT, width=int(.4 * k)); r = 1.8 * min(1, eyes * 1.2)
+            d.ellipse(((x - r) * k, (11.3 - r) * k, (x + r) * k, (11.3 + r) * k), fill=(26, 22, 20)); d.ellipse(((x + .2) * k, (10.2) * k, (x + 1.3) * k, (11.3) * k), fill=(255, 255, 255))
+        else:
+            d.arc(((x - 3.2) * k, 8.6 * k, (x + 3.2) * k, 13.6 * k), 15, 165, fill=OUT, width=int(.7 * k))
+        d.line(P([(13 + sg * 3, 30), (13 + sg * 3, 31.6)]), fill=(222, 140, 50), width=int(1.4 * k))
+    d.polygon(P([(11.4, 13.4), (14.6, 13.4), (13, 17)]), fill=(232, 146, 46)); d.line(P([(11.4, 13.4), (14.6, 13.4), (13, 17), (11.4, 13.4)]), fill=OUT, width=int(.35 * k))
+    return im
+
+
+def note(u, words, colour=(150, 184, 150)):
+    """A banknote of long ago, not a copy of any: an oval, a border, the figure."""
+    im, d, s = tile(46 * u, 24 * u); k = u * s; dark = tuple(int(v * .42) for v in colour)
+    d.rounded_rectangle((.6 * k, .6 * k, 45.4 * k, 23.4 * k), .8 * k, fill=tuple(min(255, v + 62) for v in colour), outline=OUT, width=int(.5 * k)); d.rectangle((2.6 * k, 2.6 * k, 43.4 * k, 21.4 * k), outline=dark, width=int(.45 * k))
+    for i in range(9):
+        d.arc(((3 + i * 1.7) * k, 4 * k, (21 + i * 1.7) * k, 20 * k), 0, 360, fill=colour, width=int(.22 * k))
+    d.ellipse((30.4 * k, 4.4 * k, 41.6 * k, 19.6 * k), fill=(250, 246, 232), outline=dark, width=int(.45 * k)); d.ellipse((33.8 * k, 6.6 * k, 38.2 * k, 11.8 * k), fill=dark); d.pieslice((31.8 * k, 12.2 * k, 40.2 * k, 23.0 * k), 180, 360, fill=dark)
+    f = ImageFont.truetype(str(HERE / 'fonts' / PRINT), int(7.6 * k)); d.text((16.6 * k, 10.8 * k), words, font=f, fill=dark, anchor='mm'); f = ImageFont.truetype(str(HERE / 'fonts' / ITAL), int(3.0 * k)); d.text((16.6 * k, 17.4 * k), 'lire', font=f, fill=dark, anchor='mm')
+    return im
+
+
+GRANNIES = {        # skin, hair, dress, apron, scarf or None
+    'Italy': ((250, 220, 194), (214, 214, 220), (150, 34, 48), (252, 250, 244), None),
+    'Japan': ((248, 222, 190), (120, 120, 130), (64, 88, 150), (250, 246, 236), None),
+    'Argentina': ((236, 196, 158), (186, 182, 186), (92, 160, 204), (252, 250, 244), None),
+    'Syria': ((232, 194, 154), (90, 80, 80), (60, 110, 84), (252, 248, 236), (196, 172, 214)),
+    'Brazil': ((150, 98, 66), (200, 196, 196), (250, 196, 60), (252, 250, 244), None),
+}
+
+
+def granny(u, land='Italy', spoon=0, blink=False):
+    """A grandmother at work: bun, glasses, apron, a wooden spoon that goes up and down (0 to 1). land: one of GRANNIES."""
+    skin, hair, dress, apron, scarf = GRANNIES[land]
+    im, d, s = tile(56 * u, 60 * u); k = u * s; w = int(.62 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    if not scarf:
+        d.ellipse((22 * k, .8 * k, 34 * k, 11 * k), fill=hair, outline=OUT, width=w)                 # the bun
+    body = smooth([(18, 30), (38, 30), (45, 44), (47, 60), (9, 60), (11, 44)], closed=True, n=2)
+    d.polygon(P(body), fill=dress); d.line(P(body), fill=OUT, width=w, joint='curve')
+    ap = smooth([(21, 36), (35, 36), (39, 47), (40, 60), (16, 60), (17, 47)], closed=True, n=2); d.polygon(P(ap), fill=apron); d.line(P(ap), fill=OUT, width=int(.42 * k), joint='curve')
+    for sg in (-1, 1):
+        d.line(P([(28 + sg * 7, 36), (28 + sg * 5, 30)]), fill=apron, width=int(1.7 * k))
+    d.ellipse((14.6 * k, 7 * k, 41.4 * k, 33 * k), fill=scarf or hair, outline=OUT, width=w)          # hair or scarf round the face
+    if scarf:
+        d.polygon(P(smooth([(15.4, 22), (40.6, 22), (38, 33), (28, 39), (18, 33)], closed=True, n=2)), fill=scarf); d.line(P(smooth([(15.4, 22), (18, 33), (28, 39), (38, 33), (40.6, 22)], n=2)), fill=OUT, width=int(.5 * k), joint='curve')
+    d.ellipse((17.4 * k, 10.6 * k, 38.6 * k, 33.4 * k), fill=skin, outline=OUT, width=int(.5 * k))
+    if not scarf:
+        d.pieslice((17.0 * k, 8.4 * k, 39.0 * k, 25 * k), 188, 352, fill=hair); d.line(P(smooth([(17.6, 18.6), (22, 13.6), (28, 12.4), (34, 13.6), (38.4, 18.6)], n=2)), fill=OUT, width=int(.4 * k), joint='curve')
+        d.polygon(P(smooth([(18.2, 17.6), (28, 11.6), (37.8, 17.6), (36, 17.8), (28, 14.6), (20, 17.8)], closed=True, n=2)), fill=hair)
+    for sg in (-1, 1):
+        x = 28 + sg * 4.9
+        d.ellipse(((x - 1.9) * k, 25.0 * k, (x + 1.9) * k, 28.2 * k), fill=(238, 150, 140) if sum(skin) > 420 else (186, 96, 80))
+        if blink:
+            d.arc(((x - 1.7) * k, 19.6 * k, (x + 1.7) * k, 23.0 * k), 200, 340, fill=OUT, width=int(.55 * k))
+        else:
+            d.ellipse(((x - 1.1) * k, 20.0 * k, (x + 1.1) * k, 22.8 * k), fill=(34, 26, 24)); d.ellipse(((x + .1) * k, 20.3 * k, (x + .8) * k, 21.0 * k), fill=(255, 255, 255))
+        d.ellipse(((x - 3.6) * k, 17.8 * k, (x + 3.6) * k, 25.0 * k), outline=(96, 70, 60), width=int(.55 * k))
+    d.line(P([(26.7, 21.2), (29.3, 21.2)]), fill=(96, 70, 60), width=int(.55 * k))
+    d.arc((26.6 * k, 23.6 * k, 29.4 * k, 26.6 * k), 20, 160, fill=OUT, width=int(.45 * k)); d.arc((23.4 * k, 24.6 * k, 32.6 * k, 31.2 * k), 25, 155, fill=(176, 50, 56), width=int(.8 * k))
+    y = 40 - 9 * spoon                                                                               # the arm and the spoon
+    d.line(P([(41, 38), (47.4, y + 5)]), fill=OUT, width=int(5.6 * k)); d.line(P([(41, 38), (47.4, y + 5)]), fill=dress, width=int(4.4 * k))
+    d.line(P([(48, y + 9), (49.4, y - 13)]), fill=OUT, width=int(2.1 * k)); d.line(P([(48, y + 9), (49.4, y - 13)]), fill=(206, 150, 92), width=int(1.3 * k))
+    d.ellipse((46.4 * k, (y - 20) * k, 52.8 * k, (y - 10.6) * k), fill=(206, 150, 92), outline=OUT, width=int(.45 * k)); d.ellipse((45.4 * k, (y + 2.4) * k, 50.8 * k, (y + 7.6) * k), fill=skin, outline=OUT, width=int(.45 * k))
+    d.line(P([(15, 38), (10.4, 47)]), fill=OUT, width=int(5.6 * k)); d.line(P([(15, 38), (10.4, 47)]), fill=dress, width=int(4.4 * k)); d.ellipse((7.4 * k, 45 * k, 12.8 * k, 50.2 * k), fill=skin, outline=OUT, width=int(.45 * k))
+    return im
+
+
+def mask(u, mood, t=0):
+    """A theatre mask that lives: 'cry' (a tear runs down), 'laugh' (the mouth goes up and down), 'shout'."""
+    im, d, s = tile(34 * u, 38 * u); k = u * s; w = int(.65 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    C, F = {'cry': ((206, 222, 240), (150, 178, 210)), 'laugh': ((255, 226, 138), (240, 186, 78)), 'shout': ((248, 190, 170), (226, 132, 108))}[mood]
+    d.polygon(P(smooth([(4, 6), (17, 3), (30, 6), (30.6, 20), (25, 32), (17, 36), (9, 32), (3.4, 20)], closed=True, n=3)), fill=C); d.line(P(smooth([(4, 6), (17, 3), (30, 6), (30.6, 20), (25, 32), (17, 36), (9, 32), (3.4, 20)], closed=True, n=3)), fill=OUT, width=w, joint='curve')
+    for sg in (-1, 1):
+        x = 17 + sg * 6.3
+        d.ellipse(((x - 2.6) * k, 20.6 * k, (x + 2.6) * k, 24 * k), fill=F)
+        if mood == 'cry':
+            d.arc(((x - 3.4) * k, 11.6 * k, (x + 3.4) * k, 18.4 * k), 20, 160, fill=OUT, width=int(1.0 * k)); d.line(P([(x - sg * 3, 8.4), (x + sg * 3.2, 10.8)]), fill=OUT, width=int(.9 * k))
+            q = (t * .9 + (.45 if sg > 0 else 0)) % 1; y = 19 + 11 * q
+            d.polygon(P(smooth([(x, y - 2.8), (x + 1.7, y + .8), (x, y + 2.4), (x - 1.7, y + .8)], closed=True, n=2)), fill=(74, 142, 214))
+        elif mood == 'laugh':
+            d.arc(((x - 3.2) * k, 12.4 * k, (x + 3.2) * k, 19.6 * k), 200, 340, fill=OUT, width=int(1.0 * k)); d.arc(((x - 3.6) * k, 6.8 * k, (x + 3.6) * k, 13 * k), 205, 335, fill=OUT, width=int(.8 * k))
+        else:
+            d.ellipse(((x - 2.3) * k, 11.8 * k, (x + 2.3) * k, 17.4 * k), fill=OUT); d.ellipse(((x - .3) * k, 12.6 * k, (x + 1.2) * k, 14.1 * k), fill=(255, 255, 255)); d.line(P([(x - 3.2, 9.8 - sg * .8), (x + 3.2, 9.8 + sg * .8)]), fill=OUT, width=int(.9 * k))
+    b = abs(math.sin(t * 9))
+    if mood == 'cry':
+        d.arc((11.4 * k, 25.4 * k, 22.6 * k, 33.4 * k), 200, 340, fill=OUT, width=int(1.1 * k))
+    elif mood == 'laugh':
+        d.chord((9.4 * k, (20.6 - 2 * b) * k, 24.6 * k, (31.4 + 2 * b) * k), 0, 180, fill=(150, 34, 44), outline=OUT, width=int(.7 * k)); d.rectangle((11.4 * k, 26.2 * k, 22.6 * k, 27.8 * k), fill=(255, 255, 255))
+    else:
+        d.ellipse((12.6 * k, (24.6 - .8 * b) * k, 21.4 * k, (31.8 + .8 * b) * k), fill=(150, 34, 44), outline=OUT, width=int(.7 * k))
+    return im
+
+
+def clap(u, skin, sleeve, open_):
+    """Two hands that clap. open_: 0 together, 1 apart."""
+    im, d, s = tile(26 * u, 26 * u); k = u * s; w = int(.5 * k)
+    for sg in (-1, 1):
+        im2, d2, _ = tile(26 * u, 26 * u); x = 13 + sg * (2.0 + 3.6 * open_)
+        d2.rounded_rectangle(((x - 2.6) * k, 17 * k, (x + 2.6) * k, 26 * k), 1 * k, fill=sleeve, outline=OUT, width=w)
+        d2.rounded_rectangle(((x - 2.3) * k, 5.4 * k, (x + 2.3) * k, 18.4 * k), 2.2 * k, fill=skin, outline=OUT, width=w)
+        d2.line((x * k, 6.6 * k, x * k, 11 * k), fill=OUT, width=int(.28 * k)); d2.ellipse(((x + sg * 1.3 - 1.4) * k, 11.4 * k, (x + sg * 1.3 + 1.4) * k, 17 * k), fill=skin, outline=OUT, width=int(.36 * k))
+        im.alpha_composite(im2.rotate(-sg * (8 + 10 * open_), center=(13 * k, 26 * k), resample=Image.BICUBIC))
+    if open_ < .3:
+        d = ImageDraw.Draw(im)
+        for a in (-52, -90, -128):
+            c, z = math.cos(math.radians(a)), math.sin(math.radians(a)); d.line(((13 + 9.6 * c) * k, (12 + 9.6 * z) * k, (13 + 11.8 * c) * k, (12 + 11.8 * z) * k), fill=(196, 44, 40), width=int(.7 * k))
+    return im
+
+
+GUESTS = [((250, 216, 188), (58, 40, 30), (60, 92, 150), 'short'), ((150, 98, 66), (30, 22, 20), (236, 180, 60), 'curly'), ((232, 194, 154), (24, 22, 26), (60, 122, 90), 'long'),
+          ((248, 222, 196), (196, 120, 52), (150, 60, 90), 'bun'), ((196, 140, 100), (40, 28, 24), (222, 104, 66), 'short'), ((250, 214, 190), (212, 208, 204), (92, 80, 140), 'bald')]
+
+
+def guest(u, n=0, mood='flat', look=0, blink=False):
+    """Somebody in a seat, from the front: head and shoulders. n: 0 to 5. mood: 'flat', 'smile', 'open' (laughs), 'worry'. look: -1 left, 1 right."""
+    skin, hair, top, cut = GUESTS[n % len(GUESTS)]
+    im, d, s = tile(32 * u, 34 * u); k = u * s; w = int(.55 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    if cut == 'long':
+        d.rounded_rectangle((6.6 * k, 5 * k, 25.4 * k, 26 * k), 8 * k, fill=hair, outline=OUT, width=w)
+    if cut == 'bun':
+        d.ellipse((12 * k, .6 * k, 20 * k, 8 * k), fill=hair, outline=OUT, width=w)
+    if cut == 'curly':
+        for a in range(0, 360, 30):
+            x, y = 16 + 8.6 * math.cos(math.radians(a)), 12.4 + 8.4 * math.sin(math.radians(a))
+            if y < 17:
+                d.ellipse(((x - 3.6) * k, (y - 3.6) * k, (x + 3.6) * k, (y + 3.6) * k), fill=hair, outline=OUT, width=int(.4 * k))
+    sh = smooth([(2.6, 34), (4, 27.6), (11, 24.4), (21, 24.4), (28, 27.6), (29.4, 34)], n=2)
+    d.polygon(P(sh), fill=top); d.line(P(sh), fill=OUT, width=w, joint='curve')
+    d.rectangle((13.2 * k, 21 * k, 18.8 * k, 26 * k), fill=skin); d.line(P([(13.2, 22), (13.2, 25.2), (16, 26.6), (18.8, 25.2), (18.8, 22)]), fill=OUT, width=int(.4 * k), joint='curve')
+    d.ellipse((7.6 * k, 4.4 * k, 24.4 * k, 23.8 * k), fill=skin, outline=OUT, width=w)
+    if cut in ('short', 'long', 'bun', 'curly'):
+        d.pieslice((7.4 * k, 3.6 * k, 24.6 * k, 19.4 * k), 186, 354, fill=hair); d.polygon(P(smooth([(8.2, 11.6), (12.4, 8.6), (19, 9.6), (23.8, 11.6), (22, 6), (16, 4), (10, 6)], closed=True, n=2)), fill=hair)
+        d.arc((7.6 * k, 4.4 * k, 24.4 * k, 23.8 * k), 186, 354, fill=OUT, width=w)
+    else:
+        d.arc((7.2 * k, 8 * k, 13 * k, 18 * k), 120, 240, fill=hair, width=int(1.6 * k)); d.arc((19 * k, 8 * k, 24.8 * k, 18 * k), 300, 60, fill=hair, width=int(1.6 * k))
+    for sg in (-1, 1):
+        x = 16 + sg * 3.7 + look * .8
+        if blink or mood == 'open':
+            d.arc(((x - 1.5) * k, 13.0 * k, (x + 1.5) * k, 16.2 * k), 200, 340, fill=OUT, width=int(.55 * k))
+        else:
+            d.ellipse(((x - .95) * k, 13.1 * k, (x + .95) * k, 15.7 * k), fill=(34, 26, 24)); d.ellipse(((x + .05) * k, 13.4 * k, (x + .7) * k, 14.1 * k), fill=(255, 255, 255))
+        lift = {'worry': -sg * .7, 'open': 0, 'smile': 0, 'flat': 0}[mood]
+        d.line(P([(x - 1.7, 11.5 + lift), (x + 1.7, 11.5 - lift)]), fill=OUT, width=int(.55 * k))
+    m = 16 + look * .8
+    if mood == 'flat':
+        d.line(P([(m - 2.1, 19.4), (m + 2.1, 19.4)]), fill=OUT, width=int(.6 * k))
+    elif mood == 'worry':
+        d.arc(((m - 2.4) * k, 18.6 * k, (m + 2.4) * k, 22 * k), 200, 340, fill=OUT, width=int(.6 * k))
+    elif mood == 'smile':
+        d.arc(((m - 3.2) * k, 15.8 * k, (m + 3.2) * k, 20.8 * k), 25, 155, fill=(150, 44, 44), width=int(.75 * k))
+    else:
+        d.chord(((m - 3.2) * k, 15.6 * k, (m + 3.2) * k, 22 * k), 0, 180, fill=(150, 34, 44), outline=OUT, width=int(.4 * k))
     return im

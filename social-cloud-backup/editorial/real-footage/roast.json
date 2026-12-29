@@ -1,0 +1,236 @@
+{
+ "brand": "sp",
+ "title": "A year of Sundays, sold in 11 minutes.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This pub sold a year|of Sundays in 11 minutes.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This pub sold a whole year of Sundays in eleven minutes.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "First of January, ten in the morning. Alarms go off all over Bristol.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "At ten, the diary opens. At eleven past, every Sunday roast of the year is gone.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "They open it once a year. Miss it, and you wait for the next one.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "But nobody sets an alarm for a Monday.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Mondays need a reason: a private invitation, from your best client to one friend.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m2437.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "roastB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m50811.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+1.8",
+   "clip": "roastA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m2438.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4.2,
+     0.8,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 2.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "roastC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.2
+  },
+  {
+   "at": "say:6+3.3",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 148,
+  "gain": 0.36
+ },
+ "cover": 2.2
+}

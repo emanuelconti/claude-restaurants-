@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "title": "This hotel serves dinner to a wooden cat.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 32.17,
+  "caption": "This hotel serves dinner to a wooden cat.\n\nKaspar was carved in the twenties. He still takes the fourteenth chair at the Savoy, in London.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: The Savoy, Londonist.\n\nSources: The Savoy; Londonist.\n\n#restaurant #restaurantowner #hospitality #london #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 13,
+  "sources": [
+    "The Savoy",
+    "Londonist"
+  ],
+  "footage": [
+    "Mixkit clips 41328, 50309"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41328, 50309",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

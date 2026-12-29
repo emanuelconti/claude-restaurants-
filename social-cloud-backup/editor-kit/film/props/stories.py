@@ -373,10 +373,14 @@ def draw(which):
     if which == 'liftA':
         def show(im, t, u):
             lift(im, u, 20, 89, min(1, .75 + t * .3))
-            for i in range(5):                                  # the drake first, then the four hens
-                x = 82 - i * 16.6 + 2.6 * t
-                n = int(t * 11 + i * 3) % 8
-                put(im, walk[i == 0][n], x * u, (84.6 - .45 * abs(math.sin((t * 11 + i * 3) / 8 * 2 * math.pi))) * u, k=.86)
+            door = int(13.4 * u); inside = im.copy()            # who is still behind the door frame is not seen
+            for i in range(5):                                  # the drake first, then the four hens, one behind the other
+                x = 54 - i * 16.6 + 11.6 * t
+                if x < 8:
+                    continue
+                q = t * 17 + i * 3; n = int(q) % 8
+                put(inside, walk[i == 0][n], x * u, (84.6 - .55 * abs(math.sin(q / 8 * 2 * math.pi))) * u, k=.86)
+            im.paste(inside.crop((door, 0, im.width, im.height)), (door, 0))
         a = Toon(940, 1.06, show, colour=(252, 250, 244), shade=(222, 216, 204))
         walk = {q: [mallard(a.u, q, n) for n in range(8)] for q in (True, False)}
         a.text(60, 20, '11 a.m.', size=17, font=ITAL)
@@ -412,6 +416,247 @@ def draw(which):
         a.text(50, 16, 'Office hours', size=12.6, font=ITAL)
         a.write(50, 33, '11 to 5', at=.7, size=13, ink=RED, turn=1.6, dur=.45)
         scene('liftB', 5.2, 43970, 3.0, .478, [a.stand(540, 1530)], look=BAR, speed=.5)
+    if which == 'liftC':        # at five they go up: a light climbs from floor to floor, and on the roof is their house
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); q = min(1, max(0, (t - .45) / 1.9)); at = 8 - int(q * 8.99)
+            d.rectangle((24 * u, 43 * u, 76 * u, 103 * u), fill=(214, 150, 112), outline=OUT, width=int(.6 * u))
+            d.rectangle((22 * u, 40.4 * u, 78 * u, 44 * u), fill=(236, 206, 140), outline=OUT, width=int(.6 * u))
+            for r in range(9):
+                for c in range(6):
+                    x, y = 28 + c * 7.6, 47 + r * 6.0
+                    on = c in (2, 3) and r == at and q < 1
+                    d.rectangle((x * u, y * u, (x + 5) * u, (y + 3.8) * u), fill=(255, 222, 110) if on else (108, 92, 96), outline=OUT, width=int(.35 * u))
+            d.rectangle((31 * u, 28 * u, 69 * u, 40.6 * u), fill=(250, 246, 236), outline=OUT, width=int(.6 * u))
+            d.polygon([(28 * u, 28.4 * u), (50 * u, 19.6 * u), (72 * u, 28.4 * u)], fill=(178, 34, 44)); d.line([(28 * u, 28.4 * u), (50 * u, 19.6 * u), (72 * u, 28.4 * u), (28 * u, 28.4 * u)], fill=OUT, width=int(.6 * u), joint='curve')
+            for i in range(5):
+                k = pop(t, 2.35 + i * .14)
+                if k:
+                    put(im, up[i == 4], (35.4 + i * 7.3) * u, (35.2 - .5 * abs(math.sin(t * 7 + i))) * u, k=.40 * k)
+        a = Toon(940, 1.06, show, colour=(208, 226, 240), shade=(176, 200, 222))
+        up = {q: mallard(a.u, q, 0, legs=False) for q in (True, False)}
+        a.text(50, 10.6, 'Their house: the roof', size=7.8, font=ITAL)
+        scene('liftC', 5.0, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'liftD':        # the same frame without the ducks: your own lobby
+        def show(im, t, u):
+            lift(im, u, 20, 89, min(1, .75 + t * .3))
+        a = Toon(940, 1.06, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        a.text(61, 20, '5 p.m.', size=17, font=ITAL)
+        a.write(65, 36.5, 'your lobby', at=.35, size=10.4, ink=RED, turn=1.6, dur=.45)
+        carpet(a, 93)
+        scene('liftD', 5.2, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'catA':         # the wooden cat at table: the courses pass in front of it
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); q = t / 1.35; n = int(q); f = q - n
+            eye = -1 + 2 * min(1, f * 1.4) if f < .75 else 1
+            put(im, seat['shut' if 1.02 < t % 2.3 < 1.16 else round(eye)], 50 * u, 57 * u, k=1.16)
+            d.rectangle((0, 82 * u, 100 * u, 106 * u), fill=(250, 249, 246)); d.line((0, 82 * u, 100 * u, 82 * u), fill=OUT, width=int(.6 * u))
+            for x in (9, 27, 73, 91):
+                d.line([(x * u, 84 * u), ((x + (1.6 if x < 50 else -1.6)) * u, 106 * u)], fill=(222, 218, 210), width=int(.5 * u))
+            for x in (28, 72):                       # knife and fork
+                d.line((x * u, 85.6 * u, x * u, 95.6 * u), fill=(150, 150, 156), width=int(1.1 * u)); d.ellipse(((x - 1.1) * u, 84 * u, (x + 1.1) * u, 88 * u), fill=(176, 176, 184))
+            move = max(0, (f - .72) / .28) ** 2 if n < 3 else 0
+            put(im, meal[COURSE[min(n, 3)]], (50 - 78 * move) * u, 89 * u, k=1.05)
+            if n < 3 and f > .72:
+                put(im, meal[COURSE[n + 1]], (50 + 78 * (1 - (1 - (1 - move) ** 2))) * u, 89 * u, k=1.05)
+        COURSE = ['soup', 'fish', 'cake', 'cake']
+        a = Toon(920, 1.06, show, colour=(236, 214, 178), shade=(214, 188, 150))
+        seat = {q: cat(a.u, look=q) for q in (-1, 0, 1)}; seat['shut'] = cat(a.u, eyes='shut'); meal = {q: dish(a.u, q) for q in COURSE}
+        a.text(50, 13, 'Table for thirteen', size=9.4, font=ITAL)
+        scene('catA', 5.2, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'catB':         # thirteen chairs, then one more
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); X, Y = 50, 65
+            for i in range(14):
+                q = pop(t, .1 + i * .105) if i < 13 else pop(t, 2.35, .25)
+                if not q:
+                    continue
+                an = math.radians(90 + i * 360 / 14 + 360 / 14); x, y = X + 34 * math.cos(an), Y + 31 * math.sin(an)
+                if i == 13:
+                    put(im, face, (x - 2) * u, (y - 1) * u, k=.62 * q)
+                else:
+                    r = 5.2 * q; d.ellipse(((x - r) * u, (y - r) * u, (x + r) * u, (y + r) * u), fill=HAIR[i % len(HAIR)], outline=OUT, width=int(.55 * u))
+            d.ellipse(((X - 25) * u, (Y - 22) * u, (X + 25) * u, (Y + 22) * u), fill=(252, 250, 246), outline=OUT, width=int(.7 * u))
+            n = 14 if t > 2.35 else max(1, min(13, int((t - .1) / .105) + 1))
+            f = ImageFont.truetype(str(HERE / 'fonts' / PRINT), int(26 * u)); d.text((X * u, Y * u), str(n), font=f, fill=GREEN if n == 14 else RED, anchor='mm')
+        HAIR = ((92, 60, 44), (214, 168, 92), (48, 42, 44), (176, 84, 52), (196, 192, 188), (120, 84, 60))
+        a = Toon(920, 1.12, show, colour=(228, 196, 190), shade=(206, 168, 162))
+        head = cat(a.u, napkin=False); face = head.crop((0, 0, int(33.4 * a.u * 2), int(23 * a.u * 2)))
+        a.text(50, 14, 'Bad luck', size=13, font=ITAL)
+        scene('catB', 5.4, 43970, 3.0, .478, [a.stand(540, 1520)], look=BAR, speed=.5)
+    if which == 'catC':         # a regular since 1927
+        def show(im, t, u):
+            put(im, sits, 50 * u, (80 + .3 * math.sin(t * 2)) * u, k=.92)
+        a = Toon(920, 1.06, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        sits = cat(a.u)
+        a.text(50, 13, 'A regular since', size=9.6, font=ITAL)
+        a.change(50, 36, [(0, '2026'), (.35, '2010'), (.5, '1995'), (.65, '1980'), (.8, '1965'), (.95, '1950'), (1.1, '1938'), (1.25, '1927')], size=25, ink=RED)
+        scene('catC', 5.0, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'painterA':     # the bill, paid with a painting
+        def show(im, t, u):
+            q = pop(t, .0, .01) if t < .02 else 1
+            put(im, art, 50 * u, 62 * u, turn=-3 + .8 * math.sin(t * 1.7), k=1.62 * q, shadow=int(.9 * u))
+        a = Toon(900, 1.14, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        art = picture(a.u, 0)
+        a.text(50, 13, 'Dinner for two', size=11, font=ITAL)
+        a.line([(9, 23), (91, 23)], at=None, ink=INK, width=.35)
+        a.text(9, 32, 'to pay', size=6.6, ink=GREY, anchor='lm'); a.text(91, 32, 'one painting', size=6.6, ink=GREY, anchor='rm')
+        a.write(58, 97, 'paid', .8, size=15, ink=RED, turn=8, dur=.35)
+        scene('painterA', 5.0, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'painterB':     # the sign at the door of the inn
+        def show(im, t, u):
+            turn = 5.2 * math.sin(t * 2.6) * math.exp(-t * .16); d = ImageDraw.Draw(im)
+            d.line((14 * u, 12 * u, 90 * u, 12 * u), fill=(52, 44, 42), width=int(2.2 * u)); d.line((14 * u, 6 * u, 14 * u, 30 * u), fill=(52, 44, 42), width=int(2.2 * u)); d.arc((14 * u, 12 * u, 40 * u, 38 * u), 180, 270, fill=(52, 44, 42), width=int(1.4 * u))
+            put(im, board, (53 + 7 * math.sin(math.radians(turn)) * 4) * u, 55 * u, turn=turn, shadow=int(1.1 * u))
+        a = Toon(920, 1.04, show, colour=(196, 222, 236), shade=(164, 198, 218))
+        im, d, z = tile(74 * a.u, 84 * a.u); k = a.u * z
+        for x in (14, 60):
+            d.line((x * k, 0, x * k, 14 * k), fill=(52, 44, 42), width=int(1.0 * k))
+        d.rounded_rectangle((3 * k, 13 * k, 71 * k, 74 * k), 2.4 * k, fill=(176, 116, 66), outline=OUT, width=int(.8 * k)); d.rounded_rectangle((6 * k, 16 * k, 68 * k, 71 * k), 1.6 * k, outline=(236, 206, 150), width=int(.6 * k))
+        f = ImageFont.truetype(str(HERE / 'fonts' / ITAL), int(9.2 * k))
+        for i, x in enumerate(('Lodgings for', 'men, horses', 'and painters')):
+            d.text((37 * k, (28 + i * 15.4) * k), x, font=f, fill=(255, 250, 238), anchor='mm')
+        board = im
+        scene('painterB', 5.0, 43970, 3.0, .478, [a.stand(540, 1510)], look=BAR, speed=.5)
+    if which == 'painterC':     # the dining room fills up with paintings
+        def show(im, t, u):
+            for i, (x, y, turn) in enumerate(((19, 38, -2), (50, 36, 1), (81, 39, 2), (19, 63, 1), (50, 61, -2), (81, 64, -1), (19, 88, 2), (50, 87, 1), (81, 89, -2))):
+                q = pop(t, .15 + i * .24)
+                if q:
+                    put(im, arts[i % 8], x * u, y * u, turn=turn, k=q, shadow=int(.5 * u))
+        a = Toon(940, 1.08, show, colour=(244, 226, 200), shade=(224, 200, 168))
+        arts = [picture(a.u, i, 22, 16) for i in range(8)]
+        a.text(50, 13.4, 'The dining room', size=10.4, font=ITAL)
+        scene('painterC', 5.2, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'painterD':     # dinner for two, and what hangs above the table
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); sway = 2.4 * math.sin(t * 2.2) * math.exp(-t * .12)
+            d.line((50 * u, 21 * u, 38 * u, 30 * u), fill=(120, 92, 66), width=int(.4 * u)); d.line((50 * u, 21 * u, 62 * u, 30 * u), fill=(120, 92, 66), width=int(.4 * u)); d.ellipse((49.1 * u, 20.1 * u, 50.9 * u, 21.9 * u), fill=OUT)
+            put(im, art, (50 + sway * .5) * u, 45 * u, turn=sway, k=1.42, shadow=int(.9 * u))
+            for x, sg in ((11, 1), (89, -1)):               # two chairs
+                d.rounded_rectangle(((x - 4) * u, 66 * u, (x + 4) * u, 99 * u), 2 * u, fill=(150, 88, 54), outline=OUT, width=int(.6 * u)); d.rounded_rectangle(((x - 1.6) * u, 69 * u, (x + 1.6) * u, 84 * u), 1 * u, fill=(196, 132, 86))
+            d.ellipse((17 * u, 78 * u, 83 * u, 90 * u), fill=(253, 252, 249), outline=OUT, width=int(.6 * u)); d.polygon([(17 * u, 84 * u), (83 * u, 84 * u), (80 * u, 108 * u), (20 * u, 108 * u)], fill=(250, 249, 246))
+            d.line((17 * u, 84 * u, 20 * u, 108 * u), fill=OUT, width=int(.6 * u)); d.line((83 * u, 84 * u, 80 * u, 108 * u), fill=OUT, width=int(.6 * u))
+            for x in (30, 43, 57, 70):
+                d.line((x * u, 90 * u, (x + (50 - x) * .04) * u, 108 * u), fill=(224, 220, 212), width=int(.5 * u))
+            put(im, soup, 31 * u, 82 * u, k=.62); put(im, fish, 69 * u, 82 * u, k=.62)
+            for i in range(3):                              # steam
+                q = (t * .55 + i / 3) % 1; y = 77 - 11 * q; x = 31 + (i - 1) * 2.6 + .9 * math.sin(t * 3 + i * 2)
+                d.arc(((x - 1.2) * u, (y - 2.4) * u, (x + 1.2) * u, (y + 1) * u), 90, 270 if i % 2 else 200, fill=(206, 190, 166), width=int(.45 * u))
+            d.rounded_rectangle((48 * u, 70 * u, 52 * u, 83 * u), 1 * u, fill=(48, 92, 66), outline=OUT, width=int(.4 * u)); d.rectangle((49.2 * u, 64.6 * u, 50.8 * u, 71 * u), fill=(48, 92, 66), outline=OUT, width=int(.3 * u)); d.rectangle((48.2 * u, 74.6 * u, 51.8 * u, 79.6 * u), fill=(246, 238, 220))
+            for x in (42.5, 57.5):
+                d.pieslice(((x - 2) * u, 70.6 * u, (x + 2) * u, 77.4 * u), 0, 180, fill=(176, 36, 56), outline=OUT, width=int(.35 * u)); d.line((x * u, 77.4 * u, x * u, 82 * u), fill=OUT, width=int(.35 * u)); d.line(((x - 1.5) * u, 82 * u, (x + 1.5) * u, 82 * u), fill=OUT, width=int(.4 * u))
+        a = Toon(940, 1.08, show, colour=(240, 214, 178), shade=(218, 186, 146))
+        art, soup, fish = picture(a.u, 0), dish(a.u, 'soup'), dish(a.u, 'fish')
+        a.text(50, 12, 'Table for two', size=11.6, font=ITAL)
+        a.write(75, 62.6, 'a Picasso', at=.5, size=6.9, ink=RED, turn=3, dur=.45)
+        scene('painterD', 5.0, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'harryA':       # the barman's notebook: lent, and when will it come back
+        def show(im, t, u):
+            q = min(1, max(0, (t - .15) / .5)); q = 1 - (1 - q) ** 3
+            put(im, lira, (50 + 34 * (1 - q)) * u, (61 + .5 * math.sin(t * 1.8)) * u, turn=-7 + 9 * (1 - q) + .8 * math.sin(t * 1.4), k=1.34, shadow=int(1.1 * u))
+        a = Toon(920, 1.06, show, colour=(252, 250, 244), shade=(222, 216, 204))
+        lira = note(a.u, '10,000')
+        for y in (36, 88, 98):
+            a.line([(8, y), (92, y)], at=None, ink=(206, 214, 226), width=.3)
+        a.text(50, 13, 'Lent', size=13, font=ITAL)
+        a.text(9, 30, 'to', size=6.4, ink=GREY, anchor='lm'); a.write(38, 30, 'Harry', at=.05, size=9.6, ink=(40, 62, 120), dur=.4)
+        a.text(9, 94, 'back', size=6.4, ink=GREY, anchor='lm'); a.write(50, 93, 'when?', at=1.3, size=10.5, ink=RED, turn=2, dur=.4)
+        scene('harryA', 5.0, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'harryB':       # two years later: five for one
+        def show(im, t, u):
+            for i in range(5):
+                q = min(1, max(0, (t - .15 - i * .42) / .28)); q = 1 - (1 - q) ** 3
+                if q:
+                    put(im, lira, (44 + i * 3.2 + 46 * (1 - q)) * u, (66 + i * 4.6) * u, turn=-10 + i * 5.4, k=1.08, shadow=int(.9 * u))
+        a = Toon(920, 1.12, show, colour=(228, 212, 190), shade=(206, 186, 158))
+        lira = note(a.u, '10,000')
+        a.text(50, 13, 'Two years later', size=10.6, font=ITAL)
+        a.change(50, 34, [(.15, '10,000'), (.57, '20,000'), (.99, '30,000'), (1.41, '40,000'), (1.83, '50,000')], size=21, ink=GREEN)
+        scene('harryB', 5.4, 43970, 3.0, .478, [a.stand(540, 1520)], look=BAR, speed=.5)
+    if which == 'harryC':       # his name lights up over the door
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); on = t > .5 and not (.62 < t < .7 or .84 < t < .88)
+            d.rounded_rectangle((9 * u, 26 * u, 91 * u, 66 * u), 5 * u, fill=(150, 34, 44) if on else (92, 40, 46), outline=(28, 22, 26), width=int(.9 * u))
+            for i in range(34):                             # the bulbs run round
+                p = i / 34 * 2 * (76 + 34); x, y = (12 + p, 29) if p < 76 else (88, 29 + p - 76) if p < 110 else (88 - (p - 110), 63) if p < 186 else (12, 63 - (p - 186))
+                lit = on and (i + int(t * 7)) % 3
+                d.ellipse(((x - 1.25) * u, (y - 1.25) * u, (x + 1.25) * u, (y + 1.25) * u), fill=(255, 232, 150) if lit else (150, 112, 70), outline=(60, 34, 30), width=max(1, int(.2 * u)))
+            f = ImageFont.truetype(str(HERE / 'fonts' / ITAL), int(11.7 * u)); d.text((50 * u, 45.6 * u), "Harry's Bar", font=f, fill=(255, 246, 220) if on else (170, 120, 116), anchor='mm')
+            d.rectangle((38 * u, 74 * u, 62 * u, 104 * u), fill=(74, 48, 40), outline=(28, 22, 26), width=int(.7 * u)); d.rectangle((41 * u, 77 * u, 59 * u, 92 * u), fill=(255, 224, 150) if on else (120, 108, 96), outline=(28, 22, 26), width=int(.4 * u)); d.ellipse((57.4 * u, 94 * u, 59.6 * u, 96.2 * u), fill=(226, 184, 96))
+            for x in (12, 68):
+                d.rectangle((x * u, 76 * u, (x + 20) * u, 95 * u), fill=(255, 224, 150) if on else (112, 104, 98), outline=(28, 22, 26), width=int(.6 * u)); d.line(((x + 10) * u, 76 * u, (x + 10) * u, 95 * u), fill=(28, 22, 26), width=int(.4 * u))
+        a = Toon(940, 1.04, show, colour=(58, 74, 112), shade=(40, 54, 88))
+        a.text(50, 14, '13 May 1931', size=10, font=ITAL, ink=(246, 238, 220))
+        scene('harryC', 5.2, 43970, 3.0, .30, [a.stand(540, 1520)], look=WARM, speed=.5)
+    if which == 'nonnaA':       # no chef: a grandmother, and the name on the kitchen's door
+        def show(im, t, u):
+            d = ImageDraw.Draw(im)
+            put(im, look['shut' if 1.7 < t % 2.6 < 1.84 else int(4 + 3.9 * math.sin(t * 6.4))], (50 + .5 * math.sin(t * 3.2)) * u, 71 * u, turn=1.2 * math.sin(t * 3.2), k=1.0)
+            d.rectangle((0, 96 * u, 100 * u, 112 * u), fill=(176, 118, 72)); d.line((0, 96 * u, 100 * u, 96 * u), fill=OUT, width=int(.7 * u))
+            d.rounded_rectangle((15 * u, 84 * u, 41 * u, 99 * u), 2 * u, fill=(196, 60, 48), outline=OUT, width=int(.6 * u)); d.rounded_rectangle((13 * u, 82 * u, 43 * u, 86 * u), 1.6 * u, fill=(214, 78, 62), outline=OUT, width=int(.6 * u))
+            for i in range(3):
+                q = (t * .5 + i / 3) % 1; y = 80 - 15 * q; x = 28 + (i - 1) * 5 + 1.4 * math.sin(t * 2.6 + i * 2)
+                d.arc(((x - 1.8) * u, (y - 3.4) * u, (x + 1.8) * u, (y + 1.6) * u), 90, 270 if i % 2 else 210, fill=(226, 214, 196), width=int(.7 * u))
+        a = Toon(940, 1.12, show, colour=(250, 226, 160), shade=(230, 198, 124))
+        look = {n: granny(a.u, 'Italy', n / 8) for n in range(9)}; look['shut'] = granny(a.u, 'Italy', .5, blink=True)
+        a.text(50, 13, 'Chef', size=14, font=ITAL)
+        a.strike(13.6, .45, 33, 67); a.write(50, 30, 'Grandmother', at=.75, size=11, ink=RED, turn=-2, dur=.5)
+        scene('nonnaA', 5.2, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'nonnaB':       # another one every evening
+        def show(im, t, u):
+            n = min(4, int(t / .78)); f = t - n * .78; land = LANDS[n]
+            q = 1 - (1 - min(1, f / .22)) ** 3 if n else 1
+            if q < 1:
+                put(im, them[LANDS[n - 1], 4], (50 - 96 * q) * u, 77 * u, k=.98)
+            put(im, them[land, int(4 + 3.9 * math.sin(t * 7))], (50 + 96 * (1 - q)) * u, 77 * u, k=.98)
+            d = ImageDraw.Draw(im); d.rectangle((0, 103 * u, 100 * u, 112 * u), fill=(120, 84, 66)); d.line((0, 103 * u, 100 * u, 103 * u), fill=OUT, width=int(.6 * u))
+        LANDS = ['Italy', 'Japan', 'Argentina', 'Syria', 'Brazil']
+        a = Toon(940, 1.12, show, colour=(206, 226, 214), shade=(176, 202, 188))
+        them = {(x, n): granny(a.u, x, n / 8) for x in LANDS for n in range(9)}
+        a.text(50, 13, 'Tonight cooks', size=11.4, font=ITAL)
+        a.change(50, 33, [(i * .78, x) for i, x in enumerate(LANDS)], size=17, ink=RED)
+        scene('nonnaB', 5.4, 43970, 3.0, .478, [a.stand(540, 1520)], look=BAR, speed=.5)
+    if which == 'cryA':         # the agency's poster: tears, laughs and shouts for hire
+        def show(im, t, u):
+            for i, (mood, y) in enumerate((('cry', 40), ('laugh', 68), ('shout', 96))):
+                q = pop(t, .1 + i * .55, .2)
+                if q:
+                    put(im, mask(u, mood, t), (24 + (.7 * math.sin(t * 9) if mood == 'laugh' else 0)) * u, y * u, turn=3 * math.sin(t * 5) if mood == 'laugh' else 0, k=.7 * q, shadow=int(.5 * u))
+        a = Toon(920, 1.16, show, colour=(244, 230, 200), shade=(222, 202, 164))
+        a.text(50, 13, 'For hire', size=14, font=ITAL); a.line([(8, 23.4), (92, 23.4)], at=None, ink=INK, width=.45)
+        a.write(66, 40, 'tears', at=.3, size=13.5, ink=RED, dur=.35); a.write(66, 68, 'laughs', at=.85, size=13.5, ink=RED, dur=.35); a.write(66, 96, 'again!', at=1.4, size=13.5, ink=RED, dur=.35)
+        scene('cryA', 5.0, 43970, 3.0, .03, [a.stand(540, 1535)], look=WARM, speed=.5)
+    if which == 'nonnaC':       # when dinner is over, the room claps for her
+        def show(im, t, u):
+            bow = 6 * math.sin(min(1, max(0, (t - .5) / .9)) * math.pi)
+            put(im, her['shut' if 3 < bow else 4], 50 * u, (75 + bow * .5) * u, turn=bow * .6, k=1.0)
+            for i, x in enumerate((9, 25.5, 42, 58.5, 75, 91.5)):
+                f = abs(math.sin(t * 8.4 + i * 1.15)); put(im, hands[i % 4][int(f * 5.99)], x * u, (103 + .8 * math.sin(t * 8.4 + i)) * u, k=.98)
+        a = Toon(940, 1.14, show, colour=(238, 206, 204), shade=(216, 178, 176))
+        her = {4: granny(a.u, 'Italy', .5), 'shut': granny(a.u, 'Italy', .5, blink=True)}
+        hands = [[clap(a.u, sk, sl, n / 5) for n in range(6)] for sk, sl in (((250, 216, 188), (60, 92, 150)), ((150, 98, 66), (236, 180, 60)), ((232, 194, 154), (60, 122, 90)), ((248, 222, 196), (150, 60, 90)))]
+        a.text(50, 13, 'Every night', size=13, font=ITAL)
+        a.write(50, 29, 'bravo!', at=.35, size=12.5, ink=RED, turn=3, dur=.35)
+        scene('nonnaC', 5.0, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'cryB':         # a silent room: nobody wants to be the first, then one claps and all of them do
+        def show(im, t, u):
+            place = {(0, 1): 0}                                                   # (row, seat): when it starts to clap
+            for r in range(3):
+                for c in range(4):
+                    n = (r * 5 + c * 2) % 6; go = 3.45 + .16 * (abs(r - 1) + abs(c - 1)) if (r, c) != (1, 1) else 2.75
+                    x, y = 14.3 + c * 22.6 + (3 if r % 2 else 0), 41 + r * 27
+                    side = 0 if go < t else ((1 if (int(t * 1.7) + c + r) % 3 == 0 else -1 if (int(t * 1.7) + c * 2 + r) % 3 == 1 else 0) if t < 2.75 else (1 if c < 1 else -1 if 1 < c else 0))
+                    mood = 'flat' if t < go else 'open' if (r + c) % 3 == 0 else 'smile'
+                    key = (n, mood, side, mood == 'flat' and int(t * 6 + r * 5 + c * 3) % 13 == 0)
+                    if key not in faces:
+                        faces[key] = guest(u, *key)
+                    put(im, faces[key], x * u, (y - (.9 * abs(math.sin(t * 7 + c + r)) if go < t else 0)) * u, k=.80)
+                    if go < t:
+                        f = abs(math.sin((t - go) * 9 + c)); put(im, hands[n][int(f * 5.99)], x * u, (y + 10) * u, k=.36 * pop(t, go, .14))
+        a = Toon(980, 1.12, show, colour=(70, 40, 52), shade=(44, 24, 34))
+        faces = {}; hands = [[clap(a.u, sk, tp, i / 5) for i in range(6)] for sk, _, tp, _ in GUESTS]
+        a.text(50, 14, 'Who claps first?', size=11, font=ITAL, ink=(250, 226, 180))
+        scene('cryB', 5.0, 43970, 3.0, .478, [a.stand(540, 1535)], look=BAR, speed=.5)
     if which == 'roastA':        # every Sunday of a year, sold in eleven minutes
         def show(im, t, u):
             d = ImageDraw.Draw(im); n = 0 if t < .35 else min(52, int((t - .35) / 1.55 * 52) + 1)
