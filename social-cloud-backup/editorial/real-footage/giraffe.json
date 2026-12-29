@@ -1,0 +1,317 @@
+{
+ "brand": "sp",
+ "title": "This hotel took a toy giraffe to the spa.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This hotel took a toy|giraffe to the spa.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "This hotel took a toy giraffe to the spa.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Florida, twenty twelve. A boy had left it behind. They found it in the laundry.",
+   "pause": 0.3,
+   "caps": [
+    "Florida, 2012."
+   ]
+  },
+  {
+   "text": "Before sending it back, they took pictures: at the pool, at the spa, with its own staff badge.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "His father told everybody. People still tell the story today.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "It cost a few photos. And no advert does that.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Give your best client something to tell a friend. In the hours your rooms are empty.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "giraffeA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4198.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.62,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+2.1",
+   "clip": "m4196.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.55,
+     1.0
+    ],
+    [
+     2.8,
+     0.45,
+     0.55,
+     1.06
+    ]
+   ],
+   "from": 9.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4044.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+1.6",
+   "clip": "giraffeP.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+3.05",
+   "clip": "giraffeS.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+4.15",
+   "clip": "giraffeB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44745.mp4",
+   "path": [
+    [
+     0,
+     0.41,
+     0.45,
+     1.0
+    ],
+    [
+     1.7,
+     0.41,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 0.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+1.6",
+   "clip": "m44752.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 5.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "giraffeP.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.14
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5+1.6",
+   "clip": "m4044.mp4",
+   "path": [
+    [
+     0,
+     0.28,
+     0.6,
+     1.25
+    ],
+    [
+     2.0,
+     0.28,
+     0.6,
+     1.32
+    ]
+   ],
+   "from": 6.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 135,
+  "gain": 0.36
+ },
+ "cover": 1.9
+}

@@ -1,0 +1,238 @@
+{
+ "brand": "sp",
+ "title": "350 people got a tattoo for free pizza.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "350 people got a tattoo|for free pizza.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 98
+ },
+ "say": [
+  {
+   "text": "Three hundred and fifty people got a tattoo, for free pizza.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Russia, twenty eighteen. Put our logo on your skin, and eat free for a hundred years.",
+   "pause": 0.3,
+   "caps": [
+    "Russia, 2018."
+   ]
+  },
+  {
+   "text": "The offer was made to last two months.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "They stopped it after five days.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Promise something to everybody, and everybody comes.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You don't need everybody. You need one friend of your best client, in the hour you're empty.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "pizzaA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m390.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     2.3,
+     0.42,
+     0.55,
+     1.32
+    ]
+   ],
+   "from": 2.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+2.2",
+   "clip": "m42484.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m389.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.55,
+     1.15
+    ],
+    [
+     2.2,
+     0.6,
+     0.55,
+     1.22
+    ]
+   ],
+   "from": 8.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "pizzaA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.16
+    ]
+   ],
+   "from": 2.9
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4269.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.35
+  },
+  {
+   "at": "say:6+3.2",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 134,
+  "gain": 0.36
+ },
+ "cover": 1.4
+}
