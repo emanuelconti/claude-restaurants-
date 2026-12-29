@@ -1,12 +1,12 @@
 {
- "written": "2026-12-29T02:41:58+00:00",
+ "written": "2026-12-29T04:07:15+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 88,
-    "total": 21,
+    "posts": 90,
+    "total": 23,
     "median": 0.0,
     "at_zero": 74,
     "best": [
@@ -38,7 +38,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 47,
+      "posts": 49,
       "median": 0,
       "best": 3,
       "few_posts": false
@@ -57,6 +57,20 @@
       "posts": 1,
       "median": 3,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "3",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
       "few_posts": true
      },
      {
@@ -130,13 +144,6 @@
       "few_posts": true
      },
      {
-      "name": "3",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
       "name": "5",
       "posts": 3,
       "median": 0,
@@ -168,7 +175,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 41,
+      "posts": 43,
       "median": 0,
       "best": 3,
       "few_posts": false
@@ -247,7 +254,7 @@
      },
      {
       "name": "11",
-      "posts": 6,
+      "posts": 8,
       "median": 0.0,
       "best": 1,
       "few_posts": true
@@ -402,10 +409,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 50,
-    "total": 87,
+    "posts": 52,
+    "total": 89,
     "median": 0.0,
-    "at_zero": 33,
+    "at_zero": 34,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -442,20 +449,13 @@
      },
      {
       "name": "Reel",
-      "posts": 25,
+      "posts": 27,
       "median": 0,
       "best": 6,
       "few_posts": false
      }
     ],
     "format": [
-     {
-      "name": "3",
-      "posts": 1,
-      "median": 5,
-      "best": 5,
-      "few_posts": true
-     },
      {
       "name": "7",
       "posts": 1,
@@ -468,6 +468,20 @@
       "posts": 5,
       "median": 3,
       "best": 7,
+      "few_posts": true
+     },
+     {
+      "name": "3",
+      "posts": 2,
+      "median": 2.5,
+      "best": 5,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 1,
+      "median": 2,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -565,7 +579,7 @@
      },
      {
       "name": "footage",
-      "posts": 19,
+      "posts": 21,
       "median": 0,
       "best": 4,
       "few_posts": false
@@ -623,7 +637,7 @@
      },
      {
       "name": "11",
-      "posts": 6,
+      "posts": 8,
       "median": 0.0,
       "best": 3,
       "few_posts": true
