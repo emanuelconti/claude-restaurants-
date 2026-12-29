@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-29 10:43 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-29 11:35 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,16 +8,16 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 19 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 91 posts, 26 in all, median 0, 73 at zero.
+**instagram** (likes, comments, shares): 92 posts, 30 in all, median 0, 73 at zero.
+- best: 4 · You asked for a sign. Here are six. (format 20)
 - best: 3 · POV: it's 1am. Your brain wants to talk. (format 4)
 - best: 3 · This hoodie was built to talk to strangers. (format 19)
-- best: 2 · 'I'm fine.' She's not fine. (format 6)
-- median by kind: Reel 0 (n=52, best 3), carousel 0 (n=39, best 1)
-- median by format: 19* 3 (n=1, best 3), 21* 1 (n=2, best 2), 18* 1 (n=1, best 1), 3* 0.5 (n=2, best 1), 4* 0 (n=7, best 3), 12 0 (n=15, best 2)
-- median by layout: footage 0 (n=47, best 3), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other 0 (n=10, best 0), voicepaper* 0 (n=5, best 0)
-- median by hour: 23* 1 (n=2, best 2), 18* 0.5 (n=4, best 3), 16* 0 (n=4, best 3), 08* 0 (n=6, best 2), 14* 0 (n=7, best 2), 19* 0 (n=4, best 2)
+- median by kind: Reel 0 (n=53, best 4), carousel 0 (n=39, best 1)
+- median by format: 20* 4 (n=1, best 4), 19* 3 (n=1, best 3), 21* 1 (n=2, best 2), 18* 1 (n=1, best 1), 3* 0.5 (n=2, best 1), 4* 0 (n=7, best 3)
+- median by layout: footage 0 (n=48, best 4), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other 0 (n=10, best 0), voicepaper* 0 (n=5, best 0)
+- median by hour: 23* 1 (n=2, best 2), 18* 0.5 (n=4, best 3), 19* 0 (n=5, best 4), 16* 0 (n=4, best 3), 08* 0 (n=6, best 2), 14* 0 (n=7, best 2)
 
-**threads** (likes, comments, shares): 25 posts, 0 in all, median 0, 25 at zero.
+**threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
 
 **youtube** (views): 52 posts, 90 in all, median 0, 34 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)

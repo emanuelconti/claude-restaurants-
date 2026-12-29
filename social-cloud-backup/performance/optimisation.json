@@ -1,15 +1,23 @@
 {
- "written": "2026-12-29T10:43:28+00:00",
+ "written": "2026-12-29T11:35:06+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 91,
-    "total": 26,
-    "median": 0,
+    "posts": 92,
+    "total": 30,
+    "median": 0.0,
     "at_zero": 73,
     "best": [
+     {
+      "title": "You asked for a sign. Here are six.",
+      "score": 4,
+      "url": "https://www.instagram.com/reel/DhfZu6ST93F/",
+      "id": "gms-2026-12-28-12",
+      "format": 20,
+      "layout": "footage"
+     },
      {
       "title": "POV: it's 1am. Your brain wants to talk.",
       "score": 3,
@@ -25,22 +33,14 @@
       "id": "gms-2026-12-27-12",
       "format": 19,
       "layout": "footage"
-     },
-     {
-      "title": "'I'm fine.' She's not fine.",
-      "score": 2,
-      "url": "https://www.instagram.com/reel/DhRZOnHAWFY/",
-      "id": "gms-2026-12-23-1",
-      "format": 6,
-      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 52,
-      "median": 0.0,
-      "best": 3,
+      "posts": 53,
+      "median": 0,
+      "best": 4,
       "few_posts": false
      },
      {
@@ -52,6 +52,13 @@
      }
     ],
     "format": [
+     {
+      "name": "20",
+      "posts": 1,
+      "median": 4,
+      "best": 4,
+      "few_posts": true
+     },
      {
       "name": "19",
       "posts": 1,
@@ -182,9 +189,9 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 47,
-      "median": 0,
-      "best": 3,
+      "posts": 48,
+      "median": 0.0,
+      "best": 4,
       "few_posts": false
      },
      {
@@ -239,6 +246,13 @@
       "few_posts": true
      },
      {
+      "name": "19",
+      "posts": 5,
+      "median": 0,
+      "best": 4,
+      "few_posts": true
+     },
+     {
       "name": "16",
       "posts": 4,
       "median": 0.0,
@@ -256,13 +270,6 @@
       "name": "14",
       "posts": 7,
       "median": 0,
-      "best": 2,
-      "few_posts": true
-     },
-     {
-      "name": "19",
-      "posts": 4,
-      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -340,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 25,
+    "posts": 24,
     "total": 0,
-    "median": 0,
-    "at_zero": 25,
+    "median": 0.0,
+    "at_zero": 24,
     "best": [],
     "kind": [],
     "format": [],
@@ -407,8 +414,8 @@
      },
      {
       "name": "18",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
