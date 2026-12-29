@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 19,
-  "media_count": 390,
-  "insights_error": "GET 18090408005710564/insights: (#10) Application does not have permission for this action",
+  "media_count": 391,
+  "insights_error": "GET 17982526760932762/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "'Just a coffee.' Then your food came.",
+          "stamp": "2026-12-29T00:59:18+0000",
+          "url": "https://www.facebook.com/reel/1154800513843120/"
+        },
         {
           "title": "If your friend says \u201cI'm just tired\u201d",
           "stamp": "2026-12-28T13:29:20+0000",
@@ -127,17 +132,21 @@
           "title": "POV: it's 1am. Your brain wants to talk.",
           "stamp": "2026-12-26T14:10:23+0000",
           "url": "https://www.facebook.com/reel/1108293358933148/"
-        },
-        {
-          "title": "\u201cCan I borrow your hoodie?\u201d Say goodbye.",
-          "stamp": "2026-12-26T12:59:45+0000",
-          "url": "https://www.facebook.com/reel/2437684990335939/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "'Just a coffee.' Then your food came. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-29T00:59:04Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/RvhXZWMG95c"
+        },
         {
           "title": "3 signs nobody is working today. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T09:13:14Z",
@@ -187,7 +196,7 @@
           "title": "New Year texts for your best friend | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T01:18:05Z",
           "visibility": "public",
-          "views": "0",
+          "views": "4",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/BoPnIJoG-90"
@@ -398,21 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/I9t1DU3y9k4"
-        },
-        {
-          "title": "Unpopular opinion: the card beats the gift. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-24T00:52:27Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/abVePraeFlg"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "It was not a tiny bit.",
+          "stamp": "2026-12-29T00:58:36+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dhg1_U-sEob",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Late is okay. Silence isn't. Tell her before she notices. Don't blame the courier. Give a date, not 'soon'. Write one real line.",
           "stamp": "2026-12-27T09:17:52+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "Sorry is for mistakes, not for having needs. Saying no. Needing rest. Changing your mind. Taking up space.",
-          "stamp": "2026-12-12T10:06:54+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg2DQh9FYWt",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,19 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "'Just a coffee.' Then your food came.",
+      "stamp": "2026-12-29T08:57:50+08:00",
+      "local_hour": 8,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhg15zlu6-k/"
+    },
     {
       "title": "If your friend says \u201cI'm just tired\u201d",
       "stamp": "2026-12-28T21:27:54+08:00",
@@ -1276,32 +1289,14 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhWwa9aqI8C/"
-    },
-    {
-      "title": "5 signs her 'I'm fine' isn't fine",
-      "stamp": "2026-12-25T09:53:31+08:00",
-      "local_hour": 9,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhWpIXYCRpq/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-29",
-  "taken_at": "2026-12-28T20:27:15+00:00",
+  "taken_at": "2026-12-29T00:59:29+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 9,
       "posts": 1,
       "median_public_interactions": 0
     },
