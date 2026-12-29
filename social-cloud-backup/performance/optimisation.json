@@ -1,5 +1,5 @@
 {
- "written": "2026-12-29T21:42:10+00:00",
+ "written": "2026-12-29T22:23:04+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -676,9 +676,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 54,
-    "total": 22,
-    "median": 0.0,
+    "posts": 55,
+    "total": 23,
+    "median": 0,
     "at_zero": 44,
     "best": [
      {
@@ -709,8 +709,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 27,
-      "median": 0,
+      "posts": 28,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -745,6 +745,13 @@
       "few_posts": true
      },
      {
+      "name": "12",
+      "posts": 4,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "14",
       "posts": 5,
       "median": 0,
@@ -761,13 +768,6 @@
      {
       "name": "10",
       "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "12",
-      "posts": 3,
       "median": 0,
       "best": 0,
       "few_posts": true
@@ -839,8 +839,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 23,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -889,6 +889,13 @@
       "few_posts": true
      },
      {
+      "name": "23",
+      "posts": 4,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "11",
       "posts": 10,
       "median": 0.0,
@@ -920,13 +927,6 @@
       "name": "17",
       "posts": 6,
       "median": 0.0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "23",
-      "posts": 3,
-      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -965,7 +965,7 @@
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 58,
-    "total": 116,
+    "total": 117,
     "median": 0.0,
     "at_zero": 42,
     "best": [
@@ -1014,7 +1014,7 @@
      {
       "name": "19",
       "posts": 4,
-      "median": 4.0,
+      "median": 4.5,
       "best": 12,
       "few_posts": true
      },
