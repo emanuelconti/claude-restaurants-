@@ -1,13 +1,13 @@
 {
- "written": "2026-12-29T12:30:07+00:00",
+ "written": "2026-12-29T13:29:10+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 93,
-    "total": 30,
-    "median": 0,
+    "posts": 94,
+    "total": 32,
+    "median": 0.0,
     "at_zero": 74,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 54,
-      "median": 0.0,
+      "posts": 55,
+      "median": 0,
       "best": 4,
       "few_posts": false
      },
@@ -96,8 +96,8 @@
      },
      {
       "name": "12",
-      "posts": 16,
-      "median": 0.0,
+      "posts": 17,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 49,
-      "median": 0,
+      "posts": 50,
+      "median": 0.0,
       "best": 4,
       "few_posts": false
      },
@@ -243,6 +243,13 @@
       "posts": 4,
       "median": 0.5,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "21",
+      "posts": 8,
+      "median": 0.5,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -303,13 +310,6 @@
      },
      {
       "name": "20",
-      "posts": 7,
-      "median": 0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "21",
       "posts": 7,
       "median": 0,
       "best": 1,
@@ -709,15 +709,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 23,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 28,
-      "median": 0.0,
+      "posts": 27,
+      "median": 0,
       "best": 2,
       "few_posts": false
      }
@@ -802,8 +802,8 @@
      },
      {
       "name": "21",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -832,8 +832,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 19,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -853,8 +853,8 @@
      },
      {
       "name": "other",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -882,13 +882,6 @@
       "few_posts": true
      },
      {
-      "name": "14",
-      "posts": 2,
-      "median": 0.5,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "11",
       "posts": 10,
       "median": 0.0,
@@ -904,10 +897,17 @@
      },
      {
       "name": "13",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 1,
-      "few_posts": false
+      "few_posts": true
+     },
+     {
+      "name": "14",
+      "posts": 3,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
      },
      {
       "name": "17",
@@ -958,13 +958,13 @@
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 55,
-    "total": 94,
+    "total": 95,
     "median": 0,
     "at_zero": 43,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
-      "score": 54,
+      "score": 55,
       "url": "https://www.instagram.com/reel/DhakBmTh7yC/",
       "id": "sin-2026-12-26-5",
       "format": 12,
@@ -992,7 +992,7 @@
       "name": "Reel",
       "posts": 28,
       "median": 0.0,
-      "best": 54,
+      "best": 55,
       "few_posts": false
      },
      {
@@ -1036,7 +1036,7 @@
       "name": "12",
       "posts": 17,
       "median": 0,
-      "best": 54,
+      "best": 55,
       "few_posts": false
      },
      {
@@ -1101,7 +1101,7 @@
       "name": "footage",
       "posts": 24,
       "median": 0.0,
-      "best": 54,
+      "best": 55,
       "few_posts": false
      },
      {
@@ -1159,7 +1159,7 @@
       "name": "15",
       "posts": 4,
       "median": 0.0,
-      "best": 54,
+      "best": 55,
       "few_posts": true
      },
      {
