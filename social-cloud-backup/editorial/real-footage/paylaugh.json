@@ -1,0 +1,271 @@
+{
+ "brand": "sp",
+ "title": "A theatre in Barcelona charged by the laugh.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "A theatre in Barcelona|charged by the laugh.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "A theatre in Barcelona charged by the laugh.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Thirty cents each.",
+   "pause": 0.15,
+   "caps": [
+    "€0.30 a laugh."
+   ]
+  },
+  {
+   "text": "A camera in the seat in front of you counted them.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Bored? You paid nothing.",
+   "pause": 0.3,
+   "caps": [
+    "No laugh, no bill."
+   ]
+  },
+  {
+   "text": "And the seats filled up. Because paying only when it works is an easy yes.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "We work the same way.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "You only pay after a new client has come and paid you.",
+   "pause": 0.3,
+   "caps": [
+    "You only pay after|a new client has come",
+    "and paid you."
+   ]
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43397.mp4",
+   "path": [
+    [
+     0,
+     0.44,
+     0.42,
+     1.35
+    ],
+    [
+     2.4,
+     0.44,
+     0.42,
+     1.0
+    ]
+   ],
+   "from": 0.3,
+   "grade": "night"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43636.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.2,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43398.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.42,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 2.4,
+   "grade": "night"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43399.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 14.0,
+   "grade": "night"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43642.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+1.75",
+   "clip": "m43639.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.62,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 3.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m40470.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m40471.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.62,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7+1.7",
+   "clip": "m40475.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 111,
+  "gain": 0.36
+ }
+}

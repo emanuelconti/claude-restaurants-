@@ -1,0 +1,285 @@
+{
+ "brand": "sp",
+ "title": "This restaurant asked everyone for one star.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "A restaurant that begged|for one-star reviews.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "A restaurant in California begged for one-star reviews.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Tell the world you hate us, and your pizza is twenty-five percent off.",
+   "pause": 0.25,
+   "caps": [
+    "1 star = 25% off."
+   ]
+  },
+  {
+   "text": "People wrote terrible things. Hundreds of them.",
+   "pause": 0.2,
+   "caps": [
+    "Hundreds of|1-star reviews."
+   ]
+  },
+  {
+   "text": "Then they sat down and ate.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "And the owner said business was great.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Because stars don't fill a table. Somebody who says come with me does.",
+   "pause": 0.35,
+   "caps": [
+    "“Come with me.”"
+   ]
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42477.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.2,
+   "grade": "bright"
+  },
+  {
+   "at": 1.65,
+   "clip": "m42481.mp4",
+   "path": [
+    [
+     0,
+     0.38,
+     0.4,
+     1.0
+    ],
+    [
+     1.6,
+     0.38,
+     0.4,
+     1.06
+    ]
+   ],
+   "from": 1.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m42482.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.55,
+     1.0
+    ],
+    [
+     1.9,
+     0.52,
+     0.55,
+     1.06
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+1.8",
+   "clip": "m42474.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51125.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.58,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3+1.4",
+   "clip": "m43265.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44023.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42485.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44006.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6+1.6",
+   "clip": "m44024.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 113,
+  "gain": 0.36
+ }
+}

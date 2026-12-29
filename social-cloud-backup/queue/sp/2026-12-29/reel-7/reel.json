@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-29",
+  "title": "This restaurant has one table.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.1,
+  "caption": "This restaurant has one table.\n\nSolo per Due, in Vacone, Italy: one table, two people, the whole room for them. (The film shows another table for two.)\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSource: Bloomberg.\n\nSources: Bloomberg; Wikipedia.\n\n#italy #restaurant #restaurantowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 7,
+  "sources": [
+    "Bloomberg",
+    "Wikipedia"
+  ],
+  "footage": [
+    "Mixkit clips 41237, 41238, 41241, 41243, 41244, 41245, 41246, 4641"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41237, 41238, 41241, 41243, 41244, 41245, 41246, 4641",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+ "brand": "sp",
+ "title": "This restaurant has one table.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This restaurant|has one table.",
+  "to": "say:2-0.05",
+  "y": 0.395,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "This restaurant has one table. And two chairs.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "It's in a village in Italy, and you book it months before.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Two people come to dinner. The rest of the room is empty.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "And nobody has ever called it empty.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "They call it a privilege.",
+   "pause": 0.35,
+   "caps": [
+    "A privilege."
+   ]
+  },
+  {
+   "text": "The only difference is an invitation.",
+   "pause": 0.35,
+   "caps": [
+    "The difference:|an invitation."
+   ]
+  },
+  {
+   "text": "You have a quiet Tuesday. Somebody would love to be invited to it.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "grade": "bright",
+   "stack": [
+    {
+     "clip": "m41243.mp4",
+     "from": 1.2,
+     "crop": [
+      90,
+      180,
+      900,
+      800
+     ]
+    },
+    {
+     "clip": "m41243.mp4",
+     "from": 1.2,
+     "crop": [
+      960,
+      180,
+      900,
+      800
+     ]
+    }
+   ]
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41241.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.8,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+1.6",
+   "clip": "m41244.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m41237.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 6.6,
+   "speed": 1.7,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41245.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41238.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.62,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 9.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41246.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m4641.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0.5,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7+1.7",
+   "clip": "m41243.mp4",
+   "path": [
+    [
+     0,
+     0.32,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.32,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 5.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 114,
+  "gain": 0.36
+ }
+}

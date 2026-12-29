@@ -28078,7 +28078,8 @@
       "reel.json": "5e38856d5238618cc996537af6398f46a16f1d059089da01e1291f841bee3a2c",
       "cover.jpg": "29cbb654f6724c4015e58f391d196089daa0e2a825778610335a0e330c3208d7"
     },
-    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 13.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 13.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB.",
+    "publish_order": 1
   },
   {
     "id": "sp-2026-12-29-2",
@@ -28104,7 +28105,8 @@
       "reel.json": "8d4e70047e91044a76e7d15eba4425517473af3abae8b4613a63bb568aed4e0c",
       "cover.jpg": "39a8fe9d7e58c654c92fe83fa5c11d8613651f052c078e602fc3c3c91c16c433"
     },
-    "reel_qa": "Looked at three pictures of every shot, the cover, the stills and the finished Reel frame by frame every 0.7 s: no brand, no words on faces or on the thing shown, prints in the public domain, facts read on history.com Takes the slot of the list '5 signs the paella is a trap' (owner, 26 December 2026: Reels like the ones people watched). 21.4 s 1080x1920 30 fps, mean -17.6 dB, peak -4.0 dB."
+    "reel_qa": "Looked at three pictures of every shot, the cover, the stills and the finished Reel frame by frame every 0.7 s: no brand, no words on faces or on the thing shown, prints in the public domain, facts read on history.com Takes the slot of the list '5 signs the paella is a trap' (owner, 26 December 2026: Reels like the ones people watched). 21.4 s 1080x1920 30 fps, mean -17.6 dB, peak -4.0 dB.",
+    "publish_order": 2
   },
   {
     "id": "sp-2026-12-29-3",
@@ -28130,7 +28132,8 @@
       "reel.json": "ea432b4d60a891cd377dc04d983c787c17445b33492aaec77f396bd098b9a883",
       "cover.jpg": "6129500aac6b5c90ef9693733cb38f2a686f085d915ca75936153bb8b34c6890"
     },
-    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 14.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 14.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB.",
+    "publish_order": 4
   },
   {
     "id": "sp-2026-12-29-4",
@@ -28156,7 +28159,8 @@
       "reel.json": "95721d53fef7ed0c4369936a87155961bccc66205025d85f43774bc7d986c837",
       "cover.jpg": "d8eb9f7e2d63d23fe537e005e5d2947b39a73f24cd8045a95d04806db66cf922"
     },
-    "reel_qa": "Looked at three pictures of every shot, the cover, and the finished Reel every 0.7 s: no words on a face or on the print, no brand, no edge of a cut photo, audio level measured; pages 53 to 57 of the 1879 book read Takes the slot of the list '5 cosas de 5 minutos para cerrar el año' (owner, 26 December 2026: Reels like the ones people watched). 21.2 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+    "reel_qa": "Looked at three pictures of every shot, the cover, and the finished Reel every 0.7 s: no words on a face or on the print, no brand, no edge of a cut photo, audio level measured; pages 53 to 57 of the 1879 book read Takes the slot of the list '5 cosas de 5 minutos para cerrar el año' (owner, 26 December 2026: Reels like the ones people watched). 21.2 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB.",
+    "publish_order": 3
   },
   {
     "id": "sp-2026-12-29-5",
@@ -28182,28 +28186,35 @@
       "reel.json": "347b00195251faf995a030fac20ce30e54958b679f144205c9b27a6394a5348f",
       "cover.jpg": "795ea7b1b48606bba03fa3e8f3a289fa9a737ac0bb670e35a419c63631b6cd6f"
     },
-    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 13.7 s 1080x1920 30 fps, mean -18.2 dB, peak -4.3 dB."
+    "reel_qa": "Contact sheet of three frames per shot and twelve stills of the finished Reel inspected, 23 December 2026: real footage, hook readable from the first frame, captions in step with the timed voice; audio decoded and measured, nobody listened by ear. 13.7 s 1080x1920 30 fps, mean -18.2 dB, peak -4.3 dB.",
+    "publish_order": 8
   },
   {
     "id": "sp-2026-12-29-6",
     "brand": "sp",
     "date": "2026-12-29",
     "slot": 6,
-    "title": "5 cosas que pedir en la barra del mercado",
+    "title": "A theatre in Barcelona charged by the laugh.",
     "folder": "queue/sp/2026-12-29/carousel-6",
     "sha256": {
-      "carousel.json": "9c09d1bbfe5cc751ade31f5a892d335eb132c66ff2a5ae7c88f0adeb23069da5",
-      "slide-01.jpg": "7b1ef47c68745170bc35dcf1b077316355b2c21f99389397a3bb4898954e4001",
-      "slide-02.jpg": "14ec1402e6ee29bdf7abbd04b648a01b7e2a6221171ad8d3457932ae0518a3a9",
-      "slide-03.jpg": "67485db84820850f51359c38332bacc1daeec227a5f19bcb76cbbb2d2d9ceff9",
-      "slide-04.jpg": "e5869a56f0cfba7499f7b0b59816c8ec1bbdfaf8f8ee0d3d256f9029e6997732",
-      "slide-05.jpg": "3d1d809e20f8125dbfeab45d9b6dd3f8c9d81aaf7f60c24f265e2897d54af086",
-      "slide-06.jpg": "f5e8c0d9fbcecc12c5a14782c3e348ddd27a7965fd4c33fb816a9ff68638a27c",
-      "slide-07.jpg": "3fa72474975cb9a5aa8f75a86da7153363fa2f9ee22446b9caa86c2482dd66ee"
+      "carousel.json": "24f71c561650bbebbea93bb2e9672096f6880090a450316617f520b73a98fbf5",
+      "slide-01.jpg": "2263cf80c6cd5573c54882bb4f42fb35a4dc7ce9cd8bf820416242ab27ca4b5a",
+      "slide-02.jpg": "fcee7e0475618296ffda0d8777e8e390fea652e9e4f60cc37b4b3f76a9666763",
+      "slide-03.jpg": "f0baca6ecd2319576e6c687b3e8f22e2bd8016b7ffdf4f4631528af5ff25588b",
+      "slide-04.jpg": "143466709188f521805e7cee8fb0b6c5b4f88aaff1e49a757c1c388a12c969df",
+      "slide-05.jpg": "44597ed2a120634331fb6bbd93e5a1e984b37a1e294fabec0924f3e9c35b4b1d"
     },
-    "qa": "Replaces 'Opinión impopular: el mejor bar está en el mercado.' (owner, 24 December 2026: posts that give something). Every slide of the eighteen lists looked at one by one on contact sheets, twice: faces, hands and objects free of text, no brand readable, photo and words agree, facts checked on the sources",
+    "qa": "Companion of the Reel, never posted on its own. Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: no face cut, no brand, the caption never covers a face; facts read in Smithsonian Magazine and NBC; the ending is our own page filmed today, with the gifts a venue really starts with. Takes the slot of the list '5 cosas que pedir en la barra del mercado' (owner, 26 December 2026: Reels like the ones people watched).",
     "market_timezone": "Europe/Madrid",
-    "publish_order": 4
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "78efb63531431862789e841b9b0226a9e52c9de34ea7cb09751551071a2bca08",
+      "reel.json": "6665780a2d89e9b57dc63b3ce2f10450389ee64ab587f6c59b961a2bc65feb40",
+      "cover.jpg": "1eaea562cb886473b8bd653920d76a2715e20053ac870c2f4bfd397cee3cb59c"
+    },
+    "reel_qa": "Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: no face cut, no brand, the caption never covers a face; facts read in Smithsonian Magazine and NBC; the ending is our own page filmed today, with the gifts a venue really starts with. Takes the slot of the list '5 cosas que pedir en la barra del mercado' (owner, 26 December 2026: Reels like the ones people watched). 21.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB.",
+    "publish_order": 5
   },
   {
     "id": "sin-2026-12-29-1",
@@ -28437,21 +28448,27 @@
     "brand": "sp",
     "date": "2026-12-29",
     "slot": 7,
-    "title": "5 detalles que hacen que recomienden tu local",
+    "title": "This restaurant has one table.",
     "folder": "queue/sp/2026-12-29/carousel-7",
     "sha256": {
-      "carousel.json": "d5e492e03ea11e6c35293179d413e1c443e8f811e83cbd4e5c0597b339217f72",
-      "slide-01.jpg": "b4492d127e7a84ae3e8f73c6495f7da70df2b8cc849a3d0173523ae3518edddb",
-      "slide-02.jpg": "6ff1d89930189ea730d27fe4c5f8f82b10b58c945748e5e6951922256528f81c",
-      "slide-03.jpg": "b265c2a5337df2eb529e767317db5609eef09ebc022b9faab3c67856032865c8",
-      "slide-04.jpg": "3762da0e896023c361a42cd38ea1863c3f3938332ab844d938a82ec07cdcdb39",
-      "slide-05.jpg": "2e8123d64abeb426323f1dcbb9906c4e46e75ddfdf69215999ef804287111cc4",
-      "slide-06.jpg": "f31f1c09fbed02350f178bd5e6ac3fc26f4d3aeb717545559868c3cc3593748d",
-      "slide-07.jpg": "d3b709383a1a2eb38b1b404c404761e65e66b9cbfb7fcff5df28c93e1b914f6f"
+      "carousel.json": "e686ea43f99c82694deb1b6d013e0de1894e5f74d7fab8663a3038d2223b78ea",
+      "slide-01.jpg": "603f40b5a3e9e04b2abd0fb1b98b473a3ae0f4d619cdce215af890f1cce7b29c",
+      "slide-02.jpg": "0763893c5807c81f955ff7e822bfe2126e388563203d44ba63ccdf77f6cbafcd",
+      "slide-03.jpg": "ca1ce8579cda36125ea24c33b4763d7d07c55b3f3b48284b4284d173b4cdb721",
+      "slide-04.jpg": "b01d456fa82dfbda2bf779509417b16693af0178b890b02dced8699c3e4ff8a2",
+      "slide-05.jpg": "3c96bc3fdc7e621ada6607bc751b9f6fe45e562475bd1b1a2594c15da4b2561d"
     },
-    "qa": "Replaces '¿Vender regalos en tu local? 5 dudas, respondidas' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
+    "qa": "Companion of the Reel, never posted on its own. Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: two people at one table, no brand readable, the caption says the film shows another table for two; facts read in Bloomberg and Wikipedia; the ending is our own page filmed today. Takes the slot of the list '5 detalles que hacen que recomienden tu local' (owner, 26 December 2026: Reels like the ones people watched).",
     "market_timezone": "Europe/Madrid",
-    "publish_order": 6
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "c5fcc35d45bf124e169176e6a2332000e76fdbfc6551aa2ce9203dd96e0b508a",
+      "reel.json": "ae3eae8f0d8de9116fb1e37e6d603f9c8af83c21aba0da410b3d546208aea1d9",
+      "cover.jpg": "67b93f9091b8df8a734ee3c23b4f2d0986b3029c0aa9bd4a63bea1f11a2b165c"
+    },
+    "reel_qa": "Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: two people at one table, no brand readable, the caption says the film shows another table for two; facts read in Bloomberg and Wikipedia; the ending is our own page filmed today. Takes the slot of the list '5 detalles que hacen que recomienden tu local' (owner, 26 December 2026: Reels like the ones people watched). 23.1 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB.",
+    "publish_order": 7
   },
   {
     "id": "sp-2026-12-31-7",
@@ -28524,32 +28541,6 @@
     },
     "qa": "Replaces 'Quedan 4 días para Reyes. ¿Tu local vende regalos?' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
     "market_timezone": "Europe/Madrid"
-  },
-  {
-    "id": "sp-2026-12-29-8",
-    "brand": "sp",
-    "date": "2026-12-29",
-    "slot": 8,
-    "title": "Some friends never let you pay. Get even.",
-    "folder": "queue/sp/2026-12-29/carousel-8",
-    "sha256": {
-      "carousel.json": "db179c3c5ddf4dce925aafcf16d3b7305abce5f7a5ef8161c32179e22dbf7400",
-      "slide-01.jpg": "8cb72163c6c8e0bdabcc213b50ba5d96f1319e8249fbd399496d517fa92f4a3f",
-      "slide-02.jpg": "911af350678e733d39c569817c75ef0e6823e69e9223d6653a233ac85a38beff",
-      "slide-03.jpg": "8136a52dca267d8610e1b6f47c5eab787de7edc1a312245047945f22c05fda8d",
-      "slide-04.jpg": "e23f00b8773e721b8f54c8532739b282782072f19b5bc8ff3f44d6245162dbdb",
-      "slide-05.jpg": "9af7c4991ada1d18812ea17c9ed4e9994c3b83deb54878064c251ba66b788ce0"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "d2e499491c67d8686a51a751fb4bc0dbdc8ace0c861083f2f7bec36fccfaa693",
-      "reel.json": "1ee6ad607e5d5162eb41bbe318009737fb7d723bcdc93a010fbf0cae62f8e871",
-      "cover.jpg": "8e00f3f31d6f42f0ffd82b1814a0c7903466fde9e1a1de993216b70a1ead4374"
-    },
-    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
   },
   {
     "id": "gms-2026-12-26-3",
@@ -32404,5 +32395,58 @@
       "reel.mp4": "822c79e3db27af8fc734207af76fca0e52686a044c3ba41e843a37a9c7961f7b"
     },
     "reel_qa": "Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed. 21.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-09-8",
+    "brand": "sp",
+    "date": "2027-01-09",
+    "slot": 8,
+    "title": "Some friends never let you pay. Get even.",
+    "folder": "queue/sp/2027-01-09/carousel-8",
+    "sha256": {
+      "carousel.json": "8f55a00973708e0cfd5404144b17c10926c1dc4500d5bf45901fedf33067035c",
+      "slide-01.jpg": "8cb72163c6c8e0bdabcc213b50ba5d96f1319e8249fbd399496d517fa92f4a3f",
+      "slide-02.jpg": "911af350678e733d39c569817c75ef0e6823e69e9223d6653a233ac85a38beff",
+      "slide-03.jpg": "8136a52dca267d8610e1b6f47c5eab787de7edc1a312245047945f22c05fda8d",
+      "slide-04.jpg": "e23f00b8773e721b8f54c8532739b282782072f19b5bc8ff3f44d6245162dbdb",
+      "slide-05.jpg": "9af7c4991ada1d18812ea17c9ed4e9994c3b83deb54878064c251ba66b788ce0"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "8e00f3f31d6f42f0ffd82b1814a0c7903466fde9e1a1de993216b70a1ead4374",
+      "reel.json": "529c338b4a8df83fb2428d8c92b5ffc8ef8b06573267f121244992b852093f45",
+      "reel.mp4": "d2e499491c67d8686a51a751fb4bc0dbdc8ace0c861083f2f7bec36fccfaa693"
+    },
+    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB. Moved from sp-2026-12-29-8 (owner, 26 December 2026: videos only). Held since this morning because it sells a gift that is already paid; it waits here with its hold until its words, voice and caption are made again on the private invitation."
+  },
+  {
+    "id": "sp-2026-12-29-8",
+    "brand": "sp",
+    "date": "2026-12-29",
+    "slot": 8,
+    "title": "A restaurant that begged for one star reviews.",
+    "folder": "queue/sp/2026-12-29/carousel-8",
+    "sha256": {
+      "carousel.json": "e5f43ebad488011486d6ec2b67dfe4fa052c08c1c743b80ccdb435ba09f481ed",
+      "slide-01.jpg": "1bb28f972e4ff2a2e845f4398dd684967c0a8e04866f36106495d23dd62c46f0",
+      "slide-02.jpg": "47baa6260bda1d59663a26842a9ccdfada799d217e0446649f382d75dbd7033c",
+      "slide-03.jpg": "a473f89c459517c846253c3edbcecc315669b409ff18abe666938d91211cf101",
+      "slide-04.jpg": "b5c7ab1bb31f6e59ca793da0c846543327aaf6665127af214f0263b04c35d119",
+      "slide-05.jpg": "0d5f37b10e9761fc46fcb7d89bcf7e689d410bad35a72b8f0775ff927e9d503b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: pizza, hands, a phone, two women who eat; no sign, no name of the restaurant's review site, no brand; facts read in Nation's Restaurant News and ABC7; the ending is our own page filmed today.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "cf8de0e201cfeae1853a0fb8fad149ec730defa6f92e171f74de1b0af2778f0a",
+      "reel.json": "2123c804c6833b414aa7e517304b9526133ef08c94b147cbf7875e4e3a9ed9e8",
+      "cover.jpg": "2c95df435375d7ab38bd827ea035ad18ae9255e1a25210209ff90f17d928f55c"
+    },
+    "reel_qa": "Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: pizza, hands, a phone, two women who eat; no sign, no name of the restaurant's review site, no brand; facts read in Nation's Restaurant News and ABC7; the ending is our own page filmed today. 21.7 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB.",
+    "publish_order": 6
   }
 ]

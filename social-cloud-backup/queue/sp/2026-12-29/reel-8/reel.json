@@ -1,31 +1,29 @@
 {
   "date": "2026-12-29",
-  "title": "Some friends never let you pay. Get even.",
+  "title": "A restaurant that begged for one star reviews.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 15.98,
-  "caption": "Some friends never let you pay. Get even.\n\nYou know exactly who it is. Card out before the bill lands, and a “next time” that never comes.\n\nSome places now sell a dinner as a gift. Your friend opens it on the phone, and it's already paid.\n\nWant to sell them at your place? trysocialperks.com\n\nWho's your friend?\n\n#friends #dinner #tagafriend #presents #socialperks",
+  "seconds": 21.67,
+  "caption": "A restaurant that begged for one star reviews.\n\nRichmond, California, 2014. Hate us in a review, pay less for your pizza. The owner said business was great.\n\nWhat fills a table is somebody who says: come with me.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSource: ABC7.\n\nSources: ABC7; Nation's Restaurant News.\n\n#restaurant #pizza #reviews #smallbusiness #socialperks",
   "layout": "footage",
   "voiced": true,
   "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "format": 6,
+  "format": 19,
   "slot": 8,
-  "sources": [],
+  "sources": [
+    "ABC7",
+    "Nation's Restaurant News"
+  ],
   "footage": [
-    "Mixkit clips 41229, 41225, 43257",
-    "SocialPerks, our own 3D gift, filmed"
+    "Mixkit clips 42474, 42477, 42481, 42482, 42485, 43265, 44006, 44023, 44024, 51125"
   ],
   "credits": [
     {
-      "by": "Mixkit clips 41229, 41225, 43257",
+      "by": "Mixkit clips 42474, 42477, 42481, 42482, 42485, 43265, 44006, 44023, 44024, 51125",
       "license": "Mixkit Stock Video Free License"
-    },
-    {
-      "by": "SocialPerks, our own 3D gift",
-      "license": "own work"
     }
   ]
 }
