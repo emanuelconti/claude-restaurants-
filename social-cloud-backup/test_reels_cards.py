@@ -274,7 +274,7 @@ class InstagramReelAllBrands(unittest.TestCase):
             self.assertIn(token, source)
 
     def test_future_days_carry_the_reels_per_brand(self):
-        from policy import VIDEO_FROM, post_hours
+        from policy import VIDEO_FROM, post_hours, strangers
         # Owner, 4 December: compact days replace the old eight-topic format.
         # They retain a Reel and a carousel within the current brand cap;
         # historical eight-topic days retain their original format checks.
@@ -290,7 +290,8 @@ class InstagramReelAllBrands(unittest.TestCase):
             days = sorted({x['date'] for x in items if x['brand'] == brand and x.get('reel_dir', 'reel') != 'reel' and x.get('kind') == 'reel'})
             self.assertTrue(days, brand)
             for day in days:
-                daily = [x for x in items if x['brand'] == brand and x['date'] == day]
+                # the lane for strangers (trial Reels, slots from 21, 29 December) has its own hours and its own cap: test_strangers_lane.py
+                daily = [x for x in items if x['brand'] == brand and x['date'] == day and not strangers(x)]
                 reels = [x for x in daily if x.get('kind') == 'reel']
                 orders = sorted(x.get('publish_order', x['slot']) for x in reels)
                 if day >= '2026-12-04' and (len(daily) < 8 or day >= '2026-12-20'):   # 20 December: up to 16 GMS posts a day
