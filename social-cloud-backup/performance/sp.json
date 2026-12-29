@@ -1,13 +1,28 @@
 {
   "schema_version": 5,
   "followers": 1056,
-  "media_count": 354,
-  "insights_error": "GET 17923509414515113/insights: (#10) Application does not have permission for this action",
+  "media_count": 355,
+  "insights_error": "GET 18131726305920544/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "trysocialperks",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "18131726305920544",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "A restaurant that begged for one star reviews.",
+      "stamp": "2026-12-29T21:39:21+01:00",
+      "local_hour": 21,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhi9Hc_PZud/"
+    },
     {
       "media_id": "17923509414515113",
       "format": "REELS",
@@ -742,26 +757,11 @@
       "likes": 0,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhQdmVhBHNH/"
-    },
-    {
-      "media_id": "18117848291133370",
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "POV: you said 'one quick drink'",
-      "stamp": "2026-12-22T13:08:07+01:00",
-      "local_hour": 13,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhQBFsFlPMp/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
   "market_date": "2026-12-29",
-  "taken_at": "2026-12-29T18:00:26+00:00",
+  "taken_at": "2026-12-29T22:23:04+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 10,
@@ -805,23 +805,23 @@
     },
     {
       "local_hour": 19,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 20,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 21,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 6,
+      "median_public_interactions": 0.0
     },
     {
       "local_hour": 23,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 0.5
     }
   ],
   "view_cohorts": [],
