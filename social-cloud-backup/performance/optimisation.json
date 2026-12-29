@@ -1,5 +1,5 @@
 {
- "written": "2026-12-29T18:54:28+00:00",
+ "written": "2026-12-29T19:47:09+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -957,9 +957,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 55,
-    "total": 102,
-    "median": 0,
+    "posts": 56,
+    "total": 114,
+    "median": 0.0,
     "at_zero": 42,
     "best": [
      {
@@ -979,19 +979,19 @@
       "layout": "footage"
      },
      {
-      "title": "This plane was built to swallow rockets.",
-      "score": 8,
-      "url": "https://www.instagram.com/reel/Dha1SlEB6FJ/",
-      "id": "sin-2026-12-26-6",
-      "format": 12,
+      "title": "This parachute was built for a cannon.",
+      "score": 12,
+      "url": "https://www.instagram.com/reel/DhgOO38iLE_/",
+      "id": "sin-2026-12-28-6",
+      "format": 19,
       "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 29,
-      "median": 0,
+      "posts": 30,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1005,17 +1005,17 @@
     ],
     "format": [
      {
+      "name": "19",
+      "posts": 4,
+      "median": 4.0,
+      "best": 12,
+      "few_posts": true
+     },
+     {
       "name": "18",
       "posts": 1,
       "median": 3,
       "best": 3,
-      "few_posts": true
-     },
-     {
-      "name": "19",
-      "posts": 3,
-      "median": 1,
-      "best": 7,
       "few_posts": true
      },
      {
@@ -1099,8 +1099,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 25,
-      "median": 0,
+      "posts": 26,
+      "median": 0.5,
       "best": 55,
       "few_posts": false
      },
@@ -1163,6 +1163,13 @@
       "few_posts": true
      },
      {
+      "name": "20",
+      "posts": 4,
+      "median": 0.0,
+      "best": 12,
+      "few_posts": true
+     },
+     {
       "name": "17",
       "posts": 8,
       "median": 0.0,
@@ -1208,13 +1215,6 @@
       "name": "19",
       "posts": 2,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "20",
-      "posts": 3,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
