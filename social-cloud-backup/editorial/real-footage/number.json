@@ -1,0 +1,283 @@
+{
+ "brand": "sp",
+ "title": "This bar kept changing its phone number.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This bar kept changing|its phone number.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This bar kept changing its phone number. On purpose.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "New York, nineteen ninety-nine. No sign on the door. No menu.",
+   "pause": 0.25,
+   "caps": [
+    "No sign. No menu."
+   ]
+  },
+  {
+   "text": "You only had the number if they gave it to you.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "And when too many people had it, they changed it.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The regulars always got the new one.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Nobody dreams about a place that's open to everyone. They dream about being let in.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Your best client can let a friend in. On the evening you have empty.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "cardA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4340.mp4",
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.8,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+1.9",
+   "clip": "m43983.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.0
+    ],
+    [
+     2.3,
+     0.6,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 13.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m346.mp4",
+   "path": [
+    [
+     0,
+     0.63,
+     0.45,
+     1.0
+    ],
+    [
+     2.4,
+     0.63,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "cardB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43990.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.66,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43993.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.45,
+     1.0
+    ],
+    [
+     2.2,
+     0.52,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 5.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6+2.1",
+   "clip": "m43986.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m342.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.58,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 16.6
+  },
+  {
+   "at": "say:7+1.8",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.5,
+   "speed": 1.45
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 123,
+  "gain": 0.36
+ },
+ "cover": 2.6
+}

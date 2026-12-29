@@ -32687,5 +32687,83 @@
       "cover.jpg": "b62dba2221099483c8fbc7104d353c92e9755cb241d7f25557bc3ad066c5facf"
     },
     "reel_qa": "looked at 16 stills and the last nine seconds frame by frame: faces of actors, no label on the bottle, captions readable, the invitation without the red ring, address in sight at the end; levels measured 25.2 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-30-5",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 5,
+    "title": "This bar kept changing its phone number.",
+    "folder": "queue/sp/2026-12-30/carousel-5",
+    "sha256": {
+      "carousel.json": "6dad6e4e030c277294c1c5eacf2320d621fb04a073a876d2a66b579e1d919767",
+      "slide-01.jpg": "08b3abf7e61960ca693c82c99f185b44aebc8be8fe31abf6b61193fe6f7b2b0e",
+      "slide-02.jpg": "5c9ba3d92db5a382365bd15e1cb1c33efd769163e71835b8b57083e9ec769d5e",
+      "slide-03.jpg": "279d077e43711f7de7f3e929768937997adc5fd1abebbc5890519963b3fc2110",
+      "slide-04.jpg": "1e63bec5694e3e5371d6368064d16d0c9e7ad79834cbb3544c5875f19cb3624b",
+      "slide-05.jpg": "20659d4722ec43122bb3c0056635419350f57bd8c34993392b4352b9d5a8474a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the 16 stills of the final film and at the card frame by frame: numbers struck out and written again, invented 555 numbers, faces of actors, no brand, captions readable, address in sight; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "5cac41fbc0bd2c32b10a7ec34f73016072c01be94be03a3ac388def9347dfed8",
+      "reel.json": "7b2af770a1e5af3b3cf6899b51721f73e3133543dd51f28fac4fd601ff821dc5",
+      "cover.jpg": "e7d6bba9f92f193e41c4f711064c9f1fbdb878671c6c58100c5811db17d6b6e5"
+    },
+    "reel_qa": "looked at the 16 stills of the final film and at the card frame by frame: numbers struck out and written again, invented 555 numbers, faces of actors, no brand, captions readable, address in sight; levels measured 26.7 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-30-6",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 6,
+    "title": "People paid $150 for a free email address.",
+    "folder": "queue/sp/2026-12-30/carousel-6",
+    "sha256": {
+      "carousel.json": "b817e120c2037da094014c1b38f4a00eb5712782c2092c02395c3a8ea14677ee",
+      "slide-01.jpg": "85e3d0386cd54f025eca1eb56453cb3d43f079c1e2f62d363ca835da8a201771",
+      "slide-02.jpg": "d619e0768e1cbb80b6edc85f663c07b8bb7e0af9cdcb5c9d67e7b5e98034493c",
+      "slide-03.jpg": "f99c53d86a49d471e09fc9f0b16cd15e49ce42483617bf529702316b3267137b",
+      "slide-04.jpg": "8165970c3785250d18f4a0ef146c764db91dd931e36661a01e20beb145273f30",
+      "slide-05.jpg": "8408fce46f341b2e05d1d20bdd420d3261e532b3fe25f2df53e9ef47e84cda1a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the 16 stills of the final film and at the invitation while its price climbs and falls: numbers readable, faces of actors, no brand on screen, captions clear of faces, address in sight; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "51ae4281c0f1976d578103f4af23992c95960389873173789f8ebb26e4d4d282",
+      "reel.json": "f93477450e56bc5e59730584aeede405e76caee9f6881d044a72c92e88b74cd8",
+      "cover.jpg": "69d21c879280b66b6d876c3bc33518dbf67760f58d67f8dbec83d08f5da2b390"
+    },
+    "reel_qa": "looked at the 16 stills of the final film and at the invitation while its price climbs and falls: numbers readable, faces of actors, no brand on screen, captions clear of faces, address in sight; levels measured 27.4 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-30-8",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 8,
+    "title": "In 1950 people paid for dinner with cardboard.",
+    "folder": "queue/sp/2026-12-30/carousel-8",
+    "sha256": {
+      "carousel.json": "9997b8539dd0f2d362d847c1d4a2951b8aca5f709a9e85bfa1ccd10d63e0f5ba",
+      "slide-01.jpg": "7f6e6bfea7dc42ae978b2be3936feda94dc8879ca220c391c1cc35a9e2e7a1a9",
+      "slide-02.jpg": "2d2051f15bc4d3c7b8506b4caac768890a876f9b0dc9d54cc3e9dc2e4e01d3e3",
+      "slide-03.jpg": "42250f4f7d9cea5a631cf83efd2cbbcd011d277de834f1d29f4b12d70ef82281",
+      "slide-04.jpg": "413ff533c4b658912da804ecba1e15e3dadecfa1598779be707ca3a7c55a328c",
+      "slide-05.jpg": "2035bda50e39cba75f7f83d64ce0a258373cb7746dbe86d2b515d91ac3a606d2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the 16 stills of the final film: cardboard card and its figures readable, New York from far, faces of actors, no brand, no label readable on glasses or bottles, captions clear of faces, address in sight; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "394b958d5f48346154576c2c66af5c8045f83a46a8b5bfde67676011e4097bca",
+      "reel.json": "19082141b2e39651d64b8ca6bc8bb3e76dafb3e27dd577fb45939e1d52f6fb07",
+      "cover.jpg": "7ee4d3572cd9e259d808dc122da8b637a24454de6916a4671acb095d2b77ae40"
+    },
+    "reel_qa": "looked at the 16 stills of the final film: cardboard card and its figures readable, New York from far, faces of actors, no brand, no label readable on glasses or bottles, captions clear of faces, address in sight; levels measured 25.9 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   }
 ]

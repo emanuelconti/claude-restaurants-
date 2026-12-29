@@ -1,0 +1,263 @@
+{
+ "brand": "sp",
+ "title": "People paid $150 for a free email address.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "People paid $150|for a free email.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "People once paid a hundred and fifty dollars for an email address that was free.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Two thousand and four. Gmail had just opened. But you couldn't sign up.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "Somebody had to invite you.",
+   "pause": 0.3,
+   "caps": [
+    "Only if invited."
+   ]
+  },
+  {
+   "text": "So people sold their invitations.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Then everybody got one to give away. And the price fell to two dollars.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "It was never about the email. It was about being invited.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So don't put your quiet evening on sale. Let your best client invite a friend to it.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "inviteA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41268.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.5,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+1.8",
+   "clip": "m41267.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.45,
+     1.0
+    ],
+    [
+     2.2,
+     0.56,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 0.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51118.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.55,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 8.4
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41258.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ],
+   "from": 5.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "inviteB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51648.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     3.4,
+     0.42,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 4.6
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m41262.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 6.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7+1.8",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.35
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 124,
+  "gain": 0.36
+ },
+ "cover": 2.6
+}

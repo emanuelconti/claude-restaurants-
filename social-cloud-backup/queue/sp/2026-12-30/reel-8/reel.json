@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "In 1950 people paid for dinner with cardboard.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 25.87,
+  "caption": "In 1950 people paid for dinner with cardboard.\n\nDiners Club, New York, 1950. The first card was made of cardboard and went to about 200 friends and acquaintances.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Wikipedia, History of Information.\n\nSources: Wikipedia; History of Information.\n\n#history #restaurants #nyc #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 8,
+  "sources": [
+    "Wikipedia",
+    "History of Information"
+  ],
+  "footage": [
+    "Mixkit clips 41258, 41265, 42771, 4339, 44013"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41258, 41265, 42771, 4339, 44013",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

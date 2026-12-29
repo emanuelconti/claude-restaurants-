@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "This bar kept changing its phone number.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 26.73,
+  "caption": "This bar kept changing its phone number.\n\nThe bar was Milk & Honey, opened on New Year's Eve 1999. When it got too busy, the number changed. The regulars had the new one.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: InsideHook, Punch.\n\nSources: InsideHook; Punch.\n\n#nyc #cocktails #speakeasy #barowner #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 5,
+  "sources": [
+    "InsideHook",
+    "Punch"
+  ],
+  "footage": [
+    "Mixkit clips 342, 346, 4340, 43983, 43986, 43990, 43993"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 342, 346, 4340, 43983, 43986, 43990, 43993",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

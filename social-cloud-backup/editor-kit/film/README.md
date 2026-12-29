@@ -79,6 +79,8 @@ shots=[..., gift('say:7+1.8', 'cb'), *site(8, 'cb')]            # sentence 7: th
 The first frame that stops people shows the thing the sentence says. When no clip shows it, put a small paper thing in a real one: `props/tags.py` (price tags on two glasses, one falls and a red discount takes its place) and
 `props/card.py` (a card on a bar counter: a phone number struck out and written again, frame by frame). Real light, soft shadow, a slight blur; never a brand, never a real phone number (only 555 01xx).
 
+**`props/paper.py` draws any paper by itself** (29 December, night): print, handwriting that appears letter by letter, a line that strikes it out, dots and lines of a drawing, a stamp that lands, a number that climbs. `Paper(width, ratio)`, then `.text() .write() .strike() .line() .link() .dot() .circle() .stamp() .change()`, then `.stand(x, base)` on a counter or `.lie(corners)` on a table, then `scene(NAME, seconds, clip, start, left, papers, speed=.5)`. The papers made so far are in `props/papers.py` (an invitation whose price climbs, a dinner card of 1950, two loyalty cards, a drawing of friends, a sum by hand, three stars struck out): `python3 editor-kit/film/props/papers.py inviteA`. Rules: the paper says the hook in one look, at most four lines, the figure in red; `hook_y=.13` above it; no logo, no real name of a shop on it.
+
 ### The people of our hoodies, cut out, one or six times: `clones.py`
 
 Free, nothing generated: the photos of our own shop, without their background, inside a real film. 25 people are ready (`videokit3d/people/`), only in colours on sale.
