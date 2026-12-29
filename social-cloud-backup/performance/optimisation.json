@@ -1,14 +1,14 @@
 {
- "written": "2026-12-29T00:59:29+00:00",
+ "written": "2026-12-29T01:51:37+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 87,
+    "posts": 88,
     "total": 21,
-    "median": 0,
-    "at_zero": 73,
+    "median": 0.0,
+    "at_zero": 74,
     "best": [
      {
       "title": "POV: it's 1am. Your brain wants to talk.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 46,
-      "median": 0.0,
+      "posts": 47,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -75,8 +75,8 @@
      },
      {
       "name": "6",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -168,8 +168,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 40,
-      "median": 0.0,
+      "posts": 41,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -289,8 +289,8 @@
      },
      {
       "name": "09",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -326,10 +326,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 25,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 24,
+    "median": 0,
+    "at_zero": 25,
     "best": [],
     "kind": [],
     "format": [],
@@ -344,8 +344,8 @@
      },
      {
       "name": "09",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -402,9 +402,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 49,
-    "total": 83,
-    "median": 0,
+    "posts": 50,
+    "total": 87,
+    "median": 0.0,
     "at_zero": 33,
     "best": [
      {
@@ -442,8 +442,8 @@
      },
      {
       "name": "Reel",
-      "posts": 24,
-      "median": 0.0,
+      "posts": 25,
+      "median": 0,
       "best": 6,
       "few_posts": false
      }
@@ -465,8 +465,8 @@
      },
      {
       "name": "6",
-      "posts": 4,
-      "median": 3.0,
+      "posts": 5,
+      "median": 3,
       "best": 7,
       "few_posts": true
      },
@@ -565,9 +565,9 @@
      },
      {
       "name": "footage",
-      "posts": 18,
-      "median": 0.0,
-      "best": 3,
+      "posts": 19,
+      "median": 0,
+      "best": 4,
       "few_posts": false
      }
     ],
@@ -616,9 +616,9 @@
      },
      {
       "name": "09",
-      "posts": 6,
-      "median": 0.0,
-      "best": 3,
+      "posts": 7,
+      "median": 0,
+      "best": 4,
       "few_posts": true
      },
      {
