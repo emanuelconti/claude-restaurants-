@@ -1,0 +1,242 @@
+{
+ "brand": "sp",
+ "title": "Two million people wanted this table.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "2 million people|wanted this table.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 106
+ },
+ "say": [
+  {
+   "text": "Two million people a year asked for a table here.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Eight thousand got one.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "El Bulli, on the Spanish coast. Five times the best restaurant in the world.",
+   "pause": 0.3,
+   "caps": [
+    "El Bulli, Spain."
+   ]
+  },
+  {
+   "text": "And it lost money.",
+   "pause": 0.4,
+   "caps": [
+    "It lost money."
+   ]
+  },
+  {
+   "text": "Being wanted doesn't pay. A full table on a quiet evening does.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You don't need two million people. You need one friend of your best client.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "bulliA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51505.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:3+1.8",
+   "clip": "m43035.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.7,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43894.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41261.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+2.3",
+   "clip": "m43975.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44748.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.3,
+     0.5,
+     0.42,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6+2.2",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.35
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 130,
+  "gain": 0.36
+ },
+ "cover": 2.4
+}

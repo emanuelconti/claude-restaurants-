@@ -1,0 +1,235 @@
+{
+ "brand": "sp",
+ "title": "This gift only works on a Tuesday.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This gift only works|on a Tuesday.",
+  "to": "say:2-0.05",
+  "y": 0.68,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "This gift only works on a Tuesday.",
+   "pause": 0.3,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Because on Tuesdays this bar is empty.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Leo is one of its best clients. So he sends it to Anna.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "She pulls the ribbon. Inside there's a drink for her, with the bar's name on it.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "She comes on Tuesday. She brings a friend. And they pay the bar.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You only pay after a new client has come and paid you.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "bookA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.07
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44751.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.42,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+1.6",
+   "clip": "m43266.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "bookB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+2.5",
+   "clip": "m41264.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43981.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 131,
+  "gain": 0.36
+ }
+}
