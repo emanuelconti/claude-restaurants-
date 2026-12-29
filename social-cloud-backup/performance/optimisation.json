@@ -1,14 +1,14 @@
 {
- "written": "2026-12-29T07:59:26+00:00",
+ "written": "2026-12-29T08:55:37+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 92,
+    "posts": 91,
     "total": 25,
-    "median": 0.0,
-    "at_zero": 75,
+    "median": 0,
+    "at_zero": 74,
     "best": [
      {
       "title": "POV: it's 1am. Your brain wants to talk.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 51,
-      "median": 0,
+      "posts": 50,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      },
@@ -217,8 +217,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -233,8 +233,8 @@
      },
      {
       "name": "16",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 3,
       "few_posts": true
      },
@@ -340,10 +340,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 25,
+    "posts": 24,
     "total": 0,
-    "median": 0,
-    "at_zero": 25,
+    "median": 0.0,
+    "at_zero": 24,
     "best": [],
     "kind": [],
     "format": [],
@@ -393,8 +393,8 @@
      },
      {
       "name": "16",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -416,9 +416,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 54,
-    "total": 93,
-    "median": 0.0,
+    "posts": 53,
+    "total": 90,
+    "median": 0,
     "at_zero": 35,
     "best": [
      {
@@ -456,8 +456,8 @@
      },
      {
       "name": "Reel",
-      "posts": 29,
-      "median": 0,
+      "posts": 28,
+      "median": 0.0,
       "best": 7,
       "few_posts": false
      }
@@ -593,8 +593,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 6,
       "few_posts": true
      }
@@ -605,13 +605,6 @@
       "posts": 2,
       "median": 5.5,
       "best": 11,
-      "few_posts": true
-     },
-     {
-      "name": "16",
-      "posts": 1,
-      "median": 3,
-      "best": 3,
       "few_posts": true
      },
      {

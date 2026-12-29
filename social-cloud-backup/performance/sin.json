@@ -1,13 +1,26 @@
 {
   "schema_version": 3,
   "followers": 25,
-  "media_count": 343,
-  "insights_error": "GET 18084201317754674/insights: (#10) Application does not have permission for this action",
+  "media_count": 344,
+  "insights_error": "GET 18024799772962845/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sin",
   "account": "sowld_robotics",
   "timezone": "Europe/Paris",
   "posts": [
+    {
+      "title": "These robots elect their own boss.",
+      "stamp": "2026-12-29T09:54:07+01:00",
+      "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhhsZAdhROY/"
+    },
     {
       "title": "How long would you survive on Mars?",
       "stamp": "2026-12-28T22:23:27+01:00",
@@ -644,24 +657,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhNYA8hlDSa/"
-    },
-    {
-      "title": "AlphaZero learned chess in four hours",
-      "stamp": "2026-12-20T13:00:24+01:00",
-      "local_hour": 13,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhK2nReDgce/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-29",
-  "taken_at": "2026-12-29T04:07:15+00:00",
+  "taken_at": "2026-12-29T08:55:37+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 9,
