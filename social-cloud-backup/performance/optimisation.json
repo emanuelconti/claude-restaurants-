@@ -1,5 +1,5 @@
 {
- "written": "2026-12-29T09:48:57+00:00",
+ "written": "2026-12-29T10:43:28+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -38,15 +38,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 51,
-      "median": 0,
+      "posts": 52,
+      "median": 0.0,
       "best": 3,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 40,
-      "median": 0.0,
+      "posts": 39,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -89,8 +89,8 @@
      },
      {
       "name": "12",
-      "posts": 14,
-      "median": 0.0,
+      "posts": 15,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -182,8 +182,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 46,
-      "median": 0.0,
+      "posts": 47,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -191,13 +191,6 @@
       "name": "list",
       "posts": 22,
       "median": 0.0,
-      "best": 1,
-      "few_posts": false
-     },
-     {
-      "name": "other",
-      "posts": 11,
-      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -216,6 +209,13 @@
       "few_posts": true
      },
      {
+      "name": "other",
+      "posts": 10,
+      "median": 0.0,
+      "best": 0,
+      "few_posts": false
+     },
+     {
       "name": "voicepaper",
       "posts": 5,
       "median": 0,
@@ -232,23 +232,16 @@
       "few_posts": true
      },
      {
-      "name": "17",
-      "posts": 6,
+      "name": "18",
+      "posts": 4,
       "median": 0.5,
-      "best": 1,
+      "best": 3,
       "few_posts": true
      },
      {
       "name": "16",
       "posts": 4,
       "median": 0.0,
-      "best": 3,
-      "few_posts": true
-     },
-     {
-      "name": "18",
-      "posts": 3,
-      "median": 0,
       "best": 3,
       "few_posts": true
      },
@@ -290,6 +283,13 @@
      {
       "name": "15",
       "posts": 7,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 5,
       "median": 0,
       "best": 1,
       "few_posts": true
@@ -340,10 +340,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 25,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 24,
+    "median": 0,
+    "at_zero": 25,
     "best": [],
     "kind": [],
     "format": [],
@@ -407,8 +407,8 @@
      },
      {
       "name": "18",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -416,10 +416,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 53,
+    "posts": 52,
     "total": 90,
-    "median": 0,
-    "at_zero": 35,
+    "median": 0.0,
+    "at_zero": 34,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -449,8 +449,8 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 24,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -571,17 +571,17 @@
       "few_posts": true
      },
      {
+      "name": "other",
+      "posts": 10,
+      "median": 0.5,
+      "best": 11,
+      "few_posts": false
+     },
+     {
       "name": "list",
       "posts": 10,
       "median": 0.0,
       "best": 12,
-      "few_posts": false
-     },
-     {
-      "name": "other",
-      "posts": 11,
-      "median": 0,
-      "best": 11,
       "few_posts": false
      },
      {
@@ -658,13 +658,6 @@
      },
      {
       "name": "17",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "18",
       "posts": 1,
       "median": 0,
       "best": 0,
@@ -746,8 +739,8 @@
      },
      {
       "name": "14",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -832,8 +825,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -860,8 +853,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -890,10 +883,10 @@
      },
      {
       "name": "11",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 12,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "21",
@@ -925,8 +918,8 @@
      },
      {
       "name": "10",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -957,10 +950,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 54,
+    "posts": 55,
     "total": 93,
-    "median": 0.0,
-    "at_zero": 43,
+    "median": 0,
+    "at_zero": 44,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -990,8 +983,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 27,
-      "median": 0,
+      "posts": 28,
+      "median": 0.0,
       "best": 54,
       "few_posts": false
      },
@@ -1068,6 +1061,13 @@
       "few_posts": true
      },
      {
+      "name": "19",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
       "name": "4",
       "posts": 2,
       "median": 0.0,
@@ -1092,8 +1092,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 22,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 54,
       "few_posts": false
      },
@@ -1178,8 +1178,8 @@
      },
      {
       "name": "11",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
