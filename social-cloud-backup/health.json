@@ -4,17 +4,14 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-29",
-      "days_covered_including_today": 0,
+      "days_covered_including_today": 1,
       "coverage": [
         {
           "date": "2026-12-29",
           "queued_items": 8,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2026-12-29-7: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot.",
-            "sp-2026-12-29-8: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot."
-          ]
+          "approved_items": 8,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2026-12-30",
