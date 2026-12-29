@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "18,000 flights nobody needed.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 24.11,
+  "caption": "18,000 flights nobody needed.\n\nWinter 2021. Lufthansa said it had to fly them so as not to lose its hours at the airports. The European Commission disagreed.\n\nYou lose an hour every week.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSource: Fortune, January 2022.\n\nSources: Fortune; Euronews.\n\n#travel #aviation #hotelier #smallbusiness #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 10,
+  "sources": [
+    "Fortune",
+    "Euronews"
+  ],
+  "footage": [
+    "Mixkit clips 4003, 4007, 4008, 4045, 4047, 4203, 4204"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 4003, 4007, 4008, 4045, 4047, 4203, 4204",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

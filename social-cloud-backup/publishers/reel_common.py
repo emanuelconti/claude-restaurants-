@@ -52,14 +52,30 @@ def trial_refused(message: str) -> bool:
     return not stop and ("trial" in text or "graduation" in text or "invalid parameter" in text)
 
 
+REFUSED = "strangers refused, nothing sent:"  # policy.STRANGERS_REFUSED: the controller closes that lane for a day
+
+
+def strangers_refused(message: str) -> bool:
+    """The answer is about trial Reels only (owner, 29 December 2026: up to 30 a day, the old jokes only for strangers).
+
+    Meta keeps a ceiling of trial Reels of its own and does not publish it: "limit" next to "trial" closes the lane for
+    strangers and nothing else. A block, a spam warning or a restriction is about the account and always stops the channel."""
+    text = message.lower()
+    account = any(word in text for word in ("block", "spam", "restrict", "temporar"))
+    return not account and ("trial" in text or "graduation" in text)
+
+
 def publish(IG, user: str, username: str, token: str, folder: str, timezone: str, daily_cap: int) -> None:
     meta = json.load(open(os.path.join(folder, "reel.json"), encoding="utf-8"))
+    only_strangers = meta.get("strangers_only") is True
+    if only_strangers and meta.get("trial") is not True:
+        sys.exit("strangers_only without trial: nothing published")
     video_url = os.environ.get("REEL_PUBLIC_VIDEO_URL", "")
     cover_url = os.environ.get("REEL_PUBLIC_COVER_URL", "")
     if not video_url.startswith("https://raw.githubusercontent.com/emanuelconti/claude-restaurants-/"):
         sys.exit("immutable reviewed reel URL missing: nothing published")
     print(f"account: @{username}")
-    recent = IG.call("GET", f"{user}/media", token, {"fields": "caption,permalink,timestamp", "limit": 25}).get("data", [])
+    recent = IG.call("GET", f"{user}/media", token, {"fields": "caption,permalink,timestamp", "limit": 50}).get("data", [])
     first = meta["caption"].split("\n", 1)[0].strip()
     done = next((m for m in recent if (m.get("caption") or "").strip().startswith(first)), None)
     if done:
@@ -82,15 +98,24 @@ def publish(IG, user: str, username: str, token: str, folder: str, timezone: str
     if meta.get("trial") is True:
         params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
     try:
-        item = IG.call("POST", f"{user}/media", token, params)
+        try:
+            item = IG.call("POST", f"{user}/media", token, params)
+        except IG.ApiError as error:
+            if only_strangers and trial_refused(str(error)):  # also "invalid parameter": here nothing was published yet
+                print(f"{REFUSED} {str(error)[:300]}")
+                return
+            if only_strangers or "trial_params" not in params or not trial_refused(str(error)):
+                raise
+            params.pop("trial_params")  # nothing was published: the same Reel goes out for everybody
+            print("trial not available on this account: sent as an ordinary Reel")
+            item = IG.call("POST", f"{user}/media", token, params)
+        IG.wait_ready(item["id"], token, 900)
+        media = IG.call("POST", f"{user}/media_publish", token, {"creation_id": item["id"]})
     except IG.ApiError as error:
-        if "trial_params" not in params or not trial_refused(str(error)):
+        if not only_strangers or not strangers_refused(str(error)):
             raise
-        params.pop("trial_params")  # nothing was published: the same Reel goes out for everybody
-        print("trial not available on this account: sent as an ordinary Reel")
-        item = IG.call("POST", f"{user}/media", token, params)
-    IG.wait_ready(item["id"], token, 900)
-    media = IG.call("POST", f"{user}/media_publish", token, {"creation_id": item["id"]})
+        print(f"{REFUSED} {str(error)[:300]}")  # never on the profile instead: that is the point of this lane
+        return
     info = IG.call("GET", media["id"], token, {"fields": "permalink,media_type,media_product_type"})
     with open(os.path.join(folder, "published.json"), "w") as fh:
         json.dump({"media_id": media["id"], "permalink": info.get("permalink"), "media_product_type": info.get("media_product_type")}, fh, indent=1)

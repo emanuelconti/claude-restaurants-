@@ -1,0 +1,302 @@
+{
+ "brand": "sp",
+ "title": "15 people looked up at a window.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "15 people looked up.|Then the whole street did.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "In nineteen sixty-eight, fifteen people stood on a street in New York, and looked up.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "At a window.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Eighty-six percent of the people walking by looked up too.",
+   "pause": 0.3,
+   "caps": [
+    "86% looked up too."
+   ]
+  },
+  {
+   "text": "We go where other people already are.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "That's why a full bar gets fuller, and an empty one stays empty.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "So on a Tuesday, the first table is the one that matters.",
+   "pause": 0.3,
+   "caps": [
+    "The first table."
+   ]
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4000.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": 1.75,
+   "clip": "m4194.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.55,
+     1.06
+    ]
+   ],
+   "from": 2.2,
+   "grade": "bright"
+  },
+  {
+   "at": 3.2,
+   "clip": "m40680.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     1.8,
+     0.45,
+     0.45,
+     1.1
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m40680.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.4,
+     1.5
+    ],
+    [
+     1.2,
+     0.42,
+     0.4,
+     1.8
+    ]
+   ],
+   "from": 2.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4000.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.15
+    ],
+    [
+     1.8,
+     0.45,
+     0.45,
+     1.25
+    ]
+   ],
+   "from": 4.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3+1.7",
+   "clip": "m40681.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.4,
+     0.45,
+     1.08
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m4384.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.55,
+     1.0
+    ],
+    [
+     2.1,
+     0.45,
+     0.55,
+     1.08
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4188.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.84,
+     1.35
+    ],
+    [
+     1.9,
+     0.5,
+     0.84,
+     1.42
+    ]
+   ],
+   "from": 8.0
+  },
+  {
+   "at": "say:5+1.8",
+   "clip": "m41252.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.1,
+   "speed": 0.9,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m40467.mp4",
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.28,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6+1.5",
+   "clip": "m40465.mp4",
+   "path": [
+    [
+     0,
+     0.69,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.69,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.9,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 115,
+  "gain": 0.36
+ }
+}

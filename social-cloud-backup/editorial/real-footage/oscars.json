@@ -1,0 +1,308 @@
+{
+ "brand": "sp",
+ "title": "300 people go to the Oscars just to sit down.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "300 people go|to the Oscars|just to sit down.",
+  "to": "say:2-0.05",
+  "y": 0.6,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "You never see an empty chair at the Oscars.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Because around three hundred people are there just to sit down.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "A star gets up. A stranger in evening dress takes the seat.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "They aren't paid. They can't talk to anyone.",
+   "pause": 0.25,
+   "caps": [
+    "Not paid.",
+    "Not a word."
+   ]
+  },
+  {
+   "text": "All that, because one empty chair makes the whole night look like a flop.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You have twenty of them every Tuesday.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "And you don't need actors. Your best clients have friends.",
+   "pause": 0.3,
+   "caps": [
+    "Your best clients|have friends."
+   ]
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m40603.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.45,
+     1.12
+    ]
+   ],
+   "from": 4.9,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m40600.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 3.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+1.4",
+   "clip": "m43884.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m40602.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.4,
+     1.08
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": "say:3+1.5",
+   "clip": "m40598.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.45,
+     1.0
+    ],
+    [
+     2.5,
+     0.48,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 2.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43409.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.4,
+     1.0
+    ],
+    [
+     2.4,
+     0.7,
+     0.4,
+     1.08
+    ]
+   ],
+   "from": 0.5,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43400.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.25
+    ],
+    [
+     2.2,
+     0.5,
+     0.42,
+     1.0
+    ]
+   ],
+   "from": 0.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+2.1",
+   "clip": "m4632.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m4350.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.66,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 2.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m44025.mp4",
+   "path": [
+    [
+     0,
+     0.26,
+     0.55,
+     1.15
+    ],
+    [
+     1.6,
+     0.26,
+     0.55,
+     1.2
+    ]
+   ],
+   "from": 0.8,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7+1.5",
+   "clip": "m44018.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 9.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 112,
+  "gain": 0.36
+ }
+}

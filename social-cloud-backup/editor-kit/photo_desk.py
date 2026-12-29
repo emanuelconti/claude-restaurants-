@@ -176,9 +176,9 @@ def said(brand, first, last):
             print('    ', x if isinstance(x, str) else ' / '.join(y if isinstance(y, str) else ' '.join(map(str, y)) for y in x))
 
 
-GOAL = dict(sp=4, sin=6, gms=6)  # good Reels a day (owner, 27 December 2026: quality first, section 0d); the hours of the day are the ceiling
+GOAL = dict(sp=10, sin=8, gms=12)  # good Reels a day on the profile (owner, 29 December 2026: up to 30 a day until Epiphany, only right ones, sections 0d and 0f); the hours of the day are the ceiling
 # Everybody makes videos, each one its own part (owner, 26 December 2026, evening; AUTOMATION_RULES.md, section 3): brand, first and last slot.
-SHARE = {'Claude 96': ('gms', 1, 8), 'Claude 879': ('sp', 1, 8), 'Claude mim': ('sin', 1, 8), 'Codex': ('gms', 9, 16)}
+SHARE = {'Claude 96': ('gms', 1, 8), 'Claude 879': ('sp', 1, 15), 'Claude mim': ('sin', 1, 15), 'Codex': ('gms', 9, 16)}
 
 
 def days(n=15):
@@ -189,9 +189,10 @@ def days(n=15):
         row = []
         for b in ('sp', 'sin', 'gms'):
             day = str(policy.local_now(now, b).date() + dt.timedelta(k))
-            mine = [x.get('kind') == 'reel' for x in items if x['brand'] == b and x['date'] == day]
+            mine = [x.get('kind') == 'reel' for x in items if x['brand'] == b and x['date'] == day and not policy.strangers(x)]
+            line = sum(x['brand'] == b and x['date'] == day and policy.strangers(x) for x in items)
             goal = min(GOAL[b], len(policy.post_hours(b, day)))
-            row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := len(policy.post_hours(b, day)) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else ''))
+            row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := len(policy.post_hours(b, day)) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else '') + (f', {line} for strangers' if line else ''))
         print(' | '.join(f'{x:<62}' for x in row).rstrip())
 
 
@@ -215,7 +216,8 @@ def order(brand, first, last=None):
     items = queued()
     box = {f: c.get('box', '') for f, c in posts(brand, first, last or first)}
     for day in sorted({x['date'] for x in items if x['brand'] == brand and first <= x['date'] <= (last or first)}):
-        mine, state, hours = [x for x in items if x['brand'] == brand and x['date'] == day], {}, policy.post_hours(brand, day)
+        both = [x for x in items if x['brand'] == brand and x['date'] == day]
+        mine, state, hours = policy.lane(both, False), {}, policy.post_hours(brand, day)
         total = policy.planned(mine, brand, 'ig', day, {}) if day >= policy.VIDEO_FROM else len(mine)
         print(f'{day}: {len(mine)} posts, {total} go out, {len(hours)} hours')
         for k in range(len(mine)):
@@ -228,6 +230,8 @@ def order(brand, first, last=None):
             print(f"  {hours[slot]:02d}:{MINUTE[brand]}" if slot < len(hours) else '  no hour', 'Reel    ' if reel else 'carousel', x['slot'], '-' if reel else box.get(x['folder'], ''), x['title'])
         for x in sorted((x for x in mine if x['id'] + ':ig' not in state), key=lambda x: x['slot']):
             print('  stays in carousel', x['slot'], box.get(x['folder'], ''), x['title'])
+        for x in sorted(policy.lane(both, True), key=lambda x: x['slot']):
+            print('  for strangers', x['slot'], x['title'])
 
 
 def sums(pattern, tree=''):

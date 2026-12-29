@@ -2,7 +2,11 @@
 """A queued Reel goes out earlier (owner, 26 December 2026: "prendi i video che fanno piu' views ... non quelli che fanno 0").
 
     python3 move_reel.py sp-2027-01-07-5 sp-2026-12-26-4 "why this one goes first, and what you looked at"
+    python3 move_reel.py sp-2026-12-30-3 sp-2026-12-30-21 "why it goes to strangers only"     slots 21 to 40 (owner, 29 December 2026)
 
+Slots 21 to 40 are the lane for strangers: Instagram shows the Reel only to people who do not follow the account, and never on the
+profile. An old joke, or a second opening of a good video, is tried there. The line empties by itself: what does not leave on its day
+leaves on the next one, so a Reel with a date in its words does not belong there.
 The Reel leaves its day and takes a free slot, or the slot of a carousel that is not out yet (that post leaves the queue;
 git keeps it). Nothing published is ever touched, and the day it leaves keeps at least one Reel. Before moving, read the caption
 and the words for a date or a day of the week that would be wrong on the new day. The two specs in editorial/ follow the Reel.
@@ -17,13 +21,25 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-SLOTS = {'sp': 8, 'sin': 8, 'gms': 20}
+sys.path.insert(0, str(ROOT))
+import policy  # noqa: E402
+
+LAST_STRANGER = 40
+
+
+def slots(brand, day):
+    """The slots of a day on the profile: its hours, twenty for GMS."""
+    return 20 if brand == 'gms' else min(15, len(policy.post_hours(brand, day)))
+
+
+def stranger(brand, slot):
+    return policy.strangers(dict(brand=brand, slot=slot))
 
 
 def parts(item_id):
     m = re.fullmatch(r'(sp|sin|gms)-(\d{4}-\d\d-\d\d)-(\d{1,2})', item_id)
-    if not m or not 1 <= int(m.group(3)) <= SLOTS[m.group(1)]:
-        sys.exit(f'{item_id}: write brand-date-slot, slot 1 to {SLOTS.get(item_id.split("-")[0], 8)}')
+    if not m or not (1 <= int(m.group(3)) <= slots(m.group(1), m.group(2)) or int(m.group(3)) <= LAST_STRANGER and stranger(m.group(1), int(m.group(3)))):
+        sys.exit(f'{item_id}: write brand-date-slot, slot 1 to {slots(m.group(1), m.group(2)) if m else 8}, or {policy.STRANGERS_SLOT} to {LAST_STRANGER} for strangers only ({", ".join(policy.STRANGERS_BRANDS)})')
     return m.group(1), m.group(2), int(m.group(3))
 
 
@@ -44,6 +60,17 @@ def rewrite(path, **new):
     path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 
+def only_strangers(path, yes):
+    """What the publisher reads: a trial Reel that is never sent to the profile when Instagram refuses it."""
+    d = json.loads(path.read_text(encoding='utf-8'))
+    if bool(d.get('strangers_only')) != yes:
+        d.pop('strangers_only', None)
+        d.pop('trial', None)
+        if yes:
+            d.update(trial=True, strangers_only=True)
+        path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
+
 def move(src, dst, why):
     (brand, day, slot), (brand2, day2, slot2) = parts(src), parts(dst)
     path, state = ROOT / 'queue.json', ROOT / 'state.json'
@@ -59,7 +86,8 @@ def move(src, dst, why):
     if old and old.get('kind') == 'reel':
         p.append(f'{dst} is a Reel already: choose the slot of a carousel or a free one')
     p += [f'{i} is already out: a published post is not changed' for i in (src, dst) if i in out]
-    if day != day2 and not any(x['brand'] == brand and x['date'] == day and x.get('kind') == 'reel' and x['id'] != src for x in items):
+    if (day != day2 or stranger(brand2, slot2)) and not stranger(brand, slot) and not any(
+            x['brand'] == brand and x['date'] == day and x.get('kind') == 'reel' and x['id'] != src and not policy.strangers(x) for x in items):
         p.append(f'{brand} {day} would stay without a Reel')
     if len(why.strip()) < 40:
         p.append('say why this one goes first and what you looked at (40 characters at least)')
@@ -70,13 +98,14 @@ def move(src, dst, why):
     bring([str(f.relative_to(ROOT)) for f in (comp, reel, *([comp2] if old else []))])
     if old:
         shutil.rmtree(comp2, ignore_errors=True)
-    reel2 = next(base2 / f'reel-{n}' for n in [slot2, *range(1, SLOTS[brand] + 1)] if not (base2 / f'reel-{n}').exists() or base2 / f'reel-{n}' == reel)
+    reel2 = next(base2 / f'reel-{n}' for n in [slot2, *range(1, slots(brand, day2) + 1)] if not (base2 / f'reel-{n}').exists() or base2 / f'reel-{n}' == reel)
     comp2.parent.mkdir(parents=True, exist_ok=True)
     shutil.move(str(comp), str(comp2))
     if reel != reel2:
         shutil.move(str(reel), str(reel2))
     rewrite(comp2 / 'carousel.json', date=day2, slot=slot2)
     rewrite(reel2 / 'reel.json', date=day2, slot=slot2)
+    only_strangers(reel2 / 'reel.json', stranger(brand, slot2))
     new = dict(item, id=dst, date=day2, slot=slot2, folder=str(comp2.relative_to(ROOT)), sha256=sha(comp2), reel_dir=reel2.name, reel_sha256=sha(reel2),
                reel_qa=f"{item.get('reel_qa', '').rstrip()} Moved from {src}" + (f", in place of {old['title']!r}" if old else '') + f" (owner, 26 December 2026: videos only). {why.strip()}")
     order = [x.get('publish_order', 0) for x in items if x['brand'] == brand and x['date'] == day2 and x['id'] != src]

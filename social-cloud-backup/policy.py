@@ -29,6 +29,20 @@ GMS_CHANNEL_CAPS = {'threads': 6, 'pinterest': 4, 'youtube': 6}
 # for Reels made of real footage. From 7 January the six slots above apply again, nobody has to change anything.
 HOLIDAY_FROM, HOLIDAY_TO = '2026-12-22', '2027-01-06'
 HOLIDAY_HOURS = {'sp': (10, 12, 13, 14, 17, 19, 20, 22), 'sin': (9, 11, 13, 15, 17, 18, 20, 21)}
+# Owner, 29 December 2026: "non possiamo farne postare anche per ora per vacanze tipo un 30 al giorno a profilo?" Until
+# Epiphany the profiles have one slot every hour of the day; the queue decides how many go out, and paced() spreads them.
+EVERY_HOUR_FROM = '2026-12-30'
+EVERY_HOUR = {'sp': tuple(range(9, 24)), 'sin': tuple(range(8, 24))}
+# The other half of the 30 never touches the profile. Slots 21 to 40 are the lane for strangers: trial Reels, which
+# Instagram shows only to people who do not follow the account. A joke, or a second opening of a good video, is tried
+# there without spoiling what a visitor finds; one that does well is shared with the followers by Instagram itself.
+# Meta does not publish the ceiling of trial Reels: the number grows day by day, and a refusal closes this lane for a
+# day, never the channel. The lane is a line: a Reel that did not leave on its day leaves on the next one.
+STRANGERS_SLOT = 21
+STRANGERS_BRANDS = ('sp',)   # the account needs about a thousand followers; the other two have a few dozen
+STRANGERS_STEPS = (('2026-12-29', 1), ('2026-12-30', 4), ('2026-12-31', 8), ('2027-01-02', 12), ('2027-01-04', 15), ('2027-01-07', 0))
+STRANGERS_HOURS = tuple(range(9, 24))
+STRANGERS_REFUSED = 'strangers refused, nothing sent:'   # the same words as publishers/reel_common.py
 
 # Owner, 26 December 2026: "prendi i video che fanno piu' views, sempre, ogni giorno, e replica quelli, non quelli che
 # fanno 0". His screenshots of the three grids that morning: Reels 57 to 1,550 views, photo carousels 0 to 15. From
@@ -63,7 +77,7 @@ def slots_due(now, brand, channel, items, state):
 def post_hours(brand, day=None):
  """The publishing hours of one account on one market day."""
  if brand == 'gms' and day and day >= GMS_MAX_FROM: return GMS_MAX_HOURS
- if brand in HOLIDAY_HOURS and day and HOLIDAY_FROM <= day <= HOLIDAY_TO: return HOLIDAY_HOURS[brand]
+ if brand in HOLIDAY_HOURS and day and HOLIDAY_FROM <= day <= HOLIDAY_TO: return (EVERY_HOUR if day >= EVERY_HOUR_FROM else HOLIDAY_HOURS)[brand]
  if brand == 'sin' and day and day >= TRIPLE_FROM: return TRIPLE_SIN_HOURS
  return CADENCE_HOURS[brand] if day and day >= CADENCE_FROM else POST_HOURS[brand]
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
@@ -78,6 +92,8 @@ STOP_SIGNALS = ('blocked', 'limit', 'spam', 'restricted', 'temporarily', 'too so
 def timezone_for(brand):
  return {'gms': SINGAPORE, 'sp': ZoneInfo('Europe/Madrid'), 'sin': TZ}[brand]
 
+MINUTE = {'gms': 17, 'sp': 47, 'sin': 23}
+
 def local_now(now, brand):
  if now.tzinfo is None:
   raise ValueError('An aware timestamp is required')
@@ -85,7 +101,7 @@ def local_now(now, brand):
 
 def target(now, brand='sp'):
  local = local_now(now, brand)
- minute = {'gms':17,'sp':47,'sin':23}[brand]
+ minute = MINUTE[brand]
  hours = {'gms':GMS_HOURS,'sp':HOURS,'sin':SIN_HOURS}[brand]
  # Owner, 4 December 2026: at most 2 posts a day per account, the best ones, optimised daily: one at lunch, one in
  # the evening (each market's own clock). Reels go first (next_item), so a day publishes its two best items.
@@ -125,6 +141,42 @@ def next_item(items, brand, channel, day, state):
    if reels: ordered.append(reels.pop(0))
    if others: ordered.append(others.pop(0))
  return next((x for x in ordered if x['brand'] == brand and x['date'] == day and not state.get(x['id']+':'+channel)), None)
+def strangers(item):
+ """A Reel for people who do not follow the account: it is known by its slot."""
+ return item.get('slot', 0) >= STRANGERS_SLOT and item.get('brand') in STRANGERS_BRANDS
+
+def lane(items, to_strangers):
+ return [x for x in items if strangers(x) == to_strangers]
+
+def lane_posts(posts, items, to_strangers):
+ """What an account's history says about one lane only: a Reel for strangers is known by its title."""
+ names = {x['title'] for x in items if strangers(x)}
+ return [p for p in posts if (p['title'] in names) == to_strangers]
+
+def strangers_cap(brand, day):
+ """How many Reels a day go to strangers."""
+ return next((n for since, n in reversed(STRANGERS_STEPS) if day >= since), 0) if brand in STRANGERS_BRANDS else 0
+
+def strangers_line(items, brand, channel, day, state):
+ """Those still waiting, the oldest first; a Reel dated in the future waits for its day."""
+ return sorted((x for x in items if strangers(x) and x['brand'] == brand and x['date'] <= day and not state.get(x['id'] + ':' + channel)), key=lambda x: (x['date'], x['slot']))
+
+def strangers_sent(state, tag, day):
+ """How many left today, by our own receipts: the history of the account may not show them."""
+ when, _, n = state.get('strangers_sent:' + tag, '').partition(' ')
+ return int(n) if when == day else 0
+
+def strangers_due(now, brand, sent, waiting):
+ """How many may be out by now: the day's number, spread from the morning to the night like the others."""
+ local = local_now(now, brand)
+ hours = sum((local.hour, local.minute) >= (h, MINUTE[brand]) for h in STRANGERS_HOURS)
+ return paced(hours, min(strangers_cap(brand, local.date().isoformat()), sent + waiting), len(STRANGERS_HOURS)) if sent + waiting else 0
+
+def strangers_rest(state, tag, now):
+ """True for a day after a refusal."""
+ since = state.get('strangers_off:' + tag)
+ return bool(since) and (now - dt.datetime.fromisoformat(since)).total_seconds() < 24 * 3600
+
 def gap_ok(posts, now, minutes):
  stamps = [dt.datetime.fromisoformat(p['stamp'].replace('Z','+00:00')) for p in posts if p.get('stamp')]
  return not stamps or (now-max(stamps)).total_seconds() >= minutes*60
@@ -178,10 +230,12 @@ def daily_cap(channel, slots_due, day=None, brand=None):
 def daily_inventory_complete(items, day):
  """Keep old approved days; a new compact day needs a Reel and a carousel (GMS days may add a third item)."""
  if len({x['slot'] for x in items}) != len(items):return False
+ items = lane(items, False)   # the lane for strangers is a line, not a part of the day
  # Owner, 26 December: videos only. A day needs Reels, a carousel is not asked for any more; the ceilings are the same.
  if day >= VIDEO_FROM:
   gms = bool(items) and all(x.get('brand') == 'gms' for x in items)
-  return 1 <= sum(x.get('kind') == 'reel' for x in items) and len(items) <= (20 if gms else 8 if day <= HOLIDAY_TO else 6)
+  most = 20 if gms else 6 if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
+  return 1 <= sum(x.get('kind') == 'reel' for x in items) and len(items) <= most
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)
  # Owner, 20 December: a GMS day may hold up to 20 items (15-20 posts a day), still at least one Reel and one carousel.

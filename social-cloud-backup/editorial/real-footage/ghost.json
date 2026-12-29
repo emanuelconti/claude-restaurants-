@@ -1,0 +1,274 @@
+{
+ "brand": "sp",
+ "title": "18,000 flights nobody needed.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "18,000 flights|nobody needed.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Eighteen thousand flights that nobody needed. In one winter.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "The airline said so itself.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Why fly them? To keep its place at the airport.",
+   "pause": 0.25,
+   "caps": [
+    "To keep its place."
+   ]
+  },
+  {
+   "text": "In Europe, an hour on the runway that you don't use, you can lose.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "So an almost empty plane was worth more than a lost hour.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "You lose one every week. Tuesday at four is gone at five.",
+   "pause": 0.35,
+   "caps": [
+    "Tuesday at 4|is gone at 5."
+   ]
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4003.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.46,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": 1.9,
+   "clip": "m4203.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4007.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.36,
+     1.0
+    ],
+    [
+     1.8,
+     0.36,
+     0.36,
+     1.0
+    ]
+   ],
+   "from": 6.7
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4008.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:3+1.4",
+   "clip": "m4003.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.1
+    ],
+    [
+     1.9,
+     0.42,
+     0.5,
+     1.2
+    ]
+   ],
+   "from": 24.0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m4007.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.45,
+     0.45,
+     1.05
+    ]
+   ],
+   "from": 9.6
+  },
+  {
+   "at": "say:4+1.8",
+   "clip": "m4203.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 13.0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4204.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m4045.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.62,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": "say:6+1.6",
+   "clip": "m4047.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.66,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.2,
+   "speed": 1.4
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 117,
+  "gain": 0.36
+ }
+}

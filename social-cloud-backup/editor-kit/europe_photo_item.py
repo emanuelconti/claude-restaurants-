@@ -10,7 +10,7 @@
 
 "reel" queues a Reel made with videokit3d/clipreel.py: the post drawn from the same spec is its companion (never posted
 on its own), and the spec adds "voice": a Microsoft voice name, or "recording" when the voices are real people, plus an
-optional "music". Slot 1 to 8. It measures the video, writes reel.json with the AI flag and adds the queue entry.
+optional "music". Slot 1 to 15 (policy.py says how many the day has). It measures the video, writes reel.json with the AI flag and adds the queue entry.
 Owner, 26 December 2026: Reels like the ones people watched take the slots of the queued lists. The spec names the list
 that leaves ("instead_of", its exact title), so nobody removes the wrong one; a published post is never touched. No list goes
 out on Instagram any more (policy.VIDEO_FROM), so the last one of a day leaves like the others.
@@ -271,7 +271,7 @@ def queue_reel(spec, source, qa):
         before = {k: v for k, v in before.items() if k != 'publish_order'}
     assert not published(me), f'{me} is already out: a published post is not changed'
     out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
-    assert 1 <= spec['slot'] <= 8 and spec.get('voice'), 'a Reel needs a slot from 1 to 8 and "voice"'
+    assert 1 <= spec['slot'] <= 15 and spec.get('voice'), 'a Reel needs a slot from 1 to 15 and "voice"'
     assert (comp / 'carousel.json').exists(), f'{comp}: render the companion first'
     out.mkdir(parents=True, exist_ok=True)
     for n in ('reel.mp4', 'cover.jpg'):

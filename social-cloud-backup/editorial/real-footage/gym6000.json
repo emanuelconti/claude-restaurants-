@@ -1,0 +1,263 @@
+{
+ "brand": "sp",
+ "title": "This gym has 6,000 members. It fits 300.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "6,000 members.|Room for 300.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 116
+ },
+ "say": [
+  {
+   "text": "A gym in New York had six thousand members, and room for three hundred.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "How? Half of them never came. Not once.",
+   "pause": 0.3,
+   "caps": [
+    "Half never came."
+   ]
+  },
+  {
+   "text": "They paid for the person they wanted to be in January.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "It works, if you don't care who walks in.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "You do. You know them by name.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "And at three in the afternoon, the room is still empty.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44433.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.48,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 10.0,
+   "grade": "bright"
+  },
+  {
+   "at": 1.55,
+   "clip": "m44436.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 10.0,
+   "grade": "bright"
+  },
+  {
+   "at": 3.0,
+   "clip": "m44438.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.6,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.1,
+   "speed": 0.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m44444.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.45,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m44434.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 6.4,
+   "speed": 0.7,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3+1.6",
+   "clip": "m44439.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.3,
+     1.05
+    ],
+    [
+     1.8,
+     0.4,
+     0.3,
+     1.1
+    ]
+   ],
+   "from": 5.5,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44445.mp4",
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.35,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44437.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.3,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 9.8,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44444.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.4,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 5.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 116,
+  "gain": 0.36
+ }
+}

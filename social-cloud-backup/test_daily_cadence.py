@@ -45,7 +45,8 @@ class DailyCadence(unittest.TestCase):
     def test_eight_slots_in_the_holidays_then_six_again(self):
         # Owner, 22 December 2026: the triple on every account for the holidays, as a rule that ends by itself.
         for brand in ('sp', 'sin'):
-            for day, slots in (('2026-12-22', 8), ('2027-01-06', 8), ('2027-01-07', 6 if brand == 'sin' else len(CADENCE_HOURS['sp']))):
+            # Owner, 29 December 2026: from the 30th a slot every hour, "tipo un 30 al giorno" with the lane for strangers.
+            for day, slots in (('2026-12-22', 8), ('2026-12-29', 8), ('2026-12-30', 15 if brand == 'sp' else 16), ('2027-01-06', 15 if brand == 'sp' else 16), ('2027-01-07', 6 if brand == 'sin' else len(CADENCE_HOURS['sp']))):
                 hours = post_hours(brand, day)
                 self.assertEqual((len(hours), list(hours)), (slots, sorted(set(hours))), (brand, day))
                 self.assertEqual(daily_cap('ig', 99, day, brand), slots)

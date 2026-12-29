@@ -2,7 +2,7 @@
 import datetime as dt,hashlib,json,os,re,subprocess,sys,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due
+from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due,lane,lane_posts,strangers,strangers_cap,strangers_line,strangers_sent,strangers_due,strangers_rest,STRANGERS_REFUSED,STRANGERS_BRANDS
 from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired,text_only_carousel_issues,wordy_issues,useful_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
@@ -10,7 +10,7 @@ now=dt.datetime.now(TZ)
 manifest=json.loads((R/'queue.json').read_text())
 def reel_folder(item):
  name=item.get('reel_dir','reel')
- assert Path(name).name==name and re.fullmatch(r'reel(-([1-9]|1\d|20))?',name),name
+ assert Path(name).name==name and re.fullmatch(r'reel(-([1-9]|[1-3]\d|40))?',name),name
  return R/'queue'/item['brand']/item['date']/name
 def made_with_ai(folder):
  """A Reel with a synthetic voice or generated footage must carry each network's AI label (not a real recording)."""
@@ -145,7 +145,9 @@ def facebook_format(item,state):
  # these slots use the native photo showcase (Meta-hosted photos, product URLs in the caption).
  if order in (2,5,8):return 'cards' if CARDS_ENABLED and not state.get('fb_cards_paused') else 'products'
  return 'editorial'
-def process_channel(b,channel):
+def process_channel(b,channel,to_strangers=False):
+ # Owner, 29 December 2026: Instagram has two lanes, the profile (slots 1 to 20) and the Reels for strangers only (21 to
+ # 40, trial Reels). They share the account, its identity and its restrictions; each one has its own count and its own line.
  tag=b+':'+channel
  block_key='platform_block:'+tag
  if channel=='pinterest' and not PINTEREST_READY:
@@ -154,31 +156,39 @@ def process_channel(b,channel):
  if state.get(block_key):
   print(tag+': paused after a platform restriction; no API retry until verified operator clearance.',flush=True)
   return False
+ if to_strangers and strangers_rest(state,tag,dt.datetime.now(dt.timezone.utc)):
+  print(tag+': Instagram refused a Reel for strangers less than a day ago; this lane rests, the profile goes on.',flush=True)
+  return False
+ mine=lane(manifest,to_strangers)
  try:
   brand_now=local_now(dt.datetime.now(dt.timezone.utc),b)
-  daily=[x for x in manifest if x['brand']==b and x['date']==brand_now.date().isoformat() and not x.get('_broken')]
+  daily=[x for x in mine if x['brand']==b and x['date']==brand_now.date().isoformat() and not x.get('_broken')]
   review=editorial_hold_issues(R,daily)
   if '--check' not in sys.argv and review:raise EditorialReviewRequired('Editorial review hold for '+brand_now.date().isoformat()+': '+review[0])
   if '--check' not in sys.argv and b=='gms':
    issues=gms_review_issues(R,daily)
    if issues:raise EditorialReviewRequired('Editorial review hold for '+brand_now.date().isoformat()+': '+issues[0])
   posts=history(b,channel)
-  if '--check' not in sys.argv and not any(x['brand']==b and x['date']==brand_now.date().isoformat() for x in manifest):
+  if '--check' not in sys.argv and not to_strangers and not any(x['brand']==b and x['date']==brand_now.date().isoformat() for x in manifest):
    # Owner, 22 December 2026: an empty day used to fail every run (one failure e-mail every 45 minutes for days).
    # It is a content shortage, reported once in the "reviewed queue needs attention" issue by health_report.py.
    print(f'::warning::{tag}: no reviewed content for {brand_now.date()}; nothing published, nothing invented or repeated.',flush=True)
    return False
-  count=count_known_posts(posts,brand_now,b,channel,manifest,state)
-  print(f'{tag}: identity verified; {count} posts today ({brand_now.tzinfo}, {brand_now.date()}).',flush=True)
+  def out_today(history_now,at):
+   known=count_known_posts(lane_posts(history_now,manifest,to_strangers),at,b,channel,mine,state)
+   return max(known,strangers_sent(state,tag,at.date().isoformat())) if to_strangers else known
+  count=out_today(posts,brand_now)
+  print(f'{tag}: identity verified; {count} posts today'+(' for strangers' if to_strangers else '')+f' ({brand_now.tzinfo}, {brand_now.date()}).',flush=True)
   if '--check' in sys.argv:return False
   # Reconcile completed and ambiguous attempts against actual remote titles first.
-  for item in manifest:
+  for item in mine:
    if item['brand']==b and not state.get(item['id']+':'+channel,'').startswith('withdrawn:') and (found:=seen(item,channel,posts)):
     if channel=='youtube' and found.get('visibility')!='public':
      raise RuntimeError('An expected public YouTube upload is not public; do not upload it again. Check Google approval or processing status.')
     state[item['id']+':'+channel]='confirmed remotely: '+(found.get('url') or item['title'])
   save()
-  held=[k for k,v in state.items() if k.endswith(':'+channel) and k.startswith(b+'-') and v.startswith('held:')]
+  theirs={x['id']+':'+channel for x in lane(manifest,not to_strangers)}   # an open question on one lane does not stop the other
+  held=[k for k,v in state.items() if k.endswith(':'+channel) and k.startswith(b+'-') and v.startswith('held:') and k not in theirs]
   # Owner, 13 November: a held attempt must not stop the channel for good. The loop above already turned
   # every held item found on the platform into 'confirmed remotely'; one still absent two hours after its
   # start is recorded as not published (never resent) and the channel goes on with the next item.
@@ -195,8 +205,14 @@ def process_channel(b,channel):
    return False
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
   # Owner, 26 December: videos only; a day with fewer posts than hours spreads them up to the evening (policy.paced).
-  day=brand_now.date().isoformat();due=slots_due(brand_now,b,channel,[x for x in manifest if not x.get('_broken')],state)
-  if count>=(8 if recover_today and channel!='threads' else daily_cap(channel,due,day,b)):return False
+  day=brand_now.date().isoformat()
+  if to_strangers:
+   line=strangers_line([x for x in mine if not x.get('_broken') and x.get('kind')=='reel'],b,channel,day,state)
+   cap=strangers_due(brand_now,b,count,len(line))
+  else:
+   due=slots_due(brand_now,b,channel,[x for x in mine if not x.get('_broken')],state)
+   cap=8 if recover_today and channel!='threads' else daily_cap(channel,due,day,b)
+  if count>=cap:return False
   # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.
   fb_gap=50 if b=='gms' else 60
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,fb_gap):
@@ -206,7 +222,7 @@ def process_channel(b,channel):
   # Owner, 24 December 2026: Reels with AI-made people (flowkit, "ai_generated": true) go out only where the API declares
   # them as AI: Instagram and Facebook is_ai_generated, Threads is_made_with_ai, YouTube, TikTok (test_ai_label.py).
   # Pinterest has no such field in its publisher, and it never receives a Reel.
-  item=next_item([x for x in manifest if not x.get('_broken') and (channel!='pinterest' or x.get('kind')!='reel') and (not x.get('ai_generated') or channel in ('ig','facebook','threads','youtube','tiktok'))],b,channel,brand_now.date().isoformat(),state)
+  item=next(iter(line),None) if to_strangers else next_item([x for x in mine if not x.get('_broken') and (channel!='pinterest' or x.get('kind')!='reel') and (not x.get('ai_generated') or channel in ('ig','facebook','threads','youtube','tiktok'))],b,channel,brand_now.date().isoformat(),state)
   if item is None:
    # Owner,12December evening: holds skip one item, not the rest of the
    # day. Filtering held carousels may leave only one safe Reel. An empty
@@ -219,7 +235,7 @@ def process_channel(b,channel):
   fresh_now=local_now(dt.datetime.now(dt.timezone.utc),b)
   if fresh_now.date()!=brand_now.date():
    print(tag+': local date changed while checking; skipped.');return False
-  if count_known_posts(latest,fresh_now,b,channel,manifest,state)>=(8 if recover_today and channel!='threads' else daily_cap(channel,due,day,b)):return False
+  if out_today(latest,fresh_now)>=cap:return False
   if seen(item,channel,latest):state[key]='confirmed remotely';save();return False
   if channel=='facebook' and not gap_ok(latest+receipt_stamps(tag),fresh_now,fb_gap):return False
   if channel=='threads' and not gap_ok(latest+receipt_stamps(tag),fresh_now,150 if fresh_now.date().isoformat()>='2026-12-05' else 1200):return False
@@ -257,6 +273,11 @@ def process_channel(b,channel):
     if marker in out:
      # Fail safe: stop trying the card format until an operator reviews the evidence.
      state['fb_cards_paused']=marker+' '+out.split(marker,1)[1].split('\n',1)[0].strip()[:300];save()
+  if to_strangers and STRANGERS_REFUSED in out:
+   # Nothing was sent: the Reel stays in its line, the lane rests for a day, the profile and the channel go on.
+   del state[key];state['strangers_off:'+tag]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds');save()
+   print('::warning::'+tag+': '+out.split(STRANGERS_REFUSED,1)[1].split('\n',1)[0].strip()[:200]+'; no Reel for strangers for a day, nothing resent.',flush=True)
+   return False
   success=any(x in out for x in ['published:','published (public):','already published:'])
   if channel=='threads' and rc==0 and any(line in ('preflight skipped before upload: threads minimum-gap','preflight skipped before upload: threads daily-cap') for line in out.splitlines()):
    # These two local exits precede every media/container/publish POST. A
@@ -268,9 +289,15 @@ def process_channel(b,channel):
   if rc or not success:
    if any(word in out.lower() for word in STOP_SIGNALS):
     state[block_key]='Platform restriction: operator verification required before clearing this lock.';save()
+   elif to_strangers:
+    # One unclear answer about a Reel for strangers is no fault of the profile: the two-hour check settles it.
+    state['strangers_off:'+tag]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds');save()
+    print('::warning::'+key+': unclear answer about a Reel for strangers; this lane rests for a day, nothing resent.',flush=True)
+    return False
    # All errors retain a hold. A later remote read can reconcile a successful-but-uncertain request.
    raise RuntimeError('Publisher stopped or response was ambiguous. No automatic retry.')
   state[key]='success: '+out.strip()
+  if to_strangers:state['strangers_sent:'+tag]=day+' '+str(strangers_sent(state,tag,day)+1)
   if channel in ('facebook','threads'):state['last_publish_utc:'+tag]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
   save()
   return True
@@ -299,6 +326,7 @@ else:
   for channel in channel_plan(b,cron,recover):
    for attempt in range(attempt_limit(b,channel,recover,now)):
     if not process_channel(b,channel):break
+   if channel=='ig' and b in STRANGERS_BRANDS and strangers_cap(b,local_now(dt.datetime.now(dt.timezone.utc),b).date().isoformat()):process_channel(b,channel,True)
 if errors:raise SystemExit('\n'.join(errors))
 if '--check' in sys.argv and os.environ.get('BACKUP_BRAND','all') in ('all','gms'):
  # Read-only evidence for the clickable product-card format; never publishes.
