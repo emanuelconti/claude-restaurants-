@@ -505,6 +505,11 @@ def bring(names, small):
         else:
             list(ex.map(lambda n: get(mixkit(n, '1080.mp4'), W / 'clips' / f'm{n}.mp4'), want))
     folder = W / ('clips360' if small else 'clips')
+    for clip in {c for n in names for c in clips_of(spec_of(n)) if not c.isdigit()}:        # our own product at work: ours/gift-*.mp4, ours/site-*.mp4
+        mine, there = HERE / 'ours' / f'{clip}.mp4', folder / f'{clip}.mp4'
+        if mine.exists() and not there.exists():
+            there.parent.mkdir(parents=True, exist_ok=True)
+            there.symlink_to(mine)
     gone = sorted({n for n in want if not (folder / f'm{n}.mp4').exists()})
     if gone:
         sys.exit(f'no file for {gone}: restricted, or no answer. Try "series" on them')

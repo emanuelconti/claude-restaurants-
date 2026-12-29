@@ -1,6 +1,6 @@
 """What goes with a Reel: the companion post (never published on its own) and the caption. In the workspace, posts.py:
 
-    from captions import SNAKE, SALAD, FRIEND, gms
+    from captions import SNAKE, SALAD, FRIEND, GO, gms, story
     POSTS = {'sin-basket': dict(...), 'sp-lastone': dict(...), 'gms-forlife3': gms(...)}
 
 SocialPerks and Sowld: title at most 9 words, three points of at most 10, caption at most 70 words with the title and before the
@@ -12,6 +12,18 @@ SALAD = 'SocialPerks Reel “I only had a salad.” Every group has one. (23 Dec
 FRIEND = 'gms-forlife.json, "How to spot a friend for life" (117 views on Instagram, 197 on YouTube): performance/VIEWS.md'
 QUIET = '“If your friend has been quiet lately” (225 views, the best of Good Message Studio): one small thing to do for a friend, no pressure'
 SHOP = 'https://goodmessagestudio.com/'
+
+
+GRAVITY = 'Sowld Reel "This hole was built to switch off gravity." (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)'
+GO = 'When is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.'
+
+
+def story(title, points, gives, frames, body, tags, sources, facts, **k):
+    """A true story for SocialPerks (sections 0f and 6 of AUTOMATION_RULES.md). body: two short sentences, then GO, then the source.
+    facts: where each fact was read, one line each. frames: the five shots of the plan, from 0, that become the pictures."""
+    return dict(title=title, format=19, model=GRAVITY, points=points, gives=gives, frames=frames,
+                cta=dict(title='When are you empty?', line='Write the hour on the site. You get the plan.'),
+                body=body, tags=tags + ' #socialperks', sources=sources, facts=facts, **k)
 
 
 def gms(title, hook, cta, body, ask, close, tags, card, model=FRIEND, **k):

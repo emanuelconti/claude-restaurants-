@@ -1,0 +1,244 @@
+{
+ "brand": "sp",
+ "title": "What goes bad faster than a strawberry?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "It goes bad faster|than a strawberry.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "Something in your restaurant goes bad faster than a strawberry.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Faster than the cream. Faster than cut fruit.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "An empty table.",
+   "pause": 0.3,
+   "caps": [
+    "An empty table."
+   ]
+  },
+  {
+   "text": "A strawberry lasts two days.",
+   "pause": 0.12,
+   "show": false
+  },
+  {
+   "text": "Tuesday at four lasts until five.",
+   "pause": 0.3,
+   "caps": [
+    "Tuesday, 4 pm.",
+    "Gone at 5."
+   ]
+  },
+  {
+   "text": "And nobody has ever sold a table for yesterday.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "So let your best client give it to a friend, before it goes.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41115.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41113.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.42,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 7.0
+  },
+  {
+   "at": "say:2+1.1",
+   "clip": "m51654.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.4,
+     1.0
+    ],
+    [
+     1.6,
+     0.62,
+     0.4,
+     1.06
+    ]
+   ],
+   "from": 3.2
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m51654.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.3,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41125.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m39820.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "from": 1.0,
+   "speed": 1.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51653.mp4",
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.28,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.5,
+   "speed": 1.35
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 121,
+  "gain": 0.36
+ }
+}

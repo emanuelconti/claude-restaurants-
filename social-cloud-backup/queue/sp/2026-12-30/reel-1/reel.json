@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-30",
+  "title": "This is the same wine, poured twice.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 24.35,
+  "caption": "This is the same wine, poured twice.\n\nCaltech and Stanford, 2008: 20 people, one wine, two prices. The part of the brain that feels pleasure worked harder for the dear one.\n\nKeep your price. Fill the hour another way.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSource: PNAS.\n\nSource: Plassmann, O'Doherty, Shiv and Rangel, PNAS, 2008.\n\n#wine #restaurantowner #pricing #psychology #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 1,
+  "sources": [
+    "Plassmann, O'Doherty, Shiv and Rangel, PNAS, 2008"
+  ],
+  "footage": [
+    "Mixkit clips 41240, 41249, 42779, 42780"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41240, 41249, 42779, 42780",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

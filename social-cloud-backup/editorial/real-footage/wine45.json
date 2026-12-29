@@ -1,0 +1,289 @@
+{
+ "brand": "sp",
+ "title": "This is the same wine, poured twice.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Same wine.|Two prices.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "This is the same wine, poured twice.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "People were told this glass came from a five-dollar bottle. And this one, forty-five.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "They liked the expensive one more.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "They weren't being polite. A brain scanner agreed.",
+   "pause": 0.35,
+   "caps": [
+    "The brain scan agreed."
+   ]
+  },
+  {
+   "text": "So when you cut your price to fill a quiet night, you don't only earn less.",
+   "pause": 0.15,
+   "show": false
+  },
+  {
+   "text": "You taste cheaper.",
+   "pause": 0.4,
+   "caps": [
+    "You taste cheaper."
+   ]
+  },
+  {
+   "text": "Keep your price.",
+   "pause": 0.12,
+   "caps": [
+    "Keep your price."
+   ]
+  },
+  {
+   "text": "Send an invitation instead.",
+   "pause": 1.15,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "wineA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "wineB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m42780.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.45,
+     1.0
+    ],
+    [
+     2.1,
+     0.56,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 0.15
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m42779.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.3
+  },
+  {
+   "at": "say:4+1.4",
+   "clip": "m42780.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.42,
+     0.45,
+     1.12
+    ]
+   ],
+   "from": 3.3
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "wineC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+2.75",
+   "clip": "m41240.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.75,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m41240.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.58,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 6.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "m41249.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.5,
+   "speed": 1.6
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 119,
+  "gain": 0.36
+ }
+}

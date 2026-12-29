@@ -58,6 +58,22 @@ def W(at, clip, start, path, grade=None, **k):
     return shot
 
 
+# SocialPerks, since 29 December 2026: the last two shots of every Reel are our own product at work (ours/, filmed on the site)
+ASK = 'When are you empty? Write it here. You get the plan.'
+
+
+def gift(at, kind, start=1.45, speed=1.5):
+    """The friend's phone while our invitation opens: the ribbon with the place's name, the box, the gift inside, the hours it is good for.
+    kind: cb cocktail bar, gy gym, ho hotel, re restaurant, sa salon, sh shop, ta tattoo studio, we spa. The finger taps at 1.43, the card is up at 5."""
+    return V(at, f'gift-{kind}', start, z0=1, z1=1, speed=speed)
+
+
+def site(n, kind, start=.8, speed=1.4):
+    """Our page at work while sentence number n (ASK) is said: somebody writes when their place is empty and the plan comes.
+    kind: cb cocktail bar, gy gym, ho hotel, hs hair salon, re restaurant, sp spa. The address is in sight from the first frame to the last."""
+    return [V(f'say:{n}-0.05', f'site-{kind}', start, z0=1, z1=1, speed=speed)]
+
+
 def P(at, photo, path, **k):
     """A still photo (in clips/), only where no footage exists: the two winners have none."""
     return dict(at=at, photo=f'{photo}.jpg', path=path, **k)

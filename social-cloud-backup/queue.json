@@ -29043,20 +29043,26 @@
     "brand": "sp",
     "date": "2026-12-31",
     "slot": 2,
-    "title": "5 señales de un buen año en tu bar",
+    "title": "They had an invitation. The door said no.",
     "folder": "queue/sp/2026-12-31/carousel-2",
     "sha256": {
-      "carousel.json": "c39bef54351ad060313e4d4a73341fc0f4d31b4815e60ccfef8a22b0756615bb",
-      "slide-01.jpg": "ec375168e1d2faeccb7ca2587b256deedad5ee35d7f49fea595a36e76a45a702",
-      "slide-02.jpg": "b93b3dd9201cf3e09d976d032fbe17f93db439714ea0d5bab19f327e7f927d96",
-      "slide-03.jpg": "48c6822bda12d8c217c347b846ba6035761e72a3c5a3fa7022c340d7bd4456b1",
-      "slide-04.jpg": "d5eeff0af73119825024783d6217b3fe68e1cbd3c83c242766408588988742ed",
-      "slide-05.jpg": "6cca0625a65af383da240713d9254d3aba57738c20dcb16db4aad04b62d4d325",
-      "slide-06.jpg": "5554a78d4bb2f8e8d35f809f3fc1ab5f1c42e79164ba9421a87483cf3e6e3622",
-      "slide-07.jpg": "09bbb40ebe83fdfdc9ca2df225c3c57ca648d32cd9949734af301b275d95f216"
+      "carousel.json": "0c59a8d3d6663416982c2abed10bc4fb34b97b14abc62ae1f56b8826906573d2",
+      "slide-01.jpg": "17d8bb3ae8c6e037acada6b3f0668729f14b95fca18f5561eba8666274d26b5d",
+      "slide-02.jpg": "9ae28d3310183dfbbf39e3553a8628d6d4b67d626879952eadfa94f1c03246c3",
+      "slide-03.jpg": "466ea74c54fd1c06808f071653b9bf20d1ab420c1116aa62ed46c01a61f173b4",
+      "slide-04.jpg": "5b85de2756fcec0e5dec7e2106ca15e54a39878066c3c0c6ed6969b50f6b2bcb",
+      "slide-05.jpg": "71a25f19b0751a18480488fbf099bd254544a15066535d8c3c703a4d8f5b5f4f"
     },
-    "qa": "Replaces '5 señales de un buen año en tu bar' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. looked at 16 stills and the invitation second by second: the man in a suit says no, actors only, no real member of the band, no brand, captions readable, address in sight; levels measured Takes the slot of the list '5 señales de un buen año en tu bar' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "de04a0efbcc1940863ed911f0f28a5cd9b5c4131d2156604378e1512a55449a5",
+      "reel.json": "6dc0928db6265b091e5e287a92eafabed5508761e1dadfce470ef6e946846449",
+      "cover.jpg": "e517aa9f15c77d773deac1b8e76dc1755d7bad7e3d50a5114b8dceccde4ac6be"
+    },
+    "reel_qa": "looked at 16 stills and the invitation second by second: the man in a suit says no, actors only, no real member of the band, no brand, captions readable, address in sight; levels measured Takes the slot of the list '5 señales de un buen año en tu bar' (owner, 26 December 2026: Reels like the ones people watched). 28.3 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2026-12-31-4",
@@ -32577,5 +32583,109 @@
       "reel.mp4": "cc2200e41f9af5aec89a4a543552bf52455f06917a9f5b801d95d3aeac4961f5"
     },
     "reel_qa": "Twelve frames across the Reel and the companion's six slides at full size; the ribbon's names read, the captions follow the voice, sound at -17.6 dB with no silence 18.9 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB. Moved from sp-2026-12-30-8 (owner, 26 December 2026: videos only). Held for a wrong fact (it sells a gift already paid): it waits here with its hold until its words, voice and caption are rewritten; nothing is thrown away."
+  },
+  {
+    "id": "sp-2026-12-30-1",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 1,
+    "title": "This is the same wine, poured twice.",
+    "folder": "queue/sp/2026-12-30/carousel-1",
+    "sha256": {
+      "carousel.json": "18379b7c5427aa722dd7e14ceff108f2a4678bbe31dd2f3c89c9c8126ead67cf",
+      "slide-01.jpg": "46cccb45a20faacf7aac6f9c614e573c5eeea2b12e05f8e0cdadb6f8a7503766",
+      "slide-02.jpg": "beea311dfc1a8f66c4b71ad0bf06c901b5782f0927f4c768d11ee2a70f6d6059",
+      "slide-03.jpg": "fd9e14624d631abd1f427ea495deb84ff1f65f700977a8cf4e5181ea5b84e736",
+      "slide-04.jpg": "024426201d923ff0ba21e603c5f596d69885e95f2a2d6e591b4c9784ba0b408a",
+      "slide-05.jpg": "3f30a9f97b61bbf027f8d2b995023ce7b8a8f49ac67ec4e7a46fe626d23c289d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at 16 stills and every 0.18 s of the invitation: two glasses with 5 and 45 dollar tags, the red tag, faces, no brand, captions clear of the tags, address in sight; sound -15.7 LUFS",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "3b298585b03ff522b51c83126f7299ced87e0850ab797bb78417a6ca6742e221",
+      "reel.json": "ae21796cf45211ee505e0068b8339e96ac3dfb446bdc2d3b7c54b8c136656a6f",
+      "cover.jpg": "e74f701717d8d85a520ff2b2e7c0456fb0e9a677dd18346b6226387975204d3d"
+    },
+    "reel_qa": "looked at 16 stills and every 0.18 s of the invitation: two glasses with 5 and 45 dollar tags, the red tag, faces, no brand, captions clear of the tags, address in sight; sound -15.7 LUFS 24.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-30-2",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 2,
+    "title": "It goes bad faster than a strawberry.",
+    "folder": "queue/sp/2026-12-30/carousel-2",
+    "sha256": {
+      "carousel.json": "33f3a0e0dba13fd2da30188e2ce1728146d5a72148e1bb12c2943f79cbaa3d9a",
+      "slide-01.jpg": "40fa004d19e1fcb31a846ec34bb0f260f6911f3a959361f592a851b32f30fdab",
+      "slide-02.jpg": "f35a1a6540dcd7fb09b3e3f490229f041f637d69e02e73427fd919921621b07a",
+      "slide-03.jpg": "f90b9e57dbb1cbf1832e5ecdfee40581c31dc9c54fe51e25d48e07b936f711cc",
+      "slide-04.jpg": "e0b306d62c362eee8b247f63d1deb3464b35fb62e0b4fea7166725704c309c8d",
+      "slide-05.jpg": "81613315f851b9733e3fdb095d82d01f7f8ea5bfcc37422ebb18e3df7bb0cf1a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at 16 stills and the invitation second by second: strawberry in the first frame, no brand, captions readable, the hour on the clock agrees with the words, address in sight; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "46c6272e92d56f5b408f337edc3338b8f56977bfcad49af6c7d99825022586dd",
+      "reel.json": "2b4a010d18d7b4534a8cfca935a1cfc759e5580ed6cf6f93d8c1c894e7872d8d",
+      "cover.jpg": "4f21418f4aa9554c504224f4dd3a2f84b7ef84f487ef97263371e39c09b11680"
+    },
+    "reel_qa": "looked at 16 stills and the invitation second by second: strawberry in the first frame, no brand, captions readable, the hour on the clock agrees with the words, address in sight; levels measured 21.8 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2026-12-30-4",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 4,
+    "title": "In this café, the coffee was free.",
+    "folder": "queue/sp/2026-12-30/carousel-4",
+    "sha256": {
+      "carousel.json": "19473bcdd4c1b219b051727d231ca2290c9085f924f55ec1444cfb20bb80839d",
+      "slide-01.jpg": "98b662ac34e2e3d1876610063e8a61dee7a9c811924767dbebf8ca848919ac53",
+      "slide-02.jpg": "af76031fcce9972950c15362a4e2166a31bd10f3fc3fd61b276c2e55385b62fc",
+      "slide-03.jpg": "ac8791279b932b02d4aa5b3ab225c8f73c2eddf3ae007d9653aa8a11efe6fbaf",
+      "slide-04.jpg": "0fa7f91f0d7a1089fcb601b7a153b4832882246e065ef72f0d5b2fc198e69de9",
+      "slide-05.jpg": "dface4d5abf73b7595bcec81c3dc68c6e3bc20600e6f87ad3dfa8ae721430e11"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at 16 stills: cup and clock in the first two seconds, no brand, captions readable, the page at work with its address at the end; sound -15.8 LUFS, peak -4.3 dB",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "c6037801d3b44434bc959432ba7d7a3f579e651b5fbf75c7e0ba5ec76dac0e2c",
+      "reel.json": "6ff2fd1665770e7f4cf1d12f2ce5a68b44b20b8ac7cd473ddd1a22d81129bc73",
+      "cover.jpg": "193d69d8ee3d53685e098f5743f66eab13338aa5020ccaf5da64d8d4e7849dc8"
+    },
+    "reel_qa": "looked at 16 stills: cup and clock in the first two seconds, no brand, captions readable, the page at work with its address at the end; sound -15.8 LUFS, peak -4.3 dB 21.7 s 1080x1920 30 fps, mean -17.8 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-30-3",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 3,
+    "title": "Ten tables. You can't book one.",
+    "folder": "queue/sp/2026-12-30/carousel-3",
+    "sha256": {
+      "carousel.json": "37f64a9e2e090e5ed87d23bb71a87a832b3007a600493d4827bee6a1c31f4b59",
+      "slide-01.jpg": "c56d4f3e78aef73ee9afbe82bdfc8cf04910401e7293e80960fbbd0420c1fd4a",
+      "slide-02.jpg": "76fe161486dde01f7fbd00aad008140e2c3e09cbd0d38d5f12564b0dcc5f3025",
+      "slide-03.jpg": "f3baef0d9a6705dc6c38f8625c2243e6141d61af840bb26e3f36172c0197319a",
+      "slide-04.jpg": "f3fe925d894c805eed252a7f4151ad15081a6ad8a202d53732ba476bbe82d579",
+      "slide-05.jpg": "e47e60348913ca84cb0d05807aaf4702b2ebc42e9bedb8906394610d48a01d3e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at 16 stills and the last nine seconds frame by frame: faces of actors, no label on the bottle, captions readable, the invitation without the red ring, address in sight at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "f4ffb3d086e00f780279c96955f3ef3c3b36011d5455c2f08eb9d4884fb27222",
+      "reel.json": "dd0222fcfcd8289e54c4971f4cea371d784bb83b20200f8b234ca52fe240f543",
+      "cover.jpg": "b62dba2221099483c8fbc7104d353c92e9755cb241d7f25557bc3ad066c5facf"
+    },
+    "reel_qa": "looked at 16 stills and the last nine seconds frame by frame: faces of actors, no label on the bottle, captions readable, the invitation without the red ring, address in sight at the end; levels measured 25.2 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB."
   }
 ]

@@ -60,6 +60,25 @@ $F strip w/a.jpg 52083 52087 egC  &&  $F marks w/b.jpg 4 52083:1.2,3.0     # wha
   screens; no face of a NASA employee close enough to be recognised, no printed text of theirs.
 - A clip rests 20 days on the same account: `$F used <name>` tells, after the plan is written.
 
+### Our own product at the end of every SocialPerks Reel (29 December 2026)
+
+A true story, then the friend's phone while our invitation opens, then our page at work while the owner writes the empty hour. Both are ready in `ours/` (1080 x 1920, no sound) and the kit finds them by itself:
+
+```python
+from plan import ANDREW, ASK, L, S, V, gift, reel, site
+say=[..., L('Your best client can let a friend in. On the evening you have empty.', pause=.5), L(ASK, pause=1.0)]
+shots=[..., gift('say:7+1.8', 'cb'), *site(8, 'cb')]            # sentence 7: the invitation; sentence 8, the last: the page
+```
+
+- `gift(at, kind)`: `cb` cocktail bar, `gy` gym, `ho` hotel, `re` restaurant, `sa` salon, `sh` shop, `ta` tattoo studio, `we` spa. Seconds of the film: the finger taps at 1.43, the ribbon falls from 1.6, the gift comes out from 3.3, the card with the day and the hours is up at 5. Give it at least 2.4 seconds at speed 1.5.
+- `site(n, kind)`: `cb`, `gy`, `ho`, `hs` hair salon, `re`, `sp` spa. 4 to 6 seconds, the address is always in sight.
+- The place in the films is called "Your place": a test, never the name of a client. `ours/tools/` has the scripts that filmed them (they need the site running with a local database).
+
+### Paper props on a real clip: `props/`
+
+The first frame that stops people shows the thing the sentence says. When no clip shows it, put a small paper thing in a real one: `props/tags.py` (price tags on two glasses, one falls and a red discount takes its place) and
+`props/card.py` (a card on a bar counter: a phone number struck out and written again, frame by frame). Real light, soft shadow, a slight blur; never a brand, never a real phone number (only 555 01xx).
+
 ### The people of our hoodies, cut out, one or six times: `clones.py`
 
 Free, nothing generated: the photos of our own shop, without their background, inside a real film. 25 people are ready (`videokit3d/people/`), only in colours on sale.

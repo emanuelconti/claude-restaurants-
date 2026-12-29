@@ -1,0 +1,345 @@
+{
+ "brand": "sp",
+ "title": "They had an invitation. The door said no.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "They had an invitation.|The door said no.",
+  "to": "say:2-0.05",
+  "y": 0.66,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "They had an invitation. The door said no.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "New Year's Eve, nineteen seventy-seven. The club everybody in New York wanted to be in.",
+   "pause": 0.25,
+   "caps": [
+    "New Year's Eve, 1977."
+   ]
+  },
+  {
+   "text": "Two musicians, invited by a star. Nobody had told the doorman.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "So they went home, furious, and wrote a song about him.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "It went to number one. You've danced to it.",
+   "pause": 0.35,
+   "caps": [
+    "Guess the song."
+   ]
+  },
+  {
+   "text": "An invitation is worth nothing if the door doesn't know.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Ours has your name on the ribbon. And a code for your counter.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4634.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.42,
+     1.12
+    ],
+    [
+     1.3,
+     0.47,
+     0.42,
+     1.0
+    ]
+   ],
+   "from": 4.6,
+   "grade": "clean"
+  },
+  {
+   "at": 1.25,
+   "clip": "m4634.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.4,
+     1.25
+    ],
+    [
+     1.6,
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "from": 8.9,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4337.mp4",
+   "path": [
+    [
+     0,
+     0.76,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.76,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": "say:2+1.8",
+   "clip": "m341.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:2+3.0",
+   "clip": "m343.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.3,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.15
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m349.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.47,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 8.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+1.9",
+   "clip": "m4634.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.45,
+     1.0
+    ],
+    [
+     1.9,
+     0.47,
+     0.45,
+     1.1
+    ]
+   ],
+   "from": 13.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m42784.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 3.0,
+   "grade": "night"
+  },
+  {
+   "at": "say:4+1.6",
+   "clip": "m42786.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.0,
+   "grade": "night"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m42792.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.3,
+   "grade": "night"
+  },
+  {
+   "at": "say:5+1.3",
+   "clip": "m4659.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.52,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 14.2,
+   "grade": "night"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m347.mp4",
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.68,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 3.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.7,
+   "speed": 1.3
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 118,
+  "gain": 0.36
+ }
+}
