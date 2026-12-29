@@ -1,0 +1,247 @@
+{
+ "brand": "gms",
+ "title": "In Naples, you pay for two coffees and drink one.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "In Naples, you pay for|two coffees and drink one.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "In Naples, you can pay for two coffees, and drink one.",
+   "pause": 0.25,
+   "at": 0.12,
+   "rate": "+6%",
+   "show": false
+  },
+  {
+   "text": "The other one stays at the bar, for somebody you'll never meet.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Later, a stranger walks in and asks: is there a coffee left for me?",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "There is. Already paid. And nobody says by whom.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "They call it a suspended coffee. They've done it for about a hundred years.",
+   "pause": 0.3,
+   "caps": [
+    "Caffè sospeso."
+   ]
+  },
+  {
+   "text": "It costs one small coffee. It can hold up a whole day.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Be kind.",
+   "pause": 0.45,
+   "rate": "-4%",
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "billA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m41865.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m88007.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 6.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3+2.1",
+   "clip": "m813.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m814.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 5.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m88008.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+2.3",
+   "clip": "m88007.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 30.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m43264.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:7-0.2",
+   "clip": "gms-sospeso-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 141,
+  "gain": 0.36
+ },
+ "cover": 1.6
+}

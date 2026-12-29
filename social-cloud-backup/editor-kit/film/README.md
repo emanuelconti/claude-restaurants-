@@ -81,6 +81,16 @@ The first frame that stops people shows the thing the sentence says. When no cli
 
 **`props/paper.py` draws any paper by itself** (29 December, night): print, handwriting that appears letter by letter, a line that strikes it out, dots and lines of a drawing, a stamp that lands, a number that climbs. `Paper(width, ratio)`, then `.text() .write() .strike() .line() .link() .dot() .circle() .stamp() .change()`, then `.stand(x, base)` on a counter or `.lie(corners)` on a table, then `scene(NAME, seconds, clip, start, left, papers, speed=.5)`. The papers made so far are in `props/papers.py` (an invitation whose price climbs, a dinner card of 1950, two loyalty cards, a drawing of friends, a sum by hand, three stars struck out): `python3 editor-kit/film/props/papers.py inviteA`. Rules: the paper says the hook in one look, at most four lines, the figure in red; `hook_y=.13` above it; no logo, no real name of a shop on it.
 
+**Drawings that move on the paper** (30 December): when no clip shows the thing, draw it. A row of films that all begin with written words looks like one film: at least every second one starts with a drawing that moves or with people in colour.
+
+- `props/toon.py`: a card on which something happens (`Toon(width, ratio, show)`, then `put()` and `pop()` at every frame) and `Plate`, a card that fills up until there is no room (the shrimps that cost a restaurant 11 million).
+- `props/things.py`: what is already drawn, ready to place: a red telephone that rings, popsicles, a vacuum cleaner with wings, cartons, chocolates, a garden shed, a giraffe, a car of 1900. Add yours there.
+- `props/worldmap.py`: a true map of any part of the world and something small that travels on it with its way behind it.
+- `props/stories.py`: the papers of the stories told so far, to open and change. `print(paper.face(3))` as a picture before the whole scene: a word that touches the edge, or that something covers, is drawn again.
+- A drawing lands on its word: `tools.py when NAME` says at which second every word is said.
+
+**Small tools:** `python3 editor-kit/film/tools.py` prints them all: which clips an account may show today, which have the free file, contact sheets, voices asked again until they come, light copies, a lane of renders, the finished film at any second, loudness.
+
 ### The people of our hoodies, cut out, one or six times: `clones.py`
 
 Free, nothing generated: the photos of our own shop, without their background, inside a real film. 25 people are ready (`videokit3d/people/`), only in colours on sale.
@@ -100,6 +110,7 @@ $C all $FILM/gms-<name>.scenes.json                                 # the clips:
   4180 (Grand Central), 4401 (the big crossing from above), 4390 (station, trails of people), 2386 (yellow leaves).
 - A photo ends at the thighs: put the print low (`y` .64 with `print` .43) or big, or somebody in front.
 - A new hoodie photo: `cut_people.py` (the shop's own photos only).
+- **The whole message must be on the back.** `stranger-rose` has its lines running off the side: never close, never alone. `stranger-lilac`, `stranger-black`, `stranger-light-blue`, `companion-mint` have the head cut by the photo: never as the only person. `stranger-navy` and the sweatshirts end at the hip: `y` .735 with `print` .5.
 
 ### People who disappear and come back, in a real shot: `vanish.py`
 

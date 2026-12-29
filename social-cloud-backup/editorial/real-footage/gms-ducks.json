@@ -1,0 +1,243 @@
+{
+ "brand": "gms",
+ "title": "A rubber duck crossed the Arctic.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "A rubber duck|crossed the Arctic.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "A rubber duck crossed the Arctic.",
+   "pause": 0.25,
+   "at": 0.12,
+   "rate": "+6%",
+   "show": false
+  },
+  {
+   "text": "January, nineteen ninety-two. In a storm, a ship loses twenty-eight thousand bath toys.",
+   "pause": 0.25,
+   "caps": [
+    "January 1992."
+   ]
+  },
+  {
+   "text": "No engine. No map. A smile.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Some land in Alaska. Some go north, and get stuck in the ice. For years.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Then the ice lets them go, and they come out on the other side: in the Atlantic.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "They were never strong. They just kept floating.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Everything will be okay.",
+   "pause": 0.45,
+   "rate": "-2%",
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m4370.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.28,
+     1.16
+    ],
+    [
+     2.4,
+     0.44,
+     0.28,
+     1.2
+    ]
+   ],
+   "from": 2.2
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m5012.mp4",
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.35,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+2.3",
+   "clip": "m51505.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4370.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.35
+    ]
+   ],
+   "from": 5.6
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "duckA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+3.4",
+   "clip": "iceA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "duckB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m4370.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.52,
+     1.0
+    ],
+    [
+     2.8,
+     0.36,
+     0.52,
+     1.08
+    ]
+   ],
+   "from": 7.2
+  },
+  {
+   "at": "say:7-0.2",
+   "clip": "gms-ducks-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 140,
+  "gain": 0.36
+ },
+ "cover": 1.0
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-02",
+  "title": "A rubber duck crossed the Arctic.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 28.9,
+  "caption": "A rubber duck crossed the Arctic.\n\nNo engine. No map. A smile.\n\n1992: a storm, 28,800 bath toys in the Pacific. An oceanographer worked out the rest.\n\nOn the back: Everything Will Be Okay, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nSources: Wikipedia, IFLScience. Ice: NASA.\n\nWhat storm are you in?\n\nSend it to someone who keeps floating.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #EverythingWillBeOkay #RubberDuck #Ocean #Singapore",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 21,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 4370, 5012, 51505: they have the 1080p file of the Mixkit Stock Video Free License (tried on 29 December 2026)",
+    "NASA, \"ARCSIX Greenland\", 2024, sea ice from an aircraft (seconds 84 to 91)",
+    "Our own map on paper, drawn in code from the coast lines of Natural Earth (public domain)",
+    "Our own shop photo of the Everything Will Be Okay sweatshirt, person cut out with editor-kit/film/cut_people.py"
+  ]
+}

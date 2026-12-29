@@ -1,0 +1,244 @@
+{
+ "brand": "gms",
+ "title": "This restaurant gets your order wrong.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This restaurant gets|your order wrong.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This restaurant gets your order wrong.",
+   "pause": 0.25,
+   "at": 0.12,
+   "rate": "+6%",
+   "show": false
+  },
+  {
+   "text": "Tokyo, twenty seventeen. You ask for a burger. You get dumplings.",
+   "pause": 0.25,
+   "caps": [
+    "Tokyo, 2017."
+   ]
+  },
+  {
+   "text": "Everybody who serves here lives with dementia.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "More than one order in three came out wrong.",
+   "pause": 0.25,
+   "caps": [
+    "37% wrong."
+   ]
+  },
+  {
+   "text": "And ninety-nine per cent of the guests went home happy.",
+   "pause": 0.35,
+   "caps": [
+    "99% happy."
+   ]
+  },
+  {
+   "text": "That was the whole idea: one place where a mistake is just dinner.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Imperfection is natural.",
+   "pause": 0.45,
+   "rate": "-2%",
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "orderA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m51257.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:2+2.3",
+   "clip": "m51255.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.6
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "orderB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m51256.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m51256.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 11.0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51245.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.8
+  },
+  {
+   "at": "say:6+1.9",
+   "clip": "m51253.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.4,
+     1.0
+    ],
+    [
+     2.4,
+     0.62,
+     0.4,
+     1.05
+    ]
+   ],
+   "from": 3.2
+  },
+  {
+   "at": "say:7-0.2",
+   "clip": "gms-mistaken-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 142,
+  "gain": 0.36
+ },
+ "cover": 1.6
+}

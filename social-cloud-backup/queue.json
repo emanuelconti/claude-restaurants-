@@ -33077,5 +33077,101 @@
       "cover.jpg": "53c3a084101ecb8203de6c08875f6601629b347769bee14937b0974272b4a39f"
     },
     "reel_qa": "Finished film looked at on a sheet of sixteen moments: the red book, the car drawn on paper, the road, the three things inside, the old windscreen, the town, the gift, our page; levels measured; numbers read on the guide's own site 28.1 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-01-5",
+    "brand": "gms",
+    "date": "2027-01-01",
+    "slot": 5,
+    "title": "These bubbles were a mistake.",
+    "folder": "queue/gms/2027-01-01/carousel-5",
+    "sha256": {
+      "carousel.json": "60155eeac0de6b4f8c268d712bdfda78df451f692f368827a440813e33aca73a",
+      "slide-01.jpg": "9b25222c9cbea07a457d932018583d51f1a7e29fa8515c3fc2ff2fd7e26c310a",
+      "slide-02.jpg": "5a954805951ef7c2444606ab6c2db68f53197b5e5cca793a28fd3b38fcef3687"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments and its last four seconds: the glasses, the smoke of the cork, the two papers, the balloons, the woman with pink glasses, the burgundy hoodie with its message readable for four seconds; levels measured; story read on National Geographic and Smithsonian",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "041463bce246eaf73c2504d434a009a5e036ae18ad9efb29965bc222aa3c087b",
+      "reel.json": "caaca47985d3216f3b167a477b06d00b46e5d51f65eb742209eac100a4524934",
+      "reel.mp4": "7765cf7123c105180acd1d0412855ae9975a2e8f771a2221538a4280b4b8d747"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments and its last four seconds: the glasses, the smoke of the cork, the two papers, the balloons, the woman with pink glasses, the burgundy hoodie with its message readable for four seconds; levels measured; story read on National Geographic and Smithsonian 30.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-02-1",
+    "brand": "gms",
+    "date": "2027-01-02",
+    "slot": 1,
+    "title": "A rubber duck crossed the Arctic.",
+    "folder": "queue/gms/2027-01-02/carousel-1",
+    "sha256": {
+      "carousel.json": "ff9ce9cb60e08b7165b4b388ec551f814a04c48ea8218a45ae3c6a4f001e741e",
+      "slide-01.jpg": "1f09b82f814aee3fee13ae3d8d4d66d3d2bb280ecbbc0c5753ee152e48b39ab7",
+      "slide-02.jpg": "7fba666c80be66df16c027ae53d1d508d64824e714868f5d1f99c580ca582198"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the yellow duck in the water, the sea, the map with the way drawn into the ice and out in the Atlantic, the sea ice, the grey sweatshirt with its message readable for three seconds; levels measured; story read on Wikipedia and IFLScience",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "ac8163ea806531c4379e8f24e6719627fedce275e31e2e873122663df37d0f81",
+      "reel.json": "d07c9a75f2f8f3d8c07615adaf8ee0fbceccaf608b1dd528b21a52a0c3a87876",
+      "reel.mp4": "ccf7e27f1644318a6d4c5ca513c8443acf2fcf0dca476eb460451d6028d03677"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the yellow duck in the water, the sea, the map with the way drawn into the ice and out in the Atlantic, the sea ice, the grey sweatshirt with its message readable for three seconds; levels measured; story read on Wikipedia and IFLScience 28.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2027-01-02-2",
+    "brand": "gms",
+    "date": "2027-01-02",
+    "slot": 2,
+    "title": "In Naples, you pay for two coffees.",
+    "folder": "queue/gms/2027-01-02/carousel-2",
+    "sha256": {
+      "carousel.json": "0e9e9e4732b4c6e378515c8ea4fb31475604b111d55de77145c1bdb80ccfb1b1",
+      "slide-01.jpg": "edf288638acdc8fec5d5850f246c93d80bbdd9ae0b12ddb54cd336effe20f2a7",
+      "slide-02.jpg": "7a410437ba795f1d9b521d0f63c4972c96975b12804ebd16d4ea8c2fb0693463"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the paper with one coffee for me and one for a stranger, the coffee that falls, the barista with the tray, the foam, the white hoodie with Be Kind readable for three seconds; levels measured; the custom read on NPR and Wikipedia",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "2e52d0becbd0649a1772401c7be1baffccc3bcf46a6d3afe0e17c30511d90d8a",
+      "reel.json": "a4bcc549e781e842de9490c562876988875ed5ff5c50df515a8fa544cb62a266",
+      "reel.mp4": "dec194797cbb9fcd75ce1149e7b0be2a06f53f310527d7ad89def3b0fd5ae0cb"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the paper with one coffee for me and one for a stranger, the coffee that falls, the barista with the tray, the foam, the white hoodie with Be Kind readable for three seconds; levels measured; the custom read on NPR and Wikipedia 26.0 s 1080x1920 30 fps, mean -17.6 dB, peak -3.9 dB."
+  },
+  {
+    "id": "gms-2027-01-02-3",
+    "brand": "gms",
+    "date": "2027-01-02",
+    "slot": 3,
+    "title": "This restaurant gets your order wrong.",
+    "folder": "queue/gms/2027-01-02/carousel-3",
+    "sha256": {
+      "carousel.json": "52513c57a24ea6b0c23f556e47cca9ece82a9d38e578ea5a02cbba03c5b1e748",
+      "slide-01.jpg": "60adcdfcf5ee1359a5c63773edbb6a0ceae27453887bc09d00d3d36d6980ca8c",
+      "slide-02.jpg": "ec0081da29d195cc41c97f80d68df798689320a7db091f97036002282944273b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "a1fa67120f7d054fcd45f013f9851813f1c2ecbcb9f9cee68395c76464c60c07",
+      "reel.json": "aa9ba1576855f45924df16bc98f1e59aa1c499f5390f70408115c91872c4eb17",
+      "reel.mp4": "8591ccf2124031473e40426d5aa5e78addcb1204dc66fe00f30ade6d1be8a1fa"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan 23.8 s 1080x1920 30 fps, mean -17.6 dB, peak -4.2 dB."
   }
 ]
