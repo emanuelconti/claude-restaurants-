@@ -18,6 +18,25 @@ WARM = 'brightness=0.03:contrast=1.15:saturation=1.1:gamma=1.25'
 BAR = 'brightness=0.05:contrast=1.12:saturation=1.25:gamma=1.35'
 
 
+HOURS = ['19:00', '20:00', '21:00', '22:00']
+
+
+def book(name, day, hours=HOURS, names=(), seconds=5.0, start=3.0):
+    """The page of the reservations: a day, four hours, the names written by hand as they come: [(row, 'Anna + 1', second or None)].
+    Empty first, then a name: it says what we do without a word."""
+    a = Paper(900, .98)
+    a.text(50, 12, day, size=12.5, font=ITAL)
+    a.line([(9, 21.5), (91, 21.5)], at=None, ink=INK, width=.35)
+    for k, h in enumerate(hours):
+        y = 35 + k * 16.5
+        a.text(19, y, h, size=6.4, ink=(150, 132, 108))
+        a.line([(31, y + 4.6), (91, y + 4.6)], at=None, ink=(196, 180, 154), width=.4)
+        for row, words, at in names:
+            if row == k:
+                a.write(60, y - 1.5, words, at=at, size=11.5, turn=1.6, dur=.55)
+    scene(name, seconds, 43970, start, .03, [a.stand(540, 1500)], look=WARM, speed=.5)
+
+
 def draw(which):
     if which == 'cardA':
         a = Paper(880, .8)
@@ -124,6 +143,10 @@ def draw(which):
         a.write(50, 78, 'we tell you at the end', at=.7, size=9.6, ink=RED, turn=1.5, dur=.7)
         scene('whiteA', 5.0, 43970, 3.0, .478, [a.stand(540, 1500)], look=BAR, speed=.5)
 
+    if which == 'bookA':         # Tuesday, and nobody
+        book('bookA', 'Tuesday')
+    if which == 'bookB':         # the same page, and somebody comes with a friend
+        book('bookB', 'Tuesday', names=[(1, 'Anna + 1', .45)])
 
 
 if __name__ == '__main__':

@@ -1,0 +1,261 @@
+{
+ "brand": "sp",
+ "title": "This chef gave back his three stars.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This chef gave back|his three stars.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "This chef gave back his three Michelin stars.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "France, twenty seventeen. Sébastien Bras asked the guide to leave him out.",
+   "pause": 0.3,
+   "caps": [
+    "France, 2017."
+   ]
+  },
+  {
+   "text": "And the guide said yes. It had never done that before.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "With every plate he wondered if today was the inspector.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "He wanted to feel free in his own kitchen.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The best guest doesn't come from a list. They come from a friend.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "starsA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43037.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.86,
+     1.45
+    ],
+    [
+     1.9,
+     0.52,
+     0.86,
+     1.55
+    ]
+   ],
+   "from": 1.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2+1.8",
+   "clip": "m43039.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 4.6,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43038.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m43031.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 3.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+1.7",
+   "clip": "m43031.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     2.0,
+     0.5,
+     0.45,
+     1.22
+    ]
+   ],
+   "from": 9.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43037.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.84,
+     1.6
+    ],
+    [
+     2.4,
+     0.52,
+     0.84,
+     1.7
+    ]
+   ],
+   "from": 5.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m44753.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 2.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6+1.9",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.35
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 129,
+  "gain": 0.36
+ },
+ "cover": 2.4
+}

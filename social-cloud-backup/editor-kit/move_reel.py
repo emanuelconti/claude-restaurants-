@@ -8,7 +8,7 @@ Slots 21 to 40 are the lane for strangers: Instagram shows the Reel only to peop
 profile. An old joke, or a second opening of a good video, is tried there. The line empties by itself: what does not leave on its day
 leaves on the next one, so a Reel with a date in its words does not belong there.
 The Reel leaves its day and takes a free slot, or the slot of a carousel that is not out yet (that post leaves the queue;
-git keeps it). Nothing published is ever touched, and the day it leaves keeps at least one Reel. Before moving, read the caption
+git keeps it). Nothing published is ever touched, and the day it leaves keeps at least one Reel. A Reel on hold takes its hold along. Before moving, read the caption
 and the words for a date or a day of the week that would be wrong on the new day. The two specs in editorial/ follow the Reel.
 """
 import hashlib
@@ -122,7 +122,22 @@ def move(src, dst, why):
             x['publish_order'] = k
     path.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
     follow(brand, (day, slot), (day2, slot2), item['title'])
+    carry_hold(src, dst, day2)
     print(f'{dst}: {item["title"]!r}' + (f' in place of {old["title"]!r}' if old else ''))
+
+
+def carry_hold(src, dst, day):
+    """A Reel on hold stays on hold wherever it goes: holds know posts by name only, and a new name would set it free (29 December 2026)."""
+    path = ROOT / 'editorial_holds.json'
+    if not path.exists():
+        return
+    raw = path.read_text(encoding='utf-8')
+    d = json.loads(raw)
+    hold = d['holds'].pop(src, None)
+    if hold:
+        d['holds'][dst] = dict(hold, date=day, reason=f'{hold["reason"]} Moved from {src}.')
+        path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
+        print(f'{dst} is still on hold: {hold["reason"][:120]}')
 
 
 def follow(brand, was, now, title):

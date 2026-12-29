@@ -1,0 +1,257 @@
+{
+ "brand": "sp",
+ "title": "Your friends have more friends than you do.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Your friends have|more friends than you.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "On average, your friends have more friends than you do. It's maths.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "A sociologist proved it, in nineteen ninety-one.",
+   "pause": 0.25,
+   "caps": [
+    "Proved in 1991."
+   ]
+  },
+  {
+   "text": "This is you. You know a few people. And one of them knows everybody.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "That one is in everyone's circle. So she is in yours too.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "If you run a place, she already comes in. She's your best client.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So don't shout to the whole city. Let her invite one friend, on the evening you have empty.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m42311.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.62,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.62,
+     1.05
+    ]
+   ],
+   "from": 0.8
+  },
+  {
+   "at": 1.9,
+   "clip": "m42311.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.6,
+     1.25
+    ],
+    [
+     2.0,
+     0.62,
+     0.6,
+     1.32
+    ]
+   ],
+   "from": 4.2
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m43999.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.42,
+     1.05
+    ],
+    [
+     2.9,
+     0.52,
+     0.42,
+     1.14
+    ]
+   ],
+   "from": 3.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "netA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m340.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 5.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4+1.5",
+   "clip": "m42777.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.45,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 1.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43269.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.6,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 4.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "m51659.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.45,
+     1.06
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:6+2.2",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.4
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 125,
+  "gain": 0.36
+ }
+}

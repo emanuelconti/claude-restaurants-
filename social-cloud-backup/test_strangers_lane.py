@@ -219,6 +219,16 @@ class TheMove(unittest.TestCase):
             V.move(f'sp-{DAY}-21', f'sp-{DAY}-3', self.WHY)
         self.assertEqual(self.flags(3), (None, None))
 
+    def test_a_reel_on_hold_takes_its_hold_along(self):
+        holds = self.root / 'editorial_holds.json'
+        was = {f'sp-{DAY}-2': dict(brand='sp', date=DAY, reason='Wrong fact.', registered_at_utc='x'), f'sp-{DAY}-9': dict(brand='sp', date=DAY, reason='Another.', registered_at_utc='y')}
+        holds.write_text(json.dumps(dict(version=1, holds=was)))
+        with contextlib.redirect_stdout(io.StringIO()):
+            V.move(f'sp-{DAY}-2', f'sp-{DAY}-21', self.WHY)
+        now = json.loads(holds.read_text())['holds']
+        self.assertEqual(sorted(now), [f'sp-{DAY}-21', f'sp-{DAY}-9'])
+        self.assertTrue(now[f'sp-{DAY}-21']['reason'].startswith('Wrong fact.'))
+
     def test_the_last_reel_of_the_profile_stays_and_other_accounts_have_no_such_lane(self):
         with contextlib.redirect_stdout(io.StringIO()):
             V.move(f'sp-{DAY}-2', f'sp-{DAY}-21', self.WHY)

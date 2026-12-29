@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "Your friends have more friends than you do.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 27.21,
+  "caption": "Your friends have more friends than you do.\n\nScott Feld, 1991: people with many friends are in many circles. So, on average, your friends have more friends than you.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSource: Feld, American Journal of Sociology, 1991.\n\nSources: Feld 1991; MIT Technology Review.\n\n#friends #psychology #hospitality #smallbusiness #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 7,
+  "sources": [
+    "Feld 1991",
+    "MIT Technology Review"
+  ],
+  "footage": [
+    "Mixkit clips 340, 42311, 42777, 43269, 43999, 51659"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 340, 42311, 42777, 43269, 43999, 51659",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

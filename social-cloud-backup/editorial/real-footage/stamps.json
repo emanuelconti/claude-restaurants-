@@ -1,0 +1,196 @@
+{
+ "brand": "sp",
+ "title": "Two cards. Both need eight stamps.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Same eight stamps.|One card wins.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 106
+ },
+ "say": [
+  {
+   "text": "Two loyalty cards. Both need eight more stamps.",
+   "pause": 0.2,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "But this one comes with two already on it.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "A car wash gave them to three hundred customers, to see who would come back.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The empty card: nineteen in a hundred got to the end. The other one: thirty-four.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Same price. Same eight washes. But nobody likes to start from nothing.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So our invitation arrives with the gift already inside.",
+   "pause": 1.2,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "stampA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m4272.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.55,
+     1.0
+    ],
+    [
+     1.9,
+     0.62,
+     0.55,
+     1.06
+    ]
+   ],
+   "from": 10.2
+  },
+  {
+   "at": "say:3+1.8",
+   "clip": "m41260.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.42,
+     1.06
+    ]
+   ],
+   "from": 7.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "stampB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41263.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.6,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 4.2,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-we.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0,
+   "speed": 1.15
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 127,
+  "gain": 0.36
+ }
+}

@@ -1,25 +1,28 @@
 {
   "date": "2026-12-31",
-  "title": "The friend who takes photos is never in them.",
+  "title": "This chef gave back his three stars.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 11.51,
-  "caption": "The friend who takes photos is never in them.\n\nEverybody has 200 photos from last summer thanks to one person. That person has a blurry elbow and half a forehead.\n\nTonight, at some point, ask for the phone. Take five. One will be good.\n\nWho is it in your group?\n\n#friends #friendship #newyearseve #photos #socialperks",
+  "seconds": 24.87,
+  "caption": "This chef gave back his three stars.\n\nLe Suquet had three stars since 1999. In 2018 the guide let it go: the first time a chef had asked.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: NPR, Euronews.\n\nSources: NPR; Euronews.\n\n#chef #michelin #restaurant #hospitality #socialperks",
   "layout": "footage",
   "voiced": true,
   "voice_source": "synthetic",
   "voice": "en-US-AndrewMultilingualNeural",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
-  "format": 6,
+  "format": 19,
   "slot": 3,
-  "sources": [],
+  "sources": [
+    "NPR",
+    "Euronews"
+  ],
   "footage": [
-    "Mixkit clips 51538, 51539, 51540"
+    "Mixkit clips 43031, 43037, 43038, 43039, 44753"
   ],
   "credits": [
     {
-      "by": "Mixkit clips 51538, 51539, 51540",
+      "by": "Mixkit clips 43031, 43037, 43038, 43039, 44753",
       "license": "Mixkit Stock Video Free License"
     }
   ]
