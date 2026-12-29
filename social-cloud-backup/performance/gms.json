@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 19,
-  "media_count": 399,
-  "insights_error": "GET 18109095884029090/insights: (#10) Application does not have permission for this action",
+  "media_count": 400,
+  "insights_error": "GET 18116802041224726/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Everything is on fire. Now read her back.",
+          "stamp": "2026-12-29T15:53:35+0000",
+          "url": "https://www.facebook.com/reel/1170645345573628/"
+        },
         {
           "title": "You sent this hoodie. From a parallel universe.",
           "stamp": "2026-12-29T13:29:06+0000",
@@ -127,11 +132,6 @@
           "title": "This hoodie was built to talk to strangers.",
           "stamp": "2026-12-27T09:18:23+0000",
           "url": "https://www.facebook.com/reel/1902320144344579/"
-        },
-        {
-          "title": "\u201cI'm not dramatic.\u201d Every group has one.",
-          "stamp": "2026-12-27T08:23:54+0000",
-          "url": "https://www.facebook.com/reel/2233260944741915/"
         }
       ]
     },
@@ -160,7 +160,7 @@
           "title": "How long should a hug last? | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-29T05:54:34Z",
           "visibility": "public",
-          "views": "3",
+          "views": "4",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/4Er1xMykf_E"
@@ -641,6 +641,19 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "Everything is on fire. Now read her back.",
+      "stamp": "2026-12-29T23:52:51+08:00",
+      "local_hour": 23,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhicVPfhu4k/"
+    },
+    {
       "title": "You sent this hoodie. From a parallel universe.",
       "stamp": "2026-12-29T21:28:19+08:00",
       "local_hour": 21,
@@ -688,7 +701,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 3,
+      "likes": 4,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhhsfVEBQtG/"
     },
@@ -714,7 +727,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 10,
+      "likes": 11,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhhXxavJ1Wd/"
     },
@@ -1276,24 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhXyP0pDWsC/"
-    },
-    {
-      "title": "5 texts for the friend alone this Christmas",
-      "stamp": "2026-12-25T19:37:15+08:00",
-      "local_hour": 19,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhXr7rBmms4/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2026-12-29",
-  "taken_at": "2026-12-29T14:05:48+00:00",
+  "market_date": "2026-12-30",
+  "taken_at": "2026-12-29T16:56:41+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1352,8 +1352,8 @@
     },
     {
       "local_hour": 19,
-      "posts": 3,
-      "median_public_interactions": 2
+      "posts": 2,
+      "median_public_interactions": 3.0
     },
     {
       "local_hour": 20,
