@@ -1,5 +1,5 @@
 {
- "written": "2026-12-29T20:40:49+00:00",
+ "written": "2026-12-29T21:42:10+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -424,7 +424,7 @@
    "youtube": {
     "measure": "views",
     "posts": 52,
-    "total": 92,
+    "total": 93,
     "median": 0.0,
     "at_zero": 34,
     "best": [
@@ -515,8 +515,8 @@
      {
       "name": "21",
       "posts": 2,
-      "median": 0.5,
-      "best": 1,
+      "median": 1.0,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -617,7 +617,7 @@
      {
       "name": "13",
       "posts": 9,
-      "median": 1,
+      "median": 2,
       "best": 9,
       "few_posts": true
      },
@@ -964,9 +964,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 57,
-    "total": 115,
-    "median": 0,
+    "posts": 58,
+    "total": 116,
+    "median": 0.0,
     "at_zero": 42,
     "best": [
      {
@@ -997,8 +997,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 31,
-      "median": 0,
+      "posts": 32,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1020,8 +1020,8 @@
      },
      {
       "name": "18",
-      "posts": 1,
-      "median": 3,
+      "posts": 2,
+      "median": 2.0,
       "best": 3,
       "few_posts": true
      },
@@ -1112,6 +1112,13 @@
       "few_posts": false
      },
      {
+      "name": "drawn",
+      "posts": 1,
+      "median": 1,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "other",
       "posts": 5,
       "median": 0,
@@ -1198,6 +1205,13 @@
       "few_posts": true
      },
      {
+      "name": "22",
+      "posts": 3,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "09",
       "posts": 3,
       "median": 0,
@@ -1227,13 +1241,6 @@
      },
      {
       "name": "19",
-      "posts": 2,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "22",
       "posts": 2,
       "median": 0.0,
       "best": 0,
