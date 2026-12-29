@@ -3,16 +3,9 @@
   "brands": {
     "sp": {
       "timezone": "Europe/Madrid",
-      "market_date": "2026-12-29",
-      "days_covered_including_today": 2,
+      "market_date": "2026-12-30",
+      "days_covered_including_today": 1,
       "coverage": [
-        {
-          "date": "2026-12-29",
-          "queued_items": 8,
-          "approved_items": 8,
-          "complete": true,
-          "review_required": []
-        },
         {
           "date": "2026-12-30",
           "queued_items": 22,
@@ -22,7 +15,7 @@
         },
         {
           "date": "2026-12-31",
-          "queued_items": 11,
+          "queued_items": 17,
           "approved_items": 0,
           "complete": false,
           "review_required": [
@@ -65,22 +58,24 @@
           "review_required": [
             "sp-2027-01-04-6: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot."
           ]
+        },
+        {
+          "date": "2027-01-05",
+          "queued_items": 8,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": [
+            "sp-2027-01-05-6: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot."
+          ]
         }
       ],
       "paused_channels": []
     },
     "sin": {
       "timezone": "Europe/Paris",
-      "market_date": "2026-12-29",
+      "market_date": "2026-12-30",
       "days_covered_including_today": 7,
       "coverage": [
-        {
-          "date": "2026-12-29",
-          "queued_items": 7,
-          "approved_items": 7,
-          "complete": true,
-          "review_required": []
-        },
         {
           "date": "2026-12-30",
           "queued_items": 6,
@@ -122,6 +117,13 @@
           "approved_items": 6,
           "complete": true,
           "review_required": []
+        },
+        {
+          "date": "2027-01-05",
+          "queued_items": 6,
+          "approved_items": 6,
+          "complete": true,
+          "review_required": []
         }
       ],
       "paused_channels": []
@@ -129,7 +131,7 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-30",
-      "days_covered_including_today": 3,
+      "days_covered_including_today": 4,
       "coverage": [
         {
           "date": "2026-12-30",
@@ -147,16 +149,16 @@
         },
         {
           "date": "2027-01-01",
-          "queued_items": 5,
-          "approved_items": 5,
+          "queued_items": 6,
+          "approved_items": 6,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-02",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 3,
+          "approved_items": 3,
+          "complete": true,
           "review_required": []
         },
         {
