@@ -26618,32 +26618,6 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "sin-2027-01-04-4",
-    "brand": "sin",
-    "date": "2027-01-04",
-    "slot": 4,
-    "title": "POV: you park while everyone is watching.",
-    "folder": "queue/sin/2027-01-04/carousel-4",
-    "sha256": {
-      "carousel.json": "00ff2388c610532b185993f86d2d5b7252718e5e97501c5316a7da43f95408dc",
-      "slide-01.jpg": "2fd97ce614eb2b575a8329676a5a74309285800cdbcfd8bedffc39fca1b3931b",
-      "slide-02.jpg": "f4f4394e33f07f184645061caf34fe3401b4e83aa53954408aed2ad1173b4f0a",
-      "slide-03.jpg": "e22d6a90d7b06458a19cb43722bd5679b27697a7a9c22609fb0ac8e0e0f22b7b",
-      "slide-04.jpg": "f562266f4d35fcdcda77fc5280c32c521cc9105f26537b2463c390772eda3f01",
-      "slide-05.jpg": "4e552ee84ceab8f56df14ce574604d369b79e76effe74b5e40f58da6ffcc4277"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "5c7d21566e676c54c131f30e5abd4cd8c74c770bcf4637ce7760190cba62c7b5",
-      "reel.json": "aec64262ec04bd10e081227994a13fabefafcab1551b3fc2301000b6064774c7",
-      "cover.jpg": "318e386c2ba1b6ebb7b41c6fe5953cdd899e05bfd6342bbe6fd976285cdac4bb"
-    },
-    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 12.7 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
-  },
-  {
     "id": "sin-2027-01-04-5",
     "brand": "sin",
     "date": "2027-01-04",
@@ -26988,32 +26962,6 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "sin-2027-01-05-4",
-    "brand": "sin",
-    "date": "2027-01-05",
-    "slot": 4,
-    "title": "POV: your job is a giant sandbox.",
-    "folder": "queue/sin/2027-01-05/carousel-4",
-    "sha256": {
-      "carousel.json": "f00f9b40f035d765e14ce48390c0024460d2684deb4c03ca4d8051f4e2b32c57",
-      "slide-01.jpg": "921da71918c7d2d90c074561ebfb49988a7f8fa945f61bb23ccea55478be3a40",
-      "slide-02.jpg": "3713d4e9ce539c692aff321de955160cb2a78b3c97d91dd84222f24c2a19b268",
-      "slide-03.jpg": "d0ad05b9d8416b5c5662a9cf15ede8ca843e37dc1a8551d9b4d0c4fb51188918",
-      "slide-04.jpg": "3c733813fa1d310fdea081231b77d8db309df55cf646a29ead5afae75a997509",
-      "slide-05.jpg": "00b9c87b442b2ce0aa5731774eb322f61404afdc71ab1fc71798f698146d210d"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "0f05255883453b98b03f230655ce29ce385e0b81c776b3a3f338dea958a3c92a",
-      "reel.json": "ab7a776c615b66fa3cb6ada0eb8486e4d0e9d032f16b0b30a8ebf9c25831305a",
-      "cover.jpg": "e08d5d321c4a16357d61ae452ccbbc6e25e5f92a2da0ee8f07d70a75a2e3e6fb"
-    },
-    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 14.4 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
-  },
-  {
     "id": "sin-2027-01-05-5",
     "brand": "sin",
     "date": "2027-01-05",
@@ -27333,31 +27281,6 @@
       "cover.jpg": "9967ad19fe64b700a56741d7db32cdba0fbb5dd574eb82a39f8551f881b9affd"
     },
     "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.8 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB."
-  },
-  {
-    "id": "sin-2027-01-06-5",
-    "brand": "sin",
-    "date": "2027-01-06",
-    "slot": 5,
-    "title": "“Almost done.” Every engineer says it.",
-    "folder": "queue/sin/2027-01-06/carousel-5",
-    "sha256": {
-      "carousel.json": "d15d64594f9621db7cfa485e02a40fec99f0f949103901674c896a47dd61c55e",
-      "slide-01.jpg": "d6fc18ed6e6a8de4ca5a86bb3599c76618d0854c5812fd74b94c4097fc162f60",
-      "slide-02.jpg": "13c7c2069a7a6485ccbd11cb0812a3c0424ef063bb4e4f1cf8f2ae631ef42a05",
-      "slide-03.jpg": "909570263d4e27eb7f2777fae76465095d698caaecb69bd0bbefee2b44b4681d",
-      "slide-04.jpg": "b5a9cb378ed147a5252dd7e68f308cac220b49ae2036faa7d3d7a5d4a7ac5478"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "2a78cc5fca83b2ebacd96ebf89c0548bc9528bf33cbe208abcb4da4f6c190c28",
-      "reel.json": "24406fd5146b5a6e45ddb5329946a65296ae2a60fa3a572763093381cc6609b5",
-      "cover.jpg": "c99c3e881f3da7b65ea08cc6a1b8dca1cd8df05786c5612d810f61adddaf1f20"
-    },
-    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.9 s 1080x1920 30 fps, mean -17.8 dB, peak -4.5 dB."
   },
   {
     "id": "sin-2027-01-06-6",
@@ -30235,32 +30158,6 @@
       "cover.jpg": "3dcc1f66332c0c24be69d695f3ac26ff76245e19acbb9eb670d2aec1d8c8840a"
     },
     "reel_qa": "Looked at on 25 December 2026: three frames of every shot before the render, twelve frames of the final cut and every companion slide; captions follow the word timings of the voice engine. Real footage only. Audio decoded and measured; nobody listened to it by ear. 16.3 s 1080x1920 30 fps, mean -18.1 dB, peak -4.3 dB."
-  },
-  {
-    "id": "sin-2027-01-07-5",
-    "brand": "sin",
-    "date": "2027-01-07",
-    "slot": 5,
-    "title": "“Quick question.” There goes your afternoon.",
-    "folder": "queue/sin/2027-01-07/carousel-5",
-    "sha256": {
-      "carousel.json": "bce8ca674ea11b9f56f33b3e5824003502a0b09d40f2a27d9a6309195c2f1313",
-      "slide-01.jpg": "1b9cedb4b203db53c5c872effac53afeac8dc9043ac936c65fe7f231f8e2af84",
-      "slide-02.jpg": "dc418961342f18751d4403d9933a6d9db8f8ad4e4bb34deb50368c89e833f036",
-      "slide-03.jpg": "ee2e7ed253148ce55d33b382e9d0f3fb749d8885b492f4d79ad02f6eec99c009",
-      "slide-04.jpg": "eba2eddb009f44b2876111fd25245cc6acb6961a58196bb4260c2f1ba0bfa048",
-      "slide-05.jpg": "8a8190b55247da0b72f23e0d62582ecd99ff37b9450511c4604bf27b153c14c8"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at on 25 December 2026: three frames of every shot before the render, twelve frames of the final cut and every companion slide; captions follow the word timings of the voice engine. Real footage only. Audio decoded and measured; nobody listened to it by ear.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "d73c20e74cb6f61e8e10a24537c4c2ae324c14f1b438504858f00f437764da8f",
-      "reel.json": "d041c223e17707079228c22b03380dc0093f4411fbb83190996b70fa5605949a",
-      "cover.jpg": "f5722ef48a99f3990e17a8b75bcc5534ce97b397f53984e3156e9052cc8a55b8"
-    },
-    "reel_qa": "Looked at on 25 December 2026: three frames of every shot before the render, twelve frames of the final cut and every companion slide; captions follow the word timings of the voice engine. Real footage only. Audio decoded and measured; nobody listened to it by ear. 12.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-05-8",
@@ -33719,5 +33616,108 @@
       "reel.mp4": "759faa507897bef9ff64058f37d6c4034d68cb234109dd2f29b01f48201cc845"
     },
     "reel_qa": "Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person. 17.4 s 1080x1920 30 fps, mean -18.1 dB, peak -4.0 dB. Moved from sin-2026-12-31-4 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sin-2027-12-01-2",
+    "brand": "sin",
+    "date": "2027-12-01",
+    "slot": 2,
+    "title": "POV: you park while everyone is watching.",
+    "folder": "queue/sin/2027-12-01/carousel-2",
+    "sha256": {
+      "carousel.json": "f7978f50ab8cc1c1ccab3d1cd08bed7bb29339b4caf397fb76bd3efd4b41c985",
+      "slide-01.jpg": "2fd97ce614eb2b575a8329676a5a74309285800cdbcfd8bedffc39fca1b3931b",
+      "slide-02.jpg": "f4f4394e33f07f184645061caf34fe3401b4e83aa53954408aed2ad1173b4f0a",
+      "slide-03.jpg": "e22d6a90d7b06458a19cb43722bd5679b27697a7a9c22609fb0ac8e0e0f22b7b",
+      "slide-04.jpg": "f562266f4d35fcdcda77fc5280c32c521cc9105f26537b2463c390772eda3f01",
+      "slide-05.jpg": "4e552ee84ceab8f56df14ce574604d369b79e76effe74b5e40f58da6ffcc4277"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "318e386c2ba1b6ebb7b41c6fe5953cdd899e05bfd6342bbe6fd976285cdac4bb",
+      "reel.json": "614fff327ea165f078a13ef6c015629d3cf7c7146142094407c4cb30aef70a38",
+      "reel.mp4": "5c7d21566e676c54c131f30e5abd4cd8c74c770bcf4637ce7760190cba62c7b5"
+    },
+    "reel_qa": "Three frames of every shot looked at before the render and twelve frames of the finished film after it: crops, captions and end line readable; sound decoded, no gap of silence, no clipping (not listened to by a person). 12.7 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB. Moved from sin-2027-01-04-4 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sin-2027-12-01-3",
+    "brand": "sin",
+    "date": "2027-12-01",
+    "slot": 3,
+    "title": "POV: your job is a giant sandbox.",
+    "folder": "queue/sin/2027-12-01/carousel-3",
+    "sha256": {
+      "carousel.json": "6606323e881a92d5eaa8db2aef0de4e2ecea4bdda9c89987e85d4915bec852a4",
+      "slide-01.jpg": "921da71918c7d2d90c074561ebfb49988a7f8fa945f61bb23ccea55478be3a40",
+      "slide-02.jpg": "3713d4e9ce539c692aff321de955160cb2a78b3c97d91dd84222f24c2a19b268",
+      "slide-03.jpg": "d0ad05b9d8416b5c5662a9cf15ede8ca843e37dc1a8551d9b4d0c4fb51188918",
+      "slide-04.jpg": "3c733813fa1d310fdea081231b77d8db309df55cf646a29ead5afae75a997509",
+      "slide-05.jpg": "00b9c87b442b2ce0aa5731774eb322f61404afdc71ab1fc71798f698146d210d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "e08d5d321c4a16357d61ae452ccbbc6e25e5f92a2da0ee8f07d70a75a2e3e6fb",
+      "reel.json": "6d13186c0446c6012742865be575faa49adeb6b1d8b16ceb8237f55d882dba54",
+      "reel.mp4": "0f05255883453b98b03f230655ce29ce385e0b81c776b3a3f338dea958a3c92a"
+    },
+    "reel_qa": "Three frames of every shot and the final stills looked at on 23 December: hook readable from the first frame, no caption over a face, no brand page on screen, sound decoded and not silent. 14.4 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB. Moved from sin-2027-01-05-4 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sin-2027-12-01-4",
+    "brand": "sin",
+    "date": "2027-12-01",
+    "slot": 4,
+    "title": "“Almost done.” Every engineer says it.",
+    "folder": "queue/sin/2027-12-01/carousel-4",
+    "sha256": {
+      "carousel.json": "87a91cd0519fc87449f6fb1c45bab89723ba0f1a5d8a19e4987b6bf526d7ff6d",
+      "slide-01.jpg": "d6fc18ed6e6a8de4ca5a86bb3599c76618d0854c5812fd74b94c4097fc162f60",
+      "slide-02.jpg": "13c7c2069a7a6485ccbd11cb0812a3c0424ef063bb4e4f1cf8f2ae631ef42a05",
+      "slide-03.jpg": "909570263d4e27eb7f2777fae76465095d698caaecb69bd0bbefee2b44b4681d",
+      "slide-04.jpg": "b5a9cb378ed147a5252dd7e68f308cac220b49ae2036faa7d3d7a5d4a7ac5478"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "c99c3e881f3da7b65ea08cc6a1b8dca1cd8df05786c5612d810f61adddaf1f20",
+      "reel.json": "bb28d7ca087d2abd72e81d3d3a141c02a357f84c2305af2133f30deda2b1e776",
+      "reel.mp4": "2a78cc5fca83b2ebacd96ebf89c0548bc9528bf33cbe208abcb4da4f6c190c28"
+    },
+    "reel_qa": "Looked at every slide, three frames of every shot and twelve frames of the final file on 23 December 2026: real footage full screen, words readable, facts checked against the NASA pages or everyday scenes; the voice was not listened to. 15.9 s 1080x1920 30 fps, mean -17.8 dB, peak -4.5 dB. Moved from sin-2027-01-06-5 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sin-2027-12-01-5",
+    "brand": "sin",
+    "date": "2027-12-01",
+    "slot": 5,
+    "title": "“Quick question.” There goes your afternoon.",
+    "folder": "queue/sin/2027-12-01/carousel-5",
+    "sha256": {
+      "carousel.json": "c0075651a6532f3c422ea4b1f653825f4f9e3d473cd5ef49ec443eb10167d2b6",
+      "slide-01.jpg": "1b9cedb4b203db53c5c872effac53afeac8dc9043ac936c65fe7f231f8e2af84",
+      "slide-02.jpg": "dc418961342f18751d4403d9933a6d9db8f8ad4e4bb34deb50368c89e833f036",
+      "slide-03.jpg": "ee2e7ed253148ce55d33b382e9d0f3fb749d8885b492f4d79ad02f6eec99c009",
+      "slide-04.jpg": "eba2eddb009f44b2876111fd25245cc6acb6961a58196bb4260c2f1ba0bfa048",
+      "slide-05.jpg": "8a8190b55247da0b72f23e0d62582ecd99ff37b9450511c4604bf27b153c14c8"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at on 25 December 2026: three frames of every shot before the render, twelve frames of the final cut and every companion slide; captions follow the word timings of the voice engine. Real footage only. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "f5722ef48a99f3990e17a8b75bcc5534ce97b397f53984e3156e9052cc8a55b8",
+      "reel.json": "17cdb64ae9ec51db0add92523a5087c0a60b7e28947d4194807b61e23d186bba",
+      "reel.mp4": "d73c20e74cb6f61e8e10a24537c4c2ae324c14f1b438504858f00f437764da8f"
+    },
+    "reel_qa": "Looked at on 25 December 2026: three frames of every shot before the render, twelve frames of the final cut and every companion slide; captions follow the word timings of the voice engine. Real footage only. Audio decoded and measured; nobody listened to it by ear. 12.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB. Moved from sin-2027-01-07-5 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
   }
 ]
