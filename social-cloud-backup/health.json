@@ -19,8 +19,8 @@
         },
         {
           "date": "2026-12-31",
-          "queued_items": 3,
-          "approved_items": 3,
+          "queued_items": 5,
+          "approved_items": 5,
           "complete": true,
           "review_required": []
         },
@@ -80,8 +80,8 @@
         },
         {
           "date": "2026-12-31",
-          "queued_items": 6,
-          "approved_items": 6,
+          "queued_items": 8,
+          "approved_items": 8,
           "complete": true,
           "review_required": []
         },
@@ -125,27 +125,20 @@
     },
     "gms": {
       "timezone": "Asia/Singapore",
-      "market_date": "2026-12-30",
-      "days_covered_including_today": 4,
+      "market_date": "2026-12-31",
+      "days_covered_including_today": 3,
       "coverage": [
         {
-          "date": "2026-12-30",
-          "queued_items": 12,
-          "approved_items": 12,
-          "complete": true,
-          "review_required": []
-        },
-        {
           "date": "2026-12-31",
-          "queued_items": 3,
-          "approved_items": 3,
+          "queued_items": 6,
+          "approved_items": 6,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-01",
-          "queued_items": 3,
-          "approved_items": 3,
+          "queued_items": 4,
+          "approved_items": 4,
           "complete": true,
           "review_required": []
         },
@@ -172,6 +165,13 @@
         },
         {
           "date": "2027-01-05",
+          "queued_items": 0,
+          "approved_items": 0,
+          "complete": false,
+          "review_required": []
+        },
+        {
+          "date": "2027-01-06",
           "queued_items": 0,
           "approved_items": 0,
           "complete": false,

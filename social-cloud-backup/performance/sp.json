@@ -1,13 +1,43 @@
 {
   "schema_version": 5,
   "followers": 1056,
-  "media_count": 371,
-  "insights_error": "GET 17901822189417628/insights: (#10) Application does not have permission for this action",
+  "media_count": 373,
+  "insights_error": "GET 18119442557134530/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "trysocialperks",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "18119442557134530",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "This table loses \u20ac15,600 a year.",
+      "stamp": "2026-12-30T14:22:53+01:00",
+      "local_hour": 14,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhkv9mqtt8W/"
+    },
+    {
+      "media_id": "18105816317552715",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "Two cards. Both need eight stamps.",
+      "stamp": "2026-12-30T13:32:14+01:00",
+      "local_hour": 13,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhkqLGCtDlJ/"
+    },
     {
       "media_id": "17901822189417628",
       "format": "REELS",
@@ -727,41 +757,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhYLCHeGAGg/"
-    },
-    {
-      "media_id": "18120005171606313",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Every group has one friend who knows the bartender.",
-      "stamp": "2026-12-25T16:58:25+01:00",
-      "local_hour": 16,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhYJyO4ghk0/"
-    },
-    {
-      "media_id": "18254817760311262",
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Forgot a present? 5 you can still send",
-      "stamp": "2026-12-25T15:42:41+01:00",
-      "local_hour": 15,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhYBJwbEXNb/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
   "market_date": "2026-12-30",
-  "taken_at": "2026-12-30T11:41:22+00:00",
+  "taken_at": "2026-12-30T16:14:21+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 10,
@@ -780,18 +780,18 @@
     },
     {
       "local_hour": 14,
-      "posts": 1,
-      "median_public_interactions": 0
-    },
-    {
-      "local_hour": 15,
       "posts": 2,
       "median_public_interactions": 0.0
     },
     {
+      "local_hour": 15,
+      "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
       "local_hour": 16,
       "posts": 1,
-      "median_public_interactions": 1
+      "median_public_interactions": 0
     },
     {
       "local_hour": 17,
