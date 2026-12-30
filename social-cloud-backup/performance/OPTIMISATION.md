@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-30 11:41 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-30 12:33 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,16 +8,16 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 19 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 99 posts, 50 in all, median 0, 75 at zero.
+**instagram** (likes, comments, shares): 100 posts, 53 in all, median 0, 75 at zero.
 - best: 11 · How long should a hug last? (format 18)
 - best: 5 · “Text me when you're home.” It means love. (format 12)
 - best: 4 · You asked for a sign. Here are six. (format 20)
-- median by kind: Reel 0 (n=61, best 11), carousel 0 (n=38, best 1)
-- median by format: 18* 6 (n=2, best 11), 20* 4 (n=1, best 4), 19* 3 (n=1, best 3), 12 1 (n=21, best 5), 21* 1 (n=2, best 2), 3* 0.5 (n=2, best 1)
-- median by layout: footage 0 (n=57, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=9, best 0), voicepaper* 0 (n=4, best 0)
+- median by kind: Reel 0 (n=62, best 11), carousel 0 (n=38, best 1)
+- median by format: 18* 6 (n=2, best 11), 20* 3.5 (n=2, best 4), 19* 3 (n=1, best 3), 12 1 (n=21, best 5), 21* 1 (n=2, best 2), 3* 0.5 (n=2, best 1)
+- median by layout: footage 0 (n=58, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=9, best 0), voicepaper* 0 (n=4, best 0)
 - median by hour: 18* 1 (n=5, best 3), 23* 1 (n=2, best 2), 21* 0.5 (n=8, best 2), 13 0 (n=10, best 11), 16* 0 (n=5, best 5), 19* 0 (n=5, best 4)
 
-**threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
+**threads** (likes, comments, shares): 25 posts, 0 in all, median 0, 25 at zero.
 
 **youtube** (views): 56 posts, 92 in all, median 0, 37 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
@@ -45,11 +45,11 @@ Followers: 1056 (was 1055 on 2026-12-22).
 
 Followers: 26 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 58 posts, 118 in all, median 0, 41 at zero.
+**instagram** (likes, comments, shares): 59 posts, 118 in all, median 0, 42 at zero.
 - best: 55 · This hole was built to switch off gravity. (format 12)
 - best: 13 · This truck was built to be slower than you. (format 12)
 - best: 12 · This parachute was built for a cannon. (format 19)
-- median by kind: Reel 0.5 (n=32, best 55), carousel 0 (n=26, best 1)
-- median by format: 19* 4.5 (n=4, best 12), 18* 2 (n=2, best 3), 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=19, best 55), 7* 0 (n=8, best 7)
-- median by layout: footage 1 (n=28, best 55), drawn* 1 (n=1, best 1), other* 0 (n=5, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=3, best 0)
+- median by kind: Reel 0 (n=33, best 55), carousel 0 (n=26, best 1)
+- median by format: 18* 2 (n=2, best 3), 19* 1 (n=5, best 12), 6* 1 (n=1, best 1), 11* 0.5 (n=2, best 1), 12 0 (n=19, best 55), 7* 0 (n=8, best 7)
+- median by layout: footage 1 (n=29, best 55), drawn* 1 (n=1, best 1), other* 0 (n=5, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=3, best 0)
 - median by hour: 14* 6.5 (n=2, best 13), 18* 1 (n=5, best 7), 10* 1 (n=3, best 2), 15* 0 (n=5, best 55), 20* 0 (n=4, best 12), 17* 0 (n=8, best 8)
