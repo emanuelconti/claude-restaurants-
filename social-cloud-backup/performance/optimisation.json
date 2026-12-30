@@ -1,15 +1,23 @@
 {
- "written": "2026-12-30T05:48:47+00:00",
+ "written": "2026-12-30T06:23:59+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 97,
-    "total": 33,
-    "median": 0,
+    "posts": 98,
+    "total": 44,
+    "median": 0.0,
     "at_zero": 76,
     "best": [
+     {
+      "title": "How long should a hug last?",
+      "score": 11,
+      "url": "https://www.instagram.com/reel/DhhXxavJ1Wd/",
+      "id": "gms-2026-12-29-4",
+      "format": 18,
+      "layout": "footage"
+     },
      {
       "title": "You asked for a sign. Here are six.",
       "score": 4,
@@ -25,22 +33,14 @@
       "id": "gms-2026-12-26-12",
       "format": 4,
       "layout": "footage"
-     },
-     {
-      "title": "This hoodie was built to talk to strangers.",
-      "score": 3,
-      "url": "https://www.instagram.com/reel/DhcrqB6pAJe/",
-      "id": "gms-2026-12-27-12",
-      "format": 19,
-      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 58,
-      "median": 0.0,
-      "best": 4,
+      "posts": 59,
+      "median": 0,
+      "best": 11,
       "few_posts": false
      },
      {
@@ -52,6 +52,13 @@
      }
     ],
     "format": [
+     {
+      "name": "18",
+      "posts": 2,
+      "median": 6.0,
+      "best": 11,
+      "few_posts": true
+     },
      {
       "name": "20",
       "posts": 1,
@@ -71,13 +78,6 @@
       "posts": 2,
       "median": 1.0,
       "best": 2,
-      "few_posts": true
-     },
-     {
-      "name": "18",
-      "posts": 1,
-      "median": 1,
-      "best": 1,
       "few_posts": true
      },
      {
@@ -189,9 +189,9 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 53,
-      "median": 0,
-      "best": 4,
+      "posts": 54,
+      "median": 0.0,
+      "best": 11,
       "few_posts": false
      },
      {
@@ -251,6 +251,13 @@
       "median": 0.5,
       "best": 2,
       "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 10,
+      "median": 0.0,
+      "best": 11,
+      "few_posts": false
      },
      {
       "name": "19",
@@ -326,13 +333,6 @@
       "name": "10",
       "posts": 8,
       "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "13",
-      "posts": 9,
-      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -423,9 +423,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 55,
-    "total": 93,
-    "median": 0,
+    "posts": 56,
+    "total": 100,
+    "median": 0.0,
     "at_zero": 37,
     "best": [
      {
@@ -463,8 +463,8 @@
      },
      {
       "name": "Reel",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 33,
+      "median": 0,
       "best": 7,
       "few_posts": false
      }
@@ -475,6 +475,13 @@
       "posts": 1,
       "median": 5,
       "best": 5,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 2,
+      "median": 4.5,
+      "best": 7,
       "few_posts": true
      },
      {
@@ -496,13 +503,6 @@
       "posts": 2,
       "median": 2.5,
       "best": 5,
-      "few_posts": true
-     },
-     {
-      "name": "18",
-      "posts": 1,
-      "median": 2,
-      "best": 2,
       "few_posts": true
      },
      {
@@ -593,8 +593,8 @@
      },
      {
       "name": "footage",
-      "posts": 27,
-      "median": 0,
+      "posts": 28,
+      "median": 0.0,
       "best": 7,
       "few_posts": false
      },
@@ -616,8 +616,8 @@
      },
      {
       "name": "13",
-      "posts": 10,
-      "median": 1.5,
+      "posts": 11,
+      "median": 2,
       "best": 9,
       "few_posts": false
      },
