@@ -26206,32 +26206,6 @@
     "reel_qa": "Looked at 2 frames a second of the finished film: every shot, crop and caption readable and matching the spoken line, no empty or cut frame; sound decoded, no gap of silence, no clipping; companion slides looked at. 13.1 s 1080x1920 30 fps, mean -18.9 dB, peak -4.3 dB."
   },
   {
-    "id": "sp-2027-01-03-1",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 1,
-    "title": "English needs a word for this friend.",
-    "folder": "queue/sp/2027-01-03/carousel-1",
-    "sha256": {
-      "carousel.json": "1f4af282cec51dc77f7f1dc788327bd26482442a0f93f5161f80322ac118ec87",
-      "slide-01.jpg": "6cf0b5a05eea943c9878eb705cca960c05fc85550938b530d87bb35cc596aa46",
-      "slide-02.jpg": "3288fa19e835c0afdb6a78fc85ce5e56f7de4671309fc102fa4c0976043d5316",
-      "slide-03.jpg": "1f368d602935230084a76a2db001e3780a1ce15c2f005db2371d1f85db0ce3d5",
-      "slide-04.jpg": "53e623685ee7d26ed54a1604db5c43132d480acdf17bc356d379b7a224b80731",
-      "slide-05.jpg": "1c4d2b49238aa3c3d5a6f53454bcd15ec0b2fb9fed53a2b494a59e3c03eba730"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "13568a93b7824d6d832a214ac9ea32498c644e2851c53360b86d466be880907b",
-      "reel.json": "4527ebfcc258a992cf79cdd2aebb2597199f10943f44ffd8529b01674b8f43f6",
-      "cover.jpg": "6207573d2440639a190d0656d4798a379809337df25554d669bc322ce584e414"
-    },
-    "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB."
-  },
-  {
     "id": "sin-2027-01-03-1",
     "brand": "sin",
     "date": "2027-01-03",
@@ -26364,58 +26338,6 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "sp-2027-01-03-2",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 2,
-    "title": "“It's not even spicy.” Look behind the sunglasses.",
-    "folder": "queue/sp/2027-01-03/carousel-2",
-    "sha256": {
-      "carousel.json": "1c6d3f605a749424206e9d6984b763dd60810f2135904d9682fd36d10be32284",
-      "slide-01.jpg": "7bf43225e60db0d6082d2ac0c3bed70b7fbbc9db3552a3f1934dcdb20b93b4ab",
-      "slide-02.jpg": "fb9dbb8a17d714a1bc252dea02250b89327bd5cd66d8103f7c0cbac86c7c2195",
-      "slide-03.jpg": "6ece175fdde65ec928d0b4f048b54897dcd0583443d627d2f41710f2dc9cf8af",
-      "slide-04.jpg": "3f9707b38fdf083fb1f65eaab7b7cc62af7698578baac59ba217c9fd97990197",
-      "slide-05.jpg": "61d15c7e948c9526680f0908e2ced894431e57bb31d3a0052fea8e6d3a3ad040"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 pistas para elegir un buen roscón' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-2",
-    "reel_sha256": {
-      "reel.mp4": "67cde7cda2965d75a50544c5c097c2ab62ad8815d284a51c5086d9529fee2166",
-      "reel.json": "798fa0cf0b4b849d7f27517a04eea9f17a65aa684b7e24cad63941977d1ba9df",
-      "cover.jpg": "2094974e872805c44deec5b37b00b6b87abe252cf4077171b2d690df491e5338"
-    },
-    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 pistas para elegir un buen roscón' (owner, 26 December 2026: Reels like the ones people watched). 15.3 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-03-3",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 3,
-    "title": "“I know a shortcut.” Then we met the cows.",
-    "folder": "queue/sp/2027-01-03/carousel-3",
-    "sha256": {
-      "carousel.json": "e2b924edce205c51f4e920b5b6cf3741d597767790b6fcaf3d9a9f67158fdb61",
-      "slide-01.jpg": "978c4f7fedc5b7655ea9f7e45a0dcf02652785d796e37eeb1d154fa444b24a65",
-      "slide-02.jpg": "b46d50a761da03295762d3f0b902882a3d9794587d041c4dd5061b69a3df86a4",
-      "slide-03.jpg": "1b5ee9a9614eb3a64815b5353fc31b5bdb3c0a0e313477eee8bc56ecf7984fde",
-      "slide-04.jpg": "3f5b29326f1bcb7a39a06a564fe0e4e4cf2a37001df46cc9f3baf7139fef367f",
-      "slide-05.jpg": "c9c9e59cabe641515b621ead4273c60f15a8e69d47c8c643eb7f11c4a7615df7"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 frases que salvan un corte de pelo' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "f3c7633ff11b86627b05ff6372cf9a1092b7ca547d026ca66341afb809080bf7",
-      "reel.json": "180b7428aea3e500dd5004afc182c36333f05f9a0e3031ddfb5e6c116d9d5eae",
-      "cover.jpg": "ca3d55eb92a974000f9b777378c903cca874815c481f45f7cce37e864ff729bf"
-    },
-    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 frases que salvan un corte de pelo' (owner, 26 December 2026: Reels like the ones people watched). 14.2 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
-  },
-  {
     "id": "sp-2027-01-03-5",
     "brand": "sp",
     "date": "2027-01-03",
@@ -26440,32 +26362,6 @@
       "cover.jpg": "51bf730d287f7a0575f0b8ce769df8df3a8bc5d6228cce8a6be97577ce6dc863"
     },
     "reel_qa": "16 moments of the finished film looked at: icing, two halves, queue, sold out, week, gift, page; sound -15.57 LUFS Takes the slot of the list '¿Gimnasio lleno en febrero? 5 formas' (owner, 26 December 2026: Reels like the ones people watched). 30.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-03-6",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 6,
-    "title": "“I used to play.” Every group has one.",
-    "folder": "queue/sp/2027-01-03/carousel-6",
-    "sha256": {
-      "carousel.json": "33595e73b7830d821095401a161fbd2226075616f7d80239b20c49bb2cec8f54",
-      "slide-01.jpg": "813fab5e6bb84df74e4cca57595cbb60401ec943b201963db6dd8d3f7efae389",
-      "slide-02.jpg": "c8fb2ae3a1895024401edea4c9432da0278e72dd58851ce0ec4e11b4faf3bf3e",
-      "slide-03.jpg": "17ab05dcc4f41d150cad771cebb66b67d5e77a693d00d35bc68d23d63c34ecb2",
-      "slide-04.jpg": "937e4099971703ded15c61d40a4e7a3512db6d796985ba98b139b927ea68da0b",
-      "slide-05.jpg": "9a53f0f23a85186d066b7d79c4b05f3adf410a34fa8620779cfd45e923c1a0d2"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list \"5 signs you're the friend who plans everything\" (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-6",
-    "reel_sha256": {
-      "reel.mp4": "bec37879cd75eed5ba74bfb8489f05a52886c1b492121ad2125cbda1d86a30d4",
-      "reel.json": "43db9d73980d2693b1644df5d295923897712ca90b5312b154d9caeb09ed1efb",
-      "cover.jpg": "b43de603495a1b4b19312ce781081045225cb986e4a6931df436b390820a2bea"
-    },
-    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list \"5 signs you're the friend who plans everything\" (owner, 26 December 2026: Reels like the ones people watched). 14.0 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB."
   },
   {
     "id": "gms-2026-12-25-3",
@@ -27737,32 +27633,6 @@
     "market_timezone": "Europe/Madrid"
   },
   {
-    "id": "sp-2027-01-03-4",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 4,
-    "title": "Five friends. Five different coffees.",
-    "folder": "queue/sp/2027-01-03/carousel-4",
-    "sha256": {
-      "carousel.json": "196607defd43e3b021a0d108e37f9db3de7993d19f058f330fe64922d1074531",
-      "slide-01.jpg": "9aae7691b0dfa2dc3b89febcde54a9327dea4768d5eb58b4194a07bd00ad2bbc",
-      "slide-02.jpg": "ebfcf51090e5ede684ec1a782beeb7907f3992ac8f6e2d1bb2470134591fa456",
-      "slide-03.jpg": "7e33feb164d1932af423962dee5251ed80a53de5c5d8c35f62e3c77bbe08c1b8",
-      "slide-04.jpg": "e4be753ed556f596b8710191f3608e2656b6ea384a0f3264cd18cc720469eaa7",
-      "slide-05.jpg": "40a6e092e6a47b9a4b91a4a1cc5c3521f6a9294237e550d51fd0f054cf0426f1"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Twelve frames across the Reel and the companion's five slides at full size; the English captions follow the voice, no face covered, sound at -17.7 dB with no silence",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "e62c8acfa9f3ad032ced1898ae000ee856d1dd62c365b6ef9e3d65d6054ead13",
-      "reel.json": "794e16c198a5361bb672b20a6c0e7d8a15b07db9c1ff7dfbef2ae8b2f6e41fd6",
-      "cover.jpg": "8381d35badd2937019079ad9d9cef538f7a11b3b0a9d079adce94eb20b5adf43"
-    },
-    "reel_qa": "Twelve frames across the Reel and the companion's five slides at full size; the English captions follow the voice, no face covered, sound at -17.7 dB with no silence 19.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
-  },
-  {
     "id": "sp-2027-01-06-3",
     "brand": "sp",
     "date": "2027-01-06",
@@ -28292,58 +28162,6 @@
     "market_timezone": "Europe/Paris"
   },
   {
-    "id": "sp-2027-01-01-8",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 8,
-    "title": "Your bar is closed. It can still sell.",
-    "folder": "queue/sp/2027-01-01/carousel-8",
-    "sha256": {
-      "carousel.json": "c8b241b3d66b5c957011585205e1347b6e008d69526ba4ba2280af0c848ff10a",
-      "slide-01.jpg": "9d8dbc7053a6678a1278f880753bf43741958ee26c4cc77272094d575215973d",
-      "slide-02.jpg": "11ed343dc3ea870b66c0231da19188cec06a5ce6a8732518f2718fef40df5bca",
-      "slide-03.jpg": "6e0150f4dc0768d77ed4bdf1d292f7f76392e5da2f7f0a90fe5acd3cbfec481c",
-      "slide-04.jpg": "050ddbd3091f476e26e916a0c46eb2b21bdf002c95b949bdcbe3d8f038d4b98e",
-      "slide-05.jpg": "4ebdf56528a087848fe76bc5abc0b44415971395e8b7833778816d56fd54d5ea"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Cut again without the sentence on terms. Contact sheet, stills and the last five seconds looked at frame by frame, every line of text read.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "0c9747c099716d63d99dda13db2922afe7abd60e5e7f384b0e036730744c7dff",
-      "reel.json": "d98f0159140221eea0c44dbc991792aadc15e4f23006201fa78b446772e6f200",
-      "cover.jpg": "76788f0479e07e9d3066de977fb0cee83ffac20d91f3226f1a2fce01de1f18dc"
-    },
-    "reel_qa": "Cut again without the sentence on terms. Contact sheet, stills and the last five seconds looked at frame by frame, every line of text read. 18.3 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-02-8",
-    "brand": "sp",
-    "date": "2027-01-02",
-    "slot": 8,
-    "title": "Two kinds of people on January 5th.",
-    "folder": "queue/sp/2027-01-02/carousel-8",
-    "sha256": {
-      "carousel.json": "2943cca198a875e208c1ac14b35c2b62b1c688030fb4e171f1b728e00e73ec89",
-      "slide-01.jpg": "2ec5bcccfe104ba2ac790bf64d6d8678391b9739a5818ab4faba2a7ae838c789",
-      "slide-02.jpg": "14ffb827e86ab1796092b49263216e0a1b47e1f639caa90a92afe83d28533819",
-      "slide-03.jpg": "a7cdd40db5f9a33ba563621fd684d8ec9991501f7e38a9715e5ba81206a0d11f",
-      "slide-04.jpg": "0d957770404742d387ef732b3e9a1704f94ac019259482d2b3c2661b6860bde1",
-      "slide-05.jpg": "623ba30ea44d62bf7cf989e96382a40b99de6829b1c478466c129f1b455fddc5"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "8de0158de66defd108fe9730fcdfb4895b5f2695ba56f14e50311c0ce43e1412",
-      "reel.json": "62e95dfb065dd272a55a9ed89a2fc5d07d3eb2bee278cb4241efe5073920fd97",
-      "cover.jpg": "86d7a07739579211e3a61a5ddf59bfd6e283efd233c06344c1ee74e51503eaaf"
-    },
-    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 14.7 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
-  },
-  {
     "id": "sp-2026-12-29-7",
     "brand": "sp",
     "date": "2026-12-29",
@@ -28369,32 +28187,6 @@
     },
     "reel_qa": "Looked at every shot in the preview (three pictures each) and at fourteen frames of the finished film: two people at one table, no brand readable, the caption says the film shows another table for two; facts read in Bloomberg and Wikipedia; the ending is our own page filmed today. Takes the slot of the list '5 detalles que hacen que recomienden tu local' (owner, 26 December 2026: Reels like the ones people watched). 23.1 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB.",
     "publish_order": 7
-  },
-  {
-    "id": "sp-2027-01-01-7",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 7,
-    "title": "“Last one!” It was not the last one.",
-    "folder": "queue/sp/2027-01-01/carousel-7",
-    "sha256": {
-      "carousel.json": "afab76b008c4b9d926a8ebf257f3636fe9684711396f051be84b686e5e0ed45a",
-      "slide-01.jpg": "3732cbbc4a996050498356fde45d09b88ccf635851604621ffc55949e0835dee",
-      "slide-02.jpg": "8b320fb4b03d9560f2be27bffed6882bbd15f42e275507eb281daea1758a4774",
-      "slide-03.jpg": "826e4d9afd2406fa8e1985e81eee037b25bc071bf92a2d3e97216214ab3b4a4b",
-      "slide-04.jpg": "73da85eb4feaceacf5f29aa99f670c82cb6dcde7115263d8327d62dafbcd263b",
-      "slide-05.jpg": "b611f6fdb78d00407294a01ed37e5887c3313def97c013a5393e6c8af11a2af7"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: gym film with two people training, the ball with a printed brand was left out Takes the slot of the list \"Christmas isn't over in Spain: 5 things left\" (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-7",
-    "reel_sha256": {
-      "reel.mp4": "bd8bc1ec280111db10a77d6aae2cf3d23c2eedc13fe611ce3fe7b757f15a6c89",
-      "reel.json": "4435841181ed12fd3df395d1578120360a10934a380a52ba06446d91aa123fba",
-      "cover.jpg": "c308fe0e70466ac1e59537f0859c54454b1cee1902e6e6de32971cb1c070bb7d"
-    },
-    "reel_qa": "Looked at the cover, twelve stills and every shot: gym film with two people training, the ball with a printed brand was left out Takes the slot of the list \"Christmas isn't over in Spain: 5 things left\" (owner, 26 December 2026: Reels like the ones people watched). 14.8 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-02-7",
@@ -29161,32 +28953,6 @@
     "reel_qa": "Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person. 16.9 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   },
   {
-    "id": "sin-2026-12-31-4",
-    "brand": "sin",
-    "date": "2026-12-31",
-    "slot": 4,
-    "title": "“One last test.” It's New Year's Eve.",
-    "folder": "queue/sin/2026-12-31/carousel-4",
-    "sha256": {
-      "carousel.json": "09b93f5a678662b2dd25c4e285f4a94d031a3dcc88686e28bf428c27a374fc1c",
-      "slide-01.jpg": "4e4d1ae4dba2aad04fb363d2000c5b0667d049b8cdb0e99cd1d78425e56d77fe",
-      "slide-02.jpg": "b982f57e126d09c56053f01aead8b2bae7b3065fe586f588f7dac0384c120405",
-      "slide-03.jpg": "5046139aa671ea109610ca2e67d14fb8ab4cb36250f6c548448eaeadb6ae0d7e",
-      "slide-04.jpg": "362caf7fc4b17baf9336ecd159a200f0f2935ee534901ff29fca14896b89dbe9",
-      "slide-05.jpg": "ab236b0a58377206bf657709797e9de9e480f588404aa3e853f56b1832a77cc1"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "759faa507897bef9ff64058f37d6c4034d68cb234109dd2f29b01f48201cc845",
-      "reel.json": "a2eb43651774aadac6401f53e240631893767dc8f9092903003ca9bf72b44148",
-      "cover.jpg": "6acc225e227e1d308d7e161d4e57eca05f4cee2dc4b22a96c591def80cd2e829"
-    },
-    "reel_qa": "Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person. 17.4 s 1080x1920 30 fps, mean -18.1 dB, peak -4.0 dB."
-  },
-  {
     "id": "sin-2026-12-31-5",
     "brand": "sin",
     "date": "2026-12-31",
@@ -29493,84 +29259,6 @@
     "publish_order": 8
   },
   {
-    "id": "sp-2027-01-01-1",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 1,
-    "title": "POV: last night's photos just arrived.",
-    "folder": "queue/sp/2027-01-01/carousel-1",
-    "sha256": {
-      "carousel.json": "bef2548bacee5eccdbf906d9d2fe8d61e106ea980f9bbad428dd562eec39ac64",
-      "slide-01.jpg": "d82eb263dbfdca47ed0c2e75def34796bef8cc8d04d3af576dbdfdb28936cb0d",
-      "slide-02.jpg": "70db67752e97747e2765aa432042a4584921811233c37908fa49a63ccce1e91b",
-      "slide-03.jpg": "efb11ab89d59a74a66837c3cf6faff74b2cd3291b6628698fcacc39993255caa",
-      "slide-04.jpg": "88bb225b56539da8769a115322058afccd1eb2549b0fda840064196b6e7ead72",
-      "slide-05.jpg": "dc39033c6325c26e1c21accd9469fb22b02cdb44c43420904ed6a8582f577803"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "7183768edfabd8e9403b0a108bbbb239824ccaf43de72146232dcefd52643f8f",
-      "reel.json": "fd9a4b59b983f7cc002bf5dde51bc2c6f407576bd7b44eb230e65eddab2fe335",
-      "cover.jpg": "0bdb1184df1039c2e158f89689c34d2d38764a808b585bb3a745542699f4c1a0"
-    },
-    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-01-3",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 3,
-    "title": "In Spain, your hangover is a wave.",
-    "folder": "queue/sp/2027-01-01/carousel-3",
-    "sha256": {
-      "carousel.json": "08c110c4c676322e2b0cfa61d4952bb29c1fe8c9b9f0c9ec04fefa51687221a0",
-      "slide-01.jpg": "b64c27d815cd07afb414f939577f640b1b734c67b01f4cb79a337c0457975d8d",
-      "slide-02.jpg": "36f9b616e0cc0497b71038c6f297a4841a0e3d63f178fbd199af6308ac795d26",
-      "slide-03.jpg": "68a518944449c9198e7ad01516800499e548e7022e7528a10bf18e6088c27562",
-      "slide-04.jpg": "8e08409dc104982312bfeaf8488a2bd00e3dcbb6753bab0b0b0a2efb4df104ae",
-      "slide-05.jpg": "06b62d6f4d6098bc2edd93291196a801dd21a2a9025089c6f26b5511660810c1"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "c7ab56b945bec86bac33e9b3e26b9e6ac43e6affcc99b976f778b9ea5e7086be",
-      "reel.json": "1ce95eff08f3bee48ac7281b822865920f9c21a1d5c036c900d5b1375006b06a",
-      "cover.jpg": "7b9fcac62ba3aa97d667266d66a16ceb9a26a4bc4f1925b7022ed8be99eb8274"
-    },
-    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 19.2 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-01-5",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 5,
-    "title": "“New year, new me.” It lasted two days.",
-    "folder": "queue/sp/2027-01-01/carousel-5",
-    "sha256": {
-      "carousel.json": "cab3f49ebb0476d5c94568f74181d97686547bc0841f711f14f0516a052c9950",
-      "slide-01.jpg": "0c52ec7f7f35de27fb6b0ad7d7be65bb5ae96b9066adf63fc0912fd476b515d5",
-      "slide-02.jpg": "9f091ff33c5da162aa378eb563714ccbb440f4e4b7b1e8056bdacc5473ebcf4d",
-      "slide-03.jpg": "300f1394e60a6d6ed903340d7fcd005e83b6d18c44d3190470e097e3f67205c9",
-      "slide-04.jpg": "7bd86b17ff1df2c42b882720b527eb86e21acccb211a0644ac1e00f8bdf8b0fd",
-      "slide-05.jpg": "76f2bb395682c0bcb8951716434a40a9f701cda105133ca2e6fac1dcde24832d"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "0ba2e4c25a679939b6c280cb26d1fd230fc10320f7d9139d7a23958dfffa4137",
-      "reel.json": "ea1fd26e80a896808d3de1615fbe226f4d7e12e4c3b9385e38f66fb4a5b6f967",
-      "cover.jpg": "bc2a4e26a9c1a600453e17ffeaa3078f9bb4b1416431ee9322da507e42356db5"
-    },
-    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.1 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB."
-  },
-  {
     "id": "sin-2027-01-01-1",
     "brand": "sin",
     "date": "2027-01-01",
@@ -29647,84 +29335,6 @@
       "cover.jpg": "b1aa201b2928855ff4405decea9c10727cf5d08980a441f2c89863e085764c52"
     },
     "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.5 dB."
-  },
-  {
-    "id": "sp-2027-01-01-2",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 2,
-    "title": "“This year, we're all going.” Every group says it.",
-    "folder": "queue/sp/2027-01-01/carousel-2",
-    "sha256": {
-      "carousel.json": "9cc7432ba4f43aa6373ba5d92f3d65002f4848d719f21dd9e3e2dcac5b79644f",
-      "slide-01.jpg": "772d53a0c780d25beec3168f9c3cc19e486ffc8726d9e48a51164a1e3e3152d4",
-      "slide-02.jpg": "f2d883a145aa17d9235fb3c670881ccdb6e94265058775646e3d70422cb11e4b",
-      "slide-03.jpg": "4118ff1f0d5b0e16a4b39b5ab2720a8b555934330ce805c3bf587f98d95c6d13",
-      "slide-04.jpg": "c03f2b2c0bb566a68460d9c004b0a4cad49b3ac754e1f4e681ca4d29cadc9442",
-      "slide-05.jpg": "44becf326857b978a2e8feb4950c01a9cf66ba11bf5512a53a675ba934c1d1d7"
-    },
-    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per second: friends by a pool, sunglasses, two drinks without a brand; no readable sign, no known face, words off the eyes Takes the slot of the list 'Barcelona on 1 January: 5 things open today' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-2",
-    "reel_sha256": {
-      "reel.mp4": "3c37340e3b07a6e6aa7b19a74520d5494094dea94705036fabe3828f82295c02",
-      "reel.json": "9582b4725b926fc3edc6e77103e8e0933b03abfd7d21c7beef87caf399aa4fe3",
-      "cover.jpg": "a8cc421063a7645ce1d842061daf344447a3ff156dfb75058a4ecbab44b947b5"
-    },
-    "reel_qa": "looked at the final film one frame per second: friends by a pool, sunglasses, two drinks without a brand; no readable sign, no known face, words off the eyes Takes the slot of the list 'Barcelona on 1 January: 5 things open today' (owner, 26 December 2026: Reels like the ones people watched). 17.3 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-01-4",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 4,
-    "title": "“I don't eat breakfast.” Then: hotel buffet.",
-    "folder": "queue/sp/2027-01-01/carousel-4",
-    "sha256": {
-      "carousel.json": "55b3f90bf2a5000353c2962e25fe78d721f4ac6af947df14efe56ce80f89d804",
-      "slide-01.jpg": "3111cd3c5d39dc3635aaa398a9cf7035752132bcf7911115c96a094b8e1d4f00",
-      "slide-02.jpg": "1e4f7bb74766e459967c8eee2e337ad74c86110f76fde140f7414e54bbee655e",
-      "slide-03.jpg": "a4bf9a002d7bb623884d9d348dfa587aeafff16c23e61ff20af35bc8772cfbaa",
-      "slide-04.jpg": "bbbf5a92a73fe53d4879a96a1f708c2f14712269e46a1430036c5224ca320621",
-      "slide-05.jpg": "798a472a16ac8e98e754d12da2e036cf36e36b484557e6d5951d8861b477ec8e"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Cover and 12 stills of the finished film looked at: no brand on any plate or cup, all three replaced clips pass the 1080p test, captions under the food Takes the slot of the list '5 propósitos que puedes cumplir hoy mismo' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "cfe616f0a790bf9b2d18e0a72ae521d41bc894b1bd40614f71cc1e99c346a7f9",
-      "reel.json": "ee9fbfd609c67116071d983c057ce325ccc63b90cbe5e89c460e48aa0481092b",
-      "cover.jpg": "7549c5acd498230c66b2df49bb12ff1655fc66125fd8f230b975ba523cbdafe5"
-    },
-    "reel_qa": "Cover and 12 stills of the finished film looked at: no brand on any plate or cup, all three replaced clips pass the 1080p test, captions under the food Takes the slot of the list '5 propósitos que puedes cumplir hoy mismo' (owner, 26 December 2026: Reels like the ones people watched). 17.6 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
-  },
-  {
-    "id": "sp-2027-01-01-6",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 6,
-    "title": "“I'll just relax.” Your brain: no.",
-    "folder": "queue/sp/2027-01-01/carousel-6",
-    "sha256": {
-      "carousel.json": "a45020b027d1995d467e01f45ea20704446facba82acfb59887f515c0e0af5d0",
-      "slide-01.jpg": "aaf72d5987cdf5ca24aa772980d04e313ebb9ce050501cd6b70c4df338291c2f",
-      "slide-02.jpg": "a2f70b1c414eb8bc8c76061271bb5894d833a4d65a26da612a7199dc94890a02",
-      "slide-03.jpg": "5d1ed2c5b447b18737bc97d8f2a6df4131fe2e02eb6e6ffae3a2897edae4cb68",
-      "slide-04.jpg": "a745bca285d3700334db675299721c37e41d3a3bc7b8691c6c12f7fde652fd27",
-      "slide-05.jpg": "bba64d1d0ffafb6a81ae5bf8d9310f13a64215fb675fa4281aa64ad00ed1af90"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: a facial with gloves, eyes closed, no brand readable, caption never over the eyes Takes the slot of the list '5 cosas que hacer con las fotos de anoche' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-6",
-    "reel_sha256": {
-      "reel.mp4": "3da348adc29cb9180d51e5f67f5fb583aba9f422f2457972384b3fa48a87ce58",
-      "reel.json": "234015bf23bbb2f63e0edd13d2358951a09bdb9d20defd044f6b2db4d0af028c",
-      "cover.jpg": "bcb993fa40963e9de792aa7c0c18625fdb26b20964c476ebecb0a6e8c751a03d"
-    },
-    "reel_qa": "Looked at the cover, twelve stills and every shot: a facial with gloves, eyes closed, no brand readable, caption never over the eyes Takes the slot of the list '5 cosas que hacer con las fotos de anoche' (owner, 26 December 2026: Reels like the ones people watched). 17.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB."
   },
   {
     "id": "sin-2027-01-01-2",
@@ -29829,32 +29439,6 @@
       "cover.jpg": "de96f394727c9daac8fbfee32b7d689289a3eeeca35107366c243b2ad84dab08"
     },
     "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.4 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB."
-  },
-  {
-    "id": "sp-2027-01-02-1",
-    "brand": "sp",
-    "date": "2027-01-02",
-    "slot": 1,
-    "title": "“I know a place.” We've walked for an hour.",
-    "folder": "queue/sp/2027-01-02/carousel-1",
-    "sha256": {
-      "carousel.json": "e2bea25c4523031addd83c7a9511af548f34a41bb35c082abdd6c19966f2dd58",
-      "slide-01.jpg": "06afa6c041b77abf662668b67df480656803f9b40ed174ff08459112aa54ec4b",
-      "slide-02.jpg": "09e4ae9c5fdafd8cb21d90960863686cc12365ffcade106cb8ad3a10c25108a4",
-      "slide-03.jpg": "79edba613ea2f335a9746dbe18054d7d1b7150af75f8a06667e2d4916aaf38fa",
-      "slide-04.jpg": "f3d9905742545542a73e792de63a0f3164a5739a843251905ba97be7f236a066",
-      "slide-05.jpg": "726c194b29a87ae5b1794367d081d0a480e4896ec4622e4f091777d10014d28b"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "86f15d9e09e8dbcfb09c158473508ccb69060ab5c75d2e4a8fbc66408b03f1ee",
-      "reel.json": "75167f0ae19576ee647d6333e97e528dfa8e24ec62650613811ec8e100cf3520",
-      "cover.jpg": "a347c81e8db7a1526e3942c41924f85b766d003e5b5e155947525e6479495288"
-    },
-    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.0 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
   },
   {
     "id": "gms-2026-12-28-9",
@@ -30227,58 +29811,6 @@
     "reel_qa": "Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched). 16.2 s 1080x1920 30 fps, mean -17.2 dB, peak -4.4 dB."
   },
   {
-    "id": "sp-2027-01-02-3",
-    "brand": "sp",
-    "date": "2027-01-02",
-    "slot": 3,
-    "title": "“Let's split the bill.” You had water.",
-    "folder": "queue/sp/2027-01-02/carousel-3",
-    "sha256": {
-      "carousel.json": "271cea3472fec8311af91c40bd09807d2a6a140f605b68e0ee2bce07f0d5f022",
-      "slide-01.jpg": "8500df0379a21a6df25be178906504e2b6ec1539f772ec0382da3fce2b5502e3",
-      "slide-02.jpg": "aa292c1e2c80807d47cdf40c579170c09318f040b6c2e748c809b2b319d58c0a",
-      "slide-03.jpg": "9fd7bf659014d009d9588c2fb3333e0e4b8b083739041b2c161e291d5ac79e91",
-      "slide-04.jpg": "bc220114cfa4e102af886714c8bf3a6922b4fcb68a5dc2cacb59d6cf4cdf826b",
-      "slide-05.jpg": "61745da301d32cffc5898f9adfe43a23ac4852ab7b5db07ad874ad5afcf43f8c"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "e908a96df557a76b8ec389de46b37cbed3b99268c367b134b26110b197e4c54f",
-      "reel.json": "c981c1c17fad16cef3e7ad4abb0b0efaf32e79b405af2e755a95bad39cea2a3c",
-      "cover.jpg": "b1cac0cccb28289d439168c326ab746b66561acc476a2a7297327a4fc13e0d67"
-    },
-    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 13.6 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB."
-  },
-  {
-    "id": "sp-2027-01-02-5",
-    "brand": "sp",
-    "date": "2027-01-02",
-    "slot": 5,
-    "title": "“I don't dance.” Two songs later.",
-    "folder": "queue/sp/2027-01-02/carousel-5",
-    "sha256": {
-      "carousel.json": "ff15136bdab0bcc990bc2f0c6a05759c853b485a0a3997083b45dcc4a7d7d3c1",
-      "slide-01.jpg": "302c5443bc5b781fb55e5d044e340d80301302ef5b1d3779ece2966186397030",
-      "slide-02.jpg": "0294f33e319e57ad908d9314e0cc4fc7af1cea1ca58d3d46aabc42931f677d66",
-      "slide-03.jpg": "1a2f8e26d4598069ac248880ac2231c653dea8ae77f25de07ac702599a7dc983",
-      "slide-04.jpg": "cd73059a6fdbfced49f3385d880dd73675a7ca591003ccf97ab8b3c8f117992e",
-      "slide-05.jpg": "b29d3a05bd5244998e94a5d796fd4fe3e3cbeb1003e9f401f22d9fb88bbc2545"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "00c73054ca8dda6d990acd1ce6afc9da250d320942b4ad5c1ba766665646ac60",
-      "reel.json": "e9130478c838be0a5035f0be4a6167879ca2b7453820ed3f86d953ed27ba42d9",
-      "cover.jpg": "5c5a1b4d353d69ad99ecc8d3ae95151bb5e7e7dbd103cdad6ffe3f19a71746d6"
-    },
-    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 14.0 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB."
-  },
-  {
     "id": "sin-2027-01-02-1",
     "brand": "sin",
     "date": "2027-01-02",
@@ -30425,32 +29957,6 @@
       "reel.mp4": "d47842f538913243039b9415880bf119a4f226b23f83cf3eb636738f82aa387b"
     },
     "reel_qa": "Preview sheet of 51 pictures, forty frames of the second cut and the key moments of the final one looked at on 26 December: no words on a face, no brand, nobody in underwear, no child; the number on screen is the one the voice says; the study of Goldsmiths read in full (45 women, 1, 5 and 10 seconds, 5 and 10 not rated differently, 3 seconds between athletes from the same paper) 30.7 s 1080x1920 30 fps, mean -18.0 dB, peak -4.1 dB."
-  },
-  {
-    "id": "sp-2027-01-03-8",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 8,
-    "title": "“I could make this at home.” He couldn't.",
-    "folder": "queue/sp/2027-01-03/carousel-8",
-    "sha256": {
-      "carousel.json": "6380be610b1eb210e63bc9cf7aafa2bed423b6e141b69adf8e9ac3b73b23eb40",
-      "slide-01.jpg": "5c676a4144ed7a71a061f8fa2321dedf1accfb115aeed665896ce9eef601aee7",
-      "slide-02.jpg": "6a34271da955e5dbed4aa70835ea9f686be4ce409bfa8c70f6f056f8380bbaa2",
-      "slide-03.jpg": "12357a96a24ce0ec20e3a3db0bba338d274890aa51b75fa4d1735d531aae3f98",
-      "slide-04.jpg": "758fd3a3147a747de04cd108bd3fc2a93813f845f2cd37021aaf25d4d495ca5b",
-      "slide-05.jpg": "37483b26d00f0eff5d3bbfae363e6d14ff2ca494f23bd3c08f16e3e43eec9f1b"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "904eb85661e50ff04acb7d140a21dca67c6897b2e41b4d94c32d0aadf7e6a456",
-      "reel.json": "d468490709b68e41ba28651dd5660444d339d93c910b39494f05c9059b8348fc",
-      "cover.jpg": "51246a10a98cbf56bbb4732c305550ceb406110ca9513023b8925833af635634"
-    },
-    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 20.7 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2027-01-04-8",
@@ -33719,5 +33225,499 @@
       "reel.mp4": "0dfc2023eb9bdcb8a8356593abfa6ddf8f084f1a230d785cbe568da4cbc4f8d2"
     },
     "reel_qa": "24 moments of the finished film: Voyager that looks back at home, the start from Earth, the hello that flies for a whole day, the golden record, the five greetings that are really on it, then the hoodie You are not alone readable for three seconds; sound -15.2 LUFS, peak -4.4 23.3 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-12-01-1",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 1,
+    "title": "POV: last night's photos just arrived.",
+    "folder": "queue/sp/2027-12-01/carousel-1",
+    "sha256": {
+      "carousel.json": "b32822d518cd48a4cf23f8fb470cab3e08e481a9242980779c4e20ca4e7ce887",
+      "slide-01.jpg": "d82eb263dbfdca47ed0c2e75def34796bef8cc8d04d3af576dbdfdb28936cb0d",
+      "slide-02.jpg": "70db67752e97747e2765aa432042a4584921811233c37908fa49a63ccce1e91b",
+      "slide-03.jpg": "efb11ab89d59a74a66837c3cf6faff74b2cd3291b6628698fcacc39993255caa",
+      "slide-04.jpg": "88bb225b56539da8769a115322058afccd1eb2549b0fda840064196b6e7ead72",
+      "slide-05.jpg": "dc39033c6325c26e1c21accd9469fb22b02cdb44c43420904ed6a8582f577803"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "0bdb1184df1039c2e158f89689c34d2d38764a808b585bb3a745542699f4c1a0",
+      "reel.json": "03c7c3064676a57251643f739cbc004c459570cba40ebfc2ebe7ca73d9a38bb1",
+      "reel.mp4": "7183768edfabd8e9403b0a108bbbb239824ccaf43de72146232dcefd52643f8f"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB. Moved from sp-2027-01-01-1 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-2",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 2,
+    "title": "“This year, we're all going.” Every group says it.",
+    "folder": "queue/sp/2027-12-01/carousel-2",
+    "sha256": {
+      "carousel.json": "98faf1634a7259f5b299aac80582b3464f1769b4c472ee246ca431c297fde893",
+      "slide-01.jpg": "772d53a0c780d25beec3168f9c3cc19e486ffc8726d9e48a51164a1e3e3152d4",
+      "slide-02.jpg": "f2d883a145aa17d9235fb3c670881ccdb6e94265058775646e3d70422cb11e4b",
+      "slide-03.jpg": "4118ff1f0d5b0e16a4b39b5ab2720a8b555934330ce805c3bf587f98d95c6d13",
+      "slide-04.jpg": "c03f2b2c0bb566a68460d9c004b0a4cad49b3ac754e1f4e681ca4d29cadc9442",
+      "slide-05.jpg": "44becf326857b978a2e8feb4950c01a9cf66ba11bf5512a53a675ba934c1d1d7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at the final film one frame per second: friends by a pool, sunglasses, two drinks without a brand; no readable sign, no known face, words off the eyes Takes the slot of the list 'Barcelona on 1 January: 5 things open today' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "a8cc421063a7645ce1d842061daf344447a3ff156dfb75058a4ecbab44b947b5",
+      "reel.json": "6399497b469c6a1496573784abdce47f224668d573a316b323056bd17cc71c25",
+      "reel.mp4": "3c37340e3b07a6e6aa7b19a74520d5494094dea94705036fabe3828f82295c02"
+    },
+    "reel_qa": "looked at the final film one frame per second: friends by a pool, sunglasses, two drinks without a brand; no readable sign, no known face, words off the eyes Takes the slot of the list 'Barcelona on 1 January: 5 things open today' (owner, 26 December 2026: Reels like the ones people watched). 17.3 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB. Moved from sp-2027-01-01-2 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-3",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 3,
+    "title": "In Spain, your hangover is a wave.",
+    "folder": "queue/sp/2027-12-01/carousel-3",
+    "sha256": {
+      "carousel.json": "fa8985ace625caf77b2b7db458aef55d7caefb7e767353c499f530ceba3721c2",
+      "slide-01.jpg": "b64c27d815cd07afb414f939577f640b1b734c67b01f4cb79a337c0457975d8d",
+      "slide-02.jpg": "36f9b616e0cc0497b71038c6f297a4841a0e3d63f178fbd199af6308ac795d26",
+      "slide-03.jpg": "68a518944449c9198e7ad01516800499e548e7022e7528a10bf18e6088c27562",
+      "slide-04.jpg": "8e08409dc104982312bfeaf8488a2bd00e3dcbb6753bab0b0b0a2efb4df104ae",
+      "slide-05.jpg": "06b62d6f4d6098bc2edd93291196a801dd21a2a9025089c6f26b5511660810c1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "7b9fcac62ba3aa97d667266d66a16ceb9a26a4bc4f1925b7022ed8be99eb8274",
+      "reel.json": "9010469b793d2103e53f969501e9ebcc2e3cc99b680da27c14a3d6bbcae74ac4",
+      "reel.mp4": "c7ab56b945bec86bac33e9b3e26b9e6ac43e6affcc99b976f778b9ea5e7086be"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 19.2 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB. Moved from sp-2027-01-01-3 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-4",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 4,
+    "title": "“I don't eat breakfast.” Then: hotel buffet.",
+    "folder": "queue/sp/2027-12-01/carousel-4",
+    "sha256": {
+      "carousel.json": "e3350f719b4749d1464b5b11b8914eca1f8cc89b30fb9ed9728aaa80a57834e1",
+      "slide-01.jpg": "3111cd3c5d39dc3635aaa398a9cf7035752132bcf7911115c96a094b8e1d4f00",
+      "slide-02.jpg": "1e4f7bb74766e459967c8eee2e337ad74c86110f76fde140f7414e54bbee655e",
+      "slide-03.jpg": "a4bf9a002d7bb623884d9d348dfa587aeafff16c23e61ff20af35bc8772cfbaa",
+      "slide-04.jpg": "bbbf5a92a73fe53d4879a96a1f708c2f14712269e46a1430036c5224ca320621",
+      "slide-05.jpg": "798a472a16ac8e98e754d12da2e036cf36e36b484557e6d5951d8861b477ec8e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover and 12 stills of the finished film looked at: no brand on any plate or cup, all three replaced clips pass the 1080p test, captions under the food Takes the slot of the list '5 propósitos que puedes cumplir hoy mismo' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "7549c5acd498230c66b2df49bb12ff1655fc66125fd8f230b975ba523cbdafe5",
+      "reel.json": "a628d15a5b6ab3a31ffc151087df57de33bd832dab6c4ba5c3d7098b82fc28de",
+      "reel.mp4": "cfe616f0a790bf9b2d18e0a72ae521d41bc894b1bd40614f71cc1e99c346a7f9"
+    },
+    "reel_qa": "Cover and 12 stills of the finished film looked at: no brand on any plate or cup, all three replaced clips pass the 1080p test, captions under the food Takes the slot of the list '5 propósitos que puedes cumplir hoy mismo' (owner, 26 December 2026: Reels like the ones people watched). 17.6 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB. Moved from sp-2027-01-01-4 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-5",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 5,
+    "title": "“New year, new me.” It lasted two days.",
+    "folder": "queue/sp/2027-12-01/carousel-5",
+    "sha256": {
+      "carousel.json": "5414ebd2ee25f4b4c93b5f0e92b48bb7a36bf104ca01f300198bc9559b90aecc",
+      "slide-01.jpg": "0c52ec7f7f35de27fb6b0ad7d7be65bb5ae96b9066adf63fc0912fd476b515d5",
+      "slide-02.jpg": "9f091ff33c5da162aa378eb563714ccbb440f4e4b7b1e8056bdacc5473ebcf4d",
+      "slide-03.jpg": "300f1394e60a6d6ed903340d7fcd005e83b6d18c44d3190470e097e3f67205c9",
+      "slide-04.jpg": "7bd86b17ff1df2c42b882720b527eb86e21acccb211a0644ac1e00f8bdf8b0fd",
+      "slide-05.jpg": "76f2bb395682c0bcb8951716434a40a9f701cda105133ca2e6fac1dcde24832d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "bc2a4e26a9c1a600453e17ffeaa3078f9bb4b1416431ee9322da507e42356db5",
+      "reel.json": "c8a18e780e56d021d002945410f854ad3c9d2c587c3c16bd5084aa981b96da83",
+      "reel.mp4": "0ba2e4c25a679939b6c280cb26d1fd230fc10320f7d9139d7a23958dfffa4137"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.1 s 1080x1920 30 fps, mean -18.2 dB, peak -4.4 dB. Moved from sp-2027-01-01-5 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-6",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 6,
+    "title": "“I'll just relax.” Your brain: no.",
+    "folder": "queue/sp/2027-12-01/carousel-6",
+    "sha256": {
+      "carousel.json": "f53184d2b86d08995d184fd0ba004526ddcbdc77c74fe4e98c4261b706a161a8",
+      "slide-01.jpg": "aaf72d5987cdf5ca24aa772980d04e313ebb9ce050501cd6b70c4df338291c2f",
+      "slide-02.jpg": "a2f70b1c414eb8bc8c76061271bb5894d833a4d65a26da612a7199dc94890a02",
+      "slide-03.jpg": "5d1ed2c5b447b18737bc97d8f2a6df4131fe2e02eb6e6ffae3a2897edae4cb68",
+      "slide-04.jpg": "a745bca285d3700334db675299721c37e41d3a3bc7b8691c6c12f7fde652fd27",
+      "slide-05.jpg": "bba64d1d0ffafb6a81ae5bf8d9310f13a64215fb675fa4281aa64ad00ed1af90"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: a facial with gloves, eyes closed, no brand readable, caption never over the eyes Takes the slot of the list '5 cosas que hacer con las fotos de anoche' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "bcb993fa40963e9de792aa7c0c18625fdb26b20964c476ebecb0a6e8c751a03d",
+      "reel.json": "0a2032ea1fd78ee834c9dbdaa6df834dec98dd273bf0d7e8474447bfa2816200",
+      "reel.mp4": "3da348adc29cb9180d51e5f67f5fb583aba9f422f2457972384b3fa48a87ce58"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: a facial with gloves, eyes closed, no brand readable, caption never over the eyes Takes the slot of the list '5 cosas que hacer con las fotos de anoche' (owner, 26 December 2026: Reels like the ones people watched). 17.5 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB. Moved from sp-2027-01-01-6 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-7",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 7,
+    "title": "“Last one!” It was not the last one.",
+    "folder": "queue/sp/2027-12-01/carousel-7",
+    "sha256": {
+      "carousel.json": "d1af918eccb97e4c52c8e150d13a384dd5869fdd687779fdc5d65de6d9c03bb9",
+      "slide-01.jpg": "3732cbbc4a996050498356fde45d09b88ccf635851604621ffc55949e0835dee",
+      "slide-02.jpg": "8b320fb4b03d9560f2be27bffed6882bbd15f42e275507eb281daea1758a4774",
+      "slide-03.jpg": "826e4d9afd2406fa8e1985e81eee037b25bc071bf92a2d3e97216214ab3b4a4b",
+      "slide-04.jpg": "73da85eb4feaceacf5f29aa99f670c82cb6dcde7115263d8327d62dafbcd263b",
+      "slide-05.jpg": "b611f6fdb78d00407294a01ed37e5887c3313def97c013a5393e6c8af11a2af7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: gym film with two people training, the ball with a printed brand was left out Takes the slot of the list \"Christmas isn't over in Spain: 5 things left\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "c308fe0e70466ac1e59537f0859c54454b1cee1902e6e6de32971cb1c070bb7d",
+      "reel.json": "91e311b66e5e84dde71be72b547928b093799bd1520a84aa4d1a5907ca74eedc",
+      "reel.mp4": "bd8bc1ec280111db10a77d6aae2cf3d23c2eedc13fe611ce3fe7b757f15a6c89"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: gym film with two people training, the ball with a printed brand was left out Takes the slot of the list \"Christmas isn't over in Spain: 5 things left\" (owner, 26 December 2026: Reels like the ones people watched). 14.8 s 1080x1920 30 fps, mean -18.0 dB, peak -4.4 dB. Moved from sp-2027-01-01-7 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-8",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 8,
+    "title": "Your bar is closed. It can still sell.",
+    "folder": "queue/sp/2027-12-01/carousel-8",
+    "sha256": {
+      "carousel.json": "83149e9b186a2b642032ba74c178e761437c8e8c0eb7de29851e2f3cf0747668",
+      "slide-01.jpg": "9d8dbc7053a6678a1278f880753bf43741958ee26c4cc77272094d575215973d",
+      "slide-02.jpg": "11ed343dc3ea870b66c0231da19188cec06a5ce6a8732518f2718fef40df5bca",
+      "slide-03.jpg": "6e0150f4dc0768d77ed4bdf1d292f7f76392e5da2f7f0a90fe5acd3cbfec481c",
+      "slide-04.jpg": "050ddbd3091f476e26e916a0c46eb2b21bdf002c95b949bdcbe3d8f038d4b98e",
+      "slide-05.jpg": "4ebdf56528a087848fe76bc5abc0b44415971395e8b7833778816d56fd54d5ea"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cut again without the sentence on terms. Contact sheet, stills and the last five seconds looked at frame by frame, every line of text read.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "76788f0479e07e9d3066de977fb0cee83ffac20d91f3226f1a2fce01de1f18dc",
+      "reel.json": "f760c8401b17c45ea0fee7d8ac2e88958ad70f1eaf60ffe44b201b56eab8736d",
+      "reel.mp4": "0c9747c099716d63d99dda13db2922afe7abd60e5e7f384b0e036730744c7dff"
+    },
+    "reel_qa": "Cut again without the sentence on terms. Contact sheet, stills and the last five seconds looked at frame by frame, every line of text read. 18.3 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB. Moved from sp-2027-01-01-8 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-9",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 9,
+    "title": "“I know a place.” We've walked for an hour.",
+    "folder": "queue/sp/2027-12-01/carousel-9",
+    "sha256": {
+      "carousel.json": "68c052c885ede4662c85a4d64df907962988877292a73788d29937619f79bd96",
+      "slide-01.jpg": "06afa6c041b77abf662668b67df480656803f9b40ed174ff08459112aa54ec4b",
+      "slide-02.jpg": "09e4ae9c5fdafd8cb21d90960863686cc12365ffcade106cb8ad3a10c25108a4",
+      "slide-03.jpg": "79edba613ea2f335a9746dbe18054d7d1b7150af75f8a06667e2d4916aaf38fa",
+      "slide-04.jpg": "f3d9905742545542a73e792de63a0f3164a5739a843251905ba97be7f236a066",
+      "slide-05.jpg": "726c194b29a87ae5b1794367d081d0a480e4896ec4622e4f091777d10014d28b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "a347c81e8db7a1526e3942c41924f85b766d003e5b5e155947525e6479495288",
+      "reel.json": "2921cead81c90819b2f469c3c167443c6e88ab6333f83b38e62d2938ed60ab04",
+      "reel.mp4": "86f15d9e09e8dbcfb09c158473508ccb69060ab5c75d2e4a8fbc66408b03f1ee"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; no words on a face, captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 16.0 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB. Moved from sp-2027-01-02-1 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-01-10",
+    "brand": "sp",
+    "date": "2027-12-01",
+    "slot": 10,
+    "title": "“Let's split the bill.” You had water.",
+    "folder": "queue/sp/2027-12-01/carousel-10",
+    "sha256": {
+      "carousel.json": "79274e27b74a51918756c81964161a15ddbf0164896b1bf72501ed4f43d7a6af",
+      "slide-01.jpg": "8500df0379a21a6df25be178906504e2b6ec1539f772ec0382da3fce2b5502e3",
+      "slide-02.jpg": "aa292c1e2c80807d47cdf40c579170c09318f040b6c2e748c809b2b319d58c0a",
+      "slide-03.jpg": "9fd7bf659014d009d9588c2fb3333e0e4b8b083739041b2c161e291d5ac79e91",
+      "slide-04.jpg": "bc220114cfa4e102af886714c8bf3a6922b4fcb68a5dc2cacb59d6cf4cdf826b",
+      "slide-05.jpg": "61745da301d32cffc5898f9adfe43a23ac4852ab7b5db07ad874ad5afcf43f8c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "b1cac0cccb28289d439168c326ab746b66561acc476a2a7297327a4fc13e0d67",
+      "reel.json": "e6bb82620adcb29170a0bf0fb32fb15ca304a6425434aded184a2c8869eab4fa",
+      "reel.mp4": "e908a96df557a76b8ec389de46b37cbed3b99268c367b134b26110b197e4c54f"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 13.6 s 1080x1920 30 fps, mean -18.5 dB, peak -4.3 dB. Moved from sp-2027-01-02-3 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-1",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 1,
+    "title": "“I don't dance.” Two songs later.",
+    "folder": "queue/sp/2027-12-02/carousel-1",
+    "sha256": {
+      "carousel.json": "b4758344140c5709b76faa0c6bfb9bd14f2ca1d5e48001b6dcde8dd512b165cd",
+      "slide-01.jpg": "302c5443bc5b781fb55e5d044e340d80301302ef5b1d3779ece2966186397030",
+      "slide-02.jpg": "0294f33e319e57ad908d9314e0cc4fc7af1cea1ca58d3d46aabc42931f677d66",
+      "slide-03.jpg": "1a2f8e26d4598069ac248880ac2231c653dea8ae77f25de07ac702599a7dc983",
+      "slide-04.jpg": "cd73059a6fdbfced49f3385d880dd73675a7ca591003ccf97ab8b3c8f117992e",
+      "slide-05.jpg": "b29d3a05bd5244998e94a5d796fd4fe3e3cbeb1003e9f401f22d9fb88bbc2545"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "5c5a1b4d353d69ad99ecc8d3ae95151bb5e7e7dbd103cdad6ffe3f19a71746d6",
+      "reel.json": "9f0749d957d0fe052a5ede403c7109e0dff930790361156e87c4df41874887eb",
+      "reel.mp4": "00c73054ca8dda6d990acd1ce6afc9da250d320942b4ad5c1ba766665646ac60"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 14.0 s 1080x1920 30 fps, mean -18.0 dB, peak -4.3 dB. Moved from sp-2027-01-02-5 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-2",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 2,
+    "title": "Two kinds of people on January 5th.",
+    "folder": "queue/sp/2027-12-02/carousel-2",
+    "sha256": {
+      "carousel.json": "917241eaba204dd888ecd46059b59b3560678e4afd622b7dbab1e2d9da8d74f1",
+      "slide-01.jpg": "2ec5bcccfe104ba2ac790bf64d6d8678391b9739a5818ab4faba2a7ae838c789",
+      "slide-02.jpg": "14ffb827e86ab1796092b49263216e0a1b47e1f639caa90a92afe83d28533819",
+      "slide-03.jpg": "a7cdd40db5f9a33ba563621fd684d8ec9991501f7e38a9715e5ba81206a0d11f",
+      "slide-04.jpg": "0d957770404742d387ef732b3e9a1704f94ac019259482d2b3c2661b6860bde1",
+      "slide-05.jpg": "623ba30ea44d62bf7cf989e96382a40b99de6829b1c478466c129f1b455fddc5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence)",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "86d7a07739579211e3a61a5ddf59bfd6e283efd233c06344c1ee74e51503eaaf",
+      "reel.json": "66afb2f86e425393eab5b34c4323cd73430e840b6da95e84cf59b7139e3d1056",
+      "reel.mp4": "8de0158de66defd108fe9730fcdfb4895b5f2695ba56f14e50311c0ce43e1412"
+    },
+    "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 14.7 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB. Moved from sp-2027-01-02-8 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-3",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 3,
+    "title": "English needs a word for this friend.",
+    "folder": "queue/sp/2027-12-02/carousel-3",
+    "sha256": {
+      "carousel.json": "7e53337a31fd802214d0af256fa1bcbd37e9f31005ba36c0c1c7971725ecd7b9",
+      "slide-01.jpg": "6cf0b5a05eea943c9878eb705cca960c05fc85550938b530d87bb35cc596aa46",
+      "slide-02.jpg": "3288fa19e835c0afdb6a78fc85ce5e56f7de4671309fc102fa4c0976043d5316",
+      "slide-03.jpg": "1f368d602935230084a76a2db001e3780a1ce15c2f005db2371d1f85db0ce3d5",
+      "slide-04.jpg": "53e623685ee7d26ed54a1604db5c43132d480acdf17bc356d379b7a224b80731",
+      "slide-05.jpg": "1c4d2b49238aa3c3d5a6f53454bcd15ec0b2fb9fed53a2b494a59e3c03eba730"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "6207573d2440639a190d0656d4798a379809337df25554d669bc322ce584e414",
+      "reel.json": "72ae3f86a6f68b39a922568df0ff4d6cf4b4e5a42b737bac3f12c4d0225c755d",
+      "reel.mp4": "13568a93b7824d6d832a214ac9ea32498c644e2851c53360b86d466be880907b"
+    },
+    "reel_qa": "Looked at one frame a second of the finished film, 23 December 2026: every shot, crop and caption readable, no text of the source clip left, no empty frame; companion slides looked at. 16.0 s 1080x1920 30 fps, mean -17.6 dB, peak -4.4 dB. Moved from sp-2027-01-03-1 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-4",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 4,
+    "title": "“It's not even spicy.” Look behind the sunglasses.",
+    "folder": "queue/sp/2027-12-02/carousel-4",
+    "sha256": {
+      "carousel.json": "89ca7b20554289c9ffe8b1f2e610271b5a2db4957cac10f4de9c19cf88d88f8f",
+      "slide-01.jpg": "7bf43225e60db0d6082d2ac0c3bed70b7fbbc9db3552a3f1934dcdb20b93b4ab",
+      "slide-02.jpg": "fb9dbb8a17d714a1bc252dea02250b89327bd5cd66d8103f7c0cbac86c7c2195",
+      "slide-03.jpg": "6ece175fdde65ec928d0b4f048b54897dcd0583443d627d2f41710f2dc9cf8af",
+      "slide-04.jpg": "3f9707b38fdf083fb1f65eaab7b7cc62af7698578baac59ba217c9fd97990197",
+      "slide-05.jpg": "61d15c7e948c9526680f0908e2ced894431e57bb31d3a0052fea8e6d3a3ad040"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 pistas para elegir un buen roscón' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "2094974e872805c44deec5b37b00b6b87abe252cf4077171b2d690df491e5338",
+      "reel.json": "444cb5dd8d02e058f2f8b8730b6b1af0265d39b3d30b932def37ea5bbc18533e",
+      "reel.mp4": "67cde7cda2965d75a50544c5c097c2ab62ad8815d284a51c5086d9529fee2166"
+    },
+    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 pistas para elegir un buen roscón' (owner, 26 December 2026: Reels like the ones people watched). 15.3 s 1080x1920 30 fps, mean -18.1 dB, peak -4.4 dB. Moved from sp-2027-01-03-2 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-5",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 5,
+    "title": "“I know a shortcut.” Then we met the cows.",
+    "folder": "queue/sp/2027-12-02/carousel-5",
+    "sha256": {
+      "carousel.json": "71bcd3b91062b423989ca0c4c867cef3d1fc2d285fd512bd24a7e36d984f3936",
+      "slide-01.jpg": "978c4f7fedc5b7655ea9f7e45a0dcf02652785d796e37eeb1d154fa444b24a65",
+      "slide-02.jpg": "b46d50a761da03295762d3f0b902882a3d9794587d041c4dd5061b69a3df86a4",
+      "slide-03.jpg": "1b5ee9a9614eb3a64815b5353fc31b5bdb3c0a0e313477eee8bc56ecf7984fde",
+      "slide-04.jpg": "3f5b29326f1bcb7a39a06a564fe0e4e4cf2a37001df46cc9f3baf7139fef367f",
+      "slide-05.jpg": "c9c9e59cabe641515b621ead4273c60f15a8e69d47c8c643eb7f11c4a7615df7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 frases que salvan un corte de pelo' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "ca3d55eb92a974000f9b777378c903cca874815c481f45f7cce37e864ff729bf",
+      "reel.json": "ebda360f37a197fd5fdc8d8b87ec10b05ac05fe086764ec38bf2174b1a9bb801",
+      "reel.mp4": "f3c7633ff11b86627b05ff6372cf9a1092b7ca547d026ca66341afb809080bf7"
+    },
+    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list '5 frases que salvan un corte de pelo' (owner, 26 December 2026: Reels like the ones people watched). 14.2 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB. Moved from sp-2027-01-03-3 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-6",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 6,
+    "title": "Five friends. Five different coffees.",
+    "folder": "queue/sp/2027-12-02/carousel-6",
+    "sha256": {
+      "carousel.json": "b1e6ab8a2942809f499625c8581f681521161a6f980d6531a6dd0d2a47d766c5",
+      "slide-01.jpg": "9aae7691b0dfa2dc3b89febcde54a9327dea4768d5eb58b4194a07bd00ad2bbc",
+      "slide-02.jpg": "ebfcf51090e5ede684ec1a782beeb7907f3992ac8f6e2d1bb2470134591fa456",
+      "slide-03.jpg": "7e33feb164d1932af423962dee5251ed80a53de5c5d8c35f62e3c77bbe08c1b8",
+      "slide-04.jpg": "e4be753ed556f596b8710191f3608e2656b6ea384a0f3264cd18cc720469eaa7",
+      "slide-05.jpg": "40a6e092e6a47b9a4b91a4a1cc5c3521f6a9294237e550d51fd0f054cf0426f1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twelve frames across the Reel and the companion's five slides at full size; the English captions follow the voice, no face covered, sound at -17.7 dB with no silence",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "8381d35badd2937019079ad9d9cef538f7a11b3b0a9d079adce94eb20b5adf43",
+      "reel.json": "41b1c8ba889929a9d6c9aed3c6c8baeb8bc1a2274f33bccf647d6f3ce151fed1",
+      "reel.mp4": "e62c8acfa9f3ad032ced1898ae000ee856d1dd62c365b6ef9e3d65d6054ead13"
+    },
+    "reel_qa": "Twelve frames across the Reel and the companion's five slides at full size; the English captions follow the voice, no face covered, sound at -17.7 dB with no silence 19.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB. Moved from sp-2027-01-03-4 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-7",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 7,
+    "title": "“I used to play.” Every group has one.",
+    "folder": "queue/sp/2027-12-02/carousel-7",
+    "sha256": {
+      "carousel.json": "155ae2e25de8c61495ddbcbe3deb8b60ff6d856969837913cef2c583aa411e68",
+      "slide-01.jpg": "813fab5e6bb84df74e4cca57595cbb60401ec943b201963db6dd8d3f7efae389",
+      "slide-02.jpg": "c8fb2ae3a1895024401edea4c9432da0278e72dd58851ce0ec4e11b4faf3bf3e",
+      "slide-03.jpg": "17ab05dcc4f41d150cad771cebb66b67d5e77a693d00d35bc68d23d63c34ecb2",
+      "slide-04.jpg": "937e4099971703ded15c61d40a4e7a3512db6d796985ba98b139b927ea68da0b",
+      "slide-05.jpg": "9a53f0f23a85186d066b7d79c4b05f3adf410a34fa8620779cfd45e923c1a0d2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list \"5 signs you're the friend who plans everything\" (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "b43de603495a1b4b19312ce781081045225cb986e4a6931df436b390820a2bea",
+      "reel.json": "a80b3d3f55205b9af22dbd44bf35275e21e15d6f77c48d189ccd038d4001fd29",
+      "reel.mp4": "bec37879cd75eed5ba74bfb8489f05a52886c1b492121ad2125cbda1d86a30d4"
+    },
+    "reel_qa": "Looked at the cover, the shot sheet and one picture every 0.75 s of the final cut, 26 December: captions off faces, no brands to read; audio level measured, nobody listened by ear Takes the slot of the list \"5 signs you're the friend who plans everything\" (owner, 26 December 2026: Reels like the ones people watched). 14.0 s 1080x1920 30 fps, mean -18.3 dB, peak -4.4 dB. Moved from sp-2027-01-03-6 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2027-12-02-8",
+    "brand": "sp",
+    "date": "2027-12-02",
+    "slot": 8,
+    "title": "“I could make this at home.” He couldn't.",
+    "folder": "queue/sp/2027-12-02/carousel-8",
+    "sha256": {
+      "carousel.json": "34db06c33bee7d961378f7fc8f39b0ed84576df581e9306c83814c4789e266ee",
+      "slide-01.jpg": "5c676a4144ed7a71a061f8fa2321dedf1accfb115aeed665896ce9eef601aee7",
+      "slide-02.jpg": "6a34271da955e5dbed4aa70835ea9f686be4ce409bfa8c70f6f056f8380bbaa2",
+      "slide-03.jpg": "12357a96a24ce0ec20e3a3db0bba338d274890aa51b75fa4d1735d531aae3f98",
+      "slide-04.jpg": "758fd3a3147a747de04cd108bd3fc2a93813f845f2cd37021aaf25d4d495ca5b",
+      "slide-05.jpg": "37483b26d00f0eff5d3bbfae363e6d14ff2ca494f23bd3c08f16e3e43eec9f1b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "51246a10a98cbf56bbb4732c305550ceb406110ca9513023b8925833af635634",
+      "reel.json": "08b1dc1b198f6c82e06657baa794aeede3780bd29a519f3f7d36cd9ec3588c9a",
+      "reel.mp4": "904eb85661e50ff04acb7d140a21dca67c6897b2e41b4d94c32d0aadf7e6a456"
+    },
+    "reel_qa": "Final cut looked at on 24 December 2026: one frame per second of the Reel and every companion slide, plus three frames of every shot before the render; captions follow the spoken words with the timings of the voice engine. Real Mixkit footage. Audio decoded and measured; nobody listened to it by ear. 20.7 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB. Moved from sp-2027-01-03-8 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
+  },
+  {
+    "id": "sin-2027-12-01-1",
+    "brand": "sin",
+    "date": "2027-12-01",
+    "slot": 1,
+    "title": "“One last test.” It's New Year's Eve.",
+    "folder": "queue/sin/2027-12-01/carousel-1",
+    "sha256": {
+      "carousel.json": "18edcbfc0c0ae5be9bdc557e31febccce39960d65c66e11171cc71f1aa9a0bf9",
+      "slide-01.jpg": "4e4d1ae4dba2aad04fb363d2000c5b0667d049b8cdb0e99cd1d78425e56d77fe",
+      "slide-02.jpg": "b982f57e126d09c56053f01aead8b2bae7b3065fe586f588f7dac0384c120405",
+      "slide-03.jpg": "5046139aa671ea109610ca2e67d14fb8ab4cb36250f6c548448eaeadb6ae0d7e",
+      "slide-04.jpg": "362caf7fc4b17baf9336ecd159a200f0f2935ee534901ff29fca14896b89dbe9",
+      "slide-05.jpg": "ab236b0a58377206bf657709797e9de9e480f588404aa3e853f56b1832a77cc1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "6acc225e227e1d308d7e161d4e57eca05f4cee2dc4b22a96c591def80cd2e829",
+      "reel.json": "403257d0e2b2a5b2fa47a54a2996e6dfd39fc95b8ed64d221a2fc4d36daf1580",
+      "reel.mp4": "759faa507897bef9ff64058f37d6c4034d68cb234109dd2f29b01f48201cc845"
+    },
+    "reel_qa": "Three frames of every shot and 12 stills of the finished film looked at, 24 December: hook on the first frame, captions timed on the words of the voice, levels measured; not listened to by a person. 17.4 s 1080x1920 30 fps, mean -18.1 dB, peak -4.0 dB. Moved from sin-2026-12-31-4 (owner, 26 December 2026: videos only). A Reel on hold stops the whole day of its account: this one waits far from the live days, still on hold, until a new true story replaces it (AUTOMATION_RULES.md, 0h). Nothing is thrown away."
   }
 ]

@@ -1,0 +1,26 @@
+{
+  "date": "2027-12-02",
+  "title": "“I know a shortcut.” Then we met the cows.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.21,
+  "caption": "“I know a shortcut.” Then we met the cows.\n\nThe map said twenty minutes. He said ten.\n\nWe saw a lake, a forest and eleven cows. We did not see the restaurant.\n\nTrust the map or trust your friend?\n\n#roadtrip #friends #lost #travelhumor #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 6,
+  "slot": 5,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 41527, 41530, 41534, 41538, 41557, 41560, 41561, 41563, 41565, 41566, 41584"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 41527, 41530, 41534, 41538, 41557, 41560, 41561, 41563, 41565, 41566, 41584",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}
