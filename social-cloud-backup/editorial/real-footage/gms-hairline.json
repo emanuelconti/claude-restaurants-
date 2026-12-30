@@ -1,0 +1,174 @@
+{
+ "brand": "gms",
+ "title": "This mirror was wrong by 1/50 of a hair.",
+ "voice": null,
+ "seconds": 17.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This mirror was wrong|by *1/50 of a hair.*",
+  "to": 2.75
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.9,
+   "text": "So the telescope|saw *this.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "Astronauts flew up|and gave it *glasses.*",
+   "to": 7.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.05,
+   "text": "Then it saw|*this.*",
+   "to": 10.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.5,
+   "text": "And *this.*",
+   "to": 13.1
+  },
+  {
+   "style": "clean",
+   "y": 0.865,
+   "size": 84,
+   "at": 14.0,
+   "text": "Link in bio.",
+   "to": 17.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "hu-mirror.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.85,
+     0.44,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.8,
+   "photo": "hu-blur.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.1,
+   "photo": "hu-stand.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.54,
+     0.47,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.95,
+   "photo": "hu-sharp.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "hu-mountain.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.55,
+     1.25
+    ],
+    [
+     3.1,
+     0.6,
+     0.48,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 13.3,
+   "photo": "card-imperfection-is-natural-0.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 443,
+  "from": 4.55,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.7
+}

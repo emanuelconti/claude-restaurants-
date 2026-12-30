@@ -1,0 +1,174 @@
+{
+ "brand": "gms",
+ "title": "This robot was built to last 90 days.",
+ "voice": null,
+ "seconds": 18.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This robot was built|to last *90 days.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "It lasted|*almost 15 years.*",
+   "to": 5.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Its last message|*meant this:*",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8,
+   "text": "*\"My battery is low|and it's getting dark.\"*",
+   "to": 11.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.5,
+   "text": "They sent it|*one last song.*",
+   "to": 13.9
+  },
+  {
+   "style": "clean",
+   "y": 0.865,
+   "size": 84,
+   "at": 14.8,
+   "text": "Link in bio.",
+   "to": 18.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "op-dusk.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.62,
+     1.25
+    ],
+    [
+     2.8,
+     0.64,
+     0.52,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "op-tracks.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.6,
+     1.3
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "op-devil.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.64,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "op-last.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.4,
+     1.2
+    ],
+    [
+     3.8,
+     0.45,
+     0.6,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 11.4,
+   "photo": "op-shadow.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.6,
+     1.32
+    ],
+    [
+     2.9,
+     0.42,
+     0.56,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 14.2,
+   "photo": "card-reviewed-dec05-5.jpg",
+   "path": [
+    [
+     0,
+     0.69,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.69,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 31,
+  "from": 58.8,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

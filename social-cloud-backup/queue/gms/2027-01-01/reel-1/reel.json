@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "title": "This robot was built to last 90 days.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.4,
+  "caption": "This robot was built to last 90 days.\n\nIt stayed for almost 15 years.\n\nOpportunity, on Mars. A reporter summed up its last data in those words. The dark picture is its last.\n\nOn the back: You Are Not Alone, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nPhotos: NASA. Sources: ABC News, NASA.\n\nWhich song would you send?\n\nTell us.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #YouAreNotAlone #Mars #Opportunity",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage full screen)",
+  "music": "Mixkit, free stock music, track 31",
+  "format": 12,
+  "slot": 1,
+  "sources": [],
+  "footage": [
+    "Mixkit clips : they have the 1080p file of the Mixkit Stock Video Free License (tried on 30 December 2026)",
+    "NASA/JPL-Caltech, photos taken by the robot itself: PIA15684, PIA22928, PIA20012, PIA22929 (its last picture, 10 June 2018), PIA17956"
+  ]
+}

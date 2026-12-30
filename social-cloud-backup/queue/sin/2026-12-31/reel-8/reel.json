@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "title": "This pit was built to catch a falling ton.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.3,
+  "caption": "This pit was built to catch a falling ton.\n\nNASA Glenn, Cleveland. The air is pumped out of a shaft, the experiment floats for 5.18 seconds, then lands at about 110 miles an hour in beads of three millimetres.\n\nFilm and source: NASA.\n\nSource: NASA.\n\n#gravity #nasa #engineering #physics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 184",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: GRC-2024-CM-0121.1 Zero-G Drop Tower (VOTY Cut), seconds 133 to 144, 145 to 153 and 165 to 167"
+  ],
+  "credits": [
+    {
+      "by": "NASA Glenn Research Center, Zero Gravity Research Facility, 2023",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

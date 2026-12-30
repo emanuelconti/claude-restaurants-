@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 8,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-foampit/foampit-1.jpg",
+  "editorial/sources/2026-12-31-foampit/foampit-2.jpg",
+  "editorial/sources/2026-12-31-foampit/foampit-3.jpg",
+  "editorial/sources/2026-12-31-foampit/foampit-4.jpg",
+  "editorial/sources/2026-12-31-foampit/foampit-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Glenn Research Center, Zero Gravity Research Facility, 2023",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA: GRC-2024-CM-0121.1 Zero-G Drop Tower (VOTY Cut), seconds 133 to 144, 145 to 153 and 165 to 167"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This pit was built to catch a falling ton.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "It falls 132 metres.|In a vacuum.",
+  "For five seconds|nothing weighs anything.",
+  "No net. No water.|Tiny foam beads."
+ ],
+ "gives": "the landing nobody shows: what is at the bottom of the hole that switches off gravity",
+ "cta": {
+  "title": "Would you jump in?",
+  "line": "Tag who goes first."
+ },
+ "body": "NASA Glenn, Cleveland. The air is pumped out of a shaft, the experiment floats for 5.18 seconds, then lands at about 110 miles an hour in beads of three millimetres.\n\nFilm and source: NASA.",
+ "tags": "#gravity #nasa #engineering #physics",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, Zero Gravity Research Facility: 432 feet (132 m) of free fall in a vacuum, 5.18 seconds; vehicles of up to 2,500 pounds; they stop in about 15 feet of small polystyrene beads, with a peak of about 65 g",
+  "the speed is the free fall itself: 9.81 x 5.18 = 50.8 m/s, about 113 miles an hour"
+ ],
+ "music": "Mixkit, free stock music, track 184"
+}

@@ -625,3 +625,7 @@ Mixkit clips with the 1080p file of the free licence (the 1080p test, clip pages
 - Photos of the Mars robot PIA23378, PIA16239, PIA19808, PIA17751, its blue sunset PIA19400, the Earth from Mars PIA17936 (the dot stands at x .335, y .353: go in up to zoom 5). Used by sin-longshift.
 - Voyager: PIA21734 and PIA21735 (the twin on the ground), PIA21747 (launch), PIA01384 (Jupiter by Voyager 1), `JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft` 28 to 35 with its real applause. Used by sin-saturdayanswer.
 - `jsc2023m000115_CHAPEA_Resource Reel_230501-4K-YT`, the house for Mars in Texas: airlock 14 to 24, yard 82 to 94, living room 318 to 328, bed 392 to 398, plants under violet light 411 to 423, outer wall 452 to 460. Used by sin-marshouse.
+- `GRC-2024-CM-0121.1`, the pit under the Zero Gravity hole at NASA Glenn: the white pit that bursts and settles 126 to 153, the capsule falling through the bowl's ring 162 to 171. Its own sound is not used (possible voices). Used by sin-foampit.
+- Hubble's mirror: photos 8108126 and 9401032 (on the ground), the two halves of 9408670 (the same galaxy before and after the repair), GSFC_20171208_Archive_e002074 (Mystic Mountain). Used by gms-hairline.
+- The golden record: photos 201309120010HQ (cropped, no face), PIA21741, PIA21740, the Earth PIA01967. Used by gms-eatenyet.
+- Opportunity on Mars: photos PIA15684 (its shadow at dusk), PIA22928 (its tracks), PIA20012 (dust devil), PIA22929 (its last picture), PIA17956 (its shadow). Used by gms-lowbattery.

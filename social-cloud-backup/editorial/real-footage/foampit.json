@@ -1,0 +1,189 @@
+{
+ "brand": "sin",
+ "title": "This pit was built to catch a falling ton.",
+ "voice": null,
+ "seconds": 17.3,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This pit was built|to *catch a falling ton.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "It falls *132 metres.*|In a vacuum.",
+   "to": 5.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.5,
+   "text": "For *five seconds*|nothing weighs anything.",
+   "to": 8.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.3,
+   "text": "No net.|*No water.*",
+   "to": 10.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.3,
+   "text": "*Tiny foam beads.*",
+   "to": 13.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 14.0,
+   "text": "Would you|*jump in?*",
+   "to": 17.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "dtA.mp4",
+   "path": [
+    [
+     0,
+     0.455,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 19.6
+  },
+  {
+   "at": 2.75,
+   "clip": "dtA.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.62,
+     1.3
+    ],
+    [
+     2.7,
+     0.49,
+     0.64,
+     1.5
+    ]
+   ],
+   "speed": 0.78,
+   "from": 7.55,
+   "grade": "bright"
+  },
+  {
+   "at": 5.4,
+   "clip": "dtA.mp4",
+   "path": [
+    [
+     0,
+     0.49,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.48,
+     0.5,
+     1.45
+    ]
+   ],
+   "from": 9.8,
+   "grade": "bright"
+  },
+  {
+   "at": 8.2,
+   "clip": "dtA.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.55,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.58,
+     1.12
+    ],
+    [
+     4.1,
+     0.55,
+     0.55,
+     1.0
+    ]
+   ],
+   "from": 14.4
+  },
+  {
+   "at": 12.25,
+   "clip": "dtD.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.575,
+     1.2
+    ],
+    [
+     1.75,
+     0.57,
+     0.575,
+     1.24
+    ]
+   ],
+   "from": 3.4
+  },
+  {
+   "at": 13.95,
+   "clip": "dtA.mp4",
+   "path": [
+    [
+     0,
+     0.455,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.455,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 23.45
+  }
+ ],
+ "music": {
+  "track": 184,
+  "from": 12.65,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.75
+}
