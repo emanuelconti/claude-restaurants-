@@ -32,9 +32,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
+      # The queue keeps every film since November: downloading it whole took 8 to 12 minutes before the first post of a run
+      # (30 December 2026). The words of every day come with the checkout, the films of the days in play right after.
       - uses: actions/checkout@v4
         with:
           ref: codex/social-cloud-backup
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.md
+            /.github/workflows/
+            /social-cloud-backup/*
+            !/social-cloud-backup/queue/
+            !/social-cloud-backup/editorial/sources/
+            /social-cloud-backup/queue/**/*.json
+      - name: Bring the films of the days in play
+        env:
+          BACKUP_MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$BACKUP_MODE" = validate ] || [ "$BACKUP_MODE" = check ]; then
+            git sparse-checkout disable   # these two look at every film of the queue
+          else
+            git config core.sparseCheckoutCone false
+            python3 social-cloud-backup/days_in_play.py | git sparse-checkout add --stdin
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
