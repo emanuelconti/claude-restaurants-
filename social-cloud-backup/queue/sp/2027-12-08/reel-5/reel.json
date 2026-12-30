@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-12-08",
   "title": "“I'll only stay an hour.” It's 6am.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
@@ -12,7 +12,7 @@
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
   "format": 12,
-  "slot": 23,
+  "slot": 5,
   "sources": [],
   "footage": [
     "Mixkit clips 42589, 42590, 42591, 46875, 4496"
@@ -22,7 +22,5 @@
       "by": "Mixkit clips 42589, 42590, 42591, 46875, 4496",
       "license": "Mixkit Stock Video Free License"
     }
-  ],
-  "trial": true,
-  "strangers_only": true
+  ]
 }

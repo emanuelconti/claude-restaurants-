@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-12-08",
   "title": "“Surprise me.” Never say it to a bartender.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
@@ -12,7 +12,7 @@
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
   "music": "videokit3d/music3d.py, original track written in code",
   "format": 6,
-  "slot": 22,
+  "slot": 4,
   "sources": [],
   "footage": [
     "Mixkit clips 43964, 43972, 43973, 43974, 43978, 43979, 43980, 43982, 43984, 43987, 43988"
@@ -22,7 +22,5 @@
       "by": "Mixkit clips 43964, 43972, 43973, 43974, 43978, 43979, 43980, 43982, 43984, 43987, 43988",
       "license": "Mixkit Stock Video Free License"
     }
-  ],
-  "trial": true,
-  "strangers_only": true
+  ]
 }
