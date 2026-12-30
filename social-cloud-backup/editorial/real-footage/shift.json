@@ -1,0 +1,271 @@
+{
+ "brand": "sin",
+ "title": "This rocket was built to work eight minutes.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This rocket|was built to work|8 minutes.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "This rocket was built to work eight minutes.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "Twenty storeys tall.",
+   "pause": 0.2,
+   "caps": [
+    "20 storeys"
+   ]
+  },
+  {
+   "text": "Four people on top. Destination: the Moon.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Eight minutes later, its job is done.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "It falls into the ocean, and nobody picks it up.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Who do you know that works eight minutes and calls it a day?",
+   "pause": 0.6,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "lD.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": "say:1+1.35",
+   "clip": "lC.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.55,
+     1.6
+    ],
+    [
+     1.5,
+     0.52,
+     0.55,
+     1.7
+    ]
+   ],
+   "from": 7.0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "lV.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 14.4,
+   "speed": 1.4
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "lV.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 4.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:3+1.3",
+   "clip": "lC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "from": 13.0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "lD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0
+  },
+  {
+   "at": "say:4+1.2",
+   "clip": "lC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.9
+    ],
+    [
+     1.5,
+     0.5,
+     0.45,
+     2.0
+    ]
+   ],
+   "from": 20.0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "lD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 16.0,
+   "speed": 1.6
+  },
+  {
+   "at": "say:5+1.5",
+   "clip": "lD.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 22.0,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "lV.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 8.4,
+   "speed": 1.5
+  },
+  {
+   "at": "say:6+1.6",
+   "clip": "lV.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 17.0,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 103,
+  "gain": 0.36
+ }
+}

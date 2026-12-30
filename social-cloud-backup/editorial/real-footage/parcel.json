@@ -1,0 +1,261 @@
+{
+ "brand": "sin",
+ "title": "This boat was built to deliver one parcel.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This boat|was built to deliver|one parcel.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "This boat was built to deliver one parcel.",
+   "pause": 0.25,
+   "at": 0.15,
+   "show": false
+  },
+  {
+   "text": "The parcel is a Moon rocket.",
+   "pause": 0.2,
+   "show": false
+  },
+  {
+   "text": "The boat has no engine.",
+   "pause": 0.12,
+   "show": false
+  },
+  {
+   "text": "The parcel has four.",
+   "pause": 0.25,
+   "caps": [
+    "4 engines"
+   ]
+  },
+  {
+   "text": "So a little boat pushes it, for nine hundred miles.",
+   "pause": 0.2,
+   "caps": [
+    "900 miles"
+   ]
+  },
+  {
+   "text": "And yours is still out for delivery.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Who do you know that tracks a parcel every ten minutes?",
+   "pause": 0.6,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "bH.mp4",
+   "path": [
+    [
+     0,
+     0.51,
+     0.5,
+     1.0
+    ],
+    [
+     1.45,
+     0.51,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.3,
+   "speed": 1.7
+  },
+  {
+   "at": "say:1+1.35",
+   "clip": "bA.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.55,
+     1.0
+    ],
+    [
+     1.5,
+     0.6,
+     0.55,
+     1.08
+    ]
+   ],
+   "from": 17.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "bD.mp4",
+   "path": [
+    [
+     0,
+     0.22,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.22,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 12.2
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "bD.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.55,
+     1.1
+    ],
+    [
+     1.6,
+     0.78,
+     0.55,
+     1.1
+    ]
+   ],
+   "from": 16.2
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "bH.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.25
+    ],
+    [
+     1.5,
+     0.5,
+     0.42,
+     1.35
+    ]
+   ],
+   "from": 5.2,
+   "speed": 1.2
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "bG.mp4",
+   "path": [
+    [
+     0,
+     0.74,
+     0.52,
+     1.0
+    ],
+    [
+     1.6,
+     0.74,
+     0.52,
+     1.0
+    ]
+   ],
+   "from": 3.2,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+1.5",
+   "clip": "bA.mp4",
+   "path": [
+    [
+     0,
+     0.22,
+     0.5,
+     1.0
+    ],
+    [
+     1.8,
+     0.4,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 12.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "bF.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.5,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "bB.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:7+1.5",
+   "clip": "bB.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 16.6,
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "brand": "sin",
+  "seed": 100,
+  "gain": 0.36
+ }
+}

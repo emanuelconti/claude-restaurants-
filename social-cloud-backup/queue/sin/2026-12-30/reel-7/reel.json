@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "title": "This boat was built to deliver one parcel.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.6,
+  "caption": "This boat was built to deliver one parcel.\n\nPegasus is NASA's barge. It has no engine: little tugs push it about 900 miles, from the factory in New Orleans to Florida.\n\nInside, the biggest piece of a Moon rocket, with its four engines on.\n\nWho do you know that tracks a parcel every ten minutes?\n\nSource: NASA, Pegasus barge.\n\n#engineering #nasa #rocket #boat #artemis",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "NASA, Pegasus barge"
+  ],
+  "footage": [
+    "NASA: MAF_20240216_CS2_Rollout_SL (seconds 74 to 84)",
+    "NASA: MAF_071724_Pegasus Aerials_BH (seconds 92 to 100, 205 to 208, 261 to 263)",
+    "NASA: MAF Core Stage 2 Rollout - Aerial at Water- ERIC and MICHAEL (seconds 12 to 18)",
+    "NASA: KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626 (seconds 36 to 53)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Michoud Assembly Facility and Kennedy Space Center, films of the Pegasus barge",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

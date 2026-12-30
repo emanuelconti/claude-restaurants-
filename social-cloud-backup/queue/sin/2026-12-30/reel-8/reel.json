@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "title": "This parachute was built to hide a message.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.5,
+  "caption": "This parachute was built to hide a message.\n\nThe parachute of the rover Perseverance, 18 February 2021. The stripes are letters written in ones and zeros: \"Dare mighty things\".\n\nOn the edge there are the coordinates of the laboratory that built the rover.\n\nWho do you know that drops hints instead of saying it?\n\nSources: NASA/JPL; Space.com.\n\n#mars #nasa #engineering #code #space",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "NASA/JPL",
+    "Space.com"
+  ],
+  "footage": [
+    "NASA: JPL-20210305-M2020f-0001Perseverance Lands on Mars UHD Master (seconds 33 to 35)",
+    "NASA: JPL-20210222-M2020f-0001-Perseverance Rover's Descent and Touchdown on Mars (seconds 16 to 24)",
+    "NASA: JPL-20201110-M2020f-0001-Preparing to Land Perseverance (seconds 69 to 74)",
+    "NASA: KSC-20200403-MH-JPL01-0001-Mars_2020_Parachute_Integration_ATLO_PDS_Assembly_and_Installation-3247896 (seconds 60 to 62, 194 to 196)"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech, landing of Perseverance on 18 February 2021, tests and packing of its parachute",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

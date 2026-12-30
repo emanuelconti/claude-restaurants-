@@ -1,0 +1,44 @@
+{
+ "brand": "sin",
+ "date": "2026-12-30",
+ "slot": 10,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-30-shift/shift-1.jpg",
+  "editorial/sources/2026-12-30-shift/shift-2.jpg",
+  "editorial/sources/2026-12-30-shift/shift-3.jpg",
+  "editorial/sources/2026-12-30-shift/shift-4.jpg",
+  "editorial/sources/2026-12-30-shift/shift-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, launch of Artemis II, 1 April 2026",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: art002m1200912222_Liftoff_1 (seconds 25 to 44)",
+  "NASA: KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183 (seconds 16 to 31)",
+  "NASA: KSC_SLS_ART II Timelapse Rollout 2 to Pad 16-9 (seconds 60 to 77)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This rocket was built to work eight minutes.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Twenty storeys tall.|Four people on top.",
+  "Eight minutes later,|its job is done.",
+  "It falls into the ocean.|Nobody picks it up."
+ ],
+ "gives": "what happens to the biggest part of a Moon rocket after eight minutes",
+ "cta": {
+  "title": "Who works eight minutes|and calls it a day?",
+  "line": "Send it to them."
+ },
+ "body": "The orange part of the rocket that took four people round the Moon, April 2026. It is 65 metres long and it works for about eight minutes.\n\nThen it falls back towards the Pacific, and nobody collects it.\n\nWho do you know that works eight minutes and calls it a day?",
+ "tags": "#nasa #rocket #artemis #engineering #work",
+ "sources": [
+  "NASA, Artemis II press kit"
+ ]
+}

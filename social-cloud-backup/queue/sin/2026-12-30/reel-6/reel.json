@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "title": "This door takes 45 minutes to close.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.97,
+  "caption": "This door takes 45 minutes to close.\n\nThe doors of the Vehicle Assembly Building in Florida: 139 metres tall, about 45 minutes to open or to close.\n\nThe rocket in the film is the one that took four people round the Moon in April 2026.\n\nWho takes just as long to leave the house?\n\nSource: NASA, Vehicle Assembly Building.\n\n#engineering #nasa #space #artemis #rocket",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "NASA, Vehicle Assembly Building"
+  ],
+  "footage": [
+    "NASA: KSC-2026017-MH-FMX-Artemis_II_Rollout_Timelapse_WON_M18870 (seconds 34 to 36, 46 to 56, 78 to 96)",
+    "NASA: KSC-20220315-MH-GEB01-0001-Artemis_I_WDR_Crawler_Roll_ Into _VAB_Bay3-3299603 (seconds 182 to 188)",
+    "NASA: KSC-20190228-VP-MWC01-Explore Kennedy-VAB (seconds 55 to 57, 147 to 149)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Kennedy Space Center, films of the Vehicle Assembly Building and of the Artemis II rollout",
+      "license": "NASA media, public domain"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "brand": "sin",
+ "date": "2026-12-30",
+ "slot": 9,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-30-garage/garage-1.jpg",
+  "editorial/sources/2026-12-30-garage/garage-2.jpg",
+  "editorial/sources/2026-12-30-garage/garage-3.jpg",
+  "editorial/sources/2026-12-30-garage/garage-4.jpg",
+  "editorial/sources/2026-12-30-garage/garage-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Kennedy Space Center, Underway Recovery Test 12, March 2025",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: KSC-20250330-MH-ONR01-0001-Underway_Recovery_Test_12-WON_M12874 (seconds 46 to 56)",
+  "NASA: KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874 (seconds 13 to 15, 66 to 76, 105 to 108, 144 to 151)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This garage was built to flood.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "It is inside|a ship.",
+  "The door opens.|The sea comes in.",
+  "They park|with ropes."
+ ],
+ "gives": "how a spaceship that lands in the sea is brought home",
+ "cta": {
+  "title": "Who needs five tries|to park?",
+  "line": "Send it to them."
+ },
+ "body": "This ship lets the sea into its own belly, and the spaceship floats in. Then people pull it with ropes.\n\nThe film is a rehearsal of March 2025 with a model. In April 2026 it was real: four people, back from the Moon.\n\nWho needs five tries to park?",
+ "tags": "#nasa #engineering #space #navy #parking",
+ "sources": [
+  "NASA, Orion recovery"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "brand": "sin",
+ "date": "2026-12-30",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-30-parcel/parcel-1.jpg",
+  "editorial/sources/2026-12-30-parcel/parcel-2.jpg",
+  "editorial/sources/2026-12-30-parcel/parcel-3.jpg",
+  "editorial/sources/2026-12-30-parcel/parcel-4.jpg",
+  "editorial/sources/2026-12-30-parcel/parcel-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Michoud Assembly Facility and Kennedy Space Center, films of the Pegasus barge",
+   "license": "NASA media, public domain"
+  }
+ ],
+ "footage": [
+  "NASA: MAF_20240216_CS2_Rollout_SL (seconds 74 to 84)",
+  "NASA: MAF_071724_Pegasus Aerials_BH (seconds 92 to 100, 205 to 208, 261 to 263)",
+  "NASA: MAF Core Stage 2 Rollout - Aerial at Water- ERIC and MICHAEL (seconds 12 to 18)",
+  "NASA: KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626 (seconds 36 to 53)"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This boat was built to deliver one parcel.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "The parcel|is a Moon rocket.",
+  "The boat has no engine.|The parcel has four.",
+  "900 miles|behind a little tug."
+ ],
+ "gives": "how a Moon rocket gets from the factory to the launch pad",
+ "cta": {
+  "title": "Who tracks a parcel|every ten minutes?",
+  "line": "Send it to them."
+ },
+ "body": "Pegasus is NASA's barge. It has no engine: little tugs push it about 900 miles, from the factory in New Orleans to Florida.\n\nInside, the biggest piece of a Moon rocket, with its four engines on.\n\nWho do you know that tracks a parcel every ten minutes?",
+ "tags": "#engineering #nasa #rocket #boat #artemis",
+ "sources": [
+  "NASA, Pegasus barge"
+ ]
+}

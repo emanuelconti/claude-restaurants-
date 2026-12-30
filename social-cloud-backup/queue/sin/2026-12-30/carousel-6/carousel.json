@@ -1,56 +1,35 @@
 {
-  "title": "5 rules for standing near a robot arm",
+  "title": "This door takes 45 minutes to close.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 rules for standing near a robot arm\n\nA robot arm does not know that you are there.\n\nThis is the short list, for visitors and for anyone on their first day. The rules of your own site come first.\n\nWhich one do people forget most?\n\nSource: OSHA Technical Manual.\n\n#robotics #safety #automation #engineering #manufacturing",
+  "caption": "This door takes 45 minutes to close.\n\nThe doors of the Vehicle Assembly Building in Florida: 139 metres tall, about 45 minutes to open or to close.\n\nThe rocket in the film is the one that took four people round the Moon in April 2026.\n\nWho takes just as long to leave the house?\n\nSource: NASA, Vehicle Assembly Building.\n\n#engineering #nasa #space #artemis #rocket",
   "photo_sources": [
-    "https://images.pexels.com/photos/34194570/pexels-photo-34194570.jpeg?auto=compress&w=1600#crop=0.34,0,0.873,1",
-    "https://images.pexels.com/photos/19667586/pexels-photo-19667586.jpeg?auto=compress&w=1600#crop=0,0.0625,1,1",
-    "https://images.pexels.com/photos/8438863/pexels-photo-8438863.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
-    "https://images.pexels.com/photos/34207360/pexels-photo-34207360.jpeg?auto=compress&w=1600#crop=0.36,0,0.893,1",
-    "https://images.pexels.com/photos/8438990/pexels-photo-8438990.jpeg?auto=compress&w=1600#crop=0.467,0,1,1",
-    "https://images.pexels.com/photos/36740854/pexels-photo-36740854.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/9242174/pexels-photo-9242174.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1"
+    "editorial/sources/2026-12-30-door/door-1.jpg",
+    "editorial/sources/2026-12-30-door/door-2.jpg",
+    "editorial/sources/2026-12-30-door/door-3.jpg",
+    "editorial/sources/2026-12-30-door/door-4.jpg",
+    "editorial/sources/2026-12-30-door/door-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA Kennedy Space Center, films of the Vehicle Assembly Building and of the Artemis II rollout (NASA media, public domain)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-30",
   "slot": 6,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "Find the red button first.",
-      "Before you look at the robot."
-    ],
-    [
-      "Stopped doesn't mean off.",
-      "It may be waiting for a signal. Then it moves."
-    ],
-    [
-      "Stay outside its full reach.",
-      "The arm, the gripper and what it holds."
-    ],
-    [
-      "Teach it slowly.",
-      "The usual limit is 250 millimetres a second."
-    ],
-    [
-      "Lock the power before you touch it.",
-      "Your padlock, your key, your pocket."
-    ]
+    "139 metres from top to bottom.",
+    "A Moon rocket goes through it standing up.",
+    "Your phone is still inside."
   ],
-  "gives": "Knows five safety rules before standing next to an industrial robot for the first time.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how big a door has to be when a Moon rocket goes through it standing up",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
   "sources": [
-    "OSHA Technical Manual"
+    "NASA, Vehicle Assembly Building"
   ]
 }
