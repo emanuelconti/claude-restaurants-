@@ -1,54 +1,36 @@
 {
-  "title": "5 restaurant tables, from worst to best",
+  "title": "This café gave free coffee to people it liked.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 restaurant tables, from worst to best\n\nSame food, same bill, five very different evenings.\n\nWhen you book, add one line: “a quiet corner, if you have one.” Asking is free, and somebody has to sit there.\n\nWhich table is yours?\n\n#restaurants #eatingout #foodie #dinner #socialperks",
+  "caption": "This café gave free coffee to people it liked.\n\nPret A Manger, 2015. Its boss had looked at a loyalty card and preferred people: \"I like the person on the bicycle.\"\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Time, The Drum.\n\nSources: Time; The Drum.\n\n#coffee #cafeowner #hospitality #barowner #socialperks",
   "photo_sources": [
-    "https://images.pexels.com/photos/2387675/pexels-photo-2387675.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
-    "https://images.pexels.com/photos/5338294/pexels-photo-5338294.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/5865152/pexels-photo-5865152.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
-    "https://images.pexels.com/photos/1636365/pexels-photo-1636365.jpeg?auto=compress&w=1600#crop=0.4,0,0.933,1",
-    "https://images.pexels.com/photos/5864797/pexels-photo-5864797.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
-    "https://images.pexels.com/photos/18702705/pexels-photo-18702705.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/18447739/pexels-photo-18447739.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933"
+    "editorial/sources/2027-01-02-coffee/coffee-1.jpg",
+    "editorial/sources/2027-01-02-coffee/coffee-2.jpg",
+    "editorial/sources/2027-01-02-coffee/coffee-3.jpg",
+    "editorial/sources/2027-01-02-coffee/coffee-4.jpg",
+    "editorial/sources/2027-01-02-coffee/coffee-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "Mixkit clips 41317, 88006 (Mixkit Stock Video Free License)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-02",
   "slot": 4,
-  "format": 15,
+  "format": 19,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "By the toilet door.",
-      "You will meet everybody. Twice."
-    ],
-    [
-      "In the middle of the room.",
-      "Everyone's bag touches your chair."
-    ],
-    [
-      "By the front door, in January.",
-      "A free breeze with every new guest."
-    ],
-    [
-      "Two stools at the bar.",
-      "Best view of the kitchen."
-    ],
-    [
-      "The corner, by the window.",
-      "Two walls, one street. Ask for it when you book."
-    ]
+    "No stamps, no points: the staff chose who.",
+    "More than one in four got something for free.",
+    "A discount is for everybody. A gift is for you."
   ],
-  "gives": "Knows which table to ask for, which ones to avoid and the line to write when booking.",
-  "model": "3 signs you found a real Barcelona bar: best SocialPerks carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample)",
-  "sources": []
+  "gives": "why a gift works better than a discount: somebody chose who gets it",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "Time",
+    "The Drum"
+  ]
 }

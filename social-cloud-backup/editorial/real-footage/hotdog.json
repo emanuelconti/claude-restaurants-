@@ -1,0 +1,275 @@
+{
+ "brand": "sp",
+ "title": "The dish they loved most: a $2 hot dog.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "The dish they loved most|was a $2 hot dog.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "The dish they loved most was a two dollar hot dog.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "New York, one of the best restaurants in the world. Some guests are on their last day in town.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "They have eaten everywhere. Only one thing is missing: a hot dog from the street.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The manager hears it. He runs outside, buys one, and the kitchen serves it like a masterpiece.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Nothing he ever served made anyone happier. Because it was only for them.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "That's what a private invitation is. One friend, one name, one gift from you.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "hotdogA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "m4342.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 2.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+2.6",
+   "clip": "m2442.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "hotdogB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "hotdogC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+3.4",
+   "clip": "hotdogA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m44084.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 7.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+2.8",
+   "clip": "m44084.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 11.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.5",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 156,
+  "gain": 0.36
+ },
+ "cover": 2.0
+}

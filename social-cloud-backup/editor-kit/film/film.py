@@ -393,7 +393,7 @@ def used(*names):
 
 def voices(*names):
     """One request a Reel (the whole script), cut at the silences and kept where clipreel.py looks. The service often drops a
-    request: after 45 seconds it is asked again, six times."""
+    request: after 20 seconds without a sound it is asked again, twice whole and then a sentence at a time."""
     sys.path.insert(0, str(BACKUP / 'videokit3d'))
     import certifi
     if Path('/root/.ccr/ca-bundle.crt').exists():
@@ -416,14 +416,19 @@ def voices(*names):
             async def listen():
                 words = []
                 service = edge_tts.Communicate(text, voice, rate=rate, boundary='WordBoundary', proxy=os.environ.get('HTTPS_PROXY'))
+                stream = service.stream().__aiter__()
                 with open(f'{d}/a.mp3', 'wb') as f:
-                    async for part in service.stream():
+                    while True:
+                        try:
+                            part = await asyncio.wait_for(stream.__anext__(), 20)
+                        except StopAsyncIteration:
+                            break
                         if part['type'] == 'audio':
                             f.write(part['data'])
                         elif part['type'] == 'WordBoundary':
                             words.append((part['offset'] / 1e7, part['duration'] / 1e7, part['text']))
                 return words
-            words = await asyncio.wait_for(listen(), 45)
+            words = await asyncio.wait_for(listen(), 150)
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{d}/a.mp3', '-ac', '1', '-ar', str(vs.SR), f'{d}/a.wav'], check=True)
             return sf.read(f'{d}/a.wav', dtype='float32')[0], words
 
@@ -461,17 +466,19 @@ def voices(*names):
         for name in names:
             spec = spec_of(name)
             lines = [(s['text'], s.get('voice', spec['voice']), s.get('rate', spec.get('rate'))) for s in spec['say']]
-            need = [s for s in lines if not place(*s).exists()]
-            for k in range(6 if need else 0):
-                start = time.time()
-                try:
-                    sound, words = await ask(' '.join(s[0] for s in need), need[0][1], need[0][2])
-                    for s, piece in zip(need, sentences(sound, words, [s[0] for s in need])):
-                        place(*s).write_bytes(pickle.dumps(piece))
+            for k in range(6):
+                need = [s for s in lines if not place(*s).exists()]
+                if not need:
                     break
-                except Exception as e:
-                    print(name, type(e).__name__, str(e)[:110], round(time.time() - start), 's', flush=True)
-                    await asyncio.sleep(4 + 6 * k)
+                for some in ([need] if k < 2 else [[s] for s in need]):       # twice the whole script, then a sentence at a time: a short request gets through more easily
+                    start = time.time()
+                    try:
+                        sound, words = await ask(' '.join(s[0] for s in some), some[0][1], some[0][2])
+                        for s, piece in zip(some, sentences(sound, words, [s[0] for s in some])):
+                            place(*s).write_bytes(pickle.dumps(piece))
+                    except Exception as e:
+                        print(name, len(some), 'sentences', type(e).__name__, str(e)[:110], round(time.time() - start), 's', flush=True)
+                        await asyncio.sleep(3)
             ready = all(place(*s).exists() for s in lines)
             print(name, 'ready' if ready else 'NOT READY: ask again', len(lines), 'sentences', flush=True)
             bad += [] if ready else [name]

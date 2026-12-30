@@ -26420,20 +26420,26 @@
     "brand": "sp",
     "date": "2027-01-03",
     "slot": 5,
-    "title": "¿Gimnasio lleno en febrero? 5 formas",
+    "title": "They queued at 5 a.m. for a pastry.",
     "folder": "queue/sp/2027-01-03/carousel-5",
     "sha256": {
-      "carousel.json": "ed272e24eeb8946daf9ebce7929975469630e673291c70700f542bf0c864a6ab",
-      "slide-01.jpg": "cfb03c39612db944e535a7fc729dd9e1a06f09e66b32cd5e905cd1d418e0eb68",
-      "slide-02.jpg": "26522141585ad73d7387e283fcd6111be3abe7d8f039bc86200d95f4c2accf08",
-      "slide-03.jpg": "e4de8a542cdc9218bc402f82b8ea603bea3fe52ebc0c9076a21deaec2c386da5",
-      "slide-04.jpg": "c17643227de392c49ec98271bc6d01c0e4d07e509eaa983576bc23338a898056",
-      "slide-05.jpg": "b0c685bef070326515a223a30b94da3530db6e70d5d9f77fad2ac6afb841e2d3",
-      "slide-06.jpg": "010091066cb1a5ff95b6115d762cb857ebcb6d34a2c33715321c779a5080afbe",
-      "slide-07.jpg": "9760acc987f12dc6330d1a7ea7d046ca947708842650cddb3579eacda88f8a2d"
+      "carousel.json": "02ae56749debc6aa7fea17e6af014f14087aeefc7c6db34775d250bc6e6afc0f",
+      "slide-01.jpg": "2d5068edb0ecd789313af5d14636b52fa18eb3cb1f219898793af15ef9fcf197",
+      "slide-02.jpg": "1a38139f2b0fb6bc88fee5e5301519946c5ff393eefbfcce3f459ad519d3463a",
+      "slide-03.jpg": "9e5308c7d3923a94489313197d56ee38f4fc8585eec7c0b30101dd419d57fbd4",
+      "slide-04.jpg": "c7eec953623dc1a81f21f1dee02d7060b556c212b530470b7dbfeff8078a86ac",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
     },
-    "qa": "Replaces '¿Gimnasio lleno en febrero? 5 formas' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. 16 moments of the finished film looked at: icing, two halves, queue, sold out, week, gift, page; sound -15.57 LUFS Takes the slot of the list '¿Gimnasio lleno en febrero? 5 formas' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "fa3169576dd68d36044b700a85b8f51aad2289de267fc01f388bc3d7cb6fb112",
+      "reel.json": "ec5f1328f19bea941564ac467edf0347a1e5c7ade70f326a44fef361f26d2460",
+      "cover.jpg": "51bf730d287f7a0575f0b8ce769df8df3a8bc5d6228cce8a6be97577ce6dc863"
+    },
+    "reel_qa": "16 moments of the finished film looked at: icing, two halves, queue, sold out, week, gift, page; sound -15.57 LUFS Takes the slot of the list '¿Gimnasio lleno en febrero? 5 formas' (owner, 26 December 2026: Reels like the ones people watched). 30.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-03-6",
@@ -28395,20 +28401,26 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 7,
-    "title": "5 regalos de Reyes que nadie devuelve",
+    "title": "The dish they loved most: a $2 hot dog.",
     "folder": "queue/sp/2027-01-02/carousel-7",
     "sha256": {
-      "carousel.json": "78ce1a1367c76e5103d77520d5806447944016516a2c9027dfdbe19f26fd3f70",
-      "slide-01.jpg": "20fec9b2ea6f68a05a14909f10ee9e8b5f3b538d3107fc05bdf41233af4aed31",
-      "slide-02.jpg": "b604a803651ba96debb45e6beb52c98a47de1f3359f76849a0e0d7fa1bafc3e9",
-      "slide-03.jpg": "13305f1ab40814dff92893a6100be004892dee64a7ab9b130e4c4071c00e1ade",
-      "slide-04.jpg": "6ea0f64277e0bab799323ccd1701c49cfa3ba5532fdf645850115fb997a347ee",
-      "slide-05.jpg": "d8bb702d2370735dadf163ae0cd14049bab0ac8ce78af1738b68b15402b8246c",
-      "slide-06.jpg": "de808460289d5164c5c6a7d529f298b65af5d5018ff6c63842c39009c5fc6926",
-      "slide-07.jpg": "d8dc31c54032371dc31ec2e086fe8cf3cf75c86c6faef4225373206d2a051d79"
+      "carousel.json": "ae6b40748111173020eb6f46916b00cf777087413ff2480e1f749c929e78e4c5",
+      "slide-01.jpg": "ee59235b210dac5b53fdfd69f51400e9165cfd23ebcec02dcc512fb30bb57f8d",
+      "slide-02.jpg": "ac874f3f7d073b14e59a12772f594d54fcfc876ac8496701c1f49711fc073398",
+      "slide-03.jpg": "37eeb13b6890a741a1515d840eae05b8b9c3745061e31e2b6aef8aafec5bf351",
+      "slide-04.jpg": "e0c94d836280d60325e144365e2d737bf90a83f5da535b25a20bbc4aa60bf1fb",
+      "slide-05.jpg": "dc5477d328de4f33c94b5e105f3345c219f9e69404b2e2cbb55ec442255535d1"
     },
-    "qa": "Replaces 'Quedan 4 días para Reyes. ¿Tu local vende regalos?' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. 16 moments looked at on the finished film: title, dome, New York, the page with all and never, the cart, the face, invitation and site; levels -15.5 LUFS Takes the slot of the list '5 regalos de Reyes que nadie devuelve' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "139bcb1d22135049f9a40f16eafc83ae314e362a97472f5c479fb9277c2e329b",
+      "reel.json": "e604f9dd20724e0d5a4a020f20fee44db5c29fe0d39b6c8f22c9fb605dd905dd",
+      "cover.jpg": "7077de31aaaa65bf6a7b51f4b6c76116e68e1b5f49a0fdf83214138c27c564d7"
+    },
+    "reel_qa": "16 moments looked at on the finished film: title, dome, New York, the page with all and never, the cart, the face, invitation and site; levels -15.5 LUFS Takes the slot of the list '5 regalos de Reyes que nadie devuelve' (owner, 26 December 2026: Reels like the ones people watched). 31.3 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
   },
   {
     "id": "gms-2026-12-26-3",
@@ -30031,40 +30043,52 @@
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 2,
-    "title": "5 museos gratis mañana en Barcelona",
+    "title": "This restaurant has no chef. It has grandmothers.",
     "folder": "queue/sp/2027-01-02/carousel-2",
     "sha256": {
-      "carousel.json": "cde0f49cd3067f27f22dd29692b466e6cc6c601287fef78e1e2527c8a81b1b37",
-      "slide-01.jpg": "6574d98c4e07fd4e2bcb12c1e447c956a4d1ec10b2e55699e0b884ed832c4c0c",
-      "slide-02.jpg": "7188c186f8c2faf6885be9f2e58446d2aaaf3e3cd9069d56ed143e5bbb1f2cf3",
-      "slide-03.jpg": "f645f07ce34968f39f37393ca0d470a04475f3a188b890689ae162ecc9caba06",
-      "slide-04.jpg": "edf2b8443bf2159cb2b8df9553dc504c37a0207867f91d7877e99dbe5277253b",
-      "slide-05.jpg": "0a8b5bc7f774600a0de9a0285759fe95db57466e88d49a6279fb8d4b64ceca8d",
-      "slide-06.jpg": "b41b656a46650a77dda8d948ea67fe9316848fd7dfc13c12a61f4f5665ac4bf4",
-      "slide-07.jpg": "141291edcba2785ab8e5247963cffcd7e4dcf3b9bae9ec2724c802660bc02b2c"
+      "carousel.json": "318aab3c901e725bbdeb430ac72eec0d682117d72602f22b852c68cc7d54beda",
+      "slide-01.jpg": "6d45105bb61bbe2733fff3ade635b84992e798a834bd43780ec8ac5e2404b651",
+      "slide-02.jpg": "7c99948d864e6c2153dcd3b758c32e3cb7c0a13e5e57359ac867aad6fdb80b99",
+      "slide-03.jpg": "12f23a71b9f156b874ffa6811d4b5c3e7215385b39c36b9cac2a7f0cb4d9a64a",
+      "slide-04.jpg": "f1195256aa36fff190c67f9e511511a0fd6c9f8ef0393e583f0f0f185744e7ba",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
     },
-    "qa": "Replaces '3 frases que todo camarero ha oído hoy.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: Chef struck out and Grandmother written, a cook at work, the batter poured, five grandmothers of five countries, the hands that clap for her, a woman who holds out a candle on flowers, the invitation, the page, the site; levels measured Takes the slot of the list '5 museos gratis mañana en Barcelona' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "64249abdd5bb0f428168da6a8cea95dbd382630a1e1c5c9696e5f5c521e87208",
+      "reel.json": "d60103fc4dd8d0fad5db039ff1ac5c07e667db68fb84ea7b2164b34a03e26082",
+      "cover.jpg": "e1b71d8f3a7e8c5dd85c1d9f746a912d65648e5ffcacc34e9b1cf330dfebcc9b"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: Chef struck out and Grandmother written, a cook at work, the batter poured, five grandmothers of five countries, the hands that clap for her, a woman who holds out a candle on flowers, the invitation, the page, the site; levels measured Takes the slot of the list '5 museos gratis mañana en Barcelona' (owner, 26 December 2026: Reels like the ones people watched). 34.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   },
   {
     "id": "sp-2027-01-02-4",
     "brand": "sp",
     "date": "2027-01-02",
     "slot": 4,
-    "title": "5 restaurant tables, from worst to best",
+    "title": "This café gave free coffee to people it liked.",
     "folder": "queue/sp/2027-01-02/carousel-4",
     "sha256": {
-      "carousel.json": "1f9a35a96eeb2e93c29f439efec1d18e1a61416bcb02c49294e4d1c2b4a5eab4",
-      "slide-01.jpg": "02dc5694ac25cac643392c08a33876fd722e1a65f8ddbbe82639322b3783fdfa",
-      "slide-02.jpg": "59f772d968802d631ed20d19bf85d2bb6fca81aad528aefba572dd10fd148414",
-      "slide-03.jpg": "cd9177806ecd294fbb24b07579c269a98b59e7e6cf47a01f90d545007bf91b05",
-      "slide-04.jpg": "12e32599486078cebdbe561ee8b08b7a728cd00e7d7c4bda9e38bf07e8e3bf7a",
-      "slide-05.jpg": "753d9ca493c7d148cc87c0efec160f35b11468c4afca0f2de28b4da25d0609ab",
-      "slide-06.jpg": "55c0bea9e52e62cc7e45ffe70ca0b12c70b7b377efdd1d74ec4d313e9a6c2229",
-      "slide-07.jpg": "f08e4815a39a539af5ccccb9736cd21299cf412067467bffddf59694e6967bcb"
+      "carousel.json": "5619135aabc2aa20690f5698f1b4495d20f38eb9ab08ace9f14f476fe733b2cc",
+      "slide-01.jpg": "b6b7e678c1cb1885fbbbd2d318c97e4c7b7e279cec784adf2a8b16e398935ed6",
+      "slide-02.jpg": "c09e480ee4bce49be4943ef32047ea0b3d16b076d9667caefae40005bfd6cf60",
+      "slide-03.jpg": "52d55c016b171099a6dc53c35b59898bcec894f5750e9abb58592f4d0ce731f8",
+      "slide-04.jpg": "c61100506f5979f4d319cfc2ff30c5f596bcd21bf9114686ef179a6274dc3e45",
+      "slide-05.jpg": "21f330612a9c862826f4b1114b3e470136da10e4680afb1f053826ae12b7d73d"
     },
-    "qa": "Replaces 'Pick a table. It says a lot about you.' (owner, 24 December 2026: posts that give something). Every slide of the eight looked at twice on 25 December at night: words off faces and off the thing shown, photos match the words, no brands",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. 16 moments looked at on the finished film: the man with the cup without the object behind him, crossed card, espresso, bicycle and tie, one in four, a gift for you, invitation and site; levels -15.5 LUFS Takes the slot of the list '5 restaurant tables, from worst to best' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "773d07fa5b572afe1a0e84c5e639d75d1c5b1a43b412905cad74c0e641ba317c",
+      "reel.json": "91df813d943faddf698b2d228e8aeeb2b5c86b63128cd142ba0c5b5dbac2ec50",
+      "cover.jpg": "8671b905497c1e18f5e4264f1c70a4898ad1e9ca371c9d48e5602fef492eb121"
+    },
+    "reel_qa": "16 moments looked at on the finished film: the man with the cup without the object behind him, crossed card, espresso, bicycle and tie, one in four, a gift for you, invitation and site; levels -15.5 LUFS Takes the slot of the list '5 restaurant tables, from worst to best' (owner, 26 December 2026: Reels like the ones people watched). 30.3 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB."
   },
   {
     "id": "sp-2027-01-02-6",
@@ -33433,5 +33457,83 @@
       "cover.jpg": "1138736e13117c6c878643e02d289460bd137b96aa104227e25378485465b232"
     },
     "reel_qa": "Finished film looked at on a sheet of sixteen moments: the table for two under the painting, the red wine from close, dinner paid with one painting, the sign of the inn, the wall that fills with nine paintings, the woman who photographs her plate, two people who drink wine under the trees, the invitation, the page, the site; levels measured 31.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2027-01-01-14",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 14,
+    "title": "This theatre paid people to cry.",
+    "folder": "queue/sp/2027-01-01/carousel-14",
+    "sha256": {
+      "carousel.json": "78669ed30cf15814cfec2f4fcdb6899bb3263667dfed781a783302021d280862",
+      "slide-01.jpg": "348fa14ee7ad680fdb844c5b199a312a68e3a9fa7334e61929347d3887e445e4",
+      "slide-02.jpg": "7eeb24d2c6d8e4f7442d8215155cb92bf1e7944bee27a0565bcadf75803f2da2",
+      "slide-03.jpg": "c9870749c5e6d720a5c3e77e997e98667fe34212e7985c1a34a934598505934b",
+      "slide-04.jpg": "2584eceea689411989dd857e8c569dd3d936fffdd27a7370c242c0822eac9e67",
+      "slide-05.jpg": "47bba9c2aa080523d814320bbb42591eb7bfcf11d22c6175d655f899d78b4492"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: a woman who cries out, the poster with tears, laughs and again, three faces that weep, laugh and shout, the silent room where one person claps first, the actress in red, the phone that films a friend who smiles, the invitation, the page, the site; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "a56cc4f392ad5be03227a4d2f38caac35da1ecbc1042c746fa1fadbf7824c9e2",
+      "reel.json": "bf815c135768a29a1a9ed857e7ec673c20cd2129f8b9398fc7da33e7eee8da4d",
+      "cover.jpg": "e09708f55ed9c67597c2da86b29198ea87404e34abe5e37e8c2b1ed7f857ab84"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: a woman who cries out, the poster with tears, laughs and again, three faces that weep, laugh and shout, the silent room where one person claps first, the actress in red, the phone that films a friend who smiles, the invitation, the page, the site; levels measured 27.3 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-02-10",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 10,
+    "title": "The first food baked in space: a hotel cookie.",
+    "folder": "queue/sp/2027-01-02/carousel-10",
+    "sha256": {
+      "carousel.json": "f203bd69c61c65bf1768c20a977086177af0117f2eb63fe1c4bcc261a818d268",
+      "slide-01.jpg": "e3fbcf911346cab4b52197da9ac4d959a7f1b1dbd0ebe444fc4d6717abd1d172",
+      "slide-02.jpg": "befbf3dbdd0234bad556b75b4bc364439cde5d7cadbab2bc9d9d832d827b0b26",
+      "slide-03.jpg": "4afc5c8ed9afd2ebf5b5e407a0b705b5bc6dc6f1965c7933b0292073d6efc700",
+      "slide-04.jpg": "89a90823238bbf1ef4ef58c6924356159efb6bc1fbc94b382a85c9853215e06d",
+      "slide-05.jpg": "8dcc423c1b8e8aa237a2a3b89baedafa3d451d879b8e7a4d1fe9b1b1f4fbdda2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 16 moments of the finished film looked at: cookie at the window, minutes, the Earth at night, oven, desk, gift, page; sound -15.46 LUFS",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "293f346c86c88481913773aa91b89a67b6fb3346f0bf8e56230bdd6ff0eb4957",
+      "reel.json": "2ce54b65d68e1168af3cf1bc70d4982f945789abf4511a651caa1e79c0fee197",
+      "cover.jpg": "0921061b5e29cbb9c2f6d115b73c21c1c20caf11a7a7ad170d85f81c3fa7fb0d"
+    },
+    "reel_qa": "16 moments of the finished film looked at: cookie at the window, minutes, the Earth at night, oven, desk, gift, page; sound -15.46 LUFS 29.6 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-02-9",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 9,
+    "title": "These meatballs sell sofas.",
+    "folder": "queue/sp/2027-01-02/carousel-9",
+    "sha256": {
+      "carousel.json": "9fa67663471f3dc37f84815264129a1d0dd3f37bb85ae40fe88f812283eca506",
+      "slide-01.jpg": "972ae9f4b8f381c51f705513f21d48f64f336b82463e1dc4501fbaa35126f0c6",
+      "slide-02.jpg": "328dc0f003c0947f5aeca337244d0ff7469e064946496c378f21c1b94ee8a53c",
+      "slide-03.jpg": "7f2eae6f20099dae6d140f6464bb12239eb3d4cc82c813b9ef807a79d10245ca",
+      "slide-04.jpg": "4901e86c2f0b728f1e51284c7abfc13e53adbf647163b50fd56a674c53f9890c",
+      "slide-05.jpg": "fd45f7a732f442574a6b5cfdabe008b9a995fb0c91e3d65d648d2c607ebd7920"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 16 moments of the finished film looked at: meatballs, hungry man, shop from above, man on the sofa, gift, page; sound -15.50 LUFS",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "5f741a0d673fbb80a2bfddbc21b41d882f783c70b5c026563ab67711ba84d84b",
+      "reel.json": "a214d68069cdb36ec2fd7e6987079de0b4d50edfa0890e4d6cc2ceb7c50e5b3d",
+      "cover.jpg": "b03cff3233034c3dc1fd4329a2cc955f5c7ed4c06ca9b361cb76eb06fc7fab22"
+    },
+    "reel_qa": "16 moments of the finished film looked at: meatballs, hungry man, shop from above, man on the sofa, gift, page; sound -15.50 LUFS 30.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
   }
 ]

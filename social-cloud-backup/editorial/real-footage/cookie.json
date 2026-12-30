@@ -1,0 +1,254 @@
+{
+ "brand": "sp",
+ "title": "The first food baked in space: a hotel cookie.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "The first food baked in space|was a hotel cookie.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "The first food baked in space was a hotel's cookie.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Down here it takes eighteen minutes. Up there, after twenty five, it was still raw.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "The good ones took two hours. And the astronauts could smell them.",
+   "pause": 0.9,
+   "show": false
+  },
+  {
+   "text": "Why that cookie? Because this hotel gives you a warm one the moment you arrive.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Before the bed. Before the bill. Something warm, given first.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So give first too. A friend of your best guest gets a private invitation, with a gift from you.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "cookieA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "cookieB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "issN.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.9,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 5.4
+  },
+  {
+   "at": "say:3+1.8",
+   "clip": "cookieC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.4
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "cookieD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m4046.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.46,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+2.1",
+   "clip": "m814.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.5",
+   "clip": "bookS.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 158,
+  "gain": 0.36
+ },
+ "cover": 1.6
+}

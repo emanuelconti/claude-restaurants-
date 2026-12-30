@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "The dish they loved most: a $2 hot dog.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 31.31,
+  "caption": "The dish they loved most: a $2 hot dog.\n\nEleven Madison Park. Will Guidara, who ran it, tells the story himself: nobody had ever reacted better to anything he had served.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: CNBC, Total Food.\n\nSources: CNBC; Total Food.\n\n#restaurant #restaurantowner #hospitality #newyork #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 7,
+  "sources": [
+    "CNBC",
+    "Total Food"
+  ],
+  "footage": [
+    "Mixkit clips 2442, 4342, 44084"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 2442, 4342, 44084",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

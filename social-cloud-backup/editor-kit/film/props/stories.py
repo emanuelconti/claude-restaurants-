@@ -643,9 +643,9 @@ def draw(which):
             place = {(0, 1): 0}                                                   # (row, seat): when it starts to clap
             for r in range(3):
                 for c in range(4):
-                    n = (r * 5 + c * 2) % 6; go = 3.45 + .16 * (abs(r - 1) + abs(c - 1)) if (r, c) != (1, 1) else 2.75
+                    n = (r * 5 + c * 2) % 6; go = 3.8 + .14 * (abs(r - 1) + abs(c - 1)) if (r, c) != (1, 1) else 3.2
                     x, y = 14.3 + c * 22.6 + (3 if r % 2 else 0), 41 + r * 27
-                    side = 0 if go < t else ((1 if (int(t * 1.7) + c + r) % 3 == 0 else -1 if (int(t * 1.7) + c * 2 + r) % 3 == 1 else 0) if t < 2.75 else (1 if c < 1 else -1 if 1 < c else 0))
+                    side = 0 if go < t else ((1 if (int(t * 1.7) + c + r) % 3 == 0 else -1 if (int(t * 1.7) + c * 2 + r) % 3 == 1 else 0) if t < 3.2 else (1 if c < 1 else -1 if 1 < c else 0))
                     mood = 'flat' if t < go else 'open' if (r + c) % 3 == 0 else 'smile'
                     key = (n, mood, side, mood == 'flat' and int(t * 6 + r * 5 + c * 3) % 13 == 0)
                     if key not in faces:
@@ -657,6 +657,222 @@ def draw(which):
         faces = {}; hands = [[clap(a.u, sk, tp, i / 5) for i in range(6)] for sk, _, tp, _ in GUESTS]
         a.text(50, 14, 'Who claps first?', size=11, font=ITAL, ink=(250, 226, 180))
         scene('cryB', 5.0, 43970, 3.0, .478, [a.stand(540, 1535)], look=BAR, speed=.5)
+    if which == 'coffeeA':      # the loyalty card nobody wanted: struck out
+        a = Paper(960, 1.02, colour=(250, 244, 230), seed=61)
+        a.text(50, 15, 'Loyalty card', size=12.6, font=ITAL)
+        for i in range(10):
+            a.circle(14 + (i % 5) * 18, 38 + (i // 5) * 22, 7.2, ink=(150, 140, 126), width=.55)
+        for i in range(4):
+            a.stamp(14 + i * 18, 38, 6.2, .1 + i * .18, (120, 76, 44), 'tick')
+        a.line([(6, 80), (94, 24)], at=1.35, ink=RED, width=2.1, dur=.22); a.line([(8, 24), (94, 80)], at=1.62, ink=RED, width=2.1, dur=.22)
+        a.write(50, 92, 'they choose', at=2.75, size=12, ink=RED, dur=.6)
+        scene('coffeeA', 6.6, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'coffeeB':      # free today: the one on the bicycle, the one with that tie
+        def show(im, t, u):
+            q = pop(t, 1.72, .2)
+            if q:
+                put(im, bicycle(u, max(0, t - 1.7)), (50 + 14 * (1 - min(1, (t - 1.72) / .6)) ** 2) * u, 47 * u, k=1.08 * q, shadow=int(.4 * u))
+            q = pop(t, 2.92, .2)
+            if q:
+                put(im, tie, 50 * u, (88 + math.sin(t * 5) * .5) * u, turn=6 * math.sin(t * 4), k=.86 * q, shadow=int(.4 * u))
+        a = Toon(960, 1.18, show, colour=(206, 226, 214), shade=(180, 206, 192))
+        tie = necktie(a.u)
+        a.text(50, 14, 'Free today', size=13.5, font=ITAL); a.line([(8, 23), (92, 23)], at=None, ink=INK, width=.45); a.line([(14, 67), (86, 67)], at=None, ink=(150, 172, 160), width=.35)
+        a.write(50, 110, 'why? I like them', at=3.55, size=9.4, ink=RED, dur=.5)
+        scene('coffeeB', 6.0, 43970, 3.0, .478, [a.stand(540, 1535)], look=BAR, speed=.5)
+    if which == 'coffeeC':      # more than one in four
+        def show(im, t, u):
+            for i in range(4):
+                won = i == 2 and .55 < t
+                put(im, faces[(i, won)], (14.6 + i * 23.6) * u, (56 - (1.6 * abs(math.sin(t * 6)) if won else 0)) * u, k=.84)
+            q = pop(t, .55, .22)
+            if q:
+                put(im, cup(u, t), 61.8 * u, 84 * u, k=.92 * q, shadow=int(.4 * u))
+        a = Toon(960, 1.04, show, colour=(248, 222, 190), shade=(232, 200, 162))
+        faces = {(i, w): guest(a.u, (1, 0, 3, 4)[i], 'open' if w else 'flat', (1 if i < 2 else -1) if not w else 0) for i in range(4) for w in (False, True)}
+        a.text(50, 17, 'More than 1 in 4', size=9.8, font=PRINT, ink=INK)
+        scene('coffeeC', 5.0, 43970, 3.0, .03, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'coffeeD':      # to everybody, struck out: to you
+        a = Paper(900, 1.0, colour=(255, 252, 244), seed=63)
+        a.text(50, 18, 'A gift', size=17, font=ITAL)
+        a.text(15, 48, 'for', size=8.6, font=PRINT, ink=GREY); a.text(60, 48, 'everybody', size=9.6, font=PRINT, ink=INK, at=None)
+        a.strike(48.6, 1.55, 30, 91)
+        a.write(60, 74, 'you', at=2.05, size=26, ink=RED, turn=-4, dur=.45)
+        scene('coffeeD', 5.0, 43970, 3.0, .30, [a.stand(540, 1510)], look=WARM, speed=.5)
+    if which == 'hotdogA':      # the dome goes up: a hot dog, two dollars
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); d.rectangle((0, 86 * u, 100 * u, 112 * u), fill=(255, 253, 248)); d.line((0, 86 * u, 100 * u, 86 * u), fill=OUT, width=int(.6 * u))
+            d.ellipse((12 * u, 78 * u, 88 * u, 98 * u), fill=(206, 202, 196)); d.ellipse((12 * u, 76 * u, 88 * u, 96 * u), fill=(255, 255, 255), outline=OUT, width=int(.6 * u)); d.ellipse((22 * u, 79 * u, 78 * u, 92 * u), outline=(214, 208, 200), width=int(.5 * u))
+            put(im, dog, 50 * u, 78 * u, k=1.12, shadow=int(.5 * u))
+            up = min(1, max(0, (t - .12) / .75)); up = 1 - (1 - up) ** 3
+            put(im, dome, (50 + 9 * up) * u, (70 - 37 * up) * u, turn=-13 * up, k=1.05, shadow=int(.6 * u))
+            q = pop(t, 1.5, .2)
+            if q:
+                put(im, tag, 80 * u, 60 * u, turn=8 + 3 * math.sin(t * 4), k=q, shadow=int(.4 * u))
+        a = Toon(980, 1.12, show, colour=(62, 74, 92), shade=(42, 52, 68))
+        dog, dome = hotdog(a.u), cloche(a.u)
+        tag = label(a.u, '$2')
+        scene('hotdogA', 5.0, 43970, 3.0, .03, [a.stand(540, 1540)], look=WARM, speed=.5)
+    if which == 'hotdogB':      # the last day in New York: everything ticked but one
+        def show(im, t, u):
+            q = pop(t, 3.3, .2)
+            if q:
+                put(im, dog, 50 * u, (88 + .6 * math.sin(t * 6)) * u, k=.9 * q, shadow=int(.4 * u))
+        a = Toon(940, 1.1, show, colour=(255, 250, 238), shade=(240, 230, 208))
+        dog = hotdog(a.u)
+        a.text(50, 15, 'New York, last day', size=8.8, font=ITAL); a.line([(8, 23), (92, 23)], at=None, ink=INK, width=.45)
+        a.text(9, 39, 'the great restaurants', size=6.6, font=PRINT, anchor='lm'); a.text(9, 60, 'a street hot dog', size=6.6, font=PRINT, anchor='lm')
+        a.write(88, 38.4, 'all', at=.75, size=9.6, ink=GREEN, dur=.3); a.write(80, 59.4, 'never', at=2.75, size=10.5, ink=RED, dur=.35)
+        scene('hotdogB', 5.6, 43970, 3.0, .30, [a.stand(540, 1535)], look=WARM, speed=.5)
+    if which == 'hotdogC':      # he runs to the cart and back
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); d.rectangle((0, 86 * u, 100 * u, 104 * u), fill=(120, 124, 132)); d.line((0, 86 * u, 100 * u, 86 * u), fill=OUT, width=int(.6 * u))
+            for x in range(-1, 6):
+                d.rectangle(((x * 22 + 4) * u, 94 * u, (x * 22 + 16) * u, 95.4 * u), fill=(240, 236, 226))
+            put(im, cart(u, t), 72 * u, 60 * u, k=.84)
+            out = t < 2.0; x = -14 + 58 * min(1, max(0, t - .35) / 1.5) if out else 44 - 72 * min(1, max(0, t - 2.5) / 1.8)
+            still = 1.85 < t < 2.5
+            man = waiter(u, 0 if still else t * 2.3, arms=0 if t < 2.0 else 1)
+            if not out and not still:
+                man = man.transpose(Image.FLIP_LEFT_RIGHT)
+            put(im, man, x * u, (66 - (0 if still else 1.4 * abs(math.sin(t * 7.2)))) * u, k=.92)
+            if 2.0 < t:
+                put(im, dog, (x + (15.5 if still else -15.5)) * u, 53.4 * u, k=.4 * pop(t, 2.0, .16), shadow=int(.3 * u))
+        a = Toon(980, 1.04, show, colour=(186, 214, 236), shade=(160, 194, 222))
+        dog = hotdog(a.u)
+        a.text(50, 16, 'Two dollars', size=13, font=ITAL)
+        scene('hotdogC', 6.0, 43970, 3.0, .478, [a.stand(540, 1535)], look=BAR, speed=.5)
+    if which == 'sofaA':        # meatball after meatball leaves the plate and becomes a sofa, sold
+        def show(im, t, u):
+            d = ImageDraw.Draw(im)
+            d.ellipse((17 * u, 88 * u, 83 * u, 108 * u), fill=(196, 176, 150)); d.ellipse((17 * u, 86 * u, 83 * u, 106 * u), fill=(255, 255, 255), outline=OUT, width=int(.6 * u)); d.ellipse((25 * u, 89 * u, 75 * u, 102 * u), outline=(214, 208, 200), width=int(.5 * u)); d.ellipse((31 * u, 90 * u, 69 * u, 100 * u), fill=(206, 150, 92))
+            spots = [(27, 34.5), (73, 34.5), (50, 58)]
+            for x, y in ((38, 93), (50, 95), (62, 93), (44, 86), (56, 86), (50, 79)):
+                put(im, ball, x * u, y * u, k=.98)
+            for i, (x, y) in enumerate(spots):
+                go = .1 + i * .62; q = (t - go) / .42
+                if 0 <= q < 1:
+                    x0, y0 = ((44, 82), (56, 82), (50, 76))[i]; put(im, ball, (x0 + (x - x0) * q) * u, (y0 + (y - y0) * q - 13 * math.sin(q * math.pi)) * u, turn=200 * q)
+                elif 1 <= q:
+                    put(im, seats[i], x * u, y * u, k=.88 * pop(t, go + .42, .16), shadow=int(.5 * u))
+                    z = pop(t, go + .78, .16)
+                    if z:
+                        put(im, sold, (x + 9) * u, (y - 7.4) * u, turn=9, k=.7 * z, shadow=int(.3 * u))
+        a = Toon(980, 1.12, show, colour=(150, 198, 222), shade=(122, 176, 204))
+        ball = meatball(a.u); seats = [sofa(a.u, c) for c in ((236, 178, 48), (214, 74, 50), (84, 142, 96))]; sold = label(a.u, 'sold')
+        scene('sofaA', 5.0, 43970, 3.0, .03, [a.stand(540, 1540)], look=WARM, speed=.5)
+    if which == 'sofaB':        # hungry people buy less: he looks at the sofa, his stomach speaks, he goes home
+        def show(im, t, u):
+            put(im, seat, 70 * u, 74 * u, k=1.15, shadow=int(.5 * u))
+            go = max(0, t - 3.7); x = 24 - 46 * min(1, go / 1.0) ** 1.6
+            put(im, who[('worry', -1 if go else 1, int(t * 6) % 11 == 0)], x * u, (74 - (1.2 * abs(math.sin(t * 9)) if go else 0)) * u, k=1.12)
+        a = Toon(960, 1.06, show, colour=(238, 226, 206), shade=(220, 204, 178))
+        seat = sofa(a.u, (236, 178, 48)); who = {(m, l, b): guest(a.u, 4, m, l, b) for m in ('worry',) for l in (-1, 1) for b in (False, True)}
+        a.text(50, 16, 'Nice sofa, but', size=11.4, font=ITAL)
+        a.write(30, 42, 'grrr!', at=1.75, size=17, ink=RED, turn=6, dur=.3)
+        scene('sofaB', 6.0, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'sofaC':        # the map of the shop: a restaurant among the beds
+        def show(im, t, u):
+            for i, (x, y) in enumerate([(14, 44), (38, 44), (62, 44), (86, 44), (14, 73), (86, 73), (14, 102), (38, 102), (62, 102), (86, 102)]):
+                put(im, beds[i % 3], x * u, y * u, k=.98)
+            q = pop(t, .95, .25)
+            if q:
+                d = ImageDraw.Draw(im); r = 15.5 * q; d.ellipse(((50 - r) * u, (73 - r) * u, (50 + r) * u, (73 + r) * u), fill=(255, 255, 255), outline=OUT, width=int(.7 * u)); d.ellipse(((50 - r * .68) * u, (73 - r * .68) * u, (50 + r * .68) * u, (73 + r * .68) * u), outline=(214, 208, 200), width=int(.5 * u))
+                for x, y in ((46, 71), (54, 71), (50, 77)):
+                    put(im, ball, x * u, y * u, k=.72 * q)
+        a = Toon(980, 1.18, show, colour=(244, 238, 226), shade=(226, 216, 198))
+        beds = [bed(a.u, c) for c in ((118, 164, 206), (232, 176, 84), (206, 128, 128))]; ball = meatball(a.u)
+        a.text(50, 13, 'The shop', size=13, font=ITAL); a.write(50, 26.4, 'eat here, first', at=3.0, size=9, ink=RED, dur=.5)
+        scene('sofaC', 6.6, 43970, 3.0, .478, [a.stand(540, 1540)], look=BAR, speed=.5)
+    if which == 'cookieA':      # a cookie floats in front of the station's window
+        def show(im, t, u):
+            put(im, windows[int(t * 15) % len(windows)], 50 * u, 60 * u)
+            put(im, disc.rotate(-t * 34, resample=Image.BICUBIC), (48 + 5 * math.sin(t * .9)) * u, (60 + 4 * math.cos(t * 1.1)) * u, k=1.12, shadow=int(.7 * u))
+            for i, (x, y, z) in enumerate(((20, 30, 1.5), (82, 34, 1.2), (24, 92, 1.1), (78, 88, 1.6), (86, 62, .9))):
+                d = ImageDraw.Draw(im); a, b = (x + 2 * math.sin(t * 1.3 + i)) * u, (y + 2.4 * math.cos(t * 1.1 + i * 2)) * u; d.ellipse((a - z * u, b - z * .8 * u, a + z * u, b + z * .8 * u), fill=(76, 44, 30) if i % 2 else (214, 152, 86), outline=OUT, width=int(.3 * u))
+        a = Toon(980, 1.12, show, colour=(214, 222, 230), shade=(184, 194, 206))
+        disc = cookie(a.u); windows = [porthole(a.u, i / 15, 36) for i in range(75)]
+        scene('cookieA', 5.0, 43970, 3.0, .03, [a.stand(540, 1540)], look=WARM, speed=.5)
+    if which == 'cookieB':      # down here eighteen minutes; up there, after twenty five, still raw
+        def show(im, t, u):
+            put(im, good, 27 * u, 88 * u, k=.86 * (pop(t, 1.3, .2) or .001), shadow=int(.4 * u)); put(im, pale, (73 + .8 * math.sin(t * 5)) * u, (88 + 1.2 * math.cos(t * 3)) * u, k=.86 * (pop(t, 3.0, .2) or .001), shadow=int(.4 * u))
+        a = Toon(980, 1.12, show, colour=(255, 248, 232), shade=(238, 226, 200))
+        good, pale = cookie(a.u), cookie(a.u, raw=True)
+        a.text(27, 16, 'Down here', size=8, font=ITAL); a.text(73, 16, 'Up there', size=8, font=ITAL); a.line([(50, 8), (50, 104)], at=None, ink=(196, 184, 160), width=.5)
+        a.change(27, 42, [(0, '0'), (.3, '4'), (.5, '8'), (.7, '12'), (.9, '15'), (1.1, '18')], size=24, ink=GREEN); a.change(73, 42, [(0, '0'), (2.0, '5'), (2.2, '10'), (2.4, '16'), (2.6, '21'), (2.8, '25')], size=24, ink=RED)
+        a.text(27, 60, 'minutes', size=6.6, font=PRINT, ink=GREY); a.text(73, 60, 'minutes', size=6.6, font=PRINT, ink=GREY)
+        a.write(73, 71, 'still raw', at=3.5, size=8.6, ink=RED, dur=.4)
+        scene('cookieB', 6.2, 43970, 3.0, .30, [a.stand(540, 1535)], look=WARM, speed=.5)
+    if which == 'cookieC':      # two hours in the oven, and they could smell it
+        def show(im, t, u):
+            q = min(1, t / 1.8); im2 = ovens[min(9, int(q * 9.99))]; put(im, im2, 50 * u, 70 * u, k=1.35, shadow=int(.5 * u))
+            put(im, disc if q > .8 else pale, (46.1 + .5 * math.sin(t * 2)) * u, (69 + .6 * math.cos(t * 2.4)) * u, turn=t * 14, k=.80)
+            if 2.3 < t:
+                d = ImageDraw.Draw(im)
+                for i, x in enumerate((36, 46, 56)):
+                    pts = [((x + 2.2 * math.sin(t * 3 + i + j * .9)) * u, (41 - j * 2.0 * min(1, (t - 2.3) / .5)) * u) for j in range(8)]; d.line(pts, fill=(206, 122, 60), width=int(1.0 * u), joint='curve')
+        a = Toon(980, 1.12, show, colour=(196, 208, 224), shade=(166, 182, 204))
+        ovens = [oven(a.u, i / 9) for i in range(10)]; disc, pale = cookie(a.u), cookie(a.u, raw=True)
+        a.change(50, 15, [(0, '0 min'), (.35, '25 min'), (.7, '60 min'), (1.05, '90 min'), (1.4, '2 hours')], size=14, ink=INK)
+        a.write(78, 32, 'mmm!', at=2.7, size=12, ink=RED, turn=6, dur=.35)
+        scene('cookieC', 5.4, 43970, 3.0, .478, [a.stand(540, 1535)], look=BAR, speed=.5)
+    if which == 'cookieD':      # the desk of a hotel: a key, and a warm cookie
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); d.rectangle((0, 74 * u, 100 * u, 104 * u), fill=(140, 88, 54)); d.rectangle((0, 74 * u, 100 * u, 79 * u), fill=(168, 110, 70)); d.line((0, 74 * u, 100 * u, 74 * u), fill=OUT, width=int(.6 * u))
+            put(im, clerk[int(t * 5) % 17 == 0], 50 * u, 58 * u, k=1.16); d = ImageDraw.Draw(im); d.rectangle((0, 74 * u, 100 * u, 79 * u), fill=(168, 110, 70)); d.line((0, 74 * u, 100 * u, 74 * u), fill=OUT, width=int(.6 * u))
+            q = pop(t, .5, .2)
+            if q:
+                put(im, room, 20 * u, 84 * u, turn=-6, k=.95 * q, shadow=int(.4 * u))
+            z = min(1, max(0, (t - 2.5) / .6)); z = 1 - (1 - z) ** 2
+            if 2.5 < t:
+                put(im, warm, (64 + 0 * z) * u, (76 + 14 * z) * u, k=.62 + .34 * z, shadow=int(.5 * u)); d = ImageDraw.Draw(im)
+                for i, x in enumerate((57, 64, 71)):
+                    pts = [((x + 1.3 * math.sin(t * 3 + i + j * .9)) * u, (74 + 2 * z - j * 1.7) * u) for j in range(6)]; d.line(pts, fill=(255, 246, 226), width=int(.8 * u), joint='curve')
+        a = Toon(980, 1.04, show, colour=(212, 196, 172), shade=(186, 166, 138))
+        clerk = [guest(a.u, 2, 'smile', 0, b) for b in (False, True)]; room = key(a.u, '12'); warm = cookie(a.u)
+        a.text(50, 16, 'Welcome', size=15, font=ITAL)
+        scene('cookieD', 5.6, 43970, 3.0, .30, [a.stand(540, 1530)], look=WARM, speed=.5)
+    if which == 'cronutA':      # half doughnut, half croissant; five dollars; two each
+        def show(im, t, u):
+            q = min(1, max(0, (t - 1.6) / .55)); q = 1 - (1 - q) ** 3
+            put(im, dough, (34 + 16.2 * q) * u, 55 * u, k=1.2, shadow=int(.5 * u)); put(im, crois, (68 - 18.2 * q) * u, 61 * u, k=1.62, shadow=int(.5 * u))
+            z = pop(t, 3.75, .2)
+            if z:
+                put(im, five, 26 * u, 92 * u, turn=-6, k=1.05 * z, shadow=int(.4 * u))
+            z = pop(t, 4.6, .2)
+            if z:
+                put(im, two, 68 * u, 92 * u, turn=4, k=1.05 * z, shadow=int(.4 * u))
+        a = Toon(980, 1.1, show, colour=(248, 206, 216), shade=(236, 178, 194))
+        dough, crois = doughnut(a.u, 'left'), croissant(a.u, 'right'); five, two = label(a.u, '$5'), label(a.u, '2 each', (255, 255, 255), w=38)
+        a.text(50, 17, 'New York, 2013', size=11, font=ITAL)
+        scene('cronutA', 6.6, 43970, 3.0, .03, [a.stand(540, 1535)], look=WARM, speed=.5)
+    if which == 'cronutB':      # five in the morning, a queue; by breakfast nothing is left
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); dawn = min(1, t / 1.6); d.ellipse((72 * u, (9 + 6 * dawn) * u, 88 * u, (25 + 6 * dawn) * u), fill=tuple(int(a + (b - a) * dawn) for a, b in zip((250, 244, 214), (255, 200, 90))))
+            for i, (x, n) in enumerate(((104, 5), (86, 0), (68, 3), (50, 1), (32, 2), (14, 4))):
+                y = 90 + (1.2 * math.sin(t * 3 + i * 2)); put(im, line[(n, 'worry' if 2.35 < t else 'smile', int(t * 5 + i * 3) % 13 == 0)], (x - 3 * min(1, t / 3)) * u, y * u, k=.98)
+        a = Toon(980, 1.06, show, colour=(58, 72, 120), shade=(38, 48, 88))
+        line = {(n, m, b): guest(a.u, n, m, -1, b) for n in range(6) for m in ('smile', 'worry') for b in (False, True)}
+        a.change(36, 20, [(0, '5:00'), (.35, '6:00'), (.7, '7:00'), (1.05, '8:00'), (2.0, '9:00')], size=17, ink=(255, 246, 222))
+        a.write(48, 45, 'sold out', at=2.35, size=16, ink=(255, 206, 84), turn=4, dur=.35)
+        a.write(50, 64, '$5, again for $100', at=4.0, size=8.8, ink=(255, 150, 130), turn=1, dur=.7)
+        scene('cronutB', 6.4, 43970, 3.0, .478, [a.stand(540, 1535)], look=BAR, speed=.5)
+    if which == 'cronutC':      # the week of a place: everything taken but one hour
+        def show(im, t, u):
+            d = ImageDraw.Draw(im); beat = .5 + .5 * math.sin(t * 6)
+            for i in range(28):
+                c, r = i % 7, i // 7; go = .05 + .022 * ((c * 5 + r * 3) % 17)
+                x, y = (7.6 + c * 12.4) * u, (34 + r * 13.6) * u; box = (x, y, x + 10.6 * u, y + 11.4 * u)
+                if (c, r) == (0, 2):
+                    d.rounded_rectangle(box, 1.8 * u, fill=(255, 253, 248), outline=(206, 32, 38), width=int((.7 + .7 * beat * (1.2 < t)) * u))
+                elif go < t:
+                    d.rounded_rectangle(box, 1.8 * u, fill=((222, 122, 146), (236, 160, 176), (244, 188, 120))[(c + r * 2) % 3], outline=OUT, width=int(.4 * u))
+        a = Toon(980, 1.08, show, colour=(250, 244, 230), shade=(232, 222, 200))
+        a.text(50, 14, 'Your week', size=13.6, font=ITAL)
+        for c, d in enumerate('MTWTFSS'):
+            a.text(13 + c * 12.4, 29, d, size=6.4, font=PRINT, ink=GREY)
+        a.write(54, 98, 'one hour', at=1.75, size=14, ink=RED, turn=2, dur=.4)
+        scene('cronutC', 5.0, 43970, 3.0, .30, [a.stand(540, 1535)], look=WARM, speed=.5)
     if which == 'roastA':        # every Sunday of a year, sold in eleven minutes
         def show(im, t, u):
             d = ImageDraw.Draw(im); n = 0 if t < .35 else min(52, int((t - .35) / 1.55 * 52) + 1)

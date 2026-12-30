@@ -1,7 +1,7 @@
 """The things already drawn, each one a see-through tile (toon.put) or lines on a paper. u is a hundredth of the paper's width in pixels (a.u), times how big.
 
 tiles:  phone(u) handset(u) lolly(u, colour, colour) vacuum(u) wing(u) cloud(u) box(u, 'NEW') choc(u) shed(u) mallard(u, drake, step 0 to 7) alarm(u, 'awake' or 'asleep')
-        cat(u, napkin, eyes, look) dish(u, 'soup' 'fish' 'cake') picture(u, 0 to 7) owl(u, eyes) note(u, '10,000') granny(u, 'Italy' 'Japan' 'Argentina' 'Syria' 'Brazil', spoon) mask(u, 'cry' 'laugh' 'shout', seconds) clap(u, skin, sleeve, open 0 to 1) guest(u, 0 to 5, 'flat' 'smile' 'open' 'worry', look -1 to 1, blink); toon.shrimp(pixels)
+        cat(u, napkin, eyes, look) dish(u, 'soup' 'fish' 'cake') picture(u, 0 to 7) owl(u, eyes) note(u, '10,000') granny(u, 'Italy' 'Japan' 'Argentina' 'Syria' 'Brazil', spoon) mask(u, 'cry' 'laugh' 'shout', seconds) clap(u, skin, sleeve, open 0 to 1) guest(u, 0 to 5, 'flat' 'smile' 'open' 'worry', look -1 to 1, blink) bicycle(u, seconds) necktie(u) cup(u, seconds) hotdog(u, mustard 0 to 1) cloche(u) cart(u, seconds) waiter(u, stride 0 to 1, holds something) label(u, words) sofa(u, colour) meatball(u) bed(u, colour) cookie(u, turn, bite, raw) porthole(u, seconds) oven(u, glow 0 to 1) key(u, number) doughnut(u, 'left' 'right') croissant(u, 'left' 'right'); toon.shrimp(pixels)
 lines:  giraffe(a, x, y, k) oldcar(a, x, y, k, at=) with x, y the ground under it; fill() and wave() colour a photo drawn by hand; carpet(a, y); lift(im, u, x, y, how open) goes inside show()"""
 from toon import *
 
@@ -507,4 +507,227 @@ def guest(u, n=0, mood='flat', look=0, blink=False):
         d.arc(((m - 3.2) * k, 15.8 * k, (m + 3.2) * k, 20.8 * k), 25, 155, fill=(150, 44, 44), width=int(.75 * k))
     else:
         d.chord(((m - 3.2) * k, 15.6 * k, (m + 3.2) * k, 22 * k), 0, 180, fill=(150, 34, 44), outline=OUT, width=int(.4 * k))
+    return im
+
+
+def bicycle(u, t=0, ink=(214, 74, 50)):
+    """A bicycle, its wheels turning with t."""
+    im, d, s = tile(44 * u, 28 * u); k = u * s; w = int(.95 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    for cx in (10, 34):
+        d.ellipse(((cx - 8) * k, 10 * k, (cx + 8) * k, 26 * k), outline=OUT, width=int(1.0 * k))
+        for a in range(0, 180, 36):
+            c, z = math.cos(math.radians(a) + t * 7), math.sin(math.radians(a) + t * 7); d.line(P([(cx - 7.4 * c, 18 - 7.4 * z), (cx + 7.4 * c, 18 + 7.4 * z)]), fill=(120, 112, 104), width=int(.26 * k))
+        d.ellipse(((cx - 1) * k, 17 * k, (cx + 1) * k, 19 * k), fill=OUT)
+    for q in ([(10, 18), (17, 8), (29.6, 8), (21, 18), (10, 18)], [(21, 18), (17, 6.4)], [(34, 18), (29, 5)]):
+        d.line(P(q), fill=ink, width=int(1.25 * k), joint='curve')
+    d.line(P([(14.2, 6), (19.8, 6)]), fill=OUT, width=int(1.8 * k)); d.line(P([(29, 5), (32.6, 3.6)]), fill=OUT, width=w); d.line(P([(29, 5), (26.4, 4)]), fill=OUT, width=w)
+    d.ellipse((19.2 * k, 16.2 * k, 22.8 * k, 19.8 * k), fill=OUT)
+    return im
+
+
+def necktie(u, c1=(232, 176, 44), c2=(46, 92, 168)):
+    im, d, s = tile(16 * u, 30 * u); k = u * s; w = int(.5 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    body = [(6, 6.4), (10, 6.4), (12.6, 23), (8, 28.6), (3.4, 23)]
+    d.polygon(P(body), fill=c1)
+    for y in range(4, 30, 5):
+        d.line(P([(2, y + 4), (14, y)]), fill=c2, width=int(1.7 * k))
+    keep = Image.new('L', im.size, 0); ImageDraw.Draw(keep).polygon(P(body), fill=255); im.putalpha(keep); d = ImageDraw.Draw(im)
+    d.line(P(body + [body[0]]), fill=OUT, width=w, joint='curve')
+    knot = [(5, 1.6), (11, 1.6), (10, 6.6), (6, 6.6)]; d.polygon(P(knot), fill=c1); d.line(P(knot + [knot[0]]), fill=OUT, width=w, joint='curve')
+    return im
+
+
+def cup(u, t=0, colour=(214, 74, 50), steam=True):
+    """A cup of coffee on its saucer, with steam that moves with t."""
+    im, d, s = tile(28 * u, 28 * u); k = u * s; w = int(.6 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    d.ellipse((2.6 * k, 21.6 * k, 23.4 * k, 27 * k), fill=(255, 253, 248), outline=OUT, width=w)
+    d.arc((18.6 * k, 12.6 * k, 26 * k, 21 * k), 250, 110, fill=OUT, width=int(2.3 * k)); d.arc((19.2 * k, 13.2 * k, 25.4 * k, 20.4 * k), 250, 110, fill=colour, width=int(1.1 * k))
+    b = smooth([(4.4, 12), (21.6, 12), (20.4, 20), (16.6, 24), (9.4, 24), (5.6, 20)], closed=True, n=2); d.polygon(P(b), fill=colour); d.line(P(b), fill=OUT, width=w, joint='curve')
+    d.ellipse((4.4 * k, 9.8 * k, 21.6 * k, 14.4 * k), fill=(255, 253, 248), outline=OUT, width=w); d.ellipse((6 * k, 10.7 * k, 20 * k, 13.8 * k), fill=(110, 66, 38))
+    if steam:
+        for i, x in enumerate((9, 13, 17)):
+            d.line(P(smooth([(x + 1.1 * math.sin(t * 3 + i + j * 1.6), 8.6 - j * 1.9) for j in range(5)], n=3)), fill=(120, 104, 96, 150), width=int(.7 * k), joint='curve')
+    return im
+
+
+def hotdog(u, squeeze=1.):
+    """A hot dog with its line of mustard (squeeze: how much of it is there, 0 to 1)."""
+    im, d, s = tile(44 * u, 22 * u); k = u * s; w = int(.6 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    d.rounded_rectangle((3 * k, 4 * k, 41 * k, 15 * k), 5.5 * k, fill=(232, 178, 104), outline=OUT, width=w)
+    d.rounded_rectangle((.8 * k, 6.6 * k, 43.2 * k, 14.6 * k), 4 * k, fill=(196, 74, 48), outline=OUT, width=w)
+    d.line(P([(5, 8.6), (39, 8.6)]), fill=(226, 116, 84), width=int(.9 * k))
+    pts = smooth([(5 + i * 2.6, 10.6 + (1.5 if i % 2 else -1.5)) for i in range(14)], n=3); d.line(P(pts[:max(2, int(len(pts) * squeeze))]), fill=(250, 206, 52), width=int(1.6 * k), joint='curve')
+    b = smooth([(3, 13), (22, 12.2), (41, 13), (39, 19.6), (22, 21), (5, 19.6)], closed=True, n=3); d.polygon(P(b), fill=(240, 192, 122)); d.line(P(b), fill=OUT, width=w, joint='curve'); d.arc((8 * k, 13 * k, 36 * k, 20 * k), 30, 150, fill=(206, 150, 84), width=int(.6 * k))
+    return im
+
+
+def cloche(u):
+    """The silver dome that covers a fine dish."""
+    im, d, s = tile(56 * u, 36 * u); k = u * s; w = int(.7 * k)
+    d.ellipse((25 * k, .8 * k, 31 * k, 6.6 * k), fill=(226, 230, 236), outline=OUT, width=w)
+    d.pieslice((3 * k, 5.4 * k, 53 * k, 60 * k), 180, 360, fill=(204, 210, 218), outline=OUT, width=w)
+    d.pieslice((8 * k, 10 * k, 30 * k, 56 * k), 184, 262, fill=(238, 241, 246)); d.pieslice((13 * k, 16 * k, 34 * k, 52 * k), 180, 266, fill=(204, 210, 218))
+    d.rounded_rectangle((1 * k, 31.4 * k, 55 * k, 35.4 * k), 1.8 * k, fill=(226, 230, 236), outline=OUT, width=w)
+    return im.crop((0, 0, int(56 * k), int(36 * k)))
+
+
+def cart(u, t=0):
+    """A street cart with its striped umbrella."""
+    im, d, s = tile(60 * u, 62 * u); k = u * s; w = int(.65 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    d.line(P([(30, 8), (30, 40)]), fill=OUT, width=int(1.5 * k))
+    for i in range(6):
+        a, b = 4 + i * 52 / 6, 4 + (i + 1) * 52 / 6; q = [(30, 3), (a, 19), (b, 19)]
+        d.polygon(P(q), fill=(214, 62, 46) if i % 2 == 0 else (252, 214, 84)); d.pieslice((a * k, 16.6 * k, b * k, 21.6 * k), 0, 180, fill=(214, 62, 46) if i % 2 == 0 else (252, 214, 84), outline=OUT, width=int(.4 * k)); d.line(P([(30, 3), (a, 19)]), fill=OUT, width=int(.4 * k))
+    d.line(P([(4, 19), (30, 3), (56, 19)]), fill=OUT, width=w, joint='curve')
+    d.rounded_rectangle((7 * k, 34 * k, 53 * k, 52 * k), 1.6 * k, fill=(236, 240, 244), outline=OUT, width=w); d.rectangle((7.4 * k, 38 * k, 52.6 * k, 41 * k), fill=(214, 62, 46))
+    for cx in (16, 44):
+        d.ellipse(((cx - 6) * k, 48 * k, (cx + 6) * k, 60 * k), fill=(70, 62, 60), outline=OUT, width=w); d.ellipse(((cx - 2) * k, 52 * k, (cx + 2) * k, 56 * k), fill=(236, 240, 244))
+    for i, x in enumerate((14, 20)):
+        d.line(P(smooth([(x + 1.1 * math.sin(t * 3 + i + j * 1.5), 32 - j * 2) for j in range(5)], n=3)), fill=(120, 104, 96, 150), width=int(.8 * k), joint='curve')
+    return im
+
+
+def waiter(u, step=0, arms=0):
+    """A manager in a suit who runs, from the side. step: 0 to 1 of a stride; arms: 1 holds something up."""
+    im, d, s = tile(34 * u, 50 * u); k = u * s; w = int(.6 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    a = math.sin(step * 2 * math.pi)
+    for sg, dark in ((-1, (34, 38, 56)), (1, (52, 58, 84))):
+        q = sg * a; hip, knee, foot = (17, 31), (17 + 5 * q + 2, 38), (17 + 9 * q - (3 if q < 0 else -1), 45.4 - (4 if q < -.2 else 0))
+        d.line(P([hip, knee, foot]), fill=OUT, width=int(5 * k), joint='curve'); d.line(P([hip, knee, foot]), fill=dark, width=int(3.8 * k), joint='curve'); d.ellipse(((foot[0] - 1.6) * k, (foot[1] - 1.4) * k, (foot[0] + 4.4) * k, (foot[1] + 2) * k), fill=(28, 24, 24))
+    d.line(P([(17, 19), (17 - 5 * a - 2, 25), (17 - 7 * a, 29)]), fill=OUT, width=int(4.2 * k), joint='curve'); d.line(P([(17, 19), (17 - 5 * a - 2, 25), (17 - 7 * a, 29)]), fill=(34, 38, 56), width=int(3.2 * k), joint='curve')
+    b = smooth([(13, 16.6), (21, 16.6), (22.4, 25), (21, 33), (13, 33), (11.8, 25)], closed=True, n=2); d.polygon(P(b), fill=(52, 58, 84)); d.line(P(b), fill=OUT, width=w, joint='curve'); d.polygon(P([(18.6, 16.8), (21.4, 16.8), (21.2, 24)]), fill=(255, 255, 255))
+    d.ellipse((11.6 * k, 2.6 * k, 24.4 * k, 17 * k), fill=(250, 216, 188), outline=OUT, width=w); d.pieslice((11.2 * k, 1.8 * k, 24.4 * k, 14 * k), 170, 330, fill=(70, 44, 30)); d.ellipse((20.2 * k, 8.4 * k, 21.8 * k, 10.8 * k), fill=(34, 26, 24)); d.arc((17.6 * k, 10 * k, 23.6 * k, 14.6 * k), 20, 120, fill=(150, 44, 44), width=int(.7 * k))
+    e = [(17.6, 19.4), (24, 20), (28.6, 15)] if arms else [(17.6, 19.4), (17 + 5 * a + 3, 25), (17 + 8 * a + 5, 22)]
+    d.line(P(e), fill=OUT, width=int(4.2 * k), joint='curve'); d.line(P(e), fill=(66, 72, 104), width=int(3.2 * k), joint='curve'); d.ellipse(((e[-1][0] - 1.8) * k, (e[-1][1] - 1.8) * k, (e[-1][0] + 1.8) * k, (e[-1][1] + 1.8) * k), fill=(250, 216, 188), outline=OUT, width=int(.4 * k))
+    return im
+
+
+def label(u, words, colour=(252, 214, 84), ink=OUT, w=None):
+    """A little tag with a word or a price."""
+    w = w or 7 + 5.4 * len(words)
+    im, d, s = tile((w + 1.2) * u, 14 * u); k = u * s
+    d.rounded_rectangle((.6 * k, .6 * k, (w + .6) * k, 13.4 * k), 2 * k, fill=colour, outline=OUT, width=int(.6 * k))
+    d.text(((w / 2 + .6) * k, 6.9 * k), words, font=ImageFont.truetype(str(HERE / 'fonts' / PRINT), int(8.4 * k)), fill=ink, anchor='mm')
+    return im
+
+
+def sofa(u, colour=(232, 176, 44)):
+    im, d, s = tile(40 * u, 24 * u); k = u * s; w = int(.6 * k); dark = tuple(int(v * .86) for v in colour)
+    for x in (6.6, 31):
+        d.rounded_rectangle((x * k, 20 * k, (x + 2.4) * k, 23.6 * k), .6 * k, fill=(120, 80, 48), outline=OUT, width=int(.4 * k))
+    d.rounded_rectangle((4 * k, 2 * k, 36 * k, 18 * k), 4 * k, fill=colour, outline=OUT, width=w)
+    d.line((20 * k, 2.6 * k, 20 * k, 12 * k), fill=OUT, width=int(.35 * k))
+    for x in (7.4, 20):
+        d.rounded_rectangle((x * k, 11 * k, (x + 12.6) * k, 17.4 * k), 1.8 * k, fill=tuple(min(255, v + 14) for v in colour), outline=OUT, width=int(.45 * k))
+    d.rounded_rectangle((3 * k, 16.4 * k, 37 * k, 21.4 * k), 1.4 * k, fill=dark, outline=OUT, width=w)
+    for x in (.8, 32.2):
+        d.rounded_rectangle((x * k, 8 * k, (x + 7) * k, 21.4 * k), 3 * k, fill=colour, outline=OUT, width=w)
+    return im
+
+
+def meatball(u):
+    im, d, s = tile(12 * u, 12 * u); k = u * s
+    d.ellipse((.8 * k, .8 * k, 11.2 * k, 11.2 * k), fill=(150, 88, 52), outline=OUT, width=int(.55 * k)); d.ellipse((3 * k, 2.4 * k, 6.4 * k, 4.8 * k), fill=(196, 130, 84))
+    for x, y in ((7.6, 4.4), (4.2, 7.4), (8, 8), (6, 6.2)):
+        d.ellipse(((x - .45) * k, (y - .45) * k, (x + .45) * k, (y + .45) * k), fill=(110, 60, 34))
+    return im
+
+
+def bed(u, colour=(118, 164, 206)):
+    """A bed from above."""
+    im, d, s = tile(18 * u, 24 * u); k = u * s; w = int(.5 * k)
+    d.rounded_rectangle((.8 * k, .8 * k, 17.2 * k, 23.2 * k), 1.4 * k, fill=(255, 253, 248), outline=OUT, width=w); d.rounded_rectangle((.8 * k, 9 * k, 17.2 * k, 23.2 * k), 1.4 * k, fill=colour, outline=OUT, width=w)
+    for x in (2.4, 9.6):
+        d.rounded_rectangle((x * k, 2.6 * k, (x + 6) * k, 6.8 * k), 1.2 * k, fill=(238, 234, 226), outline=OUT, width=int(.4 * k))
+    d.rectangle((1.2 * k, 9.4 * k, 16.8 * k, 11.4 * k), fill=(255, 253, 248)); d.line((.9 * k, 11.6 * k, 17.1 * k, 11.6 * k), fill=OUT, width=int(.35 * k))
+    return im
+
+
+def cookie(u, turn=0, bite=False, raw=False):
+    """A chocolate chip cookie; raw: pale and soft."""
+    im, d, s = tile(30 * u, 30 * u); k = u * s
+    edge = [(15 + (13 + .5 * math.sin(a * 7)) * math.cos(a), 15 + (13 + .5 * math.sin(a * 5 + 1)) * math.sin(a)) for a in [i * math.pi / 30 for i in range(60)]]
+    P = [(x * k, y * k) for x, y in edge]
+    d.polygon(P, fill=(240, 214, 170) if raw else (214, 152, 86)); d.line(P + [P[0]], fill=OUT, width=int(.6 * k), joint='curve')
+    d.ellipse((5 * k, 5 * k, 25 * k, 25 * k), fill=(246, 224, 184) if raw else (226, 168, 102))
+    r = random.Random(5)
+    for x, y, z in ((9, 9, 2), (17, 7.4, 1.7), (22, 12, 2.1), (13, 14.6, 2.2), (20, 19.4, 2), (8.6, 19, 1.9), (14.6, 22.6, 1.7), (24.4, 18, 1.3), (6, 13.6, 1.3)):
+        q = [((x + z * math.cos(a) * r.uniform(.85, 1.15)) * k, (y + z * math.sin(a) * r.uniform(.8, 1.1)) * k) for a in [i * math.pi / 4 for i in range(8)]]
+        d.polygon(q, fill=(76, 44, 30)); d.ellipse(((x - .5 * z) * k, (y - .6 * z) * k, (x) * k, (y - .2 * z) * k), fill=(130, 84, 60))
+    if bite:
+        for x, y in ((27, 5), (29, 10), (23, 2)):
+            d.ellipse(((x - 4) * k, (y - 4) * k, (x + 4) * k, (y + 4) * k), fill=(0, 0, 0, 0))
+    return im.rotate(turn, resample=Image.BICUBIC) if turn else im
+
+
+def porthole(u, t=0, r=27):
+    """A round window of the station: the black of space, some stars, the Earth that goes by."""
+    im, d, s = tile(2 * r * u + 8 * u, 2 * r * u + 8 * u); k = u * s; c = r + 4
+    d.ellipse((.6 * k, .6 * k, (2 * c - .6) * k, (2 * c - .6) * k), fill=(196, 202, 210), outline=OUT, width=int(.6 * k))
+    for a in range(0, 360, 30):
+        x, y = c + (r + 2) * math.cos(math.radians(a)), c + (r + 2) * math.sin(math.radians(a)); d.ellipse(((x - .8) * k, (y - .8) * k, (x + .8) * k, (y + .8) * k), fill=(120, 126, 136))
+    sky = Image.new('RGBA', im.size, (14, 18, 38, 255)); q = ImageDraw.Draw(sky); g = random.Random(3)
+    for _ in range(46):
+        x, y, z = g.uniform(4, 2 * c - 4), g.uniform(4, 2 * c - 4), g.uniform(.15, .42); q.ellipse(((x - z) * k, (y - z) * k, (x + z) * k, (y + z) * k), fill=(255, 255, 255))
+    ex, ey, er = c, c + r * 1.62, r * 1.5
+    q.ellipse(((ex - er - 1.2) * k, (ey - er - 1.2) * k, (ex + er + 1.2) * k, (ey + er + 1.2) * k), fill=(120, 190, 240)); q.ellipse(((ex - er) * k, (ey - er) * k, (ex + er) * k, (ey + er) * k), fill=(44, 116, 196))
+    for i, (a, b, z) in enumerate(((-2.0, .82, 9), (-1.35, .88, 7), (-.8, .8, 10), (-2.6, .86, 8), (-1.7, .66, 11))):
+        a += t * .06; x, y = ex + er * b * math.cos(a), ey + er * b * math.sin(a)
+        land = smooth([(x + z * f * math.cos(h), y + z * .55 * f * math.sin(h)) for h, f in zip([j * math.pi / 4 for j in range(8)], (1, .7, 1.1, .8, 1, .75, 1.05, .9))], closed=True, n=2); q.polygon([(p * k, o * k) for p, o in land], fill=(86, 158, 92))
+    for a, b, z in ((-1.9, .94, 8), (-1.1, .72, 10), (-.6, .93, 7), (-2.3, .7, 9)):
+        a += t * .09; x, y = ex + er * b * math.cos(a), ey + er * b * math.sin(a); q.ellipse(((x - z) * k, (y - z * .16) * k, (x + z) * k, (y + z * .16) * k), fill=(240, 246, 252))
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).ellipse(((c - r) * k, (c - r) * k, (c + r) * k, (c + r) * k), fill=255); im.paste(sky, (0, 0), m); d.ellipse(((c - r) * k, (c - r) * k, (c + r) * k, (c + r) * k), outline=OUT, width=int(.6 * k))
+    return im
+
+
+def oven(u, glow=1.):
+    """A small round oven with its light on."""
+    im, d, s = tile(46 * u, 40 * u); k = u * s; w = int(.6 * k)
+    d.rounded_rectangle((1 * k, 1 * k, 45 * k, 39 * k), 4 * k, fill=(214, 220, 228), outline=OUT, width=w); d.ellipse((5 * k, 4 * k, 37 * k, 36 * k), fill=(150, 158, 170), outline=OUT, width=w)
+    d.ellipse((8 * k, 7 * k, 34 * k, 33 * k), fill=tuple(int(a + (b - a) * glow) for a, b in zip((58, 40, 36), (255, 170, 70))), outline=OUT, width=int(.5 * k))
+    for y in (10, 18):
+        d.ellipse((38.6 * k, y * k, 42.6 * k, (y + 4) * k), fill=(90, 96, 108), outline=OUT, width=int(.4 * k))
+    d.ellipse((39.2 * k, 27 * k, 42 * k, 29.8 * k), fill=(226, 62, 46), outline=OUT, width=int(.35 * k))
+    return im
+
+
+def key(u, words='12'):
+    """The key of a room with its number."""
+    im, d, s = tile(34 * u, 15 * u); k = u * s; w = int(.5 * k); g = (222, 178, 84)
+    d.rounded_rectangle((.8 * k, 2 * k, 17 * k, 13 * k), 3 * k, fill=(150, 34, 48), outline=OUT, width=w); d.text((8.6 * k, 7.3 * k), words, font=ImageFont.truetype(str(HERE / 'fonts' / PRINT), int(7.4 * k)), fill=(255, 250, 238), anchor='mm')
+    d.ellipse((16.4 * k, 4 * k, 23.4 * k, 11 * k), outline=OUT, width=int(2.1 * k)); d.ellipse((16.9 * k, 4.5 * k, 22.9 * k, 10.5 * k), outline=g, width=int(1.1 * k))
+    d.rectangle((22.8 * k, 6.5 * k, 33 * k, 8.5 * k), fill=g, outline=OUT, width=int(.35 * k)); d.rectangle((29 * k, 8.3 * k, 30.6 * k, 11 * k), fill=g, outline=OUT, width=int(.3 * k)); d.rectangle((31.6 * k, 8.3 * k, 33 * k, 10.4 * k), fill=g, outline=OUT, width=int(.3 * k))
+    return im
+
+
+def doughnut(u, half=None):
+    """A ring with pink icing. half: 'left' or 'right' keeps only that side."""
+    im, d, s = tile(34 * u, 34 * u); k = u * s; w = int(.6 * k)
+    d.ellipse((1.6 * k, 1.6 * k, 32.4 * k, 32.4 * k), fill=(226, 166, 92), outline=OUT, width=w)
+    e = [((17 + (13.2 + .9 * math.sin(a * 6)) * math.cos(a)) * k, (17 + (13.2 + .9 * math.sin(a * 6)) * math.sin(a)) * k) for a in [i * math.pi / 36 for i in range(72)]]; d.polygon(e, fill=(244, 150, 180)); d.line(e + [e[0]], fill=OUT, width=int(.35 * k), joint='curve')
+    g = random.Random(8)
+    for i in range(26):
+        a, r = g.uniform(0, 2 * math.pi), g.uniform(7.4, 11.4); x, y, b = 17 + r * math.cos(a), 17 + r * math.sin(a), g.uniform(0, math.pi)
+        d.line(((x - .9 * math.cos(b)) * k, (y - .9 * math.sin(b)) * k, (x + .9 * math.cos(b)) * k, (y + .9 * math.sin(b)) * k), fill=((255, 255, 255), (252, 214, 84), (86, 158, 206), (120, 190, 120))[i % 4], width=int(.7 * k))
+    d.ellipse((12 * k, 12 * k, 22 * k, 22 * k), fill=(196, 134, 70), outline=OUT, width=int(.5 * k)); d.ellipse((13 * k, 13.2 * k, 21 * k, 21.2 * k), fill=(0, 0, 0, 0), outline=OUT, width=int(.4 * k))
+    if half:
+        d.rectangle((17 * k, 0, 34 * k, 34 * k) if half == 'left' else (0, 0, 17 * k, 34 * k), fill=(0, 0, 0, 0))
+    return im
+
+
+def croissant(u, half=None):
+    im, d, s = tile(40 * u, 30 * u); k = u * s; w = int(.6 * k)
+    P = lambda pts: [(x * k, y * k) for x, y in pts]
+    for i, (a, r) in enumerate(((200, 6.2), (340, 6.2), (222, 7.6), (318, 7.6), (246, 8.8), (294, 8.8), (270, 9.6))):
+        x, y = 20 + 13.4 * math.cos(math.radians(a)), 24 + 13.4 * math.sin(math.radians(a))
+        q = smooth([(x + r * f * math.cos(math.radians(a + h)), y + r * f * math.sin(math.radians(a + h))) for h, f in ((0, 1), (45, .86), (90, .62), (135, .8), (180, .92), (225, .8), (270, .62), (315, .86))], closed=True, n=2)
+        d.polygon(P(q), fill=((222, 150, 72), (232, 164, 84), (240, 178, 98))[i % 3]); d.line(P(q + [q[0]]), fill=OUT, width=w, joint='curve')
+    if half:
+        d.rectangle((20 * k, 0, 40 * k, 30 * k) if half == 'left' else (0, 0, 20 * k, 30 * k), fill=(0, 0, 0, 0))
     return im

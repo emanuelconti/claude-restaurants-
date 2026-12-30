@@ -1,0 +1,237 @@
+{
+ "brand": "sp",
+ "title": "These meatballs sell sofas.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "These meatballs|sell sofas.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "These meatballs sell sofas.",
+   "pause": 0.3,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "A Swedish furniture shop saw it long ago: hungry people buy less. They go home.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "So it put a restaurant inside the shop. Its own people call the meatballs the best sofa seller.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Once they have eaten, people sit down, talk it over, and decide without leaving.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "What you give first decides how long they stay.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "So give first. A friend of your best client gets a private invitation, with a gift inside.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "sofaA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "sofaB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "sofaC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m41331.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 8.0,
+   "grade": "clean"
+  },
+  {
+   "at": "say:4+2.3",
+   "clip": "m41327.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.3,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.1,
+   "speed": 0.8,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m43264.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.5",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 157,
+  "gain": 0.36
+ },
+ "cover": 2.0
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "title": "This theatre paid people to cry.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 27.28,
+  "caption": "This theatre paid people to cry.\n\nIt was called the claque. In Paris an agency did it from 1820: weepers, laughers, and people who shouted for more.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: JSTOR Daily, Theatre Survey.\n\nSources: JSTOR Daily; Theatre Survey.\n\n#theatre #restaurantowner #barowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 14,
+  "sources": [
+    "JSTOR Daily",
+    "Theatre Survey"
+  ],
+  "footage": [
+    "Mixkit clips 43403, 43404, 43405, 50471, 50638"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43403, 43404, 43405, 50471, 50638",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

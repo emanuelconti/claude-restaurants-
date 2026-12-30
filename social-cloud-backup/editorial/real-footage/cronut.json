@@ -1,0 +1,216 @@
+{
+ "brand": "sp",
+ "title": "They queued at five a.m. for a pastry.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "They queued at 5 a.m.|for a pastry.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "They queued at five in the morning for a pastry.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "New York, twenty thirteen. Half doughnut, half croissant. Five dollars. Two each, no more.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Doors open at eight. By nine, not one is left. Some people sell theirs again, for up to a hundred.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "When there's only a little, people come running.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You have a limit too: one quiet hour, one day a week.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Open it only to friends of your best clients. A private invitation, and a gift from you.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m44102.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 4.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "cronutA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "cronutB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "m44081.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.4,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "cronutC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.5",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 159,
+  "gain": 0.36
+ },
+ "cover": 1.4
+}

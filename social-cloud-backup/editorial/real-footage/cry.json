@@ -1,0 +1,277 @@
+{
+ "brand": "sp",
+ "title": "This theatre paid people to cry.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This theatre paid|people to cry.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "This theatre paid people to cry.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Paris, eighteen twenty. An agency rents them out, like chairs.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Some weep. Some laugh at every joke. Some shout: again!",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Because a silent room scares people. And nobody wants to be the first to clap.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "You don't need actors. You need friends of the people who already love your place.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Your best client sends one of them a private invitation, with a gift from you.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m43404.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.54,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 12.1,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "cryA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "m43405.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.0,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 13.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3+0.85",
+   "clip": "m43403.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 19.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3+2.75",
+   "clip": "m43403.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.3,
+   "grade": "bright"
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "cryB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m50638.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.6,
+   "grade": "bright"
+  },
+  {
+   "at": "say:5+1.4",
+   "clip": "m50471.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.6,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.4,
+   "grade": "clean"
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.5",
+   "clip": "bookB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 153,
+  "gain": 0.36
+ },
+ "cover": 1.2
+}

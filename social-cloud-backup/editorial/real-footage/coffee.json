@@ -1,0 +1,255 @@
+{
+ "brand": "sp",
+ "title": "This café gave free coffee to people it liked.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This café gave free coffee|to people it liked.",
+  "to": "say:2-0.05",
+  "y": 0.72,
+  "size": 96
+ },
+ "say": [
+  {
+   "text": "This café gave free coffee to people it liked.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "London, twenty fifteen. No stamps. No points. The staff had to give some away, every week.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "To whom? They chose. The one on the bicycle. The one with that tie.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "More than one client in four got something for free.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "A discount is for everybody. A gift is for you.",
+   "pause": 0.7,
+   "show": false
+  },
+  {
+   "text": "So let your best client choose one friend. A private invitation, with a gift from you.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m41317.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.08
+    ],
+    [
+     2.8,
+     0.45,
+     0.5,
+     1.14
+    ]
+   ],
+   "from": 8.9,
+   "grade": "clean"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "coffeeA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+3.85",
+   "clip": "m88006.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 9.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "coffeeB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "coffeeC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "m41317.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.1
+    ],
+    [
+     2.1,
+     0.46,
+     0.5,
+     1.18
+    ]
+   ],
+   "from": 11.8,
+   "grade": "clean"
+  },
+  {
+   "at": "say:5+2.0",
+   "clip": "coffeeD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.5",
+   "clip": "bookB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 155,
+  "gain": 0.36
+ },
+ "cover": 1.2
+}
