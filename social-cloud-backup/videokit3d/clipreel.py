@@ -23,7 +23,7 @@ spec.json:
 
 Since 30 December 2026 a new Reel has no synthetic voice (AUTOMATION_RULES.md, 0i): "seconds", "texts" with "style": "clean" (white letters
 without a box, *heavy* words between asterisks), the real "sound" of the clips and "music": {"track": 443, "from": 3.2, "gain": 0.7},
-a real piece of Mixkit's free music by its number.
+a real piece of Mixkit's free music by its number ("hush": [[7.6, 9.4]] stops it between two seconds).
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
 it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
 "|" in a text or a caption starts a new line where the writer wants it,
@@ -578,6 +578,9 @@ def main(spec_path, out_dir, stills=False, sheet=False):
         m = spec.get('music')
         if m and m.get('track'):      # a real piece of music (Mixkit, free for social media): the real sounds stay in front of it
             tune = audio_of(MUSIC / f"{m['track']}.mp3", m.get('from', 0), m.get('from', 0) + total, m.get('gain', .7), m.get('fade', 1.4), m.get('rise', .02))
+            for off, on, *left in m.get('hush', ()):      # the music stops at second `off` and is back at second `on`; `left` is what stays of it
+                t = np.arange(len(tune)) / SR
+                tune = tune * (1 - (1 - (left[0] if left else 0)) * np.clip(np.minimum((t - off) / .05, (on - t) / .03) + .5, 0, 1))[:, None].astype(np.float32)
             loud = np.convolve(np.abs(real).max(1), np.ones(SR // 8) / (SR // 8), 'same')
             real[:len(tune)] += (tune * (1 - m.get('duck', .55) * np.minimum(1, loud[:len(tune)] / .12))[:, None]).astype(np.float32)
         sf.write(f'{td}/talk.wav', np.clip(real + talk[:, None], -1, 1), SR)

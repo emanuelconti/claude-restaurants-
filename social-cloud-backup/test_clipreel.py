@@ -205,6 +205,16 @@ class ClipReel(unittest.TestCase):
             tone = lambda hz: abs(np.dot(x, np.exp(-2j * np.pi * hz * np.arange(len(x)) / 8000))) / len(x)  # noqa: E731
             self.assertGreater(min(tone(200), tone(880)), 10 * tone(1500))               # both are heard
             self.assertLess(np.abs(x).max(), 1.0)
+            spec['music']['hush'] = [[.3, .7]]                                          # the music stops, the real sound does not
+            (t / 's.json').write_text(json.dumps(spec))
+            with patch.object(C, 'MUSIC', t):
+                C.main(t / 's.json', t / 'out')
+            raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(t / 'out/reel.mp4'), '-vn', '-ac', '1', '-ar', '8000', '-f', 'f32le', '-'])
+            whole, x = np.frombuffer(raw, np.float32), None
+            x = whole[int(.4 * 8000):int(.6 * 8000)]
+            self.assertLess(tone(880), tone(200) / 10)
+            x = whole[int(.05 * 8000):int(.25 * 8000)]
+            self.assertGreater(tone(880), tone(200) / 10)
 
 
 if __name__ == '__main__':

@@ -629,3 +629,6 @@ Mixkit clips with the 1080p file of the free licence (the 1080p test, clip pages
 - Hubble's mirror: photos 8108126 and 9401032 (on the ground), the two halves of 9408670 (the same galaxy before and after the repair), GSFC_20171208_Archive_e002074 (Mystic Mountain). Used by gms-hairline.
 - The golden record: photos 201309120010HQ (cropped, no face), PIA21741, PIA21740, the Earth PIA01967. Used by gms-eatenyet.
 - Opportunity on Mars: photos PIA15684 (its shadow at dusk), PIA22928 (its tracks), PIA20012 (dust devil), PIA22929 (its last picture), PIA17956 (its shadow). Used by gms-lowbattery.
+- **Photographs of real places, by id: `GREAT_PHOTOS.md` in this folder** (what is used, what is free).
+- `GRC-2019-CM-0115`, NASA's test rooms in Ohio: the giant vacuum chamber 239 to 249 (the camera goes up, then the ceiling with its five lights), the wall of 36 horns 270.6 to 275.2; photos jsc2022e045294 (the wall of horns) and GRC-1969-C-02599 (a man's shape inside the chamber). Used by sp-emptyroom and sp-loudroom.
+- `SSC_2023-04-05_RS-25_Engine_Test` 48 to 92, the engine from close with its own roar (very low in the file: +17 dB). Used by sp-loudroom.

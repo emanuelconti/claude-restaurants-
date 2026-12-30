@@ -1,0 +1,190 @@
+{
+ "brand": "sp",
+ "title": "It takes 8 hours to empty this room.",
+ "voice": null,
+ "seconds": 17.5,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "It takes *8 hours*|to empty this room.",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "First the people.|Then *the air.*",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "What is left inside|is *outer space.*",
+   "to": 7.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.85,
+   "text": "*Yours* empties itself.",
+   "to": 9.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.45,
+   "text": "Every *Tuesday.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "ro-02599.jpg",
+   "path": [
+    [
+     0,
+     0.29,
+     0.6,
+     1.75
+    ],
+    [
+     2.8,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "clip": "rmA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 5.15,
+   "clip": "rmA.mp4",
+   "path": [
+    [
+     0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.37,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 6.2
+  },
+  {
+   "at": 7.75,
+   "photo": "un-b3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.2,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.95,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 690,
+  "from": 2.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

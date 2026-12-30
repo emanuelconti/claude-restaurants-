@@ -1,0 +1,232 @@
+{
+ "brand": "sp",
+ "title": "One bet filled the Alps in winter.",
+ "voice": null,
+ "seconds": 20.5,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "One bet filled|*the Alps* in winter.",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "1864. Winter meant|*empty hotels.*",
+   "to": 4.65
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.8,
+   "text": "So one owner told|his *summer guests:*",
+   "to": 6.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.05,
+   "text": "*\"Come at Christmas.|If you hate it, I pay.\"*",
+   "to": 9.75
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.9,
+   "text": "They stayed|until *Easter.*",
+   "to": 11.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.75,
+   "text": "*Your* best guests|can fill a Sunday.",
+   "to": 13.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-jump.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.6,
+     1.3
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-snight.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.42,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 4.7,
+   "photo": "un-laut.jpg",
+   "path": [
+    [
+     0,
+     0.14,
+     0.5,
+     1.2
+    ],
+    [
+     2.3,
+     0.2,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 6.95,
+   "photo": "un-jung.jpg",
+   "path": [
+    [
+     0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.4,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 9.8,
+   "photo": "un-ski3.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.56,
+     1.5
+    ],
+    [
+     1.9,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 11.65,
+   "photo": "un-deck.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 13.9,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 16.2,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.95,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 157,
+  "from": 12.0,
+  "gain": 0.55,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.7
+}

@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "People threw 1.86 million euros in here.",
+ "voice": null,
+ "seconds": 18.3,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "People threw *€1.86 million*|into this fountain.",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "In one year.|*In coins.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "Someone told them|they would *come back.*",
+   "to": 7.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.45,
+   "text": "*€5,000 a day*|for a promise.",
+   "to": 9.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.45,
+   "text": "What do *your* guests|come back for?",
+   "to": 11.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-trevi.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.62,
+     1.8
+    ],
+    [
+     2.9,
+     0.5,
+     0.56,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 2.85,
+   "photo": "un-trevi.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.76,
+     2.0
+    ],
+    [
+     2.1,
+     0.62,
+     0.76,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-trevi.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.35,
+   "photo": "un-trevi.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.46,
+     2.1
+    ],
+    [
+     2.1,
+     0.5,
+     0.52,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 9.35,
+   "photo": "un-h8.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.7,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.0,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.75,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 468,
+  "from": 15.0,
+  "gain": 0.65,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

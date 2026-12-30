@@ -126,12 +126,12 @@ def T(at, text, to=None, **k):
     return dict(at=at, text=text, **(dict(to=to) if to else {}), **k)
 
 
-def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7, sound=(), y=.145, size=84, first=94, voice=None, duck=.55, rise=.02, fade=1.4, cover=None, **k):
+def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7, sound=(), y=.145, size=84, first=94, voice=None, duck=.55, rise=.02, fade=1.4, cover=None, hush=(), **k):
     """A film without a synthetic voice (AUTOMATION_RULES.md, 0i): real pictures, their own sound, real music, one short line at a time.
 
     lines: [T(0, 'The most expensive|hotel *ever built.*'), T(2.6, ...), ...], the first one is the title of the cover. track: number of a piece of
     Mixkit's free music, from its second `start` (film/tools.py music finds and measures them). sound: [H('clip', from, to, at, gain)], what the clip
-    really sounds like. voice='recording' only when real people are heard in it."""
+    really sounds like. voice='recording' only when real people are heard in it. hush: [[7.6, 9.4]], the music stops there and comes back."""
     lines = [dict(x) for x in lines]
     for x, nxt in zip(lines, lines[1:] + [dict(at=seconds)]):
         x.setdefault('to', nxt['at'] if nxt['at'] == seconds else round(nxt['at'] - .04, 2))
@@ -146,6 +146,8 @@ def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7
                 shots=shots, **k)
     if track:
         spec['music'] = dict(track=track, **{'from': start}, gain=gain, duck=duck, rise=rise, fade=fade)
+        if hush:
+            spec['music']['hush'] = [list(x) for x in hush]
     if sound:
         spec['sound'] = list(sound)
     if cover is not None:

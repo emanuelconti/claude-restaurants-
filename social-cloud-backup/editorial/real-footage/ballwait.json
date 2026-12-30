@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "Tonight, people wait here nine hours.",
+ "voice": null,
+ "seconds": 17.8,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Tonight, people wait here|*nine hours.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "*No toilets.*|No chairs. No bags.",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "All for *60 seconds.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "People wait|for *a good reason.*",
+   "to": 9.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.25,
+   "text": "What's *yours*|on a Tuesday?",
+   "to": 11.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ts2.jpg",
+   "path": [
+    [
+     0,
+     0.74,
+     0.5,
+     1.12
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-ts3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.7,
+     1.5
+    ],
+    [
+     2.5,
+     0.5,
+     0.55,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-ts1.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.62,
+     1.7
+    ],
+    [
+     2.1,
+     0.39,
+     0.54,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "un-ts2.jpg",
+   "path": [
+    [
+     0,
+     0.24,
+     0.58,
+     1.4
+    ],
+    [
+     2.2,
+     0.32,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 9.15,
+   "photo": "un-b5.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.12
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.2,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.5,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.25,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 580,
+  "from": 1.95,
+  "gain": 0.72,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

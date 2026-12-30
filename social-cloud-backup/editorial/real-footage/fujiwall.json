@@ -1,0 +1,209 @@
+{
+ "brand": "sp",
+ "title": "This town hid Mount Fuji.",
+ "voice": null,
+ "seconds": 17.9,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This town *hid*|Mount Fuji.",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "Too many people|came to *look.*",
+   "to": 4.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.85,
+   "text": "A black net.|*20 metres long.*",
+   "to": 6.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.05,
+   "text": "People cut *holes in it.*",
+   "to": 8.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.05,
+   "text": "*You* have the opposite|problem. On Mondays.",
+   "to": 11.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "fujiA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.75,
+   "photo": "un-fuji4.jpg",
+   "path": [
+    [
+     0,
+     0.74,
+     0.5,
+     1.12
+    ],
+    [
+     2.1,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.75,
+   "clip": "fujiB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 6.95,
+   "clip": "fujiC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 8.95,
+   "photo": "un-r1.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.3,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.6,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.35,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 505,
+  "from": 40.4,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.4
+}

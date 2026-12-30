@@ -1,0 +1,67 @@
+# Great photographs of real places, by id
+
+Free to use, no fee: the [Unsplash License](https://unsplash.com/license). In the caption write "Photos: Unsplash".
+A picture is fetched by its id, without opening the site:
+
+```bash
+curl -sS -o NAME.jpg "https://images.unsplash.com/photo-ID?w=4200&q=85&fm=jpg"
+```
+
+Rules that come with them (0i of `AUTOMATION_RULES.md`):
+
+- the picture shows the very place the words speak of. A hotel of the Maldives is not "a hotel" of Dubai;
+- a photograph moves: a frame that goes in or out for two or three seconds (`P(…)` in `editor-kit/film/plan.py`), never a still slide;
+- the words lie on sky, water or a dark wall. If they do not, choose another part of the picture;
+- no readable shop sign or poster in the middle of the frame, no face of a person who can be recognised;
+- a picture used today rests at least a week on the same account.
+
+| Place | id | Used |
+|---|---|---|
+| Maldives, wooden villas over the sea (Soneva Jani) | 1514282401047-d79a71a590e8 | sp-noshoes, 31 December |
+| Maldives, other islands | 1573843981267-be1999ff37cd, 1540202404-a2f29016b523 | free |
+| Kyoto, lane and pagoda at dusk | 1493976040374-85c8e12f0c0e, 1545569341-9eb8b30979d9, 1478436127897-769e1b3f0f36 | sp-kyotodoor, 31 December |
+| Kyoto, red gates | 1503640538573-148065ba4904 | free |
+| Singapore, Marina Bay Sands | 1525625293386-3f8f99389edd, 1496939376851-89342e90adcd, 1506351421178-63b52a2d2562 | sp-skypool, 31 December |
+| Singapore, other view | 1565967511849-76a60a516170 | free |
+| Santorini, white houses over the sea | 1570077188670-e3a8d69ac5ff, 1613395877344-13d4a8e0d49e, 1469796466635-455ede028aca | sp-caverooms, 31 December |
+| Santorini, other views | 1507501336603-6e31db2be093, 1533105079780-92b9be482077 | free |
+| Paris, the Eiffel Tower | 1502602898657-3e91760cbb34, 1511739001486-6bfe10ce785f, 1549144511-f099e773c147 | sp-towerlunch, 31 December |
+| Paris, the tower from other places | 1522093007474-d86e9bf7ba6f, 1550340499-a6c60fc8287c | free |
+| Paris from above, the bridge, Montmartre | 1520939817895-060bdaf4fe1b (used), 1499856871958-5b9627545d1a, 1471623432079-b009d30b6729 | sp-towerlunch, 31 December |
+| The Alps, snow and stars | 1519681393784-d120267933ba, 1530122037265-a5f1f91d3b99, 1483921020237-2ff51e8e4b22, 1565992441121-4367c2967103, 1605540436563-5bca919ae766 | sp-wintersbet, 31 December |
+| The Alps, the Matterhorn, a village under snow | 1491555103944-7c647fd857e6, 1520681279154-51b3fb4ea0f7, 1548777123-e216912df7d8 | free |
+| New York, the Empire State Building | 1555109307-f7d9da25c244, 1534430480872-3498386e7856, 1546436836-07a91091f160, 1518391846015-55a9cc003b25 | sp-emptystate, 31 December |
+| New York, Times Square | 1496442226666-8d4d0e62e6e9, 1602940659805-770d1b3b9911, 1534270804882-6b5048b1c1fc | sp-ballwait, 31 December |
+| New York, other views | 1485871981521-5b1fd3805eee, 1543716091-a840c05249ec, 1499092346589-b9b6be3e94b2, 1514565131-fce0801e5785, 1522083165195-3424ed129620, 1500916434205-0c77489c6cf7 | free |
+| Las Vegas, the fountains of the Bellagio at night | 1581351721010-8cf859cb14a4 | sp-freeshow, 31 December |
+| Las Vegas, the welcome sign | 1605833556294-ea5c7a74f57d | free (the sign does not fit in an upright frame) |
+| Mount Fuji | 1490806843957-31f4c9a91c65, 1578637387939-43c525550085, 1528164344705-47542687000d | sp-fujiwall, 1 January |
+| Mount Fuji, another view | 1570459027562-4a916cc6113f | free |
+| Rome, the Trevi Fountain | 1525874684015-58379d421a52 | sp-trevicoins, 1 January |
+| Rome, the Colosseum, St Peter's | 1552832230-c0197dd311b5, 1515542622106-78bda8ba0e5b, 1531572753322-ad063cecc140 | free |
+| Amsterdam | 1534351590666-13e3e96b5017, 1512470876302-972faa2aa9a4, 1517736996303-4eec4a66bb17 | sp-stayaway, 1 January |
+| Barcelona from above, the Sagrada Familia | 1583422409516-2895a77efded | sp-unfinished, 1 January |
+| Barcelona, Park Güell; Madrid | 1523531294919-4bcd7c65e216; 1539037116277-4db20889f2d4, 1543783207-ec64e4d95325 | free |
+| Venice | 1523906834658-6e24ef2386f9, 1514890547357-a9ee288728e0, 1520175480921-4edfa2983e0f | sp-citytickets, 1 January |
+| Venice, other views | 1534113414509-0eec2bfb493f, 1498307833015-e7b400441eb8, 1533676802871-eca1ae998cd5 | free |
+| London, the Great Clock | 1486299267070-83823f5448dd, 1529655683826-aba9b3e77383 | sp-oldpennies, 1 January |
+| London, other views | 1513635269975-59663e0ac1ad, 1533929736458-ca588d08c8be, 1505761671935-60b3a7427bad | free |
+| Pisa, the Leaning Tower | 1543429776-2782fc8e1acd | sp-stilllean, 1 January |
+| Florence, Tuscany, Amalfi, Manarola | 1541370976299-4d24ebbc9077, 1516108317508-6788f6a160e4, 1612698093158-e07ac200d44e, 1516483638261-f4dbaf036963 | free |
+| Tokyo | 1540959733332-eab4deabeeaf, 1503899036084-c55cdd92da26, 1542051841857-5f90071e7989, 1554797589-7241bb691973, 1536098561742-ca998e48cbcc, 1513407030348-c983a97b98d8 | free |
+| Japan, a red gate in a lake; a lantern | 1492571350019-22de08371fd3; 1528360983277-13d401cdc186 | free |
+| Dubai | 1528702748617-c64d49f918af, 1533395427226-788cee25cc7b, 1582672060674-bc2bd808a8b5 | free |
+| Paris, Arc de Triomphe, Notre-Dame, Louvre | 1509439581779-6298f75bf6e5, 1478391679764-b2d8b3cd1e94, 1500039436846-25ae2f11882e | free |
+| San Francisco, the Golden Gate | 1521747116042-5a810fda9664, 1501594907352-04cda38ebc29 | free |
+| Machu Picchu | 1526392060635-9d6019884377, 1587595431973-160d0d94add1 | free |
+| Sydney, the Opera House | 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | free |
+| Ireland, the cliffs of Moher; Porto; Rothenburg | 1530538095376-a4936b35b5f0; 1555881400-74d7acaacd8b; 1467269204594-9661b134dd2b | free |
+| Sri Lanka, a train on a bridge; Thailand | 1566296314736-6eaac1ca0cb9; 1552465011-b4e21bf6e79a | free |
+| Northern lights | 1531366936337-7c912a4589a7, 1483347756197-71ef80e95f73 | free |
+| Restaurants | 1517248135467-4c7edcad34c4, 1537047902294-62a40c20a6ae (used), 1559339352-11d035aa65de, 1552566626-52f8b828add9, 1555396273-367ea4eb4db5, 1550966871-3ed3cdb5ed0c, 1554118811-1e0d58224f24 | see the films |
+| Bars | 1543007630-9710e4a00a20, 1572116469696-31de0f17cc34 (used), 1470337458703-46ad1756a187, 1514362545857-3bc16c4c7d1b | see the films |
+| Hotels | 1566073771259-6a8506099945, 1564501049412-61c2a3083791, 1571896349842-33c89424de2d, 1542314831-068cd1dbfeeb, 1618773928121-c32242e63f39, 1582719508461-905c673771fd, 1590846406792-0adc7f938f1d (used), 1520250497591-112f2f40a3f4, 1551882547-ff40c63fe5fa, 1561501900-3701fa6a0864, 1540541338287-41700207dee6, 1590490360182-c33d57733427, 1591088398332-8a7791972843 | see the films |
+| Gyms, salons, baths | 1534438327276-14e5300c3a48, 1571902943202-507ec2618e8f, 1540497077202-7c8a3999166f; 1521590832167-7bcbfaa6381f, 1633681926022-84c23e8cb2d6, 1560066984-138dadb4c035; 1507652313519-d4e9174996dd, 1576013551627-0cc20b96c2a7 | free |
+| Yachts, a private jet, a villa over the sea | 1567899378494-47b22a2ae96a, 1569263979104-865ab7cd8d13; 1540962351504-03099e0a754b; 1602002418082-a4443e081dd1 | free |
+
+Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.

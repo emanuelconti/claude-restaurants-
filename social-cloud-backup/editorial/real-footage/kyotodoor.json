@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "Some doors in Kyoto don't open for money.",
+ "voice": null,
+ "seconds": 18.1,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Some doors in Kyoto|*don't open* for money.",
+  "to": 2.9
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.05,
+   "text": "First visit?|*They say no.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "A *regular guest*|has to bring you.",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.35,
+   "text": "And *answer* for you.",
+   "to": 9.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.35,
+   "text": "What if your *Monday*|worked like that?",
+   "to": 11.45
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-kyo1.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.95,
+     0.63,
+     0.62,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": 2.95,
+   "photo": "un-kyo1.jpg",
+   "path": [
+    [
+     0,
+     0.635,
+     0.64,
+     1.95
+    ],
+    [
+     2.0,
+     0.63,
+     0.6,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-kyo2.jpg",
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.86,
+     0.56,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 7.25,
+   "photo": "un-kyo3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.53,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 9.25,
+   "photo": "un-lounge.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.55,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.85,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.6,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 738,
+  "from": 39.0,
+  "gain": 0.72,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

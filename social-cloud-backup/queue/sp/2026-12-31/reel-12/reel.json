@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "title": "The loudest room in the world.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.9,
+  "caption": "The loudest room in the world.\n\nNASA has a room in Ohio with 36 horns in the wall. Guinness calls it the loudest in the world: 163 decibels, the noise a spacecraft has to survive when it leaves.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nFilm and photos: NASA. Sources: Guinness World Records, NASA.\n\nSources: Guinness World Records; NASA.\n\n#spa #wellness #nasa #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 650",
+  "format": 19,
+  "slot": 12,
+  "sources": [
+    "Guinness World Records",
+    "NASA"
+  ],
+  "footage": [
+    "NASA: GRC-2019-CM-0115 (seconds 270 to 275)",
+    "NASA: photo jsc2022e045294",
+    "NASA: SSC_2023-04-05_RS-25_Engine_Test (seconds 57 to 61, with its own sound)",
+    "Unsplash, photo 1566073771259-6a8506099945 (loungers by a pool), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the acoustic test room in Ohio",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

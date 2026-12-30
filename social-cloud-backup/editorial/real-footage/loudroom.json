@@ -1,0 +1,199 @@
+{
+ "brand": "sp",
+ "title": "The loudest room in the world.",
+ "voice": null,
+ "seconds": 16.9,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "The *loudest room*|in the world.",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "*36 horns*|in one wall.",
+   "to": 4.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.65,
+   "text": "They make the noise|of *a rocket.*",
+   "to": 7.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.65,
+   "text": "*Yours* is too quiet.|On Wednesdays.",
+   "to": 10.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "rmB.mp4",
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.2,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.75
+  },
+  {
+   "at": 2.45,
+   "photo": "ro-45294.jpg",
+   "path": [
+    [
+     0,
+     0.2,
+     0.62,
+     1.6
+    ],
+    [
+     2.2,
+     0.25,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.55,
+   "clip": "rsG.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": 7.45,
+   "photo": "un-lounger.jpg",
+   "path": [
+    [
+     0,
+     0.64,
+     0.5,
+     1.06
+    ],
+    [
+     2.9,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.3,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.6,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.35,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 650,
+  "from": 27.4,
+  "gain": 0.6,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4,
+  "hush": [
+   [
+    7.42,
+    10.25
+   ]
+  ]
+ },
+ "sound": [
+  {
+   "clip": "rsG.mp4",
+   "from": 0.4,
+   "to": 3.3,
+   "at": 4.55,
+   "gain": 7,
+   "fade": 0.05,
+   "rise": 0.2
+  }
+ ],
+ "cover": 0.8
+}

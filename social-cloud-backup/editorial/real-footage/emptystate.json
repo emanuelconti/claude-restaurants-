@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "This building opened almost empty.",
+ "voice": null,
+ "seconds": 18.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This building opened|*almost empty.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "They called it the|*Empty* State Building.",
+   "to": 4.95
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.1,
+   "text": "They lit bare offices|*to look full.*",
+   "to": 7.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.45,
+   "text": "What paid the bills?|*The view.*",
+   "to": 9.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.55,
+   "text": "What could pay for|*your* empty Monday?",
+   "to": 11.7
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-esb.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-nyc3.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.52,
+     1.4
+    ],
+    [
+     2.5,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.0,
+   "photo": "un-nynight.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.54,
+     0.47,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.35,
+   "photo": "un-nysun.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.12
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 9.45,
+   "photo": "un-r5.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.8,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.1,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.85,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 32,
+  "from": 37.0,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

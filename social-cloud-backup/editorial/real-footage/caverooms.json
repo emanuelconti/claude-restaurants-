@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "These rooms were dug by the poor.",
+ "voice": null,
+ "seconds": 17.7,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "These rooms were dug|by *the poor.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "They *couldn't afford*|to build a house.",
+   "to": 4.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.05,
+   "text": "Now some cost|*$500 a night.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "Same cave.|*Different story.*",
+   "to": 8.95
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.1,
+   "text": "What's the story|of *your* Sunday?",
+   "to": 11.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-san4.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.7,
+     1.55
+    ],
+    [
+     2.7,
+     0.5,
+     0.6,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-san1.jpg",
+   "path": [
+    [
+     0,
+     0.22,
+     0.62,
+     1.5
+    ],
+    [
+     2.4,
+     0.36,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 4.95,
+   "photo": "un-san1.jpg",
+   "path": [
+    [
+     0,
+     0.78,
+     0.6,
+     1.55
+    ],
+    [
+     2.2,
+     0.81,
+     0.56,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "un-san5.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.2
+    ],
+    [
+     2.0,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 9.0,
+   "photo": "un-h2.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.1,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.4,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 139,
+  "from": 12.4,
+  "gain": 1.02,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

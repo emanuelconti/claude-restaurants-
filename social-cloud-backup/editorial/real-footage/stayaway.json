@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "This city paid for ads that say stay away.",
+ "voice": null,
+ "seconds": 16.3,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This city paid for ads|that say *stay away.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "Too many guests.|*The wrong ones.*",
+   "to": 4.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.05,
+   "text": "Search \"cheap hotel\":|the ad says *no.*",
+   "to": 7.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.45,
+   "text": "Your best guests|know *the right ones.*",
+   "to": 9.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ams1.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.12
+    ],
+    [
+     2.9,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.85,
+   "photo": "un-ams2.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.56,
+     1.35
+    ],
+    [
+     2.2,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.95,
+   "photo": "un-ams3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     2.5,
+     0.5,
+     0.48,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.35,
+   "photo": "un-b5.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 9.7,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.0,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 13.75,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 852,
+  "from": 2.0,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

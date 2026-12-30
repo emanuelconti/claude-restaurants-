@@ -1,0 +1,232 @@
+{
+ "brand": "sp",
+ "title": "This hotel takes your shoes.",
+ "voice": null,
+ "seconds": 19.1,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This hotel takes|*your shoes.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "They go *in a bag*|when you arrive.",
+   "to": 4.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.85,
+   "text": "A night here costs|about *$3,000.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "What do guests|tell their friends?",
+   "to": 9.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.1,
+   "text": "*The shoes.*",
+   "to": 10.45
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.6,
+   "text": "*Your* guests|have friends, too.",
+   "to": 12.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-mal1.jpg",
+   "path": [
+    [
+     0,
+     0.27,
+     0.73,
+     1.9
+    ],
+    [
+     2.6,
+     0.4,
+     0.62,
+     1.65
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-mal1.jpg",
+   "path": [
+    [
+     0,
+     0.37,
+     0.8,
+     2.75
+    ],
+    [
+     2.3,
+     0.4,
+     0.77,
+     2.5
+    ]
+   ]
+  },
+  {
+   "at": 4.75,
+   "photo": "un-mal1.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.46,
+     2.3
+    ],
+    [
+     2.4,
+     0.52,
+     0.44,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "un-mal1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.4
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 9.05,
+   "photo": "un-mal1.jpg",
+   "path": [
+    [
+     0,
+     0.16,
+     0.82,
+     2.7
+    ],
+    [
+     1.6,
+     0.24,
+     0.79,
+     2.5
+    ]
+   ]
+  },
+  {
+   "at": 10.5,
+   "photo": "un-h8.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 12.5,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.8,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.55,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 522,
+  "from": 30.5,
+  "gain": 0.62,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.7
+}

@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "He hated the Eiffel Tower, and lunched there daily.",
+ "voice": null,
+ "seconds": 18.7,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "He *hated*|the Eiffel Tower.",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "So he had lunch there|*every day.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "The only place in Paris|where he *couldn't see it.*",
+   "to": 8.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.15,
+   "text": "Every regular|has *a reason.*",
+   "to": 10.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.15,
+   "text": "Give *yours* one|for Mondays.",
+   "to": 12.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-eif1.jpg",
+   "path": [
+    [
+     0,
+     0.635,
+     0.62,
+     1.35
+    ],
+    [
+     2.5,
+     0.635,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-eif2.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.78,
+     2.1
+    ],
+    [
+     2.5,
+     0.5,
+     0.66,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-etoile.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     3.3,
+     0.52,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 8.05,
+   "photo": "un-eif3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.52,
+     0.46,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 10.05,
+   "photo": "un-r1.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.12
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 12.1,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.4,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 145,
+  "from": 29.3,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "title": "It takes 8 hours to empty this room.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.5,
+  "caption": "It takes 8 hours to empty this room.\n\nThe largest vacuum chamber in the world is in Ohio: 30 metres wide, 37 high. NASA closes the doors, takes out the air in under eight hours, and tries its spacecraft in what is left.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nFilm and photos: NASA. Source: NASA.\n\nSources: NASA; Physics World.\n\n#cocktailbar #nasa #space #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 690",
+  "format": 19,
+  "slot": 1,
+  "sources": [
+    "NASA",
+    "Physics World"
+  ],
+  "footage": [
+    "NASA: photo GRC-1969-C-02599 (inside the chamber)",
+    "NASA: GRC-2019-CM-0115 (seconds 239 to 249)",
+    "Unsplash, photo 1572116469696-31de0f17cc34 (a bar), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the giant vacuum chamber in Ohio",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}
