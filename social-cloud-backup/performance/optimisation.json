@@ -1,5 +1,5 @@
 {
- "written": "2026-12-30T19:43:51+00:00",
+ "written": "2026-12-30T20:34:17+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -431,7 +431,7 @@
    "youtube": {
     "measure": "views",
     "posts": 56,
-    "total": 92,
+    "total": 93,
     "median": 0.0,
     "at_zero": 37,
     "best": [
@@ -472,23 +472,23 @@
       "name": "Reel",
       "posts": 34,
       "median": 0.0,
-      "best": 7,
+      "best": 8,
       "few_posts": false
      }
     ],
     "format": [
      {
+      "name": "18",
+      "posts": 2,
+      "median": 5.0,
+      "best": 8,
+      "few_posts": true
+     },
+     {
       "name": "7",
       "posts": 1,
       "median": 5,
       "best": 5,
-      "few_posts": true
-     },
-     {
-      "name": "18",
-      "posts": 2,
-      "median": 4.5,
-      "best": 7,
       "few_posts": true
      },
      {
@@ -602,7 +602,7 @@
       "name": "footage",
       "posts": 30,
       "median": 0.0,
-      "best": 7,
+      "best": 8,
       "few_posts": false
      },
      {
@@ -978,9 +978,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 60,
-    "total": 120,
-    "median": 0.0,
+    "posts": 61,
+    "total": 123,
+    "median": 0,
     "at_zero": 42,
     "best": [
      {
@@ -1011,8 +1011,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 35,
-      "median": 0,
+      "posts": 36,
+      "median": 0.5,
       "best": 55,
       "few_posts": false
      },
@@ -1048,8 +1048,8 @@
      },
      {
       "name": "12",
-      "posts": 19,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1120,8 +1120,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 31,
-      "median": 1,
+      "posts": 32,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1192,8 +1192,8 @@
      },
      {
       "name": "20",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 12,
       "few_posts": true
      },
