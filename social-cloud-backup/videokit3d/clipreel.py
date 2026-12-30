@@ -417,6 +417,31 @@ def announced(x, rate):
     return (y / max(1e-6, np.abs(y).max()) * np.abs(x).max()).astype(np.float32)
 
 
+def noises(rows, when, talk):
+    """What is heard of a drawn scene, from drawkit/soundtrack.py: {"s": "pop", "at": "say:2+0.4", "gain": 1, "to": "say:3"}. The voice stays in front."""
+    sys.path.insert(0, str(HERE.parent / 'drawkit'))
+    from soundtrack import NOISES, SR as RATE
+    n = len(talk)
+    out = np.zeros(n, np.float32)
+    for e in rows:
+        a = when(e['at'])
+        args = {k: v for k, v in e.items() if k not in ('s', 'at', 'to', 'gain')}
+        if 'to' in e:
+            args['d'] = max(0.05, when(e['to']) - a)
+        y = np.asarray(NOISES[e['s']](**args), np.float32) * e.get('gain', 1)
+        if RATE != SR:
+            y = np.interp(np.arange(int(len(y) * SR / RATE)) * RATE / SR, np.arange(len(y)), y).astype(np.float32)
+        i = max(0, int(a * SR))
+        y = y[:max(0, n - i)]
+        out[i:i + len(y)] += y
+    hop, duck, g = SR // 100, [], 0.0
+    for v in np.sqrt(np.convolve(talk ** 2, np.ones(hop * 5) / (hop * 5), 'same'))[::hop]:
+        want = min(1, v / 0.05)
+        g += (want - g) * (0.35 if want > g else 0.035)
+        duck.append(g)
+    return out * (0.42 * (1 - 0.48 * np.interp(np.arange(n), np.arange(len(duck)) * hop, duck))).astype(np.float32)
+
+
 def spoken_and_written(spec):
     """Every word a Reel says or shows."""
     hook = spec.get('hook') or {}
@@ -499,6 +524,8 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             i = int(at * SR)
             x = x[:max(0, n - i)]
             talk[i:i + len(x)] += x / max(1e-6, np.abs(x).max()) * 0.9
+        if spec.get('noises'):
+            real += noises(spec['noises'], when, talk)
         import soundfile as sf
         sf.write(f'{td}/talk.wav', np.clip(real + talk, -1, 1), SR)
         inputs, m = ['-f', 'concat', '-safe', '0', '-i', f'{td}/l.txt', '-i', f'{td}/talk.wav'], spec.get('music')

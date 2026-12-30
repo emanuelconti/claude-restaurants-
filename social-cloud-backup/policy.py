@@ -53,6 +53,23 @@ VIDEO_CHANNELS = ('ig', 'facebook', 'youtube')
 
 def video_only(channel, day): return bool(day) and day >= VIDEO_FROM and channel in VIDEO_CHANNELS
 
+# Owner, 30 December 2026, nine in the morning: "postane intanto una trentina ora proprio diretti su ig ... poi 15 normali
+# per ogni profilo durante giorno ... non far bloccare o aver problemi profilo". On these days Instagram goes by the
+# clock of the last Reel and not by the hour: RUSH_GAP minutes between two Reels of the same profile until RUSH_UNTIL
+# (UTC), then RUSH_LATER, up to RUSH_MOST in the day. The lane for strangers keeps its own clock, halfway. Nothing else
+# changes: the holds, the history read twice before each Reel, the stop of the channel at the first refusal.
+RUSH_DAYS = ('2026-12-30',)
+RUSH_UNTIL, RUSH_GAP, RUSH_LATER, RUSH_MOST = 11, 8, 50, 20
+RUSH_MINUTES = 21   # a run starts no other round after this: it has 40 minutes in all, and its receipts must be saved
+
+def rush(brand, channel, day): return channel == 'ig' and day in RUSH_DAYS
+
+def hurry(brand, now):
+ """True while the Reels of the morning leave one after the other."""
+ return rush(brand, 'ig', local_now(now, brand).date().isoformat()) and now.astimezone(dt.timezone.utc).hour < RUSH_UNTIL
+
+def rush_gap(brand, now): return RUSH_GAP if hurry(brand, now) else RUSH_LATER
+
 def paced(slots_due, posts, slots):
  """How many of the day's posts may be out by now: fewer posts than slots are spread over the whole day, the evening
  included, instead of leaving one after the other in the morning. Never more than the slots already due."""
@@ -145,6 +162,13 @@ def strangers(item):
  """A Reel for people who do not follow the account: it is known by its slot."""
  return item.get('slot', 0) >= STRANGERS_SLOT and item.get('brand') in STRANGERS_BRANDS
 
+def in_play(item, state, today=None):
+ """Whether a run needs the films of this item (days_in_play.py): the days around today, a date of UTC, and the line that waits."""
+ today = today or dt.datetime.now(dt.timezone.utc).date()
+ if not item.get('date'): return True
+ if today - dt.timedelta(days=2) <= dt.date.fromisoformat(item['date']) <= today + dt.timedelta(days=1): return True
+ return strangers(item) and item['date'] <= today.isoformat() and not state.get(item['id'] + ':ig')
+
 def lane(items, to_strangers):
  return [x for x in items if strangers(x) == to_strangers]
 
@@ -170,6 +194,7 @@ def strangers_due(now, brand, sent, waiting):
  """How many may be out by now: the day's number, spread from the morning to the night like the others."""
  local = local_now(now, brand)
  hours = sum((local.hour, local.minute) >= (h, MINUTE[brand]) for h in STRANGERS_HOURS)
+ if rush(brand, 'ig', local.date().isoformat()): return min(strangers_cap(brand, local.date().isoformat()), sent + waiting)
  return paced(hours, min(strangers_cap(brand, local.date().isoformat()), sent + waiting), len(STRANGERS_HOURS)) if sent + waiting else 0
 
 def strangers_rest(state, tag, now):
@@ -234,7 +259,7 @@ def daily_inventory_complete(items, day):
  # Owner, 26 December: videos only. A day needs Reels, a carousel is not asked for any more; the ceilings are the same.
  if day >= VIDEO_FROM:
   gms = bool(items) and all(x.get('brand') == 'gms' for x in items)
-  most = 20 if gms else 6 if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
+  most = 20 if gms or day in RUSH_DAYS else 6 if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
   return 1 <= sum(x.get('kind') == 'reel' for x in items) and len(items) <= most
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)

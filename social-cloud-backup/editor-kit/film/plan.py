@@ -74,6 +74,11 @@ def site(n, kind, start=.8, speed=1.4):
     return [V(f'say:{n}-0.05', f'site-{kind}', start, z0=1, z1=1, speed=speed)]
 
 
+def N(noise, at, gain=1, **k):
+    """A noise of a drawn scene, by its name in drawkit/soundtrack.py: reel(..., noises=[N('boing', .66), N('ding', 'say:2+0.5', note=81)])."""
+    return dict(s=noise, at=at, gain=gain, **k)
+
+
 def P(at, photo, path, **k):
     """A still photo (in clips/), only where no footage exists: the two winners have none."""
     return dict(at=at, photo=f'{photo}.jpg', path=path, **k)

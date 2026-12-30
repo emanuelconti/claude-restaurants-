@@ -252,6 +252,44 @@ def slam(d=0.5):
     return (sweep(70 + 90 * np.exp(-t * 40)) * np.exp(-t * 12) + band(d, 1600, 500, 1.2)[:len(t)] * np.exp(-t * 30) * 0.6) * env(len(t), 0.001, 0.08) * 0.9
 
 
+def boing(d=0.7, f=150):
+    """A spring that shoots out and trembles."""
+    t = T(d)
+    return np.tanh(2.2 * sweep(f * (1 + 1.5 * np.clip(t / 0.16, 0, 1)) + 46 * np.sin(2 * np.pi * 17 * t) * np.exp(-t * 4))) * np.exp(-t * 4.6) * env(len(t), 0.004, 0.1) * 0.5
+
+
+def ding(d=1.4, note=84):
+    """The bell of a lift: two tones, the second lower."""
+    t = T(d)
+    one = lambda m, at: np.where(t >= at, np.sin(2 * np.pi * 440 * 2 ** ((m - 69) / 12) * (t - at)) * np.exp(-np.maximum(0, t - at) * 4.2), 0)  # noqa: E731
+    return (one(note, 0) + 0.35 * one(note + 12, 0) + 0.8 * one(note - 4, 0.22)) * env(len(t), 0.003, 0.2) * 0.32
+
+
+def clink(d=0.7, note=93):
+    """Two glasses that touch."""
+    t = T(d)
+    return sum(a * np.sin(2 * np.pi * 440 * 2 ** ((note - 69) / 12) * r * t) * np.exp(-t * k) for r, a, k in ((1, 0.6, 9), (1.51, 0.4, 12), (2.32, 0.3, 17), (3.1, 0.2, 26))) * env(len(t), 0.001, 0.05) * 0.4
+
+
+def crunch(d=0.24):
+    """A bite."""
+    t = T(d)
+    return band(d, 2600, 900, 1.2)[:len(t)] * (0.35 + 0.65 * (rng.random(len(t) // 420 + 2).repeat(420)[:len(t)] > 0.5)) * np.exp(-t * 11) * env(len(t), 0.002, 0.04) * 0.9
+
+
+def murmur(d=3):
+    """People who talk in a full room, no words."""
+    t = T(d)
+    y = sum(band(d, f, f * 1.1, 0.5)[:len(t)] * (0.5 + 0.5 * np.sin(2 * np.pi * r * t + q)) ** 2 for f, r, q in ((260, 2.1, 0), (420, 3.3, 1), (640, 2.7, 2), (900, 4.1, 3)))
+    return y * env(len(t), 0.2, 0.3) * 0.22
+
+
+def meow(d=0.6):
+    t = T(d)
+    f = 520 + 330 * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.8
+    return (sweep(f) + 0.5 * sweep(2 * f) + 0.25 * sweep(3 * f)) * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.7 * 0.22
+
+
 NOISES = {k: v for k, v in globals().items() if callable(v) and k not in ('T', 'env', 'sweep', 'band')}
 
 # ---------- music ----------

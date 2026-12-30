@@ -32,22 +32,51 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
+      # The queue keeps every film since November: downloading it whole took 8 to 12 minutes before the first post of a run
+      # (30 December 2026). The words of every day come with the checkout, the films of the days in play right after.
       - uses: actions/checkout@v4
         with:
           ref: codex/social-cloud-backup
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.md
+            /.github/workflows/
+            /social-cloud-backup/*
+            !/social-cloud-backup/queue/
+            !/social-cloud-backup/editorial/sources/
+            /social-cloud-backup/queue/**/*.json
+      - name: Bring the films of the days in play
+        env:
+          BACKUP_MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$BACKUP_MODE" = validate ] || [ "$BACKUP_MODE" = check ]; then
+            git sparse-checkout disable   # these two look at every film of the queue
+          else
+            git config core.sparseCheckoutCone false
+            python3 social-cloud-backup/days_in_play.py | git sparse-checkout add --stdin
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
       - name: Install rendering dependencies
+        env:
+          BACKUP_MODE: ${{ inputs.mode }}
         run: |
           python -m pip install pillow numpy certifi
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          bash social-cloud-backup/install-media-tools.sh
       - name: Test queue policy
         run: python -m unittest discover -s social-cloud-backup -p 'test_*.py'
       - name: Verify or publish reviewed queue
         env:
           SOCIAL_BACKUP_ENV: ${{ secrets.SOCIAL_BACKUP_ENV }}
+          # Pinterest (owner, 9 November): its own secrets, so SOCIAL_BACKUP_ENV never has to be rewritten.
+          PINTEREST_APP_ID_GMS: ${{ secrets.PINTEREST_APP_ID_GMS }}
+          PINTEREST_APP_SECRET_GMS: ${{ secrets.PINTEREST_APP_SECRET_GMS }}
+          PINTEREST_REFRESH_TOKEN_GMS: ${{ secrets.PINTEREST_REFRESH_TOKEN_GMS }}
+          PINTEREST_BOARD_GMS: ${{ secrets.PINTEREST_BOARD_GMS }}
+          YOUTUBE_REFRESH_TOKEN_GMS: ${{ secrets.YOUTUBE_REFRESH_TOKEN_GMS }}
+          YOUTUBE_CLIENT_ID_GMS: ${{ secrets.YOUTUBE_CLIENT_ID_GMS }}
+          YOUTUBE_CLIENT_SECRET_GMS: ${{ secrets.YOUTUBE_CLIENT_SECRET_GMS }}
           BACKUP_MODE: ${{ inputs.mode }}
           BACKUP_BRAND: ${{ inputs.brand }}
           BACKUP_CRON: ${{ github.event.schedule }}
@@ -67,6 +96,9 @@ jobs:
         if: always()
         env:
           SOCIAL_BACKUP_ENV: ${{ secrets.SOCIAL_BACKUP_ENV }}
+          YOUTUBE_REFRESH_TOKEN_GMS: ${{ secrets.YOUTUBE_REFRESH_TOKEN_GMS }}
+          YOUTUBE_CLIENT_ID_GMS: ${{ secrets.YOUTUBE_CLIENT_ID_GMS }}
+          YOUTUBE_CLIENT_SECRET_GMS: ${{ secrets.YOUTUBE_CLIENT_SECRET_GMS }}
           GH_TOKEN: ${{ github.token }}
         run: python social-cloud-backup/health_report.py
       - name: Persist publication receipts
@@ -77,8 +109,17 @@ jobs:
             git config user.email social-backup-bot@users.noreply.github.com
             git add social-cloud-backup/state.json
             git add social-cloud-backup/performance/ social-cloud-backup/health.json 2>/dev/null || true
+            # Self-renewed Threads/Pinterest tokens, encrypted (token_store.py): must reach the branch with the receipts.
+            git add social-cloud-backup/tokens.enc.json 2>/dev/null || true
             git diff --cached --quiet || git commit -m "Record cloud publishing receipts"
-            git push origin HEAD:codex/social-cloud-backup
+            # Other writers push to this branch too: a rejected push must not lose the receipts
+            # (lost receipts mean posts published twice), so rebase on the branch and try again.
+            for try in 1 2 3 4; do
+              if git push origin HEAD:codex/social-cloud-backup; then exit 0; fi
+              git pull --rebase -q origin codex/social-cloud-backup || { git rebase --abort; break; }
+              sleep $((try * 5))
+            done
+            echo "::error::receipts not pushed after 4 tries"; exit 1
           fi
       - name: Arm the next server-side recovery
         if: always()

@@ -2,7 +2,7 @@
 import datetime as dt,hashlib,json,os,re,subprocess,sys,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due,lane,lane_posts,strangers,strangers_cap,strangers_line,strangers_sent,strangers_due,strangers_rest,STRANGERS_REFUSED,STRANGERS_BRANDS
+from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due,lane,lane_posts,strangers,strangers_cap,strangers_line,strangers_sent,strangers_due,strangers_rest,STRANGERS_REFUSED,STRANGERS_BRANDS,hurry,RUSH_GAP,RUSH_MINUTES
 from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired,text_only_carousel_issues,wordy_issues,useful_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
@@ -31,16 +31,18 @@ def verify(item):
 # (run 51087590370). When publishing, a broken item is set aside with a warning and never sent; everything else goes
 # out. --validate and --check stay strict, so whoever prepares an item still sees the fault before pushing it.
 STRICT='--validate' in sys.argv or '--check' in sys.argv
+_receipts=json.loads((R/'state.json').read_text()) if (R/'state.json').exists() else {}
 for item in manifest:
  try:verify(item)
  except (OSError,AssertionError,KeyError) as problem:
   if STRICT:raise
   item['_broken']=True
-  print(f"::warning::{item['id']}: media missing or changed ({type(problem).__name__}); set aside, not published.",flush=True)
+  # 30 December 2026: a run downloads the days in play only (days_in_play.py); the others are set aside in silence.
+  from policy import in_play   # here and below: the tests run these blocks on their own
+  if in_play(item,_receipts):print(f"::warning::{item['id']}: media missing or changed ({type(problem).__name__}); set aside, not published.",flush=True)
 # Owner, 12 December 2026 (evening): a held item waits for its replacement and is never published, but the rest
 # of the day still goes out (a hold on one carousel had silenced a whole brand). Validate still reports holds.
 if '--validate' not in sys.argv and '--check' not in sys.argv:
- _receipts=json.loads((R/'state.json').read_text()) if (R/'state.json').exists() else {}
  _held={i.split(':',1)[0] for i in editorial_hold_issues(R,manifest)}
  manifest=[x for x in manifest if x['id'] not in _held or any(k.startswith(x['id']+':') for k in _receipts)]
 if '--validate' in sys.argv or '--check' in sys.argv:
@@ -148,6 +150,7 @@ def facebook_format(item,state):
 def process_channel(b,channel,to_strangers=False):
  # Owner, 29 December 2026: Instagram has two lanes, the profile (slots 1 to 20) and the Reels for strangers only (21 to
  # 40, trial Reels). They share the account, its identity and its restrictions; each one has its own count and its own line.
+ from policy import rush,rush_gap,RUSH_MOST
  tag=b+':'+channel
  block_key='platform_block:'+tag
  if channel=='pinterest' and not PINTEREST_READY:
@@ -211,8 +214,11 @@ def process_channel(b,channel,to_strangers=False):
    cap=strangers_due(brand_now,b,count,len(line))
   else:
    due=slots_due(brand_now,b,channel,[x for x in mine if not x.get('_broken')],state)
-   cap=8 if recover_today and channel!='threads' else daily_cap(channel,due,day,b)
+   cap=8 if recover_today and channel!='threads' else RUSH_MOST if rush(b,channel,day) else daily_cap(channel,due,day,b)
   if count>=cap:return False
+  clock=tag+(':strangers' if to_strangers else '')
+  if rush(b,channel,day) and not gap_ok(lane_posts(posts,manifest,to_strangers)+receipt_stamps(clock),brand_now,rush_gap(b,brand_now)-1):
+   print(clock+': the last Reel left a few minutes ago; skipped.',flush=True);return False
   # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.
   fb_gap=50 if b=='gms' else 60
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,fb_gap):
@@ -298,7 +304,7 @@ def process_channel(b,channel,to_strangers=False):
    raise RuntimeError('Publisher stopped or response was ambiguous. No automatic retry.')
   state[key]='success: '+out.strip()
   if to_strangers:state['strangers_sent:'+tag]=day+' '+str(strangers_sent(state,tag,day)+1)
-  if channel in ('facebook','threads'):state['last_publish_utc:'+tag]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+  if channel in ('facebook','threads') or rush(b,channel,day):state['last_publish_utc:'+clock]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
   save()
   return True
   # A YouTube public request must actually produce a public video; publisher verifies status.
@@ -327,6 +333,17 @@ else:
    for attempt in range(attempt_limit(b,channel,recover,now)):
     if not process_channel(b,channel):break
    if channel=='ig' and b in STRANGERS_BRANDS and strangers_cap(b,local_now(dt.datetime.now(dt.timezone.utc),b).date().isoformat()):process_channel(b,channel,True)
+ # Owner, 30 December 2026: on a morning of rush the same run goes on for every profile, one Reel each RUSH_GAP minutes
+ # and one for strangers halfway, until a round sends nothing or the time is over; the next run takes it from there.
+ def in_a_hurry():return [b for b in (('sp','sin','gms') if cron else selected_brands('',os.environ.get('BACKUP_BRAND') or 'all')) if hurry(b,dt.datetime.now(dt.timezone.utc))]
+ going=not recover and '--check' not in sys.argv
+ while going and in_a_hurry() and (dt.datetime.now(dt.timezone.utc)-now).total_seconds()<RUSH_MINUTES*60:
+  going=False
+  for to_strangers in (True,False):
+   time.sleep(RUSH_GAP*30)
+   for b in in_a_hurry():
+    if (b in STRANGERS_BRANDS or not to_strangers) and process_channel(b,'ig',to_strangers):going=True
+  going=going and not errors
 if errors:raise SystemExit('\n'.join(errors))
 if '--check' in sys.argv and os.environ.get('BACKUP_BRAND','all') in ('all','gms'):
  # Read-only evidence for the clickable product-card format; never publishes.

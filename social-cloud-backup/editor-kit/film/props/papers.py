@@ -147,6 +147,8 @@ def draw(which):
         book('bookA', 'Tuesday')
     if which == 'bookB':         # the same page, and somebody comes with a friend
         book('bookB', 'Tuesday', names=[(1, 'Anna + 1', .45)])
+    if which == 'bookT':         # Tuesday after lunch, the hours of the spa, shop and tattoo gifts
+        book('bookT', 'Tuesday', hours=('13:00', '14:00', '15:00', '16:00'), names=[(1, 'Anna + 1', .45)])
 
 
 if __name__ == '__main__':
