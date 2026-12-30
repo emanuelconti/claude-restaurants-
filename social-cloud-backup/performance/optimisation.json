@@ -1,15 +1,23 @@
 {
- "written": "2026-12-29T23:00:37+00:00",
+ "written": "2026-12-30T07:20:42+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 94,
-    "total": 32,
-    "median": 0.0,
-    "at_zero": 74,
+    "posts": 97,
+    "total": 44,
+    "median": 0,
+    "at_zero": 75,
     "best": [
+     {
+      "title": "How long should a hug last?",
+      "score": 11,
+      "url": "https://www.instagram.com/reel/DhhXxavJ1Wd/",
+      "id": "gms-2026-12-29-4",
+      "format": 18,
+      "layout": "footage"
+     },
      {
       "title": "You asked for a sign. Here are six.",
       "score": 4,
@@ -25,22 +33,14 @@
       "id": "gms-2026-12-26-12",
       "format": 4,
       "layout": "footage"
-     },
-     {
-      "title": "This hoodie was built to talk to strangers.",
-      "score": 3,
-      "url": "https://www.instagram.com/reel/DhcrqB6pAJe/",
-      "id": "gms-2026-12-27-12",
-      "format": 19,
-      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 55,
-      "median": 0,
-      "best": 4,
+      "posts": 58,
+      "median": 0.0,
+      "best": 11,
       "few_posts": false
      },
      {
@@ -52,6 +52,13 @@
      }
     ],
     "format": [
+     {
+      "name": "18",
+      "posts": 2,
+      "median": 6.0,
+      "best": 11,
+      "few_posts": true
+     },
      {
       "name": "20",
       "posts": 1,
@@ -74,11 +81,11 @@
       "few_posts": true
      },
      {
-      "name": "18",
-      "posts": 1,
-      "median": 1,
-      "best": 1,
-      "few_posts": true
+      "name": "12",
+      "posts": 18,
+      "median": 0.5,
+      "best": 2,
+      "few_posts": false
      },
      {
       "name": "3",
@@ -95,15 +102,8 @@
       "few_posts": true
      },
      {
-      "name": "12",
-      "posts": 17,
-      "median": 0,
-      "best": 2,
-      "few_posts": false
-     },
-     {
       "name": "6",
-      "posts": 6,
+      "posts": 8,
       "median": 0.0,
       "best": 2,
       "few_posts": true
@@ -189,9 +189,9 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 50,
+      "posts": 54,
       "median": 0.0,
-      "best": 4,
+      "best": 11,
       "few_posts": false
      },
      {
@@ -224,8 +224,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -253,6 +253,13 @@
       "few_posts": true
      },
      {
+      "name": "13",
+      "posts": 10,
+      "median": 0.0,
+      "best": 11,
+      "few_posts": false
+     },
+     {
       "name": "19",
       "posts": 5,
       "median": 0,
@@ -268,15 +275,15 @@
      },
      {
       "name": "08",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
      {
       "name": "14",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -289,8 +296,8 @@
      },
      {
       "name": "12",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -330,13 +337,6 @@
       "few_posts": true
      },
      {
-      "name": "13",
-      "posts": 8,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
       "name": "22",
       "posts": 3,
       "median": 0,
@@ -358,8 +358,8 @@
     "hour": [
      {
       "name": "08",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -386,8 +386,8 @@
      },
      {
       "name": "14",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -423,10 +423,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 52,
-    "total": 93,
-    "median": 0.0,
-    "at_zero": 34,
+    "posts": 55,
+    "total": 100,
+    "median": 0,
+    "at_zero": 36,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -463,8 +463,8 @@
      },
      {
       "name": "Reel",
-      "posts": 29,
-      "median": 0,
+      "posts": 32,
+      "median": 0.0,
       "best": 7,
       "few_posts": false
      }
@@ -478,8 +478,15 @@
       "few_posts": true
      },
      {
+      "name": "18",
+      "posts": 2,
+      "median": 4.5,
+      "best": 7,
+      "few_posts": true
+     },
+     {
       "name": "6",
-      "posts": 5,
+      "posts": 7,
       "median": 3,
       "best": 7,
       "few_posts": true
@@ -499,13 +506,6 @@
       "few_posts": true
      },
      {
-      "name": "18",
-      "posts": 1,
-      "median": 2,
-      "best": 2,
-      "few_posts": true
-     },
-     {
       "name": "15",
       "posts": 4,
       "median": 1.5,
@@ -521,8 +521,8 @@
      },
      {
       "name": "12",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 3,
       "few_posts": true
      },
@@ -593,15 +593,15 @@
      },
      {
       "name": "footage",
-      "posts": 24,
+      "posts": 28,
       "median": 0.0,
       "best": 7,
       "few_posts": false
      },
      {
       "name": "voicepaper",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 6,
       "few_posts": true
      }
@@ -616,10 +616,10 @@
      },
      {
       "name": "13",
-      "posts": 9,
+      "posts": 11,
       "median": 2,
       "best": 9,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "10",
@@ -630,8 +630,8 @@
      },
      {
       "name": "08",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 10,
       "few_posts": true
      },
@@ -644,8 +644,8 @@
      },
      {
       "name": "12",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 5,
       "few_posts": true
      },
@@ -658,8 +658,8 @@
      },
      {
       "name": "14",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 3,
       "few_posts": true
      },
