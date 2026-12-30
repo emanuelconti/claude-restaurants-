@@ -80,6 +80,15 @@ With "A new member. First month paid by someone else." in the picture (a stock c
    - **Moving one there:** `python3 editor-kit/move_reel.py sp-2027-01-02-3 sp-2027-01-02-21 "why, and what you looked at"`. An old joke, or a second opening of a good video. Never one with a date in its words: the line empties by itself, sometimes a day later. The last Reel of a day never leaves the profile.
    - `photo_desk.py turns` counts slots 1 to 15 for SocialPerks (Claude 879) and Sowld (Claude mim); `order` shows the hours and who is in the lane.
 
+### 0h. The concept that works, on SocialPerks too, and every Reel sends to the bio (owner, 30 December 2026, 08:46 to 08:50 UTC; wins over 0 to 0g where they differ)
+
+"I video SocialPerks devono avere senso come quelli di Sowld andati virali [...] e portare comunque al sistema, trova il modo, citarlo [...] che vada in bio e inizino a usarlo." "Non scenette a cazzo, ma cose che davvero attirano attenzione." "Non cambiare il concept che sta funzionando di Sowld: l'ultimo video non c'entra, è differente." (The last one was “It worked yesterday.”, a joke on office clips.)
+
+1. **Sowld has one concept and it is not touched: "This <machine> was built to <what nobody expects>."** The real machine, filmed while it does it, a number the body can feel, the question at the end. No jokes about engineers, no POV, no office clips, no line in quotation marks.
+2. **SocialPerks has the same concept, with the things people built to move people:** a hole in a wall that sold wine, a button that does nothing, a hotel made to melt, a bar that takes your shoe. It exists, it is seen in the first second while it does it, two sources say it. Filmed where it is; drawn full screen (`drawkit/`) only when no film of it exists. No scene with actors, no friends at a table, no joke, no line in quotation marks.
+3. **Every SocialPerks Reel ends in the same three steps, seen and said:** the name SocialPerks spoken; the link in the bio touched by a finger; the empty hour written on our page and the plan that comes (`plan.bio`). The sentence before it is the hinge: the thing of the story against the viewer's own empty chair.
+4. **The jokes still in the queue of SocialPerks and Sowld are on hold,** none is deleted: a new Reel takes their slot (and only then the hold goes). No session queues a new one. An hour without a Reel is better than one of those.
+
 ### 0g. As many as there are good ones until 15 January, then ten a day (owner, 30 December 2026; it wins over every older number)
 
 "Per queste vacanze, almeno fino al 10/15, facciamone uscire tantissimi; poi sempre tanti al giorno ma pochi meno." The same morning: "15 normali per ogni profilo durante il giorno, sempre con le routine", "non far bloccare il profilo", "facciamo milioni di views, non far diminuire la performance per spam".
