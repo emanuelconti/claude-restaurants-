@@ -176,9 +176,14 @@ def said(brand, first, last):
             print('    ', x if isinstance(x, str) else ' / '.join(y if isinstance(y, str) else ' '.join(map(str, y)) for y in x))
 
 
-GOAL = dict(sp=10, sin=8, gms=12)  # good Reels a day on the profile (owner, 29 December 2026: up to 30 a day until Epiphany, only right ones, sections 0d and 0f); the hours of the day are the ceiling
+GOAL, AFTER = dict(sp=15, sin=15, gms=15), 10  # good Reels a day on the profile until policy.HOLIDAY_TO, then ten (owner, 30 December 2026, section 0g); the hours of the day are the ceiling
 # Everybody makes videos, each one its own part (owner, 26 December 2026, evening; AUTOMATION_RULES.md, section 3): brand, first and last slot.
 SHARE = {'Claude 96': ('gms', 1, 8), 'Claude 879': ('sp', 1, 15), 'Claude mim': ('sin', 1, 15), 'Codex': ('gms', 9, 16)}
+
+
+def goal_of(brand, day):
+    import policy
+    return min(GOAL[brand] if day <= policy.HOLIDAY_TO else AFTER, len(policy.post_hours(brand, day)))
 
 
 def days(n=15):
@@ -191,7 +196,7 @@ def days(n=15):
             day = str(policy.local_now(now, b).date() + dt.timedelta(k))
             mine = [x.get('kind') == 'reel' for x in items if x['brand'] == b and x['date'] == day and not policy.strangers(x)]
             line = sum(x['brand'] == b and x['date'] == day and policy.strangers(x) for x in items)
-            goal = min(GOAL[b], len(policy.post_hours(b, day)))
+            goal = goal_of(b, day)
             row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := len(policy.post_hours(b, day)) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else '') + (f', {line} for strangers' if line else ''))
         print(' | '.join(f'{x:<62}' for x in row).rstrip())
 
@@ -206,7 +211,7 @@ def turns(n=4):
             hours = len(policy.post_hours(b, day))
             slots = range(first, min(last, hours) + 1)
             made = {x['slot'] for x in items if x['brand'] == b and x['date'] == day and x.get('kind') == 'reel' and x['slot'] in slots}
-            goal = min(len(slots), round(GOAL[b] * len(slots) / hours))
+            goal = min(len(slots), round(goal_of(b, day) * len(slots) / hours))
             owes = max(0, goal - len(made))
             print(f'{who:<11} {b:<3} {day}: {len(made)} of {goal} Reels' + (f', {owes} MISSING, slots free {", ".join(str(x) for x in slots if x not in made)}' if owes else ''))
 

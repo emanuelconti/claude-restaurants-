@@ -33,10 +33,11 @@ def reel(slot, day=DAY, brand='sp', **k):
 
 
 class TheNumbers(unittest.TestCase):
-    def test_thirty_a_day_until_epiphany_and_then_as_before(self):
-        self.assertEqual([len(P.post_hours('sp', d)) for d in ('2026-12-29', '2026-12-30', '2027-01-06', '2027-01-07')], [8, 15, 15, 6])
-        self.assertEqual([P.strangers_cap('sp', d) for d in ('2026-12-28', '2026-12-29', '2026-12-30', '2027-01-06', '2027-01-07', '2027-03-01')], [0, 1, 4, 15, 0, 0])
-        self.assertEqual(len(P.post_hours('sp', '2027-01-06')) + P.strangers_cap('sp', '2027-01-06'), 30)
+    def test_thirty_a_day_until_15_january_then_a_few_less(self):
+        # Owner, 30 December 2026: "almeno fino al 10/15 facciamone uscire tantissimi, poi sempre tanti al giorno ma pochi meno".
+        self.assertEqual([len(P.post_hours('sp', d)) for d in ('2026-12-29', '2026-12-30', '2027-01-15', '2027-01-16')], [8, 15, 15, 10])
+        self.assertEqual([P.strangers_cap('sp', d) for d in ('2026-12-28', '2026-12-29', '2026-12-30', '2027-01-15', '2027-01-16', '2027-03-01')], [0, 1, 4, 15, 8, 8])
+        self.assertEqual(len(P.post_hours('sp', '2027-01-15')) + P.strangers_cap('sp', '2027-01-15'), 30)
         steps = [n for _, n in P.STRANGERS_STEPS[:-1]]
         self.assertEqual(steps, sorted(steps), 'the number grows day by day')
         self.assertEqual(P.strangers_cap('gms', DAY), 0)

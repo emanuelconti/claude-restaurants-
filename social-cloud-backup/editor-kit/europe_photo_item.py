@@ -271,7 +271,7 @@ def queue_reel(spec, source, qa):
         before = {k: v for k, v in before.items() if k != 'publish_order'}
     assert not published(me), f'{me} is already out: a published post is not changed'
     out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
-    assert 1 <= spec['slot'] <= 15 and spec.get('voice'), 'a Reel needs a slot from 1 to 15 and "voice"'
+    assert 1 <= spec['slot'] <= 20 and spec.get('voice'), 'a Reel needs a slot from 1 to 20 and "voice"'   # how many a day holds: policy.daily_inventory_complete
     assert (comp / 'carousel.json').exists(), f'{comp}: render the companion first'
     out.mkdir(parents=True, exist_ok=True)
     for n in ('reel.mp4', 'cover.jpg'):

@@ -74,11 +74,29 @@ With "A new member. First month paid by someone else." in the picture (a stock c
 3. **What a new one is.** (a) First second: a true thing that sounds impossible AND is the problem of whoever owns a place: an empty seat, a dead hour, a room with nobody, a queue next door ("Two seats on this rocket flew empty."). (b) People and faces, in films where it really happened, or drawn. (c) Each sentence makes the next one necessary; numbers with their source in the caption. (d) One sentence brings it to the viewer's own Tuesday at four.
 4. **The end is the site at work, not a slogan alone:** four to six seconds of our own page while somebody writes when their place is empty and the plan comes, the voice says what to do ("Write your empty hour. It gives you the plan."), `trysocialperks.com` stays on the screen. A thing to do now, that costs nothing, is why somebody clicks.
 5. **The jokes that are already in the queue are not thrown away (0e), but they do not sit on the profile a venue owner opens:** they go out as trial Reels for strangers (`"trial": true, "strangers_only": true`), which are not in the grid; the ones that work are shared by Instagram itself.
-6. **Up to 30 a day per account until 6 January**, in steps (`policy.py`), as many as there are good ones: the number never justifies a weak video. The first refusal of a network stops that channel, as always. How it works, since 29 December, 17:00 UTC:
-   - **The profile, one an hour from 30 December to 6 January:** SocialPerks at minute 47 from 9 to 23 in Madrid (slots 1 to 15), Sowld at minute 23 from 8 to 23 in Paris (slots 1 to 15), Good Message Studio as it was (16 hours, slots 1 to 20). A day with fewer posts spreads them over its hours by itself. From 7 January the old hours are back.
-   - **The lane for strangers, SocialPerks only, slots 21 to 40:** a Reel with `"trial": true, "strangers_only": true` is shown by Instagram to people who do not follow us and never stands on the profile. 1 on 29 December, 4 on the 30th, 8 on the 31st, 12 from 2 January, 15 from 4 January, none from the 7th. If Instagram refuses it, it is NOT sent to the profile: it stays in line and the lane rests 24 hours, the profile goes on. The other two accounts have too few followers for trial Reels as far as Meta's help says: do not add them to `STRANGERS_BRANDS` before SocialPerks has shown that it works.
+6. **Up to 30 a day per account until 15 January** (section 0g), in steps (`policy.py`), as many as there are good ones: the number never justifies a weak video. The first refusal of a network stops that channel, as always. How it works, since 29 December, 17:00 UTC:
+   - **The profile, one an hour from 30 December to 15 January:** SocialPerks at minute 47 from 9 to 23 in Madrid (slots 1 to 15), Sowld at minute 23 from 8 to 23 in Paris (slots 1 to 15), Good Message Studio as it was (16 hours, slots 1 to 20). A day with fewer posts spreads them over its hours by itself. From 16 January ten hours a day.
+   - **The lane for strangers, SocialPerks only, slots 21 to 40:** a Reel with `"trial": true, "strangers_only": true` is shown by Instagram to people who do not follow us and never stands on the profile. 1 on 29 December, 4 on the 30th, 8 on the 31st, 12 from 2 January, 15 from 4 January, 8 from the 16th. If Instagram refuses it, it is NOT sent to the profile: it stays in line and the lane rests 24 hours, the profile goes on. The other two accounts have too few followers for trial Reels as far as Meta's help says: do not add them to `STRANGERS_BRANDS` before SocialPerks has shown that it works.
    - **Moving one there:** `python3 editor-kit/move_reel.py sp-2027-01-02-3 sp-2027-01-02-21 "why, and what you looked at"`. An old joke, or a second opening of a good video. Never one with a date in its words: the line empties by itself, sometimes a day later. The last Reel of a day never leaves the profile.
    - `photo_desk.py turns` counts slots 1 to 15 for SocialPerks (Claude 879) and Sowld (Claude mim); `order` shows the hours and who is in the lane.
+
+### 0g. As many as there are good ones until 15 January, then ten a day (owner, 30 December 2026; it wins over every older number)
+
+"Per queste vacanze, almeno fino al 10/15, facciamone uscire tantissimi; poi sempre tanti al giorno ma pochi meno." The same morning: "15 normali per ogni profilo durante il giorno, sempre con le routine", "non far bloccare il profilo", "facciamo milioni di views, non far diminuire la performance per spam".
+
+| Until 15 January | On the profile, a day | For strangers only |
+|---|---|---|
+| SocialPerks (Claude 879) | 15, one an hour, slots 1 to 15 | up to 15, slots 21 to 40 |
+| Sowld (Claude mim) | 15, one an hour, slots 1 to 15 | none yet |
+| Good Message Studio (Claude 96 slots 1 to 8, Codex 9 to 16) | 15, one an hour | none yet |
+
+From 16 January ten a day on each profile and 8 for strangers. The hours are in `policy.py` (`HOLIDAY_TO`, `AFTER_HOURS`), `photo_desk.py turns` counts what each one still owes: nobody asks, nobody waits.
+
+1. **The number is reached by making more good ones, never by queuing a weak one.** An hour without a Reel is better than a Reel like the one with 6 views (0f).
+2. **Every good SocialPerks film is made twice:** as it is for the profile, and with another first sentence and another first shot for strangers (slot 21 or later, another title). It costs one sentence and one render, and it tells which opening works. Never the same opening, never the same day.
+3. **What stands at the top is the answer to "why should I stay":** something true that sounds impossible, seen in the first second. Three kinds in turn, never two of the same kind one after the other: a true story filmed where it happened, a question answered with drawings that fill the screen (`drawkit/`, after @curiosita.lab), a thing built for a reason nobody expects.
+4. **The profiles stay healthy:** nobody shortens the time between two Reels, nobody publishes by hand, a refusal of a network stops that channel and stays written in `state.json`. The burst of 30 December (`RUSH_DAYS`, one every 8 minutes until 11:00 UTC) was asked by the owner for that day only.
+5. **Whoever has finished helps:** the nearest hole of another account, with a row in `VIDEO_FILM_TASKS.md` (at most 4 slots, free after 3 hours).
 
 ## 1. Nothing waits for the owner
 - No Reel, carousel or post waits for the owner's OK or for his listening. Never write a hold whose reason is "waiting for the owner". The rule of 12-13 December (complete listening by the owner) is cancelled.
@@ -97,10 +115,10 @@ With "A new member. First month paid by someone else." in the picture (a stock c
 
 | Who (the address your session shows for its user tells which one you are) | Its part, every day | Reels a day |
 |---|---|---|
-| **Claude 96** (scheduled task "A MANETTA", every 4 hours, and the chat with the outreach) | Good Message Studio, slots 1 to 8, **and every hole the other three leave** | 5, and what is missing |
-| **Claude 879** | SocialPerks, slots 1 to 8 (the post for venues of section 6 included) | 6 |
-| **Claude mim** | Sowld, slots 1 to 8 | 6 |
-| **Codex** | Good Message Studio, slots 9 to 16 | 5 |
+| **Claude 96** (scheduled task "A MANETTA", every 4 hours, and the chat with the outreach) | Good Message Studio, slots 1 to 8, **and every hole the other three leave** | 8 until 15 January, then 5, and what is missing |
+| **Claude 879** | SocialPerks, slots 1 to 15 (the post for venues of section 6 included) and the lane for strangers | 15 until 15 January, then 10 |
+| **Claude mim** | Sowld, slots 1 to 15 | 15 until 15 January, then 10 |
+| **Codex** | Good Message Studio, slots 9 to 16 | 7 until 15 January, then 5 |
 
 - **Owner, 26 December, night: "fai tutto tu".** Claude 96 does not wait for anybody: after its own part its scheduled task fills the nearest holes of all three accounts, four Reels a run, with a row for the slots that are not its own. Whoever of the other three is at work keeps its own part as it is written here: `turns` and the open rows show what is left, so nobody makes the same slot twice. Nobody asks the owner to start or paste anything.
 - If the SocialPerks scheduled tasks ("Editor social: tre mercati", "Reel SocialPerks") live in the mim account, the first of the two sessions that reads this swaps the two names here and in `SHARE` of `editor-kit/photo_desk.py`, in one commit.
@@ -163,7 +181,7 @@ With "A new member. First month paid by someone else." in the picture (a stock c
 | The views the owner sees, and which videos are the models | `social-cloud-backup/performance/VIEWS.md` |
 | What worked, all accounts | `social-cloud-backup/optimise.py`, result in `performance/OPTIMISATION.md` |
 
-- Holidays, 22 December to 6 January: SocialPerks and Sowld have 8 slots a day (`HOLIDAY_HOURS` in `policy.py`), Good Message Studio 16. From 7 January SocialPerks and Sowld go back to 6 by themselves.
+- Holidays, 30 December to 15 January: a slot every hour on the three accounts (section 0g). From 16 January SocialPerks and Sowld have ten (`AFTER_HOURS` in `policy.py`), Good Message Studio keeps its 16 hours and makes ten.
 - Voices of real people from a real recording (mission control, an archive): `"voiced": true, "voice_source": "recording"` in `reel.json`, so the post is not called AI. A synthetic voice never gets that line.
 
 ## 6. What SocialPerks says in its posts (29 December 2026; wins over every older price, plan, promise or description of the product)

@@ -26,11 +26,13 @@ TRIPLE_SIN_HOURS = (9, 11, 13, 15, 18, 21)
 GMS_CHANNEL_CAPS = {'threads': 6, 'pinterest': 4, 'youtube': 6}
 # Owner, 22 December 2026: "il triplo in tutti gli account per le vacanze, impostala come regola". Until Epiphany
 # SocialPerks and Sowld have eight slots a day, the ceiling of their own publishers (DAILY_CAP): six posts plus room
-# for Reels made of real footage. From 7 January the six slots above apply again, nobody has to change anything.
-HOLIDAY_FROM, HOLIDAY_TO = '2026-12-22', '2027-01-06'
+# for Reels made of real footage. Owner, 30 December 2026: "per ste vacanze almeno fino al 10/15 facciamone uscire
+# tantissimi, poi sempre tanti al giorno ma pochi meno": the window ends on 15 January, and after it ten a day stay.
+HOLIDAY_FROM, HOLIDAY_TO = '2026-12-22', '2027-01-15'
+AFTER_HOURS = {'sp': (9, 11, 12, 13, 14, 16, 17, 19, 20, 22), 'sin': (8, 9, 11, 12, 13, 15, 17, 18, 20, 21)}
 HOLIDAY_HOURS = {'sp': (10, 12, 13, 14, 17, 19, 20, 22), 'sin': (9, 11, 13, 15, 17, 18, 20, 21)}
 # Owner, 29 December 2026: "non possiamo farne postare anche per ora per vacanze tipo un 30 al giorno a profilo?" Until
-# Epiphany the profiles have one slot every hour of the day; the queue decides how many go out, and paced() spreads them.
+# HOLIDAY_TO the profiles have one slot every hour of the day; the queue decides how many go out, and paced() spreads them.
 EVERY_HOUR_FROM = '2026-12-30'
 EVERY_HOUR = {'sp': tuple(range(9, 24)), 'sin': tuple(range(8, 24))}
 # The other half of the 30 never touches the profile. Slots 21 to 40 are the lane for strangers: trial Reels, which
@@ -40,7 +42,7 @@ EVERY_HOUR = {'sp': tuple(range(9, 24)), 'sin': tuple(range(8, 24))}
 # day, never the channel. The lane is a line: a Reel that did not leave on its day leaves on the next one.
 STRANGERS_SLOT = 21
 STRANGERS_BRANDS = ('sp',)   # the account needs about a thousand followers; the other two have a few dozen
-STRANGERS_STEPS = (('2026-12-29', 1), ('2026-12-30', 4), ('2026-12-31', 8), ('2027-01-02', 12), ('2027-01-04', 15), ('2027-01-07', 0))
+STRANGERS_STEPS = (('2026-12-29', 1), ('2026-12-30', 4), ('2026-12-31', 8), ('2027-01-02', 12), ('2027-01-04', 15), ('2027-01-16', 8))
 STRANGERS_HOURS = tuple(range(9, 24))
 STRANGERS_REFUSED = 'strangers refused, nothing sent:'   # the same words as publishers/reel_common.py
 
@@ -60,7 +62,7 @@ def video_only(channel, day): return bool(day) and day >= VIDEO_FROM and channel
 # changes: the holds, the history read twice before each Reel, the stop of the channel at the first refusal.
 RUSH_DAYS = ('2026-12-30',)
 RUSH_UNTIL, RUSH_GAP, RUSH_LATER, RUSH_MOST = 11, 8, 50, 20
-RUSH_MINUTES = 21   # a run starts no other round after this: it has 40 minutes in all, and its receipts must be saved
+RUSH_MINUTES = 24   # a run starts no other round after this minute of its job: it has 40 in all, and its receipts must be saved
 
 def rush(brand, channel, day): return channel == 'ig' and day in RUSH_DAYS
 
@@ -69,6 +71,13 @@ def hurry(brand, now):
  return rush(brand, 'ig', local_now(now, brand).date().isoformat()) and now.astimezone(dt.timezone.utc).hour < RUSH_UNTIL
 
 def rush_gap(brand, now): return RUSH_GAP if hurry(brand, now) else RUSH_LATER
+
+def minutes_gone(root, now=None):
+ """Minutes since this job began, its checkout included (a whole one takes ten): the first thing git writes is .git."""
+ import os, time
+ try: began = os.stat(os.path.join(str(root), '.git', 'description')).st_mtime
+ except OSError: return RUSH_MINUTES
+ return ((now or time.time()) - began) / 60
 
 def paced(slots_due, posts, slots):
  """How many of the day's posts may be out by now: fewer posts than slots are spread over the whole day, the evening
@@ -95,6 +104,7 @@ def post_hours(brand, day=None):
  """The publishing hours of one account on one market day."""
  if brand == 'gms' and day and day >= GMS_MAX_FROM: return GMS_MAX_HOURS
  if brand in HOLIDAY_HOURS and day and HOLIDAY_FROM <= day <= HOLIDAY_TO: return (EVERY_HOUR if day >= EVERY_HOUR_FROM else HOLIDAY_HOURS)[brand]
+ if brand in AFTER_HOURS and day and day > HOLIDAY_TO: return AFTER_HOURS[brand]
  if brand == 'sin' and day and day >= TRIPLE_FROM: return TRIPLE_SIN_HOURS
  return CADENCE_HOURS[brand] if day and day >= CADENCE_FROM else POST_HOURS[brand]
 EU_CRON = '58 6-22 3-5 11 *'  # accepted only for older queued workflow events
@@ -259,7 +269,7 @@ def daily_inventory_complete(items, day):
  # Owner, 26 December: videos only. A day needs Reels, a carousel is not asked for any more; the ceilings are the same.
  if day >= VIDEO_FROM:
   gms = bool(items) and all(x.get('brand') == 'gms' for x in items)
-  most = 20 if gms or day in RUSH_DAYS else 6 if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
+  most = 20 if gms or day in RUSH_DAYS else min(map(len, AFTER_HOURS.values())) if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
   return 1 <= sum(x.get('kind') == 'reel' for x in items) and len(items) <= most
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)

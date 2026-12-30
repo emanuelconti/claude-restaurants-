@@ -42,11 +42,12 @@ class DailyCadence(unittest.TestCase):
         self.assertFalse(daily_inventory_complete(mix(4, 0), day))
         self.assertFalse(daily_inventory_complete(mix(0, 3), day))
 
-    def test_eight_slots_in_the_holidays_then_six_again(self):
-        # Owner, 22 December 2026: the triple on every account for the holidays, as a rule that ends by itself.
+    def test_a_slot_every_hour_until_15_january_then_ten(self):
+        # Owner, 22 December 2026: the triple on every account for the holidays, as a rule that ends by itself. 30 December:
+        # "almeno fino al 10/15 ... tantissimi, poi sempre tanti al giorno ma pochi meno".
         for brand in ('sp', 'sin'):
             # Owner, 29 December 2026: from the 30th a slot every hour, "tipo un 30 al giorno" with the lane for strangers.
-            for day, slots in (('2026-12-22', 8), ('2026-12-29', 8), ('2026-12-30', 15 if brand == 'sp' else 16), ('2027-01-06', 15 if brand == 'sp' else 16), ('2027-01-07', 6 if brand == 'sin' else len(CADENCE_HOURS['sp']))):
+            for day, slots in (('2026-12-22', 8), ('2026-12-29', 8), ('2026-12-30', 15 if brand == 'sp' else 16), ('2027-01-15', 15 if brand == 'sp' else 16), ('2027-01-16', 10)):
                 hours = post_hours(brand, day)
                 self.assertEqual((len(hours), list(hours)), (slots, sorted(set(hours))), (brand, day))
                 self.assertEqual(daily_cap('ig', 99, day, brand), slots)
@@ -55,7 +56,8 @@ class DailyCadence(unittest.TestCase):
             [dict(slot=10 + i) for i in range(carousels)]
         self.assertTrue(daily_inventory_complete(mix(2, 5), '2026-12-24'))
         self.assertFalse(daily_inventory_complete(mix(0, 7), '2026-12-24'))
-        self.assertFalse(daily_inventory_complete(mix(2, 5), '2027-01-07'))
+        self.assertTrue(daily_inventory_complete(mix(2, 8), '2027-01-16'))
+        self.assertFalse(daily_inventory_complete(mix(3, 8), '2027-01-16'))
 
 
 if __name__ == '__main__':

@@ -37,8 +37,8 @@ class VideosOnly(unittest.TestCase):
             self.assertTrue(P.daily_inventory_complete(good, DAY))
         for bad in ([], day(0, 8), day(9, 0), day(21, 0, 'gms'), day(2, 0) + day(1, 0)):
             self.assertFalse(P.daily_inventory_complete(bad, DAY))
-        self.assertTrue(P.daily_inventory_complete(day(6, 0), '2027-01-07'))
-        self.assertFalse(P.daily_inventory_complete(day(7, 0), '2027-01-07'))
+        self.assertTrue(P.daily_inventory_complete(day(10, 0), '2027-01-16'))
+        self.assertFalse(P.daily_inventory_complete(day(11, 0), '2027-01-16'))
         for brand, channel, most in (('sp', 'ig', 8), ('sin', 'ig', 8), ('gms', 'ig', 16), ('gms', 'youtube', 6), ('gms', 'threads', 6), ('gms', 'pinterest', 4)):
             self.assertEqual(P.daily_cap(channel, 99, DAY, brand), most)
 

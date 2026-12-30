@@ -33535,5 +33535,31 @@
       "cover.jpg": "b03cff3233034c3dc1fd4329a2cc955f5c7ed4c06ca9b361cb76eb06fc7fab22"
     },
     "reel_qa": "16 moments of the finished film looked at: meatballs, hungry man, shop from above, man on the sofa, gift, page; sound -15.50 LUFS 30.1 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sp-2026-12-30-16",
+    "brand": "sp",
+    "date": "2026-12-30",
+    "slot": 16,
+    "title": "This lift is lying to you.",
+    "folder": "queue/sp/2026-12-30/carousel-16",
+    "sha256": {
+      "carousel.json": "87ee854038d490d68749773cd2459b60762065d9e6d720eeaa5c925cfa6ce391",
+      "slide-01.jpg": "6a82e7cea15a965c3297c020e015ca808d143b61a9ea0ed505bc7ee909ebded2",
+      "slide-02.jpg": "6793e143fd0b91ab4194c9dbfa3ceef78b825f7b9a8da72d818ce50a966b1a68",
+      "slide-03.jpg": "3ae3a71d593abfb2b265f9e70ac0f740a8517266c1a43397f0eb0cfe4481fd8f",
+      "slide-04.jpg": "b095b02cd9464c48eee612758cd06e184d344335de6f7f1feb7a481343fde9fe",
+      "slide-05.jpg": "d4a1cd9d1e7f61bfd3bc7e3165dd4960a016018316510820ea4958da90390b64"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 24 moments of the finished film read one by one and the first sheet of 36: door that lies with the button as its nose, 11 12 14 on the display, 13 painted over with 14, 85% only from the word, bedroom with four cuts, Tuesday 2 PM, gift of 5 January 13:00 to 16:00 as in the voice, Anna + 1 at 14:00, our page; sound -15.6 LUFS, peak -4.3",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "e8f738b524c53b4fd0d6b8d2214ba4b014200d7e669a004fb4c87504d52cb02b",
+      "reel.json": "b6e101fcc73927b9412cafa8377cdc917aa31ca6beff5f0714e43470564a21b3",
+      "cover.jpg": "4a2b0df7a356a3e3ab78ad5bf6ce1882b5fce5dd78db5a6746d1980e58410763"
+    },
+    "reel_qa": "24 moments of the finished film read one by one and the first sheet of 36: door that lies with the button as its nose, 11 12 14 on the display, 13 painted over with 14, 85% only from the word, bedroom with four cuts, Tuesday 2 PM, gift of 5 January 13:00 to 16:00 as in the voice, Anna + 1 at 14:00, our page; sound -15.6 LUFS, peak -4.3 33.6 s 1080x1920 30 fps, mean -17.6 dB, peak -4.3 dB."
   }
 ]

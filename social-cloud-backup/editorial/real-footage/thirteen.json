@@ -1,0 +1,395 @@
+{
+ "brand": "sp",
+ "title": "This lift is lying to you.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This lift|is lying to you.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 116
+ },
+ "say": [
+  {
+   "text": "This lift is lying to you.",
+   "pause": 0.3,
+   "at": 0.1,
+   "show": false
+  },
+  {
+   "text": "Eleven. Twelve. Fourteen.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Thirteen is there. They just call it fourteen.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Otis, the lift maker, once estimated it.",
+   "pause": 0.12,
+   "show": false
+  },
+  {
+   "text": "Eighty-five percent of tall buildings do the same.",
+   "pause": 0.3,
+   "y": 0.2,
+   "caps": [
+    "85%"
+   ]
+  },
+  {
+   "text": "Because some guests won't sleep on thirteen.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "Same room. Same view. Another number. Good night.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "You have a thirteen, too. It's called Tuesday, two p.m.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "So give it another name: private invitation.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "For a friend of your best client. With a gift from you inside.",
+   "pause": 1.7,
+   "show": false
+  },
+  {
+   "text": "When are you empty? Write it here. You get the plan.",
+   "pause": 1.0,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "thirteenLie.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "thirteenCount.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "thirteenMask.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "thirteenCity.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "thirteenCity.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ],
+   "from": 2.95
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "thirteenBed.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "thirteenCalm.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8-0.05",
+   "clip": "thirteenDays.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:9-0.05",
+   "clip": "thirteenName.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:10-0.05",
+   "clip": "gift-we.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:10+3.1",
+   "clip": "bookT.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:11-0.05",
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.8,
+   "speed": 1.4
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 160,
+  "gain": 0.36
+ },
+ "cover": 1.3,
+ "noises": [
+  {
+   "s": "boing",
+   "at": 0.66,
+   "gain": 1
+  },
+  {
+   "s": "ding",
+   "at": "say:2+0.02",
+   "gain": 0.8
+  },
+  {
+   "s": "ding",
+   "at": "say:2+0.82",
+   "gain": 0.8
+  },
+  {
+   "s": "ding",
+   "at": "say:2+1.7",
+   "gain": 1
+  },
+  {
+   "s": "gasp",
+   "at": "say:2+1.95",
+   "gain": 0.5
+  },
+  {
+   "s": "whoosh",
+   "at": "say:3+1.72",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:3+2.12",
+   "gain": 1
+  },
+  {
+   "s": "zap",
+   "at": "say:5+0.05",
+   "gain": 0.5
+  },
+  {
+   "s": "meow",
+   "at": "say:6+0.35",
+   "gain": 0.8
+  },
+  {
+   "s": "shine",
+   "at": "say:7+1.95",
+   "gain": 0.8
+  },
+  {
+   "s": "snore",
+   "at": "say:7+3.05",
+   "gain": 0.8
+  },
+  {
+   "s": "down",
+   "at": "say:8+1.95",
+   "gain": 0.6
+  },
+  {
+   "s": "pop",
+   "at": "say:8+2.72",
+   "gain": 1
+  },
+  {
+   "s": "whoosh",
+   "at": "say:9+1.12",
+   "gain": 0.7
+  },
+  {
+   "s": "shine",
+   "at": "say:9+1.5",
+   "gain": 1
+  },
+  {
+   "s": "pop",
+   "at": "say:10+3.4",
+   "gain": 1
+  }
+ ]
+}

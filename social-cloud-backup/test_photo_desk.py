@@ -52,8 +52,8 @@ class PhotoDesk(unittest.TestCase):
         day = [item(1, True), item(2), item(3, True), item(4, publish_order=6), item(5, True), item(6, publish_order=4)]
         with mock.patch.object(D, 'queued', lambda: day), mock.patch.object(D, 'posts', lambda *a: [(day[5]['folder'], {'box': 'bare'})]):
             rows = printed(D.order, 'sp', '2027-01-08').splitlines()
-        self.assertEqual(rows[0], '2027-01-08: 6 posts, 3 go out, 6 hours')
-        self.assertEqual([r.split()[:3] for r in rows[1:4]], [['12:47', 'Reel', '1'], ['17:47', 'Reel', '3'], ['22:47', 'Reel', '5']])
+        self.assertEqual(rows[0], '2027-01-08: 6 posts, 3 go out, 15 hours')
+        self.assertEqual([r.split()[:3] for r in rows[1:4]], [['11:47', 'Reel', '1'], ['16:47', 'Reel', '3'], ['21:47', 'Reel', '5']])
         self.assertEqual([r.split()[3] for r in rows[4:]], ['2', '4', '6'])
         self.assertIn('6 bare Post 6', rows[6])
 
@@ -63,7 +63,7 @@ class PhotoDesk(unittest.TestCase):
         mine = [dict(item(n, n < 3), date=day) for n in range(1, 6)]
         with mock.patch.object(D, 'queued', lambda: mine):
             first = printed(D.days, 1)
-        goal = min(D.GOAL['sp'], len(policy.post_hours('sp', day)))
+        goal = D.goal_of('sp', day)
         self.assertIn(f'sp {day}: 2 Reels, {goal - 2} MISSING (3 carousels to replace)', first)
 
     def test_turns_tells_each_of_the_four_what_it_still_owes(self):

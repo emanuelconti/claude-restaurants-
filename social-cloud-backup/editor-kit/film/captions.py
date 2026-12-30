@@ -26,6 +26,17 @@ def story(title, points, gives, frames, body, tags, sources, facts, **k):
                 body=body, tags=tags + ' #socialperks', sources=sources, facts=facts, **k)
 
 
+CURIOSITA = ('@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. '
+             'The way of telling only: every picture, word and noise is ours')
+
+
+def drawn(*a, **k):
+    """The same for a film drawn full screen (drawkit/scenes, drawkit/clips.py): counted apart from real footage in performance/OPTIMISATION.md."""
+    return dict(story(*a), **dict(dict(format=18, model=CURIOSITA, scene='drawn', engine='drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py',
+                footage=['No footage: every picture is our own drawing, and the site at work at the end'],
+                credits=[dict(by='SocialPerks, drawn and animated in code (drawkit)', license='Our own work')]), **k))
+
+
 def gms(title, hook, cta, body, ask, close, tags, card, model=FRIEND, **k):
     """card: a key of videokit3d/gms_cards.json, the hoodie photo of the companion ("gms_photo_item.py cards <date>" lists the free ones)."""
     return dict(title=title, hook=hook, cta_title=cta, body=f'{body} {SHOP}', ask=ask, close=close, tags=f'#GoodMessageStudio {tags}',

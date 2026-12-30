@@ -2,7 +2,7 @@
 import datetime as dt,hashlib,json,os,re,subprocess,sys,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due,lane,lane_posts,strangers,strangers_cap,strangers_line,strangers_sent,strangers_due,strangers_rest,STRANGERS_REFUSED,STRANGERS_BRANDS,hurry,RUSH_GAP,RUSH_MINUTES
+from policy import TZ,target,seen,count_today,next_item,gap_ok,parse_ig_history,local_now,selected_brands,QUEUE_DAYS,FB_RECOVERY_CRON,recovery_allowed,channel_plan,attempt_limit,count_known_posts,STOP_SIGNALS,daily_cap,held_age_hours,daily_inventory_complete,slots_due,lane,lane_posts,strangers,strangers_cap,strangers_line,strangers_sent,strangers_due,strangers_rest,STRANGERS_REFUSED,STRANGERS_BRANDS,hurry,RUSH_GAP,RUSH_MINUTES,minutes_gone
 from content_review import gms_review_issues,editorial_hold_issues,EditorialReviewRequired,text_only_carousel_issues,wordy_issues,useful_issues
 R=Path(__file__).resolve().parent
 now=dt.datetime.now(TZ)
@@ -337,7 +337,7 @@ else:
  # and one for strangers halfway, until a round sends nothing or the time is over; the next run takes it from there.
  def in_a_hurry():return [b for b in (('sp','sin','gms') if cron else selected_brands('',os.environ.get('BACKUP_BRAND') or 'all')) if hurry(b,dt.datetime.now(dt.timezone.utc))]
  going=not recover and '--check' not in sys.argv
- while going and in_a_hurry() and (dt.datetime.now(dt.timezone.utc)-now).total_seconds()<RUSH_MINUTES*60:
+ while going and in_a_hurry() and minutes_gone(R.parent)<RUSH_MINUTES:
   going=False
   for to_strangers in (True,False):
    time.sleep(RUSH_GAP*30)

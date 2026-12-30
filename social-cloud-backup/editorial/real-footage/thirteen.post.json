@@ -1,0 +1,49 @@
+{
+ "brand": "sp",
+ "date": "2026-12-30",
+ "slot": 16,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-30-thirteen/thirteen-1.jpg",
+  "editorial/sources/2026-12-30-thirteen/thirteen-2.jpg",
+  "editorial/sources/2026-12-30-thirteen/thirteen-3.jpg",
+  "editorial/sources/2026-12-30-thirteen/thirteen-4.jpg",
+  "editorial/sources/2026-12-30-thirteen/thirteen-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This lift is lying to you.",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "Eleven. Twelve.|Fourteen.",
+  "Same room, same view,|another number.",
+  "Your thirteen|is called Tuesday."
+ ],
+ "gives": "why many buildings have no button 13, and what to do with the hour nobody wants",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "Otis, the lift maker, once estimated that 85 per cent of the tall buildings with its lifts skip the number 13. The floor is still there. Only the name is different.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: History, University of South Carolina.",
+ "tags": "#hotel #spa #hospitality #superstition #socialperks",
+ "sources": [
+  "History",
+  "University of South Carolina"
+ ],
+ "facts": [
+  "history.com and sc.edu, 2022: Otis estimated in 2002 that 85 per cent of the buildings with its lifts have no floor called the 13th; it is an old estimate, so the voice says once",
+  "history.com and scrippsnews.com: hotels leave the number out because some guests do not want to sleep there"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py"
+}

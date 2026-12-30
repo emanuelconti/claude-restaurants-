@@ -1,5 +1,5 @@
 """A morning of rush (owner, 30 December 2026): Instagram goes by the clock of the last Reel, and a run downloads only what it needs."""
-import datetime as dt, unittest
+import datetime as dt, os, tempfile, unittest
 from unittest.mock import patch
 import policy as P
 from days_in_play import folders, in_play
@@ -30,6 +30,16 @@ class Rush(unittest.TestCase):
         self.assertTrue(P.daily_inventory_complete(reels, '2026-12-30'))
         self.assertFalse(P.daily_inventory_complete(reels, '2026-12-31'))
         self.assertLessEqual(P.RUSH_MOST + max(n for _, n in P.STRANGERS_STEPS), 40)       # Instagram takes 50 a day from an app, by its older page
+
+    def test_the_time_of_a_job_starts_with_its_checkout(self):
+        # A whole checkout takes ten minutes: counted from the first line of the program, a run could pass its 40 minutes and lose the receipts.
+        with tempfile.TemporaryDirectory() as root:
+            self.assertGreaterEqual(P.minutes_gone(root), P.RUSH_MINUTES)                 # unknown start: no other round
+            os.mkdir(os.path.join(root, '.git'))
+            open(os.path.join(root, '.git', 'description'), 'w').close()
+            began = os.stat(os.path.join(root, '.git', 'description')).st_mtime
+            self.assertAlmostEqual(P.minutes_gone(root, began + 13 * 60), 13, places=3)
+        self.assertLessEqual(P.RUSH_MINUTES + P.RUSH_GAP + 5, 38)                          # the last round and the receipts fit
 
     def test_strangers_leave_in_the_morning_too(self):
         early = dt.datetime(2026, 12, 30, 8, tzinfo=UTC)
