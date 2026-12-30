@@ -1,28 +1,28 @@
 {
   "date": "2026-12-31",
-  "title": "This robot spends its 15th New Year's alone.",
+  "title": "Another New Year's Eve alone on Mars.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 16.77,
-  "caption": "This robot spends its 15th New Year's alone.\n\nCuriosity, on Mars since August 2012. Its team sends it a list of jobs, it does them, it sends back photos. A long distance relationship that works.\n\nIts wheels have holes in them. It keeps going.\n\nWhat would you miss first?\n\nSource: NASA, Curiosity.\n\n#mars #curiosity #nasa #robotics #newyearseve",
+  "seconds": 17.4,
+  "caption": "Another New Year's Eve alone on Mars.\n\nCuriosity was sent for about two years. It is still there, climbing a mountain, alone. It took all these photos. That dot too: it is the Earth, in the sky of Mars after sunset.\n\nPhotos and source: NASA/JPL-Caltech/MSSS.\n\nSource: NASA.\n\n#mars #curiosity #robot #newyear",
   "layout": "footage",
-  "voiced": true,
-  "voice_source": "synthetic",
-  "voice": "en-US-AvaMultilingualNeural",
+  "voiced": false,
+  "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
-  "music": "videokit3d/music3d.py, original track written in code",
+  "music": "Mixkit, free stock music, track 493",
   "format": 12,
   "slot": 5,
   "sources": [
-    "NASA, Curiosity"
+    "NASA"
   ],
   "footage": [
-    "NASA/JPL-Caltech/MSSS: JPL-20230208-MSLf-0001, JPL-20210816-MSLf-0001-2160, JPL-20230803-MARSf-0001"
+    "NASA/JPL-Caltech/MSSS, photos: PIA23378, PIA16239, PIA17751, PIA17936, PIA19808",
+    "NASA/JPL-Caltech/MSSS/Texas A&M, photo: PIA19400"
   ],
   "credits": [
     {
-      "by": "NASA/JPL-Caltech/MSSS: JPL-20230208-MSLf-0001, JPL-20210816-MSLf-0001-2160, JPL-20230803-MARSf-0001",
-      "license": "NASA media, public domain"
+      "by": "NASA/JPL-Caltech/MSSS, photographs taken by the Curiosity rover on Mars",
+      "license": "NASA media, public domain; no endorsement"
     }
   ]
 }

@@ -1,28 +1,29 @@
 {
   "date": "2026-12-31",
-  "title": "Wish this robot happy new year. Wait two days.",
+  "title": "Say happy new year now. It answers on Saturday.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 16.93,
-  "caption": "Wish this robot happy new year. Wait two days.\n\nA day for your message to get there, a day for the answer. This autumn it stopped sending data for weeks. In December NASA got it talking again.\n\nThe cheering: April 2024, after five months without readable data. The first photo: its test model.\n\nYour best message, below.\n\nSource: NASA, December 2026.\n\n#voyager1 #nasa #space #robotics #engineering",
+  "seconds": 17.6,
+  "caption": "Say happy new year now. It answers on Saturday.\n\nVoyager 1 was built for five years and has been flying for 49. Since 18 November it is one light day away: a message takes a day to get there, the answer a day to come back.\n\nThe applause is real: its team, in 2024, when it spoke again after months.\n\nPhotos, film and source: NASA/JPL-Caltech.\n\nSources: NASA; JPL.\n\n#voyager #space #newyear #engineering",
   "layout": "footage",
-  "voiced": true,
-  "voice_source": "synthetic",
-  "voice": "en-US-AndrewMultilingualNeural",
+  "voiced": false,
+  "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
-  "music": "videokit3d/music3d.py, original track written in code",
+  "music": "Mixkit, free stock music, track 71",
   "format": 12,
   "slot": 1,
   "sources": [
-    "NASA, December 2026"
+    "NASA",
+    "JPL"
   ],
   "footage": [
-    "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747"
+    "NASA/JPL-Caltech, photos: PIA21734 and PIA21735 (the twin that stayed on the ground, 1976), PIA21747 (launch), PIA01384 (Jupiter by Voyager 1)",
+    "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft (seconds 29 to 33, with their real applause)"
   ],
   "credits": [
     {
-      "by": "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747",
-      "license": "NASA media, public domain"
+      "by": "NASA/JPL-Caltech, Voyager",
+      "license": "NASA media, public domain; no endorsement"
     }
   ]
 }

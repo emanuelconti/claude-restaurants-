@@ -1,28 +1,27 @@
 {
   "date": "2026-12-31",
-  "title": "This heat shield was built to be blown up.",
+  "title": "They blew this up in space. On purpose.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 17.38,
-  "caption": "This heat shield was built to be blown up.\n\nNASA's LOFTID, November 2022. It travels folded, then gas fills it in orbit until it is 6 metres wide.\n\nOn the way down it took about 1,500 °C. Then a parachute, a soft splash in the Pacific, and a crew to pick it up.\n\nOne day a shield like this could land big things on Mars.\n\nSource: NASA.\n\n#space #nasa #loftid #newyearseve #engineering",
+  "seconds": 18.8,
+  "caption": "They blew this up in space. On purpose.\n\nA heat shield is as wide as the rocket that carries it. So NASA folded one and blew it up in orbit, six metres wide. In November 2022 it fell at Mach 29 and came down soft in the Pacific.\n\nOne day a shield like this could land heavy things on Mars.\n\nFilm and source: NASA.\n\nSource: NASA.\n\n#space #heatshield #engineering #nasa",
   "layout": "footage",
-  "voiced": true,
-  "voice_source": "synthetic",
-  "voice": "en-US-AndrewMultilingualNeural",
+  "voiced": false,
+  "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
-  "music": "videokit3d/music3d.py, original track written in code",
+  "music": "Mixkit, free stock music, track 676",
   "format": 12,
   "slot": 6,
   "sources": [
     "NASA"
   ],
   "footage": [
-    "NASA: KSC-20221110-MH-AJN01-JPSS_2_LOFTID_Live_Launch_Coverage_ISO_Broll_String-3315926 (seconds 911 to 978, 980 to 1052, 1176 to 1231)"
+    "NASA: KSC-20221110-MH-AJN01-JPSS_2_LOFTID_Live_Launch_Coverage_ISO_Broll_String-3315926 (seconds 943 to 946, 1005 to 1025, 1211 to 1222)"
   ],
   "credits": [
     {
-      "by": "NASA, live pictures of the inflatable heat shield LOFTID in orbit and landing at sea, 10 November 2022",
-      "license": "NASA media, public domain"
+      "by": "NASA, the inflatable heat shield LOFTID, live pictures of 10 November 2022",
+      "license": "NASA media, public domain; no endorsement"
     }
   ]
 }

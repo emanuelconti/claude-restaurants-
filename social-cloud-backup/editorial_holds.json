@@ -766,6 +766,36 @@
       "date": "2027-12-08",
       "reason": "Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot. Moved from sp-2026-12-31-8. Moved from sp-2026-12-31-26.",
       "registered_at_utc": "2026-12-29T10:27:08.450546+00:00"
+    },
+    "sin-2027-12-01-6": {
+      "brand": "sin",
+      "date": "2027-12-01",
+      "reason": "Rule 0i, 30 December: the same story made again without the synthetic voice, on real pictures and real sound, takes this slot; the voiced one waits here",
+      "registered_at_utc": "2026-12-30T15:15:39Z"
+    },
+    "sin-2027-12-01-7": {
+      "brand": "sin",
+      "date": "2027-12-01",
+      "reason": "Rule 0i, 30 December: the same story made again without the synthetic voice, on real pictures and real sound, takes this slot; the voiced one waits here",
+      "registered_at_utc": "2026-12-30T15:15:40Z"
+    },
+    "sin-2027-12-01-8": {
+      "brand": "sin",
+      "date": "2027-12-01",
+      "reason": "Rule 0i, 30 December: the same story made again without the synthetic voice, on real pictures and real sound, takes this slot; the voiced one waits here",
+      "registered_at_utc": "2026-12-30T15:22:14Z"
+    },
+    "sin-2027-12-01-9": {
+      "brand": "sin",
+      "date": "2027-12-01",
+      "reason": "Rule 0i, 30 December: the same story made again without the synthetic voice, on real pictures and real sound, takes this slot; the voiced one waits here",
+      "registered_at_utc": "2026-12-30T15:22:16Z"
+    },
+    "sin-2027-12-01-10": {
+      "brand": "sin",
+      "date": "2027-12-01",
+      "reason": "Rule 0i, 30 December: the same story made again without the synthetic voice, on real pictures and real sound, takes this slot; the voiced one waits here",
+      "registered_at_utc": "2026-12-30T15:22:41Z"
     }
   }
 }

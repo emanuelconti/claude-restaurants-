@@ -1,0 +1,191 @@
+{
+ "brand": "sin",
+ "title": "This house was built for Mars.",
+ "voice": null,
+ "seconds": 16.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This house was built|for *Mars.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "It stands|*in Texas.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "A machine|*printed it.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "Four people went in|for *378 days.*",
+   "to": 10.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.3,
+   "text": "They came out|*on Halloween.*",
+   "to": 12.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.1,
+   "text": "Would you last|*one week?*",
+   "to": 16.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "chF.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     1.7,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.37,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.2,
+   "grade": "clean"
+  },
+  {
+   "at": 2.75,
+   "clip": "chB.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 5.9
+  },
+  {
+   "at": 4.85,
+   "clip": "chC.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.45,
+     1.15
+    ],
+    [
+     2.3,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ],
+   "speed": 1.4,
+   "from": 1.0
+  },
+  {
+   "at": 7.05,
+   "clip": "chD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 6.0
+  },
+  {
+   "at": 10.2,
+   "clip": "chE.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "speed": 1.6,
+   "from": 6.2
+  },
+  {
+   "at": 13.0,
+   "clip": "chA.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ],
+   "speed": 1.5,
+   "from": 6.0,
+   "grade": "clean"
+  }
+ ],
+ "music": {
+  "track": 34,
+  "from": 0,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.5
+}

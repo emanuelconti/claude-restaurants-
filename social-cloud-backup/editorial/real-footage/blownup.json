@@ -1,0 +1,210 @@
+{
+ "brand": "sin",
+ "title": "They blew this up in space. On purpose.",
+ "voice": null,
+ "seconds": 18.8,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This shield was built|to be *blown up.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.0,
+   "text": "Like a balloon.|*In space.*",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.3,
+   "text": "Six metres wide.",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.6,
+   "text": "Then they|*let it go.*",
+   "to": 10.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.4,
+   "text": "It fell to Earth|at *Mach 29.*",
+   "to": 12.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.1,
+   "text": "And landed like *this.*",
+   "to": 15.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 16.0,
+   "text": "Would you ride|*under it?*",
+   "to": 18.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "lfB.mp4",
+   "path": [
+    [
+     0,
+     0.51,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.51,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 10.4
+  },
+  {
+   "at": 2.9,
+   "clip": "lfA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.12
+    ],
+    [
+     2.0,
+     0.5,
+     0.42,
+     1.25
+    ]
+   ],
+   "from": 5.6
+  },
+  {
+   "at": 5.2,
+   "clip": "lfB.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 2.6
+  },
+  {
+   "at": 7.4,
+   "clip": "lfB.mp4",
+   "path": [
+    [
+     0,
+     0.51,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.51,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 6.1,
+   "speed": 1.5
+  },
+  {
+   "at": 10.3,
+   "clip": "lfB.mp4",
+   "path": [
+    [
+     0,
+     0.51,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.51,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 15.4,
+   "speed": 2.6
+  },
+  {
+   "at": 13.0,
+   "clip": "lfC.mp4",
+   "path": [
+    [
+     0,
+     0.51,
+     0.58,
+     1.6
+    ],
+    [
+     3.0,
+     0.5,
+     0.6,
+     1.8
+    ]
+   ],
+   "speed": 3.6,
+   "from": 3.0
+  },
+  {
+   "at": 15.95,
+   "clip": "lfB.mp4",
+   "path": [
+    [
+     0,
+     0.51,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.51,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 7.5
+  }
+ ],
+ "music": {
+  "track": 676,
+  "from": 40.6,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.4
+}

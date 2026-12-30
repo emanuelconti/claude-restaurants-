@@ -1,0 +1,186 @@
+{
+ "brand": "sin",
+ "title": "This telescope opened in space five years ago tonight.",
+ "voice": null,
+ "seconds": 16.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This telescope was built|to be *folded.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "No rocket was|*wide enough.*",
+   "to": 4.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.05,
+   "text": "If one part stuck,|*nobody* could fix it.",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Five years ago tonight,|it opened. *In space.*",
+   "to": 10.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.1,
+   "text": "*Nothing* got stuck.",
+   "to": 13.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.3,
+   "text": "Working tonight?|*This one is for you.*",
+   "to": 16.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "weB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 5.2
+  },
+  {
+   "at": 2.65,
+   "clip": "wsA.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 4.95,
+   "clip": "wsB.mp4",
+   "path": [
+    [
+     0,
+     0.37,
+     0.4,
+     1.25
+    ],
+    [
+     1.2,
+     0.4,
+     0.4,
+     1.25
+    ],
+    [
+     2.9,
+     0.55,
+     0.4,
+     1.25
+    ]
+   ],
+   "from": 2.5
+  },
+  {
+   "at": 7.85,
+   "clip": "wuA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 11.0,
+   "clip": "wuB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 2.6
+  },
+  {
+   "at": 13.2,
+   "clip": "weA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 2.4
+  }
+ ],
+ "music": {
+  "track": 130,
+  "from": 4.55,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

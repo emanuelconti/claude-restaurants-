@@ -1,5 +1,5 @@
 {
-  "title": "Wish this robot happy new year. Wait two days.",
+  "title": "Say happy new year now. It answers on Saturday.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
@@ -7,15 +7,15 @@
     "slide-04.jpg",
     "slide-05.jpg"
   ],
-  "caption": "Wish this robot happy new year. Wait two days.\n\nA day for your message to get there, a day for the answer. This autumn it stopped sending data for weeks. In December NASA got it talking again.\n\nThe cheering: April 2024, after five months without readable data. The first photo: its test model.\n\nYour best message, below.\n\nSource: NASA, December 2026.\n\n#voyager1 #nasa #space #robotics #engineering",
+  "caption": "Say happy new year now. It answers on Saturday.\n\nVoyager 1 was built for five years and has been flying for 49. Since 18 November it is one light day away: a message takes a day to get there, the answer a day to come back.\n\nThe applause is real: its team, in 2024, when it spoke again after months.\n\nPhotos, film and source: NASA/JPL-Caltech.\n\nSources: NASA; JPL.\n\n#voyager #space #newyear #engineering",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA21731/PIA21731~orig.jpg",
-    "https://images-assets.nasa.gov/image/PIA21747/PIA21747~orig.jpg",
-    "editorial/sources/2026-12-31/voyager-1.jpg#crop=0,0,0.45,1",
-    "editorial/sources/2026-12-31/voyager-2.jpg#crop=0.55,0,1,1",
-    "editorial/sources/2026-12-31/voyager-3.jpg#crop=0.35,0,0.85,1"
+    "editorial/sources/2026-12-31-saturdayanswer/saturdayanswer-1.jpg",
+    "editorial/sources/2026-12-31-saturdayanswer/saturdayanswer-2.jpg",
+    "editorial/sources/2026-12-31-saturdayanswer/saturdayanswer-3.jpg",
+    "editorial/sources/2026-12-31-saturdayanswer/saturdayanswer-4.jpg",
+    "editorial/sources/2026-12-31-saturdayanswer/saturdayanswer-5.jpg"
   ],
-  "photo_credits": "NASA/JPL-Caltech: JPL-20240425-VOYAGEf-0001, PIA21731, PIA21747 (NASA media, public domain)",
+  "photo_credits": "NASA/JPL-Caltech, Voyager (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 1,
@@ -23,11 +23,14 @@
   "layout": "native",
   "box": "white",
   "points": [
-    "Voyager 1 left Earth in 1977.",
-    "Tonight it's one light-day away.",
-    "This is the team when it answers."
+    "It left in 1977.",
+    "Now light takes a day to reach it.",
+    "So when it answers, this happens."
   ],
+  "gives": "the longest wait for an answer there is, and the people who wait for it",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
   "sources": [
-    "NASA, December 2026"
+    "NASA",
+    "JPL"
   ]
 }

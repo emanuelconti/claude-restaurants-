@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-ringfire/ringfire-1.jpg",
+  "editorial/sources/2026-12-31-ringfire/ringfire-2.jpg",
+  "editorial/sources/2026-12-31-ringfire/ringfire-3.jpg",
+  "editorial/sources/2026-12-31-ringfire/ringfire-4.jpg",
+  "editorial/sources/2026-12-31-ringfire/ringfire-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Marshall Space Flight Center, a rotating detonation rocket engine",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA: PN068 HF-12-hd 09-27-2023 (seconds 5 to 14, with its sound)",
+  "NASA: PSI_Test-ID_28 (seconds 2 to 8, with its sound)"
+ ],
+ "voice": "recording",
+ "text_y": 0.66,
+ "title": "This engine explodes non-stop. The light says stop.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "The blast runs in circles.|Faster than sound.",
+  "It ran for|four minutes.",
+  "And that's|a traffic light."
+ ],
+ "gives": "the roar of an engine that lives on explosions, and a traffic light nobody expects",
+ "cta": {
+  "title": "Would you fly on it?",
+  "line": "Send it to whoever says yes."
+ },
+ "body": "A normal rocket burns its fuel. In this one a shock wave keeps racing round a ring, faster than sound, and the fuel explodes again and again. NASA ran it for 251 seconds in 2023.\n\nSound on: it is the real one.\n\nFilm and source: NASA.",
+ "tags": "#engine #rocket #engineering #nasa",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, December 2023: a rotating detonation rocket engine ran for 251 seconds at Marshall Space Flight Center, more than 5,800 pounds of thrust, with 3D printed parts"
+ ]
+}

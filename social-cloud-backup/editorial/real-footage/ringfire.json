@@ -1,0 +1,227 @@
+{
+ "brand": "sin",
+ "title": "This engine was built to explode. Non-stop.",
+ "voice": "recording",
+ "seconds": 15.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This engine was built|to *explode. Non-stop.*",
+  "to": 2.85
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.0,
+   "text": "The blast runs in circles.|*Faster than sound.*",
+   "to": 5.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.95,
+   "text": "It ran for|*four minutes.*",
+   "to": 8.2
+  },
+  {
+   "style": "clean",
+   "y": 0.7,
+   "size": 84,
+   "at": 8.4,
+   "text": "And that's|a *traffic light.*",
+   "to": 10.75
+  },
+  {
+   "style": "clean",
+   "y": 0.7,
+   "size": 84,
+   "at": 10.95,
+   "text": "It says *stop.*",
+   "to": 12.55
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.75,
+   "text": "Would you|*fly on it?*",
+   "to": 15.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "psA.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.95
+  },
+  {
+   "at": 2.95,
+   "clip": "pnA.mp4",
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.12
+    ],
+    [
+     2.0,
+     0.33,
+     0.5,
+     1.18
+    ]
+   ],
+   "from": 4.15
+  },
+  {
+   "at": 5.9,
+   "clip": "pnA.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.47,
+     1.0
+    ],
+    [
+     2.0,
+     0.46,
+     0.47,
+     1.05
+    ]
+   ],
+   "from": 8.4
+  },
+  {
+   "at": 8.3,
+   "clip": "pnA.mp4",
+   "path": [
+    [
+     0,
+     0.775,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.775,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 10.9,
+   "clip": "pnA.mp4",
+   "path": [
+    [
+     0,
+     0.775,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.775,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 3.0
+  },
+  {
+   "at": 12.7,
+   "clip": "psA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 4.4
+  }
+ ],
+ "sound": [
+  {
+   "clip": "psA.mp4",
+   "from": 1.95,
+   "to": 4.95,
+   "at": 0,
+   "gain": 0.9,
+   "fade": 0.25,
+   "rise": 0.05
+  },
+  {
+   "clip": "pnA.mp4",
+   "from": 4.15,
+   "to": 7.1,
+   "at": 2.95,
+   "gain": 1.0,
+   "fade": 0.25,
+   "rise": 0.05
+  },
+  {
+   "clip": "pnA.mp4",
+   "from": 8.4,
+   "to": 10.8,
+   "at": 5.9,
+   "gain": 1.0,
+   "fade": 0.25,
+   "rise": 0.05
+  },
+  {
+   "clip": "pnA.mp4",
+   "from": 0.3,
+   "to": 2.9,
+   "at": 8.3,
+   "gain": 0.3,
+   "fade": 0.25,
+   "rise": 0.05
+  },
+  {
+   "clip": "pnA.mp4",
+   "from": 3.0,
+   "to": 4.8,
+   "at": 10.9,
+   "gain": 1.0,
+   "fade": 0.25,
+   "rise": 0.05
+  },
+  {
+   "clip": "psA.mp4",
+   "from": 4.4,
+   "to": 7.7,
+   "at": 12.7,
+   "gain": 0.9,
+   "fade": 0.25,
+   "rise": 0.05
+  }
+ ]
+}

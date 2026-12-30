@@ -1,5 +1,5 @@
 {
-  "title": "This robot spends its 15th New Year's alone.",
+  "title": "Another New Year's Eve alone on Mars.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
@@ -7,15 +7,15 @@
     "slide-04.jpg",
     "slide-05.jpg"
   ],
-  "caption": "This robot spends its 15th New Year's alone.\n\nCuriosity, on Mars since August 2012. Its team sends it a list of jobs, it does them, it sends back photos. A long distance relationship that works.\n\nIts wheels have holes in them. It keeps going.\n\nWhat would you miss first?\n\nSource: NASA, Curiosity.\n\n#mars #curiosity #nasa #robotics #newyearseve",
+  "caption": "Another New Year's Eve alone on Mars.\n\nCuriosity was sent for about two years. It is still there, climbing a mountain, alone. It took all these photos. That dot too: it is the Earth, in the sky of Mars after sunset.\n\nPhotos and source: NASA/JPL-Caltech/MSSS.\n\nSource: NASA.\n\n#mars #curiosity #robot #newyear",
   "photo_sources": [
-    "editorial/sources/2026-12-31/alone-1.jpg#crop=0.3,0,0.8,1",
-    "editorial/sources/2026-12-31/alone-2.jpg#crop=0.2,0,0.7,1",
-    "editorial/sources/2026-12-31/alone-3.jpg#crop=0.3,0.3,0.75,1",
-    "editorial/sources/2026-12-31/alone-4.jpg#crop=0,0,0.5,1",
-    "editorial/sources/2026-12-31/alone-5.jpg#crop=0.35,0,0.85,1"
+    "editorial/sources/2026-12-31-longshift/longshift-1.jpg",
+    "editorial/sources/2026-12-31-longshift/longshift-2.jpg",
+    "editorial/sources/2026-12-31-longshift/longshift-3.jpg",
+    "editorial/sources/2026-12-31-longshift/longshift-4.jpg",
+    "editorial/sources/2026-12-31-longshift/longshift-5.jpg"
   ],
-  "photo_credits": "NASA/JPL-Caltech/MSSS: JPL-20230208-MSLf-0001, JPL-20210816-MSLf-0001-2160, JPL-20230803-MARSf-0001 (NASA media, public domain)",
+  "photo_credits": "NASA/JPL-Caltech/MSSS, photographs taken by the Curiosity rover on Mars (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2026-12-31",
   "slot": 5,
@@ -23,11 +23,13 @@
   "layout": "native",
   "box": "white",
   "points": [
-    "No fireworks. No neighbours.",
-    "The plan was two years.",
-    "People on Earth still write to it."
+    "That was in 2012.",
+    "Its wheels are worn. It keeps driving.",
+    "That dot is us."
   ],
+  "gives": "the most human picture a robot has ever taken: home, as a dot in the evening sky",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
   "sources": [
-    "NASA, Curiosity"
+    "NASA"
   ]
 }

@@ -1,0 +1,186 @@
+{
+ "brand": "sin",
+ "title": "Another New Year's Eve alone on Mars.",
+ "voice": null,
+ "seconds": 17.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This robot was built|to work *two years.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "That was|*in 2012.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.2,
+   "text": "Its wheels are worn.|*It keeps driving.*",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.0,
+   "text": "Tonight: New Year's Eve.|*Alone. Again.*",
+   "to": 10.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.1,
+   "text": "That dot|is *us.*",
+   "to": 14.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 14.4,
+   "text": "Say something|*nice to it.*",
+   "to": 17.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "ma-self.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.446,
+     1.12
+    ],
+    [
+     3.0,
+     0.64,
+     0.37,
+     1.36
+    ]
+   ]
+  },
+  {
+   "at": 2.85,
+   "photo": "ma-old.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.47,
+     1.42
+    ],
+    [
+     2.4,
+     0.38,
+     0.44,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 5.1,
+   "photo": "ma-wheel.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.68,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.9,
+   "photo": "ma-sun.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.35,
+     0.56,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 11.0,
+   "photo": "ma-dot.jpg",
+   "path": [
+    [
+     0,
+     0.335,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.335,
+     0.5,
+     1.02
+    ],
+    [
+     2.3,
+     0.335,
+     0.369,
+     4.6
+    ],
+    [
+     3.4,
+     0.335,
+     0.368,
+     5.4
+    ]
+   ]
+  },
+  {
+   "at": 14.3,
+   "photo": "ma-low.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.7,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 493,
+  "from": 0,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.6
+}

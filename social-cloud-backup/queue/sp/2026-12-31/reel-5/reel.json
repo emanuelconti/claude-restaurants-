@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "title": "This place has had 12 guests. Ever.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.16,
+  "caption": "This place has had 12 guests. Ever.\n\nTwelve people have walked on the Moon. The last two left on 14 December 1972, and nobody has been back.\n\nGreat view, no atmosphere. A restaurant has it the other way round.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nFilm and photos: NASA. Source: NASA.\n\nSources: NASA; The Planetary Society.\n\n#restaurant #moon #space #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 623",
+  "format": 19,
+  "slot": 5,
+  "sources": [
+    "NASA",
+    "The Planetary Society"
+  ],
+  "footage": [
+    "NASA: photo as17-147-22526 (the car on the Moon, more black sky added above it)",
+    "NASA: Apollo 15 Never Been on a Ride like this Before (seconds 169 to 171)",
+    "NASA: GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover (seconds 19 to 22)",
+    "NASA Celebrates the 50th Anniversary of Apollo 17 (seconds 97 to 100)",
+    "Unsplash, photo 1517248135467-4c7edcad34c4, a restaurant, Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Apollo 17, December 1972",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

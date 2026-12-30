@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-blownup/blownup-1.jpg",
+  "editorial/sources/2026-12-31-blownup/blownup-2.jpg",
+  "editorial/sources/2026-12-31-blownup/blownup-3.jpg",
+  "editorial/sources/2026-12-31-blownup/blownup-4.jpg",
+  "editorial/sources/2026-12-31-blownup/blownup-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the inflatable heat shield LOFTID, live pictures of 10 November 2022",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA: KSC-20221110-MH-AJN01-JPSS_2_LOFTID_Live_Launch_Coverage_ISO_Broll_String-3315926 (seconds 943 to 946, 1005 to 1025, 1211 to 1222)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "They blew this up in space. On purpose.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "Like a balloon.|In space.",
+  "It fell to Earth|at Mach 29.",
+  "And landed|like this."
+ ],
+ "gives": "a machine that leaves above the Earth, and the landing nobody saw",
+ "cta": {
+  "title": "Would you ride under it?",
+  "line": "Send it to whoever says yes."
+ },
+ "body": "A heat shield is as wide as the rocket that carries it. So NASA folded one and blew it up in orbit, six metres wide. In November 2022 it fell at Mach 29 and came down soft in the Pacific.\n\nOne day a shield like this could land heavy things on Mars.\n\nFilm and source: NASA.",
+ "tags": "#space #heatshield #engineering #nasa",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov and blogs.nasa.gov/jpss-2, November 2022: LOFTID, 6 metres in diameter, launched folded on 10 November 2022, blown up in orbit, recovered from the Pacific off Hawaii",
+  "ntrs.nasa.gov, LOFTID Mission Overview: a top speed of Mach 29 by the predictions of the team, recovered in excellent condition"
+ ],
+ "music": "Mixkit, free stock music, track 676"
+}

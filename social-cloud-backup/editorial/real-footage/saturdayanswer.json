@@ -1,0 +1,186 @@
+{
+ "brand": "sin",
+ "title": "Say happy new year now. It answers on Saturday.",
+ "voice": null,
+ "seconds": 17.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This robot was built|to last *five years.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "It left|*in 1977.*",
+   "to": 4.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.85,
+   "text": "It sent home *this.*",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.35,
+   "text": "Now *light* takes a day|to reach it.",
+   "to": 10.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "So when it answers,|*this* happens.",
+   "to": 13.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.6,
+   "text": "Say happy new year now.|It answers *on Saturday.*",
+   "to": 17.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "vo-dish.jpg",
+   "path": [
+    [
+     0,
+     0.33,
+     0.6,
+     1.4
+    ],
+    [
+     2.9,
+     0.37,
+     0.52,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "vo-launch.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.52,
+     0.44,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 4.75,
+   "photo": "vo-jupiter.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.34,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.25,
+   "photo": "vo-jupiter.jpg",
+   "path": [
+    [
+     0,
+     0.74,
+     0.36,
+     1.5
+    ],
+    [
+     3.2,
+     0.74,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "clip": "voyV.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.4
+  },
+  {
+   "at": 13.5,
+   "photo": "vo-body.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     4.2,
+     0.52,
+     0.42,
+     1.22
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 71,
+  "from": 0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "sound": [
+  {
+   "clip": "voyV.mp4",
+   "from": 1.4,
+   "to": 4.7,
+   "at": 10.35,
+   "gain": 0.9,
+   "fade": 0.6,
+   "rise": 0.05
+  }
+ ],
+ "cover": 0.6
+}

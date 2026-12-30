@@ -1,0 +1,175 @@
+{
+ "brand": "gms",
+ "title": "This year, the Sun went out.",
+ "voice": null,
+ "seconds": 18.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This year,|the Sun *went out.*",
+  "to": 2.75
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.0,
+   "text": "Two people saw it|from *50,000 feet.*",
+   "to": 6.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 6.3,
+   "text": "Day turned|into *night.*",
+   "to": 8.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.3,
+   "text": "The light|*always* comes back.",
+   "to": 14.3
+  },
+  {
+   "style": "clean",
+   "y": 0.865,
+   "size": 84,
+   "at": 15.2,
+   "text": "Link in bio.",
+   "to": 18.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "ecA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 13.05,
+   "speed": 0.62
+  },
+  {
+   "at": 2.85,
+   "clip": "ecA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 2.1,
+   "speed": 2.6
+  },
+  {
+   "at": 6.15,
+   "clip": "ecC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 4.05,
+   "speed": 0.5
+  },
+  {
+   "at": 8.55,
+   "clip": "ecB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 9.05
+  },
+  {
+   "at": 11.1,
+   "clip": "ecB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 12.4,
+   "speed": 1.9
+  },
+  {
+   "at": 14.5,
+   "photo": "card-reviewed-dec05-17.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     4.1,
+     0.47,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 371,
+  "from": 19.0,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
