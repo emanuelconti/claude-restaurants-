@@ -33671,5 +33671,53 @@
       "cover.jpg": "dbb7d2c6def5bf15a4c79a6d4fb790700c4750d9e195714493c48fef9c6dcdc2"
     },
     "reel_qa": "16 moments of the finished film: engines on, the launch, the rocket on its way to the pad, the fire seen from the rocket itself, 20 storeys only when it is said; sound -15.4 LUFS, peak -4.4 15.7 s 1080x1920 30 fps, mean -17.4 dB, peak -4.4 dB."
+  },
+  {
+    "id": "gms-2026-12-30-3",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 3,
+    "title": "This rat had to choose: chocolate or a friend.",
+    "folder": "queue/gms/2026-12-30/carousel-3",
+    "sha256": {
+      "carousel.json": "2fb1687480878e19edbce04215e66140f3d31cc557f11c2328dff20f1324160b",
+      "slide-01.jpg": "6840ce05c2ec05d27670dd48ff9ece7bf5682f5a5354eef96348a3e244272393",
+      "slide-02.jpg": "9d9f6612d56205ebd7ae2f932a55b87df812b5d1896189a4b18f1e173e183f8c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 24 moments of the finished film: the two boxes and the rat that looks from one to the other, the chocolate, the friend behind the glass, both boxes open, the shared chocolate, then the hoodie with Be Kind readable for three seconds; sound -15.3 LUFS, peak -4.1",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "4ece428dfee3081c41816a16148b7b2ba4db38cb51bbfa135c0e02ae6922fafe",
+      "reel.json": "b5163b3d1b11169b39ce7de726d9416b2a2a1eb3a73a840e0ec10acb998f6f57",
+      "reel.mp4": "3bdfef5ad385de4d392fbbe030a9495a25a68d1504a112f661985409da517ee8"
+    },
+    "reel_qa": "24 moments of the finished film: the two boxes and the rat that looks from one to the other, the chocolate, the friend behind the glass, both boxes open, the shared chocolate, then the hoodie with Be Kind readable for three seconds; sound -15.3 LUFS, peak -4.1 22.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.1 dB."
+  },
+  {
+    "id": "gms-2026-12-30-6",
+    "brand": "gms",
+    "date": "2026-12-30",
+    "slot": 6,
+    "title": "This is the loneliest thing we ever built.",
+    "folder": "queue/gms/2026-12-30/carousel-6",
+    "sha256": {
+      "carousel.json": "0ac67014238b7f8d9db8e317d0691702b33cd9382c6ea099e3d2afd30fa94699",
+      "slide-01.jpg": "aeec671052aa90035d1c84715ff3b429b25473a320e5553b2719f6bebcca2b24",
+      "slide-02.jpg": "643664b5d1a3e7b2545fe6a1be622282abf9ef377fc72deab68268c5d0be295c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 24 moments of the finished film: Voyager that looks back at home, the start from Earth, the hello that flies for a whole day, the golden record, the five greetings that are really on it, then the hoodie You are not alone readable for three seconds; sound -15.2 LUFS, peak -4.4",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "16b8ee89b7fb2857427d491f5b9bfb2466a891497d1fe889d1a6bcce8b52a90a",
+      "reel.json": "f4d8b97129a6016ac5be1c3e030c08981c8afb3f9a3ab844926938e30cec2218",
+      "reel.mp4": "0dfc2023eb9bdcb8a8356593abfa6ddf8f084f1a230d785cbe568da4cbc4f8d2"
+    },
+    "reel_qa": "24 moments of the finished film: Voyager that looks back at home, the start from Earth, the hello that flies for a whole day, the golden record, the five greetings that are really on it, then the hoodie You are not alone readable for three seconds; sound -15.2 LUFS, peak -4.4 23.3 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
   }
 ]

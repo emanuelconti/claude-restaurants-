@@ -36,26 +36,26 @@ function glassBox(x, y, w, h, inner, o = {}) {                                //
 const room = (c, x = 540, y = 760, g = '#fff', o = 0.4) => bg(c) + glow(x, y, 900, g, o);
 
 function ratChoose(t) {                                                       // first picture: the two boxes and who has to choose
-  const look = kf(t, [0, -0.95], [0.75, -0.95], [0.95, 0.95, 'io2'], [1.7, 0.95], [1.9, -0.95, 'io2'], [2.6, -0.95], [2.8, 0.95, 'io2'], [3.6, 0.95]), z = kf(t, [0, 1.06], [1.2, 1.0, 'out3'], [4.4, 1.07, 'sine']), hot = look < 0 ? 1 : 0;
+  const look = kf(t, [0, -0.95], [0.45, -0.95], [0.6, 0.95, 'io2'], [1.02, 0.95], [1.17, -0.95, 'io2'], [1.52, -0.95], [1.66, 0.95, 'io2'], [2.0, 0.95], [2.15, -0.95, 'io2'], [2.72, -0.95], [2.88, 0.95, 'io2'], [4.4, 0.95]), z = kf(t, [0, 1.06], [1.2, 1.0, 'out3'], [4.4, 1.07, 'sine']), hot = look < 0 ? 1 : 0;
   return cam(540, 960, z, 0, room(['#0FA3A0', '#0B6E7E', '#063748'], 540, 620, '#8FFFF0', 0.4)
     + glow(280, 560, 380, '#FFD36A', 0.5 + 0.25 * Math.sin(t * 5)) + glassBox(284, 560, 480, 620, G(bar(t), T(0, 20, 1.02)) + [[-140, -190, 60, 0], [130, -120, 46, 2], [30, -220, 36, 4]].map(([x, y, r, p]) => star4(t, x, y, r, p)).join(''))
     + glassBox(796, 560, 480, 620, G(rat(t + 1, { k: FUR2, gx: -0.35, gy: 0.35, open: 1.1, br: 0.9, tilt: -0.7, smile: -0.5, blush: 0.3, wet: 0.7, body: 1, paws: [[-150, 470, -190, 190 + 8 * Math.sin(t * 6)], [150, 470, 190, 190 - 8 * Math.sin(t * 6)]] }), T(0, 40, 0.74)))
     + G(rat(t, { gx: look, gy: -0.85, open: 1.16, br: 0.7, tilt: -0.35, smile: -0.05, sweat: 1, ear: 6 * look, paws: [[-170, 520, -96, 356], [170, 520, 96, 356]] }), T(540 + 22 * look, 1440, 1.16, 2.5 * look))) + vignette(0.42, '#02202A');
 }
 function ratChips(t) {                                                        // the chocolate, as the rat sees it
-  const z = kf(t, [0, 1.0], [2.6, 1.16, 'sine']);
-  return cam(540, 900, z, 0, room(['#FFD55E', '#F59A2B', '#B8480F'], 540, 800, '#FFF3B0', 0.8) + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => P(poly([[540, 860], [540 + 1800 * Math.cos(i / 10 * TAU + t * 0.25), 860 + 1800 * Math.sin(i / 10 * TAU + t * 0.25)], [540 + 1800 * Math.cos((i + 0.45) / 10 * TAU + t * 0.25), 860 + 1800 * Math.sin((i + 0.45) / 10 * TAU + t * 0.25)]]), '#FFF2B8', { opacity: 0.2 })).join('')
+  const near = t > 1.78, z = near ? 1.34 + 0.06 * (t - 1.78) : kf(t, [0, 1.0], [1.78, 1.1, 'sine']);   // the bar, then the face that wants it
+  return cam(540, near ? 1420 : 900, z, 0, room(['#FFD55E', '#F59A2B', '#B8480F'], 540, 800, '#FFF3B0', 0.8) + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => P(poly([[540, 860], [540 + 1800 * Math.cos(i / 10 * TAU + t * 0.25), 860 + 1800 * Math.sin(i / 10 * TAU + t * 0.25)], [540 + 1800 * Math.cos((i + 0.45) / 10 * TAU + t * 0.25), 860 + 1800 * Math.sin((i + 0.45) / 10 * TAU + t * 0.25)]]), '#FFF2B8', { opacity: 0.2 })).join('')
     + G(bar(t), T(540, 800 + 10 * Math.sin(t * 4), 2.25)) + [[190, 420, 90, 0], [880, 520, 110, 1.4], [820, 1060, 70, 3], [230, 1010, 60, 4.4], [560, 330, 60, 2.2]].map(([x, y, r, p]) => star4(t, x, y, r, p)).join('')
     + G(rat(t, { gx: 0, gy: -1, open: 1.25, br: 1, smile: 0.7, lick: 1, body: 0, paws: null }), T(540, 1660, 1.25, 3 * Math.sin(t * 6)))) + vignette(0.35, '#4A1600');
 }
 function ratStuck(t) {                                                        // the friend behind the glass
-  const fog = 0.5 + 0.5 * Math.sin(t * 2.6), z = kf(t, [0, 1.0], [2.8, 1.12, 'sine']);
-  return cam(540, 960, z, 0, room(['#4A62D8', '#2B3C9E', '#141D58'], 540, 800, '#A9C0FF', 0.45)
+  const fog = 0.5 + 0.5 * Math.sin(t * 2.6), near = t > 2.08, z = near ? 1.5 + 0.08 * (t - 2.08) : kf(t, [0, 1.0], [2.08, 1.08, 'sine']);
+  return cam(540, near ? 900 : 960, z, 0, room(['#4A62D8', '#2B3C9E', '#141D58'], 540, 800, '#A9C0FF', 0.45)
     + G(rat(t, { k: FUR2, gx: 0.1 * Math.sin(t * 2), gy: 0.1, open: 1.12, br: 1.2, tilt: -1, smile: -0.8, wet: 1, blush: 0.25, ear: -8, paws: [[-260, 560, -330, 300 + 14 * Math.sin(t * 9)], [260, 560, 330, 300 - 14 * Math.sin(t * 9)]] }), T(540, 900, 1.42, 2 * Math.sin(t * 2.2)))
     + soft(circ(540, 1190, 210 * (0.8 + 0.3 * fog), 130 * (0.8 + 0.3 * fog)), '#EAF6FF', 34, 0.34 * fog) + P(box(40, 90, 1000, 1740, 130), lg([[0, '#fff', 0.26], [0.3, '#fff', 0.02], [0.8, '#fff', 0.02], [1, '#fff', 0.18]], 0, 0, 1, 1)) + L(box(40, 90, 1000, 1740, 130), '#fff', 26, { opacity: 0.85 }) + L(box(66, 116, 948, 1688, 110), '#8FC4FF', 8, { opacity: 0.7 }) + soft('M150 330Q110 800 170 1300L250 1300Q200 800 240 330Z', '#fff', 8, 0.6) + [[110, 160], [970, 160], [110, 1760], [970, 1760]].map(([x, y]) => metal(circ(x, y, 26), STEEL)).join('')) + vignette(0.45, '#080C30');
 }
 function ratThink(t) {                                                        // nobody would blame it
-  const look = kf(t, [0, -0.9], [0.5, -0.9], [0.7, 0.9, 'io2'], [1.2, 0.9], [1.4, 0, 'io2']), bl = (t > 1.62 && t < 1.74) ? 0.05 : 1, z = kf(t, [0, 1.0], [2.8, 1.16, 'sine']);
+  const look = kf(t, [0, -0.9], [0.5, -0.9], [0.7, 0.9, 'io2'], [1.55, 0.9], [1.72, 0, 'io2']), bl = (t > 2.2 && t < 2.32) ? 0.05 : 1, z = kf(t, [0, 1.0], [2.8, 1.16, 'sine']);
   return cam(540, 940, z, 1.2 * wob(t, 3), room(['#F2589A', '#C22C7E', '#5E0F4C'], 540, 760, '#FFC0E0', 0.45) + G(rat(t, { gx: look, gy: 0, open: 1.2 * bl, br: 0.9, tilt: -0.5, smile: -0.25, sweat: 1, blush: 0.6, pupil: 0.8, paws: [[-190, 560, -70, 330], [190, 560, 70, 330]] }), T(540, 900, 1.5)) + [[120, 300, 0.7, -14], [930, 250, 0.8, 12], [970, 1240, 0.62, 20], [110, 1180, 0.6, -18]].map(([x, y, s, r], i) => piece(x, y + 26 * Math.sin(t * 2 + i * 1.7), s * 1.15, r + 8 * Math.sin(t * 2.4 + i))).join('')) + vignette(0.4, '#30042A');
 }
 function ratOpen(t) {                                                         // both doors fly open
@@ -68,8 +68,8 @@ function ratOpen(t) {                                                         //
     + G(rat(t, { gx: 0.5, gy: -0.5, open: 1.1, br: lerp(-0.2, 0.6, jump), tilt: lerp(0.8, 0, jump), smile: lerp(0, 0.9, jump), paws: [[-190, 480, -260 + push, lerp(120, 200, jump)], [190, 480, 230 + push, lerp(60, 200, jump)]] }), T(330 + push, 1440, 1.12, -4))) + vignette(0.3, '#5A1C00');
 }
 function ratShare(t) {                                                        // side by side, and some of it is for the other
-  const give = tw(t, 0.5, 1.15, 'io3'), eat = t > 1.7 ? 1 : 0, f = tw(t, 1.7, 1.95, 'back'), hearts = drops(t, 9, 12, (tt, i, p, q, c, d) => { const a = ((tt - 1.8) * (0.4 + 0.3 * c) + p) % 1; return tt < 1.9 ? '' : G(P(HEARTSHAPE, i % 2 ? '#FF4F7E' : '#FFB0C6'), T(540 + (q - 0.5) * 800 + 24 * Math.sin(tt * 3 + i), 620 - 520 * a, 0.5 + 0.5 * d, 16 * Math.sin(tt * 2 + i)), { opacity: Math.sin(Math.PI * clamp(a)).toFixed(2) }); });
-  return cam(540, 1000, kf(t, [0, 1.12], [1.6, 1.04, 'sine'], [4.2, 1.1, 'sine']), 0, room(['#FF9E7A', '#E85D6C', '#7A1F4E'], 540, 760, '#FFE3C0', 0.6) + solid(box(-200, 1500, 1480, 900, 40), lg(['#B0457A', '#5E1C4A']), { so: 0.3 }) + hearts
+  const give = tw(t, 0.8, 1.5, 'io3'), eat = t > 2.95 ? 1 : 0, f = tw(t, 2.95, 3.2, 'back'), hearts = drops(t, 9, 12, (tt, i, p, q, c, d) => { const a = ((tt - 3) * (0.4 + 0.3 * c) + p) % 1; return tt < 3 ? '' : G(P(HEARTSHAPE, i % 2 ? '#FF4F7E' : '#FFB0C6'), T(540 + (q - 0.5) * 800 + 24 * Math.sin(tt * 3 + i), 620 - 520 * a, 0.5 + 0.5 * d, 16 * Math.sin(tt * 2 + i)), { opacity: Math.sin(Math.PI * clamp(a)).toFixed(2) }); });
+  return cam(540, eat ? 930 : 1000, eat ? 1.2 + 0.03 * (t - 2.95) : kf(t, [0, 1.1], [1.6, 1.03, 'sine'], [2.95, 1.05, 'sine']), 0, room(['#FF9E7A', '#E85D6C', '#7A1F4E'], 540, 760, '#FFE3C0', 0.6) + solid(box(-200, 1500, 1480, 900, 40), lg(['#B0457A', '#5E1C4A']), { so: 0.3 }) + hearts
     + G(rat(t, { gx: lerp(0.8, 0.2, eat), gy: 0.2, open: eat ? 0.03 : 0.95, lashes: 0, br: 0.3, smile: 0.9, full: 0.7 * f, blush: 0.8, tail: 0, paws: [[-170, 500, -90, 350], [180, 500, lerp(110, 260, give), lerp(330, 380, give)]] }), T(262, 1010, 0.9, 5))
     + G(rat(t + 0.4, { k: FUR2, gx: lerp(-0.8, -0.2, eat), gy: lerp(0.5, 0.1, eat), open: eat ? 0.03 : 1.15, br: 0.6, smile: 0.95, full: 0.7 * f, blush: 0.8, paws: [[-180, 500, -100, 360], [170, 500, 90, 350]] }), T(818, 1010, 0.9, -5))
     + (eat ? '' : G(piece(0, 0, 1.05, 10 * Math.sin(t * 4)), `translate(${f1(lerp(400, 660, give))} ${f1(1300 - 120 * Math.sin(Math.PI * give))})`)) + G(stack(3), T(220, 1610, 1.0)) + G(stack(3), T(860, 1610, 1.0))) + vignette(0.35, '#3A0A2A');

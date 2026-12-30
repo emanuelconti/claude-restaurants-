@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "title": "This is the loneliest thing we ever built.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 23.35,
+  "caption": "This is the loneliest thing we ever built.\n\nLook what it carries.\n\nVoyager 1 left in 1977. In November it got one light-day from home, with a golden record: hello, in 55 languages.\n\nOn the back: You Are Not Alone, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nSource: NASA.\n\nWho is far away right now?\n\nSay hello today.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #YouAreNotAlone #Voyager #Space #Singapore",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 21,
+  "slot": 6,
+  "sources": [],
+  "footage": [
+    "Mixkit clips : they have the 1080p file of the Mixkit Stock Video Free License (tried on 30 December 2026)",
+    "drawn here for this film with drawkit (drawkit/scenes/voyager.js): no stock clip, no generated picture"
+  ]
+}

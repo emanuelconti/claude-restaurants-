@@ -1,0 +1,275 @@
+{
+ "brand": "gms",
+ "title": "This is the loneliest thing we ever built.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "The loneliest thing|we ever built.",
+  "to": "say:2-0.05",
+  "y": 0.133,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "This is the loneliest thing we ever built.",
+   "pause": 0.25,
+   "at": 0.12,
+   "rate": "+6%",
+   "show": false
+  },
+  {
+   "text": "Voyager One left in nineteen seventy-seven. And it never comes back.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Today a hello from home takes a whole day to reach it.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "But somebody screwed a golden record to its side.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "On it, people say hello.",
+   "pause": 0.12,
+   "show": false
+  },
+  {
+   "text": "In fifty-five languages.",
+   "pause": 0.4,
+   "y": 0.8,
+   "caps": [
+    "55 languages."
+   ]
+  },
+  {
+   "text": "So the loneliest thing we ever built has all of us with it.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "You are not alone.",
+   "pause": 0.45,
+   "rate": "-4%",
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "voyLonely.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "voyLeave.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "voyDay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "voyRecord.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "voyHellos.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "voyHappy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8-0.2",
+   "clip": "gms-voyager-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 162,
+  "gain": 0.36
+ },
+ "cover": 0.5,
+ "noises": [
+  {
+   "s": "wind",
+   "at": 0.1,
+   "gain": 0.4
+  },
+  {
+   "s": "whoosh",
+   "at": "say:2+0.1",
+   "gain": 0.7
+  },
+  {
+   "s": "tick",
+   "at": "say:3+0.1",
+   "gain": 0.5
+  },
+  {
+   "s": "tick",
+   "at": "say:3+1.1",
+   "gain": 0.5
+  },
+  {
+   "s": "tick",
+   "at": "say:3+2.1",
+   "gain": 0.5
+  },
+  {
+   "s": "shine",
+   "at": "say:4+0.1",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:5+0.12",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:5+0.42",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:5+0.72",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:5+1.02",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:5+1.32",
+   "gain": 0.7
+  },
+  {
+   "s": "heart",
+   "at": "say:7+0.6",
+   "gain": 0.5
+  },
+  {
+   "s": "chime",
+   "at": "say:8",
+   "gain": 0.5
+  }
+ ]
+}

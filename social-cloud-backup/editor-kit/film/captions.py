@@ -7,6 +7,9 @@ SocialPerks and Sowld: title at most 9 words, three points of at most 10, captio
 hashtags, 5 hashtags. Good Message Studio: title, hook and cta at most 9 words, 4 hashtags (the brand's own is added). No dashes.
 SocialPerks never states its terms: no price, no percentage, no trial, no promise.
 """
+import json
+from pathlib import Path
+
 SNAKE = 'Sowld Reel "This snake was built to look for alien life." (1,550 views, the best of all three accounts: performance/VIEWS.md)'
 SALAD = 'SocialPerks Reel “I only had a salad.” Every group has one. (23 December 2026, 977 views, the best of the account: performance/VIEWS.md)'
 FRIEND = 'gms-forlife.json, "How to spot a friend for life" (117 views on Instagram, 197 on YouTube): performance/VIEWS.md'
@@ -42,6 +45,18 @@ def gms(title, hook, cta, body, ask, close, tags, card, model=FRIEND, **k):
     return dict(title=title, hook=hook, cta_title=cta, body=f'{body} {SHOP}', ask=ask, close=close, tags=f'#GoodMessageStudio {tags}',
                 cards=[card], cta_card=card, model=model, **k)
 
+
+
+def again(name, title, spec=None, **k):
+    """The caption of a second opening (plan.again): what the first film says, under another title. name: the film it comes from.
+    spec: the plan of the new film; the five pictures are taken from it by themselves (or give frames=)."""
+    old = json.loads((Path(__file__).resolve().parents[2] / 'editorial' / 'real-footage' / f"{name.split('-', 1)[1]}.post.json").read_text())
+    for gone in ('brand', 'date', 'slot', 'photos', 'voice', 'layout', 'text_y'):
+        old.pop(gone, None)
+    if spec:
+        real = [i for i, x in enumerate(spec['shots']) if 'stack' not in x and not str(x.get('clip', '')).startswith(('gift-', 'site-', 'book'))]
+        old['frames'] = [real[0]] + [real[1 + round(i * (len(real) - 2) / 3)] for i in range(4)] if len(real) > 4 else list(range(5))
+    return dict(old, **dict(k, title=title))
 
 EXAMPLES = {
     'sin-basket': dict(

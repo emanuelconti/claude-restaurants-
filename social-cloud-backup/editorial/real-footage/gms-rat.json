@@ -1,0 +1,252 @@
+{
+ "brand": "gms",
+ "title": "This rat had to choose: chocolate or a friend.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "hold": 1.0,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "Chocolate,|or a friend?",
+  "to": "say:2-0.05",
+  "y": 0.455,
+  "size": 104
+ },
+ "say": [
+  {
+   "text": "This rat has to choose. Chocolate, or a friend.",
+   "pause": 0.25,
+   "at": 0.12,
+   "rate": "+6%",
+   "show": false
+  },
+  {
+   "text": "In one box, chocolate. Rats love chocolate.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "In the other, somebody it knows. And it can't get out.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "It could eat first. Who would blame it?",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "It opens both.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "And it leaves some of the chocolate for its friend.",
+   "pause": 0.35,
+   "show": false
+  },
+  {
+   "text": "The scientists couldn't explain that part.",
+   "pause": 0.5,
+   "show": false
+  },
+  {
+   "text": "Be kind.",
+   "pause": 0.45,
+   "rate": "-4%",
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.2,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "ratChoose.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "ratChips.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "ratStuck.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "ratThink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.35",
+   "clip": "ratOpen.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.1",
+   "clip": "ratShare.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:8-0.2",
+   "clip": "gms-rat-A.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "gms",
+  "seed": 161,
+  "gain": 0.36
+ },
+ "cover": 0.5,
+ "noises": [
+  {
+   "s": "ding",
+   "at": 0.1,
+   "gain": 0.5
+  },
+  {
+   "s": "shine",
+   "at": "say:2+0.1",
+   "gain": 0.6
+  },
+  {
+   "s": "gasp",
+   "at": "say:3+0.1",
+   "gain": 0.5
+  },
+  {
+   "s": "crunch",
+   "at": "say:4+0.2",
+   "gain": 0.4
+  },
+  {
+   "s": "pop",
+   "at": "say:5+0.27",
+   "gain": 0.9
+  },
+  {
+   "s": "boing",
+   "at": "say:5+0.5",
+   "gain": 0.5
+  },
+  {
+   "s": "crunch",
+   "at": "say:7+0.2",
+   "gain": 0.5
+  },
+  {
+   "s": "heart",
+   "at": "say:7+0.8",
+   "gain": 0.5
+  },
+  {
+   "s": "chime",
+   "at": "say:8",
+   "gain": 0.5
+  }
+ ]
+}

@@ -14,6 +14,7 @@ since 26 December 2026 (AUTOMATION_RULES.md, section 0b): the hook, three key wo
 """
 import json
 import os
+import re
 from pathlib import Path
 
 AVA = 'en-US-AvaMultilingualNeural'        # Good Message Studio, rate +8% to +17%
@@ -109,3 +110,34 @@ def reel(name, brand, title, hook, say, shots, voice=ANDREW, rate='+6%', hook_to
     MADE.append(name)
     print(name, len(shots), 'shots,', sum(len(s['text'].split()) for s in say), 'words')
     return spec
+
+
+def plan_of(name):
+    """The spec of a film already made: the workspace's if it is there, else the one kept in the repository (editorial/real-footage/)."""
+    kept = Path(__file__).resolve().parents[2] / 'editorial' / 'real-footage' / f"{name.split('-', 1)[1]}.json"
+    mine = workspace() / 'r' / f'{name}.json'
+    return json.loads((mine if mine.is_file() else kept).read_text())
+
+
+def again(name, new, title, hook, lines, first, seed, drop=1, without=(), hook_y=.13, size=104, noises=(), **k):
+    """The same film with another opening, for strangers only (AUTOMATION_RULES.md, 0g: slot 21 or later, another day, another title).
+
+    name: the film already made. new: its new name. lines: the sentences that take the place of the first `drop` ones, the first is the new hook.
+    first: the shots that take the place of theirs; they count the sentences as they are now ('say:2-0.05' is the second of `lines`).
+    without: other sentences of the old film to leave out (numbers of the old film), because the new opening has already said them."""
+    old = plan_of(name)
+    gone, kept, number = set(range(1, drop + 1)) | set(without), [], {}
+    for i, line in enumerate(old['say'], 1):
+        if i not in gone:
+            kept.append(line)
+            number[i] = len(lines) + len(kept)
+
+    def moved(at):
+        """'say:4+1.2' of the old film with its new number; None when that sentence is no longer there (a plain 0.1 belongs to the old opening)."""
+        m = re.fullmatch(r'say:(\d+)(.*)', str(at))
+        return f'say:{number[int(m[1])]}{m[2]}' if m and int(m[1]) in number else None
+    shots = list(first) + [dict(x, at=moved(x['at'])) for x in old['shots'] if moved(x['at'])]
+    noise = list(noises) + [dict(x, at=moved(x['at'])) for x in old.get('noises', []) if moved(x['at'])]
+    say = [dict(text=lines[0], at=.12, pause=.25, show=False)] + [L(x, pause=.28) if isinstance(x, str) else x for x in lines[1:]] + kept
+    return reel(new, old['brand'], title, hook, say, shots, voice=old['voice'], rate=old['rate'], hook_y=hook_y, size=size, caps_y=old['caps_y'],
+                hold=old['hold'], seed=seed, gain=old['music'].get('gain', .36), **dict(dict(noises=noise) if noise else {}, **k))
