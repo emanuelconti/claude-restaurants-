@@ -1,5 +1,5 @@
 {
- "written": "2026-12-30T09:51:39+00:00",
+ "written": "2026-12-30T10:19:13+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 25,
+    "posts": 24,
     "total": 0,
-    "median": 0,
-    "at_zero": 25,
+    "median": 0.0,
+    "at_zero": 24,
     "best": [],
     "kind": [],
     "format": [],
@@ -407,8 +407,8 @@
      },
      {
       "name": "17",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -683,10 +683,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 56,
+    "posts": 55,
     "total": 23,
-    "median": 0.0,
-    "at_zero": 45,
+    "median": 0,
+    "at_zero": 44,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -716,8 +716,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 29,
-      "median": 0,
+      "posts": 28,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -874,8 +874,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -939,8 +939,8 @@
      },
      {
       "name": "10",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
