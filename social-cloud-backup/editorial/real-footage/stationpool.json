@@ -1,0 +1,232 @@
+{
+ "brand": "sp",
+ "title": "This pool has a space station inside.",
+ "voice": null,
+ "seconds": 19.0,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This pool has a|*space station* inside.",
+  "to": 2.45
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.6,
+   "text": "*Full size.*",
+   "to": 4.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.6,
+   "text": "Astronauts work down here|*six hours* at a time.",
+   "to": 7.45
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.6,
+   "text": "You can't book|a swim.",
+   "to": 9.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.05,
+   "text": "*Yours* is just quiet|on Wednesdays.",
+   "to": 12.45
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "poB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.6,
+   "speed": 1.2
+  },
+  {
+   "at": 2.5,
+   "clip": "poF.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 4.5,
+   "clip": "poD.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.7
+  },
+  {
+   "at": 6.0,
+   "clip": "poE.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 7.5,
+   "clip": "poC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": 10.0,
+   "clip": "poG.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.3,
+   "speed": 1.6
+  },
+  {
+   "at": 12.5,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.75,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.5,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 837,
+  "from": 5.6,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.6
+}

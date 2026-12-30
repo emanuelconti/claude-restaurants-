@@ -156,6 +156,15 @@ class Reels(unittest.TestCase):
             self.assertTrue(meta['caption'].startswith(GOOD['title'] + '\n'))
             self.assertEqual(F.made_with_ai(meta), declared, voice)
 
+    def test_a_film_without_a_voice_says_so_and_is_not_called_ai(self):
+        import reel_common as F
+        from policy import reel_tells_its_voice
+        meta = E.reel_meta(dict(copy.deepcopy(GOOD), voice='none'), 19.1)
+        self.assertEqual((meta['voiced'], meta['voice'], 'voice_source' in meta), (False, 'none', False))
+        self.assertFalse(F.made_with_ai(meta))
+        self.assertTrue(F.made_with_ai(dict(meta, ai_generated=True)))               # pictures made by a model are declared all the same
+        self.assertTrue(reel_tells_its_voice(meta, '2026-12-31'))
+
     def test_a_reel_enters_the_queue_with_its_companion_and_hashes(self):
         import media_checks as M
         spec = dict(copy.deepcopy(GOOD), voice='recording')

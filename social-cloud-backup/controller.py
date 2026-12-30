@@ -58,7 +58,8 @@ if '--validate' in sys.argv or '--check' in sys.argv:
   assert all(x['brand']=='gms' or reel for x,_,reel in expected),'Only GMS has prebuilt Shorts'
   assert len([1 for x in manifest if x['brand']=='gms' and 'tiktok.mp4' not in x['sha256'] and x.get('kind')!='reel'])==0,'One reviewed video per GMS topic'
   for x,video,reel in expected:
-   voiced=reel and (reel_folder(x)/'reel.json').exists() and json.loads((reel_folder(x)/'reel.json').read_text()).get('voiced') is True
+   meta=json.loads((reel_folder(x)/'reel.json').read_text()) if reel and (reel_folder(x)/'reel.json').exists() else {}
+   voiced=meta.get('voiced') is True or meta.get('voice')=='none'   # a film told by a voice or by words on the screen: 7 to 45 seconds
    M.check_video(video,new_reel=reel and x.get('reel_dir','reel')!='reel',legacy_silent_ok=x['date']<'2026-11-04',voiced=voiced)
    if reel:M.check_reel_folder(reel_folder(x),x['title'])
   print(f'PASS: {len(expected)} actual MP4 files are 1080x1920 H.264 with decoded non-silent AAC audio (3 November legacy Shorts exempt); new reels are 30 fps, 7 s or more, with matching covers and captions.')
@@ -68,11 +69,12 @@ if '--validate' in sys.argv:
  for b,day in {(x['brand'],x['date']) for x in manifest}:
   daily=[x for x in manifest if x['brand']==b and x['date']==day]
   assert daily_inventory_complete(daily,day),(b,day)
- # Owner, 12 December 2026 (evening): every Reel has a voice; a voiceless Reel never enters the queue again.
+ # A Reel has a voice, or says that it has none (policy.reel_tells_its_voice; owner, 12 and 30 December 2026).
+ from policy import reel_tells_its_voice
  for x in manifest:
   if x.get('kind')=='reel' and x['date']>='2026-12-13':
    rj=reel_folder(x)/'reel.json'
-   assert rj.exists() and json.loads(rj.read_text()).get('voiced') is True,('Reel without a voice',x['id'])
+   assert reel_tells_its_voice(json.loads(rj.read_text()) if rj.exists() else {},x['date']),('Reel without a voice that does not say so',x['id'])
  # Owner, 22 December 2026 ("non mi arrivano piu errori"): a hold is a decision that is waiting, not a fault. The
  # publisher already skips every held item (see the filter above), so holds are listed here without failing the run.
  # A broken hold registry still fails: then nobody can tell what is held.

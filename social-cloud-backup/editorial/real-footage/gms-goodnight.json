@@ -1,0 +1,180 @@
+{
+ "brand": "gms",
+ "title": "The moment they lost Earth.",
+ "voice": null,
+ "seconds": 20.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "The moment|they *lost Earth.*",
+  "to": 2.75
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "Filmed on a phone.",
+   "to": 5.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.6,
+   "text": "Farther from home|than *anyone, ever.*",
+   "to": 8.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.95,
+   "text": "40 minutes.|*Not one voice.*",
+   "to": 11.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.3,
+   "text": "“…so great to hear|from *Earth again.”*",
+   "to": 16.4
+  },
+  {
+   "style": "clean",
+   "y": 0.865,
+   "size": 84,
+   "at": 17.3,
+   "text": "Link in bio.",
+   "to": 20.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "gnB.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.46,
+     1.5
+    ],
+    [
+     2.9,
+     0.58,
+     0.46,
+     1.62
+    ]
+   ],
+   "from": 9.2
+  },
+  {
+   "at": 2.9,
+   "clip": "gnB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 16
+  },
+  {
+   "at": 5.5,
+   "clip": "gnB.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.75
+    ],
+    [
+     3.4,
+     0.56,
+     0.5,
+     1.9
+    ]
+   ],
+   "from": 24
+  },
+  {
+   "at": 8.9,
+   "clip": "gnB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.9
+    ],
+    [
+     4.3,
+     0.5,
+     0.52,
+     1.9
+    ]
+   ],
+   "from": 38.6,
+   "speed": 1.95
+  },
+  {
+   "at": 13.2,
+   "clip": "evB.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.08
+    ],
+    [
+     3.4,
+     0.66,
+     0.5,
+     1.14
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 16.6,
+   "photo": "card-you-are-not-alone-4.jpg",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     4,
+     0.54,
+     0.52,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 587,
+  "from": 16.3,
+  "gain": 0.95,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 1.0
+}

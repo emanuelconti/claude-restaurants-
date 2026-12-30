@@ -246,10 +246,11 @@ def replace(specs, qa):
 
 
 def reel_meta(spec, seconds):
-    """reel.json of a Reel made of real footage. A synthetic voice is always declared; a real recording is not AI."""
-    real = spec['voice'] == 'recording'
+    """reel.json of a Reel made of real footage. A synthetic voice is always declared; a real recording is not AI; "none" is a film without
+    any voice, told by its pictures, its own sound, music and a few words on the screen (AUTOMATION_RULES.md, 0i)."""
+    voice = dict(voiced=False) if spec['voice'] == 'none' else dict(voiced=True, voice_source='recording' if spec['voice'] == 'recording' else 'synthetic')
     return dict(date=spec['date'], title=spec['title'], video='reel.mp4', cover='cover.jpg', seconds=round(seconds, 2), caption=caption(spec),
-                layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
+                layout='footage', **voice, voice=spec['voice'],
                 engine=spec.get('engine', 'videokit3d/clipreel.py (real footage and photos full screen)'), music=spec.get('music', 'videokit3d/music3d.py, original track written in code'),
                 format=spec['format'], slot=spec['slot'], sources=spec.get('sources', []), footage=spec.get('footage', []),
                 credits=spec['credits'], **({'trial': True} if spec.get('trial') is True else {}),       # shown first to strangers: publishers/reel_common.py
@@ -276,7 +277,7 @@ def queue_reel(spec, source, qa):
     out.mkdir(parents=True, exist_ok=True)
     for n in ('reel.mp4', 'cover.jpg'):
         shutil.copyfile(Path(source) / n, out / n)
-    info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)
+    info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)       # 7 to 45 seconds
     (out / 'reel.json').write_text(json.dumps(reel_meta(spec, info['seconds']), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     M.check_reel_folder(out, spec['title'])
     items[at:at + 1] = [{**before, **entry(spec, 'Companion of the Reel, never posted on its own. ' + qa),

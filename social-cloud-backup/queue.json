@@ -33857,5 +33857,181 @@
       "reel.mp4": "c412a93653644bfe6e4c224decb8b982644cff59dbf22d64dd7ea13418201446"
     },
     "reel_qa": "Looked at twelve frames of the video, the cover and the five companion slides: no words over a face, the gift's card readable, sound measured (about -18 dB, no silence) 15.8 s 1080x1920 30 fps, mean -18.2 dB, peak -4.1 dB. Moved from sp-2026-12-31-8 (owner, 26 December 2026: videos only). An old joke gives its place on the profile to a true story of a place (section 0f) and is tried on strangers only; its words carry no date Moved from sp-2026-12-31-26 (owner, 26 December 2026: videos only). Owner, 30 December 2026, 13:47 UTC: \"devono essere eccezionali\", real footage, no \"AI content\" label. This one is stock clips or drawn luxury with a synthetic voice. To clear it: make it again without the voice on real footage of the thing itself (AUTOMATION_RULES.md, 0i). Nothing is thrown away."
+  },
+  {
+    "id": "sp-2026-12-31-1",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 1,
+    "title": "One night here costs $35,000.",
+    "folder": "queue/sp/2026-12-31/carousel-1",
+    "sha256": {
+      "carousel.json": "5f65198df6d7d0782c09929f211cbc70d8cfc48aea6c2581e75d0b5298efbf98",
+      "slide-01.jpg": "8664b4eef4b4c58b360ee6421f06655a9c11bc83450699145ee95ab137648e59",
+      "slide-02.jpg": "769918ec0c33de8ffd377c484977673f15766a27856e079118f6e7baf28983f8",
+      "slide-03.jpg": "81a325ec95e2981a5d822598f75aa8bef6292e76e332946504f54580053674f0",
+      "slide-04.jpg": "40f93347f842ddd850748196cbd7aa159a27e73049be1ebe33f3d858cf52bc2b",
+      "slide-05.jpg": "0f3c1ec497da249d4f2c8f249b149ec49e0b12682c0b8dada441fa988c6e471e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Contact sheet of the finished film looked at, 14 moments: the station and the Earth in 4K, the window, our page from the question to the plan, link in the bio; every line of text read, sound levels measured.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "9bf5b2f84c5cf706ecf2a7f4d4bf60655539c40c3a6508c1cb95b031ce36abb5",
+      "reel.json": "199d97c4e75ac866789c8b3927a506bc7733869a20d32cb93e64569be8e8da66",
+      "cover.jpg": "14681e9675511efff375985ffdf5068c27e0a5960928d9d119581785e888f6f0"
+    },
+    "reel_qa": "Contact sheet of the finished film looked at, 14 moments: the station and the Earth in 4K, the window, our page from the question to the plan, link in the bio; every line of text read, sound levels measured. 19.1 s 1080x1920 30 fps, mean -16.3 dB, peak -1.0 dB."
+  },
+  {
+    "id": "sp-2026-12-31-2",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 2,
+    "title": "Up there, New Year comes 16 times.",
+    "folder": "queue/sp/2026-12-31/carousel-2",
+    "sha256": {
+      "carousel.json": "7d33d2ccfe5da87339200e8f9f937354d1fcad3e2e6a8abc19e3f03fe69bf707",
+      "slide-01.jpg": "151ba506a4e69de8fa6f8891744f8bd603c0e9246173cd8ad438092405d21585",
+      "slide-02.jpg": "ef5c3d91159db51643008998da04fe22abba5d4d851192a72fb9d0439c6c8283",
+      "slide-03.jpg": "0237251717e68f5be5c0cddd7a84802e33a6515a9c34ef14ee193d38e0074107",
+      "slide-04.jpg": "96587d7bda14d0247e7c8a97f0ad7819e20c7ca083ebee9ecaab4a0b00be38f9",
+      "slide-05.jpg": "40dfe247b4fe167afcbe258c418638f7fd81e6bcc3ac76028e65decef54d1f53"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twelve moments of the finished film looked at: the Earth, the station, fireworks, a full bar, an empty restaurant, our page from the question to the plan; every line of text read, sound levels measured.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "46fca825b42869b2eb41ced244078a2bed4d7d8bef110686fd2164b05ade5408",
+      "reel.json": "c14aa300cee9be192fb2cff306485694e42ac2a4d5d04c3e183e1d84b7797f33",
+      "cover.jpg": "dfe059e46f10b97b1ff16ba71b3d7cfe78eedd0bb11a84630f299b5d7c90b7fe"
+    },
+    "reel_qa": "Twelve moments of the finished film looked at: the Earth, the station, fireworks, a full bar, an empty restaurant, our page from the question to the plan; every line of text read, sound levels measured. 18.7 s 1080x1920 30 fps, mean -17.3 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2026-12-31-3",
+    "brand": "sp",
+    "date": "2026-12-31",
+    "slot": 3,
+    "title": "This pool has a space station inside.",
+    "folder": "queue/sp/2026-12-31/carousel-3",
+    "sha256": {
+      "carousel.json": "f5fb5661eaea381c9c7eb793c7081467e016be1b8cedb3b927f37ecf6fdeed0c",
+      "slide-01.jpg": "66f359a42207a70ce12ef4d7cb3d248e80dce62163e7412eb3d53a15f83b391e",
+      "slide-02.jpg": "ed7748709b7044727748893e4489b3a594c06c15339f9d5085aaf2d1f93e8e0b",
+      "slide-03.jpg": "64ba4fcd405b88da313e2513c0d4b46c8f56227355bcebc3fb8bd747b3eba9c7",
+      "slide-04.jpg": "5b97deddd1f4f8ad3508face74897061fc07b197388288ed684d26f1234b25e2",
+      "slide-05.jpg": "379abc4197ab50260333d31e1a91d7e792a4cdaee40ec42b5cebab2d117408e6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Nine moments of the finished film looked at: the pool with the station under water, divers without a face, our page from the question to the plan, link in the bio; every line read, sound levels measured.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "ac41be0e9b23849f9ebb6d89b8b0afcf649a91f3bbdcf6e9236661eaed6ed4dd",
+      "reel.json": "3edd5e31788ef36aab154265743b6c4f70aef94103329ba77ea782097ee49d44",
+      "cover.jpg": "23da30f8a3484076f1d4d7aec00ccb8341efd80e4e345667b0ebc28a70924dfe"
+    },
+    "reel_qa": "Nine moments of the finished film looked at: the pool with the station under water, divers without a face, our page from the question to the plan, link in the bio; every line read, sound levels measured. 19.0 s 1080x1920 30 fps, mean -15.4 dB, peak -0.6 dB."
+  },
+  {
+    "id": "gms-2026-12-31-1",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 1,
+    "title": "The moment they lost Earth.",
+    "folder": "queue/gms/2026-12-31/carousel-1",
+    "sha256": {
+      "carousel.json": "58d2dd6f4b63413e2a6d75d8a046d6372f342c91141f981db6fdff400d92491d",
+      "slide-01.jpg": "deb37dfc28dea07faaba816141f87d6f4125b015948074cb05ab3eecbf728400",
+      "slide-02.jpg": "95222121aeb10faf31e69ccefc02535743e21267bbd261ed3caea8faad36f6ca"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Nine moments of the finished film looked at: the Earth going behind the Moon filmed on board, the Earth again, the whole shop photo with its printed words; every line read, sound levels measured.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "64409d551c9074f4ebcbc8338f6eb8210c24ed6f0450c93bf724654baca24697",
+      "reel.json": "7f621377a23fce938fce8d1d88901ba63f37ed9fe45d4166772cedfd74322205",
+      "reel.mp4": "b6a831c7bfb3311bce4e475e6a872ba2817f6e811e81236ea9355af2c0fc5fd9"
+    },
+    "reel_qa": "Nine moments of the finished film looked at: the Earth going behind the Moon filmed on board, the Earth again, the whole shop photo with its printed words; every line read, sound levels measured. 20.6 s 1080x1920 30 fps, mean -15.8 dB, peak -1.9 dB."
+  },
+  {
+    "id": "gms-2026-12-31-2",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 2,
+    "title": "This baby eagle has never flown.",
+    "folder": "queue/gms/2026-12-31/carousel-2",
+    "sha256": {
+      "carousel.json": "53f8bb98563d83dca88024c2862fe5815ed59b4a4ebe977997e1e16d5214f07d",
+      "slide-01.jpg": "53aff2541293411582ca0071e46c9ab66001df4612269f691169e20097433722",
+      "slide-02.jpg": "aad8c97e927f916a661794201152d3d38540158a86ab5604ef08b4fcc7d7638b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twenty moments of the finished film looked at: the eaglet with its wings open, two seconds in the air, the parent on the branch, the whole shop photo with its printed words; every line read, sound measured.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "d28d80e762f75df1731e007d20ece1c2336a18ac2d1860816841033d33b207d5",
+      "reel.json": "23a3c69f3f3e927cb7414f601a4e24aee5581ba89600185094ad3c7e40d439da",
+      "reel.mp4": "265d3e43828032a0b2a0f36a5733074c17c75675e0ff01279b7d87f87b0257c4"
+    },
+    "reel_qa": "Twenty moments of the finished film looked at: the eaglet with its wings open, two seconds in the air, the parent on the branch, the whole shop photo with its printed words; every line read, sound measured. 17.8 s 1080x1920 30 fps, mean -11.9 dB, peak -1.9 dB."
+  },
+  {
+    "id": "gms-2026-12-31-3",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 3,
+    "title": "37 turtles took a plane to the beach.",
+    "folder": "queue/gms/2026-12-31/carousel-3",
+    "sha256": {
+      "carousel.json": "1e0e15de46abb86b3252e90c316ba78bc554d02fc1e3b263538605667999afa6",
+      "slide-01.jpg": "362c46f4bad4bf27a5389425ccb79c97e0d0c9decca04eb1bb6efc4784edad75",
+      "slide-02.jpg": "7a410437ba795f1d9b521d0f63c4972c96975b12804ebd16d4ea8c2fb0693463"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twenty moments of the finished film looked at: the turtle in two gloved hands, the plane, the boxes, the walk into the sea, the whole shop photo with its printed words; every line read, sound measured.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "c36ebe80dab17d3919b2ac0e49a7afbb039cad624c79c8895cff82b9b5b83491",
+      "reel.json": "5d790f098f04679c3fb1b4a1a27bff8dd553a5c0ae54f190e99a4e1f32eed007",
+      "reel.mp4": "11dc354c040731120193ff8c1b0308d99a33a6ed5279735c495baf372b7226db"
+    },
+    "reel_qa": "Twenty moments of the finished film looked at: the turtle in two gloved hands, the plane, the boxes, the walk into the sea, the whole shop photo with its printed words; every line read, sound measured. 17.8 s 1080x1920 30 fps, mean -15.2 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sin-2026-12-31-4",
+    "brand": "sin",
+    "date": "2026-12-31",
+    "slot": 4,
+    "title": "This rocket was built to stay home.",
+    "folder": "queue/sin/2026-12-31/carousel-4",
+    "sha256": {
+      "carousel.json": "04e5eacd321f94e9d701e1d8b366ce787ef88753e3e92edd190ea3e2929e240d",
+      "slide-01.jpg": "24ad29d7244a98a4514688f62f5f4dfe12e9badc21494296e4d64957a2ee8877",
+      "slide-02.jpg": "acc158367e0e89975725023b6a7849728d44e687ef4bf33736a35b2bba018b3e",
+      "slide-03.jpg": "61294d7720997a3dd19a6dafc2fd03498e40850cc853f54613d4f53b449147c8",
+      "slide-04.jpg": "363ef13c1f3a29b66207e6f372bdff868050396a603139b9d3fde1ef13ff8a71",
+      "slide-05.jpg": "e9eabb5e177190a8ea0d3591447acd11caf06ad48f6403049052c6755a082488"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Twenty four moments of the finished film looked at: the booster burning on its side, the nozzle coming apart, the cloud over the hill; every line read, the real roar of the test measured, no peak over the limit.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "2e7d13d33de422f422aec3cd5d4e5ed6dd50c1e153ddb2eda2b7753c9f2443dd",
+      "reel.json": "ce89511d18377707eb95f709175f3f423847aa4a89f1bba2da5fec941a7bca1f",
+      "cover.jpg": "210af0335742d1ad760644227124205fee973ad060da550be23fe3712e7abd59"
+    },
+    "reel_qa": "Twenty four moments of the finished film looked at: the booster burning on its side, the nozzle coming apart, the cloud over the hill; every line read, the real roar of the test measured, no peak over the limit. 17.4 s 1080x1920 30 fps, mean -16.5 dB, peak -1.9 dB."
   }
 ]

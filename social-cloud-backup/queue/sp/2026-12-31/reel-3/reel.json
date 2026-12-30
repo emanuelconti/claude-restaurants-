@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "title": "This pool has a space station inside.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.0,
+  "caption": "This pool has a space station inside.\n\nNASA's training pool in Houston: 202 feet long, 40 feet deep, with a full-size copy of the Space Station on the bottom. Astronauts rehearse here, up to six hours at a time.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nFilm: NASA. Sources: NASA, ESA.\n\nSources: NASA; ESA.\n\n#pool #space #spa #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 837",
+  "format": 19,
+  "slot": 3,
+  "sources": [
+    "NASA",
+    "ESA"
+  ],
+  "footage": [
+    "NASA: NBL_Diver _jsc2023m000091 (seconds 7 to 16, 46 to 60)",
+    "NASA: CosmicCareers_Diving_Videographer_edit._MP4 (seconds 47 to 59, 154 to 186)",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Neutral Buoyancy Laboratory, Houston",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

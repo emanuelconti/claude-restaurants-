@@ -1,0 +1,213 @@
+{
+ "brand": "sp",
+ "title": "Up here, New Year comes 16 times.",
+ "voice": null,
+ "seconds": 18.7,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Up here, New Year|comes *16 times.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "One lap every|*90 minutes.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.2,
+   "text": "Down here, *once.*",
+   "to": 6.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.1,
+   "text": "Tonight you are *full.*",
+   "to": 9.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.4,
+   "text": "Then comes|*January.*",
+   "to": 12.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "evB.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.08
+    ],
+    [
+     2.7,
+     0.66,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 2.7,
+   "clip": "stD.mp4",
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": 5.1,
+   "clip": "m4064.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": 7.0,
+   "clip": "m4043.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0,
+   "grade": "clean"
+  },
+  {
+   "at": 9.25,
+   "clip": "m4195.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.42,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0.5,
+   "grade": "clean"
+  },
+  {
+   "at": 12.15,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.4,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.2,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 871,
+  "from": 15.4,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

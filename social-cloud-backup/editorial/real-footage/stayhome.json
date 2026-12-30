@@ -1,0 +1,230 @@
+{
+ "brand": "sin",
+ "title": "This rocket was built to stay home.",
+ "voice": "recording",
+ "seconds": 17.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This rocket was built|to *stay home.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.6,
+   "text": "It burns lying down.",
+   "to": 4.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.8,
+   "text": "About *4 million|pounds* of thrust.",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.3,
+   "text": "If something breaks,|better *here.*",
+   "to": 10.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.5,
+   "text": "*Something broke.*",
+   "to": 13.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.5,
+   "text": "Would you have|*pressed the button?*",
+   "to": 17.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "dmA.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": 2.5,
+   "clip": "dmB.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": 4.7,
+   "clip": "dmC.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 7.2,
+   "clip": "dmF.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 5.2
+  },
+  {
+   "at": 9.2,
+   "clip": "dmD.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.03
+    ]
+   ],
+   "from": 1.1
+  },
+  {
+   "at": 11.45,
+   "clip": "dmD.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.05
+    ],
+    [
+     2.0,
+     0.6,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 2.2,
+   "speed": 0.45
+  },
+  {
+   "at": 13.4,
+   "clip": "dmE.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.4
+  }
+ ],
+ "sound": [
+  {
+   "clip": "dmA.mp4",
+   "from": 0.6,
+   "to": 6.5,
+   "at": 0,
+   "gain": 1.0,
+   "fade": 0.3,
+   "rise": 0.01
+  },
+  {
+   "clip": "dmC.mp4",
+   "from": 0,
+   "to": 3.6,
+   "at": 5.7,
+   "gain": 1.0,
+   "fade": 0.2,
+   "rise": 0.2
+  },
+  {
+   "clip": "dmD.mp4",
+   "from": 1.1,
+   "to": 6.0,
+   "at": 9.2,
+   "gain": 1.0,
+   "fade": 0.25,
+   "rise": 0.05
+  },
+  {
+   "clip": "dmE.mp4",
+   "from": 0.4,
+   "to": 4.4,
+   "at": 13.4,
+   "gain": 0.9,
+   "fade": 1.6,
+   "rise": 0.3
+  }
+ ],
+ "cover": 0.5
+}

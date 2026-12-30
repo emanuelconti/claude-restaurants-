@@ -8,6 +8,27 @@ One Reel takes one look for clips, one plan of 15 lines, two looks at the result
 
 **SocialPerks and Good Message Studio: follow [EVERY_DAY.md](EVERY_DAY.md), one page from an empty folder to the queue. Since 29 December the first lines below (salad, "how to spot a friend") are no longer the model for them.**
 
+## A film without a voice (rule 0i, since 30 December 2026: this is the ordinary one)
+
+Real pictures, their own sound or a piece of music, 25 to 45 words in all. No synthetic voice, so nothing to declare and no "AI content" label.
+
+```python
+from plan import film, H, P, T, V, W
+film('sin-stayhome', 'sin', 'This rocket was built to stay home.', [
+    T(0, 'This rocket was built|to *stay home.*', 2.5),      # the first line is there from the first frame; | starts a new line, *heavy*
+    T(2.6, 'It burns lying down.', 4.7)],                    # one line at a time, always in the same place; at most about 3 words a second
+    [V(0, 'dmA', 1.0, .62, .5, 1.0, 1.05), V(2.5, 'dmB', .4, .56, .5)],
+    17.4, voice='recording',                                 # only when real people are heard; otherwise leave it out
+    sound=[H('dmA', .6, 6.5, 0)])                            # the real sound of the clip, from second to second, and when it comes in
+# or, with music instead of the real sound:  track=281, start=17.8, gain=.8   (a number of mixkit.co/free-stock-music; downloaded by itself)
+```
+
+- `cut` keeps the sound of a NASA film; `TALL=1920 ... cut` takes the 4K file (slower: in the background). Start a shot half a second after a cut of the original.
+- The piece of music must open exactly on the best picture: read where it opens, then `start = opening - second of the picture`.
+- White sky behind the words: `grade='sky'`. A real photo (`P`) only for one shot, never a film of photos.
+- `post` writes by itself what reel.json says of the voice: "none", "recording", or the synthetic one, declared. Nobody writes it by hand.
+- What makes it exceptional: the thing itself, very close, already moving in the first frame; one true fact that sounds impossible; a last line that surprises.
+
 ## Every day, in this order
 
 1. `git fetch`, then `performance/VIEWS.md` (views, from the owner's screenshots), `performance/OPTIMISATION.md` (likes, every hour) and the

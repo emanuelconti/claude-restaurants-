@@ -39,6 +39,16 @@ class QueuePolicyTests(unittest.TestCase):
  def test_empty_caption_still_counts_as_a_real_post(self):
   rows=parse_ig_history('2026-11-03T08:00:00+0000  \n2026-11-03T09:00:00+0000 A title\n')
   self.assertEqual(len(rows),2);self.assertEqual(rows[0]['title'],'');self.assertEqual(count_today(rows,self.now),2)
+class FilmsWithoutAVoice(unittest.TestCase):
+ def test_a_reel_may_be_silent_from_30_december_when_it_says_so(self):
+  from policy import reel_tells_its_voice as ok
+  silent=dict(voiced=False,voice='none')
+  self.assertTrue(ok(silent,'2026-12-30') and ok(silent,'2027-01-02'))
+  self.assertFalse(ok(silent,'2026-12-29'))
+  self.assertTrue(ok(dict(voiced=True,voice='en-US-AvaMultilingualNeural'),'2026-12-13') and ok(dict(voiced=True,voice='recording'),'2027-01-02'))
+ def test_a_file_that_forgot_its_voice_is_refused(self):
+  from policy import reel_tells_its_voice as ok
+  for meta in ({},dict(voiced=False),dict(voice='none'),dict(voiced=False,voice='en-US-AvaMultilingualNeural'),dict(voiced='no',voice='none')):self.assertFalse(ok(meta,'2027-01-02'),meta)
 class SingaporeMarketTests(unittest.TestCase):
  def test_utc_recovery_keeps_each_market_clock_and_cap(self):
   from policy import WATCHDOG_CRON

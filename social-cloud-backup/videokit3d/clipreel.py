@@ -17,10 +17,13 @@ spec.json:
              {"at": 8, "photo": "panorama.jpg", "path": [[0, 0.3, 0.5, 1], [4, 0.6, 0.5, 1]]}],   the camera travels: at second
                  0 it looks at 30 % of the width, at second 4 at 60 %; the last number is the zoom. Clips take "path" too
    "texts": [{"text": "Touchdown.", "at": 12.2, "to": 14, "y": 0.72, "style": "white|accent|bare"}],
-   "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04}],
+   "sound": [{"clip": "edl.mp4", "from": 17.8, "to": 20.9, "at": 0, "gain": 1, "fade": 0.04, "rise": 0.04}],
    "say": [{"text": "In Catalonia, kids hit a log until it poops.", "at": 0.2, "caps": ["In Catalonia,", ...]}],
    "voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "grade": "warm|clean|bright|night|grey" (clips only), "music": {"brand": "sin", "seed": 7, "gain": 0.35, "beat": 0.5}}
 
+Since 30 December 2026 a new Reel has no synthetic voice (AUTOMATION_RULES.md, 0i): "seconds", "texts" with "style": "clean" (white letters
+without a box, *heavy* words between asterisks), the real "sound" of the clips and "music": {"track": 443, "from": 3.2, "gain": 0.7},
+a real piece of Mixkit's free music by its number.
 "say" is a synthetic voice (reel.json "voiced": true, declared as AI); a sentence without "at" follows the one before
 it, "y" moves its captions, a number or one per caption (never over a face: look at every shot),
 "|" in a text or a caption starts a new line where the writer wants it,
@@ -54,13 +57,15 @@ W, H, FPS, SR = 1080, 1920, 30, 44100
 GRID = (240, 1680)
 Image.MAX_IMAGE_PIXELS = None  # NASA panoramas go past Pillow's default ceiling
 CLIPS = Path(os.environ.get('CLIPS', '.'))
+MUSIC = Path(os.environ.get('MUSIC') or CLIPS.parent / 'music')      # the tracks, by their Mixkit number: film.py brings them
 # Stock clips often come flat and grey: "grade": "warm" gives them contrast and the colour of a lit room, "clean" only a
 # little contrast for clips that are warm already (faces keep their colour), "bright" lifts footage filmed in the dark, "night"
 # lifts a dark bedroom twice as much, "grey" takes the pink cast of the cameras on the Moon away. Two can be joined: "bright+grey".
 GRADES = {'bright': "curves=all='0/0 0.18/0.27 0.45/0.63 0.75/0.88 1/1',eq=saturation=1.25", 'grey': 'eq=saturation=0.2',
           'night': "curves=all='0/0 0.08/0.20 0.22/0.50 0.5/0.82 1/1',eq=saturation=1.15",
           'clean': "curves=all='0/0 0.22/0.17 0.5/0.53 0.78/0.84 1/1',eq=saturation=1.12",
-          'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07"}
+          'warm': "curves=all='0/0 0.22/0.15 0.5/0.55 0.78/0.88 1/1',eq=saturation=1.28,colorbalance=rs=.02:bs=-.03:rm=.07:bm=-.09:rh=.05:bh=-.07",
+          'sky': "curves=all='0/0 0.25/0.27 0.6/0.55 0.88/0.70 1/0.76',colorbalance=rh=-.05:gh=.01:bh=.09,eq=saturation=1.1"}       # filmed against a white sky: the white comes down to a pale blue, white words can be read
 LOOK = {'sp': 'sp', 'sin': 'sowld', 'gms': 'gms'}
 
 
@@ -78,6 +83,8 @@ def boxes(text, brand, style, size, y):
     """The words as an RGBA layer the size of the frame, in the boxes of the native carousel look."""
     b = pc.BRANDS[LOOK[brand]]
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    if style == 'clean':
+        return clean(text, b, size, y)
     if '|' in text:  # the writer chose the lines, as in the carousels
         ls = [x.strip() for x in text.split('|')]
         f = next(f for f in (pc.font(b['display'], z, 780) for z in range(size, 40, -2)) if max(map(f.getlength, ls)) <= W - 170)
@@ -97,6 +104,39 @@ def boxes(text, brand, style, size, y):
     ink, paper = ((14, 14, 18, 255), (255, 255, 255, 255)) if style == 'white' else ((255, 255, 255, 255), b['accent'] + (255,))
     pc.text_boxes(layer, ls, f, top, ink, paper)
     return layer
+
+
+def clean(text, b, size, y):
+    """White letters straight on the picture, no box (owner, 30 December 2026, after curiosita.lab and gatewaytomarz): light words, the
+    ones between *asterisks* heavy, at most two lines; a soft shade behind them keeps them readable on a white sky."""
+    face, heavy, rows = b['body'] if b['serif'] else b['display'], False, [[]]
+    for part in re.split(r'([*|])', text):
+        if part == '*':
+            heavy = not heavy
+        elif part == '|':
+            rows.append([])
+        else:
+            rows[-1] += [(w, heavy) for w in part.split()]
+    f = lambda z, h: pc.font(face, z, 840 if h else 540)  # noqa: E731
+    wide = lambda row, z: sum(f(z, h).getlength(w) for w, h in row) + .26 * z * (len(row) - 1)  # noqa: E731
+    if len(rows) == 1 and wide(rows[0], size) > W - 200:      # two lines as even as they can be
+        cut = min(range(1, len(rows[0])), key=lambda k: max(wide(rows[0][:k], size), wide(rows[0][k:], size)))
+        rows = [rows[0][:cut], rows[0][cut:]]
+    z = next(z for z in range(size, 30, -2) if max(wide(r, z) for r in rows) <= W - 150)
+    ink, shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)), Image.new('L', (W, H), 0)
+    d, ds = ImageDraw.Draw(ink), ImageDraw.Draw(shade)
+    for k, row in enumerate(rows):
+        x = (W - wide(row, z)) / 2
+        for w, h in row:
+            at = (x, y * H + k * z * 1.2)
+            ds.text(at, w, font=f(z, h), fill=255, stroke_width=5)
+            d.text(at, w, font=f(z, h), fill=(255, 255, 255, 255 if h else 236))
+            x += f(z, h).getlength(w) + .26 * z
+    far = shade.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(24)).point(lambda v: min(150, int(v * 1.35))).resize((W, H), Image.BILINEAR)
+    near = shade.filter(ImageFilter.GaussianBlur(7)).point(lambda v: int(v * .5))
+    dark = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    dark.putalpha(ImageChops.lighter(far, near))
+    return Image.alpha_composite(dark, ink)
 
 
 def karaoke(layer, text, b, said, size, y):
@@ -147,7 +187,8 @@ def grid_cut(hook, brand):
     """A profile shows only the middle 3:4 of the cover (240 to 1680 of 1920; on 26 December most of our titles were cut there):
     None when the title is inside it, else the "y" that would keep it inside."""
     y = hook.get('y', 0.1)
-    box = boxes(hook['text'], brand, hook.get('style', 'white'), hook.get('size', 116), y).getbbox() or (0, GRID[0], W, GRID[1])
+    layer = boxes(hook['text'], brand, hook.get('style', 'white'), hook.get('size', 116), y)
+    box = layer.getchannel('A').point(lambda v: 255 * (v > 200)).getbbox() or (0, GRID[0], W, GRID[1])      # the letters, not their soft shade
     if box[1] >= GRID[0] and box[3] <= GRID[1]:
         return None
     return f'{y + (GRID[0] - box[1]) / H + 0.005:.2f} to {y + (GRID[1] - box[3]) / H - 0.005:.2f}'
@@ -269,7 +310,13 @@ def words(fr, t, layers, cache):
         if j not in cache:
             cache[j] = boxes(*spec)
         layer, age = cache[j], t - a
-        if a > 0 and age < 0.1 and not (spec[2].startswith('karaoke') and spec[2] != 'karaoke:0'):
+        if spec[2] == 'clean':      # they come up softly and leave softly; the first line is there from the first frame
+            seen = min(1 if a <= 0 else (age + 1 / FPS) / .2, (b - t) / .13, 1)
+            if seen < 1:
+                up = round((1 - seen) * 12) if age < .2 else 0
+                layer = ImageChops.offset(layer, 0, up)
+                layer.putalpha(layer.getchannel('A').point(lambda v: int(v * seen)))
+        elif a > 0 and age < 0.1 and not (spec[2].startswith('karaoke') and spec[2] != 'karaoke:0'):
             z = 0.9 + age
             small = layer.resize((round(W * z), round(H * z)), Image.BILINEAR)
             layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
@@ -395,15 +442,16 @@ def spoken(caps, times, stop, y, style='white'):
     return [dict(text=c, at=a, to=b, y=h, style=style, size=88) for c, (a, _), b, h in zip(caps, times, ends, ys)]
 
 
-def audio_of(clip, a, b, gain, fade=0.04):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(a), '-t', f'{b - a:.3f}', '-i', str(find(clip)), '-vn', '-ac', '1', '-ar', str(SR),
+def audio_of(clip, a, b, gain, fade=0.04, rise=0.04):
+    """Seconds a to b of a recording, in stereo: (n, 2)."""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(a), '-t', f'{b - a:.3f}', '-i', str(find(clip)), '-vn', '-ac', '2', '-ar', str(SR),
                           '-f', 'f32le', '-'], check=True, capture_output=True).stdout
-    x = np.frombuffer(raw, np.float32).copy() * gain
-    k = min(len(x) // 2, int(0.04 * SR))
+    x = np.frombuffer(raw, np.float32).reshape(-1, 2).copy() * gain
+    k = min(len(x) // 2, int(rise * SR))
     if k:
-        x[:k] *= np.linspace(0, 1, k)
-        k = min(len(x) // 2, max(k, int(fade * SR)))
-        x[-k:] *= np.linspace(1, 0, k)
+        x[:k] *= np.linspace(0, 1, k)[:, None]
+        k = min(len(x) // 2, max(int(0.04 * SR), int(fade * SR)))
+        x[-k:] *= np.linspace(1, 0, k)[:, None]
     return x
 
 
@@ -514,9 +562,9 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             files = list(ex.map(render_part, jobs))
         Path(f'{td}/l.txt').write_text(''.join(f"file '{f}'\n" for f in files))
         n = int((total + 0.05) * SR)
-        real, talk = np.zeros(n, np.float32), np.zeros(n, np.float32)
+        real, talk = np.zeros((n, 2), np.float32), np.zeros(n, np.float32)
         for s in spec.get('sound', []):
-            x, a = audio_of(s['clip'], s['from'], s['to'], s.get('gain', 1), s.get('fade', 0.04)), int(when(s['at']) * SR)
+            x, a = audio_of(s['clip'], s['from'], s['to'], s.get('gain', 1), s.get('fade', 0.04), s.get('rise', 0.04)), int(when(s['at']) * SR)
             x = x[:max(0, n - a)]
             real[a:a + len(x)] += x
         for at, a in voice:
@@ -525,21 +573,26 @@ def main(spec_path, out_dir, stills=False, sheet=False):
             x = x[:max(0, n - i)]
             talk[i:i + len(x)] += x / max(1e-6, np.abs(x).max()) * 0.9
         if spec.get('noises'):
-            real += noises(spec['noises'], when, talk)
+            real += noises(spec['noises'], when, talk)[:, None]
         import soundfile as sf
-        sf.write(f'{td}/talk.wav', np.clip(real + talk, -1, 1), SR)
-        inputs, m = ['-f', 'concat', '-safe', '0', '-i', f'{td}/l.txt', '-i', f'{td}/talk.wav'], spec.get('music')
-        if m:
+        m = spec.get('music')
+        if m and m.get('track'):      # a real piece of music (Mixkit, free for social media): the real sounds stay in front of it
+            tune = audio_of(MUSIC / f"{m['track']}.mp3", m.get('from', 0), m.get('from', 0) + total, m.get('gain', .7), m.get('fade', 1.4), m.get('rise', .02))
+            loud = np.convolve(np.abs(real).max(1), np.ones(SR // 8) / (SR // 8), 'same')
+            real[:len(tune)] += (tune * (1 - m.get('duck', .55) * np.minimum(1, loud[:len(tune)] / .12))[:, None]).astype(np.float32)
+        sf.write(f'{td}/talk.wav', np.clip(real + talk[:, None], -1, 1), SR)
+        inputs = ['-f', 'concat', '-safe', '0', '-i', f'{td}/l.txt', '-i', f'{td}/talk.wav']
+        if m and not m.get('track'):
             subprocess.run([sys.executable, str(HERE / 'music3d.py'), m.get('brand', brand), str(m.get('seed', 7)), f'{total:.2f}', str(m.get('beat', 0.5)),
                             f"{max(0.0, total - 1.5):.2f}", f'{td}/m.wav'], check=True, stdout=subprocess.DEVNULL)
             inputs += ['-i', f'{td}/m.wav']
             af = (f"[1:a]asplit=2[v][k];[2:a]aresample={SR},volume={m.get('gain', 0.35)}[m];[m][k]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[d];"
-                  "[v][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
+                  "[v][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=.8:attack=3:release=60:level=disabled[a]")
         else:
-            af = '[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]'
+            af = '[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=.8:attack=3:release=60:level=disabled[a]'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', af, '-map', '0:v', '-map', '[a]', '-t', f'{total:.3f}', '-r', str(FPS),
                         '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '7M', '-bufsize', '14M', '-pix_fmt', 'yuv420p',
-                        '-c:a', 'aac', '-b:a', '160k', '-ar', str(SR), '-ac', '2', '-movflags', '+faststart', str(out_dir / 'reel.mp4')], check=True)
+                        '-c:a', 'aac', '-aac_tns', '0', '-b:a', '160k', '-ar', str(SR), '-ac', '2', '-movflags', '+faststart', str(out_dir / 'reel.mp4')], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(when(spec.get('cover', 0))), '-i', str(out_dir / 'reel.mp4'), '-frames:v', '1', '-q:v', '2',
                     str(out_dir / 'cover.jpg')], check=True)
     if stills:

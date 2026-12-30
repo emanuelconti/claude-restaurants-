@@ -44,6 +44,7 @@ HERE = Path(__file__).resolve().parent
 BACKUP = HERE.parents[1]                       # social-cloud-backup
 REAL = BACKUP / 'editorial' / 'real-footage'   # the plans of every Reel already made
 DAYS = 20                                      # a clip rests this long on the same account
+TALL = os.environ.get('TALL', '1080')          # TALL=1920: a 4K film is cut tall enough to fill a phone without being enlarged
 W = Path(os.environ.get('FILM', '/tmp/film'))
 
 
@@ -188,12 +189,13 @@ def cut(*jobs):
         name, _, rest = job.partition('=')
         nasa_id, _, span = rest.rpartition('@')
         a, _, b = span.partition('-')
-        url = nasa_file(nasa_id, 'large', 'orig')
+        url = nasa_file(nasa_id, *(('orig', 'large') if int(TALL) > 1080 else ('large', 'orig')))
         if not url:
             return name, 'no file: is the id complete?'
         full, light = W / 'clips' / f'{name}.mp4', W / 'clips360' / f'{name}.mp4'
-        r = subprocess.run(['timeout', '110', 'ffmpeg', '-y', '-v', 'error', '-ss', a, '-t', str(float(b) - float(a)), '-i', url, '-an', '-vf',
-                            'fps=30,format=yuv420p,scale=-2:1080', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', str(full)], capture_output=True, text=True)
+        tall = min(int(TALL), int((probe(url).split(' ')[0].split(',') + ['0', '1080'])[1] or 1080))      # its own sound stays with it: engines, water, a countdown
+        r = subprocess.run(['timeout', '110', 'ffmpeg', '-y', '-v', 'error', '-ss', a, '-t', str(float(b) - float(a)), '-i', url, '-map', '0:v:0', '-map', '0:a:0?', '-ac', '2', '-c:a', 'aac', '-b:a', '192k', '-vf',
+                            f'fps=30,format=yuv420p,scale=-2:{max(1080, tall)}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', str(full)], capture_output=True, text=True)
         if r.returncode:
             full.unlink(missing_ok=True)
             return name, 'not cut: ' + (r.stderr[-160:] or 'too slow, ask for fewer seconds')
@@ -512,6 +514,10 @@ def bring(names, small):
         else:
             list(ex.map(lambda n: get(mixkit(n, '1080.mp4'), W / 'clips' / f'm{n}.mp4'), want))
     folder = W / ('clips360' if small else 'clips')
+    for track in {t for n in names if (t := (spec_of(n).get('music') or {}).get('track'))}:      # real music, free for social media (mixkit.co/license)
+        (W / 'music').mkdir(exist_ok=True)
+        if not get(f'https://assets.mixkit.co/music/{track}/{track}.mp3', W / 'music' / f'{track}.mp3'):
+            sys.exit(f'no music {track}')
     for clip in {c for n in names for c in clips_of(spec_of(n)) if not c.isdigit()}:        # our own product at work: ours/gift-*.mp4, ours/site-*.mp4
         mine, there = HERE / 'ours' / f'{clip}.mp4', folder / f'{clip}.mp4'
         if mine.exists() and not there.exists():
@@ -621,11 +627,24 @@ def item_words(tool, step, spec, folder, *said):
     return [step, spec, folder, *said] if tool.startswith('gms') else [step, *said, spec, folder]
 
 
+def voice_of(film, name='this film'):
+    """What reel.json will say of its voice: the name of the synthetic one that says its sentences (always declared as AI), "recording"
+    when real people are heard in it, "none" when there is no voice at all (AUTOMATION_RULES.md, 0i)."""
+    if film.get('say'):
+        if film.get('voice') in (None, 'none', 'recording'):
+            sys.exit(f'{name} has sentences of a synthetic voice: its plan must name that voice, and the Reel is declared')
+        return film['voice']
+    return 'recording' if film.get('voice') == 'recording' else 'none'
+
+
 def post(name, day, slot, *words):
     said = ' '.join(words)
     if not said:
         sys.exit('say what was looked at (40 letters or more), or "check"')
     entry, film = dict(all_posts()[name]), spec_of(name)
+    voice = voice_of(film, name)
+    if film.get('music', {}).get('track'):
+        entry['music'] = f"Mixkit, free stock music, track {film['music']['track']}"
     before = {}
 
     def write(path, data):
@@ -649,7 +668,7 @@ def post(name, day, slot, *words):
     today = datetime.datetime.now(datetime.timezone.utc).strftime('%-d %B %Y')
     if film['brand'] == 'gms':
         short, tool, steps = name, 'gms_photo_item.py', [['check']] if said == 'check' else [['reel', said]]
-        spec = dict(date=day, layout='film', slot=int(slot), format=entry.pop('format', 12), points=[], voice=film['voice'],
+        spec = dict(date=day, layout='film', slot=int(slot), format=entry.pop('format', 12), points=[], voice=voice,
                     footage=[f'{mixkit_line}: they have the 1080p file of the Mixkit Stock Video Free License (tried on {today})',
                              *(entry.pop('footage', None) or [])], **entry)       # what else is in it: a film of NASA, our own drawing
         where = BACKUP / 'editorial' / f'gms-photo-items-{day[:7]}' / f'gms-{day}-{slot}.json'
@@ -675,7 +694,7 @@ def post(name, day, slot, *words):
         write(d / 'README.md', f'Frames of the Reel "{entry["title"]}" ({film["brand"]}, {day}, slot {slot}), cropped to 4:5 for its companion post.\n'
               + ''.join(f'- {s}\n' for s in source) + ''.join(f'- {r["by"]}. {r["license"]}\n' for r in rights))
         spec = dict(brand=film['brand'], date=day, slot=int(slot), format=entry.pop('format', 6), layout='native', photos=photos, credits=rights, footage=source,
-                    voice=film['voice'], text_y=entry.pop('text_y', .66), **entry)
+                    voice=voice, text_y=entry.pop('text_y', .66), **entry)
         where = REAL / f'{short}.post.json'
     text = json.dumps(spec, indent=1, ensure_ascii=False) + '\n'
     write(where, text)

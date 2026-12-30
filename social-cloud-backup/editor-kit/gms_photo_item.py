@@ -424,7 +424,7 @@ def queue(spec_path, qa):
     day_items = [i for i in items if i.get('brand') == 'gms' and i.get('date') == day]
     policy = _load('policy_for_gms_item', CODE / 'policy.py')
     if not policy.daily_inventory_complete(day_items, day):
-        print(f'NOT YET A COMPLETE DAY: GMS {day} needs at least one voiced Reel '
+        print(f'NOT YET A COMPLETE DAY: GMS {day} needs at least one Reel '
               '(policy.daily_inventory_complete); controller.py --validate fails until it has one.')
 
 
@@ -485,9 +485,9 @@ def queue_reel(spec_path, source, qa):
     for n in ('reel.mp4', 'cover.jpg'):
         shutil.copyfile(Path(source) / n, out / n)
     info = M.check_video(out / 'reel.mp4', new_reel=True, voiced=True)
-    real = spec['voice'] == 'recording'
+    voice = dict(voiced=False) if spec['voice'] == 'none' else dict(voiced=True, voice_source='recording' if spec['voice'] == 'recording' else 'synthetic')   # none: AUTOMATION_RULES.md, 0i
     meta = dict(date=day, title=spec['title'], video='reel.mp4', cover='cover.jpg', seconds=round(info['seconds'], 2), caption=caption(spec),
-                layout='footage', voiced=True, voice_source='recording' if real else 'synthetic', voice=spec['voice'],
+                layout='footage', **voice, voice=spec['voice'],
                 engine=spec.get('engine', 'videokit3d/clipreel.py (real footage full screen)'), music=spec.get('music', 'videokit3d/music3d.py, original track written in code'),
                 format=spec['format'], slot=slot, sources=[], footage=spec['footage'], **({'scene': spec['scene']} if spec.get('scene') else {}))   # "drawn": ranked apart from real footage
     (out / 'reel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')

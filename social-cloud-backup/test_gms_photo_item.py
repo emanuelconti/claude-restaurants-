@@ -109,6 +109,11 @@ class GmsPhotoItemChecks(unittest.TestCase):
             self.assertEqual(items[1]['reel_dir'], 'reel-4')
             G.queue_reel(G.ROOT / 's.json', made, 'A second cut of the same Reel, every shot looked at again.')
             self.assertEqual(json.loads(G.QUEUE.read_text())[1]['reel_dir'], 'reel-4')
+            told = lambda: json.loads((G.ROOT / f'queue/gms/{day}/reel-4/reel.json').read_text())  # noqa: E731
+            self.assertEqual((told()['voiced'], told()['voice']), (True, 'en-US-AvaMultilingualNeural'))
+            (G.ROOT / 's.json').write_text(json.dumps(dict(s, instead_of='Post 4', voice='none')))      # 30 December 2026: real pictures, music, a few words
+            G.queue_reel(G.ROOT / 's.json', made, 'A third cut without a voice, every shot looked at again.')
+            self.assertEqual((told()['voiced'], told()['voice'], 'voice_source' in told()), (False, 'none', False))
             (G.ROOT / 'state.json').write_text(json.dumps({f'gms-{day}-4:threads': 'success'}))
             with self.assertRaises(SystemExit):
                 G.queue_reel(G.ROOT / 's.json', made, 'It is already out on one network: never changed.')

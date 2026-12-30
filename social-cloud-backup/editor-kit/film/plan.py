@@ -121,6 +121,48 @@ def reel(name, brand, title, hook, say, shots, voice=ANDREW, rate='+6%', hook_to
     return spec
 
 
+def T(at, text, to=None, **k):
+    """A line on the screen of a film without a voice: from second `at` until the next one (or `to`). *Heavy* words between asterisks, "|" a new line."""
+    return dict(at=at, text=text, **(dict(to=to) if to else {}), **k)
+
+
+def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7, sound=(), y=.145, size=84, first=94, voice=None, duck=.55, rise=.02, fade=1.4, cover=None, **k):
+    """A film without a synthetic voice (AUTOMATION_RULES.md, 0i): real pictures, their own sound, real music, one short line at a time.
+
+    lines: [T(0, 'The most expensive|hotel *ever built.*'), T(2.6, ...), ...], the first one is the title of the cover. track: number of a piece of
+    Mixkit's free music, from its second `start` (film/tools.py music finds and measures them). sound: [H('clip', from, to, at, gain)], what the clip
+    really sounds like. voice='recording' only when real people are heard in it."""
+    lines = [dict(x) for x in lines]
+    for x, nxt in zip(lines, lines[1:] + [dict(at=seconds)]):
+        x.setdefault('to', nxt['at'] if nxt['at'] == seconds else round(nxt['at'] - .04, 2))
+        words = len(x['text'].replace('|', ' ').split())
+        if words / (x['to'] - x['at']) > 3.4:
+            print(f"{name}: too fast to read, {words} words in {x['to'] - x['at']:.1f} s: {x['text']}")
+    total = sum(len(x['text'].replace('|', ' ').split()) for x in lines)
+    if total > 48:
+        print(f'{name}: {total} words. Keep 25 to 45: the picture tells it')
+    look = lambda x, z: dict(style='clean', y=x.pop('y', y), size=x.pop('size', z), **x)  # noqa: E731
+    spec = dict(brand=brand, title=title, voice=voice, seconds=seconds, hook={k: v for k, v in look(lines[0], first).items() if k != 'at'}, texts=[look(x, size) for x in lines[1:]],
+                shots=shots, **k)
+    if track:
+        spec['music'] = dict(track=track, **{'from': start}, gain=gain, duck=duck, rise=rise, fade=fade)
+    if sound:
+        spec['sound'] = list(sound)
+    if cover is not None:
+        spec['cover'] = cover
+    out = workspace() / 'r' / f'{name}.json'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(spec, indent=1, ensure_ascii=False) + '\n')
+    MADE.append(name)
+    print(name, f'{seconds} s,', len(shots), 'shots,', total, 'words on the screen')
+    return spec
+
+
+def H(clip, start, stop, at=0, gain=1.0, fade=.25, rise=.05):
+    """What is really heard in a clip cut with "film.py cut": its seconds start to stop, at second `at` of the film."""
+    return dict(clip=f'{clip}.mp4', **{'from': start}, to=stop, at=at, gain=gain, fade=fade, rise=rise)
+
+
 def plan_of(name):
     """The spec of a film already made: the workspace's if it is there, else the one kept in the repository (editorial/real-footage/)."""
     kept = Path(__file__).resolve().parents[2] / 'editorial' / 'real-footage' / f"{name.split('-', 1)[1]}.json"

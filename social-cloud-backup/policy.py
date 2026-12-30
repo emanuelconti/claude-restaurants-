@@ -265,6 +265,16 @@ def daily_cap(channel, slots_due, day=None, brand=None):
  if channel == 'pinterest': return sum(slots_due >= k for k in (2, 5, 8))
  return min(slots_due, 8)
 
+SILENT_FROM = '2026-12-30'
+
+
+def reel_tells_its_voice(meta, day):
+    """Owner, 12 December 2026 (evening): every Reel has a voice. Owner, 30 December 2026 ("spunta AI content, trova il modo"): from that
+    day a Reel may have none, told by real pictures with their own sound, music and a few words on the screen. It must say so in reel.json,
+    "voiced": false with "voice": "none" (AUTOMATION_RULES.md, 0i): a file that forgot its voice is still refused."""
+    return meta.get('voiced') is True or (meta.get('voiced') is False and meta.get('voice') == 'none' and day >= SILENT_FROM)
+
+
 def daily_inventory_complete(items, day):
  """Keep old approved days; a new compact day needs a Reel and a carousel (GMS days may add a third item)."""
  if len({x['slot'] for x in items}) != len(items):return False

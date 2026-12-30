@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "title": "This rocket was built to stay home.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.4,
+  "caption": "This rocket was built to stay home.\n\nA full-size booster, lying down in the Utah desert, 26 June 2025. It burned for more than two minutes. Just after 100 seconds the nozzle came apart. On the ground, with nobody on board: that is what tests are for.\n\nThe roar is the real one.\n\nFilm: NASA. Source: NASASpaceflight.\n\nSources: NASA; NASASpaceflight; Space.com.\n\n#rocket #engineering #nasa #space #test",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "recording",
+  "voice": "recording",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA",
+    "NASASpaceflight",
+    "Space.com"
+  ],
+  "footage": [
+    "NASA: 2_minutes_of_dm-1_test_feed (1080p) (seconds 9 to 20, 95 to 128)"
+  ],
+  "credits": [
+    {
+      "by": "NASA and Northrop Grumman, the first test of the new booster, Utah, 26 June 2025",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

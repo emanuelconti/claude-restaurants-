@@ -31,6 +31,32 @@ class FilmKit(unittest.TestCase):
                 os.environ.pop('FILM') if before is None else os.environ.update(FILM=before)
         self.assertEqual([s.get('show') for s in spec['say']], [False, None, True])
 
+    def test_a_film_without_a_voice_is_pictures_sound_music_and_a_few_words(self):
+        plan, before = load('plan'), os.environ.get('FILM')
+        with tempfile.TemporaryDirectory() as d:
+            os.environ['FILM'] = d
+            try:
+                plan.film('sp-x', 'sp', 'One night here costs $35,000.', [plan.T(0, 'One night here costs|*$35,000.*', 2.4), plan.T(2.6, 'No shower.'), plan.T(4, 'But it has *a window.*')],
+                          [plan.V(0, 'a', 1), plan.V(2.5, 'b', 0)], 6, track=281, start=17.8, sound=[plan.H('a', 1, 3, 0, .8)], cover=.6)
+                spec = json.loads((Path(d) / 'r' / 'sp-x.json').read_text())
+            finally:
+                os.environ.pop('FILM') if before is None else os.environ.__setitem__('FILM', before)
+        self.assertEqual((spec['voice'], spec.get('say'), spec['seconds'], spec['cover']), (None, None, 6, .6))
+        self.assertEqual((spec['hook']['text'], spec['hook']['style'], spec['hook']['to']), ('One night here costs|*$35,000.*', 'clean', 2.4))
+        self.assertEqual([(t['at'], t['to'], t['style']) for t in spec['texts']], [(2.6, 3.96, 'clean'), (4, 6, 'clean')])
+        self.assertEqual((spec['music']['track'], spec['music']['from']), (281, 17.8))
+        self.assertEqual({k: spec['sound'][0][k] for k in ('clip', 'from', 'to', 'at', 'gain')}, {'clip': 'a.mp4', 'from': 1, 'to': 3, 'at': 0, 'gain': .8})
+
+    def test_what_a_reel_says_of_its_voice(self):
+        voice_of, ava = load('film').voice_of, 'en-US-AvaMultilingualNeural'
+        self.assertEqual(voice_of(dict(voice=None)), 'none')
+        self.assertEqual(voice_of(dict(voice='recording')), 'recording')
+        self.assertEqual(voice_of(dict(voice=ava)), 'none')                            # named, but it never speaks
+        self.assertEqual(voice_of(dict(voice=ava, say=[dict(text='Hi.')])), ava)
+        for hidden in (None, 'none', 'recording'):                                       # a synthetic voice is never called anything else
+            with self.assertRaises(SystemExit):
+                voice_of(dict(voice=hidden, say=[dict(text='Hi.')]))
+
     def test_a_cut_of_an_old_film_is_read_and_stays_inside_it(self):
         past = load('past')
         self.assertEqual(past.parse('a=ID@12.4-15.2'), ('a', 'ID', 12.4, 15.2, (.5, .5), .5, 1.0))

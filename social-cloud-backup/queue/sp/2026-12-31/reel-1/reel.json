@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "title": "One night here costs $35,000.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.1,
+  "caption": "One night here costs $35,000.\n\nNASA set the price in 2019: about $35,000 a night on the International Space Station, the trip not included. Somebody has slept there every night since November 2000.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nFilm: NASA. Sources: NBC News, Time.\n\nSources: NBC News; Time; NASA.\n\n#hotel #space #travel #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 281",
+  "format": 19,
+  "slot": 1,
+  "sources": [
+    "NBC News",
+    "Time",
+    "NASA"
+  ],
+  "footage": [
+    "NASA: inside the International Space Station and the Earth from the station, films in 4K",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "NASA, inside the International Space Station and the Earth filmed from it",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

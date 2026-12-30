@@ -9,6 +9,8 @@ from unittest.mock import patch
 
 from PIL import Image  # noqa: E402
 
+import numpy as np  # noqa: E402
+
 READY = shutil.which('ffmpeg') and importlib.util.find_spec('soundfile')
 
 
@@ -62,6 +64,18 @@ class ClipReel(unittest.TestCase):
             self.assertTrue(0.12 < low < 0.16 < 0.6 < high < 0.85, (y, low, high))
             self.assertIsNone(C.grid_cut(dict(hook, y=low), 'sp'))
             self.assertIsNone(C.grid_cut(dict(hook, y=high), 'sp'))
+
+    def test_clean_words_are_white_letters_without_a_box(self):
+        layer = C.boxes('One night here costs|*$35,000.*', 'sp', 'clean', 94, .145)
+        self.assertEqual((layer.size, layer.mode), ((C.W, C.H), 'RGBA'))
+        ink = layer.getchannel('A').point(lambda v: 255 * (v > 200)).getbbox()
+        self.assertTrue(ink[0] >= 60 and ink[2] <= C.W - 60 and ink[1] >= C.GRID[0], ink)
+        self.assertGreater(ink[3] - ink[1], 94)                                        # two lines
+        solid = [layer.getpixel((x, y)) for y in range(ink[1], ink[3], 6) for x in range(ink[0], ink[2], 6)]
+        self.assertLess(sum(p[3] > 200 for p in solid) / len(solid), .35)               # letters, not a filled box
+        self.assertIsNone(C.grid_cut(dict(text='One night here costs|*$35,000.*', style='clean', size=94, y=.145), 'sp'))
+        long = C.boxes('Astronauts work down here for six hours at a time', 'sp', 'clean', 84, .145).getchannel('A').point(lambda v: 255 * (v > 200)).getbbox()
+        self.assertTrue(long[0] >= 60 and long[2] <= C.W - 60, long)                     # a long line breaks by itself
 
     def test_two_grades_can_be_joined(self):
         self.assertEqual(C.graded({'grade': 'bright+grey'}), f",{C.GRADES['bright']},{C.GRADES['grey']}")
@@ -173,6 +187,24 @@ class ClipReel(unittest.TestCase):
             C.main(t / 's.json', t / 'out')
             r, g, b = Image.open(t / 'out/cover.jpg').resize((1, 1)).getpixel((0, 0))  # the photo, not the first shot
             self.assertTrue(abs(r - 200) < 20 and abs(g - 120) < 20 and abs(b - 60) < 20, (r, g, b))
+
+    @unittest.skipUnless(READY, 'ffmpeg and soundfile are needed for the render')
+    def test_a_film_with_real_sound_and_a_piece_of_music(self):
+        with tempfile.TemporaryDirectory() as t:
+            t = Path(t)
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc=s=640x360:r=30:d=1.2', '-f', 'lavfi', '-i', 'sine=200:d=1.2', '-shortest', str(t / 'c.mp4')], check=True)
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'sine=880:d=3', '-ac', '2', str(t / '7.mp3')], check=True)
+            spec = dict(brand='sp', title='A title', seconds=1.0, voice=None, hook=dict(text='A *title*', to=.5, y=.15, style='clean', size=94), texts=[dict(text='Then *this.*', at=.55, to=1.0, y=.15, style='clean', size=84)],
+                        shots=[dict(at=0, clip=str(t / 'c.mp4'), **{'from': 0}, path=[[0, .5, .5, 1]])], sound=[dict(clip=str(t / 'c.mp4'), **{'from': 0}, to=1.0, at=0, gain=.4)],
+                        music=dict(track=7, **{'from': 1.0}, gain=.6))
+            (t / 's.json').write_text(json.dumps(spec))
+            with patch.object(C, 'MUSIC', t):
+                C.main(t / 's.json', t / 'out')
+            raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(t / 'out/reel.mp4'), '-vn', '-ac', '1', '-ar', '8000', '-f', 'f32le', '-'])
+            x = np.frombuffer(raw, np.float32)
+            tone = lambda hz: abs(np.dot(x, np.exp(-2j * np.pi * hz * np.arange(len(x)) / 8000))) / len(x)  # noqa: E731
+            self.assertGreater(min(tone(200), tone(880)), 10 * tone(1500))               # both are heard
+            self.assertLess(np.abs(x).max(), 1.0)
 
 
 if __name__ == '__main__':
