@@ -36,10 +36,12 @@ def stranger(brand, slot):
     return policy.strangers(dict(brand=brand, slot=slot))
 
 
-def parts(item_id):
+def parts(item_id, to=True):
     m = re.fullmatch(r'(sp|sin|gms)-(\d{4}-\d\d-\d\d)-(\d{1,2})', item_id)
     if not m or not (1 <= int(m.group(3)) <= slots(m.group(1), m.group(2)) or int(m.group(3)) <= LAST_STRANGER and stranger(m.group(1), int(m.group(3)))):
         sys.exit(f'{item_id}: write brand-date-slot, slot 1 to {slots(m.group(1), m.group(2)) if m else 8}, or {policy.STRANGERS_SLOT} to {LAST_STRANGER} for strangers only ({", ".join(policy.STRANGERS_BRANDS)})')
+    if to and stranger(m.group(1), int(m.group(3))) and not policy.strangers_cap(m.group(1), m.group(2)):
+        sys.exit(f'{item_id}: the lane of the trial Reels is closed since 30 December 2026 (owner: everything as an ordinary Reel). Choose a slot of the profile.')
     return m.group(1), m.group(2), int(m.group(3))
 
 
@@ -72,7 +74,7 @@ def only_strangers(path, yes):
 
 
 def move(src, dst, why):
-    (brand, day, slot), (brand2, day2, slot2) = parts(src), parts(dst)
+    (brand, day, slot), (brand2, day2, slot2) = parts(src, False), parts(dst)
     path, state = ROOT / 'queue.json', ROOT / 'state.json'
     raw = path.read_text(encoding='utf-8')
     items = json.loads(raw)

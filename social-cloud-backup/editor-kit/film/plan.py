@@ -120,7 +120,7 @@ def plan_of(name):
 
 
 def again(name, new, title, hook, lines, first, seed, drop=1, without=(), hook_y=.13, size=104, noises=(), **k):
-    """The same film with another opening, for strangers only (AUTOMATION_RULES.md, 0g: slot 21 or later, another day, another title).
+    """The same film with another opening and another title, in an empty slot at least ten days after the first (AUTOMATION_RULES.md, 0h).
 
     name: the film already made. new: its new name. lines: the sentences that take the place of the first `drop` ones, the first is the new hook.
     first: the shots that take the place of theirs; they count the sentences as they are now ('say:2-0.05' is the second of `lines`).

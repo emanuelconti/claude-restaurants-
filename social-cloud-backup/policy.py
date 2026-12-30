@@ -42,7 +42,9 @@ EVERY_HOUR = {'sp': tuple(range(9, 24)), 'sin': tuple(range(8, 24))}
 # day, never the channel. The lane is a line: a Reel that did not leave on its day leaves on the next one.
 STRANGERS_SLOT = 21
 STRANGERS_BRANDS = ('sp',)   # the account needs about a thousand followers; the other two have a few dozen
-STRANGERS_STEPS = (('2026-12-29', 1), ('2026-12-30', 4), ('2026-12-31', 8), ('2027-01-02', 12), ('2027-01-04', 15), ('2027-01-16', 8))
+# Owner, 30 December 2026, 08:53 UTC, with Instagram's page of the trial Reels in the picture: "perché spuntano in trial reels? [...] pubblica
+# sempre ... e non si possono mettere in normali?" The lane is closed: every Reel is an ordinary one, on the profile.
+STRANGERS_STEPS = (('2026-12-29', 1), ('2026-12-30', 0))
 STRANGERS_HOURS = tuple(range(9, 24))
 STRANGERS_REFUSED = 'strangers refused, nothing sent:'   # the same words as publishers/reel_common.py
 
@@ -204,6 +206,7 @@ def strangers_due(now, brand, sent, waiting):
  """How many may be out by now: the day's number, spread from the morning to the night like the others."""
  local = local_now(now, brand)
  hours = sum((local.hour, local.minute) >= (h, MINUTE[brand]) for h in STRANGERS_HOURS)
+ if not strangers_cap(brand, local.date().isoformat()): return 0      # the lane is closed on that day
  if rush(brand, 'ig', local.date().isoformat()): return min(strangers_cap(brand, local.date().isoformat()), sent + waiting)
  return paced(hours, min(strangers_cap(brand, local.date().isoformat()), sent + waiting), len(STRANGERS_HOURS)) if sent + waiting else 0
 

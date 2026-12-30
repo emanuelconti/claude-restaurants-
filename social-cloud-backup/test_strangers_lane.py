@@ -24,6 +24,7 @@ import test_controller as C  # noqa: E402
 
 MADRID = P.timezone_for('sp')
 DAY = '2027-01-05'
+OPEN = (('2026-12-29', 1), ('2026-12-30', 4), ('2026-12-31', 8), ('2027-01-02', 12), ('2027-01-04', 15), ('2027-01-16', 8))   # the numbers of 30 December, before it was closed
 RAW = 'https://raw.githubusercontent.com/emanuelconti/claude-restaurants-/' + 'a' * 40 + '/reel.mp4'
 
 
@@ -32,6 +33,21 @@ def reel(slot, day=DAY, brand='sp', **k):
                 folder=f'queue/{brand}/{day}/carousel-{slot}', sha256={}, reel_sha256={}, **k)
 
 
+class TheLaneIsClosed(unittest.TestCase):
+    """Owner, 30 December 2026: "non si possono mettere in normali?" The rest of this file keeps the lane in working order, in case it opens again."""
+    def test_no_reel_leaves_as_a_trial(self):
+        self.assertEqual({P.strangers_cap('sp', d) for d in ('2026-12-30', '2026-12-31', '2027-01-05', '2027-01-16', '2027-06-01')}, {0})
+        for day, hour in (('2026-12-30', 23), ('2026-12-31', 23), (DAY, 23)):
+            self.assertEqual(P.strangers_due(dt.datetime.fromisoformat(f'{day}T{hour}:47').replace(tzinfo=MADRID), 'sp', 0, 99), 0)
+        self.assertEqual(len(P.post_hours('sp', '2027-01-15')), 15, 'the profile keeps its fifteen')
+
+    def test_nothing_is_moved_there(self):
+        with self.assertRaises(SystemExit) as said:
+            V.parts('sp-2027-01-05-21')
+        self.assertIn('closed', str(said.exception))
+
+
+@patch.object(P, 'STRANGERS_STEPS', OPEN)
 class TheNumbers(unittest.TestCase):
     def test_thirty_a_day_until_15_january_then_a_few_less(self):
         # Owner, 30 December 2026: "almeno fino al 10/15 facciamone uscire tantissimi, poi sempre tanti al giorno ma pochi meno".
@@ -114,6 +130,7 @@ class ThePublisher(unittest.TestCase):
         self.assertFalse(any(x in RC.REFUSED for x in ('published:', 'published (public):')))
 
 
+@patch.object(P, 'STRANGERS_STEPS', OPEN)
 class TheController(unittest.TestCase):
     def fixture(self, items, answer='published: https://example.com/x', at=None):
         now = at or dt.datetime(2027, 1, 5, 23, 47, tzinfo=MADRID)
@@ -190,6 +207,7 @@ class TheController(unittest.TestCase):
         self.assertEqual(sent, ['reel-21'])
 
 
+@patch.object(P, 'STRANGERS_STEPS', OPEN)
 class TheMove(unittest.TestCase):
     WHY = 'An old joke between two friends: tried on strangers, never on the profile again.'
 
