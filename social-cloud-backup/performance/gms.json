@@ -9,6 +9,16 @@
       "reason": "RuntimeError",
       "posts": [
         {
+          "title": "This is the loneliest thing we ever built.",
+          "stamp": "2026-12-30T15:21:38+0000",
+          "url": "https://www.facebook.com/reel/1695330882320146/"
+        },
+        {
+          "title": "This rat had to choose: chocolate or a friend.",
+          "stamp": "2026-12-30T14:28:43+0000",
+          "url": "https://www.facebook.com/reel/2086799858670504/"
+        },
+        {
           "title": "She packed her sister in a hoodie.",
           "stamp": "2026-12-30T12:33:01+0000",
           "url": "https://www.facebook.com/reel/29763862853295038/"
@@ -122,16 +132,6 @@
           "title": "You asked for a sign. Here are six.",
           "stamp": "2026-12-28T11:33:09+0000",
           "url": "https://www.facebook.com/reel/1578207554169873/"
-        },
-        {
-          "title": "'I'll cook tonight!' He knows one recipe.",
-          "stamp": "2026-12-28T10:39:10+0000",
-          "url": "https://www.facebook.com/reel/2388088715315288/"
-        },
-        {
-          "title": "3 signs nobody is working today.",
-          "stamp": "2026-12-28T09:13:31+0000",
-          "url": "https://www.facebook.com/reel/1561897399132891/"
         }
       ]
     },
@@ -414,17 +414,6 @@
       "availability": "available",
       "posts": [
         {
-          "title": "The dog has a scarf now.",
-          "stamp": "2026-12-30T14:15:17+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dhk19qLxdtb",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
-        },
-        {
           "title": "Best party in town. Guest list: one.",
           "stamp": "2026-12-29T12:29:20+0000",
           "url": "https://www.threads.com/@goodmessage_studio/post/DhiFChtoUkT",
@@ -632,6 +621,17 @@
             "reposts": 0,
             "quotes": 0
           }
+        },
+        {
+          "title": "When everything feels too much, make the next step two minutes long. Drink a glass of water. Open a window. Reply to one message. Step outside.",
+          "stamp": "2026-12-13T01:26:41+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dg3sfVWsEBJ",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
         }
       ]
     }
@@ -714,7 +714,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhkM_jnB4a5/"
     },
@@ -1292,8 +1292,8 @@
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2026-12-30",
-  "taken_at": "2026-12-30T14:15:30+00:00",
+  "market_date": "2026-12-31",
+  "taken_at": "2026-12-30T16:14:21+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1367,8 +1367,8 @@
     },
     {
       "local_hour": 23,
-      "posts": 1,
-      "median_public_interactions": 2
+      "posts": 2,
+      "median_public_interactions": 1.5
     }
   ],
   "view_cohorts": [],
