@@ -1,0 +1,30 @@
+{
+  "date": "2027-12-04",
+  "title": "This luxury spa was a mistake.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 29.77,
+  "caption": "This luxury spa was a mistake.\n\nThe Blue Lagoon, in Iceland, is water a power station let run out onto the lava in the seventies. People began to bathe in 1981. Today more than a million come every year.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Reykjavik Grapevine, BBC Wildlife.\n\nSources: Reykjavik Grapevine; BBC Wildlife.\n\n#spa #iceland #bluelagoon #wellness #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 18,
+  "slot": 6,
+  "sources": [
+    "Reykjavik Grapevine",
+    "BBC Wildlife"
+  ],
+  "footage": [
+    "No footage: every picture is our own drawing, and the site at work at the end"
+  ],
+  "credits": [
+    {
+      "by": "SocialPerks, drawn and animated in code (drawkit)",
+      "license": "Our own work"
+    }
+  ],
+  "scene": "drawn"
+}

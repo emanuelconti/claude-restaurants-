@@ -1,0 +1,319 @@
+{
+ "brand": "sp",
+ "title": "This luxury spa was a mistake.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This luxury spa|was a mistake.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "This luxury spa was a mistake.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "In the seventies, a power station in Iceland let its hot water run out onto the lava.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "It stayed there. And it turned blue.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "In 1981, a man with a skin problem got in. He said it helped. Others came.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Today, more than a million people a year pay to sit in what a power station threw away.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "One person tried it, and told the others. Who could tell them about your Tuesday afternoon?",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Write your empty hour on SocialPerks. You get the plan.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.9,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "spaMistake.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "spaPlant.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "spaBlue.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "spaMan.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "spaCrowd.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-we.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.1",
+   "clip": "bookT.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0,
+   "speed": 0.95
+  },
+  {
+   "at": "say:7+2.2",
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": "say:8-0.1",
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 211,
+  "gain": 0.36
+ },
+ "cover": 1.7,
+ "noises": [
+  {
+   "s": "bubble",
+   "at": 0.2,
+   "gain": 1
+  },
+  {
+   "s": "ding",
+   "at": 1.35,
+   "gain": 0.7
+  },
+  {
+   "s": "water",
+   "at": "say:2+0.3",
+   "gain": 0.8
+  },
+  {
+   "s": "air",
+   "at": "say:2+0.8",
+   "gain": 0.6
+  },
+  {
+   "s": "shine",
+   "at": "say:3+1.2",
+   "gain": 1
+  },
+  {
+   "s": "gasp",
+   "at": "say:3+1.7",
+   "gain": 0.7
+  },
+  {
+   "s": "ice",
+   "at": "say:4+0.5",
+   "gain": 0.6
+  },
+  {
+   "s": "water",
+   "at": "say:4+1.5",
+   "gain": 0.8
+  },
+  {
+   "s": "pop",
+   "at": "say:4+3.7",
+   "gain": 1
+  },
+  {
+   "s": "pop",
+   "at": "say:4+4.0",
+   "gain": 1
+  },
+  {
+   "s": "murmur",
+   "at": "say:5+0.6",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:8+0.55",
+   "gain": 0.8
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "brand": "sp",
+ "title": "This tennis court was built on top of a hotel.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This tennis court was built|on top of a hotel.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 92
+ },
+ "say": [
+  {
+   "text": "This tennis court was built on top of a hotel.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "Two hundred and ten metres up. No net around it. Miss the ball, and it lands in the sea.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Two of the best players in the world went up. One of them said he was scared.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Normally, helicopters land there.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "That was in 2005. People still talk about it.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "It was never about tennis. It was about giving people something to tell a friend. What do your clients tell theirs?",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Write your empty hour on SocialPerks. You get the plan.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.9,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "roofTop.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "roofEdge.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+3.1",
+   "clip": "roofFall.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "roofScared.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "roofPilot.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "roofTalk.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.9",
+   "clip": "bookS.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0,
+   "speed": 0.95
+  },
+  {
+   "at": "say:7+2.2",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": "say:8-0.1",
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 212,
+  "gain": 0.36
+ },
+ "cover": 1.2,
+ "noises": [
+  {
+   "s": "pop",
+   "at": 0.5,
+   "gain": 1
+  },
+  {
+   "s": "pop",
+   "at": 1.35,
+   "gain": 1
+  },
+  {
+   "s": "wind",
+   "at": "say:2+0.2",
+   "gain": 0.7
+  },
+  {
+   "s": "boing",
+   "at": "say:2+1.65",
+   "gain": 0.7
+  },
+  {
+   "s": "whoosh",
+   "at": "say:2+3.2",
+   "gain": 1
+  },
+  {
+   "s": "water",
+   "at": "say:2+4.35",
+   "gain": 1
+  },
+  {
+   "s": "wind",
+   "at": "say:3+0.2",
+   "gain": 0.6
+  },
+  {
+   "s": "heart",
+   "at": "say:3+3.2",
+   "gain": 0.9
+  },
+  {
+   "s": "clock",
+   "at": "say:4+0.4",
+   "gain": 0.7
+  },
+  {
+   "s": "murmur",
+   "at": "say:5+0.6",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:8+0.55",
+   "gain": 0.8
+  }
+ ]
+}

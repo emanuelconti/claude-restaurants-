@@ -1,0 +1,49 @@
+{
+ "brand": "sp",
+ "date": "2027-12-04",
+ "slot": 5,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-rooftennis/rooftennis-1.jpg",
+  "editorial/sources/2027-01-01-rooftennis/rooftennis-2.jpg",
+  "editorial/sources/2027-01-01-rooftennis/rooftennis-3.jpg",
+  "editorial/sources/2027-01-01-rooftennis/rooftennis-4.jpg",
+  "editorial/sources/2027-01-01-rooftennis/rooftennis-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This tennis court was on top of a hotel.",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "210 metres up,|no net around it.",
+  "Helicopters land|there, normally.",
+  "People still|talk about it."
+ ],
+ "gives": "the day a hotel turned its helipad into a tennis court, and why people still tell it",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "In February 2005 a hotel in Dubai laid grass on its helipad, 210 metres up, and two of the world's best players went up. \"I was scared,\" Agassi said years later.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Gulf News, The National.",
+ "tags": "#hotel #tennis #dubai #hospitality #socialperks",
+ "sources": [
+  "Gulf News",
+  "The National"
+ ],
+ "facts": [
+  "gulfnews.com: Andre Agassi, on the match on the helipad of the Burj Al Arab: I was scared; 22 February 2005, with Roger Federer",
+  "thenationalnews.com, 2015, and hospitalitynet.org, 2005: about 210 metres up, artificial grass laid for the occasion, no fence, balls hit out to sea; a publicity event for the local tournament"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py"
+}

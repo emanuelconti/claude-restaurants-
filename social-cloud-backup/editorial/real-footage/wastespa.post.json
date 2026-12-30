@@ -1,0 +1,49 @@
+{
+ "brand": "sp",
+ "date": "2027-12-04",
+ "slot": 6,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-wastespa/wastespa-1.jpg",
+  "editorial/sources/2027-01-01-wastespa/wastespa-2.jpg",
+  "editorial/sources/2027-01-01-wastespa/wastespa-3.jpg",
+  "editorial/sources/2027-01-01-wastespa/wastespa-4.jpg",
+  "editorial/sources/2027-01-01-wastespa/wastespa-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This luxury spa was a mistake.",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "A power station|threw this water away.",
+  "It stayed.|It turned blue.",
+  "One person tried it|and told the others."
+ ],
+ "gives": "how the hot water of a power station became one of the most famous spas in the world",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "The Blue Lagoon, in Iceland, is water a power station let run out onto the lava in the seventies. People began to bathe in 1981. Today more than a million come every year.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: Reykjavik Grapevine, BBC Wildlife.",
+ "tags": "#spa #iceland #bluelagoon #wellness #socialperks",
+ "sources": [
+  "Reykjavik Grapevine",
+  "BBC Wildlife"
+ ],
+ "facts": [
+  "grapevine.is, 2025, and bluelagoon.com: the pools are the run-off of the Svartsengi power station, opened in 1976; in 1981 a man with psoriasis asked to bathe there and said that it helped; no promise about health is made by us",
+  "discoverwildlife.com (BBC Wildlife) and wikipedia.org: the first bathing place opened in 1987; more than a million visitors a year, 1.3 million in 2017"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py"
+}

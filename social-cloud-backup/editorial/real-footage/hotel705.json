@@ -1,0 +1,348 @@
+{
+ "brand": "sp",
+ "title": "This hotel opened thirteen hundred years ago.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This hotel opened|1,300 years ago.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 112
+ },
+ "say": [
+  {
+   "text": "This hotel opened thirteen hundred years ago.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "In the year seven hundred and five. Same hot spring.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "Samurai slept here. For fifty-two generations, one family had the keys.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Then, in 2017, nobody in the family wanted them.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "So the manager took them: the first one from outside, in thirteen centuries.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "One guest tells the next. That is how it lasts. You only need one, for Sunday night.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Write your empty hour on SocialPerks. You get the plan.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.9,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "innOpen.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "innSpring.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "innSamurai.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+1.55",
+   "clip": "innKeys.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "innNobody.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "innManager.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.9,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.0",
+   "clip": "bookS.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0,
+   "speed": 0.95
+  },
+  {
+   "at": "say:7+2.2",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": "say:8-0.1",
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 213,
+  "gain": 0.36
+ },
+ "cover": 1.2,
+ "noises": [
+  {
+   "s": "chime",
+   "at": 0.4,
+   "gain": 0.8
+  },
+  {
+   "s": "wind",
+   "at": 0.9,
+   "gain": 0.5
+  },
+  {
+   "s": "water",
+   "at": "say:2+0.2",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:2+0.9",
+   "gain": 0.6
+  },
+  {
+   "s": "pop",
+   "at": "say:2+1.6",
+   "gain": 0.6
+  },
+  {
+   "s": "pop",
+   "at": "say:2+2.3",
+   "gain": 0.6
+  },
+  {
+   "s": "snore",
+   "at": "say:3+0.2",
+   "gain": 0.8
+  },
+  {
+   "s": "clink",
+   "at": "say:3+1.7",
+   "gain": 1
+  },
+  {
+   "s": "clink",
+   "at": "say:3+2.4",
+   "gain": 0.8
+  },
+  {
+   "s": "clink",
+   "at": "say:3+3.0",
+   "gain": 0.8
+  },
+  {
+   "s": "servo",
+   "at": "say:4+1.4",
+   "gain": 0.5
+  },
+  {
+   "s": "shine",
+   "at": "say:5+0.9",
+   "gain": 1
+  },
+  {
+   "s": "chime",
+   "at": "say:5+1.4",
+   "gain": 0.8
+  },
+  {
+   "s": "pop",
+   "at": "say:8+0.55",
+   "gain": 0.8
+  }
+ ]
+}

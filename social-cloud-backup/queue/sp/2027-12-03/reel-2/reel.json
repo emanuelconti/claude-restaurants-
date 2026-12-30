@@ -1,0 +1,29 @@
+{
+  "date": "2027-12-03",
+  "title": "This chef gave back his three stars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 24.87,
+  "caption": "This chef gave back his three stars.\n\nLe Suquet had three stars since 1999. In 2018 the guide let it go: the first time a chef had asked.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: NPR, Euronews.\n\nSources: NPR; Euronews.\n\n#chef #michelin #restaurant #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 2,
+  "sources": [
+    "NPR",
+    "Euronews"
+  ],
+  "footage": [
+    "Mixkit clips 43031, 43037, 43038, 43039, 44753"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43031, 43037, 43038, 43039, 44753",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

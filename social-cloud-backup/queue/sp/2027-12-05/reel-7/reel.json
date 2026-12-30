@@ -1,0 +1,32 @@
+{
+  "date": "2027-12-05",
+  "title": "Why don't tattoos die with your cells?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 31.44,
+  "caption": "Why don't tattoos die with your cells?\n\nIn a mouse study, new immune cells picked up tattoo pigment left behind by other cells. The design still looked the same after 90 days.\n\n“Who did your tattoo?” That question can introduce a friend to your studio.\n\nTurn your customers into your marketing team. trysocialperks.com\n\nSource: Baranska et al. (2018), https://doi.org/10.1084/jem.20171608.\n\n#TattooArt #TattooStudio #Barcelona #WordOfMouth #SocialPerks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py with original signal_scene.py pigment_cycle diagram",
+  "music": "videokit3d/music3d.py, original SP code composition, seed 230",
+  "format": 18,
+  "slot": 7,
+  "sources": [
+    "Baranska et al. (2018), https://doi.org/10.1084/jem.20171608"
+  ],
+  "footage": [
+    "Mixkit Free stock 391, 392 and 395, illustrative tattoo work. Original signal_scene.py schematic of pigment capture and recapture in mice, not microscopy or researchers’ images."
+  ],
+  "credits": [
+    {
+      "by": "Mixkit 391, 392, 395. Public 1080p files verified 27 December 2026",
+      "license": "Mixkit Stock Video Free License"
+    },
+    {
+      "by": "SocialPerks original pigment schematic. Source for facts only: Baranska et al. 2018, J Exp Med, doi 10.1084/jem.20171608",
+      "license": "Original drawing made in signal_scene.py. No study images or third party figures used."
+    }
+  ]
+}

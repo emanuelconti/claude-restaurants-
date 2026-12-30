@@ -1,0 +1,26 @@
+{
+  "date": "2027-12-07",
+  "title": "“The usual?” Better than an “I love you”.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.53,
+  "caption": "“The usual?” Better than an “I love you”.\n\nThere's an exact day when you stop being a customer and become \"the one with the cortado\". Nobody tells you. You just notice.\n\nTomorrow the routine is back, and that's the good part: so is your bar.\n\nWhat's \"the usual\" for you?\n\n#coffee #localbar #neighbourhood #routine #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AvaMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 1,
+  "slot": 2,
+  "sources": [],
+  "footage": [
+    "Mixkit clips 43255, 43258, 43252, 4385, 43250"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 43255, 43258, 43252, 4385, 43250",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

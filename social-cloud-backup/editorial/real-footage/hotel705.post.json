@@ -1,0 +1,49 @@
+{
+ "brand": "sp",
+ "date": "2027-12-04",
+ "slot": 7,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-hotel705/hotel705-1.jpg",
+  "editorial/sources/2027-01-01-hotel705/hotel705-2.jpg",
+  "editorial/sources/2027-01-01-hotel705/hotel705-3.jpg",
+  "editorial/sources/2027-01-01-hotel705/hotel705-4.jpg",
+  "editorial/sources/2027-01-01-hotel705/hotel705-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This hotel opened 1,300 years ago.",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "Opened in 705.|Same hot spring.",
+  "52 generations|of one family.",
+  "One guest|tells the next."
+ ],
+ "gives": "the oldest hotel in the world, and what kept it full for thirteen centuries",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "Nishiyama Onsen Keiunkan, in Japan, opened in 705. Guinness calls it the oldest hotel in the world. One family ran it for 52 generations, adopted heirs included. In 2017 the general manager took over.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: My Modern Met, SoraNews24.",
+ "tags": "#hotel #japan #onsen #hospitality #socialperks",
+ "sources": [
+  "My Modern Met",
+  "SoraNews24"
+ ],
+ "facts": [
+  "mymodernmet.com and mentalfloss.com: Nishiyama Onsen Keiunkan, open since 705, in the Guinness book since 2011, 52 generations of one family, adopted heirs included; samurai among its guests",
+  "soranews24.com, 2019, and wikipedia.org: in 2017 nobody in the family wanted to take it over; the general manager became the first president from outside, through a new company"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py"
+}

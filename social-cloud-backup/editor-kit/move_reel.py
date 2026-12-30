@@ -38,8 +38,9 @@ def stranger(brand, slot):
 
 def parts(item_id, to=True):
     m = re.fullmatch(r'(sp|sin|gms)-(\d{4}-\d\d-\d\d)-(\d{1,2})', item_id)
-    if not m or not (1 <= int(m.group(3)) <= slots(m.group(1), m.group(2)) or int(m.group(3)) <= LAST_STRANGER and stranger(m.group(1), int(m.group(3)))):
-        sys.exit(f'{item_id}: write brand-date-slot, slot 1 to {slots(m.group(1), m.group(2)) if m else 8}, or {policy.STRANGERS_SLOT} to {LAST_STRANGER} for strangers only ({", ".join(policy.STRANGERS_BRANDS)})')
+    last = slots(m.group(1), m.group(2)) if m and to else 20      # a day of the burst had more than its hours: from there, never to there
+    if not m or not (1 <= int(m.group(3)) <= last or int(m.group(3)) <= LAST_STRANGER and stranger(m.group(1), int(m.group(3)))):
+        sys.exit(f'{item_id}: write brand-date-slot, slot 1 to {last}, or {policy.STRANGERS_SLOT} to {LAST_STRANGER} for strangers only ({", ".join(policy.STRANGERS_BRANDS)})')
     if to and stranger(m.group(1), int(m.group(3))) and not policy.strangers_cap(m.group(1), m.group(2)):
         sys.exit(f'{item_id}: the lane of the trial Reels is closed since 30 December 2026 (owner: everything as an ordinary Reel). Choose a slot of the profile.')
     return m.group(1), m.group(2), int(m.group(3))
@@ -47,6 +48,9 @@ def parts(item_id, to=True):
 
 def bring(folders):
     """A small clone keeps queue/ out of the disk: these folders come to it first, or git would not see them leave."""
+    folders = [f for f in folders if not (ROOT / f).exists()]
+    if not folders:
+        return
     git = lambda *a: subprocess.run(['git', '-C', str(ROOT.parent), *a], capture_output=True, text=True)
     if git('config', 'core.sparseCheckout').stdout.strip() == 'true':
         git('sparse-checkout', 'add', *(f'/{ROOT.name}/{f}/' for f in folders))
@@ -73,7 +77,8 @@ def only_strangers(path, yes):
         path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 
-def move(src, dst, why):
+def move(src, dst, why, empty=False):
+    """empty: the day it leaves may stay without a Reel (reserve.py, which looks at the whole day afterwards)."""
     (brand, day, slot), (brand2, day2, slot2) = parts(src, False), parts(dst)
     path, state = ROOT / 'queue.json', ROOT / 'state.json'
     raw = path.read_text(encoding='utf-8')
@@ -88,7 +93,7 @@ def move(src, dst, why):
     if old and old.get('kind') == 'reel':
         p.append(f'{dst} is a Reel already: choose the slot of a carousel or a free one')
     p += [f'{i} is already out: a published post is not changed' for i in (src, dst) if i in out]
-    if (day != day2 or stranger(brand2, slot2)) and not stranger(brand, slot) and not any(
+    if not empty and (day != day2 or stranger(brand2, slot2)) and not stranger(brand, slot) and not any(
             x['brand'] == brand and x['date'] == day and x.get('kind') == 'reel' and x['id'] != src and not policy.strangers(x) for x in items):
         p.append(f'{brand} {day} would stay without a Reel')
     if len(why.strip()) < 40:

@@ -1,0 +1,30 @@
+{
+  "date": "2027-12-04",
+  "title": "This hotel opened 1,300 years ago.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 30.0,
+  "caption": "This hotel opened 1,300 years ago.\n\nNishiyama Onsen Keiunkan, in Japan, opened in 705. Guinness calls it the oldest hotel in the world. One family ran it for 52 generations, adopted heirs included. In 2017 the general manager took over.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: My Modern Met, SoraNews24.\n\nSources: My Modern Met; SoraNews24.\n\n#hotel #japan #onsen #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 18,
+  "slot": 7,
+  "sources": [
+    "My Modern Met",
+    "SoraNews24"
+  ],
+  "footage": [
+    "No footage: every picture is our own drawing, and the site at work at the end"
+  ],
+  "credits": [
+    {
+      "by": "SocialPerks, drawn and animated in code (drawkit)",
+      "license": "Our own work"
+    }
+  ],
+  "scene": "drawn"
+}
