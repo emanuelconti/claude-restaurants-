@@ -136,7 +136,9 @@ def again(name, new, title, hook, lines, first, seed, drop=1, without=(), hook_y
         """'say:4+1.2' of the old film with its new number; None when that sentence is no longer there (a plain 0.1 belongs to the old opening)."""
         m = re.fullmatch(r'say:(\d+)(.*)', str(at))
         return f'say:{number[int(m[1])]}{m[2]}' if m and int(m[1]) in number else None
-    shots = list(first) + [dict(x, at=moved(x['at'])) for x in old['shots'] if moved(x['at'])]
+    look = {x['clip']: x.get('grade') for x in old['shots'] if 'clip' in x}      # a clip of the old film keeps the light it had there
+    first = [{k: v for k, v in dict(x, grade=look.get(x.get('clip'), x.get('grade'))).items() if v is not None} for x in first]
+    shots = first + [dict(x, at=moved(x['at'])) for x in old['shots'] if moved(x['at'])]
     noise = list(noises) + [dict(x, at=moved(x['at'])) for x in old.get('noises', []) if moved(x['at'])]
     say = [dict(text=lines[0], at=.12, pause=.25, show=False)] + [L(x, pause=.28) if isinstance(x, str) else x for x in lines[1:]] + kept
     return reel(new, old['brand'], title, hook, say, shots, voice=old['voice'], rate=old['rate'], hook_y=hook_y, size=size, caps_y=old['caps_y'],
