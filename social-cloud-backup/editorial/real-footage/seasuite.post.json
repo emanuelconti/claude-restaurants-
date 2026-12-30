@@ -1,0 +1,49 @@
+{
+ "brand": "sp",
+ "date": "2026-12-30",
+ "slot": 17,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-30-seasuite/seasuite-1.jpg",
+  "editorial/sources/2026-12-30-seasuite/seasuite-2.jpg",
+  "editorial/sources/2026-12-30-seasuite/seasuite-3.jpg",
+  "editorial/sources/2026-12-30-seasuite/seasuite-4.jpg",
+  "editorial/sources/2026-12-30-seasuite/seasuite-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "text_y": 0.66,
+ "title": "This bedroom costs $50,000 a night.",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "Five metres under|the sea.",
+  "Built in Singapore,|sunk in the Maldives.",
+  "One guest told|a friend."
+ ],
+ "gives": "the dearest bedroom under the sea, and why a full room starts with one guest",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "The Muraka, in the Maldives, opened in 2018 with its bedroom five metres under the sea. Built in Singapore, almost six hundred tonnes, brought by ship. $50,000 a night at the opening.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: South China Morning Post, Tatler.",
+ "tags": "#hotel #maldives #luxuryhotel #hospitality #socialperks",
+ "sources": [
+  "South China Morning Post",
+  "Tatler"
+ ],
+ "facts": [
+  "scmp.com, 2018, and tatlerasia.com: The Muraka at the Conrad Maldives Rangali Island, US$50,000 a night, a minimum of four nights, butler and chef round the clock",
+  "thenationalnews.com, 2019, and designboom.com, 2018: the bedroom about five metres under the surface under a curved acrylic dome, built in Singapore, about 600 tonnes, brought by ship and lowered into the sea"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py"
+}

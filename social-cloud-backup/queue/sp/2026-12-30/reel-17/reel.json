@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "title": "This bedroom costs $50,000 a night.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 29.23,
+  "caption": "This bedroom costs $50,000 a night.\n\nThe Muraka, in the Maldives, opened in 2018 with its bedroom five metres under the sea. Built in Singapore, almost six hundred tonnes, brought by ship. $50,000 a night at the opening.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: South China Morning Post, Tatler.\n\nSources: South China Morning Post; Tatler.\n\n#hotel #maldives #luxuryhotel #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 18,
+  "slot": 17,
+  "sources": [
+    "South China Morning Post",
+    "Tatler"
+  ],
+  "footage": [
+    "No footage: every picture is our own drawing, and the site at work at the end"
+  ],
+  "credits": [
+    {
+      "by": "SocialPerks, drawn and animated in code (drawkit)",
+      "license": "Our own work"
+    }
+  ],
+  "scene": "drawn"
+}

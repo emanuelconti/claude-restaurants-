@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-30",
+  "title": "The best restaurant in the world is a barbecue.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 29.13,
+  "caption": "The best restaurant in the world is a barbecue.\n\nAsador Etxebarri, in a small Basque village, was voted number one of The World's 50 Best Restaurants 2026. The chef builds his own grills. In 1990, when he opened, he waited tables.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nSources: CNBC, Google Arts & Culture.\n\nSources: CNBC; Google Arts & Culture.\n\n#restaurant #barbecue #chef #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "synthetic",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "videokit3d/music3d.py, original track written in code",
+  "format": 19,
+  "slot": 18,
+  "sources": [
+    "CNBC",
+    "Google Arts & Culture"
+  ],
+  "footage": [
+    "Mixkit clips 2773, 2774, 2777, 2780"
+  ],
+  "credits": [
+    {
+      "by": "Mixkit clips 2773, 2774, 2777, 2780",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+ "brand": "sp",
+ "title": "The best restaurant in the world is a barbecue.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "The best restaurant|in the world|is a barbecue.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 108
+ },
+ "say": [
+  {
+   "text": "The best restaurant in the world is a barbecue.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "It's in a tiny village in the Basque Country. Everything touches the fire. Even dessert.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "Caviar? On the grill. Ice cream? Smoked.",
+   "pause": 0.3,
+   "show": false
+  },
+  {
+   "text": "The chef builds his own grills. And when he opened, in 1990, he didn't even cook.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "In November, he became number one in the world.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "People go because a friend said: you have to come. Who says that about your Monday evening?",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Write your empty hour on SocialPerks. You get the plan.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.9,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "m2774.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": 1.55,
+   "clip": "m2780.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "fireVillage.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2+2.45",
+   "clip": "m2777.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:2+4.0",
+   "clip": "m2773.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "fireCaviar.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+1.85",
+   "clip": "fireIce.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "fireWeld.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:4+1.95",
+   "clip": "fireWaiter.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "fireCrown.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.3",
+   "clip": "bookN.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0,
+   "speed": 0.95
+  },
+  {
+   "at": "say:7+2.2",
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": "say:8-0.1",
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 210,
+  "gain": 0.36
+ },
+ "cover": 0.9,
+ "noises": [
+  {
+   "s": "crunch",
+   "at": 0.1,
+   "gain": 0.6
+  },
+  {
+   "s": "wind",
+   "at": "say:2+0.2",
+   "gain": 0.6
+  },
+  {
+   "s": "pop",
+   "at": "say:3+0.1",
+   "gain": 1
+  },
+  {
+   "s": "gasp",
+   "at": "say:3+0.7",
+   "gain": 0.8
+  },
+  {
+   "s": "air",
+   "at": "say:3+1.9",
+   "gain": 0.7
+  },
+  {
+   "s": "gasp",
+   "at": "say:3+2.6",
+   "gain": 0.5
+  },
+  {
+   "s": "zap",
+   "at": "say:4+0.2",
+   "gain": 0.7
+  },
+  {
+   "s": "zap",
+   "at": "say:4+0.9",
+   "gain": 0.6
+  },
+  {
+   "s": "ding",
+   "at": "say:4+2.3",
+   "gain": 0.6
+  },
+  {
+   "s": "whoosh",
+   "at": "say:5+0.3",
+   "gain": 0.6
+  },
+  {
+   "s": "chime",
+   "at": "say:5+1.55",
+   "gain": 1
+  },
+  {
+   "s": "shine",
+   "at": "say:5+1.75",
+   "gain": 0.8
+  },
+  {
+   "s": "pop",
+   "at": "say:8+0.55",
+   "gain": 0.8
+  }
+ ]
+}

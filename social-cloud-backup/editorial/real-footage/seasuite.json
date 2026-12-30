@@ -1,0 +1,377 @@
+{
+ "brand": "sp",
+ "title": "This bedroom costs fifty thousand dollars a night.",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+7%",
+ "hold": 0.7,
+ "caps_y": 0.7,
+ "hook": {
+  "text": "This bedroom costs|$50,000 a night.",
+  "to": "say:2-0.05",
+  "y": 0.13,
+  "size": 100
+ },
+ "say": [
+  {
+   "text": "This bedroom costs fifty thousand dollars a night.",
+   "pause": 0.25,
+   "at": 0.12,
+   "show": false
+  },
+  {
+   "text": "It's at the bottom of the sea, five metres down, in the Maldives.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "They built it in Singapore. Almost six hundred tonnes. Then they sent it by ship, and sank it.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "You get a butler, a chef, and a ceiling made of fish.",
+   "pause": 0.25,
+   "show": false
+  },
+  {
+   "text": "You pay to watch the fish. The fish watch you for free.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "You don't need a room under the sea. You need one guest who tells a friend: come with me.",
+   "pause": 0.4,
+   "show": false
+  },
+  {
+   "text": "Write your empty hour on SocialPerks. You get the plan.",
+   "pause": 0.45,
+   "show": false
+  },
+  {
+   "text": "Link in bio.",
+   "pause": 0.9,
+   "show": false
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "seaBed.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:2-0.05",
+   "clip": "seaCut.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3-0.05",
+   "clip": "seaShip.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:3+3.75",
+   "clip": "seaSink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.45
+  },
+  {
+   "at": "say:4-0.05",
+   "clip": "seaButler.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5-0.05",
+   "clip": "seaNose.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:5+1.45",
+   "clip": "seaCinema.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": "say:6-0.05",
+   "clip": "gift-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.4,
+   "speed": 1.6
+  },
+  {
+   "at": "say:6+3.2",
+   "clip": "bookS.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": "say:7-0.05",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 1.0,
+   "speed": 0.95
+  },
+  {
+   "at": "say:7+2.2",
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": "say:8-0.1",
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "brand": "sp",
+  "seed": 209,
+  "gain": 0.36
+ },
+ "cover": 1.75,
+ "noises": [
+  {
+   "s": "bubble",
+   "at": 0.15,
+   "gain": 1
+  },
+  {
+   "s": "boing",
+   "at": 1.4,
+   "gain": 0.8
+  },
+  {
+   "s": "gasp",
+   "at": 1.62,
+   "gain": 0.7
+  },
+  {
+   "s": "water",
+   "at": "say:2+0.6",
+   "gain": 0.7
+  },
+  {
+   "s": "bubble",
+   "at": "say:2+1.6",
+   "gain": 1
+  },
+  {
+   "s": "water",
+   "at": "say:3+0.3",
+   "gain": 0.7
+  },
+  {
+   "s": "water",
+   "at": "say:3+3.75",
+   "gain": 0.7
+  },
+  {
+   "s": "thump",
+   "at": "say:3+4.62",
+   "gain": 1
+  },
+  {
+   "s": "bubble",
+   "at": "say:3+4.8",
+   "gain": 1
+  },
+  {
+   "s": "ding",
+   "at": "say:4+0.4",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:4+1.1",
+   "gain": 1
+  },
+  {
+   "s": "bubble",
+   "at": "say:4+2.0",
+   "gain": 1
+  },
+  {
+   "s": "pop",
+   "at": "say:5+0.1",
+   "gain": 0.6
+  },
+  {
+   "s": "crunch",
+   "at": "say:5+1.9",
+   "gain": 0.8
+  },
+  {
+   "s": "crunch",
+   "at": "say:5+2.5",
+   "gain": 0.7
+  },
+  {
+   "s": "pop",
+   "at": "say:8+0.55",
+   "gain": 0.8
+  }
+ ]
+}
