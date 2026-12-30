@@ -1,5 +1,5 @@
 {
- "written": "2026-12-30T17:26:20+00:00",
+ "written": "2026-12-30T18:02:00+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -690,10 +690,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 58,
+    "posts": 59,
     "total": 23,
-    "median": 0.0,
-    "at_zero": 47,
+    "median": 0,
+    "at_zero": 48,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -723,8 +723,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 33,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -739,8 +739,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 10,
-      "median": 0.5,
+      "posts": 11,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -853,8 +853,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 29,
-      "median": 0,
+      "posts": 30,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -967,8 +967,8 @@
      },
      {
       "name": "19",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
