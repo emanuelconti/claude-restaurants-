@@ -1,5 +1,5 @@
 {
- "written": "2026-12-30T07:20:42+00:00",
+ "written": "2026-12-30T08:29:03+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -38,15 +38,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 58,
-      "median": 0.0,
+      "posts": 59,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 39,
-      "median": 0,
+      "posts": 38,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -81,13 +81,6 @@
       "few_posts": true
      },
      {
-      "name": "12",
-      "posts": 18,
-      "median": 0.5,
-      "best": 2,
-      "few_posts": false
-     },
-     {
       "name": "3",
       "posts": 2,
       "median": 0.5,
@@ -100,6 +93,13 @@
       "median": 0,
       "best": 3,
       "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 19,
+      "median": 0,
+      "best": 2,
+      "few_posts": false
      },
      {
       "name": "6",
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 54,
-      "median": 0.0,
+      "posts": 55,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -217,10 +217,10 @@
      },
      {
       "name": "other",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 0,
-      "few_posts": false
+      "few_posts": true
      },
      {
       "name": "voicepaper",
@@ -424,9 +424,9 @@
    "youtube": {
     "measure": "views",
     "posts": 55,
-    "total": 100,
+    "total": 89,
     "median": 0,
-    "at_zero": 36,
+    "at_zero": 37,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -437,18 +437,18 @@
       "layout": "list"
      },
      {
-      "title": "How to write a Christmas card she'll keep",
-      "score": 11,
-      "url": "https://www.youtube.com/shorts/D31hRlUvwmk",
-      "id": "gms-2026-12-16-2",
-      "format": null,
-      "layout": "other"
-     },
-     {
       "title": "3 questions to ask a friend before the year ends",
       "score": 10,
       "url": "https://www.youtube.com/shorts/QxxLsgfsv-s",
       "id": "gms-2026-12-21-2",
+      "format": null,
+      "layout": "other"
+     },
+     {
+      "title": "Five texts for the friend who's quiet this December",
+      "score": 9,
+      "url": "https://www.youtube.com/shorts/SoBc7PX3dbA",
+      "id": "gms-2026-12-18-2",
       "format": null,
       "layout": "other"
      }
@@ -456,15 +456,15 @@
     "kind": [
      {
       "name": "carousel",
-      "posts": 23,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
      {
       "name": "Reel",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 33,
+      "median": 0,
       "best": 7,
       "few_posts": false
      }
@@ -521,8 +521,8 @@
      },
      {
       "name": "12",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 3,
       "few_posts": true
      },
@@ -578,13 +578,6 @@
       "few_posts": true
      },
      {
-      "name": "other",
-      "posts": 10,
-      "median": 0.5,
-      "best": 11,
-      "few_posts": false
-     },
-     {
       "name": "list",
       "posts": 10,
       "median": 0.0,
@@ -592,9 +585,16 @@
       "few_posts": false
      },
      {
+      "name": "other",
+      "posts": 9,
+      "median": 0,
+      "best": 10,
+      "few_posts": true
+     },
+     {
       "name": "footage",
-      "posts": 28,
-      "median": 0.0,
+      "posts": 29,
+      "median": 0,
       "best": 7,
       "few_posts": false
      },
@@ -607,13 +607,6 @@
      }
     ],
     "hour": [
-     {
-      "name": "15",
-      "posts": 2,
-      "median": 5.5,
-      "best": 11,
-      "few_posts": true
-     },
      {
       "name": "13",
       "posts": 11,
@@ -661,6 +654,13 @@
       "posts": 3,
       "median": 0,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "15",
+      "posts": 2,
+      "median": 0.0,
+      "best": 0,
       "few_posts": true
      },
      {
