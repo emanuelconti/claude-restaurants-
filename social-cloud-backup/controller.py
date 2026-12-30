@@ -342,7 +342,9 @@ else:
   for to_strangers in (True,False):
    time.sleep(RUSH_GAP*30)
    for b in in_a_hurry():
-    if (b in STRANGERS_BRANDS or not to_strangers) and process_channel(b,'ig',to_strangers):going=True
+    # A closed lane is not visited: what waits there on hold would end the run in red and stop the round of every profile.
+    if to_strangers and not (b in STRANGERS_BRANDS and strangers_cap(b,local_now(dt.datetime.now(dt.timezone.utc),b).date().isoformat())):continue
+    if process_channel(b,'ig',to_strangers):going=True
   going=going and not errors
 if errors:raise SystemExit('\n'.join(errors))
 if '--check' in sys.argv and os.environ.get('BACKUP_BRAND','all') in ('all','gms'):

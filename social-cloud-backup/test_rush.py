@@ -1,5 +1,6 @@
 """A morning of rush (owner, 30 December 2026): Instagram goes by the clock of the last Reel, and a run downloads only what it needs."""
-import datetime as dt, os, tempfile, unittest
+import datetime as dt, os, sys, tempfile, textwrap, types, unittest
+from pathlib import Path
 from unittest.mock import patch
 import policy as P
 from days_in_play import folders, in_play
@@ -40,6 +41,19 @@ class Rush(unittest.TestCase):
             began = os.stat(os.path.join(root, '.git', 'description')).st_mtime
             self.assertAlmostEqual(P.minutes_gone(root, began + 13 * 60), 13, places=3)
         self.assertLessEqual(P.RUSH_MINUTES + P.RUSH_GAP + 5, 38)                          # the last round and the receipts fit
+
+    def test_a_closed_lane_is_not_visited(self):
+        # 30 December, 09:11 UTC: a Reel on hold in the closed lane ended the round of every profile, and the run in red.
+        text = (Path(P.__file__).parent / 'controller.py').read_text()
+        loop = textwrap.dedent(text[text.index(' def in_a_hurry():'):text.index('if errors:raise SystemExit')])
+        for open_lane, wanted in ((0, {False}), (4, {True, False})):
+            seen, rounds = [], iter((0, 0, 99))
+            exec(loop, dict(os=os, sys=types.SimpleNamespace(argv=['controller.py']), dt=dt, cron='', recover=False, errors=[], R=Path('.'),
+                            time=types.SimpleNamespace(sleep=lambda s: None), minutes_gone=lambda root: next(rounds), RUSH_MINUTES=24, RUSH_GAP=8,
+                            selected_brands=lambda c, b: ('sp', 'sin', 'gms'), hurry=lambda b, now: True, local_now=P.local_now, STRANGERS_BRANDS=('sp',),
+                            strangers_cap=lambda b, day: open_lane, process_channel=lambda b, c, lane: seen.append((b, lane)) or True))
+            self.assertEqual({lane for b, lane in seen}, wanted)
+            self.assertEqual([b for b, lane in seen if not lane], ['sp', 'sin', 'gms'] * 2)
 
     def test_strangers_leave_in_the_morning_too(self):
         early = dt.datetime(2026, 12, 30, 8, tzinfo=UTC)

@@ -61,6 +61,8 @@ def W(at, clip, start, path, grade=None, **k):
 
 # SocialPerks, since 29 December 2026: the last two shots of every Reel are our own product at work (ours/, filmed on the site)
 ASK = 'When are you empty? Write it here. You get the plan.'
+# since 30 December 2026 (AUTOMATION_RULES.md, 0h): "citarlo, che vada in bio e inizino a usarlo". The last two sentences of every Reel are END, their shots bio(n)
+END = [dict(text='Write your empty hour on SocialPerks. You get the plan.', pause=.45), dict(text='Link in bio.', pause=.9)]
 
 
 def gift(at, kind, start=1.45, speed=1.5):
@@ -73,6 +75,13 @@ def site(n, kind, start=.8, speed=1.4):
     """Our page at work while sentence number n (ASK) is said: somebody writes when their place is empty and the plan comes.
     kind: cb cocktail bar, gy gym, ho hotel, hs hair salon, re restaurant, sp spa. The address is in sight from the first frame to the last."""
     return [V(f'say:{n}-0.05', f'site-{kind}', start, z0=1, z1=1, speed=speed)]
+
+
+def bio(n, kind):
+    """The three steps while END is said (its first sentence is number n): the empty hour is written on our page, the plan comes, a finger
+    touches the link in our bio. kind: like site(). The finger is drawkit/scenes/bio.js, clip bioTap (4 seconds)."""
+    return [V(f'say:{n}-0.05', f'site-{kind}', 1.0, z0=1, z1=1, speed=.95), V(f'say:{n}+2.2', f'site-{kind}', 5.85, z0=1, z1=1),
+            V(f'say:{n + 1}-0.1', 'bioTap', 0, z0=1, z1=1)]
 
 
 def N(noise, at, gain=1, **k):
