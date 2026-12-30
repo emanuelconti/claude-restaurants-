@@ -1,14 +1,14 @@
 {
- "written": "2026-12-30T03:49:47+00:00",
+ "written": "2026-12-30T04:50:50+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 95,
+    "posts": 96,
     "total": 33,
-    "median": 0,
-    "at_zero": 74,
+    "median": 0.0,
+    "at_zero": 75,
     "best": [
      {
       "title": "You asked for a sign. Here are six.",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 56,
-      "median": 0.0,
+      "posts": 57,
+      "median": 0,
       "best": 4,
       "few_posts": false
      },
@@ -103,8 +103,8 @@
      },
      {
       "name": "6",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 51,
-      "median": 0,
+      "posts": 52,
+      "median": 0.0,
       "best": 4,
       "few_posts": false
      },
@@ -289,8 +289,8 @@
      },
      {
       "name": "12",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -423,10 +423,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 53,
+    "posts": 54,
     "total": 93,
-    "median": 0,
-    "at_zero": 35,
+    "median": 0.0,
+    "at_zero": 36,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -463,8 +463,8 @@
      },
      {
       "name": "Reel",
-      "posts": 30,
-      "median": 0.0,
+      "posts": 31,
+      "median": 0,
       "best": 7,
       "few_posts": false
      }
@@ -479,8 +479,8 @@
      },
      {
       "name": "6",
-      "posts": 5,
-      "median": 3,
+      "posts": 6,
+      "median": 3.0,
       "best": 7,
       "few_posts": true
      },
@@ -593,8 +593,8 @@
      },
      {
       "name": "footage",
-      "posts": 25,
-      "median": 0,
+      "posts": 26,
+      "median": 0.0,
       "best": 7,
       "few_posts": false
      },
@@ -644,8 +644,8 @@
      },
      {
       "name": "12",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 5,
       "few_posts": true
      },
