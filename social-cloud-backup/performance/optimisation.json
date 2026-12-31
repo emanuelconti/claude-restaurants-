@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T07:26:21+00:00",
+ "written": "2026-12-31T07:54:06+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 23,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 24,
+    "median": 0,
+    "at_zero": 23,
     "best": [],
     "kind": [],
     "format": [],
@@ -393,8 +393,8 @@
      },
      {
       "name": "15",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
