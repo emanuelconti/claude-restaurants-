@@ -6,7 +6,7 @@ workshop: 33 Reels were made with its first version on 26 December, and every co
 
 One Reel takes one look for clips, one plan of 15 lines, two looks at the result. Make them in batches of 5 to 10.
 
-**SocialPerks and Good Message Studio: follow [EVERY_DAY.md](EVERY_DAY.md), one page from an empty folder to the queue. Since 29 December the first lines below (salad, "how to spot a friend") are no longer the model for them.**
+**Every day, all three accounts: follow [EVERY_DAY.md](EVERY_DAY.md), one page from an empty folder to the queue, rewritten on 31 December 2026 (great real photographs, music, five short lines, no synthetic voice), with stories ready to be told. Its helpers: `sp_film`, `sin_film`, `gms_film` in plan.py, `sp_post`, `sin_post`, `gms_post` in captions.py, `photos.py`, `tools.py`. What follows here is the workshop behind it: films with real footage, voices, older formats.**
 
 ## A film without a voice (rule 0i, since 30 December 2026: this is the ordinary one)
 

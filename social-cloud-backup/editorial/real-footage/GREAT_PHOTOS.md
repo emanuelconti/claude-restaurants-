@@ -33,7 +33,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | The Alps, snow and stars | 1519681393784-d120267933ba, 1530122037265-a5f1f91d3b99, 1483921020237-2ff51e8e4b22, 1565992441121-4367c2967103, 1605540436563-5bca919ae766 | sp-wintersbet, 31 December |
 | The Alps, the Matterhorn, a village under snow | 1491555103944-7c647fd857e6, 1520681279154-51b3fb4ea0f7, 1548777123-e216912df7d8 | free |
 | New York, the Empire State Building | 1555109307-f7d9da25c244, 1534430480872-3498386e7856, 1546436836-07a91091f160, 1518391846015-55a9cc003b25 | sp-emptystate and sin-airmast, 31 December |
-| New York, Times Square | 1496442226666-8d4d0e62e6e9, 1602940659805-770d1b3b9911, 1534270804882-6b5048b1c1fc | sp-ballwait, 31 December |
+| New York, Times Square | 1496442226666-8d4d0e62e6e9, 1602940659805-770d1b3b9911, 1534270804882-6b5048b1c1fc | sp-ballwait, 31 December; gms-wishrain, 31 December (the second) |
 | New York, other views | 1485871981521-5b1fd3805eee, 1543716091-a840c05249ec, 1499092346589-b9b6be3e94b2, 1514565131-fce0801e5785, 1522083165195-3424ed129620, 1500916434205-0c77489c6cf7 | free |
 | Las Vegas, the fountains of the Bellagio at night | 1581351721010-8cf859cb14a4 | sp-freeshow, 31 December |
 | Las Vegas, the welcome sign | 1605833556294-ea5c7a74f57d | free (the sign does not fit in an upright frame) |
@@ -45,7 +45,8 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Amsterdam | 1534351590666-13e3e96b5017, 1512470876302-972faa2aa9a4, 1517736996303-4eec4a66bb17 | sp-stayaway, 1 January |
 | Barcelona from above, the Sagrada Familia | 1583422409516-2895a77efded | sp-unfinished, 1 January |
 | Barcelona, Park Güell | 1523531294919-4bcd7c65e216 | sp-luxhomes, 1 January |
-| Madrid; Barcelona, Casa Batlló | 1539037116277-4db20889f2d4, 1543783207-ec64e4d95325; 1579282240050-352db0a14c21 | free |
+| Madrid, the Gran Vía at sunset; by day | 1539037116277-4db20889f2d4; 1543783207-ec64e4d95325 | sp-spainsilent, 31 December (the first) |
+| Barcelona, Casa Batlló | 1579282240050-352db0a14c21 | free |
 | Venice | 1523906834658-6e24ef2386f9, 1514890547357-a9ee288728e0, 1520175480921-4edfa2983e0f | sp-citytickets, 1 January |
 | Venice, other views | 1534113414509-0eec2bfb493f, 1498307833015-e7b400441eb8, 1533676802871-eca1ae998cd5 | free |
 | London, the Great Clock | 1486299267070-83823f5448dd, 1529655683826-aba9b3e77383 | sp-oldpennies, 1 January |
@@ -56,7 +57,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Florence, Tuscany, Manarola | 1541370976299-4d24ebbc9077, 1516108317508-6788f6a160e4, 1516483638261-f4dbaf036963 | free |
 | Tokyo | 1540959733332-eab4deabeeaf, 1503899036084-c55cdd92da26, 1542051841857-5f90071e7989, 1554797589-7241bb691973, 1536098561742-ca998e48cbcc, 1513407030348-c983a97b98d8 | free |
 | Japan, a red gate in a lake; a lantern | 1492571350019-22de08371fd3; 1528360983277-13d401cdc186 | free |
-| Dubai, the Burj Khalifa | 1533395427226-788cee25cc7b, 1582672060674-bc2bd808a8b5, 1512453979798-5ea266f8880c | sin-windtower, 31 December; sp-twosunsets, 1 January |
+| Dubai, the Burj Khalifa | 1533395427226-788cee25cc7b, 1582672060674-bc2bd808a8b5, 1512453979798-5ea266f8880c | sin-windtower, 31 December; sp-kfcnight, 31 December (the second); sp-twosunsets, 1 January |
 | Dubai, the Burj Al Arab | 1546412414-e1885259563a, 1518684079-3c830dcef090 | sp-lobbytour, 1 January |
 | Dubai, camels; by night | 1528702748617-c64d49f918af, 1526495124232-a04e1849168c | free |
 | Paris, the Louvre and its pyramid | 1565099824688-e93eb20fe622, 1541264161754-445bbdd7de52, 1587648415693-4a5362b2ce41 | sp-louvre, 1 January |
@@ -122,6 +123,47 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Versailles: the Hall of Mirrors, a painted ceiling | 1595841044697-86e94ea53c77, 1650765931316-3033ca92409b | sp, 6 January |
 | Mont Saint-Michel at sunset | 1671010496251-22eab06e3292 | sp, 7 January |
 | The Taj Mahal: lilac sky, blue sky, through a gate, tall | 1524492412937-b28074a5d7da, 1564507592333-c60657eea523, 1548013146-72479768bada, 1526711657229-e7e080ed7aa1 | sp, 2 January |
+| Dubai, the Burj Khalifa on New Year’s Eve, upright | 1736108911766-579091058cf5 | sp-kfcnight, 31 December |
+| Confetti: on turquoise; over a crowd at night | 1513151233558-d860c5398176, 1492684223066-81342ee5ff30 | gms-wishrain, 31 December |
+| Fireworks, pink and white | 1521478413868-1bbd982fa4a5 | sp-spainsilent, 31 December |
+| Grapes: green on a board | 1625499940894-8796928bf9c4 | sp-spainsilent, 31 December |
+| Grapes: dark ones on the vine; a dark bunch on white; dark ones in two hands | 1537640538966-79f369143f8f, 1596363505729-4190a9506133, 1423483641154-5411ec9c0ddf | free |
+| Seattle, the Space Needle at dusk | 1594664233467-708a77a3299f | free |
+| New York, the Atlas of Rockefeller Center from below; Manhattan Bridge from the street | 1602089266537-57cb22e5235b, 1492666673288-3c4b4576ad9a | free |
+| New York, Central Park and Manhattan from above | 1568515387631-8b650bbcdb90 | free |
+| Prague: Charles Bridge from above; the green domes; the river with a boat | 1519677100203-a0e668c92439, 1541849546-216549ae216d, 1592906209472-a36b1f3782ef | free |
+| Berlin by night with the television tower | 1528728329032-2972f65dfb3f | free |
+| Abu Dhabi, the Louvre and its dome on the water | 1672324016837-4b803c38fc95 | free |
+| Ho Chi Minh City, fireworks on the tallest tower | 1579952775264-625f17561a5d | free |
+| Yosemite: the valley at dawn; Half Dome with a deer, upright; the fall in the water | 1506744038136-46273834b3fb, 1472396961693-142e6e269027, 1562310503-a918c4c61e38 | free |
+| Lake Braies: from above with a boat; from inside a boat | 1501785888041-af3ef285b470, 1476514525535-07fb3b4ae5f1 | free |
+| China, the Great Wall in autumn; the Forbidden City | 1547981609-4b6bfe67ca0b | free |
+| Bangkok, Chinatown by night; Krabi, long boats under the rock | 1508009603885-50cf7c579365 | free |
+| Northern lights: over snow; green over firs; over blocks of ice | 1529963183134-61a90db47eaf | free |
+| Iceland: the bay of Vestrahorn; the waterfall Seljalandsfoss; ice on the lagoon | 1504829857797-ddff29c27927, 1476610182048-b716b8518aae, 1518100865195-fb9f94849f9c | free |
+| Monument Valley; Valley of Fire, the road, upright | 1509316785289-025f5b846b35, 1500530855697-b586d89ba3ee | free |
+| Desert dunes with the sun; an acacia in golden mist | 1473580044384-7ba9967e16a0, 1489493887464-892be6d1daae | free |
+| Lake Como, the steps of Bellagio, upright | 1583855282680-6dbdc69b0932 | free |
+| Cape Town, the beach under the Twelve Apostles | 1663438369992-fd1ed8dddd75 | free |
+| Chicago, the river at dusk, upright | 1519999482648-25049ddd37b1 | free |
+| Kyoto and Japan: a castle; pagodas (two) | 1491884662610-dfcd28f30cfb, 1578469645742-46cae010e5d4 | seen small, not used yet |
+| Cars: a yellow Porsche; a red AMG GT; an AMG GT | 1632245889029-e406faaa34cd, 1553440569-bcc63803a83d, 1618843479313-40f8afb4b4d8 | seen small, not used yet |
+| Watches: an Omega; Rolex (two) | 1523170335258-f5ed11844a49, 1547996160-81dfa63595aa, 1587836374828-4dbafa94cf0e | seen small, not used yet |
+| Bags (two); perfumes (two) | 1584917865442-de89df76afd3, 1548036328-c9fa89d128fa, 1588405748880-12d1d2a59f75, 1523293182086-7651a899d37f | seen small, not used yet |
+| Giza, camels and a pyramid | 1539768942893-daf53e448371 | seen small, not used yet |
+| Marrakech, the square; a fountain with mosaics | 1587974928442-77dc3e0dba72, 1539020140153-e479b8c22e70 | seen small, not used yet |
+| Rothenburg; Porto; Manarola; Vienna; Budapest; Istanbul | 1516550893923-42d28e5677af, 1541343672885-9be56236302a, 1524231757912-21f4fe3a7200 | seen small, not used yet |
+| Paris: a bridge; a street; macarons | 1558326567-98ae2405596b | seen small, not used yet |
+| Barcelona from above | 1562883676-8c7feb83f09b | seen small, not used yet |
+| Cape Town with Table Mountain | 1580060839134-75a5edca2e99 | seen small, not used yet |
+| Niagara; Moraine Lake; a river gorge; a salt desert | 1489447068241-b3490214e879, 1503614472-8c93d56e92ce, 1491552222800-c124480c9b02, 1670593061290-bce356c349ef | seen small, not used yet |
+| Libraries (two) | 1481627834876-b7833e8f5570, 1507842217343-583bb7270b66 | seen small, not used yet |
+| Villas with a pool (four); a pink house with a terrace; a pool with palms | 1512917774080-9991f1c4c750, 1613490493576-7fde63acd811, 1600596542815-ffad4c1539a9, 1613977257363-707ba9348227, 1509870449717-5609536a5393, 1596436889106-be35e843f974 | seen small, not used yet |
+| Rooms (three) | 1505691938895-1758d7feb511, 1522771739844-6a9f6d5f14af, 1560448204-e02f11c3d0e2 | seen small, not used yet |
+| A bar with bottles; a terrace; a restaurant with plants; sushi; a steak; wine (two) | 1514933651103-005eec06c04b, 1559925393-8be0ec4767c8, 1551632436-cbf8dd35adfa, 1579871494447-9811cf80d66c, 1558030006-450675393462, 1506377247377-2a5b3b417ebb, 1474722883778-792e7990302f | seen small, not used yet |
+| Massages (two) | 1544161515-4ab6ce6db874, 1600334089648-b0d9d3028eb2 | seen small, not used yet |
+| Animals: a fox; a stag; a king penguin; a turtle; a clownfish; a zebra; a tiger; a pug; a bulldog with a beret | 1474511320723-9a56873867b5, 1453805622064-de9796753c22, 1517783999520-f068d7431a60, 1591025207163-942350e47db2, 1535591273668-578e31182c4f, 1501706362039-c06b2d715385, 1561731216-c3a4d99437d5, 1517849845537-4d257902454a, 1517519014922-8fc06b814a0e | seen small, not used yet |
+| An old Dutch painting of flowers (never cut or altered) | 1579783902614-a3fb3927b6a5 | seen small, not used yet |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

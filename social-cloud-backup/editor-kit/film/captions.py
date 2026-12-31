@@ -86,3 +86,55 @@ EXAMPLES = {
         'Which one is yours: one, two or three?', 'Got one? Send her this. And let her sing.',
         '#FriendForLife #BestFriends #Singapore #Australia', 'you-are-not-alone-4', format=14),
 }
+
+
+# ---------------------------------------------------------------- the three films of every day (EVERY_DAY.md): sp_film, sin_film, gms_film of plan.py
+
+MARZ = ('@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, '
+        'few words. The way of telling only: every picture is free to use and named below')
+MADE = 'Our own page at work, filmed on our site'
+
+
+def pictures(photos):
+    """{'the name it has in clips/': 'what it shows'} becomes the lines of the notes, the rights and the words of the caption. The number of each photograph is
+    the one photos.py wrote down when it fetched it (photos.txt in the workspace), so nobody copies a number by hand."""
+    import os
+    known = dict(line.split(None, 1) for line in (Path(os.environ.get('FILM', '/tmp/film')) / 'photos.txt').read_text().splitlines() if line.strip())
+    lines, by = [], []
+    for name, what in photos.items():
+        number = known.get(name, '').strip()
+        if not number:
+            raise SystemExit(f'{name}: photos.txt does not know its number. Fetch it with photos.py get, or nasa')
+        nasa = number.startswith('nasa:')
+        lines.append(f'NASA photo {number[5:]} ({what})' if nasa else f'Unsplash, photo {number} ({what}), Unsplash License')
+        who = 'NASA' if nasa else 'Unsplash'
+        if who not in by:
+            by.append(who)
+    rights = [dict(by=f'{who}, {next(iter(photos.values()))}', license='NASA media, public domain; no endorsement' if who == 'NASA' else 'Unsplash License, free for commercial use') for who in by]
+    return lines, rights, f"Photos: {', '.join(by)}."
+
+
+def sp_post(title, points, gives, body, tags, sources, facts, photos, frames=(0, 1, 2, 3, 4), more=()):
+    """SocialPerks. title: at most nine words. points: three, at most ten words each. gives: what whoever watches takes away (a note of ours, not published).
+    body: two or three short sentences, 35 words at most. tags: four, ours is added. sources: names, the first is written in the caption. facts: 'site: what it says'.
+    photos: {'name in clips/': 'what it shows'}. frames: the five pictures of the plan, counted from 0, that become the slides. more: other footage, as a line."""
+    lines, rights, words = pictures(photos)
+    p = story(title, list(points), gives, list(frames), f'{body}\n\n{GO}\n\n{words} Source: {sources[0]}.', tags, list(sources), list(facts))
+    return dict(p, model=MARZ, footage=[*more, *lines, MADE], credits=rights)
+
+
+def sin_post(title, points, gives, ask, body, tags, sources, facts, photos, frames=(0, 1, 2, 3, 4), more=()):
+    """Sowld. ask: ('a question to who is watching', 'three words more'). tags: five. The rest as sp_post, without our page: this account sells nothing."""
+    lines, rights, words = pictures(photos)
+    return dict(title=title, format=12, model=MARZ, points=list(points), gives=gives, frames=list(frames), cta=dict(title=ask[0], line=ask[1]),
+                body=f'{body}\n\n{words} Source: {sources[0]}.', tags=tags, sources=list(sources), facts=list(facts), footage=[*more, *lines], credits=rights)
+
+
+def gms_post(title, hook, told, ask, close, tags, hoodie, sources, facts, photos, more=()):
+    """Good Message Studio. title, hook: at most nine words. told: 15 to 18 words, no more. ask: a question. close: one thing to do today. tags: three, the brand's own
+    is added. hoodie: the key given to gms_film; its message is written by itself. The whole caption stays under 70 words."""
+    book = json.loads((Path(__file__).resolve().parent / 'ours' / 'hoodies' / 'hoodies.json').read_text())
+    message = book[hoodie]['message']
+    lines, rights, words = pictures(photos)
+    p = gms(title, hook, message, '', ask, close, tags, hoodie, model=MARZ, footage=[*more, *lines], credits=rights, sources=list(sources), facts=list(facts))
+    return dict(p, body=f'{told}\n\nOn the back: {message.rstrip(".").title()}, our hoodie: {SHOP} (link in bio)\n\n{words} Source: {sources[0]}.')

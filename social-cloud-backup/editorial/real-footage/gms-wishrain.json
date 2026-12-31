@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Tonight New York will rain wishes.",
+ "voice": null,
+ "seconds": 12.15,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Tonight New York|*will rain wishes.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Strangers wrote them|*on the confetti.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Thrown by hand,|*at midnight.*",
+   "to": 7.75
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 8.95,
+   "text": "Link in bio.",
+   "to": 12.15
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "confteal.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "confblue.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ts2.jpg",
+   "path": [
+    [
+     0.0,
+     0.33,
+     0.5,
+     1.05
+    ],
+    [
+     2.75,
+     0.44,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-reviewed-dec05-4.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.35,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 389,
+  "from": 13.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -366,6 +366,23 @@ def history():
     return out
 
 
+def films():
+    """Every Reel already made: (brand, day, short name, its plan, its caption). The day is the one of the queue, because a film may have been moved; what is no longer
+    in the queue keeps the day written with its caption."""
+    days, out = {}, []
+    for i in json.loads((BACKUP / 'queue.json').read_text()):
+        if i.get('kind') == 'reel':
+            days.setdefault((i['brand'], i['title']), i['date'])
+    for f in REAL.glob('*.post.json'):
+        try:
+            post, plan = json.loads(f.read_text()), json.loads(f.with_name(f.name.replace('.post.json', '.json')).read_text())
+        except (OSError, ValueError):
+            continue
+        if isinstance(plan, dict) and plan.get('brand'):
+            out.append((plan['brand'], days.get((plan['brand'], post.get('title'))) or post.get('date') or '', f.name[:-10], plan, post))
+    return out
+
+
 def resting(uses, brand, today=None):
     """Of the uses of one clip, those that forbid it to this account today."""
     today = today or datetime.date.today()

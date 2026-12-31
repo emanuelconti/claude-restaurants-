@@ -1,19 +1,19 @@
-# One true story a run: from an empty folder to the queue
+# Films of the day: from an empty folder to the queue
 
-For the scheduled sessions that make the Reels of SocialPerks and Good Message Studio, and for whoever starts with nothing in memory.
-Sections 1 and 2 were run from an empty folder on 29 December 2026; the others are how every film of that night was made. Where an older page says otherwise, this one wins; over this one win only
-`AUTOMATION_RULES.md`, sections **0f** (SocialPerks), **0d** (Good Message Studio) and **6** (what may be said about the offer).
+For the scheduled sessions that make the Reels of SocialPerks (`sp`), Sowld (`sin`) and Good Message Studio (`gms`), and for whoever starts with nothing in memory.
+Rewritten on 31 December 2026 for the format of rule **0i** of `AUTOMATION_RULES.md`: great real pictures, a piece of music, a few white words, no synthetic voice.
+Where an older page says otherwise this one wins; over this one wins only `AUTOMATION_RULES.md` (0i, 0h, 0g, and 6 for what may be said about the offer).
 
-The owner, 29 December 2026: "devono portare vendite", "hook eccezionale, persone, cose interessanti", "schiacciare su sito e acquistare".
-So: a stranger stops, watches to the end, goes to the profile, opens the site and writes when their place is empty. One story done well is a
-good run. A video that would fit any other page is not made. Nobody watches you work: decide by yourself, never ask, push after each film.
+The owner: "devono essere eccezionali", "luxury vero", "poche parole", "niente AI content", "devono portare in bio e a usare il sistema". So: a stranger stops at the first
+picture, reads five short lines, learns something true that sounds impossible, and on SocialPerks sees our page at work. **A hole in the day is better than a weak film.**
+Nobody watches you work: decide by yourself, never ask, push after every group of films.
 
 ## 0. Never
 
-- Never publish by hand, never touch `state.json`, `tokens.enc.json`, a post already out, or a hold (`editorial_holds.json`). GitHub Actions sends what is in `queue.json`.
+- Never publish by hand; never touch `state.json`, `tokens.enc.json` or a post already out; never clear a hold (`editorial_holds.json`) unless a new film has just taken the place of the held one. GitHub Actions sends what is in `queue.json`.
 - Never open `performance/sp.md`, `performance/sin.md`, `performance/gms.md`, `performance/gms/PERFORMANCE.md` or `editor-kit/VIRAL_FORMATS.md`.
-- Never an invented fact, number, quote, client or result. No price, percentage, trial or promise of ours, no "bring a friend", no "luxury", "premium", "high-end", no long dash.
-- Never children, blood, cigarettes, brands, faces of NASA staff, a famous person played by somebody in a clip, or people made by an image generator.
+- Never an invented fact, number, quote, client or result. Never a price, a percentage, a trial, a promise or "no card" of ours; no "bring a friend", "tag a friend", "luxury", "premium", "high-end"; no long dash.
+- Never a synthetic voice, a picture made by an image generator, a drawn person, somebody cut out of their photo, a face that can be recognised, a shop sign or a brand in the middle of the frame, children, blood, gambling, cigarettes.
 - Never the owner's name, never `git push --force`, never a failing test pushed: one red test stops every post on every account.
 
 ## 1. The workspace (one minute)
@@ -27,169 +27,216 @@ bash social-cloud-backup/editor-kit/bootstrap.sh fonts
 python3 -m venv $W/v && $W/v/bin/pip install -q pillow numpy certifi
 cat > $W/env.sh <<EOF
 export W=$W FILM=$W/film P=$W/v/bin/python
-F="\$P editor-kit/film/film.py"; T="\$P editor-kit/film/tools.py"; D="\$P editor-kit/photo_desk.py"; S="\$P editor-kit/film/props/stories.py"
+F="\$P editor-kit/film/film.py"; T="\$P editor-kit/film/tools.py"; PH="\$P editor-kit/film/photos.py"; D="\$P editor-kit/photo_desk.py"
 cd $W/soc/social-cloud-backup
 EOF
-. $W/env.sh; $F setup
+. $W/env.sh; $F setup; mkdir -p $FILM/w
 ```
 
-Begin every later command with `. /tmp/story/env.sh`: a new shell has forgotten everything. No `wait`, no command longer than a minute in the foreground.
+Begin every later command with `. /tmp/story/env.sh`: a new shell has forgotten everything. No command longer than a minute in the foreground: previews, renders and the push go in the background, and you look at their log.
+Never run `git log -- path`, `git log -S` or `git grep` over the queue: in this small clone they fetch gigabytes.
 
-## 2. Which slot
+## 2. Which day, which places
 
 ```bash
-. /tmp/story/env.sh; $D turns 4                 # the free slots of the next days: "Claude 879 sp" is SocialPerks, "Claude 96 gms" and "Codex gms" are Good Message Studio
-$D order sp 2027-01-02                          # at what hour each post of that day leaves
+. /tmp/story/env.sh; $D turns 5                 # who makes what, and the free places of the next days
+$D order sp 2027-01-05                          # at what hour each post of that day leaves
 tail -5 VIDEO_FILM_TASKS.md | cut -c1-600       # what somebody else is making right now
 ```
 
-The first free slot of the nearest day that is still at least three hours away; SocialPerks before Good Message Studio. Write one row at the end of
-`VIDEO_FILM_TASKS.md` (brand, day, slot, subject, who, UTC time, "in progress") and push it (section 8) before you draw, so that nobody makes the same one.
+- The nearest days first, never a day already begun. Until 15 January 2027 up to 30 a day on EACH account, afterwards ten; fewer are spread over the day by themselves.
+- A day with a Reel needs at least two posts. Any place from 1 to 30 is good; a queued list in that place is replaced by itself, a queued Reel must be moved first (`editor-kit/move_reel.py`).
+- If the place holds a list that is on hold, the hold stops the WHOLE account that day: put a film there and take its entry out of `editorial_holds.json` in the same push.
+- Write one row at the end of `VIDEO_FILM_TASKS.md` (account, days, places, who, UTC time, "in progress") and push it before the long work, so that nobody makes the same ones.
 
 ## 3. The story
 
-**What it must be** (SocialPerks): a true thing that sounds impossible and is the problem of whoever runs a place: an empty chair, a dead hour, people who want in, a client who brings another one.
-Somebody who will never buy from us would still send it to a friend. **Good Message Studio:** a true story whose last word is the sentence printed on the hoodie (section 0d, point 4).
+One true thing about something that can be photographed: a famous place, a building, a car, a machine, an animal. It must make somebody say "really?" and want to tell it.
 
-1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account: nothing told before, nothing that sounds like the last two days.
-2. Take one from the list at the end of this page, or find one: search the web for hotels, restaurants, bars, spas, tattooists, theatres, clubs, shops and what they once did to fill a room.
-3. **Two sources that do not copy each other say it.** The excerpts of a web search are enough when a page does not open. A number only one of them has stays out, or gets "about".
-   What nobody confirms is not written, not even as a joke. Keep the links for the caption and the notes.
-4. Write the first line. Nine words at most, one thing in it that one can see, no word of marketing: "Five ducks fill this hotel lobby twice a day.", "This hotel has a phone just for popsicles.", "Two chocolates raised the tips by 21%."
+| Account | The first line | How it ends |
+|---|---|---|
+| SocialPerks | an impossible but true fact about a famous or very beautiful place, a hotel, a restaurant, a car, a palace: "An empty Acropolis costs €5,000.", "You can't buy a ticket to this pool." | the fifth line turns to the empty hour of who is watching ("Who would love *your* quiet Monday?"), then our page |
+| Sowld | "This X was built to ..." with an end nobody expects: "This dam was built with ice water inside.", "This statue was built to walk." | a question everybody can answer ("Would you stand next to it?"). No advertising at all |
+| Good Message Studio | a small true story of animals, friends, space: "Cows have best friends.", "This puppy loses on purpose." | the sentence printed on the hoodie is the last word of the story |
 
-## 4. Seven sentences
+1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account: nothing told before, nothing that sounds like the last two days. (`sin`, `gms`: the same.)
+2. Take a story from the end of this page, or find one: search the web for a place whose pictures are free that day (`$PH free sp 2027-01-05`) together with "secret", "rule", "built", "hidden", "after hours", "record", "why".
+3. **Two sources that do not copy each other say it**, the official site first. The excerpts of a web search are enough when a page does not open. A number only one of them has stays out, or gets "about".
+   What is told but not proved is told as such ("They say ..."). Keep the links for the caption and the notes.
+4. Five lines, 4 to 9 words each, 30 to 42 in all, each one stranger than the last. Short words. For films that go out in 2027 write "in 2025", not "last year".
 
-Write `$FILM/today.py`. This is a whole film; change the story, keep the shape:
+## 4. The photographs: this decides the views
+
+**Fact, words and picture are the same place.** A hotel in the Maldives is not "a hotel" of Dubai. The first picture is the thing itself, big, bright, tight, in good light.
+
+```bash
+$PH free sp 2027-01-05 | cut -c1-200                 # places of editorial/real-footage/GREAT_PHOTOS.md this account has not shown for a week, with their numbers
+$PH ids $FILM/w/a.jpg 1555993539-1732b0258235 1503152394-c571994fd383       # small copies on one sheet: OPEN IT
+(nohup $PH places $FILM/w/b.jpg "chrysler building" "alhambra" > $FILM/w/b.log 2>&1 &)      # a place BY ITS NAME: numbers in w/b.txt. Many are wrong: take only what you recognise by eye
+$PH find $FILM/w/c.jpg "wind tunnel" "saturn rings"  # NASA's photographs, for Sowld and Good Message Studio
+$PH get acro=1555993539-1732b0258235 acro2=1503152394-c571994fd383          # whole size, as clips/acro.jpg. Its number is written down by itself
+$PH nasa dish=PIA23214                               # the same for a photograph of NASA
+$PH look $FILM/w/d.jpg 500 4 acro acro2              # what you have, with sizes: OPEN IT and note x and y of what matters
+```
+
+The words stand in the upper part, from .12 to .23 of the height, over nothing: sky, water, a dark wall. If a dome, a spire or a roof is there, give the photograph more sky above:
+
+```bash
+$PH sky acro=acroT:.35:.06             # smooth sky, haze, a wall: how much more (part of the height), the strip that is mirrored (.03 if something nearly touches the edge)
+$PH clouds acro=acroT:.25:.40-.60@.12  # a sky with clouds: not more than the free sky there is; .40-.60@.12 = in those columns something stands against the sky from height .12 down
+```
+
+- Three photographs are enough for five lines (the same one can come back closer or from another side); never the same frame twice.
+- Unsplash by number and NASA only. Never the "Lite dataset" of Unsplash, never a photograph of a newspaper or of a hotel's own site. Not to be shown: the Eiffel Tower lit at night, Christ the Redeemer of Rio, a famous painting altered.
+- For the fifth line of SocialPerks: a place like the one of the page (a restaurant for `re`, a hotel for `ho` ...), empty and beautiful: rows "Restaurants", "Hotels", "Bars", "Gyms, salons, baths" of the same list.
+
+## 5. The plan
+
+Write `$FILM/today.py`. These are three whole films; change the story, keep the shape. x and y are the centre of the frame on the photograph (0 to 1), then the zoom:
 
 ```python
-from plan import ANDREW, ASK, L, S, V, gift, reel, site
+from plan import gms_film, sin_film, sp_film
 
 if __name__ == '__main__':
-    reel('sp-lift', 'sp', 'Five ducks fill this hotel lobby twice a day.', 'Five ducks fill this|hotel lobby twice a day.', [      # name, brand, title, the words on the first picture
-        L('Five ducks fill this hotel lobby twice a day.', at=.12, pause=.25, show=False),                        # 1 the title, said
-        L('At eleven, the lift opens, and they walk down a red carpet to the fountain.', pause=.3, show=False),   # 2 what one sees
-        L('At five they walk back, and go up to their house on the roof.', pause=.35, show=False),                # 3 it gets stranger
-        L('Hundreds of people come to watch, every single day. They get there early, just to sit in a lobby.', pause=.35),      # 4 what it did
-        L("How busy is yours at five? You don't need ducks. You need a reason to come at that hour.", pause=.35),               # 5 it is about you
-        L("So your best guest sends one friend a private invitation. It only works when you're quiet.", pause=.45),             # 6 what we do
-        L(ASK, pause=1.0)], [                                                                                     # 7 always this one
-        V(0, 'liftA', 0, z0=1, z1=1.05),                             # a drawn card: V, no zoom
-        V('say:2+2.0', 'liftB', 0, z0=1, z1=1.05),                   # 'say:2+2.0' = two seconds after sentence 2 begins
-        V('say:3-0.05', 'liftC', 0, z0=1, z1=1.05),
-        S('say:4-0.05', 51064, 4.4, .52, .5, 1.0, 1.05, dur=2.9, grade='clean'),      # a clip: number, from which second, x, y of the crop, zoom from, to
-        S('say:4+2.8', 51119, 6.0, .56, .5, 1.0, 1.05, dur=3.0, grade='clean'),
-        V('say:5-0.05', 'liftD', 0, z0=1, z1=1.05),
-        gift('say:6-0.05', 'ho', 1.4, 1.6), V('say:6+3.5', 'bookS', .2, z0=1, z1=1.05),      # our invitation opens (at this speed its card can be read for a second and a half); then the friend is on the page of the reservations
-        *site(7, 'ho')],                                                                     # our page at work while the owner writes
-        voice=ANDREW, rate='+7%', hook_y=.13, size=100, seed=149, cover=1.4)                 # seed: the highest used + 1 (list below)
+    sp_film('sp-emptytemple', 'An empty Acropolis costs €5,000.', [
+        'An empty Acropolis|*costs €5,000.*',                      # | starts a new line, *heavy letters*. At most two lines
+        'Two hours, five people,|*before it opens.*',
+        'By day it’s €30,|*with up to 20,000 others.*',
+        'The stones are the same.|*You pay for the quiet.*',
+        'Who would love *your*|quiet Monday?'], [                    # the day written on the page 're'
+        ('acroT', (.50, .50, 1.0), (.46, .52, 1.2)),                # the frame goes from the first place to the last, slowly
+        ('acro2', (.60, .5, 1.0), (.45, .5, 1.05)),
+        ('acro4T', (.50, .5, 1.1), (.55, .5, 1.0)),
+        ('acroT', (.62, .5, 1.5), (.55, .5, 1.3)),
+        ('table', (.40, .5, 1.0), (.55, .5, 1.05))],
+        page='re', track=683, opens=82.5)                           # the music opens on the first cut
+
+    sin_film('sin-goldball', 'This tower was built around a 660-ton ball.', [
+        'This tower was built|around *a 660-ton ball.*', 'It hangs near the top,|*from steel cables.*', 'Wind pushes the tower.|*The ball pulls back.*',
+        'In one typhoon|*it swung a whole metre.*', 'Would you|*stand next to it?*'], [
+        ('taiT', (.305, .5, 1.0), (.305, .46, 1.3)), ('taiT', (.305, .42, 1.9), (.305, .394, 2.3)), ('tai2', (.69, .34, 1.5), (.77, .34, 1.5)),
+        ('taiT', (.25, .5, 1.0), (.44, .5, 1.0)), ('tai2', (.73, .315, 1.9), (.73, .345, 1.5))], track=196, opens=79.5)
+
+    gms_film('gms-beeball', 'Give a bee a ball. It plays.', [
+        'Give this bee a ball.|*It will play.*', 'No food. No prize.|*Just for fun.*', 'One bee did it|*117 times.*'], [
+        ('bee', (.62, .575, 1.75), (.61, .53, 1.15)), ('bee', (.64, .555, 2.2), (.62, .55, 1.9)), ('bee', (.50, .5, 1.0), (.62, .5, 1.05))],
+        hoodie='dwmyh-blue', track=722, opens=16.5)                 # the hoodie whose message ends the story; the music opens on it
 ```
 
-- 25 to 35 seconds, 85 to 105 words, short words. Each sentence makes the next one necessary; sentence 5 or 6 lands on "your quiet hours". A sentence of ours is never longer than the one of the story.
-- `ho` hotel with `bookS` (Sunday), `cb` bar with `bookB` (Tuesday), `re` restaurant with `bookN` (Monday); also `gy sa sh ta we` for the invitation (`gift`) and `gy hs sp` for the page (`site`). The day said by the voice is the one of the card.
-- The voice says every sentence; on the picture only the first line, then at most three words or numbers (`L('…', ['Britain, 1992.'])`). `show=False` when a card already has the words: a caption sits at .7 of the height and would cover them.
-- Good Message Studio: brand `'gms'`, `from plan import AVA`, `voice=AVA, rate='+8%'`, no `gift`, no `site`. The last two sentences are the message (`rate='-3%'`) and "Link in bio."; the last shot is the person with the hoodie,
-  made with `clones.py` (README, "The people of our hoodies"). `gms-mistaken.json` in `editorial/real-footage/` is the model, `gms-mistaken.scenes.json` its scene.
-
-## 5. The pictures: this decides the views
-
-**The first picture is the title made visible, bright, already moving.** Either a clip from very close (gravy poured on a roast, a hand that dials) or a card on which something moves. Never two films in a row that start with written words only.
-
-*Clips* (Mixkit, only the numbers with a free 1080p file):
-```bash
-$T free sp 51215-51232 50309-50335             # which ones this account may show today
-$T served 51218 51222 50312                    # which have the free file; brings light copies
-$T sheet w/a.jpg 150 6 51218 51222 50312       # OPEN IT: six moments of each, with their second
-```
-`editorial/real-footage/FOOTAGE.md` says what is in hundreds of them ("The second find of the night" has the newest, most of them never used). People and faces, the same light, the action the voice is saying. A clip rests 20 days on an account.
-
-*Cards* (`props/`): a paper on a bar counter with a drawing that moves, for what no clip shows.
-```bash
-$S look $FILM/w/c.jpg liftA:0,1.4 roastB:0.1   # papers at some seconds, on one picture, nothing filmed: OPEN IT
-$S liftA liftB                                 # films them: 25 seconds each, in the background when they are more than two
-```
-`props/stories.py` has some forty, to open and copy: a list that is written, a number that climbs, a calendar that fills, a building, a map. `props/things.py` has the drawings (ducks, lift, alarm clock, telephone, vacuum cleaner, cartons, shed, giraffe, popsicle, wooden cat, plates, eight little paintings, owl, banknote). Add
-yours there, never in a file of your own (`guest()` is somebody in a seat, six people, four moods; `clap()` their hands; `mask()`, `granny()`). A title in `ITAL` fits when size times letters is under 165, handwriting of 18 letters at 6.3. Nothing touches an edge, no word is covered, no invented figure, no brand.
-
-## 6. Voice, preview, film
+- `$T tracks sp 2027-01-05` gives music that rests, with the second where it opens; take an opening of +4 dB or more, later than 3 seconds (SocialPerks, Sowld) or 8 seconds (Good Message Studio).
+- Crop: at zoom 1 the frame takes the whole height and .375 of the width of a 3:2 photograph (.42 of a 4:3, .84 of an upright 2:3). y cannot go under 1/(2 x zoom). To bring the top of a thing that is at t of the photograph down to w of the frame: y = t - w/zoom + 1/(2 x zoom); with two lines of words w is .28 or more.
+- Letters: the ordinary ones are white on a darker shade (`style='deep'`). Pale sky, white clouds, snow, marble, sand want `'ink'` (nearly black): for one line `('words|*words*', 'ink')`, for all `style='ink'`.
+- Every next picture is another place or another distance. Each frame moves, in or sideways, never still.
+- Pages of SocialPerks and what their fifth line may say: `cb` a cocktail bar, Tuesday; `re` a restaurant, Monday; `ho` a hotel, Sunday; `hs` a hair salon, Tuesday morning; `sp` a spa, Wednesday; `gy` a studio, 3 in the afternoon. Never two films in a row with the same page.
+- Hoodies: `editor-kit/film/ours/hoodies/hoodies.json` (23 photographs, their message). The same photograph only after two days.
+- A real film instead of a photograph: `V(None, 'name', 1.5, .5, .5, 1, 1.05)` for a piece cut with `$F cut` from NASA, `S(None, 4193, 2.0, ...)` for a free Mixkit clip (README.md in this folder). With the machine's own sound: `film()` and `H()`.
 
 ```bash
-$F plans $FILM/today.py; $F used sp-lift       # writes the plan; says which clips must change
-(nohup $T ask sp-lift > $FILM/w/ask.log 2>&1 &)     # the voice drops half of the requests: this asks again until it is there ("ready 7 sentences")
-$T light liftA liftB liftC liftD               # light copies of the cards, for the preview
-$F preview sp-lift                             # 10 seconds. OPEN r/sp-lift/s.jpg: three pictures of every shot
-(nohup $F render sp-lift > $FILM/w/render.log 2>&1 &)      # 2 to 4 minutes; meanwhile the caption. Two at most at the same time
-$T levels sp-lift                              # about -15 LUFS, peak under -3
-$T peek r/sp-lift/reel.mp4 w/p.jpg 8 170 0.05 1.6 3.2 5 7 9 11 13 15 17 19 21 23 25 27 29      # OPEN IT: sixteen moments of the finished film
+$F plans $FILM/today.py                        # after EVERY change; it says which line is too long to be read
+$PH rest sp-emptytemple 2027-01-05             # photographs and hoodies shown too recently
+$F post sp-emptytemple 2027-01-05 4 check      # the caption (section 7) BEFORE the render: a title already told, a caption too long
+(nohup $T previews sp-emptytemple sin-goldball gms-beeball > $FILM/w/prev.log 2>&1 &)       # half a minute each
 ```
 
-Look with the eyes of somebody who scrolls: does the first picture stop a thumb? Does each picture show what the voice says at that moment? Is a face cut, a word covered, a shot dark, or empty, or twice the same? Change it and look again. A film that is only "correct" is not queued.
+## 6. Look, render, look again
+
+Open `r/NAME/s.jpg` (three pictures of every shot) and ask, like somebody who scrolls: does the first picture stop a thumb? Do the words cover a dome, a face, the thing itself? Can they be read? Is the picture the place the words speak of? Correct the plan, `plans`, preview again.
+
+```bash
+echo sp-emptytemple >> $FILM/w/rq.txt; (nohup $T lane > $FILM/w/lane1.log 2>&1 &)      # renders what is written there, one after the other, about a minute each; two lanes at most
+$T rows $FILM/w/r.jpg sp-emptytemple sin-goldball gms-beeball      # thirteen moments of each finished film: OPEN IT
+$T levels sp-emptytemple sin-goldball gms-beeball                  # -16.5 to -13 LUFS, peak under -1.3; otherwise: $T softer NAME 1.2
+```
+
+A film that is only "correct" is not queued.
 
 ## 7. The caption and the queue
 
-`$FILM/posts.py`:
+`$FILM/posts.py` (the numbers of the photographs are looked up by themselves):
 
 ```python
-from captions import GO, story
-POSTS = {'sp-lift': story(
-    'Five ducks fill this hotel lobby twice a day.',                                       # the title, nine words at most
-    ['Every day at eleven,|the lift opens.', 'People get there early,|to sit in a lobby.', 'A reason to come|at your quiet hour.'],      # three points, ten words each at most
-    'how a hotel fills its lobby at two fixed hours, every day, with something people want to see',       # what whoever watches takes away
-    [0, 2, 3, 5, 8],                                                                       # five shots, counted from 0: cover, three points, last
-    'It began in the thirties, with three ducks.\n\n' + GO + '\n\nSources: Atlas Obscura, Audubon.',      # two sentences, then GO, then who says so; 70 words at most
-    '#hotel #hotelmanager #hospitality #memphis', ['Atlas Obscura', 'Audubon'],            # three or four tags
-    ['atlasobscura.com: every day at 11 and at 17 …', 'audubon.org: …'])}                  # every fact, and where it was read
+from captions import gms_post, sin_post, sp_post
+POSTS = {
+ 'sp-emptytemple': sp_post('An empty Acropolis costs €5,000.',                                       # the title: nine words at most, never told before
+    ['Two hours, five people,|before it opens.', 'By day it’s €30|with 20,000 others.', 'Same stones.|You pay for the quiet.'],      # three points, ten words at most
+    'what a quiet hour is worth to the right people',                                                  # why somebody watches it: a note of ours
+    'Before the gates open, five people can have the Acropolis for two hours: €5,000 in all.\n\nQuiet is something to offer to the right people.',      # 35 words at most
+    '#acropolis #athens #restaurantowner #hospitality', ['Smithsonian Magazine', 'Greek Reporter'],    # four tags; the first source is named in the caption
+    ['smithsonianmag.com, 2024: private visits before opening, five people at most, 5,000 euros for the group', 'greekreporter.com, June 2026: the same'],      # every fact and where it was read
+    {'acro': 'the Parthenon; more sky above it', 'acro2': 'the Acropolis from the hill', 'acro4T': 'the Parthenon by day', 'table': 'a restaurant'}),
+ 'sin-goldball': sin_post('This tower was built around a 660-ton ball.', ['…', '…', '…'], 'why the tallest things have to move', ('Would you stand next to it?', 'Tell us from which floor.'),
+    'Two or three short sentences.', '#taipei101 #engineering #skyscraper #architecture #taiwan', ['Guinness World Records'], ['…'], {'taiT': 'Taipei 101 by day', 'tai2': 'Taipei 101 at sunset'}),
+ 'gms-beeball': gms_post('Give a bee a ball. It plays.', 'No food. No prize. Just for fun.', 'London, 2022: bumblebees rolled small balls again and again, with nothing to win.',      # 15 to 18 words
+    'What do you do just for fun?', 'Do it today.', '#DoWhatMakesYouHappy #Bees #Play', 'dwmyh-blue', ['Queen Mary University of London'], ['qmul.ac.uk, 2022: …'], {'bee': 'a bumblebee'})}
 ```
 
 ```bash
-git -C .. sparse-checkout add "/social-cloud-backup/queue/sp/2027-01-02/"        # the folder of the day, once
-$F post sp-lift 2027-01-02 2 check             # reads the caption; nothing is written in the queue
-$F post sp-lift 2027-01-02 2 "Finished film looked at on sixteen moments: …"     # what you looked at, 40 letters or more
+(cd .. && git sparse-checkout add "/social-cloud-backup/queue/sp/2027-01-05/")      # the folder of the day, once for each account and day
+$F post sp-emptytemple 2027-01-05 4 check
+$F post sp-emptytemple 2027-01-05 4 "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no faces or brands"      # what you looked at, 40 letters or more
 ```
 
-Good Message Studio: `from captions import gms`, brand folder `gms`; `editorial/real-footage/gms-mistaken.post.json` shows a finished one. The free hoodie photos: `$P editor-kit/gms_photo_item.py cards 2027-01-04`.
+One `post` after the other, never two at once (the queue is one file). At most 70 words before the tags. If the place was a held list: `$P -c "import json;p='editorial_holds.json';h=json.load(open(p));h['holds'].pop('sp-2027-01-05-4');open(p,'w').write(json.dumps(h,ensure_ascii=False,indent=2)+'\n')"`.
 
 ## 8. Notes, checks, push
 
-1. `editorial/real-footage/FOOTAGE.md`: one paragraph at the end: the film, the clips with their seconds, "not before <day + 20>", what to avoid.
-2. Your row of `VIDEO_FILM_TASKS.md`: "done", with the title. This page: take the story off the list below, write the seed, add the ideas you found and did not use, with their sources; correct any line that failed you.
+1. `editorial/real-footage/GREAT_PHOTOS.md`: every new photograph in a row of the first table (place, numbers, account and day), also the good ones you found and did not use ("free"). They are what the next sessions start from.
+2. Your row of `VIDEO_FILM_TASKS.md`: "done", with days and places. This page: take the stories told off the list below, add the ones you found and did not use, with their sources; correct any line that failed you.
 3. ```bash
-   cd $W/soc && git add --sparse social-cloud-backup/editorial/sources/2027-01-02-lift; git add -A && cd social-cloud-backup
-   $D sums "sp-2027-01-02-\d+"                   # must end with "0 wrong"
+   cd $W/soc && git add --sparse -A && git status --short | cut -c1-110 | head -30 && cd social-cloud-backup      # only what you made
    export COMMIT_TRAILERS="<the trailer lines your session was given, nothing else; no name of an AI model in the text>"
-   (nohup bash editor-kit/publish.sh "SocialPerks, 2 January slot 2: the ducks of a hotel's lobby" social-cloud-backup/queue.json > $FILM/w/push.log 2>&1 &)      # one or two minutes: merges, runs every test, pushes
+   (nohup bash editor-kit/publish.sh "SocialPerks, 5 January: an empty Acropolis and four more" social-cloud-backup > $FILM/w/push.log 2>&1 &)      # one or two minutes: merges, runs every test, pushes
    ```
-   The log must say ALL GREEN and then a commit; `git status -sb | head -1` must not say "ahead". Two people wrote on the same table: keep both rows.
-4. The next run of the publisher (about every 55 minutes) must be green: `gh api "repos/emanuelconti/claude-restaurants-/actions/workflows/social-cloud-backup.yml/runs?per_page=2" --jq '.workflow_runs[]|[.status,.conclusion,.created_at]|@tsv'`. If it is red because of you, correct it at once.
+   The log must say ALL GREEN and then a commit; `git status -sb | head -1` must not say "ahead". RED: read the name of the test, correct, publish again. Two people wrote on the same table: keep both rows.
+4. The next run of the publisher must be green: `gh api "repos/emanuelconti/claude-restaurants-/actions/workflows/social-cloud-backup.yml/runs?per_page=3" --jq '.workflow_runs[]|[.status,.conclusion,.created_at]|@tsv'`. If it is red because of you, correct it at once.
 
 ## 9. The report
 
-In Italian, five lines at most, plain words: which stories were made and when they go out, what won since yesterday, what is still open. No promise of views, followers or sales.
+In Italian, five lines at most, plain words: which stories were made and when they go out, what won since yesterday (`performance/OPTIMISATION.md`: likes, every hour), what is still open. No promise of views, followers or sales.
 
-## Seeds, and stories ready to be told
+## 10. Stories ready to be told
 
-Highest seed used: 159.
+Read in at least two places. Take one, look at its links again, tell it, delete it from here. One told already is never told again: `$D said` knows.
 
-The facts below were read in at least two places on 29 December 2026. Take one, look at its links again, tell it, delete it from here. One told already is never told again: `$D said` knows.
+### SocialPerks
+| Story | What is sure, and where | Photographs, page |
+|---|---|---|
+| "The Las Vegas Strip is not in Las Vegas." | it is in Paradise, a town of its own since 8 December 1950 (Clark County; History) | the sign (row "Las Vegas"): it does not fit an upright frame, look for another picture of the Strip; `cb` |
+| "Every gate here was a thank-you." Fushimi Inari, Kyoto | the gates are given by people and firms whose wish came true; the name of who gave is written behind ([Japan Guide](https://www.japan-guide.com/e//e3915.html), [National Diet Library](https://ndl.go.jp/scenery/e/column/kansai/fushimi_inari.html)) | row "Kyoto, Fushimi Inari"; `re` |
+| "This city sells the dark." Petra by candle light | 8:30 pm, more than 1,500 candles, 30 dinars ([Visit Petra](https://visitpetra.jo/en/Thingstodo/75), [Jordan Times](https://jordantimes.com/node/314745)); do not say on which nights, the sources differ | row "Petra"; `sp` |
+| "One family has kept this castle for 850 years." Eltz, Germany | 33 or 34 generations, never destroyed, open to visitors, the family still has rooms in it ([Atlas Obscura](https://www.atlasobscura.com/places/burg-eltz)) | row "Eltz"; `ho` |
+| "You may walk among the stones. If you come at dawn." Stonehenge | outside opening hours only, one hour, 52 people at most ([English Heritage](https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/stone-circle-access-visits/)) | row "Stonehenge", from 13 January; `sp` |
+| "Whisper here. Someone hears it 30 metres away." St Paul's, London | the Whispering Gallery, 257 steps, open again since August 2023; a whisper runs along the wall = word of mouth ([St Paul's](https://www.stpauls.co.uk/whats-on/dome-sundays-open-1), [Guide London](https://www.guidelondon.org.uk/blog/cathedrals-churches/whispering-gallery-at-saint-pauls-cathedral/)); check the 30 metres | row "St Paul's"; `cb` |
+| "Order this today. Wait until 2028." Ferrari | orders cover all of 2027 ([Motor1](https://www.motor1.com/news/803305/ferrari-sold-out-through-2027/)) | row "Ferrari"; `gy` |
+| "This tower was drawn on a napkin." Space Needle, Seattle | 1959, Edward Carlson of a hotel company; finished in December 1961, eight months after the start (spaceneedle.com, SAH Archipedia) | 1594664233467-708a77a3299f; `ho` |
+| "These seats are owned for 999 years." Royal Albert Hall | about 1,270 seats belong to private owners since 1871; a box of twelve was offered for £3 million in 2023 (Parliament papers, Business Insider) | no photograph yet; `cb` |
+| "Every night for 700 years, someone locks this." Tower of London | 40 to 50 people may watch, tickets go very fast ([Historic Royal Palaces](https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/)) | no photograph yet; `ho` |
+| "To enter this club, you talk to an owl." Magic Castle, Los Angeles | a door that opens when one says the words; only members and their guests | no photograph yet; `cb` |
+| "This chair loses €12,480 a year." | a sum, called an example: four empty hours a week at 60 euros, 52 weeks | an empty salon; `hs` |
 
-**SocialPerks**
+### Sowld
+| Story | What is sure, and where | Photographs |
+|---|---|---|
+| "This tower was built to be hit by lightning." Empire State, New York | 20 to 25 times a year; its mast works as a lightning rod; a laboratory studied lightning up there ([City of New York](https://nyc.gov/site/em/ready/thunderstorms.page?unit=m), [Live Science](https://www.livescience.com/13704-empire-state-building-lightning-strike.html), [GE](https://www.ge.com/news/reports/power-trip-watch-these-scientists-catch-lightning-2)) | rows "New York", from 7 January |
+| "This wheel was built lying on a river." London Eye | put together flat on the Thames, pulled up two degrees an hour, a week's stop at 65 ([London Eye](https://www.londoneye.com/our-company/blog/how-the-london-eye-was-built/), [Ingenia](https://ingenia.org.uk/articles/the-wheel-the-british-airways-london-eye/)) | row "London Eye" |
+| "This tower was built around a secret." Chrysler Building | 1929: the spire was put together inside, out of sight, and raised in 90 minutes ([Skyscraper Museum](https://skyscraper.org/tallest-towers/chrysler-building/), [Smarthistory](https://smarthistory.org/?p=16908)) | row "Chrysler Building" |
+| "This bridge was tested with 96 trains." Sydney Harbour Bridge | 1932, up to 96 locomotives standing on it for weeks ([National Museum of Australia](https://www.nma.gov.au/defining-moments/resources/sydney-harbour-bridge-opens)) | behind the Opera House, row "Sydney" |
+| "This wall was built with rice soup." Nanjing's city wall | lime and sticky rice, stronger and more watertight than lime alone ([National Geographic](https://www.nationalgeographic.com/history/article/100608-sticky-rice-mortar-china-science), [American Ceramic Society](https://ceramics.org/ceramic-tech-today/ming-dynasty-sticky-rice-mortar/)); the wall studied is Nanjing's, NOT the Great Wall | no photograph yet |
+| "This bridge was built for walking. Walking broke it." Millennium Bridge, London | opened 10 June 2000, closed two days later: people fell into step with its sway; 91 dampers, 20 months ([Ingenia](https://ingenia.org.uk/articles/stabilising-the-london-millennium-bridge/), [Royal Society](https://royalsociety.org/news/2009/millenium-bridge)) | to find |
+| "This arch was built against the clock." Gateway Arch, St. Louis | 28 October 1965: the south leg was cooled with fire hoses so that the last piece fitted ([St. Louis Public Radio](https://www.stlpr.org/arts/2009-10-23/arch-celebrates-44th-anniversary-of-topping-out-day-with-a-meet-the-builders-event)) | to find |
 
-- **"To enter this club, you talk to an owl."** The Magic Castle, Los Angeles: no door to be seen in the hall, one speaks to an owl on a shelf and the bookcase opens. Only members and those they invite come in. The words said to the owl are not agreed upon: do not say them. Draw it: `owl()` in `things.py`. Same street as the telephone for popsicles (told for 31 December): not before 8 January. [National Geographic](https://www.nationalgeographic.com/travel/article/inside-hollywoods-magic-castle-exclusive), [The Week](https://theweek.com/articles/445411/conjurers-club), [Time](https://time.com/archive/6628216/nightclubs-some-enchanting-evening)
-- **"In Kyoto, this door opens only if a friend brings you."** Old teahouses refuse who comes for the first time; one needs a regular who answers for them; it is a matter of trust, not of money. Not confirmed, so leave it out: that the bill goes to who introduced you. Some now take everybody: say "many", not "all". [Japan Royal Service](https://japanroyalservice.com/blog/ichigensan-okotowari-explained-how-introduction-only-dining-works-in-japan-and-how-to-approach-it-with-respect), [Japan Handbook](https://japanhandbook.com/how-to-book-a-private-geisha-dinner-in-gion-etiquette-costs-and-connections/), [Atlas Obscura](https://atlasobscura.com/places/ichiriki)
-- **"This red light fills a shop."** Krispy Kreme: when the "Hot Now" light is on, the doughnuts are just out. No figure on sales exists, the year it began is not agreed. [the maker's history](https://www.krispykreme.co.uk/our-history), [Tasting Table](https://www.tastingtable.com/1005777/the-meaning-behind-krispy-kremes-iconic-neon-sign)
-- **"Every cleaner here can spend $2,000 on you."** Ritz-Carlton: anyone on the staff may spend up to that to put a guest's problem right; its founder says nobody ever spent it all, they bought breakfast or sent cookies. Same hotels as the toy giraffe (28 December): not before 20 January. [Wharton](https://knowledge.wharton.upenn.edu/?p=18376), [Hospitality Net](https://www.hospitalitynet.org/opinion/4102475/an-empowerment-lesson-from-the-ritz-carlton)
-- **"This salon owns no scissors."** Drybar, 2010: no cut, no colour, only blow-drying; expected 30 or 40 a day and did 70 to 80. Salon clips rest until 20 January. [Entrepreneur](https://entrepreneur.com/business-news/how-drybar-went-from-side-hustle-to-255-million-business/479745), [Wikipedia](https://en.wikipedia.org/wiki/Drybar)
-- **"You enter this bar through a phone booth."** PDT, New York, since 2007, inside a hot dog shop. From the middle of January. [Time Out](https://timeout.com/newyork/bars/pdt), [Resy](https://blog.resy.com/2022/06/the-speakeasy-is-dead-long-live-the-speakeasy/)
-- **"This chair loses €12,480 a year."** A sum anybody can do: four empty hours a week at 60 euros, 52 weeks. Written on a card as a sum, called an example. At most one of these a week.
-- To be checked before use: the sushi restaurant taken out of the guide because nobody can book it; the hotel cat of the Algonquin; the dinner in the dark served by blind waiters. Not to be used: the goldfish lent by a hotel (over since 2018), a bar that throws out bankers, prices that change on Tuesday.
+### Good Message Studio
+| Story | What is sure, and where | Photographs, hoodie |
+|---|---|---|
+| "Only one person is not in this photo." Michael Collins, Apollo 11 | he took it; behind the Moon he was out of reach for 48 minutes each turn and wrote that he felt not fear, not loneliness (NASA) | nasa as11-44-6642; "You are not alone." |
+| "They told it: you are not a planet." Pluto | 2006, while the probe was on its way; in 2015 it sent back a picture with a heart on it (NASA) | nasa PIA19708, PIA20007; "Be kind." |
+| "They pointed it at nothing for ten days." Hubble Deep Field, 1995 | a dark patch as small as a pinhead at arm's length: about 3,000 galaxies ([NASA](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/), [National Geographic](https://www.nationalgeographic.com/science/article/when-hubble-stared-at-nothing-for-100-hours)) | look for it with `$PH find`; "You are not alone." |
+| "A bee makes this much in its whole life." | about a twelfth of a teaspoon of honey ([Live Science](https://www.livescience.com/37611-what-is-honey-honeybees.html)) | row "Honey"; "Enjoy the little things." |
+| "Cats don't meow at other cats." | grown cats keep the meow for people ([ASPCA](https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/meowing-and-yowling)) | to find; "You are not alone." |
+| "This tree will be a house." Rockefeller Center, New York | after the holidays its wood goes to Habitat for Humanity ([Rockefeller Center](https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree/)); on show until 9 January 2027 | to find; "Be kind." |
+| "Crows go sledging." | a crow filmed sliding down a snowy roof on a lid, again and again ([Audubon](https://audubon.org/news/crow-snowboards-rooftop-proving-yet-again-corvids-are-smarty-pants)) | to find; "Do what makes you happy." |
+| "These trees came back." Hiroshima | about 170 trees within two kilometres budded again; told quietly ([City of Hiroshima](https://www.city.hiroshima.lg.jp/site/english/138806.html)) | to find; "Everything will be okay." |
 
-**Good Message Studio** (the last words are the hoodie's)
-
-- **"We asked aliens if they had eaten yet."** The golden record on the Voyager probes, 1977: the greeting in Amoy asks "have you eaten yet?". Voyager 1 is one light-day away since November 2026. Never show the greeting written, never a face of the record. → *You are not alone.* [NASA](https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/), [JPL](https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)
-- **"Bees play football. For no reason."** London, 2022: bumblebees rolled little balls again and again with nothing to win. → *Do what makes you happy.* [Queen Mary University](https://www.qmul.ac.uk/news/latest-news/2022/se/first-ever-study-shows-bumble-bees-play.html), [National Geographic](https://www.nationalgeographic.com/animals/article/bees-can-play-study-shows-bumblebees-insect-intelligence)
-- **"Its mistake saved it four times."** The tower of Pisa leans because the ground is soft, and the same soft ground kept it standing through at least four strong earthquakes. → *Imperfection is natural.* [Bristol University](https://www.bristol.ac.uk/news/2018/may/tower-of-pisa.html), [ScienceDaily](https://sciencedaily.com/releases/2018/05/180509105004.htm)
-- **"The loneliest whale sings a note nobody else sings."** 52 hertz, heard since 1989; others can hear it, and since 2010 there are signs of a second one, not certain. → *You are not alone.* [WHOI](https://www.whoi.edu/oceanus/feature/a-lone-voice-crying-in-the-watery-wilderness/?id=4721), [Smithsonian](https://www.smithsonianmag.com/smart-news/maybe-worlds-loneliest-whale-isnt-so-isolated-after-all-180955005/)
-- **"These trees survived the bomb."** Hiroshima: ginkgos a little over a kilometre from the centre budded again and are alive; about 170 surviving trees within two kilometres. Quiet and respectful, no joke. → *Everything will be okay.* [City of Hiroshima](https://www.city.hiroshima.lg.jp/site/english/138806.html), [UNITAR](https://unitar.org/hiroshimas-green-timeless-legacy-article-nassrine-azimi)
-- **"They repair broken cups with gold."** Kintsugi, Japan: the break stays in sight. The shogun's bowl is a legend: leave it out. → *Imperfection is natural.* [World Economic Forum](https://www.weforum.org/stories/2019/11/japanese-art-principle-failure-success-kintsugi/), [Japan Up Close](https://japanupclose.web-japan.org/techculture/c20240326_1.html)
-- **"This rat had chocolate. It opened the cage first."** Chicago, 2011: rats learned to free a trapped companion, and shared the chocolate. No picture of a laboratory: draw it. → *Be kind.* [University of Chicago](https://news.uchicago.edu/story/helping-your-fellow-rat-rodents-show-empathy-driven-behavior), [NPR](https://www.npr.org/2011/12/09/143304206/cagebreak-rats-will-work-to-free-a-trapped-pal)
-- **"Cows have best friends."** Northampton, 2011: next to the companion they prefer their heart beats slower. → *You are not alone.* [VegNews](https://vegnews.com/2011/7/cows-stress-when-separated), [Interesting Engineering](https://interestingengineering.com/culture/cows-need-a-best-friend-too)
-- **"A crow goes snowboarding. Twice."** Ravens and crows slide down snowy roofs and climb up to do it again. → *Do what makes you happy.* [Audubon](https://audubon.org/news/crow-snowboards-rooftop-proving-yet-again-corvids-are-smarty-pants), [Scientific American](https://www.scientificamerican.com/blog/thoughtful-animal/snowboarding-crows-the-plot-thickens/)
+### Not to be told: not true, not provable, or not ours to use
+Burj Al Arab's shadow; jets that fly empty "without telling anybody"; the Colosseum emptied in 15 minutes; Pisa "could have been straightened"; the Eiffel Tower that grows 15 centimetres; Porsche's key on the left for
+Le Mans; Machu Picchu's stones that "dance"; gondolas black "by law"; Neuschwanstein's 172 days; tulip mania; a Great Wall of rice; Casanova at the Florian; Rao's; any gambling; the Hollywood sign and Disney's castle in films that sell.

@@ -9,7 +9,12 @@
     $T light NAME ...                         the light copy of clips/NAME.mp4 (clones.py makes none, and a preview needs it)
     $T lane                                   renders the names written in w/rq.txt one after the other; two lanes at most, nothing heavy beside them
     $T peek r/NAME/reel.mp4 w/p.jpg 8 170 0.05 1.8 3.6 ...     the finished film at these seconds, or 0:28:1.8 (from, to, every)
-    $T levels NAME ...                        loudness and peak of the finished films (ours: about -15.5 LUFS, peak under -4)
+    $T previews NAME ...                      previews two at a time, any number, in the background: r/NAME/s.jpg, then "all previews done"
+    $T rows w/r.jpg NAME ...                  finished films, a row of 13 moments each: six films on a sheet, LOOK AT IT before they go in the queue
+    $T levels NAME ...                        loudness and peak of the finished films (ours: about -15 LUFS, peak under -1.3)
+    $T softer NAME 1.2                        the finished film 1.2 dB lower: only the sound is written again. Then levels, once more
+    $T tracks sp 2027-01-05 [HOW_MANY]        music this account has not used for ten days, nor another for two, and the second where each piece opens
+    $T opens 123 697 ...                      the same for pieces of mixkit.co/free-stock-music that are not in tracks.tsv yet: fetched, measured, added to it
 """
 import datetime
 import fcntl
@@ -169,6 +174,89 @@ def levels(*names):
         print(*many.map(one, names), sep='\n')
 
 
+def previews(*names):
+    def one(n):
+        r = subprocess.run([sys.executable, str(HERE / 'film.py'), 'preview', n], capture_output=True, text=True)
+        print(now(), ((r.stdout + r.stderr).strip().split('\n') or [''])[-1][:200], flush=True)
+    with ThreadPoolExecutor(2) as many:
+        list(many.map(one, names))
+    print('all previews done', flush=True)
+
+
+def rows(out, *names):
+    """Thirteen moments of each film: the first two in its first second, the others spread to its end."""
+    from PIL import ImageDraw
+    import film
+    lines = []
+    for n in names:
+        path = WORK / 'r' / n / 'reel.mp4'
+        long = film.seconds_of(path)
+        with ThreadPoolExecutor(3) as many:
+            lines.append(list(many.map(lambda i: grab(path, [.05, .9][i] if i < 2 else 1.7 + (long - 1.9) * (i - 2) / 10, 132), range(13))))
+        if lines[-1][0]:
+            d = ImageDraw.Draw(lines[-1][0])
+            d.rectangle((0, 220, 131, 234), fill=(0, 0, 0))
+            d.text((3, 221), f'{n} {long:.1f}s', fill=(255, 255, 0))
+    rows_of(lines, 132, out)
+
+
+def softer(name, less):
+    f = WORK / 'r' / name / 'reel.mp4'
+    part = f.with_suffix('.part.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-c:v', 'copy', '-af', f'volume=-{abs(float(less))}dB', '-c:a', 'aac', '-b:a', '192k', '-aac_tns', '0',
+                    '-movflags', '+faststart', str(part)], check=True)
+    part.replace(f)
+    levels(name)
+
+
+TRACKS = HERE / 'tracks.tsv'
+
+
+def tracks(brand, day, most='14'):
+    import film
+    day, busy = datetime.date.fromisoformat(day), {}
+    for who, when, _, plan, _ in film.films():
+        t = (plan.get('music') or {}).get('track')
+        if t and when and abs((datetime.date.fromisoformat(when) - day).days) < (10 if who == brand else 2):
+            busy.setdefault(int(t), (who, when))
+    for f in (WORK / 'r').glob('*.json'):                                # and what this workspace is making now, not yet in the queue
+        t = (json.loads(f.read_text()).get('music') or {}).get('track')
+        if t and not (film.REAL / f.name).exists() and not (film.REAL / f.name.split('-', 1)[-1]).exists():
+            busy.setdefault(int(t), ('here', f.stem))
+    free = [x.split('\t') for x in TRACKS.read_text().splitlines()[1:] if x and int(x.split('\t')[0]) not in busy and x.split('\t')[2].strip()]
+    free = free[int(day.strftime('%j')) * 7 % max(1, len(free)):] + free[:int(day.strftime('%j')) * 7 % max(1, len(free))]      # not every day the same ones first
+    for t, long, where in free[:int(most)]:
+        print(f'{t}  {long} s, opens at {where}')
+    print(len(free), 'pieces are free,', len(busy), 'rest')
+
+
+def opens(*numbers):
+    import numpy as np
+    have = {x.split('\t')[0] for x in TRACKS.read_text().splitlines()[1:]}
+    (WORK / 'music').mkdir(parents=True, exist_ok=True)
+    import film
+    for n in numbers:
+        f = WORK / 'music' / f'{n}.mp3'
+        if not film.get(f'https://assets.mixkit.co/music/{n}/{n}.mp3', f):
+            print(n, 'no such piece')
+            continue
+        x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-vn', '-ac', '1', '-ar', '11025', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)
+        half = 5512
+        m = len(x) // half
+        if m < 60:
+            print(n, 'too short')
+            continue
+        e = 20 * np.log10(np.sqrt((x[:m * half].reshape(m, half) ** 2).mean(1)) + 1e-6)      # loudness of every half second
+        jumps, seen = sorted(((e[k:k + 4].mean() - e[k - 4:k].mean(), k * .5, e[k:k + 20].mean()) for k in range(6, m - 34)), reverse=True), []
+        for j in jumps:
+            if j[0] >= 2.5 and all(abs(j[1] - s[1]) > 6 for s in seen) and len(seen) < 3:
+                seen.append(j)
+        line = f'{n}\t{len(x) / 11025:.0f}\t' + '; '.join(f'{s[1]:.1f} (+{s[0]:.0f} dB, {s[2]:.0f})' for s in seen)
+        print(line)
+        if n not in have:
+            TRACKS.write_text(TRACKS.read_text().rstrip('\n') + '\n' + line + '\n')
+
+
 def lane():
     waiting, idle = WORK / 'w' / 'rq.txt', 0
     waiting.parent.mkdir(parents=True, exist_ok=True)
@@ -189,7 +277,8 @@ def lane():
 
 
 if __name__ == '__main__':
-    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels)
+    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels, previews=previews, rows=rows,
+                softer=softer, tracks=tracks, opens=opens)
     if len(sys.argv) < 2 or sys.argv[1] not in todo:
         sys.exit(__doc__)
     todo[sys.argv[1]](*sys.argv[2:])

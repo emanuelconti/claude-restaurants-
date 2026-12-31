@@ -167,6 +167,73 @@ def H(clip, start, stop, at=0, gain=1.0, fade=.25, rise=.05):
     return dict(clip=f'{clip}.mp4', **{'from': start}, to=stop, at=at, gain=gain, fade=fade, rise=rise)
 
 
+# ---------------------------------------------------------------- the three films of every day (EVERY_DAY.md)
+
+def _together(name, lines, shots, edges, style):
+    """One line and one moving frame for every stretch between two `edges`. A line is 'words' or ('words', 'ink'); a frame is ('photo', (x, y, zoom), (x, y, zoom), ...)
+    or a clip ready made with S(None, ...) or V(None, ...), which goes on the screen at its turn."""
+    if not len(lines) == len(shots) == len(edges) - 1:
+        raise SystemExit(f'{name}: {len(lines)} lines, {len(shots)} pictures, {len(edges) - 1} places: they must be as many')
+    said, seen = [], []
+    for i, (one, shot) in enumerate(zip(lines, shots)):
+        a, b = edges[i], edges[i + 1]
+        words, look = one if isinstance(one, tuple) else (one, style)
+        said.append(T(round(a + (.05 if i else 0), 2), words, round(b - .1, 2), style=look))
+        at, long = round(a - (.05 if i else 0), 2), b - a + .1
+        if isinstance(shot, dict):
+            seen.append(dict(shot, at=at))
+        else:
+            photo, *path = shot
+            seen.append(P(at, photo, [[round(long * k / max(1, len(path) - 1), 2), *q] for k, q in enumerate(path)]))
+    return said, seen
+
+
+def _music(name, opens, on):
+    """The second of the piece where the film starts, so that it opens at second `on` of the film."""
+    if opens < on:
+        raise SystemExit(f'{name}: this piece opens at {opens}, before the picture it belongs to ({on}): take another opening or another piece')
+    return round(opens - on, 2)
+
+
+def sp_film(name, title, lines, shots, page, track, opens, gain=.8, style='deep', cover=.8, longer=()):
+    """SocialPerks, 19.7 seconds: five lines on five moving photographs of a real place, the fifth about the empty hour of who is watching, then our own page
+    where somebody writes that hour, the plan, and a finger on the link of the bio. page: what the page says, so the fifth line speaks of the same day:
+    'cb' a cocktail bar empty on Tuesdays, 're' a restaurant on Mondays, 'ho' a hotel on Sundays, 'hs' a hair salon on Tuesday mornings, 'sp' a spa on
+    Wednesdays, 'gy' a Pilates studio at 3 in the afternoon. `opens`: the second where the music opens; it falls on the first cut. longer={1: 3.0}."""
+    edges = [0]
+    for i in range(len(lines)):
+        edges.append(round(edges[-1] + dict(longer).get(i, 2.6 if i else 2.7), 2))
+    said, seen = _together(name, lines, shots, edges, style)
+    end = edges[-1]
+    seen += [V(end, f'site-{page}', .3, z0=1, z1=1), V(round(end + 2.3, 2), f'site-{page}', 5.85, z0=1, z1=1), V(round(end + 4.05, 2), 'bioTap', .15, z0=1, z1=1, speed=1.35)]
+    return film(name, 'sp', title, said, seen, round(end + 6.6, 2), track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover)
+
+
+def sin_film(name, title, lines, shots, track, opens, gain=.75, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85, 10.4, 13.3), sound=()):
+    """Sowld, 13.3 seconds: "This X was built to ..." in five lines on five moving frames, the last one a question to who is watching. The music opens on the first cut."""
+    said, seen = _together(name, lines, shots, list(edges), style)
+    said[-1]['to'] = edges[-1]
+    return film(name, 'sin', title, said, seen, edges[-1], track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover, sound=sound)
+
+
+def gms_film(name, title, lines, shots, hoodie, track, opens, gain=.9, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85)):
+    """Good Message Studio, 12.2 seconds: a true small story in three lines, then the real photograph of the hoodie whose message is its last word, 4.3 seconds, and
+    "Link in bio.". hoodie: a key of ours/hoodies/hoodies.json (the same key goes in the caption). The music opens when the hoodie comes."""
+    here = Path(__file__).resolve().parent / 'ours' / 'hoodies'
+    book = json.loads((here / 'hoodies.json').read_text())
+    if hoodie not in book:
+        raise SystemExit(f'{name}: no hoodie {hoodie}. There are: {", ".join(book)}')
+    one, end = book[hoodie], edges[-1]
+    there = workspace() / 'clips' / f'hoodie-{hoodie}.jpg'
+    if not there.exists():
+        there.parent.mkdir(parents=True, exist_ok=True)
+        there.symlink_to(here / f'{hoodie}.jpg')
+    said, seen = _together(name, lines, shots, list(edges), style)
+    said.append(T(round(end + 1.1, 2), 'Link in bio.', round(end + 4.3, 2), y=one['link_y'], style=one['style']))
+    seen.append(P(round(end - .05, 2), f'hoodie-{hoodie}', [[0, one['x'], .5, 1.0], [4.35, one['x'], .5, 1.035]]))
+    return film(name, 'gms', title, said, seen, round(end + 4.3, 2), track=track, start=_music(name, opens, end), gain=gain, cover=cover)
+
+
 def plan_of(name):
     """The spec of a film already made: the workspace's if it is there, else the one kept in the repository (editorial/real-footage/)."""
     kept = Path(__file__).resolve().parents[2] / 'editorial' / 'real-footage' / f"{name.split('-', 1)[1]}.json"

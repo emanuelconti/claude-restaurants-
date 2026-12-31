@@ -13,14 +13,24 @@
                                                                        be more than the free sky. x0-x1@y: columns where a spire or a tree stands
                                                                        against the sky from the height y down (flat tops: y below zero, @-.06)
     $P editor-kit/film/photos.py look OUT.jpg HEIGHT COLUMNS name ...  pictures of clips/ on one sheet, with their sizes
+    $P editor-kit/film/photos.py places OUT.jpg "neuschwanstein" ...   photographs of a place BY ITS NAME: public code on GitHub that writes the place beside an
+                                                                       unsplash address. Best guesses first, ids in OUT.txt. Many are wrong: take only
+                                                                       what you recognise. Ten searches a minute: up to nine places, in the background
+    $P editor-kit/film/photos.py free sp 2027-01-05                    the places of GREAT_PHOTOS.md this account may show that day (seven days of rest)
+    $P editor-kit/film/photos.py rest sp-name 2027-01-05 ...           which photographs of a plan are on the same account within seven days: change them
 
-$FILM is the workspace, as for film.py. The photograph itself is never touched: `sky` only adds above it. If the subject touches the
+$FILM is the workspace, as for film.py. The number of every photograph fetched is kept in photos.txt there: the caption helpers and `rest` read it. The photograph itself is never touched: `sky` only adds above it. If the subject touches the
 upper edge its tip comes back mirrored as a dark stain: choose another picture, or leave it as it is.
 """
+import collections
+import datetime
 import io
 import json
 import os
+import re
+import subprocess
 import sys
+import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -138,13 +148,106 @@ def clouds(im, more, things=()):
     return Image.fromarray(np.vstack([top.clip(0, 255).astype(np.uint8), np.asarray(im)]))
 
 
+def book():
+    """{name in clips/: number}: what `get`, `nasa`, `sky` and `clouds` wrote down."""
+    f = clips().parent / 'photos.txt'
+    return dict(x.split(None, 1) for x in f.read_text().splitlines() if x.strip()) if f.exists() else {}
+
+
+def note(**names):
+    f = clips().parent / 'photos.txt'
+    f.write_text('\n'.join(f'{a} {b}' for a, b in {**book(), **{a: b for a, b in names.items() if b}}.items()) + '\n')
+
+
+def uses(brand=None):
+    """{number of a photograph: [(brand, day, film)]} from the captions of every film made; the names NASA gives count too."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import film
+    out = {}
+    for who, day, name, _, post in film.films():
+        if day and (brand is None or who == brand):
+            for line in post.get('footage') or []:
+                for i in set(re.findall(r'\d{10,13}-[0-9a-f]{12}', str(line))) | set(re.findall(r'NASA photo ([\w-]+)', str(line))):
+                    out.setdefault(i, []).append((who, day, name))
+    return out
+
+
+def near(day, when, days=7):
+    return abs((datetime.date.fromisoformat(when) - datetime.date.fromisoformat(day)).days) < days
+
+
+def free(brand, day):
+    seen, library = uses(brand), Path(__file__).resolve().parents[2] / 'editorial/real-footage/GREAT_PHOTOS.md'
+    for line in library.read_text().splitlines():
+        cells = [c.strip() for c in line.strip('| ').split('|')]
+        ids = re.findall(r'\d{10,13}-[0-9a-f]{12}', cells[1]) if len(cells) > 2 else []
+        yes = [i for i in ids if not any(near(day, d) for _, d, _ in seen.get(i, []))]
+        if yes:
+            last = max((d for i in yes for _, d, _ in seen.get(i, [])), default=None)
+            print(f"{cells[0]} | {', '.join(yes)} | {'last on this account ' + last if last else 'never on this account'}")
+
+
+def rest(name, day):
+    spec = json.loads((clips().parent / 'r' / f'{name}.json').read_text())
+    known, seen, bad = book(), uses(spec['brand']), 0
+    for photo in sorted({s['photo'].rsplit('.', 1)[0] for s in spec['shots'] if s.get('photo') and not s['photo'].startswith('hoodie-')}):
+        number = known.get(photo, '').removeprefix('nasa:')
+        if not number:
+            print(f'{name}: {photo} has no number in photos.txt')
+        for _, when, other in seen.get(number, []) if number else []:
+            if near(day, when) and other not in (name, name.split('-', 1)[-1]):
+                bad += 1
+                print(f'{name}: CHANGE {photo}, this account shows it on {when} ({other})')
+    hoodie = next((s['photo'][7:-4] for s in spec['shots'] if s.get('photo', '').startswith('hoodie-')), None)
+    if hoodie:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import film
+        for who, when, other, _, post in film.films():
+            if who == 'gms' and when and near(day, when, 2) and hoodie in (post.get('cards') or []) and other != name:
+                bad += 1
+                print(f'{name}: CHANGE the hoodie {hoodie}, it is shown on {when} ({other}): two days of rest')
+    if not bad:
+        print(name, 'nothing repeated')
+
+
+def places(out, *names):
+    """Numbers of Unsplash photographs that public code on GitHub writes beside the name of a place."""
+    memo = clips().parent / 'w' / 'gh'
+    memo.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for place in names:
+        kept = memo / (re.sub(r'\W+', '-', place.lower()) + '.json')
+        if not kept.exists():
+            r = subprocess.run(['gh', 'api', '-X', 'GET', 'search/code', '-f', f'q="images.unsplash.com" {place}', '-f', 'per_page=60', '-H', 'Accept: application/vnd.github.text-match+json'],
+                               capture_output=True, text=True, timeout=50)
+            if r.returncode:
+                print(place, 'REFUSED', r.stderr[:160].replace('\n', ' '))
+                continue
+            kept.write_text(json.dumps([[m['fragment'] for m in i.get('text_matches', [])] for i in json.loads(r.stdout)['items']]))
+            time.sleep(6.2)
+        words, score = [w for w in re.findall(r'\w+', place.lower()) if len(w) > 3] or [place.lower()], collections.Counter()
+        for fragment in (f for found in json.loads(kept.read_text()) for f in found):
+            for m in re.finditer(r'photo-(\d{10,13}-[0-9a-f]{12})', fragment):
+                beside = fragment.lower()[max(0, m.start() - 160):m.end() + 160]
+                hit = sum(w in beside for w in words)
+                if hit:
+                    score[m[1]] += hit / len(words) * (1.5 if hit == len(words) else .6)
+        rows += [(place, i) for i, _ in score.most_common(8)] + [(place, None)] * max(0, 8 - len(score))
+    Path(out).with_suffix('.txt').write_text(''.join(f'{p}\t{i}\n' for p, i in rows if i))
+    got = dict(x for x in tried(lambda i: (i, unsplash(i, 360, 65)), sorted({i for _, i in rows if i})) if not isinstance(x, str))
+    tiles = [(f'{p} {i[:13]}' if i else '', got[i].copy() if i in got else Image.new('RGB', (10, 10))) for p, i in rows]
+    print(sheet(out, tiles, 8, 230, 200) if tiles else 'nothing found')
+
+
 def main(what, *rest):
     if what == 'ids':
         got = [x for x in tried(lambda i: (i, unsplash(i, 420, 70)), rest[1:])]
         print(*[x for x in got if isinstance(x, str)], sheet(rest[0], [x for x in got if not isinstance(x, str)], 8, 230, 250), sep='\n')
     elif what in ('get', 'nasa'):
         job = (lambda i: unsplash(i, MOST, 90)) if what == 'get' else nasa
-        print(*tried(lambda a: save(job(a.split('=', 1)[1]), a.split('=', 1)[0]), rest), sep='\n')
+        done = tried(lambda a: save(job(a.split('=', 1)[1]), a.split('=', 1)[0]), rest)
+        print(*done, sep='\n')
+        note(**{a.split('=', 1)[0]: ('nasa:' if what == 'nasa' else '') + a.split('=', 1)[1] for a, d in zip(rest, done) if 'NOT FETCHED' not in d})
     elif what == 'find':
         tiles = []
         for q in rest[1:]:
@@ -161,16 +264,25 @@ def main(what, *rest):
             name, how = a.split('=', 1)
             new, more, strip, *fade = how.split(':')
             print(save(sky(Image.open(clips() / f'{name}.jpg'), float(more), float(strip), *map(float, fade)), new))
+            note(**{new: book().get(name)})
     elif what == 'clouds':
         for a in rest:
             name, how = a.split('=', 1)
             new, more, *there = how.split(':')
             things = [(*map(float, x.partition('@')[0].split('-')), float(x.partition('@')[2] or 0)) for x in there[0].split(',')] if there else []
             print(save(clouds(Image.open(clips() / f'{name}.jpg').convert('RGB'), float(more), things), new))
+            note(**{new: book().get(name)})
     elif what == 'look':
         out, height, columns = rest[0], int(rest[1]), int(rest[2])
         tiles = [(f'{n} {i.width}x{i.height}', i.convert('RGB')) for n in rest[3:] for i in [Image.open(clips() / f'{n}.jpg')]]
         print(sheet(out, tiles, columns, height, height + 20))
+    elif what == 'places':
+        places(*rest)
+    elif what == 'free':
+        free(*rest)
+    elif what == 'rest':
+        for name, day in zip(rest[::2], rest[1::2]):
+            globals()['rest'](name, day)
     else:
         sys.exit(__doc__)
 
