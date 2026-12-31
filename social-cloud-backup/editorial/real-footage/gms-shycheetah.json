@@ -1,0 +1,130 @@
+{
+ "brand": "gms",
+ "title": "Zoos give shy cheetahs a dog.",
+ "voice": null,
+ "seconds": 11.9,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Zoos give shy cheetahs|*their own dog.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "The dog stays calm.|*The cheetah watches.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "And learns there is|*nothing to fear.*",
+   "to": 7.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.7,
+   "text": "*You are not alone.*",
+   "to": 11.9
+  },
+  {
+   "style": "clean",
+   "y": 0.9,
+   "size": 84,
+   "at": 9.4,
+   "text": "Link in bio.",
+   "to": 11.9
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-cheetT.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.47,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-dogT.jpg",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.54,
+     0.48,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-cheetT.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.47,
+     1.08
+    ],
+    [
+     2.6,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.6,
+   "photo": "card-yelT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.53,
+     0.56,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 262,
+  "from": 16.4,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

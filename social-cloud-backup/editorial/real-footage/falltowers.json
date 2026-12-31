@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These towers were built to fall.",
+ "voice": null,
+ "seconds": 13.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "These towers were built|*to fall.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "All four lean a little,|*away from the middle.*",
+   "to": 5.1
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "If the ground shakes,|*they miss the tomb.*",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Almost 400 years later,|*all four still stand.*",
+   "to": 10.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.65,
+   "text": "Would you|*have noticed?*",
+   "to": 13.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-taj2T.jpg",
+   "path": [
+    [
+     0,
+     0.26,
+     0.6,
+     1.35
+    ],
+    [
+     2.5,
+     0.28,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-taj2T.jpg",
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.72,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-taj1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.53,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "un-taj2T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.2
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "un-taj2T.jpg",
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.05
+    ],
+    [
+     2.95,
+     0.74,
+     0.565,
+     1.4
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 26,
+  "from": 0.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

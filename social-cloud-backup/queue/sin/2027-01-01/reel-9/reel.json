@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "These hands were built to look ancient.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.4,
+  "caption": "These hands were built to look ancient.\n\nThe Golden Bridge, near Da Nang, Vietnam, opened in June 2018. The two giant hands are made of wire mesh and fibreglass, finished with cracks and moss to look like old stone.\n\nPhotos: Unsplash. Source: Dezeen.\n\nSources: Dezeen; CNN.\n\n#vietnam #goldenbridge #danang #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 783",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "Dezeen",
+    "CNN"
+  ],
+  "footage": [
+    "Unsplash, photo 1559592413-7cec4d0cae2b (the Golden Bridge; more sky above it), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Golden Bridge in Vietnam",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

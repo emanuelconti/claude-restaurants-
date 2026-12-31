@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "A star sang here 13 years before it opened.",
+ "voice": null,
+ "seconds": 19.1,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "A star sang here 13 years|*before it opened.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "No roof. No seats.|*No tickets.*",
+   "to": 5.0
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "He sang at lunch,|*for the builders.*",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "You don’t need|*a full house.*",
+   "to": 9.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.95,
+   "text": "You need the right ones|*on a Tuesday.*",
+   "to": 12.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-syd1T.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.58,
+     1.35
+    ],
+    [
+     2.8,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "un-syd1T.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.62,
+     1.6
+    ],
+    [
+     2.4,
+     0.6,
+     0.6,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-syd2.jpg",
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.3,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-syd1T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.64,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 9.85,
+   "photo": "un-b11.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 12.5,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.8,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.55,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 40,
+  "from": 6.5,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

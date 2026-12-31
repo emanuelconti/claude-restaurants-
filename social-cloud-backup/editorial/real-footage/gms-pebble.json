@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "This penguin says it with a pebble.",
+ "voice": null,
+ "seconds": 12.2,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This penguin says it|*with a pebble.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "One stone,|*then another.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "That is how|*they build a home.*",
+   "to": 7.8
+  },
+  {
+   "style": "ink",
+   "y": 0.82,
+   "size": 84,
+   "at": 8.9,
+   "text": "Link in bio.",
+   "to": 12.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-peng1T.jpg",
+   "path": [
+    [
+     0,
+     0.54,
+     0.47,
+     1.6
+    ],
+    [
+     2.7,
+     0.54,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-peng1T.jpg",
+   "path": [
+    [
+     0,
+     0.53,
+     0.435,
+     2.2
+    ],
+    [
+     2.5,
+     0.53,
+     0.455,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-peng1T.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.02
+    ],
+    [
+     2.85,
+     0.54,
+     0.5,
+     1.02
+    ]
+   ]
+  },
+  {
+   "at": 7.9,
+   "photo": "card-etlt-flat-tall.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 921,
+  "from": 6.0,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

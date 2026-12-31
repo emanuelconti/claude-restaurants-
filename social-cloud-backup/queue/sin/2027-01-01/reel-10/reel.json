@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "This dome was built with nothing under it.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.4,
+  "caption": "This dome was built with nothing under it.\n\nFlorence, 1420 to 1436. Brunelleschi raised the dome without the usual wooden frame: every ring of bricks closed and held itself before the next one. It is still the largest masonry dome in the world.\n\nPhotos: Unsplash. Source: National Geographic.\n\nSources: National Geographic; Princeton.\n\n#florence #brunelleschi #architecture #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 418",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "National Geographic",
+    "Princeton"
+  ],
+  "footage": [
+    "Unsplash, photo 1476362174823-3a23f4aa6d76 (the cathedral of Florence; more sky above it), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the cathedral of Florence",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

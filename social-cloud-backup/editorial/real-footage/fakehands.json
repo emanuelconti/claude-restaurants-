@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These hands were built to look ancient.",
+ "voice": null,
+ "seconds": 12.4,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "These hands were built|*to look ancient.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "They are from|*2018.*",
+   "to": 4.6
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.75,
+   "text": "Wire mesh and fibreglass.|*The cracks are fake.*",
+   "to": 7.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.55,
+   "text": "The moss?|*Also fake.*",
+   "to": 9.6
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.75,
+   "text": "Did they|*fool you?*",
+   "to": 12.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-hand1T.jpg",
+   "path": [
+    [
+     0,
+     0.66,
+     0.462,
+     1.5
+    ],
+    [
+     2.6,
+     0.66,
+     0.5,
+     1.02
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-hand1T.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.65,
+   "photo": "un-hand1T.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.437,
+     1.75
+    ],
+    [
+     2.9,
+     0.66,
+     0.445,
+     1.65
+    ]
+   ]
+  },
+  {
+   "at": 7.45,
+   "photo": "un-hand1T.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.68,
+     2.2
+    ],
+    [
+     2.3,
+     0.55,
+     0.6,
+     2.2
+    ]
+   ]
+  },
+  {
+   "at": 9.65,
+   "photo": "un-hand1T.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 783,
+  "from": 58.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "title": "This pyramid was built bright white.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.2,
+  "caption": "This pyramid was built bright white.\n\nGiza, about 4,500 years ago. The pyramids were covered in white polished limestone. In the Middle Ages earthquakes loosened it and builders carried it to Cairo. The last pieces are at the top of Khafre’s.\n\nPhotos: Unsplash. Source: Live Science.\n\nSources: Live Science; Apollo Magazine.\n\n#egypt #pyramids #giza #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 591",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "Live Science",
+    "Apollo Magazine"
+  ],
+  "footage": [
+    "Unsplash, photo 1503177119275-0aa32b3a9368 (the Pyramid of Khafre; more sky above it), Unsplash License",
+    "Unsplash, photo 1539650116574-8efeb43e2750 (the pyramids of Giza), Unsplash License",
+    "Unsplash, photo 1553913861-c0fddf2619ee (the Sphinx and the Pyramid of Khafre; more sky above them), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the pyramids of Giza",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -7,7 +7,11 @@
     $P editor-kit/film/photos.py nasa name=ID ...                      a photograph of NASA by id, whole size, as clips/name.jpg
     $P editor-kit/film/photos.py sky  name=NEW:.4:.06[:.45] ...        more empty sky ABOVE a photograph, saved as clips/NEW.jpg, so that the
                                                                        words stand over nothing: how much (part of its height), the strip that
-                                                                       is mirrored, how soon it fades (.1 to .3 for a sky with clouds)
+                                                                       is mirrored, how soon it fades. For smooth skies, haze and walls
+    $P editor-kit/film/photos.py clouds name=NEW:.35[:x0-x1@y,...]     the same for a sky WITH CLOUDS: the sky itself mirrored, sharp where it
+                                                                       touches the photograph and softer the higher it goes. How much must not
+                                                                       be more than the free sky. x0-x1@y: columns where a spire or a tree stands
+                                                                       against the sky from the height y down (flat tops: y below zero, @-.06)
     $P editor-kit/film/photos.py look OUT.jpg HEIGHT COLUMNS name ...  pictures of clips/ on one sheet, with their sizes
 
 $FILM is the workspace, as for film.py. The photograph itself is never touched: `sky` only adds above it. If the subject touches the
@@ -101,6 +105,39 @@ def sky(im, more, strip, fade=.45, seed=7):
     return Image.fromarray(np.vstack([out.clip(0, 255).astype(np.uint8), src]))
 
 
+def clouds(im, more, things=()):
+    """More sky above a sky with clouds. `things`: (x0, x1, y) = what stands against the sky, a cone with no width at the height y of the
+    photograph and its whole width .12 lower: filled from both sides before the sky is mirrored, or it comes back upside down."""
+    w, h = im.size
+    n = int(more * h)
+    s = np.asarray(im.crop((0, 0, w, n))).astype(np.float32).copy()
+    for a, b, at in things:
+        x0, x1 = a * w, b * w
+        c = (x0 + x1) / 2
+        for r in range(n):
+            half = int((x1 - x0) / 2 * min(1, max(0, (r / h - at) / .12)))
+            m = 2 * half
+            if m < 2:
+                continue
+            l, q = int(c) - half, int(c) + half
+            left, right = s[r][max(0, l - m):l][::-1], s[r][q:min(w, q + m)][::-1]
+            left = right if len(left) < 40 else left
+            right = left if len(right) < 40 else right
+            left, right = (np.concatenate([v, v[::-1]] * (m // (2 * len(v)) + 1))[:m] for v in (left, right))
+            t = np.linspace(0, 1, m)[:, None]
+            t = t * t * (3 - 2 * t)
+            s[r][l:q] = left * (1 - t) + right * t
+    base = Image.fromarray(s.clip(0, 255).astype(np.uint8)).transpose(Image.FLIP_TOP_BOTTOM)
+    soft = [0, 8, 24, 60, 120]
+    layers = np.stack([np.asarray(base if r == 0 else base.filter(ImageFilter.GaussianBlur(r * w / 4200))).astype(np.float32) for r in soft])
+    y = np.arange(n)
+    k = (n - 1 - y) / max(1, n - 1) * (len(soft) - 1)
+    i = np.minimum(k.astype(int), len(soft) - 2)
+    f = (k - i)[:, None, None]
+    top = layers[i, y] * (1 - f) + layers[i + 1, y] * f + np.random.default_rng(5).normal(0, 1.6, (n, w, 1))
+    return Image.fromarray(np.vstack([top.clip(0, 255).astype(np.uint8), np.asarray(im)]))
+
+
 def main(what, *rest):
     if what == 'ids':
         got = [x for x in tried(lambda i: (i, unsplash(i, 420, 70)), rest[1:])]
@@ -124,6 +161,12 @@ def main(what, *rest):
             name, how = a.split('=', 1)
             new, more, strip, *fade = how.split(':')
             print(save(sky(Image.open(clips() / f'{name}.jpg'), float(more), float(strip), *map(float, fade)), new))
+    elif what == 'clouds':
+        for a in rest:
+            name, how = a.split('=', 1)
+            new, more, *there = how.split(':')
+            things = [(*map(float, x.partition('@')[0].split('-')), float(x.partition('@')[2] or 0)) for x in there[0].split(',')] if there else []
+            print(save(clouds(Image.open(clips() / f'{name}.jpg').convert('RGB'), float(more), things), new))
     elif what == 'look':
         out, height, columns = rest[0], int(rest[1]), int(rest[2])
         tiles = [(f'{n} {i.width}x{i.height}', i.convert('RGB')) for n in rest[3:] for i in [Image.open(clips() / f'{n}.jpg')]]

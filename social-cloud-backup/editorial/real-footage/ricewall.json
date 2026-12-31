@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This wall was built with rice.",
+ "voice": null,
+ "seconds": 12.8,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This wall was built|*with rice.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "Powdered lime and|*sticky rice soup.*",
+   "to": 4.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.05,
+   "text": "One tomb made like this|*stopped a bulldozer.*",
+   "to": 7.6
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "600 years later,|*it still holds.*",
+   "to": 10.0
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.15,
+   "text": "And *your* leftovers?",
+   "to": 12.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-wallT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.478,
+     1.4
+    ],
+    [
+     2.5,
+     0.47,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-wallT.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.95,
+   "photo": "un-wallT.jpg",
+   "path": [
+    [
+     0,
+     0.25,
+     0.66,
+     1.9
+    ],
+    [
+     2.8,
+     0.42,
+     0.66,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-wallT.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.05,
+   "photo": "un-wallT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.505,
+     1.35
+    ],
+    [
+     2.75,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 449,
+  "from": 11.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

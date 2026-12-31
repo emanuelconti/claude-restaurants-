@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Elephants call each other by name.",
+ "voice": null,
+ "seconds": 12.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Elephants call each other|*by name.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Scientists played each one|*its own call.*",
+   "to": 5.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "They came closer.|*They answered.*",
+   "to": 7.9
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 9.0,
+   "text": "Link in bio.",
+   "to": 12.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-elep2T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-elep.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "un-elep.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.72,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 8.0,
+   "photo": "card-reviewed-dec05-1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 286,
+  "from": 6.3,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

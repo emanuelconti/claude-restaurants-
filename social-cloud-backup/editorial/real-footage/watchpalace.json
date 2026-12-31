@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This palace was built to watch you.",
+ "voice": null,
+ "seconds": 13.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This palace was built|*to watch you.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "953 small windows,|for *the royal women.*",
+   "to": 5.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "They saw everything.|*Nobody saw them.*",
+   "to": 7.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "That was in 1799,|*with no cameras.*",
+   "to": 10.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.15,
+   "text": "Who is watching|*you now?*",
+   "to": 13.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-hawaX.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.47,
+     1.35
+    ],
+    [
+     2.6,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-hawaX.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.56,
+     1.75
+    ],
+    [
+     2.6,
+     0.6,
+     0.56,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-hawa.jpg",
+   "path": [
+    [
+     0,
+     0.83,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.79,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-hawaX.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.6,
+     1.9
+    ],
+    [
+     2.5,
+     0.5,
+     0.58,
+     2.3
+    ]
+   ]
+  },
+  {
+   "at": 10.05,
+   "photo": "un-hawaX.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.05,
+     0.5,
+     0.56,
+     1.9
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 431,
+  "from": 5.7,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

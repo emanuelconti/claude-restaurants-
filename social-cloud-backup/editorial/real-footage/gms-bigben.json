@@ -1,0 +1,148 @@
+{
+ "brand": "gms",
+ "title": "Big Ben is cracked.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Big Ben|*is cracked.*",
+  "to": 2.3
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.45,
+   "text": "It broke|after *two months.*",
+   "to": 4.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.65,
+   "text": "They only gave it|*a lighter hammer.*",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.35,
+   "text": "That crack is the sound|*of London.*",
+   "to": 9.7
+  },
+  {
+   "style": "clean",
+   "y": 0.82,
+   "size": 84,
+   "at": 10.8,
+   "text": "Link in bio.",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ben1T.jpg",
+   "path": [
+    [
+     0,
+     0.715,
+     0.455,
+     1.42
+    ],
+    [
+     2.4,
+     0.715,
+     0.47,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.35,
+   "photo": "un-ben2T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.56,
+     1.15
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.02
+    ]
+   ]
+  },
+  {
+   "at": 4.55,
+   "photo": "un-ben1T.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.7,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.25,
+   "photo": "un-ben2T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.585,
+     1.6
+    ],
+    [
+     2.7,
+     0.5,
+     0.57,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 9.8,
+   "photo": "card-reviewed-dec05-11.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 566,
+  "from": 48.0,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

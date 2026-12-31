@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "These towers were built to fall.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.4,
+  "caption": "These towers were built to fall.\n\nThe Taj Mahal, India. Its four towers lean slightly outwards. The usual explanation: in an earthquake they would fall away from the tomb.\n\nPhotos: Unsplash. Source: Dawn.\n\nSources: Dawn; History Collection.\n\n#tajmahal #india #architecture #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 26",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "Dawn",
+    "History Collection"
+  ],
+  "footage": [
+    "Unsplash, photo 1564507592333-c60657eea523 (the Taj Mahal; more sky above it), Unsplash License",
+    "Unsplash, photo 1548013146-72479768bada (the Taj Mahal through its gate), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Taj Mahal",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

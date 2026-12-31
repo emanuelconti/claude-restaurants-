@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This dome was built with nothing under it.",
+ "voice": null,
+ "seconds": 13.4,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This dome was built|*with nothing under it.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Not enough wood|*to hold it up.*",
+   "to": 5.4
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "So every ring of bricks|*holds itself.*",
+   "to": 8.0
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.15,
+   "text": "Almost 600 years later,|*the largest in brick.*",
+   "to": 10.5
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Would you have stood|*underneath?*",
+   "to": 13.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-domeT.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.56,
+     1.6
+    ],
+    [
+     2.7,
+     0.7,
+     0.555,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-domeT.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.66,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "un-domeT.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.522,
+     2.2
+    ],
+    [
+     2.7,
+     0.7,
+     0.535,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 8.05,
+   "photo": "un-domeT.jpg",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.66,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "un-domeT.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.555,
+     1.2
+    ],
+    [
+     2.95,
+     0.7,
+     0.56,
+     1.6
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 418,
+  "from": 13.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

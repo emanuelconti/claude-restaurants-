@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This bridge was built to slide.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.8,
+  "caption": "This bridge was built to slide.\n\nPetronas Towers, Kuala Lumpur. The bridge between them rests on two legs and slides in and out while the towers sway in the wind. Fixed, it would break.\n\nPhotos: Unsplash. Source: Otis.\n\nSources: Otis; USC.\n\n#petronastowers #kualalumpur #engineering #skyscraper",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 225",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "Otis",
+    "USC"
+  ],
+  "footage": [
+    "Unsplash, photo 1596422846543-75c6fc197f07 (the Petronas Towers; more sky above them), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Petronas Towers",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

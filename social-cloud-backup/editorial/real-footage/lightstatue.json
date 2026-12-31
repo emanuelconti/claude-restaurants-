@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This statue was a lighthouse for 16 years.",
+ "voice": null,
+ "seconds": 13.0,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This statue|was *a lighthouse.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "It was meant|*to guide ships.*",
+   "to": 4.7
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.85,
+   "text": "It was a terrible one.|*Far too dim.*",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "After 16 years|*they gave up.*",
+   "to": 9.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.05,
+   "text": "Her first job went badly.|*And yours?*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-lib1T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.56,
+     1.75
+    ],
+    [
+     2.5,
+     0.5,
+     0.55,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-lib2T.jpg",
+   "path": [
+    [
+     0,
+     0.22,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.34,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.75,
+   "photo": "un-lib1T.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.95,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-lib2T.jpg",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 9.95,
+   "photo": "un-lib1T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.35
+    ],
+    [
+     3.05,
+     0.5,
+     0.56,
+     1.8
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 326,
+  "from": 48.6,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

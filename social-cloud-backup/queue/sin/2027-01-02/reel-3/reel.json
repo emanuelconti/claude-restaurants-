@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "This church stands on a million tree trunks.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.9,
+  "caption": "This church stands on a million tree trunks.\n\nSanta Maria della Salute, Venice. A book of the time counts 1,106,657 wooden piles under it, about four metres each. In the wet mud there is almost no oxygen, so the wood lasts.\n\nPhotos: Unsplash. Source: Idealista.\n\nSources: Idealista; Ancient Origins.\n\n#venice #architecture #engineering #italy",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 633",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "Idealista",
+    "Ancient Origins"
+  ],
+  "footage": [
+    "Unsplash, photo 1520175480921-4edfa2983e0f (the Grand Canal with the church; more sky above it), Unsplash License",
+    "Unsplash, photo 1514890547357-a9ee288728e0 (the church at dusk), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Santa Maria della Salute in Venice",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

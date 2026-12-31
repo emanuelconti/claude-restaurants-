@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "This palace was built to watch you.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.12,
+  "caption": "This palace was built to watch you.\n\nHawa Mahal, Jaipur, 1799. Behind its 953 small windows the women of the court could follow the life of the street without being seen.\n\nPhotos: Unsplash. Source: Incredible India.\n\nSources: Incredible India; CNN.\n\n#jaipur #hawamahal #architecture #india",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 431",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "Incredible India",
+    "CNN"
+  ],
+  "footage": [
+    "Unsplash, photo 1477587458883-47145ed94245 (Hawa Mahal, Jaipur), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Hawa Mahal in Jaipur",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

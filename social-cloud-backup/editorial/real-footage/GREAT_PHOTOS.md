@@ -6,7 +6,8 @@ A picture is fetched by its id, without opening the site:
 ```bash
 $P editor-kit/film/photos.py ids sheet.jpg ID ID ID      # small copies, to choose
 $P editor-kit/film/photos.py get name=ID                 # whole size, into clips/name.jpg
-$P editor-kit/film/photos.py sky name=nameT:.35:.06      # more empty sky above, for the words
+$P editor-kit/film/photos.py sky name=nameT:.35:.06      # more empty sky above, for the words (smooth skies, haze, walls)
+$P editor-kit/film/photos.py clouds name=nameT:.3        # the same for a sky with clouds (x0-x1@y = where a spire stands against it)
 ```
 
 Rules that come with them (0i of `AUTOMATION_RULES.md`):
@@ -22,7 +23,6 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Maldives, wooden villas over the sea (Soneva Jani) | 1514282401047-d79a71a590e8 | sp-noshoes, 31 December |
 | Maldives, other islands; a villa over the sea | 1573843981267-be1999ff37cd, 1540202404-a2f29016b523; 1602002418082-a4443e081dd1 | sp-islandtime, 1 January |
 | Kyoto, lane and pagoda at dusk | 1493976040374-85c8e12f0c0e, 1545569341-9eb8b30979d9, 1478436127897-769e1b3f0f36 | sp-kyotodoor, 31 December |
-| Kyoto, red gates | 1503640538573-148065ba4904 | free |
 | Singapore, Marina Bay Sands | 1525625293386-3f8f99389edd, 1496939376851-89342e90adcd, 1506351421178-63b52a2d2562 | sp-skypool, 31 December |
 | Singapore, other view | 1565967511849-76a60a516170 | free |
 | Santorini, white houses over the sea | 1570077188670-e3a8d69ac5ff, 1613395877344-13d4a8e0d49e, 1469796466635-455ede028aca | sp-caverooms, 31 December |
@@ -63,7 +63,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Paris, another Louvre; Arc de Triomphe, Notre-Dame, Pont Alexandre III | 1500039436846-25ae2f11882e; 1509439581779-6298f75bf6e5, 1478391679764-b2d8b3cd1e94, 1499856871958-5b9627545d1a | free |
 | San Francisco, the Golden Gate | 1501594907352-04cda38ebc29, 1449034446853-66c86144b0ad (used), 1521747116042-5a810fda9664 | sin-movingbridge, 31 December |
 | Machu Picchu | 1526392060635-9d6019884377, 1587595431973-160d0d94add1 | sp-hourtickets, 1 January |
-| Sydney, the Opera House | 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | free |
+| Sydney, the Opera House | 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | sp-firstsong, 31 December |
 | Ireland, the cliffs of Moher; Porto; Rothenburg | 1530538095376-a4936b35b5f0; 1555881400-74d7acaacd8b; 1467269204594-9661b134dd2b | free |
 | Sri Lanka, a train on a bridge; Thailand | 1566296314736-6eaac1ca0cb9; 1552465011-b4e21bf6e79a | free |
 | Northern lights | 1531366936337-7c912a4589a7, 1483347756197-71ef80e95f73, 1579033461380-adb47c3eb938, 1488415032361-b7e238421f1b | sp-nightcall, 1 January |
@@ -75,6 +75,24 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Gyms, salons, baths, rooms already used | 1571902943202-507ec2618e8f, 1540497077202-7c8a3999166f, 1571003123894-1f0594d2b5d9, 1560066984-138dadb4c035, 1560869713-7d0a29430803, 1596178065887-1198b6148b2b, 1578474846511-04ba529f0b88, 1597075687490-8f673c6c17f6, 1560750588-73207b1ef5b8, 1559329007-40df8a9345d8, 1559339352-11d035aa65de, 1514362545857-3bc16c4c7d1b | the SocialPerks films of 1 January |
 | Yachts | 1567899378494-47b22a2ae96a, 1569263979104-865ab7cd8d13 | sp-idleyacht, 1 January |
 | Private jets | 1540962351504-03099e0a754b, 1474302770737-173ee21bab63 | sp-emptyjet, 1 January |
+| Edinburgh, the clock of The Balmoral | 1506377585622-bedcbb027afc | sp-clockwrong, 31 December |
+| Bottles of Chanel No. 5; other perfumes of the house (never shown as No. 5) | 1541643600914-78b084683601; 1592945403244-b3fbafd7f539, 1594035910387-fea47794261f | sp-notforsale, 31 December (only the first) |
+| A LaFerrari | 1583121274602-3e2820c69888 | sp-invitedcar, 31 December |
+| Petra | 1579606032821-4e6161c81bd3, 1501232060322-aa87215ab531, 1580834341580-8c17a3a630ca, 1548786811-dd6e453ccca7 | sp-lostcity, 31 December |
+| Bali, temples and rice | 1537996194471-e657df975ab4, 1518548419970-58e3b4079ab2, 1555400038-63f5ba517a47 | sp-silentday, 31 December |
+| Kyoto, the Golden Pavilion | 1503640538573-148065ba4904 | sp-goldhouse, 31 December |
+| Jaipur, Hawa Mahal (faces in the street: crop them out) | 1477587458883-47145ed94245 | sin-watchpalace, 1 January |
+| Giza, the pyramid with the last white stones; the others; the Sphinx | 1503177119275-0aa32b3a9368, 1539650116574-8efeb43e2750, 1553913861-c0fddf2619ee | sin-whitepyramid, 1 January |
+| Vietnam, the bridge on two hands | 1559592413-7cec4d0cae2b | sin-fakehands, 1 January |
+| Florence, the dome | 1476362174823-3a23f4aa6d76 | sin-brickdome, 1 January |
+| The Great Wall in autumn | 1508804185872-d7badad00f7d | sin-ricewall, 1 January |
+| Kuala Lumpur, the two towers and their bridge | 1596422846543-75c6fc197f07 | sin-loosebridge, 2 January |
+| Agra, the Taj Mahal | 1548013146-72479768bada, 1564507592333-c60657eea523 | sin-falltowers, 2 January |
+| New York, the Statue of Liberty | 1485738422979-f5c462d49f74, 1605130284535-11dd9eedc58a | sin-lightstatue, 2 January; gms-liberty, 3 January |
+| Venice and Machu Picchu again, on another account | the ids above | sin-treechurch, sin-faultcity, 2 January |
+| New York, the Brooklyn Bridge from far; the castle of Eltz | 1496588152823-86ff7695e68f; 1518709268805-4e9042af9f23 | free |
+| Animals: a cheetah, a dog, whales, king penguins, a gentoo penguin | 1516728778615-2d590ea1855e, 1568393691622-c7ba131d63b4, 1454991727061-be514eae86f7, 1568430462989-44163eb1752f, 1551986782-d0169b3f8fa7, 1462888210965-cdf193fb74de | gms, 31 December to 3 January |
+| Animals: elephants, a squirrel; a seedling, forests | 1564760055775-d63b17a55c44, 1557050543-4d5f4e07ef46, 1504006833117-8886a355efbf; 1457530378978-8bac673b8062, 1448375240586-882707db888b, 1542273917363-3b1817f69a2d | gms, 31 December and 1 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

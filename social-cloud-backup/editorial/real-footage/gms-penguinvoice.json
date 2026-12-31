@@ -1,0 +1,148 @@
+{
+ "brand": "gms",
+ "title": "How do you find one penguin in 300,000?",
+ "voice": null,
+ "seconds": 13.7,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "How do you find|*one penguin in 300,000?*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "By its *voice.*",
+   "to": 4.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.75,
+   "text": "Every one of them|*sounds different.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "Somebody would know|*yours.*",
+   "to": 9.3
+  },
+  {
+   "style": "clean",
+   "y": 0.82,
+   "size": 84,
+   "at": 10.4,
+   "text": "Link in bio.",
+   "to": 13.7
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-peng2T.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.52,
+     0.47,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "un-peng2T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.44,
+     2.0
+    ],
+    [
+     2.1,
+     0.52,
+     0.44,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 4.65,
+   "photo": "un-peng2T.jpg",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.54,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "un-peng2T.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.43,
+     1.5
+    ],
+    [
+     2.5,
+     0.52,
+     0.47,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 9.4,
+   "photo": "card-gre.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 765,
+  "from": 12.4,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

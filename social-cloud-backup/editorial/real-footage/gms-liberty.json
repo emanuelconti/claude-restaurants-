@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "The Statue of Liberty was turned down.",
+ "voice": null,
+ "seconds": 12.2,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "The Statue of Liberty|*was turned down.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "First it was for *Egypt.*|Too expensive.",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "He drew it again.|*New York said yes.*",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.905,
+   "size": 84,
+   "at": 8.9,
+   "text": "Link in bio.",
+   "to": 12.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-lib1T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.56,
+     1.7
+    ],
+    [
+     2.7,
+     0.5,
+     0.55,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-lib1T.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-lib2T.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.23,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.9,
+   "photo": "card-reviewed-dec05-17.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 175,
+  "from": 59.5,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "This city was lost for 600 years.",
+ "voice": null,
+ "seconds": 19.0,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This city was lost|*for 600 years.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Only the neighbours|*knew it was there.*",
+   "to": 5.0
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "Then *one guest* came in|and told everyone.",
+   "to": 7.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "In 2019:|*1.1 million visitors.*",
+   "to": 9.9
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.05,
+   "text": "Do only your neighbours|*know you?*",
+   "to": 12.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-petra.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.54,
+     1.1
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-petra3T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.56,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-petra2T.jpg",
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-petra4.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 9.95,
+   "photo": "un-h15.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 12.4,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.7,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.45,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 538,
+  "from": 80.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "This perfume was not for sale.",
+ "voice": null,
+ "seconds": 16.8,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This perfume|*was not for sale.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It was a gift|for *the best clients.*",
+   "to": 5.2
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "They wanted more.|*So it went on sale.*",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "What do *you* give|your best clients?",
+   "to": 10.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-chan5T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.485,
+     1.27
+    ],
+    [
+     2.6,
+     0.5,
+     0.49,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-gift.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "un-chan5T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.485,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "un-sp2.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.58,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 10.2,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.5,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.25,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 382,
+  "from": 24.15,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

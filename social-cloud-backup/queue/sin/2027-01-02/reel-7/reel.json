@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "They built this city on a crack.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 12.91,
+  "caption": "They built this city on a crack.\n\nMachu Picchu, Peru, stands where several faults cross. A 2019 study says the Inca chose it for that: the rock was already broken into blocks, and the cracks drained the heavy rain.\n\nPhotos: Unsplash. Source: Geological Society of America.\n\nSources: Geological Society of America; Smithsonian.\n\n#machupicchu #peru #inca #geology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 488",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "Geological Society of America",
+    "Smithsonian"
+  ],
+  "footage": [
+    "Unsplash, photo 1587595431973-160d0d94add1 and 1526392060635-9d6019884377 (Machu Picchu), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Machu Picchu",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

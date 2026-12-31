@@ -1,0 +1,208 @@
+{
+ "brand": "sp",
+ "title": "This clock has been wrong since 1902.",
+ "voice": null,
+ "seconds": 19.3,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This clock has been|*wrong since 1902.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Three minutes fast, so|*nobody misses a train.*",
+   "to": 5.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Right one night a year:|*New Year’s Eve.*",
+   "to": 7.9
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.05,
+   "text": "124 years later,|people *still talk about it.*",
+   "to": 10.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "What do they say|about *your place?*",
+   "to": 12.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-edinXT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.53,
+     1.5
+    ],
+    [
+     2.7,
+     0.5,
+     0.515,
+     1.32
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-edinT.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "clip": "m4151.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.4,
+   "grade": "bright"
+  },
+  {
+   "at": 7.95,
+   "photo": "un-edinT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.46,
+     1.9
+    ],
+    [
+     2.7,
+     0.47,
+     0.47,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-h11.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 12.7,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.0,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 16.75,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 599,
+  "from": 0.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

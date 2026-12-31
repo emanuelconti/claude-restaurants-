@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This bridge was built to slide.",
+ "voice": null,
+ "seconds": 12.8,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bridge was built|*to slide.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "It is not fixed|*to the towers.*",
+   "to": 4.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "The wind moves them.|*The bridge slides.*",
+   "to": 7.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.55,
+   "text": "And it is|*41 floors up.*",
+   "to": 9.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.95,
+   "text": "Would you stop|*in the middle?*",
+   "to": 12.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-petroT.jpg",
+   "path": [
+    [
+     0,
+     0.508,
+     0.555,
+     2.7
+    ],
+    [
+     2.5,
+     0.508,
+     0.545,
+     2.0
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-petroT.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-petroT.jpg",
+   "path": [
+    [
+     0,
+     0.508,
+     0.52,
+     1.7
+    ],
+    [
+     2.7,
+     0.508,
+     0.54,
+     2.1
+    ]
+   ]
+  },
+  {
+   "at": 7.45,
+   "photo": "un-petroT.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 9.85,
+   "photo": "un-petroT.jpg",
+   "path": [
+    [
+     0,
+     0.508,
+     0.54,
+     1.9
+    ],
+    [
+     2.95,
+     0.508,
+     0.56,
+     2.9
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 225,
+  "from": 69.6,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

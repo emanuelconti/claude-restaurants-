@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This church stands on a million tree trunks.",
+ "voice": null,
+ "seconds": 12.9,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This church stands on|*a million tree trunks.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "All pushed down|*into the mud.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "No air down there,|so they *hardly rot.*",
+   "to": 7.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.65,
+   "text": "Almost 400 years later,|*it still stands.*",
+   "to": 10.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.15,
+   "text": "What is *your* house|standing on?",
+   "to": 12.9
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ven3T.jpg",
+   "path": [
+    [
+     0,
+     0.69,
+     0.443,
+     1.55
+    ],
+    [
+     2.6,
+     0.69,
+     0.487,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-ven3T.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.6,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-ven2.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.55,
+   "photo": "un-ven3T.jpg",
+   "path": [
+    [
+     0,
+     0.69,
+     0.462,
+     1.35
+    ],
+    [
+     2.6,
+     0.68,
+     0.485,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.05,
+   "photo": "un-ven2.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.85,
+     0.6,
+     0.478,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 633,
+  "from": 0.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
