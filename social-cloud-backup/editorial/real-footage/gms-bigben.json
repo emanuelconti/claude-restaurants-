@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Big Ben is cracked.",
  "voice": null,
- "seconds": 15.95,
+ "seconds": 16.4,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -34,6 +34,14 @@
    "at": 7.35,
    "text": "That crack is the sound|*of London.*",
    "to": 9.7
+  },
+  {
+   "y": 0.145,
+   "size": 84,
+   "at": 9.9,
+   "text": "Your cracks are|*your sound too.*",
+   "to": 12.8,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -120,15 +128,15 @@
      1.0
     ],
     [
-     2.75,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
   },
   {
-   "at": 12.45,
+   "at": 12.9,
    "clip": "shop-reviewed-dec05-11.mp4",
    "path": [
     [

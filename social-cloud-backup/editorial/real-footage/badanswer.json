@@ -40,7 +40,7 @@
    "y": 0.145,
    "size": 84,
    "at": 10.95,
-   "text": "How do you treat|*your Sunday guests?*",
+   "text": "Own a hotel? One happy guest|*brings you the next.*",
    "to": 13.2
   }
  ],
@@ -137,7 +137,7 @@
   },
   {
    "at": 13.3,
-   "clip": "site-ho.mp4",
+   "clip": "offer-ho.mp4",
    "path": [
     [
      0,
@@ -152,11 +152,11 @@
      1
     ]
    ],
-   "from": 0.3
+   "from": 0
   },
   {
-   "at": 15.6,
-   "clip": "site-ho.mp4",
+   "at": 16.7,
+   "clip": "bioPay.mp4",
    "path": [
     [
      0,
@@ -171,27 +171,7 @@
      1
     ]
    ],
-   "from": 5.85
-  },
-  {
-   "at": 17.35,
-   "clip": "bioTap.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1
-    ]
-   ],
-   "from": 0.15,
-   "speed": 1.35
+   "from": 0
   }
  ],
  "music": {

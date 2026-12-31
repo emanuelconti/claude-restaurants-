@@ -654,11 +654,16 @@ def voice_of(film, name='this film'):
     return 'recording' if film.get('voice') == 'recording' else 'none'
 
 
+SHORTEST = 13
+
+
 def post(name, day, slot, *words):
     said = ' '.join(words)
     if not said:
         sys.exit('say what was looked at (40 letters or more), or "check"')
     entry, film = dict(all_posts()[name]), spec_of(name)
+    if float(film.get('seconds') or 99) < SHORTEST:
+        sys.exit(f"{name}: {film['seconds']} seconds. Never under {SHORTEST} (owner, 31 December 2026): one more line to the story, or the last picture longer")
     if '{OWN}' in entry.get('body', ''):
         from captions import own
         entry['body'] = own(entry['body'], film)

@@ -18,8 +18,8 @@ SHOP = 'https://goodmessagestudio.com/'
 
 
 GRAVITY = 'Sowld Reel "This hole was built to switch off gravity." (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)'
-GO = '{OWN} Your best clients invite a friend into the empty hours. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.'
-SHORT = GO.replace(' into the empty hours', '')       # for a story that needs the room: 70 words in all
+GO = '{OWN} With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.'
+SHORT = GO.replace('With SocialPerks your', 'Your')       # for a story that needs the room: 70 words in all
 OWN = dict(re='Own a restaurant?', ho='Run a hotel?', cb='Own a bar?', gy='Run a studio?', sa='Own a salon?', we='Own a spa?', sh='Own a shop?', ta='Own a tattoo studio?')
 FOR = dict(re='#restaurantowner', ho='#hotelowner', cb='#barowner', gy='#studioowner', sa='#salonowner', we='#spaowner', sh='#shopowner', ta='#tattoostudio')
 TWO = 'Any two: 10% off.'      # goodmessagestudio.com, 31 December 2026: "One for you, one for a friend: buy any two and 10% comes off automatically at checkout"

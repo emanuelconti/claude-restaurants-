@@ -2,7 +2,7 @@
 
     python3 editor-kit/film/ours/tools/offer.py re cb ho gy sa we sh ta
 
-"Your best clients invite a friend": the picture is our own page while the gift opens (filmgift.mjs), only faster, and the words are in the page's own letters."""
+"With SocialPerks, your best clients invite a friend": the picture is our own page while the gift opens (filmgift.mjs), only faster, and the words are in the page's own letters."""
 import subprocess
 import sys
 from pathlib import Path
@@ -14,8 +14,8 @@ OURS = Path(__file__).resolve().parents[1]
 FONTS = OURS.parent / 'props' / 'fonts'
 W, H, FPS = 1080, 1920, 30
 LONG = 3.4
-LINES = [('Your best clients', 'baskerville.ttf'), ('invite a friend', 'baskerville-i.ttf')]
-SIZE, TOP, STEP = 82, 176, 102
+LINES = [('With SocialPerks,', 'baskerville.ttf'), ('your best clients', 'baskerville.ttf'), ('invite a friend', 'baskerville-i.ttf')]     # the name first: it answers the last line of the story
+SIZE, TOP, STEP = 76, 118, 94
 
 
 def when(t):
@@ -45,7 +45,7 @@ def main(kind):
         left, right = f[a:b, 8:40].mean(1, keepdims=True), f[a:b, W - 40:W - 8].mean(1, keepdims=True)
         x = np.linspace(0, 1, W, dtype=np.float32)[None, :, None]
         f[a:b] = left * (1 - x) + right * x
-        light = f[TOP:TOP + 2 * STEP, 60:W - 60].mean() / 255
+        light = f[110:246, 60:W - 60].mean() / 255
         dark = np.clip((.62 - light) / .3, 0, 1)                                # the ground goes from cream to nearly black: so do the letters, the other way
         ink = np.array([20, 18, 16], np.float32) * (1 - dark) + np.array([255, 253, 248], np.float32) * dark
         strength = 1 if light > .7 or light < .3 else max(.25, abs(light - .5) * 5)

@@ -40,7 +40,7 @@
    "y": 0.145,
    "size": 84,
    "at": 10.35,
-   "text": "Is yours empty|*on Sundays?*",
+   "text": "Is your hotel empty on Sundays?|*Open the doors too.*",
    "to": 12.5
   }
  ],
@@ -137,7 +137,7 @@
   },
   {
    "at": 12.6,
-   "clip": "site-ho.mp4",
+   "clip": "offer-ho.mp4",
    "path": [
     [
      0,
@@ -152,11 +152,11 @@
      1
     ]
    ],
-   "from": 0.3
+   "from": 0
   },
   {
-   "at": 14.9,
-   "clip": "site-ho.mp4",
+   "at": 16.0,
+   "clip": "bioPay.mp4",
    "path": [
     [
      0,
@@ -171,27 +171,7 @@
      1
     ]
    ],
-   "from": 5.85
-  },
-  {
-   "at": 16.65,
-   "clip": "bioTap.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1
-    ]
-   ],
-   "from": 0.15,
-   "speed": 1.35
+   "from": 0
   }
  ],
  "music": {

@@ -32,7 +32,7 @@
    "y": 0.145,
    "size": 84,
    "at": 7.65,
-   "text": "Their best hour|was *the empty one.*",
+   "text": "Own a spa? Your quiet hour|*can be the best one too.*",
    "to": 10.0
   }
  ],
@@ -111,7 +111,7 @@
   },
   {
    "at": 10.1,
-   "clip": "site-sp.mp4",
+   "clip": "offer-we.mp4",
    "path": [
     [
      0,
@@ -126,11 +126,11 @@
      1
     ]
    ],
-   "from": 0.3
+   "from": 0
   },
   {
-   "at": 12.4,
-   "clip": "site-sp.mp4",
+   "at": 13.5,
+   "clip": "bioPay.mp4",
    "path": [
     [
      0,
@@ -145,27 +145,7 @@
      1
     ]
    ],
-   "from": 5.85
-  },
-  {
-   "at": 14.15,
-   "clip": "bioTap.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1
-    ]
-   ],
-   "from": 0.15,
-   "speed": 1.35
+   "from": 0
   }
  ],
  "music": {

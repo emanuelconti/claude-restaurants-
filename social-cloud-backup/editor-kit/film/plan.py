@@ -134,6 +134,8 @@ def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7
     lines: [T(0, 'The most expensive|hotel *ever built.*'), T(2.6, ...), ...], the first one is the title of the cover. track: number of a piece of
     Mixkit's free music, from its second `start` (film/tools.py music finds and measures them). sound: [H('clip', from, to, at, gain)], what the clip
     really sounds like. voice='recording' only when real people are heard in it. hush: [[7.6, 9.4]], the music stops there and comes back."""
+    if seconds < 13:
+        print(f'{name}: {seconds} seconds. Never under 13 (owner, 31 December 2026): one more line, or the last picture longer')
     lines = [dict(x) for x in lines]
     for x, nxt in zip(lines, lines[1:] + [dict(at=seconds)]):
         x.setdefault('to', nxt['at'] if nxt['at'] == seconds else round(nxt['at'] - .04, 2))
@@ -225,14 +227,17 @@ def sin_film(name, title, lines, shots, track, opens, gain=.75, style='deep', co
     return film(name, 'sin', title, said, seen, edges[-1], track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover, sound=sound)
 
 
-def gms_film(name, title, lines, shots, hoodie, track, opens, gain=.9, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85)):
-    """Good Message Studio, 14 seconds: a true small story in three lines, for everybody, then the real photograph of the hoodie whose message is its last word, 2.65 seconds, then
+def gms_film(name, title, lines, shots, hoodie, track, opens, link=None, gain=.9, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85)):
+    """Good Message Studio, 14 seconds: a true small story in three lines, for everybody, then the real photograph of the hoodie, 3.1 seconds, with `link` over it: the next sentence
+    of the same story, that says what this hoodie has to do with it ("Wear your marks|*like the Moon does.*"; owner, 31 December 2026: "there is no connection with the part before"), then
     its real page in the shop, 3.5 seconds: price, colour, sizes, a finger that puts it in the cart, "Link in bio." (ours/shop-KEY.mp4, tools/filmshop.mjs and tools/shop.py).
     hoodie: a key of ours/hoodies/hoodies.json that is on sale (the same key goes in the caption). The music opens when the hoodie comes."""
     here = Path(__file__).resolve().parent / 'ours' / 'hoodies'
     book = json.loads((here / 'hoodies.json').read_text())
     if hoodie not in book or book[hoodie].get('off'):
         raise SystemExit(f'{name}: {book.get(hoodie, {}).get("off", f"no hoodie {hoodie}")}. There are: {", ".join(k for k in book if not book[k].get("off"))}')
+    if not link:
+        raise SystemExit(f'{name}: link= is missing: the sentence over the hoodie that goes on from the story')
     one, end = book[hoodie], edges[-1]
     there = workspace() / 'clips' / f'hoodie-{hoodie}.jpg'
     if not there.exists():
@@ -240,12 +245,21 @@ def gms_film(name, title, lines, shots, hoodie, track, opens, gain=.9, style='de
         there.symlink_to(here / f'{hoodie}.jpg')
     said, seen = _together(name, lines, shots, list(edges), style)
     seen += shop_ending(end, hoodie, one['x'])
-    return film(name, 'gms', title, said, seen, round(end + 6.1, 2), track=track, start=_music(name, opens, end), gain=gain, cover=cover)
+    said.append(worn(end, link, one.get('words', 'deep')))
+    return film(name, 'gms', title, said, seen, round(end + WORN + 3.45, 2), track=track, start=_music(name, opens, end), gain=gain, cover=cover)
+
+
+WORN = 3.1      # seconds of the hoodie's photograph, with the words that tie it to the story
+
+
+def worn(at, link, style='deep'):
+    """The sentence over the hoodie's photograph (hoodies.json: "words": "ink" for the two photographed on white)."""
+    return T(round(at + .05, 2), link, to=round(at + WORN - .15, 2), style=style)
 
 
 def shop_ending(at, hoodie, x):
     """The hoodie's photograph, then its page in the shop (owner, 31 December 2026: the films must bring people who buy)."""
-    return [P(round(at - .05, 2), f'hoodie-{hoodie}', [[0, x, .5, 1.0], [2.75, x, .5, 1.03]]), V(round(at + 2.6, 2), f'shop-{hoodie}', 0, z0=1, z1=1)]
+    return [P(round(at - .05, 2), f'hoodie-{hoodie}', [[0, x, .5, 1.0], [WORN + .1, x, .5, 1.035]]), V(round(at + WORN - .05, 2), f'shop-{hoodie}', 0, z0=1, z1=1)]
 
 
 def plan_of(name):

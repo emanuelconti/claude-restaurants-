@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Every mark on it is a hit it took.",
  "voice": null,
- "seconds": 13.75,
+ "seconds": 14.2,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,6 +26,14 @@
    "at": 5.05,
    "text": "We still stop|*to look at it.*",
    "to": 7.5
+  },
+  {
+   "y": 0.145,
+   "size": 84,
+   "at": 7.7,
+   "text": "Wear your marks|*like the Moon does.*",
+   "to": 10.6,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -94,15 +102,15 @@
      1.0
     ],
     [
-     2.75,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
   },
   {
-   "at": 10.25,
+   "at": 10.7,
    "clip": "shop-imperfection-is-natural-3.mp4",
    "path": [
     [

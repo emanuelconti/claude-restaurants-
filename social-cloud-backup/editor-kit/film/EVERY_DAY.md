@@ -52,12 +52,13 @@ tail -5 VIDEO_FILM_TASKS.md | cut -c1-600       # what somebody else is making r
 ## 3. The story
 
 One true thing about something that can be photographed: a famous place, a building, a car, a machine, an animal. It must make somebody say "really?" and want to tell it.
+**And it must lead by itself to the product.** Write the link first, in one sentence ("somebody let people in only through a friend → your clients can do that"; "strangers left kind words for strangers → this hoodie is one"): if that sentence is forced, the story is for another account (AUTOMATION_RULES.md, 0j, 4). Never begin with the product.
 
 | Account | The first line | How it ends |
 |---|---|---|
-| SocialPerks | an impossible but true fact about a famous or very beautiful place, a hotel, a restaurant, a car, a palace: "An empty Acropolis costs €5,000.", "You can't buy a ticket to this pool." | the fifth line turns to the empty hour of who is watching ("Who would love *your* quiet Monday?"); then, added by the kit, the gift that opens on a friend's phone and "You only pay after a new client has come and paid you." with the link |
+| SocialPerks | an impossible but true fact about a famous or very beautiful place, a hotel, a restaurant, a car, a palace: "An empty Acropolis costs €5,000.", "You can't buy a ticket to this pool." | the last line names the kind of place and says what follows from the story ("Own a hotel? One guest can tell the others."), never "yours" alone; then, added by the kit, "With SocialPerks, your best clients invite a friend", the gift that opens on the friend's phone and "You only pay after a new client has come and paid you." with the link |
 | Sowld | "This X was built to ..." with an end nobody expects: "This dam was built with ice water inside.", "This statue was built to walk." | a question everybody can answer ("Would you stand next to it?"). No advertising at all |
-| Good Message Studio | a small true story of animals, friends, space: "Cows have best friends.", "This puppy loses on purpose." | the sentence printed on the hoodie is the last word of the story; then, added by the kit, the hoodie's own page in the shop, with price and cart |
+| Good Message Studio | a small true story of people and strangers, words, kindness: "900 cars. Each paid for the one behind.", "This checkout is slow on purpose."; animals only when they say exactly what the hoodie says | over the real hoodie one more sentence of the same story (`link=`: "This one has a word for the stranger behind you."); then, added by the kit, the hoodie's own page in the shop, with price and cart |
 
 1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account (`sin`, `gms`: the same). Read them ALL before you look for a single photograph: nothing told before, nothing that sounds like the last two days.
 2. Take a story from the end of this page, or find one: search the web for a place whose pictures are free that day (`$PH free sp 2027-01-05`) together with "secret", "rule", "built", "hidden", "after hours", "record", "why".
@@ -104,7 +105,7 @@ if __name__ == '__main__':
         'Two hours, five people,|*before it opens.*',
         'By day it’s €30,|*with up to 20,000 others.*',
         'The stones are the same.|*You pay for the quiet.*',
-        'Who would love *your*|quiet Monday?'], [                    # the day written on the page 're'
+        'Own a restaurant? Your|*quiet Monday is worth it too.*'], [      # who it speaks to + what follows from the story; the kind of place of the page 're'
         ('acroT', (.50, .50, 1.0), (.46, .52, 1.2)),                # the frame goes from the first place to the last, slowly
         ('acro2', (.60, .5, 1.0), (.45, .5, 1.05)),
         ('acro4T', (.50, .5, 1.1), (.55, .5, 1.0)),
@@ -121,7 +122,8 @@ if __name__ == '__main__':
     gms_film('gms-beeball', 'Give a bee a ball. It plays.', [
         'Give this bee a ball.|*It will play.*', 'No food. No prize.|*Just for fun.*', 'One bee did it|*117 times.*'], [
         ('bee', (.62, .575, 1.75), (.61, .53, 1.15)), ('bee', (.64, .555, 2.2), (.62, .55, 1.9)), ('bee', (.50, .5, 1.0), (.62, .5, 1.05))],
-        hoodie='dwmyh-blue', track=722, opens=16.5)                 # the hoodie whose message ends the story; the music opens on it
+        hoodie='dwmyh-blue', track=722, opens=16.5,                 # the hoodie whose message the story is about; the music opens on it
+        link='Wear what the bee|*already knows.*')                  # over the hoodie: the next sentence of the same story
 ```
 
 - `$T tracks sp 2027-01-05` gives music that rests, with the second where it opens; take an opening of +4 dB or more, later than 3 seconds (SocialPerks, Sowld) or 8 seconds (Good Message Studio).
@@ -139,7 +141,7 @@ $F post sp-emptytemple 2027-01-05 4 check      # the caption (section 7) BEFORE 
 (nohup $T previews sp-emptytemple sin-goldball gms-beeball > $FILM/w/prev.log 2>&1 &)       # half a minute each
 ```
 
-**A film already queued with an older ending** (SocialPerks without `offer-`, a hoodie without its shop page): `editor-kit/film/resell.py`, its first lines say how. SocialPerks: `look ID`, then `do "what you looked at" ID`, five seconds a film, nothing is rendered again. Hoodies: `plan ID[=OTHER-HOODIE]`, render, `do`.
+**A film already queued with an older ending, or without the thread** (SocialPerks without `offer-`, a hoodie without its shop page or without a sentence over it): `editor-kit/film/resell.py`, its first lines say how; the new words go in `$FILM/w/thread.json`. SocialPerks: `look ID`, then `do "what you looked at" ID`, five seconds a film, nothing is rendered again. Hoodies: `plan ID[=OTHER-HOODIE]`, render, `do`.
 
 ## 6. Look, render, look again
 
