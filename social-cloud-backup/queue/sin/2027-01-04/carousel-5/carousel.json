@@ -1,60 +1,35 @@
 {
-  "title": "Robot demo tomorrow? Pack these 6 things",
+  "title": "This rocket was built to fire sideways.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "Robot demo tomorrow? Pack these 6 things\n\nThe robot gets all the attention. The plug, the screw and the cable decide the day.\n\nPut these six in one bag tonight and leave it by the door.\n\nWhat do you always forget?\n\n#robotics #demo #startups #engineering #makers",
+  "caption": "This rocket was built to fire sideways.\n\nThis motor sits in the escape tower above the Orion capsule. If a launch goes wrong, it points the crew the right way: eight valves, more than 3 tonnes of push, 30 seconds of fire.\n\nCould it help you park? Source: NASA.\n\nSource: NASA.\n\n#rocket #nasa #orion #engineering #artemis",
   "photo_sources": [
-    "https://images.pexels.com/photos/26804169/pexels-photo-26804169.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
-    "https://images.pexels.com/photos/5691627/pexels-photo-5691627.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
-    "https://images.pexels.com/photos/36694134/pexels-photo-36694134.jpeg?auto=compress&w=1600#crop=0.45,0,0.983,1",
-    "https://images.pexels.com/photos/3639037/pexels-photo-3639037.jpeg?auto=compress&w=1600#crop=0.235,0,0.768,1",
-    "https://images.pexels.com/photos/28190367/pexels-photo-28190367.jpeg?auto=compress&w=1600#crop=0.25,0,0.85,1",
-    "https://images.pexels.com/photos/5544612/pexels-photo-5544612.jpeg?auto=compress&w=1600#crop=0,0.05,1,0.883",
-    "https://images.pexels.com/photos/17115906/pexels-photo-17115906.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/8294618/pexels-photo-8294618.jpeg?auto=compress&w=1600#crop=0.13,0,0.663,1"
+    "editorial/sources/2027-01-04-sidefire/sidefire-1.jpg",
+    "editorial/sources/2027-01-04-sidefire/sidefire-2.jpg",
+    "editorial/sources/2027-01-04-sidefire/sidefire-3.jpg",
+    "editorial/sources/2027-01-04-sidefire/sidefire-4.jpg",
+    "editorial/sources/2027-01-04-sidefire/sidefire-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA; the motor is made by Northrop Grumman (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 5,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "Tape.",
-      "For the cable, the floor and the thing that falls off."
-    ],
-    [
-      "Hex keys. All of them.",
-      "The one you need is always the missing one."
-    ],
-    [
-      "Full batteries.",
-      "Charge them tonight. Take a spare."
-    ],
-    [
-      "A longer cable.",
-      "The socket is always too far."
-    ],
-    [
-      "Cable ties.",
-      "A loose cable waits for an audience."
-    ],
-    [
-      "A backup video.",
-      "If it won't move, show it moving."
-    ]
+    "It rides on top of a capsule.",
+    "If a launch goes wrong, it steers the escape.",
+    "Eight valves. Any direction."
   ],
-  "gives": "Packs one bag tonight and does not lose a robot demo to a missing screw or cable.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "how a crew is steered away from a failing rocket",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA"
+  ]
 }

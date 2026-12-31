@@ -1,64 +1,35 @@
 {
-  "title": "6 strange ways to land on another world",
+  "title": "This spaceship was built to blow its lid.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 strange ways to land on another world\n\nTwenty-three years ago today a rover reached Mars inside a ball of airbags. Three weeks later its twin did the same.\n\nThe cover, 2, 6 and the last picture are illustrations. The others are photographs.\n\nWhich landing would you watch live?\n\nSources: NASA; JPL; ESA.\n\n#space #nasa #mars #robots #history",
+  "caption": "This spaceship was built to blow its lid.\n\nUnder the lid of the Orion capsule sit the parachutes that slow it from about 520 km/h to 30 or less. If the lid stays on, they stay shut. A net caught it here, in a NASA test filmed at 4,000 frames a second.\n\nWould you trust that lid? Source: NASA.\n\nSource: NASA.\n\n#orion #nasa #slowmotion #engineering #artemis",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA22813/PIA22813~large.jpg#crop=0.07,0,0.93,1",
-    "https://images-assets.nasa.gov/image/KSC-03pd1062/KSC-03pd1062~large.jpg#crop=0.28,0,0.813,1",
-    "https://images-assets.nasa.gov/image/PIA24319/PIA24319~orig.jpg#crop=0.275,0,0.725,1",
-    "https://images-assets.nasa.gov/image/KSC-97PC1022/KSC-97PC1022~orig.jpg#crop=0.23,0,0.763,1",
-    "https://images-assets.nasa.gov/image/Bennu_Sample2/Bennu_Sample2~large.jpg#crop=0,0,0.783,1",
-    "https://images-assets.nasa.gov/image/PIA02137/PIA02137~orig.jpg#crop=0.1,0,0.9,1",
-    "https://images-assets.nasa.gov/image/PIA18177/PIA18177~large.jpg#crop=0.14,0,0.747,1",
-    "https://images-assets.nasa.gov/image/PIA24316/PIA24316~orig.jpg#crop=0.25,0,0.7,1"
+    "editorial/sources/2027-01-04-poplid/poplid-1.jpg",
+    "editorial/sources/2027-01-04-poplid/poplid-2.jpg",
+    "editorial/sources/2027-01-04-poplid/poplid-3.jpg",
+    "editorial/sources/2027-01-04-poplid/poplid-4.jpg",
+    "editorial/sources/2027-01-04-poplid/poplid-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media)",
+  "photo_credits": "NASA, Neil Armstrong Test Facility and Kennedy Space Center (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 2,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Bounce.",
-      "Airbags. Spirit bounced 28 times, today in 2004."
-    ],
-    [
-      "Use a jetpack.",
-      "Perseverance, on cables, in 2021."
-    ],
-    [
-      "Fall for two hours.",
-      "Huygens: 2 h 27 min under parachutes, onto Titan."
-    ],
-    [
-      "Touch and leave.",
-      "OSIRIS-REx: five seconds on an asteroid. 121 grams home."
-    ],
-    [
-      "Crash on purpose.",
-      "Deep Impact hit a comet. This is the flash."
-    ],
-    [
-      "Land without legs.",
-      "NEAR wasn't built to land. It did, at 6 km/h."
-    ]
+    "The lid guards 11 parachutes.",
+    "7 kilometres up, it has to go.",
+    "520 km/h becomes 30."
   ],
-  "gives": "Knows six real ways a robot has touched another world, one with today as its anniversary.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "why the riskiest moment of a landing is a lid coming off",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
   "sources": [
-    "NASA",
-    "JPL",
-    "ESA"
+    "NASA"
   ]
 }

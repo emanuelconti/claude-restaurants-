@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-flipballs/flipballs-1.jpg",
+  "editorial/sources/2027-01-04-flipballs/flipballs-2.jpg",
+  "editorial/sources/2027-01-04-flipballs/flipballs-3.jpg",
+  "editorial/sources/2027-01-04-flipballs/flipballs-4.jpg",
+  "editorial/sources/2027-01-04-flipballs/flipballs-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Johnson Space Center and Kennedy Space Center",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "jsc2019m000397",
+  "KSC-20221211-VP-MWC01-001-ARTEMIS-SPLASHDOWN-RECOVERY-3312491"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "These balloons were built to flip a spaceship.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "It can land|upside down.",
+  "Apollo 11 did,|with the crew inside.",
+  "Five balloons|roll it back up."
+ ],
+ "gives": "what happens when a spaceship lands on its head",
+ "cta": {
+  "title": "Could you wait hanging in your seat?",
+  "line": "Tell us below."
+ },
+ "body": "A capsule can settle in the sea with its nose down. Apollo 11 did. On Orion, five helium bags turn it over in less than four minutes. The first shots are a test off Texas, the last ones the real capsule home from the Moon.\n\nCould you wait? Source: NASA.",
+ "tags": "#orion #nasa #apollo11 #engineering #ocean",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov/reference/crew-module, read 31 December 2026: five bright orange helium-filled bags, less than four minutes to upright the capsule",
+  "nasa.gov/history, Hornet + 3: Columbia first floated in the Stable 2 position, apex down; three bags righted it within a few minutes",
+  "nasa.gov, Tests ensure Orion spacecraft is upright after splashdown: tests off Galveston, Texas, with a mockup"
+ ],
+ "music": "Mixkit, free stock music, track 480",
+ "instead_of": "7 robot jobs that don't need a PhD"
+}

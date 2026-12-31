@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-04",
+  "title": "This rocket was built to fire sideways.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.61,
+  "caption": "This rocket was built to fire sideways.\n\nThis motor sits in the escape tower above the Orion capsule. If a launch goes wrong, it points the crew the right way: eight valves, more than 3 tonnes of push, 30 seconds of fire.\n\nCould it help you park? Source: NASA.\n\nSource: NASA.\n\n#rocket #nasa #orion #engineering #artemis",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 371",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "Orion Launch Abort System Attitude Control Motor Qualification Hot Fire Test",
+    "KSC-20190702-MH-NAS01-0001-Ascent_Abort-2_Test_Launch_ISO_B-Roll-3218294"
+  ],
+  "credits": [
+    {
+      "by": "NASA; the motor is made by Northrop Grumman",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

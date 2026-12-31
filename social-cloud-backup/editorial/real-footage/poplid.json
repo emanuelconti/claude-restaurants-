@@ -1,0 +1,199 @@
+{
+ "brand": "sin",
+ "title": "This spaceship was built to blow its lid.",
+ "voice": null,
+ "seconds": 14.5,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This spaceship was built|to *blow its lid.*",
+  "to": 2.55
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.6,
+   "text": "The lid guards|*11 parachutes.*",
+   "to": 4.85
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.9,
+   "text": "7 kilometres up,|*it has to go.*",
+   "to": 7.15
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.2,
+   "text": "If it stays on,|*they stay shut.*",
+   "to": 9.35
+  },
+  {
+   "style": "deep",
+   "y": 0.5,
+   "size": 84,
+   "at": 9.4,
+   "text": "If it goes: *520 km/h|becomes 30.*",
+   "to": 11.95
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.0,
+   "text": "Would you trust|*that lid?*",
+   "to": 14.5
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "fbA.mp4",
+   "path": [
+    [
+     0,
+     0.545,
+     0.56,
+     1.15
+    ],
+    [
+     2.6,
+     0.545,
+     0.56,
+     1.25
+    ]
+   ],
+   "from": 5.0
+  },
+  {
+   "at": 2.55,
+   "clip": "prA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.52,
+     1.0
+    ],
+    [
+     2.4,
+     0.5,
+     0.52,
+     1.08
+    ]
+   ],
+   "from": 0.25
+  },
+  {
+   "at": 4.85,
+   "clip": "fbB.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.18
+    ],
+    [
+     2.4,
+     0.47,
+     0.5,
+     1.18
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 7.15,
+   "clip": "fbA.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.12
+    ],
+    [
+     2.3,
+     0.54,
+     0.5,
+     1.2
+    ]
+   ],
+   "from": 8.2
+  },
+  {
+   "at": 9.35,
+   "clip": "spA.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.46,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": 10.7,
+   "clip": "spB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": 11.95,
+   "clip": "fbA.mp4",
+   "path": [
+    [
+     0,
+     0.53,
+     0.62,
+     1.7
+    ],
+    [
+     2.6,
+     0.53,
+     0.62,
+     1.5
+    ]
+   ],
+   "from": 6.3
+  }
+ ],
+ "music": {
+  "track": 389,
+  "from": 18.45,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

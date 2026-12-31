@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-04",
+  "title": "This spaceship was built to blow its lid.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.5,
+  "caption": "This spaceship was built to blow its lid.\n\nUnder the lid of the Orion capsule sit the parachutes that slow it from about 520 km/h to 30 or less. If the lid stays on, they stay shut. A net caught it here, in a NASA test filmed at 4,000 frames a second.\n\nWould you trust that lid? Source: NASA.\n\nSource: NASA.\n\n#orion #nasa #slowmotion #engineering #artemis",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 389",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "High Speed of FBC Deployment",
+    "Orion's Preparations for Artemis II",
+    "KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Neil Armstrong Test Facility and Kennedy Space Center",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

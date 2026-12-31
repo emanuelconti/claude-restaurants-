@@ -1,69 +1,35 @@
 {
-  "title": "7 robot jobs that don't need a PhD",
+  "title": "These balloons were built to flip a spaceship.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg",
-    "slide-09.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "7 robot jobs that don't need a PhD\n\nSomebody designs the brain. Everybody else keeps the robot working.\n\nIn the US the usual way in for a robotics technician is a two-year degree, says the Bureau of Labor Statistics. Not a PhD.\n\nWhich of these is already your job?\n\nSources: US Bureau of Labor Statistics; O*NET.\n\n#robotics #careers #jobs #engineering #stem",
+  "caption": "These balloons were built to flip a spaceship.\n\nA capsule can settle in the sea with its nose down. Apollo 11 did. On Orion, five helium bags turn it over in less than four minutes. The first shots are a test off Texas, the last ones the real capsule home from the Moon.\n\nCould you wait? Source: NASA.\n\nSource: NASA.\n\n#orion #nasa #apollo11 #engineering #ocean",
   "photo_sources": [
-    "https://images.pexels.com/photos/40049039/pexels-photo-40049039.jpeg?auto=compress&w=1600#crop=0,0.167,1,1",
-    "https://images.pexels.com/photos/8981858/pexels-photo-8981858.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
-    "https://images.pexels.com/photos/6720531/pexels-photo-6720531.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
-    "https://images.pexels.com/photos/29393030/pexels-photo-29393030.jpeg?auto=compress&w=1600#crop=0.112,0,0.645,1",
-    "https://images-assets.nasa.gov/image/GRC-2021-C-00496/GRC-2021-C-00496~large.jpg#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/19149826/pexels-photo-19149826.jpeg?auto=compress&w=1600#crop=0.08,0,0.613,1",
-    "https://images.pexels.com/photos/6615294/pexels-photo-6615294.jpeg?auto=compress&w=1600#crop=0.1,0,0.633,1",
-    "https://images.pexels.com/photos/34718926/pexels-photo-34718926.jpeg?auto=compress&w=1600#crop=0.25,0,0.783,1",
-    "https://images.pexels.com/photos/8438979/pexels-photo-8438979.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
+    "editorial/sources/2027-01-04-flipballs/flipballs-1.jpg",
+    "editorial/sources/2027-01-04-flipballs/flipballs-2.jpg",
+    "editorial/sources/2027-01-04-flipballs/flipballs-3.jpg",
+    "editorial/sources/2027-01-04-flipballs/flipballs-4.jpg",
+    "editorial/sources/2027-01-04-flipballs/flipballs-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence); NASA/GRC/Bridget Caswell (NASA media)",
+  "photo_credits": "NASA, Johnson Space Center and Kennedy Space Center (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-04",
   "slot": 3,
-  "format": 15,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "Robot operator.",
-      "Takes over when it gets stuck."
-    ],
-    [
-      "Field technician.",
-      "Fixes it where it broke."
-    ],
-    [
-      "Machinist.",
-      "Turns the drawing into a real part."
-    ],
-    [
-      "Test driver.",
-      "Tries to break it. Writes down how."
-    ],
-    [
-      "3D designer.",
-      "Draws the part on Monday. Holds it on Tuesday."
-    ],
-    [
-      "Technical writer.",
-      "Explains it to people who never saw one."
-    ],
-    [
-      "Safety officer.",
-      "Decides where the yellow line goes."
-    ]
+    "It can land upside down.",
+    "Apollo 11 did, with the crew inside.",
+    "Five balloons roll it back up."
   ],
-  "gives": "Somebody changing jobs sees seven real ways into robotics without a PhD.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "what happens when a spaceship lands on its head",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
   "sources": [
-    "US Bureau of Labor Statistics",
-    "O*NET"
+    "NASA"
   ]
 }
