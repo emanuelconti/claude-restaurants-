@@ -1,13 +1,28 @@
 {
   "schema_version": 5,
   "followers": 1056,
-  "media_count": 373,
-  "insights_error": "GET 18119442557134530/insights: (#10) Application does not have permission for this action",
+  "media_count": 374,
+  "insights_error": "GET 17935058748263272/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "trysocialperks",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "17935058748263272",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "One night here costs $35,000.",
+      "stamp": "2026-12-31T09:17:48+01:00",
+      "local_hour": 9,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhmx1YVIQCl/"
+    },
     {
       "media_id": "18119442557134530",
       "format": "REELS",
@@ -742,30 +757,20 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhYQg-FIeXl/"
-    },
-    {
-      "media_id": "18144031117778766",
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "5 frases para cambiar de tema en la mesa",
-      "stamp": "2026-12-25T17:08:58+01:00",
-      "local_hour": 17,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhYLCHeGAGg/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
   "market_date": "2026-12-31",
-  "taken_at": "2026-12-31T04:00:34+00:00",
+  "taken_at": "2026-12-31T08:18:41+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 0,
       "posts": 1,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 9,
+      "posts": 3,
       "median_public_interactions": 0
     },
     {
@@ -800,8 +805,8 @@
     },
     {
       "local_hour": 17,
-      "posts": 4,
-      "median_public_interactions": 0.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 18,
@@ -830,5 +835,5 @@
     }
   ],
   "view_cohorts": [],
-  "timing_status": "insufficient comparable samples"
+  "timing_status": "editor review required before changing schedule"
 }

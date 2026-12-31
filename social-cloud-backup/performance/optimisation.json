@@ -1,12 +1,12 @@
 {
- "written": "2026-12-31T07:54:06+00:00",
+ "written": "2026-12-31T08:18:41+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 105,
-    "total": 64,
+    "posts": 107,
+    "total": 67,
     "median": 0,
     "at_zero": 74,
     "best": [
@@ -38,7 +38,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 68,
+      "posts": 70,
       "median": 0.0,
       "best": 11,
       "few_posts": false
@@ -53,17 +53,17 @@
     ],
     "format": [
      {
-      "name": "18",
-      "posts": 2,
-      "median": 6.0,
-      "best": 11,
-      "few_posts": true
-     },
-     {
       "name": "19",
       "posts": 1,
       "median": 3,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 3,
+      "median": 2,
+      "best": 11,
       "few_posts": true
      },
      {
@@ -103,8 +103,8 @@
      },
      {
       "name": "6",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -189,7 +189,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 65,
+      "posts": 67,
       "median": 0,
       "best": 11,
       "few_posts": false
@@ -232,6 +232,13 @@
     ],
     "hour": [
      {
+      "name": "16",
+      "posts": 7,
+      "median": 1,
+      "best": 5,
+      "few_posts": true
+     },
+     {
       "name": "18",
       "posts": 5,
       "median": 1,
@@ -258,13 +265,6 @@
       "median": 0,
       "best": 11,
       "few_posts": false
-     },
-     {
-      "name": "16",
-      "posts": 5,
-      "median": 0,
-      "best": 5,
-      "few_posts": true
      },
      {
       "name": "19",
@@ -690,10 +690,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 61,
-    "total": 23,
-    "median": 0,
-    "at_zero": 50,
+    "posts": 64,
+    "total": 25,
+    "median": 0.0,
+    "at_zero": 52,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -712,19 +712,19 @@
       "layout": "punch"
      },
      {
-      "title": "3 signs you found a real Barcelona bar",
-      "score": 1,
-      "url": "https://www.instagram.com/p/DhQ1qkjjbwH/",
-      "id": "sp-2026-12-22-6",
-      "format": 14,
-      "layout": "punch"
+      "title": "In Spain, “now” never means now.",
+      "score": 2,
+      "url": "https://www.instagram.com/reel/DhkLnB6CVxf/",
+      "id": "sp-2026-12-30-21",
+      "format": 7,
+      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 35,
-      "median": 0,
+      "posts": 38,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -738,18 +738,18 @@
     ],
     "format": [
      {
+      "name": "7",
+      "posts": 6,
+      "median": 0.5,
+      "best": 2,
+      "few_posts": true
+     },
+     {
       "name": "6",
       "posts": 11,
       "median": 0,
       "best": 12,
       "few_posts": false
-     },
-     {
-      "name": "7",
-      "posts": 5,
-      "median": 0,
-      "best": 2,
-      "few_posts": true
      },
      {
       "name": "1",
@@ -802,7 +802,7 @@
      },
      {
       "name": "19",
-      "posts": 6,
+      "posts": 8,
       "median": 0.0,
       "best": 0,
       "few_posts": true
@@ -853,8 +853,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 35,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -915,6 +915,13 @@
       "median": 0.0,
       "best": 12,
       "few_posts": false
+     },
+     {
+      "name": "09",
+      "posts": 3,
+      "median": 0,
+      "best": 2,
+      "few_posts": true
      },
      {
       "name": "21",
@@ -985,8 +992,8 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 62,
-    "total": 125,
+    "posts": 64,
+    "total": 128,
     "median": 0.0,
     "at_zero": 42,
     "best": [
@@ -1018,7 +1025,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 37,
+      "posts": 39,
       "median": 1,
       "best": 55,
       "few_posts": false
@@ -1055,7 +1062,7 @@
      },
      {
       "name": "12",
-      "posts": 20,
+      "posts": 22,
       "median": 0.0,
       "best": 55,
       "few_posts": false
@@ -1127,7 +1134,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 33,
+      "posts": 35,
       "median": 1,
       "best": 55,
       "few_posts": false
@@ -1198,6 +1205,13 @@
       "few_posts": true
      },
      {
+      "name": "09",
+      "posts": 6,
+      "median": 0.5,
+      "best": 2,
+      "few_posts": true
+     },
+     {
       "name": "20",
       "posts": 5,
       "median": 0,
@@ -1216,13 +1230,6 @@
       "posts": 7,
       "median": 0,
       "best": 2,
-      "few_posts": true
-     },
-     {
-      "name": "09",
-      "posts": 4,
-      "median": 0.0,
-      "best": 1,
       "few_posts": true
      },
      {
