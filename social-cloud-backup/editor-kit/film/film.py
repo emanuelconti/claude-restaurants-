@@ -686,8 +686,8 @@ def post(name, day, slot, *words):
     if film['brand'] == 'gms':
         short, tool, steps = name, 'gms_photo_item.py', [['check']] if said == 'check' else [['reel', said]]
         spec = dict(date=day, layout='film', slot=int(slot), format=entry.pop('format', 12), points=[], voice=voice,
-                    footage=[f'{mixkit_line}: they have the 1080p file of the Mixkit Stock Video Free License (tried on {today})',
-                             *(entry.pop('footage', None) or [])], **entry)       # what else is in it: a film of NASA, our own drawing
+                    footage=[*([f'{mixkit_line}: they have the 1080p file of the Mixkit Stock Video Free License (tried on {today})'] if any(c.isdigit() for c in clips_of(film)) else []),
+                             *(entry.pop('footage', None) or [])], **entry)       # what else is in it: a photograph, a film of NASA, our own drawing
         where = BACKUP / 'editorial' / f'gms-photo-items-{day[:7]}' / f'gms-{day}-{slot}.json'
     else:
         short, tool, steps = name.split('-', 1)[1], 'europe_photo_item.py', [['check']] if said == 'check' else [['render'], ['reel', said]]

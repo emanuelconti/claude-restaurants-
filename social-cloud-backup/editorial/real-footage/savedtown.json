@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "One visitor saved this whole town.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "One visitor saved|*this whole town.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "He had been here|*before the war.*",
+   "to": 5.2
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "1945: the guns were ready.|*He remembered.*",
+   "to": 7.8
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "They talked instead.|*The next day, it surrendered.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "What will *your* clients|tell their friends?",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "roth.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.47,
+     0.5,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "roth.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "roth.jpg",
+   "path": [
+    [
+     0.0,
+     0.49,
+     0.4635,
+     1.6
+    ],
+    [
+     2.7,
+     0.49,
+     0.455,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "roth.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.36,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "hairb.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.58,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "site-hs.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.4,
+   "clip": "site-hs.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 573,
+  "from": 89.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

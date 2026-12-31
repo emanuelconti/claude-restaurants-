@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "A hotel here threw fire off a cliff.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "A hotel here threw fire|*off a cliff.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "It began as a show|*for the guests.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Glowing embers fell|*900 metres into the dark.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "It went on|*for nearly a century.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "What could *your*|empty Tuesday become?",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "yosa.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.47,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "yosbT.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     2.7,
+     0.5,
+     0.47,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "embers.jpg",
+   "path": [
+    [
+     0.0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.74,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "yosc.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.36,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "oldf.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.63,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.4,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 829,
+  "from": 100.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

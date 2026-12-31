@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "Walking in here uninvited could cost your life.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Walking in here uninvited|*could cost your life.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "For 500 years,|*only the invited came in.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Then, in 1925,|*the doors opened.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Two days.|*50,000 people.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Who would you invite|on *your* quiet Wednesday?",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "forb.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.458,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "forb.jpg",
+   "path": [
+    [
+     0.0,
+     0.2,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.27,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "forb.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.4157,
+     1.75
+    ],
+    [
+     2.7,
+     0.5,
+     0.442,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "forb.jpg",
+   "path": [
+    [
+     0.0,
+     0.8,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.72,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "massx.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.36,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.4,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 431,
+  "from": 51.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

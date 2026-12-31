@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "They pointed Hubble at nothing.",
+ "voice": null,
+ "seconds": 12.15,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "They pointed Hubble|*at nothing.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Ten days. A waste of time,|*said some.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The dark was full:|*3,000 galaxies.*",
+   "to": 7.75
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 8.95,
+   "text": "Link in bio.",
+   "to": 12.15
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "hubb.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.68,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "hubc.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "hdf.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.55,
+     1.6
+    ],
+    [
+     2.75,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-reviewed-dec05-1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.35,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 326,
+  "from": 43.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

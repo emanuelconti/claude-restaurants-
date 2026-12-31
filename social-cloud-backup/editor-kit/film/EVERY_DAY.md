@@ -59,7 +59,7 @@ One true thing about something that can be photographed: a famous place, a build
 | Sowld | "This X was built to ..." with an end nobody expects: "This dam was built with ice water inside.", "This statue was built to walk." | a question everybody can answer ("Would you stand next to it?"). No advertising at all |
 | Good Message Studio | a small true story of animals, friends, space: "Cows have best friends.", "This puppy loses on purpose." | the sentence printed on the hoodie is the last word of the story |
 
-1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account: nothing told before, nothing that sounds like the last two days. (`sin`, `gms`: the same.)
+1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account (`sin`, `gms`: the same). Read them ALL before you look for a single photograph: nothing told before, nothing that sounds like the last two days.
 2. Take a story from the end of this page, or find one: search the web for a place whose pictures are free that day (`$PH free sp 2027-01-05`) together with "secret", "rule", "built", "hidden", "after hours", "record", "why".
 3. **Two sources that do not copy each other say it**, the official site first. The excerpts of a web search are enough when a page does not open. A number only one of them has stays out, or gets "about".
    What is told but not proved is told as such ("They say ..."). Keep the links for the caption and the notes.
@@ -72,7 +72,7 @@ One true thing about something that can be photographed: a famous place, a build
 ```bash
 $PH free sp 2027-01-05 | cut -c1-200                 # places of editorial/real-footage/GREAT_PHOTOS.md this account has not shown for a week, with their numbers
 $PH ids $FILM/w/a.jpg 1555993539-1732b0258235 1503152394-c571994fd383       # small copies on one sheet: OPEN IT
-(nohup $PH places $FILM/w/b.jpg "chrysler building" "alhambra" > $FILM/w/b.log 2>&1 &)      # a place BY ITS NAME: numbers in w/b.txt. Many are wrong: take only what you recognise by eye
+(nohup $PH places $FILM/w/b.jpg "chrysler building" "alhambra" > $FILM/w/b.log 2>&1 &)      # a place BY ITS NAME, ten seconds a name, one search at a time; ready when the log has a line, numbers in w/b.txt. Many are wrong: take only what you recognise by eye
 $PH find $FILM/w/c.jpg "wind tunnel" "saturn rings"  # NASA's photographs, for Sowld and Good Message Studio
 $PH get acro=1555993539-1732b0258235 acro2=1503152394-c571994fd383          # whole size, as clips/acro.jpg. Its number is written down by itself
 $PH nasa dish=PIA23214                               # the same for a photograph of NASA
@@ -86,6 +86,7 @@ $PH sky acro=acroT:.35:.06             # smooth sky, haze, a wall: how much more
 $PH clouds acro=acroT:.25:.40-.60@.12  # a sky with clouds: not more than the free sky there is; .40-.60@.12 = in those columns something stands against the sky from height .12 down
 ```
 
+- Where a roof, a mast or a branch crosses the upper edge the added sky shows streaks above it: keep the frame off those columns. The same command works on a blurred room, a door, a table, paper.
 - Three photographs are enough for five lines (the same one can come back closer or from another side); never the same frame twice.
 - Unsplash by number and NASA only. Never the "Lite dataset" of Unsplash, never a photograph of a newspaper or of a hotel's own site. Not to be shown: the Eiffel Tower lit at night, Christ the Redeemer of Rio, a famous painting altered.
 - For the fifth line of SocialPerks: a place like the one of the page (a restaurant for `re`, a hotel for `ho` ...), empty and beautiful: rows "Restaurants", "Hotels", "Bars", "Gyms, salons, baths" of the same list.
@@ -129,7 +130,7 @@ if __name__ == '__main__':
 - Every next picture is another place or another distance. Each frame moves, in or sideways, never still.
 - Pages of SocialPerks and what their fifth line may say: `cb` a cocktail bar, Tuesday; `re` a restaurant, Monday; `ho` a hotel, Sunday; `hs` a hair salon, Tuesday morning; `sp` a spa, Wednesday; `gy` a studio, 3 in the afternoon. Never two films in a row with the same page.
 - Hoodies: `editor-kit/film/ours/hoodies/hoodies.json` (23 photographs, their message). The same photograph only after two days.
-- A real film instead of a photograph: `V(None, 'name', 1.5, .5, .5, 1, 1.05)` for a piece cut with `$F cut` from NASA, `S(None, 4193, 2.0, ...)` for a free Mixkit clip (README.md in this folder). With the machine's own sound: `film()` and `H()`.
+- A real film instead of a photograph: `V(None, 'name', 1.5, .5, .5, 1, 1.05)` for a piece cut with `$F cut` from NASA, `S(None, 4193, 2.0, ...)` for a free Mixkit clip (README.md in this folder; `$T served 4193` first, it says whether the clip may be used and brings the light copy that `$T sheet` shows). With the machine's own sound: `film()` and `H()`.
 
 ```bash
 $F plans $FILM/today.py                        # after EVERY change; it says which line is too long to be read
@@ -140,7 +141,7 @@ $F post sp-emptytemple 2027-01-05 4 check      # the caption (section 7) BEFORE 
 
 ## 6. Look, render, look again
 
-Open `r/NAME/s.jpg` (three pictures of every shot) and ask, like somebody who scrolls: does the first picture stop a thumb? Do the words cover a dome, a face, the thing itself? Can they be read? Is the picture the place the words speak of? Correct the plan, `plans`, preview again.
+`$T drafts $FILM/w/d.jpg NAME NAME ...` puts the previews of up to six films on one sheet, one row each (or open `r/NAME/s.jpg`, three pictures of every shot). Ask, like somebody who scrolls: does the first picture stop a thumb? Do the words cover a dome, a face, the thing itself? Can they be read? Is the picture the place the words speak of? Correct the plan, `plans`, preview again.
 
 ```bash
 echo sp-emptytemple >> $FILM/w/rq.txt; (nohup $T lane > $FILM/w/lane1.log 2>&1 &)      # renders what is written there, one after the other, about a minute each; two lanes at most
@@ -180,7 +181,7 @@ One `post` after the other, never two at once (the queue is one file). At most 7
 
 ## 8. Notes, checks, push
 
-1. `editorial/real-footage/GREAT_PHOTOS.md`: every new photograph in a row of the first table (place, numbers, account and day), also the good ones you found and did not use ("free"). They are what the next sessions start from.
+1. `editorial/real-footage/GREAT_PHOTOS.md`: `$PH write` adds the photographs of the queued films by itself; `$PH found "Hallstatt, two sides" ID ID` each good one you found and did not use. They are what the next sessions start from.
 2. Your row of `VIDEO_FILM_TASKS.md`: "done", with days and places. This page: take the stories told off the list below, add the ones you found and did not use, with their sources; correct any line that failed you.
 3. ```bash
    cd $W/soc && git add --sparse -A && git status --short | cut -c1-110 | head -30 && cd social-cloud-backup      # only what you made
@@ -208,10 +209,15 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 | "You may walk among the stones. If you come at dawn." Stonehenge | outside opening hours only, one hour, 52 people at most ([English Heritage](https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/stone-circle-access-visits/)) | row "Stonehenge", from 13 January; `sp` |
 | "Whisper here. Someone hears it 30 metres away." St Paul's, London | the Whispering Gallery, 257 steps, open again since August 2023; a whisper runs along the wall = word of mouth ([St Paul's](https://www.stpauls.co.uk/whats-on/dome-sundays-open-1), [Guide London](https://www.guidelondon.org.uk/blog/cathedrals-churches/whispering-gallery-at-saint-pauls-cathedral/)); check the 30 metres | row "St Paul's"; `cb` |
 | "Order this today. Wait until 2028." Ferrari | orders cover all of 2027 ([Motor1](https://www.motor1.com/news/803305/ferrari-sold-out-through-2027/)) | row "Ferrari"; `gy` |
-| "This tower was drawn on a napkin." Space Needle, Seattle | 1959, Edward Carlson of a hotel company; finished in December 1961, eight months after the start (spaceneedle.com, SAH Archipedia) | 1594664233467-708a77a3299f; `ho` |
 | "These seats are owned for 999 years." Royal Albert Hall | about 1,270 seats belong to private owners since 1871; a box of twelve was offered for £3 million in 2023 (Parliament papers, Business Insider) | no photograph yet; `cb` |
 | "Every night for 700 years, someone locks this." Tower of London | 40 to 50 people may watch, tickets go very fast ([Historic Royal Palaces](https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/)) | no photograph yet; `ho` |
 | "To enter this club, you talk to an owl." Magic Castle, Los Angeles | a door that opens when one says the words; only members and their guests | no photograph yet; `cb` |
+| "Experts said nobody would come here." The Maldives | a United Nations mission of the 1960s advised against tourism; Kurumba opened on 3 October 1972 with 30 rooms, full the first year; 1,097 visitors in 1972, 2,246,516 in 2025 ([Skift](https://skift.com/?p=37638), [Wikipedia](https://en.wikipedia.org/wiki/Tourism_in_the_Maldives), [MMTV](https://en.mmtv.mv/2295), [Hotelier Maldives](https://hoteliermaldives.com/?p=79517)) | rows "Maldives", from 8 January; `ho` |
+| "He wanted to keep this village a secret." Positano | 1953, John Steinbeck in Harper's Bazaar: "your impulse is to conceal it"; today about 4,000 people live there and up to 12,000 come in a day ([The Spectator](https://spectator.co.uk/article/steinbeck-s-eden), [Positanonews](https://positanonews.it/2022/07/superficial-tourism/3575570)) | rows "Positano", "Amalfi", from 9 January; `ho` |
+| "Italy was ashamed of this town." Matera | about 15,000 people were moved out of its caves in the 1950s; today the caves are hotels, 350 to 500 euros a night ([Smithsonian](https://www.smithsonianmag.com/travel/mater-went-from-ancient-civilization-slum-hidden-gem-180949445/), [Christian Science Monitor](https://www.csmonitor.com/Arts-Culture/2025/0410/sassi-di-matera-italy-caves)) | row "Matera", from 10 January; `ho` |
+| "This village is smaller than the hotel that copied it." Bellagio | about 3,600 people; the hotel in Las Vegas has 3,933 rooms ([City Population](https://citypopulation.de/en/italy/lombardia/como/013250__bellagio/), [Fodor's](https://cdn.fodors.com/world/north-america/usa/nevada/las-vegas/hotels/reviews/bellagio-las-vegas-121342)) | rows "Lake Como", "Las Vegas", from 7 January; `ho` |
+| "This tower was empty, and made $23 million a year." One Times Square | its billboards, 2012; almost no tenants for decades; say it in the past ([Skift](https://skift.com/2012/12/31/times-squares-nye-ball-drop-building-makes-23-million-a-year-from-ads/amp/), [The Real Deal](https://therealdeal.com/new-york/2012/12/26/signage-beats-out-tenants-for-revenue-in-times-square/)) | row "Times Square", from 7 January; `cb` |
+| "A film crew mistook this family's hut for a restaurant." Club 55, near Saint-Tropez | 1955: they asked for lunch for about 80 people, the family cooked; it never closed again ([Maxim](https://maxim.com/travel/inside-club-55-st-tropezs-sexiest-and-most-historic-beach-club), [Ramatuelle](https://www.ramatuelle-tourisme.com/en/discover-the-peninsula/seaside/beaches-and-secret-coves/the-myth-pampelonne/), [Prior](https://priorworld.com/editorial/lifes-a-beach-club)) | row "Saint-Tropez" (the town: say so); `re` |
 | "This chair loses €12,480 a year." | a sum, called an example: four empty hours a week at 60 euros, 52 weeks | an empty salon; `hs` |
 
 ### Sowld
@@ -223,6 +229,7 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 | "This bridge was tested with 96 trains." Sydney Harbour Bridge | 1932, up to 96 locomotives standing on it for weeks ([National Museum of Australia](https://www.nma.gov.au/defining-moments/resources/sydney-harbour-bridge-opens)) | behind the Opera House, row "Sydney" |
 | "This wall was built with rice soup." Nanjing's city wall | lime and sticky rice, stronger and more watertight than lime alone ([National Geographic](https://www.nationalgeographic.com/history/article/100608-sticky-rice-mortar-china-science), [American Ceramic Society](https://ceramics.org/ceramic-tech-today/ming-dynasty-sticky-rice-mortar/)); the wall studied is Nanjing's, NOT the Great Wall | no photograph yet |
 | "This bridge was built for walking. Walking broke it." Millennium Bridge, London | opened 10 June 2000, closed two days later: people fell into step with its sway; 91 dampers, 20 months ([Ingenia](https://ingenia.org.uk/articles/stabilising-the-london-millennium-bridge/), [Royal Society](https://royalsociety.org/news/2009/millenium-bridge)) | to find |
+| "These corners were cut for trains that never came." The Eixample, Barcelona | 1859: Cerdà cut every corner so that steam trams could turn; they were never laid ([Failed Architecture](https://failedarchitecture.com/behind-four-walls-barcelonas-lost-utopia/), [University of Barcelona](https://www.ub.edu/visitavirtual/visitavirtualEH/index.php/en/get-to-know-the-university-of-barcelona/the-city-in-the-nineteenth-century/the-eixample-and-the-historic-building/399-the-cerda-plan)) | row "Barcelona", from 10 January |
 | "This arch was built against the clock." Gateway Arch, St. Louis | 28 October 1965: the south leg was cooled with fire hoses so that the last piece fitted ([St. Louis Public Radio](https://www.stlpr.org/arts/2009-10-23/arch-celebrates-44th-anniversary-of-topping-out-day-with-a-meet-the-builders-event)) | to find |
 
 ### Good Message Studio
@@ -230,9 +237,6 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 |---|---|---|
 | "Only one person is not in this photo." Michael Collins, Apollo 11 | he took it; behind the Moon he was out of reach for 48 minutes each turn and wrote that he felt not fear, not loneliness (NASA) | nasa as11-44-6642; "You are not alone." |
 | "They told it: you are not a planet." Pluto | 2006, while the probe was on its way; in 2015 it sent back a picture with a heart on it (NASA) | nasa PIA19708, PIA20007; "Be kind." |
-| "They pointed it at nothing for ten days." Hubble Deep Field, 1995 | a dark patch as small as a pinhead at arm's length: about 3,000 galaxies ([NASA](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/), [National Geographic](https://www.nationalgeographic.com/science/article/when-hubble-stared-at-nothing-for-100-hours)) | look for it with `$PH find`; "You are not alone." |
-| "A bee makes this much in its whole life." | about a twelfth of a teaspoon of honey ([Live Science](https://www.livescience.com/37611-what-is-honey-honeybees.html)) | row "Honey"; "Enjoy the little things." |
-| "Cats don't meow at other cats." | grown cats keep the meow for people ([ASPCA](https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/meowing-and-yowling)) | to find; "You are not alone." |
 | "This tree will be a house." Rockefeller Center, New York | after the holidays its wood goes to Habitat for Humanity ([Rockefeller Center](https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree/)); on show until 9 January 2027 | to find; "Be kind." |
 | "Crows go sledging." | a crow filmed sliding down a snowy roof on a lid, again and again ([Audubon](https://audubon.org/news/crow-snowboards-rooftop-proving-yet-again-corvids-are-smarty-pants)) | to find; "Do what makes you happy." |
 | "These trees came back." Hiroshima | about 170 trees within two kilometres budded again; told quietly ([City of Hiroshima](https://www.city.hiroshima.lg.jp/site/english/138806.html)) | to find; "Everything will be okay." |

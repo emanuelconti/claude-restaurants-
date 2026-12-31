@@ -18,6 +18,8 @@
                                                                        what you recognise. Ten searches a minute: up to nine places, in the background
     $P editor-kit/film/photos.py free sp 2027-01-05                    the places of GREAT_PHOTOS.md this account may show that day (seven days of rest)
     $P editor-kit/film/photos.py rest sp-name 2027-01-05 ...           which photographs of a plan are on the same account within seven days: change them
+    $P editor-kit/film/photos.py write                                 after the films are queued: every photograph they show gets its row in GREAT_PHOTOS.md
+    $P editor-kit/film/photos.py found "Hallstatt, two sides" ID ...   a good photograph you found and did not use gets its row there too, as "free"
 
 $FILM is the workspace, as for film.py. The number of every photograph fetched is kept in photos.txt there: the caption helpers and `rest` read it. The photograph itself is never touched: `sky` only adds above it. If the subject touches the
 upper edge its tip comes back mirrored as a dark stain: choose another picture, or leave it as it is.
@@ -177,8 +179,8 @@ def near(day, when, days=7):
 
 
 def free(brand, day):
-    seen, library = uses(brand), Path(__file__).resolve().parents[2] / 'editorial/real-footage/GREAT_PHOTOS.md'
-    for line in library.read_text().splitlines():
+    seen = uses(brand)
+    for line in LIBRARY.read_text().splitlines():
         cells = [c.strip() for c in line.strip('| ').split('|')]
         ids = re.findall(r'\d{10,13}-[0-9a-f]{12}', cells[1]) if len(cells) > 2 else []
         yes = [i for i in ids if not any(near(day, d) for _, d, _ in seen.get(i, []))]
@@ -208,6 +210,45 @@ def rest(name, day):
                 print(f'{name}: CHANGE the hoodie {hoodie}, it is shown on {when} ({other}): two days of rest')
     if not bad:
         print(name, 'nothing repeated')
+
+
+LIBRARY = Path(__file__).resolve().parents[2] / 'editorial/real-footage/GREAT_PHOTOS.md'
+
+
+def add(rows, nasa=False):
+    """Rows at the end of the first table of GREAT_PHOTOS.md, or of the second one, NASA's."""
+    text = LIBRARY.read_text()
+    first, middle, second = text.partition('\nNot to be used: the "Lite dataset"')
+    if nasa:
+        second = second.rstrip('\n') + '\n' + ''.join(r + '\n' for r in rows)
+    else:
+        first = first.rstrip('\n') + '\n' + ''.join(r + '\n' for r in rows)
+    LIBRARY.write_text(first + middle + second)
+
+
+def write():
+    """One row for each film whose photographs are not in the list yet."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import film
+    known = LIBRARY.read_text()
+    for who, day, name, _, post in sorted(film.films(), key=lambda x: x[1]):
+        for nasa, form in ((False, r'photo (\d{10,13}-[0-9a-f]{12}) \((.*)\)'), (True, r'NASA photo ([\w-]+) \((.*)\)')):
+            new = {m[1]: re.sub(r'[;,] more (sky|room) above it', '', m[2]) for line in post.get('footage') or [] for m in [re.search(form, str(line))] if m and m[1] not in known}
+            if new and day >= '2026-12-31':
+                full = name if name.startswith(who + '-') else f'{who}-{name}'
+                when = datetime.date.fromisoformat(day)
+                row = f"| {'; '.join(new.values()).replace('|', '/')} | {', '.join(new)} | {full}, {when.day} {when:%B} |"
+                add([row], nasa)
+                known += row
+                print(row[:200])
+
+
+def found(what, *ids):
+    known = LIBRARY.read_text()
+    new = [i for i in ids if i not in known]
+    print(f'{what}: {len(new)} new, {len(ids) - len(new)} already there')
+    if new:
+        add([f"| {what} | {', '.join(new)} | free |"], nasa=not re.fullmatch(r'\d{10,13}-[0-9a-f]{12}', new[0]))
 
 
 def places(out, *names):
@@ -280,6 +321,10 @@ def main(what, *rest):
         places(*rest)
     elif what == 'free':
         free(*rest)
+    elif what == 'write':
+        write()
+    elif what == 'found':
+        found(*rest)
     elif what == 'rest':
         for name, day in zip(rest[::2], rest[1::2]):
             globals()['rest'](name, day)
@@ -288,6 +333,6 @@ def main(what, *rest):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 3:
+    if len(sys.argv) < 3 and sys.argv[1:] != ['write']:
         sys.exit(__doc__)
     main(*sys.argv[1:])

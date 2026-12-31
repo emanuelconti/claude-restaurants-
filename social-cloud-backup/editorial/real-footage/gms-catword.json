@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Grown cats barely meow at other cats.",
+ "voice": null,
+ "seconds": 12.15,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Cats barely meow|*at other cats.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Kittens do it|*to call their mother.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Grown up, they keep it|*for you.*",
+   "to": 7.75
+  },
+  {
+   "style": "ink",
+   "y": 0.8,
+   "size": 84,
+   "at": 8.95,
+   "text": "Link in bio.",
+   "to": 12.15
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "catmT.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.482,
+     1.1
+    ],
+    [
+     2.7,
+     0.44,
+     0.455,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "kitwT.jpg",
+   "path": [
+    [
+     0.0,
+     0.53,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.53,
+     0.47,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "gcatT.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.05
+    ],
+    [
+     2.75,
+     0.42,
+     0.48,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-you-are-not-alone-0.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.35,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 160,
+  "from": 22.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "With his last $60, he made this place famous.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "With his last $60,|*he made this famous.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "He had a small shop.|*Times were hard.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "He drove to Hollywood|*with photos of this.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "A film director looked.|*Then the world came.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Who talks about *your*|quiet Sunday?",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "monvT.jpg",
+   "path": [
+    [
+     0.0,
+     0.17,
+     0.5,
+     1.1
+    ],
+    [
+     2.8,
+     0.215,
+     0.5,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "monv.jpg",
+   "path": [
+    [
+     0.0,
+     0.78,
+     0.5,
+     1.12
+    ],
+    [
+     2.7,
+     0.71,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "monv.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.46,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "monv.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.36,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "poolp.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.4,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 410,
+  "from": 12.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

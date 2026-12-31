@@ -10,6 +10,7 @@
     $T lane                                   renders the names written in w/rq.txt one after the other; two lanes at most, nothing heavy beside them
     $T peek r/NAME/reel.mp4 w/p.jpg 8 170 0.05 1.8 3.6 ...     the finished film at these seconds, or 0:28:1.8 (from, to, every)
     $T previews NAME ...                      previews two at a time, any number, in the background: r/NAME/s.jpg, then "all previews done"
+    $T drafts w/d.jpg NAME ...                the previews of several films on one sheet, one row each (the five pictures of the story, three moments of each)
     $T rows w/r.jpg NAME ...                  finished films, a row of 13 moments each: six films on a sheet, LOOK AT IT before they go in the queue
     $T levels NAME ...                        loudness and peak of the finished films (ours: about -15 LUFS, peak under -1.3)
     $T softer NAME 1.2                        the finished film 1.2 dB lower: only the sound is written again. Then levels, once more
@@ -183,6 +184,23 @@ def previews(*names):
     print('all previews done', flush=True)
 
 
+def drafts(out, *names):
+    """The first fifteen pictures of each preview in a row: how six stories are judged at one look."""
+    from PIL import Image, ImageDraw
+    lines = []
+    for n in names:
+        im = Image.open(WORK / 'r' / n / 's.jpg')
+        w = im.width / 8
+        h = im.height / max(1, round(im.height / (w * 16 / 9)))
+        cells = [im.crop((int(w * (k % 8)), int(h * (k // 8)), int(w * (k % 8 + 1)), int(h * (k // 8 + 1)))) for k in range(min(15, 8 * round(im.height / h)))]
+        cells = [c.resize((130, int(h * 130 / w))) for c in cells]
+        d = ImageDraw.Draw(cells[0])
+        d.rectangle((0, cells[0].height - 14, 129, cells[0].height), fill=(0, 0, 0))
+        d.text((3, cells[0].height - 13), n, fill=(255, 255, 0))
+        lines.append(cells)
+    rows_of(lines, 130, out)
+
+
 def rows(out, *names):
     """Thirteen moments of each film: the first two in its first second, the others spread to its end."""
     from PIL import ImageDraw
@@ -277,7 +295,7 @@ def lane():
 
 
 if __name__ == '__main__':
-    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels, previews=previews, rows=rows,
+    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels, previews=previews, drafts=drafts, rows=rows,
                 softer=softer, tracks=tracks, opens=opens)
     if len(sys.argv) < 2 or sys.argv[1] not in todo:
         sys.exit(__doc__)

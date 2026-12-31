@@ -164,6 +164,54 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Massages (two) | 1544161515-4ab6ce6db874, 1600334089648-b0d9d3028eb2 | seen small, not used yet |
 | Animals: a fox; a stag; a king penguin; a turtle; a clownfish; a zebra; a tiger; a pug; a bulldog with a beret | 1474511320723-9a56873867b5, 1453805622064-de9796753c22, 1517783999520-f068d7431a60, 1591025207163-942350e47db2, 1535591273668-578e31182c4f, 1501706362039-c06b2d715385, 1561731216-c3a4d99437d5, 1517849845537-4d257902454a, 1517519014922-8fc06b814a0e | seen small, not used yet |
 | An old Dutch painting of flowers (never cut or altered) | 1579783902614-a3fb3927b6a5 | seen small, not used yet |
+| cocktails | 1551024709-8f23befc6f87 | sp-firstsong, 31 December |
+| a gift | 1549465220-1a8b9238cd48 | sp-notforsale, 31 December |
+| sun beds before the mountains | 1445019980597-93fa8acb246c | sp-lostcity, 31 December |
+| a cocktail | 1609951651556-5334e2706168 | sp-spainsilent, 31 December |
+| rooms of an old palace | 1472228283686-42356d789f66 | sp-manykeys, 2 January |
+| a cow at sunset | 1570042225831-d98fa7577f1e | gms-cowfriend, 2 January |
+| a table set for dinner | 1414235077428-338989a2e8c0 | sp-crossing, 2 January |
+| a hotel with palms | 1549294413-26f195200c16 | sp-badanswer, 2 January |
+| a hotel room | 1611892440504-42a792e24d32 | sp-nowindows, 2 January |
+| a cocktail | 1513558161293-cdaf765ed2fd | sp-askcolour, 2 January |
+| a dish | 1467003909585-2f8a72700288 | sp-emptywall, 2 January |
+| Lake Braies from the boathouse, a man from behind; the boathouse of Lake Braies; a studio, a person whose face is not seen | 1536323760109-ca8c07450053, 1470770841072-f978cf4d019e, 1599901860904-17e6ed7083a0 | sp-lakebooking, 3 January |
+| honey falling into a jar; bees at the door of a hive | 1587049352851-8d4e89133924, 1498936178812-4b2e558d2937 | gms-beewinter, 3 January |
+| the falls with a boat of visitors; the falls from the side | 1463695970743-ae65cca05743, 1533094602577-198d3beab8ea | sp-niagara, 3 January |
+| glasses of red wine | 1510812431401-41d2bd2722f3 | sp-skycellar, 3 January |
+| a cat that meows; a kitten; a ginger cat looking up | 1543852786-1cf6624b9987, 1591871937573-74dbba515c4c, 1573865526739-10659fec78a5 | gms-catword, 3 January |
+| the same street | 1662369801019-d2d8daeb1f38 | sp-uglyname, 3 January |
+| the Koutoubia, Marrakech | 1597212618440-806262de4f6b | sp-hundredkitchens, 3 January |
+| a hotel room | 1582719478250-c89cae4dc85b | sp-oneword, 3 January |
+| Vestrahorn at dusk; Vestrahorn and a dune; Vestrahorn and black sand | 1511300636408-a63a89df3482, 1702295933976-9e100ae64fd9, 1612142786931-0e069c20ffda | sp-mountainticket, 4 January |
+| a woman from behind, her hands in her hair | 1522337360788-8b13dee7a37e | sp-savedtown, 4 January |
+| sparks of a fire in the dark (not the firefall, which ended in 1968) | 1557951959-e3e30ee937e5 | sp-firefall, 4 January |
+| red wine | 1553361371-9b22f78e8b1d | sp-wantedchairs, 5 January |
+| the palace from its garden; a hotel around its pool | 1758648995546-fab2a8196718, 1535827841776-24afc1e255ac | sp-palacenight, 6 January |
+| a spritz | 1560512823-829485b8bf24 | sp-sevenpm, 8 January |
+| Hallstatt: the village on the lake, from above, in the mist | 1621328406204-01060d16bf24 | free |
+| Santorini: white houses, blue domes, the sea | 1498503403619-e39e4ff390fe, 1673137175648-889d7d236ba6, 1530841377377-3ff06c0ca713, 1563789031959-4c02bcb41319 | free |
+| Matera at dusk from inside a cave | 1528214096798-37891d32174c | free |
+| Vernazza, Cinque Terre, at dusk; Manarola from the sea | 1499678329028-101435549a4e, 1591014979485-08d0b2946bc3 | free |
+| Horseshoe Bend, Arizona, two sides | 1474044159687-1ee9f3a51722, 1625510048071-5cb88e110b76 | free |
+| Trolltunga, Norway, the rock and the lake below, nobody on it | 1505312917212-9db5bde78aff | free |
+| The Wanaka tree, New Zealand: gold in autumn, violet at dusk | 1562107383-999fee2d5772, 1494500764479-0c8f2919a3d8 | free |
+| Saint-Tropez from the sea | 1662895450073-0cc13cfc562f | free |
+| The Matterhorn: by day, mirrored in a lake at sunset, the whole range | 1787585497571-7bba10bdcc49, 1706953608349-4333b9707277, 1645836137921-b6b06342ebe1 | free |
+| Chefchaouen, the blue town | 1569383746724-6f1b882b8f46 | free |
+| Bruges; Zurich; Lofoten; a river town | 1515784638688-3f7e90ebb446, 1515488764276-beab7607c1e6, 1527004013197-933c4bb611b3, 1491557345352-5929e343eb89 | free |
+| Barcelona: the port from above; Park Guell; the Eixample from above, its blocks with cut corners | 1622227614434-a7a26021879f | free |
+| Berlin, the Brandenburg Gate; Munich | 1560969184-10fe8719e047, 1595867818082-083862f3d630 | free |
+| Abu Dhabi, the Grand Mosque, two sides | 1512632578888-169bbbc64f33, 1584551246679-0daf3d275d0f | free |
+| Amsterdam; Seceda in the Dolomites; a Moroccan oasis | 1502464229295-67f6289dddfc, 1489749798305-4fea3ae63d43 | free |
+| Deer: a stag with great antlers from close; a deer at sunset | 1700410426386-704d39c87828, 1484406566174-9da000fda645 | free |
+| Reindeer: white, from the side; in the snow of a wood; the head from close | 1738071545459-e19435ae37e0, 1707822906785-78e5d288f783, 1761432744502-4b602423aab9 | free |
+| Zebras: from the side in dry grass; whole, on green grass | 1526095179574-86e545346ae6, 1598755257130-c2aaca1f061c | free |
+| Cats: under a blanket; ginger on yellow; an orange kitten in the grass; a white kitten | 1541781774459-bb2af2f05b55, 1596854407944-bf87f6fdd49e, 1719310694054-6fc99b7c14ec, 1559209172-0ff8f6d49ff7 | free |
+| A bonfire on the beach; a flame; sparks turned in a circle | 1508028471618-6f8e1b73eb56, 1546182208-1e70985e2bf3, 1483488792196-78bedff29c21 | free |
+| Hotels: pools and fronts | 1568084680786-a84f91d1153c | free |
+| Restaurants, empty and full, a kitchen | 1588416820614-f8d6ac6cea56 | free |
+| Under the sea; a trumpet; an alarm clock; an aurora mirrored; a bank vault's door; a ginkgo leaf | 1511593358241-7eea1f3c84e5, 1511192336575-5a79af67a629, 1415604934674-561df9abf539, 1507272931001-fc06c17e4f43, 1582139329536-e7284fece509, 1586170045339-9dde28320a9b | free |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -186,3 +234,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | Pluto and its heart | PIA19702, PIA19708, PIA20007 | free |
 | The Moon landing: footprint, boot, the lander coming back with the Earth behind | as11-40-5877 (used), as11-40-5878, as11-44-6642, as11-37-5445 | gms and sowld, December |
 | Saturn; the Earth over the Moon, 1972 | PIA17172; as16-120-19187 | free |
+| the Hubble Space Telescope over the Earth; Hubble in orbit; the Hubble Deep Field, 1995 | PIA18165, s90-34002, PIA12110 | gms-atnothing, 4 January |

@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "In summer, this lake wants a reservation.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "In summer, this lake|*wants a reservation.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "No booking, no car.|*From nine to four.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "A boat is about €50.|*For 45 minutes.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Come before nine,|*and the road is open.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Who would love *your*|quiet 3 o’clock?",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "braic.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.53,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "braia.jpg",
+   "path": [
+    [
+     0.0,
+     0.74,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.64,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "braib.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "braid.jpg",
+   "path": [
+    [
+     0.0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "yogab.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.7,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.4,
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 621,
+  "from": 66.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
