@@ -37507,14 +37507,14 @@
     "reel_qa": "looked at the finished film frame by frame, words read, sound measured 13.3 s 1080x1920 30 fps, mean -14.8 dB, peak -3.7 dB."
   },
   {
-    "id": "sin-2027-01-09-1",
+    "id": "sin-2027-01-08-7",
     "brand": "sin",
-    "date": "2027-01-09",
-    "slot": 1,
+    "date": "2027-01-08",
+    "slot": 7,
     "title": "Most of this city was built underground.",
-    "folder": "queue/sin/2027-01-09/carousel-1",
+    "folder": "queue/sin/2027-01-08/carousel-7",
     "sha256": {
-      "carousel.json": "ebb2935323ee01dade2386a039298cdfc3b70d7d7f8771fae362ee270b447b0c",
+      "carousel.json": "f905aae64a088203390e3af8af31af96b189be7f9bf7ba1faf29f480fa1a0e2f",
       "slide-01.jpg": "64344b8b10f96280e42ea1b7f13f84f39e1e18c32223994ba144e000a5199be6",
       "slide-02.jpg": "1194eac6c3812f7a87729fe69fd9dff9ea3d0f1637d8ca3505022c2c49eca6f9",
       "slide-03.jpg": "8e1b21b477d9ad8179d03c44f3892f178edc83417e895d647fe28c2a98b7e041",
@@ -37524,12 +37524,12 @@
     "qa": "Companion of the Reel, never posted on its own. looked at the finished film frame by frame, words read, sound measured",
     "market_timezone": "Europe/Paris",
     "kind": "reel",
-    "reel_dir": "reel-1",
+    "reel_dir": "reel-7",
     "reel_sha256": {
-      "reel.mp4": "c1f326ea8e122f9f878887a099095092c8630fea76f552005aca8c13c50a8dc2",
-      "reel.json": "c329c97313402123add361064a8853f63f6e1691a7b88459248cdf1e80e57f24",
-      "cover.jpg": "7c6625c5b8b5655b0e5fddebe42d626b74eb963f89baf194e6ee086ddc161599"
+      "cover.jpg": "7c6625c5b8b5655b0e5fddebe42d626b74eb963f89baf194e6ee086ddc161599",
+      "reel.json": "b79c69c02bb3d12b3d527f57ee9fccfb9a8f890602bcef332d1e19e4b7a62902",
+      "reel.mp4": "c1f326ea8e122f9f878887a099095092c8630fea76f552005aca8c13c50a8dc2"
     },
-    "reel_qa": "looked at the finished film frame by frame, words read, sound measured 13.3 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB."
+    "reel_qa": "looked at the finished film frame by frame, words read, sound measured 13.3 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB. Moved from sin-2027-01-09-1 (owner, 26 December 2026: videos only). A day with one post alone is refused by the tests; the 8th has other Reels and is six days after the other film on this city"
   }
 ]
