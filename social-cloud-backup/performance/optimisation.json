@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T01:44:27+00:00",
+ "written": "2026-12-31T02:35:23+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -75,8 +75,8 @@
      },
      {
       "name": "12",
-      "posts": 22,
-      "median": 1.0,
+      "posts": 23,
+      "median": 1,
       "best": 5,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 61,
-      "median": 0,
+      "posts": 62,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -224,8 +224,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 25,
+    "posts": 24,
     "total": 0,
-    "median": 0,
-    "at_zero": 25,
+    "median": 0.0,
+    "at_zero": 24,
     "best": [],
     "kind": [],
     "format": [],
@@ -372,8 +372,8 @@
      },
      {
       "name": "10",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -431,9 +431,9 @@
    "youtube": {
     "measure": "views",
     "posts": 57,
-    "total": 93,
+    "total": 87,
     "median": 0,
-    "at_zero": 38,
+    "at_zero": 39,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -528,8 +528,8 @@
      },
      {
       "name": "12",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 3,
       "few_posts": true
      },
@@ -600,16 +600,16 @@
      },
      {
       "name": "footage",
-      "posts": 31,
-      "median": 0,
+      "posts": 32,
+      "median": 0.0,
       "best": 8,
       "few_posts": false
      },
      {
       "name": "voicepaper",
-      "posts": 4,
-      "median": 0.0,
-      "best": 6,
+      "posts": 3,
+      "median": 0,
+      "best": 0,
       "few_posts": true
      }
     ],
@@ -631,7 +631,7 @@
      {
       "name": "10",
       "posts": 8,
-      "median": 0.5,
+      "median": 0.0,
       "best": 12,
       "few_posts": true
      },
