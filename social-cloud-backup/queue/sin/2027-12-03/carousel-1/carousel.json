@@ -1,0 +1,35 @@
+{
+  "title": "This rocket was built to escape a rocket.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This rocket was built to escape a rocket.\n\nAscent Abort-2, Florida, 2 July 2019. NASA tested Orion's way out: a small rocket on top that pulls the capsule away from the big one.\n\nIt fired about 9 km up, at around 1,200 km/h. Three minutes, nobody on board, no parachute: only the escape mattered.\n\nIt worked.\n\nSource: NASA.\n\n#space #nasa #orion #rocket #engineering",
+  "photo_sources": [
+    "editorial/sources/2027-01-02-escape/escape-1.jpg",
+    "editorial/sources/2027-01-02-escape/escape-2.jpg",
+    "editorial/sources/2027-01-02-escape/escape-3.jpg",
+    "editorial/sources/2027-01-02-escape/escape-4.jpg",
+    "editorial/sources/2027-01-02-escape/escape-5.jpg"
+  ],
+  "photo_credits": "NASA, Ascent Abort-2, flight test of the launch abort system of Orion, Florida, 2 July 2019 (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-12-03",
+  "slot": 1,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "The small one on top pulls the crew away.",
+    "At over 1,000 km/h.",
+    "Nobody on board. No parachute either."
+  ],
+  "gives": "how a crew gets away if the big rocket goes wrong, tested at over 1,000 km/h with nobody on board",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+  "sources": [
+    "NASA"
+  ]
+}

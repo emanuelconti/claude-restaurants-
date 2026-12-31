@@ -1,0 +1,49 @@
+{
+ "date": "2027-12-02",
+ "slot": 1,
+ "layout": "film",
+ "format": 21,
+ "points": [],
+ "title": "It rains on the Sun.",
+ "hook": "Falling plasma reveals invisible magnetic fields.",
+ "cards": [
+  "you-are-not-alone-0"
+ ],
+ "cta_card": "you-are-not-alone-0",
+ "cta_title": "You are not alone.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "engine": "videokit3d/clipreel.py with editor-kit/film/clones.py for the closing product shot",
+ "music": "Original GMS music in code, seed 237",
+ "footage": [
+  {
+   "source": "NASA Goddard Space Flight Center Scientific Visualization Studio, the SDO Science Team and the Virtual Solar Observatory. Solar Dynamics Observatory AIA 304 and 171 angstrom observations, public NASA science footage, false colour time-lapse edited for timing and framing. No original audio, no affiliation or endorsement.",
+   "url": "https://svs.gsfc.nasa.gov/4026/",
+   "files": [
+    "AIA304July2012rain_1Kx1K.mp4",
+    "AIA171July2012rain_1Kx1K.mp4"
+   ]
+  },
+  {
+   "source": "Own shop photo, original print, animated with film/clones.py",
+   "person": "companion-pink",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6887c110-f77e-4495-8d92-8388b691cdc9.jpg?v=1796374340",
+   "product": "You Are Not Alone Hoodie",
+   "colour": "Pink"
+  }
+ ],
+ "gives": "See a solar storm draw invisible magnetic fields in falling plasma. For someone having a rainy day, the last words are on a real You Are Not Alone hoodie.",
+ "model": "Sowld drop tower, almost 30,000 views reported by the owner on 26 December. A real, unexpected event in the first frame. GMS quiet friend, 225 views, for the personal turn. Test a science story before showing the message in the last fifth.",
+ "body": "July 2012, sped up.\n\nFor rainy days, the You Are Not Alone Hoodie. https://goodmessagestudio.com/\n\nSources and film: NASA Goddard Scientific Visualization Studio (4026 and 11168), SDO Science Team and Virtual Solar Observatory.",
+ "ask": "Who needs this today?",
+ "close": "Link in bio.",
+ "tags": "#GoodMessageStudio #YouAreNotAlone #CoronalRain #Friendship #Singapore",
+ "sources": [
+  "https://svs.gsfc.nasa.gov/4026/",
+  "https://svs.gsfc.nasa.gov/11168/",
+  "https://goodmessagestudio.com/products/you-are-not-alone-hoodie"
+ ],
+ "facts": [
+  "NASA SVS 4026 and 11168 both document the 19 July 2012 flare, plasma condensing along field lines, 12-second cadence and 21 hours 30 minutes of observations. Only the two silent 1024-pixel scientific movies from 4026 were used. The spoken pencil comparison is a simile.",
+  "Pink You Are Not Alone Hoodie checked against the live shop, including the original photo and availability."
+ ]
+}

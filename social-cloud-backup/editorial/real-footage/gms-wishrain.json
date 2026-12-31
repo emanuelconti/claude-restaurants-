@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Tonight New York will rain wishes.",
  "voice": null,
- "seconds": 12.15,
+ "seconds": 13.95,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,14 +26,6 @@
    "at": 5.25,
    "text": "Thrown by hand,|*at midnight.*",
    "to": 7.75
-  },
-  {
-   "style": "clean",
-   "y": 0.885,
-   "size": 84,
-   "at": 8.95,
-   "text": "Link in bio.",
-   "to": 12.15
   }
  ],
  "shots": [
@@ -102,12 +94,31 @@
      1.0
     ],
     [
-     4.35,
+     2.75,
      0.5,
      0.5,
-     1.035
+     1.03
     ]
    ]
+  },
+  {
+   "at": 10.45,
+   "clip": "shop-reviewed-dec05-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Elephants call each other by name.",
  "voice": null,
- "seconds": 12.3,
+ "seconds": 14.15,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,14 +26,6 @@
    "at": 5.55,
    "text": "They came closer.|*They answered.*",
    "to": 7.9
-  },
-  {
-   "style": "clean",
-   "y": 0.885,
-   "size": 84,
-   "at": 9.0,
-   "text": "Link in bio.",
-   "to": 12.3
   }
  ],
  "shots": [
@@ -93,7 +85,7 @@
   },
   {
    "at": 8.0,
-   "photo": "card-reviewed-dec05-1.jpg",
+   "photo": "hoodie-reviewed-dec05-1.jpg",
    "path": [
     [
      0,
@@ -102,12 +94,31 @@
      1.0
     ],
     [
-     4.3,
+     2.75,
      0.5,
      0.5,
      1.03
     ]
    ]
+  },
+  {
+   "at": 10.65,
+   "clip": "shop-reviewed-dec05-1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

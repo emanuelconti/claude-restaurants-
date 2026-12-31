@@ -2,7 +2,12 @@
 pay after a new client has come and paid you." and the finger on the link) and the caption that goes with them, without touching the story or the music (owner, 31 December 2026).
     FILM=... python3 editor-kit/film/resell.py look ID ...        what would change: the second of the cut, the kind of place, the caption with its number of words
     FILM=... python3 editor-kit/film/resell.py do "what was looked at (40+ letters)" ID ...
-The first part of the film is copied as it is (it is cut where the old ending begins, on a key frame); a post that is already out is refused."""
+The first part of the film is copied as it is (it is cut where the old ending begins, on a key frame); a post that is already out is refused.
+
+Good Message Studio (the hoodie, 2.65 seconds, then its real page in the shop): the film is rendered again, because it gets longer.
+    ... resell.py plan gms-2027-01-02-7 gms-2027-01-02-6=reviewed-dec05-4 ...      # =KEY: another hoodie, when the old one is not on sale. Writes r/NAME.json, puts it in w/rq.txt
+    ... resell.py look gms-...                                                     # the caption
+    ... resell.py do "what was looked at (40+ letters)" gms-...                    # after the render (tools.py lane) and a look at it"""
 import hashlib
 import json
 import os
@@ -136,6 +141,109 @@ def one(item, given=None, cuts=()):
     return dict(reel=reel, where=where, meta=meta, plan=p, spec=(c[0], spec) if c else None, at=at, page=page, said=said, kind=kind, caption=text)
 
 
+def gms(item, key=None, cuts=()):
+    """What a queued film of Good Message Studio becomes: its plan with the shop's page at the end, its caption file with the link of the very hoodie."""
+    import gms_photo_item as G
+    book = json.loads((OURS / 'hoodies/hoodies.json').read_text(encoding='utf-8'))
+    f = next((ROOT / 'editorial').glob(f"gms-photo-items-*/{item['id']}.json"))
+    spec = json.loads(f.read_text(encoding='utf-8'))
+    old = spec['cta_card']
+    key = key or old
+    assert key in book and not book[key].get('off'), f"{item['id']}: {key} {book.get(key, {}).get('off', 'has no photograph in ours/hoodies')}"
+    name = NAMES.get(item['title'])
+    plans = {}
+    for g in (ROOT / 'editorial/real-footage').glob('gms-*.json'):
+        s = json.loads(g.read_text(encoding='utf-8'))
+        if isinstance(s, dict) and 'shots' in s and not g.name.endswith('.post.json'):
+            plans[g.stem] = s
+    name = name or next((n for n, s in plans.items() if s.get('title') == item['title']), None)
+    assert name, f"{item['id']}: no plan with the title {item['title']!r}: write its name in w/names.json"
+    s = plans[name]
+    at = next(i for i, x in enumerate(s['shots']) if str(x.get('photo') or '').startswith(('hoodie-', 'card-')))
+    end = round(float(s['shots'][at]['at']) + .05, 2)
+    s['texts'] = [t for t in s['texts'] if t['at'] < end - .3]
+    s['shots'] = s['shots'][:at] + json.loads(json.dumps(plan.shop_ending(end, key, book[key]['x'])))
+    s['seconds'] = round(end + 6.1, 2)
+    body = spec['body']
+    for a, b in cuts:
+        assert a in body, f'{a!r} is not in this caption'
+        body = body.replace(a, b)
+    parts = [p for p in body.split('\n\n') if not p.startswith('On the back:')]
+    parts = [re.sub(r'^Photos: Unsplash\. ', '', p) for p in parts]
+    parts.insert(1, captions.buy(book[key]['message'], book[key]['page']))
+    spec.update(body='\n\n'.join(parts), close=captions.TWO, cards=[key if c == old else c for c in spec['cards']], cta_card=key)
+    tags = [t for t in spec['tags'].split() if t.lower() not in ('#singapore', '#australia')]
+    spec['tags'] = ' '.join([*tags[:3], captions.BUYS[book[key]['message']]])          # ours, the message, the story, who buys it
+    return dict(name=name, plan=s, file=f, spec=spec, key=key, caption=G.caption(spec))
+
+
+NAMES = json.loads((Path(os.environ['FILM']) / 'w/names.json').read_text(encoding='utf-8')) if (Path(os.environ['FILM']) / 'w/names.json').exists() else {}
+
+
+def main_gms(argv):
+    """plan, look or do for Good Message Studio."""
+    import gms_photo_item as G
+    import media_checks as M
+    here = Path(os.environ['FILM'])
+    given = dict(a.split('=') for a in argv if a.startswith('gms-') and '=' in a)
+    ids = [a.split('=')[0] for a in argv if a.startswith('gms-')]
+    cuts = json.loads(Path(os.environ['CUTS']).read_text(encoding='utf-8')) if os.environ.get('CUTS') else {}
+    queue = ROOT / 'queue.json'
+    raw = queue.read_text(encoding='utf-8')
+    items = json.loads(raw)
+    out = {k.split(':')[0] for k in json.loads(Path(os.environ.get('STATE', ROOT / 'state.json')).read_text(encoding='utf-8'))}
+    for i in ids:
+        item = next(x for x in items if x['id'] == i)
+        if i in out:
+            print(i, 'is already out: left as it is')
+            continue
+        w = gms(item, given.get(i), cuts.get(i, ()))
+        words = G.words(w['caption'].rsplit('\n\n', 1)[0])
+        print(f"{i} {w['name']} {w['key']} {w['plan']['seconds']} s, {words} words{'  TOO LONG' if words > 70 else ''}")
+        if argv[0] == 'look':
+            print('   ' + w['caption'].replace('\n\n', '\n   ') + '\n')
+        if argv[0] == 'plan':
+            there = here / 'clips' / f"hoodie-{w['key']}.jpg"
+            if not there.exists():
+                there.symlink_to(OURS / 'hoodies' / f"{w['key']}.jpg")
+            (here / 'r' / f"{w['name']}.json").write_text(json.dumps(w['plan'], indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+            (here / 'r' / f"{w['name']}.key").write_text(w['key'])
+        if argv[0] == 'do':
+            qa = argv[1]
+            assert len(qa) >= 40 and words <= 70, 'say what you looked at (40 characters at least), and shorten the caption'
+            new = here / 'r' / w['name']
+            made = json.loads((here / 'r' / f"{w['name']}.json").read_text(encoding='utf-8'))
+            assert made['shots'][-1]['clip'] == f"shop-{w['key']}.mp4", 'this film was made with another hoodie'
+            info = M.check_video(new / 'reel.mp4', new_reel=True, voiced=True)
+            assert abs(info['seconds'] - w['plan']['seconds']) < .15, (info['seconds'], w['plan']['seconds'])
+            bad = [p for p in G.problems(w['spec'], folder_must_be_free=False, companion=True) if 'slot' not in p] if hasattr(G, 'problems') else []
+            assert not bad, bad
+            where = ROOT / item['folder']
+            reel = where.with_name(item.get('reel_dir') or f"reel-{item['slot']}")
+            for n in ('reel.mp4', 'cover.jpg'):
+                (reel / n).write_bytes((new / n).read_bytes())
+            meta = json.loads((reel / 'reel.json').read_text(encoding='utf-8'))
+            meta.update(caption=w['caption'], seconds=round(info['seconds'], 2))
+            meta['footage'] = [x for x in meta.get('footage', []) if 'goodmessagestudio.com' not in x] + ['The real page of this hoodie on goodmessagestudio.com, filmed on 31 December 2026']
+            (reel / 'reel.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            path = where / 'carousel.json'
+            card = json.loads(path.read_text(encoding='utf-8'))
+            card['caption'] = w['caption']
+            if w['key'] != card['cards'][-1]:                # another hoodie: the link on Facebook and the two days of rest go by the companion's cards
+                was, url = card['cards'][-1], G.cards()[w['key']]['url']
+                old_url = G.cards()[was]['url'].split('#')[0].split('?')[0]
+                change = lambda u: url if isinstance(u, str) and u.split('#')[0].split('?')[0] == old_url else u
+                card.update(cards=[w['key'] if c == was else c for c in card['cards']], photos=[change(u) for u in card['photos']], photo_sources=[change(u) for u in card['photo_sources']])
+            path.write_text(json.dumps(card, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            w['file'].write_text(json.dumps(w['spec'], indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+            (ROOT / 'editorial/real-footage' / f"{w['name']}.json").write_text(json.dumps(made, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+            item['sha256'] = {n: sha(where / n) for n in item['sha256']}
+            item['reel_sha256'] = {n: sha(reel / n) for n in item['reel_sha256']}
+            item['reel_qa'] = f"{qa} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB."
+            queue.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
+            print('   done')
+
+
 def main(argv):
     given = dict(a.split('=') for a in argv if re.fullmatch(r'sp-[\d-]+=\w\w', a))
     ids = [a.split('=')[0] for a in argv if re.match(r'sp-\d{4}-', a)]
@@ -187,6 +295,6 @@ def main(argv):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 3 or sys.argv[1] not in ('look', 'do'):
+    if len(sys.argv) < 3 or sys.argv[1] not in ('look', 'do', 'plan'):
         sys.exit(__doc__)
-    main(sys.argv[1:])
+    (main_gms if any(a.startswith('gms-') for a in sys.argv) else main)(sys.argv[1:])

@@ -1,10 +1,10 @@
 # Films of the day: from an empty folder to the queue
 
 For the scheduled sessions that make the Reels of SocialPerks (`sp`), Sowld (`sin`) and Good Message Studio (`gms`), and for whoever starts with nothing in memory.
-Rewritten on 31 December 2026 for the format of rule **0i** of `AUTOMATION_RULES.md`: great real pictures, a piece of music, a few white words, no synthetic voice.
-Where an older page says otherwise this one wins; over this one wins only `AUTOMATION_RULES.md` (0i, 0h, 0g, and 6 for what may be said about the offer).
+Rewritten on 31 December 2026 for rules **0j** and **0i** of `AUTOMATION_RULES.md`: a curiosity for millions, great real pictures, a piece of music, a few white words, no synthetic voice at all, and last seconds that lead to the product.
+Where an older page says otherwise this one wins; over this one wins only `AUTOMATION_RULES.md` (0j, 0i, 0h, 0g, and 6 for what may be said about the offer).
 
-The owner: "devono essere eccezionali", "luxury vero", "poche parole", "niente AI content", "devono portare in bio e a usare il sistema". So: a stranger stops at the first
+The owner: "devono essere eccezionali", "luxury vero", "poche parole", "niente AI content", "devono portare in bio e a usare il sistema", "milioni, cose che non si sanno, ma che ognuno porti poi a quello". So: a stranger stops at the first
 picture, reads five short lines, learns something true that sounds impossible, and on SocialPerks sees our page at work. **A hole in the day is better than a weak film.**
 Nobody watches you work: decide by yourself, never ask, push after every group of films.
 
@@ -55,9 +55,9 @@ One true thing about something that can be photographed: a famous place, a build
 
 | Account | The first line | How it ends |
 |---|---|---|
-| SocialPerks | an impossible but true fact about a famous or very beautiful place, a hotel, a restaurant, a car, a palace: "An empty Acropolis costs €5,000.", "You can't buy a ticket to this pool." | the fifth line turns to the empty hour of who is watching ("Who would love *your* quiet Monday?"), then our page |
+| SocialPerks | an impossible but true fact about a famous or very beautiful place, a hotel, a restaurant, a car, a palace: "An empty Acropolis costs €5,000.", "You can't buy a ticket to this pool." | the fifth line turns to the empty hour of who is watching ("Who would love *your* quiet Monday?"); then, added by the kit, the gift that opens on a friend's phone and "You only pay after a new client has come and paid you." with the link |
 | Sowld | "This X was built to ..." with an end nobody expects: "This dam was built with ice water inside.", "This statue was built to walk." | a question everybody can answer ("Would you stand next to it?"). No advertising at all |
-| Good Message Studio | a small true story of animals, friends, space: "Cows have best friends.", "This puppy loses on purpose." | the sentence printed on the hoodie is the last word of the story |
+| Good Message Studio | a small true story of animals, friends, space: "Cows have best friends.", "This puppy loses on purpose." | the sentence printed on the hoodie is the last word of the story; then, added by the kit, the hoodie's own page in the shop, with price and cart |
 
 1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account (`sin`, `gms`: the same). Read them ALL before you look for a single photograph: nothing told before, nothing that sounds like the last two days.
 2. Take a story from the end of this page, or find one: search the web for a place whose pictures are free that day (`$PH free sp 2027-01-05`) together with "secret", "rule", "built", "hidden", "after hours", "record", "why".
@@ -128,8 +128,8 @@ if __name__ == '__main__':
 - Crop: at zoom 1 the frame takes the whole height and .375 of the width of a 3:2 photograph (.42 of a 4:3, .84 of an upright 2:3). y cannot go under 1/(2 x zoom). To bring the top of a thing that is at t of the photograph down to w of the frame: y = t - w/zoom + 1/(2 x zoom); with two lines of words w is .28 or more.
 - Letters: the ordinary ones are white on a darker shade (`style='deep'`). Pale sky, white clouds, snow, marble, sand want `'ink'` (nearly black): for one line `('words|*words*', 'ink')`, for all `style='ink'`.
 - Every next picture is another place or another distance. Each frame moves, in or sideways, never still.
-- Pages of SocialPerks and what their fifth line may say: `cb` a cocktail bar, Tuesday; `re` a restaurant, Monday; `ho` a hotel, Sunday; `hs` a hair salon, Tuesday morning; `sp` a spa, Wednesday; `gy` a studio, 3 in the afternoon. Never two films in a row with the same page.
-- Hoodies: `editor-kit/film/ours/hoodies/hoodies.json` (23 photographs, their message). The same photograph only after two days.
+- Pages of SocialPerks and what their fifth line may say: `cb` a cocktail bar, Tuesday; `re` a restaurant, Monday; `ho` a hotel, Sunday; `hs` a hair salon, Tuesday morning; `sp` a spa, Wednesday; `gy` a studio, 3 in the afternoon; `sh` a shop; `ta` a tattoo studio. The page chooses the gift of the ending. Never two films in a row with the same page.
+- Hoodies: `editor-kit/film/ours/hoodies/hoodies.json` (their message and colour; those with `off` are no longer on sale and are refused). The same photograph only after two days: not the day before, not the day after.
 - A real film instead of a photograph: `V(None, 'name', 1.5, .5, .5, 1, 1.05)` for a piece cut with `$F cut` from NASA, `S(None, 4193, 2.0, ...)` for a free Mixkit clip (README.md in this folder; `$T served 4193` first, it says whether the clip may be used and brings the light copy that `$T sheet` shows). With the machine's own sound: `film()` and `H()`.
 
 ```bash
@@ -138,6 +138,8 @@ $PH rest sp-emptytemple 2027-01-05             # photographs and hoodies shown t
 $F post sp-emptytemple 2027-01-05 4 check      # the caption (section 7) BEFORE the render: a title already told, a caption too long
 (nohup $T previews sp-emptytemple sin-goldball gms-beeball > $FILM/w/prev.log 2>&1 &)       # half a minute each
 ```
+
+**A film already queued with an older ending** (SocialPerks without `offer-`, a hoodie without its shop page): `editor-kit/film/resell.py`, its first lines say how. SocialPerks: `look ID`, then `do "what you looked at" ID`, five seconds a film, nothing is rendered again. Hoodies: `plan ID[=OTHER-HOODIE]`, render, `do`.
 
 ## 6. Look, render, look again
 
@@ -177,7 +179,7 @@ $F post sp-emptytemple 2027-01-05 4 check
 $F post sp-emptytemple 2027-01-05 4 "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no faces or brands"      # what you looked at, 40 letters or more
 ```
 
-One `post` after the other, never two at once (the queue is one file). At most 70 words before the tags. If the place was a held list: `$P -c "import json;p='editorial_holds.json';h=json.load(open(p));h['holds'].pop('sp-2027-01-05-4');open(p,'w').write(json.dumps(h,ensure_ascii=False,indent=2)+'\n')"`.
+One `post` after the other, never two at once (the queue is one file). At most 70 words before the tags: the kit adds by itself the sentence that sells ("Own a restaurant? Your best clients invite a friend ...", or the hoodie's name with the shop's address, "Any two: 10% off." and the shipping), so the story has about 33 words. Four tags for SocialPerks: two of the subject, two of who runs such a place (#hotelowner #hospitality). If the place was a held list: `$P -c "import json;p='editorial_holds.json';h=json.load(open(p));h['holds'].pop('sp-2027-01-05-4');open(p,'w').write(json.dumps(h,ensure_ascii=False,indent=2)+'\n')"`.
 
 ## 8. Notes, checks, push
 
@@ -244,3 +246,13 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 ### Not to be told: not true, not provable, or not ours to use
 Burj Al Arab's shadow; jets that fly empty "without telling anybody"; the Colosseum emptied in 15 minutes; Pisa "could have been straightened"; the Eiffel Tower that grows 15 centimetres; Porsche's key on the left for
 Le Mans; Machu Picchu's stones that "dance"; gondolas black "by law"; Neuschwanstein's 172 days; tulip mania; a Great Wall of rice; Casanova at the Florian; Rao's; any gambling; the Hollywood sign and Disney's castle in films that sell.
+
+## 11. What won
+
+The two stories with most likes of each account and why, nothing older than ten days; the evening session keeps it (likes: `performance/history.json`; views cannot be read with our keys, the owner tells them).
+
+| Account | Likes on 31 December 2026 | What it says to the next film |
+|---|---|---|
+| Good Message Studio | "How long should a hug last?" 11, "Text me when you're home. It means love." 5, "You asked for a sign. Here are six." 4 | friends, hugs, something to send to one person; a question whose answer is a number |
+| Sowld | "This parachute was built for a cannon." 12, "This wind was built to torture spaceships." 8, "This boat was built to deliver one parcel." 5 | the plain form "This X was built to ..." with an end that sounds absurd, the machine filling the picture |
+| SocialPerks | nothing above 2 in the last ten days; before: "I only had a salad." 12 | the new films (famous places, a fact nobody knows) are being tried now: look here again after 3 January |

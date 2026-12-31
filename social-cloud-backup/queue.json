@@ -28731,141 +28731,6 @@
     "publish_order": 8
   },
   {
-    "id": "sin-2027-01-01-1",
-    "brand": "sin",
-    "date": "2027-01-01",
-    "slot": 1,
-    "title": "NASA's first picture of Mars was coloured by hand.",
-    "folder": "queue/sin/2027-01-01/carousel-1",
-    "sha256": {
-      "carousel.json": "bdd2aead1629fcc9c66ac79e2a37c0f6b6251245102308b5bab9e8569b5fef1d",
-      "slide-01.jpg": "96609839040de6d12e665baa1e090244f55da61369db2c40650e17fb07dec946",
-      "slide-02.jpg": "32544056f1b12cd540bc95c7b4c5ca160dc21f22cc7e3d381eb5f052bd9a7d78",
-      "slide-03.jpg": "f49cd12b8907da8b6fe3df061ddf28d46308c821dcc3244391c202780e65ed37",
-      "slide-04.jpg": "c4a600c7ac979b353fa44ec5cf4fd261e07d0d074b9cc4463c8d2f2d7e71c80d",
-      "slide-05.jpg": "edf115c1235ae73bbe6d1fc550e7fc914bd2dbfc78f520defcc9f360de60cd27"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "7a9ef43c5a78732369a7a9e48bf163ae52f71d7eb3f3efab04e157de7dc2ee5f",
-      "reel.json": "ebba86425bc2562b4632b5df1b7d680a1bf40a6f4b9222f904e375c9dc963c8d",
-      "cover.jpg": "5e0c9a40d51a2136bd720e32adc22b82e6b333db60a3a4faa5848cb7cfeb3a08"
-    },
-    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 19.2 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB.",
-    "publish_order": 3
-  },
-  {
-    "id": "sin-2027-01-01-4",
-    "brand": "sin",
-    "date": "2027-01-01",
-    "slot": 4,
-    "title": "First test: chaos. Then it flew on Mars.",
-    "folder": "queue/sin/2027-01-01/carousel-4",
-    "sha256": {
-      "carousel.json": "2f07bec5f296c6d3391780f872df8f3545fe3e1c06b22610c523d7a1c6620943",
-      "slide-01.jpg": "5cd190228e4a08c3555f8dc5d2d2c946b3b5c3cd81e0c6682d7336af4cc60c83",
-      "slide-02.jpg": "5ee1fe8b117f5c42dc9b5b0d7eec1689df8e5095ac00f5c2630afcc6afa445ed",
-      "slide-03.jpg": "88cb83242df4b8772de973fc4013eb30a4fddbfe2969ec4f7439c835698bfdb2",
-      "slide-04.jpg": "8a784321892e879ae4eb0b77663e81984f46698afc25a27dc1623419190fbae2",
-      "slide-05.jpg": "b768b3ca73f7d37141cb3f51a2070e345510ec0410dfa27b00963ebef7d29d53"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "9682c802b9031c8b61d4ace37e0e357cfab538e5735372e5819c33415b3d4835",
-      "reel.json": "2d476960e9d0a5b30b80c13e5ca3fc2823c6c4efe77097a1e945ca4eacc056c9",
-      "cover.jpg": "b1e5e654b248288676e33b39a51fc0ba84b7c3e831a32d3884fcec67ffcfe573"
-    },
-    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 24.6 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB.",
-    "publish_order": 9
-  },
-  {
-    "id": "sin-2027-01-01-5",
-    "brand": "sin",
-    "date": "2027-01-01",
-    "slot": 5,
-    "title": "NASA took a robot snake ice skating.",
-    "folder": "queue/sin/2027-01-01/carousel-5",
-    "sha256": {
-      "carousel.json": "6eb0602e4ef2bea635769bd6f748c46db1419495bdcf646e1b0c8d08edde24d6",
-      "slide-01.jpg": "09316c5e6c60594fc6202d67dfc905d7f4f8a00ac3545c9d8e9c4755d49d6ecb",
-      "slide-02.jpg": "8db731510918a57e3311e86b8953a7effa31cebbffe9fd4a54335307b6230511",
-      "slide-03.jpg": "b5e22561c1ec4cf57abb9da2b3e8431943bfed7168d7be047c51a5ac42e29631",
-      "slide-04.jpg": "ded40e721fc37f425c90bb17b9cd7fc2794f9927afc0039dfec378f53ea31d3d",
-      "slide-05.jpg": "59e4f3da061946781e1b5421c7a36a8af7d0fa97f63441bbaf9a7ef57d73fd0c"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "9624903f1a6779d25db23d52e4b5cc0d8ca659eceee3f616d8f8ae6541e1ee9a",
-      "reel.json": "310d9252aada7481177dad74afea9bd8789d1148801d4c0f184620b3f7d3c40a",
-      "cover.jpg": "b1aa201b2928855ff4405decea9c10727cf5d08980a441f2c89863e085764c52"
-    },
-    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.5 dB.",
-    "publish_order": 12
-  },
-  {
-    "id": "sin-2027-01-01-3",
-    "brand": "sin",
-    "date": "2027-01-01",
-    "slot": 3,
-    "title": "This balloon was built to go around the world.",
-    "folder": "queue/sin/2027-01-01/carousel-3",
-    "sha256": {
-      "carousel.json": "60f2442942c35be0e938bb55860fcbc8bcbc47eff95ce9070c82c7277a2d7126",
-      "slide-01.jpg": "39c1c7d076fe2a7b0847b5caf25bf60231ea1eff9a8449843795923656113f92",
-      "slide-02.jpg": "00990d425190ae9820c38910e3170b68ac059ae438090fb7b6573e05440767c9",
-      "slide-03.jpg": "54c93a4d390dd15cef8b0d5ce55a7b5840bef1e27699ec8210314ca8a4d4f63a",
-      "slide-04.jpg": "2bcc273f15e25e9b43fdae2c88de3abf098b577112b15d035a9da3a3e6c3e6c6",
-      "slide-05.jpg": "933dc74a63a234e94d247824d86da617d8640cbec55cb9b109188517b2f39ce1"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Cover, 12 stills and big frames of the finished film looked at: NASA's printed captions cropped out, numbers from NASA's own film and page, one man far away from behind Takes the slot of the list 'January belongs to robots: 5 dates' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "01071d3d29ec56dc0fe3b4c7e79dfb57d5a617ab5ba7a5acde5db676017ff7a4",
-      "reel.json": "db22da0f740bd5af70c55dd7000b06e6e958b584f885a3b62e86b4e2001e73fc",
-      "cover.jpg": "b00c1d19c2443a6f260126403424c5742b33718f0f7b5a35ba4bd911c6d7b7a3"
-    },
-    "reel_qa": "Cover, 12 stills and big frames of the finished film looked at: NASA's printed captions cropped out, numbers from NASA's own film and page, one man far away from behind Takes the slot of the list 'January belongs to robots: 5 dates' (owner, 26 December 2026: Reels like the ones people watched). 16.6 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB.",
-    "publish_order": 6
-  },
-  {
-    "id": "sin-2027-01-01-6",
-    "brand": "sin",
-    "date": "2027-01-01",
-    "slot": 6,
-    "title": "This robot was built for a radioactive desert.",
-    "folder": "queue/sin/2027-01-01/carousel-6",
-    "sha256": {
-      "carousel.json": "6c25fb5d594261d16a8612803de87d6c1c4523a9fc017cf80c0e6ef4352167cb",
-      "slide-01.jpg": "c6a4722ec8649c88785509c77f3ca3c6504bb1d659f1f4593f619b75ad4252a8",
-      "slide-02.jpg": "986cdcaa43df176840e2b3baa7a9e87eeb4991cf191f33c827f7a7fb11c7bdf3",
-      "slide-03.jpg": "676183dba48d9aa1d9f0c315cb6a6d328635e43f500cd6bf928513aba880c720",
-      "slide-04.jpg": "9a14e351b72006836eddfcbc4fd83aaa64197fb105c1709a879b8523067148d9",
-      "slide-05.jpg": "2cb5e7842c78aeb6e23f5205bbf3c0d34967e29013aac5b95e60b1c780ee60a2"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Cover, one picture a second and three pictures of every shot looked at, 27 December: no face, no camera maker's name; facts from the NASA film's own narration and Cybernetic Zoo; audio level measured, nobody listened by ear Takes the slot of the list 'Got a robot kit? 5 things to do first' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-6",
-    "reel_sha256": {
-      "reel.mp4": "5e7ac3229a7307fd92548be8014f088a372e83163281f865e13c49ac88e3185e",
-      "reel.json": "d845f24bf6ee7b85391735034b6e56d0afb329f6d9cf3ac31e8eb1b6528aa998",
-      "cover.jpg": "a07a8f1fde7db2f2bef85401170673927e426909d30a457d012e1875241241e7"
-    },
-    "reel_qa": "Cover, one picture a second and three pictures of every shot looked at, 27 December: no face, no camera maker's name; facts from the NASA film's own narration and Cybernetic Zoo; audio level measured, nobody listened by ear Takes the slot of the list 'Got a robot kit? 5 things to do first' (owner, 26 December 2026: Reels like the ones people watched). 21.2 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB.",
-    "publish_order": 15
-  },
-  {
     "id": "sp-2026-12-24-2",
     "brand": "sp",
     "date": "2026-12-24",
@@ -29078,114 +28943,6 @@
     "qa": "Photo-led (owner 16 December 2026), editor-kit/gms_photo_item.py, spec editorial/gms-photo-items-2026-12/gms-2026-12-28-16.json; cards everything-will-be-okay-3. Both slides and the video looked at on 24 December 2026: real sweatshirt photo with its whole message readable, title in three lines, nothing cut. Redrawn 2026-12-26 04:11 UTC, cards everything-will-be-okay-3#crop=0,0.23,1,0.9, everything-will-be-okay-3#crop=0.04,0.14,0.92,0.84, everything-will-be-okay-3#crop=0,0.18,0.92,0.88, everything-will-be-okay-3#crop=0.04,0.06,1,0.86, everything-will-be-okay-3#crop=0.02,0.16,0.9,0.86, everything-will-be-okay-3#crop=0,0.1,0.94,0.9, everything-will-be-okay-3: Old one-line post replaced by a list of five that gives something (owner, 24 December). All seven slides and frames of the video looked at: whole message of the hoodie readable on the cover and every point, no word on a face; video decoded, 18.2 s, audio levels measured, nobody listened by ear.",
     "market_timezone": "Asia/Singapore",
     "publish_order": 16
-  },
-  {
-    "id": "sin-2027-01-02-5",
-    "brand": "sin",
-    "date": "2027-01-02",
-    "slot": 5,
-    "title": "This rocket was built to escape a rocket.",
-    "folder": "queue/sin/2027-01-02/carousel-5",
-    "sha256": {
-      "carousel.json": "c27e19528ff8e30e8dd42b840e5cfd2f3737316445103a798ae41d214b679203",
-      "slide-01.jpg": "28018a6daa0233d0c022bcfcc77161b948eed26b10320afd77e3ff1c28f9e093",
-      "slide-02.jpg": "6d8b68f44882fc91a0ee6b42392e0cdd86d59e905c7c185464cde558a5139584",
-      "slide-03.jpg": "e8f9a19600fafb2ed3c3b5e4e8f18fb4d2e2c816c9d296586d4c2434dc6093eb",
-      "slide-04.jpg": "e68a5b01c45340c2a4b2256cd2099a271e181541b19fe041ae42ed1f04a8e514",
-      "slide-05.jpg": "193596878523b9c83b450ba5d15fde638305f6d1fd0c0439fd9b4edc0a285837"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: launch, abort and capsule falling are all from the same test of 2 July 2019, facts read on nasa.gov Takes the slot of the list '5 free programs to design a robot' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "reel.mp4": "05045a2cefa2a4899e0efbfd4c762bc3fae63fd01ffae3cb60caf33d28c380b7",
-      "reel.json": "4acf4527a2999c45e278e55ab115b62bc2b6f4283d95de80ba8b7ce91df1b5e2",
-      "cover.jpg": "3044f38f3e1c2ca00207abd9fa13e717e5315a5732be93297b8f84714de523e5"
-    },
-    "reel_qa": "Looked at the cover, twelve stills and every shot: launch, abort and capsule falling are all from the same test of 2 July 2019, facts read on nasa.gov Takes the slot of the list '5 free programs to design a robot' (owner, 26 December 2026: Reels like the ones people watched). 16.8 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB.",
-    "publish_order": 6
-  },
-  {
-    "id": "sin-2027-01-02-6",
-    "brand": "sin",
-    "date": "2027-01-02",
-    "slot": 6,
-    "title": "This basket was built to leave work fast.",
-    "folder": "queue/sin/2027-01-02/carousel-6",
-    "sha256": {
-      "carousel.json": "f8a525095d37fc32dbabd4aa65713d232480e6a737f58b3970536f58f25996fb",
-      "slide-01.jpg": "cb2669cd4553202e70173707960459f0504c7f9844560500c122ebe06fe5db9c",
-      "slide-02.jpg": "3b21d7edfdba406004de45c2764b87b481a7e731902ceb2d37f76ce2179b4c70",
-      "slide-03.jpg": "151ce0c838d292d6e0fe2b11973529096da0ae9ae3f7d30208d24e78981ea5b0",
-      "slide-04.jpg": "f5931512b6e429d2bd22cfe38bc888b94738a4bc004d0f8290c7cc986929a231",
-      "slide-05.jpg": "eead9ea9e6bd61540784a91d391c6cedf4798300a36d655b857ea3c4774e2c0a"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched).",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-6",
-    "reel_sha256": {
-      "reel.mp4": "137e2881e8f1155c32a20c8db8245260ae0dbb0ba059084b8aacdc96cdcb98ac",
-      "reel.json": "7dc8a9f485e93f2a5a4cd680f405287ac5f85c495182ee1ac5296595c905ebd5",
-      "cover.jpg": "7436955540f54114dc9e9fbc11ddf7a10370e1374084176338c3f8efa2200844"
-    },
-    "reel_qa": "Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched). 16.2 s 1080x1920 30 fps, mean -17.2 dB, peak -4.4 dB.",
-    "publish_order": 9
-  },
-  {
-    "id": "sin-2027-01-02-1",
-    "brand": "sin",
-    "date": "2027-01-02",
-    "slot": 1,
-    "title": "NASA beamed a cat video across space.",
-    "folder": "queue/sin/2027-01-02/carousel-1",
-    "sha256": {
-      "carousel.json": "88dd16cacc692729d8ba4e3dfba4cfb4e86d1dd04899264274a8a4242f67e9c0",
-      "slide-01.jpg": "c9750db0736ed09218c4f9d49f45e5e05b319408971e052146d3fe78c784235c",
-      "slide-02.jpg": "583988a51a783eeac9c838a98a0ae4b46ecd4930f04e2e70092b30431d8cc2f8",
-      "slide-03.jpg": "36d80a5f4ab2f32dc1e01c695e7d7e3affdc985adeea469097fd1f0b2b21a62f",
-      "slide-04.jpg": "2e820a377ac86617a08d4207144e8999a8900fc2049e5e4d43664cc27ed37a04",
-      "slide-05.jpg": "2320525f8fd87d2e0dc96996fb28982d93a9a20f8d7be1d32b6dec877b436058"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "03ac519c9237b97c9570dcb20c82c8711fe66a78d8dd8dd4ac85f9eed31a2196",
-      "reel.json": "d1eb7f2bad71e464701096b4480e216f481af222355069323c1cad6ca5ffb5e2",
-      "cover.jpg": "aca95b74a646e8d87ceda90e15c3fed82769cc14e157d172b5b9d24cdfc2177d"
-    },
-    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 20.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB.",
-    "publish_order": 3
-  },
-  {
-    "id": "sin-2027-01-02-4",
-    "brand": "sin",
-    "date": "2027-01-02",
-    "slot": 4,
-    "title": "This isn't the Moon. It's Florida.",
-    "folder": "queue/sin/2027-01-02/carousel-4",
-    "sha256": {
-      "carousel.json": "fda927bec389bd1107f59d652705c37b613da68524e3493608b30169ccaa15ab",
-      "slide-01.jpg": "340436cdef1dbd4ebdc1c36030f54bd131a01807e165f484861ce1a3162d30b1",
-      "slide-02.jpg": "b743ceab57c091e7e687e166221020b66bf77772f54adbffa7165348a890b183",
-      "slide-03.jpg": "d3e9da825138c52c38f0fff90c7fdef5f11898d07545d2b624250c2f8a6fbcbc",
-      "slide-04.jpg": "e2010b00d5b232ec4be55015eb8d01fdcb2e9b5906d1ca4a01a5f564829c424c",
-      "slide-05.jpg": "93e7ae242e306c33b734d917f980780be34eda7121a87d1a97ad9f36a135cc0b"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
-    "market_timezone": "Europe/Paris",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "a4c883bc349212476a96f5c4f8a265ad24930e97e520aa2c90be90438f6d0c12",
-      "reel.json": "8667a1233e589a6f40a9727db308c2ecd2bdd562fb159a34254c8dffcfdcc8d2",
-      "cover.jpg": "aea0edd0fd734856315d4887228836c35738dd41cb8cdb86726e8a6de78566ee"
-    },
-    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 16.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB.",
-    "publish_order": 12
   },
   {
     "id": "gms-2026-12-29-1",
@@ -30307,54 +30064,6 @@
     "reel_qa": "Sheet of every shot, cover, stills and pictures of the finished cut looked at: no recognisable faces, words clear of faces and hands; facts read in NASA's own documents; sound decoded and level measured, nobody listened by ear 20.4 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB."
   },
   {
-    "id": "gms-2027-01-01-9",
-    "brand": "gms",
-    "date": "2027-01-01",
-    "slot": 9,
-    "title": "It rains on the Sun.",
-    "folder": "queue/gms/2027-01-01/carousel-9",
-    "sha256": {
-      "carousel.json": "dc2e082e532fd1df8bea6a237c183835c2b1b848c51af11c8951b2656a0b0fd9",
-      "slide-01.jpg": "bb3afe3a27d08f4e5443e38dee95263e167ab201baf650fac510cb5f3b88245e",
-      "slide-02.jpg": "c3622f430a539c58b4c906d84536bdfaa0a04e2ad654929882ae67035e43be55"
-    },
-    "qa": "Companion of the Reel, never posted on its own. All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear.",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 1,
-    "kind": "reel",
-    "reel_dir": "reel-9",
-    "reel_sha256": {
-      "cover.jpg": "8ea5a7484342ca4e8aed290e01eeb3bdae1e12664dad0f5341f929befe03fb6b",
-      "reel.json": "de318fe9ed8d1fee28052d268d651d1a6c49f7a6737579b1575d4daa0a1603f7",
-      "reel.mp4": "047c67a6a2ba3d261bbc089633f07598be43b87402b8eb24f1b9b1cf27a3a242"
-    },
-    "reel_qa": "All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear. 28.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
-  },
-  {
-    "id": "gms-2027-01-01-10",
-    "brand": "gms",
-    "date": "2027-01-01",
-    "slot": 10,
-    "title": "The Moon photobombed Earth.",
-    "folder": "queue/gms/2027-01-01/carousel-10",
-    "sha256": {
-      "carousel.json": "1696ece4e80816d4d33d66ca6ba050c642fb1d34a81616a9f9d77fc9272ce09d",
-      "slide-01.jpg": "92d0af3d824f15ffdad418371f4dfe2b592716062c69ba73a3200dcaa1667bf2",
-      "slide-02.jpg": "a4a794747d46943ed4767cd250d76df5ce3feb3530f6b472f8aa4cf9ccdf2ad1"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed.",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 3,
-    "kind": "reel",
-    "reel_dir": "reel-10",
-    "reel_sha256": {
-      "cover.jpg": "d53fbddec1c1dc943f9e8cdcd39c25add049db7ac3cf02447ec24ca115a652c0",
-      "reel.json": "b0060f0b60ef567482051dbc241006995b17195690bb7268fe86bac8ddde5c54",
-      "reel.mp4": "822c79e3db27af8fc734207af76fca0e52686a044c3ba41e843a37a9c7961f7b"
-    },
-    "reel_qa": "Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed. 21.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB."
-  },
-  {
     "id": "sp-2026-12-29-8",
     "brand": "sp",
     "date": "2026-12-29",
@@ -30984,102 +30693,6 @@
     },
     "reel_qa": "Finished film looked at on a sheet of sixteen moments: the sum written by hand, the notebook, the kitchen, the gift, our page; levels measured; the sum is ours and called an example 25.6 s 1080x1920 30 fps, mean -17.5 dB, peak -4.3 dB.",
     "publish_order": 17
-  },
-  {
-    "id": "gms-2027-01-01-5",
-    "brand": "gms",
-    "date": "2027-01-01",
-    "slot": 5,
-    "title": "These bubbles were a mistake.",
-    "folder": "queue/gms/2027-01-01/carousel-5",
-    "sha256": {
-      "carousel.json": "60155eeac0de6b4f8c268d712bdfda78df451f692f368827a440813e33aca73a",
-      "slide-01.jpg": "9b25222c9cbea07a457d932018583d51f1a7e29fa8515c3fc2ff2fd7e26c310a",
-      "slide-02.jpg": "5a954805951ef7c2444606ab6c2db68f53197b5e5cca793a28fd3b38fcef3687"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments and its last four seconds: the glasses, the smoke of the cork, the two papers, the balloons, the woman with pink glasses, the burgundy hoodie with its message readable for four seconds; levels measured; story read on National Geographic and Smithsonian",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 6,
-    "kind": "reel",
-    "reel_dir": "reel-5",
-    "reel_sha256": {
-      "cover.jpg": "041463bce246eaf73c2504d434a009a5e036ae18ad9efb29965bc222aa3c087b",
-      "reel.json": "caaca47985d3216f3b167a477b06d00b46e5d51f65eb742209eac100a4524934",
-      "reel.mp4": "7765cf7123c105180acd1d0412855ae9975a2e8f771a2221538a4280b4b8d747"
-    },
-    "reel_qa": "Finished film looked at on a sheet of sixteen moments and its last four seconds: the glasses, the smoke of the cork, the two papers, the balloons, the woman with pink glasses, the burgundy hoodie with its message readable for four seconds; levels measured; story read on National Geographic and Smithsonian 30.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB."
-  },
-  {
-    "id": "gms-2027-01-02-1",
-    "brand": "gms",
-    "date": "2027-01-02",
-    "slot": 1,
-    "title": "A rubber duck crossed the Arctic.",
-    "folder": "queue/gms/2027-01-02/carousel-1",
-    "sha256": {
-      "carousel.json": "ff9ce9cb60e08b7165b4b388ec551f814a04c48ea8218a45ae3c6a4f001e741e",
-      "slide-01.jpg": "1f09b82f814aee3fee13ae3d8d4d66d3d2bb280ecbbc0c5753ee152e48b39ab7",
-      "slide-02.jpg": "7fba666c80be66df16c027ae53d1d508d64824e714868f5d1f99c580ca582198"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the yellow duck in the water, the sea, the map with the way drawn into the ice and out in the Atlantic, the sea ice, the grey sweatshirt with its message readable for three seconds; levels measured; story read on Wikipedia and IFLScience",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 2,
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "cover.jpg": "ac8163ea806531c4379e8f24e6719627fedce275e31e2e873122663df37d0f81",
-      "reel.json": "d07c9a75f2f8f3d8c07615adaf8ee0fbceccaf608b1dd528b21a52a0c3a87876",
-      "reel.mp4": "ccf7e27f1644318a6d4c5ca513c8443acf2fcf0dca476eb460451d6028d03677"
-    },
-    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the yellow duck in the water, the sea, the map with the way drawn into the ice and out in the Atlantic, the sea ice, the grey sweatshirt with its message readable for three seconds; levels measured; story read on Wikipedia and IFLScience 28.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB."
-  },
-  {
-    "id": "gms-2027-01-02-2",
-    "brand": "gms",
-    "date": "2027-01-02",
-    "slot": 2,
-    "title": "In Naples, you pay for two coffees.",
-    "folder": "queue/gms/2027-01-02/carousel-2",
-    "sha256": {
-      "carousel.json": "0e9e9e4732b4c6e378515c8ea4fb31475604b111d55de77145c1bdb80ccfb1b1",
-      "slide-01.jpg": "edf288638acdc8fec5d5850f246c93d80bbdd9ae0b12ddb54cd336effe20f2a7",
-      "slide-02.jpg": "7a410437ba795f1d9b521d0f63c4972c96975b12804ebd16d4ea8c2fb0693463"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the paper with one coffee for me and one for a stranger, the coffee that falls, the barista with the tray, the foam, the white hoodie with Be Kind readable for three seconds; levels measured; the custom read on NPR and Wikipedia",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 5,
-    "kind": "reel",
-    "reel_dir": "reel-2",
-    "reel_sha256": {
-      "cover.jpg": "2e52d0becbd0649a1772401c7be1baffccc3bcf46a6d3afe0e17c30511d90d8a",
-      "reel.json": "a4bcc549e781e842de9490c562876988875ed5ff5c50df515a8fa544cb62a266",
-      "reel.mp4": "dec194797cbb9fcd75ce1149e7b0be2a06f53f310527d7ad89def3b0fd5ae0cb"
-    },
-    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the paper with one coffee for me and one for a stranger, the coffee that falls, the barista with the tray, the foam, the white hoodie with Be Kind readable for three seconds; levels measured; the custom read on NPR and Wikipedia 26.0 s 1080x1920 30 fps, mean -17.6 dB, peak -3.9 dB."
-  },
-  {
-    "id": "gms-2027-01-02-3",
-    "brand": "gms",
-    "date": "2027-01-02",
-    "slot": 3,
-    "title": "This restaurant gets your order wrong.",
-    "folder": "queue/gms/2027-01-02/carousel-3",
-    "sha256": {
-      "carousel.json": "52513c57a24ea6b0c23f556e47cca9ece82a9d38e578ea5a02cbba03c5b1e748",
-      "slide-01.jpg": "60adcdfcf5ee1359a5c63773edbb6a0ceae27453887bc09d00d3d36d6980ca8c",
-      "slide-02.jpg": "ec0081da29d195cc41c97f80d68df798689320a7db091f97036002282944273b"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "cover.jpg": "a1fa67120f7d054fcd45f013f9851813f1c2ecbcb9f9cee68395c76464c60c07",
-      "reel.json": "aa9ba1576855f45924df16bc98f1e59aa1c499f5390f70408115c91872c4eb17",
-      "reel.mp4": "8591ccf2124031473e40426d5aa5e78addcb1204dc66fe00f30ade6d1be8a1fa"
-    },
-    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan 23.8 s 1080x1920 30 fps, mean -17.6 dB, peak -4.2 dB."
   },
   {
     "id": "sin-2026-12-30-7",
@@ -34310,21 +33923,21 @@
     "title": "This robot was built to last 90 days.",
     "folder": "queue/gms/2027-01-01/carousel-1",
     "sha256": {
-      "carousel.json": "08cc6c4badcd0800c15bf76c3a7986b09283f912e88157038d75a4bfe2c39589",
+      "carousel.json": "8adfe91d179d577f5f87a889ac6074a2c99f93dd1c2bd959c42c0707587a477b",
       "slide-01.jpg": "eda37cf8cd46229551d44101d491e7df8f1532f8b28bcd25554b85e4c3b1b320",
       "slide-02.jpg": "c58e565041b642c066d8310bd0045ab6d671fa2bc2683ffe40beb3d9f866a9a7"
     },
     "qa": "Companion of the Reel, never posted on its own. Finished film looked at in eleven moments: the robot's own shadow on Mars, its tracks, the hill, its last dark picture, the shadow again, the whole hoodie by the sea; words read, sound measured.",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 4,
+    "publish_order": 2,
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
       "cover.jpg": "cd2a127f94ef30a29a37d9ecb3d4c6d16ac20150247edb4ac03e7e15276117f8",
-      "reel.json": "6bdf2b08eb8f2a7a035bef39e41119df4bfb29e22e2febee750aa9499f1bf7f9",
-      "reel.mp4": "75926023040ea58fe2334c77232a09a05b90ab75b8c1987c45e87c9999a96c0c"
+      "reel.json": "ce89c33ae8286214d091c630838624b4808d914c5556bfeaac0f648dd10c9cd1",
+      "reel.mp4": "7c3cd0e47dfb59a2a3a876676a4701d63d5a19cad7ab9b3ea384a34cc466ace9"
     },
-    "reel_qa": "Finished film looked at in eleven moments: the robot's own shadow on Mars, its tracks, the hill, its last dark picture, the shadow again, the whole hoodie by the sea; words read, sound measured. 18.4 s 1080x1920 30 fps, mean -16.0 dB, peak -2.0 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 20.4 s 1080x1920 30 fps, mean -15.7 dB, peak -2.1 dB."
   },
   {
     "id": "sp-2026-12-31-6",
@@ -34604,7 +34217,7 @@
     "title": "It takes 8 hours to empty this room.",
     "folder": "queue/sp/2027-01-01/carousel-1",
     "sha256": {
-      "carousel.json": "d9a6833e5360b244aa007fbbb2281c51963662f66f1519772be718af2868d514",
+      "carousel.json": "2cf9f4225795d301223e1f548aa3db6f5e9bdb066c3a40a02cc55ab0cf415068",
       "slide-01.jpg": "859db93ad8d3047a5ec68da6337f1dab187dee750733a89b0a752355d7788c08",
       "slide-02.jpg": "5b33f15296de13da0993015cc2de837f282f881c330d8975f846d3d0abb10ca1",
       "slide-03.jpg": "124f40c834a6f1f3f2bd1b31dc1bcaa301013497d79aa6496fca5c46b1bcb5a4",
@@ -34616,11 +34229,11 @@
     "kind": "reel",
     "reel_dir": "reel-1",
     "reel_sha256": {
-      "reel.mp4": "1e39e5c4ac0012f703a9a2f8758e8d5a2b20cf8482bb4c98b5a49611140fdd18",
-      "reel.json": "22ab3cec89dab27ab2bc07fbf9c870f0711532cb6f10ca4b6091d787bbe7ebe9",
+      "reel.mp4": "b7f2f957a6a7ce44b56e198054a4fe320125cef20fb5eb9c44feb98880254a22",
+      "reel.json": "7fee6f5c6abfeeca1d7b16118d546ab41b2061b566d2734a350c7132a43e3c16",
       "cover.jpg": "0e41d5ec7b2c3798a086715483f96efc000e1b065ee1c8010a96f1e293ed036a"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: NASA's vacuum chamber in Ohio in one photograph and two shots, a bar and our page at the end; words readable everywhere; sound -12.9 LUFS, peak -1.7 17.5 s 1080x1920 30 fps, mean -16.6 dB, peak -1.7 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 17.5 s 1080x1920 30 fps, mean -16.6 dB, peak -1.7 dB."
   },
   {
     "id": "sp-2027-01-01-2",
@@ -34630,7 +34243,7 @@
     "title": "This town hid Mount Fuji.",
     "folder": "queue/sp/2027-01-01/carousel-2",
     "sha256": {
-      "carousel.json": "d0ff8c73f8a4194e58705617daa6e75a815bf3b13acc2cb17b5d27e5c01742d5",
+      "carousel.json": "b7c0cd9886927540cbee77b8bb05d7a3287c2e01beb564eeac9637d8d69ebd3d",
       "slide-01.jpg": "09961a77313eb9d7e2a03e7b63e29d2f226501485322f974ddd08ff2e84f1d80",
       "slide-02.jpg": "c98496344ef3a01a78358e9c6835c9edef3e0f95afeca5dd52cf88ae9ff4991c",
       "slide-03.jpg": "95db9efed8a4b06d020b5a9c8606e0194bda1913c1877f36297b30c9a960d9a7",
@@ -34642,11 +34255,11 @@
     "kind": "reel",
     "reel_dir": "reel-2",
     "reel_sha256": {
-      "reel.mp4": "820917651b02c2bae8ff07bd2dbee2087122524780f30bee91925510a612296e",
-      "reel.json": "91088235591b4ff9de1aa025fd082c6c07e349ed7a1cfee6064aee20baf4face",
+      "reel.mp4": "504015fe40757d7bca8b968db146219b37c26327b70457d0dd062658b09d4801",
+      "reel.json": "3e2097a697d1ca4f56607cb03e556ca95929212e77e105558f0b1f4011c42c72",
       "cover.jpg": "3418dfc821a84a2fabfc2e914079882bdcf4df3aedd88277c281d33480d79339"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: three real photographs of Mount Fuji, the black net drawn by us and said so in the caption, a restaurant and our page; sound -15.3 LUFS, peak -1.9 17.9 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 17.9 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB."
   },
   {
     "id": "sp-2027-01-01-3",
@@ -34656,7 +34269,7 @@
     "title": "People threw 1.86 million euros into this fountain.",
     "folder": "queue/sp/2027-01-01/carousel-3",
     "sha256": {
-      "carousel.json": "bc0aad42de8a104de58840ef11afe1909352e45b5a8424eb20565c52c48314e6",
+      "carousel.json": "0dfe90fd5ce80a0db01268d3b8c428ae87f84ef216350d5c8b8f5c619018ca33",
       "slide-01.jpg": "7a0160cf07442b94d0bd911b25b3e588a6dd53aea20a08f388f60784a1249f34",
       "slide-02.jpg": "e71e14e783ae4a91f0e9fb66476f3c66690fbc88589bbf72a49ecda5dd769955",
       "slide-03.jpg": "7960359506ef833c1aded781fd993de187b832c18d32f0019b08603537d5edae",
@@ -34668,11 +34281,11 @@
     "kind": "reel",
     "reel_dir": "reel-3",
     "reel_sha256": {
-      "reel.mp4": "0bdd7fc4c6b7cdbe4deda77f0221cabb286c553a99edc0ee561a1453b59568aa",
-      "reel.json": "395bda4f19ddba4a42138c8f8c6a077bc0aa2c36077c3f61e086f35bbc7f3e9c",
+      "reel.mp4": "184532ad8edee8b2ed9822bdd8e0758492709590b19556c972cac987bd83817e",
+      "reel.json": "d44a063390265813c0d88d9069c42666f7219901ca50823d62789b7e5d71adcc",
       "cover.jpg": "b21f0effe5fd25fe28dc4aa7b592c1b7df59cac3a9a5457ec2d24638abed08b5"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: the Trevi Fountain from five places of one great photograph, a hotel pool and our page; words readable on the marble; sound -14.0 LUFS, peak -1.3 18.3 s 1080x1920 30 fps, mean -14.4 dB, peak -1.5 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation says today, what it costs, the link; the story and the music are the same as before. 18.3 s 1080x1920 30 fps, mean -14.4 dB, peak -1.5 dB."
   },
   {
     "id": "sp-2027-01-01-4",
@@ -34682,7 +34295,7 @@
     "title": "This city paid for ads that say stay away.",
     "folder": "queue/sp/2027-01-01/carousel-4",
     "sha256": {
-      "carousel.json": "1cc76ac443423380bda51cb4935549ab8bc95cb607846c10d9327403106e1031",
+      "carousel.json": "6082714a6b823bab74ba5201c3fbc7584041b5f9860a5e9fc8dcc6d07b66ea7a",
       "slide-01.jpg": "7b111a50bc3398b546e5b7e233ff03c41b59648e5a7a94a53e2f70442e8538bf",
       "slide-02.jpg": "cf760dab1e51481cc8fbb954fb8eaf1da70edf378b8951064b411b41ce8526c4",
       "slide-03.jpg": "b14ac10547a0968f95514a679449c5c69936c43f0dbe9929891f2e3c99ec8c24",
@@ -34694,11 +34307,11 @@
     "kind": "reel",
     "reel_dir": "reel-4",
     "reel_sha256": {
-      "reel.mp4": "9dcb51286c78f58080ac3750ee67f84b92614fa895785f57bac08a62748947fe",
-      "reel.json": "0fd13197bea8a939da39e5a2a0e5a5abf1be274fb1b8c3e8e43e0dd73361d7dd",
+      "reel.mp4": "3a2b43ce763e5fe02bbfc5347c9716a2e2752c4c24afe889280ff6a03ff05211",
+      "reel.json": "afc050a92d8d50189b8c61433c6e7d21afa5e1e09cdd16a2e30b0ba41c324a1e",
       "cover.jpg": "8c69b894394a61d657daac66468b8bb59b0fa50b6f7c7b75611a2ffc2a1845d5"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: three real photographs of Amsterdam, a bar and our page at the end; words readable everywhere; sound -14.5 LUFS, peak -1.3 after a small cut 16.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.7 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 16.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.7 dB."
   },
   {
     "id": "sp-2027-01-01-5",
@@ -34708,7 +34321,7 @@
     "title": "Unfinished for 144 years, and full every day.",
     "folder": "queue/sp/2027-01-01/carousel-5",
     "sha256": {
-      "carousel.json": "251f841f48526a46ec136f389eac83bba04a35e1e1bb04d5aad21b2bce343b82",
+      "carousel.json": "b2a90c97e83e2bcdc91d246000feb3aef5e0a65253a22e50d1ee1db4f7b8c431",
       "slide-01.jpg": "1c4a29595fbfd83462cf2fa4c0101e15d26b23bcd66c54a55a51e2a9ead5771c",
       "slide-02.jpg": "5fa28240b9afdc2123e351ac5214f97f73c52ba93b41daf81e49cbe0d3967110",
       "slide-03.jpg": "70fb89dc9eb9ad16d8dff06d6647e6c67d9d7bf371276c2c9441512ba9ee107e",
@@ -34720,11 +34333,11 @@
     "kind": "reel",
     "reel_dir": "reel-5",
     "reel_sha256": {
-      "reel.mp4": "207b4b0426a89740b342996b25433d3d874f590980615c6e59ffc99f536fddfa",
-      "reel.json": "bb618ab06d55f0ff3629ecb1dfacfd56ece9a1d637afd51cbab66d5fcf220fbf",
+      "reel.mp4": "2775011934bfd53c4a10a41658b380a9cd7ae46318525bff0e9376b9e7865318",
+      "reel.json": "009564cd120020274d197fb66ed49c4096463b047c2c1f29c7b00edd3640e2ef",
       "cover.jpg": "d85253e4068ef7e665b4dc1cc3afddce149200d6a40d2e578c2c79c55b3eadcd"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: the Sagrada Familia from above in three frames of one great photograph, a restaurant and our page at the end; words readable; sound -14.5 LUFS, peak -1.9 16.7 s 1080x1920 30 fps, mean -15.2 dB, peak -1.9 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 16.7 s 1080x1920 30 fps, mean -15.2 dB, peak -1.9 dB."
   },
   {
     "id": "sp-2027-01-01-6",
@@ -34734,7 +34347,7 @@
     "title": "This city sells tickets to get in.",
     "folder": "queue/sp/2027-01-01/carousel-6",
     "sha256": {
-      "carousel.json": "f60e4080b2b046e734689c5251edb90e65cde965e2701d890e8e5ee2d4ab4400",
+      "carousel.json": "b1617b92eecc233bc5ed37393524ee3e3a8e77129e7d9eed4d37d84a3fb41a70",
       "slide-01.jpg": "151148b2f563df9705d4f5944a2803131bc97f26703cd5bde02b0d93528c8552",
       "slide-02.jpg": "cdaf41c999f813bd465a795ba9eb114df28b34e8d50594b382e4a884927b0352",
       "slide-03.jpg": "a696fe06e068c779868de20e1b3549ae46b40125ff6286db76d8f5a6bb823c59",
@@ -34746,11 +34359,11 @@
     "kind": "reel",
     "reel_dir": "reel-6",
     "reel_sha256": {
-      "reel.mp4": "1a6a053e3d4c3b1ffefd09d866c4038df2c9bd80993068dd2f9c85d37b129567",
-      "reel.json": "1eebbe85f1fcccd522cade4b5a4d88bb0eceb881468a14bc53ed75cdeea572f7",
+      "reel.mp4": "74a371e1dde62229449bc06099633118e7a6b8e90e588b0c3370704a3d994545",
+      "reel.json": "0fdbfed89368db824934ae38a53ba752e5b9db1a74bc2a658aa3f92722a8d296",
       "cover.jpg": "bc33095e092b7dedece6644202aadba493efff1c2cd1075aa92b4856e8846d85"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: the Rialto bridge and two views of the canal in Venice, a bar and our page at the end; words readable on the sky; sound within limits after a small cut 15.9 s 1080x1920 30 fps, mean -17.3 dB, peak -1.6 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 15.9 s 1080x1920 30 fps, mean -17.3 dB, peak -1.6 dB."
   },
   {
     "id": "sp-2027-01-01-7",
@@ -34760,7 +34373,7 @@
     "title": "Old coins keep this clock on time.",
     "folder": "queue/sp/2027-01-01/carousel-7",
     "sha256": {
-      "carousel.json": "cadb2c62c44531ca719061077557ef6e12509e0bdb5aa7ad9d3dd1d0a5affc06",
+      "carousel.json": "68e21807d918898249b27882ebe68de22c03b9d54e227ac4cd06368e5c5a7b23",
       "slide-01.jpg": "9ceb3b079dc2c8f1005b76001f59acc719f7af9eedf0553dd7ad34dc647cf166",
       "slide-02.jpg": "90c8db8f0b4a043e0cb8f60c3911edb627466b7dc9934ce96b8bb2ab955e19dc",
       "slide-03.jpg": "35fd8f3b2d63e7d91ec11968bceca9471cdb13fd775d8793fb0e6c225770bdde",
@@ -34772,11 +34385,11 @@
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
-      "reel.mp4": "8318abcadad75f3b4b096778ac57951c137e847e3cdd4175b5b6cd81858fe26b",
-      "reel.json": "2141d4ee9d6493ef8c427f22f28ed59345c6cb200e82b6f404978874b8087436",
+      "reel.mp4": "c23d7738ddbdd63a46619602167d0a9dc963447bd80e8b3a02d74078c8a84a2a",
+      "reel.json": "d425d271981a0f5da6e8a617095d28a5f9d779b66c223d2a8b3074192a228e59",
       "cover.jpg": "c5461af5f38bc00af55a9a08a0763a6c5113198761950a00ec6db676ef668618"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: the Great Clock from close and at dusk, a hotel room and our page at the end; words readable, the clock's face never covered; sound -15.0 LUFS, peak -1.1 15.8 s 1080x1920 30 fps, mean -16.2 dB, peak -1.0 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation says today, what it costs, the link; the story and the music are the same as before. 15.8 s 1080x1920 30 fps, mean -16.2 dB, peak -1.0 dB."
   },
   {
     "id": "sp-2027-01-01-8",
@@ -34786,7 +34399,7 @@
     "title": "They closed this tower to straighten it.",
     "folder": "queue/sp/2027-01-01/carousel-8",
     "sha256": {
-      "carousel.json": "a1daa6440569f87fa935503eb30bc21dcf9d7c44b4cd35f2c3e26808de32e881",
+      "carousel.json": "bf70abf040de7390c1dc63f65549a60fba27cb86c7ef87d14890c3f729e979e7",
       "slide-01.jpg": "2252e39f0532817865294c798216853ca4911c4d101e17b2c713b4dcb1175c06",
       "slide-02.jpg": "45292745259e2f825c39ee1ab8cf622ebb4e16b95fa8435b6c8ed5cbd6fbb44c",
       "slide-03.jpg": "09a402481da80b5a40dcbef2b4da375ec50c7f92520d9609433f2a64ae045d8f",
@@ -34798,11 +34411,11 @@
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
-      "reel.mp4": "81d400bbef59fd99bbeda8f371466380975e054fb2effa821ef29154835915c6",
-      "reel.json": "babab853ab36b703320bd8e5e18510a78fdedd29b72ce906394409ebbc4dc626",
+      "reel.mp4": "99eb26634dfd878974f68e194d4401243cfcc613d667a8954116835325c1a6a8",
+      "reel.json": "7388c4408d439eda0b600b35939d454e45219c79feaa37d271b39a89e426793a",
       "cover.jpg": "aaf3608f988992a8ec80a34b8b97d4f3a15daa42e199ada847b94c7bd403661b"
     },
-    "reel_qa": "Looked at 11 moments of the finished film: the Leaning Tower whole, from close and again whole, more sky painted above it for the words, a restaurant and our page; sound within limits after a small cut 17.9 s 1080x1920 30 fps, mean -18.0 dB, peak -1.2 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 17.9 s 1080x1920 30 fps, mean -18.0 dB, peak -1.2 dB."
   },
   {
     "id": "gms-2026-12-31-7",
@@ -35300,7 +34913,7 @@
     "title": "This place is empty every Tuesday.",
     "folder": "queue/sp/2027-01-01/carousel-9",
     "sha256": {
-      "carousel.json": "cd6a5db13905b2d089edd0f7cfa1b2966e52fb1edd10b037fafcbc3f7830ab83",
+      "carousel.json": "61411676cd4e103a9cbf50f858637f4415fadf7ac2026d437b82eef8d5c5fb87",
       "slide-01.jpg": "3e9cc34ec75b608d63636965ffe5e3b65024d4463f6f5ff795a9531bcd78bab5",
       "slide-02.jpg": "6540bf13c6a38f078adadb1e5b0f61b6876a2877f700802f1524b3c8b1318ed8",
       "slide-03.jpg": "f44d98f41907991bded20669bb7a9a02e6d2d737519f52d7a9e7133c393c2f10",
@@ -35312,11 +34925,11 @@
     "kind": "reel",
     "reel_dir": "reel-9",
     "reel_sha256": {
-      "reel.mp4": "0fb02db2f8d9fe9c6708e947c7bb86ba635d443e086ad896d051c7002085f57c",
-      "reel.json": "b096878d2d931537e6d6a58557152a436817fde133e854896ad5b64670d797d4",
+      "reel.mp4": "a286735224bd3cf6de432bff95701fbca80ba15d8ccd4eaa2c9dbac030dc5964",
+      "reel.json": "76bc063450748a0edbc8986155fb6f975f65d4683729209bae2f03597bf747ce",
       "cover.jpg": "f0f511e7700d18db07ad30656e93fcc2f500c388539ac2eae94d02db9a5ebe6f"
     },
-    "reel_qa": "Eighteen moments of the finished film looked at: words clear of the subject, the page and the bio at the end, sound measured 16.5 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 16.5 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB."
   },
   {
     "id": "sp-2027-01-01-10",
@@ -35326,7 +34939,7 @@
     "title": "4 private jets in 10 fly empty.",
     "folder": "queue/sp/2027-01-01/carousel-10",
     "sha256": {
-      "carousel.json": "11fe60ddeddde0b1ac238d6389102142f05e7d28092b6be1a5eaf5b4a71d797f",
+      "carousel.json": "f62fef20d3014c1f05df2071770acc35e718c91db03a583764f48e83b900fc95",
       "slide-01.jpg": "0eb62576099ccd1274404c080d116e149197e930978181390856cb3fda4dd5e6",
       "slide-02.jpg": "a17b5e3dc195f5a35974ed37236daa17394941d665c0afab54d327f1bf70d39c",
       "slide-03.jpg": "6a6b6c7f83d0a94e2f6adfa3fd73ca6a903e930bb1901eb04a45da22fc2114b4",
@@ -35338,11 +34951,11 @@
     "kind": "reel",
     "reel_dir": "reel-10",
     "reel_sha256": {
-      "reel.mp4": "66313f24c94d4b64a0c924ea3be34b7765af5c2353a2272bc629646ae8ee8a68",
-      "reel.json": "fd77979d004c0c3a59f775ab81bbc548b948433343e675cd78b7a73fde8b34e8",
+      "reel.mp4": "0515194fa90ad95bb9bd2e97fe22892b55153bcdfe2ff514d4c64ad5779c75a1",
+      "reel.json": "af0c630fe46d0a4b00f27bc2e225672149da1f50d30fe07d115ae4801bb6de80",
       "cover.jpg": "5e30790cb2572d5b97abe4d269022163507a67a7d32c7276c0b98a2db620c469"
     },
-    "reel_qa": "Eighteen moments of the finished film looked at: words clear of the subject, the page and the bio at the end, sound measured 17.0 s 1080x1920 30 fps, mean -16.5 dB, peak -4.9 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 17.0 s 1080x1920 30 fps, mean -16.5 dB, peak -4.9 dB."
   },
   {
     "id": "sp-2027-01-01-12",
@@ -35352,7 +34965,7 @@
     "title": "In this tower the sun sets twice.",
     "folder": "queue/sp/2027-01-01/carousel-12",
     "sha256": {
-      "carousel.json": "1b7da3a1d74d0612082b09eac452c1f7948ade3a3bdb52db6810d470aa65bd15",
+      "carousel.json": "9ea7e3fb99c573dd23b16ff087280d242c90e4472500064e353bc640467ac90a",
       "slide-01.jpg": "cd5895180ee4907f8ca081313ba244825646fa0dec9ddc37f495e3dd1cac4173",
       "slide-02.jpg": "a76f7f06557e4827d8d74d945570f2e41b5a5c031a3526b6695c65c83b52acd0",
       "slide-03.jpg": "4bf226620a01c7a8636cb1e03cd60a1b521ffe353e5210fcf6ed963c5eba5cde",
@@ -35364,11 +34977,11 @@
     "kind": "reel",
     "reel_dir": "reel-12",
     "reel_sha256": {
-      "reel.mp4": "ff5ad3f78709e390a30a2980c7620da8ab5b133a54cc2cce88a7f0d18de3a8cb",
-      "reel.json": "10d16cc5e3cf564dabfcf60975b3347c152bd8f5cf2396f9a1a31c1ed6880feb",
+      "reel.mp4": "971b278e33b157de28285a368e7ad1a87f9eb8f9968b5eca3ea7692db7a5b485",
+      "reel.json": "bf74497052ffd86e0e330cc6d6eddac7aaa55d3dfb35c3157eba40fa69f8c541",
       "cover.jpg": "31089e62c1d65102b745dccc1e9ee210d36fa52f7551b2ecaca9d858a7fb2fc6"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words clear of the tower, the page and the bio at the end, sound measured 18.5 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 18.5 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB."
   },
   {
     "id": "sp-2027-01-01-11",
@@ -35378,7 +34991,7 @@
     "title": "This hotel room has no roof.",
     "folder": "queue/sp/2027-01-01/carousel-11",
     "sha256": {
-      "carousel.json": "ca6ba0074c41740f353f0b4af9792eeaf147b8d8ee44584f5ce9a0aa49635daa",
+      "carousel.json": "4cffbeff1b694b919a13cf1bbb8bc612f20c06a9a0818babff0280aca043dbab",
       "slide-01.jpg": "2f2df3b9041c99356b3c025db6db7e41efbb13e2c049dc55d13b6f8e39b6dd42",
       "slide-02.jpg": "e3d225acc062efbaee3618c85de982fa9da11c214438a3d46628f25e29818db1",
       "slide-03.jpg": "39be2c972fec70300f94b1f47d16157cb32495221d58634d89cead033a41d531",
@@ -35390,11 +35003,11 @@
     "kind": "reel",
     "reel_dir": "reel-11",
     "reel_sha256": {
-      "reel.mp4": "29cb70b1aa2bcc422a177c29b30cf02afda10a318a059610e0d0700c009eff9c",
-      "reel.json": "619c4b0dad5755c23c0eec6c634299a64089a813707c4feff70a4ad3bd87fecc",
+      "reel.mp4": "bac06f85d4c2dd695ad7521237b351ad743188dd333a441e8bd8d02666852620",
+      "reel.json": "a729e3f1c845d5ebd0c110c08f7db43531d386b501693b9a5c5a57b6180428ab",
       "cover.jpg": "285c9a02732aea24714cce7763aecac7ebffc15d1cbaa88a5b6a26d8efdfdd92"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.6 s 1080x1920 30 fps, mean -15.7 dB, peak -5.4 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation says today, what it costs, the link; the story and the music are the same as before. 16.6 s 1080x1920 30 fps, mean -15.7 dB, peak -5.4 dB."
   },
   {
     "id": "sp-2027-01-01-13",
@@ -35404,7 +35017,7 @@
     "title": "This park was built as luxury homes.",
     "folder": "queue/sp/2027-01-01/carousel-13",
     "sha256": {
-      "carousel.json": "a5c81dd2b080119c892bd854d205d577bf1447980af17c74f2586133bfa0dc02",
+      "carousel.json": "637d5473d4facb3dd055d4d4429dd512f9540dfd3f69d89fbe3d75fc37995c73",
       "slide-01.jpg": "967465549edda8daf3f9a98a0db4c32f195e4595e5f7489462dff5954a6c82cb",
       "slide-02.jpg": "f349f3960382a2bb897360b8c6b048dba8a6831755440f674fbafe0db4740fb6",
       "slide-03.jpg": "5c623cb56a4a673832a7c606f9713fdd9027f6c17abf960c712928ffe37dbf95",
@@ -35416,11 +35029,11 @@
     "kind": "reel",
     "reel_dir": "reel-13",
     "reel_sha256": {
-      "reel.mp4": "eee952cb4745d467b0645b629940bcba3bfe1775f6869ebedcc252d4c68d5fa9",
-      "reel.json": "2fae52bdd358f4901b2fc1525072894184a0f368c23efd6ed180bbda25d25f27",
+      "reel.mp4": "b4de42220d2bce357e252233c6e29685cd2464a6dc41a34e5455040f1d209db8",
+      "reel.json": "4aa89615b45f3ccf4f9737518d1a1dea6d10a7560bef2b40ae6b19e82246cf96",
       "cover.jpg": "4bff30e60b17ac4769574717830ad3c069476a3a55487d230621682eda871c06"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 18.5 s 1080x1920 30 fps, mean -16.0 dB, peak -3.5 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 18.5 s 1080x1920 30 fps, mean -16.0 dB, peak -3.5 dB."
   },
   {
     "id": "sp-2027-01-01-14",
@@ -35430,7 +35043,7 @@
     "title": "People pay $68 to look inside this hotel.",
     "folder": "queue/sp/2027-01-01/carousel-14",
     "sha256": {
-      "carousel.json": "fafc9383ad4df5ad695354044a0ca2b880fcbf40d59c8b0aa172b3858d16c992",
+      "carousel.json": "537323ecd9b94c40a1f68b2b1da1763f904f5afaa8aa4dc4ed8f5ea2e65932e0",
       "slide-01.jpg": "2413423918580273bfcaa0f56aaf6761a2eff36c3132341ee38e4d6f669cf336",
       "slide-02.jpg": "b4cd6f7f6de5b012c094f17a2ea43d55e43a633d05cdd5fbd502fccaaef0485d",
       "slide-03.jpg": "adb0ae5520b5677704316eaf5a99f727d7711fb9059ab02a0b0d3fd2244c0e6f",
@@ -35442,11 +35055,11 @@
     "kind": "reel",
     "reel_dir": "reel-14",
     "reel_sha256": {
-      "reel.mp4": "8594e81d03d9cd2a0c4739fa9db4f1e1dfab798b60d5ea948a46b3d199701231",
-      "reel.json": "829065d236cdb49343d3ac33c75fe124eb9efc6ba610b11214909dbeda3b3e2d",
+      "reel.mp4": "0315628c529dd09ada30f5c99f294ffb52411b90e7af51c3d797e1c3f9b257ad",
+      "reel.json": "ea7cf606cb38c77e1c900802598a7c868e92fd17bf29f06f4cb8d7282a7d647c",
       "cover.jpg": "583678519a231ca5411b90f0402dc07169a2e06b2b492242339f1b535254b3e5"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.9 s 1080x1920 30 fps, mean -16.0 dB, peak -1.8 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation says today, what it costs, the link; the story and the music are the same as before. 16.9 s 1080x1920 30 fps, mean -16.0 dB, peak -1.8 dB."
   },
   {
     "id": "sp-2027-01-01-15",
@@ -35456,7 +35069,7 @@
     "title": "Some hotels have their own time zone.",
     "folder": "queue/sp/2027-01-01/carousel-15",
     "sha256": {
-      "carousel.json": "bf71d3aa742b563f4203330503cf483305511c9cbfc4b5cb22a6f9b083b5e810",
+      "carousel.json": "0fe3c48b23ea24da38a1a28714136b71fd5f16f4ed31a23e2751cc5159a03817",
       "slide-01.jpg": "11be6934b4bfa7f533df5685761112429fb30fe4f8de9b8fac572271288e8794",
       "slide-02.jpg": "5cffd69aa71bd770c54eb9f633025101ace522370a7ec1d4e3912389b71945ec",
       "slide-03.jpg": "90513db6aa804b7d088b9419a6c62ad2136bbd594ac8e4fcab374d73cb5d4b34",
@@ -35468,11 +35081,11 @@
     "kind": "reel",
     "reel_dir": "reel-15",
     "reel_sha256": {
-      "reel.mp4": "1cb30366c4de6176ebf3fbf9199af69dae5ae1ebb9ee863c4fcd51ac13f4618f",
-      "reel.json": "b90b00d86e47a4d30f2dd2d958cb91d9b1dfdd02145717809733c6b7a3281594",
+      "reel.mp4": "583fe217483d837def5c88bfa48fead514aa1d35363e6f028ab9dfb14bd948b4",
+      "reel.json": "2555fabc436748d8c7e107184a98b5123ffc5ae35c83e4e540049f4de49c720e",
       "cover.jpg": "e992fd510dfee79293937b38af73e1e5bcdf2843e7ec1663ac549ea2a9a95330"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 17.3 s 1080x1920 30 fps, mean -17.1 dB, peak -3.5 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation says today, what it costs, the link; the story and the music are the same as before. 17.3 s 1080x1920 30 fps, mean -17.1 dB, peak -3.5 dB."
   },
   {
     "id": "sp-2027-01-01-16",
@@ -35482,7 +35095,7 @@
     "title": "50,000 seats, all of them free.",
     "folder": "queue/sp/2027-01-01/carousel-16",
     "sha256": {
-      "carousel.json": "b366951fe24dca924e9d54798ae0afc1504c3984491b58107a306de09a26f662",
+      "carousel.json": "a56c6249a9a225d0b23e21caed7d2f265034ff2f8cf1004db085e7d0bfa82643",
       "slide-01.jpg": "765e4b34c6e03170bec5a1c85879604c78b17de739e516f2f9b9d8fb9d2634cd",
       "slide-02.jpg": "1df471647de2b2ded136fb8c7716551df9391847361ebc3a1abdc35beb076f7e",
       "slide-03.jpg": "c0294ab945d75721db13d138b8ecf33a7e264e257d247b04729d987931fab3bc",
@@ -35494,11 +35107,11 @@
     "kind": "reel",
     "reel_dir": "reel-16",
     "reel_sha256": {
-      "reel.mp4": "d4d3646eb6da8d75ebd00b3347d73c46e468a07cc7f3f03abaa37ecd25d94764",
-      "reel.json": "88e779d0be9404f7b4df16970775d402cf15218346282973e42912e3e72d616d",
+      "reel.mp4": "d547255943b445c8ecb5972af7abf171f1e1ba866c49e82d1efe55b937d49134",
+      "reel.json": "5234fc0fc35484415988b8a03534f466ea6b7f85d73ef4f83e209fe9fd1ca816",
       "cover.jpg": "3ee10a03a699cee1c0db72bff9b8bcec52b79bccc04260ff72c4bf7e3559fc4b"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.8 s 1080x1920 30 fps, mean -17.0 dB, peak -1.7 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 16.8 s 1080x1920 30 fps, mean -17.0 dB, peak -1.7 dB."
   },
   {
     "id": "sp-2027-01-01-17",
@@ -35508,7 +35121,7 @@
     "title": "This hotel calls you in the dead of night.",
     "folder": "queue/sp/2027-01-01/carousel-17",
     "sha256": {
-      "carousel.json": "b30bc389668a35e488a4de0684f079e92f57709c0120e298612e8f841763f0bf",
+      "carousel.json": "3edf514c976468057f4e6bef590fb55a26b121904774434faf83afe840b6a2ed",
       "slide-01.jpg": "4749177d483068f493d178cc92847921e05607d4d03fe9accf6b02e49d9c8ff7",
       "slide-02.jpg": "60f16f4a1f3e31cd5aee2ff5738ed152947d5f5950e0089cd8e3a2e9d28a0db6",
       "slide-03.jpg": "c26e0cfd78d93857c3e942384d523b546c9c4c10f36f1cad95029ba9eaa15009",
@@ -35520,11 +35133,11 @@
     "kind": "reel",
     "reel_dir": "reel-17",
     "reel_sha256": {
-      "reel.mp4": "9ee8bb8b3f69089af035a2617413e2fe10620cc3860b97d5c3570b22b3690d6b",
-      "reel.json": "9d7fe3eed4da7cdb8dece82a85d10412620493dc19668bcd82dc544fd0da078b",
+      "reel.mp4": "7532342c13b72d580d5d920eab00778236adcee2298e3e5485cb8218f57b4138",
+      "reel.json": "b3cd65e09e9bbaff3170ccc1bd84d0560e345a27660613fa5e1adc576a26d101",
       "cover.jpg": "da39200fb45c6e2453b33e00a28f265e918527b9c6cf759e4ab1637fa3f4b7e7"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -3.4 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation says today, what it costs, the link; the story and the music are the same as before. 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -3.4 dB."
   },
   {
     "id": "sp-2027-01-01-18",
@@ -35534,7 +35147,7 @@
     "title": "You can't buy a day here. Only an hour.",
     "folder": "queue/sp/2027-01-01/carousel-18",
     "sha256": {
-      "carousel.json": "56d84ffa74b124750c023efb79bb9c0c325b876585d621e85c63eccbc2255a6c",
+      "carousel.json": "5543e99a665a6c1fe4e7f85ce1d9888f9c1fc9ccfee93d49c3482dd88fcf4b49",
       "slide-01.jpg": "e0dd3b104b3d5afd4a4c84348ef4f91ed0ab3580423923a4d391c644eb1b18bf",
       "slide-02.jpg": "560419a65ea1d0095f9f17d66b1131072a3894fae5a4fbc92208b1b73fb155f9",
       "slide-03.jpg": "07486091b6274aaaf6cc810f6bced176c5f3dea4114f0e1b35f646949d762fba",
@@ -35546,11 +35159,11 @@
     "kind": "reel",
     "reel_dir": "reel-18",
     "reel_sha256": {
-      "reel.mp4": "47dfb43f2e771440644abf2a826aa5ac83815d2ab5708a3e65722162b3db2eb1",
-      "reel.json": "63d8d7173864ff8c92d05147193e86c06b31366f97f351bfca20759f37539462",
+      "reel.mp4": "415ad5313435ea8334dc11d1e8182e1fedb137c7332f6873dbb7ddf254852333",
+      "reel.json": "b457c1a3de855d774b5fbee9badbf91d3545797efb805f31267ab5026ad549b4",
       "cover.jpg": "c7a1ca749dc5ef0c631ecec0ea992eb51809032d76deda2c45be641d8cd4ceac"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 17.2 s 1080x1920 30 fps, mean -15.7 dB, peak -1.8 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 17.2 s 1080x1920 30 fps, mean -15.7 dB, peak -1.8 dB."
   },
   {
     "id": "sp-2027-01-01-19",
@@ -35560,7 +35173,7 @@
     "title": "This yacht costs a fortune when nobody uses it.",
     "folder": "queue/sp/2027-01-01/carousel-19",
     "sha256": {
-      "carousel.json": "9a1386bcc3ad5960989a5e815adac903cdbacef7557ca35367fc801fb7d11365",
+      "carousel.json": "d66442d3628e80058bac8f2f0a39f8d5e193b67ae9cb76cdf314e3a80ab4fe2e",
       "slide-01.jpg": "afcc7014f3134f3263d9226c0121add73f673093073b503446bcc3bf83afe8b7",
       "slide-02.jpg": "62c407897facd98210401bc3745a79d7cf41a345cd5fc3bcffc0afe8d48b4659",
       "slide-03.jpg": "9e8eab67f43d176067060c4cbd1550c498b594d9ebacb9b1f0c7b419ced77807",
@@ -35572,11 +35185,11 @@
     "kind": "reel",
     "reel_dir": "reel-19",
     "reel_sha256": {
-      "reel.mp4": "5e47f471761bbe63899b2acdaa651cdfb216d9e30099be2a29c5e0673a2aa6bc",
-      "reel.json": "1b509b92470c7ffa5b2c3d66f6231b238543c43e8307431cca46eab1bd1beaa4",
+      "reel.mp4": "695444f16990ffde7f08fdf84d82424c5dacaa9c02acaa8318de8e53ca24ec3d",
+      "reel.json": "903e36f5f9b11232a0d3e5031b75d0bc83a1dd6bdd00318c27a106116d687d24",
       "cover.jpg": "f49dc535e492c207eaed731fc5f4985a9d04e0c9aed937996387eda51c772c91"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 17.0 s 1080x1920 30 fps, mean -15.0 dB, peak -1.6 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 17.0 s 1080x1920 30 fps, mean -15.0 dB, peak -1.6 dB."
   },
   {
     "id": "sp-2027-01-01-20",
@@ -35586,7 +35199,7 @@
     "title": "On this road, your number plate decides.",
     "folder": "queue/sp/2027-01-01/carousel-20",
     "sha256": {
-      "carousel.json": "bf13514749bc6da61b36de234a1bb1ff6b8e15717ad701a79c25e1c8ee76905b",
+      "carousel.json": "cd8eb20e057df99659072e2184efa578e561d7ef1942bb2183d5f1c174f62143",
       "slide-01.jpg": "b733852e4842f9e578cc68128af169729bfbf2dc6beae3b42ae28fefeeed3327",
       "slide-02.jpg": "a889f358c6778b914582531f76b53285b43702897d35b0920e40c402604eee57",
       "slide-03.jpg": "a8983625e9252b9bb08e5bf31b7ed72a3076b1fcd15c0c461f70212254a44d04",
@@ -35598,11 +35211,11 @@
     "kind": "reel",
     "reel_dir": "reel-20",
     "reel_sha256": {
-      "reel.mp4": "7fe219134522be2cf1075432d6a3c2440c76b99e740246775def07c3202ec6bf",
-      "reel.json": "5ecd575dc31aa2d5e69c8ad7c9eb0d0ba57b77425a51ef568834a933087cfce5",
+      "reel.mp4": "298a599461bc3f04e536e8f2575c88b13a76a7c83186b9ca414a2aadf6e17528",
+      "reel.json": "f54c6f28e4a5f7e6e3f832e271b8f472f582d6be279d728fdc36bec5590790f6",
       "cover.jpg": "311dc52679f5ff931a3176aaa56b08044b677fc121fc7541409f04c6d8a68cc8"
     },
-    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -1.1 dB."
+    "reel_qa": "The new last seconds looked at frame by frame: the gift opens, the invitation, what it costs, the link; the story and the music are the same as before. 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -1.1 dB."
   },
   {
     "id": "gms-2026-12-31-11",
@@ -35684,7 +35297,7 @@
     "title": "This trip saved a whole year.",
     "folder": "queue/gms/2026-12-31/carousel-8",
     "sha256": {
-      "carousel.json": "bca5e055b90365524af048f013d1d8c7677f68766bc4d853999a14ae18ddad24",
+      "carousel.json": "5bfb0e59272937d2f62ff7ac7410af126dab4c82b0bed9ea935fe4b66426affb",
       "slide-01.jpg": "10f8dd65b829670da3abe340ef1e2c584c907c2ce18239d95aec30b5546c39d9",
       "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
     },
@@ -35695,10 +35308,10 @@
     "reel_dir": "reel-8",
     "reel_sha256": {
       "cover.jpg": "66bb60e14a164660331b6207e5b635f5c1df9a3ae82ada234779bad81f2de44c",
-      "reel.json": "9f587692bf0e5dc5160bda7566c595e55a5493a6f604c60203201907b4b302a9",
-      "reel.mp4": "666111ec346ea710ce424552d7e955cd3dd5cb5d7ab541a8eaef5855c44e7dcf"
+      "reel.json": "7054be03afc847cce9c69b85905a0e65c3a6cfc66d4677a74497705555081c64",
+      "reel.mp4": "b84013c459108104fbe33a45402659134982b1a13b91d6fc4e2dc1543d789dc4"
     },
-    "reel_qa": "11 moments looked at from the first to the last frame: the Earth over the Moon, two real launch photographs, the black hoodie whose print reads whole; music -12.9 LUFS 14.8 s 1080x1920 30 fps, mean -15.0 dB, peak -1.8 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 16.6 s 1080x1920 30 fps, mean -15.3 dB, peak -1.9 dB."
   },
   {
     "id": "gms-2026-12-31-14",
@@ -35708,7 +35321,7 @@
     "title": "Every mark on it is a hit it took.",
     "folder": "queue/gms/2026-12-31/carousel-14",
     "sha256": {
-      "carousel.json": "e4af131a06859aa124a49b8b1acbceeb8907497f035658c0e88f3858919de1f2",
+      "carousel.json": "f42b776c8191927911b95c48bf6ac80f33b875a1f7aace9d9bd470a7fd7d0ec7",
       "slide-01.jpg": "387fe9458977e4e83cdd95b7d621857005f0f34f355a458c2312c393b26f654f",
       "slide-02.jpg": "9eaf430b95086ae7497e6d26ee7c3315fc9f11940d5294343b1e1020af05ae44"
     },
@@ -35718,11 +35331,11 @@
     "kind": "reel",
     "reel_dir": "reel-14",
     "reel_sha256": {
-      "cover.jpg": "4c84313750308529a75608ea61336d71d3d089324123ddda68c55b6aaba1b155",
-      "reel.json": "463fe427678a4a274b1005def195133a0f80255b033227e366c880469519348f",
-      "reel.mp4": "3705b5f34d16ba75c625b95e0c6eca17a434a39115424e03f99bff3cb9c39025"
+      "cover.jpg": "4cb094f60a6c193a892e3b395e51bd1fab2772c83604d19183140198582d16cc",
+      "reel.json": "49f3f5db3291100929c8d7553552145044650accac578a21ec434aff795db347",
+      "reel.mp4": "b36bbab4b29316b5d3b1f5eee4402c7e803089e2c8b2a414023bd8b06af2c5d2"
     },
-    "reel_qa": "11 moments looked at: craters from close, the two whole Moons on black, words on the black sky, print of the navy hoodie readable; music -14.5 LUFS 12.0 s 1080x1920 30 fps, mean -14.6 dB, peak -1.7 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 13.8 s 1080x1920 30 fps, mean -14.5 dB, peak -1.7 dB."
   },
   {
     "id": "gms-2027-01-02-4",
@@ -35738,7 +35351,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 10,
+    "publish_order": 7,
     "kind": "reel",
     "reel_dir": "reel-4",
     "reel_sha256": {
@@ -35939,30 +35552,6 @@
     "publish_order": 24
   },
   {
-    "id": "gms-2026-12-31-15",
-    "brand": "gms",
-    "date": "2026-12-31",
-    "slot": 15,
-    "title": "Zoos give shy cheetahs a dog.",
-    "folder": "queue/gms/2026-12-31/carousel-15",
-    "sha256": {
-      "carousel.json": "9053c55717099e6fa39ce20d04103f30a3c751e635a1c865a4da28866e3dec7d",
-      "slide-01.jpg": "95cfba4d967f22f43cf01bcbfc8d0458b282d8ab11b01dba0a1632b1f036bed4",
-      "slide-02.jpg": "a7219ac4af8ed83ca74546597a81246e1adb108a1842c7d0755c7063a8ff6ce0"
-    },
-    "qa": "Companion of the Reel, never posted on its own. read the previews, then 9 moments of the finished film and its sound levels",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 16,
-    "kind": "reel",
-    "reel_dir": "reel-15",
-    "reel_sha256": {
-      "cover.jpg": "b962b77c7c88c113d2db3dbd4e6ac607bd6ad217e9837539b334b2a18402dbb0",
-      "reel.json": "713395f4be8c93e367b46c9d0868f36bc94609697fe6ed690f45d30970dfe7e6",
-      "reel.mp4": "dcc14ad182ce6d8914227745275218d4c9bb331e306f3c7a3f0898c743880e95"
-    },
-    "reel_qa": "read the previews, then 9 moments of the finished film and its sound levels 11.9 s 1080x1920 30 fps, mean -16.8 dB, peak -1.2 dB."
-  },
-  {
     "id": "gms-2026-12-31-16",
     "brand": "gms",
     "date": "2026-12-31",
@@ -35970,21 +35559,21 @@
     "title": "Big Ben is cracked.",
     "folder": "queue/gms/2026-12-31/carousel-16",
     "sha256": {
-      "carousel.json": "30bb9a505f67a5062b52ebd1f8de20d52f57d86efab3146531aa5e6e91837354",
+      "carousel.json": "41c4137a150eee6fb8c9b2ae2aaefa483a0a31f756e655e96012899e952835a4",
       "slide-01.jpg": "040d6e8320124a011ea5cd2607db3b8069b4fccf7ce5fc1b66e3c6cdf834ae6c",
       "slide-02.jpg": "65080ad8039da5f98ce095e3e71825d4a3d73a29a4985ea84a028bbf710014e8"
     },
     "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 17,
+    "publish_order": 16,
     "kind": "reel",
     "reel_dir": "reel-16",
     "reel_sha256": {
       "cover.jpg": "a1d8ffc5472487a9397ab2a7fc48aa8d26485dc347a8fbea557b44571d2ff7aa",
-      "reel.json": "bc8a12678085814dfa51244f6b6fb22da40564411e782569a8fff067664cbcba",
-      "reel.mp4": "b5a361806b4a807b5ffc5539e4d557486c381961a43b7063a5219cd490d5c46d"
+      "reel.json": "b7e65cd643102568731d0fd6300c3d13b2385e3d4d394a30c4dfb406d3a5117a",
+      "reel.mp4": "bc4848c8f437572a6da4ce3448f0d1156cae32d14c95ec2fc41499704524c984"
     },
-    "reel_qa": "read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels 14.1 s 1080x1920 30 fps, mean -16.1 dB, peak -1.9 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 15.9 s 1080x1920 30 fps, mean -15.6 dB, peak -1.9 dB."
   },
   {
     "id": "gms-2027-01-01-2",
@@ -35994,45 +35583,21 @@
     "title": "One whale sings a note nobody else sings.",
     "folder": "queue/gms/2027-01-01/carousel-2",
     "sha256": {
-      "carousel.json": "924bf1410389b9e7709835a460ff2c0644124acab523e21da7e20993a054a69f",
+      "carousel.json": "68649755ca3ea755f9213d27b3b483289335d468f07c5cd271f785ab858ccaa0",
       "slide-01.jpg": "1ac892b9dbf6d68cd40534d4caf041c142ce64354254555dba35a27de6471cc7",
       "slide-02.jpg": "2ae8146bb85ef69d863b2f7148cec4362ac520deb6f11edad0efc5194bd7440f"
     },
     "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 7,
+    "publish_order": 4,
     "kind": "reel",
     "reel_dir": "reel-2",
     "reel_sha256": {
       "cover.jpg": "abed2d663cf67125b91e92fd4c1a836f0e7e729f4a801a86170a153da7e2738a",
-      "reel.json": "bbfd15b0afddc65c3c51a23e65131fc5ea213a388f9ff561c95553c721a01b43",
-      "reel.mp4": "e9dc850ee5d01e979d98c774ad5c31193e881d0692a0ee12bf5914ac9403325d"
+      "reel.json": "2fc27a9f5dc2bc60f838a9c3f913700cb0436b529f0aee17e17c9d9be8518ffb",
+      "reel.mp4": "1a76bc0a40ac9d5899305456a9584bc112d3e35ed0c42e5c62b5221d2cc6013b"
     },
-    "reel_qa": "read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels 14.8 s 1080x1920 30 fps, mean -14.2 dB, peak -1.3 dB."
-  },
-  {
-    "id": "gms-2027-01-01-3",
-    "brand": "gms",
-    "date": "2027-01-01",
-    "slot": 3,
-    "title": "How do you find one penguin in 300,000?",
-    "folder": "queue/gms/2027-01-01/carousel-3",
-    "sha256": {
-      "carousel.json": "8af408bffab33c68543564cc3a499ddd3282335b39a565ea61d0ae39c321d865",
-      "slide-01.jpg": "f8a5e8ec28b8af92586779ab1096ac12f014b633e6d341b210608fe71c128b14",
-      "slide-02.jpg": "4c1bc69176d4e4c6eb212afecab6c76b3aaa9b59f319f0ba9c49d03f98fc30dd"
-    },
-    "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 9,
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "cover.jpg": "9dc0a2287c9b1a6305ce815726215bd3692470d8d32a68c12eea4f57395007bb",
-      "reel.json": "75aa727b5257ca2d37707753eea269bcbc7f1942a916798989baa0c90eb60229",
-      "reel.mp4": "66992e0cbaef64350f717fcb147fce6042ebfcc92ac304a44cc2e8f58d14da43"
-    },
-    "reel_qa": "read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels 13.7 s 1080x1920 30 fps, mean -15.1 dB, peak -2.1 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 16.7 s 1080x1920 30 fps, mean -14.4 dB, peak -2.1 dB."
   },
   {
     "id": "gms-2027-01-03-1",
@@ -36174,21 +35739,21 @@
     "title": "Elephants call each other by name.",
     "folder": "queue/gms/2027-01-01/carousel-4",
     "sha256": {
-      "carousel.json": "072a760801d7a77fe830956276bc415eabc634215f125c8ccea54e91169a2259",
+      "carousel.json": "31f1bce439847a5c24ca7b4b46d42214489d2b8634c1bd48bc911d1ed2504dc8",
       "slide-01.jpg": "d5393a88a6dbb497f07e1d5250a1958a115a348c1abc9a707eda29ddb754f55c",
       "slide-02.jpg": "b6b4f8648d972b809b23a5b809136c441d82e767a04ae5f8747ebe62e807d85d"
     },
     "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 10,
+    "publish_order": 6,
     "kind": "reel",
     "reel_dir": "reel-4",
     "reel_sha256": {
       "cover.jpg": "2d8fe8bd95d67d6f0996d84d094f141a0d42bb98308d0af738934bef00515928",
-      "reel.json": "3748d86f83f894dc6a3139838f09abda883f13a8f3259de801c0b0fc5e7b7933",
-      "reel.mp4": "1beccf13a258b803c0038d00d4c788a83a2a182b0055082957b57858ce0b2b32"
+      "reel.json": "655a75fb89581c0e579303feae9b7e2739e08e68887a51448d456b46333defb7",
+      "reel.mp4": "32f2ee17190ea7f6e6bbfa229147f438fb40b54d74c8b7cd9dc33ffc8db620f2"
     },
-    "reel_qa": "read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels 12.3 s 1080x1920 30 fps, mean -15.7 dB, peak -1.6 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 14.2 s 1080x1920 30 fps, mean -17.8 dB, peak -3.1 dB."
   },
   {
     "id": "sin-2027-01-02-2",
@@ -36384,21 +35949,21 @@
     "title": "Give this bee a ball. It will play.",
     "folder": "queue/gms/2027-01-01/carousel-6",
     "sha256": {
-      "carousel.json": "b97d57a4044ca78f2e9d6ecac3b0cf9500c795c44892fdd5f0bad79936eb0915",
+      "carousel.json": "87bf648cf5a32a1517f0161b9a382f1bfc923b529dd56c7bafda3dbd614cfbdc",
       "slide-01.jpg": "0c8397c3714e8e2e7f507da84dc2f08b6a1a3c74b15dc2129c66d1d5c1f11e18",
       "slide-02.jpg": "8858e6ef99aa1efe127008655d1a9c34052d12f1fd87eac8ce0a6f6087c07372"
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 2,
+    "publish_order": 1,
     "kind": "reel",
     "reel_dir": "reel-6",
     "reel_sha256": {
-      "cover.jpg": "977a7456f16eb3484012d20feb1ac7d906a4e1c0eeb9a09b6f7a74b956785bb0",
-      "reel.json": "cce92fce34c9774696acdba34dd1fa0f5f0e2c76bf83afa27210cb33381c660c",
-      "reel.mp4": "de4ef4992733090c7802896c96b21fc71ebf2444e4c244a651994fb9d3ad5348"
+      "cover.jpg": "c078f29f5e8efd343d5cb28f3dc0154911140613783c756c34381889de26439f",
+      "reel.json": "039787b73a4699a0f872d0b29cb6ff860e4eac765e29eb0876deb78f70e9bc8d",
+      "reel.mp4": "3b43bec1cc72fce408c9685b05d738a5f34425ca520f572661046ec9d290831d"
     },
-    "reel_qa": "Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured 12.1 s 1080x1920 30 fps, mean -16.3 dB, peak -1.7 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 13.9 s 1080x1920 30 fps, mean -16.0 dB, peak -1.7 dB."
   },
   {
     "id": "gms-2027-01-01-7",
@@ -36408,21 +35973,21 @@
     "title": "Hold a hand. It hurts less.",
     "folder": "queue/gms/2027-01-01/carousel-7",
     "sha256": {
-      "carousel.json": "2d6f00fcfc147772ba3f6de659b607f3e0833233841a5aea448ab1b955b4a7fe",
+      "carousel.json": "9c26105d057a0bdd4c8990af758d0f89cfe3f46057ca1c1402bb0aa93b2b8286",
       "slide-01.jpg": "10db8d19caeed30bdab0073e0158e6fa6cc657eae7a9f24b7852bfede862e8e4",
       "slide-02.jpg": "4e0c7a638c952f44f4cede8aeb4f88ef37069a8f30df2062f19f8998dfbc6222"
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 5,
+    "publish_order": 3,
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
       "cover.jpg": "d6cb6d515d1e236ffbdba5a8cc4bb918421278cfd6f2b1c9b0d3a1bc0c604b2a",
-      "reel.json": "b4e083f681738c46e1c3b6c8b42b13442da5852ab13ee299795b656e59d450cc",
-      "reel.mp4": "e3351a4f77b1f7a2447dedcf7aef65ec0bc86c75cb3bbef5d3df7cfe2b4c09dd"
+      "reel.json": "01d73b2f69dc970957e24051b4b0aef63fd835ad51d81a36ca991bf0b4e6c985",
+      "reel.mp4": "9c7f74f16fba04baec16719ea5fe5c6f47b7ade90e4531dcb89094ac5ea36dd8"
     },
-    "reel_qa": "Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured 12.0 s 1080x1920 30 fps, mean -15.2 dB, peak -1.8 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 13.9 s 1080x1920 30 fps, mean -14.9 dB, peak -1.9 dB."
   },
   {
     "id": "gms-2027-01-02-5",
@@ -36462,7 +36027,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 7,
+    "publish_order": 5,
     "kind": "reel",
     "reel_dir": "reel-6",
     "reel_sha256": {
@@ -36486,7 +36051,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 4,
+    "publish_order": 3,
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
@@ -36510,7 +36075,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 3,
+    "publish_order": 2,
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
@@ -36534,7 +36099,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 6,
+    "publish_order": 4,
     "kind": "reel",
     "reel_dir": "reel-9",
     "reel_sha256": {
@@ -36558,7 +36123,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 9,
+    "publish_order": 6,
     "kind": "reel",
     "reel_dir": "reel-10",
     "reel_sha256": {
@@ -36582,7 +36147,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 11,
+    "publish_order": 8,
     "kind": "reel",
     "reel_dir": "reel-11",
     "reel_sha256": {
@@ -36720,21 +36285,21 @@
     "title": "Talk to a stranger on a train.",
     "folder": "queue/gms/2027-01-01/carousel-8",
     "sha256": {
-      "carousel.json": "5a026e1b905dfecdf4876294913b8d571ab49a69137fa2fb28d15434ecb74a00",
+      "carousel.json": "0f64fd2d0f5c9894250aba003d9cc9f99940a3b09803e38fa505952bc3e3b72d",
       "slide-01.jpg": "2d6fefe75410c29e4180d822bd7418fccee96cf38b353e31d8f21d39660c9f28",
       "slide-02.jpg": "9d9f6612d56205ebd7ae2f932a55b87df812b5d1896189a4b18f1e173e183f8c"
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
+    "publish_order": 5,
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
-      "cover.jpg": "1a6770edecab7b2b02418886f127b4b4c810d8333b41d408208fbeaae36d349f",
-      "reel.json": "6f594573fc4bd3616c02232d9f499a5a110716f52d12d8c29cc2427203b74378",
-      "reel.mp4": "86b3215f7457b781ec1d7a310bac0b3ab9b9d84076dd407da99437dbdc09ca72"
+      "cover.jpg": "a67c7d551f77008a23fda39476e967034e70d0d16eff5fea327fa1251259503e",
+      "reel.json": "7ca5b9f5c00b816a32d5342e4b749fc26ba51b35aeee85954bb61276a99c9512",
+      "reel.mp4": "7ae2024f26d97116ec39acc42eb047e49bb7fa481b5725dcd056c500d5941827"
     },
-    "reel_qa": "Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured 11.9 s 1080x1920 30 fps, mean -16.7 dB, peak -1.4 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 13.8 s 1080x1920 30 fps, mean -17.2 dB, peak -1.9 dB."
   },
   {
     "id": "sp-2027-01-02-1",
@@ -37784,7 +37349,7 @@
     "title": "Tonight New York will rain wishes.",
     "folder": "queue/gms/2026-12-31/carousel-17",
     "sha256": {
-      "carousel.json": "3f0a7d5475fe2a57d2e703a4db9a1974dd64459f53074c994adb9f5dc0f95811",
+      "carousel.json": "0378f290fa6bc2cf83a5d43771798d7ca1c55a0f039b588346d1ddd5a21f7d80",
       "slide-01.jpg": "b72e63d51c2b311ef218232243d60dc11465a8313d28cab8e8387c2342a8e413",
       "slide-02.jpg": "61cef75654a9f7ee427a91acbafa36c44ec95d18c5eb496ae8322d0991a3757f"
     },
@@ -37795,10 +37360,10 @@
     "reel_dir": "reel-17",
     "reel_sha256": {
       "cover.jpg": "d7282eebb3d6c4b1fbee0188dcdbb6208fdff52546ddfa946fb879ec0d8f967e",
-      "reel.json": "eb316360ce86b9a4719d76bd168f0827747d061c958a2a1e32b731376c6a217b",
-      "reel.mp4": "1f6e919460fac4b6b7a9c8abe652fa51e3aedaba64db311121017243a80d3d6b"
+      "reel.json": "43c14a22ab825aab109f24331d81843730d4c4000cbf38d5ed1d4989b8394475",
+      "reel.mp4": "4b79d214a961b34b2a5049a7c202b5eaaee25808979de970e3a833338fb2ea0d"
     },
-    "reel_qa": "Finished film looked at on 13 moments: confetti, Times Square at night, the real brown hoodie with its whole message; words readable, nobody recognisable 12.2 s 1080x1920 30 fps, mean -15.5 dB, peak -1.4 dB."
+    "reel_qa": "Whole film looked at on thirteen moments: the story, the real hoodie, then its real page on the shop with price, size, the cart touched by a finger and the link. 13.9 s 1080x1920 30 fps, mean -15.0 dB, peak -1.4 dB."
   },
   {
     "id": "sp-2026-12-31-24",
@@ -38184,5 +37749,431 @@
       "reel.mp4": "c2c8399b0eed489168c3fa56dfc130ea2c86c6c94ca3f6e2b33af4b7814f3d33"
     },
     "reel_qa": "Finished film looked at on 13 moments: a cat that meows, a kitten, a ginger cat, words above their ears, the real pink hoodie for more than two seconds, link in bio 12.2 s 1080x1920 30 fps, mean -16.4 dB, peak -1.6 dB."
+  },
+  {
+    "id": "gms-2027-12-02-1",
+    "brand": "gms",
+    "date": "2027-12-02",
+    "slot": 1,
+    "title": "It rains on the Sun.",
+    "folder": "queue/gms/2027-12-02/carousel-1",
+    "sha256": {
+      "carousel.json": "d8c06303cfd284af159a5a1df8d1a6c1c4441f2a10123776778fae29400a8dbf",
+      "slide-01.jpg": "bb3afe3a27d08f4e5443e38dee95263e167ab201baf650fac510cb5f3b88245e",
+      "slide-02.jpg": "c3622f430a539c58b4c906d84536bdfaa0a04e2ad654929882ae67035e43be55"
+    },
+    "qa": "Companion of the Reel, never posted on its own. All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "8ea5a7484342ca4e8aed290e01eeb3bdae1e12664dad0f5341f929befe03fb6b",
+      "reel.json": "d7f331c4ab91fad964eef35624998825cc82a05662107aa04e7c3e3856f53493",
+      "reel.mp4": "047c67a6a2ba3d261bbc089633f07598be43b87402b8eb24f1b9b1cf27a3a242"
+    },
+    "reel_qa": "All 19 shots inspected at three times in preview and three times in the encoded Reel, plus cover. Two silent NASA data films show the same event. Verified source cadence, duration, shop photo and Pink variant. Product only from 25.93 seconds, original print visible until the end. English synthetic voice and original music, full AV decode, stereo levels and finite samples checked, no listening by ear. 28.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB. Moved from gms-2027-01-01-9 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "gms-2027-12-02-2",
+    "brand": "gms",
+    "date": "2027-12-02",
+    "slot": 2,
+    "title": "The Moon photobombed Earth.",
+    "folder": "queue/gms/2027-12-02/carousel-2",
+    "sha256": {
+      "carousel.json": "d4521d5ffbb437115595651956e5efa0074274a4b15974092ef7867f99a68798",
+      "slide-01.jpg": "92d0af3d824f15ffdad418371f4dfe2b592716062c69ba73a3200dcaa1667bf2",
+      "slide-02.jpg": "a4a794747d46943ed4767cd250d76df5ce3feb3530f6b472f8aa4cf9ccdf2ad1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "d53fbddec1c1dc943f9e8cdcd39c25add049db7ac3cf02447ec24ca115a652c0",
+      "reel.json": "a2c303eded4bc79f1a1436783ba93276bd663d9459780357afd22f048afacd02",
+      "reel.mp4": "822c79e3db27af8fc734207af76fca0e52686a044c3ba41e843a37a9c7961f7b"
+    },
+    "reel_qa": "Inspected the cover, both companion images, preview and two sets of encoded frames covering all 14 shots, including three samples per shot. Source NASA EPIC sequence, timed distance, final pink Be Kind Rainbow Hoodie print 18.68s to end. Full audio and video decoded, stereo RMS -17.95 dBFS and peak -4.41 dBFS. Synthetic Ava with original score, no source audio. Technical audio check, no subjective listening claimed. 21.4 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB. Moved from gms-2027-01-01-10 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "gms-2027-12-02-3",
+    "brand": "gms",
+    "date": "2027-12-02",
+    "slot": 3,
+    "title": "These bubbles were a mistake.",
+    "folder": "queue/gms/2027-12-02/carousel-3",
+    "sha256": {
+      "carousel.json": "b5626d6572d18fa70ff25c07245f08efe22af9a01a2541e1dc8f2c9815d0f323",
+      "slide-01.jpg": "9b25222c9cbea07a457d932018583d51f1a7e29fa8515c3fc2ff2fd7e26c310a",
+      "slide-02.jpg": "5a954805951ef7c2444606ab6c2db68f53197b5e5cca793a28fd3b38fcef3687"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments and its last four seconds: the glasses, the smoke of the cork, the two papers, the balloons, the woman with pink glasses, the burgundy hoodie with its message readable for four seconds; levels measured; story read on National Geographic and Smithsonian",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "041463bce246eaf73c2504d434a009a5e036ae18ad9efb29965bc222aa3c087b",
+      "reel.json": "26a0439c07e46d19f2ab428742fe2ef0ee92f3d7c379bb96d5938f2af06a8c96",
+      "reel.mp4": "7765cf7123c105180acd1d0412855ae9975a2e8f771a2221538a4280b4b8d747"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments and its last four seconds: the glasses, the smoke of the cork, the two papers, the balloons, the woman with pink glasses, the burgundy hoodie with its message readable for four seconds; levels measured; story read on National Geographic and Smithsonian 30.4 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB. Moved from gms-2027-01-01-5 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "gms-2027-12-02-4",
+    "brand": "gms",
+    "date": "2027-12-02",
+    "slot": 4,
+    "title": "A rubber duck crossed the Arctic.",
+    "folder": "queue/gms/2027-12-02/carousel-4",
+    "sha256": {
+      "carousel.json": "0eeda9bd19ab112f32a0dc3f99dd86b79a9faa3db4755409801bd1ce35a11b7e",
+      "slide-01.jpg": "1f09b82f814aee3fee13ae3d8d4d66d3d2bb280ecbbc0c5753ee152e48b39ab7",
+      "slide-02.jpg": "7fba666c80be66df16c027ae53d1d508d64824e714868f5d1f99c580ca582198"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the yellow duck in the water, the sea, the map with the way drawn into the ice and out in the Atlantic, the sea ice, the grey sweatshirt with its message readable for three seconds; levels measured; story read on Wikipedia and IFLScience",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "ac8163ea806531c4379e8f24e6719627fedce275e31e2e873122663df37d0f81",
+      "reel.json": "9cc1565ecf1c6832485e60aa698f5941bfc9db4b4b3f8f2f068f343a97b06ab6",
+      "reel.mp4": "ccf7e27f1644318a6d4c5ca513c8443acf2fcf0dca476eb460451d6028d03677"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the yellow duck in the water, the sea, the map with the way drawn into the ice and out in the Atlantic, the sea ice, the grey sweatshirt with its message readable for three seconds; levels measured; story read on Wikipedia and IFLScience 28.9 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB. Moved from gms-2027-01-02-1 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "gms-2027-12-02-5",
+    "brand": "gms",
+    "date": "2027-12-02",
+    "slot": 5,
+    "title": "In Naples, you pay for two coffees.",
+    "folder": "queue/gms/2027-12-02/carousel-5",
+    "sha256": {
+      "carousel.json": "7f51dd1ad5a3ee19b817c6a24b7be4de2f245db5ea04562b5d5e5ff917b785cb",
+      "slide-01.jpg": "edf288638acdc8fec5d5850f246c93d80bbdd9ae0b12ddb54cd336effe20f2a7",
+      "slide-02.jpg": "7a410437ba795f1d9b521d0f63c4972c96975b12804ebd16d4ea8c2fb0693463"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the paper with one coffee for me and one for a stranger, the coffee that falls, the barista with the tray, the foam, the white hoodie with Be Kind readable for three seconds; levels measured; the custom read on NPR and Wikipedia",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 5,
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "2e52d0becbd0649a1772401c7be1baffccc3bcf46a6d3afe0e17c30511d90d8a",
+      "reel.json": "48813f43344ac7e4fa7a01a2446df3ebbc3cf99ef965655a52acc394519d0e81",
+      "reel.mp4": "dec194797cbb9fcd75ce1149e7b0be2a06f53f310527d7ad89def3b0fd5ae0cb"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the paper with one coffee for me and one for a stranger, the coffee that falls, the barista with the tray, the foam, the white hoodie with Be Kind readable for three seconds; levels measured; the custom read on NPR and Wikipedia 26.0 s 1080x1920 30 fps, mean -17.6 dB, peak -3.9 dB. Moved from gms-2027-01-02-2 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "gms-2027-12-02-6",
+    "brand": "gms",
+    "date": "2027-12-02",
+    "slot": 6,
+    "title": "This restaurant gets your order wrong.",
+    "folder": "queue/gms/2027-12-02/carousel-6",
+    "sha256": {
+      "carousel.json": "8a8d50bebc20706b716fa85b3e0d1e355761f22a9d8be6a6e77f176c4535e43b",
+      "slide-01.jpg": "60adcdfcf5ee1359a5c63773edbb6a0ceae27453887bc09d00d3d36d6980ca8c",
+      "slide-02.jpg": "ec0081da29d195cc41c97f80d68df798689320a7db091f97036002282944273b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "a1fa67120f7d054fcd45f013f9851813f1c2ecbcb9f9cee68395c76464c60c07",
+      "reel.json": "9cdaa1ee1db332d32858adbd113c0a38c4626a89c02f750d9ecf081e01ca3b06",
+      "reel.mp4": "8591ccf2124031473e40426d5aa5e78addcb1204dc66fe00f30ade6d1be8a1fa"
+    },
+    "reel_qa": "Finished film looked at on a sheet of sixteen moments: the order that changes, the two friends who laugh and play with the chopsticks, the name of the restaurant, the navy hoodie with the whole message readable for four seconds; levels measured; numbers read on the page of the Government of Japan 23.8 s 1080x1920 30 fps, mean -17.6 dB, peak -4.2 dB. Moved from gms-2027-01-02-3 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-4",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 4,
+    "title": "NASA's first picture of Mars was coloured by hand.",
+    "folder": "queue/sin/2027-12-02/carousel-4",
+    "sha256": {
+      "carousel.json": "14995c151b876dfcb06b927bbfc2dee4bb58b66dc03ff612c692b474fa5932b4",
+      "slide-01.jpg": "96609839040de6d12e665baa1e090244f55da61369db2c40650e17fb07dec946",
+      "slide-02.jpg": "32544056f1b12cd540bc95c7b4c5ca160dc21f22cc7e3d381eb5f052bd9a7d78",
+      "slide-03.jpg": "f49cd12b8907da8b6fe3df061ddf28d46308c821dcc3244391c202780e65ed37",
+      "slide-04.jpg": "c4a600c7ac979b353fa44ec5cf4fd261e07d0d074b9cc4463c8d2f2d7e71c80d",
+      "slide-05.jpg": "edf115c1235ae73bbe6d1fc550e7fc914bd2dbfc78f520defcc9f360de60cd27"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "5e0c9a40d51a2136bd720e32adc22b82e6b333db60a3a4faa5848cb7cfeb3a08",
+      "reel.json": "23cfced67bb62fb5044d2439c57d745db19fbeb114c0914eef83869609a86363",
+      "reel.mp4": "7a9ef43c5a78732369a7a9e48bf163ae52f71d7eb3f3efab04e157de7dc2ee5f"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 19.2 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB. Moved from sin-2027-01-01-1 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-5",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 5,
+    "title": "This balloon was built to go around the world.",
+    "folder": "queue/sin/2027-12-02/carousel-5",
+    "sha256": {
+      "carousel.json": "abd1a453676e2e378371b96a5c35f1b3c47279576bdd1b96ea8311f0d7e12125",
+      "slide-01.jpg": "39c1c7d076fe2a7b0847b5caf25bf60231ea1eff9a8449843795923656113f92",
+      "slide-02.jpg": "00990d425190ae9820c38910e3170b68ac059ae438090fb7b6573e05440767c9",
+      "slide-03.jpg": "54c93a4d390dd15cef8b0d5ce55a7b5840bef1e27699ec8210314ca8a4d4f63a",
+      "slide-04.jpg": "2bcc273f15e25e9b43fdae2c88de3abf098b577112b15d035a9da3a3e6c3e6c6",
+      "slide-05.jpg": "933dc74a63a234e94d247824d86da617d8640cbec55cb9b109188517b2f39ce1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover, 12 stills and big frames of the finished film looked at: NASA's printed captions cropped out, numbers from NASA's own film and page, one man far away from behind Takes the slot of the list 'January belongs to robots: 5 dates' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "b00c1d19c2443a6f260126403424c5742b33718f0f7b5a35ba4bd911c6d7b7a3",
+      "reel.json": "122e28f6375d62946e35157f141fc3d02010f256b67e6bef25420ed6dffe5575",
+      "reel.mp4": "01071d3d29ec56dc0fe3b4c7e79dfb57d5a617ab5ba7a5acde5db676017ff7a4"
+    },
+    "reel_qa": "Cover, 12 stills and big frames of the finished film looked at: NASA's printed captions cropped out, numbers from NASA's own film and page, one man far away from behind Takes the slot of the list 'January belongs to robots: 5 dates' (owner, 26 December 2026: Reels like the ones people watched). 16.6 s 1080x1920 30 fps, mean -17.8 dB, peak -4.4 dB. Moved from sin-2027-01-01-3 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-6",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 6,
+    "title": "First test: chaos. Then it flew on Mars.",
+    "folder": "queue/sin/2027-12-02/carousel-6",
+    "sha256": {
+      "carousel.json": "26d51e1ddd2f5e6e9421899bbba3d3e107d2ca3537e274f7b9c25f119e745746",
+      "slide-01.jpg": "5cd190228e4a08c3555f8dc5d2d2c946b3b5c3cd81e0c6682d7336af4cc60c83",
+      "slide-02.jpg": "5ee1fe8b117f5c42dc9b5b0d7eec1689df8e5095ac00f5c2630afcc6afa445ed",
+      "slide-03.jpg": "88cb83242df4b8772de973fc4013eb30a4fddbfe2969ec4f7439c835698bfdb2",
+      "slide-04.jpg": "8a784321892e879ae4eb0b77663e81984f46698afc25a27dc1623419190fbae2",
+      "slide-05.jpg": "b768b3ca73f7d37141cb3f51a2070e345510ec0410dfa27b00963ebef7d29d53"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "b1e5e654b248288676e33b39a51fc0ba84b7c3e831a32d3884fcec67ffcfe573",
+      "reel.json": "74ec85baa95eaeaedf1148097a157117786701ee672bc12d29e722ce273bd06c",
+      "reel.mp4": "9682c802b9031c8b61d4ace37e0e357cfab538e5735372e5819c33415b3d4835"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 24.6 s 1080x1920 30 fps, mean -17.9 dB, peak -4.3 dB. Moved from sin-2027-01-01-4 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-7",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 7,
+    "title": "NASA took a robot snake ice skating.",
+    "folder": "queue/sin/2027-12-02/carousel-7",
+    "sha256": {
+      "carousel.json": "968b6bfd829398f7b6992200ab8b5ff3bb4ba5f2571dca4405ec543b83129bdd",
+      "slide-01.jpg": "09316c5e6c60594fc6202d67dfc905d7f4f8a00ac3545c9d8e9c4755d49d6ecb",
+      "slide-02.jpg": "8db731510918a57e3311e86b8953a7effa31cebbffe9fd4a54335307b6230511",
+      "slide-03.jpg": "b5e22561c1ec4cf57abb9da2b3e8431943bfed7168d7be047c51a5ac42e29631",
+      "slide-04.jpg": "ded40e721fc37f425c90bb17b9cd7fc2794f9927afc0039dfec378f53ea31d3d",
+      "slide-05.jpg": "59e4f3da061946781e1b5421c7a36a8af7d0fa97f63441bbaf9a7ef57d73fd0c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "b1aa201b2928855ff4405decea9c10727cf5d08980a441f2c89863e085764c52",
+      "reel.json": "ea011fdeb6d6e40603552e3426aac2b4f4999adc68cb030da4ab3d53d6f3c3f0",
+      "reel.mp4": "9624903f1a6779d25db23d52e4b5cc0d8ca659eceee3f616d8f8ae6541e1ee9a"
+    },
+    "reel_qa": "Looked at three frames of every shot and at the finished stills, 24 December 2026: hook readable in the first frame, no printed text, faces clear of the captions; audio decoded, level measured, no human listening. 15.5 s 1080x1920 30 fps, mean -17.7 dB, peak -4.5 dB. Moved from sin-2027-01-01-5 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-8",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 8,
+    "title": "This robot was built for a radioactive desert.",
+    "folder": "queue/sin/2027-12-02/carousel-8",
+    "sha256": {
+      "carousel.json": "8c34121b0dbca6160f01c6a6701fd66dcbb4e2ed241ed842461a53528bc7f147",
+      "slide-01.jpg": "c6a4722ec8649c88785509c77f3ca3c6504bb1d659f1f4593f619b75ad4252a8",
+      "slide-02.jpg": "986cdcaa43df176840e2b3baa7a9e87eeb4991cf191f33c827f7a7fb11c7bdf3",
+      "slide-03.jpg": "676183dba48d9aa1d9f0c315cb6a6d328635e43f500cd6bf928513aba880c720",
+      "slide-04.jpg": "9a14e351b72006836eddfcbc4fd83aaa64197fb105c1709a879b8523067148d9",
+      "slide-05.jpg": "2cb5e7842c78aeb6e23f5205bbf3c0d34967e29013aac5b95e60b1c780ee60a2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Cover, one picture a second and three pictures of every shot looked at, 27 December: no face, no camera maker's name; facts from the NASA film's own narration and Cybernetic Zoo; audio level measured, nobody listened by ear Takes the slot of the list 'Got a robot kit? 5 things to do first' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "a07a8f1fde7db2f2bef85401170673927e426909d30a457d012e1875241241e7",
+      "reel.json": "029e8901efd84b1f26fa3b3391c565e73eb5ee1c79c44a2965dbf5fda3a808f1",
+      "reel.mp4": "5e7ac3229a7307fd92548be8014f088a372e83163281f865e13c49ac88e3185e"
+    },
+    "reel_qa": "Cover, one picture a second and three pictures of every shot looked at, 27 December: no face, no camera maker's name; facts from the NASA film's own narration and Cybernetic Zoo; audio level measured, nobody listened by ear Takes the slot of the list 'Got a robot kit? 5 things to do first' (owner, 26 December 2026: Reels like the ones people watched). 21.2 s 1080x1920 30 fps, mean -17.5 dB, peak -4.4 dB. Moved from sin-2027-01-01-6 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-9",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 9,
+    "title": "NASA beamed a cat video across space.",
+    "folder": "queue/sin/2027-12-02/carousel-9",
+    "sha256": {
+      "carousel.json": "30358a61365729dd817da0ee873d8fc437a6ec74417bcd33d6c60334cfe2188b",
+      "slide-01.jpg": "c9750db0736ed09218c4f9d49f45e5e05b319408971e052146d3fe78c784235c",
+      "slide-02.jpg": "583988a51a783eeac9c838a98a0ae4b46ecd4930f04e2e70092b30431d8cc2f8",
+      "slide-03.jpg": "36d80a5f4ab2f32dc1e01c695e7d7e3affdc985adeea469097fd1f0b2b21a62f",
+      "slide-04.jpg": "2e820a377ac86617a08d4207144e8999a8900fc2049e5e4d43664cc27ed37a04",
+      "slide-05.jpg": "2320525f8fd87d2e0dc96996fb28982d93a9a20f8d7be1d32b6dec877b436058"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "aca95b74a646e8d87ceda90e15c3fed82769cc14e157d172b5b9d24cdfc2177d",
+      "reel.json": "2ffa686845e26fc25f7268692936a78e4d6046a41b75e311845b3a9b709afb03",
+      "reel.mp4": "03ac519c9237b97c9570dcb20c82c8711fe66a78d8dd8dd4ac85f9eed31a2196"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 20.0 s 1080x1920 30 fps, mean -17.7 dB, peak -4.4 dB. Moved from sin-2027-01-02-1 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-02-10",
+    "brand": "sin",
+    "date": "2027-12-02",
+    "slot": 10,
+    "title": "This isn't the Moon. It's Florida.",
+    "folder": "queue/sin/2027-12-02/carousel-10",
+    "sha256": {
+      "carousel.json": "4cfdf26c81d8bd106302ade69314f768ae7680ffe047f269f8e491890d71306f",
+      "slide-01.jpg": "340436cdef1dbd4ebdc1c36030f54bd131a01807e165f484861ce1a3162d30b1",
+      "slide-02.jpg": "b743ceab57c091e7e687e166221020b66bf77772f54adbffa7165348a890b183",
+      "slide-03.jpg": "d3e9da825138c52c38f0fff90c7fdef5f11898d07545d2b624250c2f8a6fbcbc",
+      "slide-04.jpg": "e2010b00d5b232ec4be55015eb8d01fdcb2e9b5906d1ca4a01a5f564829c424c",
+      "slide-05.jpg": "93e7ae242e306c33b734d917f980780be34eda7121a87d1a97ad9f36a135cc0b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear.",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "aea0edd0fd734856315d4887228836c35738dd41cb8cdb86726e8a6de78566ee",
+      "reel.json": "08dbb06a12385956349a933f8d6aa4c532e86009ce42faa66226534fe41078a2",
+      "reel.mp4": "a4c883bc349212476a96f5c4f8a265ad24930e97e520aa2c90be90438f6d0c12"
+    },
+    "reel_qa": "Three frames of every shot and twelve frames of the finished Reel looked at on 24 December 2026: hook readable from the first frame, captions clear, real footage only; audio decoded and its level measured, nobody listened by ear. 16.3 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB. Moved from sin-2027-01-02-4 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-03-1",
+    "brand": "sin",
+    "date": "2027-12-03",
+    "slot": 1,
+    "title": "This rocket was built to escape a rocket.",
+    "folder": "queue/sin/2027-12-03/carousel-1",
+    "sha256": {
+      "carousel.json": "9bafedbecad22af2c486ffc1c8ed093ec3c6b94f3bb18d65cf9f791c1cd0b5e1",
+      "slide-01.jpg": "28018a6daa0233d0c022bcfcc77161b948eed26b10320afd77e3ff1c28f9e093",
+      "slide-02.jpg": "6d8b68f44882fc91a0ee6b42392e0cdd86d59e905c7c185464cde558a5139584",
+      "slide-03.jpg": "e8f9a19600fafb2ed3c3b5e4e8f18fb4d2e2c816c9d296586d4c2434dc6093eb",
+      "slide-04.jpg": "e68a5b01c45340c2a4b2256cd2099a271e181541b19fe041ae42ed1f04a8e514",
+      "slide-05.jpg": "193596878523b9c83b450ba5d15fde638305f6d1fd0c0439fd9b4edc0a285837"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: launch, abort and capsule falling are all from the same test of 2 July 2019, facts read on nasa.gov Takes the slot of the list '5 free programs to design a robot' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "3044f38f3e1c2ca00207abd9fa13e717e5315a5732be93297b8f84714de523e5",
+      "reel.json": "d44827c6e000c9979c486093c5e414b2a1ed8456fa9b8e14176a549a80150188",
+      "reel.mp4": "05045a2cefa2a4899e0efbfd4c762bc3fae63fd01ffae3cb60caf33d28c380b7"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: launch, abort and capsule falling are all from the same test of 2 July 2019, facts read on nasa.gov Takes the slot of the list '5 free programs to design a robot' (owner, 26 December 2026: Reels like the ones people watched). 16.8 s 1080x1920 30 fps, mean -17.7 dB, peak -4.3 dB. Moved from sin-2027-01-02-5 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "sin-2027-12-03-2",
+    "brand": "sin",
+    "date": "2027-12-03",
+    "slot": 2,
+    "title": "This basket was built to leave work fast.",
+    "folder": "queue/sin/2027-12-03/carousel-2",
+    "sha256": {
+      "carousel.json": "71be7b7433857f05a89d8fcdcbc76f91b12a01204b2c03c2813df22079eaeaac",
+      "slide-01.jpg": "cb2669cd4553202e70173707960459f0504c7f9844560500c122ebe06fe5db9c",
+      "slide-02.jpg": "3b21d7edfdba406004de45c2764b87b481a7e731902ceb2d37f76ce2179b4c70",
+      "slide-03.jpg": "151ce0c838d292d6e0fe2b11973529096da0ae9ae3f7d30208d24e78981ea5b0",
+      "slide-04.jpg": "f5931512b6e429d2bd22cfe38bc888b94738a4bc004d0f8290c7cc986929a231",
+      "slide-05.jpg": "eead9ea9e6bd61540784a91d391c6cedf4798300a36d655b857ea3c4774e2c0a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "7436955540f54114dc9e9fbc11ddf7a10370e1374084176338c3f8efa2200844",
+      "reel.json": "1da9921d996c1a9e296d4cb235653b9ce80976bc18244795d37ea0bec7f2b81d",
+      "reel.mp4": "137e2881e8f1155c32a20c8db8245260ae0dbb0ba059084b8aacdc96cdcb98ac"
+    },
+    "reel_qa": "Looked at the cover, twelve stills and every shot: workers only far away with helmets, no readable name, facts read on nasa.gov Takes the slot of the list '5 robot tricks from your kitchen drawer' (owner, 26 December 2026: Reels like the ones people watched). 16.2 s 1080x1920 30 fps, mean -17.2 dB, peak -4.4 dB. Moved from sin-2027-01-02-6 (owner, 26 December 2026: videos only). Owner, 31 December 2026: no synthetic voice any more, so that Instagram never writes AI content on our Reels; the same story made again with real pictures, music and a few words takes its place"
+  },
+  {
+    "id": "gms-2027-01-05-1",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 1,
+    "title": "Zoos give shy cheetahs a dog.",
+    "folder": "queue/gms/2027-01-05/carousel-1",
+    "sha256": {
+      "carousel.json": "faeefbd182fc85cea010aaa5a9c8d603b18cc8b863df887b339411f6e5bfed05",
+      "slide-01.jpg": "95cfba4d967f22f43cf01bcbfc8d0458b282d8ab11b01dba0a1632b1f036bed4",
+      "slide-02.jpg": "a7219ac4af8ed83ca74546597a81246e1adb108a1842c7d0755c7063a8ff6ce0"
+    },
+    "qa": "Companion of the Reel, never posted on its own. read the previews, then 9 moments of the finished film and its sound levels",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "b962b77c7c88c113d2db3dbd4e6ac607bd6ad217e9837539b334b2a18402dbb0",
+      "reel.json": "922315a0905900167c60fb91252027d1a0ca66e77572cfa95c9beeca69e12b82",
+      "reel.mp4": "dcc14ad182ce6d8914227745275218d4c9bb331e306f3c7a3f0898c743880e95"
+    },
+    "reel_qa": "read the previews, then 9 moments of the finished film and its sound levels 11.9 s 1080x1920 30 fps, mean -16.8 dB, peak -1.2 dB. Moved from gms-2026-12-31-15 (owner, 26 December 2026: videos only). 31 December 2026: the colour of the hoodie in this film is no longer on sale in the shop. It waits for its film with a colour people can buy, on this day."
+  },
+  {
+    "id": "gms-2027-01-05-2",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 2,
+    "title": "How do you find one penguin in 300,000?",
+    "folder": "queue/gms/2027-01-05/carousel-2",
+    "sha256": {
+      "carousel.json": "bba1658043b3780ca11dbacf4253df1881931be57ae558859a9757c5ddafc4d7",
+      "slide-01.jpg": "f8a5e8ec28b8af92586779ab1096ac12f014b633e6d341b210608fe71c128b14",
+      "slide-02.jpg": "4c1bc69176d4e4c6eb212afecab6c76b3aaa9b59f319f0ba9c49d03f98fc30dd"
+    },
+    "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "9dc0a2287c9b1a6305ce815726215bd3692470d8d32a68c12eea4f57395007bb",
+      "reel.json": "32e6ec71693ea8c1fd04494234988c82b80f7bb26445d76d9948d461b371e7a5",
+      "reel.mp4": "66992e0cbaef64350f717fcb147fce6042ebfcc92ac304a44cc2e8f58d14da43"
+    },
+    "reel_qa": "read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels 13.7 s 1080x1920 30 fps, mean -15.1 dB, peak -2.1 dB. Moved from gms-2027-01-01-3 (owner, 26 December 2026: videos only). 31 December 2026: the colour of the hoodie in this film is no longer on sale in the shop. It waits for its film with a colour people can buy, on this day."
   }
 ]

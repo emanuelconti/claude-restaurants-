@@ -22,7 +22,7 @@ GO = '{OWN} Your best clients invite a friend into the empty hours. You only pay
 SHORT = GO.replace(' into the empty hours', '')       # for a story that needs the room: 70 words in all
 OWN = dict(re='Own a restaurant?', ho='Run a hotel?', cb='Own a bar?', gy='Run a studio?', sa='Own a salon?', we='Own a spa?', sh='Own a shop?', ta='Own a tattoo studio?')
 FOR = dict(re='#restaurantowner', ho='#hotelowner', cb='#barowner', gy='#studioowner', sa='#salonowner', we='#spaowner', sh='#shopowner', ta='#tattoostudio')
-TWO = 'One for you, one for a friend: 10% off any two.'      # goodmessagestudio.com, 31 December 2026: "Buy any two, get 10% off automatically"
+TWO = 'Any two: 10% off.'      # goodmessagestudio.com, 31 December 2026: "One for you, one for a friend: buy any two and 10% comes off automatically at checkout"
 
 
 def own(text, film):
@@ -140,9 +140,14 @@ def sin_post(title, points, gives, ask, body, tags, sources, facts, photos, fram
                 body=f'{body}\n\n{words} Source: {sources[0]}.', tags=tags, sources=list(sources), facts=list(facts), footage=[*more, *lines], credits=rights)
 
 
+# Who looks for such a thing (owner, 31 December 2026: captions and hashtags for the people who buy)
+BUYS = {'You are not alone.': '#BestFriendGift', 'Imperfection is natural.': '#OversizedHoodie', 'Everything will be okay.': '#GiftForHer', 'Be kind.': '#GiftForFriends',
+        'Do what makes you happy.': '#GiftForHer', 'Enjoy the little things.': '#GiftIdeas', 'Peace starts with us.': '#GiftIdeas'}
+
+
 def buy(message, page):
-    """The line that sells: the message, the hoodie, the link of its own page (on Facebook it can be touched; on Instagram the link is in the bio)."""
-    return f"On the back: {message.rstrip('.').title()}. The {'sweatshirt' if 'sweatshirt' in page else 'hoodie'}: {SHOP}products/{page} (link in bio)"
+    """The line that sells: the message of the hoodie and where it is. On Facebook the publisher adds the link of that very hoodie, which can be touched (publishers/gms/shop_links)."""
+    return f"{message.rstrip('.').title()}, the {'sweatshirt' if 'sweatshirt' in page else 'hoodie'}: {SHOP} (link in bio)"
 
 
 def gms_post(title, hook, told, ask, close, tags, hoodie, sources, facts, photos, more=()):

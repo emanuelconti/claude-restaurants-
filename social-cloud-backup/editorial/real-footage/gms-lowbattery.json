@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "This robot was built to last 90 days.",
  "voice": null,
- "seconds": 18.4,
+ "seconds": 20.35,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -42,14 +42,6 @@
    "at": 11.5,
    "text": "They sent it|*one last song.*",
    "to": 13.9
-  },
-  {
-   "style": "clean",
-   "y": 0.865,
-   "size": 84,
-   "at": 14.8,
-   "text": "Link in bio.",
-   "to": 18.4
   }
  ],
  "shots": [
@@ -145,21 +137,40 @@
   },
   {
    "at": 14.2,
-   "photo": "card-reviewed-dec05-5.jpg",
+   "photo": "hoodie-reviewed-dec05-5.jpg",
    "path": [
     [
      0,
-     0.69,
+     0.5,
      0.5,
      1.0
     ],
     [
-     4.3,
-     0.69,
+     2.75,
      0.5,
-     1.035
+     0.5,
+     1.03
     ]
    ]
+  },
+  {
+   "at": 16.85,
+   "clip": "shop-reviewed-dec05-5.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

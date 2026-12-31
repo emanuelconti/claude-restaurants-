@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Talk to a stranger on a train.",
  "voice": null,
- "seconds": 11.9,
+ "seconds": 13.75,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,14 +26,6 @@
    "at": 4.95,
    "text": "It was the happiest ride|*of all.*",
    "to": 7.5
-  },
-  {
-   "style": "ink",
-   "y": 0.83,
-   "size": 84,
-   "at": 8.6,
-   "text": "Link in bio.",
-   "to": 11.9
   }
  ],
  "shots": [
@@ -93,7 +85,7 @@
   },
   {
    "at": 7.6,
-   "photo": "card-bekind-pink.jpg",
+   "photo": "hoodie-bekind-pink.jpg",
    "path": [
     [
      0,
@@ -102,12 +94,31 @@
      1.0
     ],
     [
-     4.3,
+     2.75,
      0.5,
      0.5,
      1.03
     ]
    ]
+  },
+  {
+   "at": 10.25,
+   "clip": "shop-bekind-pink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

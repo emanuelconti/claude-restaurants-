@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Every mark on it is a hit it took.",
  "voice": null,
- "seconds": 12.0,
+ "seconds": 13.75,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,14 +26,6 @@
    "at": 5.05,
    "text": "We still stop|*to look at it.*",
    "to": 7.5
-  },
-  {
-   "style": "clean",
-   "y": 0.8,
-   "size": 84,
-   "at": 8.6,
-   "text": "Link in bio.",
-   "to": 12.0
   }
  ],
  "shots": [
@@ -93,7 +85,7 @@
   },
   {
    "at": 7.6,
-   "photo": "card-imperfection-is-natural-3.jpg",
+   "photo": "hoodie-imperfection-is-natural-3.jpg",
    "path": [
     [
      0,
@@ -102,12 +94,31 @@
      1.0
     ],
     [
-     4.4,
+     2.75,
      0.5,
      0.5,
-     1.035
+     1.03
     ]
    ]
+  },
+  {
+   "at": 10.25,
+   "clip": "shop-imperfection-is-natural-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {
