@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 19,
-  "media_count": 414,
-  "insights_error": "GET 18153075856585419/insights: (#10) Application does not have permission for this action",
+  "media_count": 422,
+  "insights_error": "GET 18085599278744441/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "A mirror wrong by one fiftieth of a hair.",
+          "stamp": "2026-12-31T07:58:17+0000",
+          "url": "https://www.facebook.com/reel/1221589190547269/"
+        },
+        {
+          "title": "This year, the Sun went out.",
+          "stamp": "2026-12-31T06:46:33+0000",
+          "url": "https://www.facebook.com/reel/1452533563330799/"
+        },
+        {
+          "title": "37 turtles took a plane to the beach.",
+          "stamp": "2026-12-31T05:43:28+0000",
+          "url": "https://www.facebook.com/reel/1205836212385950/"
+        },
         {
           "title": "This baby eagle has never flown.",
           "stamp": "2026-12-31T04:51:26+0000",
@@ -117,21 +132,6 @@
           "title": "'No worries if not!' She has worries.",
           "stamp": "2026-12-29T05:01:33+0000",
           "url": "https://www.facebook.com/reel/1796447191429371/"
-        },
-        {
-          "title": "\u201cWe should do this more often.\u201d Nobody ever does.",
-          "stamp": "2026-12-29T04:07:08+0000",
-          "url": "https://www.facebook.com/reel/1551116233540428/"
-        },
-        {
-          "title": "'Just a coffee.' Then your food came.",
-          "stamp": "2026-12-29T00:59:18+0000",
-          "url": "https://www.facebook.com/reel/1154800513843120/"
-        },
-        {
-          "title": "If your friend says \u201cI'm just tired\u201d",
-          "stamp": "2026-12-28T13:29:20+0000",
-          "url": "https://www.facebook.com/reel/1197867206076230/"
         }
       ]
     },
@@ -139,10 +139,46 @@
       "availability": "available",
       "posts": [
         {
+          "title": "This record was made for aliens. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-31T07:10:14Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/l0tT3kLsuhk"
+        },
+        {
+          "title": "A mirror wrong by one fiftieth of a hair. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-31T06:46:30Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/4APm9eha38Y"
+        },
+        {
+          "title": "This year, the Sun went out. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-31T06:18:12Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/JXsiA8oDQ7Y"
+        },
+        {
+          "title": "37 turtles took a plane to the beach. | goodmessagestudio.com #Shorts",
+          "stamp": "2026-12-31T05:43:14Z",
+          "visibility": "public",
+          "views": "1",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/Q1Es43xu_GE"
+        },
+        {
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -371,59 +407,12 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/o3zgKf-MWDo"
-        },
-        {
-          "title": "Broke after Christmas? 5 free ways to meet | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-26T05:38:38Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/thDtk250IfI"
-        },
-        {
-          "title": "How to spot a friend for life | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-26T04:44:41Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/vyl4Owc3nrs"
-        },
-        {
-          "title": "5 signs your friend had a hard Christmas | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-26T03:50:54Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/M7HwVIzgKwk"
-        },
-        {
-          "title": "POV: you call her after the family Christmas. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-26T02:57:18Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/lCuS7owWzlo"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
-        {
-          "title": "So it trains. For weeks.",
-          "stamp": "2026-12-31T04:50:44+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DhmaJjlpNs3",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
-        },
         {
           "title": "Best party in town. Guest list: one.",
           "stamp": "2026-12-29T12:29:20+0000",
@@ -632,6 +621,17 @@
             "reposts": 0,
             "quotes": 0
           }
+        },
+        {
+          "title": "When everything feels too much, make the next step two minutes long. Drink a glass of water. Open a window. Reply to one message. Step outside.",
+          "stamp": "2026-12-13T01:26:41+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dg3sfVWsEBJ",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
         }
       ]
     }
@@ -640,6 +640,110 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "This golden mirror has a scar.",
+      "stamp": "2026-12-31T16:47:40+08:00",
+      "local_hour": 16,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhm1QyIBMgp/"
+    },
+    {
+      "title": "Everyone you love is in this picture.",
+      "stamp": "2026-12-31T16:18:34+08:00",
+      "local_hour": 16,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhmx7cVtDnr/"
+    },
+    {
+      "title": "Two enemies met up here.",
+      "stamp": "2026-12-31T15:49:07+08:00",
+      "local_hour": 15,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhmuj06h3aG/"
+    },
+    {
+      "title": "There is a golf ball on the Moon.",
+      "stamp": "2026-12-31T15:26:14+08:00",
+      "local_hour": 15,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhmr8kHScJL/"
+    },
+    {
+      "title": "This record was made for aliens.",
+      "stamp": "2026-12-31T15:03:28+08:00",
+      "local_hour": 15,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhmpWQURa5m/"
+    },
+    {
+      "title": "A mirror wrong by one fiftieth of a hair.",
+      "stamp": "2026-12-31T14:40:48+08:00",
+      "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhmmuyshb14/"
+    },
+    {
+      "title": "This year, the Sun went out.",
+      "stamp": "2026-12-31T14:17:39+08:00",
+      "local_hour": 14,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhmkFq4hK8K/"
+    },
+    {
+      "title": "37 turtles took a plane to the beach.",
+      "stamp": "2026-12-31T13:42:34+08:00",
+      "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhmgFQlAVoT/"
+    },
     {
       "title": "This baby eagle has never flown.",
       "stamp": "2026-12-31T12:50:06+08:00",
@@ -662,7 +766,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhmEqJ5uOIc/"
     },
@@ -1185,115 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhcfRr0NuXZ/"
-    },
-    {
-      "title": "He called. Without texting first.",
-      "stamp": "2026-12-27T15:31:56+08:00",
-      "local_hour": 15,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhcZaskNjwr/"
-    },
-    {
-      "title": "Your 2026 friendship, wrapped.",
-      "stamp": "2026-12-27T12:22:47+08:00",
-      "local_hour": 12,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhcDxU0hYWp/"
-    },
-    {
-      "title": "How to spot a friend for life, part two",
-      "stamp": "2026-12-27T11:26:54+08:00",
-      "local_hour": 11,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhb9Xdbq_TP/"
-    },
-    {
-      "title": "'I'm never eating again.' Day one.",
-      "stamp": "2026-12-26T23:21:31+08:00",
-      "local_hour": 23,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhaqWo-Oomn/"
-    },
-    {
-      "title": "\u201cI'll stay calm.\u201d Rehearsal number nine.",
-      "stamp": "2026-12-26T22:09:45+08:00",
-      "local_hour": 22,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhaiJbBB02J/"
-    },
-    {
-      "title": "\u201cCan I borrow your hoodie?\u201d Say goodbye.",
-      "stamp": "2026-12-26T20:58:27+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhaZ_bIha34/"
-    },
-    {
-      "title": "\u201cFive minutes!\u201d Every group has one.",
-      "stamp": "2026-12-26T20:02:36+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhaTmHOMnnr/"
-    },
-    {
-      "title": "5 Boxing Day games you already have at home",
-      "stamp": "2026-12-26T18:01:42+08:00",
-      "local_hour": 18,
-      "format": "FEED",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/p/DhaFzKvjkOo/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-31",
-  "taken_at": "2026-12-31T04:51:32+00:00",
+  "taken_at": "2026-12-31T08:47:46+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1312,18 +1312,18 @@
     },
     {
       "local_hour": 11,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 13,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 14,
@@ -1333,12 +1333,12 @@
     {
       "local_hour": 15,
       "posts": 2,
-      "median_public_interactions": 0.5
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 16,
-      "posts": 2,
-      "median_public_interactions": 2.5
+      "posts": 6,
+      "median_public_interactions": 0.5
     },
     {
       "local_hour": 17,
@@ -1347,8 +1347,8 @@
     },
     {
       "local_hour": 18,
-      "posts": 4,
-      "median_public_interactions": 1.0
+      "posts": 3,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 19,
@@ -1357,8 +1357,8 @@
     },
     {
       "local_hour": 20,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 3,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 21,
@@ -1367,13 +1367,13 @@
     },
     {
       "local_hour": 22,
-      "posts": 2,
-      "median_public_interactions": 0.0
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 23,
-      "posts": 2,
-      "median_public_interactions": 1.5
+      "posts": 1,
+      "median_public_interactions": 1
     }
   ],
   "view_cohorts": [],
