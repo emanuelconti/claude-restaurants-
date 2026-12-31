@@ -1,13 +1,13 @@
 {
- "written": "2026-12-31T04:51:32+00:00",
+ "written": "2026-12-31T06:05:39+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 103,
-    "total": 60,
-    "median": 0,
+    "posts": 104,
+    "total": 62,
+    "median": 0.0,
     "at_zero": 74,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 66,
-      "median": 0.0,
+      "posts": 67,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -75,8 +75,8 @@
      },
      {
       "name": "12",
-      "posts": 24,
-      "median": 1.0,
+      "posts": 25,
+      "median": 1,
       "best": 5,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 63,
-      "median": 0,
+      "posts": 64,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -254,8 +254,8 @@
      },
      {
       "name": "13",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -430,9 +430,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 57,
-    "total": 87,
-    "median": 0,
+    "posts": 58,
+    "total": 89,
+    "median": 0.0,
     "at_zero": 39,
     "best": [
      {
@@ -470,8 +470,8 @@
      },
      {
       "name": "Reel",
-      "posts": 36,
-      "median": 0.0,
+      "posts": 37,
+      "median": 0,
       "best": 8,
       "few_posts": false
      }
@@ -528,10 +528,10 @@
      },
      {
       "name": "12",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 3,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "1",
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 33,
-      "median": 0,
+      "posts": 34,
+      "median": 0.0,
       "best": 8,
       "few_posts": false
      },
@@ -623,8 +623,8 @@
      },
      {
       "name": "13",
-      "posts": 11,
-      "median": 2,
+      "posts": 12,
+      "median": 2.0,
       "best": 9,
       "few_posts": false
      },
