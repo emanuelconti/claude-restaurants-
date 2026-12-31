@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-sunshield/sunshield-1.jpg",
+  "editorial/sources/2027-01-05-sunshield/sunshield-2.jpg",
+  "editorial/sources/2027-01-05-sunshield/sunshield-3.jpg",
+  "editorial/sources/2027-01-05-sunshield/sunshield-4.jpg",
+  "editorial/sources/2027-01-05-sunshield/sunshield-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the shield is lifted, June 2018",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo KSC-20180627-PH_GEB01_0043 (the shield is lifted, June 2018)",
+  "NASA photo KSC-20180627-PH_GEB01_0102 (the shield close)",
+  "NASA photo KSC-20180627-PH_GEB01_0057 (the shield on the probe)",
+  "NASA photo NHQ201808120017 (the launch, 12 August 2018)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This umbrella was built to touch the Sun.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "1,400 degrees|in front.",
+  "30 degrees|behind it.",
+  "692,000 km|an hour."
+ ],
+ "gives": "how to go near the Sun without melting",
+ "cta": {
+  "title": "What factor do you use?",
+  "line": "Tell us below."
+ },
+ "body": "The shield of the Parker Solar Probe: 11 centimetres of carbon foam, 97% air. In front it gets close to 1,400 degrees, the instruments behind it stay at about 30. On 24 December 2024 it flew past the Sun at 692,000 km an hour, faster than anything people ever made.\n\nPictures and source: NASA.",
+ "tags": "#nasa #sun #parkersolarprobe #engineering #space",
+ "sources": [
+  "NASA",
+  "Guinness World Records"
+ ],
+ "facts": [
+  "nasa.gov, Cutting-Edge Heat Shield Installed on Parker Solar Probe, and Why Won’t Parker Solar Probe Melt, read 31 December 2026: 4.5 inches, 97% air, nearly 2,500 degrees Fahrenheit, instruments at about 85",
+  "guinnessworldrecords.com, fastest spacecraft speed: 692,000 km/h on 24 December 2024"
+ ],
+ "music": "Mixkit, free stock music, track 790",
+ "instead_of": "6 free things NASA gives to everybody"
+}

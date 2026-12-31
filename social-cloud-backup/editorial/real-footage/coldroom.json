@@ -1,0 +1,153 @@
+{
+ "brand": "sin",
+ "title": "This fridge was built to freeze a telescope.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This fridge was built|*to freeze a telescope.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "The door alone|*weighs 40 tons.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Inside: minus 233 degrees,|*for 100 days.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "A hurricane came.|*Nobody opened the door.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "What would you|*keep in there?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "fgB.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 2.55,
+   "clip": "fgA.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.76,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.35
+  },
+  {
+   "at": 5.15,
+   "clip": "fgE.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1
+    ],
+    [
+     2.65,
+     0.48,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 7.8,
+   "clip": "fgF.mp4",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1
+    ],
+    [
+     2.55,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 10.35,
+   "clip": "fgD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  }
+ ],
+ "music": {
+  "track": 614,
+  "from": 39.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

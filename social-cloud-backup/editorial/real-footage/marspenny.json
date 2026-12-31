@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This penny was sent to Mars.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This penny|*was sent to Mars.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Geologists put a coin|*in photos of rocks.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "So a rover took one.|*This is Mars.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Dusty, from 1909,|*and still legal money.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "What would you|*send there?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "peA.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.52,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "peA.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.42,
+     1.7
+    ],
+    [
+     3.0,
+     0.6,
+     0.42,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "peB.jpg",
+   "path": [
+    [
+     0,
+     0.53,
+     0.6,
+     1.45
+    ],
+    [
+     3.0,
+     0.53,
+     0.6,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "peC.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.42,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "peA.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.35
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 650,
+  "from": 24.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -172,21 +172,25 @@ def H(clip, start, stop, at=0, gain=1.0, fade=.25, rise=.05):
 # ---------------------------------------------------------------- the three films of every day (EVERY_DAY.md)
 
 def _together(name, lines, shots, edges, style):
-    """One line and one moving frame for every stretch between two `edges`. A line is 'words' or ('words', 'ink'); a frame is ('photo', (x, y, zoom), (x, y, zoom), ...)
-    or a clip ready made with S(None, ...) or V(None, ...), which goes on the screen at its turn."""
+    """One line and one moving frame for every stretch between two `edges`. A line is 'words', ('words', 'ink') or ('words', 'deep', .74), the last number being how low it stands
+    when the thing itself is high in the picture; a frame is ('photo', (x, y, zoom), (x, y, zoom), ...) or a clip ready made with S(None, ...) or V(None, ...), which goes on the
+    screen at its turn; [a frame, a frame] shares one line between two pictures."""
     if not len(lines) == len(shots) == len(edges) - 1:
         raise SystemExit(f'{name}: {len(lines)} lines, {len(shots)} pictures, {len(edges) - 1} places: they must be as many')
     said, seen = [], []
     for i, (one, shot) in enumerate(zip(lines, shots)):
         a, b = edges[i], edges[i + 1]
-        words, look = one if isinstance(one, tuple) else (one, style)
-        said.append(T(round(a + (.05 if i else 0), 2), words, round(b - .1, 2), style=look))
-        at, long = round(a - (.05 if i else 0), 2), b - a + .1
-        if isinstance(shot, dict):
-            seen.append(dict(shot, at=at))
-        else:
-            photo, *path = shot
-            seen.append(P(at, photo, [[round(long * k / max(1, len(path) - 1), 2), *q] for k, q in enumerate(path)]))
+        words, look, *low = one if isinstance(one, tuple) else (one, style)
+        said.append(T(round(a + (.05 if i else 0), 2), words, round(b - .1, 2), style=look, **(dict(y=low[0]) if low else {})))
+        both = shot if isinstance(shot, list) else [shot]
+        for j, frame in enumerate(both):
+            start = a + (b - a) * j / len(both)
+            at, long = round(start - (.05 if start else 0), 2), (b - a) / len(both) + .1
+            if isinstance(frame, dict):
+                seen.append(dict(frame, at=at))
+            else:
+                photo, *path = frame
+                seen.append(P(at, photo, [[round(long * k / max(1, len(path) - 1), 2), *q] for k, q in enumerate(path)]))
     return said, seen
 
 
@@ -229,11 +233,15 @@ def sp_film(name, title, lines, shots, page, track, opens, gain=.8, style='deep'
     return film(name, 'sp', title, said, seen + ending(end, page), round(end + 6.6, 2), track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover)
 
 
-def sin_film(name, title, lines, shots, track, opens, gain=.75, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85, 10.4, 13.3), sound=()):
-    """Sowld, 13.3 seconds: "This X was built to ..." in five lines on five moving frames, the last one a question to who is watching. The music opens on the first cut."""
+SLOW = (0, 2.75, 5.5, 8.3, 11.1, 14.1)      # sin_film(..., edges=SLOW): 14.1 seconds, when three lines or more have nine words
+
+
+def sin_film(name, title, lines, shots, track, opens, gain=.75, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85, 10.4, 13.3), sound=(), voice=None):
+    """Sowld, 13.3 seconds: "This X was built to ..." in five lines on five moving frames, the last one a question to who is watching. The music opens on the first cut.
+    sound: what the machine really sounds like (H); voice='recording' when somebody is heard in it. First listen: tools.py hear says whether it is a narrator."""
     said, seen = _together(name, lines, shots, list(edges), style)
     said[-1]['to'] = edges[-1]
-    return film(name, 'sin', title, said, seen, edges[-1], track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover, sound=sound)
+    return film(name, 'sin', title, said, seen, edges[-1], track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover, sound=sound, voice=voice)
 
 
 def gms_film(name, title, lines, shots, hoodie, track, opens, link=None, gain=.9, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85)):

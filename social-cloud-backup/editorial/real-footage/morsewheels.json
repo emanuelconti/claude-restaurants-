@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These wheels were built to write on Mars.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These wheels were built|*to write on Mars.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "Holes in the tread|*print Morse code.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "It says J, P, L:|*the lab behind it.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Its own tracks tell it|*how far it went.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "What would|*your wheels write?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "moDb.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.7,
+   "photo": "moA.jpg",
+   "path": [
+    [
+     0,
+     0.66,
+     0.55,
+     1.5
+    ],
+    [
+     3.0,
+     0.4,
+     0.52,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "moB.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.31,
+     1.68
+    ],
+    [
+     3.0,
+     0.7,
+     0.3,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": 8.25,
+   "photo": "moE.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.45,
+     1.1
+    ],
+    [
+     3.0,
+     0.55,
+     0.55,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.05,
+   "photo": "moDb.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.56,
+     1.5
+    ],
+    [
+     3.0,
+     0.62,
+     0.48,
+     1.15
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 837,
+  "from": 4.75,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

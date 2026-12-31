@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 15,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-bigwing/bigwing-1.jpg",
+  "editorial/sources/2027-01-03-bigwing/bigwing-2.jpg",
+  "editorial/sources/2027-01-03-bigwing/bigwing-3.jpg",
+  "editorial/sources/2027-01-03-bigwing/bigwing-4.jpg",
+  "editorial/sources/2027-01-03-bigwing/bigwing-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Helios near the ground, Hawaii",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo ED01-0209-1 (Helios near the ground, Hawaii)",
+  "NASA photo ED01-0230-1 (Helios over the coast)",
+  "NASA photo ED01-0209-6 (Helios from above)",
+  "NASA photo ED03-0152-3 (Helios over the sea)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This wing was built wider than a jumbo jet.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "75 metres wide,|nobody on board.",
+  "Only sunlight|and electric motors.",
+  "It climbed|to 29 kilometres."
+ ],
+ "gives": "how high a wing can go on sunlight alone",
+ "cta": {
+  "title": "Would you lie down on it?",
+  "line": "Tell us below."
+ },
+ "body": "Helios, NASA, Hawaii, 2001: only a wing, 75 metres from tip to tip, solar cells on top, nobody on board. Near the ground a bicycle could almost keep up. It climbed to 29,524 metres. In 2003 it broke up in the air and fell into the sea.\n\nPictures and source: NASA.",
+ "tags": "#nasa #solarpower #aviation #engineering #hawaii",
+ "sources": [
+  "NASA",
+  "NASA Dryden Flight Research Center"
+ ],
+ "facts": [
+  "nasa.gov, Helios Prototype, and fact sheet FS-068-DFRC, read 31 December 2026: 247 feet, longer than the wingspan of a Boeing 747, 96,863 feet on 13 August 2001, broke up on 26 June 2003",
+  "spaceplace.jpl.nasa.gov, Helios: at low altitude you can ride your bicycle almost as fast"
+ ],
+ "music": "Mixkit, free stock music, track 765"
+}

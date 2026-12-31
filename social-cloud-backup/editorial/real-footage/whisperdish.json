@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This dish was built to hear a whisper.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This dish was built|*to hear a whisper.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "2,700 tons that turn|*on a film of oil.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "Made for probes|*25 billion km away.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Billions of times weaker|*than a watch battery.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "What did you last|*really listen to?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "diA.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.55,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.7,
+   "photo": "diC.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "diB.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.7,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 8.25,
+   "photo": "diA.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.62,
+     1.5
+    ],
+    [
+     3.0,
+     0.5,
+     0.6,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 11.05,
+   "photo": "diB.jpg",
+   "path": [
+    [
+     0,
+     0.66,
+     0.52,
+     1.35
+    ],
+    [
+     3.0,
+     0.6,
+     0.5,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 382,
+  "from": 26.75,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

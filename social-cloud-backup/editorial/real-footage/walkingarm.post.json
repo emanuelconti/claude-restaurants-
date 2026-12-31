@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 9,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-walkingarm/walkingarm-1.jpg",
+  "editorial/sources/2027-01-04-walkingarm/walkingarm-2.jpg",
+  "editorial/sources/2027-01-04-walkingarm/walkingarm-3.jpg",
+  "editorial/sources/2027-01-04-walkingarm/walkingarm-4.jpg",
+  "editorial/sources/2027-01-04-walkingarm/walkingarm-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the arm over the Earth",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo iss072e576480 (the arm over the Earth)",
+  "NASA photo iss075e0014476 (one of its two hands, August 2026)",
+  "NASA photo iss071e384199 (the arm and its hand)",
+  "NASA photo iss071e403651 (the arm holds on to the station)",
+  "NASA photo iss071e361950 (the arm over Mozambique)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This arm was built to walk.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "A hand|at each end.",
+  "One holds,|the other lets go.",
+  "Like a|caterpillar."
+ ],
+ "gives": "why this arm has no shoulder",
+ "cta": {
+  "title": "Could your arm do that?",
+  "line": "Tell us below."
+ },
+ "body": "Canadarm2, the arm of the Space Station, 17 metres long. It has no fixed shoulder: there is a hand at both ends. One holds on to the station, the other lets go and reaches for the next grip, and so the whole arm walks outside like a caterpillar.\n\nPictures and source: NASA.",
+ "tags": "#robotics #nasa #spacestation #canada #engineering",
+ "sources": [
+  "NASA",
+  "Canadian Space Agency"
+ ],
+ "facts": [
+  "asc-csa.gc.ca, Canadarm2 infographic, read 31 December 2026: 17 metres, two hands called Latching End Effectors, one at each end",
+  "en.wikipedia.org, Mobile Servicing System: self-relocatable, end over end, inchworm-like; nasa.gov iss075e0014476: it attaches to fixtures on the station"
+ ],
+ "music": "Mixkit, free stock music, track 871"
+}

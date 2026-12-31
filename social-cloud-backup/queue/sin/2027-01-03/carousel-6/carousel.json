@@ -1,54 +1,36 @@
 {
-  "title": "5 mistakes in every first robot",
+  "title": "This backpack was built to leave the ship.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 mistakes in every first robot\n\nA first robot never works the first time. These five are the classics.\n\nTwo batteries, one switch, one test per part. Then make it pretty.\n\nWhat did yours do first: move or smoke?\n\n#robotics #makers #arduino #diy #engineering",
+  "caption": "This backpack was built to leave the ship.\n\n7 February 1984: Bruce McCandless left the space shuttle with no rope, on a backpack with 24 small jets of nitrogen, and went 98 metres away. The backpack flew on three missions, all that year, and never again. Nobody has gone farther from a ship since.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#nasa #spacewalk #spaceshuttle #astronaut #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/35673074/pexels-photo-35673074.jpeg?auto=compress&w=1600#crop=0,0,1,0.957",
-    "https://images.pexels.com/photos/35673121/pexels-photo-35673121.jpeg?auto=compress&w=1600#crop=0,0.15,1,0.983",
-    "https://images.pexels.com/photos/7663143/pexels-photo-7663143.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/20688553/pexels-photo-20688553.jpeg?auto=compress&w=1600#crop=0.18,0,0.713,1",
-    "https://images.pexels.com/photos/4398314/pexels-photo-4398314.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/7869043/pexels-photo-7869043.jpeg?auto=compress&w=1600#crop=0.42,0,0.953,1",
-    "https://images.pexels.com/photos/35673088/pexels-photo-35673088.jpeg?auto=compress&w=1600#crop=0,0.16,1,0.993"
+    "editorial/sources/2027-01-03-spacewalker/spacewalker-1.jpg",
+    "editorial/sources/2027-01-03-spacewalker/spacewalker-2.jpg",
+    "editorial/sources/2027-01-03-spacewalker/spacewalker-3.jpg",
+    "editorial/sources/2027-01-03-spacewalker/spacewalker-4.jpg",
+    "editorial/sources/2027-01-03-spacewalker/spacewalker-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, alone above the Earth (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 6,
-  "format": 17,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "One battery for all.",
-      "Motors pull, the brain restarts."
-    ],
-    [
-      "No off switch.",
-      "Until it runs off the table."
-    ],
-    [
-      "Pretty case first.",
-      "Then nothing fits inside."
-    ],
-    [
-      "One big final test.",
-      "Test each part alone first."
-    ],
-    [
-      "Too big, too soon.",
-      "A small one fails for less money."
-    ]
+    "24 small jets of nitrogen.",
+    "98 metres from the shuttle.",
+    "Three missions, all in 1984."
   ],
-  "gives": "Avoids the five mistakes that stop most first robots, with the simple fix for each.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "the only time people flew alone in space",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ]
 }

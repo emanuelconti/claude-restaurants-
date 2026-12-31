@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "title": "This toy tank was built to drill a tyre.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This toy tank was built to drill a tyre.\n\nCalifornia, 1995. NASA tested the shuttle’s tyres under an old airliner. A damaged one could burst with the energy of two and a half sticks of dynamite. So the team took a model tank kit, gave it a drill and a camera, and sent it to let the air out.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server.\n\n#nasa #spaceshuttle #engineering #modelkit #robotics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 738",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server"
+  ],
+  "footage": [
+    "NASA photo EC95-43199-7 (the little tank and the tyre, 27 July 1995)",
+    "NASA photo EC93-41018-11 (the Convair 990 that landed the tyres)",
+    "NASA photo ED95-43234-1 (a landing on the bare rim)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the little tank and the tyre, 27 July 1995",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

@@ -143,6 +143,17 @@ def sin_post(title, points, gives, ask, body, tags, sources, facts, photos, fram
                 body=f'{body}\n\n{words} Source: {sources[0]}.', tags=tags, sources=list(sources), facts=list(facts), footage=[*more, *lines], credits=rights)
 
 
+WON = 'Sowld Reel "This hole was built to switch off gravity." (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)'
+
+
+def nasa_post(title, points, gives, ask, body, tags, sources, facts, films, photos=None, frames=(0, 1, 2, 3, 4)):
+    """Sowld, a film of real NASA footage (with photographs too, if there are some). films: ['NASA TV, "Real Martians Moment: LDSD", 2015', ...], each one is credited.
+    body: 52 words at most, the kit adds the question and "Pictures and source: NASA." and the whole caption stays under 70. sources[0] is the one that is written."""
+    lines, rights = (pictures(photos)[:2] if photos else ([], []))
+    return dict(title=title, format=12, model=WON, points=list(points), gives=gives, frames=list(frames), cta=dict(title=ask[0], line=ask[1]), body=f'{body}\n\nPictures and source: {sources[0]}.',
+                tags=tags, sources=list(sources), facts=list(facts), footage=[*films, *lines], credits=[*(dict(by=f, license='NASA media, public domain; no endorsement') for f in films), *rights])
+
+
 # Who looks for such a thing (owner, 31 December 2026: captions and hashtags for the people who buy)
 BUYS = {'You are not alone.': '#BestFriendGift', 'Imperfection is natural.': '#OversizedHoodie', 'Everything will be okay.': '#GiftForHer', 'Be kind.': '#GiftForFriends',
         'Do what makes you happy.': '#GiftForHer', 'Enjoy the little things.': '#GiftIdeas', 'Peace starts with us.': '#GiftIdeas'}

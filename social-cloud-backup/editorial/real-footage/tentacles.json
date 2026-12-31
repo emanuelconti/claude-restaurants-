@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This robot was built with tentacles.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This robot was built|*with tentacles.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "The tips stick|*like a gecko’s feet.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Made to catch|*dead satellites that spin.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It practised here, inside|*the Space Station.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*shake its hand?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "atA.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "atB.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.15
+    ],
+    [
+     3.0,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "atC.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "atC.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.56,
+     1.1
+    ],
+    [
+     3.0,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "atB.jpg",
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.4
+    ],
+    [
+     3.0,
+     0.46,
+     0.5,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 623,
+  "from": 12.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

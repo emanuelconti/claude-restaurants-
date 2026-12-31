@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "title": "This penny was sent to Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This penny was sent to Mars.\n\nGeologists put a coin next to a rock, so that the photograph shows how big it is. So the rover Curiosity carries one too: a real penny of 1909, the first year with Lincoln on it. The dusty one is the same coin, photographed on Mars.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#mars #nasa #curiosityrover #coin #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 650",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "NASA photo PIA15285 (the penny before the launch)",
+    "NASA photo PIA16131 (the penny on Mars, September 2012)",
+    "NASA photo PIA17365 (the penny on Mars, close, 2013)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the penny before the launch",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

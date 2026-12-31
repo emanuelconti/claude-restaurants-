@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This robot was built to drive your car.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This robot was built|*to drive your car.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "Then it climbs out|*by itself.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "It takes a drill|*and opens a wall.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Four limbs, all equal:|*hands or feet.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you|*sit next to it?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "rsA.jpg",
+   "path": [
+    [
+     0,
+     0.29,
+     0.255,
+     2.0
+    ],
+    [
+     3.0,
+     0.275,
+     0.25,
+     2.3
+    ]
+   ]
+  },
+  {
+   "at": 2.7,
+   "photo": "rsC.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.54,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "rsD.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 8.25,
+   "photo": "rsB.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.665,
+     1.5
+    ],
+    [
+     3.0,
+     0.56,
+     0.665,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 11.05,
+   "photo": "rsA.jpg",
+   "path": [
+    [
+     0,
+     0.235,
+     0.25,
+     2.5
+    ],
+    [
+     3.0,
+     0.31,
+     0.26,
+     2.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 580,
+  "from": 85.75,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

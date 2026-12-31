@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This umbrella was built to touch the Sun.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This umbrella was built|*to touch the Sun.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "One side: 1,400 degrees.|*Behind it: 30.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "11 centimetres thick.|*Mostly air.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Behind it, the fastest thing|*people ever made.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "What factor|*do you use?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "pkA.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     3.0,
+     0.45,
+     0.36,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "pkC.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.74,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "pkD.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.35,
+     1.2
+    ],
+    [
+     3.0,
+     0.42,
+     0.42,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "pkE.jpg",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.6,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "pkA.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.34,
+     1.7
+    ],
+    [
+     3.0,
+     0.48,
+     0.4,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 790,
+  "from": 97.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -81,6 +81,36 @@ class FilmKit(unittest.TestCase):
             self.assertTrue(0 <= left and left + w <= 640 and 0 <= top and top + h <= 480)
             self.assertAlmostEqual(w / h, 9 / 16, delta=.01)
 
+    def test_any_film_can_be_cut_and_only_real_bars_are_taken_away(self):
+        film = load('film')
+        self.assertEqual(film.parse_cut('a=nasa_tv-Real_Martians_Moment_-_Morpheus@64.2-69.7'), ('a', 'nasa_tv-Real_Martians_Moment_-_Morpheus', 64.2, 69.7, None))
+        self.assertEqual(film.parse_cut('b=archive:Item/part_11.mov@816-817.5@.2-.7'), ('b', 'archive:Item/part_11.mov', 816.0, 817.5, (.2, .7)))
+        self.assertEqual(film.parse_cut('c=Mars Rover@2020 landing@12-19')[1:4], ('Mars Rover@2020 landing', 12.0, 19.0))
+        with self.assertRaises(SystemExit):
+            film.parse_cut('a=ID')
+        self.assertEqual(film.side_bars(1280, 720, 'crop=1280:720:0:0\ncrop=960:720:160:0'), 'crop=952:720:164:0,')
+        self.assertEqual(film.side_bars(1280, 720, 'crop=1000:600:0:60'), '')       # dark on one side: a night, not a bar
+        self.assertEqual(film.side_bars(1280, 720, 'crop=1280:720:0:0'), '')
+        copies = [('a.mp4', 480, 5), ('a.HD.mov', 720, 40), ('a.ogv', 720, 9), ('a_small.mp4', 360, 2), ('a.txt', 0, 1)]
+        self.assertEqual((film.best_copy(copies)[0], film.best_copy(copies, small=True)[0], film.best_copy([])), ('a.HD.mov', 'a_small.mp4', None))
+        self.assertEqual(film.archive_file('archive:Item/a b.mov'), 'https://archive.org/download/Item/a%20b.mov')
+        self.assertEqual(film.film_file(str(HERE / 'test_film_kit.py')), str(HERE / 'test_film_kit.py'))
+
+    def test_a_line_may_stand_low_and_share_two_pictures(self):
+        plan = load('plan')
+        said, seen = plan._together('sin-x', ['one|*two*', ('three', 'ink'), ('four', 'deep', .74)],
+                                    [('a', (.5, .5, 1), (.6, .5, 1.1)), [plan.V(None, 'b', 1), ('c', (.4, .5, 1), (.5, .5, 1))], plan.V(None, 'd', 2)], [0, 2.6, 5.2, 7.8], 'deep')
+        self.assertEqual([(t.get('style'), t.get('y')) for t in said], [('deep', None), ('ink', None), ('deep', .74)])
+        self.assertEqual([x['at'] for x in seen], [0, 2.55, 3.85, 5.15])
+        self.assertEqual((seen[1]['clip'], seen[2]['photo'], seen[2]['path'][-1][0]), ('b.mp4', 'c.jpg', 1.4))
+
+    def test_every_nasa_film_is_credited(self):
+        captions = load('captions')
+        post = captions.nasa_post('This X was built to y.', ['a', 'b', 'c'], 'why', ('Would you?', 'Tell us.'), 'A story.', '#a #b #c #d #e', ['NASA', 'JPL'], ['nasa.gov: fact'], ['NASA TV, "One"', 'NASA TV, "Two"'])
+        self.assertEqual([c['by'] for c in post['credits']], ['NASA TV, "One"', 'NASA TV, "Two"'])
+        self.assertTrue(all('no endorsement' in c['license'] for c in post['credits']))
+        self.assertTrue(post['body'].endswith('Pictures and source: NASA.'))
+
     def test_a_public_domain_tag_counts_only_when_the_archive_gave_it(self):
         past, tag = load('past'), 'http://creativecommons.org/licenses/publicdomain/'
         self.assertTrue(past.free(dict(identifier='tupperware_3', collection=['prelinger'], licenseurl=tag)))

@@ -1,0 +1,36 @@
+{
+  "title": "This robot was built with tentacles.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This robot was built with tentacles.\n\nFebruary 2025, on the Space Station: a flying robot the size of a toaster wears blue tentacles with pads that stick like a gecko’s feet, and catches a golden cube. One day arms like these could take dead satellites out of orbit, or hold one while it is repaired.\n\nPictures and source: NASA.\n\nSources: NASA; Aviation Week.\n\n#robotics #nasa #spacedebris #robot #engineering",
+  "photo_sources": [
+    "editorial/sources/2027-01-04-tentacles/tentacles-1.jpg",
+    "editorial/sources/2027-01-04-tentacles/tentacles-2.jpg",
+    "editorial/sources/2027-01-04-tentacles/tentacles-3.jpg",
+    "editorial/sources/2027-01-04-tentacles/tentacles-4.jpg",
+    "editorial/sources/2027-01-04-tentacles/tentacles-5.jpg"
+  ],
+  "photo_credits": "NASA, the tentacles reach the cube (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 11,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "It sticks like a gecko.",
+    "Made for satellites that spin.",
+    "Tested on the Space Station."
+  ],
+  "gives": "how to catch something that spins in space",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Aviation Week"
+  ]
+}

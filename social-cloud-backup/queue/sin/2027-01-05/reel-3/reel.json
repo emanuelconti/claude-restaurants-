@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "title": "This dish was built to hear a whisper.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This dish was built to hear a whisper.\n\nA NASA antenna in the Mojave Desert, 70 metres wide: 2,700 tons that turn on a film of oil, to follow a dot in the sky. Dishes like this hear the Voyager probes, more than 20 billion km away, billions of times weaker than the battery of a watch.\n\nPictures and source: NASA.\n\nSources: NASA; CSIRO.\n\n#nasa #voyager #space #engineering #antenna",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 382",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA",
+    "CSIRO"
+  ],
+  "footage": [
+    "NASA photo PIA26716 (the antenna of Goldstone under the stars, September 2025)",
+    "NASA photo PIA13277 (the same antenna by day)",
+    "NASA photo PIA17790 (the same antenna at night)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the antenna of Goldstone under the stars, September 2025",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

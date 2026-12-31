@@ -3,9 +3,14 @@
 
   setup                                   folders of the workspace, fonts, what is missing
   nasa "words" ...                        films of the NASA library: complete id, date, what it shows
+  tv "words" ...                          the other library almost nobody uses: 5,400 films of NASA TV kept by archive.org, most in 720p; ids start with nasa_tv-
   fetch small a="ID" b="ID"               light copies, to look at: nasa/a-small.mp4
   look FILM OUT.jpg STEP [COLS FROM TO]   a strip of a whole film, one picture every STEP seconds
-  cut a="ID@12-19" ...                    those seconds in 1080p, ready as clip "a" (its second 0 is second 12 of the film)
+  cut a="ID@12-19" ...                    those seconds in 1080p, ready as clip "a" (its second 0 is second 12 of the film). ID: of the NASA library, of
+                                          archive.org (nasa_tv-..., or archive:ID/FILE for one file of an item), a link or a file. Black bars at the
+                                          sides are taken away; a film of 720 lines or less is enlarged with care. @.2-.7 after the seconds keeps
+                                          only that part of the width (faster)
+  taller a="ID@21.4-24.6@.44" ...         a film whose subject touches the upper edge: 9:16 with a quarter more sky above it for the words (.44 = its middle)
   scan OUT STEP 52000-53000 ...           Mixkit: one picture every STEP numbers, to find a series
   series OUT 52083-52118 ...              the clips of a series that are free (they have a 1080p file), with their picture
   strip OUT.jpg 52083 52087 ...           ten moments of each clip
@@ -172,10 +177,57 @@ def nasa_file(nasa_id, *sizes):
     return next((urllib.parse.quote(urllib.parse.unquote(f), safe=':/~') for f in files if f.endswith('.mp4')), None)
 
 
+def tv(*queries):
+    """NASA TV on archive.org (31 December 2026): the flying saucer, the car that drives sideways, crash tests, landers that are not in NASA's own library."""
+    def ask(q):
+        url = 'https://archive.org/advancedsearch.php?' + urllib.parse.urlencode(
+            {'q': f'identifier:nasa_tv-* AND ({q})', 'rows': 15, 'output': 'json'}) + ''.join('&fl[]=' + f for f in ('identifier', 'year', 'description'))
+        try:
+            return q, json.loads(subprocess.run(['curl', '-sL', '--max-time', '40', url], capture_output=True, text=True).stdout)['response']['docs']
+        except Exception as e:
+            return q, [dict(identifier=f'no answer: {e}')]
+    noted = (REAL / 'FOOTAGE.md').read_text() + ''.join(f.read_text() for f in REAL.glob('*.post.json'))
+    with ThreadPoolExecutor(4) as ex:
+        for q, found in ex.map(ask, queries):
+            print('##', q)
+            for d in found:
+                print(('IN FOOTAGE.md, read it there first: ' if d['identifier'] in noted else '') + d['identifier'], '|', d.get('year', ''), '|', ' '.join(str(d.get('description') or '').split())[:170])
+
+
+def best_copy(files, small=False):
+    """[(name, lines, bytes)] of an item of archive.org: the copy with most lines, a .mov before a .mp4 of the same size; small: the lightest one with 360 lines or more."""
+    films = [f for f in files if f[0].lower().endswith(('.mov', '.mp4', '.m4v', '.mpg', '.mpeg'))]
+    if small:
+        return next(iter(sorted((f for f in films if f[1] >= 360), key=lambda f: f[2]) or sorted(films, key=lambda f: -f[1])), None)
+    return next(iter(sorted(films, key=lambda f: (-min(f[1], 1080), not f[0].lower().endswith('.mov'), -f[2]))), None)
+
+
+def archive_file(film, small=False):
+    item, _, name = film.removeprefix('archive:').partition('/')
+    root = f'https://archive.org/download/{urllib.parse.quote(item)}/'
+    if name:
+        return root + urllib.parse.quote(name)
+    try:
+        r = subprocess.run(['curl', '-sL', '--max-time', '40', 'https://archive.org/metadata/' + urllib.parse.quote(item)], capture_output=True, text=True).stdout
+        found = best_copy([(f['name'], int(f.get('height') or 0), int(f.get('size') or 0)) for f in json.loads(r).get('files', [])], small)
+    except Exception:
+        return None
+    return root + urllib.parse.quote(found[0]) if found else None
+
+
+def film_file(film, *sizes):
+    """Where a film really is: a file, a link, an item of archive.org, or the NASA library."""
+    if re.match(r'https?://', film) or Path(film).exists():
+        return film
+    if film.startswith(('nasa_tv-', 'archive:')):
+        return archive_file(film, small=sizes[:1] in (('small',), ('mobile',), ('preview',)))
+    return nasa_file(film, *sizes)
+
+
 def fetch(size, *jobs):
     def one(job):
         name, _, nasa_id = job.partition('=')
-        url = nasa_file(nasa_id, size)
+        url = film_file(nasa_id, size)
         out = W / 'nasa' / f'{name}-{size}.mp4'
         return name, probe(out) if url and get(url, out, 100) else f'no file: is the id complete? {nasa_id}'
     with ThreadPoolExecutor(5) as ex:
@@ -183,19 +235,40 @@ def fetch(size, *jobs):
             print(*r)
 
 
+def parse_cut(job):
+    """NAME=ID@12-19 or NAME=ID@12-19@.2-.7 -> name, film, first and last second, the part of the width that is kept (None: all of it)."""
+    name, _, rest = job.partition('=')
+    m = re.fullmatch(r'(.+?)@([\d.]+)-([\d.]+)(?:@([\d.]+)-([\d.]+))?', rest)
+    if not m:
+        raise SystemExit(f'{job}: NAME=ID@FIRST-LAST, seconds of the film')
+    return name, m[1], float(m[2]), float(m[3]), ((float(m[4]), float(m[5])) if m[4] else None)
+
+
+def side_bars(width, height, seen):
+    """An old film of 4:3 inside a wide one has black bars at both sides. seen: what ffmpeg's cropdetect prints. A dark scene is not a bar: only
+    bars of the same width at both sides, that leave about three quarters of the picture, are cut."""
+    for w, h, x, y in [tuple(map(int, m)) for m in re.findall(r'crop=(\d+):(\d+):(\d+):(\d+)', seen)][::-1][:1]:
+        if .68 < w / width < .82 and abs(x - (width - w - x)) < .03 * width:
+            return f'crop={(w - 8) // 2 * 2}:{height}:{x + 4}:0,'
+    return ''
+
+
 def cut(*jobs):
     """Encoded again on purpose: a plain copy starts at the nearest key frame, and every second of the plan would be wrong."""
     def one(job):
-        name, _, rest = job.partition('=')
-        nasa_id, _, span = rest.rpartition('@')
-        a, _, b = span.partition('-')
-        url = nasa_file(nasa_id, *(('orig', 'large') if int(TALL) > 1080 else ('large', 'orig')))
+        name, film, a, b, part = parse_cut(job)
+        url = film_file(film, *(('orig', 'large') if int(TALL) > 1080 else ('large', 'orig')))
         if not url:
             return name, 'no file: is the id complete?'
         full, light = W / 'clips' / f'{name}.mp4', W / 'clips360' / f'{name}.mp4'
-        tall = min(int(TALL), int((probe(url).split(' ')[0].split(',') + ['0', '1080'])[1] or 1080))      # its own sound stays with it: engines, water, a countdown
-        r = subprocess.run(['timeout', '110', 'ffmpeg', '-y', '-v', 'error', '-ss', a, '-t', str(float(b) - float(a)), '-i', url, '-map', '0:v:0', '-map', '0:a:0?', '-ac', '2', '-c:a', 'aac', '-b:a', '192k', '-vf',
-                            f'fps=30,format=yuv420p,scale=-2:{max(1080, tall)}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', str(full)], capture_output=True, text=True)
+        wide, lines = map(int, (probe(url).split(' ')[0].split(',') + ['1920', '1080'])[:2])
+        seen = subprocess.run(['timeout', '60', 'ffmpeg', '-hide_banner', '-ss', str(a), '-t', '1.5', '-i', url, '-vf', 'cropdetect=limit=24:round=2:reset=0', '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        only = f'crop=iw*{part[1] - part[0]:.3f}:ih:iw*{part[0]:.3f}:0,' if part else ''
+        tall = max(1080, min(int(TALL), lines)) if lines >= 1000 else 1440      # its own sound stays with it: engines, water, a countdown
+        sharp = '' if lines >= 1000 else ',unsharp=5:5:0.8:5:5:0.2'              # 720 lines fill a phone well when they are enlarged like this (tried beside the model of past.py)
+        r = subprocess.run(['timeout', '170', 'ffmpeg', '-y', '-v', 'error', '-ss', str(a), '-t', str(round(b - a, 3)), '-i', url, '-map', '0:v:0', '-map', '0:a:0?', '-ac', '2', '-c:a', 'aac', '-b:a', '192k', '-vf',
+                            f'{side_bars(wide, lines, seen)}{only}fps=30,scale=-2:{tall}:flags=lanczos{sharp},format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30',
+                            '-write_tmcd', '0', '-map_metadata', '-1', str(full)], capture_output=True, text=True)       # a time code left in the file stops the preview
         if r.returncode:
             full.unlink(missing_ok=True)
             return name, 'not cut: ' + (r.stderr[-160:] or 'too slow, ask for fewer seconds')
@@ -204,6 +277,25 @@ def cut(*jobs):
     with ThreadPoolExecutor(3) as ex:
         for r in ex.map(one, jobs):
             print(*r, flush=True)
+
+
+def taller(*jobs):
+    """The subject touches the upper edge and the words would cover it: an upright piece of the film becomes the lower three quarters of the frame, the
+    sky of its first lines goes on above it. Only for a plain sky (the giant robot of 4 January 2027)."""
+    for job in jobs:
+        where, _, x = job.rpartition('@')
+        name, film, a, b, _ = parse_cut(where)
+        url = film_file(film, 'large', 'orig')
+        if not url:
+            print(name, 'no file: is the id complete?')
+            continue
+        full, light = W / 'clips' / f'{name}.mp4', W / 'clips360' / f'{name}.mp4'
+        chain = (f"[0:v]fps=30,crop=ih*3/4:ih:'min(max(0,iw*{float(x)}-ih*3/8),iw-ih*3/4)':0,scale=1080:1440:flags=lanczos,unsharp=5:5:0.8:5:5:0.2,split[m][t];"
+                 '[t]crop=1080:10:0:3,scale=1080:480:flags=bilinear,gblur=sigma=9:sigmaV=0.1[s];[s][m]vstack,format=yuv420p[v]')
+        subprocess.run(['timeout', '170', 'ffmpeg', '-y', '-v', 'error', '-ss', str(a), '-t', str(round(b - a, 3)), '-i', url, '-filter_complex', chain, '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast',
+                        '-crf', '16', '-g', '30', str(full)], check=True)
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(full), '-vf', 'scale=360:-2', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-g', '15', str(light)], check=True)
+        print(name, probe(full), flush=True)
 
 
 # ---------------------------------------------------------------- Mixkit (only the public files of the clips)
@@ -733,7 +825,7 @@ def post(name, day, slot, *words):
     (REAL / f'{short}.post.json').write_text(text)
 
 
-COMMANDS = dict(setup=setup, nasa=nasa, fetch=fetch, look=look, cut=cut, scan=scan, series=series, strip=strip, marks=marks, paper=paper, plans=plans, used=used,
+COMMANDS = dict(setup=setup, nasa=nasa, tv=tv, fetch=fetch, look=look, cut=cut, taller=taller, scan=scan, series=series, strip=strip, marks=marks, paper=paper, plans=plans, used=used,
                 voices=voices, preview=preview, render=render, finals=finals, big=big, post=post)
 
 if __name__ == '__main__':

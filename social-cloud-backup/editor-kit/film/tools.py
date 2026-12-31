@@ -14,6 +14,7 @@
     $T rows w/r.jpg NAME ...                  finished films, a row of 13 moments each: six films on a sheet, LOOK AT IT before they go in the queue
     $T thread w/t.jpg sp 2027-01-05 2027-01-08     every queued film of those days: first line, the turn, the line that ties it to who buys. A film is judged by these, never by its caption
     $T levels NAME ...                        loudness and peak of the finished films (ours: about -15 LUFS, peak under -1.3)
+$T hear FILM 76 100 [FILM 0 12 ...]       the words said in those seconds of a film: a narrator (then its sound is not used) or a countdown (then it is, with voice='recording')
     $T softer NAME 1.2                        the finished film 1.2 dB lower: only the sound is written again. Then levels, once more
     $T tracks sp 2027-01-05 [HOW_MANY]        music this account has not used for ten days, nor another for two, and the second where each piece opens
     $T opens 123 697 ...                      the same for pieces of mixkit.co/free-stock-music that are not in tracks.tsv yet: fetched, measured, added to it
@@ -307,6 +308,19 @@ def opens(*numbers):
             TRACKS.write_text(TRACKS.read_text().rstrip('\n') + '\n' + line + '\n')
 
 
+def hear(*what):
+    try:
+        import numpy as np
+        from faster_whisper import WhisperModel
+    except ImportError:
+        sys.exit('first: pip install faster-whisper (a small model, 75 MB, comes with the first use)')
+    model = WhisperModel('tiny.en', device='cpu', compute_type='int8', cpu_threads=2)
+    for film, a, b in zip(what[::3], what[1::3], what[2::3]):
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', a, '-t', str(float(b) - float(a)), '-i', film, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout
+        said = [f'{s.start + float(a):.1f}-{s.end + float(a):.1f}{s.text}' for s in model.transcribe(np.frombuffer(raw, np.float32))[0] if s.no_speech_prob < .7] if raw else []
+        print(film, a, b, '|', ' | '.join(said) or 'nobody speaks')
+
+
 def lane():
     waiting, idle = WORK / 'w' / 'rq.txt', 0
     waiting.parent.mkdir(parents=True, exist_ok=True)
@@ -327,7 +341,7 @@ def lane():
 
 
 if __name__ == '__main__':
-    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels, previews=previews, drafts=drafts, rows=rows, thread=thread,
+    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, hear=hear, levels=levels, previews=previews, drafts=drafts, rows=rows, thread=thread,
                 softer=softer, tracks=tracks, opens=opens)
     if len(sys.argv) < 2 or sys.argv[1] not in todo:
         sys.exit(__doc__)

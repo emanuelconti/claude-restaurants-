@@ -1,0 +1,37 @@
+{
+  "title": "This robot was built to drive your car.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This robot was built to drive your car.\n\nRoboSimian, built by a NASA lab for disasters where people cannot go in. In June 2015, in a robot contest, it drove a car, got out by itself, took a drill and cut a hole in a wall. Its four limbs are identical: each can be a hand or a foot.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory; Caltech.\n\n#robotics #robot #nasa #engineering #technology",
+  "photo_sources": [
+    "editorial/sources/2027-01-04-apebot/apebot-1.jpg",
+    "editorial/sources/2027-01-04-apebot/apebot-2.jpg",
+    "editorial/sources/2027-01-04-apebot/apebot-3.jpg",
+    "editorial/sources/2027-01-04-apebot/apebot-4.jpg",
+    "editorial/sources/2027-01-04-apebot/apebot-5.jpg"
+  ],
+  "photo_credits": "NASA, the robot at the wheel, 2015 (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 8,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "It drives and climbs out alone.",
+    "It drills a hole in the wall.",
+    "Four limbs, all the same."
+  ],
+  "gives": "why a rescue robot looks like an ape",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory",
+    "Caltech"
+  ]
+}

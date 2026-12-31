@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This telescope was built with a mistake.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This telescope was built|*with a mistake.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "The mirror was wrong:|*1/50 of a hair.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "So everything it saw|*was blurred.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Astronauts flew up|*with new glasses.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "When did you last|*have your eyes checked?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "huA.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.66,
+     0.45,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 2.7,
+   "photo": "hbB.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.44,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "hbA.jpg",
+   "path": [
+    [
+     0,
+     0.255,
+     0.64,
+     1.72
+    ],
+    [
+     3.0,
+     0.255,
+     0.64,
+     1.95
+    ]
+   ]
+  },
+  {
+   "at": 8.25,
+   "photo": "hbA.jpg",
+   "path": [
+    [
+     0,
+     0.745,
+     0.64,
+     1.72
+    ],
+    [
+     3.0,
+     0.745,
+     0.64,
+     1.95
+    ]
+   ]
+  },
+  {
+   "at": 11.05,
+   "photo": "hbC.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 40,
+  "from": 3.75,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

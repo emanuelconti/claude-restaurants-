@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-03",
+  "title": "This backpack was built to leave the ship.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This backpack was built to leave the ship.\n\n7 February 1984: Bruce McCandless left the space shuttle with no rope, on a backpack with 24 small jets of nitrogen, and went 98 metres away. The backpack flew on three missions, all that year, and never again. Nobody has gone farther from a ship since.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#nasa #spacewalk #spaceshuttle #astronaut #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 538",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ],
+  "footage": [
+    "NASA photo S84-27018 (alone above the Earth)",
+    "NASA photo S84-27562 (close, more black sky above)",
+    "NASA photo S84-27021 (at work in the cargo bay)",
+    "NASA photo s84-27017 (above the clouds, more black sky above)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, alone above the Earth",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

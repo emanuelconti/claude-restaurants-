@@ -1,60 +1,36 @@
 {
-  "title": "6 investor questions, translated",
+  "title": "This dish was built to hear a whisper.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 investor questions, translated\n\nThe top line is what they say. The bottom line is what they want to know.\n\nWrite one honest sentence for each. If one is hard, that's your work for the week.\n\nWhich one caught you the first time?\n\n#startups #robotics #founders #pitch #hardware",
+  "caption": "This dish was built to hear a whisper.\n\nA NASA antenna in the Mojave Desert, 70 metres wide: 2,700 tons that turn on a film of oil, to follow a dot in the sky. Dishes like this hear the Voyager probes, more than 20 billion km away, billions of times weaker than the battery of a watch.\n\nPictures and source: NASA.\n\nSources: NASA; CSIRO.\n\n#nasa #voyager #space #engineering #antenna",
   "photo_sources": [
-    "https://images.pexels.com/photos/6814535/pexels-photo-6814535.jpeg?auto=compress&w=2400#crop=0.27,0,0.803,1",
-    "https://images.pexels.com/photos/36766001/pexels-photo-36766001.jpeg?auto=compress&w=2400#crop=0.2,0,0.65,1",
-    "https://images.pexels.com/photos/8134018/pexels-photo-8134018.jpeg?auto=compress&w=2400#crop=0.42,0,0.953,1",
-    "https://images.pexels.com/photos/16856088/pexels-photo-16856088.jpeg?auto=compress&w=2400#crop=0.28,0,0.813,1",
-    "https://images.pexels.com/photos/4427923/pexels-photo-4427923.jpeg?auto=compress&w=2400#crop=0.3,0,0.833,1",
-    "https://images.pexels.com/photos/8761536/pexels-photo-8761536.jpeg?auto=compress&w=2400#crop=0.45,0,0.983,1",
-    "https://images.pexels.com/photos/7876099/pexels-photo-7876099.jpeg?auto=compress&w=2400#crop=0.42,0,0.953,1",
-    "https://images.pexels.com/photos/6814536/pexels-photo-6814536.jpeg?auto=compress&w=2400#crop=0,0,0.533,1"
+    "editorial/sources/2027-01-05-whisperdish/whisperdish-1.jpg",
+    "editorial/sources/2027-01-05-whisperdish/whisperdish-2.jpg",
+    "editorial/sources/2027-01-05-whisperdish/whisperdish-3.jpg",
+    "editorial/sources/2027-01-05-whisperdish/whisperdish-4.jpg",
+    "editorial/sources/2027-01-05-whisperdish/whisperdish-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, the antenna of Goldstone under the stars, September 2025 (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 3,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "“Why a robot?”",
-      "Would a cheaper tool do it?"
-    ],
-    [
-      "“How many work today?”",
-      "Outside your lab, with no engineer."
-    ],
-    [
-      "“Who fixes it?”",
-      "At 3 am, 400 km away."
-    ],
-    [
-      "“What does it cost?”",
-      "This one. Not the thousandth."
-    ],
-    [
-      "“Who has paid?”",
-      "Paid. Not “loved it”."
-    ],
-    [
-      "“What if a giant copies it?”",
-      "What do you know that they don't?"
-    ]
+    "2,700 tons on a film of oil.",
+    "Voices from 25 billion km away.",
+    "Weaker than a watch battery."
   ],
-  "gives": "A robotics founder knows what six investor questions really ask and can prepare the answers.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "how we still hear the farthest things we made",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "CSIRO"
+  ]
 }

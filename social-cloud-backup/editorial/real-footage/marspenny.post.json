@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 15,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-marspenny/marspenny-1.jpg",
+  "editorial/sources/2027-01-04-marspenny/marspenny-2.jpg",
+  "editorial/sources/2027-01-04-marspenny/marspenny-3.jpg",
+  "editorial/sources/2027-01-04-marspenny/marspenny-4.jpg",
+  "editorial/sources/2027-01-04-marspenny/marspenny-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the penny before the launch",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo PIA15285 (the penny before the launch)",
+  "NASA photo PIA16131 (the penny on Mars, September 2012)",
+  "NASA photo PIA17365 (the penny on Mars, close, 2013)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This penny was sent to Mars.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Geologists use coins|to show size.",
+  "So a rover|took one along.",
+  "From 1909,|and dusty."
+ ],
+ "gives": "the strangest passenger of a Mars rover",
+ "cta": {
+  "title": "What would you send there?",
+  "line": "Tell us below."
+ },
+ "body": "Geologists put a coin next to a rock, so that the photograph shows how big it is. So the rover Curiosity carries one too: a real penny of 1909, the first year with Lincoln on it. The dusty one is the same coin, photographed on Mars.\n\nPictures and source: NASA.",
+ "tags": "#mars #nasa #curiosityrover #coin #history",
+ "sources": [
+  "NASA",
+  "Jet Propulsion Laboratory"
+ ],
+ "facts": [
+  "jpl.nasa.gov PIA15285 and science.nasa.gov, Lincoln Penny on Mars, read 31 December 2026: a 1909 VDB penny on the calibration target, the tradition of geologists, dust on it in September 2012",
+  "nbcnews.com 46327365: NASA can stretch a penny, all the way to Mars"
+ ],
+ "music": "Mixkit, free stock music, track 650"
+}

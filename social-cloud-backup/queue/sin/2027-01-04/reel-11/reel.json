@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "title": "This robot was built with tentacles.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This robot was built with tentacles.\n\nFebruary 2025, on the Space Station: a flying robot the size of a toaster wears blue tentacles with pads that stick like a gecko’s feet, and catches a golden cube. One day arms like these could take dead satellites out of orbit, or hold one while it is repaired.\n\nPictures and source: NASA.\n\nSources: NASA; Aviation Week.\n\n#robotics #nasa #spacedebris #robot #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 623",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "NASA",
+    "Aviation Week"
+  ],
+  "footage": [
+    "NASA photo iss072e593737 (the tentacles reach the cube)",
+    "NASA photo iss072e593717 (the tentacles hold it)",
+    "NASA photo iss072e593734 (the flying robot with its catch)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the tentacles reach the cube",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

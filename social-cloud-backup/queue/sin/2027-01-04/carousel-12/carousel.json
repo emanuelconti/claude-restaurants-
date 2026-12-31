@@ -1,0 +1,36 @@
+{
+  "title": "These wheels were built to write on Mars.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "These wheels were built to write on Mars.\n\nThe wheels of the rover Curiosity have holes in the tread. At every turn they print dots and dashes in the sand: J, P, L in Morse code, the lab that built it. The rover looks back at that pattern to measure how far it has really gone.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#mars #nasa #curiosityrover #robotics #morsecode",
+  "photo_sources": [
+    "editorial/sources/2027-01-04-morsewheels/morsewheels-1.jpg",
+    "editorial/sources/2027-01-04-morsewheels/morsewheels-2.jpg",
+    "editorial/sources/2027-01-04-morsewheels/morsewheels-3.jpg",
+    "editorial/sources/2027-01-04-morsewheels/morsewheels-4.jpg",
+    "editorial/sources/2027-01-04-morsewheels/morsewheels-5.jpg"
+  ],
+  "photo_credits": "NASA, a wheel of Curiosity on Mars, made brighter (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 12,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "Holes in the tread print Morse code.",
+    "It says J, P, L.",
+    "It counts them to know how far it went."
+  ],
+  "gives": "a signature that is also a ruler",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ]
+}

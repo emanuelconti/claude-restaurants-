@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-housecarrier/housecarrier-1.jpg",
+  "editorial/sources/2027-01-04-housecarrier/housecarrier-2.jpg",
+  "editorial/sources/2027-01-04-housecarrier/housecarrier-3.jpg",
+  "editorial/sources/2027-01-04-housecarrier/housecarrier-4.jpg",
+  "editorial/sources/2027-01-04-housecarrier/housecarrier-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, \"ATHLETE Rover Busts a Move\", July 2010 (archive.org athlete20100729-1280-i)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA/JPL-Caltech, \"ATHLETE Rover Busts a Move\", July 2010 (archive.org athlete20100729-1280-i)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This robot was built to carry a house.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Six legs,|a wheel on each foot.",
+  "It rolls|or it walks.",
+  "It steps off|its own lander."
+ ],
+ "gives": "how to unload a house on the Moon with nobody there",
+ "cta": {
+  "title": "Where would you send your house?",
+  "line": "Tell us below."
+ },
+ "body": "ATHLETE, a NASA prototype half the size of the real thing, made to move houses on the Moon. Six legs, a wheel on each: it rolls on flat ground and locks them to walk on rocks. Here it steps off a model of its lander. The film is sped up.\n\nPictures and source: NASA.",
+ "tags": "#nasa #robotics #robot #moon #engineering",
+ "sources": [
+  "NASA",
+  "Jet Propulsion Laboratory"
+ ],
+ "facts": [
+  "robotics.jpl.nasa.gov, The ATHLETE Rover, read 31 December 2026: six limbs with a wheel each, wheels locked to walk, half-scale prototype to move habitats and cargo, 450 kg in Earth gravity",
+  "jpl.nasa.gov, ATHLETE warms up for high desert run: the \"bustin a move\" film in fast motion"
+ ],
+ "music": "Mixkit, free stock music, track 645"
+}

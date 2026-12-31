@@ -1,0 +1,53 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-spacewalker/spacewalker-1.jpg",
+  "editorial/sources/2027-01-03-spacewalker/spacewalker-2.jpg",
+  "editorial/sources/2027-01-03-spacewalker/spacewalker-3.jpg",
+  "editorial/sources/2027-01-03-spacewalker/spacewalker-4.jpg",
+  "editorial/sources/2027-01-03-spacewalker/spacewalker-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, alone above the Earth",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo S84-27018 (alone above the Earth)",
+  "NASA photo S84-27562 (close, more black sky above)",
+  "NASA photo S84-27021 (at work in the cargo bay)",
+  "NASA photo s84-27017 (above the clouds, more black sky above)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This backpack was built to leave the ship.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "24 small jets|of nitrogen.",
+  "98 metres|from the shuttle.",
+  "Three missions,|all in 1984."
+ ],
+ "gives": "the only time people flew alone in space",
+ "cta": {
+  "title": "Would you let go?",
+  "line": "Tell us below."
+ },
+ "body": "7 February 1984: Bruce McCandless left the space shuttle with no rope, on a backpack with 24 small jets of nitrogen, and went 98 metres away. The backpack flew on three missions, all that year, and never again. Nobody has gone farther from a ship since.\n\nPictures and source: NASA.",
+ "tags": "#nasa #spacewalk #spaceshuttle #astronaut #engineering",
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "facts": [
+  "nasa.gov, STS-41B, read 31 December 2026: first untethered spacewalk, about 320 feet",
+  "smithsonianmag.com, Untethered: 24 thrusters, last flight by the end of 1984, nobody has gone farther since",
+  "en.wikipedia.org, Manned Maneuvering Unit: three missions, all in 1984"
+ ],
+ "music": "Mixkit, free stock music, track 538",
+ "instead_of": "5 mistakes in every first robot"
+}

@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This arm was built to walk.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This arm was built|*to walk.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It has a hand|*at each end.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "One hand holds on,|*the other lets go.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "So it crawls outside|*like a caterpillar.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Could your arm|*do that?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "caE.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "caD.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.6,
+     1.0
+    ],
+    [
+     3.0,
+     0.6,
+     0.64,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "caC.jpg",
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.78,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "caB.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "caA.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.24,
+     0.42,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 871,
+  "from": 17.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

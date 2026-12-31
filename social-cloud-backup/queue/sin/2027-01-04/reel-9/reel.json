@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-04",
+  "title": "This arm was built to walk.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This arm was built to walk.\n\nCanadarm2, the arm of the Space Station, 17 metres long. It has no fixed shoulder: there is a hand at both ends. One holds on to the station, the other lets go and reaches for the next grip, and so the whole arm walks outside like a caterpillar.\n\nPictures and source: NASA.\n\nSources: NASA; Canadian Space Agency.\n\n#robotics #nasa #spacestation #canada #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 871",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "NASA",
+    "Canadian Space Agency"
+  ],
+  "footage": [
+    "NASA photo iss072e576480 (the arm over the Earth)",
+    "NASA photo iss075e0014476 (one of its two hands, August 2026)",
+    "NASA photo iss071e384199 (the arm and its hand)",
+    "NASA photo iss071e403651 (the arm holds on to the station)",
+    "NASA photo iss071e361950 (the arm over Mozambique)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the arm over the Earth",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

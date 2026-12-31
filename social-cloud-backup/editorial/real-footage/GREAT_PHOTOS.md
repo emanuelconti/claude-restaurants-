@@ -261,3 +261,17 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | a test subject on the simulator, 1965; the simulator outdoors, 1965; the first simulator, 1964 | LRC-1965-B701_P-06577, LRC-1965-B701_P-03495, LRC-1964-B701_P-01367 | sin-moonwall, 1 January |
 | the torn parachute in the sea, 28 June 2014 | PIA18424 | sin-saucer, 1 January |
 | DuAxel in the Mojave Desert; the front half leaves; the front half on a slope | PIA24108, PIA24109, PIA24110 | sin-splitrobot, 3 January |
+| alone above the Earth; close, more black sky above; at work in the cargo bay; above the clouds, more black sky above | S84-27018, S84-27562, S84-27021, s84-27017 | sin-spacewalker, 3 January |
+| the little tank and the tyre, 27 July 1995; the Convair 990 that landed the tyres; a landing on the bare rim | EC95-43199-7, EC93-41018-11, ED95-43234-1 | sin-tyretank, 3 January |
+| the AD-1 from below; the positions of its wing, painted by NASA on the photograph; the AD-1 in flight | EC81-14632, EC80-12694, EC81-15846 | sin-crookedwing, 3 January |
+| Helios near the ground, Hawaii; Helios over the coast; Helios from above; Helios over the sea | ED01-0209-1, ED01-0230-1, ED01-0209-6, ED03-0152-3 | sin-bigwing, 3 January |
+| the rocket of the first X-43A lights, 2001 | EC01-0182-35 | sin-tensecplane, 4 January |
+| a wheel of Curiosity on Mars, made brighter; the wheel and its tracks, 2012; the letters marked by NASA; tracks in the sand, 2014 | PIA17751, PIA16112, PIA16111, PIA18590 | sin-morsewheels, 4 January |
+| the robot at the wheel, 2015; the robot gets out; the robot cuts the wall; its limbs | PIA19325, PIA19324, PIA19326, PIA19328 | sin-apebot, 4 January |
+| the tentacles reach the cube; the tentacles hold it; the flying robot with its catch | iss072e593737, iss072e593717, iss072e593734 | sin-tentacles, 4 January |
+| the penny before the launch; the penny on Mars, September 2012; the penny on Mars, close, 2013 | PIA15285, PIA16131, PIA17365 | sin-marspenny, 4 January |
+| the arm over the Earth; one of its two hands, August 2026; the arm and its hand; the arm holds on to the station; the arm over Mozambique | iss072e576480, iss075e0014476, iss071e384199, iss071e403651, iss071e361950 | sin-walkingarm, 4 January |
+| IceNode under the ice of Lake Superior, 2022; the camp on the ice north of Alaska, March 2024 | PIA26421, PIA26349 | sin-iceland, 4 January |
+| Hubble with new solar panels, December 1993; the galaxy M100 before and after the repair; Hubble leaves the shuttle, April 1990 | sts061-99-002, 9408670, s31-151-008 | sin-blurrytelescope, 4 January |
+| the antenna of Goldstone under the stars, September 2025; the same antenna at night | PIA26716, PIA17790 | sin-whisperdish, 5 January |
+| the shield is lifted, June 2018; the shield close; the shield on the probe; the launch, 12 August 2018 | KSC-20180627-PH_GEB01_0043, KSC-20180627-PH_GEB01_0102, KSC-20180627-PH_GEB01_0057, NHQ201808120017 | sin-sunshield, 5 January |

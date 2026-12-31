@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-03",
+  "title": "This wing was built wider than a jumbo jet.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This wing was built wider than a jumbo jet.\n\nHelios, NASA, Hawaii, 2001: only a wing, 75 metres from tip to tip, solar cells on top, nobody on board. Near the ground a bicycle could almost keep up. It climbed to 29,524 metres. In 2003 it broke up in the air and fell into the sea.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Dryden Flight Research Center.\n\n#nasa #solarpower #aviation #engineering #hawaii",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 765",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "NASA",
+    "NASA Dryden Flight Research Center"
+  ],
+  "footage": [
+    "NASA photo ED01-0209-1 (Helios near the ground, Hawaii)",
+    "NASA photo ED01-0230-1 (Helios over the coast)",
+    "NASA photo ED01-0209-6 (Helios from above)",
+    "NASA photo ED03-0152-3 (Helios over the sea)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Helios near the ground, Hawaii",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

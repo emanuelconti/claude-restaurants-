@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This wing was built wider than a jumbo jet.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This wing was built|*wider than a jumbo jet.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "No body. No tail.|*Nobody on board.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "It ran on sunlight,|*as fast as a bicycle.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "It climbed to 29 km.|*Your plane: about 11.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you|*lie down on it?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "helioA.jpg",
+   "path": [
+    [
+     0,
+     0.22,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.7,
+   "photo": "helioB.jpg",
+   "path": [
+    [
+     0,
+     0.78,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "helioD.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 8.25,
+   "photo": "helioC.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.05,
+   "photo": "helioD.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.46,
+     1.35
+    ],
+    [
+     3,
+     0.5,
+     0.46,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 765,
+  "from": 36.75,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

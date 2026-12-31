@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This plane was built to fly crooked.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This plane was built|*to fly crooked.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "One wing, one pivot.|*It turns in flight.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Straight to take off,|*slanted to go fast.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It flew 79 times.|*And it worked.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*book a window seat?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "adC.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "adA.jpg",
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "adB.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "adC.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.42,
+     1.5
+    ],
+    [
+     2.65,
+     0.46,
+     0.58,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "adB.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.56,
+     1.6
+    ],
+    [
+     3,
+     0.48,
+     0.5,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 505,
+  "from": 37.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

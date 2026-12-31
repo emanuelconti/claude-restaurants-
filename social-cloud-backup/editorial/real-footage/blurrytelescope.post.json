@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 10,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-blurrytelescope/blurrytelescope-1.jpg",
+  "editorial/sources/2027-01-04-blurrytelescope/blurrytelescope-2.jpg",
+  "editorial/sources/2027-01-04-blurrytelescope/blurrytelescope-3.jpg",
+  "editorial/sources/2027-01-04-blurrytelescope/blurrytelescope-4.jpg",
+  "editorial/sources/2027-01-04-blurrytelescope/blurrytelescope-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Hubble above the Earth, 1997",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo PIA18165 (Hubble above the Earth, 1997)",
+  "NASA photo sts061-99-002 (Hubble with new solar panels, December 1993)",
+  "NASA photo 9408670 (the galaxy M100 before and after the repair)",
+  "NASA photo s31-151-008 (Hubble leaves the shuttle, April 1990)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This telescope was built with a mistake.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Wrong by 1/50|of a hair.",
+  "Everything|was blurred.",
+  "Then astronauts|brought it glasses."
+ ],
+ "gives": "the most expensive pair of glasses ever delivered",
+ "cta": {
+  "title": "When did you last have your eyes checked?",
+  "line": "Tell us below."
+ },
+ "body": "Hubble went up in 1990 and saw everything blurred: the edge of its mirror was too flat by one fiftieth of the width of a hair. In December 1993 astronauts flew up and fitted small mirrors that work like glasses. These two pictures are the same galaxy, before and after.\n\nPictures and source: NASA.",
+ "tags": "#hubble #nasa #space #astronomy #engineering",
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "facts": [
+  "science.nasa.gov, Hubble mirror flaw and optics, read 31 December 2026: 1/50th the width of a human hair, corrective mirrors like eyeglasses, STS-61, December 1993",
+  "NASA photograph 9408670: M100 before and after"
+ ],
+ "music": "Mixkit, free stock music, track 40"
+}

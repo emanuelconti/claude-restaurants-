@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-04",
+  "title": "This robot was built to land upside down.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This robot was built to land upside down.\n\nIceNode, a NASA prototype 2.4 metres long. No propeller: it drifts under the ice, then opens three thin legs and holds on to the ceiling, to measure how fast the ice melts. Here it is under Lake Superior. The plan is a group of them under Antarctica, for up to a year.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#robotics #nasa #antarctica #climate #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 614",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "NASA photo PIA26421 (IceNode under the ice of Lake Superior, 2022)",
+    "NASA photo PIA26349 (the camp on the ice north of Alaska, March 2024)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, IceNode under the ice of Lake Superior, 2022",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "This arm was built to walk.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This arm was built to walk.\n\nCanadarm2, the arm of the Space Station, 17 metres long. It has no fixed shoulder: there is a hand at both ends. One holds on to the station, the other lets go and reaches for the next grip, and so the whole arm walks outside like a caterpillar.\n\nPictures and source: NASA.\n\nSources: NASA; Canadian Space Agency.\n\n#robotics #nasa #spacestation #canada #engineering",
+  "photo_sources": [
+    "editorial/sources/2027-01-04-walkingarm/walkingarm-1.jpg",
+    "editorial/sources/2027-01-04-walkingarm/walkingarm-2.jpg",
+    "editorial/sources/2027-01-04-walkingarm/walkingarm-3.jpg",
+    "editorial/sources/2027-01-04-walkingarm/walkingarm-4.jpg",
+    "editorial/sources/2027-01-04-walkingarm/walkingarm-5.jpg"
+  ],
+  "photo_credits": "NASA, the arm over the Earth (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-04",
+  "slot": 9,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "A hand at each end.",
+    "One holds, the other lets go.",
+    "Like a caterpillar."
+  ],
+  "gives": "why this arm has no shoulder",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Canadian Space Agency"
+  ]
+}

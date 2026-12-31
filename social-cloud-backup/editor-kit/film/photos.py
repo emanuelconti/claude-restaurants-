@@ -12,6 +12,9 @@
                                                                        touches the photograph and softer the higher it goes. How much must not
                                                                        be more than the free sky. x0-x1@y: columns where a spire or a tree stands
                                                                        against the sky from the height y down (flat tops: y below zero, @-.06)
+    $P editor-kit/film/photos.py turn NEW=name:left:.47:.59            a photograph that turns on the screen until what lies on its side stands up (the man on
+                                                                       the Moon's wall, 1 January 2027): clips/NEW.mp4, 3.4 seconds. left or right: the edge
+                                                                       that goes down; the middle of the thing (share of the width) before and after the turn
     $P editor-kit/film/photos.py look OUT.jpg HEIGHT COLUMNS name ...  pictures of clips/ on one sheet, with their sizes
     $P editor-kit/film/photos.py places OUT.jpg "neuschwanstein" ...   photographs of a place BY ITS NAME: public code on GitHub that writes the place beside an
                                                                        unsplash address. Best guesses first, ids in OUT.txt. Many are wrong: take only
@@ -294,6 +297,36 @@ def places(out, *names):
     print(sheet(out, tiles, 8, 230, 200) if tiles else 'nothing found')
 
 
+def turned(second, side, before, after, width, wide, height):
+    """What Image.transform needs to draw the photograph at this second: it stays still, turns in one second, then comes slowly closer. The frame is always full."""
+    u = max(0, min(1, second - .25))
+    e = u * u * (3 - 2 * u)
+    way = 1 if side == 'left' else -1
+    angle, cx, cy = way * np.pi / 2 * e, (before + (after - before) * e) * width, (.5 + .03 * e) * height
+    c, s = abs(np.cos(angle)), abs(np.sin(angle))
+    need = max((1080 * c + 1920 * s) / 2 / min(cx, wide - cx), (1080 * s + 1920 * c) / 2 / min(cy, height - cy)) * (1.004 + .024 * max(0, second - 1.25))
+    a, b = np.cos(angle) / need, np.sin(angle) / need
+    return (a, -b, cx - a * 540 + b * 960, b, a, cy - b * 540 - a * 960)
+
+
+def turn(photo, new, side='left', before=.5, after=.5):
+    """The edge `side` goes down. Behind the head there must be room for the words: the photograph is mirrored there for a quarter of its width."""
+    src = np.asarray(Image.open(photo).convert('RGB'))
+    if side == 'right':
+        src, before, after = src[:, ::-1], 1 - before, 1 - after       # one way only: the other one is its mirror, mirrored back at the end
+    height, width = src.shape[:2]
+    img = Image.fromarray(np.pad(src, ((0, 0), (0, int(width * .24)), (0, 0)), mode='reflect'))
+    full, light = clips() / f'{new}.mp4', clips().parent / 'clips360' / f'{new}.mp4'
+    pipe = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', '30', '-i', '-', '-vf', ('hflip,' if side == 'right' else '') + 'format=yuv420p',
+                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '15', '-g', '30', str(full)], stdin=subprocess.PIPE)
+    for k in range(102):
+        pipe.stdin.write(np.asarray(img.transform((1080, 1920), Image.AFFINE, turned(k / 30, 'left', before, after, width, img.width, height), resample=Image.BICUBIC)).tobytes())
+    pipe.stdin.close()
+    pipe.wait()
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(full), '-vf', 'scale=360:-2', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-g', '15', str(light)], check=True)
+    return full
+
+
 def main(what, *rest):
     if what == 'ids':
         got = [x for x in tried(lambda i: (i, unsplash(i, 420, 70)), rest[1:])]
@@ -320,6 +353,11 @@ def main(what, *rest):
             new, more, strip, *fade = how.split(':')
             print(save(sky(Image.open(clips() / f'{name}.jpg'), float(more), float(strip), *map(float, fade)), new))
             note(**{new: book().get(name)})
+    elif what == 'turn':
+        for a in rest:
+            new, how = a.split('=', 1)
+            name, edge, before, after = how.split(':')
+            print(turn(clips() / f'{name}.jpg', new, edge, float(before), float(after)))
     elif what == 'clouds':
         for a in rest:
             name, how = a.split('=', 1)

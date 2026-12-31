@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 14,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-crookedwing/crookedwing-1.jpg",
+  "editorial/sources/2027-01-03-crookedwing/crookedwing-2.jpg",
+  "editorial/sources/2027-01-03-crookedwing/crookedwing-3.jpg",
+  "editorial/sources/2027-01-03-crookedwing/crookedwing-4.jpg",
+  "editorial/sources/2027-01-03-crookedwing/crookedwing-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the AD-1 from below",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo EC81-14632 (the AD-1 from below)",
+  "NASA photo EC80-12694 (the positions of its wing, painted by NASA on the photograph)",
+  "NASA photo EC81-15846 (the AD-1 in flight)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plane was built to fly crooked.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "One wing|on one pivot.",
+  "It turned|up to 60 degrees.",
+  "79 flights.|It worked."
+ ],
+ "gives": "why a plane would fly with a slanted wing",
+ "cta": {
+  "title": "Would you book a window seat?",
+  "line": "Tell us below."
+ },
+ "body": "NASA AD-1, California, 1979 to 1982: a small jet with one wing on a pivot. Straight to take off and land, turned up to 60 degrees to meet less drag. It flew 79 times and showed that it can be done. No airliner has tried it.\n\nPictures and source: NASA.",
+ "tags": "#nasa #aviation #engineering #airplane #design",
+ "sources": [
+  "NASA",
+  "NASA Technical Reports Server"
+ ],
+ "facts": [
+  "nasa.gov/reference/ad-1 and Thinking Obliquely, read 31 December 2026: wing pivoted up to 60 degrees, 79 flights from 1979 to 1982",
+  "en.wikipedia.org, NASA AD-1: the same figures"
+ ],
+ "music": "Mixkit, free stock music, track 505"
+}

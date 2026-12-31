@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-04",
+  "title": "This robot was built to drive your car.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This robot was built to drive your car.\n\nRoboSimian, built by a NASA lab for disasters where people cannot go in. In June 2015, in a robot contest, it drove a car, got out by itself, took a drill and cut a hole in a wall. Its four limbs are identical: each can be a hand or a foot.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory; Caltech.\n\n#robotics #robot #nasa #engineering #technology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 580",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory",
+    "Caltech"
+  ],
+  "footage": [
+    "NASA photo PIA19325 (the robot at the wheel, 2015)",
+    "NASA photo PIA19324 (the robot gets out)",
+    "NASA photo PIA19326 (the robot cuts the wall)",
+    "NASA photo PIA19328 (its limbs)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the robot at the wheel, 2015",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

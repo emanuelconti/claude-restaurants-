@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-04",
+  "title": "This robot was built to carry a house.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This robot was built to carry a house.\n\nATHLETE, a NASA prototype half the size of the real thing, made to move houses on the Moon. Six legs, a wheel on each: it rolls on flat ground and locks them to walk on rocks. Here it steps off a model of its lander. The film is sped up.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#nasa #robotics #robot #moon #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 645",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "NASA/JPL-Caltech, \"ATHLETE Rover Busts a Move\", July 2010 (archive.org athlete20100729-1280-i)"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech, \"ATHLETE Rover Busts a Move\", July 2010 (archive.org athlete20100729-1280-i)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

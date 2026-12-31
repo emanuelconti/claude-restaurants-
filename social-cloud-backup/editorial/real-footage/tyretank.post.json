@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-tyretank/tyretank-1.jpg",
+  "editorial/sources/2027-01-03-tyretank/tyretank-2.jpg",
+  "editorial/sources/2027-01-03-tyretank/tyretank-3.jpg",
+  "editorial/sources/2027-01-03-tyretank/tyretank-4.jpg",
+  "editorial/sources/2027-01-03-tyretank/tyretank-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the little tank and the tyre, 27 July 1995",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo EC95-43199-7 (the little tank and the tyre, 27 July 1995)",
+  "NASA photo EC93-41018-11 (the Convair 990 that landed the tyres)",
+  "NASA photo ED95-43234-1 (a landing on the bare rim)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This toy tank was built to drill a tyre.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "NASA tested tyres|for the shuttle.",
+  "One could burst like|two sticks of dynamite.",
+  "So a toy|went near."
+ ],
+ "gives": "the smallest tank with the most dangerous job",
+ "cta": {
+  "title": "What did your toys ever do?",
+  "line": "Tell us below."
+ },
+ "body": "California, 1995. NASA tested the shuttle’s tyres under an old airliner. A damaged one could burst with the energy of two and a half sticks of dynamite. So the team took a model tank kit, gave it a drill and a camera, and sent it to let the air out.\n\nPictures and source: NASA.",
+ "tags": "#nasa #spaceshuttle #engineering #modelkit #robotics",
+ "sources": [
+  "NASA",
+  "NASA Technical Reports Server"
+ ],
+ "facts": [
+  "nasa.gov, photograph EC95-43199-7 and CV-990 Landing Systems Research Aircraft, read 31 December 2026: Tire Assault Vehicle from a 1/16 model kit, radio-controlled, with video, two and one-half sticks of dynamite",
+  "ntrs.nasa.gov 19960022410: a radio-controlled vehicle to relieve tyre pressure"
+ ],
+ "music": "Mixkit, free stock music, track 738",
+ "instead_of": "5 games robots already win"
+}

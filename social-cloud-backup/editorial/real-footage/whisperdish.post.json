@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-whisperdish/whisperdish-1.jpg",
+  "editorial/sources/2027-01-05-whisperdish/whisperdish-2.jpg",
+  "editorial/sources/2027-01-05-whisperdish/whisperdish-3.jpg",
+  "editorial/sources/2027-01-05-whisperdish/whisperdish-4.jpg",
+  "editorial/sources/2027-01-05-whisperdish/whisperdish-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the antenna of Goldstone under the stars, September 2025",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo PIA26716 (the antenna of Goldstone under the stars, September 2025)",
+  "NASA photo PIA13277 (the same antenna by day)",
+  "NASA photo PIA17790 (the same antenna at night)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This dish was built to hear a whisper.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "2,700 tons|on a film of oil.",
+  "Voices from 25 billion|km away.",
+  "Weaker than|a watch battery."
+ ],
+ "gives": "how we still hear the farthest things we made",
+ "cta": {
+  "title": "What did you last really listen to?",
+  "line": "Tell us below."
+ },
+ "body": "A NASA antenna in the Mojave Desert, 70 metres wide: 2,700 tons that turn on a film of oil, to follow a dot in the sky. Dishes like this hear the Voyager probes, more than 20 billion km away, billions of times weaker than the battery of a watch.\n\nPictures and source: NASA.",
+ "tags": "#nasa #voyager #space #engineering #antenna",
+ "sources": [
+  "NASA",
+  "CSIRO"
+ ],
+ "facts": [
+  "nasa.gov, Antennas of the DSN, read 31 December 2026: 70 metres, six million pounds of moving structure; jpl.nasa.gov PIA13320: it glides on a film of oil",
+  "csiro.au, August 2023: the signal of Voyager 2 is billions of times weaker than the power of a tiny watch battery"
+ ],
+ "music": "Mixkit, free stock music, track 382",
+ "instead_of": "6 investor questions, translated"
+}

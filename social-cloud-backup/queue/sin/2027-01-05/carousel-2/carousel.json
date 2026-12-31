@@ -1,62 +1,36 @@
 {
-  "title": "6 free things NASA gives to everybody",
+  "title": "This umbrella was built to touch the Sun.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 free things NASA gives to everybody\n\nSearch each name with the word NASA and open NASA's own page. The logo and pictures of people have their own rules.\n\nLook at picture 7 again. The tiny light beside the Moon is us.\n\nWhich one didn't you know?\n\nSource: NASA.\n\n#nasa #space #science #stem #free",
+  "caption": "This umbrella was built to touch the Sun.\n\nThe shield of the Parker Solar Probe: 11 centimetres of carbon foam, 97% air. In front it gets close to 1,400 degrees, the instruments behind it stay at about 30. On 24 December 2024 it flew past the Sun at 692,000 km an hour, faster than anything people ever made.\n\nPictures and source: NASA.\n\nSources: NASA; Guinness World Records.\n\n#nasa #sun #parkersolarprobe #engineering #space",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_10/SLS_MAF_20260401_ArtemisIILaunch_10~large.jpg#crop=0.27,0,0.803,1",
-    "https://images-assets.nasa.gov/image/EARTH_DAY_2019_WEB/EARTH_DAY_2019_WEB~orig.jpg#crop=0,0.08,1,0.705",
-    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~large.jpg#crop=0.13,0,0.88,1",
-    "https://images-assets.nasa.gov/image/iss035e017286/iss035e017286~large.jpg#crop=0.2,0,0.733,1",
-    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002034/GSFC_20171208_Archive_e002034~large.jpg#crop=0.42,0,0.958,1",
-    "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~large.jpg#crop=0.25,0,0.783,1",
-    "https://images-assets.nasa.gov/image/art002e009567/art002e009567~large.jpg#crop=0.36,0,0.96,1",
-    "https://images-assets.nasa.gov/image/PIA06193/PIA06193~orig.jpg#crop=0.2955,0,0.7045,1"
+    "editorial/sources/2027-01-05-sunshield/sunshield-1.jpg",
+    "editorial/sources/2027-01-05-sunshield/sunshield-2.jpg",
+    "editorial/sources/2027-01-05-sunshield/sunshield-3.jpg",
+    "editorial/sources/2027-01-05-sunshield/sunshield-4.jpg",
+    "editorial/sources/2027-01-05-sunshield/sunshield-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media); NASA, ESA, Hubble Heritage Team (STScI/AURA) (NASA media)",
+  "photo_credits": "NASA, the shield is lifted, June 2018 (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 2,
-  "format": 15,
+  "format": 12,
   "layout": "native",
   "box": "white",
   "points": [
-    [
-      "Posters.",
-      "Print this one. Or fourteen trips to other worlds."
-    ],
-    [
-      "3D models.",
-      "You can print the Pillars of Creation at home."
-    ],
-    [
-      "Books.",
-      "“Earth at Night”: 200 pages, free to download."
-    ],
-    [
-      "Their software.",
-      "Hundreds of programs. Some only for the US."
-    ],
-    [
-      "NASA+.",
-      "Live launches, with no ads."
-    ],
-    [
-      "The photos.",
-      "Use them. Just say they're from NASA."
-    ]
+    "1,400 degrees in front.",
+    "30 degrees behind it.",
+    "692,000 km an hour."
   ],
-  "gives": "Somebody who loves space finds six free things from NASA, with the limits said plainly.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how to go near the Sun without melting",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
   "sources": [
-    "NASA"
+    "NASA",
+    "Guinness World Records"
   ]
 }

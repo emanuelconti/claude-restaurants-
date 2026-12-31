@@ -1,0 +1,153 @@
+{
+ "brand": "sin",
+ "title": "This spacesuit was sewn by bra makers.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This spacesuit was sewn|*by bra makers.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "21 layers, stitched|*on sewing machines.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Allowed mistake: less|*than half a millimetre.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.7,
+   "size": 84,
+   "at": 7.9,
+   "text": "Some layers are|*the cloth of girdles.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you trust|*your tailor with this?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "suA.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2.4
+  },
+  {
+   "at": 2.55,
+   "clip": "suB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 5.15,
+   "clip": "suC.mp4",
+   "path": [
+    [
+     0,
+     0.24,
+     0.5,
+     1
+    ],
+    [
+     2.65,
+     0.24,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 7.8,
+   "clip": "suD.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1
+    ],
+    [
+     2.55,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.2
+  },
+  {
+   "at": 10.35,
+   "clip": "suA.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.15
+    ],
+    [
+     2.9,
+     0.55,
+     0.5,
+     1.25
+    ]
+   ],
+   "from": 5.5
+  }
+ ],
+ "music": {
+  "track": 697,
+  "from": 103.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-04",
+  "title": "This fridge was built to freeze a telescope.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This fridge was built to freeze a telescope.\n\nHouston, July 2017: the Webb telescope went into this chamber, the door of 40 tons closed, and the air and the heat were taken out, down to about minus 233 degrees. For about 100 days nobody opened it, not even when Hurricane Harvey flooded the city.\n\nPictures and source: NASA.\n\nSources: NASA; Scientific American.\n\n#nasa #webbtelescope #engineering #houston #space",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 614",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA",
+    "Scientific American"
+  ],
+  "footage": [
+    "NASA Goddard: Webb_Mirror_Phasing_ChamberA_Social_media-h264",
+    "NASA Goddard: MAC_Panels_Plenum_Contamination-h264"
+  ],
+  "credits": [
+    {
+      "by": "NASA Goddard: Webb_Mirror_Phasing_ChamberA_Social_media-h264",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA Goddard: MAC_Panels_Plenum_Contamination-h264",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

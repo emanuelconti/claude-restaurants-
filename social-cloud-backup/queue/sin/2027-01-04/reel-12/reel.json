@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-04",
+  "title": "These wheels were built to write on Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.12,
+  "caption": "These wheels were built to write on Mars.\n\nThe wheels of the rover Curiosity have holes in the tread. At every turn they print dots and dashes in the sand: J, P, L in Morse code, the lab that built it. The rover looks back at that pattern to measure how far it has really gone.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#mars #nasa #curiosityrover #robotics #morsecode",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 837",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "NASA photo PIA17751 (a wheel of Curiosity on Mars, made brighter)",
+    "NASA photo PIA16112 (the wheel and its tracks, 2012)",
+    "NASA photo PIA16111 (the letters marked by NASA)",
+    "NASA photo PIA18590 (tracks in the sand, 2014)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, a wheel of Curiosity on Mars, made brighter",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

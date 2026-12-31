@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 8,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-apebot/apebot-1.jpg",
+  "editorial/sources/2027-01-04-apebot/apebot-2.jpg",
+  "editorial/sources/2027-01-04-apebot/apebot-3.jpg",
+  "editorial/sources/2027-01-04-apebot/apebot-4.jpg",
+  "editorial/sources/2027-01-04-apebot/apebot-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the robot at the wheel, 2015",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo PIA19325 (the robot at the wheel, 2015)",
+  "NASA photo PIA19324 (the robot gets out)",
+  "NASA photo PIA19326 (the robot cuts the wall)",
+  "NASA photo PIA19328 (its limbs)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This robot was built to drive your car.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "It drives|and climbs out alone.",
+  "It drills|a hole in the wall.",
+  "Four limbs,|all the same."
+ ],
+ "gives": "why a rescue robot looks like an ape",
+ "cta": {
+  "title": "Would you sit next to it?",
+  "line": "Tell us below."
+ },
+ "body": "RoboSimian, built by a NASA lab for disasters where people cannot go in. In June 2015, in a robot contest, it drove a car, got out by itself, took a drill and cut a hole in a wall. Its four limbs are identical: each can be a hand or a foot.\n\nPictures and source: NASA.",
+ "tags": "#robotics #robot #nasa #engineering #technology",
+ "sources": [
+  "NASA",
+  "Jet Propulsion Laboratory",
+  "Caltech"
+ ],
+ "facts": [
+  "jpl.nasa.gov, RoboSimian Drives, Walks and Drills in Robotics Finals, June 2015, read 31 December 2026: fifth place, drove, exited the vehicle, cut the drywall",
+  "jpl.nasa.gov PIA19324, PIA19325, PIA19326, PIA19328"
+ ],
+ "music": "Mixkit, free stock music, track 580"
+}

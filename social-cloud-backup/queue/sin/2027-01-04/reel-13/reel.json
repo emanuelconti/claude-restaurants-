@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-04",
+  "title": "This plane was built for ten seconds of fire.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This plane was built for ten seconds of fire.\n\nX-43A, NASA, 16 November 2004: a plane 3.7 metres long, nobody on board. A bomber dropped it, a rocket threw it to 33 km, and its engine burned the air for about ten seconds at almost ten times the speed of sound. Then it came down in the Pacific, as planned.\n\nPictures and source: NASA.\n\nSources: NASA; Guinness World Records.\n\n#nasa #aviation #hypersonic #engineering #airplane",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 599",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "NASA",
+    "Guinness World Records"
+  ],
+  "footage": [
+    "NASA Armstrong: AFRC-2025-14538-02-X-43 Flight 3 20 Year RetrospectiveYT",
+    "NASA photo EC01-0182-35 (the rocket of the first X-43A lights, 2001)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Armstrong: AFRC-2025-14538-02-X-43 Flight 3 20 Year RetrospectiveYT",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, the rocket of the first X-43A lights, 2001",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

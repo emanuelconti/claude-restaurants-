@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-04",
+  "title": "This telescope was built with a mistake.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This telescope was built with a mistake.\n\nHubble went up in 1990 and saw everything blurred: the edge of its mirror was too flat by one fiftieth of the width of a hair. In December 1993 astronauts flew up and fitted small mirrors that work like glasses. These two pictures are the same galaxy, before and after.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#hubble #nasa #space #astronomy #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 40",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ],
+  "footage": [
+    "NASA photo PIA18165 (Hubble above the Earth, 1997)",
+    "NASA photo sts061-99-002 (Hubble with new solar panels, December 1993)",
+    "NASA photo 9408670 (the galaxy M100 before and after the repair)",
+    "NASA photo s31-151-008 (Hubble leaves the shuttle, April 1990)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Hubble above the Earth, 1997",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}
