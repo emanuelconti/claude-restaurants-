@@ -29,15 +29,15 @@
         },
         {
           "date": "2027-01-03",
-          "queued_items": 4,
-          "approved_items": 4,
+          "queued_items": 10,
+          "approved_items": 10,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-04",
-          "queued_items": 4,
-          "approved_items": 4,
+          "queued_items": 9,
+          "approved_items": 9,
           "complete": true,
           "review_required": []
         },
@@ -72,15 +72,15 @@
         },
         {
           "date": "2027-01-01",
-          "queued_items": 17,
-          "approved_items": 17,
+          "queued_items": 12,
+          "approved_items": 12,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-02",
-          "queued_items": 16,
-          "approved_items": 16,
+          "queued_items": 12,
+          "approved_items": 12,
           "complete": true,
           "review_required": []
         },
@@ -118,48 +118,48 @@
     "gms": {
       "timezone": "Asia/Singapore",
       "market_date": "2026-12-31",
-      "days_covered_including_today": 5,
+      "days_covered_including_today": 6,
       "coverage": [
         {
           "date": "2026-12-31",
-          "queued_items": 17,
-          "approved_items": 17,
+          "queued_items": 16,
+          "approved_items": 16,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-01",
-          "queued_items": 10,
-          "approved_items": 10,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2027-01-02",
-          "queued_items": 11,
-          "approved_items": 11,
-          "complete": true,
-          "review_required": []
-        },
-        {
-          "date": "2027-01-03",
           "queued_items": 6,
           "approved_items": 6,
           "complete": true,
           "review_required": []
         },
         {
+          "date": "2027-01-02",
+          "queued_items": 8,
+          "approved_items": 8,
+          "complete": true,
+          "review_required": []
+        },
+        {
+          "date": "2027-01-03",
+          "queued_items": 8,
+          "approved_items": 8,
+          "complete": true,
+          "review_required": []
+        },
+        {
           "date": "2027-01-04",
-          "queued_items": 2,
-          "approved_items": 2,
+          "queued_items": 3,
+          "approved_items": 3,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-05",
-          "queued_items": 0,
-          "approved_items": 0,
-          "complete": false,
+          "queued_items": 2,
+          "approved_items": 2,
+          "complete": true,
           "review_required": []
         },
         {

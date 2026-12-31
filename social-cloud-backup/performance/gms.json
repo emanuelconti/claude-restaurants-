@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
-  "followers": 19,
-  "media_count": 422,
-  "insights_error": "GET 18085599278744441/insights: (#10) Application does not have permission for this action",
+  "followers": 20,
+  "media_count": 425,
+  "insights_error": "GET 17894595375479806/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Everyone you love is in this picture.",
+          "stamp": "2026-12-31T12:14:40+0000",
+          "url": "https://www.facebook.com/reel/1185211390548924/"
+        },
+        {
+          "title": "Two enemies met up here.",
+          "stamp": "2026-12-31T10:52:59+0000",
+          "url": "https://www.facebook.com/reel/1207016168386117/"
+        },
+        {
+          "title": "There is a golf ball on the Moon.",
+          "stamp": "2026-12-31T09:51:11+0000",
+          "url": "https://www.facebook.com/reel/1699820741586964/"
+        },
+        {
+          "title": "This record was made for aliens.",
+          "stamp": "2026-12-31T08:52:19+0000",
+          "url": "https://www.facebook.com/reel/1197728462834591/"
+        },
         {
           "title": "A mirror wrong by one fiftieth of a hair.",
           "stamp": "2026-12-31T07:58:17+0000",
@@ -112,26 +132,6 @@
           "title": "\u201cI'll be quick.\u201d He was not quick.",
           "stamp": "2026-12-29T10:43:19+0000",
           "url": "https://www.facebook.com/reel/1518522243552123/"
-        },
-        {
-          "title": "\u201cText me when you're home.\u201d It means love.",
-          "stamp": "2026-12-29T08:55:29+0000",
-          "url": "https://www.facebook.com/reel/1902923081136291/"
-        },
-        {
-          "title": "\u201cI'm staying in on New Year's Eve.\u201d",
-          "stamp": "2026-12-29T07:59:19+0000",
-          "url": "https://www.facebook.com/reel/2204798183452841/"
-        },
-        {
-          "title": "How long should a hug last?",
-          "stamp": "2026-12-29T05:54:37+0000",
-          "url": "https://www.facebook.com/reel/2175342703081011/"
-        },
-        {
-          "title": "'No worries if not!' She has worries.",
-          "stamp": "2026-12-29T05:01:33+0000",
-          "url": "https://www.facebook.com/reel/1796447191429371/"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "1",
+          "views": "5",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -214,7 +214,7 @@
           "title": "\u201cI don't want to talk about it.\u201d Episode one. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-30T05:48:20Z",
           "visibility": "public",
-          "views": "2",
+          "views": "4",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/4tQGYP_nPoo"
@@ -641,6 +641,45 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "This trip saved a whole year.",
+      "stamp": "2026-12-31T20:29:06+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhnOmw7BM48/"
+    },
+    {
+      "title": "This rose is a crash.",
+      "stamp": "2026-12-31T18:49:14+08:00",
+      "local_hour": 18,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhnDLTgpzTQ/"
+    },
+    {
+      "title": "Something out there is smiling.",
+      "stamp": "2026-12-31T17:48:23+08:00",
+      "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhm8Nkzy02O/"
+    },
+    {
       "title": "This golden mirror has a scar.",
       "stamp": "2026-12-31T16:47:40+08:00",
       "local_hour": 16,
@@ -662,7 +701,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhmx7cVtDnr/"
     },
@@ -675,7 +714,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhmuj06h3aG/"
     },
@@ -701,7 +740,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhmpWQURa5m/"
     },
@@ -714,7 +753,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhmmuyshb14/"
     },
@@ -766,7 +805,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 2,
+      "likes": 6,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhmEqJ5uOIc/"
     },
@@ -1250,50 +1289,11 @@
       "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhcx5riuMYv/"
-    },
-    {
-      "title": "This hoodie was built to talk to strangers.",
-      "stamp": "2026-12-27T18:11:18+08:00",
-      "local_hour": 18,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhcrqB6pAJe/"
-    },
-    {
-      "title": "\u201cI'm not dramatic.\u201d Every group has one.",
-      "stamp": "2026-12-27T17:17:11+08:00",
-      "local_hour": 17,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhcldZNBkXj/"
-    },
-    {
-      "title": "Stop asking 'any plans for New Year's?'",
-      "stamp": "2026-12-27T16:23:06+08:00",
-      "local_hour": 16,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhcfRr0NuXZ/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2026-12-31",
-  "taken_at": "2026-12-31T08:47:46+00:00",
+  "taken_at": "2026-12-31T12:53:56+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1342,13 +1342,13 @@
     },
     {
       "local_hour": 17,
-      "posts": 2,
-      "median_public_interactions": 1.0
+      "posts": 3,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 18,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 19,
