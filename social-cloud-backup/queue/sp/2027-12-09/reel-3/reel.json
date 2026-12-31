@@ -1,0 +1,30 @@
+{
+  "date": "2027-12-09",
+  "title": "This city paid for ads that say stay away.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.3,
+  "caption": "This city paid for ads that say stay away.\n\nAmsterdam, 2023. Whoever looked up a stag party from Britain found a video of the city: a night in a cell, a fine, and two words at the end. Stay away.\n\nOwn a bar? Your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSources: Euronews; NL Times.\n\n#amsterdam #cocktailbar #hospitality #barowner #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 852",
+  "format": 19,
+  "slot": 3,
+  "sources": [
+    "Euronews",
+    "NL Times"
+  ],
+  "footage": [
+    "Unsplash, photo 1534351590666-13e3e96b5017, 1512470876302-972faa2aa9a4 and 1517736996303-4eec4a66bb17 (Amsterdam), Unsplash License",
+    "Unsplash, photo 1543007630-9710e4a00a20 (a cocktail bar), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Amsterdam",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

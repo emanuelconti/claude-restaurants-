@@ -1,0 +1,30 @@
+{
+  "date": "2027-12-09",
+  "title": "In this tower the sun sets twice.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.5,
+  "caption": "In this tower the sun sets twice.\n\nBurj Khalifa, Dubai. At the top the sun sets about three minutes later than on the pavement. Watch it once, take the lift, watch it again.\n\nRun a studio? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSource: Gizmodo.\n\n#dubai #burjkhalifa #gymowner #pilatesstudio #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 199",
+  "format": 19,
+  "slot": 6,
+  "sources": [
+    "Gizmodo"
+  ],
+  "footage": [
+    "Unsplash, photo 1512453979798-5ea266f8880c (Dubai at dusk; more empty sky above it), Unsplash License",
+    "Unsplash, photo 1533395427226-788cee25cc7b (Burj Khalifa), Unsplash License",
+    "Unsplash, photo 1540497077202-7c8a3999166f (a gym), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Burj Khalifa in Dubai",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -34183,58 +34183,6 @@
     "publish_order": 16
   },
   {
-    "id": "sp-2027-01-01-1",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 1,
-    "title": "It takes 8 hours to empty this room.",
-    "folder": "queue/sp/2027-01-01/carousel-1",
-    "sha256": {
-      "carousel.json": "08880aef692125dd8555827546a4e6390ff9b1b9dbaa6a7e57ef57e107d27e24",
-      "slide-01.jpg": "859db93ad8d3047a5ec68da6337f1dab187dee750733a89b0a752355d7788c08",
-      "slide-02.jpg": "5b33f15296de13da0993015cc2de837f282f881c330d8975f846d3d0abb10ca1",
-      "slide-03.jpg": "124f40c834a6f1f3f2bd1b31dc1bcaa301013497d79aa6496fca5c46b1bcb5a4",
-      "slide-04.jpg": "476e7b981da39aeaea0b122f294613d6d66232c607258257eb120b7156b31cc7",
-      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: NASA's vacuum chamber in Ohio in one photograph and two shots, a bar and our page at the end; words readable everywhere; sound -12.9 LUFS, peak -1.7",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "reel.mp4": "b8aa416087f94b07b3fbeb2433110c723a45dfd0768afe8172d1a3e05e279992",
-      "reel.json": "d71bcf238770dd22f4a3c8da0c6f9dcd3d7feb9316d99e464d0651295bfa47f9",
-      "cover.jpg": "0e41d5ec7b2c3798a086715483f96efc000e1b065ee1c8010a96f1e293ed036a"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.5 s 1080x1920 30 fps, mean -16.6 dB, peak -1.7 dB."
-  },
-  {
-    "id": "sp-2027-01-01-2",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 2,
-    "title": "This town hid Mount Fuji.",
-    "folder": "queue/sp/2027-01-01/carousel-2",
-    "sha256": {
-      "carousel.json": "441719efec5e0b88f54b9835999598c61a0dfa50a2aa933147e4e441f4396af8",
-      "slide-01.jpg": "09961a77313eb9d7e2a03e7b63e29d2f226501485322f974ddd08ff2e84f1d80",
-      "slide-02.jpg": "c98496344ef3a01a78358e9c6835c9edef3e0f95afeca5dd52cf88ae9ff4991c",
-      "slide-03.jpg": "95db9efed8a4b06d020b5a9c8606e0194bda1913c1877f36297b30c9a960d9a7",
-      "slide-04.jpg": "46b033d5856fae36e5e7ff6479052ec520c47f0bd4fc6c93f46141c712f5461a",
-      "slide-05.jpg": "aa0e068cb7658f5882186057a91f4bf76009379f56efdc72ede96e154805f7fb"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: three real photographs of Mount Fuji, the black net drawn by us and said so in the caption, a restaurant and our page; sound -15.3 LUFS, peak -1.9",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-2",
-    "reel_sha256": {
-      "reel.mp4": "c61366dcd9a5d993fdfd1dc36731b8b53360bfa258d592682cc11d9b449063b8",
-      "reel.json": "e7f9a9abc3d41168b1a0b0b3eea1630e275bc25e0655c51b8eb75d13b4031959",
-      "cover.jpg": "3418dfc821a84a2fabfc2e914079882bdcf4df3aedd88277c281d33480d79339"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.9 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB."
-  },
-  {
     "id": "sp-2027-01-01-3",
     "brand": "sp",
     "date": "2027-01-01",
@@ -34259,32 +34207,6 @@
       "cover.jpg": "b21f0effe5fd25fe28dc4aa7b592c1b7df59cac3a9a5457ec2d24638abed08b5"
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 18.3 s 1080x1920 30 fps, mean -14.4 dB, peak -1.5 dB."
-  },
-  {
-    "id": "sp-2027-01-01-4",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 4,
-    "title": "This city paid for ads that say stay away.",
-    "folder": "queue/sp/2027-01-01/carousel-4",
-    "sha256": {
-      "carousel.json": "6082714a6b823bab74ba5201c3fbc7584041b5f9860a5e9fc8dcc6d07b66ea7a",
-      "slide-01.jpg": "7b111a50bc3398b546e5b7e233ff03c41b59648e5a7a94a53e2f70442e8538bf",
-      "slide-02.jpg": "cf760dab1e51481cc8fbb954fb8eaf1da70edf378b8951064b411b41ce8526c4",
-      "slide-03.jpg": "b14ac10547a0968f95514a679449c5c69936c43f0dbe9929891f2e3c99ec8c24",
-      "slide-04.jpg": "29656de96dc5f21a541057147c484e1548a9c4cf0ac96a90cf1676ab7562469e",
-      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: three real photographs of Amsterdam, a bar and our page at the end; words readable everywhere; sound -14.5 LUFS, peak -1.3 after a small cut",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-4",
-    "reel_sha256": {
-      "reel.mp4": "6b8bfdfe48dee058761f52f8057ae700d83c1f7e36aaf0940d20b9b23d13590c",
-      "reel.json": "afc050a92d8d50189b8c61433c6e7d21afa5e1e09cdd16a2e30b0ba41c324a1e",
-      "cover.jpg": "8c69b894394a61d657daac66468b8bb59b0fa50b6f7c7b75611a2ffc2a1845d5"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 16.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.7 dB."
   },
   {
     "id": "sp-2027-01-01-5",
@@ -34337,58 +34259,6 @@
       "cover.jpg": "bc33095e092b7dedece6644202aadba493efff1c2cd1075aa92b4856e8846d85"
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 15.9 s 1080x1920 30 fps, mean -17.3 dB, peak -1.6 dB."
-  },
-  {
-    "id": "sp-2027-01-01-7",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 7,
-    "title": "Old coins keep this clock on time.",
-    "folder": "queue/sp/2027-01-01/carousel-7",
-    "sha256": {
-      "carousel.json": "975c0c3ab8248efe69aa3e48077917e90c254ba1fe920bc175198800ffcb890a",
-      "slide-01.jpg": "9ceb3b079dc2c8f1005b76001f59acc719f7af9eedf0553dd7ad34dc647cf166",
-      "slide-02.jpg": "90c8db8f0b4a043e0cb8f60c3911edb627466b7dc9934ce96b8bb2ab955e19dc",
-      "slide-03.jpg": "35fd8f3b2d63e7d91ec11968bceca9471cdb13fd775d8793fb0e6c225770bdde",
-      "slide-04.jpg": "72eb48db7c41e87d092d8a98b2d48c2c05f0cab645f6aacfa1758e6605d0c937",
-      "slide-05.jpg": "0f3c1ec497da249d4f2c8f249b149ec49e0b12682c0b8dada441fa988c6e471e"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: the Great Clock from close and at dusk, a hotel room and our page at the end; words readable, the clock's face never covered; sound -15.0 LUFS, peak -1.1",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-7",
-    "reel_sha256": {
-      "reel.mp4": "94b41326c897a3f7039ab58d607f660bfbf383f80c7b705adc6cd391acdaf155",
-      "reel.json": "aa4a5ea5e0e45e3dc22605af49a47e11f2f532298dee5382670de89b05c4cdd4",
-      "cover.jpg": "c5461af5f38bc00af55a9a08a0763a6c5113198761950a00ec6db676ef668618"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 15.8 s 1080x1920 30 fps, mean -16.2 dB, peak -1.0 dB."
-  },
-  {
-    "id": "sp-2027-01-01-8",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 8,
-    "title": "They closed this tower to straighten it.",
-    "folder": "queue/sp/2027-01-01/carousel-8",
-    "sha256": {
-      "carousel.json": "04b838fb37ec448de07673df19e068c5d842681fd7d55125b906c906f47b9d2a",
-      "slide-01.jpg": "2252e39f0532817865294c798216853ca4911c4d101e17b2c713b4dcb1175c06",
-      "slide-02.jpg": "45292745259e2f825c39ee1ab8cf622ebb4e16b95fa8435b6c8ed5cbd6fbb44c",
-      "slide-03.jpg": "09a402481da80b5a40dcbef2b4da375ec50c7f92520d9609433f2a64ae045d8f",
-      "slide-04.jpg": "14c2810d7344fd243597682d885e82eb93054d8e21b7fc34c3ccabd00546c1ab",
-      "slide-05.jpg": "a3fd8bdaf5f23e1a562c9b36d5fad58dd8505c5a2fceec74850e4f8bdbc7f1d9"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: the Leaning Tower whole, from close and again whole, more sky painted above it for the words, a restaurant and our page; sound within limits after a small cut",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "reel.mp4": "9eed20e4ccbd242bbc174a1b5e8a5e124003e4caac35c63fbb200cf4fdde1ec7",
-      "reel.json": "187fe1c438f911b06d60a7f9ba041d53c6652ecb41d7cb4d31c41c49aeee1f8b",
-      "cover.jpg": "aaf3608f988992a8ec80a34b8b97d4f3a15daa42e199ada847b94c7bd403661b"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.9 s 1080x1920 30 fps, mean -18.0 dB, peak -1.2 dB."
   },
   {
     "id": "gms-2026-12-31-7",
@@ -34931,32 +34801,6 @@
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.0 s 1080x1920 30 fps, mean -16.5 dB, peak -4.9 dB."
   },
   {
-    "id": "sp-2027-01-01-12",
-    "brand": "sp",
-    "date": "2027-01-01",
-    "slot": 12,
-    "title": "In this tower the sun sets twice.",
-    "folder": "queue/sp/2027-01-01/carousel-12",
-    "sha256": {
-      "carousel.json": "05adc5243e941b7bd14ebf7f3819dd181a5268f0531bd9d71a573b29318b9784",
-      "slide-01.jpg": "cd5895180ee4907f8ca081313ba244825646fa0dec9ddc37f495e3dd1cac4173",
-      "slide-02.jpg": "a76f7f06557e4827d8d74d945570f2e41b5a5c031a3526b6695c65c83b52acd0",
-      "slide-03.jpg": "4bf226620a01c7a8636cb1e03cd60a1b521ffe353e5210fcf6ed963c5eba5cde",
-      "slide-04.jpg": "64a4ca1f71cd62e32ad6f4245f895645338108f962c59c6ee2e50ac966aebb7e",
-      "slide-05.jpg": "67f03f74c9c526a0c1cb27b0447c3fb5578162c87673b91ccf8bef49c1b59500"
-    },
-    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words clear of the tower, the page and the bio at the end, sound measured",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-12",
-    "reel_sha256": {
-      "reel.mp4": "c951d4db9893867e6e7bb32f981e1e6d0ae73de9503343b20c2c46190b3646e2",
-      "reel.json": "6dca46d75d404e98a1dd552f1368a3c2e60f2c378db47726239400f39a9dfd86",
-      "cover.jpg": "31089e62c1d65102b745dccc1e9ee210d36fa52f7551b2ecaca9d858a7fb2fc6"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 18.5 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB."
-  },
-  {
     "id": "sp-2027-01-01-11",
     "brand": "sp",
     "date": "2027-01-01",
@@ -35469,33 +35313,6 @@
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 16.3 s 1080x1920 30 fps, mean -14.8 dB, peak -1.4 dB.",
     "publish_order": 22
-  },
-  {
-    "id": "sp-2026-12-31-21",
-    "brand": "sp",
-    "date": "2026-12-31",
-    "slot": 21,
-    "title": "A star sang here 13 years before it opened.",
-    "folder": "queue/sp/2026-12-31/carousel-21",
-    "sha256": {
-      "carousel.json": "024da4df73c610985f03b897fabbb24f6934c7dabfa247d57e2e18bbe80beda8",
-      "slide-01.jpg": "4ff8eaff0a738c691f443683a6b85aa2d465aaad73295f2a45632b52d6371c11",
-      "slide-02.jpg": "3030516508e59a9d399b3d93562c1b1d3b95558e627e3806e5d64d7ed0ac0e55",
-      "slide-03.jpg": "6611f863dca522cba81aaad1d6ae01e80d8b35de4facbb11f993ae7a2802c0b6",
-      "slide-04.jpg": "5b7bc4a0942111bfc16bdfce698fc8091b1c83cccb7ded42c602648472b68063",
-      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
-    },
-    "qa": "Companion of the Reel, never posted on its own. read the previews, then 12 moments of the finished film and its sound levels",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-21",
-    "reel_sha256": {
-      "reel.mp4": "4072c2b00e75f1d17a8c4accd3cb8d7a9778c2b4e1c4d3906765b682534eefaf",
-      "reel.json": "869d786bdafdd8d9e6761c2a6dd06670c3a8e54b9e9c44314455c659b29459bb",
-      "cover.jpg": "97d175bea117feeaf3d42a9ab9a7d54549d4e57cce42bf240c18ae2ea2f310a1"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 19.1 s 1080x1920 30 fps, mean -16.0 dB, peak -1.7 dB.",
-    "publish_order": 23
   },
   {
     "id": "sp-2026-12-31-22",
@@ -36255,33 +36072,6 @@
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 19.4 s 1080x1920 30 fps, mean -17.0 dB, peak -1.9 dB.",
     "publish_order": 3
-  },
-  {
-    "id": "sp-2027-01-02-3",
-    "brand": "sp",
-    "date": "2027-01-02",
-    "slot": 3,
-    "title": "Here, nobody just paints their own house.",
-    "folder": "queue/sp/2027-01-02/carousel-3",
-    "sha256": {
-      "carousel.json": "d5eb3b89151dc4266287bf6806dfd872ecba26d660da167b98449a2220e4a035",
-      "slide-01.jpg": "4778a7d1f952fa7eb1b013f5a67b303eb41699aa838d9167e46968e51032c15d",
-      "slide-02.jpg": "eaaa74d1820b6e79f23715169ccc99ceb579f5f147e398b4108f0ad21f095f7c",
-      "slide-03.jpg": "3e071a08006575366cd039510883dcb25d05005f59b0d68bb4f44cac16252a8a",
-      "slide-04.jpg": "599b21c01f4077229cdb61a702e629a845d7a8270f51a134b63e90d71f2ad82c",
-      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
-    },
-    "qa": "Companion of the Reel, never posted on its own. looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-3",
-    "reel_sha256": {
-      "reel.mp4": "032e5003c52c684052a82304c47f56f571c81a280b3fa3a28c7e3fbadee899e6",
-      "reel.json": "8ed7f446f8eb30e1dd4ed79fb8fca0ce7c6d9a6955de9087d952a8a98a36e333",
-      "cover.jpg": "c4c04a8bc5069dfc4b6e8d523a9dc4a827a2d80b81d6160ed1e7ca653d766e68"
-    },
-    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.3 s 1080x1920 30 fps, mean -16.4 dB, peak -1.8 dB.",
-    "publish_order": 8
   },
   {
     "id": "sp-2027-01-02-4",
@@ -38420,32 +38210,6 @@
     "reel_qa": "thirteen moments looked at: every line readable, the last one goes on from the story, page and address right; loudness and peak measured 19.7 s 1080x1920 30 fps, mean -14.7 dB, peak -1.9 dB."
   },
   {
-    "id": "sp-2027-01-03-13",
-    "brand": "sp",
-    "date": "2027-01-03",
-    "slot": 13,
-    "title": "In 2010, 800 people came to this rock.",
-    "folder": "queue/sp/2027-01-03/carousel-13",
-    "sha256": {
-      "carousel.json": "f4a74b67d37c5aed0951c14f69a050ffc2edd7b375e79507db99bd805594ec29",
-      "slide-01.jpg": "eb7857a22e065189e97fa1a7231c0e5feb0be9431e433f2fb8671bb3e66fc00c",
-      "slide-02.jpg": "edc21992f84088d3319ad9284c98ad0a0978bde0bae0ce5ab6491843f8e762b6",
-      "slide-03.jpg": "21fb864f58c24d999d32d355dbcaa85ee49c6048dd8015bf74b9c803b2666a0e",
-      "slide-04.jpg": "c6d6def933f19ddfbf3a0efa8796d4f45f5a057f3e85c592d2933bae24e46f80",
-      "slide-05.jpg": "d5ecafa7aab4e32a555945d2e895efa338e61656b255e7453b6c09a99a97d7b0"
-    },
-    "qa": "Companion of the Reel, never posted on its own. thirteen moments looked at: every line readable, the last one goes on from the story, page and address right; loudness and peak measured",
-    "market_timezone": "Europe/Madrid",
-    "kind": "reel",
-    "reel_dir": "reel-13",
-    "reel_sha256": {
-      "reel.mp4": "5b7d15491e4e3ac1a651793494cd8cd99e3a53aa17b7ad6c45f706b13cec7cfe",
-      "reel.json": "df3499526bb7b329d14c128fc1ff9d66e709fe2930c404bcd0774ca3374c4103",
-      "cover.jpg": "ee58c6c47c88aa06e9d98183b18679c6b6bdce2eb3f846025513f9953479dbaf"
-    },
-    "reel_qa": "thirteen moments looked at: every line readable, the last one goes on from the story, page and address right; loudness and peak measured 19.7 s 1080x1920 30 fps, mean -15.3 dB, peak -1.9 dB."
-  },
-  {
     "id": "gms-2027-01-04-2",
     "brand": "gms",
     "date": "2027-01-04",
@@ -38796,5 +38560,239 @@
       "cover.jpg": "67d261759eec5c8f1ea764db5a692fe2c4fb798e4f5b07d93b047b49d11a2ceb"
     },
     "reel_qa": "thirteen moments looked at: every line readable, the last one goes on from the story, page and address right; loudness and peak measured 19.7 s 1080x1920 30 fps, mean -16.0 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sp-2027-12-08-10",
+    "brand": "sp",
+    "date": "2027-12-08",
+    "slot": 10,
+    "title": "A star sang here 13 years before it opened.",
+    "folder": "queue/sp/2027-12-08/carousel-10",
+    "sha256": {
+      "carousel.json": "51fc02830a2a9a3373736f2574b2abf6ea313a56d89107b70aaa836314b04440",
+      "slide-01.jpg": "4ff8eaff0a738c691f443683a6b85aa2d465aaad73295f2a45632b52d6371c11",
+      "slide-02.jpg": "3030516508e59a9d399b3d93562c1b1d3b95558e627e3806e5d64d7ed0ac0e55",
+      "slide-03.jpg": "6611f863dca522cba81aaad1d6ae01e80d8b35de4facbb11f993ae7a2802c0b6",
+      "slide-04.jpg": "5b7bc4a0942111bfc16bdfce698fc8091b1c83cccb7ded42c602648472b68063",
+      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
+    },
+    "qa": "Companion of the Reel, never posted on its own. read the previews, then 12 moments of the finished film and its sound levels",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "97d175bea117feeaf3d42a9ab9a7d54549d4e57cce42bf240c18ae2ea2f310a1",
+      "reel.json": "b299655e510588860d1f963550d70d29c077a6d4c641fa183555b7e93a02aa8a",
+      "reel.mp4": "4072c2b00e75f1d17a8c4accd3cb8d7a9778c2b4e1c4d3906765b682534eefaf"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 19.1 s 1080x1920 30 fps, mean -16.0 dB, peak -1.7 dB. Moved from sp-2026-12-31-21 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-1",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 1,
+    "title": "It takes 8 hours to empty this room.",
+    "folder": "queue/sp/2027-12-09/carousel-1",
+    "sha256": {
+      "carousel.json": "5d696db7cbeaeb66353908f21b9b9208e024d1187ac8de048d537571afd7182a",
+      "slide-01.jpg": "859db93ad8d3047a5ec68da6337f1dab187dee750733a89b0a752355d7788c08",
+      "slide-02.jpg": "5b33f15296de13da0993015cc2de837f282f881c330d8975f846d3d0abb10ca1",
+      "slide-03.jpg": "124f40c834a6f1f3f2bd1b31dc1bcaa301013497d79aa6496fca5c46b1bcb5a4",
+      "slide-04.jpg": "476e7b981da39aeaea0b122f294613d6d66232c607258257eb120b7156b31cc7",
+      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: NASA's vacuum chamber in Ohio in one photograph and two shots, a bar and our page at the end; words readable everywhere; sound -12.9 LUFS, peak -1.7",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "0e41d5ec7b2c3798a086715483f96efc000e1b065ee1c8010a96f1e293ed036a",
+      "reel.json": "6b6089707e01fb89b8f8834094b97279e5ced1e1604da07d7b9e87d7791fb15b",
+      "reel.mp4": "b8aa416087f94b07b3fbeb2433110c723a45dfd0768afe8172d1a3e05e279992"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.5 s 1080x1920 30 fps, mean -16.6 dB, peak -1.7 dB. Moved from sp-2027-01-01-1 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-2",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 2,
+    "title": "This town hid Mount Fuji.",
+    "folder": "queue/sp/2027-12-09/carousel-2",
+    "sha256": {
+      "carousel.json": "e6e2bb33777903c524ab48e267f9c67ddc77faa40f4222cbcecf0eb44604af64",
+      "slide-01.jpg": "09961a77313eb9d7e2a03e7b63e29d2f226501485322f974ddd08ff2e84f1d80",
+      "slide-02.jpg": "c98496344ef3a01a78358e9c6835c9edef3e0f95afeca5dd52cf88ae9ff4991c",
+      "slide-03.jpg": "95db9efed8a4b06d020b5a9c8606e0194bda1913c1877f36297b30c9a960d9a7",
+      "slide-04.jpg": "46b033d5856fae36e5e7ff6479052ec520c47f0bd4fc6c93f46141c712f5461a",
+      "slide-05.jpg": "aa0e068cb7658f5882186057a91f4bf76009379f56efdc72ede96e154805f7fb"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: three real photographs of Mount Fuji, the black net drawn by us and said so in the caption, a restaurant and our page; sound -15.3 LUFS, peak -1.9",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "3418dfc821a84a2fabfc2e914079882bdcf4df3aedd88277c281d33480d79339",
+      "reel.json": "00cfad6f9ef2a32b046389abeb2831e5400f2618292076e5c8fdd9c146fcf08c",
+      "reel.mp4": "c61366dcd9a5d993fdfd1dc36731b8b53360bfa258d592682cc11d9b449063b8"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.9 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB. Moved from sp-2027-01-01-2 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-3",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 3,
+    "title": "This city paid for ads that say stay away.",
+    "folder": "queue/sp/2027-12-09/carousel-3",
+    "sha256": {
+      "carousel.json": "dc11b8ac1cfdf38907c3e51c317b9baf7bc04bb702ac1d2ec17d8f655d138044",
+      "slide-01.jpg": "7b111a50bc3398b546e5b7e233ff03c41b59648e5a7a94a53e2f70442e8538bf",
+      "slide-02.jpg": "cf760dab1e51481cc8fbb954fb8eaf1da70edf378b8951064b411b41ce8526c4",
+      "slide-03.jpg": "b14ac10547a0968f95514a679449c5c69936c43f0dbe9929891f2e3c99ec8c24",
+      "slide-04.jpg": "29656de96dc5f21a541057147c484e1548a9c4cf0ac96a90cf1676ab7562469e",
+      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: three real photographs of Amsterdam, a bar and our page at the end; words readable everywhere; sound -14.5 LUFS, peak -1.3 after a small cut",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "8c69b894394a61d657daac66468b8bb59b0fa50b6f7c7b75611a2ffc2a1845d5",
+      "reel.json": "37bfff6cfb39dd3b89f8c65c05c25112c66480242fc4b31d33aed46ce6274cb9",
+      "reel.mp4": "6b8bfdfe48dee058761f52f8057ae700d83c1f7e36aaf0940d20b9b23d13590c"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 16.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.7 dB. Moved from sp-2027-01-01-4 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-4",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 4,
+    "title": "Old coins keep this clock on time.",
+    "folder": "queue/sp/2027-12-09/carousel-4",
+    "sha256": {
+      "carousel.json": "2e74b26474bc2865200e0427ff053bd0c6850502975fd0e1d04c7a7bd373f2cf",
+      "slide-01.jpg": "9ceb3b079dc2c8f1005b76001f59acc719f7af9eedf0553dd7ad34dc647cf166",
+      "slide-02.jpg": "90c8db8f0b4a043e0cb8f60c3911edb627466b7dc9934ce96b8bb2ab955e19dc",
+      "slide-03.jpg": "35fd8f3b2d63e7d91ec11968bceca9471cdb13fd775d8793fb0e6c225770bdde",
+      "slide-04.jpg": "72eb48db7c41e87d092d8a98b2d48c2c05f0cab645f6aacfa1758e6605d0c937",
+      "slide-05.jpg": "0f3c1ec497da249d4f2c8f249b149ec49e0b12682c0b8dada441fa988c6e471e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: the Great Clock from close and at dusk, a hotel room and our page at the end; words readable, the clock's face never covered; sound -15.0 LUFS, peak -1.1",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "c5461af5f38bc00af55a9a08a0763a6c5113198761950a00ec6db676ef668618",
+      "reel.json": "6584fc146c967000c8157ffe92c70c69e5607abc2ec293a94e228da8a798259b",
+      "reel.mp4": "94b41326c897a3f7039ab58d607f660bfbf383f80c7b705adc6cd391acdaf155"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 15.8 s 1080x1920 30 fps, mean -16.2 dB, peak -1.0 dB. Moved from sp-2027-01-01-7 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-5",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 5,
+    "title": "They closed this tower to straighten it.",
+    "folder": "queue/sp/2027-12-09/carousel-5",
+    "sha256": {
+      "carousel.json": "8c50937172ef1c8fa4e48622c4876ad07e438959bbe6be7379f25a317a1c2df3",
+      "slide-01.jpg": "2252e39f0532817865294c798216853ca4911c4d101e17b2c713b4dcb1175c06",
+      "slide-02.jpg": "45292745259e2f825c39ee1ab8cf622ebb4e16b95fa8435b6c8ed5cbd6fbb44c",
+      "slide-03.jpg": "09a402481da80b5a40dcbef2b4da375ec50c7f92520d9609433f2a64ae045d8f",
+      "slide-04.jpg": "14c2810d7344fd243597682d885e82eb93054d8e21b7fc34c3ccabd00546c1ab",
+      "slide-05.jpg": "a3fd8bdaf5f23e1a562c9b36d5fad58dd8505c5a2fceec74850e4f8bdbc7f1d9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Looked at 11 moments of the finished film: the Leaning Tower whole, from close and again whole, more sky painted above it for the words, a restaurant and our page; sound within limits after a small cut",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "cover.jpg": "aaf3608f988992a8ec80a34b8b97d4f3a15daa42e199ada847b94c7bd403661b",
+      "reel.json": "6d1a0461e345fd42d3addcdddffef3f94f94f803ab1c4116da5c2a8affbafaac",
+      "reel.mp4": "9eed20e4ccbd242bbc174a1b5e8a5e124003e4caac35c63fbb200cf4fdde1ec7"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.9 s 1080x1920 30 fps, mean -18.0 dB, peak -1.2 dB. Moved from sp-2027-01-01-8 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-6",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 6,
+    "title": "In this tower the sun sets twice.",
+    "folder": "queue/sp/2027-12-09/carousel-6",
+    "sha256": {
+      "carousel.json": "8a2e980b98f058b2258dcc812be58959d01e9ad0fc7377703cd1f2a2825cdf7f",
+      "slide-01.jpg": "cd5895180ee4907f8ca081313ba244825646fa0dec9ddc37f495e3dd1cac4173",
+      "slide-02.jpg": "a76f7f06557e4827d8d74d945570f2e41b5a5c031a3526b6695c65c83b52acd0",
+      "slide-03.jpg": "4bf226620a01c7a8636cb1e03cd60a1b521ffe353e5210fcf6ed963c5eba5cde",
+      "slide-04.jpg": "64a4ca1f71cd62e32ad6f4245f895645338108f962c59c6ee2e50ac966aebb7e",
+      "slide-05.jpg": "67f03f74c9c526a0c1cb27b0447c3fb5578162c87673b91ccf8bef49c1b59500"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words clear of the tower, the page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "31089e62c1d65102b745dccc1e9ee210d36fa52f7551b2ecaca9d858a7fb2fc6",
+      "reel.json": "9c5149775957062f446569d8b328b327e76294c10a062b7d2d8947f084d7dbf3",
+      "reel.mp4": "c951d4db9893867e6e7bb32f981e1e6d0ae73de9503343b20c2c46190b3646e2"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 18.5 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB. Moved from sp-2027-01-01-12 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-7",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 7,
+    "title": "Here, nobody just paints their own house.",
+    "folder": "queue/sp/2027-12-09/carousel-7",
+    "sha256": {
+      "carousel.json": "a1e180bfec4f0c605ada1d4227e16b507dd1843517ef18113854ead8ea5c3ed4",
+      "slide-01.jpg": "4778a7d1f952fa7eb1b013f5a67b303eb41699aa838d9167e46968e51032c15d",
+      "slide-02.jpg": "eaaa74d1820b6e79f23715169ccc99ceb579f5f147e398b4108f0ad21f095f7c",
+      "slide-03.jpg": "3e071a08006575366cd039510883dcb25d05005f59b0d68bb4f44cac16252a8a",
+      "slide-04.jpg": "599b21c01f4077229cdb61a702e629a845d7a8270f51a134b63e90d71f2ad82c",
+      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "c4c04a8bc5069dfc4b6e8d523a9dc4a827a2d80b81d6160ed1e7ca653d766e68",
+      "reel.json": "e6f1704219e8cf6d2cd8b5a17bcd33e579ff8bd864d4461188d5aad289cea4d3",
+      "reel.mp4": "032e5003c52c684052a82304c47f56f571c81a280b3fa3a28c7e3fbadee899e6"
+    },
+    "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.3 s 1080x1920 30 fps, mean -16.4 dB, peak -1.8 dB. Moved from sp-2027-01-02-3 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
+  },
+  {
+    "id": "sp-2027-12-09-8",
+    "brand": "sp",
+    "date": "2027-12-09",
+    "slot": 8,
+    "title": "In 2010, 800 people came to this rock.",
+    "folder": "queue/sp/2027-12-09/carousel-8",
+    "sha256": {
+      "carousel.json": "6f97e026b94db59142db759441d70559916238f5e2576234ca1840cd319b20ee",
+      "slide-01.jpg": "eb7857a22e065189e97fa1a7231c0e5feb0be9431e433f2fb8671bb3e66fc00c",
+      "slide-02.jpg": "edc21992f84088d3319ad9284c98ad0a0978bde0bae0ce5ab6491843f8e762b6",
+      "slide-03.jpg": "21fb864f58c24d999d32d355dbcaa85ee49c6048dd8015bf74b9c803b2666a0e",
+      "slide-04.jpg": "c6d6def933f19ddfbf3a0efa8796d4f45f5a057f3e85c592d2933bae24e46f80",
+      "slide-05.jpg": "d5ecafa7aab4e32a555945d2e895efa338e61656b255e7453b6c09a99a97d7b0"
+    },
+    "qa": "Companion of the Reel, never posted on its own. thirteen moments looked at: every line readable, the last one goes on from the story, page and address right; loudness and peak measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "ee58c6c47c88aa06e9d98183b18679c6b6bdce2eb3f846025513f9953479dbaf",
+      "reel.json": "b609b7d4b896ed1a1b1fc78dc8ed4455e1df9af29e61dc25e42b3f6e0087c927",
+      "reel.mp4": "5b7d15491e4e3ac1a651793494cd8cd99e3a53aa17b7ad6c45f706b13cec7cfe"
+    },
+    "reel_qa": "thirteen moments looked at: every line readable, the last one goes on from the story, page and address right; loudness and peak measured 19.7 s 1080x1920 30 fps, mean -15.3 dB, peak -1.9 dB. Moved from sp-2027-01-03-13 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?'"
   }
 ]
