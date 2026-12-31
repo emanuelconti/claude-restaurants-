@@ -4,7 +4,7 @@
     "sp": {
       "timezone": "Europe/Madrid",
       "market_date": "2026-12-31",
-      "days_covered_including_today": 3,
+      "days_covered_including_today": 7,
       "coverage": [
         {
           "date": "2026-12-31",
@@ -22,44 +22,38 @@
         },
         {
           "date": "2027-01-02",
-          "queued_items": 10,
-          "approved_items": 10,
+          "queued_items": 13,
+          "approved_items": 13,
           "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-03",
-          "queued_items": 1,
-          "approved_items": 1,
-          "complete": false,
+          "queued_items": 4,
+          "approved_items": 4,
+          "complete": true,
           "review_required": []
         },
         {
           "date": "2027-01-04",
           "queued_items": 4,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2027-01-04-6: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot."
-          ]
+          "approved_items": 4,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2027-01-05",
           "queued_items": 4,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2027-01-05-6: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot."
-          ]
+          "approved_items": 4,
+          "complete": true,
+          "review_required": []
         },
         {
           "date": "2027-01-06",
           "queued_items": 4,
-          "approved_items": 0,
-          "complete": false,
-          "review_required": [
-            "sp-2027-01-06-6: Wrong fact: it sells a gift that is already paid, a product SocialPerks does not offer since 25 December 2026 (AUTOMATION_RULES.md, section 6). To clear it: rewrite words, voice and caption on the private invitation, or put a new Reel in its slot."
-          ]
+          "approved_items": 4,
+          "complete": true,
+          "review_required": []
         }
       ],
       "paused_channels": []
