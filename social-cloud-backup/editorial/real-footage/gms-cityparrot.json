@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "200 of these rare parrots live in Hong Kong.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.73,
+  "size": 94,
+  "text": "200 of these parrots|*live in Hong Kong.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "One in ten|*of all that are left.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Once, they were pets.|*Now, it’s home.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Far from home,|*and at home.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "hk1.jpg",
+   "path": [
+    [
+     0.0,
+     0.41,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.41,
+     0.4,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "hk2.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "hk3.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-reviewed-dec05-1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-reviewed-dec05-1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 591,
+  "from": 70.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

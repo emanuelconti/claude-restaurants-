@@ -115,12 +115,13 @@ def pictures(photos):
         number = known.get(name, '').strip()
         if not number:
             raise SystemExit(f'{name}: photos.txt does not know its number. Fetch it with photos.py get, or nasa')
-        nasa = number.startswith('nasa:')
-        lines.append(f'NASA photo {number[5:]} ({what})' if nasa else f'Unsplash, photo {number} ({what}), Unsplash License')
-        who = 'NASA' if nasa else 'Unsplash'
+        who = 'NASA' if number.startswith('nasa:') else 'iNaturalist' if number.startswith('inat:') else 'Unsplash'
+        lines.append({'NASA': f'NASA photo {number[5:]} ({what})', 'iNaturalist': f'iNaturalist photo {number[5:]} ({what}), given to everybody by its author (CC0)',
+                      'Unsplash': f'Unsplash, photo {number} ({what}), Unsplash License'}[who])
         if who not in by:
             by.append(who)
-    rights = [dict(by=f'{who}, {next(iter(photos.values()))}', license='NASA media, public domain; no endorsement' if who == 'NASA' else 'Unsplash License, free for commercial use') for who in by]
+    free = {'NASA': 'NASA media, public domain; no endorsement', 'iNaturalist': 'CC0 1.0, public domain dedication', 'Unsplash': 'Unsplash License, free for commercial use'}
+    rights = [dict(by=f'{who}, {next(iter(photos.values()))}', license=free[who]) for who in by]
     return lines, rights, f"Photos: {', '.join(by)}."
 
 

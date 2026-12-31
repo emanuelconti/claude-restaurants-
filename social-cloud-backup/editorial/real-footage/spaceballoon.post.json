@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-spaceballoon/spaceballoon-1.jpg",
+  "editorial/sources/2027-01-05-spaceballoon/spaceballoon-2.jpg",
+  "editorial/sources/2027-01-05-spaceballoon/spaceballoon-3.jpg",
+  "editorial/sources/2027-01-05-spaceballoon/spaceballoon-4.jpg",
+  "editorial/sources/2027-01-05-spaceballoon/spaceballoon-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, the balloon of Echo 1 in its hangar, 1958",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo LRC-1958-B701_P-03600 (the balloon of Echo 1 in its hangar, 1958)",
+  "NASA photo LRC-1958-B701_P-03598 (the balloon being filled, 1958)",
+  "NASA photo LRC-1958-B701_P-03603 (engineers look into the balloon, 1958)",
+  "NASA photo PIA21114 (Echo 1 crosses the sky above the antenna of Goldstone, 12 August 1960)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This satellite was built to be a balloon.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "As tall as|a ten-storey building.",
+  "Folded in a ball,|it opened in space.",
+  "Phone calls|bounced off it."
+ ],
+ "gives": "how the first calls went through space",
+ "cta": {
+  "title": "Who would you call?",
+  "line": "Tell us below."
+ },
+ "body": "Echo 1, NASA, 12 August 1960: a balloon 30 metres wide, thinner than a hair, covered in aluminium. It went up folded, filled itself in orbit, and people saw it cross the night sky. It carried no radio: signals simply bounced off it.\n\nPictures and source: NASA.",
+ "tags": "#nasa #satellite #space #engineering #history",
+ "sources": [
+  "NASA",
+  "Jet Propulsion Laboratory"
+ ],
+ "facts": [
+  "nasa.gov, Echo, NASA’s First Communications Satellite, and SP-4217 Beyond the Ionosphere, chapter 4, read 31 December 2026: 100-foot balloon of aluminised Mylar, launched 12 August 1960, visible to the naked eye, two-way telephone call on 15 August",
+  "jpl.nasa.gov PIA21114: a 10-story-high balloon, first pass over Goldstone"
+ ],
+ "music": "Mixkit, free stock music, track 591",
+ "instead_of": "6 things films get wrong about robots"
+}

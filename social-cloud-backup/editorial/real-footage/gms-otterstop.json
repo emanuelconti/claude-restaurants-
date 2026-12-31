@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "Police stopped the traffic for this family.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Police stopped the traffic|*for this family.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Singapore: 16 otters,|*one very busy road.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Red light for everyone.|*Two minutes of waiting.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Somebody will stop|*for you too.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ot4.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.52,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.56,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ot1.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.4,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ot3.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.54,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-you-are-not-alone-4.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-you-are-not-alone-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 497,
+  "from": 57.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

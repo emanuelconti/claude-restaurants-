@@ -5,6 +5,9 @@
     $P editor-kit/film/photos.py get  name=ID ...                      the same, whole size, as clips/name.jpg (ids: editorial/real-footage/GREAT_PHOTOS.md)
     $P editor-kit/film/photos.py find OUT.jpg "words" "words" ...      24 photographs of NASA's library for each search, with their ids
     $P editor-kit/film/photos.py nasa name=ID ...                      a photograph of NASA by id, whole size, as clips/name.jpg
+    $P editor-kit/film/photos.py wild OUT.jpg "Setonix brachyurus" ... animals and plants by their LATIN NAME (quokka, kea, wombat, otter, durian ...): photographs
+                                                                       their authors gave to everybody (CC0: a shop may use them too) on iNaturalist, the
+                                                                       most liked first, with id and size. Then: get name=inat:381349742
     $P editor-kit/film/photos.py sky  name=NEW:.4:.06[:.45] ...        more empty sky ABOVE a photograph, saved as clips/NEW.jpg, so that the
                                                                        words stand over nothing: how much (part of its height), the strip that
                                                                        is mirrored, how soon it fades. For smooth skies, haze and walls
@@ -74,6 +77,45 @@ def nasa(photo):
     files = [f for f in files if f.lower().endswith(('.jpg', '.jpeg', '.png'))]
     best = next((f for f in files if '~orig' in f), None) or next((f for f in files if '~large' in f), files[0])
     return picture(fetch(urllib.parse.quote(best, safe=':/~')))
+
+
+def wild(out, *animals):
+    """Photographs of animals and plants that their authors gave to everybody (CC0) on inaturalist.org: free for a shop too, no name to be written. What `get`
+    may fetch is only what was found here, with its licence read in the answer."""
+    memo = clips().parent / 'w' / 'wild.json'
+    memo.parent.mkdir(parents=True, exist_ok=True)
+    known, tiles = json.loads(memo.read_text()) if memo.exists() else {}, []
+    for animal in animals:
+        ask = dict(taxon_name=animal, photo_license='cc0', photos='true', order_by='votes', per_page=40)
+        for wait in (0, 20, 40):                                        # the address of a cloud machine is shared: a "slow down" is waited for, never pushed through
+            time.sleep(wait)
+            try:
+                seen, n = json.loads(fetch('https://api.inaturalist.org/v1/observations?' + urllib.parse.urlencode(ask), 30))['results'], 0
+                break
+            except Exception as error:                                  # noqa: BLE001
+                seen, n = [], 0
+                print(animal, 'NOT ANSWERED', str(error)[:80])
+        for one in seen:
+            for shot in one['photos'][:3]:
+                size = shot.get('original_dimensions') or {}
+                if n < 16 and shot.get('license_code') == 'cc0' and max(size.get('width') or 0, size.get('height') or 0) >= 1600:
+                    n += 1
+                    known[str(shot['id'])] = dict(url=shot['url'], what=animal, place=one.get('place_guess') or '')
+                    tiles.append((f"{shot['id']} {size['width']}x{size['height']}", shot['url']))
+                    print(shot['id'], f"{size['width']}x{size['height']}", animal, '|', (one.get('place_guess') or '')[:60])
+        tiles += [('', None)] * (-len(tiles) % 8)
+    memo.write_text(json.dumps(known))
+    got = tried(lambda x: (x[0], picture(fetch(re.sub(r'/square\.', '/medium.', x[1]), 25)) if x[1] else Image.new('RGB', (8, 8))), tiles)
+    return sheet(out, [x for x in got if not isinstance(x, str)], 8, 240, 220)
+
+
+def given(photo):
+    """One of those photographs, whole (iNaturalist keeps 2048 pixels)."""
+    memo = clips().parent / 'w' / 'wild.json'
+    one = json.loads(memo.read_text()).get(photo.removeprefix('inat:')) if memo.exists() else None
+    if not one:
+        raise ValueError('look for it with "wild" first: the licence is read there')
+    return picture(fetch(re.sub(r'/square\.', '/original.', one['url'])))
 
 
 def save(im, name):
@@ -174,7 +216,7 @@ def uses(brand=None):
     for who, day, name, _, post in film.films():
         if day and (brand is None or who == brand):
             for line in post.get('footage') or []:
-                for i in set(re.findall(r'\d{10,13}-[0-9a-f]{12}', str(line))) | set(re.findall(r'NASA photo ([\w-]+)', str(line))):
+                for i in {*re.findall(r'\d{10,13}-[0-9a-f]{12}', str(line)), *re.findall(r'NASA photo ([\w-]+)', str(line)), *('inat:' + x for x in re.findall(r'iNaturalist photo (\d+)', str(line)))}:
                     out.setdefault(i, []).append((who, day, name))
     return out
 
@@ -249,12 +291,12 @@ def write():
     import film
     known = LIBRARY.read_text()
     for who, day, name, _, post in sorted(film.films(), key=lambda x: x[1]):
-        for nasa, form in ((False, r'photo (\d{10,13}-[0-9a-f]{12}) \((.*)\)'), (True, r'NASA photo ([\w-]+) \((.*)\)')):
+        for nasa, form in ((False, r'photo (\d{10,13}-[0-9a-f]{12}) \((.*)\)'), (True, r'NASA photo ([\w-]+) \((.*)\)'), (True, r'iNaturalist photo (\d+) \((.*)\), given')):
             new = {m[1]: re.sub(r'[;,] more (sky|room) above it', '', m[2]) for line in post.get('footage') or [] for m in [re.search(form, str(line))] if m and m[1] not in known}
             if new and day >= '2026-12-31':
                 full = name if name.startswith(who + '-') else f'{who}-{name}'
                 when = datetime.date.fromisoformat(day)
-                row = f"| {'; '.join(new.values()).replace('|', '/')} | {', '.join(new)} | {full}, {when.day} {when:%B} |"
+                row = f"| {'; '.join(new.values()).replace('|', '/')} | {', '.join(('inat:' if 'iNaturalist' in form else '') + i for i in new)} | {full}, {when.day} {when:%B} |"
                 add([row], nasa)
                 known += row
                 print(row[:200])
@@ -332,7 +374,7 @@ def main(what, *rest):
         got = [x for x in tried(lambda i: (i, unsplash(i, 420, 70)), rest[1:])]
         print(*[x for x in got if isinstance(x, str)], sheet(rest[0], [x for x in got if not isinstance(x, str)], 8, 230, 250), sep='\n')
     elif what in ('get', 'nasa'):
-        job = (lambda i: unsplash(i, MOST, 90)) if what == 'get' else nasa
+        job = (lambda i: given(i) if i.startswith('inat:') else unsplash(i, MOST, 90)) if what == 'get' else nasa
         done = tried(lambda a: save(job(a.split('=', 1)[1]), a.split('=', 1)[0]), rest)
         print(*done, sep='\n')
         note(**{a.split('=', 1)[0]: ('nasa:' if what == 'nasa' else '') + a.split('=', 1)[1] for a, d in zip(rest, done) if 'NOT FETCHED' not in d})
@@ -371,6 +413,8 @@ def main(what, *rest):
         print(sheet(out, tiles, columns, height, height + 20))
     elif what == 'places':
         places(*rest)
+    elif what == 'wild':
+        print(wild(*rest))
     elif what == 'free':
         free(*rest)
     elif what == 'rooms':

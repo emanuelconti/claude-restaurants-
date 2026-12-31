@@ -59,7 +59,7 @@ One true thing about something that can be photographed: a famous place, a build
 |---|---|---|
 | SocialPerks | an impossible but true fact about a famous or very beautiful place, a hotel, a restaurant, a car, a palace: "An empty Acropolis costs €5,000.", "You can't buy a ticket to this pool." | the last line names the kind of place and says what follows from the story ("Own a hotel? One guest can tell the others."), never "yours" alone; then, added by the kit, "With SocialPerks, your best clients invite a friend", the gift that opens on the friend's phone and "You only pay after a new client has come and paid you." with the link |
 | Sowld | "This X was built to ..." with an end nobody expects: "This dam was built with ice water inside.", "This statue was built to walk." | a question everybody can answer ("Would you stand next to it?"). No advertising at all |
-| Good Message Studio | a small true story of people and strangers, words, kindness: "900 cars. Each paid for the one behind.", "This checkout is slow on purpose."; animals only when they say exactly what the hoodie says | over the real hoodie one more sentence of the same story (`link=`: "This one has a word for the stranger behind you."); then, added by the kit, the hoodie's own page in the shop, with price and cart |
+| Good Message Studio | a small true story of people and strangers, words, kindness: "900 cars. Each paid for the one behind.", "This checkout is slow on purpose."; animals when they say what the hoodie says (section 4c) | over the real hoodie one more sentence of the same story (`link=`: "This one has a word for the stranger behind you."); then, added by the kit, the hoodie's own page in the shop, with price and cart |
 
 1. `$D said sp 2026-12-20 2027-02-28 | grep -v '^     '` prints every title of the account (`sin`, `gms`: the same). Read them ALL before you look for a single photograph: nothing told before, nothing that sounds like the last two days.
 2. Take a story from the end of this page, or find one: search the web for a place whose pictures are free that day (`$PH free sp 2027-01-05`) together with "secret", "rule", "built", "hidden", "after hours", "record", "why".
@@ -90,7 +90,7 @@ $PH clouds acro=acroT:.25:.40-.60@.12  # a sky with clouds: not more than the fr
 
 - Where a roof, a mast or a branch crosses the upper edge the added sky shows streaks above it: keep the frame off those columns. The same command works on a blurred room, a door, a table, paper.
 - Three photographs are enough for five lines (the same one can come back closer or from another side); never the same frame twice.
-- Unsplash by number and NASA only. Never the "Lite dataset" of Unsplash, never a photograph of a newspaper or of a hotel's own site. Not to be shown: the Eiffel Tower lit at night, Christ the Redeemer of Rio, a famous painting altered.
+- Unsplash by number, NASA, and the animals of `$PH wild` (section 4c). Never the "Lite dataset" of Unsplash, never a photograph of a newspaper or of a hotel's own site. Not to be shown: the Eiffel Tower lit at night, Christ the Redeemer of Rio, a famous painting altered.
 - For the fifth line of SocialPerks: a place like the one of the page (a restaurant for `re`, a hotel for `ho` ...), empty and beautiful: rows "Restaurants", "Hotels", "Bars", "Gyms, salons, baths" of the same list.
 
 ### 4b. Films of NASA that nobody has seen (Sowld first; 29 films of 1 to 5 January 2027 were made this way)
@@ -116,6 +116,23 @@ $T hear $FILM/w/x.mov 60 90                     # says whether a narrator speaks
 - **Read the facts again before the render.** Of 29 films five had a wrong number in the first draft (the order of two crash tests, "behind the shield" for "at the instruments", a weight). The film's own narrator, the NASA fact sheet and one source that is not NASA settle it.
 
 What each of those 29 films used, with seconds: `editorial/real-footage/FOOTAGE.md`, last lines.
+
+### 4c. Animals and plants: photographs given to everybody (Good Message Studio and Sowld; since 31 December 2026)
+
+A face that looks into the camera stops more thumbs than any building, and an animal has no face to protect. On iNaturalist thousands of people give their photographs to everybody (licence CC0: a shop may use them too, no name to be written). They are found by the **Latin name** of the animal:
+
+```bash
+$PH wild $FILM/w/q.jpg "Setonix brachyurus" "Nestor notabilis"      # quokka, kea: sixteen of the most liked each, with number and size: OPEN IT. Two or three names at a time
+$PH get qk1=inat:607889910 ke2=inat:250808549                       # whole, 2048 pixels; only numbers `wild` has shown, because the licence is read there
+```
+
+- Look for eyes, light and one animal alone; the place of each photograph is printed: take the one of the country of the story. Some carry a small name in a corner: keep the frame off it.
+- The face reaches the upper edge? The words go low: `('They called this animal|*a giant rat.*', 'deep', .74)` (a first line not lower than .745).
+- **Good Message Studio, one animal for each country we ship to** (6 and 7 January): the quokka called a giant rat and the wombat's open door (Australia), the kea whose laugh is contagious (New Zealand), the otters the police stopped the traffic for (Singapore), the parrots that live in the city (Hong Kong), the hornbill that brings every meal (Malaysia). The hashtag of that country is put by itself.
+- **Sowld, animals that build** (5 January): the apartment block of the weavers, the house glued with babies, the tower of blind workers, the oven of a bird, the avenue built to impress a date.
+- Not used yet, facts to be read in two places: the spider that eats its net and makes a new one, the beaver's dam that can be seen from space, the termite walls that point north (Amitermes meridionalis), the swiftlet's house of spit that people eat, the pufferfish that draws circles, the orangutan that stays eight years with its mother, the penguins with their own tunnel under the road (Oamaru).
+
+**Mixkit by theme:** `mixkit.co/free-stock-video/hong-kong/` (any word) lists its clips, but about half of them, nearly all of Hong Kong, Singapore, Malaysia and Australia, are for **personal use only**. They open in a preview like the others. `$T served 20133 4709` says which are free for a shop; never plan a film before asking it.
 
 ## 5. The plan
 

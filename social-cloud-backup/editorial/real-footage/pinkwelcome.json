@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "A whole city was painted for one guest.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "A whole city was painted|*for one guest.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Jaipur, 1876.|*The guest: a future king.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "They chose pink,|*the colour of a welcome.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "He left. The pink stayed,|*now by law.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a hotel? One guest|*tells the others.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ja1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.55,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "ja1.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.6,
+     1.9
+    ],
+    [
+     2.7,
+     0.58,
+     0.6,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "ja2.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.3,
+     1.75
+    ],
+    [
+     2.7,
+     0.62,
+     0.3,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "ja1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.44,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "rm2.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 722,
+  "from": 13.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

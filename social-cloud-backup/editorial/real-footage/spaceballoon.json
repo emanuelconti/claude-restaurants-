@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This satellite was built to be a balloon.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.7,
+  "size": 94,
+  "text": "This satellite was built|*to be a balloon.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "As tall as|*a ten-storey building.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.78,
+   "size": 84,
+   "at": 5.25,
+   "text": "Folded in a ball,|*it opened in space.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "People saw it|*with their own eyes.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.6,
+   "size": 84,
+   "at": 10.45,
+   "text": "Phone calls bounced off it.|*Who would you call?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ec2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.47,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ec1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ec3.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.45,
+     1.05
+    ],
+    [
+     2.75,
+     0.56,
+     0.45,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "ec4.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ec2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.66,
+     1.45
+    ],
+    [
+     3.0,
+     0.5,
+     0.6,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 591,
+  "from": 75.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

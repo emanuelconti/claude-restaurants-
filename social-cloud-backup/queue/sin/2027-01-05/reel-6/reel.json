@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-05",
+  "title": "This island was sprayed into the sea.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This island was sprayed into the sea.\n\nPalm Jumeirah, Dubai, 2001 to 2006. Ships sucked sand from the sea floor and threw it through the air in arcs, while satellites told them where. The base has no concrete and no steel, only sand and rock. These pictures were taken from space.\n\nPictures and source: NASA.\n\nSources: NASA; University of Southern California.\n\n#dubai #palmjumeirah #engineering #fromspace #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 722",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "NASA",
+    "University of Southern California"
+  ],
+  "footage": [
+    "NASA photo iss010e22273 (Palm Jumeirah from the Space Station, April 2005)",
+    "NASA photo iss022e024940 (the islands of Dubai from the Space Station, January 2010)",
+    "NASA photo PIA12057 (the coast of Dubai from a satellite)",
+    "NASA photo iss032e023718 (Dubai at night from the Space Station)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Palm Jumeirah from the Space Station, April 2005",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

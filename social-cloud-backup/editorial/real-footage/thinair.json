@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This block was built out of almost nothing.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This block was built|*out of almost nothing.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It is the lightest solid|*NASA knows.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "A flame below.|*A flower on top.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It even flew|*to catch a comet.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*hold it?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ag1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ag1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.44,
+     1.55
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ag2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.52,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "ag4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.52,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ag1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.62,
+     1.35
+    ],
+    [
+     3.0,
+     0.44,
+     0.55,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 544,
+  "from": 69.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

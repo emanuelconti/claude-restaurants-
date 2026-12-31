@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "20 years ago today, a cat got a job.",
+ "voice": null,
+ "seconds": 19.9,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "20 years ago today,|*a cat got a job.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 2.95,
+   "text": "Stationmaster. Her pay:|*a year of cat food.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "Her railway was nearly|*out of passengers.*",
+   "to": 8.0
+  },
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 8.15,
+   "text": "In her first month,|*17% more people came.*",
+   "to": 10.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.75,
+   "text": "Own a restaurant? Give them|*something to tell friends.*",
+   "to": 13.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ca1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.42,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.85,
+   "photo": "ca1.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.31,
+     1.75
+    ],
+    [
+     2.7,
+     0.34,
+     0.31,
+     2.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "tr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 8.05,
+   "photo": "ca2.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.42,
+     1.12
+    ],
+    [
+     2.7,
+     0.62,
+     0.4,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 10.65,
+   "photo": "su1.jpg",
+   "path": [
+    [
+     0.0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.32,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.3,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.7,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 912,
+  "from": 5.1,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

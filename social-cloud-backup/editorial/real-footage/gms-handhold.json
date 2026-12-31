@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "These two hold hands 170 metres up.",
+ "voice": null,
+ "seconds": 14.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These two hold hands,|*170 metres up.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "If one burns, the other|*is the way out.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "They sway in the wind.|*Neither lets go.*",
+   "to": 8.05
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.2,
+   "text": "Everybody needs|*one friend like that.*",
+   "to": 11.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "kl2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "kl4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "kl3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.5,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 8.1,
+   "photo": "hoodie-you-are-not-alone-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 11.2,
+   "clip": "shop-you-are-not-alone-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 493,
+  "from": 39.85,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-05",
+  "title": "This satellite was built to be a balloon.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This satellite was built to be a balloon.\n\nEcho 1, NASA, 12 August 1960: a balloon 30 metres wide, thinner than a hair, covered in aluminium. It went up folded, filled itself in orbit, and people saw it cross the night sky. It carried no radio: signals simply bounced off it.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#nasa #satellite #space #engineering #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 591",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "NASA photo LRC-1958-B701_P-03600 (the balloon of Echo 1 in its hangar, 1958)",
+    "NASA photo LRC-1958-B701_P-03598 (the balloon being filled, 1958)",
+    "NASA photo LRC-1958-B701_P-03603 (engineers look into the balloon, 1958)",
+    "NASA photo PIA21114 (Echo 1 crosses the sky above the antenna of Goldstone, 12 August 1960)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the balloon of Echo 1 in its hangar, 1958",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

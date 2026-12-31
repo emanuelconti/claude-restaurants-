@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This concert hall was built on springs.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This concert hall|*was built on springs.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "362 of them hold up|*12,500 tons.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Outside: a harbour|*full of ship horns.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Inside: only|*the music.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Could you sit still|*for two hours?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "el1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "el1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.52,
+     1.7
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "el1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.26,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "el2.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.6,
+     1.35
+    ],
+    [
+     2.65,
+     0.52,
+     0.58,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "el1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.52,
+     1.2
+    ],
+    [
+     3.0,
+     0.52,
+     0.52,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 709,
+  "from": 74.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

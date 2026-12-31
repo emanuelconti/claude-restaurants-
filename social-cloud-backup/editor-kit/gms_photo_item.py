@@ -242,17 +242,24 @@ def problems(spec, folder_must_be_free=True, companion=False):
 MARKET_TAGS = ('#Singapore', '#Australia', '#NewZealand', '#HongKong', '#Malaysia')
 
 
-def with_market(tags, title):
+MARKET_PLACES = {'#Singapore': ('singapore',), '#Australia': ('australia', 'sydney', 'melbourne', 'tasmania', 'queensland'), '#NewZealand': ('new zealand', 'wānaka', 'wanaka', 'auckland'),
+                 '#HongKong': ('hong kong',), '#Malaysia': ('malaysia', 'kuala lumpur', 'borneo')}
+
+
+def with_market(tags, title, story=''):
+    """A story that happens in one of the five countries carries the hashtag of that country; any other story takes them in turn."""
     words = tags.split()
     if any(w.lower() in {m.lower() for m in MARKET_TAGS} for w in words):
         return tags
     import zlib
-    market = MARKET_TAGS[zlib.crc32(title.encode()) % len(MARKET_TAGS)]
+    told = f'{title} {story}'.lower()
+    there = [m for m, places in MARKET_PLACES.items() if any(x in told for x in places)]
+    market = there[0] if len(there) == 1 else MARKET_TAGS[zlib.crc32(title.encode()) % len(MARKET_TAGS)]
     return ' '.join(words[:-1] + [market] + words[-1:]) if len(words) > 1 else ' '.join(words + [market])
 
 
 def caption(spec):
-    return '\n\n'.join([spec['title'], spec['hook'], spec['body'], spec['ask'], spec['close'], SHIP, with_market(spec['tags'], spec['title'])])
+    return '\n\n'.join([spec['title'], spec['hook'], spec['body'], spec['ask'], spec['close'], SHIP, with_market(spec['tags'], spec['title'], f"{spec['hook']} {spec['body']}")])
 
 
 def photo_urls(spec):

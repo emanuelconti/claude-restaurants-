@@ -235,6 +235,15 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | a pizza cut in slices; sticky notes on a table; a pizza from above | 1565299624946-b28f40a0ae38, 1554103210-26d928978fb5, 1628840042765-356cda07504e | gms-pizzanotes, 5 January |
 | a mug of beer; a kingfisher, not the bird of the story | 1608270586620-248524c67de9, 1444464666168-49d633b86797 | sp-pubbook, 8 January |
 | the market of Marrakech at sunset; the Koutoubia among palms | 1579283135011-0974a412341a, 1615482475488-8f1ff9addba5 | sp-churchill, 10 January |
+| the Sydney Opera House at night | 1523059623039-a9ed027e7fad | gms-tenyearslate, 2 January |
+| beer from a tap; a glass of beer being poured | 1535958636474-b021ee887b13, 1566633806327-68e152aaf26d | sp-beerpipe, 3 January |
+| the windows of the Hawa Mahal | 1505977003557-c907eece08e3 | sp-pinkwelcome, 3 January |
+| the Petronas Towers and their bridge at dusk; the towers at night; the towers from above, in the mist | 1597148543182-830ef7bbb904, 1581792343403-f3201559d559, 1593923874587-127a467b2731 | gms-handhold, 4 January |
+| the Harbour Bridge in Sydney at night | 1524562865630-b991c6c2f261 | gms-freehug, 5 January |
+| its glass from close; violins in an orchestra | 1553547274-0df401ae03c9, 1465847899084-d164df4dedc6 | sin-springhall, 5 January |
+| the same cat from close; trains at night in Japan; a calico cat on a floor in the sun | 1503777119540-ce54b422baff, 1603423457332-80d0d2702cc6, 1670594892745-e0658f84f89d | sp-catboss, 5 January |
+| the tree of Lake Wanaka in blue water | 1535463731090-e34f4b5098c5 | gms-fencepost, 5 January |
+| Hong Kong from the Peak at dusk | 1536599018102-9f803c140fc1 | gms-cityparrot, 7 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -275,3 +284,15 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | Hubble with new solar panels, December 1993; the galaxy M100 before and after the repair; Hubble leaves the shuttle, April 1990 | sts061-99-002, 9408670, s31-151-008 | sin-blurrytelescope, 4 January |
 | the antenna of Goldstone under the stars, September 2025; the same antenna at night | PIA26716, PIA17790 | sin-whisperdish, 5 January |
 | the shield is lifted, June 2018; the shield close; the shield on the probe; the launch, 12 August 2018 | KSC-20180627-PH_GEB01_0043, KSC-20180627-PH_GEB01_0102, KSC-20180627-PH_GEB01_0057, NHQ201808120017 | sin-sunshield, 5 January |
+| the same block from close; a flower on aerogel above a flame; the trace of an impact in the aerogel of the Stardust probe | PIA23343, 9701880, PIA02191 | sin-thinair, 5 January |
+| the balloon of Echo 1 in its hangar, 1958; the balloon being filled, 1958; engineers look into the balloon, 1958; Echo 1 crosses the sky above the antenna of Goldstone, 12 August 1960 | LRC-1958-B701_P-03600, LRC-1958-B701_P-03598, LRC-1958-B701_P-03603, PIA21114 | sin-spaceballoon, 5 January |
+| Palm Jumeirah from the Space Station, April 2005; the islands of Dubai from the Space Station, January 2010; the coast of Dubai from a satellite; Dubai at night from the Space Station | iss010e22273, iss022e024940, PIA12057, iss032e023718 | sin-sprayisland, 5 January |
+| a kangaroo chewing grass, from the front; the same kangaroo against the sky; a kangaroo in Western Australia | inat:289544576, inat:289544626, inat:295224866 | gms-onlyforward, 6 January |
+| a sulphur-crested cockatoo on a metal tray; two cockatoos beak to beak, made lighter; a row of cockatoos on a wire | inat:235018396, inat:255713276, inat:285768739 | gms-binbirds, 6 January |
+| a family of smooth-coated otters; a smooth-coated otter walking; a smooth-coated otter in the water | inat:625956159, inat:747265284, inat:54997343 | gms-otterstop, 6 January |
+| a yellow-crested cockatoo in Hong Kong; another one on a dome, Hong Kong | inat:13535815, inat:478305802 | gms-cityparrot, 7 January |
+| a common wombat, Tasmania; a wombat between trees; the same wombat eating | inat:591962312, inat:353285615, inat:591962321 | gms-wombathole, 7 January |
+| a quokka looking at the camera; a quokka and her young | inat:607889910, inat:451811662 | gms-giantrat, 7 January |
+| a rhinoceros hornbill on a branch; a rhinoceros hornbill in flight, Sabah; a rhinoceros hornbill from close | inat:771723223, inat:586604774, inat:519919643 | gms-treewife, 8 January |
+| a kea from the front; a kea at sunset; a kea in flight | inat:250808549, inat:172959642, inat:166915208 | gms-keajoke, 8 January |
+| a kangaroo with her young in the pouch; two quokkas; a kea from close; wombat and beaver faces | inat:301749906, inat:451811655, inat:176454211, inat:676351847 | free |

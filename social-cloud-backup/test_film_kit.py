@@ -177,6 +177,31 @@ class FilmKit(unittest.TestCase):
             self.assertTrue(p['title'] and p['body'] and p['tags'] and p['model'], name)
             self.assertNotIn('\u2014', json.dumps(p, ensure_ascii=False), name)
 
+    def test_a_photograph_given_to_everybody_is_credited_as_such(self):
+        sys.path.insert(0, str(KIT))
+        before = os.environ.get('FILM')
+        try:
+            with tempfile.TemporaryDirectory() as room:
+                os.environ['FILM'] = room
+                (Path(room) / 'photos.txt').write_text('qk1 inat:607889910\nag1 nasa:PIA23343\nwa1 1562107383-999fee2d5772\n')
+                lines, rights, words = load('captions').pictures({'qk1': 'a quokka', 'ag1': 'a block', 'wa1': 'a tree'})
+        finally:
+            sys.path.remove(str(KIT))
+            os.environ.pop('FILM') if before is None else os.environ.__setitem__('FILM', before)
+        self.assertEqual(lines[0], 'iNaturalist photo 607889910 (a quokka), given to everybody by its author (CC0)')
+        self.assertEqual([r['license'].split(',')[0] for r in rights], ['CC0 1.0', 'NASA media', 'Unsplash License'])
+        self.assertIn('iNaturalist', words)
+
+    def test_the_market_is_the_country_of_the_story(self):
+        sys.path.insert(0, str(KIT.parent))
+        try:
+            import gms_photo_item as gms
+        finally:
+            sys.path.remove(str(KIT.parent))
+        self.assertEqual(gms.with_market('#Otters #BestFriendGift', 'Police stopped the traffic.', 'Singapore, March 2022'), '#Otters #Singapore #BestFriendGift')
+        self.assertEqual(gms.with_market('#Quokka #Australia #GiftForHer', 'x', 'Singapore'), '#Quokka #Australia #GiftForHer')
+        self.assertIn(gms.with_market('#Hug #GiftForHer', 'How long should a hug last?').split()[1], gms.MARKET_TAGS)
+
 
 if __name__ == '__main__':
     unittest.main()

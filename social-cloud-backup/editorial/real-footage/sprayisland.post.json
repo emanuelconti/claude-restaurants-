@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-sprayisland/sprayisland-1.jpg",
+  "editorial/sources/2027-01-05-sprayisland/sprayisland-2.jpg",
+  "editorial/sources/2027-01-05-sprayisland/sprayisland-3.jpg",
+  "editorial/sources/2027-01-05-sprayisland/sprayisland-4.jpg",
+  "editorial/sources/2027-01-05-sprayisland/sprayisland-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, Palm Jumeirah from the Space Station, April 2005",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo iss010e22273 (Palm Jumeirah from the Space Station, April 2005)",
+  "NASA photo iss022e024940 (the islands of Dubai from the Space Station, January 2010)",
+  "NASA photo PIA12057 (the coast of Dubai from a satellite)",
+  "NASA photo iss032e023718 (Dubai at night from the Space Station)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This island was sprayed into the sea.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "94 million|cubic metres of sand.",
+  "Ships threw it,|satellites aimed.",
+  "No concrete, no steel|in its base."
+ ],
+ "gives": "how to draw a palm tree with ships",
+ "cta": {
+  "title": "Would you build a house on it?",
+  "line": "Tell us below."
+ },
+ "body": "Palm Jumeirah, Dubai, 2001 to 2006. Ships sucked sand from the sea floor and threw it through the air in arcs, while satellites told them where. The base has no concrete and no steel, only sand and rock. These pictures were taken from space.\n\nPictures and source: NASA.",
+ "tags": "#dubai #palmjumeirah #engineering #fromspace #architecture",
+ "sources": [
+  "NASA",
+  "University of Southern California"
+ ],
+ "facts": [
+  "illumin.usc.edu, The Artificial Natural World, and wikipedia.org, Palm Islands, read 31 December 2026: 94 million cubic metres of sand, rainbowing, differential GPS, no concrete or steel in the island itself (the tunnel has both)",
+  "earthobservatory.nasa.gov and NASA photograph ISS010-E-22273"
+ ],
+ "music": "Mixkit, free stock music, track 722",
+ "instead_of": "6 ways a robot can earn your trust"
+}

@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "This parrot’s laugh is contagious.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.72,
+  "size": 94,
+  "text": "This parrot’s laugh|*is contagious.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Scientists played it|*to wild parrots.*",
+   "to": 5.1
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "They began to play|*with whoever was near.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "You laugh first.|*They will follow.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ke2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.47,
+     1.08
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ke1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ke3T.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.4,
+     0.52,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-dwmyh-pink.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-dwmyh-pink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 468,
+  "from": 7.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

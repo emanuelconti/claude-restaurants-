@@ -1,60 +1,36 @@
 {
-  "title": "6 things films get wrong about robots",
+  "title": "This satellite was built to be a balloon.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 things films get wrong about robots\n\nFilms need a hero or a villain. A real robot needs a charger, a flat floor and a person with a screwdriver.\n\nNo robot was hurt in these pictures. One stood very close to the edge.\n\nWhich film got it right?\n\n#robots #movies #scifi #robotics #tech",
+  "caption": "This satellite was built to be a balloon.\n\nEcho 1, NASA, 12 August 1960: a balloon 30 metres wide, thinner than a hair, covered in aluminium. It went up folded, filled itself in orbit, and people saw it cross the night sky. It carried no radio: signals simply bounced off it.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#nasa #satellite #space #engineering #history",
   "photo_sources": [
-    "https://images.pexels.com/photos/14025956/pexels-photo-14025956.jpeg?auto=compress&w=2400",
-    "https://images.pexels.com/photos/10482131/pexels-photo-10482131.jpeg?auto=compress&w=2400",
-    "https://images.pexels.com/photos/9026734/pexels-photo-9026734.jpeg?auto=compress&w=2400",
-    "https://images.pexels.com/photos/8566521/pexels-photo-8566521.jpeg?auto=compress&w=2400#crop=0,0.0625,1,1",
-    "https://images.pexels.com/photos/36847304/pexels-photo-36847304.png?auto=compress&fm=jpg&w=1600#crop=0.1,0,0.9,1",
-    "https://images.pexels.com/photos/17502664/pexels-photo-17502664.jpeg?auto=compress&w=2400",
-    "https://images.pexels.com/photos/4102557/pexels-photo-4102557.jpeg?auto=compress&w=2400",
-    "https://images.pexels.com/photos/8294659/pexels-photo-8294659.jpeg?auto=compress&w=2400"
+    "editorial/sources/2027-01-05-spaceballoon/spaceballoon-1.jpg",
+    "editorial/sources/2027-01-05-spaceballoon/spaceballoon-2.jpg",
+    "editorial/sources/2027-01-05-spaceballoon/spaceballoon-3.jpg",
+    "editorial/sources/2027-01-05-spaceballoon/spaceballoon-4.jpg",
+    "editorial/sources/2027-01-05-spaceballoon/spaceballoon-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA, the balloon of Echo 1 in its hangar, 1958 (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-05",
   "slot": 5,
-  "format": 17,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "They never fall.",
-      "Real ones fall. A lot."
-    ],
-    [
-      "They see in red.",
-      "They see numbers. No colour filter."
-    ],
-    [
-      "They have a plan.",
-      "They have a to-do list. You wrote it."
-    ],
-    [
-      "They never stop.",
-      "Most need a plug within hours."
-    ],
-    [
-      "They fix themselves.",
-      "Somebody holds the screwdriver."
-    ],
-    [
-      "They panic.",
-      "It's painted on."
-    ]
+    "As tall as a ten-storey building.",
+    "Folded in a ball, it opened in space.",
+    "Phone calls bounced off it."
   ],
-  "gives": "A film fan learns six ways real robots differ from the ones on screen.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "how the first calls went through space",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ]
 }

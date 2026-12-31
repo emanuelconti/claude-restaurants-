@@ -67,7 +67,10 @@ def served(*numbers):
         return n
     (WORK / 'clips360').mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(12) as many:
-        print('a 1080p file:', *[n for n in many.map(one, numbers) if n])
+        good = [n for n in many.map(one, numbers) if n]
+    print('free for a shop too:', *good or ['none'])
+    if len(good) < len(set(numbers)):
+        print('PERSONAL USE ONLY, never in a Reel, even if its preview opens:', *[n for n in dict.fromkeys(numbers) if n not in good])
 
 
 def grab(film, second, width):
