@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T13:17:59+00:00",
+ "written": "2026-12-31T13:48:31+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -690,9 +690,9 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 79,
-    "total": 30,
-    "median": 0,
+    "posts": 80,
+    "total": 31,
+    "median": 0.0,
     "at_zero": 63,
     "best": [
      {
@@ -723,8 +723,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 54,
-      "median": 0.0,
+      "posts": 55,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -774,8 +774,8 @@
      },
      {
       "name": "19",
-      "posts": 21,
-      "median": 0,
+      "posts": 22,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      },
@@ -853,8 +853,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 51,
-      "median": 0,
+      "posts": 52,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -953,8 +953,8 @@
      },
      {
       "name": "14",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
