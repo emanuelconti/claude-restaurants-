@@ -93,6 +93,30 @@ $PH clouds acro=acroT:.25:.40-.60@.12  # a sky with clouds: not more than the fr
 - Unsplash by number and NASA only. Never the "Lite dataset" of Unsplash, never a photograph of a newspaper or of a hotel's own site. Not to be shown: the Eiffel Tower lit at night, Christ the Redeemer of Rio, a famous painting altered.
 - For the fifth line of SocialPerks: a place like the one of the page (a restaurant for `re`, a hotel for `ho` ...), empty and beautiful: rows "Restaurants", "Hotels", "Bars", "Gyms, salons, baths" of the same list.
 
+### 4b. Films of NASA that nobody has seen (Sowld first; 29 films of 1 to 5 January 2027 were made this way)
+
+A machine that moves stops more thumbs than its photograph. Two libraries, both free to use:
+
+```bash
+$F tv "crash test" "rover" "parachute"          # NASA TV on archive.org: 5,400 films, most in 720 lines, almost never used by anybody. Ids start with nasa_tv-
+$F nasa "hypervelocity" "vacuum chamber"        # NASA's own library: fewer, often in 4K
+curl -sL "https://archive.org/download/ITEM/FILE" -o $FILM/w/x.mov      # one film whole, to look at it; then:
+$F look $FILM/w/x.mov $FILM/w/x.jpg 4 10        # one picture every 4 seconds: OPEN IT. Then again, step .5, only on the seconds that look good
+$T hear $FILM/w/x.mov 60 90                     # says whether a narrator speaks there: his voice is never used, and what he says corrects the story
+(nohup $F cut "cdA=nasa_tv-Real_Martians_Moment_-_Modular_Robotic_Vehicle@24.4-28" "rvA=archive:MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_11of12.mov@759.6-768.4" > $FILM/w/cut.log 2>&1 &)
+```
+
+- `cut` takes away the black bars of an old 4:3 film, enlarges 720 lines with care, drops the time code. `@.2-.7` after the seconds keeps only that part of the width. Three to six seconds a piece, starting half a second after a cut of the original.
+- In a plan: `V(None, 'cdA', .6, .50, .5, 1, 1.0, dur=2.1, x1=.84)` = from second .6 of the piece, centre of the frame at .50, zoom 1 to 1, for 2.1 seconds, while the frame follows the car to .84. `speed=.8` slows it down. Several clips for one line are allowed.
+- The subject touches the upper edge? `$F taller "heA=FILE@21.4-24.6@.44"` puts a quarter more plain sky above it. In a photograph: `$PH sky`. The subject stands exactly where the words are? The words go low: `('words|*words*', 'deep', .74)`.
+- `$PH turn NEW=photo:left:.47:.59` turns a photograph slowly until who lies on his side stands up: a picture that makes people turn their phone.
+- Nine words in a line, or a number that must be understood: the slower beat, `edges=SLOW` (14.1 seconds).
+- The caption: `captions.nasa_post(title, points, gives, ask, body, tags, sources, facts, films, photos)`; it names NASA and the film by itself.
+- What made the good ones good: the machine alone fills the frame and is already moving; it does something silly or impossible (steps off its own lander, drives sideways, drills a tyre); no meeting rooms, no people talking to a camera, no logo in the middle.
+- **Read the facts again before the render.** Of 29 films five had a wrong number in the first draft (the order of two crash tests, "behind the shield" for "at the instruments", a weight). The film's own narrator, the NASA fact sheet and one source that is not NASA settle it.
+
+What each of those 29 films used, with seconds: `editorial/real-footage/FOOTAGE.md`, last lines.
+
 ## 5. The plan
 
 Write `$FILM/today.py`. These are three whole films; change the story, keep the shape. x and y are the centre of the frame on the photograph (0 to 1), then the zoom:
@@ -240,6 +264,10 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 | "This bridge was built for walking. Walking broke it." Millennium Bridge, London | opened 10 June 2000, closed two days later: people fell into step with its sway; 91 dampers, 20 months ([Ingenia](https://ingenia.org.uk/articles/stabilising-the-london-millennium-bridge/), [Royal Society](https://royalsociety.org/news/2009/millenium-bridge)) | to find |
 | "These corners were cut for trains that never came." The Eixample, Barcelona | 1859: Cerdà cut every corner so that steam trams could turn; they were never laid ([Failed Architecture](https://failedarchitecture.com/behind-four-walls-barcelonas-lost-utopia/), [University of Barcelona](https://www.ub.edu/visitavirtual/visitavirtualEH/index.php/en/get-to-know-the-university-of-barcelona/the-city-in-the-nineteenth-century/the-eixample-and-the-historic-building/399-the-cerda-plan)) | row "Barcelona", from 10 January |
 | "This arch was built against the clock." Gateway Arch, St. Louis | 28 October 1965: the south leg was cooled with fire hoses so that the last piece fitted ([St. Louis Public Radio](https://www.stlpr.org/arts/2009-10-23/arch-celebrates-44th-anniversary-of-topping-out-day-with-a-meet-the-builders-event)) | to find |
+
+Machines of NASA, found on 31 December and not told yet (the facts are to be read again in two places): the plane with its wings on backwards (X-29); the space water system that gives back 98% of what the crew sweats and breathes out; the tile one can hold
+by its corners while its heart glows (shuttle tile); the solid that is almost only air (aerogel); the robot that jumps because it has no wheels (Hedgehog, PIA18536, one photograph); the robot that folds like paper (A-PUFFER, PIA23793, PIA23794); the wind
+tunnel that makes ice since 1944 (Glenn, Ohio); the rocket that saves the crew from the rocket (Orion pad abort). To avoid: the space treadmill (the face of a living person is on it).
 
 ### Good Message Studio
 | Story | What is sure, and where | Photographs, hoodie |

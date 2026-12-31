@@ -90,6 +90,11 @@ With "A new member. First month paid by someone else." in the picture (a stock c
 4. **Sowld** keeps its concept and stays free of advertising.
 5. **Carousels:** none is made any more (section 0). The queued SocialPerks lists of tips for consumers (tortilla, Reyes, children's sleep) are off-target and are never published: a Reel takes their slot.
 6. **The daily video made in Google Flow** needs the owner's own browser, signed in to his Google account: it runs on his Mac ("Video magico del giorno", Require this computer). No phone and no cloud session can sign in to Flow for him; a paid video API would be the only way without the Mac, and the owner wants free tools only.
+7. **Where the improvements of 31 December are** (the owner asked where to find them; every session reads these, none keeps a copy of its own):
+   - `social-cloud-backup/editor-kit/film/EVERY_DAY.md`: the page every session follows, from an empty folder to the queue. New: section 4b, films of NASA that nobody has seen (two free libraries, how to look, cut and check them), and more stories ready to be told in section 10.
+   - `social-cloud-backup/editor-kit/film/film.py`: `tv` searches 5,400 films of NASA TV; `cut` takes any film (library, archive, link, file), removes black bars, enlarges old films; `taller` gives more sky above a subject. `photos.py turn` turns a photograph until who lies down stands up. `tools.py hear` says if a narrator speaks; `tools.py thread` prints story and ending of every queued film side by side.
+   - `plan.py` and `captions.py` refuse by themselves a SocialPerks film without its moral (`moral=`), a hoodie without the sentence that ties it (`link=`), a caption that jumps from the story to the offer; Good Message Studio gets a hashtag of one of its five countries in turn.
+   - What was filmed and where it comes from: `editorial/real-footage/FOOTAGE.md` and `GREAT_PHOTOS.md`. Who makes what: `VIDEO_FILM_TASKS.md`.
 
 ### 0j. A curiosity for millions, and every Reel leads to the product; no synthetic voice at all (owner, 31 December 2026, 10:35 to 10:43 UTC; wins over 0 to 0i)
 
