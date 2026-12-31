@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-10",
+  "title": "This bridge was built with a wine cellar.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.7,
+  "caption": "This bridge was built with a wine cellar.\n\nThe Brooklyn Bridge opened in 1883. By then the vaults under its ends already held wine, always at a cool temperature.\n\nOwn a bar? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSources: NPR; Untapped Cities.\n\n#BrooklynBridge #NewYorkCity #WineBar #BarOwner #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 718",
+  "format": 19,
+  "slot": 2,
+  "sources": [
+    "NPR",
+    "Untapped Cities"
+  ],
+  "footage": [
+    "Unsplash, photo 1522083165195-3424ed129620 (the Brooklyn Bridge and Manhattan at sunset), Unsplash License",
+    "Unsplash, photo 1474722883778-792e7990302f (a glass of red wine), Unsplash License",
+    "Unsplash, photo 1543007630-9710e4a00a20 (a bar), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Brooklyn Bridge and Manhattan at sunset",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

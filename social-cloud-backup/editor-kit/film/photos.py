@@ -18,6 +18,8 @@
                                                                        what you recognise. Ten searches a minute: up to nine places, in the background
     $P editor-kit/film/photos.py free sp 2027-01-05                    the places of GREAT_PHOTOS.md this account may show that day (seven days of rest)
     $P editor-kit/film/photos.py rest sp-name 2027-01-05 ...           which photographs of a plan are on the same account within seven days: change them
+    $P editor-kit/film/photos.py rooms sp 2027-01-05 7 [name ...]      for each picture of clips/ the days on which this account may show it: look
+                                                                       BEFORE you write the last line, a room already shown costs a new plan
     $P editor-kit/film/photos.py write                                 after the films are queued: every photograph they show gets its row in GREAT_PHOTOS.md
     $P editor-kit/film/photos.py found "Hallstatt, two sides" ID ...   a good photograph you found and did not use gets its row there too, as "free"
 
@@ -212,6 +214,18 @@ def rest(name, day):
         print(name, 'nothing repeated')
 
 
+def rooms(brand, day, days=7, *names):
+    """For each photograph of clips/ the days, from `day` on, on which the account may show it."""
+    seen, by, first = uses(brand), {}, datetime.date.fromisoformat(day)
+    for name, number in book().items():
+        if not names or name in names:
+            by.setdefault(number.removeprefix('nasa:'), []).append(name)
+    for number, same in sorted(by.items(), key=lambda x: x[1]):
+        days_ = [(first + datetime.timedelta(i)).isoformat() for i in range(int(days))]
+        yes = [d[5:] for d in days_ if not any(near(d, w) for _, w, _ in seen.get(number, []))]
+        print('/'.join(same), '| free', ' '.join(yes) if len(yes) < len(days_) else 'always', '| shown', ' '.join(sorted({w[5:] for _, w, _ in seen.get(number, [])})) or 'never')
+
+
 LIBRARY = Path(__file__).resolve().parents[2] / 'editorial/real-footage/GREAT_PHOTOS.md'
 
 
@@ -321,6 +335,8 @@ def main(what, *rest):
         places(*rest)
     elif what == 'free':
         free(*rest)
+    elif what == 'rooms':
+        rooms(*rest)
     elif what == 'write':
         write()
     elif what == 'found':

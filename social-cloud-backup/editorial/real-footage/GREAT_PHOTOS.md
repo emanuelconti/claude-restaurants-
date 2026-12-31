@@ -212,6 +212,29 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Hotels: pools and fronts | 1568084680786-a84f91d1153c | free |
 | Restaurants, empty and full, a kitchen | 1588416820614-f8d6ac6cea56 | free |
 | Under the sea; a trumpet; an alarm clock; an aurora mirrored; a bank vault's door; a ginkgo leaf | 1511593358241-7eea1f3c84e5, 1511192336575-5a79af67a629, 1415604934674-561df9abf539, 1507272931001-fc06c17e4f43, 1582139329536-e7284fece509, 1586170045339-9dde28320a9b | free |
+| cars at a crossing at dusk, another town; an ice cream in a hand; more of the wall above it; a road full of car lights in the evening, another town | 1519501025264-65ba15a82390, 1497034825429-c343d7c6a68f, 1531218150217-54595bc2b934 | gms-ninehundred, 1 January |
+| a village in Greenland, not the island; a glass with ice on a bar; glaciers and sea of Greenland from space, false colours | 1573995975633-faee0123f31f, 1569529465841-dfecdab7503b, 1722080768196-8983bbbb5c0f | gms-whiskywar, 2 January |
+| the balcony of Juliet’s House, Verona; a fountain pen writing a letter | 1620476963747-3a235f6fef0d, 1455390582262-044cdead277a | gms-juliet, 2 January |
+| tall trees seen from below, another forest; Melbourne and its Princes Bridge; a path in a green wood; a lone tree in a field | 1513836279014-a89f7a76ae86, 1545044846-351ba102b6d5, 1564417510515-b3d20c821653, 1568654792529-d6f9f8a1c231 | gms-treemail, 2 January |
+| an old telephone; more of the wall above it; Stockholm at sunset | 1534536281715-e28d76689b4d, 1509356843151-3e7d96241e11 | gms-swedishnumber, 3 January |
+| a supermarket, another country; people in a queue, seen without their faces; a supermarket, another country | 1578916171728-46686eac8d58, 1743324754696-c636e1aed0b6, 1604719312566-8912e9227c6a | gms-slowtill, 3 January |
+| a glass of wine; the Andromeda galaxy; King’s College, Cambridge; the party was in another college; a blackboard of formulas; a drink poured at a bar | 1585553616435-2dc0a54e271d, 1506703719100-a0f3a48c0f86, 1721405080168-12fcbc595ab0, 1635070041078-e363dbe005cb, 1566417713940-fe7c737a9ef2 | sp-timeparty, 3 January |
+| two red dice; two red dice; a table laid at home; the table of a dinner | 1522069213448-443a614da9b6, 1551431009-a802eeec77b1, 1758977245928-296e47fa2155, 1511795409834-ef04bbd61622 | sp-monopoly, 3 January |
+| a street of New York; three friends with a coffee | 1449824913935-59a10b8d2000, 1495474472287-4d71bcdd2085 | sp-weakties, 4 January |
+| the steps to a beach, another one | 1495954484750-af469f2f9be5 | gms-fivestones, 4 January |
+| a coral reef | 1583212292454-1fe6229603b7 | sp-onelunch, 4 January |
+| a ball at the edge of the hole, another course; a golf course on the cliffs, another one; yoga at sunset | 1587174486073-ae5e5cff23aa, 1543105177-748ceda71741, 1544367567-0f2fcb009e0b | sp-golfclub, 4 January |
+| a beach in Western Australia; a wave in the open sea | 1605184006937-53088f040b39, 1559827260-dc66d52bef19 | gms-bottle, 4 January |
+| Victoria Falls, between Zimbabwe and Zambia; a bench under a tree, another country; a tree in the morning, another country | 1603201236596-eb1a63eb0ede, 1609154767012-331529e7d73b, 1528183429752-a97d0bf99b5a | gms-grandmabench, 4 January |
+| a lone oak, not the one of the story | 1502082553048-f009c37129b9 | gms-oakpost, 4 January |
+| Nyhavn, Copenhagen | 1513622470522-26c3c8a854bc | gms-humanlibrary, 4 January |
+| a street of New Orleans, not the house; a beach at sunrise; a wall full of writing, another one | 1549965738-e1aaf1168943, 1507525428034-b723cf961d3e, 1551225183-94acb7d595b6 | gms-beforeidie, 5 January |
+| a dish, another restaurant; two steaks | 1750943036999-81e666b2296c, 1603048297172-c92544798d5a | sp-needafriend, 5 January |
+| the front of a shop in Tokyo | 1480796927426-f609979314bd | gms-donothing, 5 January |
+| Gásadalur, Faroe Islands, under the northern lights; the church of Saksun, Faroe Islands | 1706391989349-7882ece26c0c, 1527508538269-653e0b2fd2ad | sp-closedislands, 5 January |
+| a pizza cut in slices; sticky notes on a table; a pizza from above | 1565299624946-b28f40a0ae38, 1554103210-26d928978fb5, 1628840042765-356cda07504e | gms-pizzanotes, 5 January |
+| a mug of beer; a kingfisher, not the bird of the story | 1608270586620-248524c67de9, 1444464666168-49d633b86797 | sp-pubbook, 8 January |
+| the market of Marrakech at sunset; the Koutoubia among palms | 1579283135011-0974a412341a, 1615482475488-8f1ff9addba5 | sp-churchill, 10 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

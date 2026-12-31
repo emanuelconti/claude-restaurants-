@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "Monopoly started with a dinner invitation.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Monopoly started with|*a dinner invitation.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "In 1932, a man learned|*a friend’s game.*",
+   "to": 5.2
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "He drew his own board|*and sold it.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "That dinner made him|*a millionaire.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? It starts|*with an invitation.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "dicek.jpg",
+   "path": [
+    [
+     0.0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "tablew.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "dicer.jpg",
+   "path": [
+    [
+     0.0,
+     0.38,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "dicek.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.55,
+     1.7
+    ],
+    [
+     2.7,
+     0.58,
+     0.53,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "tablef.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 551,
+  "from": 14.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

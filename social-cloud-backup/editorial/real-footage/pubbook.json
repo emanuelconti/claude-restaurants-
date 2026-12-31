@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "A beer brand wanted to end pub arguments.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "A beer brand wanted|*to end pub arguments.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Its boss had argued|*over the fastest bird.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "No book knew.|*So he had one made.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "It became Guinness|*World Records.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? Start|*the next conversation.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "beerm.jpg",
+   "path": [
+    [
+     0.0,
+     0.53,
+     0.4167,
+     1.2
+    ],
+    [
+     2.8,
+     0.52,
+     0.4348,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "kingf.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "libr.jpg",
+   "path": [
+    [
+     0.0,
+     0.27,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.36,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "beerm.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.361,
+     1.8
+    ],
+    [
+     2.7,
+     0.52,
+     0.375,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "barc.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.54,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 614,
+  "from": 39.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

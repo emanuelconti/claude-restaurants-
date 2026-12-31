@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "In this library, you borrow a person.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "In this library,|*you borrow a person.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "For thirty minutes, you can|*ask them anything.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "It began in Denmark.|*80 countries have one.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Everyone you pass|*is a whole book.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "libr.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.58,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "books.jpg",
+   "path": [
+    [
+     0.0,
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "nyha.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-imperfection-is-natural-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-imperfection-is-natural-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 199,
+  "from": 34.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

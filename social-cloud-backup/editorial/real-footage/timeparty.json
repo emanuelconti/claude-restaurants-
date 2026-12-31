@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "He sent the invitations after the party.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "He sent the invitations|*after the party.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Only a time traveller|*could have come.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Cambridge, 2009: champagne,|*balloons and no guests.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "To him, that proved|*time travel is impossible.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? Send yours|*before the party.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "champg.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.52,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "androm.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.55,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "kings.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "formul.jpg",
+   "path": [
+    [
+     0.0,
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "barpour.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 587,
+  "from": 26.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -130,6 +130,10 @@ if __name__ == '__main__':
 - `$T tracks sp 2027-01-05` gives music that rests, with the second where it opens; take an opening of +4 dB or more, later than 3 seconds (SocialPerks, Sowld) or 8 seconds (Good Message Studio).
 - Crop: at zoom 1 the frame takes the whole height and .375 of the width of a 3:2 photograph (.42 of a 4:3, .84 of an upright 2:3). y cannot go under 1/(2 x zoom). To bring the top of a thing that is at t of the photograph down to w of the frame: y = t - w/zoom + 1/(2 x zoom); with two lines of words w is .28 or more.
 - Letters: the ordinary ones are white on a darker shade (`style='deep'`). Pale sky, white clouds, snow, marble, sand want `'ink'` (nearly black): for one line `('words|*words*', 'ink')`, for all `style='ink'`.
+- **About 8 words a line** (2.4 to 2.6 seconds); from 9 on `$F plans` says "too fast to read". The last line of SocialPerks 7 or 8: "Own a bar? Start|*the next conversation.*"
+- Names on the screen: a head of state of the past in a plain fact of history ("Churchill made Roosevelt stay|for one sunset."). Living people, private people and artists only in the caption.
+- **First the room of the last line, then the plan:** `$PH rooms sp 2027-01-05 7` says on which days each picture of `clips/` may be shown again. Bars are the scarce ones.
+- A hoodie photographed on something pale has `"words": "ink"` in `hoodies.json`: the sentence over it is nearly black.
 - Every next picture is another place or another distance. Each frame moves, in or sideways, never still.
 - Pages of SocialPerks and what their fifth line may say: `cb` a cocktail bar, Tuesday; `re` a restaurant, Monday; `ho` a hotel, Sunday; `hs` a hair salon, Tuesday morning; `sp` a spa, Wednesday; `gy` a studio, 3 in the afternoon; `sh` a shop; `ta` a tattoo studio. The page chooses the gift of the ending. Never two films in a row with the same page.
 - Hoodies: `editor-kit/film/ours/hoodies/hoodies.json` (their message and colour; those with `off` are no longer on sale and are refused). The same photograph only after two days: not the day before, not the day after.

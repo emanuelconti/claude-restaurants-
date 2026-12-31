@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "In Zimbabwe, the therapist is a grandmother.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "In Zimbabwe, the therapist|*is a grandmother.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "You sit on a bench.|*She listens.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Doctors tested it.|*It works.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Sometimes this is all|*you need to hear.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "vicr.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "bencht.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.56,
+     1.0
+    ],
+    [
+     2.7,
+     0.54,
+     0.6,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "treem.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.48,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-everything-will-be-okay-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-everything-will-be-okay-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 207,
+  "from": 80.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
