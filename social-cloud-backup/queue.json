@@ -35555,30 +35555,6 @@
     "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -1.1 dB."
   },
   {
-    "id": "gms-2027-01-03-1",
-    "brand": "gms",
-    "date": "2027-01-03",
-    "slot": 1,
-    "title": "This box of tape saved three lives.",
-    "folder": "queue/gms/2027-01-03/carousel-1",
-    "sha256": {
-      "carousel.json": "3d0c11e1ab531ca2a1df9c676be84205e541d92535cfd8466b13511b88135d09",
-      "slide-01.jpg": "a260ef9cba04765ea5d9106452117b75e3d80c9318805092daaada1d372a2f1d",
-      "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
-    },
-    "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 1,
-    "kind": "reel",
-    "reel_dir": "reel-1",
-    "reel_sha256": {
-      "cover.jpg": "5d363d3944cfbffebf6e4e667cc2b26ef28c5d0d3575efd3fe66a2702c8c9d75",
-      "reel.json": "fe915c8fcce41cf37fed79c6d8522452c914b701ffee3275710d912e43712004",
-      "reel.mp4": "67da83d694068de6873dbddc1896f43948ad7e94c9720994fe1f4b9120f23913"
-    },
-    "reel_qa": "eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured 15.0 s 1080x1920 30 fps, mean -15.1 dB, peak -2.2 dB. Moved from gms-2026-12-31-8 (owner, 26 December 2026: videos only). The New Year's Eve story ends on the same photograph of the black hoodie, the one whose words read whole; a photograph comes back only after two days"
-  },
-  {
     "id": "gms-2026-12-31-11",
     "brand": "gms",
     "date": "2026-12-31",
@@ -35697,5 +35673,29 @@
       "reel.mp4": "3705b5f34d16ba75c625b95e0c6eca17a434a39115424e03f99bff3cb9c39025"
     },
     "reel_qa": "11 moments looked at: craters from close, the two whole Moons on black, words on the black sky, print of the navy hoodie readable; music -14.5 LUFS 12.0 s 1080x1920 30 fps, mean -14.6 dB, peak -1.7 dB."
+  },
+  {
+    "id": "gms-2027-01-02-4",
+    "brand": "gms",
+    "date": "2027-01-02",
+    "slot": 4,
+    "title": "This box of tape saved three lives.",
+    "folder": "queue/gms/2027-01-02/carousel-4",
+    "sha256": {
+      "carousel.json": "d746a144688193bc03e2b22d5b7626960c9dba8c25ea475f71546d4a8352dfe4",
+      "slide-01.jpg": "a260ef9cba04765ea5d9106452117b75e3d80c9318805092daaada1d372a2f1d",
+      "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "5d363d3944cfbffebf6e4e667cc2b26ef28c5d0d3575efd3fe66a2702c8c9d75",
+      "reel.json": "55b86d431451d75bd4aef7d66011624a47472d7619fd73186d1f92392536bd31",
+      "reel.mp4": "67da83d694068de6873dbddc1896f43948ad7e94c9720994fe1f4b9120f23913"
+    },
+    "reel_qa": "eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured 15.0 s 1080x1920 30 fps, mean -15.1 dB, peak -2.2 dB. Moved from gms-2026-12-31-8 (owner, 26 December 2026: videos only). The New Year's Eve story ends on the same photograph of the black hoodie, the one whose words read whole; a photograph comes back only after two days Moved from gms-2027-01-03-1 (owner, 26 December 2026: videos only). A day with a Reel needs at least two posts and 3 January had none yet, a day with nothing is allowed; the black hoodie of this film comes back two days after the New Year's Eve one"
   }
 ]
