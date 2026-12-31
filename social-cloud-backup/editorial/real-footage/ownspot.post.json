@@ -1,0 +1,55 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-02-ownspot/ownspot-1.jpg",
+  "editorial/sources/2027-01-02-ownspot/ownspot-2.jpg",
+  "editorial/sources/2027-01-02-ownspot/ownspot-3.jpg",
+  "editorial/sources/2027-01-02-ownspot/ownspot-4.jpg",
+  "editorial/sources/2027-01-02-ownspot/ownspot-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA TV, \"Real Martians Moment: Morpheus\", 2015",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA TV, \"Real Martians Moment: ALHAT\", 2015",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA TV, \"Real Martians Moment: Morpheus\", 2015",
+  "NASA TV, \"Real Martians Moment: ALHAT\", 2015"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This robot was built to pick where it lands.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "A field of rocks|and craters.",
+  "Lasers find|the safe spot.",
+  "In 2014 it landed|in the dark."
+ ],
+ "gives": "how a lander chooses its own parking place",
+ "cta": {
+  "title": "Would you let it park your car?",
+  "line": "Tell us below."
+ },
+ "body": "Morpheus, a NASA test lander, and its laser eyes. Over a field of rocks and craters in Florida it measured the ground, chose a place and landed by itself. The first one crashed in August 2012. On 28 May 2014 another did it at night.\n\nPictures and source: NASA.",
+ "tags": "#nasa #moonlanding #robotics #rocket #engineering",
+ "sources": [
+  "NASA",
+  "Space.com",
+  "NASA Technical Reports Server"
+ ],
+ "facts": [
+  "nasa.gov, Morpheus prototype uses hazard detection system to land safely in the dark, read 31 December 2026: 28 May 2014, guided only by the hazard detection system, three lidars, rocks and craters",
+  "space.com 17025 and npr.org, 9 August 2012: the first free flight crashed and exploded at Kennedy Space Center",
+  "ntrs.nasa.gov 20205009844: hazard field of 100 by 100 metres"
+ ],
+ "music": "Mixkit, free stock music, track 297"
+}

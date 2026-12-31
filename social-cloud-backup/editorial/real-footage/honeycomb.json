@@ -1,0 +1,166 @@
+{
+ "brand": "sin",
+ "title": "This honeycomb was built to catch a helicopter.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This honeycomb was built|*to catch a helicopter.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Dropped from 10 metres,|*it barely broke.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "So they dropped it again.|*Without the honeycomb.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "A very bad day|*to be a dummy.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Which flight|*would you take?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "heA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.12,
+   "speed": 0.82
+  },
+  {
+   "at": 2.55,
+   "clip": "heF.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.52,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 5.15,
+   "clip": "heB.mp4",
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.25
+    ],
+    [
+     0.9,
+     0.8,
+     0.5,
+     1.25
+    ],
+    [
+     1.9,
+     0.6,
+     0.55,
+     1.25
+    ],
+    [
+     2.65,
+     0.42,
+     0.6,
+     1.25
+    ]
+   ],
+   "from": 1.75
+  },
+  {
+   "at": 7.8,
+   "clip": "heC.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.55,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 10.35,
+   "clip": "heG.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1
+    ],
+    [
+     2.9,
+     0.6,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0.6
+  }
+ ],
+ "music": {
+  "track": 301,
+  "from": 6.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

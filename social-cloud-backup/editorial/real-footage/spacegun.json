@@ -1,0 +1,153 @@
+{
+ "brand": "sin",
+ "title": "This gun was built to shoot at spaceships.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This gun was built|*to shoot at spaceships.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "Its bullets can be|*hair-thin.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "They fly at|*27,000 km an hour.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Because in orbit|*a paint chip does this.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you still|*take the window seat?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "guA.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.65
+  },
+  {
+   "at": 2.7,
+   "clip": "guB.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 5.45,
+   "clip": "guD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.85,
+     0.5,
+     0.5,
+     1.15
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": 8.25,
+   "clip": "guC.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1
+    ],
+    [
+     2.85,
+     0.47,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 0.45
+  },
+  {
+   "at": 11.05,
+   "clip": "guE.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1
+    ],
+    [
+     3.05,
+     0.45,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  }
+ ],
+ "music": {
+  "track": 142,
+  "from": 36.25,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

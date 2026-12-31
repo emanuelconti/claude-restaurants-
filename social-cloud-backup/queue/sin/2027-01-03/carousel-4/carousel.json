@@ -1,60 +1,36 @@
 {
-  "title": "5 places robots go first",
+  "title": "This robot was built to split in two.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 places robots go first\n\nSame idea every time: if it goes wrong, you lose a machine and not a person.\n\nTheir names: VolcanoBot, Icefin, Telesco (Fukushima, 2024), Djedi in the Great Pyramid and Saildrone, in Hurricane Sam.\n\nOn the cover, NASA's IceNode under a frozen lake. The reactor in the photo is in Germany.\n\nSources: NASA/JPL; NSF; TEPCO; University of Leeds; NOAA.\n\n#robots #exploration #science #volcano #nasa",
+  "caption": "This robot was built to split in two.\n\nDuAxel, a NASA prototype, drives on four wheels until the ground gets too steep. Then it comes apart: one half is the anchor, the other goes down on two wheels, on a rope that is also its power line. Tested in the Mojave Desert, still waiting for a planet.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#nasa #robotics #mars #engineering #robot",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA26421/PIA26421~large.jpg#crop=0.23,0,0.83,1",
-    "https://images.pexels.com/photos/35613489/pexels-photo-35613489.jpeg?auto=compress&w=1600#crop=0.46,0,0.993,1",
-    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000908/GSFC_20171208_Archive_e000908~large.jpg#crop=0.1,0,0.7,1",
-    "https://images.pexels.com/photos/6795499/pexels-photo-6795499.jpeg?auto=compress&w=1600#crop=0.05,0,0.583,1",
-    "https://images.pexels.com/photos/18991511/pexels-photo-18991511.jpeg?auto=compress&w=1600#crop=0,0,1,0.833",
-    "https://images-assets.nasa.gov/image/iss065e432572/iss065e432572~large.jpg#crop=0.25,0,0.783,1",
-    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000911/GSFC_20171208_Archive_e000911~large.jpg#crop=0.2,0,0.8,1"
+    "editorial/sources/2027-01-03-splitrobot/splitrobot-1.jpg",
+    "editorial/sources/2027-01-03-splitrobot/splitrobot-2.jpg",
+    "editorial/sources/2027-01-03-splitrobot/splitrobot-3.jpg",
+    "editorial/sources/2027-01-03-splitrobot/splitrobot-4.jpg",
+    "editorial/sources/2027-01-03-splitrobot/splitrobot-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech (NASA media); Pexels (Pexels licence)",
+  "photo_credits": "NASA, DuAxel in the Mojave Desert (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 4,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "Down a volcano.",
-      "25 metres down a crack in Hawaii."
-    ],
-    [
-      "Under Antarctic ice.",
-      "Icefin swam below a glacier in 2020."
-    ],
-    [
-      "Into a broken reactor.",
-      "It took melted fuel out of Fukushima."
-    ],
-    [
-      "Into the pyramid.",
-      "Red signs, hidden for 4,500 years."
-    ],
-    [
-      "Into a hurricane.",
-      "A sailing drone filmed it, in 2021."
-    ]
+    "One half stays as an anchor.",
+    "The other goes down the cliff.",
+    "The rope carries the power."
   ],
-  "gives": "Knows five places where a robot goes in so that a person does not have to.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how to climb down a crater with one robot",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
   "sources": [
-    "NASA/JPL",
-    "NSF",
-    "TEPCO",
-    "University of Leeds",
-    "NOAA"
+    "NASA",
+    "Jet Propulsion Laboratory"
   ]
 }

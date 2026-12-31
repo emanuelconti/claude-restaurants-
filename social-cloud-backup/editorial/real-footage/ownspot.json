@@ -1,0 +1,155 @@
+{
+ "brand": "sin",
+ "title": "This robot was built to pick where it lands.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This robot was built|*to pick where it lands.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "A fake Moon, full of|*rocks and craters.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "Lasers map every rock.|*It picks the safe spot.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "The first one exploded.|*This one landed at night.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you let it|*park your car?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "moA.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 2.7,
+   "clip": "moB.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 5.45,
+   "clip": "moC.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.15,
+   "speed": 0.68
+  },
+  {
+   "at": 8.25,
+   "clip": "moE.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     2.85,
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 11.05,
+   "clip": "moA.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1
+    ],
+    [
+     3.0,
+     0.54,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 3.15,
+   "speed": 0.47
+  }
+ ],
+ "music": {
+  "track": 297,
+  "from": 37.25,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

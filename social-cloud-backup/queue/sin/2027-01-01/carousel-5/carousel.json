@@ -1,0 +1,36 @@
+{
+  "title": "This wall was built to walk on the Moon.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This wall was built to walk on the Moon.\n\nNASA, Virginia, 1965. Cables held the astronaut on his side, almost lying down, with his feet on a wall. His legs carried only one sixth of his weight, as on the Moon. 24 astronauts trained here. Turn the picture and he is walking.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server.\n\n#apollo #nasa #moon #engineering #opticalillusion",
+  "photo_sources": [
+    "editorial/sources/2027-01-01-moonwall/moonwall-1.jpg",
+    "editorial/sources/2027-01-01-moonwall/moonwall-2.jpg",
+    "editorial/sources/2027-01-01-moonwall/moonwall-3.jpg",
+    "editorial/sources/2027-01-01-moonwall/moonwall-4.jpg",
+    "editorial/sources/2027-01-01-moonwall/moonwall-5.jpg"
+  ],
+  "photo_credits": "NASA, a test subject on the simulator, 1965 (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-01",
+  "slot": 5,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "Cables hold you lying on your side.",
+    "You feel one sixth of your weight.",
+    "24 astronauts trained like this."
+  ],
+  "gives": "how to walk on the Moon without leaving Virginia",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server"
+  ]
+}

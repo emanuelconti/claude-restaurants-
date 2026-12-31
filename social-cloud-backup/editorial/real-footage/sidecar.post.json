@@ -1,0 +1,49 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-02-sidecar/sidecar-1.jpg",
+  "editorial/sources/2027-01-02-sidecar/sidecar-2.jpg",
+  "editorial/sources/2027-01-02-sidecar/sidecar-3.jpg",
+  "editorial/sources/2027-01-02-sidecar/sidecar-4.jpg",
+  "editorial/sources/2027-01-02-sidecar/sidecar-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA TV, \"Real Martians Moment: Modular Robotic Vehicle\", 2015 (archive.org nasa_tv-Real_Martians_Moment_-_Modular_Robotic_Vehicle)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA TV, \"Real Martians Moment: Modular Robotic Vehicle\", 2015 (archive.org nasa_tv-Real_Martians_Moment_-_Modular_Robotic_Vehicle)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This car was built to drive sideways.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Four wheels,|each with its own motor.",
+  "No steering column:|a computer does it.",
+  "It spins|on the spot."
+ ],
+ "gives": "how a car with four free wheels parks",
+ "cta": {
+  "title": "Would you park like this?",
+  "line": "Tell us below."
+ },
+ "body": "NASA built this car in Houston to try ideas for rovers. Four wheels, each with its own motors, and no mechanical link to the steering wheel: it drives sideways and turns on the spot. It was designed for 64 km/h.\n\nPictures and source: NASA.",
+ "tags": "#nasa #robotics #electriccar #engineering #parking",
+ "sources": [
+  "NASA",
+  "NASA Technical Reports Server",
+  "IEEE Spectrum"
+ ],
+ "facts": [
+  "technology.nasa.gov MSC-TOPS-74 and ntrs.nasa.gov 20150004599, read 31 December 2026: Modular Robotic Vehicle, drive by wire, steering, motor and brake in each corner, design speed 64 km/h",
+  "planetary.org, 18 November 2015: all four wheels turned 90 degrees and the car drove sideways"
+ ],
+ "music": "Mixkit, free stock music, track 462"
+}

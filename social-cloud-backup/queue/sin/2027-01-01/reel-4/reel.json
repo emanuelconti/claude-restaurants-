@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "title": "This flag was built like a curtain.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This flag was built like a curtain.\n\nThe man who designed the Moon flag remembered how his mother hung curtains: a rod through the hem. On Apollo 11 the rod did not open fully: the flag seems to wave. That one fell at take-off: Aldrin saw it. In 2012 the shadows of the others were seen from orbit.\n\nPictures and source: NASA.\n\nSources: NASA; LROC, Arizona State University; Fast Company.\n\n#apollo11 #nasa #moon #history #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 199",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA",
+    "LROC, Arizona State University",
+    "Fast Company"
+  ],
+  "footage": [
+    "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", parts 9 and 11 (archive.org MercuryGeminiApolloHdResourceReel, public domain)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", parts 9 and 11 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

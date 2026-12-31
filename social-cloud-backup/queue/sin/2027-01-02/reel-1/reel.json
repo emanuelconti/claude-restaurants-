@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "title": "This crane was built to land on the Moon.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.12,
+  "caption": "This crane was built to land on the Moon.\n\nThis crane in Langley, Virginia, taught Apollo crews the last 45 metres of a Moon landing. When Armstrong was asked what the real one was like, he answered: “Like Langley.” After Apollo it became a place for crash tests. This plane fell there in 2015.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server.\n\n#apollo11 #nasa #neilarmstrong #crashtest #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 219",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server"
+  ],
+  "footage": [
+    "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", part 7 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+    "NASA TV, plane crash test at Langley, 2015"
+  ],
+  "credits": [
+    {
+      "by": "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", part 7 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA TV, plane crash test at Langley, 2015",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

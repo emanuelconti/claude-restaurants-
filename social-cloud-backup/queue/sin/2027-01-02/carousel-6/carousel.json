@@ -1,0 +1,37 @@
+{
+  "title": "This robot was built to pick where it lands.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This robot was built to pick where it lands.\n\nMorpheus, a NASA test lander, and its laser eyes. Over a field of rocks and craters in Florida it measured the ground, chose a place and landed by itself. The first one crashed in August 2012. On 28 May 2014 another did it at night.\n\nPictures and source: NASA.\n\nSources: NASA; Space.com; NASA Technical Reports Server.\n\n#nasa #moonlanding #robotics #rocket #engineering",
+  "photo_sources": [
+    "editorial/sources/2027-01-02-ownspot/ownspot-1.jpg",
+    "editorial/sources/2027-01-02-ownspot/ownspot-2.jpg",
+    "editorial/sources/2027-01-02-ownspot/ownspot-3.jpg",
+    "editorial/sources/2027-01-02-ownspot/ownspot-4.jpg",
+    "editorial/sources/2027-01-02-ownspot/ownspot-5.jpg"
+  ],
+  "photo_credits": "NASA TV, \"Real Martians Moment: Morpheus\", 2015 (NASA media, public domain; no endorsement); NASA TV, \"Real Martians Moment: ALHAT\", 2015 (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-02",
+  "slot": 6,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "A field of rocks and craters.",
+    "Lasers find the safe spot.",
+    "In 2014 it landed in the dark."
+  ],
+  "gives": "how a lander chooses its own parking place",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Space.com",
+    "NASA Technical Reports Server"
+  ]
+}

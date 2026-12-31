@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-02",
+  "title": "This robot was built to pick where it lands.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.12,
+  "caption": "This robot was built to pick where it lands.\n\nMorpheus, a NASA test lander, and its laser eyes. Over a field of rocks and craters in Florida it measured the ground, chose a place and landed by itself. The first one crashed in August 2012. On 28 May 2014 another did it at night.\n\nPictures and source: NASA.\n\nSources: NASA; Space.com; NASA Technical Reports Server.\n\n#nasa #moonlanding #robotics #rocket #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 297",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "NASA",
+    "Space.com",
+    "NASA Technical Reports Server"
+  ],
+  "footage": [
+    "NASA TV, \"Real Martians Moment: Morpheus\", 2015",
+    "NASA TV, \"Real Martians Moment: ALHAT\", 2015"
+  ],
+  "credits": [
+    {
+      "by": "NASA TV, \"Real Martians Moment: Morpheus\", 2015",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA TV, \"Real Martians Moment: ALHAT\", 2015",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

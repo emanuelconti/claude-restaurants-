@@ -1,54 +1,37 @@
 {
-  "title": "5 numbers every robot startup should know",
+  "title": "This gun was built to shoot at spaceships.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 numbers every robot startup should know\n\nSomebody will ask you these five: an investor, a customer, a journalist. The worst answer is “I'll get back to you”.\n\nWrite them on a card tonight and update it every Monday.\n\nWhich number would you add?\n\n#startups #robotics #founders #hardware #deeptech",
+  "caption": "This gun was built to shoot at spaceships.\n\nIn New Mexico, NASA fires bullets from 0.05 millimetres, thin as a hair, at more than 27,000 km an hour, to see what a shield, a suit or a window can take. In 1983 a chip of paint left this pit in a window of the space shuttle.\n\nPictures and source: NASA.\n\nSources: NASA; Exploratorium; National Academies.\n\n#nasa #spacedebris #engineering #slowmotion #physics",
   "photo_sources": [
-    "https://images.pexels.com/photos/8294606/pexels-photo-8294606.jpeg?auto=compress&w=1600#crop=0.23,0,0.763,1",
-    "https://images.pexels.com/photos/1476318/pexels-photo-1476318.jpeg?auto=compress&w=1600#crop=0.28,0,0.813,1",
-    "https://images.pexels.com/photos/6133070/pexels-photo-6133070.jpeg?auto=compress&w=1600#crop=0.1,0,0.7,1",
-    "https://images.pexels.com/photos/12499181/pexels-photo-12499181.jpeg?auto=compress&w=1600#crop=0.34,0,0.873,1",
-    "https://images.pexels.com/photos/8294847/pexels-photo-8294847.jpeg?auto=compress&w=1600#crop=0,0.1,1,0.933",
-    "https://images.pexels.com/photos/5466798/pexels-photo-5466798.jpeg?auto=compress&w=1600#crop=0.2,0,0.733,1",
-    "https://images.pexels.com/photos/8438967/pexels-photo-8438967.jpeg?auto=compress&w=1600#crop=0,0,1,0.833"
+    "editorial/sources/2027-01-03-spacegun/spacegun-1.jpg",
+    "editorial/sources/2027-01-03-spacegun/spacegun-2.jpg",
+    "editorial/sources/2027-01-03-spacegun/spacegun-3.jpg",
+    "editorial/sources/2027-01-03-spacegun/spacegun-4.jpg",
+    "editorial/sources/2027-01-03-spacegun/spacegun-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "NASA White Sands Test Facility: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-03",
   "slot": 3,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Cost of one robot.",
-      "Every screw, every hour."
-    ],
-    [
-      "Hours per failure.",
-      "Count them on site, not in the lab."
-    ],
-    [
-      "Human help per day.",
-      "If it needs a nanny, say so."
-    ],
-    [
-      "Days until it works.",
-      "From open box to first useful job."
-    ],
-    [
-      "Months of money left.",
-      "Say it without opening the laptop."
-    ]
+    "Bullets from 0.05 millimetres.",
+    "Faster than 27,000 km an hour.",
+    "In orbit, paint hits like this."
   ],
-  "gives": "Has five numbers to write on a card tonight, and knows what each one has to count.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "why a chip of paint matters up there",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Exploratorium",
+    "National Academies"
+  ]
 }

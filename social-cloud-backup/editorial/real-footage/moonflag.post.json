@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-moonflag/moonflag-1.jpg",
+  "editorial/sources/2027-01-01-moonflag/moonflag-2.jpg",
+  "editorial/sources/2027-01-01-moonflag/moonflag-3.jpg",
+  "editorial/sources/2027-01-01-moonflag/moonflag-4.jpg",
+  "editorial/sources/2027-01-01-moonflag/moonflag-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", parts 9 and 11 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", parts 9 and 11 (archive.org MercuryGeminiApolloHdResourceReel, public domain)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This flag was built like a curtain.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "No wind on the Moon:|a rod holds it.",
+  "The rod got stuck.|Hence the ripple.",
+  "The first one fell|at take-off."
+ ],
+ "gives": "why the flag on the Moon seems to wave",
+ "cta": {
+  "title": "How many still stand?",
+  "line": "Take a guess."
+ },
+ "body": "The man who designed the Moon flag remembered how his mother hung curtains: a rod through the hem. On Apollo 11 the rod did not open fully: the flag seems to wave. That one fell at take-off: Aldrin saw it. In 2012 the shadows of the others were seen from orbit.\n\nPictures and source: NASA.",
+ "tags": "#apollo11 #nasa #moon #history #engineering",
+ "sources": [
+  "NASA",
+  "LROC, Arizona State University",
+  "Fast Company"
+ ],
+ "facts": [
+  "nasa.gov/history/alsj/alsj-usflag.html, read 31 December 2026: telescoping crossbar in the hem, not fully extended",
+  "fastcompany.com 90378526: the idea came from his mother sewing curtains",
+  "lroc.asu.edu/images/537 and abcnews.go.com, July 2012: flags still standing and casting shadows at all the sites except Apollo 11; Aldrin saw that one fall"
+ ],
+ "music": "Mixkit, free stock music, track 199"
+}

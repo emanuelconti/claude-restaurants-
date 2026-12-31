@@ -1,0 +1,37 @@
+{
+  "title": "This honeycomb was built to catch a helicopter.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This honeycomb was built to catch a helicopter.\n\nNASA hung a small helicopter from a crane in Virginia, put crash test dummies inside and let it fall 10 metres. In December 2009 a honeycomb of Kevlar opened under it: it stayed whole enough to be dropped again. The next time it fell without, and took up to 40 g.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server; ScienceDaily.\n\n#nasa #helicopter #crashtest #engineering #slowmotion",
+  "photo_sources": [
+    "editorial/sources/2027-01-02-honeycomb/honeycomb-1.jpg",
+    "editorial/sources/2027-01-02-honeycomb/honeycomb-2.jpg",
+    "editorial/sources/2027-01-02-honeycomb/honeycomb-3.jpg",
+    "editorial/sources/2027-01-02-honeycomb/honeycomb-4.jpg",
+    "editorial/sources/2027-01-02-honeycomb/honeycomb-5.jpg"
+  ],
+  "photo_credits": "NASA Langley, \"Chopper Crash Test a Smash Hit\", 2010 (archive.org ChopperCrashTestASmashHit) (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-02",
+  "slot": 5,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "Dropped from 10 metres.",
+    "With honeycomb, it could be dropped again.",
+    "Without: up to 40 g."
+  ],
+  "gives": "what a sheet of folded Kevlar does in a crash",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server",
+    "ScienceDaily"
+  ]
+}

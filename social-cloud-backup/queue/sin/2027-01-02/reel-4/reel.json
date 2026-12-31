@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "This car was built to drive sideways.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This car was built to drive sideways.\n\nNASA built this car in Houston to try ideas for rovers. Four wheels, each with its own motors, and no mechanical link to the steering wheel: it drives sideways and turns on the spot. It was designed for 64 km/h.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server; IEEE Spectrum.\n\n#nasa #robotics #electriccar #engineering #parking",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 462",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server",
+    "IEEE Spectrum"
+  ],
+  "footage": [
+    "NASA TV, \"Real Martians Moment: Modular Robotic Vehicle\", 2015 (archive.org nasa_tv-Real_Martians_Moment_-_Modular_Robotic_Vehicle)"
+  ],
+  "credits": [
+    {
+      "by": "NASA TV, \"Real Martians Moment: Modular Robotic Vehicle\", 2015 (archive.org nasa_tv-Real_Martians_Moment_-_Modular_Robotic_Vehicle)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

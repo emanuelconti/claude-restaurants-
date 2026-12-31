@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "This honeycomb was built to catch a helicopter.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This honeycomb was built to catch a helicopter.\n\nNASA hung a small helicopter from a crane in Virginia, put crash test dummies inside and let it fall 10 metres. In December 2009 a honeycomb of Kevlar opened under it: it stayed whole enough to be dropped again. The next time it fell without, and took up to 40 g.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server; ScienceDaily.\n\n#nasa #helicopter #crashtest #engineering #slowmotion",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 301",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server",
+    "ScienceDaily"
+  ],
+  "footage": [
+    "NASA Langley, \"Chopper Crash Test a Smash Hit\", 2010 (archive.org ChopperCrashTestASmashHit)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Langley, \"Chopper Crash Test a Smash Hit\", 2010 (archive.org ChopperCrashTestASmashHit)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

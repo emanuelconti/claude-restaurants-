@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-03",
+  "title": "This gun was built to shoot at spaceships.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This gun was built to shoot at spaceships.\n\nIn New Mexico, NASA fires bullets from 0.05 millimetres, thin as a hair, at more than 27,000 km an hour, to see what a shield, a suit or a window can take. In 1983 a chip of paint left this pit in a window of the space shuttle.\n\nPictures and source: NASA.\n\nSources: NASA; Exploratorium; National Academies.\n\n#nasa #spacedebris #engineering #slowmotion #physics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 142",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA",
+    "Exploratorium",
+    "National Academies"
+  ],
+  "footage": [
+    "NASA White Sands Test Facility: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing"
+  ],
+  "credits": [
+    {
+      "by": "NASA White Sands Test Facility: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

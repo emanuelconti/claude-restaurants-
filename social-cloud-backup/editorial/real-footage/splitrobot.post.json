@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-splitrobot/splitrobot-1.jpg",
+  "editorial/sources/2027-01-03-splitrobot/splitrobot-2.jpg",
+  "editorial/sources/2027-01-03-splitrobot/splitrobot-3.jpg",
+  "editorial/sources/2027-01-03-splitrobot/splitrobot-4.jpg",
+  "editorial/sources/2027-01-03-splitrobot/splitrobot-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, DuAxel in the Mojave Desert",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo PIA24108 (DuAxel in the Mojave Desert)",
+  "NASA photo PIA24109 (the front half leaves)",
+  "NASA photo PIA24110 (the front half on a slope)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This robot was built to split in two.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "One half stays|as an anchor.",
+  "The other|goes down the cliff.",
+  "The rope|carries the power."
+ ],
+ "gives": "how to climb down a crater with one robot",
+ "cta": {
+  "title": "Which half would you be?",
+  "line": "Anchor or climber?"
+ },
+ "body": "DuAxel, a NASA prototype, drives on four wheels until the ground gets too steep. Then it comes apart: one half is the anchor, the other goes down on two wheels, on a rope that is also its power line. Tested in the Mojave Desert, still waiting for a planet.\n\nPictures and source: NASA.",
+ "tags": "#nasa #robotics #mars #engineering #robot",
+ "sources": [
+  "NASA",
+  "Jet Propulsion Laboratory"
+ ],
+ "facts": [
+  "nasa.gov, This Transforming Rover Can Explore the Toughest Terrain, read 31 December 2026: four wheels, splits in two, the rear half anchors, tether for climbing, power and communication, Mojave Desert, a technology demonstration waiting for a destination",
+  "jpl.nasa.gov PIA24108, PIA24109, PIA24110"
+ ],
+ "music": "Mixkit, free stock music, track 907",
+ "instead_of": "5 places robots go first"
+}

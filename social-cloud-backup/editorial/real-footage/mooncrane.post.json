@@ -1,0 +1,53 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-02-mooncrane/mooncrane-1.jpg",
+  "editorial/sources/2027-01-02-mooncrane/mooncrane-2.jpg",
+  "editorial/sources/2027-01-02-mooncrane/mooncrane-3.jpg",
+  "editorial/sources/2027-01-02-mooncrane/mooncrane-4.jpg",
+  "editorial/sources/2027-01-02-mooncrane/mooncrane-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", part 7 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA TV, plane crash test at Langley, 2015",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", part 7 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+  "NASA TV, plane crash test at Langley, 2015"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This crane was built to land on the Moon.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Apollo crews hung here|to learn the landing.",
+  "The real Moon was|“like Langley”.",
+  "Today NASA|drops planes here."
+ ],
+ "gives": "one crane, two very different jobs",
+ "cta": {
+  "title": "Would you go and watch?",
+  "line": "Tell us below."
+ },
+ "body": "This crane in Langley, Virginia, taught Apollo crews the last 45 metres of a Moon landing. When Armstrong was asked what the real one was like, he answered: “Like Langley.” After Apollo it became a place for crash tests. This plane fell there in 2015.\n\nPictures and source: NASA.",
+ "tags": "#apollo11 #nasa #neilarmstrong #crashtest #engineering",
+ "sources": [
+  "NASA",
+  "NASA Technical Reports Server"
+ ],
+ "facts": [
+  "nasa.gov, 50 Years Ago: The Lunar Landing Research Facility, read 31 December 2026: Armstrong and 23 others trained there, the final 150 feet, \"Like Langley\", later a crash test facility",
+  "ntrs.nasa.gov 20160006503: three crash tests of small planes at Langley in the summer of 2015"
+ ],
+ "music": "Mixkit, free stock music, track 219"
+}

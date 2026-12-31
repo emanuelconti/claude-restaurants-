@@ -1,0 +1,155 @@
+{
+ "brand": "sin",
+ "title": "This car was built to drive sideways.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This car was built|*to drive sideways.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Every wheel turns|*on its own.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "See a parking space?|*Just slide in.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It can even spin|*on the spot.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Still afraid|*of parallel parking?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "cdA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.1,
+     0.84,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 2.55,
+   "clip": "cdC.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 5.15,
+   "clip": "cdB.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.5
+    ],
+    [
+     2.5,
+     0.63,
+     0.5,
+     1.5
+    ]
+   ],
+   "from": 0.48,
+   "speed": 0.68
+  },
+  {
+   "at": 7.8,
+   "clip": "cdE.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.45
+  },
+  {
+   "at": 10.35,
+   "clip": "cdF.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1
+    ],
+    [
+     2.9,
+     0.55,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.5,
+   "speed": 0.88
+  }
+ ],
+ "music": {
+  "track": 462,
+  "from": 12.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

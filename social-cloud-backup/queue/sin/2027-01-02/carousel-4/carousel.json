@@ -1,0 +1,37 @@
+{
+  "title": "This car was built to drive sideways.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This car was built to drive sideways.\n\nNASA built this car in Houston to try ideas for rovers. Four wheels, each with its own motors, and no mechanical link to the steering wheel: it drives sideways and turns on the spot. It was designed for 64 km/h.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server; IEEE Spectrum.\n\n#nasa #robotics #electriccar #engineering #parking",
+  "photo_sources": [
+    "editorial/sources/2027-01-02-sidecar/sidecar-1.jpg",
+    "editorial/sources/2027-01-02-sidecar/sidecar-2.jpg",
+    "editorial/sources/2027-01-02-sidecar/sidecar-3.jpg",
+    "editorial/sources/2027-01-02-sidecar/sidecar-4.jpg",
+    "editorial/sources/2027-01-02-sidecar/sidecar-5.jpg"
+  ],
+  "photo_credits": "NASA TV, \"Real Martians Moment: Modular Robotic Vehicle\", 2015 (archive.org nasa_tv-Real_Martians_Moment_-_Modular_Robotic_Vehicle) (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-02",
+  "slot": 4,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "Four wheels, each with its own motor.",
+    "No steering column: a computer does it.",
+    "It spins on the spot."
+  ],
+  "gives": "how a car with four free wheels parks",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server",
+    "IEEE Spectrum"
+  ]
+}

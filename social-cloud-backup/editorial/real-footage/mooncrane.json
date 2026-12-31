@@ -1,0 +1,164 @@
+{
+ "brand": "sin",
+ "title": "This crane was built to land on the Moon.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This crane was built|*to land on the Moon.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "Armstrong trained here,|*hanging from cables.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "Later they asked him:|*what was the Moon like?*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "“Like Langley,” he said.|*Langley is this place.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 11.15,
+   "text": "Today they drop planes.|*Would you go and watch?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "mcA.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.58,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.8
+  },
+  {
+   "at": 2.7,
+   "clip": "mcB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 2
+  },
+  {
+   "at": 5.45,
+   "clip": "mcC.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1
+    ],
+    [
+     2.85,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.2
+  },
+  {
+   "at": 8.25,
+   "clip": "mcC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.15
+    ],
+    [
+     2.85,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 9.0
+  },
+  {
+   "at": 11.05,
+   "clip": "crA.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.05,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 3.75
+  }
+ ],
+ "music": {
+  "track": 219,
+  "from": 55.25,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "sound": [
+  {
+   "clip": "crA.mp4",
+   "from": 3.75,
+   "to": 6.85,
+   "at": 11.05,
+   "gain": 0.9,
+   "fade": 0.25,
+   "rise": 0.05
+  }
+ ],
+ "cover": 0.8
+}

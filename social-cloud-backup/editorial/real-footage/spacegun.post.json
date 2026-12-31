@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-spacegun/spacegun-1.jpg",
+  "editorial/sources/2027-01-03-spacegun/spacegun-2.jpg",
+  "editorial/sources/2027-01-03-spacegun/spacegun-3.jpg",
+  "editorial/sources/2027-01-03-spacegun/spacegun-4.jpg",
+  "editorial/sources/2027-01-03-spacegun/spacegun-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA White Sands Test Facility: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA White Sands Test Facility: jsc2021m000811_WSTF-Hypervelocity_Impact_Testing"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This gun was built to shoot at spaceships.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Bullets from|0.05 millimetres.",
+  "Faster than|27,000 km an hour.",
+  "In orbit, paint|hits like this."
+ ],
+ "gives": "why a chip of paint matters up there",
+ "cta": {
+  "title": "Would you still take the window seat?",
+  "line": "Tell us below."
+ },
+ "body": "In New Mexico, NASA fires bullets from 0.05 millimetres, thin as a hair, at more than 27,000 km an hour, to see what a shield, a suit or a window can take. In 1983 a chip of paint left this pit in a window of the space shuttle.\n\nPictures and source: NASA.",
+ "tags": "#nasa #spacedebris #engineering #slowmotion #physics",
+ "sources": [
+  "NASA",
+  "Exploratorium",
+  "National Academies"
+ ],
+ "facts": [
+  "nasa.gov, White Sands hypervelocity fact sheet, read 31 December 2026: projectiles from 0.05 to 22.2 mm, more than 7.5 km a second",
+  "annex.exploratorium.edu/exploring/space/challenger.html and nap.edu 5958: the pit in the window of Challenger, STS-7, made by a speck of paint"
+ ],
+ "music": "Mixkit, free stock music, track 142",
+ "instead_of": "5 numbers every robot startup should know"
+}

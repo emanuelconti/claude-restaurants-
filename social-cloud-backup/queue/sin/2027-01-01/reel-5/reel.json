@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "title": "This wall was built to walk on the Moon.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This wall was built to walk on the Moon.\n\nNASA, Virginia, 1965. Cables held the astronaut on his side, almost lying down, with his feet on a wall. His legs carried only one sixth of his weight, as on the Moon. 24 astronauts trained here. Turn the picture and he is walking.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server.\n\n#apollo #nasa #moon #engineering #opticalillusion",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 566",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server"
+  ],
+  "footage": [
+    "NASA photo LRC-1965-B701_P-06577 (a test subject on the simulator, 1965)",
+    "NASA photo LRC-1965-B701_P-03495 (the simulator outdoors, 1965)",
+    "NASA photo LRC-1964-B701_P-01367 (the first simulator, 1964)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, a test subject on the simulator, 1965",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

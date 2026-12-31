@@ -258,3 +258,6 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | The Moon landing: footprint, boot, the lander coming back with the Earth behind | as11-40-5877 (used), as11-40-5878, as11-44-6642, as11-37-5445 | gms and sowld, December |
 | Saturn; the Earth over the Moon, 1972 | PIA17172; as16-120-19187 | free |
 | the Hubble Space Telescope over the Earth; Hubble in orbit; the Hubble Deep Field, 1995 | PIA18165, s90-34002, PIA12110 | gms-atnothing, 4 January |
+| a test subject on the simulator, 1965; the simulator outdoors, 1965; the first simulator, 1964 | LRC-1965-B701_P-06577, LRC-1965-B701_P-03495, LRC-1964-B701_P-01367 | sin-moonwall, 1 January |
+| the torn parachute in the sea, 28 June 2014 | PIA18424 | sin-saucer, 1 January |
+| DuAxel in the Mojave Desert; the front half leaves; the front half on a slope | PIA24108, PIA24109, PIA24110 | sin-splitrobot, 3 January |

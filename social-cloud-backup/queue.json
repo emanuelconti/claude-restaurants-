@@ -26262,40 +26262,52 @@
     "brand": "sin",
     "date": "2027-01-03",
     "slot": 3,
-    "title": "5 numbers every robot startup should know",
+    "title": "This gun was built to shoot at spaceships.",
     "folder": "queue/sin/2027-01-03/carousel-3",
     "sha256": {
-      "carousel.json": "cfeaaa164763c45f6645cff8014e7145f4ef90b7800bd9651ed940842e447f42",
-      "slide-01.jpg": "497d99dfe90d995d04baa338288d24c1ea52ff4edb79c958434e33aaa0f58bfd",
-      "slide-02.jpg": "c2968850589ed7d8a3fa2d326ddb38c117a36acbdee3cbb945d270bfbafa4a9f",
-      "slide-03.jpg": "58de99b26f6910307ef4d9208767789d530f27af7cd21769be537d91401ad567",
-      "slide-04.jpg": "609a11c1340066688fce202df3c27aa05851a2354e4911997ec07c3d4be6853a",
-      "slide-05.jpg": "132f3f93ab1436fd5b690f955b04e0c40a6acdec4774a3178235d18177456665",
-      "slide-06.jpg": "7a264dbb9d89e7ac80808df4653912a50189199ab487df2507637cf1f7f77a20",
-      "slide-07.jpg": "cea08cb574697b125a1f3dc820227af7c693d156abaaa02eaad955c1a2b5b2fd"
+      "carousel.json": "9242d1834df7a868f5bd7c4ec0e0a11f08d2c548e51a08856898a7a6e83c164c",
+      "slide-01.jpg": "3f9945c8c8556bfda61096d7ecb4f863829a85747c3490fb75a72925f99e1cd0",
+      "slide-02.jpg": "a0a7ab7f70fb2d53762668613bd0e5b8a8593bb874802c39ac0d61e90bb3ac37",
+      "slide-03.jpg": "fd586545665fa1a4fe57b4816c31ec4b8132ca59dee5ed311f635a93baf65172",
+      "slide-04.jpg": "614a00af0ab5a717667744cc49a915c5c36557893c40e8e441cc498a5c69dff2",
+      "slide-05.jpg": "cbf645823eff8d4dbcf4614fe7d1e927f846dfe3227cfb80cfd52ef7afdd5422"
     },
-    "qa": "Replaces 'Flowers from a robot: sweet or creepy?' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the muzzle, the impact in slow motion, the pit in the shuttle's window; words readable, no faces Takes the slot of the list '5 numbers every robot startup should know' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "60d6039537dd8fc5b955f4ea61e1138a541e434e0426c02a0c8282c3e22f9b5e",
+      "reel.json": "009cd1e4089a21698211408743d4c8d893de8f56dcb3d77aaf2ee1ac3fb6c53f",
+      "cover.jpg": "95d4ee61810e4c0ba7ff3c821582ebec315f66238d80f4d81ef40636f6c597ef"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the muzzle, the impact in slow motion, the pit in the shuttle's window; words readable, no faces Takes the slot of the list '5 numbers every robot startup should know' (owner, 26 December 2026: Reels like the ones people watched). 14.1 s 1080x1920 30 fps, mean -16.0 dB, peak -2.7 dB."
   },
   {
     "id": "sin-2027-01-03-4",
     "brand": "sin",
     "date": "2027-01-03",
     "slot": 4,
-    "title": "5 places robots go first",
+    "title": "This robot was built to split in two.",
     "folder": "queue/sin/2027-01-03/carousel-4",
     "sha256": {
-      "carousel.json": "b62ff74fd4c94e96328a6f909f547ddff264f22dc7bdc0c2df53977c8a7a45fc",
-      "slide-01.jpg": "fc0a52616723ea03b7c737836dc3180048248ca0da82a6feb4eb91bdd812736c",
-      "slide-02.jpg": "609ed34b9a357ce88933d65025461c0ba7a38a2917e7293f0316a69d5d8418ec",
-      "slide-03.jpg": "aa857c72c552e4ca443af0be2e66d136322193a805071a2689ef8d0ac5442a03",
-      "slide-04.jpg": "a68a3b35652fdc39545a02c94be82bd2367923d47ec668d566a3f44bf2217e7e",
-      "slide-05.jpg": "48470b0a28a71f1fcbcb3095eeb234c775b4bcea5ed941c8438a1625b28b5d43",
-      "slide-06.jpg": "295b14ec11b9a177d3782a9895748206c1d56758cc459e9a97cf72dd9820e039",
-      "slide-07.jpg": "8f1a4515d8c983cb8140f6000987546e913558efccdf0ef52047a4a5a9259e54"
+      "carousel.json": "4a01c26498c67ae97dd46f2a89beba111d4dc6725d0251d6800e26c80c78a042",
+      "slide-01.jpg": "8ef51858409a877e342f0faae7280cba07219ec5b9c5f935c4019ee84fdeb9a2",
+      "slide-02.jpg": "02fb67e5d2dfd6a578cf7e3556bc745b59cab2f3d422231b3494ec060ae1dff7",
+      "slide-03.jpg": "10ad245206936f13112488a560aa6fce05ecf7c233a786a54866992a661b30ee",
+      "slide-04.jpg": "14ab388045a27c6b10a7c0d6159045a3959bec80ce4b7a1747222be6bb0c0501",
+      "slide-05.jpg": "ef1dc35207b042926549df837b363d1a3b3c12f474f880053dcfd5871ffb7d55"
     },
-    "qa": "Replaces 'The Mars rover has a twin on Earth.' (owner, 24 December 2026: posts that give something). every slide looked at twice on a sheet: words off faces, hands and the subject; facts read again at the source; caption read aloud",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the robot whole, the half that stays, the half that goes; words readable over sky and ground, no people, no brands Takes the slot of the list '5 places robots go first' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "9160633862760f022b1d2bd8b232d3dc4d1a91df292c6dac5b99b853fb21d442",
+      "reel.json": "e8ee11546ef084d30fc126572154ffb1ff102e8d8330641a2635db3fca7486fa",
+      "cover.jpg": "2e5fda8f3430e46a563fe4f61843c86ba59a2025a414480ddfdba711b2fa6f69"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the robot whole, the half that stays, the half that goes; words readable over sky and ground, no people, no brands Takes the slot of the list '5 places robots go first' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -18.7 dB, peak -3.0 dB."
   },
   {
     "id": "sin-2027-01-03-5",
@@ -38808,5 +38820,213 @@
       "reel.mp4": "4072c2b00e75f1d17a8c4accd3cb8d7a9778c2b4e1c4d3906765b682534eefaf"
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 19.1 s 1080x1920 30 fps, mean -16.0 dB, peak -1.7 dB. Moved from sp-2026-12-31-21 (owner, 26 December 2026: videos only). Owner 31 Dec: off-topic, the story has no link to inviting a friend, a gift or a quiet hour before 'Own a bar?' Moved from sp-2027-12-08-10 (owner, 26 December 2026: videos only). Put back on 31 December, 22:00 UTC: it had been set aside by mistake, judged by its caption. The film itself was looked at now and its story leads to the product"
+  },
+  {
+    "id": "sin-2027-01-01-1",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 1,
+    "title": "This car was built to be left behind.",
+    "folder": "queue/sin/2027-01-01/carousel-1",
+    "sha256": {
+      "carousel.json": "e6a961190ad098b0ce77e3fbe070ee513492946b4d618a76b579a962d4dbccf0",
+      "slide-01.jpg": "83e210be4cc3fd653f043cb4858ec92b779a44b336e22a0943e5daa35efea140",
+      "slide-02.jpg": "4f50e99412c428ecc7141e52ef9967b2e935792f38db34edfe38a7a0626c7176",
+      "slide-03.jpg": "1b606ecaaf1df07bb67df0af5165eb4708e123fd58878973d6281d642b09338f",
+      "slide-04.jpg": "bc2e76f058c54dd148c676814df7474d836670981ba5ab7b471edb5db7a21593",
+      "slide-05.jpg": "8ee975813c14695bb91c8a8488066ec50bc46d7ea632bb997075414205500a9f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the Apollo 16 car fills the picture and moves in every shot, words readable over black sky, no recognisable faces, no brands",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "2a4c0dc90e57f5ef3b7ee30a7aab5ac774ec71f67bce422b7e85d9d3fde6c29f",
+      "reel.json": "1ec6d806d45e66803c760ed56c897166447f5b196802594e9f4f807f48321e2b",
+      "cover.jpg": "a4a4b8994974e953bcd3fba12ca1d80dc2ecec3f752a2569ea236aaef26a7235"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the Apollo 16 car fills the picture and moves in every shot, words readable over black sky, no recognisable faces, no brands 13.3 s 1080x1920 30 fps, mean -17.3 dB, peak -2.0 dB."
+  },
+  {
+    "id": "sin-2027-01-02-1",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 1,
+    "title": "This crane was built to land on the Moon.",
+    "folder": "queue/sin/2027-01-02/carousel-1",
+    "sha256": {
+      "carousel.json": "8ac120fb896cd0f1ec500dad0a6532ead5eebfeeb030ef4420eeceee083cdf50",
+      "slide-01.jpg": "493590a67c9d2b9b1cb316d718e67900633ba424cba96984ada9c2d8f1167885",
+      "slide-02.jpg": "e3d75103e1062f1b7cbfe38e3236ba89211468a2d03810bbe3608d681a130330",
+      "slide-03.jpg": "d0325e251fcddcd67ddee569cf3e5621403cfedefa8f2727ea2d82ae901553aa",
+      "slide-04.jpg": "7ae4543f3725b7f39f11968fbc68986841753328b1b530babbc0d7972fa37914",
+      "slide-05.jpg": "606a3dd0ed08da2371f4d36915cf933942d249772beec41eb9225a5460d6a686"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the lander trainer, the crane, the plane that falls with its real sound; words readable, the last line at the bottom so the plane is free",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "894b3fcc2968e33a7a40c5b89932bc745f2a9a6f7df21a719fa5473022714480",
+      "reel.json": "a3cdda50fc36ee1e54349eb570b09322528b8fa3b2f355c3e2e6076c7c001f8c",
+      "cover.jpg": "941dab50f7559d281db78224d2f1b9cb219fd0a33df223ab279844c73ba3009f"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the lander trainer, the crane, the plane that falls with its real sound; words readable, the last line at the bottom so the plane is free 14.1 s 1080x1920 30 fps, mean -17.9 dB, peak -2.1 dB."
+  },
+  {
+    "id": "sin-2027-01-02-4",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 4,
+    "title": "This car was built to drive sideways.",
+    "folder": "queue/sin/2027-01-02/carousel-4",
+    "sha256": {
+      "carousel.json": "2722eabc3fd7dcb9985d790c079223028df07f64fa7d57957e3a17c94e92395d",
+      "slide-01.jpg": "669ccb80cab7c480db565e6eac0dc4eed6690ff3a8da6caf087a3a3316786b9f",
+      "slide-02.jpg": "96954a99825ea589a75f3dd5b38d91ca1864c124260081d29e95e1daba519c02",
+      "slide-03.jpg": "30c8a08946dabf215b03ce462d79e49efb40a8cb41220ecc35b217d7895a8afb",
+      "slide-04.jpg": "a957a6b2599714639da2255ff53f4d3d1385144f762c9f241d84cabcc673b314",
+      "slide-05.jpg": "c88bc6d90eb1d67c05fd5ccef754304fdfa4ac7be59097cd77b7897f78009b11"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the car moves sideways and turns on the spot in the picture, people only from behind, words readable, no brand",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "def591a9b56fba1fa7f3fb15046345bb5643814d3abc199bd28a0ef8d6a81678",
+      "reel.json": "7c5a3f08c8f937743959a6e71034990e567892bf1e9b7e12c06ef1fb36051c18",
+      "cover.jpg": "c7705a572b50601457266b2e62d435846eaa29032d0b5430b17c6e7664a17cbf"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the car moves sideways and turns on the spot in the picture, people only from behind, words readable, no brand 13.3 s 1080x1920 30 fps, mean -17.0 dB, peak -2.4 dB."
+  },
+  {
+    "id": "sin-2027-01-02-5",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 5,
+    "title": "This honeycomb was built to catch a helicopter.",
+    "folder": "queue/sin/2027-01-02/carousel-5",
+    "sha256": {
+      "carousel.json": "d182bec487c71e50e1caa95fa0951c903baf23afd122483012f9ff8fb6b39979",
+      "slide-01.jpg": "281fa647b2dd12002ac8cdea9b3bca64086c4f428e824c4f66c46ae50d3ce270",
+      "slide-02.jpg": "99ba916436ec54982213fbef441e27e398be0180fc8669ed5daf80638456dc8d",
+      "slide-03.jpg": "39e10ea6a17b02ae521b39ff95d12041a66de2b506ea715bb01fa49b35bcf0af",
+      "slide-04.jpg": "d5a0bd1112cfef6f5663981369ee3432b0cf69256d541075722a89f15cc8f820",
+      "slide-05.jpg": "b6c9cce8f0fcca304b93cea317fed7d972d206951b28f7c57b9c9a983c3b5025"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the honeycomb, the two drops, the dummies; words readable, no worker's face, music only because the original sound has a narrator",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "77a99fb5ba4c05691bc194a927d6386270dd2d6fdc7d024a64e01f3171de68af",
+      "reel.json": "04c32b38e457dac568a3ba80a1fbde9776c76118efa8384262117654ff014b1a",
+      "cover.jpg": "0b8b57ea4e22e9df1252c497fb4e69462a9bdca4d282e3df41955c159fcb4ebe"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the honeycomb, the two drops, the dummies; words readable, no worker's face, music only because the original sound has a narrator 13.3 s 1080x1920 30 fps, mean -15.8 dB, peak -2.1 dB."
+  },
+  {
+    "id": "sin-2027-01-01-4",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 4,
+    "title": "This flag was built like a curtain.",
+    "folder": "queue/sin/2027-01-01/carousel-4",
+    "sha256": {
+      "carousel.json": "176011508db918f02d1d701e2ecedfba61cc118805b718e5de3c31a1972c0324",
+      "slide-01.jpg": "e4d01179f2f5cb93c4551452eb32ac7fab5f8abcf78aad3829a3a00005e106d0",
+      "slide-02.jpg": "f42f898d8bea09701a6d6d61db55ab51b23eaece3eff36ad8a4e886ba30b8190",
+      "slide-03.jpg": "231ffa20a5283ab490bb70da848fc775ff29589a72673d67d8180d57be38b3bc",
+      "slide-04.jpg": "0c2c72c8f9e3e760dc6002ec52ff39fdd4b96280ed273dd2937bfe81c430c38f",
+      "slide-05.jpg": "72030bdf70c7fc366c277ad8b2be9d47bdde762ea70c7c50fe87b361ab5abde5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: real 16 mm film of Apollo 11 and 14, the flag is clear in every shot, words readable, visors closed, no brands",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "495f6cec08ae4a2200110af2f3ecba6fc3e34ad3b78033c0ee9fc5533d7e2a47",
+      "reel.json": "b816e4f6328f6807d51da409fc4a4bf9dc47a19a0c59ed73cc62501f74d6261a",
+      "cover.jpg": "17cdf8413e7d5d60908e9686f32e5d7f09dea5bf6043ac6b1927c00d806c6795"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: real 16 mm film of Apollo 11 and 14, the flag is clear in every shot, words readable, visors closed, no brands 14.1 s 1080x1920 30 fps, mean -15.3 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sin-2027-01-01-3",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 3,
+    "title": "This flying saucer was built by NASA.",
+    "folder": "queue/sin/2027-01-01/carousel-3",
+    "sha256": {
+      "carousel.json": "f1ae35b420e84b5a7aa453a3662677f459594bd1e430f97e38acbec4a2dfb2ee",
+      "slide-01.jpg": "f8b55176a8a5ce2feb985d6b4c21027ece97e2b74d5bbf2b864b2e7bf8ec808f",
+      "slide-02.jpg": "cbce2fab2ed3dba7cbeaae71133e4c975e82ecc09d2f98ba3c3c91d68b4d398b",
+      "slide-03.jpg": "35911dcad43f24f65218f969ee9f8f75fefceb4007e8f780795889689a0c6ebf",
+      "slide-04.jpg": "871ba3973c668af057198cbb34e38bd6f1e9613454459471ac6e178ea5b88107",
+      "slide-05.jpg": "db84d6872a6644c6f25721c3fe9949946611d28460d6380e4f83ba4a471ea0a2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the saucer in the sky, the balloon, the rocket, the ring that opens, the torn parachute; words readable, no faces, no brands",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "b8a9b76c9043b4719c337a04b5b73cad14148bb6fe942850eb2f12256fdfe2e7",
+      "reel.json": "51a6eb30765a452c5adb6beeeb1c50c7f73f67f579b32e7f969e8e8c841050d2",
+      "cover.jpg": "c55e279b4fbf94a950a85c1f4eff649a814af4dcb69c3404e7386fa231b5c5bd"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the saucer in the sky, the balloon, the rocket, the ring that opens, the torn parachute; words readable, no faces, no brands 13.3 s 1080x1920 30 fps, mean -16.6 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sin-2027-01-02-6",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 6,
+    "title": "This robot was built to pick where it lands.",
+    "folder": "queue/sin/2027-01-02/carousel-6",
+    "sha256": {
+      "carousel.json": "6b1adaf9c0de0905d444c646eb0ca0f0f17f35ea34629a5b96697b5e15567c29",
+      "slide-01.jpg": "4f762fcbd4aa6b32ff2500e6abcd8afd5cdc51dad1afe0a81742b1e3b62f86e5",
+      "slide-02.jpg": "ddeb2c76d703faf023de16b32f55fe37e525d2e0d0e434603e1287c1cab62d42",
+      "slide-03.jpg": "40bc95e910bd69241565add76129ecb207cb491ec494936a18d007cf95a21661",
+      "slide-04.jpg": "0970e146f3c28f7d67d6d850ccee7a4dc1ce53288ec079b7660c749844a26181",
+      "slide-05.jpg": "0336e1edc5696d4e8c8ea066a2f59397fbfcc9a627f0126be8637aee5ab1fd0b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the lander rises and lands at night in every shot, the field, the laser box; words readable, control room no longer in the last second",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "7f0982aef1e8675ce7f2fc8200bce5cb55eb8eb2a30f562c9b781aa3a311672c",
+      "reel.json": "773ecfa56af71c9c725e746a62934393c3d23797abf7d6a7d7a8e291aaca44de",
+      "cover.jpg": "316ac6937d9514586389eb719b48b12e1f5ca80bb0f3b00803bd7dc5243f480e"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the lander rises and lands at night in every shot, the field, the laser box; words readable, control room no longer in the last second 14.1 s 1080x1920 30 fps, mean -15.6 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sin-2027-01-01-5",
+    "brand": "sin",
+    "date": "2027-01-01",
+    "slot": 5,
+    "title": "This wall was built to walk on the Moon.",
+    "folder": "queue/sin/2027-01-01/carousel-5",
+    "sha256": {
+      "carousel.json": "25dce05e3fb46c69e4364be86c7c59c827c0ed206eeb031f6d0a71a465742303",
+      "slide-01.jpg": "44d749021cbca04fdff3d9ec43f059cdaca236b073097ac4c3c3d22a635058b4",
+      "slide-02.jpg": "a2178df29baf123004261c36f4387f1918e04e4b882d71a2e13957845fc826dd",
+      "slide-03.jpg": "dd9233dcb4149b29321be8f1698c96aef8da8078a9137dfa4821b04d4b2532a2",
+      "slide-04.jpg": "b671995773bc124ad8d517038c5a36030c64f7789cd2f9b6253c1b0b7980b0ac",
+      "slide-05.jpg": "785cc2014c9a999dd4dcb0ddf59d3b1c4483035fd2324fd0bb5a3db01f2661bc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: the man lying on cables, then the photograph turns and he walks; words readable and off the helmet, no brand, a face too small to be known",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "e332d928f40e9bb6b73aa74dee569f27d5b23ed1c492807993c8745dda3be1f1",
+      "reel.json": "8310dca74def6f3ba373ae7319ce94ebb801ad6766a9007d4b4530c97081d339",
+      "cover.jpg": "fdcfc1f0a990a3ca0e452f050b87fbd8b9d5181a00ac9d396d2134d31c0d4c28"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: the man lying on cables, then the photograph turns and he walks; words readable and off the helmet, no brand, a face too small to be known 14.1 s 1080x1920 30 fps, mean -15.7 dB, peak -1.7 dB."
   }
 ]

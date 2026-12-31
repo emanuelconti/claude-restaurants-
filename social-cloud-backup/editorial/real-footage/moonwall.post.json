@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-moonwall/moonwall-1.jpg",
+  "editorial/sources/2027-01-01-moonwall/moonwall-2.jpg",
+  "editorial/sources/2027-01-01-moonwall/moonwall-3.jpg",
+  "editorial/sources/2027-01-01-moonwall/moonwall-4.jpg",
+  "editorial/sources/2027-01-01-moonwall/moonwall-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, a test subject on the simulator, 1965",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photo LRC-1965-B701_P-06577 (a test subject on the simulator, 1965)",
+  "NASA photo LRC-1965-B701_P-03495 (the simulator outdoors, 1965)",
+  "NASA photo LRC-1964-B701_P-01367 (the first simulator, 1964)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This wall was built to walk on the Moon.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Cables hold you|lying on your side.",
+  "You feel one sixth|of your weight.",
+  "24 astronauts|trained like this."
+ ],
+ "gives": "how to walk on the Moon without leaving Virginia",
+ "cta": {
+  "title": "Did you turn your phone too?",
+  "line": "Tell us below."
+ },
+ "body": "NASA, Virginia, 1965. Cables held the astronaut on his side, almost lying down, with his feet on a wall. His legs carried only one sixth of his weight, as on the Moon. 24 astronauts trained here. Turn the picture and he is walking.\n\nPictures and source: NASA.",
+ "tags": "#apollo #nasa #moon #engineering #opticalillusion",
+ "sources": [
+  "NASA",
+  "NASA Technical Reports Server"
+ ],
+ "facts": [
+  "nasa.gov, Defying Gravity, and artsandculture.google.com (NASA caption), read 31 December 2026: subject on his side, about 9.5 degrees from the horizontal, about one sixth of normal gravity",
+  "ntrs.nasa.gov 19640000046: near-vertical cables, inclined walkway",
+  "en.wikipedia.org, Reduced Gravity Walking Simulator: 24 astronauts trained in it"
+ ],
+ "music": "Mixkit, free stock music, track 566"
+}

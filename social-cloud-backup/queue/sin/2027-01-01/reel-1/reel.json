@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "title": "This car was built to be left behind.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This car was built to be left behind.\n\nThe Moon car flew folded on the side of the lander and opened up on arrival. Its wheels are woven piano wire with titanium treads. Apollo 15, 16 and 17 each left one there: three cars, parked since 1971 and 1972. This is Apollo 16.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#apollo16 #nasa #moon #electriccar #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 352",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ],
+  "footage": [
+    "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", part 11 (archive.org MercuryGeminiApolloHdResourceReel, public domain)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Johnson Space Center, \"Mercury, Gemini, Apollo HD Resource Reel\", part 11 (archive.org MercuryGeminiApolloHdResourceReel, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

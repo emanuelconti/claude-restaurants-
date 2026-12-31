@@ -1,0 +1,36 @@
+{
+  "title": "This flying saucer was built by NASA.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This flying saucer was built by NASA.\n\nNASA flew it over Hawaii in 2014 and 2015, to land heavier things on Mars. A balloon took it 36 km up, a rocket to Mach 3, then a ring of Kevlar opened around it, the trick of a pufferfish. That worked. The huge parachute tore, both times.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#nasa #mars #flyingsaucer #engineering #rocket",
+  "photo_sources": [
+    "editorial/sources/2027-01-01-saucer/saucer-1.jpg",
+    "editorial/sources/2027-01-01-saucer/saucer-2.jpg",
+    "editorial/sources/2027-01-01-saucer/saucer-3.jpg",
+    "editorial/sources/2027-01-01-saucer/saucer-4.jpg",
+    "editorial/sources/2027-01-01-saucer/saucer-5.jpg"
+  ],
+  "photo_credits": "NASA TV, \"Real Martians Moment: LDSD\", 2015 (NASA media, public domain; no endorsement); NASA TV, LDSD flight of 8 June 2015 (NASA media, public domain; no endorsement); NASA, the torn parachute in the sea, 28 June 2014 (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-01",
+  "slot": 3,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "A balloon took it 36 km up.",
+    "A rocket pushed it to Mach 3.",
+    "It puffed up like a pufferfish."
+  ],
+  "gives": "how to brake above another planet",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ]
+}

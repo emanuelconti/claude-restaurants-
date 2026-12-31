@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "title": "This flying saucer was built by NASA.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This flying saucer was built by NASA.\n\nNASA flew it over Hawaii in 2014 and 2015, to land heavier things on Mars. A balloon took it 36 km up, a rocket to Mach 3, then a ring of Kevlar opened around it, the trick of a pufferfish. That worked. The huge parachute tore, both times.\n\nPictures and source: NASA.\n\nSources: NASA; Jet Propulsion Laboratory.\n\n#nasa #mars #flyingsaucer #engineering #rocket",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 544",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "NASA",
+    "Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "NASA TV, \"Real Martians Moment: LDSD\", 2015",
+    "NASA TV, LDSD flight of 8 June 2015",
+    "NASA photo PIA18424 (the torn parachute in the sea, 28 June 2014)"
+  ],
+  "credits": [
+    {
+      "by": "NASA TV, \"Real Martians Moment: LDSD\", 2015",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA TV, LDSD flight of 8 June 2015",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, the torn parachute in the sea, 28 June 2014",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

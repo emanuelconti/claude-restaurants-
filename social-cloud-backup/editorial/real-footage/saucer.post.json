@@ -1,0 +1,59 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-saucer/saucer-1.jpg",
+  "editorial/sources/2027-01-01-saucer/saucer-2.jpg",
+  "editorial/sources/2027-01-01-saucer/saucer-3.jpg",
+  "editorial/sources/2027-01-01-saucer/saucer-4.jpg",
+  "editorial/sources/2027-01-01-saucer/saucer-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA TV, \"Real Martians Moment: LDSD\", 2015",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA TV, LDSD flight of 8 June 2015",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, the torn parachute in the sea, 28 June 2014",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA TV, \"Real Martians Moment: LDSD\", 2015",
+  "NASA TV, LDSD flight of 8 June 2015",
+  "NASA photo PIA18424 (the torn parachute in the sea, 28 June 2014)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This flying saucer was built by NASA.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "A balloon took it|36 km up.",
+  "A rocket pushed it|to Mach 3.",
+  "It puffed up|like a pufferfish."
+ ],
+ "gives": "how to brake above another planet",
+ "cta": {
+  "title": "Would you ride it?",
+  "line": "Tell us below."
+ },
+ "body": "NASA flew it over Hawaii in 2014 and 2015, to land heavier things on Mars. A balloon took it 36 km up, a rocket to Mach 3, then a ring of Kevlar opened around it, the trick of a pufferfish. That worked. The huge parachute tore, both times.\n\nPictures and source: NASA.",
+ "tags": "#nasa #mars #flyingsaucer #engineering #rocket",
+ "sources": [
+  "NASA",
+  "Jet Propulsion Laboratory"
+ ],
+ "facts": [
+  "nasa.gov, LDSD completes second experimental test flight, read 31 December 2026: 120,000 feet, then 180,000 feet, inflated at about Mach 3, the parachute tore",
+  "nasa.gov, LDSD testing for large payloads to Mars: a technique used by the Hawaiian pufferfish, an inflatable Kevlar tube",
+  "space.com 29615 and nbcnews.com n176206: the parachute failed in 2014 too"
+ ],
+ "music": "Mixkit, free stock music, track 544"
+}
