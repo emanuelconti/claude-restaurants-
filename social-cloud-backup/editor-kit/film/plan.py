@@ -195,18 +195,27 @@ def _music(name, opens, on):
     return round(opens - on, 2)
 
 
+# The gift of our own page that belongs to each kind of place (ours/offer-KIND.mp4): the kind is the one the fifth line speaks to
+GIFT = dict(cb='cb', gy='gy', ho='ho', hs='sa', re='re', sp='we', sh='sh', ta='ta')
+
+
+def ending(at, page):
+    """The last 6.6 seconds of a SocialPerks film since 31 December 2026 (owner: the films must bring people who buy). "Your best clients invite a friend", said by our own page
+    while the gift opens on the friend's phone; then "You only pay after a new client has come and paid you.", our profile and a finger on the link."""
+    return [V(at, f'offer-{GIFT[page]}', 0, z0=1, z1=1), V(round(at + 3.4, 2), 'bioPay', 0, z0=1, z1=1)]
+
+
 def sp_film(name, title, lines, shots, page, track, opens, gain=.8, style='deep', cover=.8, longer=()):
-    """SocialPerks, 19.7 seconds: five lines on five moving photographs of a real place, the fifth about the empty hour of who is watching, then our own page
-    where somebody writes that hour, the plan, and a finger on the link of the bio. page: what the page says, so the fifth line speaks of the same day:
-    'cb' a cocktail bar empty on Tuesdays, 're' a restaurant on Mondays, 'ho' a hotel on Sundays, 'hs' a hair salon on Tuesday mornings, 'sp' a spa on
-    Wednesdays, 'gy' a Pilates studio at 3 in the afternoon. `opens`: the second where the music opens; it falls on the first cut. longer={1: 3.0}."""
+    """SocialPerks, 19.7 seconds: five lines on five moving photographs of a real place: four tell a thing hardly anybody knows, for everybody, never an advertisement; the fifth
+    turns to the empty hour of who is watching; then our own page and what it costs (ending). page: the kind of place the fifth line speaks to: 'cb' a cocktail bar,
+    're' a restaurant, 'ho' a hotel, 'hs' a hair salon, 'sp' a spa, 'gy' a Pilates studio, 'sh' a shop, 'ta' a tattoo studio; the caption asks the same question.
+    `opens`: the second where the music opens; it falls on the first cut. longer={1: 3.0}."""
     edges = [0]
     for i in range(len(lines)):
         edges.append(round(edges[-1] + dict(longer).get(i, 2.6 if i else 2.7), 2))
     said, seen = _together(name, lines, shots, edges, style)
     end = edges[-1]
-    seen += [V(end, f'site-{page}', .3, z0=1, z1=1), V(round(end + 2.3, 2), f'site-{page}', 5.85, z0=1, z1=1), V(round(end + 4.05, 2), 'bioTap', .15, z0=1, z1=1, speed=1.35)]
-    return film(name, 'sp', title, said, seen, round(end + 6.6, 2), track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover)
+    return film(name, 'sp', title, said, seen + ending(end, page), round(end + 6.6, 2), track=track, start=_music(name, opens, edges[1]), gain=gain, cover=cover)
 
 
 def sin_film(name, title, lines, shots, track, opens, gain=.75, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85, 10.4, 13.3), sound=()):
@@ -217,21 +226,26 @@ def sin_film(name, title, lines, shots, track, opens, gain=.75, style='deep', co
 
 
 def gms_film(name, title, lines, shots, hoodie, track, opens, gain=.9, style='deep', cover=.8, edges=(0, 2.6, 5.2, 7.85)):
-    """Good Message Studio, 12.2 seconds: a true small story in three lines, then the real photograph of the hoodie whose message is its last word, 4.3 seconds, and
-    "Link in bio.". hoodie: a key of ours/hoodies/hoodies.json (the same key goes in the caption). The music opens when the hoodie comes."""
+    """Good Message Studio, 14 seconds: a true small story in three lines, for everybody, then the real photograph of the hoodie whose message is its last word, 2.65 seconds, then
+    its real page in the shop, 3.5 seconds: price, colour, sizes, a finger that puts it in the cart, "Link in bio." (ours/shop-KEY.mp4, tools/filmshop.mjs and tools/shop.py).
+    hoodie: a key of ours/hoodies/hoodies.json that is on sale (the same key goes in the caption). The music opens when the hoodie comes."""
     here = Path(__file__).resolve().parent / 'ours' / 'hoodies'
     book = json.loads((here / 'hoodies.json').read_text())
-    if hoodie not in book:
-        raise SystemExit(f'{name}: no hoodie {hoodie}. There are: {", ".join(book)}')
+    if hoodie not in book or book[hoodie].get('off'):
+        raise SystemExit(f'{name}: {book.get(hoodie, {}).get("off", f"no hoodie {hoodie}")}. There are: {", ".join(k for k in book if not book[k].get("off"))}')
     one, end = book[hoodie], edges[-1]
     there = workspace() / 'clips' / f'hoodie-{hoodie}.jpg'
     if not there.exists():
         there.parent.mkdir(parents=True, exist_ok=True)
         there.symlink_to(here / f'{hoodie}.jpg')
     said, seen = _together(name, lines, shots, list(edges), style)
-    said.append(T(round(end + 1.1, 2), 'Link in bio.', round(end + 4.3, 2), y=one['link_y'], style=one['style']))
-    seen.append(P(round(end - .05, 2), f'hoodie-{hoodie}', [[0, one['x'], .5, 1.0], [4.35, one['x'], .5, 1.035]]))
-    return film(name, 'gms', title, said, seen, round(end + 4.3, 2), track=track, start=_music(name, opens, end), gain=gain, cover=cover)
+    seen += shop_ending(end, hoodie, one['x'])
+    return film(name, 'gms', title, said, seen, round(end + 6.1, 2), track=track, start=_music(name, opens, end), gain=gain, cover=cover)
+
+
+def shop_ending(at, hoodie, x):
+    """The hoodie's photograph, then its page in the shop (owner, 31 December 2026: the films must bring people who buy)."""
+    return [P(round(at - .05, 2), f'hoodie-{hoodie}', [[0, x, .5, 1.0], [2.75, x, .5, 1.03]]), V(round(at + 2.6, 2), f'shop-{hoodie}', 0, z0=1, z1=1)]
 
 
 def plan_of(name):

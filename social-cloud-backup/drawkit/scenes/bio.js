@@ -31,3 +31,22 @@ function bioTap(t) {
   return bg(['#04070E', '#070B16', '#04070E']) + glow(540, 1000, 900, '#5A2BD8', 0.34) + pill + words('Link in bio.', 540, 414, 104, { w: 700, fill: '#fff', sd: 0 }) + card + row + hint + wave
     + G(soft(limb(60, 120, 60, 330, 640, 150), '#1a0a2e', 34, 0.34), T(fx + 30 + 40 * up, fy + 40 + 40 * up)) + G(pointing(), T(fx, fy, 0.92, -8));
 }
+// The last picture since 31 December 2026 (owner: the films must bring people who buy): what it costs and when, then where to go. The sentence is the one of the first screen of the site.
+function bioPay(t) {
+  const beat = (t - 1.02) % 1.05, on = t > 1.02 ? pulse(t, 1.02 + 1.05 * Math.floor((t - 1.02) / 1.05), 0.34) : 0;
+  const come = tw(t, 0.42, 0.9, 'out3'), lift = t < 1.02 ? 1 - tw(t, 0.86, 1.02, 'in2') : 1 - Math.max(on > 0.5 ? 1 : 0, 1 - tw(beat, 0.12, 0.42, 'io2') + tw(beat, 0.86, 1.05, 'in2'));
+  const up = clamp(lift), ring = t > 1.02 ? clamp(beat / 0.55) : 0;
+  const line = (s, y, w, at) => words(s, 540, y + 26 * (1 - tw(t, at, at + 0.3, 'out3')), 92, { w, fill: '#fff', sd: 0, fo: +tw(t, at, at + 0.22, 'out2').toFixed(3) });
+  const say = line('You only pay after', 282, 450, -0.1) + line('a new client has come', 394, 450, -0.04) + line('and paid you.', 506, 800, 0.04);
+  const card = soft(box(48, 646, 984, 760, 60), '#000', 40, 0.55) + P(box(36, 620, 1008, 776, 56), '#FCFBF7')
+    + P(circ(232, 834, 134), '#fff') + L(circ(232, 834, 134), '#E4E0D8', 5) + G(SPMARK(1.94), 'translate(232 834)')
+    + words('trysocialperks', 408, 824, 72, { w: 750, fill: '#0B0D14', anchor: 'start', sd: 0 }) + words('SocialPerks', 408, 900, 52, { w: 450, fill: '#6A6E7B', anchor: 'start', sd: 0 });
+  const row = G(P(box(-448, -100, 896, 200, 52), mix('#EDEBFF', '#CFC7FF', on)) + (on ? L(box(-448, -100, 896, 200, 52), '#6214D8', 6, { opacity: on.toFixed(2) }) : '')
+    + G(L('M-14 10l-22 22a26 26 0 0 0 37 37l26 -26', '#3A22C8', 12) + L('M14 -10l22 -22a26 26 0 0 0 -37 -37l-26 26', '#3A22C8', 12) + L('M-14 14l28 -28', '#3A22C8', 12), 'translate(-372 0) scale(.86)')
+    + words('trysocialperks.com', 46, 26, 78, { w: 700, fill: '#2B16B8', sd: 0 }), T(540, 1140, 1 - 0.035 * on));
+  const hint = words('Link in bio.', 104, 1330, 58, { w: 700, fill: '#0B0D14', anchor: 'start', sd: 0 });
+  const wave = ring > 0 && ring < 1 ? L(circ(700, 1150, 40 + 190 * ring), '#6214D8', 14 * (1 - ring) + 2, { opacity: (0.7 * (1 - ring)).toFixed(3) }) : '';
+  const fx = lerp(1180, 700, come) + 54 * up, fy = lerp(2100, 1150, come) + 78 * up;
+  return bg(['#04070E', '#070B16', '#04070E']) + glow(540, 1000, 900, '#5A2BD8', 0.34) + say + card + row + hint + wave
+    + G(soft(limb(60, 120, 60, 330, 640, 150), '#1a0a2e', 34, 0.34), T(fx + 30 + 40 * up, fy + 40 + 40 * up)) + G(pointing(), T(fx, fy, 0.92, -8));
+}

@@ -18,7 +18,17 @@ SHOP = 'https://goodmessagestudio.com/'
 
 
 GRAVITY = 'Sowld Reel "This hole was built to switch off gravity." (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)'
-GO = 'When is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.'
+GO = '{OWN} Your best clients invite a friend into the empty hours. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.'
+SHORT = GO.replace(' into the empty hours', '')       # for a story that needs the room: 70 words in all
+OWN = dict(re='Own a restaurant?', ho='Run a hotel?', cb='Own a bar?', gy='Run a studio?', sa='Own a salon?', we='Own a spa?', sh='Own a shop?', ta='Own a tattoo studio?')
+FOR = dict(re='#restaurantowner', ho='#hotelowner', cb='#barowner', gy='#studioowner', sa='#salonowner', we='#spaowner', sh='#shopowner', ta='#tattoostudio')
+TWO = 'One for you, one for a friend: 10% off any two.'      # goodmessagestudio.com, 31 December 2026: "Buy any two, get 10% off automatically"
+
+
+def own(text, film):
+    """The question to whoever owns such a place, chosen by the gift the film ends with (offer-KIND)."""
+    kind = next((str(x.get('clip'))[6:8] for x in film.get('shots', []) if str(x.get('clip')).startswith('offer-')), 're')
+    return text.replace('{OWN}', OWN[kind])
 
 
 def story(title, points, gives, frames, body, tags, sources, facts, **k):
@@ -119,7 +129,7 @@ def sp_post(title, points, gives, body, tags, sources, facts, photos, frames=(0,
     body: two or three short sentences, 35 words at most. tags: four, ours is added. sources: names, the first is written in the caption. facts: 'site: what it says'.
     photos: {'name in clips/': 'what it shows'}. frames: the five pictures of the plan, counted from 0, that become the slides. more: other footage, as a line."""
     lines, rights, words = pictures(photos)
-    p = story(title, list(points), gives, list(frames), f'{body}\n\n{GO}\n\n{words} Source: {sources[0]}.', tags, list(sources), list(facts))
+    p = story(title, list(points), gives, list(frames), f'{body}\n\n{GO}' + (f'\n\n{words}' if 'NASA' in words else ''), tags, list(sources), list(facts))
     return dict(p, model=MARZ, footage=[*more, *lines, MADE], credits=rights)
 
 
@@ -130,11 +140,16 @@ def sin_post(title, points, gives, ask, body, tags, sources, facts, photos, fram
                 body=f'{body}\n\n{words} Source: {sources[0]}.', tags=tags, sources=list(sources), facts=list(facts), footage=[*more, *lines], credits=rights)
 
 
+def buy(message, page):
+    """The line that sells: the message, the hoodie, the link of its own page (on Facebook it can be touched; on Instagram the link is in the bio)."""
+    return f"On the back: {message.rstrip('.').title()}. The {'sweatshirt' if 'sweatshirt' in page else 'hoodie'}: {SHOP}products/{page} (link in bio)"
+
+
 def gms_post(title, hook, told, ask, close, tags, hoodie, sources, facts, photos, more=()):
-    """Good Message Studio. title, hook: at most nine words. told: 15 to 18 words, no more. ask: a question. close: one thing to do today. tags: three, the brand's own
-    is added. hoodie: the key given to gms_film; its message is written by itself. The whole caption stays under 70 words."""
+    """Good Message Studio. title, hook: at most nine words. told: 15 to 18 words, no more. ask: a question. close: no longer written (the offer of the shop takes its place). tags: three, the
+    brand's own is added: one of the story, one of who buys (#GiftForHer, #BestFriendGift, #GiftIdeas), one of a country we ship to. hoodie: the key given to gms_film; its message is written by itself. The whole caption stays under 70 words."""
     book = json.loads((Path(__file__).resolve().parent / 'ours' / 'hoodies' / 'hoodies.json').read_text())
-    message = book[hoodie]['message']
+    message, page = book[hoodie]['message'], book[hoodie]['page']
     lines, rights, words = pictures(photos)
-    p = gms(title, hook, message, '', ask, close, tags, hoodie, model=MARZ, footage=[*more, *lines], credits=rights, sources=list(sources), facts=list(facts))
-    return dict(p, body=f'{told}\n\nOn the back: {message.rstrip(".").title()}, our hoodie: {SHOP} (link in bio)\n\n{words} Source: {sources[0]}.')
+    p = gms(title, hook, message, '', ask, TWO, tags, hoodie, model=MARZ, footage=[*more, *lines], credits=rights, sources=list(sources), facts=list(facts))
+    return dict(p, body=f'{told}\n\n{buy(message, page)}\n\n' + (f'{words} ' if 'NASA' in words else '') + f'Source: {sources[0]}.')

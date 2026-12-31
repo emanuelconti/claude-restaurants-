@@ -71,7 +71,7 @@ CODE = HERE.parent                      # publishers/, policy.py
 ROOT = HERE.parent                      # queue.json, queue/, editorial/ (a test points these elsewhere)
 CARDS = ROOT / 'videokit3d' / 'gms_cards.json'
 QUEUE = ROOT / 'queue.json'
-SHIP = 'Ships to Singapore, Australia, New Zealand, Hong Kong & Malaysia.'
+SHIP = 'Free tracked shipping to Singapore, Australia, New Zealand, Hong Kong & Malaysia.'
 CTA = dict(title='A good message, every day.', line='Follow for small reminders worth keeping, and worth wearing.',
            pill='@goodmessage_studio')
 # Owner, 21 December 2026: "facili e comprensibili da chiunque, poche parole, provocativi, che acchiappino like...

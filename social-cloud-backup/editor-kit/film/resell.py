@@ -1,0 +1,192 @@
+"""resell.py ID ...: gives a queued SocialPerks film the last seconds that sell (plan.ending: our own page while the gift opens, "Your best clients invite a friend", then "You only
+pay after a new client has come and paid you." and the finger on the link) and the caption that goes with them, without touching the story or the music (owner, 31 December 2026).
+    FILM=... python3 editor-kit/film/resell.py look ID ...        what would change: the second of the cut, the kind of place, the caption with its number of words
+    FILM=... python3 editor-kit/film/resell.py do "what was looked at (40+ letters)" ID ...
+The first part of the film is copied as it is (it is cut where the old ending begins, on a key frame); a post that is already out is refused."""
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+OURS = HERE / 'ours'
+sys.path[:0] = [str(HERE), str(HERE.parent), str(ROOT / 'videokit3d'), str(ROOT)]
+import captions
+import plan
+
+WORK = Path(os.environ['FILM']) / 'ends'
+GOES = ('site-', 'gift-', 'bio', 'offer-')
+sha = lambda f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
+
+
+def run(*a, **k):
+    return subprocess.run([str(x) for x in a], check=True, capture_output=True, **k).stdout
+
+
+def parameters(film):
+    """The two headers a player needs to read the pictures: a cut without encoding again is right only when they are the same in both parts."""
+    raw = run('ffmpeg', '-v', 'error', '-i', film, '-map', '0:v', '-c', 'copy', '-bsf:v', 'h264_mp4toannexb', '-frames:v', '1', '-f', 'h264', '-')
+    return [n for n in re.split(b'\x00\x00\x00\x01|\x00\x00\x01', raw)[1:] if n[0] & 31 in (7, 8)][:2]
+
+
+def tail(kind, frames):
+    """offer-KIND.mp4 (3.4 s) and bioPay.mp4, exactly so many frames, encoded with the settings of clipreel.py."""
+    WORK.mkdir(parents=True, exist_ok=True)
+    out = WORK / f'end-{kind}-{frames}.mp4'
+    if out.exists() and out.stat().st_mtime > max((OURS / f'offer-{kind}.mp4').stat().st_mtime, (OURS / 'bioPay.mp4').stat().st_mtime):
+        return out
+    raw = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', str(OURS / f'offer-{kind}.mp4'), '-i', str(OURS / 'bioPay.mp4'), '-filter_complex',
+                            '[0:v]trim=0:3.4,setpts=PTS-STARTPTS,fps=30,scale=1080:1920,format=yuv420p[a];[1:v]setpts=PTS-STARTPTS,fps=30,scale=1080:1920,format=yuv420p[b];'
+                            '[a][b]concat=n=2:v=1:a=0,format=yuv420p[v]', '-map', '[v]', '-frames:v', str(frames), '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-'], stdout=subprocess.PIPE)
+    run('ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', '1080x1920', '-r', '30', '-i', '-', '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21',
+        '-maxrate', '7M', '-bufsize', '14M', '-pix_fmt', 'yuv420p', out, stdin=raw.stdout)
+    assert raw.wait() == 0
+    return out
+
+
+def swap(film, at, kind, out):
+    """film with its pictures changed from second `at` to the end; the sound stays the very same."""
+    info = json.loads(run('ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'json', film))
+    total, first = int(info['streams'][0]['nb_read_packets']), round(at * 30)
+    keys = [float(x.strip(',\n ')) for x in run('ffprobe', '-v', 'error', '-select_streams', 'v', '-skip_frame', 'nokey', '-show_entries', 'frame=pts_time', '-of', 'csv=p=0', film).decode().split()]
+    near = min(keys, key=lambda k: abs(k - at))
+    assert abs(near - at) < .07, f'no key frame at {at}: {keys}'
+    first = round(near * 30)
+    end = tail(kind, total - first)
+    assert parameters(film) == parameters(end), f'{film}: made with other settings, render it again'
+    with tempfile.TemporaryDirectory(dir=WORK) as td:
+        td = Path(td)
+        # the key frame is closed (x264 starts a new group there): what comes before it in the file is what is seen before it
+        run('ffmpeg', '-y', '-v', 'error', '-i', film, '-map', '0:v', '-c', 'copy', '-frames:v', first, '-video_track_timescale', '15360', td / 'a.mp4')
+        (td / 'l.txt').write_text(f"file '{td / 'a.mp4'}'\nfile '{end}'\n")
+        run('ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', td / 'l.txt', '-i', film, '-map', '0:v', '-map', '1:a', '-c', 'copy', '-video_track_timescale', '15360',
+            '-movflags', '+faststart', out)
+    got = json.loads(run('ffprobe', '-v', 'error', '-count_frames', '-select_streams', 'v', '-show_entries', 'stream=nb_read_frames', '-of', 'json', out))
+    assert int(got['streams'][0]['nb_read_frames']) == total, (got, total)
+    return near
+
+
+def sold(body, kind, go=None, cuts=()):
+    """The body of the caption with the new words: the story stays, the old request and the line about the photographs go (NASA keeps its credit)."""
+    for old, new in cuts:
+        assert old in body, f'{old!r} is not in this caption'
+        body = body.replace(old, new)
+    parts = [p for p in body.split('\n\n') if 'trysocialperks.com' not in p]
+    about = lambda p: re.match(r'(Photos|Film|Film and photos|Pictures|Photo): ', p)
+    credit = [re.match(r'[^:]*: [^.]*NASA[^.]*\.', p)[0] for p in parts if about(p) and re.match(r'[^:]*: [^.]*NASA[^.]*\.', p)]
+    return '\n\n'.join([*[p for p in parts if not about(p)], (go or captions.GO).replace('{OWN}', captions.OWN[kind]), *credit])
+
+
+def found(item):
+    """(plan file, plan, caption file, caption spec) of a queued film, by its title."""
+    p, c = None, None
+    for f in sorted((ROOT / 'editorial/real-footage').glob('*.json')):
+        try:
+            s = json.loads(f.read_text(encoding='utf-8'))
+        except ValueError:
+            continue
+        if isinstance(s, dict) and s.get('title') == item['title'] and s.get('brand') == item['brand']:
+            if f.name.endswith('.post.json'):
+                c = f, s
+            elif 'shots' in s:
+                p = f, s
+    return p, c
+
+
+KINDS = {v: k for k, v in {**captions.FOR, 'x1': '#hairsalon', 'x2': '#gymowner', 'x3': '#pilatesstudio', 'x4': '#cocktailbar', 'x5': '#spa', 'x6': '#wellness', 'x7': '#boutiquehotel',
+                           'x8': '#luxuryhotel', 'x9': '#hotel', 'y1': '#restaurant'}.items()}
+ALSO = dict(x1='sa', x2='gy', x3='gy', x4='cb', x5='we', x6='we', x7='ho', x8='ho', x9='ho', y1='re')
+
+
+def one(item, given=None, cuts=()):
+    import europe_photo_item as E
+    where = ROOT / item['folder']
+    reel = where.with_name(item.get('reel_dir') or f"reel-{item['slot']}")
+    meta = json.loads((reel / 'reel.json').read_text(encoding='utf-8'))
+    p, c = found(item)
+    shots = p[1]['shots'] if p else []
+    old = next((x for x in shots if str(x.get('clip') or '').startswith(GOES)), None)
+    at = float(old['at']) if old else None
+    page = str(old['clip'])[5:7] if old and str(old['clip']).startswith('site-') else None
+    tags = meta['caption'].rsplit('\n\n', 1)[-1].split()
+    said = next((ALSO.get(KINDS[t], KINDS[t]) for t in tags if t in KINDS), None)
+    kind = given or (plan.GIFT.get(page) if page else None) or said
+    if at is None:      # no plan at hand: the old ending is the last three shots
+        keys = [float(x.strip(',\n ')) for x in run('ffprobe', '-v', 'error', '-select_streams', 'v', '-skip_frame', 'nokey', '-show_entries', 'frame=pts_time', '-of', 'csv=p=0', reel / 'reel.mp4').decode().split()]
+        at = keys[-3]
+    many = lambda t: len(t.rsplit('\n\n', 1)[0].split())
+    for go in (captions.GO, captions.SHORT):
+        if c:
+            spec = dict(c[1], date=item['date'], slot=item['slot'])
+            spec['body'] = sold(spec['body'], kind, go, cuts)
+            text = E.caption(spec)
+        else:
+            head, last = meta['caption'].rsplit('\n\n', 1)
+            title, body = head.split('\n\n', 1)
+            source = [x for x in body.split('\n\n') if re.match('Sources?:', x)]
+            text = '\n\n'.join([title, sold('\n\n'.join(x for x in body.split('\n\n') if x not in source), kind, go, cuts), *source, last])
+            spec = None
+        if many(text) <= 70:
+            break
+    return dict(reel=reel, where=where, meta=meta, plan=p, spec=(c[0], spec) if c else None, at=at, page=page, said=said, kind=kind, caption=text)
+
+
+def main(argv):
+    given = dict(a.split('=') for a in argv if re.fullmatch(r'sp-[\d-]+=\w\w', a))
+    ids = [a.split('=')[0] for a in argv if re.match(r'sp-\d{4}-', a)]
+    cuts = json.loads(Path(os.environ['CUTS']).read_text(encoding='utf-8')) if os.environ.get('CUTS') else {}     # {id: [[words of the story, shorter words], ...]}
+    queue = ROOT / 'queue.json'
+    raw = queue.read_text(encoding='utf-8')
+    items = json.loads(raw)
+    state = json.loads(Path(os.environ.get('STATE', ROOT / 'state.json')).read_text(encoding='utf-8'))
+    out = {k.split(':')[0] for k in state}
+    for i in ids:
+        item = next(x for x in items if x['id'] == i)
+        if i in out:
+            print(i, 'is already out: left as it is')
+            continue
+        w = one(item, given.get(i), cuts.get(i, ()))
+        words = len(w['caption'].rsplit('\n\n', 1)[0].split())
+        print(f"{i} cut at {w['at']} page {w['page']} caption {w['said']} -> {w['kind']}, {words} words{'' if w['plan'] else ', NO PLAN'}{'' if w['spec'] else ', NO CAPTION FILE'}{'  TOO LONG' if words > 70 else ''}")
+        if argv[0] == 'look':
+            print('   ' + w['caption'].replace('\n\n', '\n   ') + '\n')
+            continue
+        qa = argv[1]
+        assert len(qa) >= 40, 'say what you looked at (40 characters at least)'
+        assert words <= 70, 'shorten the caption first'
+        new = WORK / f'{i}.mp4'
+        at = swap(w['reel'] / 'reel.mp4', w['at'], w['kind'], new)
+        import media_checks as M
+        info = M.check_video(new, new_reel=True, voiced=True)
+        os.replace(new, w['reel'] / 'reel.mp4')
+        w['meta']['caption'] = w['caption']
+        w['meta']['footage'] = [x for x in w['meta'].get('footage', []) if 'Our own page' not in x] + ['Our own page at work, filmed on our site']
+        (w['reel'] / 'reel.json').write_text(json.dumps(w['meta'], indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        path = w['where'] / 'carousel.json'
+        card = json.loads(path.read_text(encoding='utf-8'))
+        card['caption'] = w['caption']
+        path.write_text(json.dumps(card, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        item['sha256'] = {n: sha(w['where'] / n) for n in item['sha256']}
+        item['reel_sha256'] = {n: sha(w['reel'] / n) for n in item['reel_sha256']}
+        item['reel_qa'] = f"{qa} {info['seconds']:.1f} s 1080x1920 30 fps, mean {info['mean_db']} dB, peak {info['peak_db']} dB."
+        if w['plan']:
+            f, s = w['plan']
+            s['shots'] = [x for x in s['shots'] if not str(x.get('clip') or '').startswith(GOES)] + [
+                plan.shot(x) if hasattr(plan, 'shot') else x for x in plan.ending(at, {v: k for k, v in plan.GIFT.items()}[w['kind']])]
+            f.write_text(json.dumps(s, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+        if w['spec']:
+            f, s = w['spec']
+            f.write_text(json.dumps(s, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+        queue.write_text(json.dumps(items, indent=2, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8')
+        print('   done')
+
+
+if __name__ == '__main__':
+    if len(sys.argv) < 3 or sys.argv[1] not in ('look', 'do'):
+        sys.exit(__doc__)
+    main(sys.argv[1:])

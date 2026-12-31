@@ -4,7 +4,9 @@
   "x": 0.5,
   "link_y": 0.8,
   "style": "ink",
-  "size": "1500x1500"
+  "size": "1500x1500",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "Pink"
  },
  "you-are-not-alone-2": {
   "message": "You are not alone.",
@@ -12,153 +14,194 @@
   "link_y": 0.885,
   "style": "clean",
   "size": "607x619",
-  "soft": "a small photograph, it looks soft on the whole screen: only when no other one is free"
+  "soft": "a small photograph, it looks soft on the whole screen: only when no other one is free",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "Black"
  },
  "you-are-not-alone-3": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1400x1400"
+  "size": "1400x1400",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "Rose Red"
  },
  "you-are-not-alone-4": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "ink",
-  "size": "1477x1500"
+  "size": "1477x1500",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "Blue"
  },
  "you-are-not-alone-5": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1767x1767"
+  "size": "1767x1767",
+  "off": "this grey one is not on sale any more (the shop, 31 December 2026): whoever wants it does not find it"
  },
  "reviewed-dec05-1": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1024x1024"
+  "size": "1024x1024",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "White"
  },
  "reviewed-dec05-4": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1024x1024"
+  "size": "1024x1024",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "Brown"
  },
  "reviewed-dec05-5": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1500x1500"
+  "size": "1500x1500",
+  "page": "you-are-not-alone-hoodie",
+  "colour": "Purple"
  },
  "reviewed-dec20-1": {
   "message": "You are not alone.",
   "x": 0.5,
   "link_y": 0.9,
   "style": "clean",
-  "size": "1731x3059"
+  "size": "1731x3059",
+  "off": "this yellow one is not on sale any more (the shop, 31 December 2026): whoever wants it does not find it"
  },
  "imperfection-is-natural-0": {
   "message": "Imperfection is natural.",
   "x": 0.5,
   "link_y": 0.865,
   "style": "clean",
-  "size": "1400x1400"
+  "size": "1400x1400",
+  "off": "this cream one is not on sale any more (the shop, 31 December 2026): whoever wants it does not find it"
  },
  "imperfection-is-natural-1": {
   "message": "Imperfection is natural.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1490x1500"
+  "size": "1490x1500",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Blue"
  },
  "imperfection-is-natural-3": {
   "message": "Imperfection is natural.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1474x1474"
+  "size": "1474x1474",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Navy Blue"
  },
  "reviewed-dec05-8": {
   "message": "Imperfection is natural.",
   "x": 0.555,
   "link_y": 0.82,
   "style": "clean",
-  "size": "1478x1500"
+  "size": "1478x1500",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Black"
  },
  "reviewed-dec05-9": {
   "message": "Imperfection is natural.",
   "x": 0.45,
   "link_y": 0.108,
   "style": "ink",
-  "size": "1024x1024"
+  "size": "1024x1024",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Brown"
  },
  "reviewed-dec05-11": {
   "message": "Imperfection is natural.",
   "x": 0.5,
   "link_y": 0.82,
   "style": "clean",
-  "size": "1024x1024"
+  "size": "1024x1024",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Rose Red"
  },
  "dwmyh-blue": {
   "message": "Do what makes you happy.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "2000x2000"
+  "size": "2000x2000",
+  "page": "do-what-makes-you-happy-hoodie",
+  "colour": "Light Blue"
  },
  "dwmyh-pink": {
   "message": "Do what makes you happy.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1500x1500"
+  "size": "1500x1500",
+  "page": "do-what-makes-you-happy-hoodie",
+  "colour": "Pink"
  },
  "bekind-pink": {
   "message": "Be kind.",
   "x": 0.5,
   "link_y": 0.83,
   "style": "ink",
-  "size": "1500x1500"
+  "size": "1500x1500",
+  "page": "be-kind-rainbow-hoodie",
+  "colour": "Pink"
  },
  "bekind-white": {
   "message": "Be kind.",
   "x": 0.5,
   "link_y": 0.885,
   "style": "clean",
-  "size": "1400x1400"
+  "size": "1400x1400",
+  "page": "be-kind-rainbow-hoodie",
+  "colour": "White"
  },
  "everything-will-be-okay-3": {
   "message": "Everything will be okay.",
   "x": 0.5,
   "link_y": 0.8,
   "style": "clean",
-  "size": "1340x1785"
+  "size": "1340x1785",
+  "page": "everything-will-be-okay-sweatshirt",
+  "colour": "Black"
  },
  "reviewed-dec05-17": {
   "message": "Everything will be okay.",
   "x": 0.5,
   "link_y": 0.905,
   "style": "clean",
-  "size": "1125x1500"
+  "size": "1125x1500",
+  "page": "everything-will-be-okay-sweatshirt",
+  "colour": "White"
  },
  "etlt-flat": {
   "message": "Enjoy the little things.",
   "x": 0.5,
   "link_y": 0.82,
   "style": "ink",
-  "size": "1600x2844"
+  "size": "1600x2844",
+  "page": "enjoy-the-little-things-hoodie",
+  "colour": "Ice White"
  },
  "peace": {
   "message": "Peace starts with us.",
   "x": 0.5,
   "link_y": 0.79,
   "style": "ink",
-  "size": "1400x2488"
+  "size": "1400x2488",
+  "page": "peace-starts-with-us-hoodie",
+  "colour": "White"
  }
 }

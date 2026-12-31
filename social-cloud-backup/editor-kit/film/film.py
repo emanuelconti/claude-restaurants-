@@ -659,6 +659,9 @@ def post(name, day, slot, *words):
     if not said:
         sys.exit('say what was looked at (40 letters or more), or "check"')
     entry, film = dict(all_posts()[name]), spec_of(name)
+    if '{OWN}' in entry.get('body', ''):
+        from captions import own
+        entry['body'] = own(entry['body'], film)
     voice = voice_of(film, name)
     if film.get('music', {}).get('track'):
         entry['music'] = f"Mixkit, free stock music, track {film['music']['track']}"
