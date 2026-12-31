@@ -184,8 +184,8 @@ def gms(item, key=None, cuts=(), lines=()):
     parts = [p for p in parts if ' https://goodmessagestudio.com' not in p]          # the line that sells, if it is there already
     parts.insert(1, captions.buy(book[key]['message'], book[key]['page']))
     spec.update(body='\n\n'.join(parts), close=captions.TWO, cards=[key if c == old else c for c in spec['cards']], cta_card=key)
-    tags = [t for t in spec['tags'].split() if t.lower() not in ('#singapore', '#australia')]
-    spec['tags'] = ' '.join([*tags[:3], captions.BUYS[book[key]['message']]])          # ours, the message, the story, who buys it
+    tags = [t for t in spec['tags'].split() if t.lower() not in ('#singapore', '#australia', '#newzealand', '#hongkong', '#malaysia')]
+    spec['tags'] = ' '.join([*tags[:3], captions.BUYS[book[key]['message']]])          # ours, the message, the story, who buys it; G.caption adds the market (owner, 31 December)
     return dict(name=name, plan=s, file=f, spec=spec, key=key, caption=G.caption(spec))
 
 

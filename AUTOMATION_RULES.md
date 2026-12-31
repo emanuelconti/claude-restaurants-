@@ -79,6 +79,17 @@ With "A new member. First month paid by someone else." in the picture (a stock c
    - **The lane for strangers (trial Reels, slots 21 to 40) is closed since 30 December (0h).** `policy.STRANGERS_STEPS` says 0; the code and its tests stay.
    - `photo_desk.py turns` counts slots 1 to 15 for SocialPerks (Claude 879) and Sowld (Claude mim); `order` shows the hours.
 
+### 0k. Never off-topic, always the right buyer (owner, 31 December 2026, evening; wins over 0 to 0j, also inside a routine's own prompt)
+
+"Molti sono fuori luogo, non devono essere mai fuori luogo." "Dove andare al target giusto ognuno, a livello Singapore ecc per GMS." "Non solo advice per comprare: cose eccezionali, curiose, che non si sanno, ma ognuna porti poi a quello."
+
+1. **The test before anything is made, for every account and every format:** say in one sentence what the story has to do with what we sell. If the sentence is forced, the story belongs to another account or to none. A curiosity that only ends in "Own a bar?" is off-topic, however good the pictures are.
+2. **SocialPerks:** the story itself is about a friend told or invited, a small gift that moved people, or an hour that was quiet and became worth something. Enforced: `film/plan.sp_film` refuses a film without `moral=` (that sentence, with one of those ideas in it). On 31 December nine queued films that failed the test went to the reserve (`reserve.py`): the NASA vacuum chamber, Mount Fuji's net, Amsterdam's "stay away", the Big Ben pennies, Pisa, the Burj Khalifa sunset, Burano, Trolltunga, the Sydney Opera House singer.
+3. **Good Message Studio:** the story is about people, strangers, kindness, imperfection or friendship, the hoodie's message is its next sentence (`link=`), and it speaks to whoever buys a gift in the five markets we ship to. Enforced: `gms_photo_item.caption` adds one hashtag of a market (#Singapore, #Australia, #NewZealand, #HongKong, #Malaysia, in turn) before the tag of who buys; the 41 queued captions of 31 December to 10 January got it. Stories that happen in those countries (Melbourne's trees, a Singapore habit, a Hong Kong or Kuala Lumpur kindness) come first when two are equally good.
+4. **Sowld** keeps its concept and stays free of advertising.
+5. **Carousels:** none is made any more (section 0). The queued SocialPerks lists of tips for consumers (tortilla, Reyes, children's sleep) are off-target and are never published: a Reel takes their slot.
+6. **The daily video made in Google Flow** needs the owner's own browser, signed in to his Google account: it runs on his Mac ("Video magico del giorno", Require this computer). No phone and no cloud session can sign in to Flow for him; a paid video API would be the only way without the Mac, and the owner wants free tools only.
+
 ### 0j. A curiosity for millions, and every Reel leads to the product; no synthetic voice at all (owner, 31 December 2026, 10:35 to 10:43 UTC; wins over 0 to 0i)
 
 "Mi piace come hai pivotato, però GMS e SocialPerks devono portare clienti, e il target che acquisti: c'è pure modo di fare tantissime view e tanti acquisti, magari nel finale, negli hashtag, nei testi." "Finalmente non spunta più scritto AI content: questo è top." "Non solo per quel target: milioni, cose che non si sanno, eccezionali e curiose; non solo annunci per comprare, ma che ognuno porti poi a quello, e idem GMS."

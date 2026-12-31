@@ -237,8 +237,22 @@ def problems(spec, folder_must_be_free=True, companion=False):
     return p
 
 
+# Owner, 31 December 2026: "andare al target giusto, a livello Singapore ecc per GMS". Every caption carries one hashtag of a
+# country we ship to, in turn by title, before the tag of who buys: the five markets of the shop.
+MARKET_TAGS = ('#Singapore', '#Australia', '#NewZealand', '#HongKong', '#Malaysia')
+
+
+def with_market(tags, title):
+    words = tags.split()
+    if any(w.lower() in {m.lower() for m in MARKET_TAGS} for w in words):
+        return tags
+    import zlib
+    market = MARKET_TAGS[zlib.crc32(title.encode()) % len(MARKET_TAGS)]
+    return ' '.join(words[:-1] + [market] + words[-1:]) if len(words) > 1 else ' '.join(words + [market])
+
+
 def caption(spec):
-    return '\n\n'.join([spec['title'], spec['hook'], spec['body'], spec['ask'], spec['close'], SHIP, spec['tags']])
+    return '\n\n'.join([spec['title'], spec['hook'], spec['body'], spec['ask'], spec['close'], SHIP, with_market(spec['tags'], spec['title'])])
 
 
 def photo_urls(spec):

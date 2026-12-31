@@ -207,11 +207,20 @@ def ending(at, page):
     return [V(at, f'offer-{GIFT[page]}', 0, z0=1, z1=1), V(round(at + 3.4, 2), 'bioPay', 0, z0=1, z1=1)]
 
 
-def sp_film(name, title, lines, shots, page, track, opens, gain=.8, style='deep', cover=.8, longer=()):
+# Owner, 31 December 2026, evening: "molti sono fuori luogo, non devono essere mai fuori luogo". Nine queued SocialPerks films jumped from a curiosity
+# with no link (a NASA vacuum chamber, Mount Fuji, a clock) to "Own a bar?". A SocialPerks film is made only with its moral written first: one sentence that
+# says how the story is about a friend told or invited, a small gift that moves people, or an hour that is quiet; the fifth line says it to the owner.
+MORAL_WORDS = ('friend', 'invit', 'gift', 'quiet', 'empty', 'tell', 'told', 'recommend', 'word of mouth', 'introduc', 'guest', 'regular', 'brought', 'bring')
+
+
+def sp_film(name, title, lines, shots, page, track, opens, gain=.8, style='deep', cover=.8, longer=(), moral=None):
     """SocialPerks, 19.7 seconds: five lines on five moving photographs of a real place: four tell a thing hardly anybody knows, for everybody, never an advertisement; the fifth
     turns to the empty hour of who is watching; then our own page and what it costs (ending). page: the kind of place the fifth line speaks to: 'cb' a cocktail bar,
     're' a restaurant, 'ho' a hotel, 'hs' a hair salon, 'sp' a spa, 'gy' a Pilates studio, 'sh' a shop, 'ta' a tattoo studio; the caption asks the same question.
     `opens`: the second where the music opens; it falls on the first cut. longer={1: 3.0}."""
+    if not moral or not any(w in moral.lower() for w in MORAL_WORDS):
+        raise SystemExit(f'{name}: moral= is missing or says nothing about a friend told or invited, a gift or a quiet hour. Without it the story is off-topic '
+                         '(AUTOMATION_RULES.md, 0k): choose another story, never a curiosity that only ends in "Own a bar?"')
     edges = [0]
     for i in range(len(lines)):
         edges.append(round(edges[-1] + dict(longer).get(i, 2.6 if i else 2.7), 2))
