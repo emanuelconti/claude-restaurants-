@@ -1,0 +1,49 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 16,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-leakplane/leakplane-1.jpg",
+  "editorial/sources/2026-12-31-leakplane/leakplane-2.jpg",
+  "editorial/sources/2026-12-31-leakplane/leakplane-3.jpg",
+  "editorial/sources/2026-12-31-leakplane/leakplane-4.jpg",
+  "editorial/sources/2026-12-31-leakplane/leakplane-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Dryden Flight Research Center",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photos EC91-0365-7, EC98-44440-4, EC97-44295-51, EC97-44295-84, EC97-44295-100 (two have more empty ground above them)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plane was built to leak.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "On the ground|it drips fuel.",
+  "At Mach 3 the metal|gets hot. It grows.",
+  "And the leaks close."
+ ],
+ "gives": "the fastest jet there ever was, and why nobody fixed the puddle under it",
+ "cta": {
+  "title": "Who does that remind you of?",
+  "line": "No names, please."
+ },
+ "body": "The SR-71 kept its fuel right behind its skin. Heat made the whole plane grow, so the tanks were never sealed tight: they dripped on the ground and closed at speed.\n\nPhotos: NASA. Source: Smithsonian.",
+ "tags": "#sr71 #aviation #engineering #nasa",
+ "sources": [
+  "Smithsonian",
+  "NASA"
+ ],
+ "facts": [
+  "smithsonianmag.com, Air & Space: the tanks of the SR-71 were not fully sealed against leaks, to let them expand with the heat of flight at high speed",
+  "ntrs.nasa.gov 20090007797, Design and Development of the Blackbird: the tank sealant leaked because of the provisions for expansion and contraction",
+  "airandspace.si.edu: Lockheed SR-71 Blackbird"
+ ],
+ "music": "Mixkit, free stock music, track 358"
+}

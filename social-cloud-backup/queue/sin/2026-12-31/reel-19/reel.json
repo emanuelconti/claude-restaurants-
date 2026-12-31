@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "title": "This tower was built to be torn down.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.8,
+  "caption": "This tower was built to be torn down.\n\nParis, 1889: the Eiffel Tower had permission for twenty years. Eiffel let the army try its radio from the top. When the time was up, in 1909, it was too useful to take down.\n\nPhotos: Unsplash. Source: Tour Eiffel.\n\nSource: Tour Eiffel.\n\n#eiffeltower #paris #engineering #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 66",
+  "format": 12,
+  "slot": 19,
+  "sources": [
+    "Tour Eiffel"
+  ],
+  "footage": [
+    "Unsplash, photo the Eiffel Tower, see GREAT_PHOTOS.md: eif1 to eif5, Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Eiffel Tower, Paris",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

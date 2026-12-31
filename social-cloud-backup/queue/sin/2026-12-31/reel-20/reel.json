@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "title": "This bridge was built to move 8 metres.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.4,
+  "caption": "This bridge was built to move 8 metres.\n\nGolden Gate Bridge, San Francisco. In a strong wind the road is designed to move sideways up to 27.7 feet, 8.4 metres, at the middle. It has done it since 1937.\n\nPhotos: Unsplash. Source: Golden Gate Bridge District.\n\nSource: Golden Gate Bridge District.\n\n#goldengate #engineering #sanfrancisco #bridge",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 718",
+  "format": 12,
+  "slot": 20,
+  "sources": [
+    "Golden Gate Bridge District"
+  ],
+  "footage": [
+    "Unsplash, photo 1449034446853-66c86144b0ad (Golden Gate at dusk), Unsplash License",
+    "Unsplash, photo 1501594907352-04cda38ebc29 (Golden Gate by day), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Golden Gate Bridge",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

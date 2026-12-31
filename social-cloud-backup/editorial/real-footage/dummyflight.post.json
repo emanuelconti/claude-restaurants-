@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 14,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-dummyflight/dummyflight-1.jpg",
+  "editorial/sources/2026-12-31-dummyflight/dummyflight-2.jpg",
+  "editorial/sources/2026-12-31-dummyflight/dummyflight-3.jpg",
+  "editorial/sources/2026-12-31-dummyflight/dummyflight-4.jpg",
+  "editorial/sources/2026-12-31-dummyflight/dummyflight-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Dryden Flight Research Center",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA photos EC84-31803, EC84-31672A, EC84-28307, EC84-31806, EC84-31808, EC84-31809 (one has more empty sand above it)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plane was flown to crash.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "The pilot was sitting|on the ground.",
+  "The passengers|never complained.",
+  "The fuel was meant|to stop a fireball."
+ ],
+ "gives": "the only flight where nobody asked for the window seat",
+ "cta": {
+  "title": "Which seat would you have picked?",
+  "line": "The small one is taken."
+ },
+ "body": "Edwards, California, 1 December 1984. NASA and the FAA flew a real airliner by remote control into the desert, with test dummies on board, to try a safer fuel. It burned for over an hour.\n\nPhotos and source: NASA.",
+ "tags": "#nasa #aviation #engineering #crashtest",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, fact sheet FS-2009-02-003, Controlled Impact Demonstration: a Boeing 720 flown remotely from a console on the ground, 1 December 1984; the anti-misting fuel did not stop the fire, which took more than an hour to put out",
+  "NASA photo EC84-28307: \"instrumented test dummies installed in plane\""
+ ],
+ "music": "Mixkit, free stock music, track 207"
+}

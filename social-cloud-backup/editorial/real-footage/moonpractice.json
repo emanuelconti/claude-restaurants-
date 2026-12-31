@@ -1,0 +1,200 @@
+{
+ "brand": "sin",
+ "title": "This was built to practise the Moon.",
+ "voice": null,
+ "seconds": 17.6,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This was built to practise|*landing on the Moon.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "*One engine,*|pointing down.",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "In 1968 it tipped over|*60 metres up.*",
+   "to": 7.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.65,
+   "text": "The pilot got out|*just in time.*",
+   "to": 9.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.95,
+   "text": "That afternoon|he was *at his desk.*",
+   "to": 12.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.35,
+   "text": "The next year|he *landed on the Moon.*",
+   "to": 14.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 15.05,
+   "text": "How was *your* day|at work?",
+   "to": 17.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "ll-nearT.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.46,
+     1.3
+    ],
+    [
+     2.7,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "ll-flyT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.49,
+     0.5,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "ll-roofT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.49,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.55,
+   "photo": "ll-heliT.jpg",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 9.85,
+   "photo": "ll-smokeT.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.56,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 12.25,
+   "photo": "mo-foot.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.6,
+     1.5
+    ],
+    [
+     2.8,
+     0.52,
+     0.6,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 14.95,
+   "photo": "ll-nearT.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.46,
+     1.9
+    ],
+    [
+     2.7,
+     0.42,
+     0.46,
+     1.65
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 275,
+  "from": 14.7,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

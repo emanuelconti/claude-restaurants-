@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "title": "This bridge was built to open.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.82,
+  "caption": "This bridge was built to open.\n\nLondon, 30 December 1952. The road of Tower Bridge began to rise under the number 78, with about 20 people on board. The driver sped up and the bus cleared the gap. Ten people were hurt, nobody was killed.\n\nPhotos: Unsplash. Source: Tower Bridge.\n\nSource: Tower Bridge.\n\n#london #towerbridge #history #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 115",
+  "format": 12,
+  "slot": 17,
+  "sources": [
+    "Tower Bridge"
+  ],
+  "footage": [
+    "Unsplash, photo 1533929736458-ca588d08c8be (Tower Bridge), Unsplash License",
+    "Unsplash, photo 1520986606214-8b456906c813 (a London bus of today), Unsplash License",
+    "Unsplash, photo 1513026705753-bc3fffca8bf4 and 1513635269975-59663e0ac1ad (London from above), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Tower Bridge, London",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

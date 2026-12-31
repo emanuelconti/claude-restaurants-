@@ -1,0 +1,174 @@
+{
+ "brand": "sin",
+ "title": "This bridge was built to move 8 metres.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bridge was built|to *move 8 metres.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "*Sideways.*",
+   "to": 4.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.65,
+   "text": "Strong wind comes.|It *gives way.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "The wind stops.|It *comes back.*",
+   "to": 9.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.65,
+   "text": "Since *1937.*",
+   "to": 11.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.75,
+   "text": "Do you bend,|or *do you break?*",
+   "to": 14.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-gg2T.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.41,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-gg1T.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.52,
+     1.05
+    ],
+    [
+     2.1,
+     0.72,
+     0.52,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 4.55,
+   "photo": "un-gg1T.jpg",
+   "path": [
+    [
+     0,
+     0.78,
+     0.5,
+     1.35
+    ],
+    [
+     2.6,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "un-gg2T.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.25
+    ],
+    [
+     2.6,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 9.55,
+   "photo": "un-gg1T.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.42,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 11.65,
+   "photo": "un-gg2T.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.12
+    ],
+    [
+     2.8,
+     0.44,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 718,
+  "from": 10.95,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.9
+}

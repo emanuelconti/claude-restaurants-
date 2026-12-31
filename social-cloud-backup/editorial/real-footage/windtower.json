@@ -1,0 +1,174 @@
+{
+ "brand": "sin",
+ "title": "This tower was built to confuse the wind.",
+ "voice": null,
+ "seconds": 14.8,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tower was built|to *confuse the wind.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Wind pushes a tower|*in rhythm.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "Like a child|*on a swing.*",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.35,
+   "text": "So this one *changes shape*|all the way up.",
+   "to": 9.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.05,
+   "text": "The wind never finds|*the beat.*",
+   "to": 12.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.45,
+   "text": "What confuses *you?*",
+   "to": 14.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-burj1.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.46,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-dub1T.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.47,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-burj2T.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.52,
+     1.12
+    ],
+    [
+     2.3,
+     0.44,
+     0.52,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.25,
+   "photo": "un-burj1.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.72,
+     1.7
+    ],
+    [
+     2.8,
+     0.47,
+     0.42,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 9.95,
+   "photo": "un-burj2T.jpg",
+   "path": [
+    [
+     0,
+     0.53,
+     0.4,
+     1.5
+    ],
+    [
+     2.5,
+     0.53,
+     0.44,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 12.35,
+   "photo": "un-dub1T.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.48,
+     1.3
+    ],
+    [
+     2.6,
+     0.47,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 664,
+  "from": 73.6,
+  "gain": 0.72,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.9
+}

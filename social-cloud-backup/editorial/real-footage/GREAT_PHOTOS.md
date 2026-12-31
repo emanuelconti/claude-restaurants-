@@ -25,12 +25,12 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Singapore, other view | 1565967511849-76a60a516170 | free |
 | Santorini, white houses over the sea | 1570077188670-e3a8d69ac5ff, 1613395877344-13d4a8e0d49e, 1469796466635-455ede028aca | sp-caverooms, 31 December |
 | Santorini, other views | 1507501336603-6e31db2be093, 1533105079780-92b9be482077 | free |
-| Paris, the Eiffel Tower | 1502602898657-3e91760cbb34, 1511739001486-6bfe10ce785f, 1549144511-f099e773c147 | sp-towerlunch, 31 December |
-| Paris, the tower from other places | 1522093007474-d86e9bf7ba6f, 1550340499-a6c60fc8287c | free |
+| Paris, the Eiffel Tower | 1502602898657-3e91760cbb34, 1511739001486-6bfe10ce785f, 1549144511-f099e773c147 | sp-towerlunch and sin-twentyyears, 31 December |
+| Paris, the tower from other places | 1522093007474-d86e9bf7ba6f, 1550340499-a6c60fc8287c | sin-twentyyears, 31 December |
 | Paris from above, the bridge, Montmartre | 1520939817895-060bdaf4fe1b (used), 1499856871958-5b9627545d1a, 1471623432079-b009d30b6729 | sp-towerlunch, 31 December |
 | The Alps, snow and stars | 1519681393784-d120267933ba, 1530122037265-a5f1f91d3b99, 1483921020237-2ff51e8e4b22, 1565992441121-4367c2967103, 1605540436563-5bca919ae766 | sp-wintersbet, 31 December |
 | The Alps, the Matterhorn, a village under snow | 1491555103944-7c647fd857e6, 1520681279154-51b3fb4ea0f7, 1548777123-e216912df7d8 | free |
-| New York, the Empire State Building | 1555109307-f7d9da25c244, 1534430480872-3498386e7856, 1546436836-07a91091f160, 1518391846015-55a9cc003b25 | sp-emptystate, 31 December |
+| New York, the Empire State Building | 1555109307-f7d9da25c244, 1534430480872-3498386e7856, 1546436836-07a91091f160, 1518391846015-55a9cc003b25 | sp-emptystate and sin-airmast, 31 December |
 | New York, Times Square | 1496442226666-8d4d0e62e6e9, 1602940659805-770d1b3b9911, 1534270804882-6b5048b1c1fc | sp-ballwait, 31 December |
 | New York, other views | 1485871981521-5b1fd3805eee, 1543716091-a840c05249ec, 1499092346589-b9b6be3e94b2, 1514565131-fce0801e5785, 1522083165195-3424ed129620, 1500916434205-0c77489c6cf7 | free |
 | Las Vegas, the fountains of the Bellagio at night | 1581351721010-8cf859cb14a4 | sp-freeshow, 31 December |
@@ -45,14 +45,17 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Venice | 1523906834658-6e24ef2386f9, 1514890547357-a9ee288728e0, 1520175480921-4edfa2983e0f | sp-citytickets, 1 January |
 | Venice, other views | 1534113414509-0eec2bfb493f, 1498307833015-e7b400441eb8, 1533676802871-eca1ae998cd5 | free |
 | London, the Great Clock | 1486299267070-83823f5448dd, 1529655683826-aba9b3e77383 | sp-oldpennies, 1 January |
-| London, other views | 1513635269975-59663e0ac1ad, 1533929736458-ca588d08c8be, 1505761671935-60b3a7427bad | free |
+| London, Tower Bridge and a red bus | 1533929736458-ca588d08c8be, 1513635269975-59663e0ac1ad, 1513026705753-bc3fffca8bf4, 1520986606214-8b456906c813 | sin-busbridge, 31 December |
+| London, another view | 1505761671935-60b3a7427bad | free |
 | Pisa, the Leaning Tower | 1543429776-2782fc8e1acd | sp-stilllean, 1 January |
 | Florence, Tuscany, Amalfi, Manarola | 1541370976299-4d24ebbc9077, 1516108317508-6788f6a160e4, 1612698093158-e07ac200d44e, 1516483638261-f4dbaf036963 | free |
 | Tokyo | 1540959733332-eab4deabeeaf, 1503899036084-c55cdd92da26, 1542051841857-5f90071e7989, 1554797589-7241bb691973, 1536098561742-ca998e48cbcc, 1513407030348-c983a97b98d8 | free |
 | Japan, a red gate in a lake; a lantern | 1492571350019-22de08371fd3; 1528360983277-13d401cdc186 | free |
-| Dubai | 1528702748617-c64d49f918af, 1533395427226-788cee25cc7b, 1582672060674-bc2bd808a8b5 | free |
+| Dubai, the Burj Khalifa | 1533395427226-788cee25cc7b, 1582672060674-bc2bd808a8b5, 1512453979798-5ea266f8880c | sin-windtower, 31 December; sp-twosunsets, 1 January |
+| Dubai, the Burj Al Arab | 1546412414-e1885259563a, 1518684079-3c830dcef090 | sp-lobbytour, 1 January |
+| Dubai, camels; by night | 1528702748617-c64d49f918af, 1526495124232-a04e1849168c | free |
 | Paris, Arc de Triomphe, Notre-Dame, Louvre | 1509439581779-6298f75bf6e5, 1478391679764-b2d8b3cd1e94, 1500039436846-25ae2f11882e | free |
-| San Francisco, the Golden Gate | 1521747116042-5a810fda9664, 1501594907352-04cda38ebc29 | free |
+| San Francisco, the Golden Gate | 1501594907352-04cda38ebc29, 1449034446853-66c86144b0ad (used), 1521747116042-5a810fda9664 | sin-movingbridge, 31 December |
 | Machu Picchu | 1526392060635-9d6019884377, 1587595431973-160d0d94add1 | free |
 | Sydney, the Opera House | 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | free |
 | Ireland, the cliffs of Moher; Porto; Rothenburg | 1530538095376-a4936b35b5f0; 1555881400-74d7acaacd8b; 1467269204594-9661b134dd2b | free |

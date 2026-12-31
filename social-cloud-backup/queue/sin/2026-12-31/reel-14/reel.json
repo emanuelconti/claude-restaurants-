@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "title": "This plane was flown to crash.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 17.0,
+  "caption": "This plane was flown to crash.\n\nEdwards, California, 1 December 1984. NASA and the FAA flew a real airliner by remote control into the desert, with test dummies on board, to try a safer fuel. It burned for over an hour.\n\nPhotos and source: NASA.\n\nSource: NASA.\n\n#nasa #aviation #engineering #crashtest",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 207",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA photos EC84-31803, EC84-31672A, EC84-28307, EC84-31806, EC84-31808, EC84-31809 (one has more empty sand above it)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Dryden Flight Research Center",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

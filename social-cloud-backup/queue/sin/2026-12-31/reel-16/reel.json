@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "title": "This plane was built to leak.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.9,
+  "caption": "This plane was built to leak.\n\nThe SR-71 kept its fuel right behind its skin. Heat made the whole plane grow, so the tanks were never sealed tight: they dripped on the ground and closed at speed.\n\nPhotos: NASA. Source: Smithsonian.\n\nSources: Smithsonian; NASA.\n\n#sr71 #aviation #engineering #nasa",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 358",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "Smithsonian",
+    "NASA"
+  ],
+  "footage": [
+    "NASA photos EC91-0365-7, EC98-44440-4, EC97-44295-51, EC97-44295-84, EC97-44295-100 (two have more empty ground above them)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Dryden Flight Research Center",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

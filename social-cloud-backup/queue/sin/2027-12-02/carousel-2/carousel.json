@@ -1,0 +1,35 @@
+{
+  "title": "This rocket tank was built to be broken.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This rocket tank was built to be broken.\n\nNASA's Marshall Space Flight Center, December 2019. A copy of the Moon rocket's hydrogen tank, pushed and pulled until it split.\n\nIt took more than 260% of the expected flight loads, over five hours. In June 2020 they did it again with the oxygen tank, full of water.\n\nBreak the copy, trust the real one.\n\nSource: NASA.\n\n#space #nasa #rocket #artemis #engineering",
+  "photo_sources": [
+    "editorial/sources/2027-01-02-tank/tank-1.jpg",
+    "editorial/sources/2027-01-02-tank/tank-2.jpg",
+    "editorial/sources/2027-01-02-tank/tank-3.jpg",
+    "editorial/sources/2027-01-02-tank/tank-4.jpg",
+    "editorial/sources/2027-01-02-tank/tank-5.jpg"
+  ],
+  "photo_credits": "NASA Marshall Space Flight Center, tests to failure of the SLS hydrogen tank (5 December 2019) and oxygen tank (24 June 2020) (NASA media, public domain)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-12-02",
+  "slot": 2,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "They squeezed it for 5 hours.",
+    "It held more than twice what a launch does.",
+    "Then it broke. On purpose."
+  ],
+  "gives": "why NASA breaks a rocket part on purpose, and what it looks like when it finally gives up",
+  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+  "sources": [
+    "NASA"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "title": "This tower was built to confuse the wind.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.8,
+  "caption": "This tower was built to confuse the wind.\n\nBurj Khalifa, Dubai, 828 metres. Its floors step back in a spiral, so the wind meets a different building at every height. \"Confuse the wind\" is how its own engineers put it.\n\nPhotos: Unsplash. Source: CTBUH, Baker and Korista.\n\nSource: CTBUH, Baker and Korista.\n\n#burjkhalifa #engineering #architecture #dubai",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 664",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "CTBUH, Baker and Korista"
+  ],
+  "footage": [
+    "Unsplash, photo 1533395427226-788cee25cc7b (Burj Khalifa, light show), Unsplash License",
+    "Unsplash, photo 1512453979798-5ea266f8880c (Dubai at dusk), Unsplash License",
+    "Unsplash, photo 1582672060674-bc2bd808a8b5 (Burj Khalifa by day), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Burj Khalifa, Dubai",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}
