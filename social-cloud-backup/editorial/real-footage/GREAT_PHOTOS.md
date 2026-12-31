@@ -102,26 +102,26 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Mount Rushmore: whole, Lincoln from close | 1551202543-28069863dfa5, 1447727214830-cbcbf097b52c | sin, 1 January |
 | Easter Island: a moai at Rano Raraku, the row at sunrise | 1524536120883-854d2c00bf1f, 1773991869210-00689b414c4d | sin, 1 January |
 | Chichen Itza: from the side, with a stone serpent, from its corner | 1620636607286-087f5a7b5716, 1518638150340-f706e86654de, 1503187680590-525b6e7a793f | sin, 1 January |
-| A gondola by the Rialto, one at dusk | 1523906834658-6e24ef2386f9, 1511135570219-bbad9a02f103 | sin, 1 January |
-| The Parthenon and the Acropolis | 1594048234320-f2caf3dac5c0, 1555993539-1732b0258235, 1503152394-c571994fd383, 1603565816030-6b389eeb23cb | sin, 1 January |
+| A gondola by the Rialto, one at dusk | 1523906834658-6e24ef2386f9, 1511135570219-bbad9a02f103 | sin, 1 January; sp, 8 January |
+| The Parthenon and the Acropolis | 1594048234320-f2caf3dac5c0, 1555993539-1732b0258235, 1503152394-c571994fd383, 1603565816030-6b389eeb23cb | sin, 1 January; sp, 2 January |
 | The Colosseum: dusk, from above, from below | 1552832230-c0197dd311b5, 1555992828-ca4dbe41d294, 1515542622106-78bda8ba0e5b | sin, 1 January |
 | Taipei 101: by day, at sunset | 1609147110688-83b5fd1288e8, 1470004914212-05527e49370b | sin, 2 January |
-| Stonehenge | 1599833975787-5c143f373c30 | sin, 2 January |
+| Stonehenge | 1599833975787-5c143f373c30 | sin, 2 January; sp, 5 January |
 | The Louvre pyramid: two nights, one day | 1565099824688-e93eb20fe622, 1587648415693-4a5362b2ce41, 1541264161754-445bbdd7de52 | sin, 2 January |
-| Toronto and the CN Tower: from the rails, at sunrise, with the Moon | 1566438480900-0609be27a4be, 1517935706615-2717063c2225, 1610509659326-b35b9b15bf51 | sin, 2 January |
+| Toronto and the CN Tower: from the rails, at sunrise, with the Moon | 1566438480900-0609be27a4be, 1517935706615-2717063c2225, 1610509659326-b35b9b15bf51 | sin, 2 January; sp, 3 January |
 | The Kailasa temple at Ellora | 1701430662597-ff86c1cba95a | sin, 2 January |
 | A Bugatti Chiron | 1544636331-e26879cd4d9b | sin, 2 January |
 | Barcelona from above, the Sagrada Família from below | 1583422409516-2895a77efded, 1656597787628-62741d181641 | sin, 3 January |
 | The Rain Vortex at Changi Airport | 1555912881-1ecd82307e0e | sin, 3 January |
 | The Hoover Dam from its top | 1579104172475-1579fac030e8 | sin, 3 January |
 | The Supertrees; the glass gardens and Marina Bay at night | 1506351421178-63b52a2d2562; 1496939376851-89342e90adcd | sin, 1 and 3 January |
-| Sydney Opera House: with the bridge, at sunset, the bay, by night | 1624138784614-87fd1b6528f8, 1590716209211-ea74d5f63573, 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | free |
-| The Alhambra | 1620677368158-32b1293fac36, 1661083928798-a0c0d9f11e62 | free |
-| Slot canyons in Arizona | 1444076784383-69ff7bae1b0a, 1602088693260-78f2c76287c1 | free |
-| The Vatican: the square from above, the river, the spiral stairs of the museums, the dome at dusk | 1531572753322-ad063cecc140, 1529260830199-42c24126f198, 1507671135563-4ef600e03179, 1575540668264-4485aacd78c3 | free |
-| Versailles: the Hall of Mirrors, a painted ceiling | 1595841044697-86e94ea53c77, 1650765931316-3033ca92409b | free |
-| Mont Saint-Michel at sunset | 1671010496251-22eab06e3292 | free |
-| The Taj Mahal: lilac sky, blue sky, through a gate, tall | 1524492412937-b28074a5d7da, 1564507592333-c60657eea523, 1548013146-72479768bada, 1526711657229-e7e080ed7aa1 | free |
+| Sydney Opera House: with the bridge, at sunset, the bay, by night | 1624138784614-87fd1b6528f8, 1590716209211-ea74d5f63573, 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | sp, 3 January |
+| The Alhambra | 1620677368158-32b1293fac36, 1661083928798-a0c0d9f11e62 | sp, 3 January |
+| Slot canyons in Arizona | 1444076784383-69ff7bae1b0a, 1602088693260-78f2c76287c1 | sp, 4 January |
+| The Vatican: the square from above, the river, the spiral stairs of the museums, the dome at dusk | 1531572753322-ad063cecc140, 1529260830199-42c24126f198, 1507671135563-4ef600e03179, 1575540668264-4485aacd78c3 | sp, 2 January |
+| Versailles: the Hall of Mirrors, a painted ceiling | 1595841044697-86e94ea53c77, 1650765931316-3033ca92409b | sp, 6 January |
+| Mont Saint-Michel at sunset | 1671010496251-22eab06e3292 | sp, 7 January |
+| The Taj Mahal: lilac sky, blue sky, through a gate, tall | 1524492412937-b28074a5d7da, 1564507592333-c60657eea523, 1548013146-72479768bada, 1526711657229-e7e080ed7aa1 | sp, 2 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

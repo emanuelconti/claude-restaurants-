@@ -26480,21 +26480,26 @@
     "brand": "sp",
     "date": "2027-01-04",
     "slot": 6,
-    "title": "Antes de reservar, miran 6 cosas de tu local",
+    "title": "This canyon costs more at noon.",
     "folder": "queue/sp/2027-01-04/carousel-6",
     "sha256": {
-      "carousel.json": "5b9f85b16d6529a5c0c665537fbb9390a7f883c93c4a5e16a44f4eb948a691da",
-      "slide-01.jpg": "4922204c4bcceb46afd57db274c63f78d4fdc8162897b90905b2e7e726e7912e",
-      "slide-02.jpg": "698be467a128bf2828943abb9269318304460a877da816b66683a12ca7891238",
-      "slide-03.jpg": "bc2c2378fbeb9be68e39b6dec14752f284da028b899f62bab2607cd5bc30b386",
-      "slide-04.jpg": "cba6becc7d98af24060d74588bd5b2ef06cbcbce3b9e708ec8a9a6458e4dcfb0",
-      "slide-05.jpg": "0e80f6087e6048b81404ade6f922b3ba168ecfa44ce30e782ab313e3b72018fa",
-      "slide-06.jpg": "cc63ca91c0014a610a2de143dc21a0f01e31bb70929fb0609595d5279692e562",
-      "slide-07.jpg": "37232aff7b9a55806c2eaa0659e7b6654390bfa6d69c73b1e84f403c001650ae",
-      "slide-08.jpg": "f1f01137d67ad4b03f942dff5e0c69495bb6615d01563c7c4edc3008c2b4885c"
+      "carousel.json": "f6791238e07c0d74227ddb994e71a10ebc990adebb0bc7d60f59f918832787c7",
+      "slide-01.jpg": "c19a481d5a4aefd7862c91d38b1f96131b7c873d8fedc35ee1a9af0af1bc748a",
+      "slide-02.jpg": "8a5d7490bfe7bd2035e8972782e095a6af72c5898e2d41926c4f179f3ddd6480",
+      "slide-03.jpg": "eb62e617fbd3e460b95b148e69ad0016e41d8a895836a230de8cf2007276553d",
+      "slide-04.jpg": "4b39752d6170c7801bf7f9a22482400e292e6f3e22f37a574cf7bfdbde77a88c",
+      "slide-05.jpg": "ed9770a64f197257ced5dffa56f51426f92d7d7b41156326ad20e89d416faab9"
     },
-    "qa": "Replaces 'Antes de reservar, miran 6 cosas de tu local' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list 'Antes de reservar, miran 6 cosas de tu local' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "fe836a412652a528e447cf1ff1e1f140759534c42d886d73720954ed4dfba774",
+      "reel.json": "1910fa0406723a8c1f71c11313bf9b969463a77fdccb6b2e0bb6088c4ad17742",
+      "cover.jpg": "86ff1372bfc8385e8bf39b20324654d3989b8943ee848eb5a71aeb45d9f16033"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list 'Antes de reservar, miran 6 cosas de tu local' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -17.7 dB, peak -1.9 dB."
   },
   {
     "id": "sin-2027-01-04-1",
@@ -26800,21 +26805,26 @@
     "brand": "sp",
     "date": "2027-01-05",
     "slot": 6,
-    "title": "6 señales de que tu carta pide cambios",
+    "title": "They say he wanted chairs. He bought this.",
     "folder": "queue/sp/2027-01-05/carousel-6",
     "sha256": {
-      "carousel.json": "6e8c77ce4934d7ca46d0da5f9130ff08156dcb81d1b3244fcca50a59ac02ab57",
-      "slide-01.jpg": "bf34449054fcf887b6d3c551f35ba616772ef94daa7367e78e84aa9f3c3c48a4",
-      "slide-02.jpg": "6521b0949412799b4a9ec9eee4df94ffdfeb3a785eb8c7728dfe0259ebd64dcd",
-      "slide-03.jpg": "6d7ba18e865d902d66964ee51316a610faa29ab8053ce2b2019b00d9ad653ae4",
-      "slide-04.jpg": "b0286c2f770a46eb9f83aec9bcaac6980561a078486475444168708cae8caa41",
-      "slide-05.jpg": "0d63e3172fef660637232f18f2e511c99946d7f6b8acb60fa2bb652211312508",
-      "slide-06.jpg": "52cbcd83eaa65ec4088e8b3174828bd2e5e3ddfaa035e63749f8362f793df5a0",
-      "slide-07.jpg": "b1164cd1249eec19125561667681c0501859961cf31fbd0d7f166f946d0d5636",
-      "slide-08.jpg": "419884565ae3a5655cd5f902e058b4f23114ed9ea88f1614cb02dca0197ec99c"
+      "carousel.json": "3fae307a022506382b8f8d29f2e93dc134ed35fb7ad829eb730db6a7690d5c24",
+      "slide-01.jpg": "3308bb84f64b60aaf34801d3a3a87417c3ba8c8628d23bbd30c6835063da69e8",
+      "slide-02.jpg": "4a6c46750608b7be4e7521774066485fd86f42b94c41e1bd09be373e4e18d3b1",
+      "slide-03.jpg": "d5dfb3f18dcf38f3e7e46e40746d3ab431b065437a59224805a4035d0d3826d5",
+      "slide-04.jpg": "39bfe1920d77677ee857c80f236acfeacfa41749c67adf7f60fc8c3689fde895",
+      "slide-05.jpg": "d18858463f6b0a5c6c4cd1d2814d99440049db1ab1993217c7436d20e349b8dd"
     },
-    "qa": "Replaces '6 señales de que tu carta pide cambios' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list '6 señales de que tu carta pide cambios' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "b8c277e1b91248940c7fff6d9d4d1039fd86393df3acf41a5073bcda4c5661f0",
+      "reel.json": "a46b4e2aba6697e6ca92233460f6ff97185f8b68003c38700ccede02c5bf28a2",
+      "cover.jpg": "95ba2ac9406dff521b16372a8d6be961b912bf7b4185e5063c5b12cb3d704028"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list '6 señales de que tu carta pide cambios' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -14.5 dB, peak -1.8 dB."
   },
   {
     "id": "sin-2027-01-05-1",
@@ -27069,21 +27079,26 @@
     "brand": "sp",
     "date": "2027-01-06",
     "slot": 6,
-    "title": "¿Mala reseña? 6 pasos antes de contestar",
+    "title": "Every evening, this empties. Except for 13 rooms.",
     "folder": "queue/sp/2027-01-06/carousel-6",
     "sha256": {
-      "carousel.json": "296e9df683f90512093619a06ca157045f150571f489783750589472874575bf",
-      "slide-01.jpg": "daeb8860c8199af83d88aa504a531239ddfc39f63f70fe29ec5ae71a3f3324f7",
-      "slide-02.jpg": "fbb9e36ff1e27c1ac12b19e6249e17c6b4a71e897d36fd541a29a5fdef91730b",
-      "slide-03.jpg": "1034cfb935fa9894c55266d56e18495e3a81a9bfffdcb107e55b125a239993f0",
-      "slide-04.jpg": "138fbe823bae6d5ab22ebe357fb26bf762e3a7aa94b9c1b6ca44d70ccda236ee",
-      "slide-05.jpg": "16c2d08cec74a59d676f9ebd4bdab5e29b8f6c96174eb3e38e0b2bfbbc6bccc0",
-      "slide-06.jpg": "b93743c4cb8e663de69bc1ac3b52d96efc98811c7d8038708a899fba8b1e9da5",
-      "slide-07.jpg": "4e69574247030f7e5d429b803433705ca93163f80e01d162a78ce7337db30d50",
-      "slide-08.jpg": "391cf96aab441fe47f61ed581320addf140cc0944c5113175cbf618599b409fa"
+      "carousel.json": "a24aebf02aced972f78ac3231c476c25a31e7667d709525e78b5c43517175aa0",
+      "slide-01.jpg": "f02a7434f671e32bb7f5ae47721986ebc99535db132177f71596ecb796f46c06",
+      "slide-02.jpg": "9f240f734eda2f59b2c054c8367bb319948cbf8e22adb2078d0cb8ac7318d3b7",
+      "slide-03.jpg": "3999f14f24300c2bcd5e1d80e7947abc8b83909860daac901cd9a0106fd34dfc",
+      "slide-04.jpg": "c441a166358d313322088900394808dd0bc464725744809ea86c251817828838",
+      "slide-05.jpg": "5efbc0a679644a9e88e35b174001439dd8fc70b31a327fd94eab60f394f24bb8"
     },
-    "qa": "Replaces '¿Mala reseña? 6 pasos antes de contestar' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list '¿Mala reseña? 6 pasos antes de contestar' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "6734d6bd241dbb9d23011423e6a367d35bafb52782899f3711c0e908b241fdb6",
+      "reel.json": "b0672b9ea7d4c6774ed02d43b0165a81f0d2119b9def477b2851b0d07b0ec554",
+      "cover.jpg": "7f39d6a9b6b355f50d0ec103a05d0c96af2fbe9bd91029e695c8cc7e095136f2"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list '¿Mala reseña? 6 pasos antes de contestar' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -16.8 dB, peak -1.8 dB."
   },
   {
     "id": "sin-2027-01-06-1",
@@ -29314,21 +29329,26 @@
     "brand": "sp",
     "date": "2027-01-07",
     "slot": 6,
-    "title": "5 regalos que tu salón puede vender hoy",
+    "title": "About 20 days a year, the sea closes this.",
     "folder": "queue/sp/2027-01-07/carousel-6",
     "sha256": {
-      "carousel.json": "70ae916545752ec3867b3ae64c1b9abba693ff3b2b6b69e4091693bbfa60a375",
-      "slide-01.jpg": "cc922209fa798cb42f7c16fb557c7014c32c7a0cf22dbe22011da79a8a06d505",
-      "slide-02.jpg": "cf7e5eef865bf9d683e81c458b6e23141a01f0ac3cb4cb6e3f92fa1e50f118a8",
-      "slide-03.jpg": "0d11e908b56feae20294e2d0d52dee59bfc30d21553be675554c943b8bb4e1c3",
-      "slide-04.jpg": "28511b1513dfc58afebad08105e17163071cae0b58a976fe127a8023e9bf851a",
-      "slide-05.jpg": "43fd8f9cc88e5239a30d16cb9973220a5e146ce5c588f6bec993af019185c08c",
-      "slide-06.jpg": "8ca5e24615252235ea894b2eb82f9afa06c7b98a5be05f1aba6675f308e41eb9",
-      "slide-07.jpg": "d2af8a4068466b0081c1eb28aff45a6c86e243a462677d10d750c97050ca908c"
+      "carousel.json": "1a531e8ac2f1667ff613e5b8b5bfc25730d6d8d3b40a06c7e112efbdca0dda3e",
+      "slide-01.jpg": "9f7e5476ad28f1249117e5b276b4253852b3e80f5cd8bad677608ba1223d908a",
+      "slide-02.jpg": "08a553acd65b6871048ad6a54f11708e6000bfb0cd3544ff314432db11a2aeb5",
+      "slide-03.jpg": "4bd4e945f9989137dfd6c294d83f3c6fdd980b1f783f2bc3364687adc76b2e59",
+      "slide-04.jpg": "12a9d6d7cb8f40db5563752efdec7a194ebc1879d481c77ad39f67f2cee142fd",
+      "slide-05.jpg": "336c4aa593f7e777f691dee5ddc34c4302bec2b3b5856fa5870e84f4dccaa6e3"
     },
-    "qa": "Replaces '5 regalos que tu salón puede vender hoy' (owner, 24 December 2026: posts that give something). The sentences on terms are out: they are being rewritten (owner, 25 December). Every changed slide looked at twice, the others are byte for byte the same.",
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list '5 regalos que tu salón puede vender hoy' (owner, 26 December 2026: Reels like the ones people watched).",
     "market_timezone": "Europe/Madrid",
-    "publish_order": 4
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "f480de1de7bb9ad45c107c06c4146f452d39b4e3c2d1ea1b7ee334ca23542c80",
+      "reel.json": "dfa1d4a443e4fc33f86610cbac2aad9c9fa8c5f47a28d80b4f38efe3c1421b8b",
+      "cover.jpg": "0f30a9a0ac6fbf1f1cd451aaeecbc597122007fde8930e8f7906e01c13b0a858"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list '5 regalos que tu salón puede vender hoy' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -17.1 dB, peak -1.9 dB."
   },
   {
     "id": "sin-2027-01-07-2",
@@ -29618,20 +29638,26 @@
     "brand": "sp",
     "date": "2027-01-08",
     "slot": 4,
-    "title": "San Valentín cae en domingo: 5 cosas que preparar",
+    "title": "At 7 p.m., this boat costs €20 more.",
     "folder": "queue/sp/2027-01-08/carousel-4",
     "sha256": {
-      "carousel.json": "49c102b2fafdcd7073e98c78e0eb01521c78555a7641e6ccd86466fec4d14112",
-      "slide-01.jpg": "b3af3af546c2ebc259194a5bc851e75d4eab3b824e8aa8ebe6aaa3e822475d06",
-      "slide-02.jpg": "3e7e975b707d8d78b5db964e1b73045dcbd828ff4e0cb96651e5edb23f992ced",
-      "slide-03.jpg": "4ee94f382e8aa38264648c8e3fa69002d1655897e9350f8b4a4bcdd93682928e",
-      "slide-04.jpg": "5a1305b35991f01948c41b1f5ced3c670e47599dbafb4fb5f499336365240f4d",
-      "slide-05.jpg": "21dd2f559402d08848e94ae88d2385fcfda56b1313a061205d1d1a444f53151b",
-      "slide-06.jpg": "0fbd18f75183f274372e01be9794963bf2f6c04e4517d78feeb7a7a70abb668e",
-      "slide-07.jpg": "4873f0345f7f10cf2061584cffb9db357a6a3649438ddb012344a4cd3e0f8726"
+      "carousel.json": "9547ff3ceee205ced84ef4bbd7a3328fdf41f46b00b01c53276fd357289507b0",
+      "slide-01.jpg": "b48204310d92d299c53aa79ddbdb7a07e1769e8e88974896ea8cc71445aa00bd",
+      "slide-02.jpg": "13d999f7d6316e28199fc4951f4244aa3c266144545337768ad70d1adbb2aafa",
+      "slide-03.jpg": "9c2d8b5f86210989f1050eed9d6b8a5713793566fa57f8a46eed0674e7d84ff0",
+      "slide-04.jpg": "6f6dd8ed7ff3df8b444f18cd454ca064d53294d02b6fb104b92adf0bd3fdd667",
+      "slide-05.jpg": "df25f2c0afb46c78c687157442ef84dd325a4f3daa67f50c8ae6c5905fa7af6b"
     },
-    "qa": "Every slide looked at twice on contact sheets, 26 December: words clear of faces and of the subject, facts checked at the source",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list 'San Valentín cae en domingo: 5 cosas que preparar' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "8a5096167271accd58fbba8e54823e6565701eabc3fec6f9bb30bbca0d57fe94",
+      "reel.json": "f52bbf1e31384793e7b4cdc237f2631c8ff5de823c0e39e471c195f639e668b1",
+      "cover.jpg": "b21526b6ea0328ecd3fab21a68ca1371b0e99a4eb39d07fd8b60184001ba79a6"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured Takes the slot of the list 'San Valentín cae en domingo: 5 cosas que preparar' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -14.5 dB, peak -2.7 dB."
   },
   {
     "id": "sp-2027-01-08-6",
@@ -36736,7 +36762,8 @@
       "reel.json": "1bfe8fed5a7b4ffc5cc783648eb1d674aeccfa5292eded5b427b09201ca9c37e",
       "cover.jpg": "c6f0c2c3d5453418b7babd5ed87dcff0764f9e25b0cb5224a2aee5be349852d7"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 19.2 s 1080x1920 30 fps, mean -14.5 dB, peak -1.8 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 19.2 s 1080x1920 30 fps, mean -14.5 dB, peak -1.8 dB.",
+    "publish_order": 1
   },
   {
     "id": "sp-2027-01-02-2",
@@ -36762,7 +36789,8 @@
       "reel.json": "ed3c34dbd55698e3f4d422832c0aa67dba211cc1c66669d83754beebe4257346",
       "cover.jpg": "0c58d02afd428e6c9265c5c9110cd1a61d95b0d07dfbeaf91e316f7bada69e69"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 19.4 s 1080x1920 30 fps, mean -17.0 dB, peak -1.9 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 19.4 s 1080x1920 30 fps, mean -17.0 dB, peak -1.9 dB.",
+    "publish_order": 3
   },
   {
     "id": "sp-2027-01-02-3",
@@ -36788,7 +36816,8 @@
       "reel.json": "5deecdd8712aaac843dba43ca8dbd666f97a6fb52ee29d9d2d2628291ca559ac",
       "cover.jpg": "c4c04a8bc5069dfc4b6e8d523a9dc4a827a2d80b81d6160ed1e7ca653d766e68"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.3 s 1080x1920 30 fps, mean -16.4 dB, peak -1.8 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.3 s 1080x1920 30 fps, mean -16.4 dB, peak -1.8 dB.",
+    "publish_order": 8
   },
   {
     "id": "sp-2027-01-02-4",
@@ -36814,7 +36843,8 @@
       "reel.json": "9c113e46c6add63ce7610ff4f300ad4927a1c6a62338fca280a9228fb63f6b1a",
       "cover.jpg": "0f87dacd4df4edb74a792b6281393e15c967a6c47b06d30dcdec2e972e020ecb"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured and lowered 17.4 s 1080x1920 30 fps, mean -17.3 dB, peak -0.8 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured and lowered 17.4 s 1080x1920 30 fps, mean -17.3 dB, peak -0.8 dB.",
+    "publish_order": 6
   },
   {
     "id": "sp-2027-01-02-5",
@@ -36840,7 +36870,8 @@
       "reel.json": "650b34cd661a39465a453ed79cb5c7e54c45b0a5dfa7a48da0dd1864593e64df",
       "cover.jpg": "eb8b7cce91d141c4cf8cb2e1db4baa380ba84508d89298789fc45478deff1ee4"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.7 s 1080x1920 30 fps, mean -16.3 dB, peak -1.6 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.7 s 1080x1920 30 fps, mean -16.3 dB, peak -1.6 dB.",
+    "publish_order": 10
   },
   {
     "id": "sp-2027-01-02-6",
@@ -36866,7 +36897,8 @@
       "reel.json": "23074d41f0a2242388c7e90ba6a9160c2e3551089cab45af1769f9b90dad02b6",
       "cover.jpg": "e1227ac2fbed2275fcef79371eddd690a2db33f7303bd9688218543b20012b54"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.3 s 1080x1920 30 fps, mean -15.7 dB, peak -1.9 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.3 s 1080x1920 30 fps, mean -15.7 dB, peak -1.9 dB.",
+    "publish_order": 5
   },
   {
     "id": "sp-2027-01-02-7",
@@ -36892,7 +36924,8 @@
       "reel.json": "1d9ef7ca35a7fccd7c9d4b19086519aa5b7a2e320fb2043f0ffa1ea04d004cc7",
       "cover.jpg": "5526bca3ee382833d73808f0bfc9b0a2aa2ae4ce79d7e1a075fe2abe8e5cd5b6"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 19.9 s 1080x1920 30 fps, mean -15.5 dB, peak -3.1 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 19.9 s 1080x1920 30 fps, mean -15.5 dB, peak -3.1 dB.",
+    "publish_order": 9
   },
   {
     "id": "sp-2027-01-02-8",
@@ -36918,7 +36951,8 @@
       "reel.json": "1f22e201a4bc35ce34dcf7a01fc391e7d787270bdabbc84825fb0490759a9a98",
       "cover.jpg": "e5b5b95b24a37f4e49536d39cb122b2acfc6cd39442a62085ec0c0dbe6ced298"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 16.8 s 1080x1920 30 fps, mean -15.6 dB, peak -1.9 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 16.8 s 1080x1920 30 fps, mean -15.6 dB, peak -1.9 dB.",
+    "publish_order": 12
   },
   {
     "id": "sp-2027-01-02-9",
@@ -36944,7 +36978,8 @@
       "reel.json": "5f58cec5ca3d5a857dd309077b4214de3fe347f687548b3ff6c353c96b728bdc",
       "cover.jpg": "83c17b9ac79b5a821bf204674c505a9e505f23f134ac497a01454669e91dd951"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 16.9 s 1080x1920 30 fps, mean -14.7 dB, peak -1.9 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 16.9 s 1080x1920 30 fps, mean -14.7 dB, peak -1.9 dB.",
+    "publish_order": 11
   },
   {
     "id": "sp-2027-01-02-10",
@@ -36970,7 +37005,8 @@
       "reel.json": "bc836865e379094e2c48ecb220b8160cbdb22cdcaec8deb3a0cb581bb5253457",
       "cover.jpg": "c253b18d26ddeffe3f13d58f7a45c270af205af8a48fae8303a0b5c87fcb045c"
     },
-    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.0 s 1080x1920 30 fps, mean -15.1 dB, peak -1.9 dB."
+    "reel_qa": "looked at thirteen moments of the finished film: words clear of the picture, the right place in every shot, page and link at the end; sound measured 17.0 s 1080x1920 30 fps, mean -15.1 dB, peak -1.9 dB.",
+    "publish_order": 13
   },
   {
     "id": "sin-2027-01-01-2",
@@ -37531,5 +37567,164 @@
       "reel.mp4": "c1f326ea8e122f9f878887a099095092c8630fea76f552005aca8c13c50a8dc2"
     },
     "reel_qa": "looked at the finished film frame by frame, words read, sound measured 13.3 s 1080x1920 30 fps, mean -16.6 dB, peak -1.9 dB. Moved from sin-2027-01-09-1 (owner, 26 December 2026: videos only). A day with one post alone is refused by the tests; the 8th has other Reels and is six days after the other film on this city"
+  },
+  {
+    "id": "sp-2027-01-02-11",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 11,
+    "title": "Five nights a month, this opens in the dark.",
+    "folder": "queue/sp/2027-01-02/carousel-11",
+    "sha256": {
+      "carousel.json": "f0bf06a69056c32de6acf11847bb3371f790ac6d4240fa397c9f486eca4fe41d",
+      "slide-01.jpg": "c671bb0468f79cedd5ca80a29c08051017cef314d76d9788ab631c2f29d56a82",
+      "slide-02.jpg": "fa42857f14b43d7dd613681b4a5e01ebc8062f8c5f30e36f7bc5956daf918344",
+      "slide-03.jpg": "30825ec8e653d22957c8b5175c62011197768657e73307f8e983b231b1fc392d",
+      "slide-04.jpg": "5f1364f9f025a68c8268bfa292117021fc4500a46ec567dcb0b4438a30c5064a",
+      "slide-05.jpg": "3ca8918342915e289c396145423bd715fb9ff9a7f45fa7d6dae3132c7ea68508"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "f082285a5ad477bc30c5e43bac09519544fd757c2fde81376235f9b8a067e8bc",
+      "reel.json": "19ef571b22915646a9a0704c07b3ff26723081b4c7ed02fce2d84bf127ec27c8",
+      "cover.jpg": "a07a71b14c11faeb87291065f48dff0beec0d5541957fded1ba9873e584194c5"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured 19.7 s 1080x1920 30 fps, mean -18.0 dB, peak -2.3 dB.",
+    "publish_order": 4
+  },
+  {
+    "id": "sp-2027-01-02-13",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 13,
+    "title": "Someone opens this place with 2,797 keys.",
+    "folder": "queue/sp/2027-01-02/carousel-13",
+    "sha256": {
+      "carousel.json": "74510b358a345542af492bfeb137d6587d9f49922ed7fe10f19208063d633ec7",
+      "slide-01.jpg": "a56cde010437ffe3f111be9ff1fa17aa4bc6382bbc7406147fd61f31afe36702",
+      "slide-02.jpg": "5ed4c08ade559f43e464c720dd1fb1e7480b5a8e4cb5cc46cf943a2b195203ab",
+      "slide-03.jpg": "07ec228bbb4c3ce3eb0992e487072aec8c8439181541a2fc1ea211f74b83a551",
+      "slide-04.jpg": "dd8fcfaafbc12f6e744e2823ee8f0ece0719f99873f673dfa6cf8111b73d6c96",
+      "slide-05.jpg": "6112a6a3e6eaaa6f535766a0bf45e8c34e987c3b645ab5886b30801b36c7cdff"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "d37f955bf49bb8ff3e7ae57b0dc9e95da17a206a972650e6988adae7edf0e3e4",
+      "reel.json": "1ec28ec166fa63fd6c6b6aa9d3e0cab02b984ba9ef66fdadebd9ed670445c633",
+      "cover.jpg": "8d19c027a45a1f7b18c0ce0f627e2c897f9ad6cd1be1faf47a5d8d99529f74f1"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured 19.7 s 1080x1920 30 fps, mean -19.2 dB, peak -1.1 dB.",
+    "publish_order": 7
+  },
+  {
+    "id": "sp-2027-01-03-1",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 1,
+    "title": "This tower keeps its wine at 351 metres.",
+    "folder": "queue/sp/2027-01-03/carousel-1",
+    "sha256": {
+      "carousel.json": "0586bb0fdc48fe972b8f9fae30558de1c84a2d98ca351e5398473d0c61a69c90",
+      "slide-01.jpg": "5fecf1ad0cc8b6d1c0f6b7cced4d28944f4ee67b131f59387525e3f627db5f4a",
+      "slide-02.jpg": "17063e210fdb5d035b317d5578652c850d5cc16f21d42def1d0b838469312783",
+      "slide-03.jpg": "24d78bfec9a9dd53e2e63dc4a40eae88771221e1d25f7ffc1630f35da5fc994f",
+      "slide-04.jpg": "730c67bce57d746fc0162b86fcb9977c20525bb5bbf07239bd286029c4e8767b",
+      "slide-05.jpg": "720130b806a48b378b61022803fabb1f960b079b3c0f3a3a86b9af5b6e24eac5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "bc9885f70349fef6cb9dae58ea7d356b4ef38548fd4cc0eae3be82ce063c429e",
+      "reel.json": "fc74df252fd5730201a3816ec3ccd60c6a15356fcf4540b8583ecef15722dde9",
+      "cover.jpg": "c376f38fc96a5322a2c663f99612f78b705c7ef3effc520ee7b826c71262ecae"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured 19.7 s 1080x1920 30 fps, mean -16.8 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-03-2",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 2,
+    "title": "Be late here, and you don’t get in.",
+    "folder": "queue/sp/2027-01-03/carousel-2",
+    "sha256": {
+      "carousel.json": "6e66b598507e9e42c0a5f910e2e5424dcbce2c97b047cfe3bb2711a87d00ef95",
+      "slide-01.jpg": "f09a7cb82108a7430e0538adb350a0ec1492b5d64e0484b080bfc48a9ca8c2ea",
+      "slide-02.jpg": "9d893039859987327ac6fc8e7d7baa6e1ead5b766cf60e0d89fa276cc6c956be",
+      "slide-03.jpg": "12f977661a3e63ce193150ca588a0354574d686aca1433e26c4101601daad139",
+      "slide-04.jpg": "0f5a6b26c9e7c417c0c14e948224ef060b184005a715a6a6014cec6f9f2cb46a",
+      "slide-05.jpg": "8138badde8acde3e95cf9338fdc12aee82ab9d5e62210f383e92ccf66b900342"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "10b218dc0da829d83552a017fa250b24360eafbb50a0094f6e59d333ca05034e",
+      "reel.json": "d4530b9fbcc0c9851587f4c96c0b573b1c8ff10c8ccb9fe6cf3938293e9e8ca5",
+      "cover.jpg": "031ffbacdb74d4fb022a74adbc4f01dde9f1ff55ea23b5299b6fcf9edb9f723e"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured 19.7 s 1080x1920 30 fps, mean -18.4 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sp-2027-01-03-3",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 3,
+    "title": "Here, breakfast is served backstage.",
+    "folder": "queue/sp/2027-01-03/carousel-3",
+    "sha256": {
+      "carousel.json": "fa5dce9d49530f0dace9d03fa692407f9db8304737794f33da6d196c208fc410",
+      "slide-01.jpg": "6b16a72964e7a00dd4cf4623dee8a499794c07b8e507ad5e7db67385ad8e0481",
+      "slide-02.jpg": "b415de58dc7e9df4ae64fc8ffa9df94caa12a67de0184b22b09de39b1578ce34",
+      "slide-03.jpg": "6784e1fd06342a9241ca1596fa5999b4cbde9a31e50fc1cff3910c3bfe632873",
+      "slide-04.jpg": "fa1481d371aa9e11b7ea67d070436920a1acb178ac32bfc146bd73deb69bab52",
+      "slide-05.jpg": "7867c92ec144f20859073c903adc83dfab90a7656789259ae5324f7b1d51a3c7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "82f7d59f886176cb4803630523582560e784dd42e082b17718b76019da1297df",
+      "reel.json": "cbbe196e54270ec487cee2ac3a46360ff81dbad79ad13a312aa70e213c0e7020",
+      "cover.jpg": "23d2b516caa947088f9a220cb1ed11bc7e7f29fae180d0734dde975cb3b59246"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured 19.7 s 1080x1920 30 fps, mean -16.5 dB, peak -2.1 dB."
+  },
+  {
+    "id": "sp-2027-01-02-12",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 12,
+    "title": "An empty Acropolis costs €5,000.",
+    "folder": "queue/sp/2027-01-02/carousel-12",
+    "sha256": {
+      "carousel.json": "c9bcf3b19388dcaa382e7054fb52a04e22b8bc32b55cdc9ab2ca42464284a7f3",
+      "slide-01.jpg": "441d2a553db536adffd529247a75069da5751d60db74e1195942e4861f6b8384",
+      "slide-02.jpg": "a640c312598f89cd81242270d4f92d478916c33d9cffaf7a333668b7ca466143",
+      "slide-03.jpg": "29a921639f8b743dd38cddd6595fc4ea31566276e154076b71dacdfca8396f85",
+      "slide-04.jpg": "79f9945ced6196ad97f23ac3435c86cb56948dbef932da2ff9394c4d43d84b41",
+      "slide-05.jpg": "7cc6a90c625704e954baedc70b11dddc2f3a000ee8a77a200d0d153c2075a54a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "c8fd35f6aa070358401f4436bf80d29b70112816c3c7c150096537b8707a5071",
+      "reel.json": "1f25d2c706f3f777c244e6aeee9aea63f5d8518e9f50e27efa5ed71a72d18360",
+      "cover.jpg": "0eafdec0dfb795841706f9fcf02c9af121658251574467cc647cba9cbca92168"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs of the very place, no recognisable faces or brands, our page and bio at the end; levels measured 19.7 s 1080x1920 30 fps, mean -15.6 dB, peak -1.9 dB.",
+    "publish_order": 2
   }
 ]
