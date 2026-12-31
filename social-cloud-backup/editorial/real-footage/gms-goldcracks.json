@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "They fixed this plate with gold.",
  "voice": null,
- "seconds": 13.0,
+ "seconds": 15.3,
  "hook": {
   "style": "ink",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 8.6
   },
   {
-   "style": "clean",
-   "y": 0.885,
+   "y": 0.145,
    "size": 84,
-   "at": 9.7,
-   "text": "Link in bio.",
-   "to": 13.0
+   "at": 8.8,
+   "text": "That goes|*for you too.*",
+   "to": 11.7,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -93,7 +93,7 @@
   },
   {
    "at": 8.7,
-   "photo": "card-imperfection-is-natural-3.jpg",
+   "photo": "hoodie-imperfection-is-natural-3.jpg",
    "path": [
     [
      0,
@@ -102,12 +102,31 @@
      1.0
     ],
     [
-     4.3,
+     3.2,
      0.5,
      0.5,
      1.035
     ]
    ]
+  },
+  {
+   "at": 11.8,
+   "clip": "shop-imperfection-is-natural-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

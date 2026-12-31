@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "They pointed Hubble at nothing.",
  "voice": null,
- "seconds": 12.15,
+ "seconds": 14.4,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.75
   },
   {
-   "style": "clean",
-   "y": 0.885,
+   "y": 0.145,
    "size": 84,
-   "at": 8.95,
-   "text": "Link in bio.",
-   "to": 12.15
+   "at": 7.9,
+   "text": "Dark tonight?|*It’s full of company.*",
+   "to": 10.8,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -102,12 +102,31 @@
      1.0
     ],
     [
-     4.35,
+     3.2,
      0.5,
      0.5,
      1.035
     ]
    ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-reviewed-dec05-1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "A squirrel hides thousands of nuts.",
  "voice": null,
- "seconds": 12.2,
+ "seconds": 14.5,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.8
   },
   {
-   "style": "ink",
-   "y": 0.108,
+   "y": 0.145,
    "size": 84,
-   "at": 8.9,
-   "text": "Link in bio.",
-   "to": 12.2
+   "at": 8.0,
+   "text": "Forgot something again?|*Maybe it’s a forest.*",
+   "to": 10.9,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -111,21 +111,40 @@
   },
   {
    "at": 7.9,
-   "photo": "card-reviewed-dec05-9.jpg",
+   "photo": "hoodie-reviewed-dec05-8.jpg",
    "path": [
     [
      0,
-     0.45,
+     0.555,
      0.5,
      1.0
     ],
     [
-     4.3,
-     0.45,
+     3.2,
+     0.555,
      0.5,
      1.035
     ]
    ]
+  },
+  {
+   "at": 11.0,
+   "clip": "shop-reviewed-dec05-8.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

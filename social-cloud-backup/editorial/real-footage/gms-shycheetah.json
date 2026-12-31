@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Zoos give shy cheetahs a dog.",
  "voice": null,
- "seconds": 11.9,
+ "seconds": 14.2,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -28,20 +28,12 @@
    "to": 7.5
   },
   {
-   "style": "deep",
    "y": 0.145,
    "size": 84,
    "at": 7.7,
-   "text": "*You are not alone.*",
-   "to": 11.9
-  },
-  {
-   "style": "clean",
-   "y": 0.9,
-   "size": 84,
-   "at": 9.4,
-   "text": "Link in bio.",
-   "to": 11.9
+   "text": "Be somebody’s|*calm dog today.*",
+   "to": 10.6,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -101,7 +93,7 @@
   },
   {
    "at": 7.6,
-   "photo": "card-yelT.jpg",
+   "photo": "hoodie-you-are-not-alone-0.jpg",
    "path": [
     [
      0,
@@ -110,12 +102,31 @@
      1.0
     ],
     [
-     4.3,
-     0.53,
-     0.56,
-     1.12
+     3.2,
+     0.5,
+     0.5,
+     1.035
     ]
    ]
+  },
+  {
+   "at": 10.7,
+   "clip": "shop-you-are-not-alone-0.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

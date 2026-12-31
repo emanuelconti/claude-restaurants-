@@ -1,0 +1,167 @@
+{
+ "brand": "gms",
+ "title": "Canada and Denmark had a war. With bottles.",
+ "voice": null,
+ "seconds": 16.55,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Canada and Denmark|*had a war. With bottles.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Canada left a flag|*and whisky.*",
+   "to": 4.9
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.05,
+   "text": "Denmark left schnapps|*and a welcome note.*",
+   "to": 7.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.55,
+   "text": "In 2022 they|*split the island.*",
+   "to": 9.9
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.05,
+   "text": "Peace starts|*that small.*",
+   "to": 12.95
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "nuuk.jpg",
+   "path": [
+    [
+     0.0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "whisk.jpg",
+   "path": [
+    [
+     0.0,
+     0.27,
+     0.62,
+     1.75
+    ],
+    [
+     2.5,
+     0.29,
+     0.64,
+     1.95
+    ]
+   ]
+  },
+  {
+   "at": 4.95,
+   "photo": "nuuk.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.42,
+     1.7
+    ],
+    [
+     2.6,
+     0.52,
+     0.42,
+     1.55
+    ]
+   ]
+  },
+  {
+   "at": 7.45,
+   "photo": "gsat.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 9.95,
+   "photo": "hoodie-peace.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 13.05,
+   "clip": "shop-peace.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 184,
+  "from": 127.5,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

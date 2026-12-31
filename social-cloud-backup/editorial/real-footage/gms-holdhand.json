@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Hold a hand. It hurts less.",
  "voice": null,
- "seconds": 13.85,
+ "seconds": 14.3,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,6 +26,14 @@
    "at": 5.15,
    "text": "Their hearts|*fell into step.*",
    "to": 7.6
+  },
+  {
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8,
+   "text": "For whoever has|*no hand to hold.*",
+   "to": 10.7,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -94,15 +102,15 @@
      1.0
     ],
     [
-     2.75,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
   },
   {
-   "at": 10.35,
+   "at": 10.8,
    "clip": "shop-you-are-not-alone-0.mp4",
    "path": [
     [

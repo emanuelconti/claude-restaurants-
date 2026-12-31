@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "404 people were given a cold virus. On purpose.",
  "voice": null,
- "seconds": 12.5,
+ "seconds": 14.8,
  "hook": {
   "style": "ink",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 8.1
   },
   {
-   "style": "ink",
-   "y": 0.885,
+   "y": 0.145,
    "size": 84,
-   "at": 9.2,
-   "text": "Link in bio.",
-   "to": 12.5
+   "at": 8.3,
+   "text": "Too far for a hug?|*Send this one.*",
+   "to": 11.2,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -93,7 +93,7 @@
   },
   {
    "at": 8.2,
-   "photo": "card-you-are-not-alone-4.jpg",
+   "photo": "hoodie-you-are-not-alone-4.jpg",
    "path": [
     [
      0,
@@ -102,12 +102,31 @@
      1.0
     ],
     [
-     4.3,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
+  },
+  {
+   "at": 11.3,
+   "clip": "shop-you-are-not-alone-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

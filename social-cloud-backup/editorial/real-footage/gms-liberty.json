@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "The Statue of Liberty was turned down.",
  "voice": null,
- "seconds": 12.2,
+ "seconds": 14.5,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.8
   },
   {
-   "style": "clean",
-   "y": 0.905,
+   "y": 0.145,
    "size": 84,
-   "at": 8.9,
-   "text": "Link in bio.",
-   "to": 12.2
+   "at": 8.0,
+   "text": "Got a no today?|*So did she.*",
+   "to": 10.9,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -93,7 +93,7 @@
   },
   {
    "at": 7.9,
-   "photo": "card-reviewed-dec05-17.jpg",
+   "photo": "hoodie-reviewed-dec05-17.jpg",
    "path": [
     [
      0,
@@ -102,12 +102,31 @@
      1.0
     ],
     [
-     4.3,
+     3.2,
      0.5,
      0.5,
      1.035
     ]
    ]
+  },
+  {
+   "at": 11.0,
+   "clip": "shop-reviewed-dec05-17.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

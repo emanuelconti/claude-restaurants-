@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "This bird is terrible at walking.",
  "voice": null,
- "seconds": 12.0,
+ "seconds": 14.3,
  "hook": {
   "style": "ink",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.6
   },
   {
-   "style": "clean",
-   "y": 0.885,
+   "y": 0.145,
    "size": 84,
-   "at": 8.7,
-   "text": "Link in bio.",
-   "to": 12.0
+   "at": 7.8,
+   "text": "Bad at it? Maybe|*it’s not your sea.*",
+   "to": 10.7,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -93,7 +93,7 @@
   },
   {
    "at": 7.7,
-   "photo": "card-dwmyh-pink.jpg",
+   "photo": "hoodie-dwmyh-pink.jpg",
    "path": [
     [
      0,
@@ -102,12 +102,31 @@
      1.0
     ],
     [
-     4.3,
+     3.2,
      0.5,
      0.5,
      1.035
     ]
    ]
+  },
+  {
+   "at": 10.8,
+   "clip": "shop-dwmyh-pink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

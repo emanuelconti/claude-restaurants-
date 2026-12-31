@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "He paid for the car behind him.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "He paid for the car|*behind him.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "That car paid|*for the next one.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "It went on|*for 900 cars.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "This one’s for the stranger|*behind you.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "duskcars.jpg",
+   "path": [
+    [
+     0.0,
+     0.53,
+     0.66,
+     1.8
+    ],
+    [
+     2.7,
+     0.52,
+     0.57,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "coneT.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.53,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "austin.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-reviewed-dec05-9.jpg",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.45,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-reviewed-dec05-9.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 480,
+  "from": 4.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

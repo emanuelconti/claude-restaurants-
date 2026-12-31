@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "One whale sings where no other whale sings.",
  "voice": null,
- "seconds": 16.65,
+ "seconds": 17.1,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -34,6 +34,14 @@
    "at": 7.6,
    "text": "In 2010 we heard|maybe *a second voice.*",
    "to": 10.3
+  },
+  {
+   "y": 0.145,
+   "size": 84,
+   "at": 10.6,
+   "text": "Feel like that whale?|*Somebody hears you.*",
+   "to": 13.5,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -120,15 +128,15 @@
      1.0
     ],
     [
-     2.75,
+     3.2,
      0.33,
      0.5,
-     1.03
+     1.035
     ]
    ]
   },
   {
-   "at": 13.15,
+   "at": 13.6,
    "clip": "shop-you-are-not-alone-2.mp4",
    "path": [
     [

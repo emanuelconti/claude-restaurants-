@@ -40,7 +40,7 @@
    "y": 0.145,
    "size": 84,
    "at": 10.55,
-   "text": "Is *yours* 3 p.m.?",
+   "text": "Run a gym? Is your|*forgotten hour 3 p.m.?*",
    "to": 13.0
   }
  ],
@@ -137,7 +137,7 @@
   },
   {
    "at": 13.1,
-   "clip": "site-gy.mp4",
+   "clip": "offer-gy.mp4",
    "path": [
     [
      0,
@@ -152,11 +152,11 @@
      1
     ]
    ],
-   "from": 0.3
+   "from": 0
   },
   {
-   "at": 15.4,
-   "clip": "site-gy.mp4",
+   "at": 16.5,
+   "clip": "bioPay.mp4",
    "path": [
     [
      0,
@@ -171,27 +171,7 @@
      1
     ]
    ],
-   "from": 5.85
-  },
-  {
-   "at": 17.15,
-   "clip": "bioTap.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1
-    ]
-   ],
-   "from": 0.15,
-   "speed": 1.35
+   "from": 0
   }
  ],
  "music": {

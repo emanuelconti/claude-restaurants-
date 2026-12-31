@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "Give a bee a ball. It plays.",
  "voice": null,
- "seconds": 13.95,
+ "seconds": 14.4,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -26,6 +26,14 @@
    "at": 5.25,
    "text": "One bee did it|*117 times.*",
    "to": 7.7
+  },
+  {
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "When did you last|*play for nothing?*",
+   "to": 10.8,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -94,15 +102,15 @@
      1.0
     ],
     [
-     2.75,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
   },
   {
-   "at": 10.45,
+   "at": 10.9,
    "clip": "shop-dwmyh-blue.mp4",
    "path": [
     [

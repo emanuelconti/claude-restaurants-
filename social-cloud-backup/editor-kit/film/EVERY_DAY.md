@@ -13,6 +13,7 @@ Nobody watches you work: decide by yourself, never ask, push after every group o
 - Never publish by hand; never touch `state.json`, `tokens.enc.json` or a post already out; never clear a hold (`editorial_holds.json`) unless a new film has just taken the place of the held one. GitHub Actions sends what is in `queue.json`.
 - Never open `performance/sp.md`, `performance/sin.md`, `performance/gms.md`, `performance/gms/PERFORMANCE.md` or `editor-kit/VIRAL_FORMATS.md`.
 - Never an invented fact, number, quote, client or result. Never a price, a percentage, a trial, a promise or "no card" of ours; no "bring a friend", "tag a friend", "luxury", "premium", "high-end"; no long dash.
+- Never a film under 13 seconds (`film.py` refuses it), never a film that begins with what we sell: first a thing worth telling, then the sentence that ties it to the place or to the hoodie (owner, 31 December 2026).
 - Never a synthetic voice, a picture made by an image generator, a drawn person, somebody cut out of their photo, a face that can be recognised, a shop sign or a brand in the middle of the frame, children, blood, gambling, cigarettes.
 - Never the owner's name, never `git push --force`, never a failing test pushed: one red test stops every post on every account.
 
@@ -258,3 +259,10 @@ The two stories with most likes of each account and why, nothing older than ten 
 | Good Message Studio | "How long should a hug last?" 11, "Text me when you're home. It means love." 5, "You asked for a sign. Here are six." 4 | friends, hugs, something to send to one person; a question whose answer is a number |
 | Sowld | "This parachute was built for a cannon." 12, "This wind was built to torture spaceships." 8, "This boat was built to deliver one parcel." 5 | the plain form "This X was built to ..." with an end that sounds absurd, the machine filling the picture |
 | SocialPerks | nothing above 2 in the last ten days; before: "I only had a salad." 12 | the new films (famous places, a fact nobody knows) are being tried now: look here again after 3 January |
+
+**How the pages that sell do it (read on 31 December 2026; the owner asked for it):**
+
+- Message clothes (Comfrt, Lonely Ghost, The Mayfair Group): the sentence comes first, the garment is where the story ends. The sentences that sold out are the ones friends already say to each other ("Text me when you get home"). One product, one message, one film.
+- Rosa's Fresh Pizza, Too Good To Go: people film the place by themselves because it gives them something to tell. Films that show a habit nobody expects travel further than films that explain an app.
+- Restaurants (Owner.com, Resy): short films every week, one real thing in each, the same way of telling every time.
+- What we take from them: the first second is a fact, never the product; one idea; the product is the last word of the story, and it is shown at work with one thing to touch.

@@ -82,8 +82,8 @@ def swap(film, at, kind, out, turn=None, end=None):
 def sold(body, kind, go=None, cuts=()):
     """The body of the caption with the new words: the story stays, the old request and the line about the photographs go (NASA keeps its credit)."""
     for old, new in cuts:
-        assert old in body, f'{old!r} is not in this caption'
-        body = body.replace(old, new)
+        assert old in body or new in body, f'{old!r} is not in this caption'        # the shorter words may be there already
+        body = body if new in body else body.replace(old, new)
     parts = [p for p in body.split('\n\n') if 'trysocialperks.com' not in p]
     about = lambda p: re.match(r'(Photos|Film|Film and photos|Pictures|Photo): ', p)
     credit = [re.match(r'[^:]*: [^.]*NASA[^.]*\.', p)[0] for p in parts if about(p) and re.match(r'[^:]*: [^.]*NASA[^.]*\.', p)]
@@ -287,7 +287,7 @@ def main(argv):
         if i in out:
             print(i, 'is already out: left as it is')
             continue
-        w = one(item, given.get(i), cuts.get(i, ()) if argv[0] in ('look', 'do') else ())      # the shorter words are in the caption already
+        w = one(item, given.get(i), cuts.get(i, ()))
         words = len(w['caption'].rsplit('\n\n', 1)[0].split())
         again = json.loads((Path(os.environ['FILM']) / 'w/thread.json').read_text(encoding='utf-8')).get(i) if argv[0] in ('thread', 'turns') else None
         if argv[0] in ('thread', 'turns'):

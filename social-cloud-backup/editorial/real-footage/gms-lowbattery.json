@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "This robot was built to last 90 days.",
  "voice": null,
- "seconds": 20.35,
+ "seconds": 20.8,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -42,6 +42,14 @@
    "at": 11.5,
    "text": "They sent it|*one last song.*",
    "to": 13.9
+  },
+  {
+   "y": 0.145,
+   "size": 84,
+   "at": 14.3,
+   "text": "Low battery today?|*Read this.*",
+   "to": 17.2,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -146,15 +154,15 @@
      1.0
     ],
     [
-     2.75,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
   },
   {
-   "at": 16.85,
+   "at": 17.3,
    "clip": "shop-reviewed-dec05-5.mp4",
    "path": [
     [

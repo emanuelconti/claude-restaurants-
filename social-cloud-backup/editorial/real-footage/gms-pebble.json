@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "This penguin says it with a pebble.",
  "voice": null,
- "seconds": 12.2,
+ "seconds": 14.5,
  "hook": {
   "style": "clean",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.8
   },
   {
-   "style": "ink",
-   "y": 0.82,
+   "y": 0.145,
    "size": 84,
-   "at": 8.9,
-   "text": "Link in bio.",
-   "to": 12.2
+   "at": 8.0,
+   "text": "Big love starts|*this small.*",
+   "to": 10.9,
+   "style": "ink"
   }
  ],
  "shots": [
@@ -93,21 +93,40 @@
   },
   {
    "at": 7.9,
-   "photo": "card-etlt-flat-tall.jpg",
+   "photo": "hoodie-etlt-flat.jpg",
    "path": [
     [
      0,
      0.5,
      0.5,
-     1.02
+     1.0
     ],
     [
-     4.3,
+     3.2,
      0.5,
      0.5,
-     1.08
+     1.035
     ]
    ]
+  },
+  {
+   "at": 11.0,
+   "clip": "shop-etlt-flat.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

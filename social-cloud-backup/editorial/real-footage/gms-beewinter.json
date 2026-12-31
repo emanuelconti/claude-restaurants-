@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "This is how much honey one bee makes in her life.",
  "voice": null,
- "seconds": 12.15,
+ "seconds": 14.4,
  "hook": {
   "style": "deep",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.75
   },
   {
-   "style": "ink",
-   "y": 0.83,
+   "y": 0.145,
    "size": 84,
-   "at": 8.95,
-   "text": "Link in bio.",
-   "to": 12.15
+   "at": 7.9,
+   "text": "Do something small|*for someone else.*",
+   "to": 10.8,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -102,12 +102,31 @@
      1.0
     ],
     [
-     4.35,
+     3.2,
      0.5,
      0.5,
      1.035
     ]
    ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-bekind-pink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {

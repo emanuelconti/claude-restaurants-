@@ -2,7 +2,7 @@
  "brand": "gms",
  "title": "The bird in front never stays there.",
  "voice": null,
- "seconds": 12.3,
+ "seconds": 14.6,
  "hook": {
   "style": "ink",
   "y": 0.145,
@@ -28,12 +28,12 @@
    "to": 7.9
   },
   {
-   "style": "clean",
-   "y": 0.885,
+   "y": 0.145,
    "size": 84,
-   "at": 9.0,
-   "text": "Link in bio.",
-   "to": 12.3
+   "at": 8.1,
+   "text": "Tired of leading?|*Somebody is behind you.*",
+   "to": 11.0,
+   "style": "deep"
   }
  ],
  "shots": [
@@ -99,7 +99,7 @@
   },
   {
    "at": 8.0,
-   "photo": "card-gre.jpg",
+   "photo": "hoodie-you-are-not-alone-3.jpg",
    "path": [
     [
      0,
@@ -108,12 +108,31 @@
      1.0
     ],
     [
-     4.3,
+     3.2,
      0.5,
      0.5,
-     1.03
+     1.035
     ]
    ]
+  },
+  {
+   "at": 11.1,
+   "clip": "shop-you-are-not-alone-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
   }
  ],
  "music": {
