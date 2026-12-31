@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "This park was built as luxury homes.",
+ "voice": null,
+ "seconds": 18.5,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This was built to be|*a luxury estate.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "*60 plots* for sale.|Two houses built.",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The architect|*moved in himself.*",
+   "to": 7.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.55,
+   "text": "Beautiful|*was not enough.*",
+   "to": 9.4
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.55,
+   "text": "Somebody has to|*bring people in.*",
+   "to": 11.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-guellT.jpg",
+   "path": [
+    [
+     0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.27,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-guellT.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.68,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-guellT.jpg",
+   "path": [
+    [
+     0,
+     0.8,
+     0.46,
+     1.35
+    ],
+    [
+     2.4,
+     0.78,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.45,
+   "photo": "un-guellT.jpg",
+   "path": [
+    [
+     0,
+     0.24,
+     0.53,
+     1.6
+    ],
+    [
+     2.1,
+     0.25,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 9.45,
+   "photo": "un-hairT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 11.9,
+   "clip": "site-hs.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.2,
+   "clip": "site-hs.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.95,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 750,
+  "from": 52.1,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.9
+}

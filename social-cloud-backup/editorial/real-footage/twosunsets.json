@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "In this tower the sun sets twice.",
+ "voice": null,
+ "seconds": 18.5,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "In this tower|the sun *sets twice.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "See it once|*from the ground.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "Take the lift.|*See it again.*",
+   "to": 7.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.35,
+   "text": "One good hour,|*used twice.*",
+   "to": 9.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.45,
+   "text": "*Yours* at 3 p.m.|is not used once.",
+   "to": 11.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-dub1T.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-dub1T.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.56,
+     1.35
+    ],
+    [
+     2.3,
+     0.55,
+     0.52,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-burj1.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.72,
+     1.75
+    ],
+    [
+     2.5,
+     0.47,
+     0.46,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 7.25,
+   "photo": "un-dub1T.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.44,
+     1.5
+    ],
+    [
+     2.2,
+     0.47,
+     0.48,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 9.35,
+   "photo": "un-g3.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.9,
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 14.2,
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 15.95,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 199,
+  "from": 39.3,
+  "gain": 0.72,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.9
+}

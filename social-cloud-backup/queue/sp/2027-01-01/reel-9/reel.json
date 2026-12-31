@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "title": "This place is empty every Tuesday.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.5,
+  "caption": "This place is empty every Tuesday.\n\nThe Louvre, in Paris, closes every Tuesday. It is a choice: the other six days it is the busiest museum on Earth.\n\nMost empty Tuesdays are not chosen by anybody.\n\nWhen is your place empty? Write the hour on trysocialperks.com, link in bio, and read the plan.\n\nPhotos: Unsplash. Source: Louvre.\n\nSources: Louvre; PBS News.\n\n#louvre #paris #barowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 52",
+  "format": 19,
+  "slot": 9,
+  "sources": [
+    "Louvre",
+    "PBS News"
+  ],
+  "footage": [
+    "Unsplash, photo 1565099824688-e93eb20fe622, 1541264161754-445bbdd7de52 and 1587648415693-4a5362b2ce41 (the Louvre), Unsplash License",
+    "Unsplash, photo 1514362545857-3bc16c4c7d1b (a cocktail), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Louvre in Paris",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

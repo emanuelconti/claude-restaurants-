@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "People pay $68 to look inside this hotel.",
+ "voice": null,
+ "seconds": 16.9,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "People pay *$68*|to look inside this hotel.",
+  "to": 2.9
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.05,
+   "text": "*90 minutes.*|No bed included.",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "They sell *a story*|to take home.",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "What story does *yours* tell|on an empty Sunday?",
+   "to": 10.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-baa2T.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.56,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.95,
+   "photo": "un-baa1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.52,
+     0.5,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-baa2T.jpg",
+   "path": [
+    [
+     0,
+     0.58,
+     0.46,
+     1.35
+    ],
+    [
+     2.6,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-h20.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.3,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.6,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.35,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 79,
+  "from": 7.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 1.0
+}

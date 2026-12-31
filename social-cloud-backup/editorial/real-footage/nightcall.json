@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "This hotel calls you in the middle of the night.",
+ "voice": null,
+ "seconds": 16.7,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This hotel calls you|*in the middle of the night.*",
+  "to": 2.9
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.05,
+   "text": "You *ask* for it|when you arrive.",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "And it calls|only *for this.*",
+   "to": 7.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.65,
+   "text": "Their best hour|was *the empty one.*",
+   "to": 10.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-aur2.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.14
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.95,
+   "photo": "un-aur5.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-aur4.jpg",
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.42,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.55,
+   "photo": "un-aur1.jpg",
+   "path": [
+    [
+     0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.1,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.4,
+   "clip": "site-sp.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.15,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 290,
+  "from": 8.25,
+  "gain": 1.1,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 1.0
+}

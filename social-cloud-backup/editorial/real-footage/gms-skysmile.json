@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Something out there is smiling.",
+ "voice": null,
+ "seconds": 12.1,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Something out there|*is smiling.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Each eye is|*a whole galaxy.*",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "Nobody drew it.|*Somebody noticed.*",
+   "to": 7.6
+  },
+  {
+   "style": "ink",
+   "y": 0.79,
+   "size": 84,
+   "at": 8.7,
+   "text": "Link in bio.",
+   "to": 12.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "gx-smileT.jpg",
+   "path": [
+    [
+     0,
+     0.545,
+     0.53,
+     2.35
+    ],
+    [
+     2.7,
+     0.545,
+     0.53,
+     1.95
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "gx-smileT.jpg",
+   "path": [
+    [
+     0,
+     0.53,
+     0.52,
+     3.0
+    ],
+    [
+     2.5,
+     0.53,
+     0.52,
+     3.6
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "gx-smileT.jpg",
+   "path": [
+    [
+     0,
+     0.545,
+     0.53,
+     2.1
+    ],
+    [
+     2.7,
+     0.535,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.7,
+   "photo": "card-etlt-flat-tall.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.4,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 344,
+  "from": 8.4,
+  "gain": 1.0,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

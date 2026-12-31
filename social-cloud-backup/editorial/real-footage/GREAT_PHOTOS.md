@@ -4,7 +4,9 @@ Free to use, no fee: the [Unsplash License](https://unsplash.com/license). In th
 A picture is fetched by its id, without opening the site:
 
 ```bash
-curl -sS -o NAME.jpg "https://images.unsplash.com/photo-ID?w=4200&q=85&fm=jpg"
+$P editor-kit/film/photos.py ids sheet.jpg ID ID ID      # small copies, to choose
+$P editor-kit/film/photos.py get name=ID                 # whole size, into clips/name.jpg
+$P editor-kit/film/photos.py sky name=nameT:.35:.06      # more empty sky above, for the words
 ```
 
 Rules that come with them (0i of `AUTOMATION_RULES.md`):
@@ -18,7 +20,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Place | id | Used |
 |---|---|---|
 | Maldives, wooden villas over the sea (Soneva Jani) | 1514282401047-d79a71a590e8 | sp-noshoes, 31 December |
-| Maldives, other islands | 1573843981267-be1999ff37cd, 1540202404-a2f29016b523 | free |
+| Maldives, other islands; a villa over the sea | 1573843981267-be1999ff37cd, 1540202404-a2f29016b523; 1602002418082-a4443e081dd1 | sp-islandtime, 1 January |
 | Kyoto, lane and pagoda at dusk | 1493976040374-85c8e12f0c0e, 1545569341-9eb8b30979d9, 1478436127897-769e1b3f0f36 | sp-kyotodoor, 31 December |
 | Kyoto, red gates | 1503640538573-148065ba4904 | free |
 | Singapore, Marina Bay Sands | 1525625293386-3f8f99389edd, 1496939376851-89342e90adcd, 1506351421178-63b52a2d2562 | sp-skypool, 31 December |
@@ -38,33 +40,60 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | Mount Fuji | 1490806843957-31f4c9a91c65, 1578637387939-43c525550085, 1528164344705-47542687000d | sp-fujiwall, 1 January |
 | Mount Fuji, another view | 1570459027562-4a916cc6113f | free |
 | Rome, the Trevi Fountain | 1525874684015-58379d421a52 | sp-trevicoins, 1 January |
-| Rome, the Colosseum, St Peter's | 1552832230-c0197dd311b5, 1515542622106-78bda8ba0e5b, 1531572753322-ad063cecc140 | free |
+| Rome, the Colosseum | 1552832230-c0197dd311b5, 1515542622106-78bda8ba0e5b | sp-freearena, 1 January |
+| Rome, St Peter's Square | 1531572753322-ad063cecc140 | free |
 | Amsterdam | 1534351590666-13e3e96b5017, 1512470876302-972faa2aa9a4, 1517736996303-4eec4a66bb17 | sp-stayaway, 1 January |
 | Barcelona from above, the Sagrada Familia | 1583422409516-2895a77efded | sp-unfinished, 1 January |
-| Barcelona, Park Güell; Madrid | 1523531294919-4bcd7c65e216; 1539037116277-4db20889f2d4, 1543783207-ec64e4d95325 | free |
+| Barcelona, Park Güell | 1523531294919-4bcd7c65e216 | sp-luxhomes, 1 January |
+| Madrid; Barcelona, Casa Batlló | 1539037116277-4db20889f2d4, 1543783207-ec64e4d95325; 1579282240050-352db0a14c21 | free |
 | Venice | 1523906834658-6e24ef2386f9, 1514890547357-a9ee288728e0, 1520175480921-4edfa2983e0f | sp-citytickets, 1 January |
 | Venice, other views | 1534113414509-0eec2bfb493f, 1498307833015-e7b400441eb8, 1533676802871-eca1ae998cd5 | free |
 | London, the Great Clock | 1486299267070-83823f5448dd, 1529655683826-aba9b3e77383 | sp-oldpennies, 1 January |
 | London, Tower Bridge and a red bus | 1533929736458-ca588d08c8be, 1513635269975-59663e0ac1ad, 1513026705753-bc3fffca8bf4, 1520986606214-8b456906c813 | sin-busbridge, 31 December |
 | London, another view | 1505761671935-60b3a7427bad | free |
 | Pisa, the Leaning Tower | 1543429776-2782fc8e1acd | sp-stilllean, 1 January |
-| Florence, Tuscany, Amalfi, Manarola | 1541370976299-4d24ebbc9077, 1516108317508-6788f6a160e4, 1612698093158-e07ac200d44e, 1516483638261-f4dbaf036963 | free |
+| Amalfi coast, Positano | 1612698093158-e07ac200d44e, 1561956021-947f09ae0101 | sp-oddplates, 1 January |
+| Florence, Tuscany, Manarola | 1541370976299-4d24ebbc9077, 1516108317508-6788f6a160e4, 1516483638261-f4dbaf036963 | free |
 | Tokyo | 1540959733332-eab4deabeeaf, 1503899036084-c55cdd92da26, 1542051841857-5f90071e7989, 1554797589-7241bb691973, 1536098561742-ca998e48cbcc, 1513407030348-c983a97b98d8 | free |
 | Japan, a red gate in a lake; a lantern | 1492571350019-22de08371fd3; 1528360983277-13d401cdc186 | free |
 | Dubai, the Burj Khalifa | 1533395427226-788cee25cc7b, 1582672060674-bc2bd808a8b5, 1512453979798-5ea266f8880c | sin-windtower, 31 December; sp-twosunsets, 1 January |
 | Dubai, the Burj Al Arab | 1546412414-e1885259563a, 1518684079-3c830dcef090 | sp-lobbytour, 1 January |
 | Dubai, camels; by night | 1528702748617-c64d49f918af, 1526495124232-a04e1849168c | free |
-| Paris, Arc de Triomphe, Notre-Dame, Louvre | 1509439581779-6298f75bf6e5, 1478391679764-b2d8b3cd1e94, 1500039436846-25ae2f11882e | free |
+| Paris, the Louvre and its pyramid | 1565099824688-e93eb20fe622, 1541264161754-445bbdd7de52, 1587648415693-4a5362b2ce41 | sp-louvre, 1 January |
+| Paris, another Louvre; Arc de Triomphe, Notre-Dame, Pont Alexandre III | 1500039436846-25ae2f11882e; 1509439581779-6298f75bf6e5, 1478391679764-b2d8b3cd1e94, 1499856871958-5b9627545d1a | free |
 | San Francisco, the Golden Gate | 1501594907352-04cda38ebc29, 1449034446853-66c86144b0ad (used), 1521747116042-5a810fda9664 | sin-movingbridge, 31 December |
-| Machu Picchu | 1526392060635-9d6019884377, 1587595431973-160d0d94add1 | free |
+| Machu Picchu | 1526392060635-9d6019884377, 1587595431973-160d0d94add1 | sp-hourtickets, 1 January |
 | Sydney, the Opera House | 1506973035872-a4ec16b8e8d9, 1523482580672-f109ba8cb9be | free |
 | Ireland, the cliffs of Moher; Porto; Rothenburg | 1530538095376-a4936b35b5f0; 1555881400-74d7acaacd8b; 1467269204594-9661b134dd2b | free |
 | Sri Lanka, a train on a bridge; Thailand | 1566296314736-6eaac1ca0cb9; 1552465011-b4e21bf6e79a | free |
-| Northern lights | 1531366936337-7c912a4589a7, 1483347756197-71ef80e95f73 | free |
+| Northern lights | 1531366936337-7c912a4589a7, 1483347756197-71ef80e95f73, 1579033461380-adb47c3eb938, 1488415032361-b7e238421f1b | sp-nightcall, 1 January |
+| The Alps: a bed in the open, the stars | 1596394516093-501ba68a0ba6, 1519681393784-d120267933ba | sp-noroof, 1 January (nobody can say which hotel the bed belongs to: never name one) |
 | Restaurants | 1517248135467-4c7edcad34c4, 1537047902294-62a40c20a6ae (used), 1559339352-11d035aa65de, 1552566626-52f8b828add9, 1555396273-367ea4eb4db5, 1550966871-3ed3cdb5ed0c, 1554118811-1e0d58224f24 | see the films |
 | Bars | 1543007630-9710e4a00a20, 1572116469696-31de0f17cc34 (used), 1470337458703-46ad1756a187, 1514362545857-3bc16c4c7d1b | see the films |
 | Hotels | 1566073771259-6a8506099945, 1564501049412-61c2a3083791, 1571896349842-33c89424de2d, 1542314831-068cd1dbfeeb, 1618773928121-c32242e63f39, 1582719508461-905c673771fd, 1590846406792-0adc7f938f1d (used), 1520250497591-112f2f40a3f4, 1551882547-ff40c63fe5fa, 1561501900-3701fa6a0864, 1540541338287-41700207dee6, 1590490360182-c33d57733427, 1591088398332-8a7791972843 | see the films |
-| Gyms, salons, baths | 1534438327276-14e5300c3a48, 1571902943202-507ec2618e8f, 1540497077202-7c8a3999166f; 1521590832167-7bcbfaa6381f, 1633681926022-84c23e8cb2d6, 1560066984-138dadb4c035; 1507652313519-d4e9174996dd, 1576013551627-0cc20b96c2a7 | free |
-| Yachts, a private jet, a villa over the sea | 1567899378494-47b22a2ae96a, 1569263979104-865ab7cd8d13; 1540962351504-03099e0a754b; 1602002418082-a4443e081dd1 | free |
+| Gyms, salons, baths | 1534438327276-14e5300c3a48; 1521590832167-7bcbfaa6381f, 1633681926022-84c23e8cb2d6; 1507652313519-d4e9174996dd, 1576013551627-0cc20b96c2a7; 1576678927484-cc907957088c, 1593079831268-3381b0db4a77; 1540555700478-4be289fbecef, 1515377905703-c4788e51af15 | free |
+| Gyms, salons, baths, rooms already used | 1571902943202-507ec2618e8f, 1540497077202-7c8a3999166f, 1571003123894-1f0594d2b5d9, 1560066984-138dadb4c035, 1560869713-7d0a29430803, 1596178065887-1198b6148b2b, 1578474846511-04ba529f0b88, 1597075687490-8f673c6c17f6, 1560750588-73207b1ef5b8, 1559329007-40df8a9345d8, 1559339352-11d035aa65de, 1514362545857-3bc16c4c7d1b | the SocialPerks films of 1 January |
+| Yachts | 1567899378494-47b22a2ae96a, 1569263979104-865ab7cd8d13 | sp-idleyacht, 1 January |
+| Private jets | 1540962351504-03099e0a754b, 1474302770737-173ee21bab63 | sp-emptyjet, 1 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
+
+## Photographs of NASA, by id
+
+Free to use, in the caption "Photos: NASA" (with ESA for Hubble and Webb). `$P editor-kit/film/photos.py find sheet.jpg "words"` searches the library,
+`$P editor-kit/film/photos.py nasa name=ID` fetches one whole. No recognisable face, no astronaut's voice, no badge in evidence in the films of
+SocialPerks and Good Message Studio. The library's own description of a picture is the first source for a fact.
+
+| What | id | Used |
+|---|---|---|
+| The Moon by the crew that flew around it in April 2026: craters, the whole Moon | art002e009282, art002e042013, art002e009627 | gms-moonscars, 31 December |
+| The same: the arc, the edge between light and dark, one side | art002e010399, art002e009281, art002e010032 | free |
+| The Earth beside, behind and setting behind the Moon, April 2026 | art002e009286, art002e009288, art002e021278, art002e021007, art002e009289 | free |
+| The Earth rising over the Moon, 24 December 1968; the launch | as08-14-2383, S68-56001, S68-56050 | gms-saved1968, 31 December |
+| Two galaxies like a rose; galaxies that smile | GSFC_20171208_Archive_e001885; GSFC_20171208_Archive_e000791 | gms-galaxyrose, gms-skysmile, 31 December |
+| The golden mirror of the Webb telescope, a technician with a light, the Cosmic Cliffs | GSFC_20171208_Archive_e000079, GSFC_20171208_Archive_e000162; GSFC_20171208_Archive_e000967; carina_nebula | gms-goldscar, 31 December |
+| Pillars, the Mystic Mountain, the bubble, the southern ring | GSFC_20171208_Archive_e000842, GSFC_20171208_Archive_e002074, GSFC_20171208_Archive_e000383, southern_ring_nebula | the Mystic Mountain in gms-hairline |
+| Giant antennas in the desert | PIA23214, PIA13277 | free |
+| Pluto and its heart | PIA19702, PIA19708, PIA20007 | free |
+| The Moon landing: footprint, boot, the lander coming back with the Earth behind | as11-40-5877 (used), as11-40-5878, as11-44-6642, as11-37-5445 | gms and sowld, December |
+| Saturn; the Earth over the Moon, 1972 | PIA17172; as16-120-19187 | free |

@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "This rose is a crash.",
+ "voice": null,
+ "seconds": 12.3,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This rose|is *a crash.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "Two galaxies,|*pulled out of shape.*",
+   "to": 4.95
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.2,
+   "text": "Nobody looks at it|and sees *damage.*",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.8,
+   "size": 84,
+   "at": 8.9,
+   "text": "Link in bio.",
+   "to": 12.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "gx-roseT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.46,
+     1.9
+    ],
+    [
+     2.5,
+     0.47,
+     0.48,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "gx-roseT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.545,
+     1.22
+    ],
+    [
+     2.7,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.1,
+   "photo": "gx-roseT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.44,
+     1.5
+    ],
+    [
+     2.8,
+     0.47,
+     0.46,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 7.9,
+   "photo": "card-imperfection-is-natural-1.jpg",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     4.4,
+     0.48,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 245,
+  "from": 14.9,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "This golden mirror has a scar.",
+ "voice": null,
+ "seconds": 12.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This golden mirror|has *a scar.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "A speck of dust hit it.|The mark *will stay.*",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "*Days later,*|it took this.",
+   "to": 7.9
+  },
+  {
+   "style": "clean",
+   "y": 0.82,
+   "size": 84,
+   "at": 9.0,
+   "text": "Link in bio.",
+   "to": 12.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "wb-goldT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.55,
+     1.12
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "wb-hand.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.66,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "nb-car.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 8.0,
+   "photo": "card-reviewed-dec05-8.jpg",
+   "path": [
+    [
+     0,
+     0.555,
+     0.5,
+     1.0
+    ],
+    [
+     4.4,
+     0.555,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 120,
+  "from": 4.35,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

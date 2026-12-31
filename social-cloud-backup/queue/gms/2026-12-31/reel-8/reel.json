@@ -1,22 +1,21 @@
 {
   "date": "2026-12-31",
-  "title": "This box of tape saved three lives.",
+  "title": "This trip saved a whole year.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 15.0,
-  "caption": "This box of tape saved three lives.\n\nTheir ship had exploded.\n\nApollo 13, 1970. The air was going bad. They built a filter from bags, a hose and tape.\n\nOn the back: Everything Will Be Okay, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nPhotos and source: NASA.\n\nWhat got you home?\n\nSometimes it is only tape.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #EverythingWillBeOkay #Apollo13 #Space",
+  "seconds": 14.8,
+  "caption": "This trip saved a whole year.\n\nA stranger said so, in one sentence.\n\nDecember 1968, the end of a hard year. Three people flew around the Moon. A stranger sent a telegram: “You saved 1968.”\n\nOn the back: Everything Will Be Okay, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nPhotos and source: NASA.\n\nWhat saved your 2026?\n\nHappy New Year.\n\nShips to Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #EverythingWillBeOkay #NewYearsEve #Moon",
   "layout": "footage",
   "voiced": false,
   "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage full screen)",
-  "music": "Mixkit, free stock music, track 636",
+  "music": "Mixkit, free stock music, track 551",
   "format": 12,
   "slot": 8,
   "sources": [],
   "footage": [
     "Mixkit clips : they have the 1080p file of the Mixkit Stock Video Free License (tried on 31 December 2026)",
-    "NASA: photo AS13-62-8929 (the \"mail box\" inside the lunar module)",
-    "NASA: photo 7010516 (the damaged service module, colour cast taken away)",
-    "NASA: photo S70-35638 (the splashdown, sky darkened for the words)"
+    "NASA: photo as08-14-2383 (the Earth rising over the Moon, 24 December 1968)",
+    "NASA: photos S68-56001 and S68-56050 (the launch of 21 December 1968; the second has more empty sky above it)"
   ]
 }

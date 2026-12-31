@@ -25,7 +25,10 @@ film('sin-stayhome', 'sin', 'This rocket was built to stay home.', [
 
 - `cut` keeps the sound of a NASA film; `TALL=1920 ... cut` takes the 4K file (slower: in the background). Start a shot half a second after a cut of the original.
 - The piece of music must open exactly on the best picture: read where it opens, then `start = opening - second of the picture`.
-- White sky behind the words: `grade='sky'`. A real photo (`P`) only for one shot, never a film of photos.
+- White sky behind the words: `grade='sky'`, or `style='ink'` (nearly black letters); crowds, palms, machines behind them: `style='deep'`.
+- No footage of the place or of the thing? Great real photographs, each with a slow moving frame: `P(2.4, 'name', [[0, .5, .5, 1.0], [2.5, .5, .5, 1.12]])`,
+  one every 2.3 to 2.6 seconds, tight on the subject in the first frame. `photos.py` finds them, fetches them by id and adds empty sky above so that
+  the words cover nothing; which ones are free: `editorial/real-footage/GREAT_PHOTOS.md`. Fact, picture and place must be the same place.
 - `post` writes by itself what reel.json says of the voice: "none", "recording", or the synthetic one, declared. Nobody writes it by hand.
 - What makes it exceptional: the thing itself, very close, already moving in the first frame; one true fact that sounds impossible; a last line that surprises.
 

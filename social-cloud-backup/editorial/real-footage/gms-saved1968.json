@@ -1,0 +1,148 @@
+{
+ "brand": "gms",
+ "title": "This trip saved a whole year.",
+ "voice": null,
+ "seconds": 14.8,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This trip saved|*a whole year.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "1968 had been|*a hard one.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "In its last days,|*they flew to the Moon.*",
+   "to": 7.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.55,
+   "text": "A stranger wrote to them:|*“You saved 1968.”*",
+   "to": 10.4
+  },
+  {
+   "style": "clean",
+   "y": 0.8,
+   "size": 84,
+   "at": 11.4,
+   "text": "Link in bio.",
+   "to": 14.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "a8-rise.jpg",
+   "path": [
+    [
+     0,
+     0.57,
+     0.51,
+     2.7
+    ],
+    [
+     2.6,
+     0.57,
+     0.51,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "a8-go.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.4,
+     0.52,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "a8-upT.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.55,
+     1.12
+    ],
+    [
+     2.7,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.45,
+   "photo": "a8-rise.jpg",
+   "path": [
+    [
+     0,
+     0.57,
+     0.5,
+     1.0
+    ],
+    [
+     3.1,
+     0.57,
+     0.51,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.5,
+   "photo": "card-everything-will-be-okay-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 551,
+  "from": 9.95,
+  "gain": 0.95,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

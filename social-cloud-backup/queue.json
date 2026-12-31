@@ -34779,30 +34779,6 @@
     "reel_qa": "eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured 16.4 s 1080x1920 30 fps, mean -16.9 dB, peak -1.6 dB."
   },
   {
-    "id": "gms-2026-12-31-8",
-    "brand": "gms",
-    "date": "2026-12-31",
-    "slot": 8,
-    "title": "This box of tape saved three lives.",
-    "folder": "queue/gms/2026-12-31/carousel-8",
-    "sha256": {
-      "carousel.json": "b4b6bf04af5dbdee7f2fed388b2a4c2d2ad778ee8d2f1b3357c5464c3f6b0657",
-      "slide-01.jpg": "a260ef9cba04765ea5d9106452117b75e3d80c9318805092daaada1d372a2f1d",
-      "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
-    },
-    "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
-    "kind": "reel",
-    "reel_dir": "reel-8",
-    "reel_sha256": {
-      "cover.jpg": "5d363d3944cfbffebf6e4e667cc2b26ef28c5d0d3575efd3fe66a2702c8c9d75",
-      "reel.json": "371f16953ca943d1d5bc0e3397c75cc2a4a16cdd20ba223c32c8de997efc5c42",
-      "reel.mp4": "67da83d694068de6873dbddc1896f43948ad7e94c9720994fe1f4b9120f23913"
-    },
-    "reel_qa": "eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured 15.0 s 1080x1920 30 fps, mean -15.1 dB, peak -2.2 dB."
-  },
-  {
     "id": "gms-2026-12-31-9",
     "brand": "gms",
     "date": "2026-12-31",
@@ -34816,7 +34792,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 9,
+    "publish_order": 8,
     "kind": "reel",
     "reel_dir": "reel-9",
     "reel_sha256": {
@@ -34840,7 +34816,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 10,
+    "publish_order": 9,
     "kind": "reel",
     "reel_dir": "reel-10",
     "reel_sha256": {
@@ -35265,5 +35241,461 @@
       "reel.mp4": "7d9d25cd7ae59e228925adbd5e595761deef763924dfc61ebb7ee1fa884415c9"
     },
     "reel_qa": "Looked at the cover, twelve stills and every shot: real descent cameras of Perseverance from above and from below, no NASA captions in the crop, facts read on science.nasa.gov and jpl.nasa.gov Takes the slot of the list '5 weather reports from other worlds' (owner, 26 December 2026: Reels like the ones people watched). 15.8 s 1080x1920 30 fps, mean -17.9 dB, peak -4.4 dB. Moved from sin-2027-01-02-3 (owner, 26 December 2026: videos only). Rule 0i, 30 December: the same story made again without the synthetic voice, on real pictures and real sound, takes this slot; the voiced one waits here"
+  },
+  {
+    "id": "sp-2027-01-01-9",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 9,
+    "title": "This place is empty every Tuesday.",
+    "folder": "queue/sp/2027-01-01/carousel-9",
+    "sha256": {
+      "carousel.json": "cd6a5db13905b2d089edd0f7cfa1b2966e52fb1edd10b037fafcbc3f7830ab83",
+      "slide-01.jpg": "3e9cc34ec75b608d63636965ffe5e3b65024d4463f6f5ff795a9531bcd78bab5",
+      "slide-02.jpg": "6540bf13c6a38f078adadb1e5b0f61b6876a2877f700802f1524b3c8b1318ed8",
+      "slide-03.jpg": "f44d98f41907991bded20669bb7a9a02e6d2d737519f52d7a9e7133c393c2f10",
+      "slide-04.jpg": "077ea1a23940446260e1be71a475be415d511b00462a0492765cdee53e9fbcc0",
+      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eighteen moments of the finished film looked at: words clear of the subject, the page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "0fb02db2f8d9fe9c6708e947c7bb86ba635d443e086ad896d051c7002085f57c",
+      "reel.json": "b096878d2d931537e6d6a58557152a436817fde133e854896ad5b64670d797d4",
+      "cover.jpg": "f0f511e7700d18db07ad30656e93fcc2f500c388539ac2eae94d02db9a5ebe6f"
+    },
+    "reel_qa": "Eighteen moments of the finished film looked at: words clear of the subject, the page and the bio at the end, sound measured 16.5 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-01-10",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 10,
+    "title": "4 private jets in 10 fly empty.",
+    "folder": "queue/sp/2027-01-01/carousel-10",
+    "sha256": {
+      "carousel.json": "11fe60ddeddde0b1ac238d6389102142f05e7d28092b6be1a5eaf5b4a71d797f",
+      "slide-01.jpg": "0eb62576099ccd1274404c080d116e149197e930978181390856cb3fda4dd5e6",
+      "slide-02.jpg": "a17b5e3dc195f5a35974ed37236daa17394941d665c0afab54d327f1bf70d39c",
+      "slide-03.jpg": "6a6b6c7f83d0a94e2f6adfa3fd73ca6a903e930bb1901eb04a45da22fc2114b4",
+      "slide-04.jpg": "b73fafcf135e57111548fe63267810b295338c25bdb82d09eac09036c744135d",
+      "slide-05.jpg": "5f08b60ce807d5a64e3074a65e0f277f45b1e878a749466876474388e8e59976"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eighteen moments of the finished film looked at: words clear of the subject, the page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "66313f24c94d4b64a0c924ea3be34b7765af5c2353a2272bc629646ae8ee8a68",
+      "reel.json": "fd77979d004c0c3a59f775ab81bbc548b948433343e675cd78b7a73fde8b34e8",
+      "cover.jpg": "5e30790cb2572d5b97abe4d269022163507a67a7d32c7276c0b98a2db620c469"
+    },
+    "reel_qa": "Eighteen moments of the finished film looked at: words clear of the subject, the page and the bio at the end, sound measured 17.0 s 1080x1920 30 fps, mean -16.5 dB, peak -4.9 dB."
+  },
+  {
+    "id": "sp-2027-01-01-12",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 12,
+    "title": "In this tower the sun sets twice.",
+    "folder": "queue/sp/2027-01-01/carousel-12",
+    "sha256": {
+      "carousel.json": "1b7da3a1d74d0612082b09eac452c1f7948ade3a3bdb52db6810d470aa65bd15",
+      "slide-01.jpg": "cd5895180ee4907f8ca081313ba244825646fa0dec9ddc37f495e3dd1cac4173",
+      "slide-02.jpg": "a76f7f06557e4827d8d74d945570f2e41b5a5c031a3526b6695c65c83b52acd0",
+      "slide-03.jpg": "4bf226620a01c7a8636cb1e03cd60a1b521ffe353e5210fcf6ed963c5eba5cde",
+      "slide-04.jpg": "64a4ca1f71cd62e32ad6f4245f895645338108f962c59c6ee2e50ac966aebb7e",
+      "slide-05.jpg": "67f03f74c9c526a0c1cb27b0447c3fb5578162c87673b91ccf8bef49c1b59500"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words clear of the tower, the page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "ff5ad3f78709e390a30a2980c7620da8ab5b133a54cc2cce88a7f0d18de3a8cb",
+      "reel.json": "10d16cc5e3cf564dabfcf60975b3347c152bd8f5cf2396f9a1a31c1ed6880feb",
+      "cover.jpg": "31089e62c1d65102b745dccc1e9ee210d36fa52f7551b2ecaca9d858a7fb2fc6"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words clear of the tower, the page and the bio at the end, sound measured 18.5 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sp-2027-01-01-11",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 11,
+    "title": "This hotel room has no roof.",
+    "folder": "queue/sp/2027-01-01/carousel-11",
+    "sha256": {
+      "carousel.json": "ca6ba0074c41740f353f0b4af9792eeaf147b8d8ee44584f5ce9a0aa49635daa",
+      "slide-01.jpg": "2f2df3b9041c99356b3c025db6db7e41efbb13e2c049dc55d13b6f8e39b6dd42",
+      "slide-02.jpg": "e3d225acc062efbaee3618c85de982fa9da11c214438a3d46628f25e29818db1",
+      "slide-03.jpg": "39be2c972fec70300f94b1f47d16157cb32495221d58634d89cead033a41d531",
+      "slide-04.jpg": "73622b11a2463da061b676462c8e0d7d572e0ec5fc6106bc71581f210cea8553",
+      "slide-05.jpg": "0f3c1ec497da249d4f2c8f249b149ec49e0b12682c0b8dada441fa988c6e471e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "29cb70b1aa2bcc422a177c29b30cf02afda10a318a059610e0d0700c009eff9c",
+      "reel.json": "619c4b0dad5755c23c0eec6c634299a64089a813707c4feff70a4ad3bd87fecc",
+      "cover.jpg": "285c9a02732aea24714cce7763aecac7ebffc15d1cbaa88a5b6a26d8efdfdd92"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.6 s 1080x1920 30 fps, mean -15.7 dB, peak -5.4 dB."
+  },
+  {
+    "id": "sp-2027-01-01-13",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 13,
+    "title": "This park was built as luxury homes.",
+    "folder": "queue/sp/2027-01-01/carousel-13",
+    "sha256": {
+      "carousel.json": "a5c81dd2b080119c892bd854d205d577bf1447980af17c74f2586133bfa0dc02",
+      "slide-01.jpg": "967465549edda8daf3f9a98a0db4c32f195e4595e5f7489462dff5954a6c82cb",
+      "slide-02.jpg": "f349f3960382a2bb897360b8c6b048dba8a6831755440f674fbafe0db4740fb6",
+      "slide-03.jpg": "5c623cb56a4a673832a7c606f9713fdd9027f6c17abf960c712928ffe37dbf95",
+      "slide-04.jpg": "2d5f81fe4179b48c6e5e035a5add9122170580b46c74d08859977005f32f0f71",
+      "slide-05.jpg": "7036df139e1ac06863bf152f3f071116f71ec085d477b4da18a24884383e0ff2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "eee952cb4745d467b0645b629940bcba3bfe1775f6869ebedcc252d4c68d5fa9",
+      "reel.json": "2fae52bdd358f4901b2fc1525072894184a0f368c23efd6ed180bbda25d25f27",
+      "cover.jpg": "4bff30e60b17ac4769574717830ad3c069476a3a55487d230621682eda871c06"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 18.5 s 1080x1920 30 fps, mean -16.0 dB, peak -3.5 dB."
+  },
+  {
+    "id": "sp-2027-01-01-14",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 14,
+    "title": "People pay $68 to look inside this hotel.",
+    "folder": "queue/sp/2027-01-01/carousel-14",
+    "sha256": {
+      "carousel.json": "fafc9383ad4df5ad695354044a0ca2b880fcbf40d59c8b0aa172b3858d16c992",
+      "slide-01.jpg": "2413423918580273bfcaa0f56aaf6761a2eff36c3132341ee38e4d6f669cf336",
+      "slide-02.jpg": "b4cd6f7f6de5b012c094f17a2ea43d55e43a633d05cdd5fbd502fccaaef0485d",
+      "slide-03.jpg": "adb0ae5520b5677704316eaf5a99f727d7711fb9059ab02a0b0d3fd2244c0e6f",
+      "slide-04.jpg": "be7e66396d969a55eaec07a813f7732364d02f9b739f77443a826de6ade89c06",
+      "slide-05.jpg": "0f3c1ec497da249d4f2c8f249b149ec49e0b12682c0b8dada441fa988c6e471e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "8594e81d03d9cd2a0c4739fa9db4f1e1dfab798b60d5ea948a46b3d199701231",
+      "reel.json": "829065d236cdb49343d3ac33c75fe124eb9efc6ba610b11214909dbeda3b3e2d",
+      "cover.jpg": "583678519a231ca5411b90f0402dc07169a2e06b2b492242339f1b535254b3e5"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.9 s 1080x1920 30 fps, mean -16.0 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sp-2027-01-01-15",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 15,
+    "title": "Some hotels have their own time zone.",
+    "folder": "queue/sp/2027-01-01/carousel-15",
+    "sha256": {
+      "carousel.json": "bf71d3aa742b563f4203330503cf483305511c9cbfc4b5cb22a6f9b083b5e810",
+      "slide-01.jpg": "11be6934b4bfa7f533df5685761112429fb30fe4f8de9b8fac572271288e8794",
+      "slide-02.jpg": "5cffd69aa71bd770c54eb9f633025101ace522370a7ec1d4e3912389b71945ec",
+      "slide-03.jpg": "90513db6aa804b7d088b9419a6c62ad2136bbd594ac8e4fcab374d73cb5d4b34",
+      "slide-04.jpg": "57dd26fd6964651f14982fa33e38d3bc4eeffcfcf734afcf8265883540af0e95",
+      "slide-05.jpg": "c71d52ab511faeb9b8df66188c1061f53b5e6632b04cf07c53395778637a12ec"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "1cb30366c4de6176ebf3fbf9199af69dae5ae1ebb9ee863c4fcd51ac13f4618f",
+      "reel.json": "b90b00d86e47a4d30f2dd2d958cb91d9b1dfdd02145717809733c6b7a3281594",
+      "cover.jpg": "e992fd510dfee79293937b38af73e1e5bcdf2843e7ec1663ac549ea2a9a95330"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 17.3 s 1080x1920 30 fps, mean -17.1 dB, peak -3.5 dB."
+  },
+  {
+    "id": "sp-2027-01-01-16",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 16,
+    "title": "50,000 seats, all of them free.",
+    "folder": "queue/sp/2027-01-01/carousel-16",
+    "sha256": {
+      "carousel.json": "b366951fe24dca924e9d54798ae0afc1504c3984491b58107a306de09a26f662",
+      "slide-01.jpg": "765e4b34c6e03170bec5a1c85879604c78b17de739e516f2f9b9d8fb9d2634cd",
+      "slide-02.jpg": "1df471647de2b2ded136fb8c7716551df9391847361ebc3a1abdc35beb076f7e",
+      "slide-03.jpg": "c0294ab945d75721db13d138b8ecf33a7e264e257d247b04729d987931fab3bc",
+      "slide-04.jpg": "689f42278659d9dcb509abdb82d5d973c5e8635b626d823ccc9a73e07ba24f89",
+      "slide-05.jpg": "5f08b60ce807d5a64e3074a65e0f277f45b1e878a749466876474388e8e59976"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "d4d3646eb6da8d75ebd00b3347d73c46e468a07cc7f3f03abaa37ecd25d94764",
+      "reel.json": "88e779d0be9404f7b4df16970775d402cf15218346282973e42912e3e72d616d",
+      "cover.jpg": "3ee10a03a699cee1c0db72bff9b8bcec52b79bccc04260ff72c4bf7e3559fc4b"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.8 s 1080x1920 30 fps, mean -17.0 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-01-17",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 17,
+    "title": "This hotel calls you in the dead of night.",
+    "folder": "queue/sp/2027-01-01/carousel-17",
+    "sha256": {
+      "carousel.json": "b30bc389668a35e488a4de0684f079e92f57709c0120e298612e8f841763f0bf",
+      "slide-01.jpg": "4749177d483068f493d178cc92847921e05607d4d03fe9accf6b02e49d9c8ff7",
+      "slide-02.jpg": "60f16f4a1f3e31cd5aee2ff5738ed152947d5f5950e0089cd8e3a2e9d28a0db6",
+      "slide-03.jpg": "c26e0cfd78d93857c3e942384d523b546c9c4c10f36f1cad95029ba9eaa15009",
+      "slide-04.jpg": "20aa6e36ba1669caf7995fb7ec91350e3347cb9d00cd284ca6a46ff2baa5f4f3",
+      "slide-05.jpg": "c71d52ab511faeb9b8df66188c1061f53b5e6632b04cf07c53395778637a12ec"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-17",
+    "reel_sha256": {
+      "reel.mp4": "9ee8bb8b3f69089af035a2617413e2fe10620cc3860b97d5c3570b22b3690d6b",
+      "reel.json": "9d7fe3eed4da7cdb8dece82a85d10412620493dc19668bcd82dc544fd0da078b",
+      "cover.jpg": "da39200fb45c6e2453b33e00a28f265e918527b9c6cf759e4ab1637fa3f4b7e7"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -3.4 dB."
+  },
+  {
+    "id": "sp-2027-01-01-18",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 18,
+    "title": "You can't buy a day here. Only an hour.",
+    "folder": "queue/sp/2027-01-01/carousel-18",
+    "sha256": {
+      "carousel.json": "56d84ffa74b124750c023efb79bb9c0c325b876585d621e85c63eccbc2255a6c",
+      "slide-01.jpg": "e0dd3b104b3d5afd4a4c84348ef4f91ed0ab3580423923a4d391c644eb1b18bf",
+      "slide-02.jpg": "560419a65ea1d0095f9f17d66b1131072a3894fae5a4fbc92208b1b73fb155f9",
+      "slide-03.jpg": "07486091b6274aaaf6cc810f6bced176c5f3dea4114f0e1b35f646949d762fba",
+      "slide-04.jpg": "49261e47ed0435fe92d3b93fefe13df59d685648f53e84e2186ab6d1bebad157",
+      "slide-05.jpg": "67f03f74c9c526a0c1cb27b0447c3fb5578162c87673b91ccf8bef49c1b59500"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-18",
+    "reel_sha256": {
+      "reel.mp4": "47dfb43f2e771440644abf2a826aa5ac83815d2ab5708a3e65722162b3db2eb1",
+      "reel.json": "63d8d7173864ff8c92d05147193e86c06b31366f97f351bfca20759f37539462",
+      "cover.jpg": "c7a1ca749dc5ef0c631ecec0ea992eb51809032d76deda2c45be641d8cd4ceac"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 17.2 s 1080x1920 30 fps, mean -15.7 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sp-2027-01-01-19",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 19,
+    "title": "This yacht costs a fortune when nobody uses it.",
+    "folder": "queue/sp/2027-01-01/carousel-19",
+    "sha256": {
+      "carousel.json": "9a1386bcc3ad5960989a5e815adac903cdbacef7557ca35367fc801fb7d11365",
+      "slide-01.jpg": "afcc7014f3134f3263d9226c0121add73f673093073b503446bcc3bf83afe8b7",
+      "slide-02.jpg": "62c407897facd98210401bc3745a79d7cf41a345cd5fc3bcffc0afe8d48b4659",
+      "slide-03.jpg": "9e8eab67f43d176067060c4cbd1550c498b594d9ebacb9b1f0c7b419ced77807",
+      "slide-04.jpg": "c225c9005291ad772c4af3a716969469d8d24d8f6c0e254e22191263cc91c8ab",
+      "slide-05.jpg": "5f08b60ce807d5a64e3074a65e0f277f45b1e878a749466876474388e8e59976"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-19",
+    "reel_sha256": {
+      "reel.mp4": "5e47f471761bbe63899b2acdaa651cdfb216d9e30099be2a29c5e0673a2aa6bc",
+      "reel.json": "1b509b92470c7ffa5b2c3d66f6231b238543c43e8307431cca46eab1bd1beaa4",
+      "cover.jpg": "f49dc535e492c207eaed731fc5f4985a9d04e0c9aed937996387eda51c772c91"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 17.0 s 1080x1920 30 fps, mean -15.0 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sp-2027-01-01-20",
+    "brand": "sp",
+    "date": "2027-01-01",
+    "slot": 20,
+    "title": "On this road, your number plate decides.",
+    "folder": "queue/sp/2027-01-01/carousel-20",
+    "sha256": {
+      "carousel.json": "bf13514749bc6da61b36de234a1bb1ff6b8e15717ad701a79c25e1c8ee76905b",
+      "slide-01.jpg": "b733852e4842f9e578cc68128af169729bfbf2dc6beae3b42ae28fefeeed3327",
+      "slide-02.jpg": "a889f358c6778b914582531f76b53285b43702897d35b0920e40c402604eee57",
+      "slide-03.jpg": "a8983625e9252b9bb08e5bf31b7ed72a3076b1fcd15c0c461f70212254a44d04",
+      "slide-04.jpg": "b195d90afa93147ff3eb6eda54168a646be830835f08b18746bf1bda34d80fbd",
+      "slide-05.jpg": "b26e8de0c39791e155f8782c1525e6bc47a148ee9916531deb1e31ca0fdbd813"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-20",
+    "reel_sha256": {
+      "reel.mp4": "7fe219134522be2cf1075432d6a3c2440c76b99e740246775def07c3202ec6bf",
+      "reel.json": "5ecd575dc31aa2d5e69c8ad7c9eb0d0ba57b77425a51ef568834a933087cfce5",
+      "cover.jpg": "311dc52679f5ff931a3176aaa56b08044b677fc121fc7541409f04c6d8a68cc8"
+    },
+    "reel_qa": "Eleven moments of the finished film looked at: words readable on every picture, our page and the bio at the end, sound measured 16.7 s 1080x1920 30 fps, mean -16.7 dB, peak -1.1 dB."
+  },
+  {
+    "id": "gms-2027-01-03-1",
+    "brand": "gms",
+    "date": "2027-01-03",
+    "slot": 1,
+    "title": "This box of tape saved three lives.",
+    "folder": "queue/gms/2027-01-03/carousel-1",
+    "sha256": {
+      "carousel.json": "3d0c11e1ab531ca2a1df9c676be84205e541d92535cfd8466b13511b88135d09",
+      "slide-01.jpg": "a260ef9cba04765ea5d9106452117b75e3d80c9318805092daaada1d372a2f1d",
+      "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "5d363d3944cfbffebf6e4e667cc2b26ef28c5d0d3575efd3fe66a2702c8c9d75",
+      "reel.json": "fe915c8fcce41cf37fed79c6d8522452c914b701ffee3275710d912e43712004",
+      "reel.mp4": "67da83d694068de6873dbddc1896f43948ad7e94c9720994fe1f4b9120f23913"
+    },
+    "reel_qa": "eleven moments of the finished film looked at: the words read well on every picture, the photograph is NASA's own, the print on the hoodie is whole for four seconds, sound measured 15.0 s 1080x1920 30 fps, mean -15.1 dB, peak -2.2 dB. Moved from gms-2026-12-31-8 (owner, 26 December 2026: videos only). The New Year's Eve story ends on the same photograph of the black hoodie, the one whose words read whole; a photograph comes back only after two days"
+  },
+  {
+    "id": "gms-2026-12-31-11",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 11,
+    "title": "This golden mirror has a scar.",
+    "folder": "queue/gms/2026-12-31/carousel-11",
+    "sha256": {
+      "carousel.json": "180d7fbdb802acf12f4f50d08fbf8f73daa37ea58aebb5833e47d618b0fe995e",
+      "slide-01.jpg": "cd98b393172e802a1d9237cd293a4960d04c8d329c0895a868df7977f923d1bb",
+      "slide-02.jpg": "01c68042fecbab5578aa95e725db423c52dbda0ceeaccd1dce68d4637d5db92a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 11 moments looked at from the first to the last frame: words clear of the tripod, the technician's face covered by mask and hood, print of the black hoodie readable; music -13.1 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "cover.jpg": "63fdfe1cdf4f3b0a4e68438ac1fddb527c908cdd53de8ac2323b51919011d9af",
+      "reel.json": "1485138e7acd67c9bbf708c8a78aac08cfcc5eb59298a06fdaf763af985014a4",
+      "reel.mp4": "c0feb393751df22e5653b30604dc40bc7539129aa66b8e45cefe010ac07798cd"
+    },
+    "reel_qa": "11 moments looked at from the first to the last frame: words clear of the tripod, the technician's face covered by mask and hood, print of the black hoodie readable; music -13.1 LUFS 12.4 s 1080x1920 30 fps, mean -14.1 dB, peak -1.8 dB."
+  },
+  {
+    "id": "gms-2026-12-31-12",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 12,
+    "title": "Something out there is smiling.",
+    "folder": "queue/gms/2026-12-31/carousel-12",
+    "sha256": {
+      "carousel.json": "768b1a6ddecbba4dfb06a2daf307cb08f1f6e01bbe0a99f8cfe059827c70532d",
+      "slide-01.jpg": "cc904030970d6e75c081174ec6e613a9460103aa9a47bc32547291308f1eb27d",
+      "slide-02.jpg": "64bb5b582948a64e8476f17604f250f1099c375888708a9ccff5599f14f2f13a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 11 moments looked at: the whole smile in the first frame, words on the dark sky, print of the white hoodie readable, dark letters on white at the end; music -15.0 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "8d8c913f4fd36743853be037c617dfdfcb5de39c2686dc136faeed91d051be47",
+      "reel.json": "0b6114e889e812805bd75eeede9a83bad1353ccbe8aee9b22df749f8f948a722",
+      "reel.mp4": "4e409ba736466b0d46b03ee16470a762d3f9c43b33e86d36217d7d4adcb5beb7"
+    },
+    "reel_qa": "11 moments looked at: the whole smile in the first frame, words on the dark sky, print of the white hoodie readable, dark letters on white at the end; music -15.0 LUFS 12.1 s 1080x1920 30 fps, mean -17.8 dB, peak -2.0 dB."
+  },
+  {
+    "id": "gms-2026-12-31-13",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 13,
+    "title": "This rose is a crash.",
+    "folder": "queue/gms/2026-12-31/carousel-13",
+    "sha256": {
+      "carousel.json": "5be05128257fe4c205051c797e69f97d20f26521060de63c9fa19ae3390193f2",
+      "slide-01.jpg": "e1603bcc6eb15fa26b5237f81459ad6ebb5d001697b9365e612e0df1cf3a7cde",
+      "slide-02.jpg": "652d7796c0a89909e59fa2620f2dd96905dfe7e387786e278bb4e18a7ef4d3dc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 11 moments looked at: words above the rose, nothing covered, print of the light blue hoodie readable for four seconds; music -14.7 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "cover.jpg": "8be6cd6065b39ff0ef28b5fd217bce714414b7979814f3c793154b8e43f08e92",
+      "reel.json": "a476d1cef8ad50290a7136a05904532848645c35338547d40342fa9f66ca4854",
+      "reel.mp4": "ae987cfa344ab5597722eb046f109b287f972a9baf4c930695b2ae33c6ca6891"
+    },
+    "reel_qa": "11 moments looked at: words above the rose, nothing covered, print of the light blue hoodie readable for four seconds; music -14.7 LUFS 12.3 s 1080x1920 30 fps, mean -16.3 dB, peak -1.3 dB."
+  },
+  {
+    "id": "gms-2026-12-31-8",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 8,
+    "title": "This trip saved a whole year.",
+    "folder": "queue/gms/2026-12-31/carousel-8",
+    "sha256": {
+      "carousel.json": "bca5e055b90365524af048f013d1d8c7677f68766bc4d853999a14ae18ddad24",
+      "slide-01.jpg": "10f8dd65b829670da3abe340ef1e2c584c907c2ce18239d95aec30b5546c39d9",
+      "slide-02.jpg": "9f4b58ff62e80237fba1c9deccf3fd67bc2ea555b9352f349c837518c5f10d3d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 11 moments looked at from the first to the last frame: the Earth over the Moon, two real launch photographs, the black hoodie whose print reads whole; music -12.9 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "66bb60e14a164660331b6207e5b635f5c1df9a3ae82ada234779bad81f2de44c",
+      "reel.json": "9f587692bf0e5dc5160bda7566c595e55a5493a6f604c60203201907b4b302a9",
+      "reel.mp4": "666111ec346ea710ce424552d7e955cd3dd5cb5d7ab541a8eaef5855c44e7dcf"
+    },
+    "reel_qa": "11 moments looked at from the first to the last frame: the Earth over the Moon, two real launch photographs, the black hoodie whose print reads whole; music -12.9 LUFS 14.8 s 1080x1920 30 fps, mean -15.0 dB, peak -1.8 dB."
+  },
+  {
+    "id": "gms-2026-12-31-14",
+    "brand": "gms",
+    "date": "2026-12-31",
+    "slot": 14,
+    "title": "Every mark on it is a hit it took.",
+    "folder": "queue/gms/2026-12-31/carousel-14",
+    "sha256": {
+      "carousel.json": "e4af131a06859aa124a49b8b1acbceeb8907497f035658c0e88f3858919de1f2",
+      "slide-01.jpg": "387fe9458977e4e83cdd95b7d621857005f0f34f355a458c2312c393b26f654f",
+      "slide-02.jpg": "9eaf430b95086ae7497e6d26ee7c3315fc9f11940d5294343b1e1020af05ae44"
+    },
+    "qa": "Companion of the Reel, never posted on its own. 11 moments looked at: craters from close, the two whole Moons on black, words on the black sky, print of the navy hoodie readable; music -14.5 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 14,
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "cover.jpg": "4c84313750308529a75608ea61336d71d3d089324123ddda68c55b6aaba1b155",
+      "reel.json": "463fe427678a4a274b1005def195133a0f80255b033227e366c880469519348f",
+      "reel.mp4": "3705b5f34d16ba75c625b95e0c6eca17a434a39115424e03f99bff3cb9c39025"
+    },
+    "reel_qa": "11 moments looked at: craters from close, the two whole Moons on black, words on the black sky, print of the navy hoodie readable; music -14.5 LUFS 12.0 s 1080x1920 30 fps, mean -14.6 dB, peak -1.7 dB."
   }
 ]

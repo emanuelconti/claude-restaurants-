@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "50,000 seats, all of them free.",
+ "voice": null,
+ "seconds": 16.8,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "*50,000 seats.*|All of them free.",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "You got in with|*a numbered token.*",
+   "to": 5.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "Your gate. Your aisle.|*Your row.*",
+   "to": 7.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.75,
+   "text": "A small invitation|*fills a big room.*",
+   "to": 10.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-colo1.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-colo2.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-colo2.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.55,
+     1.5
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.65,
+   "photo": "un-full.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.44,
+     1.14
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.2,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.5,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.25,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 899,
+  "from": 52.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

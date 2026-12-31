@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "You can't buy a day here. Only an hour.",
+ "voice": null,
+ "seconds": 17.2,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "You can't buy a day here.|You buy *an hour.*",
+  "to": 2.9
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.05,
+   "text": "It is *printed*|on your ticket.",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "They learned to sell|*the time,* not the place.",
+   "to": 7.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.05,
+   "text": "*You* have an hour|nobody buys. 3 p.m.",
+   "to": 10.5
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-mapi1.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.47,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.95,
+   "photo": "un-mapi2.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.48,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-mapi1.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.56,
+     1.35
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.95,
+   "photo": "un-gymb.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.6,
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.9,
+   "clip": "site-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.65,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 13,
+  "from": 69.2,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 1.0
+}
