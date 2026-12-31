@@ -1,14 +1,14 @@
 {
- "written": "2026-12-31T08:47:46+00:00",
+ "written": "2026-12-31T09:18:07+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 109,
-    "total": 67,
+    "posts": 111,
+    "total": 68,
     "median": 0,
-    "at_zero": 76,
+    "at_zero": 77,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -38,7 +38,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 72,
+      "posts": 74,
       "median": 0.0,
       "best": 11,
       "few_posts": false
@@ -75,15 +75,15 @@
      },
      {
       "name": "20",
-      "posts": 5,
-      "median": 1,
+      "posts": 6,
+      "median": 1.0,
       "best": 4,
       "few_posts": true
      },
      {
       "name": "21",
-      "posts": 2,
-      "median": 1.0,
+      "posts": 3,
+      "median": 1,
       "best": 2,
       "few_posts": true
      },
@@ -189,7 +189,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 69,
+      "posts": 71,
       "median": 0,
       "best": 11,
       "few_posts": false
@@ -253,6 +253,13 @@
       "few_posts": true
      },
      {
+      "name": "17",
+      "posts": 6,
+      "median": 0.5,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "13",
       "posts": 11,
       "median": 0,
@@ -261,10 +268,10 @@
      },
      {
       "name": "16",
-      "posts": 9,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 5,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "19",
@@ -312,13 +319,6 @@
       "name": "11",
       "posts": 8,
       "median": 0.0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "17",
-      "posts": 5,
-      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -690,10 +690,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 68,
-    "total": 27,
-    "median": 0.0,
-    "at_zero": 54,
+    "posts": 71,
+    "total": 29,
+    "median": 0,
+    "at_zero": 56,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -723,8 +723,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 42,
-      "median": 0.0,
+      "posts": 45,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -739,8 +739,8 @@
     "format": [
      {
       "name": "6",
-      "posts": 12,
-      "median": 0.5,
+      "posts": 13,
+      "median": 1,
       "best": 12,
       "few_posts": false
      },
@@ -802,7 +802,7 @@
      },
      {
       "name": "19",
-      "posts": 10,
+      "posts": 12,
       "median": 0.0,
       "best": 0,
       "few_posts": false
@@ -853,8 +853,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 39,
-      "median": 0,
+      "posts": 42,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -918,7 +918,7 @@
      },
      {
       "name": "09",
-      "posts": 7,
+      "posts": 9,
       "median": 0,
       "best": 2,
       "few_posts": true
@@ -960,8 +960,8 @@
      },
      {
       "name": "10",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -992,9 +992,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 66,
-    "total": 128,
-    "median": 0.0,
+    "posts": 67,
+    "total": 130,
+    "median": 0,
     "at_zero": 44,
     "best": [
      {
@@ -1025,8 +1025,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 41,
-      "median": 1,
+      "posts": 42,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1062,8 +1062,8 @@
      },
      {
       "name": "12",
-      "posts": 23,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1134,8 +1134,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 37,
-      "median": 1,
+      "posts": 38,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1220,8 +1220,8 @@
      },
      {
       "name": "09",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
