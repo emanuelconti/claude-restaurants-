@@ -57,6 +57,21 @@ class FilmKit(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 voice_of(dict(voice=hidden, say=[dict(text='Hi.')]))
 
+    def test_a_socialperks_story_says_what_it_has_to_do_with_the_place(self):
+        """Owner, 31 December 2026: never off-topic. No film without its moral, no caption that jumps from the story to "Own a bar?"."""
+        plan, captions = load('plan'), load('captions')
+        lines, shots = ['A tower|*leans.*'] * 5, [('x', (.5, .5, 1), (.5, .5, 1.1))] * 5
+        for moral in (None, '', 'a tower that leans is beautiful'):
+            with self.assertRaises(SystemExit):
+                plan.sp_film('sp-x', 'A tower leans.', lines, shots, page='re', track=1, opens=9, moral=moral)
+        said = ('A tower leans.', ['a', 'b', 'c'], 'why')
+        rest = ('#a #b #c #d', ['Source'], ['source: fact'], {})
+        with self.assertRaises(SystemExit):
+            captions.sp_post(*said, 'The tower was closed for eleven years.', *rest)
+        captions.pictures = lambda photos: ([], [], '')      # the register of the photographs is in the workspace, not here
+        post = captions.sp_post(*said, 'The tower was closed for eleven years.\n\nThe flaw is what people tell their friends.', *rest)
+        self.assertIn('tell their friends.', post['body'])
+
     def test_a_cut_of_an_old_film_is_read_and_stays_inside_it(self):
         past = load('past')
         self.assertEqual(past.parse('a=ID@12.4-15.2'), ('a', 'ID', 12.4, 15.2, (.5, .5), .5, 1.0))

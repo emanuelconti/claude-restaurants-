@@ -126,8 +126,11 @@ def pictures(photos):
 
 def sp_post(title, points, gives, body, tags, sources, facts, photos, frames=(0, 1, 2, 3, 4), more=()):
     """SocialPerks. title: at most nine words. points: three, at most ten words each. gives: what whoever watches takes away (a note of ours, not published).
-    body: two or three short sentences, 35 words at most. tags: four, ours is added. sources: names, the first is written in the caption. facts: 'site: what it says'.
+    body: two or three short sentences, then an empty line and the sentence that ties them to what we sell (refused without it), 33 words at most in all. tags: four, ours is added. sources: names, the first is written in the caption. facts: 'site: what it says'.
     photos: {'name in clips/': 'what it shows'}. frames: the five pictures of the plan, counted from 0, that become the slides. more: other footage, as a line."""
+    if len([x for x in body.split('\n\n') if x.strip()]) < 2:
+        raise SystemExit(f'{title}: the caption jumps from the story to "Own a bar?". Body = the story, an empty line, then one short sentence that ties it to what we sell '
+                         '("Quiet is something to offer to the right people."), as the fifth line of the film does (AUTOMATION_RULES.md, 0k)')
     lines, rights, words = pictures(photos)
     p = story(title, list(points), gives, list(frames), f'{body}\n\n{GO}' + (f'\n\n{words}' if 'NASA' in words else ''), tags, list(sources), list(facts))
     return dict(p, model=MARZ, footage=[*more, *lines, MADE], credits=rights)

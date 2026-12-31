@@ -207,9 +207,9 @@ def ending(at, page):
     return [V(at, f'offer-{GIFT[page]}', 0, z0=1, z1=1), V(round(at + 3.4, 2), 'bioPay', 0, z0=1, z1=1)]
 
 
-# Owner, 31 December 2026, evening: "molti sono fuori luogo, non devono essere mai fuori luogo". Nine queued SocialPerks films jumped from a curiosity
-# with no link (a NASA vacuum chamber, Mount Fuji, a clock) to "Own a bar?". A SocialPerks film is made only with its moral written first: one sentence that
-# says how the story is about a friend told or invited, a small gift that moves people, or an hour that is quiet; the fifth line says it to the owner.
+# Owner, 31 December 2026, evening: "molti sono fuori luogo, non devono essere mai fuori luogo". A SocialPerks film is made only with its moral written first:
+# one sentence that says how the story is about a friend told or invited, a small gift that moves people, or an hour that is quiet. The fifth line says it to
+# the owner, and the caption says it too (captions.sp_post).
 MORAL_WORDS = ('friend', 'invit', 'gift', 'quiet', 'empty', 'tell', 'told', 'recommend', 'word of mouth', 'introduc', 'guest', 'regular', 'brought', 'bring')
 
 

@@ -12,6 +12,7 @@
     $T previews NAME ...                      previews two at a time, any number, in the background: r/NAME/s.jpg, then "all previews done"
     $T drafts w/d.jpg NAME ...                the previews of several films on one sheet, one row each (the five pictures of the story, three moments of each)
     $T rows w/r.jpg NAME ...                  finished films, a row of 13 moments each: six films on a sheet, LOOK AT IT before they go in the queue
+    $T thread w/t.jpg sp 2027-01-05 2027-01-08     every queued film of those days: first line, the turn, the line that ties it to who buys. A film is judged by these, never by its caption
     $T levels NAME ...                        loudness and peak of the finished films (ours: about -15 LUFS, peak under -1.3)
     $T softer NAME 1.2                        the finished film 1.2 dB lower: only the sound is written again. Then levels, once more
     $T tracks sp 2027-01-05 [HOW_MANY]        music this account has not used for ten days, nor another for two, and the second where each piece opens
@@ -218,6 +219,37 @@ def rows(out, *names):
     rows_of(lines, 132, out)
 
 
+def thread(out, brand, first, last, per='12'):
+    """What each queued film says when it turns to who buys (31 December 2026: seven good films were set aside for an hour by somebody who had read only their captions).
+    One sheet every `per` films, two on a row; the folders of those days must be on the disk: git sparse-checkout add social-cloud-backup/queue/<brand>/<day>."""
+    from PIL import ImageDraw
+    import film
+    root = HERE.parents[1]
+    back = dict(sp=(9.9, 7.6), gms=(7.8, 5.0), sin=(4.5, 1.5))[brand]          # seconds before the end: ending() and shop_ending() in plan.py
+    todo = sorted((x for x in json.loads((root / 'queue.json').read_text(encoding='utf-8')) if x['brand'] == brand and x.get('kind') == 'reel' and first <= x['date'] <= last),
+                  key=lambda x: (x['date'], x['slot']))
+
+    def one(x):
+        path = root / 'queue' / brand / x['date'] / x['reel_dir'] / 'reel.mp4'
+        if not path.exists():
+            return x['id'], []
+        long = film.seconds_of(path)
+        return x['id'], [grab(path, t, 230) for t in (1.3, long - back[0], long - back[1])]
+    with ThreadPoolExecutor(5) as many:
+        found = list(many.map(one, todo))
+    away = [i for i, seen in found if not seen]
+    if away:
+        print('not on this disk:', *away)
+    found = [(i, [im.crop((0, 30, 230, 210)) for im in seen]) for i, seen in found if seen and all(seen)]
+    for i, seen in found:
+        d = ImageDraw.Draw(seen[0])
+        d.rectangle((0, 0, 118, 11), fill=(0, 0, 0))
+        d.text((2, 0), i, fill=(255, 255, 0))
+    for n in range(0, len(found), int(per)):
+        page = found[n:n + int(per)]
+        rows_of([[im for _, seen in page[k:k + 2] for im in seen] for k in range(0, len(page), 2)], 230, out.replace('.jpg', f'-{n // int(per) + 1}.jpg'))
+
+
 def softer(name, less):
     f = WORK / 'r' / name / 'reel.mp4'
     part = f.with_suffix('.part.mp4')
@@ -295,7 +327,7 @@ def lane():
 
 
 if __name__ == '__main__':
-    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels, previews=previews, drafts=drafts, rows=rows,
+    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, levels=levels, previews=previews, drafts=drafts, rows=rows, thread=thread,
                 softer=softer, tracks=tracks, opens=opens)
     if len(sys.argv) < 2 or sys.argv[1] not in todo:
         sys.exit(__doc__)
