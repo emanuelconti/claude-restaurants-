@@ -42,9 +42,13 @@ class TheLaneIsClosed(unittest.TestCase):
         self.assertEqual(len(P.post_hours('sp', '2027-01-15')), 15, 'the profile keeps its fifteen')
 
     def test_nothing_is_moved_there(self):
-        with self.assertRaises(SystemExit) as said:
-            V.parts('sp-2027-01-05-21')
-        self.assertIn('closed', str(said.exception))
+        # the slots from 21 of a day from 31 December on are ordinary ones (owner: thirty a day on each profile), until 15 January
+        self.assertEqual(V.parts('sp-2027-01-05-21'), ('sp', '2027-01-05', 21))
+        self.assertFalse(P.strangers(reel(21)))
+        self.assertTrue(P.strangers(reel(21, '2026-12-30')))
+        for beyond in ('sp-2027-01-05-31', 'sp-2027-01-16-21', 'gms-2027-01-16-21'):
+            with self.assertRaises(SystemExit):
+                V.parts(beyond)
 
 
 @patch.object(P, 'STRANGERS_STEPS', OPEN)

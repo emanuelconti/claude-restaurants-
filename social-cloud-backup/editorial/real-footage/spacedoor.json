@@ -1,0 +1,215 @@
+{
+ "brand": "sin",
+ "title": "This door was built to keep space in.",
+ "voice": null,
+ "seconds": 18.0,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This door was built|to *keep space in.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "*12 metres* wide.|40 tons.",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.3,
+   "text": "Inside: no air.|*Minus 233 degrees.*",
+   "to": 7.7
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.85,
+   "text": "A telescope stayed in|for *100 days.*",
+   "to": 10.4
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Outside, *a hurricane.*",
+   "to": 12.5
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.65,
+   "text": "The test|*never stopped.*",
+   "to": 14.6
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 14.75,
+   "text": "What would *you*|lock in there?",
+   "to": 18.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "dkA.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.44,
+     1.14
+    ],
+    [
+     2.9,
+     0.45,
+     0.4,
+     1.25
+    ]
+   ],
+   "from": 0.7,
+   "grade": "bright"
+  },
+  {
+   "at": 2.85,
+   "clip": "dkD.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.56,
+     1.12
+    ],
+    [
+     2.4,
+     0.55,
+     0.54,
+     1.0
+    ]
+   ],
+   "speed": 1.0,
+   "from": 1.05,
+   "grade": "bright"
+  },
+  {
+   "at": 5.2,
+   "clip": "dkC.mp4",
+   "path": [
+    [
+     0,
+     0.74,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.74,
+     0.5,
+     1.12
+    ]
+   ],
+   "speed": 1.0,
+   "from": 0.5,
+   "grade": "bright"
+  },
+  {
+   "at": 7.75,
+   "clip": "dkB.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.47,
+     1.3
+    ]
+   ],
+   "speed": 1.0,
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": 10.45,
+   "photo": "harvey.jpg",
+   "path": [
+    [
+     0,
+     0.455,
+     0.5,
+     1.0
+    ],
+    [
+     2.15,
+     0.455,
+     0.5,
+     1.32
+    ]
+   ]
+  },
+  {
+   "at": 12.55,
+   "clip": "dkA.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.37,
+     1.36
+    ],
+    [
+     2.1,
+     0.46,
+     0.4,
+     1.26
+    ]
+   ],
+   "from": 3.2,
+   "grade": "bright"
+  },
+  {
+   "at": 14.6,
+   "clip": "dkA.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     3.4,
+     0.46,
+     0.455,
+     1.1
+    ]
+   ],
+   "from": 5.3,
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "track": 101,
+  "from": 57.05,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.6
+}

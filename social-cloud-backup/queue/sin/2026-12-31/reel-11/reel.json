@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "title": "This waterfall was built to kill a noise.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.4,
+  "caption": "This waterfall was built to kill a noise.\n\nLaunch pad 39B, Florida, 24 October 2023. A rehearsal without the rocket: about 400,000 gallons of water, to protect it from the sound and the heat of its own launch.\n\nFilm, sound and source: NASA.\n\nSource: NASA.\n\n#nasa #engineering #waterfall #space",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "recording",
+  "voice": "recording",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 127",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: KSC-20231024-MH-CSH01-0001-Artemis_II_Water_Deluge_Test_39_B-M1718 and KSC-20231024-RV-JBP01-0001 and -0002 (Drone Direct)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Kennedy Space Center",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

@@ -27,9 +27,9 @@ class Rush(unittest.TestCase):
         self.assertFalse(P.hurry('sp', dt.datetime(2026, 12, 31, 9, tzinfo=UTC)))
 
     def test_a_day_keeps_its_ceiling(self):
-        reels = [dict(brand='sp', slot=n, kind='reel') for n in range(1, 21)]
+        reels = [dict(brand='sp', slot=n, kind='reel', date='2026-12-30') for n in range(1, 21)]
         self.assertTrue(P.daily_inventory_complete(reels, '2026-12-30'))
-        self.assertFalse(P.daily_inventory_complete(reels, '2026-12-31'))
+        self.assertFalse(P.daily_inventory_complete(reels, '2027-01-16'))
         self.assertLessEqual(P.RUSH_MOST + max(n for _, n in P.STRANGERS_STEPS), 40)       # Instagram takes 50 a day from an app, by its older page
 
     def test_the_time_of_a_job_starts_with_its_checkout(self):

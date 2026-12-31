@@ -46,6 +46,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT))
+import policy  # noqa: E402
 HANDLE = {'sp': '@trysocialperks', 'sin': '@sowld_robotics'}
 LOOK = {'sp': 'sp', 'sin': 'sowld'}
 ZONE = {'sp': 'Europe/Madrid', 'sin': 'Europe/Paris'}
@@ -144,8 +145,8 @@ def problems(spec, items, new=True):
     same = [x for x in items if x['brand'] == b and x['date'] == day]
     if new and any(x['slot'] == slot for x in same):
         p.append(f'slot {slot} of {b} {day} is taken')
-    if not (isinstance(slot, int) and 1 <= slot <= 20):
-        p.append('slot must be 1 to 20')
+    if not (isinstance(slot, int) and 1 <= slot <= (most := policy.most_slots(b, day))):
+        p.append(f'slot must be 1 to {most}')
     if any(x['brand'] == b and x['title'].strip().lower() == spec['title'].strip().lower() and x['id'] != f'{b}-{day}-{slot}' for x in items):
         p.append('this account already used the title')
     if spec['format'] not in range(1, 22):
@@ -272,7 +273,7 @@ def queue_reel(spec, source, qa):
         before = {k: v for k, v in before.items() if k != 'publish_order'}
     assert not published(me), f'{me} is already out: a published post is not changed'
     out, name = comp.with_name(f"reel-{spec['slot']}"), f"reel-{spec['slot']}"
-    assert 1 <= spec['slot'] <= 20 and spec.get('voice'), 'a Reel needs a slot from 1 to 20 and "voice"'   # how many a day holds: policy.daily_inventory_complete
+    assert 1 <= spec['slot'] <= policy.most_slots(spec['brand'], spec['date']) and spec.get('voice'), 'a Reel needs a slot of its day and "voice"'   # how many a day holds: policy.daily_inventory_complete
     assert (comp / 'carousel.json').exists(), f'{comp}: render the companion first'
     out.mkdir(parents=True, exist_ok=True)
     for n in ('reel.mp4', 'cover.jpg'):

@@ -1,0 +1,46 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 11,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-killnoise/killnoise-1.jpg",
+  "editorial/sources/2026-12-31-killnoise/killnoise-2.jpg",
+  "editorial/sources/2026-12-31-killnoise/killnoise-3.jpg",
+  "editorial/sources/2026-12-31-killnoise/killnoise-4.jpg",
+  "editorial/sources/2026-12-31-killnoise/killnoise-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Kennedy Space Center",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA: KSC-20231024-MH-CSH01-0001-Artemis_II_Water_Deluge_Test_39_B-M1718 and KSC-20231024-RV-JBP01-0001 and -0002 (Drone Direct)"
+ ],
+ "voice": "recording",
+ "text_y": 0.66,
+ "title": "This waterfall was built to kill a noise.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "The noise|of a rocket.",
+  "So loud, it could|break the rocket.",
+  "So they drown it.|1.5 million litres."
+ ],
+ "gives": "why a rocket takes off in the rain, even on a sunny day",
+ "cta": {
+  "title": "What noise would you drown?",
+  "line": "Tag the noise."
+ },
+ "body": "Launch pad 39B, Florida, 24 October 2023. A rehearsal without the rocket: about 400,000 gallons of water, to protect it from the sound and the heat of its own launch.\n\nFilm, sound and source: NASA.",
+ "tags": "#nasa #engineering #waterfall #space",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, NASA Kennedy teams complete water flow tests for the Artemis II mission: about 400,000 gallons of water shield the rocket and the crew from the sound and the heat of the launch"
+ ],
+ "music": "Mixkit, free stock music, track 127"
+}

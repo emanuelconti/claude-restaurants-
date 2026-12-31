@@ -107,13 +107,15 @@ With our Reel "300 people go to the Oscars just to sit down." in front of them: 
 
 ### 0g. As many as there are good ones until 15 January, then ten a day (owner, 30 December 2026; it wins over every older number)
 
-"Per queste vacanze, almeno fino al 10/15, facciamone uscire tantissimi; poi sempre tanti al giorno ma pochi meno." The same morning: "15 normali per ogni profilo durante il giorno, sempre con le routine", "non far bloccare il profilo", "facciamo milioni di views, non far diminuire la performance per spam".
+"Per queste vacanze, almeno fino al 10/15, facciamone uscire tantissimi; poi sempre tanti al giorno ma pochi meno." The same morning: "15 normali per ogni profilo durante il giorno, sempre con le routine", "non far bloccare il profilo", "facciamo milioni di views, non far diminuire la performance per spam". The same day at 14:12 UTC: "io dicevo 30 per profilo, e nel caso quindi i gms, non 30 totali".
 
-| Until 15 January | On the profile, a day |
-|---|---|
-| SocialPerks (Claude 879) | 15, one an hour, slots 1 to 15 |
-| Sowld (Claude mim) | 15, one an hour, slots 1 to 15 |
-| Good Message Studio (Claude 96 slots 1 to 8, Codex 9 to 16) | 15, one an hour |
+| Until 15 January | Aim, a day | Room, a day |
+|---|---|---|
+| SocialPerks (Claude 879) | 15 | 30, slots 1 to 30 |
+| Sowld (Claude mim) | 15 | 30, slots 1 to 30 |
+| Good Message Studio (Claude 96 slots 1 to 8, Codex 9 to 16, Claude 879 the holes and 17 to 30) | 15 | 30, slots 1 to 30 |
+
+How they leave, by themselves (`policy.py`: `full`, `half_hours`, `FULL_GAP`): a day with as many Reels as hours, or fewer, goes by the hour; a day with more uses the half hours too, never two less than 22 minutes apart, only on Instagram. Facebook, Threads, Pinterest and YouTube keep their lower caps. `photo_desk.py order <brand> <day>` prints the time of each one.
 
 From 16 January ten a day on each profile. The hours are in `policy.py` (`HOLIDAY_TO`, `AFTER_HOURS`), `photo_desk.py turns` counts what each one still owes: nobody asks, nobody waits.
 
@@ -206,7 +208,7 @@ From 16 January ten a day on each profile. The hours are in `policy.py` (`HOLIDA
 | The views the owner sees, and which videos are the models | `social-cloud-backup/performance/VIEWS.md` |
 | What worked, all accounts | `social-cloud-backup/optimise.py`, result in `performance/OPTIMISATION.md` |
 
-- Holidays, 30 December to 15 January: a slot every hour on the three accounts (section 0g). From 16 January SocialPerks and Sowld have ten (`AFTER_HOURS` in `policy.py`), Good Message Studio keeps its 16 hours and makes ten.
+- Holidays, 30 December to 15 January: a slot every hour on the three accounts, every half hour on a day that holds more Reels than hours (section 0g). From 16 January SocialPerks and Sowld have ten (`AFTER_HOURS` in `policy.py`), Good Message Studio keeps its 16 hours and makes ten.
 - Voices of real people from a real recording (mission control, an archive): `"voiced": true, "voice_source": "recording"` in `reel.json`, so the post is not called AI. A synthetic voice never gets that line.
 
 ## 6. What SocialPerks says in its posts (29 December 2026; wins over every older price, plan, promise or description of the product)

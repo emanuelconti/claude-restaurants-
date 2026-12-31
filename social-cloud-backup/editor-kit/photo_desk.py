@@ -197,7 +197,7 @@ def days(n=15):
             mine = [x.get('kind') == 'reel' for x in items if x['brand'] == b and x['date'] == day and not policy.strangers(x)]
             line = sum(x['brand'] == b and x['date'] == day and policy.strangers(x) for x in items)
             goal = goal_of(b, day)
-            row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := len(policy.post_hours(b, day)) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else '') + (f', {line} for strangers' if line else ''))
+            row.append(f'{b} {day}: {sum(mine)} Reels' + (f', {goal - sum(mine)} MISSING' if sum(mine) < goal else f', room for {room}' if (room := policy.most_slots(b, day) - sum(mine)) > 0 else '') + (f' ({len(mine) - sum(mine)} carousels to replace)' if not all(mine) else '') + (f', {line} for strangers' if line else ''))
         print(' | '.join(f'{x:<62}' for x in row).rstrip())
 
 
@@ -222,17 +222,17 @@ def order(brand, first, last=None):
     box = {f: c.get('box', '') for f, c in posts(brand, first, last or first)}
     for day in sorted({x['date'] for x in items if x['brand'] == brand and first <= x['date'] <= (last or first)}):
         both = [x for x in items if x['brand'] == brand and x['date'] == day]
-        mine, state, hours = policy.lane(both, False), {}, policy.post_hours(brand, day)
+        mine, state = policy.lane(both, False), {}
         total = policy.planned(mine, brand, 'ig', day, {}) if day >= policy.VIDEO_FROM else len(mine)
-        print(f'{day}: {len(mine)} posts, {total} go out, {len(hours)} hours')
+        when = policy.timetable(brand, day, total)
+        print(f'{day}: {len(mine)} posts, {total} go out, {len(policy.post_hours(brand, day))} hours' + (', the half hours too' if policy.full(mine, brand, 'ig', day, {}) else ''))
         for k in range(len(mine)):
             x = policy.next_item(mine, brand, 'ig', day, state)
             if not x:
                 break
             state[x['id'] + ':ig'] = 1
-            slot = policy.leaves(k, total, len(hours)) if day >= policy.VIDEO_FROM else k
             reel = x.get('kind') == 'reel'
-            print(f"  {hours[slot]:02d}:{MINUTE[brand]}" if slot < len(hours) else '  no hour', 'Reel    ' if reel else 'carousel', x['slot'], '-' if reel else box.get(x['folder'], ''), x['title'])
+            print(f'  {when[k]}' if k < len(when) else '  no hour', 'Reel    ' if reel else 'carousel', x['slot'], '-' if reel else box.get(x['folder'], ''), x['title'])
         for x in sorted((x for x in mine if x['id'] + ':ig' not in state), key=lambda x: x['slot']):
             print('  stays in carousel', x['slot'], box.get(x['folder'], ''), x['title'])
         for x in sorted(policy.lane(both, True), key=lambda x: x['slot']):

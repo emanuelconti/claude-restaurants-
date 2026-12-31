@@ -51,7 +51,7 @@ Checked before anything is drawn, and again before queueing:
   carousels.GMS_EXCLUDED_IMAGES (You Matter, You Are Enough, It's Okay To Have Low Moments);
 - no card in another GMS post of the same day, the day before or the day after (owner, 20 December 2026: a photo may
   come back after 2 days, with another crop or layout); one card per slide, only the last slide may repeat the cover;
-- the id gms-<date>-<slot> is free and its slot is 1 to 20 (policy.daily_inventory_complete); the title was never used by GMS;
+- the id gms-<date>-<slot> is free and its slot is one of the day (policy.most_slots); the title was never used by GMS;
   3 to 5 points that pass carousels.check_topic; at most 5 hashtags; no dash.
 """
 import datetime as dt
@@ -151,9 +151,9 @@ def queue_items():
     return json.loads(QUEUE.read_text())
 
 
-def gms_slots():
-    """policy.daily_inventory_complete: a GMS day from GMS_MAX_FROM holds up to 20 items (owner, 20 December 2026)."""
-    return 20
+def gms_slots(day):
+    """policy.most_slots: thirty a day until 15 January 2027, then twenty (owner, 20 and 30 December 2026)."""
+    return _load('policy_for_gms_slots', CODE / 'policy.py').most_slots('gms', day)
 
 
 def problems(spec, folder_must_be_free=True, companion=False):
@@ -169,8 +169,8 @@ def problems(spec, folder_must_be_free=True, companion=False):
         dt.date.fromisoformat(day)
     except ValueError:
         return [f'date {day!r} is not YYYY-MM-DD']
-    if not (isinstance(slot, int) and 1 <= slot <= gms_slots()):
-        p.append(f'slot {slot!r} must be 1 to {gms_slots()}')
+    if not (isinstance(slot, int) and 1 <= slot <= gms_slots(day)):
+        p.append(f'slot {slot!r} must be 1 to {gms_slots(day)}')
     item_id = f'gms-{day}-{slot}'
     items = queue_items()
     if folder_must_be_free and any(i.get('id') == item_id for i in items):
@@ -432,7 +432,7 @@ def reel_folder_for(day, slot):
     """reel-<slot>: the publisher accepts reel-1 to reel-20 (controller.reel_folder, owner 26 December 2026: videos
     only, so a GMS day may be twenty Reels). A folder already taken gives the first free number; queue.json says which."""
     base = ROOT / 'queue' / 'gms' / day
-    return next((base / f'reel-{n}' for n in [slot, *range(1, gms_slots() + 1)] if not (base / f'reel-{n}').exists()), None)
+    return next((base / f'reel-{n}' for n in [slot, *range(1, gms_slots(day) + 1)] if not (base / f'reel-{n}').exists()), None)
 
 
 def check(spec_path):
@@ -471,7 +471,7 @@ def queue_reel(spec_path, source, qa):
     base = ROOT / 'queue' / 'gms' / str(spec.get('date'))
     out = base / old['reel_dir'] if old and old.get('kind') == 'reel' else reel_folder_for(spec['date'], spec['slot'])
     if not out:
-        p.append(f'the day already has {gms_slots()} Reel folders')
+        p.append(f'the day already has {gms_slots(spec['date'])} Reel folders')
     if p:
         sys.exit('not queued:\n- ' + '\n- '.join(p))
     sys.path.insert(0, str(CODE))

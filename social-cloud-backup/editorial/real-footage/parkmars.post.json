@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 10,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-parkmars/parkmars-1.jpg",
+  "editorial/sources/2026-12-31-parkmars/parkmars-2.jpg",
+  "editorial/sources/2026-12-31-parkmars/parkmars-3.jpg",
+  "editorial/sources/2026-12-31-parkmars/parkmars-4.jpg",
+  "editorial/sources/2026-12-31-parkmars/parkmars-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA/JPL-Caltech, Mars 2020",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA: JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars (seconds 174 to 187, sound 187 to 196)"
+ ],
+ "voice": "recording",
+ "text_y": 0.66,
+ "title": "A crane built to park a car on Mars.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "This is|not an animation.",
+  "One ton|on three ropes.",
+  "Then it flew off|and crashed. On purpose."
+ ],
+ "gives": "the best parking ever filmed, with the real voices of the control room",
+ "cta": {
+  "title": "Rate the parking.",
+  "line": "No mirrors were used."
+ },
+ "body": "Perseverance lands on Mars, 18 February 2021. The voice and the cheers are the control room, when the news arrived.\n\nThe crane flew away and crashed far off, so it would not fall on the car.\n\nFilm, sound and source: NASA.",
+ "tags": "#mars #nasa #parking #engineering",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "NASA, Perseverance Rover’s Descent and Touchdown on Mars: the sky crane lowers the rover on cables from about 20 metres; \"touchdown confirmed, Perseverance safely on the surface of Mars\"",
+  "mars.nasa.gov: the rover weighs 1,025 kg; three nylon bridles; the descent stage flies away and falls at a safe distance"
+ ],
+ "music": "Mixkit, free stock music, track 820"
+}

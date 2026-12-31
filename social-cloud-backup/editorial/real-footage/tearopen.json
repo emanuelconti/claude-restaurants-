@@ -1,0 +1,197 @@
+{
+ "brand": "sin",
+ "title": "This tank was built to be ripped open.",
+ "voice": "recording",
+ "seconds": 17.8,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tank was built|to *be ripped open.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "They squeezed it|for *five hours.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "*Twice* the force|of a launch.",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.9,
+   "text": "So the real one|*never does this.*",
+   "to": 14.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 14.5,
+   "text": "What makes *you* snap?",
+   "to": 17.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "tkC.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.4,
+     1.25
+    ],
+    [
+     2.9,
+     0.47,
+     0.345,
+     1.45
+    ]
+   ],
+   "from": 3.0,
+   "grade": "bright"
+  },
+  {
+   "at": 2.85,
+   "clip": "tkB.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.4,
+     1.25
+    ],
+    [
+     2.5,
+     0.42,
+     0.35,
+     1.43
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": 5.25,
+   "clip": "tkC.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.335,
+     1.5
+    ],
+    [
+     2.5,
+     0.47,
+     0.4,
+     1.25
+    ]
+   ],
+   "from": 12.0,
+   "grade": "bright"
+  },
+  {
+   "at": 7.6,
+   "clip": "tkC.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     4.4,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "speed": 1.0,
+   "from": 25.2,
+   "grade": "bright"
+  },
+  {
+   "at": 11.8,
+   "clip": "tkA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "speed": 1.6,
+   "from": 14.0,
+   "grade": "bright"
+  },
+  {
+   "at": 14.4,
+   "clip": "tkC.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.385,
+     1.3
+    ],
+    [
+     3.5,
+     0.5,
+     0.44,
+     1.14
+    ]
+   ],
+   "from": 32.0,
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "track": 138,
+  "from": 0,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4,
+  "hush": [
+   [
+    7.7,
+    11.6
+   ]
+  ]
+ },
+ "sound": [
+  {
+   "clip": "tkS.mp4",
+   "from": 25.2,
+   "to": 29.4,
+   "at": 7.6,
+   "gain": 1.3,
+   "fade": 0.8,
+   "rise": 0.05
+  }
+ ],
+ "cover": 0.6
+}

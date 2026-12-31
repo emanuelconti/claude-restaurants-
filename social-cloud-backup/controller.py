@@ -152,7 +152,7 @@ def facebook_format(item,state):
 def process_channel(b,channel,to_strangers=False):
  # Owner, 29 December 2026: Instagram has two lanes, the profile (slots 1 to 20) and the Reels for strangers only (21 to
  # 40, trial Reels). They share the account, its identity and its restrictions; each one has its own count and its own line.
- from policy import rush,rush_gap,RUSH_MOST
+ from policy import rush,rush_gap,RUSH_MOST,full,FULL_GAP
  tag=b+':'+channel
  block_key='platform_block:'+tag
  if channel=='pinterest' and not PINTEREST_READY:
@@ -211,16 +211,19 @@ def process_channel(b,channel,to_strangers=False):
   if held:raise RuntimeError('An earlier publication is ambiguous; reconcile it before sending another item')
   # Owner, 26 December: videos only; a day with fewer posts than hours spreads them up to the evening (policy.paced).
   day=brand_now.date().isoformat()
+  crowded=not to_strangers and full([x for x in mine if not x.get('_broken')],b,channel,day,state)   # more Reels than hours: the half hours too
   if to_strangers:
    line=strangers_line([x for x in mine if not x.get('_broken') and x.get('kind')=='reel'],b,channel,day,state)
    cap=strangers_due(brand_now,b,count,len(line))
   else:
    due=slots_due(brand_now,b,channel,[x for x in mine if not x.get('_broken')],state)
-   cap=8 if recover_today and channel!='threads' else RUSH_MOST if rush(b,channel,day) else daily_cap(channel,due,day,b)
+   cap=8 if recover_today and channel!='threads' else RUSH_MOST if rush(b,channel,day) else due if crowded else daily_cap(channel,due,day,b)
   if count>=cap:return False
   clock=tag+(':strangers' if to_strangers else '')
   if rush(b,channel,day) and not gap_ok(lane_posts(posts,manifest,to_strangers)+receipt_stamps(clock),brand_now,rush_gap(b,brand_now)-1):
    print(clock+': the last Reel left a few minutes ago; skipped.',flush=True);return False
+  if crowded and not gap_ok(lane_posts(posts,manifest,to_strangers)+receipt_stamps(clock),brand_now,FULL_GAP-1):
+   print(clock+': less than '+str(FULL_GAP)+' minutes since the last Reel; skipped.',flush=True);return False
   # Owner, 20 December: GMS posts every hour; a 50-minute Facebook gap lets hourly runs a few seconds early still post.
   fb_gap=50 if b=='gms' else 60
   if channel=='facebook' and not gap_ok(posts+receipt_stamps(tag),brand_now,fb_gap):
@@ -306,7 +309,7 @@ def process_channel(b,channel,to_strangers=False):
    raise RuntimeError('Publisher stopped or response was ambiguous. No automatic retry.')
   state[key]='success: '+out.strip()
   if to_strangers:state['strangers_sent:'+tag]=day+' '+str(strangers_sent(state,tag,day)+1)
-  if channel in ('facebook','threads') or rush(b,channel,day):state['last_publish_utc:'+clock]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+  if channel in ('facebook','threads') or crowded or rush(b,channel,day):state['last_publish_utc:'+clock]=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
   save()
   return True
   # A YouTube public request must actually produce a public video; publisher verifies status.
@@ -335,6 +338,22 @@ else:
    for attempt in range(attempt_limit(b,channel,recover,now)):
     if not process_channel(b,channel):break
    if channel=='ig' and b in STRANGERS_BRANDS and strangers_cap(b,local_now(dt.datetime.now(dt.timezone.utc),b).date().isoformat()):process_channel(b,channel,True)
+ # Owner, 30 December 2026: thirty a day on each profile. A run started by the clock of one market also serves every other profile whose day
+ # is full, and then, once, waits FULL_GAP minutes and goes round again: two runs an hour are then enough for a Reel every half hour.
+ from policy import full,FULL_GAP,FULL_MINUTES
+ def full_days():
+  now_utc=dt.datetime.now(dt.timezone.utc)
+  asked=selected_brands('',os.environ.get('BACKUP_BRAND') or 'all') if not cron else ('sp','sin','gms')
+  return [b for b in asked if full([x for x in lane(manifest,False) if not x.get('_broken')],b,'ig',local_now(now_utc,b).date().isoformat(),state)]
+ def fine(b):return not any(e.startswith(b+':ig') for e in errors)
+ if not recover and '--check' not in sys.argv:
+  for b in full_days():
+   if b not in selected_brands(cron,os.environ.get('BACKUP_BRAND','all')):process_channel(b,'ig')
+  if any(fine(b) for b in full_days()) and minutes_gone(R.parent)<FULL_MINUTES:
+   print('Full day: once more in '+str(FULL_GAP)+' minutes.',flush=True)
+   time.sleep(FULL_GAP*60)
+   for b in full_days():
+    if fine(b):process_channel(b,'ig')
  # Owner, 30 December 2026: on a morning of rush the same run goes on for every profile, one Reel each RUSH_GAP minutes
  # and one for strangers halfway, until a round sends nothing or the time is over; the next run takes it from there.
  def in_a_hurry():return [b for b in (('sp','sin','gms') if cron else selected_brands('',os.environ.get('BACKUP_BRAND') or 'all')) if hurry(b,dt.datetime.now(dt.timezone.utc))]

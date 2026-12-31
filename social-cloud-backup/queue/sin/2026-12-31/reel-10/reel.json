@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "title": "A crane built to park a car on Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.0,
+  "caption": "A crane built to park a car on Mars.\n\nPerseverance lands on Mars, 18 February 2021. The voice and the cheers are the control room, when the news arrived.\n\nThe crane flew away and crashed far off, so it would not fall on the car.\n\nFilm, sound and source: NASA.\n\nSource: NASA.\n\n#mars #nasa #parking #engineering",
+  "layout": "footage",
+  "voiced": true,
+  "voice_source": "recording",
+  "voice": "recording",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 820",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA: JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars (seconds 174 to 187, sound 187 to 196)"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL-Caltech, Mars 2020",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

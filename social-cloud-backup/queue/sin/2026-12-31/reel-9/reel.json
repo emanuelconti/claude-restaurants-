@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "title": "This door was built to keep space in.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.0,
+  "caption": "This door was built to keep space in.\n\nChamber A, Houston, 2017. NASA shut the Webb telescope inside, took the air away and froze it for about 100 days. Then Hurricane Harvey hit the city.\n\nFilm and source: NASA.\n\nSources: NASA; Space.com.\n\n#nasa #engineering #telescope #hurricane",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 101",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "NASA",
+    "Space.com"
+  ],
+  "footage": [
+    "NASA: Webb_Mirror_Phasing_ChamberA_Social_media-h264 (seconds 11 to 16 and 30 to 39)",
+    "NASA: jsc2021m000801_JSC-Vacuum_Chambers A & B (seconds 10 to 14 and 25 to 29)",
+    "NASA/NOAA: GSFC_20171208_Archive_e000004, Hurricane Harvey on 24 August 2017"
+  ],
+  "credits": [
+    {
+      "by": "NASA Johnson Space Center and NASA Goddard",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

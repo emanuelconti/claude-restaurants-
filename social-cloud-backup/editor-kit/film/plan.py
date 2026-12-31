@@ -123,7 +123,8 @@ def reel(name, brand, title, hook, say, shots, voice=ANDREW, rate='+6%', hook_to
 
 def T(at, text, to=None, **k):
     """A line on the screen of a film without a voice: from second `at` until the next one (or `to`). *Heavy* words between asterisks, "|" a new line.
-    style='ink': nearly black letters, for a picture that is white where they lie."""
+    style='ink': nearly black letters, for a picture that is white where they lie. style='deep': white letters on a darker shade, for
+    machinery or scaffolding behind them."""
     return dict(at=at, text=text, **(dict(to=to) if to else {}), **k)
 
 

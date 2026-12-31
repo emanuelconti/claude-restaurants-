@@ -76,6 +76,8 @@ class ClipReel(unittest.TestCase):
         self.assertIsNone(C.grid_cut(dict(text='One night here costs|*$35,000.*', style='clean', size=94, y=.145), 'sp'))
         ink = C.boxes('Link in *bio.*', 'gms', 'ink', 84, .865); seen = [p for p in ink.crop((0, int(.86 * C.H), C.W, int(.93 * C.H))).getdata() if p[3] > 200]
         self.assertTrue(seen and all(max(p[:3]) < 40 for p in seen), 'style ink: dark letters and no shade, for a white picture')
+        shade = [sum(C.boxes('Rate the *parking.*', 'sin', k, 84, .145).getchannel('A').histogram()[90:200]) for k in ('clean', 'deep')]
+        self.assertGreater(shade[1], shade[0] * 1.3, 'style deep: the same letters on a darker, wider shade')
         long = C.boxes('Astronauts work down here for six hours at a time', 'sp', 'clean', 84, .145).getchannel('A').point(lambda v: 255 * (v > 200)).getbbox()
         self.assertTrue(long[0] >= 60 and long[2] <= C.W - 60, long)                     # a long line breaks by itself
 

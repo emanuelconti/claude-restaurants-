@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2026-12-31",
+ "slot": 9,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2026-12-31-spacedoor/spacedoor-1.jpg",
+  "editorial/sources/2026-12-31-spacedoor/spacedoor-2.jpg",
+  "editorial/sources/2026-12-31-spacedoor/spacedoor-3.jpg",
+  "editorial/sources/2026-12-31-spacedoor/spacedoor-4.jpg",
+  "editorial/sources/2026-12-31-spacedoor/spacedoor-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Johnson Space Center and NASA Goddard",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA: Webb_Mirror_Phasing_ChamberA_Social_media-h264 (seconds 11 to 16 and 30 to 39)",
+  "NASA: jsc2021m000801_JSC-Vacuum_Chambers A & B (seconds 10 to 14 and 25 to 29)",
+  "NASA/NOAA: GSFC_20171208_Archive_e000004, Hurricane Harvey on 24 August 2017"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This door was built to keep space in.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "12 metres wide.|40 tons.",
+  "Inside: no air.|Minus 233 degrees.",
+  "Outside, a hurricane.|The test never stopped."
+ ],
+ "gives": "the room in Texas where a telescope lived in space for a hundred days before it ever left",
+ "cta": {
+  "title": "What would you lock in there?",
+  "line": "Be nice. Or not."
+ },
+ "body": "Chamber A, Houston, 2017. NASA shut the Webb telescope inside, took the air away and froze it for about 100 days. Then Hurricane Harvey hit the city.\n\nFilm and source: NASA.",
+ "tags": "#nasa #engineering #telescope #hurricane",
+ "sources": [
+  "NASA",
+  "Space.com"
+ ],
+ "facts": [
+  "nasa.gov, Thermal Vacuum Chamber A and Webb completes final cryogenic testing: a vault door of 40 feet and 40 tons, sealed on 10 July 2017, opened on 18 November, about 100 days of testing",
+  "NASA film \"Alignment of the Primary Mirror Segments\": the chamber works at about 40 kelvin, minus 233 degrees Celsius",
+  "nasa.gov and space.com: the test went on while Hurricane Harvey hit Houston in August 2017"
+ ],
+ "music": "Mixkit, free stock music, track 101"
+}

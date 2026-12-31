@@ -81,6 +81,33 @@ def minutes_gone(root, now=None):
  except OSError: return RUSH_MINUTES
  return ((now or time.time()) - began) / 60
 
+# Owner, 30 December 2026, 14:12 UTC: "io dicevo 30 per profilo [...] i gms non 30 totali". A day that holds more Reels than hours uses
+# the half hours too: up to FULL_MOST on each profile, one every thirty minutes, never two of them less than FULL_GAP minutes apart, until
+# HOLIDAY_TO. Only Instagram: Facebook keeps its hour, Threads, Pinterest and YouTube their lower caps. A day with fewer Reels goes by the
+# hour as before: the number that leaves is the number of good ones in the queue, never the ceiling.
+FULL_FROM, FULL_MOST, FULL_GAP = '2026-12-31', 30, 22
+FULL_MINUTES = 11   # a run waits FULL_GAP minutes and goes once more only if it began less than this ago: it has 40 in all
+
+def most_slots(brand, day):
+ """How many posts one day of one profile may hold."""
+ if FULL_FROM <= day <= HOLIDAY_TO: return FULL_MOST
+ return 20 if brand == 'gms' else min(15, len(post_hours(brand, day)))
+
+def half_hours(brand, day):
+ """The thirty places of a full day, (hour, minute): every half hour, counted back from the last hour of the day."""
+ last = post_hours(brand, day)[-1] * 60 + MINUTE[brand]
+ return [divmod(last - 30 * k, 60) for k in range(FULL_MOST - 1, -1, -1)]
+
+def full(items, brand, channel, day, state):
+ """True when a day holds more Reels than hours."""
+ return channel == 'ig' and FULL_FROM <= day <= HOLIDAY_TO and planned(items, brand, channel, day, state) > len(post_hours(brand, day))
+
+def timetable(brand, day, posts):
+ """When each of the Reels of a day leaves, "HH:MM" on the clock of its market."""
+ crowded = posts > len(post_hours(brand, day)) and FULL_FROM <= day <= HOLIDAY_TO
+ places = half_hours(brand, day) if crowded else [(h, MINUTE[brand]) for h in post_hours(brand, day)]
+ return ['%02d:%02d' % places[k] for k in (leaves(n, posts, len(places)) for n in range(posts)) if k < len(places)]
+
 def paced(slots_due, posts, slots):
  """How many of the day's posts may be out by now: fewer posts than slots are spread over the whole day, the evening
  included, instead of leaving one after the other in the morning. Never more than the slots already due."""
@@ -98,7 +125,10 @@ def planned(items, brand, channel, day, state):
 
 def slots_due(now, brand, channel, items, state):
  """The posts that may be out by now on one channel, before the daily cap of that channel."""
- day = local_now(now, brand).date().isoformat()
+ local = local_now(now, brand)
+ day = local.date().isoformat()
+ if full(items, brand, channel, day, state):
+  return paced(sum((local.hour, local.minute) >= place for place in half_hours(brand, day)), planned(items, brand, channel, day, state), FULL_MOST)
  due = target(now, brand)
  return due if day < VIDEO_FROM else paced(due, planned(items, brand, channel, day, state), len(post_hours(brand, day)))
 
@@ -171,8 +201,10 @@ def next_item(items, brand, channel, day, state):
    if others: ordered.append(others.pop(0))
  return next((x for x in ordered if x['brand'] == brand and x['date'] == day and not state.get(x['id']+':'+channel)), None)
 def strangers(item):
- """A Reel for people who do not follow the account: it is known by its slot."""
- return item.get('slot', 0) >= STRANGERS_SLOT and item.get('brand') in STRANGERS_BRANDS
+ """A Reel for people who do not follow the account: it is known by its slot, on a day when that lane is open. Since the lane is closed (30
+ December 2026) the slots from 21 of a later day belong to the profile like the others."""
+ if item.get('slot', 0) < STRANGERS_SLOT or item.get('brand') not in STRANGERS_BRANDS: return False
+ return item.get('date', '') < FULL_FROM or strangers_cap(item['brand'], item['date']) > 0
 
 def in_play(item, state, today=None):
  """Whether a run needs the films of this item (days_in_play.py): the days around today, a date of UTC, and the line that waits."""
@@ -282,7 +314,7 @@ def daily_inventory_complete(items, day):
  # Owner, 26 December: videos only. A day needs Reels, a carousel is not asked for any more; the ceilings are the same.
  if day >= VIDEO_FROM:
   gms = bool(items) and all(x.get('brand') == 'gms' for x in items)
-  most = 20 if gms or day in RUSH_DAYS else min(map(len, AFTER_HOURS.values())) if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
+  most = FULL_MOST if FULL_FROM <= day <= HOLIDAY_TO else 20 if gms or day in RUSH_DAYS else min(map(len, AFTER_HOURS.values())) if day > HOLIDAY_TO else min(len(EVERY_HOUR[b]) for b in EVERY_HOUR) if day >= EVERY_HOUR_FROM else 8
   return 1 <= sum(x.get('kind') == 'reel' for x in items) and len(items) <= most
  if len(items) == 8:return True
  reels = sum(x.get('kind') == 'reel' for x in items)

@@ -1,0 +1,183 @@
+{
+ "brand": "sin",
+ "title": "This toy was built to prove you are in space.",
+ "voice": null,
+ "seconds": 16.2,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This toy was built|to *prove you're in space.*",
+  "to": 2.9
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.05,
+   "text": "When it floats,|*you made it.*",
+   "to": 5.2
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "*2,600* ideas.|An *8-year-old* won.",
+   "to": 8.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.15,
+   "text": "It went|*around the Moon.*",
+   "to": 10.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.75,
+   "text": "Then *to Congress.*",
+   "to": 12.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.95,
+   "text": "What would *you* send?",
+   "to": 16.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "toy-chair.jpg",
+   "path": [
+    [
+     0,
+     0.265,
+     0.42,
+     1.5
+    ],
+    [
+     3.05,
+     0.265,
+     0.395,
+     1.72
+    ]
+   ]
+  },
+  {
+   "at": 2.95,
+   "clip": "ziA.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.6,
+     1.2
+    ],
+    [
+     2.4,
+     0.47,
+     0.62,
+     1.45
+    ]
+   ],
+   "speed": 1.0,
+   "from": 2.2,
+   "grade": "bright"
+  },
+  {
+   "at": 5.25,
+   "clip": "ziB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.44,
+     1.25
+    ],
+    [
+     2.9,
+     0.5,
+     0.42,
+     1.5
+    ]
+   ],
+   "speed": 1.0,
+   "from": 8.1,
+   "grade": "bright"
+  },
+  {
+   "at": 8.05,
+   "clip": "slA.mp4",
+   "path": [
+    [
+     0,
+     0.525,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.525,
+     0.5,
+     1.12
+    ]
+   ],
+   "speed": 1.4,
+   "from": 5.0,
+   "grade": "bright"
+  },
+  {
+   "at": 10.65,
+   "photo": "toy-chair.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.33,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 12.85,
+   "photo": "toy-chair.jpg",
+   "path": [
+    [
+     0,
+     0.265,
+     0.42,
+     1.35
+    ],
+    [
+     3.4,
+     0.265,
+     0.42,
+     1.5
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 940,
+  "from": 0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.6
+}

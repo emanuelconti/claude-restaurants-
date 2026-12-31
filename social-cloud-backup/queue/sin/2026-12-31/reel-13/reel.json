@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "title": "This toy was built to prove you're in space.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.2,
+  "caption": "This toy was built to prove you're in space.\n\nEvery crew hangs something small in the cabin. When it starts to float, they are in space. For the flight around the Moon in April 2026, NASA asked children to design it.\n\nFilm, photo and source: NASA.\n\nSources: NASA; CBS News.\n\n#nasa #moon #toy #space",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 940",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "NASA",
+    "CBS News"
+  ],
+  "footage": [
+    "NASA: the zero gravity indicator shown by the crew at Kennedy, 29 March 2026 (hands and toy only)",
+    "NASA: the launch of Artemis II, 1 April 2026",
+    "NASA: photo NHQ202605120023"
+  ],
+  "credits": [
+    {
+      "by": "NASA, Artemis II",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

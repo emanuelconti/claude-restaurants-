@@ -637,3 +637,8 @@ Mixkit clips with the 1080p file of the free licence (the 1080p test, clip pages
 - Apollo and Soyuz: photos AST-01-056, AST-01-053 and AST-32-2695, and S75-29432 (the handshake: crop on the hands, no face). Used by gms-handshake.
 - The Earth in the evening sky of Mars, PIA17936, made a little lighter. Used by gms-thatdot.
 - The giant cold chamber in Houston, 40 tonnes of door: `Webb_Mirror_Phasing_ChamberA_Social_media-h264` 11 to 16 (the telescope goes in) and 30 to 38 (the door closes, no writing); `jsc2021m000801_JSC-Vacuum_Chambers A & B` 10 to 14 and 25 to 29 (a person walks out of the door, for scale).
+- The giant door above and the hurricane GSFC_20171208_Archive_e000004: used by sin-spacedoor.
+- `JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars` 174 to 187 (the car on its ropes, the crane from below) with the real voice and the cheers 187 to 196: used by sin-parkmars. Its subtitles tell the second of every word (`<id>.srt` beside the film, on images-assets.nasa.gov).
+- The water of launch pad 39B, `KSC-20231024-MH-CSH01-0001-Artemis_II_Water_Deluge_Test_39_B-M1718` and the two drone films: used by sin-killnoise, with the water's own roar.
+- `PD003-Test-Case-13B-4693-SE-12-05-2019`, the tank that tears at 26.9 with its real bang: used by sin-tearopen.
+- The toy of the flight around the Moon: photo NHQ202605120023 (its face stands at x .265, y .42, zoom 1.5) and the hands of the crew, no faces: used by sin-spacetoy.
