@@ -8,6 +8,8 @@
 | Good Message Studio: @goodmessage_studio and its other channels | women in Singapore, Australia, New Zealand, Hong Kong, Malaysia | `INSTAGRAM_TOKEN_SOWLD` |
 | Sowld: **@sowld_robotics** (was @sincronia.live) | people curious about robots, founders | `INSTAGRAM_TOKEN_SINCRONIA` |
 
+**Owner, 31 December 2026, evening: never off-topic, always the right buyer** (AUTOMATION_RULES.md 0k): every story must lead by itself to what the account sells; SocialPerks films need `moral=` (a friend told or invited, a gift, a quiet hour) or the kit refuses them, and 9 off-topic ones went to the reserve; every Good Message Studio caption carries a hashtag of one of its five markets before the tag of who buys.
+
 **Owner's decisions of 22 to 24 December**
 - **Holidays, 22 December to 6 January, triple volume:** SocialPerks and Sowld up to 8 posts a day, Good Message Studio 16. From 7 January SocialPerks and Sowld go back to 6 by themselves (`policy.py`). Optimise every 3 to 4 hours.
 - **Carousels:** each one solves a problem or gives something ("5 things that...", "8 signs..."): 3 to 8 points, each with its reason, the number in the title equal to the points. First replace the weak ones already queued, in the same slot, then add new days. Never empty a slot, never touch a published post. The tools refuse the rest.
