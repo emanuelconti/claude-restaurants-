@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T19:24:30+00:00",
+ "written": "2026-12-31T20:24:04+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -438,7 +438,7 @@
    "youtube": {
     "measure": "views",
     "posts": 60,
-    "total": 100,
+    "total": 101,
     "median": 0.0,
     "at_zero": 38,
     "best": [
@@ -537,7 +537,7 @@
       "name": "12",
       "posts": 11,
       "median": 0,
-      "best": 5,
+      "best": 6,
       "few_posts": false
      },
      {
@@ -657,15 +657,15 @@
       "few_posts": true
      },
      {
-      "name": "12",
-      "posts": 7,
+      "name": "15",
+      "posts": 3,
       "median": 0,
-      "best": 5,
+      "best": 6,
       "few_posts": true
      },
      {
-      "name": "15",
-      "posts": 3,
+      "name": "12",
+      "posts": 7,
       "median": 0,
       "best": 5,
       "few_posts": true

@@ -1,12 +1,12 @@
 # What works now
 
-Written by optimise.py, 2026-12-31 19:24 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-31 20:24 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
 ## gms
 
-Followers: 20 (was 20 on 2026-12-22).
+Followers: 21 (was 20 on 2026-12-22).
 
 **instagram** (likes, comments, shares): 112 posts, 68 in all, median 0, 78 at zero.
 - best: 11 · How long should a hug last? (format 18)
@@ -19,14 +19,14 @@ Followers: 20 (was 20 on 2026-12-22).
 
 **threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
 
-**youtube** (views): 60 posts, 100 in all, median 0, 38 at zero.
+**youtube** (views): 60 posts, 101 in all, median 0, 38 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
 - best: 10 · 3 questions to ask a friend before the year ends
 - best: 9 · Five texts for the friend who's quiet this December
 - median by kind: carousel 0 (n=21, best 12), Reel 0 (n=39, best 8)
 - median by format: 18* 5 (n=2, best 8), 7* 5 (n=1, best 5), 2* 4 (n=1, best 4), 3* 2.5 (n=2, best 5), 6* 2 (n=8, best 8), 15* 1.5 (n=4, best 12)
 - median by layout: bold* 5 (n=3, best 5), other* 0.5 (n=8, best 10), list 0 (n=10, best 12), footage 0 (n=36, best 8), voicepaper* 0 (n=3, best 0)
-- median by hour: 13 2.5 (n=12, best 9), 16* 2 (n=2, best 3), 10* 0 (n=8, best 12), 08* 0 (n=9, best 10), 09* 0 (n=7, best 8), 12* 0 (n=7, best 5)
+- median by hour: 13 2.5 (n=12, best 9), 16* 2 (n=2, best 3), 10* 0 (n=8, best 12), 08* 0 (n=9, best 10), 09* 0 (n=7, best 8), 15* 0 (n=3, best 6)
 
 ## sp
 
