@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Pandas were built to eat meat.",
+ "voice": null,
+ "seconds": 12.0,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bear was built|*to eat meat.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "It eats bamboo|*12 hours a day.*",
+   "to": 5.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "Nobody could|*talk it out of it.*",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 8.7,
+   "text": "Link in bio.",
+   "to": 12.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-pandaT.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.6,
+     1.75
+    ],
+    [
+     2.5,
+     0.58,
+     0.56,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-pandaT.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.6,
+     1.7
+    ],
+    [
+     2.7,
+     0.42,
+     0.58,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-pandaT.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.58,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.7,
+   "photo": "card-dwm-lightblue.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 301,
+  "from": 0.2,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

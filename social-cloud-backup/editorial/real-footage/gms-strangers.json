@@ -1,142 +1,99 @@
 {
  "brand": "gms",
- "title": "This hoodie was built to talk to strangers.",
- "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+10%",
- "hold": 0.9,
- "caps_y": 0.7,
+ "title": "Talk to a stranger on a train.",
+ "voice": null,
+ "seconds": 11.9,
  "hook": {
-  "text": "This hoodie was built|to talk to strangers.",
-  "to": "say:2-0.05",
-  "y": 0.133,
-  "size": 92
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Talk to a stranger|*on a train.*",
+  "to": 2.4
  },
- "say": [
+ "texts": [
   {
-   "text": "This hoodie was built to talk to strangers.",
-   "pause": 0.25,
-   "at": 0.12,
-   "show": false
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "They expected|*to hate it.*",
+   "to": 4.8
   },
   {
-   "text": "Somebody behind you is having the worst day.",
-   "pause": 0.2,
-   "show": false
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "It was the happiest ride|*of all.*",
+   "to": 7.5
   },
   {
-   "text": "They look up. And your back says:",
-   "pause": 0.3,
-   "show": false
-  },
-  {
-   "text": "Dear stranger behind me.",
-   "pause": 0.3,
-   "voice": "en-US-AvaMultilingualNeural",
-   "rate": "-2%",
-   "show": false
-  },
-  {
-   "text": "Even the sky cries.",
-   "pause": 0.35,
-   "voice": "en-US-AvaMultilingualNeural",
-   "rate": "-2%",
-   "show": false
-  },
-  {
-   "text": "And trees drop their leaves.",
-   "pause": 0.35,
-   "voice": "en-US-AvaMultilingualNeural",
-   "rate": "-2%",
-   "show": false
-  },
-  {
-   "text": "Imperfection is natural.",
-   "pause": 0.35,
-   "voice": "en-US-AvaMultilingualNeural",
-   "rate": "-2%",
-   "show": false
-  },
-  {
-   "text": "Kindly, the stranger in front of you.",
-   "pause": 0.3,
-   "voice": "en-US-AvaMultilingualNeural",
-   "rate": "-2%",
-   "show": false
-  },
-  {
-   "text": "Which colour would you wear tomorrow?",
-   "pause": 0.2,
-   "show": false
-  },
-  {
+   "style": "ink",
+   "y": 0.83,
+   "size": 84,
+   "at": 8.6,
    "text": "Link in bio.",
-   "pause": 0.2,
-   "show": false
+   "to": 11.9
   }
  ],
  "shots": [
   {
    "at": 0,
-   "clip": "gms-strangers-A.mp4",
+   "photo": "un-stati.jpg",
    "path": [
     [
      0,
-     0.5,
-     0.5,
-     1.0
+     0.58,
+     0.6,
+     1.25
     ],
     [
-     2.0,
+     2.5,
+     0.52,
      0.5,
-     0.5,
-     1.0
+     1.02
     ]
-   ],
-   "from": 0
+   ]
   },
   {
-   "at": "say:2-0.05",
-   "clip": "m4701.mp4",
+   "at": 2.45,
+   "photo": "un-tube.jpg",
    "path": [
     [
      0,
-     0.8,
-     0.48,
+     0.22,
+     0.5,
      1.0
     ],
     [
-     1.1,
-     0.8,
-     0.48,
-     1.1
+     2.5,
+     0.34,
+     0.5,
+     1.0
     ]
-   ],
-   "from": 0.1,
-   "grade": "bright"
+   ]
   },
   {
-   "at": "say:2+1.05",
-   "clip": "m4708.mp4",
+   "at": 4.85,
+   "photo": "un-tube.jpg",
    "path": [
     [
      0,
-     0.8,
+     0.36,
      0.5,
-     1.0
+     1.05
     ],
     [
-     1.1,
-     0.8,
+     2.75,
+     0.22,
      0.5,
-     1.1
+     1.0
     ]
-   ],
-   "from": 2.7,
-   "grade": "bright"
+   ]
   },
   {
-   "at": "say:3-0.08",
-   "clip": "gms-strangers-C.mp4",
+   "at": 7.6,
+   "photo": "card-bekind-pink.jpg",
    "path": [
     [
      0,
@@ -145,309 +102,21 @@
      1.0
     ],
     [
-     2.0,
+     4.3,
      0.5,
      0.5,
-     1.0
+     1.03
     ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:5-0.1",
-   "clip": "gms-strangers-E.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:6-0.12",
-   "clip": "gms-strangers-F.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7-0.080",
-   "clip": "gms-strangers-G0.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+0.145",
-   "clip": "gms-strangers-G1.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+0.370",
-   "clip": "gms-strangers-G2.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+0.595",
-   "clip": "gms-strangers-G3.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+0.820",
-   "clip": "gms-strangers-G4.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+1.045",
-   "clip": "gms-strangers-G5.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+1.270",
-   "clip": "gms-strangers-G6.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+1.495",
-   "clip": "gms-strangers-G7.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:7+1.720",
-   "clip": "gms-strangers-G8.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:8-0.06",
-   "clip": "gms-strangers-H.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
-  },
-  {
-   "at": "say:9-0.12",
-   "clip": "gms-strangers-I.mp4",
-   "path": [
-    [
-     0,
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     2.0,
-     0.5,
-     0.5,
-     1.0
-    ]
-   ],
-   "from": 0
+   ]
   }
  ],
  "music": {
-  "brand": "gms",
-  "seed": 77,
-  "gain": 0.34
+  "track": 17,
+  "from": 32.7,
+  "gain": 0.95,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
  },
- "sound": [
-  {
-   "clip": "gms-strangers-A.mp4",
-   "from": 0,
-   "to": 2.25,
-   "at": 0,
-   "gain": 0.5,
-   "fade": 0.2
-  },
-  {
-   "clip": "gms-strangers-E.mp4",
-   "from": 0,
-   "to": 1.8,
-   "at": "say:5-0.1",
-   "gain": 0.75,
-   "fade": 0.3
-  },
-  {
-   "clip": "gms-strangers-H.mp4",
-   "from": 0,
-   "to": 2.7,
-   "at": "say:8-0.06",
-   "gain": 0.55,
-   "fade": 0.1
-  },
-  {
-   "clip": "gms-strangers-I.mp4",
-   "from": 0,
-   "to": 3.05,
-   "at": "say:9-0.12",
-   "gain": 0.45,
-   "fade": 0.4
-  }
- ],
- "cover": 0.0,
- "texts": [
-  {
-   "text": "Which colour would you wear?",
-   "at": "say:9",
-   "to": "say:10+1.5",
-   "y": 0.14,
-   "size": 84
-  }
- ]
+ "cover": 0.8
 }

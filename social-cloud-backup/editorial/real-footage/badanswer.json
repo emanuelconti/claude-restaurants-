@@ -1,0 +1,206 @@
+{
+ "brand": "sp",
+ "title": "This car exists because of one bad answer.",
+ "voice": null,
+ "seconds": 19.9,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This car exists because|*of one bad answer.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "A tractor maker complained|*about his Ferrari.*",
+   "to": 5.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.45,
+   "text": "The story goes:|*“Stick to your tractors.”*",
+   "to": 8.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.15,
+   "text": "One client, badly treated,|*became the competition.*",
+   "to": 10.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.95,
+   "text": "How do you treat|*your Sunday guests?*",
+   "to": 13.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-lam2.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.53,
+     1.45
+    ],
+    [
+     2.7,
+     0.5,
+     0.51,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-lam1.jpg",
+   "path": [
+    [
+     0,
+     0.78,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.35,
+   "photo": "un-lamb.jpg",
+   "path": [
+    [
+     0,
+     0.72,
+     0.5,
+     1.05
+    ],
+    [
+     2.8,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 8.05,
+   "photo": "un-lam2.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.56,
+     1.7
+    ],
+    [
+     2.9,
+     0.5,
+     0.52,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 10.85,
+   "photo": "un-h23.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.56,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 13.3,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 15.6,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 17.35,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 893,
+  "from": 54.35,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

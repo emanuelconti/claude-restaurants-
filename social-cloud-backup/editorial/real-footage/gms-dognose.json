@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "His favourite smell is you.",
+ "voice": null,
+ "seconds": 12.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "His favourite smell|*is you.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "Scientists gave dogs|*five smells to choose from.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Their brains lit up|*for their person.*",
+   "to": 7.9
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 9.0,
+   "text": "Link in bio.",
+   "to": 12.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-beagT.jpg",
+   "path": [
+    [
+     0,
+     0.455,
+     0.528,
+     1.35
+    ],
+    [
+     2.5,
+     0.455,
+     0.515,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-collT.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.85,
+     0.59,
+     0.505,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "un-beagT.jpg",
+   "path": [
+    [
+     0,
+     0.455,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.455,
+     0.53,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 8.0,
+   "photo": "card-you-are-not-alone-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 544,
+  "from": 9.6,
+  "gain": 0.95,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

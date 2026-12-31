@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "Up to 3,000 people cross here at once.",
+ "voice": null,
+ "seconds": 16.8,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Up to 3,000 people|*cross here at once.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "A full street|*is not a full room.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "People go in where|*a friend has been.*",
+   "to": 7.7
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.85,
+   "text": "Who walks in|*on your Mondays?*",
+   "to": 10.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-shib.jpg",
+   "path": [
+    [
+     0,
+     0.34,
+     0.58,
+     1.6
+    ],
+    [
+     2.7,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-shib2.jpg",
+   "path": [
+    [
+     0,
+     0.24,
+     0.5,
+     1.05
+    ],
+    [
+     2.6,
+     0.33,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-shib.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.05
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.75,
+   "photo": "un-r9.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.52,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 10.2,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 12.5,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.25,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 98,
+  "from": 0.85,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

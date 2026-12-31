@@ -1,30 +1,40 @@
 {
- "date": "2026-12-27",
+ "date": "2027-01-01",
  "layout": "film",
- "slot": 12,
- "format": 19,
+ "slot": 8,
+ "format": 12,
  "points": [],
- "instead_of": "5 red flags that are actually green flags",
- "title": "This hoodie was built to talk to strangers.",
- "hook": "It says what nobody says out loud.",
- "cards": [
-  "imperfection-is-natural-4"
- ],
- "cta_card": "imperfection-is-natural-4",
- "cta_title": "Imperfection is natural.",
- "gives": "whoever has a bad day hears a kind line from a stranger, and whoever wants to be that stranger sees the hoodie in its colours and where to buy it",
- "model": "This hole was built to switch off gravity. (Sowld, 26 December, almost 30,000 views as the owner read them): the same first line, the thing doing it in the first frame, facts that grow, a question at the end",
- "body": "Read the back: “Imperfection is natural. Kindly, the stranger in front of you.” That is the Imperfection Is Natural hoodie, in ten colours: https://goodmessagestudio.com/ (link in bio)",
- "ask": "Which colour would you wear?",
- "close": "Send it to someone who had a hard day.",
- "tags": "#GoodMessageStudio #Hoodie #ImperfectionIsNatural #Singapore #Australia",
- "voice": "en-US-AndrewMultilingualNeural",
+ "voice": "none",
  "footage": [
-  "Our own shop photos of the Imperfection Is Natural hoodie, people cut out with editor-kit/film/cut_people.py",
-  "Mixkit clips 4332, 4454, 2386, 1692, 4701, 4708: passed the 1080p test for the Mixkit Stock Video Free License"
+  "Mixkit clips : they have the 1080p file of the Mixkit Stock Video Free License (tried on 31 December 2026)",
+  "Unsplash, photo 1532105956626-9569c03602f6 (a railway station from above), Unsplash License",
+  "Unsplash, photo 1515165562839-978bbcf18277 (a London underground train at the platform), Unsplash License"
+ ],
+ "title": "Talk to a stranger on a train.",
+ "hook": "They expected to hate it.",
+ "cta_title": "Be kind.",
+ "body": "Near Chicago, commuters who talked to a stranger enjoyed the ride more than those in silence.\n\nOn the back: Words Don't Rewind, Be Kind, our hoodie: https://goodmessagestudio.com/ (link in bio)\n\nPhotos: Unsplash. Source: University of Chicago.",
+ "ask": "When did a stranger last make your day?",
+ "close": "Say hello today.",
+ "tags": "#GoodMessageStudio #BeKind #Kindness #Train",
+ "cards": [
+  "bekind-pink"
+ ],
+ "cta_card": "bekind-pink",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "credits": [
+  {
+   "by": "Unsplash, trains",
+   "license": "Unsplash License, free for commercial use"
+  }
+ ],
+ "sources": [
+  "Chicago Booth Review",
+  "NPR"
  ],
  "facts": [
-  "The words of the voice are the print of the hoodie, word for word",
-  "Ten colours: the variants of the product in the shop, read on 26 December 2026"
- ]
+  "chicagobooth.edu, Epley and Schroeder: commuters who talked to a stranger had the most pleasant ride and had expected the opposite; repeated with the BBC on trains into London",
+  "npr.org, 2 December 2014"
+ ],
+ "music": "Mixkit, free stock music, track 17"
 }

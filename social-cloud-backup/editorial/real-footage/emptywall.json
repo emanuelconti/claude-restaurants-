@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "When she was stolen, people queued for the gap.",
+ "voice": null,
+ "seconds": 17.4,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "When she was stolen, people|*queued to see the gap.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "1911. The Louvre.|*A line for an empty wall.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "An empty wall can be famous.|*An empty table can’t.*",
+   "to": 8.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.45,
+   "text": "When is *yours* empty?|*Mondays?*",
+   "to": 10.7
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-monaT.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.424,
+     1.75
+    ],
+    [
+     2.8,
+     0.5,
+     0.486,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "un-louv4.jpg",
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "un-r7.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.05
+    ],
+    [
+     3.0,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 8.35,
+   "photo": "un-r10.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.53,
+     1.12
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.8,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.1,
+   "clip": "site-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.85,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 241,
+  "from": 11.65,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

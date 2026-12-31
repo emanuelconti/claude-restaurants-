@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Give a bee a ball. It plays.",
+ "voice": null,
+ "seconds": 12.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Give this bee a ball.|*It will play.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "No food. No prize.|*Just for fun.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "One bee did it|*117 times.*",
+   "to": 7.7
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 8.8,
+   "text": "Link in bio.",
+   "to": 12.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-bee.jpg",
+   "path": [
+    [
+     0,
+     0.62,
+     0.575,
+     1.75
+    ],
+    [
+     2.6,
+     0.61,
+     0.53,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-bee.jpg",
+   "path": [
+    [
+     0,
+     0.64,
+     0.555,
+     2.2
+    ],
+    [
+     2.6,
+     0.62,
+     0.55,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-bee.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "card-dwm-lightblue.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 722,
+  "from": 8.7,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

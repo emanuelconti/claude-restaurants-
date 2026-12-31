@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "Here, nobody just paints their own house.",
+ "voice": null,
+ "seconds": 17.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Here, nobody just paints|*their own house.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "You ask the town. It sends|*the colours you may use.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "So people cross the sea|*just to look at walls.*",
+   "to": 8.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.25,
+   "text": "Who would cross town|*for your Tuesdays?*",
+   "to": 10.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-bur1.jpg",
+   "path": [
+    [
+     0,
+     0.8,
+     0.55,
+     1.6
+    ],
+    [
+     2.7,
+     0.64,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "un-bur3.jpg",
+   "path": [
+    [
+     0,
+     0.22,
+     0.5,
+     1.05
+    ],
+    [
+     2.85,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "un-bur2.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.53,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 8.15,
+   "photo": "un-b9.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.4,
+     0.455,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.7,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.0,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.75,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 92,
+  "from": 45.35,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

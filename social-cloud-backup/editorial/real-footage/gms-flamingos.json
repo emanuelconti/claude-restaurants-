@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Flamingos choose their friends.",
+ "voice": null,
+ "seconds": 11.9,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Flamingos choose|*their friends.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "And keep them|*for years.*",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "And walk away from|*those they can’t stand.*",
+   "to": 7.6
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 8.6,
+   "text": "Link in bio.",
+   "to": 11.9
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-flam3T.jpg",
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.05
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "un-flam2T.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.62,
+     0.47,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-flam1T.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.6,
+   "photo": "card-reviewed-dec05-5.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 219,
+  "from": 25.4,
+  "gain": 0.95,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

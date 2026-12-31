@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "Bring a friend. The mountain shrinks.",
+ "voice": null,
+ "seconds": 12.2,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Bring a friend.|*The mountain shrinks.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Alone, the same hill|*looks steeper.*",
+   "to": 5.2
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Together,|*it is just a hill.*",
+   "to": 7.8
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 8.9,
+   "text": "Link in bio.",
+   "to": 12.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-hike.jpg",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.12
+    ],
+    [
+     2.6,
+     0.48,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-hike.jpg",
+   "path": [
+    [
+     0,
+     0.8,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.7,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "un-friem.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.74,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.9,
+   "photo": "card-you-are-not-alone-2.jpg",
+   "path": [
+    [
+     0,
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.33,
+     0.5,
+     1.03
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 462,
+  "from": 12.5,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

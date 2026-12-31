@@ -1,0 +1,122 @@
+{
+ "brand": "gms",
+ "title": "They fixed this plate with gold.",
+ "voice": null,
+ "seconds": 13.0,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This plate broke.|*They fixed it with gold.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "Some were accused of breaking|*good bowls to get this.*",
+   "to": 5.9
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 6.05,
+   "text": "The broken part|*is the best part.*",
+   "to": 8.6
+  },
+  {
+   "style": "clean",
+   "y": 0.885,
+   "size": 84,
+   "at": 9.7,
+   "text": "Link in bio.",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-kin1T.jpg",
+   "path": [
+    [
+     0,
+     0.47,
+     0.72,
+     2.35
+    ],
+    [
+     2.8,
+     0.5,
+     0.7,
+     2.05
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "un-kin1T.jpg",
+   "path": [
+    [
+     0,
+     0.727,
+     0.5,
+     1.0
+    ],
+    [
+     3.25,
+     0.66,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 5.95,
+   "photo": "un-kin1T.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 8.7,
+   "photo": "card-imperfection-is-natural-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 191,
+  "from": -0.7,
+  "gain": 0.95,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

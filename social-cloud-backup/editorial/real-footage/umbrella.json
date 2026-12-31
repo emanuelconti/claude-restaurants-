@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "This car hides a gift in its door.",
+ "voice": null,
+ "seconds": 17.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This car hides a gift|*in its door.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "An umbrella.|*The car dries it for you.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "You pay for the car.|*You talk about the umbrella.*",
+   "to": 8.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.25,
+   "text": "What will Sunday’s guests|*talk about?*",
+   "to": 10.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-rr1P.jpg",
+   "path": [
+    [
+     0,
+     0.7,
+     0.615,
+     2.3
+    ],
+    [
+     2.6,
+     0.64,
+     0.6,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-rr1P.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.62,
+     2.3
+    ],
+    [
+     2.8,
+     0.42,
+     0.615,
+     2.1
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "un-rr1P.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.56,
+     1.45
+    ],
+    [
+     3.0,
+     0.5,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 8.15,
+   "photo": "un-h32.jpg",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.7,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 13.0,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 14.75,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 761,
+  "from": 14.35,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
