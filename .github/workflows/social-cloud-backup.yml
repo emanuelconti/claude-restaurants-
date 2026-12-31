@@ -126,6 +126,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          RUN_WENT: ${{ job.status }}
+          RUN_MODE: ${{ inputs.mode }}
         run: |
           state=$(gh api "repos/$GH_REPO/actions/workflows/social-cloud-watchdog.yml" --jq .state)
           if [ "$state" != active ]; then
@@ -134,3 +136,8 @@ jobs:
           fi
           gh workflow run social-cloud-watchdog.yml --repo "$GH_REPO" --ref claude/coao-8jloui -f smoke_test=false
           echo "Next recovery armed with the normal server-side wait."
+          # Owner, 30 December 2026: thirty a day on each profile. While a Reel of a full day waits within the hour the next run starts
+          # at once; after a run that went wrong, or that only checked, the timer above is enough.
+          if [ "$RUN_WENT" = success ] && { [ -z "$RUN_MODE" ] || [ "$RUN_MODE" = publish ]; } && [ "$(python social-cloud-backup/next_run.py)" = now ]; then
+            gh workflow run social-cloud-backup.yml --repo "$GH_REPO" --ref claude/coao-8jloui -f mode=publish -f brand=all && echo "A full day: the next run starts now."
+          fi
