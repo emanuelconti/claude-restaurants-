@@ -1,14 +1,14 @@
 {
- "written": "2026-12-31T06:40:55+00:00",
+ "written": "2026-12-31T08:47:46+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 104,
-    "total": 62,
-    "median": 0.0,
-    "at_zero": 74,
+    "posts": 109,
+    "total": 67,
+    "median": 0,
+    "at_zero": 76,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 67,
-      "median": 0,
+      "posts": 72,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -54,31 +54,31 @@
     "format": [
      {
       "name": "18",
-      "posts": 2,
-      "median": 6.0,
+      "posts": 3,
+      "median": 2,
       "best": 11,
       "few_posts": true
      },
      {
       "name": "19",
-      "posts": 1,
-      "median": 3,
+      "posts": 2,
+      "median": 1.5,
       "best": 3,
       "few_posts": true
      },
      {
-      "name": "20",
-      "posts": 4,
-      "median": 2.0,
-      "best": 4,
-      "few_posts": true
-     },
-     {
       "name": "12",
-      "posts": 25,
-      "median": 1,
+      "posts": 26,
+      "median": 1.0,
       "best": 5,
       "few_posts": false
+     },
+     {
+      "name": "20",
+      "posts": 5,
+      "median": 1,
+      "best": 4,
+      "few_posts": true
      },
      {
       "name": "21",
@@ -103,8 +103,8 @@
      },
      {
       "name": "6",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 2,
       "few_posts": true
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 64,
-      "median": 0.0,
+      "posts": 69,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -261,7 +261,7 @@
      },
      {
       "name": "16",
-      "posts": 5,
+      "posts": 9,
       "median": 0,
       "best": 5,
       "few_posts": true
@@ -302,16 +302,16 @@
       "few_posts": true
      },
      {
-      "name": "11",
+      "name": "15",
       "posts": 8,
       "median": 0.0,
-      "best": 1,
+      "best": 2,
       "few_posts": true
      },
      {
-      "name": "15",
-      "posts": 7,
-      "median": 0,
+      "name": "11",
+      "posts": 8,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 23,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 24,
+    "median": 0,
+    "at_zero": 23,
     "best": [],
     "kind": [],
     "format": [],
@@ -393,8 +393,8 @@
      },
      {
       "name": "15",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -430,10 +430,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 58,
-    "total": 89,
+    "posts": 60,
+    "total": 90,
     "median": 0.0,
-    "at_zero": 39,
+    "at_zero": 40,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -470,7 +470,7 @@
      },
      {
       "name": "Reel",
-      "posts": 37,
+      "posts": 39,
       "median": 0,
       "best": 8,
       "few_posts": false
@@ -492,13 +492,6 @@
       "few_posts": true
      },
      {
-      "name": "6",
-      "posts": 7,
-      "median": 3,
-      "best": 7,
-      "few_posts": true
-     },
-     {
       "name": "2",
       "posts": 1,
       "median": 3,
@@ -510,6 +503,13 @@
       "posts": 2,
       "median": 2.5,
       "best": 5,
+      "few_posts": true
+     },
+     {
+      "name": "6",
+      "posts": 8,
+      "median": 2.0,
+      "best": 7,
       "few_posts": true
      },
      {
@@ -528,8 +528,8 @@
      },
      {
       "name": "12",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 3,
       "few_posts": false
      },
@@ -600,7 +600,7 @@
      },
      {
       "name": "footage",
-      "posts": 34,
+      "posts": 36,
       "median": 0.0,
       "best": 8,
       "few_posts": false
@@ -615,18 +615,18 @@
     ],
     "hour": [
      {
-      "name": "16",
-      "posts": 1,
-      "median": 3,
-      "best": 3,
-      "few_posts": true
-     },
-     {
       "name": "13",
       "posts": 12,
       "median": 2.0,
       "best": 9,
       "few_posts": false
+     },
+     {
+      "name": "16",
+      "posts": 2,
+      "median": 2.0,
+      "best": 3,
+      "few_posts": true
      },
      {
       "name": "10",
@@ -672,8 +672,8 @@
      },
      {
       "name": "15",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -690,10 +690,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 61,
-    "total": 23,
-    "median": 0,
-    "at_zero": 50,
+    "posts": 68,
+    "total": 27,
+    "median": 0.0,
+    "at_zero": 54,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -712,19 +712,19 @@
       "layout": "punch"
      },
      {
-      "title": "3 signs you found a real Barcelona bar",
-      "score": 1,
-      "url": "https://www.instagram.com/p/DhQ1qkjjbwH/",
-      "id": "sp-2026-12-22-6",
-      "format": 14,
-      "layout": "punch"
+      "title": "In Spain, “now” never means now.",
+      "score": 2,
+      "url": "https://www.instagram.com/reel/DhkLnB6CVxf/",
+      "id": "sp-2026-12-30-21",
+      "format": 7,
+      "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 35,
-      "median": 0,
+      "posts": 42,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -739,15 +739,15 @@
     "format": [
      {
       "name": "6",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.5,
       "best": 12,
       "few_posts": false
      },
      {
       "name": "7",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.5,
       "best": 2,
       "few_posts": true
      },
@@ -760,8 +760,8 @@
      },
      {
       "name": "12",
-      "posts": 5,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -802,10 +802,10 @@
      },
      {
       "name": "19",
-      "posts": 6,
+      "posts": 10,
       "median": 0.0,
       "best": 0,
-      "few_posts": true
+      "few_posts": false
      },
      {
       "name": "2",
@@ -853,8 +853,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 32,
-      "median": 0.0,
+      "posts": 39,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -915,6 +915,13 @@
       "median": 0.0,
       "best": 12,
       "few_posts": false
+     },
+     {
+      "name": "09",
+      "posts": 7,
+      "median": 0,
+      "best": 2,
+      "few_posts": true
      },
      {
       "name": "21",
@@ -985,10 +992,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 62,
-    "total": 125,
+    "posts": 66,
+    "total": 128,
     "median": 0.0,
-    "at_zero": 42,
+    "at_zero": 44,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1018,7 +1025,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 37,
+      "posts": 41,
       "median": 1,
       "best": 55,
       "few_posts": false
@@ -1055,8 +1062,8 @@
      },
      {
       "name": "12",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 23,
+      "median": 0,
       "best": 55,
       "few_posts": false
      },
@@ -1069,8 +1076,8 @@
      },
      {
       "name": "11",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -1127,7 +1134,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 33,
+      "posts": 37,
       "median": 1,
       "best": 55,
       "few_posts": false
@@ -1212,17 +1219,17 @@
       "few_posts": true
      },
      {
-      "name": "21",
-      "posts": 7,
-      "median": 0,
+      "name": "09",
+      "posts": 8,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
      {
-      "name": "09",
-      "posts": 4,
-      "median": 0.0,
-      "best": 1,
+      "name": "21",
+      "posts": 7,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {

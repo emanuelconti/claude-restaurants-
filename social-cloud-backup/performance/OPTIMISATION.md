@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-31 06:40 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-31 08:47 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,48 +8,48 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 19 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 104 posts, 62 in all, median 0, 74 at zero.
+**instagram** (likes, comments, shares): 109 posts, 67 in all, median 0, 76 at zero.
 - best: 11 · How long should a hug last? (format 18)
 - best: 5 · “Text me when you're home.” It means love. (format 12)
 - best: 4 · You asked for a sign. Here are six. (format 20)
-- median by kind: Reel 0 (n=67, best 11), carousel 0 (n=37, best 1)
-- median by format: 18* 6 (n=2, best 11), 19* 3 (n=1, best 3), 20* 2 (n=4, best 4), 12 1 (n=25, best 5), 21* 1 (n=2, best 2), 3* 0.5 (n=2, best 1)
-- median by layout: footage 0 (n=64, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=8, best 0), voicepaper* 0 (n=3, best 0)
-- median by hour: 18* 1 (n=5, best 3), 21* 1 (n=9, best 2), 23* 1 (n=3, best 2), 13 0 (n=11, best 11), 16* 0 (n=5, best 5), 19* 0 (n=5, best 4)
+- median by kind: Reel 0 (n=72, best 11), carousel 0 (n=37, best 1)
+- median by format: 18* 2 (n=3, best 11), 19* 1.5 (n=2, best 3), 12 1 (n=26, best 5), 20* 1 (n=5, best 4), 21* 1 (n=2, best 2), 3* 0.5 (n=2, best 1)
+- median by layout: footage 0 (n=69, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=8, best 0), voicepaper* 0 (n=3, best 0)
+- median by hour: 18* 1 (n=5, best 3), 21* 1 (n=9, best 2), 23* 1 (n=3, best 2), 13 0 (n=11, best 11), 16* 0 (n=9, best 5), 19* 0 (n=5, best 4)
 
-**threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
+**threads** (likes, comments, shares): 23 posts, 0 in all, median 0, 23 at zero.
 
-**youtube** (views): 58 posts, 89 in all, median 0, 39 at zero.
+**youtube** (views): 60 posts, 90 in all, median 0, 40 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
 - best: 10 · 3 questions to ask a friend before the year ends
 - best: 9 · Five texts for the friend who's quiet this December
-- median by kind: carousel 0 (n=21, best 12), Reel 0 (n=37, best 8)
-- median by format: 18* 5 (n=2, best 8), 7* 5 (n=1, best 5), 6* 3 (n=7, best 7), 2* 3 (n=1, best 3), 3* 2.5 (n=2, best 5), 15* 1.5 (n=4, best 12)
-- median by layout: bold* 5 (n=3, best 5), other* 0.5 (n=8, best 10), list 0 (n=10, best 12), footage 0 (n=34, best 8), voicepaper* 0 (n=3, best 0)
-- median by hour: 16* 3 (n=1, best 3), 13 2 (n=12, best 9), 10* 0 (n=8, best 12), 08* 0 (n=9, best 10), 09* 0 (n=7, best 7), 12* 0 (n=7, best 5)
+- median by kind: carousel 0 (n=21, best 12), Reel 0 (n=39, best 8)
+- median by format: 18* 5 (n=2, best 8), 7* 5 (n=1, best 5), 2* 3 (n=1, best 3), 3* 2.5 (n=2, best 5), 6* 2 (n=8, best 7), 15* 1.5 (n=4, best 12)
+- median by layout: bold* 5 (n=3, best 5), other* 0.5 (n=8, best 10), list 0 (n=10, best 12), footage 0 (n=36, best 8), voicepaper* 0 (n=3, best 0)
+- median by hour: 13 2 (n=12, best 9), 16* 2 (n=2, best 3), 10* 0 (n=8, best 12), 08* 0 (n=9, best 10), 09* 0 (n=7, best 7), 12* 0 (n=7, best 5)
 
 ## sp
 
 Followers: 1056 (was 1055 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 61 posts, 23 in all, median 0, 50 at zero.
+**instagram** (likes, comments, shares): 68 posts, 27 in all, median 0, 54 at zero.
 - best: 12 · “I only had a salad.” Every group has one. (format 6)
 - best: 2 · Nadie te cuenta esto de la cena de Navidad (format 7)
-- best: 1 · 3 signs you found a real Barcelona bar (format 14)
-- median by kind: Reel 0 (n=35, best 12), carousel 0 (n=26, best 2)
-- median by format: 6 0 (n=11, best 12), 7* 0 (n=5, best 2), 1* 0 (n=3, best 1), 12* 0 (n=5, best 1), 14* 0 (n=5, best 1), 5* 0 (n=3, best 1)
-- median by layout: footage 0 (n=32, best 12), punch 0 (n=13, best 2), native* 0 (n=8, best 0), other* 0 (n=5, best 0), voicepaper* 0 (n=3, best 0)
-- median by hour: 20* 1 (n=3, best 1), 16* 0.5 (n=2, best 1), 23* 0.5 (n=4, best 1), 11 0 (n=10, best 12), 21* 0 (n=7, best 2), 13* 0 (n=8, best 1)
+- best: 2 · In Spain, “now” never means now. (format 7)
+- median by kind: Reel 0 (n=42, best 12), carousel 0 (n=26, best 2)
+- median by format: 6 0.5 (n=12, best 12), 7* 0.5 (n=6, best 2), 1* 0 (n=3, best 1), 12* 0 (n=6, best 1), 14* 0 (n=5, best 1), 5* 0 (n=3, best 1)
+- median by layout: footage 0 (n=39, best 12), punch 0 (n=13, best 2), native* 0 (n=8, best 0), other* 0 (n=5, best 0), voicepaper* 0 (n=3, best 0)
+- median by hour: 20* 1 (n=3, best 1), 16* 0.5 (n=2, best 1), 23* 0.5 (n=4, best 1), 11 0 (n=10, best 12), 09* 0 (n=7, best 2), 21* 0 (n=7, best 2)
 
 ## sin
 
 Followers: 26 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 62 posts, 125 in all, median 0, 42 at zero.
+**instagram** (likes, comments, shares): 66 posts, 128 in all, median 0, 44 at zero.
 - best: 55 · This hole was built to switch off gravity. (format 12)
 - best: 13 · This truck was built to be slower than you. (format 12)
 - best: 12 · This parachute was built for a cannon. (format 19)
-- median by kind: Reel 1 (n=37, best 55), carousel 0 (n=25, best 1)
-- median by format: 18* 2 (n=3, best 3), 19* 1.5 (n=6, best 12), 6* 1 (n=1, best 1), 12 0 (n=20, best 55), 7* 0 (n=8, best 7), 11* 0 (n=3, best 1)
-- median by layout: footage 1 (n=33, best 55), drawn* 1 (n=1, best 1), other* 0 (n=4, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=3, best 0)
+- median by kind: Reel 1 (n=41, best 55), carousel 0 (n=25, best 1)
+- median by format: 18* 2 (n=3, best 3), 19* 1.5 (n=6, best 12), 6* 1 (n=1, best 1), 12 0 (n=23, best 55), 7* 0 (n=8, best 7), 11* 0 (n=4, best 1)
+- median by layout: footage 1 (n=37, best 55), drawn* 1 (n=1, best 1), other* 0 (n=4, best 1), native* 0 (n=8, best 0), punch 0 (n=13, best 0), voicepaper* 0 (n=3, best 0)
 - median by hour: 14* 6.5 (n=2, best 13), 15* 1 (n=6, best 55), 18* 1 (n=5, best 7), 10* 1 (n=3, best 2), 20* 0 (n=5, best 12), 17* 0 (n=8, best 8)
