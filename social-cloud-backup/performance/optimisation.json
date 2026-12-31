@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T10:17:49+00:00",
+ "written": "2026-12-31T10:49:20+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -690,10 +690,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 76,
+    "posts": 78,
     "total": 30,
     "median": 0.0,
-    "at_zero": 60,
+    "at_zero": 62,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -723,7 +723,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 50,
+      "posts": 52,
       "median": 0.0,
       "best": 12,
       "few_posts": false
@@ -774,7 +774,7 @@
      },
      {
       "name": "19",
-      "posts": 17,
+      "posts": 19,
       "median": 0,
       "best": 1,
       "few_posts": false
@@ -802,8 +802,8 @@
      },
      {
       "name": "18",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -853,7 +853,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 47,
+      "posts": 49,
       "median": 0,
       "best": 12,
       "few_posts": false
@@ -864,6 +864,13 @@
       "median": 0,
       "best": 2,
       "few_posts": false
+     },
+     {
+      "name": "drawn",
+      "posts": 1,
+      "median": 0,
+      "best": 0,
+      "few_posts": true
      },
      {
       "name": "native",
@@ -881,8 +888,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -911,7 +918,7 @@
      },
      {
       "name": "11",
-      "posts": 11,
+      "posts": 13,
       "median": 0,
       "best": 12,
       "few_posts": false
