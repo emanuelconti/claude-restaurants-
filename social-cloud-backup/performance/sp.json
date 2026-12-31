@@ -1,13 +1,58 @@
 {
   "schema_version": 5,
   "followers": 1056,
-  "media_count": 397,
-  "insights_error": "GET 18352303699258092/insights: (#10) Application does not have permission for this action",
+  "media_count": 400,
+  "insights_error": "GET 18124203773026186/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sp",
   "account": "trysocialperks",
   "timezone": "Europe/Madrid",
   "posts": [
+    {
+      "media_id": "18124203773026186",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "This island starts its year in total silence.",
+      "stamp": "2026-12-31T23:47:40+01:00",
+      "local_hour": 23,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhoVZIZyU_T/"
+    },
+    {
+      "media_id": "17937081915164486",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "This house is covered in real gold.",
+      "stamp": "2026-12-31T22:17:32+01:00",
+      "local_hour": 22,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhoLFqZMoAn/"
+    },
+    {
+      "media_id": "18137207455689782",
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "insights_status": "unavailable",
+      "title": "This perfume was not for sale.",
+      "stamp": "2026-12-31T21:47:58+01:00",
+      "local_hour": 21,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhoHr27CMin/"
+    },
     {
       "media_id": "18352303699258092",
       "format": "REELS",
@@ -712,56 +757,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhiLlIaBh_p/"
-    },
-    {
-      "media_id": "17922662346514241",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "\u201cNext year, fewer bars.\u201d Sure.",
-      "stamp": "2026-12-29T10:47:47+01:00",
-      "local_hour": 10,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhhyjkKSUVJ/"
-    },
-    {
-      "media_id": "18115414129908894",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "A new member. First month paid by someone else.",
-      "stamp": "2026-12-28T23:15:16+01:00",
-      "local_hour": 23,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhgjTRrOngD/"
-    },
-    {
-      "media_id": "18135699092475062",
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "insights_status": "unavailable",
-      "title": "Watch this class disappear.",
-      "stamp": "2026-12-28T21:25:24+01:00",
-      "local_hour": 21,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhgWuXkAU0w/"
     }
   ],
   "limits": "Instagram views requested separately for SocialPerks when granted; other insight counters remain unavailable unless collected; null means unavailable, never zero. Views are not unique people, sales or conversions. Compare equal-age posts within the same format; no demographic inference.",
-  "market_date": "2026-12-31",
-  "taken_at": "2026-12-31T20:24:04+00:00",
+  "market_date": "2027-01-01",
+  "taken_at": "2026-12-31T23:37:55+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 0,
@@ -775,8 +775,8 @@
     },
     {
       "local_hour": 10,
-      "posts": 6,
-      "median_public_interactions": 0.0
+      "posts": 5,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 11,
@@ -815,15 +815,10 @@
     },
     {
       "local_hour": 21,
-      "posts": 2,
-      "median_public_interactions": 0.0
-    },
-    {
-      "local_hour": 23,
       "posts": 1,
-      "median_public_interactions": 1
+      "median_public_interactions": 0
     }
   ],
   "view_cohorts": [],
-  "timing_status": "editor review required before changing schedule"
+  "timing_status": "insufficient comparable samples"
 }
