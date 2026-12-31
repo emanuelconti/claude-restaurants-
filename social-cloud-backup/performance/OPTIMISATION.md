@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-31 13:55 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2026-12-31 14:23 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -17,7 +17,7 @@ Followers: 20 (was 20 on 2026-12-22).
 - median by layout: footage 0 (n=72, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=8, best 0), voicepaper* 0 (n=3, best 0)
 - median by hour: 18* 1 (n=5, best 3), 21* 1 (n=9, best 2), 23* 1 (n=3, best 2), 13 0 (n=11, best 11), 16 0 (n=10, best 5), 19* 0 (n=5, best 4)
 
-**threads** (likes, comments, shares): 23 posts, 0 in all, median 0, 23 at zero.
+**threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
 
 **youtube** (views): 60 posts, 92 in all, median 0, 40 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
