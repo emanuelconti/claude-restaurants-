@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These houses were built to lean.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These houses were built|*to lean forward.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "A few centimetres,|*on purpose.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The stairs are too narrow.|*So furniture flies.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "Up on a rope,|*without hitting the wall.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Would you trust|*the rope?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ams3T.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.418,
+     1.45
+    ],
+    [
+     2.7,
+     0.56,
+     0.395,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-ams3T.jpg",
+   "path": [
+    [
+     0.0,
+     0.33,
+     0.42,
+     1.9
+    ],
+    [
+     2.7,
+     0.62,
+     0.38,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-amst.jpg",
+   "path": [
+    [
+     0.0,
+     0.19,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.31,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-ams3T.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.55,
+     2.4
+    ],
+    [
+     2.65,
+     0.35,
+     0.432,
+     2.4
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-amst2.jpg",
+   "path": [
+    [
+     0.0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.34,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 859,
+  "from": 10.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

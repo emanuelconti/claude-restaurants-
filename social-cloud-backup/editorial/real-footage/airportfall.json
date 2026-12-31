@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This airport was built around a waterfall.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This airport was built|*around a waterfall.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "40 metres,|*straight down.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The water is rain|*from the roof.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "It feeds the garden,|*then goes up again.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Would you|*miss your flight?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-jewel.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.36,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-jewel.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.3,
+     1.8
+    ],
+    [
+     2.7,
+     0.36,
+     0.7,
+     1.8
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-jewel.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.3,
+     1.7
+    ],
+    [
+     2.75,
+     0.54,
+     0.3,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-jewel.jpg",
+   "path": [
+    [
+     0.0,
+     0.74,
+     0.6,
+     1.5
+    ],
+    [
+     2.65,
+     0.54,
+     0.6,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-jewel.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.62,
+     1.7
+    ],
+    [
+     3.0,
+     0.36,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 60,
+  "from": 14.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

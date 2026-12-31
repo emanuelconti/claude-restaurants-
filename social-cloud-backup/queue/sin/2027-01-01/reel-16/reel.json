@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "title": "This temple was built with almost no straight lines.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This temple was built with almost no straight lines.\n\nThe Parthenon, Athens. For 2,000 years its curves were explained as a trick for the eye. In September 2026 a mathematician at Oxford published the sums: the trick doesn’t work.\n\nPhotos: Unsplash. Source: Scientific American.\n\nSources: Scientific American; Smithsonian.\n\n#parthenon #athens #greece #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 621",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "Scientific American",
+    "Smithsonian"
+  ],
+  "footage": [
+    "Unsplash, photo 1594048234320-f2caf3dac5c0 (the Parthenon; more sky above it), Unsplash License",
+    "Unsplash, photo 1555993539-1732b0258235 (the Parthenon from below; more sky above it), Unsplash License",
+    "Unsplash, photo 1503152394-c571994fd383 (the Parthenon and its rocks; more sky above it), Unsplash License",
+    "Unsplash, photo 1603565816030-6b389eeb23cb (the Acropolis at sunset), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Parthenon",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "title": "This statue was built to walk.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This statue was built to walk.\n\nEaster Island. In a test, 18 people with ropes walked a 4.35-ton copy for 100 metres in 40 minutes. In 2025 the same researchers showed why the statues lean forward: to move.\n\nPhotos: Unsplash. Source: Binghamton University.\n\nSources: Binghamton University; University of Arizona.\n\n#easterisland #moai #rapanui #archaeology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 829",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "Binghamton University",
+    "University of Arizona"
+  ],
+  "footage": [
+    "Unsplash, photo 1524536120883-854d2c00bf1f (moai at Rano Raraku; more sky above it), Unsplash License",
+    "Unsplash, photo 1773991869210-00689b414c4d (moai at sunrise; more sky above it), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the statues of Easter Island",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This temple was built from the roof down.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This temple was built|*from the roof down.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It was carved|*out of one mountain.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "200,000 tons of rock|*were taken away.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "One mistake at the top,|*and no way back.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Where would *you*|start?",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-kail.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-kail.jpg",
+   "path": [
+    [
+     0.0,
+     0.78,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-kail.jpg",
+   "path": [
+    [
+     0.0,
+     0.33,
+     0.69,
+     1.6
+    ],
+    [
+     2.75,
+     0.66,
+     0.69,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-kail.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.36,
+     1.6
+    ],
+    [
+     2.65,
+     0.6,
+     0.36,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-kail.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 11,
+  "from": 61.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

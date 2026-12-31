@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-03",
+  "title": "These trees were built to be chimneys.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "These trees were built to be chimneys.\n\nGardens by the Bay, Singapore. Some Supertrees are the air outlets of the cooled greenhouses and of the plant that runs them. Others carry solar panels.\n\nPhotos: Unsplash. Source: Gardens by the Bay.\n\nSources: Gardens by the Bay; Ingenia.\n\n#singapore #gardensbythebay #supertree #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 366",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "Gardens by the Bay",
+    "Ingenia"
+  ],
+  "footage": [
+    "Unsplash, photo 1506351421178-63b52a2d2562 (the Supertrees), Unsplash License",
+    "Unsplash, photo 1496939376851-89342e90adcd (the glass gardens at night), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Gardens by the Bay",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

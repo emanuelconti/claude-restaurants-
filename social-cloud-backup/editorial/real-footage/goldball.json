@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This tower was built around a 660-ton ball.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tower was built|around *a 660-ton ball.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It hangs near the top,|*from steel cables.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Wind pushes the tower.|*The ball pulls back.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "In one typhoon|*it swung a whole metre.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Would you|*stand next to it?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-tai2T.jpg",
+   "path": [
+    [
+     0.0,
+     0.305,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.305,
+     0.46,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-tai2T.jpg",
+   "path": [
+    [
+     0.0,
+     0.305,
+     0.42,
+     1.9
+    ],
+    [
+     2.7,
+     0.305,
+     0.394,
+     2.3
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-tai1.jpg",
+   "path": [
+    [
+     0.0,
+     0.69,
+     0.34,
+     1.5
+    ],
+    [
+     2.75,
+     0.77,
+     0.34,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-tai2T.jpg",
+   "path": [
+    [
+     0.0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.44,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-tai1.jpg",
+   "path": [
+    [
+     0.0,
+     0.73,
+     0.315,
+     1.9
+    ],
+    [
+     3.0,
+     0.73,
+     0.345,
+     1.5
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 196,
+  "from": 76.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

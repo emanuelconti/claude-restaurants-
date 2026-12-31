@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "title": "They once turned this arena into a sea.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "They once turned this arena into a sea.\n\nThe Colosseum, Rome. Ancient writers describe sea battles for its opening. An engineer worked out that tanks nearby could have flooded it in about 40 minutes; with the aqueduct alone, over two hours.\n\nPhotos: Unsplash. Source: National Geographic.\n\nSources: National Geographic; Science Friday.\n\n#colosseum #rome #romanempire #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 519",
+  "format": 12,
+  "slot": 17,
+  "sources": [
+    "National Geographic",
+    "Science Friday"
+  ],
+  "footage": [
+    "Unsplash, photo 1552832230-c0197dd311b5 (the Colosseum at dusk; more sky above it), Unsplash License",
+    "Unsplash, photo 1555992828-ca4dbe41d294 (the Colosseum from above), Unsplash License",
+    "Unsplash, photo 1515542622106-78bda8ba0e5b (the Colosseum from below), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Colosseum",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

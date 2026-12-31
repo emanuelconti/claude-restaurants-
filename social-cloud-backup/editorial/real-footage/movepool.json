@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This pool was built to move.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This pool was built|*to move.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "57 floors up,|*on top of three towers.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The towers sway.|*Each one by itself.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "So under the water|*there are 500 jacks.*",
+   "to": 10.3
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Still going|*for a swim?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-mbs1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.2
+    ],
+    [
+     2.7,
+     0.55,
+     0.453,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-mbs1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.455,
+     1.7
+    ],
+    [
+     2.7,
+     0.65,
+     0.455,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-mbs3.jpg",
+   "path": [
+    [
+     0.0,
+     0.19,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.3,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-mbs2.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.62,
+     0.55,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-mbs1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.45,
+     1.8
+    ],
+    [
+     3.0,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 160,
+  "from": 27.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

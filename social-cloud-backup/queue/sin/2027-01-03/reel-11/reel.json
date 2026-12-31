@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-03",
+  "title": "This dam was built with ice water inside.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This dam was built with ice water inside.\n\nHoover Dam, 1935. Setting concrete gets hot. Poured in one go, it would have needed 125 years to cool, so the builders cast it in blocks and ran ice water through them.\n\nPhotos: Unsplash. Source: Bureau of Reclamation.\n\nSources: Bureau of Reclamation; ASCE.\n\n#hooverdam #engineering #concrete #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 659",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "Bureau of Reclamation",
+    "ASCE"
+  ],
+  "footage": [
+    "Unsplash, photo 1579104172475-1579fac030e8 (the Hoover Dam from its top; more sky above it, stronger colours), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Hoover Dam",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

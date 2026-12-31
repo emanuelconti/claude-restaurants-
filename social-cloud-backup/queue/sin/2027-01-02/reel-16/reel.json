@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This car was built to empty its own tank.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This car was built to empty its own tank.\n\nBugatti Chiron. At its limited top speed of 420 km/h, a full tank of 100 litres lasts about nine minutes. Some tests say even less.\n\nPhotos: Unsplash. Source: Autocar.\n\nSources: Autocar; Top Gear.\n\n#bugatti #chiron #hypercar #cars",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 841",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "Autocar",
+    "Top Gear"
+  ],
+  "footage": [
+    "Unsplash, photo 1544636331-e26879cd4d9b (a Bugatti Chiron), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, a Bugatti Chiron",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

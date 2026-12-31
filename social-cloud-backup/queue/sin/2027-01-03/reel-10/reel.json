@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-03",
+  "title": "This desert city was built with a swimming pool.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This desert city was built with a swimming pool.\n\nPetra, Jordan. Next to its great temple archaeologists found a pool about 43 by 24 metres with a pavilion in the middle, fed by channels cut in the rock.\n\nPhotos: Unsplash. Source: Archaeology Magazine.\n\nSources: Archaeology Magazine; Penn Museum.\n\n#petra #jordan #desert #archaeology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 251",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "Archaeology Magazine",
+    "Penn Museum"
+  ],
+  "footage": [
+    "Unsplash, photo 1501232060322-aa87215ab531 (the Treasury; more sky above it), Unsplash License",
+    "Unsplash, photo 1580834341580-8c17a3a630ca (the Treasury from above; more rock above it), Unsplash License",
+    "Unsplash, photo 1579606032821-4e6161c81bd3 (the Treasury with a camel), Unsplash License",
+    "Unsplash, photo 1548786811-dd6e453ccca7 (the Monastery), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Petra",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

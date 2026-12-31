@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "title": "This monument has a secret room.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This monument has a secret room.\n\nMount Rushmore. The tunnel was blasted from 1938 to 1939 and never finished. In 1998 sixteen porcelain panels with the story of the country were sealed in its floor. It is closed to the public.\n\nPhotos: Unsplash. Source: National Park Service.\n\nSources: National Park Service; History.\n\n#mountrushmore #secret #history #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 709",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "National Park Service",
+    "History"
+  ],
+  "footage": [
+    "Unsplash, photo 1551202543-28069863dfa5 (Mount Rushmore; more sky above it), Unsplash License",
+    "Unsplash, photo 1447727214830-cbcbf097b52c (Mount Rushmore from close), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Mount Rushmore",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

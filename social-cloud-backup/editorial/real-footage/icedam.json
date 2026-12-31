@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This dam was built with ice water inside.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This dam was built|*with ice water inside.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "In one block, it would take|*125 years to cool.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "So: 582 miles of pipe,|*full of ice water.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "The pipes are still there,|*filled with grout.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Would you|*have waited?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-hoovC.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.14
+    ],
+    [
+     2.7,
+     0.5,
+     0.478,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-hoovC.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.6,
+     1.7
+    ],
+    [
+     2.7,
+     0.5,
+     0.69,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-hoovC.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.74,
+     1.95
+    ],
+    [
+     2.75,
+     0.55,
+     0.74,
+     1.95
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-hoovC.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.66,
+     1.5
+    ],
+    [
+     2.65,
+     0.5,
+     0.6,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-hoovC.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.47,
+     1.5
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.14
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 659,
+  "from": 22.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

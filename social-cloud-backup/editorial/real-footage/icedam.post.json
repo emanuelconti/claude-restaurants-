@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-03",
+ "slot": 11,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-03-icedam/icedam-1.jpg",
+  "editorial/sources/2027-01-03-icedam/icedam-2.jpg",
+  "editorial/sources/2027-01-03-icedam/icedam-3.jpg",
+  "editorial/sources/2027-01-03-icedam/icedam-4.jpg",
+  "editorial/sources/2027-01-03-icedam/icedam-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Unsplash, the Hoover Dam",
+   "license": "Unsplash License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "Unsplash, photo 1579104172475-1579fac030e8 (the Hoover Dam from its top; more sky above it, stronger colours), Unsplash License"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This dam was built with ice water inside.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "In one block, it would take|125 years to cool.",
+  "So: 582 miles of pipe,|full of ice water.",
+  "The pipes are still there,|filled with grout."
+ ],
+ "gives": "the largest fridge ever poured",
+ "cta": {
+  "title": "Would you have waited?",
+  "line": "125 years."
+ },
+ "body": "Hoover Dam, 1935. Setting concrete gets hot. Poured in one go, it would have needed 125 years to cool, so the builders cast it in blocks and ran ice water through them.\n\nPhotos: Unsplash. Source: Bureau of Reclamation.",
+ "tags": "#hooverdam #engineering #concrete #history",
+ "sources": [
+  "Bureau of Reclamation",
+  "ASCE"
+ ],
+ "facts": [
+  "usbr.gov, Hoover Dam, concrete: 125 years to cool in a single pour; 582 miles of one-inch pipe with refrigerated water, then filled with grout",
+  "asce.org, Hoover Dam"
+ ],
+ "music": "Mixkit, free stock music, track 659"
+}

@@ -1,0 +1,49 @@
+{
+ "brand": "sin",
+ "date": "2027-01-01",
+ "slot": 15,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-01-crookedboat/crookedboat-1.jpg",
+  "editorial/sources/2027-01-01-crookedboat/crookedboat-2.jpg",
+  "editorial/sources/2027-01-01-crookedboat/crookedboat-3.jpg",
+  "editorial/sources/2027-01-01-crookedboat/crookedboat-4.jpg",
+  "editorial/sources/2027-01-01-crookedboat/crookedboat-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Unsplash, gondolas in Venice",
+   "license": "Unsplash License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "Unsplash, photo 1523906834658-6e24ef2386f9 (a gondola by the Rialto bridge), Unsplash License",
+  "Unsplash, photo 1511135570219-bbad9a02f103 (a gondola at dusk), Unsplash License"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This boat was built crooked.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+ "points": [
+  "One side is wider.|By 24 centimetres.",
+  "One oar pushes|only on one side.",
+  "Make it straight,|and it goes in circles."
+ ],
+ "gives": "a mistake that took centuries to perfect",
+ "cta": {
+  "title": "What else is wrong on purpose?",
+  "line": "Send us one."
+ },
+ "body": "The gondola, Venice. Its left side is 24 centimetres wider than the right one, so that a single oar on the right drives it straight ahead.\n\nPhotos: Unsplash. Source: Traveller.",
+ "tags": "#venice #gondola #boat #design",
+ "sources": [
+  "Traveller",
+  "Socks Studio"
+ ],
+ "facts": [
+  "traveller.com.au: why the Venetian gondola looks lopsided, the left side is 24 cm wider than the right",
+  "socks-studio.com: geometry of the Venetian gondola"
+ ],
+ "music": "Mixkit, free stock music, track 57"
+}

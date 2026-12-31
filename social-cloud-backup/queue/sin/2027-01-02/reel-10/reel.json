@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "This tower was built around a 660-ton ball.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This tower was built around a 660-ton ball.\n\nTaipei 101. The golden ball hangs between the 87th and 92nd floors and calms the tower in the wind. On 8 August 2015, in typhoon Soudelor, it swung a full metre.\n\nPhotos: Unsplash. Source: Guinness World Records.\n\nSources: Guinness World Records; Taiwan News.\n\n#taipei101 #taiwan #skyscraper #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 196",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "Guinness World Records",
+    "Taiwan News"
+  ],
+  "footage": [
+    "Unsplash, photo 1609147110688-83b5fd1288e8 (Taipei 101; more sky above it), Unsplash License",
+    "Unsplash, photo 1470004914212-05527e49370b (Taipei 101 at sunset), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Taipei 101",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

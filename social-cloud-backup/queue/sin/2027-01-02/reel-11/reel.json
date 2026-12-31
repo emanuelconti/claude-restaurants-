@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "One of these stones came from 750 km away.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "One of these stones came from 750 km away.\n\nStonehenge, England. In August 2024 a study found that its Altar Stone, half buried in the middle, comes from north-east Scotland, at least 750 kilometres away. Nobody knows how it got there.\n\nPhotos: Unsplash. Source: UCL.\n\nSources: UCL; NPR.\n\n#stonehenge #england #scotland #archaeology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 22",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "UCL",
+    "NPR"
+  ],
+  "footage": [
+    "Unsplash, photo 1599833975787-5c143f373c30 (Stonehenge), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Stonehenge",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

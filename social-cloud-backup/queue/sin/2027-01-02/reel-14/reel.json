@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "title": "This tower was finished by a helicopter.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This tower was finished by a helicopter.\n\nCN Tower, Toronto. A Sikorsky Skycrane called Olga carried up the antenna in 44 pieces. Workers bolted each one while the city watched from below.\n\nPhotos: Unsplash. Source: CBC.\n\nSources: CBC; Toronto Public Library.\n\n#cntower #toronto #canada #helicopter",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 153",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "CBC",
+    "Toronto Public Library"
+  ],
+  "footage": [
+    "Unsplash, photo 1566438480900-0609be27a4be (the CN Tower; more sky above it), Unsplash License",
+    "Unsplash, photo 1517935706615-2717063c2225 (Toronto at sunrise; more sky above it), Unsplash License",
+    "Unsplash, photo 1610509659326-b35b9b15bf51 (Toronto and the Moon; more sky above it), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the CN Tower in Toronto",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

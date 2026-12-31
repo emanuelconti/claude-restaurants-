@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-03",
+  "title": "These houses were built to lean forward.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "These houses were built to lean forward.\n\nAmsterdam. Many canal houses lean towards the street so that goods hoisted on the hook at the top don’t hit the front. Others lean because the ground gave way.\n\nPhotos: Unsplash. Source: 99% Invisible.\n\nSources: 99% Invisible; DutchReview.\n\n#amsterdam #canalhouses #architecture #netherlands",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 859",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "99% Invisible",
+    "DutchReview"
+  ],
+  "footage": [
+    "Unsplash, photo 1517736996303-4eec4a66bb17 (canal houses with their hooks; more sky above them), Unsplash License",
+    "Unsplash, photo 1512470876302-972faa2aa9a4 and 1534351590666-13e3e96b5017 (canals of Amsterdam), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Amsterdam",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

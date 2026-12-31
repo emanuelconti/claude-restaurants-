@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "title": "This boat was built crooked.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This boat was built crooked.\n\nThe gondola, Venice. Its left side is 24 centimetres wider than the right one, so that a single oar on the right drives it straight ahead.\n\nPhotos: Unsplash. Source: Traveller.\n\nSources: Traveller; Socks Studio.\n\n#venice #gondola #boat #design",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 57",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "Traveller",
+    "Socks Studio"
+  ],
+  "footage": [
+    "Unsplash, photo 1523906834658-6e24ef2386f9 (a gondola by the Rialto bridge), Unsplash License",
+    "Unsplash, photo 1511135570219-bbad9a02f103 (a gondola at dusk), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, gondolas in Venice",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

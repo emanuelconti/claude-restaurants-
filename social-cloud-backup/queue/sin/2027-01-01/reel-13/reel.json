@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "title": "This pool was built to move.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This pool was built to move.\n\nMarina Bay Sands, Singapore. The pool runs across three towers that move apart in the wind. Four joints let it follow them, and 500 jacks can level it as the building settles.\n\nPhotos: Unsplash. Source: engineering.com.\n\nSources: engineering.com; Aquatics International.\n\n#singapore #marinabaysands #engineering #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 160",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "engineering.com",
+    "Aquatics International"
+  ],
+  "footage": [
+    "Unsplash, photo 1525625293386-3f8f99389edd (Marina Bay Sands; more sky above it), Unsplash License",
+    "Unsplash, photo 1565967511849-76a60a516170 (Marina Bay Sands and the Merlion), Unsplash License",
+    "Unsplash, photo 1496939376851-89342e90adcd (Marina Bay at night), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Marina Bay Sands",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

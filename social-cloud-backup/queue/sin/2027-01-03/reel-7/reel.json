@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-03",
+  "title": "This church was built to lose to a hill.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This church was built to lose to a hill.\n\nSagrada Família, Barcelona. In 2026 its highest tower reached 172.5 metres. Gaudí had planned it just below Montjuïc, because the work of man should not rise above the work of God.\n\nPhotos: Unsplash. Source: Catalan News.\n\nSources: Catalan News; My Modern Met.\n\n#sagradafamilia #barcelona #gaudi #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 527",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "Catalan News",
+    "My Modern Met"
+  ],
+  "footage": [
+    "Unsplash, photo 1583422409516-2895a77efded (Barcelona from above), Unsplash License",
+    "Unsplash, photo 1656597787628-62741d181641 (the Sagrada Família from below), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Sagrada Família",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

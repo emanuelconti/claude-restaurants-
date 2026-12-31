@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This temple was built from the roof down.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This temple was built from the roof down.\n\nKailasa temple, Ellora, India, 8th century. It was cut downwards out of a single cliff, elephants included. Estimates of the rock removed start at 200,000 tons.\n\nPhotos: Unsplash. Source: My Modern Met.\n\nSources: My Modern Met; Artnet.\n\n#ellora #india #temple #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 11",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "My Modern Met",
+    "Artnet"
+  ],
+  "footage": [
+    "Unsplash, photo 1701430662597-ff86c1cba95a (the Kailasa temple at Ellora), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Kailasa temple in Ellora",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This church was built to lose to a hill.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This church was built|*to lose to a hill.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "The tallest church on Earth:|*172.5 metres.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The hill next door:|*177 metres.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "Gaudí wouldn’t outdo|*the work of God.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Would you stop|*five metres short?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-sagr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.56,
+     1.7
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-sagr3.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-sagr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.3,
+     1.7
+    ],
+    [
+     2.75,
+     0.6,
+     0.3,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-sagr3.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-sagr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.53,
+     1.6
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 527,
+  "from": 53.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

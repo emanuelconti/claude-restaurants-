@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "title": "This pyramid was built to be invisible.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This pyramid was built to be invisible.\n\nThe Louvre pyramid, Paris, 1989. Architect I. M. Pei wanted glass with no green tint, so that the old palace kept its colour. It didn’t exist: a French maker spent two years creating it.\n\nPhotos: Unsplash. Source: The Louvre.\n\nSources: The Louvre; HowStuffWorks.\n\n#louvre #paris #architecture #glass",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 109",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "The Louvre",
+    "HowStuffWorks"
+  ],
+  "footage": [
+    "Unsplash, photo 1565099824688-e93eb20fe622, 1587648415693-4a5362b2ce41 and 1541264161754-445bbdd7de52 (the Louvre pyramid; more sky above two of them), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Louvre pyramid",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

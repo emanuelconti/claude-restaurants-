@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Most of this city was built underground.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Most of this city was built|*underground.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "About 60% of the work,|*one engineer says.*",
+   "to": 5.1000000000000005
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Two metres of rain a year|*vanish below.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8999999999999995,
+   "text": "500 years later,|*it still drains.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.450000000000001,
+   "text": "Would *you* do the work|nobody sees?",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-mac1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.56,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 2.5500000000000003,
+   "photo": "un-mac1.jpg",
+   "path": [
+    [
+     0.0,
+     0.28,
+     0.66,
+     1.5
+    ],
+    [
+     2.7,
+     0.52,
+     0.66,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "un-mac1.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.7,
+     1.7
+    ],
+    [
+     2.75,
+     0.54,
+     0.7,
+     1.85
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "un-mac2.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.46,
+     1.25
+    ],
+    [
+     2.65,
+     0.56,
+     0.46,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "un-mac2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 557,
+  "from": 36.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

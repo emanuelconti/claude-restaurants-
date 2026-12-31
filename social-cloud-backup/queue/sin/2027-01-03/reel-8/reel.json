@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-03",
+  "title": "This airport was built around a waterfall.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This airport was built around a waterfall.\n\nJewel, Changi Airport, Singapore. Rain from the glass roof falls 40 metres in the middle of an indoor forest, up to about 37,000 litres a minute, and the garden drinks it.\n\nPhotos: Unsplash. Source: Changi Airport.\n\nSources: Changi Airport; Dezeen.\n\n#singapore #changiairport #waterfall #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 60",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "Changi Airport",
+    "Dezeen"
+  ],
+  "footage": [
+    "Unsplash, photo 1555912881-1ecd82307e0e (the Rain Vortex at Jewel, Changi Airport), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, Jewel at Changi Airport",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}
