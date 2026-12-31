@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "This city sells tickets to get in.",
+ "voice": null,
+ "seconds": 15.9,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This city sells|*tickets to get in.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "*723,497 people*|paid in 2025.",
+   "to": 4.8
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.95,
+   "text": "Why? It was|*too full.*",
+   "to": 6.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.05,
+   "text": "*Yours* is too empty.|On Tuesdays.",
+   "to": 9.2
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ven1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.62,
+     1.35
+    ],
+    [
+     2.6,
+     0.5,
+     0.55,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-ven3.jpg",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.43,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.85,
+   "photo": "un-ven2.jpg",
+   "path": [
+    [
+     0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     2.2,
+     0.55,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 6.95,
+   "photo": "un-b3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 9.3,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 11.6,
+   "clip": "site-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 13.35,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 805,
+  "from": 2.0,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

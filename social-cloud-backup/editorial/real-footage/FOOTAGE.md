@@ -632,3 +632,8 @@ Mixkit clips with the 1080p file of the free licence (the 1080p test, clip pages
 - **Photographs of real places, by id: `GREAT_PHOTOS.md` in this folder** (what is used, what is free).
 - `GRC-2019-CM-0115`, NASA's test rooms in Ohio: the giant vacuum chamber 239 to 249 (the camera goes up, then the ceiling with its five lights), the wall of 36 horns 270.6 to 275.2; photos jsc2022e045294 (the wall of horns) and GRC-1969-C-02599 (a man's shape inside the chamber). Used by sp-emptyroom and sp-loudroom.
 - `SSC_2023-04-05_RS-25_Engine_Test` 48 to 92, the engine from close with its own roar (very low in the file: +17 dB). Used by sp-loudroom.
+- Apollo 14: photos AS14-66-9337 (the golf ball on the Moon stands at x .377, y .770: go in up to zoom 11, a drawn ring round it), AS14-66-9232 (the astronaut with the flag), S71-20784 (the television picture just before the swing: show it wide, zoom 1 to 1.35). Used by gms-moongolf.
+- Apollo 13: photos AS13-62-8929 (the filter of tape in the lunar module), 7010516 (the broken ship, take the colour cast away), S70-35638 (the splashdown). Used by gms-tapebox.
+- Apollo and Soyuz: photos AST-01-056, AST-01-053 and AST-32-2695, and S75-29432 (the handshake: crop on the hands, no face). Used by gms-handshake.
+- The Earth in the evening sky of Mars, PIA17936, made a little lighter. Used by gms-thatdot.
+- The giant cold chamber in Houston, 40 tonnes of door: `Webb_Mirror_Phasing_ChamberA_Social_media-h264` 11 to 16 (the telescope goes in) and 30 to 38 (the door closes, no writing); `jsc2021m000801_JSC-Vacuum_Chambers A & B` 10 to 14 and 25 to 29 (a person walks out of the door, for scale).

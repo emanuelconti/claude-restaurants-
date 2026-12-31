@@ -1,0 +1,180 @@
+{
+ "brand": "sp",
+ "title": "Old coins keep this clock on time.",
+ "voice": null,
+ "seconds": 15.8,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Old coins keep|*this clock* on time.",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "*One penny:*|0.4 seconds a day.",
+   "to": 5.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "A small thing|moves *a giant.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "One small *gift*|moves a Sunday.",
+   "to": 9.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "un-ben1.jpg",
+   "path": [
+    [
+     0,
+     0.715,
+     0.3,
+     2.0
+    ],
+    [
+     2.6,
+     0.715,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "un-ben1.jpg",
+   "path": [
+    [
+     0,
+     0.715,
+     0.34,
+     1.7
+    ],
+    [
+     2.6,
+     0.715,
+     0.31,
+     2.2
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "un-ben2.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.56,
+     1.6
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "un-h6.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.4,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 9.2,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 11.5,
+   "clip": "site-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 5.85
+  },
+  {
+   "at": 13.25,
+   "clip": "bioTap.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0.15,
+   "speed": 1.35
+  }
+ ],
+ "music": {
+  "track": 330,
+  "from": 6.0,
+  "gain": 0.65,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

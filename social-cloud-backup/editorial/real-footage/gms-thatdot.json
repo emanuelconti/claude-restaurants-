@@ -1,0 +1,136 @@
+{
+ "brand": "gms",
+ "title": "Everyone you love is in this picture.",
+ "voice": null,
+ "seconds": 15.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "Everyone you love|is *in this picture.*",
+  "to": 3.0
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.3,
+   "text": "*Right here.*",
+   "to": 5.3
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.5,
+   "text": "That is Earth.|*Seen from Mars.*",
+   "to": 8.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.2,
+   "text": "So is everyone|*you argued with.*",
+   "to": 11.0
+  },
+  {
+   "style": "ink",
+   "y": 0.775,
+   "size": 84,
+   "at": 12.1,
+   "text": "Link in bio.",
+   "to": 15.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "ma-dotp.jpg",
+   "path": [
+    [
+     0,
+     0.335,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.335,
+     0.47,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 3.1,
+   "photo": "ma-dotr.jpg",
+   "path": [
+    [
+     0,
+     0.335,
+     0.45,
+     1.5
+    ],
+    [
+     2.0,
+     0.335,
+     0.353,
+     5.0
+    ],
+    [
+     5.0,
+     0.335,
+     0.353,
+     5.4
+    ]
+   ]
+  },
+  {
+   "at": 8.1,
+   "photo": "ma-dotr.jpg",
+   "path": [
+    [
+     0,
+     0.335,
+     0.353,
+     5.4
+    ],
+    [
+     3.0,
+     0.335,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 11.1,
+   "photo": "card-bekind-white.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 690,
+  "from": 17.0,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 1.2
+}

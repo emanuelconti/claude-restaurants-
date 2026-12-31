@@ -1,0 +1,148 @@
+{
+ "brand": "gms",
+ "title": "This box of tape saved three lives.",
+ "voice": null,
+ "seconds": 15.0,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This box of tape|*saved three lives.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "Their ship|*had exploded.*",
+   "to": 5.1
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "So they used|a bag, a hose, *tape.*",
+   "to": 7.9
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.05,
+   "text": "*Everyone*|came home.",
+   "to": 10.6
+  },
+  {
+   "style": "clean",
+   "y": 0.79,
+   "size": 84,
+   "at": 11.6,
+   "text": "Link in bio.",
+   "to": 15.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "a13-box.jpg",
+   "path": [
+    [
+     0,
+     0.41,
+     0.4,
+     1.75
+    ],
+    [
+     2.8,
+     0.41,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "a13-ship.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.58,
+     0.56,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "a13-box.jpg",
+   "path": [
+    [
+     0,
+     0.42,
+     0.66,
+     1.7
+    ],
+    [
+     2.9,
+     0.41,
+     0.46,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 7.95,
+   "photo": "a13-sea.jpg",
+   "path": [
+    [
+     0,
+     0.56,
+     0.42,
+     1.12
+    ],
+    [
+     2.8,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.7,
+   "photo": "card-everything-will-be-okay-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     4.3,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 636,
+  "from": 33.9,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

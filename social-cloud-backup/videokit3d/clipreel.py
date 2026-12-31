@@ -83,8 +83,8 @@ def boxes(text, brand, style, size, y):
     """The words as an RGBA layer the size of the frame, in the boxes of the native carousel look."""
     b = pc.BRANDS[LOOK[brand]]
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    if style == 'clean':
-        return clean(text, b, size, y)
+    if style in ('clean', 'ink'):
+        return clean(text, b, size, y, dark=style == 'ink')
     if '|' in text:  # the writer chose the lines, as in the carousels
         ls = [x.strip() for x in text.split('|')]
         f = next(f for f in (pc.font(b['display'], z, 780) for z in range(size, 40, -2)) if max(map(f.getlength, ls)) <= W - 170)
@@ -106,9 +106,10 @@ def boxes(text, brand, style, size, y):
     return layer
 
 
-def clean(text, b, size, y):
+def clean(text, b, size, y, dark=False):
     """White letters straight on the picture, no box (owner, 30 December 2026, after curiosita.lab and gatewaytomarz): light words, the
-    ones between *asterisks* heavy, at most two lines; a soft shade behind them keeps them readable on a white sky."""
+    ones between *asterisks* heavy, at most two lines; a soft shade behind them keeps them readable on a white sky. dark (style "ink"): nearly
+    black letters without the shade, for a picture that is white where the words lie (a hoodie photographed on a white ground)."""
     face, heavy, rows = b['body'] if b['serif'] else b['display'], False, [[]]
     for part in re.split(r'([*|])', text):
         if part == '*':
@@ -130,8 +131,10 @@ def clean(text, b, size, y):
         for w, h in row:
             at = (x, y * H + k * z * 1.2)
             ds.text(at, w, font=f(z, h), fill=255, stroke_width=5)
-            d.text(at, w, font=f(z, h), fill=(255, 255, 255, 255 if h else 236))
+            d.text(at, w, font=f(z, h), fill=(*((22, 22, 26) if dark else (255, 255, 255)), 255 if h else 236))
             x += f(z, h).getlength(w) + .26 * z
+    if dark:
+        return ink
     far = shade.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(24)).point(lambda v: min(150, int(v * 1.35))).resize((W, H), Image.BILINEAR)
     near = shade.filter(ImageFilter.GaussianBlur(7)).point(lambda v: int(v * .5))
     dark = Image.new('RGBA', (W, H), (0, 0, 0, 0))

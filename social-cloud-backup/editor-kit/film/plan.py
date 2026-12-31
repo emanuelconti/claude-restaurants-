@@ -122,7 +122,8 @@ def reel(name, brand, title, hook, say, shots, voice=ANDREW, rate='+6%', hook_to
 
 
 def T(at, text, to=None, **k):
-    """A line on the screen of a film without a voice: from second `at` until the next one (or `to`). *Heavy* words between asterisks, "|" a new line."""
+    """A line on the screen of a film without a voice: from second `at` until the next one (or `to`). *Heavy* words between asterisks, "|" a new line.
+    style='ink': nearly black letters, for a picture that is white where they lie."""
     return dict(at=at, text=text, **(dict(to=to) if to else {}), **k)
 
 
@@ -141,7 +142,7 @@ def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7
     total = sum(len(x['text'].replace('|', ' ').split()) for x in lines)
     if total > 48:
         print(f'{name}: {total} words. Keep 25 to 45: the picture tells it')
-    look = lambda x, z: dict(style='clean', y=x.pop('y', y), size=x.pop('size', z), **x)  # noqa: E731
+    look = lambda x, z: dict(style=x.pop('style', 'clean'), y=x.pop('y', y), size=x.pop('size', z), **x)  # noqa: E731
     spec = dict(brand=brand, title=title, voice=voice, seconds=seconds, hook={k: v for k, v in look(lines[0], first).items() if k != 'at'}, texts=[look(x, size) for x in lines[1:]],
                 shots=shots, **k)
     if track:

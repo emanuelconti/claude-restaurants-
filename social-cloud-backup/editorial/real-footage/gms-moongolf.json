@@ -1,0 +1,168 @@
+{
+ "brand": "gms",
+ "title": "There is a golf ball on the Moon.",
+ "voice": null,
+ "seconds": 16.4,
+ "hook": {
+  "style": "clean",
+  "y": 0.145,
+  "size": 94,
+  "text": "This is|*a golf ball.*",
+  "to": 2.2
+ },
+ "texts": [
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.7,
+   "text": "*On the Moon.*",
+   "to": 4.6
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 4.75,
+   "text": "It got there|*in a sock.*",
+   "to": 7.0
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.15,
+   "text": "Then he swung.|*Live on TV.*",
+   "to": 9.5
+  },
+  {
+   "style": "clean",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.65,
+   "text": "He was *47.*|Still playing.",
+   "to": 11.9
+  },
+  {
+   "style": "clean",
+   "y": 0.82,
+   "size": 84,
+   "at": 12.9,
+   "text": "Link in bio.",
+   "to": 16.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "photo": "go2-ball.jpg",
+   "path": [
+    [
+     0,
+     0.3774,
+     0.7695,
+     11.0
+    ],
+    [
+     2.1,
+     0.3774,
+     0.7695,
+     8.2
+    ],
+    [
+     3.9,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     4.7,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 4.65,
+   "photo": "go2-flag.jpg",
+   "path": [
+    [
+     0,
+     0.52,
+     0.58,
+     1.4
+    ],
+    [
+     2.5,
+     0.55,
+     0.5,
+     1.02
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "go2-tv.jpg",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.49,
+     0.47,
+     1.22
+    ]
+   ]
+  },
+  {
+   "at": 9.55,
+   "photo": "go2-tv.jpg",
+   "path": [
+    [
+     0,
+     0.53,
+     0.44,
+     1.5
+    ],
+    [
+     2.5,
+     0.5,
+     0.46,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 12.0,
+   "photo": "card-dwmyh-pink.jpg",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     4.4,
+     0.6,
+     0.5,
+     1.035
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 95,
+  "from": 13.5,
+  "gain": 0.7,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

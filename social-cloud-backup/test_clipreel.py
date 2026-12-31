@@ -74,6 +74,8 @@ class ClipReel(unittest.TestCase):
         solid = [layer.getpixel((x, y)) for y in range(ink[1], ink[3], 6) for x in range(ink[0], ink[2], 6)]
         self.assertLess(sum(p[3] > 200 for p in solid) / len(solid), .35)               # letters, not a filled box
         self.assertIsNone(C.grid_cut(dict(text='One night here costs|*$35,000.*', style='clean', size=94, y=.145), 'sp'))
+        ink = C.boxes('Link in *bio.*', 'gms', 'ink', 84, .865); seen = [p for p in ink.crop((0, int(.86 * C.H), C.W, int(.93 * C.H))).getdata() if p[3] > 200]
+        self.assertTrue(seen and all(max(p[:3]) < 40 for p in seen), 'style ink: dark letters and no shade, for a white picture')
         long = C.boxes('Astronauts work down here for six hours at a time', 'sp', 'clean', 84, .145).getchannel('A').point(lambda v: 255 * (v > 200)).getbbox()
         self.assertTrue(long[0] >= 60 and long[2] <= C.W - 60, long)                     # a long line breaks by itself
 
