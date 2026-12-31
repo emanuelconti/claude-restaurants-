@@ -86,7 +86,8 @@ def minutes_gone(root, now=None):
 # HOLIDAY_TO. Only Instagram: Facebook keeps its hour, Threads, Pinterest and YouTube their lower caps. A day with fewer Reels goes by the
 # hour as before: the number that leaves is the number of good ones in the queue, never the ceiling.
 FULL_FROM, FULL_MOST, FULL_GAP = '2026-12-31', 30, 22
-FULL_MINUTES = 11   # a run waits FULL_GAP minutes and goes once more only if it began less than this ago: it has 40 in all
+FULL_STUCK = 70
+FULL_LAST = 33   # on a full day a run stays and sends each Reel at its minute; none after this minute of its job: it has 40 in all
 
 def most_slots(brand, day):
  """How many posts one day of one profile may hold."""
@@ -101,6 +102,28 @@ def half_hours(brand, day):
 def full(items, brand, channel, day, state):
  """True when a day holds more Reels than hours."""
  return channel == 'ig' and FULL_FROM <= day <= HOLIDAY_TO and planned(items, brand, channel, day, state) > len(post_hours(brand, day))
+
+def next_in(items, brand, now, state):
+ """Minutes until the next Reel of a full day may leave: its place in the day, and FULL_GAP minutes after the last one. None: none waits."""
+ local = local_now(now, brand); day = local.date().isoformat()
+ if not full(items, brand, 'ig', day, state) or state.get('platform_block:' + brand + ':ig'): return None
+ posts = planned(items, brand, 'ig', day, state)
+ out = sum(x['brand'] == brand and x['date'] == day and bool(state.get(x['id'] + ':ig')) for x in items)
+ if out >= posts: return None
+ hour, minute = half_hours(brand, day)[leaves(out, posts, FULL_MOST)]
+ wait = hour * 60 + minute - local.hour * 60 - local.minute - local.second / 60
+ return max(0, wait, FULL_GAP - since_last(brand, now, state))
+
+def since_last(brand, now, state):
+ """Minutes since the last Reel of a profile that our receipts know of."""
+ last = state.get('last_publish_utc:' + brand + ':ig')
+ return (now - dt.datetime.fromisoformat(last)).total_seconds() / 60 if last else 24 * 60
+
+def goes_on(items, now, state):
+ """True when the next run must start at once and not after the 45 minutes of the timer: on a full day a Reel waits within FULL_LAST minutes. A
+ profile that sent nothing for FULL_STUCK minutes although a Reel was due does not count: something else is wrong there, and the timer is enough."""
+ return any(wait is not None and wait <= FULL_LAST and (wait > 0 or since_last(brand, now, state) < FULL_STUCK)
+            for brand in ('sp', 'sin', 'gms') for wait in [next_in(items, brand, now, state)])
 
 def timetable(brand, day, posts):
  """When each of the Reels of a day leaves, "HH:MM" on the clock of its market."""

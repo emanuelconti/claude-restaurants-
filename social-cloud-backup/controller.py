@@ -339,21 +339,19 @@ else:
     if not process_channel(b,channel):break
    if channel=='ig' and b in STRANGERS_BRANDS and strangers_cap(b,local_now(dt.datetime.now(dt.timezone.utc),b).date().isoformat()):process_channel(b,channel,True)
  # Owner, 30 December 2026: thirty a day on each profile. A run started by the clock of one market also serves every other profile whose day
- # is full, and then, once, waits FULL_GAP minutes and goes round again: two runs an hour are then enough for a Reel every half hour.
- from policy import full,FULL_GAP,FULL_MINUTES
- def full_days():
-  now_utc=dt.datetime.now(dt.timezone.utc)
-  asked=selected_brands('',os.environ.get('BACKUP_BRAND') or 'all') if not cron else ('sp','sin','gms')
-  return [b for b in asked if full([x for x in lane(manifest,False) if not x.get('_broken')],b,'ig',local_now(now_utc,b).date().isoformat(),state)]
- def fine(b):return not any(e.startswith(b+':ig') for e in errors)
+ # is full, and then stays: it sends each Reel at its own minute until FULL_LAST, never two of a profile less than FULL_GAP minutes apart.
+ from policy import next_in,FULL_LAST
+ mine=[x for x in lane(manifest,False) if not x.get('_broken')]
+ asked=selected_brands('',os.environ.get('BACKUP_BRAND') or 'all') if not cron else ('sp','sin','gms')
+ def waits():return {b:w for b in asked if not any(e.startswith(b+':ig') for e in errors) for w in [next_in(mine,b,dt.datetime.now(dt.timezone.utc),state)] if w is not None}
  if not recover and '--check' not in sys.argv:
-  for b in full_days():
-   if b not in selected_brands(cron,os.environ.get('BACKUP_BRAND','all')):process_channel(b,'ig')
-  if any(fine(b) for b in full_days()) and minutes_gone(R.parent)<FULL_MINUTES:
-   print('Full day: once more in '+str(FULL_GAP)+' minutes.',flush=True)
-   time.sleep(FULL_GAP*60)
-   for b in full_days():
-    if fine(b):process_channel(b,'ig')
+  for b,w in waits().items():
+   if w==0 and b not in selected_brands(cron,os.environ.get('BACKUP_BRAND','all')):process_channel(b,'ig')
+  while waits() and minutes_gone(R.parent)+min(waits().values())<=FULL_LAST:
+   rest=min(waits().values())
+   print('Full day: the next Reel in %d minutes.'%round(rest),flush=True)
+   time.sleep(rest*60+5)
+   if not any([process_channel(b,'ig') for b,w in waits().items() if w==0]):break
  # Owner, 30 December 2026: on a morning of rush the same run goes on for every profile, one Reel each RUSH_GAP minutes
  # and one for strangers halfway, until a round sends nothing or the time is over; the next run takes it from there.
  def in_a_hurry():return [b for b in (('sp','sin','gms') if cron else selected_brands('',os.environ.get('BACKUP_BRAND') or 'all')) if hurry(b,dt.datetime.now(dt.timezone.utc))]
