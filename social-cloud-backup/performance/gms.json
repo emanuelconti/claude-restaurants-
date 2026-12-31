@@ -1,13 +1,28 @@
 {
   "schema_version": 3,
   "followers": 20,
-  "media_count": 425,
-  "insights_error": "GET 17894595375479806/insights: (#10) Application does not have permission for this action",
+  "media_count": 428,
+  "insights_error": "GET 18592851058077785/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "This rose is a crash.",
+          "stamp": "2026-12-31T15:31:46+0000",
+          "url": "https://www.facebook.com/reel/2382856502448701/"
+        },
+        {
+          "title": "Something out there is smiling.",
+          "stamp": "2026-12-31T14:31:21+0000",
+          "url": "https://www.facebook.com/reel/2035195720780108/"
+        },
+        {
+          "title": "This golden mirror has a scar.",
+          "stamp": "2026-12-31T13:22:30+0000",
+          "url": "https://www.facebook.com/reel/1648020996651051/"
+        },
         {
           "title": "Everyone you love is in this picture.",
           "stamp": "2026-12-31T12:14:40+0000",
@@ -117,21 +132,6 @@
           "title": "Everything is on fire. Now read her back.",
           "stamp": "2026-12-29T15:53:35+0000",
           "url": "https://www.facebook.com/reel/1170645345573628/"
-        },
-        {
-          "title": "You sent this hoodie. From a parallel universe.",
-          "stamp": "2026-12-29T13:29:06+0000",
-          "url": "https://www.facebook.com/reel/1670209987913582/"
-        },
-        {
-          "title": "Everything here can rewind. Except one thing.",
-          "stamp": "2026-12-29T12:29:58+0000",
-          "url": "https://www.facebook.com/reel/2280968692851847/"
-        },
-        {
-          "title": "\u201cI'll be quick.\u201d He was not quick.",
-          "stamp": "2026-12-29T10:43:19+0000",
-          "url": "https://www.facebook.com/reel/1518522243552123/"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "5",
+          "views": "8",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -205,7 +205,7 @@
           "title": "If your friend is alone on New Year's Eve | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-30T07:20:21Z",
           "visibility": "public",
-          "views": "0",
+          "views": "5",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/zlrbF5hOaAY"
@@ -349,7 +349,7 @@
           "title": "New Year texts for your best friend | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-28T01:18:05Z",
           "visibility": "public",
-          "views": "7",
+          "views": "8",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/BoPnIJoG-90"
@@ -358,7 +358,7 @@
           "title": "Stop asking 'any plans for New Year's?' | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T06:34:42Z",
           "visibility": "public",
-          "views": "3",
+          "views": "4",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/0ef26hghsRg"
@@ -403,7 +403,7 @@
           "title": "POV: it's the 27th. What day is it? | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-27T00:54:12Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/o3zgKf-MWDo"
@@ -641,6 +641,45 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "Big Ben is cracked.",
+      "stamp": "2026-12-31T23:30:31+08:00",
+      "local_hour": 23,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhnjXSGtOw8/"
+    },
+    {
+      "title": "Every mark on it is a hit it took.",
+      "stamp": "2026-12-31T22:30:45+08:00",
+      "local_hour": 22,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhnchFiCNbh/"
+    },
+    {
+      "title": "Tonight New York will rain wishes.",
+      "stamp": "2026-12-31T21:21:51+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhnUon6h8y4/"
+    },
+    {
       "title": "This trip saved a whole year.",
       "stamp": "2026-12-31T20:29:06+08:00",
       "local_hour": 20,
@@ -649,7 +688,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhnOmw7BM48/"
     },
@@ -753,7 +792,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhmmuyshb14/"
     },
@@ -1250,50 +1289,11 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhdAr6_B4K_/"
-    },
-    {
-      "title": "'Quick voice note!' It's nine minutes.",
-      "stamp": "2026-12-27T21:01:27+08:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhc_HznRuJk/"
-    },
-    {
-      "title": "Her texts, translated.",
-      "stamp": "2026-12-27T20:05:43+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhc4wwOpwmB/"
-    },
-    {
-      "title": "She texted 'call me'. Nothing else.",
-      "stamp": "2026-12-27T19:05:54+08:00",
-      "local_hour": 19,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhcx5riuMYv/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2026-12-31",
-  "taken_at": "2026-12-31T12:53:56+00:00",
+  "market_date": "2027-01-01",
+  "taken_at": "2026-12-31T16:24:06+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1352,18 +1352,18 @@
     },
     {
       "local_hour": 19,
-      "posts": 2,
-      "median_public_interactions": 3.0
+      "posts": 1,
+      "median_public_interactions": 4
     },
     {
       "local_hour": 20,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 1.5
     },
     {
       "local_hour": 21,
-      "posts": 4,
-      "median_public_interactions": 1.0
+      "posts": 3,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 22,

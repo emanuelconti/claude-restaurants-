@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T15:54:04+00:00",
+ "written": "2026-12-31T16:24:06+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -438,9 +438,9 @@
    "youtube": {
     "measure": "views",
     "posts": 60,
-    "total": 92,
+    "total": 100,
     "median": 0.0,
-    "at_zero": 40,
+    "at_zero": 38,
     "best": [
      {
       "title": "5 thank-you texts she'll actually keep",
@@ -501,8 +501,8 @@
      {
       "name": "2",
       "posts": 1,
-      "median": 3,
-      "best": 3,
+      "median": 4,
+      "best": 4,
       "few_posts": true
      },
      {
@@ -516,7 +516,7 @@
       "name": "6",
       "posts": 8,
       "median": 2.0,
-      "best": 7,
+      "best": 8,
       "few_posts": true
      },
      {
@@ -537,8 +537,15 @@
       "name": "12",
       "posts": 11,
       "median": 0,
-      "best": 4,
+      "best": 5,
       "few_posts": false
+     },
+     {
+      "name": "4",
+      "posts": 4,
+      "median": 0.0,
+      "best": 1,
+      "few_posts": true
      },
      {
       "name": "1",
@@ -551,13 +558,6 @@
       "name": "14",
       "posts": 7,
       "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "4",
-      "posts": 4,
-      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -653,7 +653,7 @@
       "name": "09",
       "posts": 7,
       "median": 0,
-      "best": 7,
+      "best": 8,
       "few_posts": true
      },
      {
@@ -664,24 +664,24 @@
       "few_posts": true
      },
      {
-      "name": "11",
-      "posts": 8,
-      "median": 0.0,
-      "best": 3,
+      "name": "15",
+      "posts": 3,
+      "median": 0,
+      "best": 5,
       "few_posts": true
      },
      {
       "name": "14",
       "posts": 3,
       "median": 0,
-      "best": 3,
+      "best": 4,
       "few_posts": true
      },
      {
-      "name": "15",
-      "posts": 3,
-      "median": 0,
-      "best": 0,
+      "name": "11",
+      "posts": 8,
+      "median": 0.0,
+      "best": 3,
       "few_posts": true
      },
      {
@@ -1006,10 +1006,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 71,
+    "posts": 70,
     "total": 139,
-    "median": 0,
-    "at_zero": 46,
+    "median": 0.0,
+    "at_zero": 45,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1046,8 +1046,8 @@
      },
      {
       "name": "carousel",
-      "posts": 25,
-      "median": 0,
+      "posts": 24,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -1162,8 +1162,8 @@
      },
      {
       "name": "other",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 3,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -1227,8 +1227,8 @@
      },
      {
       "name": "17",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 8,
       "few_posts": true
      },
