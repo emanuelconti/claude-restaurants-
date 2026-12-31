@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T11:23:54+00:00",
+ "written": "2026-12-31T12:24:32+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -690,10 +690,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 79,
+    "posts": 78,
     "total": 30,
-    "median": 0,
-    "at_zero": 63,
+    "median": 0.0,
+    "at_zero": 62,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -730,8 +730,8 @@
      },
      {
       "name": "carousel",
-      "posts": 26,
-      "median": 0.0,
+      "posts": 25,
+      "median": 0,
       "best": 2,
       "few_posts": false
      }
@@ -881,8 +881,8 @@
      },
      {
       "name": "other",
-      "posts": 5,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -946,8 +946,8 @@
      },
      {
       "name": "13",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -999,10 +999,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 72,
+    "posts": 71,
     "total": 139,
-    "median": 0.0,
-    "at_zero": 47,
+    "median": 0,
+    "at_zero": 46,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1032,8 +1032,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 47,
-      "median": 1,
+      "posts": 46,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1176,8 +1176,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -1241,8 +1241,8 @@
      },
      {
       "name": "13",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
