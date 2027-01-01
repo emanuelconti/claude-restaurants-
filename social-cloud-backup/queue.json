@@ -43085,5 +43085,29 @@
       "cover.jpg": "95bdd903d6ac1c5bf593cb01a38ccf9b4a73323fa0379eb3d3fa1bc22f35345c"
     },
     "reel_qa": "every frame on a sheet of 13 moments, 1 January 2027: words readable, no name or brand in the middle, nobody recognisable; facts read on two sources; sound measured 19.7 s 1080x1920 30 fps, mean -15.7 dB, peak -3.2 dB."
+  },
+  {
+    "id": "gms-2027-01-04-12",
+    "brand": "gms",
+    "date": "2027-01-04",
+    "slot": 12,
+    "title": "Every human is in this photo. Except one.",
+    "folder": "queue/gms/2027-01-04/carousel-12",
+    "sha256": {
+      "carousel.json": "98adcafa603689a18ab7c7157eddbc1c394d34612962ea398cacae29458a747e",
+      "slide-01.jpg": "90eb893c23cc07d0692b63fd21992f93f837b967ab264fba172bb1b2d53ead61",
+      "slide-02.jpg": "95222121aeb10faf31e69ccefc02535743e21267bbd261ed3caea8faad36f6ca"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments and the preview on 3 pictures of every shot: words off the lander and the Earth, real film of 1969, no faces or brands",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "79c874aebd88367335264bf9e0489ff171d79184744d7deda93bd5e8dd0bfb63",
+      "reel.json": "47e71e3aaf1bc8f64f673edf5522f98704df5806ca44c4663dd2b71151f8c9fb",
+      "reel.mp4": "4f9f3f74e9c8d78f550d2bacf4029d675f58692780b1b8328e720d64661e7d52"
+    },
+    "reel_qa": "Finished film looked at on 13 moments and the preview on 3 pictures of every shot: words off the lander and the Earth, real film of 1969, no faces or brands 26.1 s 1080x1920 30 fps, mean -18.8 dB, peak -2.2 dB."
   }
 ]
