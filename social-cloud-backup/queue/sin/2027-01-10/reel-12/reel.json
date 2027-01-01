@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-10",
+  "title": "This island stopped being an island.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This island stopped being an island.\n\nIn 1879 a causeway joined Mont Saint-Michel to France. The tide could no longer wash the sand away, and grass began to arrive. In 2014 a light bridge took its place, and a dam now pushes the sand out. At the highest tides, the sea closes again.\n\nPhotos: Pexels. Source: Euronews.\n\nSources: Euronews; France.fr.\n\n#montsaintmichel #france #engineering #ocean #bridge",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 66",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "Euronews",
+    "France.fr"
+  ],
+  "footage": [
+    "Pexels photo 9022674 (Mont Saint-Michel from above), Pexels License",
+    "Pexels photo 8910672 (the mud flats in front of Mont Saint-Michel), Pexels License",
+    "Pexels photo 17355940 (Mont Saint-Michel in the sand at low tide), Pexels License",
+    "Pexels photo 18511571 (Mont Saint-Michel and its reflection), Pexels License",
+    "Pexels photo 18002540 (Mont Saint-Michel at night), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, Mont Saint-Michel from above",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

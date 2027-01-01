@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This island stopped being an island.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This island stopped|*being an island.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "A road of 1879|*held the tide back.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "Sand came. Grass came.|*The sea left.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Road out, bridge in.|*An island again.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you stay|*for the high tide?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "msm2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.58,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "msm5.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.45,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "msm3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "msm4.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.47,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "msm1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.52,
+     0.44,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 66,
+  "from": 0.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

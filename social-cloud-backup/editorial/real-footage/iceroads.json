@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This palace was built with roads of ice.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This palace was built|*with roads of ice.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Beijing, 1557. One stone:|*123 tonnes.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "Too heavy|*for any wheel.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "70 km on ice.|*28 days.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you pull|*in that cold?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "fbc1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.42,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "fbc2.jpg",
+   "path": [
+    [
+     0.0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.55,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "fbc3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.46,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "fbc4.jpg",
+   "path": [
+    [
+     0.0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "fbc1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.3,
+     1.35
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 140,
+  "from": 0.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

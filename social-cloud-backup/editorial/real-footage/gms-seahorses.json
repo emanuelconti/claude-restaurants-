@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "Seahorses dance together every morning.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "Seahorses dance together|*every morning.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "They change colour|*and hold tails.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "It means:|*still you.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Ask them|*to dance.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "shd3.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.63,
+     0.47,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "shd1.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "shd2.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.45,
+     0.44,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-dwmyh-pink.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-dwmyh-pink.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 595,
+  "from": 2.65,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

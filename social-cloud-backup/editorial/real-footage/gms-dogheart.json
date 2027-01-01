@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "Your dog’s heart follows yours.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Your dog’s heart|*follows yours.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Finland measured|*25 dogs and owners.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "You calm down.|*So does he.*",
+   "to": 7.75
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Breathe out.|*Pet the dog.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "dgh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.58,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "dgh2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "dgh3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.4,
+     0.57,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-etlt-flat.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-etlt-flat.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 148,
+  "from": 11.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

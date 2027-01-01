@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-10",
+  "title": "This bridge was begun at 5:31. On purpose.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This bridge was begun at 5:31. On purpose.\n\nCharles IV believed in numbers. They say the first stone of his bridge in Prague was laid in 1357, on the 9th of the 7th month, at 5:31 in the morning. No paper of that time confirms the minute. The city celebrates it every year anyway, at dawn.\n\nPhotos: Pexels. Source: Czech Tourism.\n\nSources: Czech Tourism; Linda Hall Library.\n\n#charlesbridge #prague #history #numbers #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 93",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "Czech Tourism",
+    "Linda Hall Library"
+  ],
+  "footage": [
+    "Pexels photo 126292 (Charles Bridge from its tower, Prague), Pexels License",
+    "Pexels photo 18895542 (the bridges of Prague at dawn), Pexels License",
+    "Pexels photo 3046347 (the castle of Prague at night), Pexels License",
+    "Pexels photo 442583 (the bridges on the Vltava, Prague), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, Charles Bridge from its tower, Prague",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

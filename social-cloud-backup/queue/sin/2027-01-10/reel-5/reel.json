@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-10",
+  "title": "This clock is kept on time by pennies.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This clock is kept on time by pennies.\n\nThe pendulum of the Great Clock carries a small pile of old pennies. Add one, and the clock gains about two fifths of a second a day. Take one away, and it loses them. Its mechanics still do it by hand.\n\nPhotos: Pexels. Source: UK Parliament.\n\nSources: UK Parliament; CBS News.\n\n#bigben #london #engineering #clock #physics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 112",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "UK Parliament",
+    "CBS News"
+  ],
+  "footage": [
+    "Pexels photo 27585637 (the clock of the Elizabeth Tower at sunset, London), Pexels License",
+    "Pexels photo 34275916 (two dials of the Great Clock at night), Pexels License",
+    "Pexels photo 30352849 (the Elizabeth Tower by day), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the clock of the Elizabeth Tower at sunset, London",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

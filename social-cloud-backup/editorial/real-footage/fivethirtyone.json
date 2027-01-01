@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This bridge was begun at 5:31. On purpose.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bridge was begun|*at 5:31. On purpose.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Prague, 1357.|*9 July, dawn.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "1357 9 7 5 31:|*read it backwards.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "Odd numbers up,|*then down again.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Plan or legend?|*You decide.*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "prg1.jpg",
+   "path": [
+    [
+     0.0,
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.32,
+     0.6,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "prg2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.42,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "prg4.jpg",
+   "path": [
+    [
+     0.0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "prg3.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "prg1.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.62,
+     1.4
+    ],
+    [
+     3.0,
+     0.36,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 93,
+  "from": 0.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

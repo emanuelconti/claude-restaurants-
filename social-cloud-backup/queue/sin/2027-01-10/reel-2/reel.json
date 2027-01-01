@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-10",
+  "title": "These stairs were built so nobody meets.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "These stairs were built so nobody meets.\n\nGiuseppe Momo drew this staircase in 1932 for the Vatican Museums. It is two spirals, one inside the other. People going up take one, people going down take the other. They see each other all the way and never bump into anybody.\n\nPhotos: Pexels. Source: Star Tribune.\n\nSources: Star Tribune; Futility Closet.\n\n#vatican #rome #architecture #staircase #design",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 805",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "Star Tribune",
+    "Futility Closet"
+  ],
+  "footage": [
+    "Pexels photo 12836532 (the spiral staircase of the Vatican Museums), Pexels License",
+    "Pexels photo 28434878 (the same staircase from above), Pexels License",
+    "Pexels photo 14002848 (people on the two ramps of the staircase), Pexels License",
+    "Pexels photo 4756942 (the staircase of the Vatican Museums from the top), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the spiral staircase of the Vatican Museums",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

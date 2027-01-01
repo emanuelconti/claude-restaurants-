@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-10",
+  "title": "This museum was built inside out.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This museum was built inside out.\n\nRenzo Piano and Richard Rogers put everything that a building hides on the outside of the Centre Pompidou, each in its colour: blue for air, green for water, yellow for electricity, red for people. Inside, the floors stay open. It is closed for works until 2030.\n\nPhotos: Pexels. Source: Centre Pompidou.\n\nSources: Centre Pompidou; Dezeen.\n\n#centrepompidou #paris #architecture #design #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 207",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "Centre Pompidou",
+    "Dezeen"
+  ],
+  "footage": [
+    "Pexels photo 1928760 (the air intakes of the Centre Pompidou, Paris), Pexels License",
+    "Pexels photo 15785071 (the pipes of the Centre Pompidou), Pexels License",
+    "Pexels photo 258163 (the escalator of the Centre Pompidou), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the air intakes of the Centre Pompidou, Paris",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

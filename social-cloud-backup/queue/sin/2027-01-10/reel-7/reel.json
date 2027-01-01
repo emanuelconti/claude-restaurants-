@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-10",
+  "title": "This leaning tower is bent like a banana.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This leaning tower is bent like a banana.\n\nThe ground under Pisa’s tower is soft clay, and it began to sink on one side in the twelfth century, after the first floors. The builders made the next floors taller on the low side, to bring it back upright. It went on leaning, and kept the curve.\n\nPhotos: Pexels. Source: PBS Nova.\n\nSources: PBS Nova; History.\n\n#pisa #italy #engineering #architecture #leaningtower",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 683",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "PBS Nova",
+    "History"
+  ],
+  "footage": [
+    "Pexels photo 22924709 (the Leaning Tower of Pisa), Pexels License",
+    "Pexels photo 1540585 (the top of the tower of Pisa), Pexels License",
+    "Pexels photo 286749 (the tower of Pisa from below), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Leaning Tower of Pisa",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

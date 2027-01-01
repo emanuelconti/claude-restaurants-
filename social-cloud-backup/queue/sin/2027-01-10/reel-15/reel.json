@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-10",
+  "title": "Stand here and three rows of columns vanish.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "Stand here and three rows of columns vanish.\n\nBernini set 284 columns in four rows around St Peter’s Square. On the ground, between the obelisk and each fountain, a stone says Centro del colonnato. Stand on it and look: the first column hides the three behind. Take one step and they all come back.\n\nPhotos: Pexels, Unsplash. Source: The Holy See.\n\nSources: The Holy See; ArchEyes.\n\n#vatican #rome #bernini #architecture #geometry",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 866",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "The Holy See",
+    "ArchEyes"
+  ],
+  "footage": [
+    "Pexels photo 11496923 (the colonnade of St Peter’s Square), Pexels License",
+    "Unsplash, photo 1531572753322-ad063cecc140 (St Peter’s Square from the dome), Unsplash License",
+    "Pexels photo 13655857 (the columns of Bernini), Pexels License",
+    "Pexels photo 31741852 (the colonnade and a fountain, St Peter’s Square), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the colonnade of St Peter’s Square",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, the colonnade of St Peter’s Square",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}
