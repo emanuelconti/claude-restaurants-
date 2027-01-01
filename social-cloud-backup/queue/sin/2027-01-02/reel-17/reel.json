@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-02",
+  "title": "This umbrella was built to save a space station.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 21.3,
+  "caption": "This umbrella was built to save a space station.\n\nMay 1973: engineer Jack Kinzler built the first model with four fishing rods. The astronauts pushed the real one out through a small port, and it opened like an umbrella. Two more crews lived on Skylab after them.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#skylab #nasa #space #engineering #spacehistory",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 41",
+  "format": 12,
+  "slot": 17,
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ],
+  "footage": [
+    "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+    "NASA, \"The Legacy of Skylab\" (JSC 747), 1979 (archive.org)",
+    "NASA photo sl2-04-248 (Skylab without its shield, seen by the first crew (SL2-04-248))",
+    "NASA photo S73-26380 (fixing the rods to the parasol, Houston, 23 May 1973 (S73-26380))"
+  ],
+  "credits": [
+    {
+      "by": "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, \"The Legacy of Skylab\" (JSC 747), 1979 (archive.org)",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, Skylab without its shield, seen by the first crew (SL2-04-248)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

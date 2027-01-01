@@ -517,3 +517,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | the Sun rising over the edge of the Earth, Space Station; the space shuttle Discovery and the sunrise, 1988; a sunrise from the Space Station | iss073e1068530, s26-46-048, iss074e0784492 | gms-wakesong, 12 January |
 | the rover of Apollo 17 on the Moon, December 1972; an astronaut of Apollo 17 on the Moon; the valley where Apollo 17 landed | AS17-140-21493, as17-134-20382, as17-145-22162 | gms-moonletters, 12 January |
 | an Australian magpie; a young Australian magpie; two Australian magpies | inat:333650184, inat:359937895, inat:95888386 | gms-magpieface, 12 January |
+| Skylab without its shield, seen by the first crew (SL2-04-248); fixing the rods to the parasol, Houston, 23 May 1973 (S73-26380) | sl2-04-248, S73-26380 | sin-skyumbrella, 2 January |

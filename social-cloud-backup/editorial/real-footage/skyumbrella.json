@@ -1,0 +1,259 @@
+{
+ "brand": "sin",
+ "title": "This umbrella was built to save a space station.",
+ "voice": null,
+ "seconds": 21.3,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This umbrella was built|to save *a space station.*",
+  "to": 2.86
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.9,
+   "text": "In 1973, Skylab lost|*its sunshade.*",
+   "to": 5.06
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.1,
+   "text": "Inside, it hit|*54 °C.*",
+   "to": 7.16
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.2,
+   "text": "They had|*ten days.*",
+   "to": 8.86
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.9,
+   "text": "The first model had|*four fishing rods.*",
+   "to": 11.06
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.1,
+   "text": "It fits through|*a 20 cm hole.*",
+   "to": 13.36
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.4,
+   "text": "Open:|*7 metres.*",
+   "to": 16.46
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 16.5,
+   "text": "It cooled|*within hours.*",
+   "to": 18.56
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 18.6,
+   "text": "What would you fix|*with a fishing rod?*",
+   "to": 21.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "umA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": 2.86,
+   "photo": "sk248.jpg",
+   "path": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.4,
+     0.56,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 5.06,
+   "clip": "umI.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 7.16,
+   "clip": "umR.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.75,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 8.86,
+   "photo": "skmk.jpg",
+   "path": [
+    [
+     0,
+     0.44,
+     0.74,
+     1.95
+    ],
+    [
+     2.25,
+     0.47,
+     0.71,
+     1.72
+    ]
+   ]
+  },
+  {
+   "at": 11.06,
+   "clip": "umF.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 13.36,
+   "clip": "umO.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.1,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 16.46,
+   "clip": "umK.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 18.56,
+   "clip": "umE.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 0.2
+  }
+ ],
+ "music": {
+  "track": 41,
+  "from": 24.64,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.5
+}

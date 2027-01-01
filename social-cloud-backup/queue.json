@@ -44658,5 +44658,31 @@
       "reel.mp4": "6aa3f70f29ba8d897dff8dbd269b8b7f2270f1096c75e0c14d1c2dab142ba8ef"
     },
     "reel_qa": "Watched frame by frame: she and her photo have the daisy on the same side and the mirror on the other, seven and eight friends of ten are really seven and eight, no word on a face, the real hoodie and its shop page close it, -14.3 LUFS 22.4 s 1080x1920 30 fps, mean -15.6 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2027-01-02-17",
+    "brand": "sin",
+    "date": "2027-01-02",
+    "slot": 17,
+    "title": "This umbrella was built to save a space station.",
+    "folder": "queue/sin/2027-01-02/carousel-17",
+    "sha256": {
+      "carousel.json": "d33114b057c293762122b47683a26df7e91d4a3421c42885fcdfe3c9ba9669ce",
+      "slide-01.jpg": "0925f9758fcabcdef6d1f253a7f5e0ab0e349880b8184506e53ec29c3942c770",
+      "slide-02.jpg": "3f67487c5a4d8f4f158fef57f65d8fc73140f1ebf0bfcec3305b1d6d9ce7ead1",
+      "slide-03.jpg": "0908f7a37102d23696301fec71e98a6623d8ca42f21076a60b4dcf3829dffdc3",
+      "slide-04.jpg": "dcee7c105e31657d10a2205f1b3021de5cc1640ebdeaf04d8ed61d9bd99f0b0a",
+      "slide-05.jpg": "36bdf0fe3f4606506b902bf89dba576598e78aecb016374155142a7d8633a0b4"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at second by second, 21 pictures and the cover: words readable and off the subject, the real parasol of 1973, no recognisable face, no brand; sound decoded, -14.1 LUFS",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-17",
+    "reel_sha256": {
+      "reel.mp4": "7519f2b9710096659dda2082eba8ecf526afd8a4ef0e1a8d7a27771a677b14d1",
+      "reel.json": "acd0e77651ddaa221e8827c1b4d2ec1a9d91e4423a5941e2de6bbf72c1f85ee6",
+      "cover.jpg": "69e7073d55a51ed2a00ad94f38c39bea0a234432250266bf0e250bd8423b8354"
+    },
+    "reel_qa": "Finished film looked at second by second, 21 pictures and the cover: words readable and off the subject, the real parasol of 1973, no recognisable face, no brand; sound decoded, -14.1 LUFS 21.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.8 dB."
   }
 ]

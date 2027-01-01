@@ -1,0 +1,61 @@
+{
+ "brand": "sin",
+ "date": "2027-01-02",
+ "slot": 17,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-02-skyumbrella/skyumbrella-1.jpg",
+  "editorial/sources/2027-01-02-skyumbrella/skyumbrella-2.jpg",
+  "editorial/sources/2027-01-02-skyumbrella/skyumbrella-3.jpg",
+  "editorial/sources/2027-01-02-skyumbrella/skyumbrella-4.jpg",
+  "editorial/sources/2027-01-02-skyumbrella/skyumbrella-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, \"The Legacy of Skylab\" (JSC 747), 1979 (archive.org)",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, Skylab without its shield, seen by the first crew (SL2-04-248)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+  "NASA, \"The Legacy of Skylab\" (JSC 747), 1979 (archive.org)",
+  "NASA photo sl2-04-248 (Skylab without its shield, seen by the first crew (SL2-04-248))",
+  "NASA photo S73-26380 (fixing the rods to the parasol, Houston, 23 May 1973 (S73-26380))"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This umbrella was built to save a space station.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Skylab lost its sunshade.|Inside, it hit 54 °C.",
+  "The first model|had four fishing rods.",
+  "Out through a 20 cm hole.|Open: 7 metres."
+ ],
+ "gives": "the simplest idea in the shop can save the most expensive thing in the sky",
+ "cta": {
+  "title": "What would you fix with a fishing rod?",
+  "line": "Tell us what it held together."
+ },
+ "body": "May 1973: engineer Jack Kinzler built the first model with four fishing rods. The astronauts pushed the real one out through a small port, and it opened like an umbrella. Two more crews lived on Skylab after them.\n\nPictures and source: NASA.",
+ "tags": "#skylab #nasa #space #engineering #spacehistory",
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "facts": [
+  "airandspace.si.edu, \"Saving Skylab\", 12 May 2023: over 130 F inside, just ten days, parasol through an 8-inch instrument port, then about 90 F",
+  "nasa.gov, \"50 years ago: Skylab 2, the We Fix Anything crew\": 125 to 130 F, Jack Kinzler, four fishing rods, sheet of 22 by 24 feet (6.7 by 7.3 m)",
+  "lindahall.org, Jack Kinzler: four telescoping fibreglass fishing poles bought, ten days, deployed 26 May 1973",
+  "spectrum.ieee.org/skylab: within hours the cabin temperature was falling to habitable levels"
+ ],
+ "music": "Mixkit, free stock music, track 41"
+}
