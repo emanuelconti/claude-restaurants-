@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "title": "Why does an empty restaurant stay empty?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 29.12,
+  "caption": "Why does an empty restaurant stay empty?\n\nWhen we don’t know a place, we copy whoever is inside. The first table is the hardest.\n\nOne guest who brings a friend changes the room.\n\nOwn a restaurant? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSources: Milgram, Bickman and Berkowitz, 1969; Raz and Ert, 2008.\n\n#restaurant #psychology #restaurantowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+  "music": "Mixkit, free stock music, track 613",
+  "format": 18,
+  "slot": 16,
+  "sources": [
+    "Milgram, Bickman and Berkowitz, 1969",
+    "Raz and Ert, 2008"
+  ],
+  "footage": [
+    "No footage: every picture is our own drawing, and the site at work at the end"
+  ],
+  "credits": [
+    {
+      "by": "SocialPerks, drawn and animated in code (drawkit)",
+      "license": "Our own work"
+    }
+  ],
+  "scene": "drawn"
+}

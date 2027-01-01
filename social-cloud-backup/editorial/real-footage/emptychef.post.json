@@ -1,0 +1,51 @@
+{
+ "brand": "sp",
+ "date": "2027-01-02",
+ "slot": 16,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-02-emptychef/emptychef-1.jpg",
+  "editorial/sources/2027-01-02-emptychef/emptychef-2.jpg",
+  "editorial/sources/2027-01-02-emptychef/emptychef-3.jpg",
+  "editorial/sources/2027-01-02-emptychef/emptychef-4.jpg",
+  "editorial/sources/2027-01-02-emptychef/emptychef-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "Why does an empty restaurant stay empty?",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed: a question about you, one big drawing, almost no words. The way of telling only; asked for again by the owner on 1 January 2027: curiosities nobody knows, for millions, each one leads to the product",
+ "points": [
+  "Same pizza, same price.|One is empty.",
+  "15 people looked up at nothing.|86% did too.",
+  "One guest brings a friend.|Everybody wants in."
+ ],
+ "gives": "why everybody walks past an empty place without tasting anything, and what fills it again",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "When we don’t know a place, we copy whoever is inside. The first table is the hardest.\n\nOne guest who brings a friend changes the room.\n\nOwn a restaurant? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.",
+ "tags": "#restaurant #psychology #restaurantowner #hospitality #socialperks",
+ "sources": [
+  "Milgram, Bickman and Berkowitz, 1969",
+  "Raz and Ert, 2008"
+ ],
+ "facts": [
+  "Milgram, Bickman and Berkowitz, Note on the drawing power of crowds of different size, Journal of Personality and Social Psychology 13(2): 79-82 (1969), the paper read: groups of 1 to 15 people looked up at a window in New York, 1,424 people walked by; with 15 people 86 % of them looked up",
+  "Raz and Ert, Size Counts: the effect of queue length on choice between similar restaurants, Advances in Consumer Research 35: 803-804 (2008): two restaurants next to each other, six days; people chose the one with the longer queue",
+  "The two restaurants with the same pizza and the same price are an example, not a real place"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "music": "Mixkit, free stock music, track 613"
+}
