@@ -17,7 +17,7 @@ function washNot(t, l) {                                                      //
 function washNerve(t, l) {                                                    // down into the skin: a nerve with one job
   const a = l.nerve.a - 0.08, one = wx(l, 'nerve', 7) - 0.1, slow = wx(l, 'nerve', 12) - 0.1, b = l.fast.a - 0.06;
   const u = tw(t, slow, b + 0.1, 'sine'), fx = t > slow - 0.3 ? lerp(-260, 420, u) : null, sk = skin(t, { finger: fx, press: fx === null ? 0 : 1, vx: 1 });
-  return cam(kf(t, [a, 540], [one, 560, 'sine'], [b, 540, 'sine']), kf(t, [a, 480], [one - 0.4, 820, 'io3'], [one + 0.5, 1140, 'io3'], [slow, 1130], [b, 980, 'io3']), kf(t, [a, 1.0], [one - 0.4, 1.04, 'sine'], [one + 0.5, 1.5, 'io3'], [slow, 1.56, 'sine'], [b, 1.06, 'io3']), 0, sk.s + G(nerve(t), T(655, sk.y0 + 292, 0.92)) + (fx === null ? '' : fingertip(fx, sk.surf(fx) + 8, SKINS.brown, 14))) + vignette(0.4, '#5A1638');
+  return cam(kf(t, [a, 540], [one, 560, 'sine'], [wx(l, 'nerve', 9) - 0.05, 566, 'sine'], [wx(l, 'nerve', 9) + 0.35, 650, 'io3'], [slow - 0.1, 650], [slow + 0.35, 560, 'io3'], [b, 540, 'sine']), kf(t, [a, 480], [one - 0.4, 820, 'io3'], [one + 0.5, 1140, 'io3'], [wx(l, 'nerve', 9) - 0.05, 1130], [wx(l, 'nerve', 9) + 0.35, 1085, 'io3'], [slow - 0.1, 1085], [slow + 0.35, 1010, 'io3'], [b, 980, 'sine']), kf(t, [a, 1.0], [one - 0.4, 1.04, 'sine'], [one + 0.5, 1.5, 'io3'], [wx(l, 'nerve', 9) - 0.05, 1.56, 'sine'], [wx(l, 'nerve', 9) + 0.35, 2.3, 'io3'], [slow - 0.1, 2.4, 'sine'], [slow + 0.35, 1.3, 'io3'], [b, 1.06, 'sine']), 0, sk.s + G(nerve(t), T(655, sk.y0 + 292, 0.92)) + (fx === null ? '' : fingertip(fx, sk.surf(fx) + 8, SKINS.brown, 14))) + vignette(0.4, '#5A1638');
 }
 function washSpeed(t, l) {                                                    // too fast, too slow, right
   const a = l.fast.a - 0.06, b = l.slow.a - 0.06, c = l.right.a - 0.06, e = l.hand.a - 0.08; let fx, v = 1, peek = 0, wake = 0, extra = '';
@@ -31,13 +31,15 @@ function washSpeed(t, l) {                                                    //
 }
 const snail = (t, x, y) => G(solid(S([[-150, 60, 0.4], [-120, 20], [60, 26], [120, -10], [160, -70], [200, -78], [214, -30], [180, 40], [120, 66, 0.5]]), lg(['#FFE3A8', '#E2A85A']), { so: 0.35, sw: 24, sb: 9 }) + solid(circ(-10, -40, 92, 88), lg(['#C792F0', '#7A4AC0', '#42226E']), { so: 0.4, sw: 34, sb: 12, lo: 0.7, inner: L(S([[60, -30], [20, -96], [-58, -70], [-60, 6], [-4, 26], [30, -20], [-6, -52], [-24, -24]], false), '#E9CFFF', 13, { opacity: 0.8 }) }) + [[186, -78, 176, -140], [206, -66, 222, -128]].map(([a, b, c, d]) => L(`M${a} ${b}L${c} ${d}`, '#E2A85A', 9) + P(circ(c, d, 14), '#fff') + P(circ(c + 3, d, 7), '#2B1822')).join(''), T(x, y + 4 * Math.sin(t * 5), 0.92));
 
+// An open hand that goes down through the hair, seen from above.
+function combing(t, x, y) { const k = { ...SKINS.brown, base: '#C47D54', lite: '#F0B188' }, look = { sh: k.dark, so: 0.45, sx: -18, sy: -14, sw: 60, sb: 22, lo: 0.5, lw: 22, lb: 9 }; return solid(limb(x - 170, y - 820, 150, x - 14, y - 60, 96), lg([k.lite, k.base], 0, 0, 1, 0), look) + solid(S([[x - 420, y - 1500, 0], [x + 60, y - 1500, 0], [x + 44, y - 640, 0.5], [x - 90, y - 560], [x - 270, y - 600, 0.5]]), lg([mix(UNIF, '#ffffff', 0.25), UNIF]), { so: 0.4, sw: 60, sb: 22, li: '#B9B4FF', lo: 0.4 }) + L(`M${x - 268} ${y - 612}Q${x - 100} ${y - 540} ${x + 42} ${y - 652}`, '#8C88C8', 30) + G(openHand(t, k, 1.4 * Math.sin(t * 2.2), -1), T(x, y, 2.05, 86)); }
 function washHair(t, l) {                                                     // a hand in long hair, slowly
   const a = l.hand.a - 0.08, b = l.brain.a - 0.1, u = inv(a, b, t); let s = bg(['#5A2418', '#3A140E', '#1E0808']);
   const lock = (i) => { const x = -90 + i * 17.5, c = ['#8A4A2C', '#B5683C', '#6A3018', '#D98B54', '#4A1E10'][i % 5], d = x - 540, ph = i * 0.33, sw = 26 * Math.sin(t * 1.6 + i * 0.12); return L(S([[x, -200], [x + 30 * Math.sin(ph) + sw * 0.4, 300], [x - d * 0.12 + sw, 900], [x - d * 0.2 + 40 * Math.sin(ph + 1.4) + sw * 1.3, 1500], [x - d * 0.1 + sw * 1.5, 2200]], false), c, 24 + 10 * h1(i, 4)) + (i % 4 ? '' : L(S([[x + 5, -200], [x + 36 + sw * 0.4, 300], [x - d * 0.12 + sw + 5, 900], [x - d * 0.2 + sw * 1.3 + 44 * Math.sin(ph + 1.4), 1500], [x - d * 0.1 + sw * 1.5, 2200]], false), '#FFD3A0', 5, { opacity: 0.5 })); };
   for (let i = 0; i < 74; i++) s += lock(i);
   const y = lerp(260, 1330, E.sine(u)), shine = `<ellipse cx="540" cy="${f1(y + 220)}" rx="900" ry="300" fill="${rg([[0, '#FFE3B8', 0.5], [1, '#FFE3B8', 0]])}"/>`;
-  const over = [27, 31, 34, 38, 41, 44, 48].map(lock).join('');              // the locks that pass over the fingers
-  return cam(540, 960, 1.12, -5 + 3 * u, s + shine + soft(circ(580, y + 150, 330, 260), '#1E0808', 60, 0.55) + G(washHand(t * 0.35, 1, { press: 0.4, k: SKINS.brown }), T(560, y, 1.75, -4)) + over) + vignette(0.6, '#14040A');
+  const over = [30, 37, 43].map(lock).join('');                                  // two locks pass over the fingers
+  return cam(540, 960, 1.12, -5 + 3 * u, s + shine + soft(circ(580, y + 150, 330, 260), '#1E0808', 60, 0.6) + combing(t, 560, y) + over) + vignette(0.6, '#14040A');
 }
 function washBrain(t, l) {                                                    // the call goes to the part for feelings
   const a = l.brain.a - 0.1, pass = wx(l, 'brain', 11) - 0.1, ring = wx(l, 'brain', 17) - 0.05, b = l.strange.a - 0.12;
@@ -55,7 +57,7 @@ function washSelf(t, l) {                                                     //
   const cloud = tw(t, own + 0.15, own + 0.45, 'back');
   const think = cloud <= 0 ? '' : G([[-190, 330, 26], [-150, 262, 40]].map(([x, y, r]) => puff(x, y, r, 1, ['#FFFFFF', '#FFFFFF', '#D9E6F2'])).join('') + [[-210, 20, 130], [-110, -90, 150], [60, -116, 160], [200, -40, 140], [180, 74, 130], [0, 100, 160], [-150, 100, 120]].map(([x, y, r]) => puff(x, y, r, 1, ['#FFFFFF', '#FFFFFF', '#E3EDF6'])).join('') + G(brain(t, { lit: (i) => dim * (i === 5 || i === 11 ? 1 : 0.7), hot: { 5: '#FF3F8E', 11: '#FF3F8E' }, tint: ['#FFC4DA', '#FF86B4', '#C93A86'] }), T(0, -8, 0.62)), T(700, 420, cloud));
   const mine = [-1, 1].map((s) => arm3(t, [[540 + s * 330, 1690], [540 + s * 470, 1270], [540 + s * 276, 960]], { k: SKINS.tan, side: -s, rate: 2.0, ph: s, turn: -s * 34, z: 0.8, r: [84, 66, 48] })).join('');
-  return cam(540, 960, kf(t, [a, 1.16], [a + 0.4, 1.02, 'out3'], [b, 1.08, 'sine']), 0, tiles(t, ['#A9BECF', '#7C98B0', '#4E6A86']) + rain + `<g>${solid(S(sym([[540, 1560, 0.4], [690, 1536], [860, 1590], [980, 1730], [1010, 2300, 0]], 540)), lg([SKINS.tan.base, SKINS.tan.deep]), { sh: SKINS.tan.dark, so: 0.4, sw: 60, sb: 22, lo: 0.3 })}</g>` + solid(S(sym([[540, 1716, 0.5], [760, 1706], [930, 1760], [1000, 2300, 0]], 540)), lg(['#FFFFFF', '#E3EDF5', '#A9C0D4']), { so: 0.35, sw: 50, sb: 18 }) + P(S([[440, 1420], [640, 1420], [664, 1600], [416, 1600]]), SKINS.tan.base) + me + mine + think) + `<rect width="${W}" height="${H}" fill="#1B2C44" opacity="${(0.3 * (1 - dim)).toFixed(3)}"/>` + vignette(0.45, '#0A1A2E');
+  return cam(540, 635, kf(t, [a, 1.1], [a + 0.4, 1.0, 'out3'], [b, 1.03, 'sine']), 0, tiles(t, ['#A9BECF', '#7C98B0', '#4E6A86']) + rain + `<g>${solid(S(sym([[540, 1560, 0.4], [690, 1536], [860, 1590], [980, 1730], [1010, 2300, 0]], 540)), lg([SKINS.tan.base, SKINS.tan.deep]), { sh: SKINS.tan.dark, so: 0.4, sw: 60, sb: 22, lo: 0.3 })}</g>` + solid(S(sym([[540, 1716, 0.5], [760, 1706], [930, 1760], [1000, 2300, 0]], 540)), lg(['#FFFFFF', '#E3EDF5', '#A9C0D4']), { so: 0.35, sw: 50, sb: 18 }) + P(S([[440, 1420], [640, 1420], [664, 1600], [416, 1600]]), SKINS.tan.base) + me + mine + think) + `<rect width="${W}" height="${H}" fill="#1B2C44" opacity="${(0.3 * (1 - dim)).toFixed(3)}"/>` + vignette(0.45, '#0A1A2E');
 }
 function washNeed(t, l) {                                                     // two other hands arrive
   const a = l.need.a - 0.1, b = l.salon.a - 0.1, inn = tw(t, a + 0.05, a + 0.55, 'back'), joy = tw(t, a + 0.4, a + 0.8);
@@ -67,8 +69,8 @@ function salonRoom(t) {                                                       //
   return s;
 }
 function washSalon(t, l) {                                                    // the hands belong to somebody; the client tells her friends
-  const a = l.salon.a - 0.1, tell = wx(l, 'salon', 11) - 0.12, b = l.team.a - 0.1;
-  if (t < tell) return cam(540, 960, kf(t, [a, 1.36], [a + 0.7, 1.0, 'io3'], [tell, 1.05, 'sine']), 0, salonRoom(t) + G(dresser(t), T(540, 590, 0.86)) + G(client(t, {}), T(540, 1330, 0.82)) + [-1, 1].map((s) => arm3(t, [[540 + s * 292, 1010], [540 + s * 420, 1230], [540 + s * 214, 1150]], { sleeve: UNIF, side: s, ph: s * 1.2, turn: s * 16, z: 0.72, r: [78, 62, 42] })).join('') + suds(t, 9, 13)) + vignette(0.35, '#4A0A3A');
+  const a = l.salon.a - 0.1, tell = wx(l, 'salon', 11) - 0.12, b = window.TIMES.total;
+  if (t < tell) return cam(540, 640, kf(t, [a, 1.3], [a + 0.7, 1.0, 'io3'], [tell, 1.03, 'sine']), 0, salonRoom(t) + G(dresser(t), T(540, 590, 0.86)) + G(client(t, {}), T(540, 1330, 0.82)) + [-1, 1].map((s) => arm3(t, [[540 + s * 292, 1010], [540 + s * 420, 1230], [540 + s * 214, 1150]], { sleeve: UNIF, side: s, ph: s * 1.2, turn: s * 16, z: 0.72, r: [78, 62, 42] })).join('') + suds(t, 9, 13)) + vignette(0.35, '#4A0A3A');
   return crowd(t, l, tell, b);
 }
 // She tells one friend, then three, then everybody: every face pulls a golden line to the next.
@@ -82,18 +84,10 @@ function crowd(t, l, a, b) {
   for (let i = 1; i < pts.length; i++) { const q = tw(t, at_(i) - 0.12, at_(i) + 0.12, 'out2'); if (q <= 0) continue; const [x0, y0] = pts[parent(i)], [x1, y1] = pts[i]; s += L(`M${f1(x0)} ${f1(y0)}L${f1(lerp(x0, x1, q))} ${f1(lerp(y0, y1, q))}`, '#FFE27A', 13, { opacity: 0.9 }); if (q >= 1) { const u = (t * 1.3 + i * 0.37) % 1; s += P(circ(lerp(x0, x1, u), lerp(y0, y1, u), 12), '#fff'); } }
   for (let i = pts.length - 1; i > 0; i--) s += friend(pts[i][0], pts[i][1], pts[i][2], i, grown(i), t);
   s += glow(540, 960, 420, '#FFF1B8', 0.8) + P(circ(540, 960, 222), '#fff') + P(circ(540, 960, 208), lg(['#FFE3C2', '#FFB6CE'])) + clipTo(circ(540, 960, 208), G(head(t, { skin: SKINS.tan, ink: '#5A2A1C', hair: 'long', blush: 0.6, br: 0.6, open: t % 1.7 < 0.1 ? 0.1 : 1, m: { w: 72, o: 0.42 + 0.2 * Math.sin(t * 13), smile: 1, tongue: 0.4 } }), T(540, 990, 0.56)));
-  return cam(540, 960, z, 3 * Math.sin(t * 0.5) * (1 - last), s) + vignette(0.4, '#3A0430');
+  return cam(540, 960, z, 3 * Math.sin(t * 0.5) * (1 - last), s) + `<rect width="${W}" height="${H}" fill="${lg([[0, '#3A0430', 0.5], [0.1, '#4A0640', 0.9], [0.2, '#4A0640', 0.86], [0.3, '#3A0430', 0]])}" opacity="${tw(t, a, a + 0.4).toFixed(2)}"/>` + vignette(0.4, '#3A0430');
 }
-function washTeam(t, l, T0) {
-  const a = l.team.a - 0.1, q = tw(t, a, a + 0.35, 'back'), s = crowd(t, l, wx(l, 'salon', 11) - 0.12, a);
-  return s + `<rect width="${W}" height="${H}" fill="${lg([[0, '#3A0430', 0.1], [0.12, '#3A0430', 0.72], [0.34, '#3A0430', 0.62], [0.46, '#3A0430', 0]])}" opacity="${q.toFixed(2)}"/>` + rise(t, a, 99, words('Turn your customers', 540, 340, 92, { w: 640 }) + words('into your marketing team.', 540, 446, 88, { w: 880 }))
-    + rise(t, wx(l, 'team', 4), 99, G(soft(box(-384, -72, 768, 144, 72), '#2A0220', 24, 0.5) + P(box(-384, -72, 768, 144, 72), '#fff') + words('trysocialperks.com', 0, 24, 76, { w: 840, fill: '#C01468', sd: 0 }), T(540, 1500)));
-}
-
 window.SCENE = (t, T0) => {
-  const l = T0.lines, cuts = [[l.not.a - 0.06, washHook], [l.nerve.a - 0.08, washNot], [l.fast.a - 0.06, washNerve], [l.hand.a - 0.08, washSpeed], [l.brain.a - 0.1, washHair], [l.strange.a - 0.12, washBrain], [l.need.a - 0.1, washSelf], [l.salon.a - 0.1, washNeed], [l.team.a - 0.1, washSalon], [T0.total + 1, washTeam]];
+  const l = T0.lines, cuts = [[l.not.a - 0.06, washHook], [l.nerve.a - 0.08, washNot], [l.fast.a - 0.06, washNerve], [l.hand.a - 0.08, washSpeed], [l.brain.a - 0.1, washHair], [l.strange.a - 0.12, washBrain], [l.need.a - 0.1, washSelf], [l.salon.a - 0.1, washNeed], [T0.total + 1, washSalon]];
   let s = cuts.find(([b]) => t < b)[1](t, l, T0);
-  const hook = 1 - tw(t, l.hook.b + 0.02, l.hook.b + 0.2, 'in2');
-  s += op(hook, words('Why do hair washes', 540, 322, 96, { w: 640 }) + words('feel so good?', 540, 440, 132, { w: 880 }));
   return s + grain('grain', 0.07, 'overlay');
 };

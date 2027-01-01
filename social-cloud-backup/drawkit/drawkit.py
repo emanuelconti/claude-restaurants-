@@ -3,10 +3,11 @@
 
     python3 drawkit.py time  scenes/mars.json                    the voice, and the second at which every line and word is said
     python3 drawkit.py look  scenes/mars.json out.jpg [12] [boil:0.5 brain+0.2 14.3 ...]     a sheet: N even moments, or the ones named
-    python3 drawkit.py film  scenes/mars.json <folder>           reel.mp4, cover.jpg, stills.jpg and reel.json
+    python3 drawkit.py clip  scenes/cryspace.json                the drawing alone, without words or sound: $FILM/clips/cryspace.mp4, for a plan (plan.drawn_film)
+    python3 drawkit.py film  scenes/mars.json <folder>           the old way, with a voice: reel.mp4, cover.jpg, stills.jpg
 
-A scene is two files with the same name: the .json holds the words, the voice and the sounds, the .js draws. How to write
-one: README.md. A moment is a second (14.3), a line of the script ("boil", its start; "boil:0.5", halfway; "boil+0.2") or a word
+A scene is two files with the same name: the .json holds the script and the sounds, the .js draws. How to write one: README.md.
+Since 31 December 2026 nobody speaks (AUTOMATION_RULES.md, 0j): a script without "voice" says with "d" how many seconds each line lasts. A moment is a second (14.3), a line of the script ("boil", its start; "boil:0.5", halfway; "boil+0.2") or a word
 of it ("boil/tongue").
 """
 import hashlib
@@ -48,9 +49,38 @@ def said(line, spec):
     return a[b:e], sr, [(max(0.0, t - b / sr), w) for t, w in ws]
 
 
+def beats(spec):
+    """The seconds of a script that nobody says: each line lasts "d" seconds, and its words, spread over them by their length, are what drawings and noises hang on."""
+    t, lines = spec.get('lead', 0.12), {}
+    for x in spec['say']:
+        ws = x['text'].split()
+        gap, size = min(x.get('pause', 0.25), 0.4 * x['d']), sum(len(w) + 1.5 for w in ws)
+        at, words = t, []
+        for i, w in enumerate(ws):
+            long = (x.get('said', x['d']) - gap) * (len(w) + 1.5) / size
+            if 'on' in x:                                                     # a count has its own beat: the second of every word from the start of the line
+                at, long = t + x['on'][i], (x['on'][i + 1] if i + 1 < len(ws) else x['on'][i] + 0.4) - x['on'][i]
+            words.append([w, round(at, 3), round(at + long, 3)])
+            at += long
+        lines[x['id']] = dict(a=round(t, 3), b=round(at, 3), words=words)
+        t += x['d']
+    return dict(total=round(t, 3), lines=lines)
+
+
+def heard(spec, times):
+    """The noises of the script with their seconds, as videokit3d/clipreel.py wants them ("noises" of a plan)."""
+    rows = []
+    for e in spec['fx']:
+        at = moment(e['at'], times)
+        rows.append({**e, 'at': round(max(0, at), 3), **({'to': round(moment(e['to'], times), 3)} if 'to' in e else {})})
+    return [e for e in rows if e['at'] < times['total'] - 0.05]
+
+
 def script(path):
     """The spec, the voice of every line and the seconds: {"total", "lines": {id: {a, b, words: [[word, a, b]]}}}."""
     spec = json.loads(Path(path).read_text())
+    if not spec.get('voice'):
+        return spec, beats(spec), []
     with ThreadPoolExecutor(4) as ex:
         voices = list(ex.map(lambda x: said(x, spec), spec['say']))
     t, lines, talk = spec.get('lead', 0.12), {}, []
@@ -139,7 +169,7 @@ def look(spec_path, out, picks):
     picks = [] if n else picks
     ts = [moment(p, times) for p in picks] or [times['total'] * (i + 0.5) / (n or 12) for i in range(n or 12)]
     tall = 960 if len(ts) <= 4 else 640 if len(ts) <= 10 else 460
-    files = shoot(spec_path, times, ts, WORK / 'look', scale=tall / 1920, quality=90)
+    files = shoot(spec_path, times, ts, WORK / f'look-{Path(spec_path).stem}', scale=tall / 1920, quality=90)
     cols = len(ts) if len(ts) <= 6 else math.ceil(len(ts) / math.ceil(len(ts) / 6))
     w = round(tall * 9 / 16)
     sheet = Image.new('RGB', (cols * (w + 6) - 6, math.ceil(len(ts) / cols) * (tall + 6) - 6), (18, 18, 18))
@@ -151,44 +181,77 @@ def look(spec_path, out, picks):
     print(out, sheet.size)
 
 
-def film(spec_path, folder):
-    """The whole Reel. A small fast pass finds where things run: those frames are the mean of several moments, like the blur of a camera."""
+def moving(spec_path, times):
+    """Every frame, one after the other: (number, first picture, bytes). A small fast pass finds where things run: those frames are the mean of several moments, like the blur of a camera."""
     import numpy as np
     from PIL import Image
-    import soundtrack
-    spec, times, talk = script(spec_path)
-    folder = Path(folder)
-    folder.mkdir(parents=True, exist_ok=True)
-    n, home = math.ceil(times['total'] * FPS), WORK / Path(spec_path).stem
+    n, home = math.ceil(round(times['total'] * FPS, 3)), WORK / Path(spec_path).stem
     small = [np.asarray(Image.open(f).convert('L').resize((54, 96)), np.float32) for f in shoot(spec_path, times, [i / FPS for i in range(n)], home / 'small', scale=0.1, quality=70)]
     move = [0.0] + [float(np.abs(x - y).mean()) for x, y in zip(small[1:], small)]
     subs = [1 if m < 2.4 or m > 34 else 2 if m < 6 else 3 for m in move]           # above 34 it is a cut, not a movement
     files = shoot(spec_path, times, [(i + 0.55 * k / q) / FPS for i, q in enumerate(subs) for k in range(q)], home / 'full')
-    wav = home / 'sound.wav'
-    soundtrack.make(spec, times, talk, wav, moment)
-    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-framerate', str(FPS), '-i', '-', '-i', str(wav),
-                            '-vf', 'noise=c0s=2:allf=t,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p',
-                            '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-ac', '2', '-t', f'{n / FPS:.3f}', '-movflags', '+faststart', str(folder / 'reel.mp4')], stdin=subprocess.PIPE)
     j = 0
     for i, q in enumerate(subs):
         im = [Image.open(f).convert('RGB') for f in files[j:j + q]]
-        if i == round(moment(spec.get('cover', 0), times) * FPS):
-            im[0].save(folder / 'cover.jpg', quality=93, subsampling=0)
-        enc.stdin.write(im[0].tobytes() if q == 1 else (sum(np.asarray(x, np.uint16) for x in im) // q).astype(np.uint8).tobytes())
+        yield i, im[0], im[0].tobytes() if q == 1 else (sum(np.asarray(x, np.uint16) for x in im) // q).astype(np.uint8).tobytes()
         j += q
+    for f in files:
+        f.unlink()
+
+
+RAW = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-framerate', str(FPS), '-i', '-']
+
+
+def clip(spec_path, name=None):
+    """The drawing of a whole script without words and without sound, as one clip of the film kit ($FILM/clips and its light copy)."""
+    _, times, _ = script(spec_path)
+    home, name = Path(os.environ.get('FILM', '/tmp/film')), name or Path(spec_path).stem
+    big, light = home / 'clips' / f'{name}.mp4', home / 'clips360' / f'{name}.mp4'
+    for f in (big, light):
+        f.parent.mkdir(parents=True, exist_ok=True)
+    side = big.with_suffix('.part.mp4')
+    enc = subprocess.Popen([*RAW, '-an', '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '15', str(side)], stdin=subprocess.PIPE)
+    n = 0
+    for n, _, data in moving(spec_path, times):
+        enc.stdin.write(data)
+    enc.stdin.close()
+    if enc.wait():
+        sys.exit('ffmpeg could not write the clip')
+    side.replace(big)                                                         # a clip still being drawn never looks like a finished one
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(big), '-vf', 'scale=360:640', '-crf', '26', '-preset', 'veryfast', str(light)], check=True)
+    print(name, 'ok', f'{(n + 1) / FPS:.1f} s', flush=True)
+
+
+def film(spec_path, folder):
+    """The whole Reel with the voice of its script (until 30 December 2026)."""
+    import soundtrack
+    spec, times, talk = script(spec_path)
+    if not talk:
+        sys.exit(f'{spec_path}: nobody speaks in it. Use clip, then plan.drawn_film')
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    n, wav = math.ceil(times['total'] * FPS), WORK / Path(spec_path).stem / 'sound.wav'
+    wav.parent.mkdir(parents=True, exist_ok=True)
+    soundtrack.make(spec, times, talk, wav, moment)
+    enc = subprocess.Popen([*RAW, '-i', str(wav),
+                            '-vf', 'noise=c0s=2:allf=t,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p',
+                            '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-ac', '2', '-t', f'{n / FPS:.3f}', '-movflags', '+faststart', str(folder / 'reel.mp4')], stdin=subprocess.PIPE)
+    for i, first, data in moving(spec_path, times):
+        if i == round(moment(spec.get('cover', 0), times) * FPS):
+            first.save(folder / 'cover.jpg', quality=93, subsampling=0)
+        enc.stdin.write(data)
     enc.stdin.close()
     if enc.wait():
         sys.exit('ffmpeg could not write the film')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(folder / 'reel.mp4'), '-vf', f"fps={18 / times['total']:.5f},scale=300:-1,tile=6x3", '-frames:v', '1', str(folder / 'stills.jpg')], check=True)
-    for f in files:
-        f.unlink()
-    print(json.dumps(dict(seconds=round(n / FPS, 2), megabytes=round((folder / 'reel.mp4').stat().st_size / 1e6, 1), frames=n, drawn=len(files))))
+    print(json.dumps(dict(seconds=round(n / FPS, 2), megabytes=round((folder / 'reel.mp4').stat().st_size / 1e6, 1), frames=n)))
 
 
 if __name__ == '__main__':
     sys.path.insert(0, str(HERE))
     if len(sys.argv) < 3:
         sys.exit(__doc__)
+    sys.stdout.reconfigure(line_buffering=True)
     do, spec_file, *rest = sys.argv[1:]
     if do == 'time':
         s, tm, _ = script(spec_file)
@@ -198,6 +261,8 @@ if __name__ == '__main__':
         print(f"{tm['total']} s, {sum(len(x['text'].split()) for x in s['say'])} words")
     elif do == 'look':
         look(spec_file, rest[0], rest[1:])
+    elif do == 'clip':
+        clip(spec_file, *rest[:1])
     elif do == 'film':
         film(spec_file, rest[0])
     else:

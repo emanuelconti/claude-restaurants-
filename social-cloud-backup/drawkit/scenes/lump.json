@@ -1,27 +1,21 @@
 {
  "brand": "gms",
  "title": "Why does your throat hurt before crying?",
- "voice": "en-US-AvaMultilingualNeural",
- "rate": "+7%",
  "parts": ["mars-body.js", "lump-room.js", "lump-girl.js"],
- "pictures": {"hoodie": "../../editorial/sources/2026-12-27-drawn/hoodie-you-are-not-alone.jpg"},
- "lead": 0.12,
- "tail": 1.0,
+ "lead": 0,
  "say": [
-  {"id": "hook", "text": "Why does your throat hurt before crying?", "pause": 0.22},
-  {"id": "feels", "text": "It feels like it's closing. It's doing the opposite.", "pause": 0.2},
-  {"id": "alarm", "text": "Your body reacts as if you were in danger.", "pause": 0.12},
-  {"id": "open", "text": "So it opens your throat wider than normal, to get you more air.", "pause": 0.2},
-  {"id": "swallow", "text": "Then you swallow. And to swallow, it has to close.", "pause": 0.16},
-  {"id": "fight", "text": "Open. Close. Open. Close.", "pause": 0.14},
-  {"id": "nolump", "text": "There is no lump. It's your own muscles, fighting each other.", "pause": 0.26},
-  {"id": "tears", "text": "And the tears? They work on other people.", "pause": 0.16},
-  {"id": "cross", "text": "Watch the cross.", "pause": 1.15},
-  {"id": "study", "text": "A twentieth of a second. And you already saw someone who needs help.", "pause": 0.26},
-  {"id": "friend", "text": "So when a friend goes quiet, and swallows hard, don't ask what's wrong.", "pause": 0.2},
-  {"id": "stay", "text": "Just stay. And say this.", "pause": 0.24},
-  {"id": "print", "text": "Remember, I am right here, walking with you. You are not alone.", "pause": 0.2},
-  {"id": "link", "text": "Link in bio.", "pause": 0}
+  {"id": "hook", "text": "Why does your throat hurt before crying?", "d": 2.5},
+  {"id": "feels", "text": "It feels like it's closing. It's doing the opposite.", "d": 2.4},
+  {"id": "alarm", "text": "Your body reacts as if you were in danger.", "d": 0},
+  {"id": "open", "text": "So it opens your throat wider than normal, to get you more air.", "d": 2.3},
+  {"id": "swallow", "text": "Then you swallow. And to swallow, it has to close.", "d": 2.6},
+  {"id": "fight", "text": "Open. Close. Open. Close.", "d": 2.3},
+  {"id": "nolump", "text": "There is no lump. It's your own muscles, fighting each other.", "d": 3.1, "on": [0.08, 0.26, 0.42, 0.58, 0.95, 1.15, 1.35, 1.6, 1.95, 2.25, 2.55]},
+  {"id": "tears", "text": "And the tears? They work on other people.", "d": 1.8},
+  {"id": "cross", "text": "Watch the cross.", "d": 1.9, "said": 0.95},
+  {"id": "study", "text": "A twentieth of a second. And you already saw someone who needs help.", "d": 2.9},
+  {"id": "friend", "text": "So when a friend goes quiet, and swallows hard, don't ask what's wrong.", "d": 2.3},
+  {"id": "stay", "text": "Just stay. And say this.", "d": 2.2}
  ],
  "fx": [
   {"s": "beat", "at": 0, "gain": 0.9},
@@ -33,8 +27,6 @@
   {"s": "slam", "at": "feels/doing+0.16", "gain": 0.9},
   {"s": "air", "at": "feels/doing+0.2", "d": 1.3, "gain": 1.1},
   {"s": "hello", "at": "feels:1-0.35", "d": 0.34, "gain": 0.6},
-  {"s": "alarm", "at": "alarm-0.08", "to": "open-0.08", "gain": 1.0},
-  {"s": "heart", "at": "alarm-0.05", "to": "open", "bpm": 150, "end": 176, "gain": 0.8},
   {"s": "stretch", "at": "open/wider-0.05", "d": 0.55, "gain": 0.8},
   {"s": "whoosh", "at": "open/get-0.3", "d": 0.7, "gain": 1.1},
   {"s": "air", "at": "open/get", "d": 1.8, "gain": 0.9},
@@ -65,12 +57,7 @@
   {"s": "boom", "at": "cross:1+0.62", "gain": 0.7},
   {"s": "riser", "at": "study/already-0.7", "d": 0.8, "gain": 0.35},
   {"s": "shine", "at": "study/help", "d": 1.5, "note": 72, "gain": 0.5},
-  {"s": "wind", "at": "friend-0.1", "to": "print+0.2", "gain": 0.55},
-  {"s": "water", "at": "friend-0.1", "to": "print", "gain": 0.18},
   {"s": "bubble", "at": "friend/swallows+0.15", "d": 0.16, "f": 170, "gain": 1.2},
-  {"s": "whoosh", "at": "stay:1-0.3", "d": 0.7, "gain": 0.6},
-  {"s": "shine", "at": "print", "d": 2.0, "note": 67, "gain": 0.6},
-  {"s": "chime", "at": "print:0.72", "note": 79, "gain": 0.6}
- ],
- "music": {"bpm": 96, "parts": [[0, "still", "Am"], ["feels", "tense", "Am"], ["alarm", "tense", "Em"], ["open/get", "hope", "C"], ["swallow", "sly", "Am"], ["fight", "tense", "Am"], ["nolump", "sly", "F"], ["tears", "still", "Am"], ["cross", "none", "Am"], ["study/And", "still", "F"], ["friend", "warm", "F"], ["print", "hope", "C"]], "gain": 1.0}
+  {"s": "whoosh", "at": "stay:1-0.3", "d": 0.7, "gain": 0.6}
+ ]
 }
