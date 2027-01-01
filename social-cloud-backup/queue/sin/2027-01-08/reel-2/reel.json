@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-08",
+  "title": "This tower was built to sweat.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This tower was built to sweat.\n\nBurj Khalifa, Dubai. Outside, the air is hot and wet. Inside, the pipes are cold, and water runs down them as on a glass in summer. It was designed to collect about 57 million litres of it a year, and to give it to the park at its feet.\n\nPhotos: Unsplash. Source: Gulf News.\n\nSources: Gulf News; SOM.\n\n#dubai #burjkhalifa #engineering #architecture #water",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 940",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "Gulf News",
+    "SOM"
+  ],
+  "footage": [
+    "Unsplash, photo 1582672060674-bc2bd808a8b5 (the Burj Khalifa from below), Unsplash License",
+    "Unsplash, photo 1580674684081-7617fbf3d745 (the Burj Khalifa and its lake), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Unsplash, the Burj Khalifa from below",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

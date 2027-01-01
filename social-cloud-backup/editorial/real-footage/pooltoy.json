@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This heat shield was built like a pool toy.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.74,
+  "size": 94,
+  "text": "This heat shield was built|*like a pool toy.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Rings of air,|*strapped together.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "In 2022, a rocket|*took one to space.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "29,000 km an hour.|*1,480 degrees.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "It came back floating.|*Would you jump on?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "hi1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "hi2.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "hi3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.5,
+     0.44,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hi1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.62,
+     1.7
+    ],
+    [
+     2.65,
+     0.6,
+     0.62,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "hi1.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.05
+    ],
+    [
+     3.0,
+     0.48,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 358,
+  "from": 63.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

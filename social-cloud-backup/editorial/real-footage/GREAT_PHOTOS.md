@@ -244,6 +244,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | the same cat from close; trains at night in Japan; a calico cat on a floor in the sun | 1503777119540-ce54b422baff, 1603423457332-80d0d2702cc6, 1670594892745-e0658f84f89d | sp-catboss, 5 January |
 | the tree of Lake Wanaka in blue water | 1535463731090-e34f4b5098c5 | gms-fencepost, 5 January |
 | Hong Kong from the Peak at dusk | 1536599018102-9f803c140fc1 | gms-cityparrot, 7 January |
+| the Burj Khalifa and its lake | 1580674684081-7617fbf3d745 | sin-sweattower, 8 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -296,3 +297,10 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | a rhinoceros hornbill on a branch; a rhinoceros hornbill in flight, Sabah; a rhinoceros hornbill from close | inat:771723223, inat:586604774, inat:519919643 | gms-treewife, 8 January |
 | a kea from the front; a kea at sunset; a kea in flight | inat:250808549, inat:172959642, inat:166915208 | gms-keajoke, 8 January |
 | a kangaroo with her young in the pouch; two quokkas; a kea from close; wombat and beaver faces | inat:301749906, inat:451811655, inat:176454211, inat:676351847 | free |
+| the inflatable shield at NASA Langley, 2013; the same shield before it is filled; the launch of 10 November 2022 | LRC-2013-00359, LRC-2013-00360, KSC-20221110-PH-JND01_0002_ | sin-pooltoy, 5 January |
+| a great nest of sociable weavers; another nest, from below; a sociable weaver; a nest in a leaning tree; nests in an acacia | inat:418904260, inat:53523423, inat:178606043, inat:341744618, inat:366352805 | sin-birdblock, 5 January |
+| the X-29 in flight, 1991 | EC91-491-07 | sin-backwings, 5 January |
+| a nest of weaver ants, two leaves sewn together; weaver ants on a leaf; a weaver ant from close; the white silk on the edge of the leaves; a whole nest in a tree | inat:762639673, inat:338356121, inat:358168816, inat:762639700, inat:4542138 | sin-babyglue, 5 January |
+| the bower of a satin bowerbird with its blue things; a male satin bowerbird; a green satin bowerbird, a female or a young one; a male at a bird bath | inat:622196565, inat:73320232, inat:53260943, inat:79054742 | sin-bluegallery, 5 January |
+| the mound of African termites, Namibia; a termite soldier from close; termites at work; another mound, Namibia; a termite in the soil of the mound | inat:760018142, inat:460393103, inat:15128503, inat:565716657, inat:459250116 | sin-blindtower, 5 January |
+| the mud nest of a hornero; a rufous hornero; a hornero with food beside its nest; a hornero on a fence | inat:331524592, inat:470347263, inat:760553716, inat:466642999 | sin-birdoven, 5 January |

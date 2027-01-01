@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "title": "This heat shield was built like a pool toy.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This heat shield was built like a pool toy.\n\nA NASA shield that travels folded and then blows itself up like a pool toy: rings of air, strapped together, under a fabric that resists fire. On 10 November 2022 one 6 metres wide came back from orbit at 29,000 km an hour, and floated in the Pacific, almost like new.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Technical Reports Server.\n\n#nasa #engineering #space #mars #technology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 358",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "NASA",
+    "NASA Technical Reports Server"
+  ],
+  "footage": [
+    "NASA photo LRC-2013-00359 (the inflatable shield at NASA Langley, 2013)",
+    "NASA photo LRC-2013-00360 (the same shield before it is filled)",
+    "NASA photo KSC-20221110-PH-JND01_0002_ (the launch of 10 November 2022)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, the inflatable shield at NASA Langley, 2013",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

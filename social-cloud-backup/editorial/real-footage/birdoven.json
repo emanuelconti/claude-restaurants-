@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This oven was built by a bird.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This oven|*was built by a bird.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "The bird: 50 grams.|*The house: 4 kilos.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Mud, straw|*and a lot of sun.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Next year|*they build a new one.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "How often|*do you move house?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ho9.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.55,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ho8.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.46,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ho7.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.36,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoA.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.7,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ho9.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.6,
+     1.5
+    ],
+    [
+     3.0,
+     0.55,
+     0.57,
+     1.25
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 497,
+  "from": 62.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

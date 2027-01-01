@@ -1,0 +1,53 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 10,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-backwings/backwings-1.jpg",
+  "editorial/sources/2027-01-05-backwings/backwings-2.jpg",
+  "editorial/sources/2027-01-05-backwings/backwings-3.jpg",
+  "editorial/sources/2027-01-05-backwings/backwings-4.jpg",
+  "editorial/sources/2027-01-05-backwings/backwings-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Armstrong: AFRC-2021-13626-3-AFRC75th_Episode3Maneuverability",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, the X-29 in flight, 1991",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Armstrong: AFRC-2021-13626-3-AFRC75th_Episode3Maneuverability",
+  "NASA photo EC91-491-07 (the X-29 in flight, 1991)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plane was built with its wings backwards.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Without a computer|it could not fly.",
+  "40 corrections|every second.",
+  "436 flights|for two planes."
+ ],
+ "gives": "why wings that point forward turn better",
+ "cta": {
+  "title": "Would you trust the computer?",
+  "line": "Tell us below."
+ },
+ "body": "The X-29, California, 1984 to 1992. Its wings point forward, which makes a plane agile and so unstable that no pilot could hold it: a computer corrected it up to 40 times a second. Two were built. Together they flew 436 times.\n\nPictures and source: NASA.",
+ "tags": "#nasa #aviation #airplane #engineering #x29",
+ "sources": [
+  "NASA",
+  "NASA Armstrong Flight Research Center"
+ ],
+ "facts": [
+  "nasa.gov, X-29 fact sheet FS-008, read 31 December 2026: forward-swept wing, highly unstable, corrections up to 40 times a second, 436 flights of the two aircraft",
+  "en.wikipedia.org, Grumman X-29"
+ ],
+ "music": "Mixkit, free stock music, track 493"
+}

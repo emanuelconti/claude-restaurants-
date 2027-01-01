@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This apartment block was built by birds.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This apartment block|*was built by birds.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Up to 400 of them|*in one nest.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Each pair|*has its own room.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Some get so heavy|*the tree breaks.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*move in?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "we1.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "we2.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.4,
+     1.25
+    ],
+    [
+     2.7,
+     0.47,
+     0.46,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "we6.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.45,
+     1.1
+    ],
+    [
+     2.75,
+     0.4,
+     0.45,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "we4.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "we3.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 511,
+  "from": 95.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

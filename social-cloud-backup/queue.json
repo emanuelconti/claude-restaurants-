@@ -29490,21 +29490,26 @@
     "brand": "sin",
     "date": "2027-01-08",
     "slot": 2,
-    "title": "6 tools to buy before your first robot",
+    "title": "This tower was built to sweat.",
     "folder": "queue/sin/2027-01-08/carousel-2",
     "sha256": {
-      "carousel.json": "3f9e768f4d3bad46fb932e37a889183b0701e4c2dc9db0b1152f55fe7526ac34",
-      "slide-01.jpg": "b620dd785317ef8778c0d7a74e2dfcb1f2315c02ab8d0703369b0b6d2d5d6b50",
-      "slide-02.jpg": "400a06defe91051d99778e025004a6f375599657da1aa0ed397a4912d1eff90f",
-      "slide-03.jpg": "fd7ced5df7963e00f0efab03485deb4077d7a94f14aec4552c71f70b9222078d",
-      "slide-04.jpg": "9109774d1c6112ac83e511aa9c1778b60ff15232c08461df4f970483387ec451",
-      "slide-05.jpg": "cafc07c7c9d542244081e948a72f1127aa3aa5b1c57c8d993698dca973d93926",
-      "slide-06.jpg": "666f7d0e4a4d1c91dca01237d838bb3220aeeb0d8f5a51cd90e61f7d151f2313",
-      "slide-07.jpg": "86ce6dbf15c5a3bc0dadded2de904d43f3196419098ffd99a214df94f0b224e0",
-      "slide-08.jpg": "83c1777af21c14b031508f4a4a28ac1018c4ffc9a86ef46345617caa66f90954"
+      "carousel.json": "a16f0a01a89169a8077e7e1f30fa612e20cf63cfccdc49fc4cc2a79e581dc2ea",
+      "slide-01.jpg": "9e25675b5cf6291bfaee22f410aa5cdc8f88657445586ac1270fe37e05bfc282",
+      "slide-02.jpg": "27463059d3a2833aaff4e0081113e9c6fcf2a0d2a10bceec45336442d2d2b5a8",
+      "slide-03.jpg": "c131745a3a46a18ff754f07e6e6a1e320171aab5a5b2e90b8cf081d6c4fc88c7",
+      "slide-04.jpg": "f42fece49411e43a08b4ba8ab23d8d92a874398b88cf99549b88bf9541364d40",
+      "slide-05.jpg": "77cdaba8b0d3470d81e536dddde838d8ecf3b01e1cef85d9edb30736ef6c2c7d"
     },
-    "qa": "Every slide looked at twice on contact sheets, 26 December: words clear of faces and of the subject, facts checked at the source",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle Takes the slot of the list '6 tools to buy before your first robot' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "245e7a7c3c483a22a1e7c7b96b017c7af184ef23e24137483aeed7bddec5fbff",
+      "reel.json": "93615f06700847e7c6df40646530df293fc3c53f597856da79ff081a4650c150",
+      "cover.jpg": "58af1bad73a1dc07c6828c58e273fc9d14d2820267a9aae266c98f0e5a8d2bcd"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle Takes the slot of the list '6 tools to buy before your first robot' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -17.4 dB, peak -1.7 dB."
   },
   {
     "id": "sin-2027-01-08-4",
@@ -39805,5 +39810,187 @@
       "reel.mp4": "bc5ed7d1f1d35604bcb549d48e22226517faa950cfdd4190b2a51c2268a52088"
     },
     "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs free to use of the very bird and city, nobody recognisable, no brands, the hoodie says the next sentence of the story 14.4 s 1080x1920 30 fps, mean -16.3 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sin-2027-01-05-8",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 8,
+    "title": "This apartment block was built by birds.",
+    "folder": "queue/sin/2027-01-05/carousel-8",
+    "sha256": {
+      "carousel.json": "fde0194aa29e9a51aa5a63bf1fbf22c2c9343b6729c6658786e8b1295f059ae9",
+      "slide-01.jpg": "89364fec019be1411437f6f2ab3932d866fc25925b84e0b735b2e387908367ae",
+      "slide-02.jpg": "b71b573b5cbcf28d90eb1e8f3c927b016be029b4dc94668c1ac94bbe994933e1",
+      "slide-03.jpg": "5a9604c3ca5cc1c5b1ca9b2aa732fb535865d7aad322d3978d72198fc3758f0a",
+      "slide-04.jpg": "f3a84714332cd6e671f5b59f3beb569c12c5c22d4ae46ad537ff3e79ebabec10",
+      "slide-05.jpg": "da4d234ea68731a5181417896e9b9935fbf0c46375f17f520e992f36d6157317"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "17f47ae4adb6846e167042c21f1ae4f5bb594a8b4c38edd15b3fe8d34592a556",
+      "reel.json": "c79dfd1acb4aeca01eebde91a440194ff1669aae7369c9863450607f454fc98c",
+      "cover.jpg": "a884413f47006ab2b4b2d77553a397592bbd4cbfabd15556020419f0f32e2882"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture 13.3 s 1080x1920 30 fps, mean -15.2 dB, peak -4.3 dB."
+  },
+  {
+    "id": "sin-2027-01-05-9",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 9,
+    "title": "This house was glued together with babies.",
+    "folder": "queue/sin/2027-01-05/carousel-9",
+    "sha256": {
+      "carousel.json": "97ef74b4f23b8a311dbf0b0e9b5ba855bf21c3ce5459680cbeb585e8bc0c8e34",
+      "slide-01.jpg": "9bbc840aecb4358a472ab079a6267deb0a86d75115b20b4bd250df5582f07374",
+      "slide-02.jpg": "7cbc0c68aee6f4f8709acc2a0496726cfe7ce36a52edeaa98708a930697cf6d3",
+      "slide-03.jpg": "016417c5e85bdfb53d0b4c456684c7a75668f94355a9aea32a805b15a18080d9",
+      "slide-04.jpg": "51f64208318db8c2ddbe1c52b4308b9a5f058f6eba0a03f289109e4ed4a2e85e",
+      "slide-05.jpg": "ad8d68ca8779d3216faa5b249449d56d7f3c6b8899665ad38d03d136652c32cb"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "b7a9d3b62a60d067250eadba69f396050f1fad39f94b91a93768118014b2bc4a",
+      "reel.json": "fa7108746a9a349f98f503f7822d8c881409e9f81f576b207cbef2462cf3247e",
+      "cover.jpg": "50cc8cb8e4be7e1ffbe77a1f0e7e6e29cf8165ab63438f92db2f127abda0a171"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture 13.3 s 1080x1920 30 fps, mean -14.8 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sin-2027-01-05-11",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 11,
+    "title": "This was built to impress a date.",
+    "folder": "queue/sin/2027-01-05/carousel-11",
+    "sha256": {
+      "carousel.json": "766e251008037da5017b02674c38ea35ad5caaa3679f5f5725493ba293e6b58c",
+      "slide-01.jpg": "f8ccfc8ac10ba50346eee02c5360520c4edc9f572decd0996c05a7ab6b6da65c",
+      "slide-02.jpg": "4720bb30a44ee50bb6915ba346005e4fab9409ca57afa647caf2f07902706def",
+      "slide-03.jpg": "b29331b897a56d11771d0e738380f72a13ffa9efe0769706b9f1259fe2e6441a",
+      "slide-04.jpg": "1a06c360b0b497c0a4f8df9e676f8466ab28529b9c51160a82252b0267c485ac",
+      "slide-05.jpg": "180d289f451d38303df3876463767f3504ea4b9823df4fe70d7014347d8a5d88"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "cf26f4cf853630eaf307b9d68dd339e40a90224d29fae1f7178d8ac2486b5e9e",
+      "reel.json": "c28476fc5c059343ffc31e1b1481937e34fde98816abc495870a87537a521911",
+      "cover.jpg": "be80760f400cbe38f52b6734696128e40658a796dc3e4e16012669838abc6f21"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture 13.3 s 1080x1920 30 fps, mean -14.7 dB, peak -4.5 dB."
+  },
+  {
+    "id": "sin-2027-01-05-13",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 13,
+    "title": "This oven was built by a bird.",
+    "folder": "queue/sin/2027-01-05/carousel-13",
+    "sha256": {
+      "carousel.json": "22ecc96aa883c8f82e44bcbbd117079c088983f2864826539cd6bd1372eaa4b3",
+      "slide-01.jpg": "5d3ba18800256e7bcf333255d4b555e14db2b571571395ed0e11c1228f2661fe",
+      "slide-02.jpg": "03d92825c2b74a54ea8042901942e9da2d2fe9869c809f7b0dd4ce8afbce74ff",
+      "slide-03.jpg": "4815720e1d413290922ecf9aa324881929a4589988b54d42fd8321bd360f8793",
+      "slide-04.jpg": "b8951da4694c1cd506d3b71e8ea4fd802b2c2ba684ab15c50bfbf5142090adf0",
+      "slide-05.jpg": "263534716fae086db20f46cd7605d27e554c88d157f16f99f482936907879404"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "e0934464f92af3f228cb1517d79616742b8ef89fe4c1afd59ce0a2229c82c86b",
+      "reel.json": "d63f91f593e56df645599b74a1a2724012d39957fa998bcbafda1f18b88d4036",
+      "cover.jpg": "db36484707e1d7b2a6519bb71e30fb890c6fd8b027a7b1e46f25b1e9e26af64f"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, photographs given to everybody by their authors (CC0) of the very animal and its building, facts read in two places, nobody in the picture 13.3 s 1080x1920 30 fps, mean -15.1 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sin-2027-01-05-10",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 10,
+    "title": "This plane was built with its wings backwards.",
+    "folder": "queue/sin/2027-01-05/carousel-10",
+    "sha256": {
+      "carousel.json": "97dedc1beedc4dc093db7d922c65033c206711fc7dcccc65bdde73cb5ce5e735",
+      "slide-01.jpg": "7dd58469519237cf926ea5fd179b38e2d936e3a985a0ad9e587dc0ccc48676f1",
+      "slide-02.jpg": "e6d87006021aa06f3d4ee1b59559e95d92e8bb95b48a131db93121f68e65d58f",
+      "slide-03.jpg": "ab496bdec31a54f995a8b059a88e873716c02b56f69ce79cf4c79b262c9f8908",
+      "slide-04.jpg": "4928545aa11dbacf68a4039834b7de23a5f47deb723fc640a45910ed592de3e9",
+      "slide-05.jpg": "5f882dbe37e4cc0f9748cc935360e13e15911f780775026ee171365f3b12edb6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "726f8ed1da0bfdda2808df010085ede0760d909f76572aff733be1f27a5da084",
+      "reel.json": "55159bfe1125c5de1258e49f90e58721b1cb47a94d8eea06c60334ca805199da",
+      "cover.jpg": "0fa51eecc8cbccf382921a63e9931ab193a776702e70f3dd612245a6af82d998"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle 13.3 s 1080x1920 30 fps, mean -15.2 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sin-2027-01-05-12",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 12,
+    "title": "This tower was built by blind workers.",
+    "folder": "queue/sin/2027-01-05/carousel-12",
+    "sha256": {
+      "carousel.json": "ff5199d8fcb218195fc772a8685bcf0979b251030f698a7510ca9b5de455f1d9",
+      "slide-01.jpg": "6eae95ac34cc9e911dbde4040b95ffe799e238794a4a44f22031db0d978f8a4c",
+      "slide-02.jpg": "26638de0625e0d495a60beaccc829e740d9e5b14d4b2a7dbc5748762be5f4b1a",
+      "slide-03.jpg": "05b31d6ecddb9d755dc32981eeca612e4bbbf30f0c4290c55eb1297146e90b23",
+      "slide-04.jpg": "7cf731a734d36d122b62c9299abece22b8d0ceff49e7efb39f4069a38b04102f",
+      "slide-05.jpg": "1099cd64e8b936a019512ba7ed029d35ab6f78d9623b655ae5be8a84d0a7d4c3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "778086d8a4dac121400024592d7523f419f10cfd4e72e4528b3c9cb4d089b744",
+      "reel.json": "3272ba49c3765272165ff3692a1a2e8e6c4d663625e5c6f4845cc09287c749e9",
+      "cover.jpg": "c23fcee539438a9a305cd9b16b1ee813d65f66a307e7b8cc6c403d0fa1057d81"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle 13.3 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sin-2027-01-05-14",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 14,
+    "title": "This heat shield was built like a pool toy.",
+    "folder": "queue/sin/2027-01-05/carousel-14",
+    "sha256": {
+      "carousel.json": "06ad014c532ade6cd7198f2410a40250ce5eea35a6cef5db8b691f03ee797da5",
+      "slide-01.jpg": "56a1704b028f8c34bd2fa5c676de3754b3dee49f54fe74b501bdd2783f7bb9fe",
+      "slide-02.jpg": "40e0327664df3c0395a6a17269f1726f1f906949283faeadb87a240c3bad3ce9",
+      "slide-03.jpg": "50b272b841cbdc289c63dd6a5907aec40f409493db23f8dda32a8e28fcfd6a59",
+      "slide-04.jpg": "3461a095eea6e6a7719cba564a62adf1924ea622e28a2ebf47f1c4051d0919e1",
+      "slide-05.jpg": "999970ef8e7e215c74e3c411addb5e47bba472c4742b44b33a244aa001c5aa6d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "f6c76de7e01af898a5368652fd8dd1e1e4dd66bf73d18f72b99bdac23c007f25",
+      "reel.json": "b8aaa50aaa6bb76246dfc366904fc02e7421775d9e9ad9d4d780d0687b7a978c",
+      "cover.jpg": "30bec2c91fe2739af4abb30be7e28565f320f4887a6cea6c443fd278afc0ab84"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle 13.3 s 1080x1920 30 fps, mean -13.9 dB, peak -1.6 dB."
   }
 ]

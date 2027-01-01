@@ -1,60 +1,36 @@
 {
-  "title": "6 tools to buy before your first robot",
+  "title": "This tower was built to sweat.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 tools to buy before your first robot\n\nYou don't need a lab. You need six things and a table nobody else uses.\n\nSave this before you order motors: the motor is no use if you can't measure it, cut the wire or turn the screw.\n\nWhat would you put seventh?\n\n#robotics #maker #tools #electronics #engineering",
+  "caption": "This tower was built to sweat.\n\nBurj Khalifa, Dubai. Outside, the air is hot and wet. Inside, the pipes are cold, and water runs down them as on a glass in summer. It was designed to collect about 57 million litres of it a year, and to give it to the park at its feet.\n\nPhotos: Unsplash. Source: Gulf News.\n\nSources: Gulf News; SOM.\n\n#dubai #burjkhalifa #engineering #architecture #water",
   "photo_sources": [
-    "https://images.pexels.com/photos/12657532/pexels-photo-12657532.jpeg?auto=compress&w=1600#crop=0.35,0,0.88,1",
-    "https://images.pexels.com/photos/6349399/pexels-photo-6349399.jpeg?auto=compress&w=1600#crop=0.02,0,0.55,1",
-    "https://images.pexels.com/photos/36694136/pexels-photo-36694136.jpeg?auto=compress&w=1600#crop=0.45,0,0.98,1",
-    "https://images.pexels.com/photos/9242279/pexels-photo-9242279.jpeg?auto=compress&w=1600#crop=0.2,0,0.73,1",
-    "https://images.pexels.com/photos/7639432/pexels-photo-7639432.jpeg?auto=compress&w=1600#crop=0.47,0,1,1",
-    "https://images.pexels.com/photos/6412540/pexels-photo-6412540.jpeg?auto=compress&w=1600#crop=0.2,0,0.73,1",
-    "https://images.pexels.com/photos/36003972/pexels-photo-36003972.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/3855334/pexels-photo-3855334.jpeg?auto=compress&w=1600#crop=0.2,0,0.73,1"
+    "editorial/sources/2027-01-08-sweattower/sweattower-1.jpg",
+    "editorial/sources/2027-01-08-sweattower/sweattower-2.jpg",
+    "editorial/sources/2027-01-08-sweattower/sweattower-3.jpg",
+    "editorial/sources/2027-01-08-sweattower/sweattower-4.jpg",
+    "editorial/sources/2027-01-08-sweattower/sweattower-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "Unsplash, the Burj Khalifa from below (Unsplash License, free for commercial use)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-08",
   "slot": 2,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "A multimeter.",
-      "It tells you why nothing happens. Usually, the battery."
-    ],
-    [
-      "A full set of hex keys.",
-      "Robots are held together by tiny hexagons."
-    ],
-    [
-      "Safety glasses.",
-      "Before the first cut, not after it."
-    ],
-    [
-      "A soldering iron.",
-      "Twisted wires work until the robot moves."
-    ],
-    [
-      "Good wire cutters.",
-      "Kitchen scissors are for the kitchen."
-    ],
-    [
-      "A caliper.",
-      "Measure the hole. Then order the screw."
-    ]
+    "Hot, wet air meets its cold pipes.",
+    "57 million litres of water a year.",
+    "It waters its own park."
   ],
-  "gives": "A beginner knows the six basic tools to buy first, and what each one saves them from.",
-  "model": "Ask one customer for honest feedback: best useful Sowld post in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "where the water of the tallest building comes from",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+  "sources": [
+    "Gulf News",
+    "SOM"
+  ]
 }

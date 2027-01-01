@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-05",
+  "title": "This apartment block was built by birds.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This apartment block was built by birds.\n\nSociable weavers, the Kalahari, southern Africa. They are the size of a sparrow and build one grass roof for everybody, with a room for each pair. A nest can weigh a ton, and some have been lived in for close to a hundred years.\n\nPhotos: iNaturalist. Source: BBC Wildlife.\n\nSources: BBC Wildlife; National Geographic.\n\n#nature #birds #architecture #engineering #africa",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 511",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "BBC Wildlife",
+    "National Geographic"
+  ],
+  "footage": [
+    "iNaturalist photo 418904260 (a great nest of sociable weavers), given to everybody by its author (CC0)",
+    "iNaturalist photo 53523423 (another nest, from below), given to everybody by its author (CC0)",
+    "iNaturalist photo 178606043 (a sociable weaver), given to everybody by its author (CC0)",
+    "iNaturalist photo 341744618 (a nest in a leaning tree), given to everybody by its author (CC0)",
+    "iNaturalist photo 366352805 (nests in an acacia), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, a great nest of sociable weavers",
+      "license": "CC0 1.0, public domain dedication"
+    }
+  ]
+}

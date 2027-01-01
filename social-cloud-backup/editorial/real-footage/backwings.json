@@ -1,0 +1,154 @@
+{
+ "brand": "sin",
+ "title": "This plane was built with its wings backwards.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.72,
+  "size": 94,
+  "text": "This plane was built|*with its wings backwards.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Without its computer|*it could not fly.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "40 corrections|*every second.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "The two of them flew|*436 times.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you trust|*the computer?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "xwA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.1,
+   "speed": 0.75
+  },
+  {
+   "at": 2.55,
+   "photo": "xw1.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.72,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "xw1.jpg",
+   "path": [
+    [
+     0.0,
+     0.74,
+     0.56,
+     1.9
+    ],
+    [
+     2.75,
+     0.8,
+     0.56,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "clip": "xwB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0.36,
+   "speed": 0.4
+  },
+  {
+   "at": 10.35,
+   "clip": "xwA.mp4",
+   "path": [
+    [
+     0,
+     0.52,
+     0.5,
+     1.12
+    ],
+    [
+     3.0,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.3,
+   "speed": 0.6
+  }
+ ],
+ "music": {
+  "track": 493,
+  "from": 45.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

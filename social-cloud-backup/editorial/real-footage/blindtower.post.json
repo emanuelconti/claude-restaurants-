@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 12,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-blindtower/blindtower-1.jpg",
+  "editorial/sources/2027-01-05-blindtower/blindtower-2.jpg",
+  "editorial/sources/2027-01-05-blindtower/blindtower-3.jpg",
+  "editorial/sources/2027-01-05-blindtower/blindtower-4.jpg",
+  "editorial/sources/2027-01-05-blindtower/blindtower-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "iNaturalist, the mound of African termites, Namibia",
+   "license": "CC0 1.0, public domain dedication"
+  }
+ ],
+ "footage": [
+  "iNaturalist photo 760018142 (the mound of African termites, Namibia), given to everybody by its author (CC0)",
+  "iNaturalist photo 460393103 (a termite soldier from close), given to everybody by its author (CC0)",
+  "iNaturalist photo 15128503 (termites at work), given to everybody by its author (CC0)",
+  "iNaturalist photo 565716657 (another mound, Namibia), given to everybody by its author (CC0)",
+  "iNaturalist photo 459250116 (a termite in the soil of the mound), given to everybody by its author (CC0)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This tower was built by blind workers.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "No plan,|no boss.",
+  "Soil, spit|and dung.",
+  "An architect|copied the idea."
+ ],
+ "gives": "what a million tiny builders can do in the dark",
+ "cta": {
+  "title": "Could you work without a boss?",
+  "line": "Tell us below."
+ },
+ "body": "Termites, Africa. The workers cannot see, nobody leads them, and yet they raise towers several metres tall that let air in and out. An architect in Harare had them in mind when he designed a whole office block that cools itself.\n\nPhotos: iNaturalist. Source: PBS Nature.",
+ "tags": "#nature #architecture #engineering #biomimicry #africa",
+ "sources": [
+  "PBS Nature",
+  "ASME"
+ ],
+ "facts": [
+  "pbs.org, The Animal House, and pmc.ncbi.nlm.nih.gov PMC6553597, read 31 December 2026: soil, saliva and dung, several metres, no central plan; orkin.com: workers and soldiers are blind",
+  "asme.org, What Termites Can Teach Engineers: the Eastgate Centre in Harare, inspired by the mounds, even if they work differently from what was thought"
+ ],
+ "music": "Mixkit, free stock music, track 468"
+}

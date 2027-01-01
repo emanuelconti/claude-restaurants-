@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-05",
+  "title": "This plane was built with its wings backwards.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This plane was built with its wings backwards.\n\nThe X-29, California, 1984 to 1992. Its wings point forward, which makes a plane agile and so unstable that no pilot could hold it: a computer corrected it up to 40 times a second. Two were built. Together they flew 436 times.\n\nPictures and source: NASA.\n\nSources: NASA; NASA Armstrong Flight Research Center.\n\n#nasa #aviation #airplane #engineering #x29",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 493",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "NASA",
+    "NASA Armstrong Flight Research Center"
+  ],
+  "footage": [
+    "NASA Armstrong: AFRC-2021-13626-3-AFRC75th_Episode3Maneuverability",
+    "NASA photo EC91-491-07 (the X-29 in flight, 1991)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Armstrong: AFRC-2021-13626-3-AFRC75th_Episode3Maneuverability",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, the X-29 in flight, 1991",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}
