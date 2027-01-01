@@ -1,0 +1,192 @@
+{
+ "brand": "sp",
+ "title": "Nobody is leading these birds.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.74,
+  "size": 94,
+  "text": "Thousands of birds.|*Nobody is leading.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Each one follows|*about seven neighbours.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.76,
+   "size": 84,
+   "at": 5.35,
+   "text": "So one small turn|*can reach them all.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 7.95,
+   "text": "No plan, no boss.|*Only the neighbours.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? One guest|*moves the table.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "sA.mp4",
+   "path": [
+    [
+     0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.64,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 2.65,
+   "clip": "sB.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.55,
+     1.15
+    ],
+    [
+     2.7,
+     0.55,
+     0.55,
+     1.25
+    ]
+   ],
+   "from": 0.7
+  },
+  {
+   "at": 5.25,
+   "clip": "sC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.4
+  },
+  {
+   "at": 7.85,
+   "clip": "sD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0
+  },
+  {
+   "at": 10.45,
+   "clip": "m4076.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 921,
+  "from": 10.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
