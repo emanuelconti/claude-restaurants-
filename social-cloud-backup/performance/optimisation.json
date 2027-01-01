@@ -1,5 +1,5 @@
 {
- "written": "2026-12-31T23:37:55+00:00",
+ "written": "2027-01-01T00:28:47+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -438,7 +438,7 @@
    "youtube": {
     "measure": "views",
     "posts": 60,
-    "total": 101,
+    "total": 106,
     "median": 0.0,
     "at_zero": 38,
     "best": [
@@ -459,12 +459,12 @@
       "layout": "other"
      },
      {
-      "title": "Five texts for the friend who's quiet this December",
+      "title": "How long should a hug last?",
       "score": 9,
-      "url": "https://www.youtube.com/shorts/SoBc7PX3dbA",
-      "id": "gms-2026-12-18-2",
-      "format": null,
-      "layout": "other"
+      "url": "https://www.youtube.com/shorts/4Er1xMykf_E",
+      "id": "gms-2026-12-29-4",
+      "format": 18,
+      "layout": "footage"
      }
     ],
     "kind": [
@@ -479,7 +479,7 @@
       "name": "Reel",
       "posts": 39,
       "median": 0,
-      "best": 8,
+      "best": 9,
       "few_posts": false
      }
     ],
@@ -487,8 +487,8 @@
      {
       "name": "18",
       "posts": 2,
-      "median": 5.0,
-      "best": 8,
+      "median": 5.5,
+      "best": 9,
       "few_posts": true
      },
      {
@@ -506,17 +506,17 @@
       "few_posts": true
      },
      {
+      "name": "6",
+      "posts": 8,
+      "median": 3.0,
+      "best": 8,
+      "few_posts": true
+     },
+     {
       "name": "3",
       "posts": 2,
       "median": 2.5,
       "best": 5,
-      "few_posts": true
-     },
-     {
-      "name": "6",
-      "posts": 8,
-      "median": 2.0,
-      "best": 8,
       "few_posts": true
      },
      {
@@ -537,7 +537,7 @@
       "name": "12",
       "posts": 11,
       "median": 0,
-      "best": 6,
+      "best": 7,
       "few_posts": false
      },
      {
@@ -609,7 +609,7 @@
       "name": "footage",
       "posts": 36,
       "median": 0.0,
-      "best": 8,
+      "best": 9,
       "few_posts": false
      },
      {
@@ -622,18 +622,18 @@
     ],
     "hour": [
      {
+      "name": "16",
+      "posts": 2,
+      "median": 3.0,
+      "best": 3,
+      "few_posts": true
+     },
+     {
       "name": "13",
       "posts": 12,
       "median": 2.5,
       "best": 9,
       "few_posts": false
-     },
-     {
-      "name": "16",
-      "posts": 2,
-      "median": 2.0,
-      "best": 3,
-      "few_posts": true
      },
      {
       "name": "10",
@@ -660,7 +660,7 @@
       "name": "15",
       "posts": 3,
       "median": 0,
-      "best": 6,
+      "best": 7,
       "few_posts": true
      },
      {
@@ -671,17 +671,17 @@
       "few_posts": true
      },
      {
-      "name": "14",
-      "posts": 3,
-      "median": 0,
+      "name": "11",
+      "posts": 8,
+      "median": 0.0,
       "best": 4,
       "few_posts": true
      },
      {
-      "name": "11",
-      "posts": 8,
-      "median": 0.0,
-      "best": 3,
+      "name": "14",
+      "posts": 3,
+      "median": 0,
+      "best": 4,
       "few_posts": true
      },
      {
