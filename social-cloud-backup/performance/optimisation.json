@@ -1,13 +1,13 @@
 {
- "written": "2027-01-01T09:18:37+00:00",
+ "written": "2027-01-01T10:17:44+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 120,
-    "total": 81,
-    "median": 0.0,
+    "posts": 121,
+    "total": 84,
+    "median": 0,
     "at_zero": 80,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 84,
-      "median": 0.0,
+      "posts": 85,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 36,
-      "median": 1.0,
+      "posts": 37,
+      "median": 1,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 82,
-      "median": 0.0,
+      "posts": 83,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -250,6 +250,13 @@
       "posts": 3,
       "median": 1,
       "best": 2,
+      "few_posts": true
+     },
+     {
+      "name": "17",
+      "posts": 8,
+      "median": 0.5,
+      "best": 3,
       "few_posts": true
      },
      {
@@ -319,13 +326,6 @@
       "name": "11",
       "posts": 8,
       "median": 0.0,
-      "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "17",
-      "posts": 7,
-      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -704,10 +704,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 82,
+    "posts": 83,
     "total": 31,
-    "median": 0.0,
-    "at_zero": 65,
+    "median": 0,
+    "at_zero": 66,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -737,8 +737,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 57,
-      "median": 0,
+      "posts": 58,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -788,7 +788,7 @@
      },
      {
       "name": "19",
-      "posts": 24,
+      "posts": 26,
       "median": 0.0,
       "best": 1,
       "few_posts": false
@@ -867,7 +867,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 54,
+      "posts": 56,
       "median": 0.0,
       "best": 12,
       "few_posts": false
@@ -902,8 +902,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -953,8 +953,8 @@
      },
      {
       "name": "10",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 1,
       "few_posts": true
      },
@@ -1013,10 +1013,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 72,
+    "posts": 73,
     "total": 140,
-    "median": 0.0,
-    "at_zero": 46,
+    "median": 0,
+    "at_zero": 47,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1046,8 +1046,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 48,
-      "median": 1.0,
+      "posts": 49,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1083,8 +1083,8 @@
      },
      {
       "name": "12",
-      "posts": 31,
-      "median": 0,
+      "posts": 32,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1155,8 +1155,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 45,
-      "median": 1,
+      "posts": 46,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1205,13 +1205,6 @@
       "few_posts": true
      },
      {
-      "name": "10",
-      "posts": 6,
-      "median": 1.5,
-      "best": 5,
-      "few_posts": true
-     },
-     {
       "name": "15",
       "posts": 6,
       "median": 1.0,
@@ -1223,6 +1216,13 @@
       "posts": 5,
       "median": 1,
       "best": 7,
+      "few_posts": true
+     },
+     {
+      "name": "10",
+      "posts": 7,
+      "median": 1,
+      "best": 5,
       "few_posts": true
      },
      {

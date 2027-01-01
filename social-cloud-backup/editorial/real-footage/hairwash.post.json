@@ -1,0 +1,51 @@
+{
+ "brand": "sp",
+ "date": "2027-01-04",
+ "slot": 16,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-hairwash/hairwash-1.jpg",
+  "editorial/sources/2027-01-04-hairwash/hairwash-2.jpg",
+  "editorial/sources/2027-01-04-hairwash/hairwash-3.jpg",
+  "editorial/sources/2027-01-04-hairwash/hairwash-4.jpg",
+  "editorial/sources/2027-01-04-hairwash/hairwash-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "Why do hair washes feel so good?",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "One nerve wants|slow, gentle touch.",
+  "It lands where|feelings live.",
+  "Do it yourself?|It goes quiet."
+ ],
+ "gives": "why ten minutes at the basin feel better than your own shower, and which minute of a visit clients talk about",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "One nerve loves slow, gentle touch. Do it yourself, and your brain turns it down.\n\nClients tell friends about that minute.\n\nOwn a salon? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.",
+ "tags": "#hairwash #didyouknow #hairsalon #salonowner #socialperks",
+ "sources": [
+  "Löken et al., Nature Neuroscience, 2009",
+  "Boehme et al., PNAS, 2019"
+ ],
+ "facts": [
+  "Loken, Wessberg, Morrison, McGlone and Olausson, Nature Neuroscience 12: 547-548 (2009), abstract read on PubMed 19363489: C-tactile fibres answered most to brushing at 1 to 10 cm a second, the speed people found most pleasant",
+  "Olausson et al., Nature Neuroscience 5: 900-904 (2002), PubMed 12145636: touch through these fibres alone activated the insular region and not the areas that map touch",
+  "Boehme, Hauser, Gerling, Heilig and Olausson, PNAS 116: 2290-2299 (2019), PubMed 30670645: touch by another person activated the insula among other areas, touching yourself lowered its activity; the same in a second group"
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "music": "Mixkit, free stock music, track 506"
+}

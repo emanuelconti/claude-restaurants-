@@ -4,6 +4,12 @@ Instagram does not let our tools read views for SocialPerks and Sowld (likes and
 from the owner's screenshots of the three profile grids. **Views are the score, not likes**: "Nobody eats until
 there's a photo." had 0 likes and 130 views. Every run that ranks posts reads this file first; a newer block wins.
 
+## 1 January 2027, what our own tools can read (the shop, YouTube, followers)
+- **The Good Message Studio shop, 28 December to 1 January: almost no real visitor, no order in 30 days.** 31 visits from the United States, all with something in the basket, are our own sessions filming the shop pages: do not count them. Real people: Italy 6 (4 from Instagram), Finland 2, then Germany, Indonesia (Facebook), Albania (Instagram), India and Singapore 1 each. The Meta advert had brought 19 visits until 27 December and 1 since: it looks stopped, only the owner can see why.
+- The shop ships to Singapore, Australia, New Zealand, Hong Kong and Malaysia: a visitor from elsewhere cannot buy. Stories of those five countries and their hashtags come first.
+- **YouTube of Good Message Studio:** 50 to 197 views on some videos until 7 December ("Signs you have a friend for life" 197, "Thoughtful gifts to say thank you to a friend" 91); close to 0 on all since 8 December, cause unknown; best recent one "This baby eagle has never flown." 26.
+- Followers: Good Message Studio 21, SocialPerks 1,055, Sowld 26 (13 on 26 December). Best likes: Sowld's gravity hole 55, Good Message Studio's "How long should a hug last?" 11, SocialPerks' new films 0 to 2.
+
 ## 26 December 2026, about 23:00 (Madrid), Sowld, told by the owner
 | Views | Kind | Post (date, slot) |
 |---|---|---|

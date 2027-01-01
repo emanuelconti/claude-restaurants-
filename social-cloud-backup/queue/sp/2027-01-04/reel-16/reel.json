@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-04",
+  "title": "Why do hair washes feel so good?",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 28.0,
+  "caption": "Why do hair washes feel so good?\n\nOne nerve loves slow, gentle touch. Do it yourself, and your brain turns it down.\n\nClients tell friends about that minute.\n\nOwn a salon? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSources: Löken et al., Nature Neuroscience, 2009; Boehme et al., PNAS, 2019.\n\n#hairwash #didyouknow #hairsalon #salonowner #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+  "music": "Mixkit, free stock music, track 506",
+  "format": 18,
+  "slot": 16,
+  "sources": [
+    "Löken et al., Nature Neuroscience, 2009",
+    "Boehme et al., PNAS, 2019"
+  ],
+  "footage": [
+    "No footage: every picture is our own drawing, and the site at work at the end"
+  ],
+  "credits": [
+    {
+      "by": "SocialPerks, drawn and animated in code (drawkit)",
+      "license": "Our own work"
+    }
+  ],
+  "scene": "drawn"
+}
