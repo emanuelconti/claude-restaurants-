@@ -1,14 +1,14 @@
 {
- "written": "2027-01-01T01:20:41+00:00",
+ "written": "2027-01-01T02:09:59+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 112,
-    "total": 68,
+    "total": 75,
     "median": 0.0,
-    "at_zero": 78,
+    "at_zero": 77,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -19,19 +19,19 @@
       "layout": "footage"
      },
      {
+      "title": "The moment they lost Earth.",
+      "score": 7,
+      "url": "https://www.instagram.com/reel/DhmEqJ5uOIc/",
+      "id": "gms-2026-12-31-1",
+      "format": 12,
+      "layout": "footage"
+     },
+     {
       "title": "“Text me when you're home.” It means love.",
       "score": 5,
       "url": "https://www.instagram.com/reel/DhhsfVEBQtG/",
       "id": "gms-2026-12-29-14",
       "format": 12,
-      "layout": "footage"
-     },
-     {
-      "title": "You asked for a sign. Here are six.",
-      "score": 4,
-      "url": "https://www.instagram.com/reel/DhfZu6ST93F/",
-      "id": "gms-2026-12-28-12",
-      "format": 20,
       "layout": "footage"
      }
     ],
@@ -68,9 +68,9 @@
      },
      {
       "name": "12",
-      "posts": 26,
-      "median": 1.0,
-      "best": 5,
+      "posts": 27,
+      "median": 1,
+      "best": 7,
       "few_posts": false
      },
      {
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 72,
-      "median": 0.0,
+      "posts": 73,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -224,8 +224,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
@@ -258,6 +258,13 @@
       "median": 0,
       "best": 11,
       "few_posts": false
+     },
+     {
+      "name": "09",
+      "posts": 6,
+      "median": 0.0,
+      "best": 7,
+      "few_posts": true
      },
      {
       "name": "16",
@@ -323,13 +330,6 @@
       "few_posts": true
      },
      {
-      "name": "09",
-      "posts": 6,
-      "median": 0.0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
       "name": "10",
       "posts": 8,
       "median": 0.0,
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 24,
+    "posts": 23,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 24,
+    "median": 0,
+    "at_zero": 23,
     "best": [],
     "kind": [],
     "format": [],
@@ -365,8 +365,8 @@
      },
      {
       "name": "09",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -535,8 +535,8 @@
      },
      {
       "name": "12",
-      "posts": 11,
-      "median": 0,
+      "posts": 12,
+      "median": 0.0,
       "best": 7,
       "few_posts": false
      },
@@ -607,15 +607,15 @@
      },
      {
       "name": "footage",
-      "posts": 36,
-      "median": 0.0,
+      "posts": 37,
+      "median": 0,
       "best": 9,
       "few_posts": false
      },
      {
       "name": "voicepaper",
-      "posts": 3,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      }
