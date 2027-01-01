@@ -1,6 +1,8 @@
 """tools.py: the small helpers of a night of films. From social-cloud-backup with $FILM set, like film.py.
 
     T="$P editor-kit/film/tools.py"
+    $T told sin taj minaret                    FIRST OF ALL, before a story is read and its photographs are looked for: every post of this account (title, caption and facts) that has ALL these words.
+                                              Ask with the name of the thing and with one rarer word: on 1 January 2027 two films were ready when the queue said "told already"
     $T free sp 43243-43275 44006 ...          which Mixkit numbers this account (sp, sin, gms) may show today: 20 days of rest
     $T served 41300 41301 ...                 which of them have a 1080p file (that is the free licence), and brings their light copies
     $T sheet w/a.jpg 130 6 41300 41301 ...    one row a clip, 6 frames each with its second: how clips are chosen
@@ -289,6 +291,28 @@ def softer(name, less, hold='0.76'):
     levels(name)
 
 
+def told(brand, *words):
+    import film
+    want, seen = [w.lower() for w in words], set()
+    kept = [*film.REAL.glob('*.post.json'), *(film.BACKUP / 'editorial').glob('gms-photo-items-*/gms-*.json')]
+    for f in kept:
+        try:
+            p = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if not isinstance(p, dict) or not p.get('title') or (p.get('brand') or 'gms') != brand:
+            continue
+        text = ' '.join(str(x) for x in [p['title'], p.get('hook') or '', p.get('body') or '', p.get('ask') or '', *(p.get('facts') or [])]).lower()
+        if want and all(w in text for w in want):
+            seen.add((str(p.get('date')), str(p.get('slot') or ''), p['title']))
+    for i in json.loads((film.BACKUP / 'queue.json').read_text()):           # the older posts, of which only the title is known
+        if i.get('brand') == brand and want and all(w in i.get('title', '').lower() for w in want):
+            seen.add((i['date'], str(i.get('slot') or ''), i['title']))
+    for when, slot, title in sorted(seen):
+        print(when, slot, title)
+    print(len(seen), 'posts of', brand, 'speak of', ', '.join(words))
+
+
 TRACKS = HERE / 'tracks.tsv'
 
 
@@ -381,7 +405,7 @@ def lane():
 
 if __name__ == '__main__':
     todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, hear=hear, levels=levels, previews=previews, drafts=drafts, brands=brands, rows=rows, thread=thread,
-                softer=softer, tracks=tracks, opens=opens)
+                softer=softer, tracks=tracks, opens=opens, told=told)
     if len(sys.argv) < 2 or sys.argv[1] not in todo:
         sys.exit(__doc__)
     todo[sys.argv[1]](*sys.argv[2:])

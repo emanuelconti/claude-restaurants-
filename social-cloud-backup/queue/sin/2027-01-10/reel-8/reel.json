@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-10",
+  "title": "This roof was built to rain light.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This roof was built to rain light.\n\nJean Nouvel covered the Louvre Abu Dhabi with a dome of almost 8,000 metal stars, in eight layers. Every ray has to find a way through all of them, so it lands as drops of light that move with the sun. They call it the rain of light.\n\nPhotos: Pexels, Unsplash. Source: Louvre Abu Dhabi.\n\nSources: Louvre Abu Dhabi; Gulf News.\n\n#louvreabudhabi #abudhabi #architecture #light #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 115",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "Louvre Abu Dhabi",
+    "Gulf News"
+  ],
+  "footage": [
+    "Pexels photo 17861187 (light through the dome of the Louvre Abu Dhabi), Pexels License",
+    "Unsplash, photo 1672324016837-4b803c38fc95 (the dome of the Louvre Abu Dhabi on the water), Unsplash License",
+    "Pexels photo 15127414 (the Louvre Abu Dhabi from the sea), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, light through the dome of the Louvre Abu Dhabi",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, light through the dome of the Louvre Abu Dhabi",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-10",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-10-pennyclock/pennyclock-1.jpg",
+  "editorial/sources/2027-01-10-pennyclock/pennyclock-2.jpg",
+  "editorial/sources/2027-01-10-pennyclock/pennyclock-3.jpg",
+  "editorial/sources/2027-01-10-pennyclock/pennyclock-4.jpg",
+  "editorial/sources/2027-01-10-pennyclock/pennyclock-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Pexels, the clock of the Elizabeth Tower at sunset, London",
+   "license": "Pexels License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "Pexels photo 27585637 (the clock of the Elizabeth Tower at sunset, London), Pexels License",
+  "Pexels photo 34275916 (two dials of the Great Clock at night), Pexels License",
+  "Pexels photo 30352849 (the Elizabeth Tower by day), Pexels License"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This clock is kept on time by pennies.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "London. Old coins sit|on its pendulum.",
+  "One penny more:|0.4 seconds a day.",
+  "Too fast? Too slow?|Add or remove one."
+ ],
+ "gives": "the smallest tool of the biggest clock",
+ "cta": {
+  "title": "Is your watch this accurate?",
+  "line": "Tell us below."
+ },
+ "body": "The pendulum of the Great Clock carries a small pile of old pennies. Add one, and the clock gains about two fifths of a second a day. Take one away, and it loses them. Its mechanics still do it by hand.\n\nPhotos: Pexels. Source: UK Parliament.",
+ "tags": "#bigben #london #engineering #clock #physics",
+ "sources": [
+  "UK Parliament",
+  "CBS News"
+ ],
+ "facts": [
+  "parliament.uk, Great Clock adjustments, August 2015, read 1 January 2027: the old pennies on the pendulum change its speed by 0.4 seconds a day each",
+  "cbsnews.com, London’s Big Ben may be on borrowed time, the clock mechanic: two fifths of a second in 24 hours for each penny; hackaday.com says about 0.2, we follow Parliament"
+ ],
+ "music": "Mixkit, free stock music, track 112"
+}

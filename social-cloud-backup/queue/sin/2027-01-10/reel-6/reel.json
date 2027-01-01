@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-10",
+  "title": "This river was made to run backwards.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This river was made to run backwards.\n\nChicago took its water from Lake Michigan, and its river carried the waste of a million people into the same lake. So the city dug a canal, deeper than the river, and the water changed direction. It opened in a hurry, before a court could say no.\n\nPhotos: Pexels. Source: WTTW.\n\nSources: WTTW; Linda Hall Library.\n\n#chicago #chicagoriver #engineering #history #water",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 156",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "WTTW",
+    "Linda Hall Library"
+  ],
+  "footage": [
+    "Pexels photo 12641105 (the Chicago River from above), Pexels License",
+    "Pexels photo 35036364 (the Chicago River in the snow), Pexels License",
+    "Pexels photo 28575234 (an open bridge on the Chicago River), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Chicago River from above",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

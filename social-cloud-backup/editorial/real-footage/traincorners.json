@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Corners cut for trains that never came.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Corners cut for trains|*that never came.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Barcelona, 1859.|*Every block: eight sides.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "Steam trams need|*room to turn.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "The trams never ran.|*The corners stayed.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "What would you|*put on them?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "bcx3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.4,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "bcx4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.45,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "bcx3.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.34,
+     1.9
+    ],
+    [
+     2.75,
+     0.36,
+     0.34,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "bcx2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "bcx4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.3,
+     1.5
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 46,
+  "from": 0.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-10",
+  "title": "This restaurant spun on 1.5 horsepower.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This restaurant spun on 1.5 horsepower.\n\nThe restaurant of the Space Needle stood on a ring so well balanced that one small motor could turn it, guests and tables included. A full turn took 47 minutes. In 2018 a floor of glass took its place, and it still turns.\n\nPhotos: Pexels. Source: Space Needle.\n\nSources: Space Needle; AFAR.\n\n#spaceneedle #seattle #engineering #architecture #design",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 108",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "Space Needle",
+    "AFAR"
+  ],
+  "footage": [
+    "Pexels photo 10960707 (the Space Needle from below, Seattle), Pexels License",
+    "Pexels photo 30274225 (the top of the Space Needle), Pexels License",
+    "Pexels photo 5906865 (the Space Needle against the sky), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Space Needle from below, Seattle",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

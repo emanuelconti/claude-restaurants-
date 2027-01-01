@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "In space, your family chooses the alarm.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "In space, your family|*chooses the alarm.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Since 1965, NASA|*plays them a song.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The first one?|*“Hello, Dolly!”*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Send them|*a song.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "wks2.jpg",
+   "path": [
+    [
+     0.0,
+     0.17,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.19,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "wks4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "wks1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.52,
+     0.55,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-dwmyh-blue.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-dwmyh-blue.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 21,
+  "from": 108.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

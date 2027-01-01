@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Stand here and three rows of columns vanish.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Stand here and three|*rows of columns vanish.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "St Peter’s Square.|*284 columns, four deep.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "Two stones mark the spot.|*Step on one.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "The four rows|*become one.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Did anybody tell you|*on your visit?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "spq2.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.3,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "spq4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.6,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "spq4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.78,
+     1.7
+    ],
+    [
+     2.75,
+     0.36,
+     0.8,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "spq1.jpg",
+   "path": [
+    [
+     0.0,
+     0.74,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.66,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "spq3.jpg",
+   "path": [
+    [
+     0.0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.46,
+     0.5,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 866,
+  "from": 28.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

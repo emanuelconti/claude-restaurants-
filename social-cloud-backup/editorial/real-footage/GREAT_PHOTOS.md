@@ -359,6 +359,53 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | a helicopter dropping water, Abruzzo, Italy | pexels:17413083 | gms-secretforest, 10 January |
 | glow-worms in a cave, New Zealand; the silk threads of glow-worms, New Zealand | pexels:4090101, pexels:4090094 | gms-notstars, 10 January |
 | an alpaca showing its teeth; another alpaca with a funny face; a donkey looking over a fence; a camel with its mouth open, Bikaner, India | pexels:1300358, pexels:9946104, pexels:12131412, pexels:8244260 | gms-laughalone, 10 January |
+| rows of yellow notes; a yellow note on a wall; blank notes on a table; notes on an office wall | pexels:6991811, pexels:5310455, pexels:9052532, pexels:25228152 | sp-freenotes, 8 January |
+| a cocktail with a flower; two cocktails in the evening; the lagoon of Bora Bora; a beach of Bora Bora | pexels:30987051, pexels:39994695, pexels:34095820, pexels:1174732 | sp-maitainame, 8 January |
+| the Great Bath in Bath; the arches of the King’s Bath; the Roman Baths and the abbey | pexels:4577640, pexels:4577642, pexels:4577651 | sp-romancurse, 8 January |
+| friends running in a park; a runner at sunrise; runners in the haze | pexels:8598318, pexels:28735804, pexels:29840331 | sp-thirteenrun, 8 January |
+| a mallard walking; the lobby of an old hotel; a duck on gravel; the head of a duck | pexels:29922390, pexels:34564244, pexels:16888089, pexels:17925280 | sp-hotelducks, 8 January |
+| a barber with comb and razor; a cuff for blood pressure; blood pressure being measured; the hands of a barber | pexels:16372624, pexels:5721676, pexels:8088853, pexels:4627333 | sp-barbermedics, 8 January |
+| the Royal Exchange in London; the Bank of England from above; an old coffee cup; a cup of coffee in the dark; a coffee from above | pexels:18504379, pexels:27796863, pexels:28571295, pexels:35697408, pexels:28545156 | sp-stockcafe, 8 January |
+| a table in the dark; a candle in a dark bar | pexels:34723813, pexels:18128539 | sp-darkdinner, 8 January |
+| a Japanese room and its garden; a room with straw mats; a room of a Japanese inn; a hot spring in Japan | pexels:30999012, pexels:96418, pexels:30987884, pexels:8606805 | sp-ryokan705, 8 January |
+| the stools of a bar; an empty pub; two friends with their beers; two glasses in a bar | pexels:5858038, pexels:5662826, pexels:5858172, pexels:5858194 | sp-pubquiz, 8 January |
+| plates piled up in a sushi bar; sushi from close; bottles on a line in a factory; a plate of sushi; a large plate of sushi | pexels:33269326, pexels:10295770, pexels:36423801, pexels:20157987, pexels:31393439 | sp-sushibeer, 8 January |
+| a brick building of New York; fire escapes in New York; lit windows at night; a hand with a tattoo machine | pexels:37278030, pexels:30384269, pexels:5417089, pexels:7005656 | sp-nyinkban, 8 January |
+| a massage with warm stones | 1600334129128-685c5582fd35 | sp-spaword, 9 January |
+| hands in the water of a spring; a hand under a fountain; water in two hands | pexels:68262, pexels:2837863, pexels:2570439 | sp-spaword, 9 January |
+| lines in the sand; hands in the sand; the sand of a beach; bar codes on a box | pexels:11188106, pexels:9839044, pexels:16312725, pexels:7843978 | sp-sandcode, 9 January |
+| a giraffe on a blue sky; a giraffe eating from a hand; a giraffe looking at us; the tongue of a giraffe | pexels:7038254, pexels:3839115, pexels:15366074, pexels:7892599 | sp-giraffemorning, 9 January |
+| the nose of a cow; hair being curled; curls pinned at the back; long curls from behind; a cow looking at us | pexels:12650505, pexels:3065209, pexels:3065170, pexels:3065207, pexels:23940475 | sp-cowperm, 9 January |
+| a mug of beer in the sun; pretzels, sausages and beer; a horse with a ribbon | pexels:11188309, pexels:30146115, pexels:27110989 | sp-weddingfest, 9 January |
+| a basket in a dark gym; a basketball hoop at night; a hoop from below; an old net on a wall | pexels:15828942, pexels:12700811, pexels:32650632, pexels:11931734 | sp-onenilgame, 9 January |
+| the face of a pig; a rooster in the dark; a pig in black and white; a sailing ship; a rooster on the grass | pexels:4892761, pexels:31859964, pexels:30554589, pexels:12685010, pexels:11359897 | sp-pigtattoo, 9 January |
+| a fork and a spoon in the dark; a golden fork on a plate; gold cutlery on a plate | pexels:35386560, pexels:3434517, pexels:7335989 | sp-forkscandal, 9 January |
+| blank price tags; a shirt with its tag; a tag on a pullover; a tag on a piece of cloth | pexels:8058803, pexels:12955555, pexels:11417942, pexels:8148725 | sp-pricetag, 9 January |
+| a singer against the light; a microphone in red light; a microphone in pink light; a singer on a stage | pexels:14440540, pexels:15396241, pexels:8132528, pexels:39004738 | sp-karaokeclient, 9 January |
+| a plate of carbonara; spaghetti with pepper and cheese; carbonara from above | pexels:29039084, pexels:546945, pexels:19062760 | sp-youngcarbonara, 9 January |
+| the air intakes of the Centre Pompidou, Paris; the pipes of the Centre Pompidou; the escalator of the Centre Pompidou | pexels:1928760, pexels:15785071, pexels:258163 | sin-insideout, 10 January |
+| the spiral staircase of the Vatican Museums; the same staircase from above; people on the two ramps of the staircase; the staircase of the Vatican Museums from the top | pexels:12836532, pexels:28434878, pexels:14002848, pexels:4756942 | sin-nevermeet, 10 January |
+| the clock of the Elizabeth Tower at sunset, London; two dials of the Great Clock at night; the Elizabeth Tower by day | pexels:27585637, pexels:34275916, pexels:30352849 | sin-pennyclock, 10 January |
+| the Leaning Tower of Pisa; the top of the tower of Pisa; the tower of Pisa from below | pexels:22924709, pexels:1540585, pexels:286749 | sin-bananatower, 10 January |
+| the Chicago River from above; the Chicago River in the snow; an open bridge on the Chicago River | pexels:12641105, pexels:35036364, pexels:28575234 | sin-backriver, 10 January |
+| the north gate of the Forbidden City in the snow; the marble stairs of the Forbidden City; a marble bridge of the Forbidden City; the roofs of the Forbidden City in the snow | pexels:6560967, pexels:18549556, pexels:14644621, pexels:10210659 | sin-iceroads, 10 January |
+| the Arc de Triomphe at sunset, Paris; a biplane in front of the clouds; the vault of the Arc de Triomphe from below; the Arc de Triomphe and its avenues from above; the Arc de Triomphe by day | pexels:705764, pexels:1423583, pexels:20875457, pexels:8431136, pexels:32812410 | sin-archpilot, 10 January |
+| the blocks of the Eixample from above, Barcelona; the Eixample from above at sunset | pexels:5282585, pexels:9255680 | sin-traincorners, 10 January |
+| Tokyo Tower; Tokyo Tower at sunset; Tokyo Tower at night; Tokyo Tower from below | pexels:36901001, pexels:32276362, pexels:3779201, pexels:34081931 | sin-tanktower, 10 January |
+| the colonnade of St Peter’s Square; the columns of Bernini; the colonnade and a fountain, St Peter’s Square | pexels:11496923, pexels:13655857, pexels:31741852 | sin-columnspot, 10 January |
+| Mont Saint-Michel from above; the mud flats in front of Mont Saint-Michel; Mont Saint-Michel in the sand at low tide; Mont Saint-Michel and its reflection; Mont Saint-Michel at night | pexels:9022674, pexels:8910672, pexels:17355940, pexels:18511571, pexels:18002540 | sin-notisland, 10 January |
+| the Space Needle from below, Seattle; the top of the Space Needle; the Space Needle against the sky | pexels:10960707, pexels:30274225, pexels:5906865 | sin-halfhorse, 10 January |
+| Charles Bridge from its tower, Prague; the bridges of Prague at dawn; the castle of Prague at night; the bridges on the Vltava, Prague | pexels:126292, pexels:18895542, pexels:3046347, pexels:442583 | sin-fivethirtyone, 10 January |
+| two statues of Ramesses II, Abu Simbel; the front of the great temple of Abu Simbel | pexels:30468560, pexels:4102994 | sin-thousandcut, 10 January |
+| light through the dome of the Louvre Abu Dhabi; the Louvre Abu Dhabi from the sea | pexels:17861187, pexels:15127414 | sin-lightrain, 10 January |
+| an empty green bench under an olive tree; an empty bench in a park; an empty bench in the morning light | pexels:41487412, pexels:34230252, pexels:269176 | gms-buddybench, 11 January |
+| a koala holding a tree, Australia; a koala holding a tree, Queensland, Australia; a koala asleep against a trunk | pexels:3569266, pexels:2610309, pexels:13241981 | gms-koalahug, 11 January |
+| the crowns of pine trees from below; the crowns of trees from below; the crowns of trees in spring from below | pexels:19624315, pexels:34656190, pexels:589802 | gms-shytrees, 11 January |
+| a tabby cat looking at us; a black and white cat looking at us; a black cat that is not impressed | pexels:26614972, pexels:39467051, pexels:18740852 | gms-stareseconds, 12 January |
+| a yellow seahorse; a seahorse in blue water; a seahorse swimming | pexels:8887695, pexels:7868382, pexels:6123083 | gms-seahorses, 12 January |
+| six friends with their arms around each other; friends at sunset with their arms up; six friends at sunset | pexels:7625042, pexels:853168, pexels:1250346 | gms-fivefriends, 12 January |
+| the paw of a dog in a hand; a dog giving its paw; the paw of a dog in a hand | pexels:20195994, pexels:5705624, pexels:20195978 | gms-dogheart, 12 January |
+| a diver by a reef; a diver going up; two divers in the deep | pexels:35206706, pexels:38069747, pexels:4816037 | gms-seapost, 12 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -462,3 +509,11 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | Wollemi pines in a garden, Scotland; the leaves of a Wollemi pine; the cone of a Wollemi pine, Utrecht | inat:162625681, inat:30403943, inat:474573178 | gms-secretforest, 10 January |
 | the face of a flounder on the sand, Mexico; the two eyes of a flounder, Red Sea; a flounder on the sea bed, Hawaii | inat:622573238, inat:149912924, inat:343721190 | gms-flatface, 10 January |
 | glow-worms at night, Omori, New Zealand | inat:321042371 | gms-notstars, 10 January |
+| a rain tree, Buga, Colombia; the flowers of a rain tree, Dandeli, India; the leaves of a rain tree, Jamaica | inat:417124289, inat:353313492, inat:59236120 | gms-raintree, 11 January |
+| a northern royal albatross flying, New Zealand; northern royal albatrosses on a rock, New Zealand; a northern royal albatross on its nest, New Zealand | inat:276577278, inat:383916210, inat:383916150 | gms-yearapart, 11 January |
+| the rover Curiosity on Mars, a portrait made by itself; Curiosity next to a dune on Mars; Curiosity covered in dust, Mars | PIA16239, PIA20316, PIA22486 | gms-marsbirthday, 11 January |
+| a red crab on a rock, Christmas Island, Australia; red crabs on the shore, Christmas Island; red crabs on the forest floor, Christmas Island | inat:248249776, inat:248252577, inat:416161678 | gms-crabroads, 11 January |
+| the launch of Voyager 1, 5 September 1977; the golden record before the launch, 1977; two engineers fix the golden record to Voyager 1, 1977 | PIA21747, PIA21741, PIA21740 | gms-heartbeat, 11 January |
+| the Sun rising over the edge of the Earth, Space Station; the space shuttle Discovery and the sunrise, 1988; a sunrise from the Space Station | iss073e1068530, s26-46-048, iss074e0784492 | gms-wakesong, 12 January |
+| the rover of Apollo 17 on the Moon, December 1972; an astronaut of Apollo 17 on the Moon; the valley where Apollo 17 landed | AS17-140-21493, as17-134-20382, as17-145-22162 | gms-moonletters, 12 January |
+| an Australian magpie; a young Australian magpie; two Australian magpies | inat:333650184, inat:359937895, inat:95888386 | gms-magpieface, 12 January |

@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "Her heartbeat is 25 billion kilometres away.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Her heartbeat is|*25 billion km away.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "1977. In love|*for two days.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.25,
+   "text": "NASA put it|*on a golden record.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Tell them.|*Today.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "vgl1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.4,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "vgr2.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.64,
+     0.46,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "hbt3.jpg",
+   "path": [
+    [
+     0.0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.72,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-everything-will-be-okay-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-everything-will-be-okay-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 197,
+  "from": 104.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

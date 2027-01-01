@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This tower was built from old tanks.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This tower was built|*from old tanks.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Tokyo, 1957.|*Japan needs steel.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "It melts American tanks,|*broken in Korea.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "Taller than Eiffel’s.|*And much lighter.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "What would you build|*from a tank?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "tkt1.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "tkt4.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.56,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "tkt3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.52,
+     0.45,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "tkt2.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.47,
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "tkt1.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.34,
+     1.35
+    ],
+    [
+     3.0,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 184,
+  "from": 134.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

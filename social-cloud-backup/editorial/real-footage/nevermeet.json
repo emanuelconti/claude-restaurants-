@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These stairs were built so nobody meets.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These stairs were built|*so nobody meets.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Two spirals.|*One goes up, one down.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "The Vatican, 1932.|*You see the others.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "You never|*cross them.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Who would you|*avoid on it?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "vst1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.62,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "vst3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.58,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "vst2.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.66,
+     0.42,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "vst4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.56,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "vst1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.78,
+     1.8
+    ],
+    [
+     3.0,
+     0.5,
+     0.66,
+     1.3
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 805,
+  "from": 0.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

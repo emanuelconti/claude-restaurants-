@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-10",
+  "title": "Corners cut for trains that never came.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "Corners cut for trains that never came.\n\nIn 1859 Ildefons Cerdà drew a new Barcelona of equal blocks and cut every corner, so that steam trams could turn from street to street. Nobody laid the rails. The corners are now terraces, crossings and light, and the city would not give them back.\n\nPhotos: Pexels, Unsplash. Source: Failed Architecture.\n\nSources: Failed Architecture; University of Barcelona.\n\n#barcelona #eixample #cityplanning #architecture #design",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 46",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "Failed Architecture",
+    "University of Barcelona"
+  ],
+  "footage": [
+    "Pexels photo 5282585 (the blocks of the Eixample from above, Barcelona), Pexels License",
+    "Pexels photo 9255680 (the Eixample from above at sunset), Pexels License",
+    "Unsplash, photo 1562883676-8c7feb83f09b (the streets of Barcelona and the Sagrada Família), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the blocks of the Eixample from above, Barcelona",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, the blocks of the Eixample from above, Barcelona",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "These trees refuse to touch.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These trees|*refuse to touch.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Near Kuala Lumpur|*you can walk under them.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.25,
+   "text": "Each one leaves|*room for the other.*",
+   "to": 7.75
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Give space.|*Stay close.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "cw1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.4,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "cw3.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.55,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "cw2.jpg",
+   "path": [
+    [
+     0.0,
+     0.38,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.46,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-peace.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-peace.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 557,
+  "from": 31.65,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

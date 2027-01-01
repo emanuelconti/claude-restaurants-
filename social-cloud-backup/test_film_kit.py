@@ -1,11 +1,14 @@
 """The film kit (editor-kit/film): only what needs nothing but Python, because the publisher runs every test before every post."""
-import importlib.util
+import contextlib
 import datetime
+import importlib.util
+import io
 import json
 import os
 import re
 import sys
 import tempfile
+import types
 import unittest
 from pathlib import Path
 
@@ -213,6 +216,27 @@ class FilmKit(unittest.TestCase):
         self.assertIsNone(told(f'sin-{day(2)}-2', 'This statue walks in the open sea.'))                                    # "this" is no word of a story ("This bridge ends in the open sea", 1 January 2027)
         self.assertEqual(told(f'sin-{day(2)}-2', 'This statue walks.')[2], 'the same first line')
         self.assertIsNone(told(f'sp-{day(9)}-2', 'A tower of stars for tyres.'))                                            # what was set aside was never told
+
+    def test_a_story_is_found_by_its_words_before_it_is_made(self):
+        before, files = os.environ.get('FILM'), {
+            'real/gate.post.json': dict(brand='sin', date='2026-12-30', slot=4, title='This bridge was built to open.', body='In 1952 a bus jumped the gap of Tower Bridge.'),
+            'real/broken.post.json': 'not a caption', 'real/bar.post.json': dict(brand='sp', date='2026-12-29', slot=1, title='A bus that became a bar.'),
+            'queue.json': [dict(brand='sin', date='2026-12-01', slot=2, title='The bus nobody stopped.'), dict(brand='sin', date='2026-12-02', slot=3, title='A quiet tower.')]}
+        with tempfile.TemporaryDirectory() as room:
+            (Path(room) / 'real').mkdir()
+            for name, what in files.items():
+                (Path(room) / name).write_text(json.dumps(what))
+            os.environ['FILM'], real = room, sys.modules.get('film')
+            sys.modules['film'] = types.SimpleNamespace(REAL=Path(room) / 'real', BACKUP=Path(room))
+            try:
+                said = io.StringIO()
+                with contextlib.redirect_stdout(said):
+                    load('tools').told('sin', 'Bus')
+                    load('tools').told('sin', 'bus', 'moon')
+            finally:
+                sys.modules.pop('film') if real is None else sys.modules.__setitem__('film', real)
+                os.environ.pop('FILM') if before is None else os.environ.__setitem__('FILM', before)
+        self.assertEqual(said.getvalue().splitlines(), ['2026-12-01 2 The bus nobody stopped.', '2026-12-30 4 This bridge was built to open.', '2 posts of sin speak of Bus', '0 posts of sin speak of bus, moon'])
 
     def test_the_market_is_the_country_of_the_story(self):
         sys.path.insert(0, str(KIT.parent))

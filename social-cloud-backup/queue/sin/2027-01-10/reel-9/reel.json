@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-10",
+  "title": "This palace was built with roads of ice.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This palace was built with roads of ice.\n\nA text of 1618 tells it: in winter, workers dug a well every half kilometre, poured water on the road and let it freeze. Then they pulled the great stones of the Forbidden City on sledges. Engineers checked in 2013: on wet ice, about fifty people were enough.\n\nPhotos: Pexels. Source: Princeton University.\n\nSources: Princeton University; Nature.\n\n#forbiddencity #beijing #engineering #ice #history",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 140",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "Princeton University",
+    "Nature"
+  ],
+  "footage": [
+    "Pexels photo 6560967 (the north gate of the Forbidden City in the snow), Pexels License",
+    "Pexels photo 18549556 (the marble stairs of the Forbidden City), Pexels License",
+    "Pexels photo 14644621 (a marble bridge of the Forbidden City), Pexels License",
+    "Pexels photo 10210659 (the roofs of the Forbidden City in the snow), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the north gate of the Forbidden City in the snow",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

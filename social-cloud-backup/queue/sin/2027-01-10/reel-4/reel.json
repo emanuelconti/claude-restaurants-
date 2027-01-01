@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-10",
+  "title": "This temple was cut into 1,000 pieces.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This temple was cut into 1,000 pieces.\n\nThe Aswan High Dam was filling a lake, and Abu Simbel was in it. From 1963 engineers sawed two temples into about a thousand blocks and rebuilt them 65 metres higher. The sun still reaches the back wall twice a year. Only, one day late.\n\nPhotos: Pexels. Source: National Geographic.\n\nSources: National Geographic; Ahram Online.\n\n#abusimbel #egypt #engineering #history #archaeology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 671",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "National Geographic",
+    "Ahram Online"
+  ],
+  "footage": [
+    "Pexels photo 30468560 (two statues of Ramesses II, Abu Simbel), Pexels License",
+    "Pexels photo 4102994 (the front of the great temple of Abu Simbel), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, two statues of Ramesses II, Abu Simbel",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

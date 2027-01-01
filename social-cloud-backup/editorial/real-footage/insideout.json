@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This museum was built inside out.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This museum was built|*inside out.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.65,
+   "text": "Blue is air.|*Green is water.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "Yellow is electricity.|*Red is you.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "So the floors inside|*stay completely free.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Closed until 2030.|*Would you wait?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "pmp1.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.58,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "pmp3.jpg",
+   "path": [
+    [
+     0.0,
+     0.32,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "pmp2.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.66,
+     0.48,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "pmp1.jpg",
+   "path": [
+    [
+     0.0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.36,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "pmp3.jpg",
+   "path": [
+    [
+     0.0,
+     0.76,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.7,
+     0.45,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 207,
+  "from": 85.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

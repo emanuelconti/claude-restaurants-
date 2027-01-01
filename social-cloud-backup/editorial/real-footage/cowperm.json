@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The first perm was made with cow urine.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "The first perm was made|*with cow urine.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.75,
+   "text": "London, 1906. Hot rods|*hang from the ceiling.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Who tried it first?|*His own wife.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.95,
+   "text": "Twice he burnt her hair.|*Then it worked.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a salon? A friend|*sits first.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "cwf1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.46,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "crl3.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "crl2.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.58,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "crl1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "cwf2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.54,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-sa.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 193,
+  "from": 106.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
