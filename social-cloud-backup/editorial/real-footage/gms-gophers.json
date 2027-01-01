@@ -1,0 +1,269 @@
+{
+ "brand": "gms",
+ "title": "They sent gophers to fix this volcano.",
+ "voice": null,
+ "seconds": 20.35,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "They sent gophers|*to fix this.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Mount St. Helens, 1980.|*A whole forest fell flat.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "Then scientists left gophers|*there. For one day.*",
+   "to": 8.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.45,
+   "text": "They dug up old soil.|*It was still alive.*",
+   "to": 11.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.25,
+   "text": "Six years later:|*40,000 plants.*",
+   "to": 13.7
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.85,
+   "text": "Even this mountain|*turned green again.*",
+   "to": 16.75
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "erA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.1,
+   "speed": 2
+  },
+  {
+   "at": 1.25,
+   "clip": "erB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0.2,
+   "speed": 2
+  },
+  {
+   "at": 2.55,
+   "photo": "blow.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.72,
+     1.9
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.45,
+   "photo": "gh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.05
+    ],
+    [
+     1.55,
+     0.44,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 6.9,
+   "photo": "gh2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.5
+    ],
+    [
+     1.55,
+     0.56,
+     0.5,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 8.35,
+   "photo": "gh3.jpg",
+   "path": [
+    [
+     0.0,
+     0.37,
+     0.5,
+     1.1
+    ],
+    [
+     1.5,
+     0.31,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 9.75,
+   "photo": "gh4.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.25
+    ],
+    [
+     1.5,
+     0.47,
+     0.5,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": 11.15,
+   "photo": "lu2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.55,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 12.45,
+   "photo": "lu1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.75,
+   "photo": "hoodie-everything-will-be-okay-1.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 16.85,
+   "clip": "shop-everything-will-be-okay-1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 67,
+  "from": 58.2,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

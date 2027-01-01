@@ -44720,5 +44720,29 @@
       "reel.mp4": "b8ad24a4badd8e2b4adb17497b82fb4e47a475507704e393e93b5cd7da2b5463"
     },
     "reel_qa": "USGS V3cam. Checked original pink print, source and shop capture, preview and cover, two passes of three frames for all ten encoded shots. Full stereo decode 19.75 s, original music -14.04 LUFS peak -3.64 dBTP. No voice or listening claim. 19.8 s 1080x1920 30 fps, mean -15.3 dB, peak -3.6 dB."
+  },
+  {
+    "id": "gms-2027-01-05-10",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 10,
+    "title": "They sent gophers to fix this volcano.",
+    "folder": "queue/gms/2027-01-05/carousel-10",
+    "sha256": {
+      "carousel.json": "25443d52ea7c9ecfe5e5d31ada6576cd611c0297a139ce1da12cb7cd074e5d3d",
+      "slide-01.jpg": "2da9a2b00720fea3c8479a712731fd5d782cc4bfdd911e3110fe4201b7b44d83",
+      "slide-02.jpg": "22c76843c4206b1f4cb374a91f485c0546097164469b4e07e309f10eee3f95b9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 30 moments: words readable and off the animals' faces, real USGS eruption film, gopher and lupine photographs CC0, no brands",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "6f0d39a6dfed94c20ef27b7d49d701f7d7620b5cc964514d49b830f5e1635d79",
+      "reel.json": "020d2365dc0bf5ede9878e2c218de3e1ea101b7eefaada5cb64b9bdbf8442110",
+      "reel.mp4": "7c52a00148fc051d595b7496e81023505da27aab26058affa5861b1c1368a5ea"
+    },
+    "reel_qa": "Finished film looked at on 30 moments: words readable and off the animals' faces, real USGS eruption film, gopher and lupine photographs CC0, no brands 20.4 s 1080x1920 30 fps, mean -16.1 dB, peak -1.9 dB."
   }
 ]
