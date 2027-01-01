@@ -1,13 +1,23 @@
 {
   "schema_version": 3,
   "followers": 21,
-  "media_count": 432,
-  "insights_error": "GET 18102026666246596/insights: (#10) Application does not have permission for this action",
+  "media_count": 434,
+  "insights_error": "GET 18126197224969406/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "Elephants call each other by name.",
+          "stamp": "2027-01-01T12:50:56+0000",
+          "url": "https://www.facebook.com/reel/1787672729603994/"
+        },
+        {
+          "title": "Talk to a stranger on a train.",
+          "stamp": "2027-01-01T10:23:30+0000",
+          "url": "https://www.facebook.com/reel/1045101068074478/"
+        },
         {
           "title": "One whale sings a note nobody else sings.",
           "stamp": "2027-01-01T09:10:15+0000",
@@ -122,16 +132,6 @@
           "title": "\u201cI'm not a dog person.\u201d Every group has one.",
           "stamp": "2026-12-30T08:33:41+0000",
           "url": "https://www.facebook.com/reel/1031512859538737/"
-        },
-        {
-          "title": "If your friend is alone on New Year's Eve",
-          "stamp": "2026-12-30T07:20:33+0000",
-          "url": "https://www.facebook.com/reel/1869991074332713/"
-        },
-        {
-          "title": "\u201cI don't want to talk about it.\u201d Episode one.",
-          "stamp": "2026-12-30T05:48:45+0000",
-          "url": "https://www.facebook.com/reel/3494420147613750/"
         }
       ]
     },
@@ -139,10 +139,28 @@
       "availability": "available",
       "posts": [
         {
+          "title": "Elephants call each other by name. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-01T12:50:46Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/SSpcsDWtB6Y"
+        },
+        {
+          "title": "Talk to a stranger on a train. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-01T10:23:20Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/MTikj0-yW8o"
+        },
+        {
           "title": "One whale sings a note nobody else sings. | goodmessagestudio.com #Shorts",
           "stamp": "2027-01-01T09:10:06Z",
           "visibility": "public",
-          "views": "0",
+          "views": "4",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/02VctD8ZzAY"
@@ -205,7 +223,7 @@
           "title": "37 turtles took a plane to the beach. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T05:43:14Z",
           "visibility": "public",
-          "views": "2",
+          "views": "3",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Q1Es43xu_GE"
@@ -214,7 +232,7 @@
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "26",
+          "views": "29",
           "likes": "1",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -304,7 +322,7 @@
           "title": "How long should a hug last? | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-29T05:54:34Z",
           "visibility": "public",
-          "views": "9",
+          "views": "10",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/4Er1xMykf_E"
@@ -389,30 +407,23 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/BoPnIJoG-90"
-        },
-        {
-          "title": "Stop asking 'any plans for New Year's?' | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-27T06:34:42Z",
-          "visibility": "public",
-          "views": "4",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/0ef26hghsRg"
-        },
-        {
-          "title": "He called. Without texting first. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-27T05:45:17Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/mvi-TxyfZn8"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
+        {
+          "title": "They expected to hate it.",
+          "stamp": "2027-01-01T12:50:19+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dhp11ERtQur",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        },
         {
           "title": "Best party in town. Guest list: one.",
           "stamp": "2026-12-29T12:29:20+0000",
@@ -621,17 +632,6 @@
             "reposts": 0,
             "quotes": 0
           }
-        },
-        {
-          "title": "When everything feels too much, make the next step two minutes long. Drink a glass of water. Open a window. Reply to one message. Step outside.",
-          "stamp": "2026-12-13T01:26:41+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/Dg3sfVWsEBJ",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
         }
       ]
     }
@@ -640,6 +640,32 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "Elephants call each other by name.",
+      "stamp": "2027-01-01T20:49:42+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhp1whPBB1z/"
+    },
+    {
+      "title": "Talk to a stranger on a train.",
+      "stamp": "2027-01-01T18:22:49+08:00",
+      "local_hour": 18,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhpk8cONkGM/"
+    },
     {
       "title": "One whale sings a note nobody else sings.",
       "stamp": "2027-01-01T17:09:33+08:00",
@@ -662,7 +688,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 3,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhpFumYpxH8/"
     },
@@ -753,7 +779,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhnDLTgpzTQ/"
     },
@@ -1263,37 +1289,11 @@
       "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhe2qIcBXcO/"
-    },
-    {
-      "title": "This plane bombed Berlin. With chocolate.",
-      "stamp": "2026-12-28T13:56:49+08:00",
-      "local_hour": 13,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhezUl4xjEW/"
-    },
-    {
-      "title": "Red flag: \u2018just one bite.\u2019 It wasn\u2019t.",
-      "stamp": "2026-12-28T11:20:19+08:00",
-      "local_hour": 11,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhehamthvat/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2027-01-01",
-  "taken_at": "2027-01-01T09:18:37+00:00",
+  "taken_at": "2027-01-01T13:17:50+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1311,19 +1311,14 @@
       "median_public_interactions": 0
     },
     {
-      "local_hour": 11,
-      "posts": 1,
-      "median_public_interactions": 1
-    },
-    {
       "local_hour": 12,
       "posts": 3,
       "median_public_interactions": 0
     },
     {
       "local_hour": 13,
-      "posts": 5,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 14,
@@ -1342,13 +1337,13 @@
     },
     {
       "local_hour": 17,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 4,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 18,
-      "posts": 2,
-      "median_public_interactions": 1.0
+      "posts": 3,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 19,
@@ -1357,8 +1352,8 @@
     },
     {
       "local_hour": 20,
-      "posts": 2,
-      "median_public_interactions": 1.5
+      "posts": 3,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 21,

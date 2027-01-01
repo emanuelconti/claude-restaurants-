@@ -1,13 +1,78 @@
 {
   "schema_version": 3,
   "followers": 26,
-  "media_count": 381,
-  "insights_error": "GET 18122062124040831/insights: (#10) Application does not have permission for this action",
+  "media_count": 386,
+  "insights_error": "GET 18119375561140606/insights: (#10) Application does not have permission for this action",
   "channels": {},
   "brand": "sin",
   "account": "sowld_robotics",
   "timezone": "Europe/Paris",
   "posts": [
+    {
+      "title": "This flag was built like a curtain.",
+      "stamp": "2027-01-01T13:49:01+01:00",
+      "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhp1qUfhH9R/"
+    },
+    {
+      "title": "This pyramid was built bright white.",
+      "stamp": "2027-01-01T12:54:52+01:00",
+      "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhpvd5gBS8p/"
+    },
+    {
+      "title": "This flying saucer was built by NASA.",
+      "stamp": "2027-01-01T12:40:34+01:00",
+      "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhptzqBNWO_/"
+    },
+    {
+      "title": "This monument has a secret room.",
+      "stamp": "2027-01-01T11:08:34+01:00",
+      "local_hour": 11,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhpjR7xwOPB/"
+    },
+    {
+      "title": "This car was built to be left behind.",
+      "stamp": "2027-01-01T10:08:50+01:00",
+      "local_hour": 10,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhpcbxRO1-7/"
+    },
     {
       "title": "This palace was built to watch you.",
       "stamp": "2027-01-01T08:44:07+01:00",
@@ -592,76 +657,11 @@
       "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhfJnYNPisr/"
-    },
-    {
-      "title": "\u201cIt's just a small bug.\u201d",
-      "stamp": "2026-12-27T22:07:32+01:00",
-      "local_hour": 22,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhd2vz5R_gj/"
-    },
-    {
-      "title": "\u201cDon't reinvent the wheel.\u201d NASA did.",
-      "stamp": "2026-12-27T21:00:00+01:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhdvBLEBuzm/"
-    },
-    {
-      "title": "Can you drive a Mars rover with a joystick?",
-      "stamp": "2026-12-27T18:31:11+01:00",
-      "local_hour": 18,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhdd_KcolDw/"
-    },
-    {
-      "title": "This pool was built to crash spaceships.",
-      "stamp": "2026-12-27T17:38:05+01:00",
-      "local_hour": 17,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhdX67hMwL7/"
-    },
-    {
-      "title": "This truck was built to be slower than you.",
-      "stamp": "2026-12-27T14:00:31+01:00",
-      "local_hour": 14,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 13,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhc_A4dtZrv/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2027-01-01",
-  "taken_at": "2027-01-01T08:17:48+00:00",
+  "taken_at": "2027-01-01T13:17:50+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -670,28 +670,28 @@
     },
     {
       "local_hour": 9,
-      "posts": 6,
-      "median_public_interactions": 1.0
+      "posts": 7,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 10,
-      "posts": 4,
-      "median_public_interactions": 3.0
+      "posts": 5,
+      "median_public_interactions": 2
     },
     {
       "local_hour": 11,
-      "posts": 3,
+      "posts": 5,
+      "median_public_interactions": 0
+    },
+    {
+      "local_hour": 12,
+      "posts": 1,
       "median_public_interactions": 0
     },
     {
       "local_hour": 13,
-      "posts": 2,
+      "posts": 4,
       "median_public_interactions": 0.5
-    },
-    {
-      "local_hour": 14,
-      "posts": 1,
-      "median_public_interactions": 13
     },
     {
       "local_hour": 15,
@@ -700,13 +700,8 @@
     },
     {
       "local_hour": 17,
-      "posts": 2,
-      "median_public_interactions": 1.0
-    },
-    {
-      "local_hour": 18,
       "posts": 1,
-      "median_public_interactions": 3
+      "median_public_interactions": 0
     },
     {
       "local_hour": 20,
@@ -715,15 +710,15 @@
     },
     {
       "local_hour": 21,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 1.5
     },
     {
       "local_hour": 22,
-      "posts": 2,
-      "median_public_interactions": 0.5
+      "posts": 1,
+      "median_public_interactions": 1
     }
   ],
   "view_cohorts": [],
-  "timing_status": "insufficient comparable samples"
+  "timing_status": "editor review required before changing schedule"
 }
