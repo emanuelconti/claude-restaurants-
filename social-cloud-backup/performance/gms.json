@@ -1,13 +1,23 @@
 {
   "schema_version": 3,
   "followers": 21,
-  "media_count": 430,
-  "insights_error": "GET 18187833685430810/insights: (#10) Application does not have permission for this action",
+  "media_count": 432,
+  "insights_error": "GET 18102026666246596/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "One whale sings a note nobody else sings.",
+          "stamp": "2027-01-01T09:10:15+0000",
+          "url": "https://www.facebook.com/reel/4309724119330266/"
+        },
+        {
+          "title": "Hold a hand. It hurts less.",
+          "stamp": "2027-01-01T05:50:43+0000",
+          "url": "https://www.facebook.com/reel/4258469081114093/"
+        },
         {
           "title": "This robot was built to last 90 days.",
           "stamp": "2027-01-01T04:11:06+0000",
@@ -122,22 +132,30 @@
           "title": "\u201cI don't want to talk about it.\u201d Episode one.",
           "stamp": "2026-12-30T05:48:45+0000",
           "url": "https://www.facebook.com/reel/3494420147613750/"
-        },
-        {
-          "title": "\u201cI'm cleaning before New Year.\u201d It's a concert now.",
-          "stamp": "2026-12-30T04:50:40+0000",
-          "url": "https://www.facebook.com/reel/1538256914817062/"
-        },
-        {
-          "title": "\u201cFrom January, I'm healthy.\u201d Every group has one.",
-          "stamp": "2026-12-30T02:21:36+0000",
-          "url": "https://www.facebook.com/reel/2747473155670405/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "One whale sings a note nobody else sings. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-01T09:10:06Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/02VctD8ZzAY"
+        },
+        {
+          "title": "Hold a hand. It hurts less. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-01T05:50:41Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/KNketGt8Aco"
+        },
         {
           "title": "This robot was built to last 90 days. | goodmessagestudio.com #Shorts",
           "stamp": "2027-01-01T04:11:04Z",
@@ -196,7 +214,7 @@
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "21",
+          "views": "26",
           "likes": "1",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -223,7 +241,7 @@
           "title": "If your friend is alone on New Year's Eve | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-30T07:20:21Z",
           "visibility": "public",
-          "views": "7",
+          "views": "8",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/zlrbF5hOaAY"
@@ -389,24 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/mvi-TxyfZn8"
-        },
-        {
-          "title": "'I'm on my way!' She was not. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-27T04:23:15Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/C_h53vVn8sA"
-        },
-        {
-          "title": "Your 2026 friendship, wrapped. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-27T03:28:11Z",
-          "visibility": "public",
-          "views": "4",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/d6sr0BRxZ40"
         }
       ]
     },
@@ -641,6 +641,32 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "One whale sings a note nobody else sings.",
+      "stamp": "2027-01-01T17:09:33+08:00",
+      "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhpcj1dtiNg/"
+    },
+    {
+      "title": "Hold a hand. It hurts less.",
+      "stamp": "2027-01-01T13:50:02+08:00",
+      "local_hour": 13,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhpFumYpxH8/"
+    },
+    {
       "title": "This robot was built to last 90 days.",
       "stamp": "2027-01-01T12:09:48+08:00",
       "local_hour": 12,
@@ -649,7 +675,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 4,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dho6QqrO5Ge/"
     },
@@ -701,7 +727,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhnUon6h8y4/"
     },
@@ -740,7 +766,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 3,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhm8Nkzy02O/"
     },
@@ -1263,37 +1289,11 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhehamthvat/"
-    },
-    {
-      "title": "Is it weird to text an old friend?",
-      "stamp": "2026-12-28T11:02:16+08:00",
-      "local_hour": 11,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhefWZ0NC_5/"
-    },
-    {
-      "title": "New Year texts for your best friend",
-      "stamp": "2026-12-28T09:16:43+08:00",
-      "local_hour": 9,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DheTRahpJAn/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2027-01-01",
-  "taken_at": "2027-01-01T05:00:30+00:00",
+  "taken_at": "2027-01-01T09:18:37+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1302,8 +1302,8 @@
     },
     {
       "local_hour": 9,
-      "posts": 2,
-      "median_public_interactions": 3.5
+      "posts": 1,
+      "median_public_interactions": 7
     },
     {
       "local_hour": 10,
@@ -1312,8 +1312,8 @@
     },
     {
       "local_hour": 11,
-      "posts": 2,
-      "median_public_interactions": 1.0
+      "posts": 1,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 12,
@@ -1322,22 +1322,22 @@
     },
     {
       "local_hour": 13,
-      "posts": 4,
-      "median_public_interactions": 1.0
+      "posts": 5,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 14,
-      "posts": 1,
+      "posts": 3,
       "median_public_interactions": 2
     },
     {
       "local_hour": 15,
-      "posts": 2,
-      "median_public_interactions": 1.0
+      "posts": 5,
+      "median_public_interactions": 1
     },
     {
       "local_hour": 16,
-      "posts": 6,
+      "posts": 8,
       "median_public_interactions": 0.5
     },
     {
