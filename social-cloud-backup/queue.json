@@ -44684,5 +44684,29 @@
       "cover.jpg": "69e7073d55a51ed2a00ad94f38c39bea0a234432250266bf0e250bd8423b8354"
     },
     "reel_qa": "Finished film looked at second by second, 21 pictures and the cover: words readable and off the subject, the real parasol of 1973, no recognisable face, no brand; sound decoded, -14.1 LUFS 21.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.8 dB."
+  },
+  {
+    "id": "gms-2027-01-04-14",
+    "brand": "gms",
+    "date": "2027-01-04",
+    "slot": 14,
+    "title": "This camera filmed its own burial.",
+    "folder": "queue/gms/2027-01-04/carousel-14",
+    "sha256": {
+      "carousel.json": "a60b84e12792172bbac2504e5fa30e6b2590705f059ccc3a8f7d41b2a5f6fd83",
+      "slide-01.jpg": "48024e5a87a815501989aefda664d8b5c2a0f7e0f420a32f058b1d099106ccab",
+      "slide-02.jpg": "b681058c739e6dce5dc72b06d40c480d494406d2a37e70cb31db39450c6bc83b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. USGS V3cam. Checked original pink print, source and shop capture, preview and cover, two passes of three frames for all ten encoded shots. Full stereo decode 19.75 s, original music -14.04 LUFS peak -3.64 dBTP. No voice or listening claim.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 13,
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "cover.jpg": "449920b0af32f310f2530671a4dd2b2b2babaae1a90b5a1e4006490dc2f97704",
+      "reel.json": "e8e9c0dc214e4577e739a36ba634cecaec13eea21a08f07b1678aaa3c507796b",
+      "reel.mp4": "b8ad24a4badd8e2b4adb17497b82fb4e47a475507704e393e93b5cd7da2b5463"
+    },
+    "reel_qa": "USGS V3cam. Checked original pink print, source and shop capture, preview and cover, two passes of three frames for all ten encoded shots. Full stereo decode 19.75 s, original music -14.04 LUFS peak -3.64 dBTP. No voice or listening claim. 19.8 s 1080x1920 30 fps, mean -15.3 dB, peak -3.6 dB."
   }
 ]

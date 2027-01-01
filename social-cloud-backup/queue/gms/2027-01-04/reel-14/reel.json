@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-04",
+  "title": "This camera filmed its own burial.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.75,
+  "caption": "This camera filmed its own burial.\n\nTwo minutes at Kīlauea, Hawaiʻi.\n\nThe last shot was a blur. I’d keep it.\n\nFor the friend who deletes every photo, the pink Imperfection Is Natural Hoodie at Good Message Studio. https://goodmessagestudio.com/\n\nSource: USGS.\n\nWhich photo would you save?\n\nLink in bio.\n\nFree tracked shipping: Singapore, Australia, New Zealand, Hong Kong & Malaysia.\n\n#GoodMessageStudio #Kilauea #Singapore #BestFriendGift",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py",
+  "music": "Original GMS music in code, music3d.py seed 3841. Camera audio silent.",
+  "format": 12,
+  "slot": 14,
+  "sources": [],
+  "footage": [
+    {
+      "source": "USGS Hawaiian Volcano Observatory, V3cam, 6 December 2025. Public domain. Selected moments, reframed, opening slowed. No endorsement.",
+      "url": "https://www.usgs.gov/media/videos/december-6-2025-video-v3cam-being-destroyed-lava-fountain",
+      "files": [
+        "V3_demise4.mp4"
+      ]
+    },
+    {
+      "source": "Own shop photograph with its original background and print",
+      "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg?v=1796374279",
+      "product": "Imperfection Is Natural Hoodie",
+      "card": "imperfection-is-natural-5"
+    },
+    {
+      "source": "Good Message Studio shop capture from editor-kit/film/ours",
+      "files": [
+        "shop-imperfection-is-natural-5.mp4"
+      ],
+      "url": "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie",
+      "colour": "Pink"
+    }
+  ]
+}

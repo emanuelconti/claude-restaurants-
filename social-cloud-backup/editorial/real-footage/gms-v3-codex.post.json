@@ -1,0 +1,55 @@
+{
+ "date": "2027-01-04",
+ "layout": "film",
+ "slot": 14,
+ "format": 12,
+ "points": [],
+ "voice": "none",
+ "footage": [
+  {
+   "source": "USGS Hawaiian Volcano Observatory, V3cam, 6 December 2025. Public domain. Selected moments, reframed, opening slowed. No endorsement.",
+   "url": "https://www.usgs.gov/media/videos/december-6-2025-video-v3cam-being-destroyed-lava-fountain",
+   "files": [
+    "V3_demise4.mp4"
+   ]
+  },
+  {
+   "source": "Own shop photograph with its original background and print",
+   "url": "https://cdn.shopify.com/s/files/1/1052/5442/0827/files/6d94166d-c7e3-4eef-8deb-fbfa30922c2b.jpg?v=1796374279",
+   "product": "Imperfection Is Natural Hoodie",
+   "card": "imperfection-is-natural-5"
+  },
+  {
+   "source": "Good Message Studio shop capture from editor-kit/film/ours",
+   "files": [
+    "shop-imperfection-is-natural-5.mp4"
+   ],
+   "url": "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie",
+   "colour": "Pink"
+  }
+ ],
+ "title": "This camera filmed its own burial.",
+ "hook": "Two minutes at Kīlauea, Hawaiʻi.",
+ "cards": [
+  "imperfection-is-natural-5"
+ ],
+ "cta_card": "imperfection-is-natural-5",
+ "cta_title": "Imperfection is natural.",
+ "engine": "videokit3d/clipreel.py",
+ "music": "Original GMS music in code, music3d.py seed 3841. Camera audio silent.",
+ "gives": "The last blurry image is worth keeping. Send a note about imperfection to a friend who deletes every photo of themselves.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md) “If your friend has been quiet lately” (225 views, the best of Good Message Studio): one small thing to do for a friend, no pressure. Test an imperfect photograph as the turn from spectacle to a note for a friend. GMS baby eagle, 26 recent YouTube views in the January 1 report, is context only.",
+ "body": "The last shot was a blur. I’d keep it.\n\nFor the friend who deletes every photo, the pink Imperfection Is Natural Hoodie at Good Message Studio. https://goodmessagestudio.com/\n\nSource: USGS.",
+ "ask": "Which photo would you save?",
+ "close": "Link in bio.",
+ "tags": "#GoodMessageStudio #Kilauea #Singapore #BestFriendGift",
+ "sources": [
+  "https://www.usgs.gov/media/videos/december-6-2025-video-v3cam-being-destroyed-lava-fountain",
+  "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie"
+ ],
+ "facts": [
+  "USGS V3cam episode 38, 09:55 to 09:57 HST. The footage shows incandescent tephra and an orange frame after the view is obscured.",
+  "The approved pink hoodie, print and product page correspond to imperfection-is-natural-5 in the January 1 catalogue. No live stock claim."
+ ],
+ "link": "For the friend who|deletes *every photo.*"
+}
