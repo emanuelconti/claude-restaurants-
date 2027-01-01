@@ -408,6 +408,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | a diver by a reef; a diver going up; two divers in the deep | pexels:35206706, pexels:38069747, pexels:4816037 | gms-seapost, 12 January |
 | a massage room, nobody in it | pexels:11774389 | sp-sharkspa, 8 January |
 | a small restaurant, nobody in it | pexels:33846973 | sp-bonobodoor, 9 January |
+| a gift shop | pexels:29989998 | sp-thankyoutrain, 3 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

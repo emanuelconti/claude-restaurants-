@@ -1,0 +1,224 @@
+{
+ "brand": "sp",
+ "title": "This train car was a thank-you note.",
+ "voice": null,
+ "seconds": 21.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This train car was|*a thank-you note.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "In 1947, Americans sent|*trains of food to Europe.*",
+   "to": 5.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.65,
+   "text": "France sent back|*49 cars full of gifts.*",
+   "to": 8.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.65,
+   "text": "One girl sent her most|*precious thing: a doll.*",
+   "to": 12.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.15,
+   "text": "Own a shop?|*Nobody forgets a gift.*",
+   "to": 14.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "mercA.jpg",
+   "path": [
+    [
+     0.0,
+     0.33,
+     0.5,
+     1.02
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "clip": "trB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 4.1,
+   "clip": "boxF.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 5.55,
+   "photo": "mercC.jpg",
+   "path": [
+    [
+     0.0,
+     0.72,
+     0.36,
+     1.75
+    ],
+    [
+     1.6,
+     0.72,
+     0.38,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 7.05,
+   "photo": "mercC.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.4,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": 8.55,
+   "photo": "mercB.jpg",
+   "path": [
+    [
+     0.0,
+     0.49,
+     0.42,
+     1.25
+    ],
+    [
+     3.6,
+     0.52,
+     0.4,
+     1.6
+    ]
+   ]
+  },
+  {
+   "at": 12.05,
+   "photo": "shopg.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 14.7,
+   "clip": "offer-sh.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 18.1,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 87,
+  "from": 12.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

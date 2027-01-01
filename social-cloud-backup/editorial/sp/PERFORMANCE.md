@@ -184,3 +184,5 @@ OTTIMIZZAZIONE SocialPerks 27 December 2026, 08:45 UTC: best "“I only had a sa
 27 December 2026. The drop tower (almost 30,000 views reported by owner) and salad (977 views) informed the tattoo studio film for 2 January, slot 6. Test the original pigment animation against the 27 December patent story, then look for attributable studio enquiries separately. No views or enquiries measured for this film yet.
 
 OTTIMIZZAZIONE sp 2027-01-01 04 UTC: best “I only had a salad.” (977 views read by the owner on 26 December, 12 likes) / worst: most other Reels of the last 14 days at 0 likes (median 0, n=55; views not readable) / change: an animal really filmed doing something impossible, moving in frame 1, slow motion, instead of still photographs of places (2 January slot 14); compare its likes with the photograph films after 24 hours.
+
+OTTIMIZZAZIONE sp 2027-01-01 20:40 UTC: best “I only had a salad.” (12 likes) / worst: 79 of 96 posts at zero likes, median 0 (views not readable) / change: one true story with real film of 1948 and 1949 whose moral is the gift itself, “This train car was a thank-you note.” (3 January, 16)

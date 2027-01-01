@@ -44822,5 +44822,32 @@
       "cover.jpg": "411a3dc84f7312d8e2e54e6b05f6696ce838f098ff6047c184d412ed722b098d"
     },
     "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, real NASA film and photographs of the very thing, no recognisable face or brand, facts read on nasa.gov, sound measured 14.1 s 1080x1920 30 fps, mean -13.1 dB, peak -2.0 dB."
+  },
+  {
+    "id": "sp-2027-01-03-16",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 16,
+    "title": "This train car was a thank-you note.",
+    "folder": "queue/sp/2027-01-03/carousel-16",
+    "sha256": {
+      "carousel.json": "182b3f2738bd47c79922c0e404b441d1224642534ea60f3ac0327afac8a5260a",
+      "slide-01.jpg": "b852d9089cb81b627c8a0cc4a34052fb2c795d17a667d06c73ead9738fad2682",
+      "slide-02.jpg": "711d2c6ba1772235ac25ff00b68748c1944f9bfa0a9bdfbf161daffce483052f",
+      "slide-03.jpg": "8aca9fbe145527165fd1478e291a004d67619236620e35378287b60eedc2c03f",
+      "slide-04.jpg": "20b89523f58953ac8a7fed49abfb77b05ded62e339bddfe3899a9143b5ed6b86",
+      "slide-05.jpg": "15e81a7658dc2c89fd9def00e00bcf96c025b4c3aa23b30cd95ab3708f09ad66"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 12 moments and 27 in the preview: words readable and off the subject, real film of 1948 and photographs of 1949 of the very trains, no living person recognisable, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "d227b5aaca045ef37311467434ad85c5b43cdbc7c2cd43b70eb69e7e473f8859",
+      "reel.json": "d0f7cb40c5f1c1af908b6245c2969689d96cd84edba773a967c6cd47f9a74b06",
+      "cover.jpg": "7069d2909fc390e21e53703ddd7243270b28f241b92f49034585b8c28e64a103"
+    },
+    "reel_qa": "Finished film looked at on 12 moments and 27 in the preview: words readable and off the subject, real film of 1948 and photographs of 1949 of the very trains, no living person recognisable, sound measured 21.3 s 1080x1920 30 fps, mean -17.1 dB, peak -2.6 dB.",
+    "publish_order": 12
   }
 ]
