@@ -290,7 +290,6 @@ tunnel that makes ice since 1944 (Glenn, Ohio); the rocket that saves the crew f
 | Story | What is sure, and where | Photographs, hoodie |
 |---|---|---|
 | "Only one person is not in this photo." Michael Collins, Apollo 11 | he took it; behind the Moon he was out of reach for 48 minutes each turn and wrote that he felt not fear, not loneliness (NASA) | nasa as11-44-6642; "You are not alone." |
-| "They told it: you are not a planet." Pluto | 2006, while the probe was on its way; in 2015 it sent back a picture with a heart on it (NASA) | nasa PIA19708, PIA20007; "Be kind." |
 | "This tree will be a house." Rockefeller Center, New York | after the holidays its wood goes to Habitat for Humanity ([Rockefeller Center](https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree/)); on show until 9 January 2027 | to find; "Be kind." |
 | "Crows go sledging." | a crow filmed sliding down a snowy roof on a lid, again and again ([Audubon](https://audubon.org/news/crow-snowboards-rooftop-proving-yet-again-corvids-are-smarty-pants)) | to find; "Do what makes you happy." |
 | "These trees came back." Hiroshima | about 170 trees within two kilometres budded again; told quietly ([City of Hiroshima](https://www.city.hiroshima.lg.jp/site/english/138806.html)) | to find; "Everything will be okay." |

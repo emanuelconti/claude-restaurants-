@@ -1,0 +1,161 @@
+{
+ "brand": "gms",
+ "title": "They told Pluto: you’re not a planet.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "They told Pluto:|*you’re not a planet.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "A probe was already|*on its way there.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "In 2015 it arrived.|*Pluto had a heart.*",
+   "to": 7.75
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "A small world.|*A big heart.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "plET.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.53,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "clip": "nlB.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.4,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 3.85,
+   "clip": "nlC.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.42,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 5.15,
+   "photo": "plET.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.67,
+     1.55
+    ],
+    [
+     2.75,
+     0.56,
+     0.62,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-etlt-flat.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-etlt-flat.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 718,
+  "from": 10.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -296,3 +296,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | a rhinoceros hornbill on a branch; a rhinoceros hornbill in flight, Sabah; a rhinoceros hornbill from close | inat:771723223, inat:586604774, inat:519919643 | gms-treewife, 8 January |
 | a kea from the front; a kea at sunset; a kea in flight | inat:250808549, inat:172959642, inat:166915208 | gms-keajoke, 8 January |
 | a kangaroo with her young in the pouch; two quokkas; a kea from close; wombat and beaver faces | inat:301749906, inat:451811655, inat:176454211, inat:676351847 | free |
+| Pluto seen by New Horizons, colours enhanced by NASA; more black sky above it | PIA19952 | gms-plutoheart, 2 January |
