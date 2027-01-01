@@ -3,16 +3,9 @@
   "brands": {
     "sp": {
       "timezone": "Europe/Madrid",
-      "market_date": "2027-01-01",
+      "market_date": "2027-01-02",
       "days_covered_including_today": 7,
       "coverage": [
-        {
-          "date": "2027-01-01",
-          "queued_items": 18,
-          "approved_items": 18,
-          "complete": true,
-          "review_required": []
-        },
         {
           "date": "2027-01-02",
           "queued_items": 16,
@@ -54,22 +47,22 @@
           "approved_items": 16,
           "complete": true,
           "review_required": []
+        },
+        {
+          "date": "2027-01-08",
+          "queued_items": 15,
+          "approved_items": 15,
+          "complete": true,
+          "review_required": []
         }
       ],
       "paused_channels": []
     },
     "sin": {
       "timezone": "Europe/Paris",
-      "market_date": "2027-01-01",
+      "market_date": "2027-01-02",
       "days_covered_including_today": 7,
       "coverage": [
-        {
-          "date": "2027-01-01",
-          "queued_items": 16,
-          "approved_items": 16,
-          "complete": true,
-          "review_required": []
-        },
         {
           "date": "2027-01-02",
           "queued_items": 17,
@@ -107,6 +100,13 @@
         },
         {
           "date": "2027-01-07",
+          "queued_items": 15,
+          "approved_items": 15,
+          "complete": true,
+          "review_required": []
+        },
+        {
+          "date": "2027-01-08",
           "queued_items": 15,
           "approved_items": 15,
           "complete": true,
