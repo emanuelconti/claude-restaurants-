@@ -3,10 +3,12 @@
 import { createRequire } from "module"; import fs from "fs";
 const { chromium } = createRequire("/")("playwright");
 const [,, dir, ...jobs] = process.argv; fs.mkdirSync(dir, { recursive: true });
-const shop = JSON.parse(await (await fetch("https://goodmessagestudio.com/products.json?limit=250")).text().catch(() => "null") ?? "null") ?? null;
-const products = shop?.products ?? JSON.parse(fs.readFileSync(process.env.SHOP, "utf8")).products;
 const b = await chromium.launch();
 const c = await b.newContext({ viewport: { width: 400, height: 1500 }, deviceScaleFactor: 2.7, isMobile: true, hasTouch: true, locale: "en-SG", userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1" });
+// the list of the products is read inside the page, as the browser does (asked from outside, the shop answers 429 since 1 January 2027); SHOP=file.json if it is at hand
+const list = await c.newPage(); let shop = null;
+if (!process.env.SHOP) { await list.goto("https://goodmessagestudio.com/", { waitUntil: "domcontentloaded", timeout: 45000 }); shop = await list.evaluate(() => fetch("/products.json?limit=250").then((r) => r.ok ? r.json() : null).catch(() => null)); }
+const products = shop?.products ?? JSON.parse(fs.readFileSync(process.env.SHOP, "utf8")).products; await list.close();
 for (let i = 0; i < jobs.length; i += 3) {
   const [key, handle, said] = jobs.slice(i, i + 3); const [colour, photo] = said.split("@"); const pr = products.find((x) => x.handle === handle);
   const v = pr?.variants.find((x) => (colour === "-" || x.option1 === colour || x.option2 === colour) && [x.option1, x.option2].includes("M"));

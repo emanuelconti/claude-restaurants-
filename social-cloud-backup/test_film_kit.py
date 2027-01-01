@@ -183,13 +183,14 @@ class FilmKit(unittest.TestCase):
         try:
             with tempfile.TemporaryDirectory() as room:
                 os.environ['FILM'] = room
-                (Path(room) / 'photos.txt').write_text('qk1 inat:607889910\nag1 nasa:PIA23343\nwa1 1562107383-999fee2d5772\n')
-                lines, rights, words = load('captions').pictures({'qk1': 'a quokka', 'ag1': 'a block', 'wa1': 'a tree'})
+                (Path(room) / 'photos.txt').write_text('qk1 inat:607889910\nag1 nasa:PIA23343\nwa1 1562107383-999fee2d5772\ntr1 pexels:20627936\n')
+                lines, rights, words = load('captions').pictures({'qk1': 'a quokka', 'ag1': 'a block', 'wa1': 'a tree', 'tr1': 'a train'})
         finally:
             sys.path.remove(str(KIT))
             os.environ.pop('FILM') if before is None else os.environ.__setitem__('FILM', before)
         self.assertEqual(lines[0], 'iNaturalist photo 607889910 (a quokka), given to everybody by its author (CC0)')
-        self.assertEqual([r['license'].split(',')[0] for r in rights], ['CC0 1.0', 'NASA media', 'Unsplash License'])
+        self.assertEqual([r['license'].split(',')[0] for r in rights], ['CC0 1.0', 'NASA media', 'Unsplash License', 'Pexels License'])
+        self.assertEqual(lines[3], 'Pexels photo 20627936 (a train), Pexels License')
         self.assertIn('iNaturalist', words)
 
     def test_the_market_is_the_country_of_the_story(self):

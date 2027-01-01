@@ -26483,21 +26483,26 @@
     "brand": "sp",
     "date": "2027-01-04",
     "slot": 4,
-    "title": "6 excusas para no salir y qué contestar",
+    "title": "Nachos are named after a waiter.",
     "folder": "queue/sp/2027-01-04/carousel-4",
     "sha256": {
-      "carousel.json": "dcc682fc51d095b622f8d0196b7b3b29c5479b8dbad41e1d3867427d06e25604",
-      "slide-01.jpg": "67e5e2dd124640b4f5e29dc1126a5199ca89abc9ab1fa6b4f1e3ac5d75be6af1",
-      "slide-02.jpg": "459d781687057776f712834c8c11ec8e37a6c04dd51662bed40800907cdc022a",
-      "slide-03.jpg": "f9c9c09947d549afeca4a5c026e4435e752103925a3727fbea5864dabe3de3bd",
-      "slide-04.jpg": "236fc1ab4f9a82e64c96320d3b49f4e2f37149edd6e4a5df0f4037e5ddcd7d2e",
-      "slide-05.jpg": "177d43bdb8fcc94d76efecc107edffd52d113d146358dc9fd17b61cf480270fa",
-      "slide-06.jpg": "d3824f4fd1e817ced3f7f93259189e8fb78401862b94a416945c71299b24cea5",
-      "slide-07.jpg": "abd323ce68ff767bb0b96c252d149a443e99d51e272e4408e0736d4d50fcce0c",
-      "slide-08.jpg": "1fd95fb6f1fe4bb64c33394fcbca407f0d6f71237f10a5ebc195b9b478c8e682"
+      "carousel.json": "cce10b5063b7848f1bcd3d6aa8875751b815aae62758561cf6087a64f5792e56",
+      "slide-01.jpg": "c5be37e0bbc37f09bdce614efd9971a677cf5b047b583ebc0d249115096a0112",
+      "slide-02.jpg": "61185020a9649f41a8d2c4740f5e069df14052c4599da3594188044f823f10e6",
+      "slide-03.jpg": "3bc99e125ca44d0992690d6c09cd37715e80c57e4a12b4daaaf33844cc5c8ff4",
+      "slide-04.jpg": "d1dfdf46f77786db3ad010075c7fefef85781250d868834c9eecf12d154a6866",
+      "slide-05.jpg": "e5c5c9c81b049eb1e4b6dc86fb96b4eed9ce228c70613da35dfa265d271bba74"
     },
-    "qa": "Replaces 'Mándaselo a la amiga que propone y nunca viene.' (owner, 24 December 2026: posts that give something). Every slide of the 4 January lists looked at twice at full width: words off faces, hands and the subject; no readable brand, sign or name.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: nachos, closer nachos, tacos, words over the dark part, gift, profile and finger; sound -14.2 Takes the slot of the list '6 excusas para no salir y qué contestar' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "974499bec15240a8886fee8ba741bcd2827dc06675eb61f208208a403a3e636b",
+      "reel.json": "663538cdea66188b20db5b1eaf39bda5521c0fa6328f47cbcc2521cf3b1bb1f1",
+      "cover.jpg": "610d724f9c9d8fb168d82265d4e54e33602adc2e100c14f2263607ac61ca2a0b"
+    },
+    "reel_qa": "watched on the contact sheet: nachos, closer nachos, tacos, words over the dark part, gift, profile and finger; sound -14.2 Takes the slot of the list '6 excusas para no salir y qué contestar' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -15.7 dB, peak -1.9 dB."
   },
   {
     "id": "sp-2027-01-04-6",
@@ -26806,22 +26811,26 @@
     "brand": "sp",
     "date": "2027-01-05",
     "slot": 2,
-    "title": "Noche de Reyes: 7 cosas que no pueden faltar",
+    "title": "She sold this recipe for one dollar.",
     "folder": "queue/sp/2027-01-05/carousel-2",
     "sha256": {
-      "carousel.json": "71546019c771fd6964df9454eba5520c1b7355762b8efc90aade7e8c60457389",
-      "slide-01.jpg": "272ca2bbc1db3ac6cbe9a396418b6f9f0d097db7fbb17bcca1f764338e0f6d93",
-      "slide-02.jpg": "b506a501bc56903b5d9f14c15a89aae32e886db3b20227c7f78efe2d5c4bd189",
-      "slide-03.jpg": "90292200d5cdd664fe30d7f7b64c423d0ad9fe6cf84eb2d50d904ddbf29e944d",
-      "slide-04.jpg": "27d7de5868ef493108bd8226e15f7ac8eb9789926dd5bd49fc1f30351bcff6ac",
-      "slide-05.jpg": "fd59831a03f51df22bbc462f338af06a0dc3cb1cbe1805a8aba0687dc91b50ed",
-      "slide-06.jpg": "4328c098e085f0ea393e3a9ef5b3a456e7089937fcfd6c38ebbaf972970bd305",
-      "slide-07.jpg": "95b36e428805c4eb6feeed0e49bd115087728e0f0a8da8610d9233c763d8da58",
-      "slide-08.jpg": "219fde34edf48c6955e64b421fdd9c23a30e093e70096c7c1d330eeb2981a371",
-      "slide-09.jpg": "745de7452d3c9dc61e0819f6e84363eeb360164248084867329f1dc7e28aed09"
+      "carousel.json": "0c14a9d0b07fe7495e63f737eb286b535ccf28d7405c32e05c15ad0804cf746c",
+      "slide-01.jpg": "0ea3cac7b43870dbee9095d431675789ec735597a9a254d6cad71f2c2afa334e",
+      "slide-02.jpg": "0d547d9b2bf803db0e05fba498f23be7956905695eb85846392980d54b0a50d1",
+      "slide-03.jpg": "d0692aa91e2cbd6d900796418f88924e512272666da7a0b6336ac1cc5dfd19af",
+      "slide-04.jpg": "111d0aba9428ce2611eb3387df6e4ed0ac586faa1b730badf08e1137965832a8",
+      "slide-05.jpg": "636d6d248298ef3228c33790dcdef9485f1b3da420997480698ab822331a5da7"
     },
-    "qa": "Replaces 'Mándaselo al amigo que merece carbón.' (owner, 24 December 2026: posts that give something). all slides of the eight lists of 5 January looked at twice at 480x600, words off faces, hands and the thing shown, last corrections looked at again after the redraw",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: cookies in every picture, words readable, gift with a dessert, profile and finger; sound -14.8; facts on History and MIT Lemelson Takes the slot of the list 'Noche de Reyes: 7 cosas que no pueden faltar' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "88080e34325f698ec1fdaf76be1fcd19c034350d2a3ec20a66123b273a9d6331",
+      "reel.json": "d9fcf55387cfa40bfde56e688f09c270b58ad33d5c7f30f499ef953c29898796",
+      "cover.jpg": "fd0d69fa829ffa647c8be4d9d45ded0796903eb063f6cfa09f13345183c881bb"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: cookies in every picture, words readable, gift with a dessert, profile and finger; sound -14.8; facts on History and MIT Lemelson Takes the slot of the list 'Noche de Reyes: 7 cosas que no pueden faltar' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -16.1 dB, peak -3.3 dB."
   },
   {
     "id": "sp-2027-01-05-4",
@@ -27126,22 +27135,26 @@
     "brand": "sp",
     "date": "2027-01-06",
     "slot": 4,
-    "title": "Never leave a hairdresser who does these 7 things",
+    "title": "A hotel invented the brownie.",
     "folder": "queue/sp/2027-01-06/carousel-4",
     "sha256": {
-      "carousel.json": "e0ec49dadeddeda3ee06cf10acaddcf97ce0a26a381baa4f5d491b34181cef2c",
-      "slide-01.jpg": "8212ec9678ccc7d11d9d346098cd8e8e076d56f4045b1fd0828369c9bbf923f0",
-      "slide-02.jpg": "7d6deed8d463c5837f31d1151fb7a533610df6a19c8a5a184b57b65d17e7c9a7",
-      "slide-03.jpg": "8ba88c05ce62f18e6118625e649f44273d5d9b5e95b4367ece017eb9df326791",
-      "slide-04.jpg": "626e4b727b54606a9531b202849c282f1372290df12a17d0d8d9b3fc87a46abd",
-      "slide-05.jpg": "a42a38fea70975f09c30eef455537e51d7f078bb92991e3a782e3503b7fc8119",
-      "slide-06.jpg": "71dc1058180c06a1736198b96d6416d0a413e7d05e0401b2c17546b00841e7ae",
-      "slide-07.jpg": "385533eb9f82467b0eef7b028c1e74860a60975779a4394b60f5f9e5232ee746",
-      "slide-08.jpg": "b4550cf93f5862925a81f427fa2c368d1be5b08217632ed0a791fb128e3f15e2",
-      "slide-09.jpg": "96d18621aaf4cb94f8952158464485e6ea512e56ceb536e2f672773bcdb6bd92"
+      "carousel.json": "6e07dcff39404b697b780bf01eb80931b7fafe169da59b69fd06269d07319593",
+      "slide-01.jpg": "8d687b39d17feabe862ee505bb50bcc809722d0b674cfb75d6757524542fc125",
+      "slide-02.jpg": "cc14122c85e1439ef55bb00771482e6b026256b6720c5f112aaf32c9a1c919f2",
+      "slide-03.jpg": "6c1198fc9da5b2199e669f40124dbc69a11a489a5363829b8b7dd58a7ecfdc92",
+      "slide-04.jpg": "c06a94a1d22851a71609df4ca96355c7fff357d5e655bbe63ea2ea2dd0476f71",
+      "slide-05.jpg": "354cac81db4caf6ffd44782f119d0a1f4dbe97c51f43c70494edad8fc939f369"
     },
-    "qa": "Replaces '3 signs your barber is a keeper.' (owner, 24 December 2026: posts that give something). 25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face, the gift, the profile and the finger at the end; sound measured; facts on two sources Takes the slot of the list 'Never leave a hairdresser who does these 7 things' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "97966c8b3fac98e2342921e290f233f3e1e71669d1e23df9b8e049fd30c34045",
+      "reel.json": "b90745b6efc8dcb03caeca7c21b633150f08691bb6eb7a226f00cea4caaba057",
+      "cover.jpg": "3414cbb0771339735ec50d6314eba986d996707d751c8d837859f5baf7c6fd53"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face, the gift, the profile and the finger at the end; sound measured; facts on two sources Takes the slot of the list 'Never leave a hairdresser who does these 7 things' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -15.8 dB, peak -1.4 dB."
   },
   {
     "id": "sp-2027-01-06-6",
@@ -27504,42 +27517,52 @@
     "brand": "sp",
     "date": "2027-01-04",
     "slot": 7,
-    "title": "6 things that surprise you in a Spanish bar",
+    "title": "In Naples, you can pay a stranger’s coffee.",
     "folder": "queue/sp/2027-01-04/carousel-7",
     "sha256": {
-      "carousel.json": "00fd3c65a8a52e9f56cc3defe66b2dcbccab0226a2480b0ce1dd2e309b8e417e",
-      "slide-01.jpg": "485817dde6e2a3218c925b9afd4dffc9f36b0c18d1bf024f578ba1466a6d34fb",
-      "slide-02.jpg": "b9994a20f549b5460ddd34df8eab191e949bbafe13aa14447910c40c2e55368e",
-      "slide-03.jpg": "36f7696aaf932b05bf8a4761de9d310ad3c1d40caf83f6f2219de1d59ee9754c",
-      "slide-04.jpg": "4a98d859cc217080693d0a8a12002d68a7292b4681444647659560bf5ea6b0da",
-      "slide-05.jpg": "bd19560c86303eeb4a2b448270889d6a9fc170e3564668188dcf897c5603e993",
-      "slide-06.jpg": "b725e2df0bc37f25e1fdcfca052e6f93fd3d35a1298789a5f7a473b253ab4d48",
-      "slide-07.jpg": "e9931936246ea44afc33150d78aced302eedc2045c5152278797e75b677bf164",
-      "slide-08.jpg": "944dbb331802d2c14d021a4be17c72c239baad2094d6433dfcf1e829205b4004"
+      "carousel.json": "297d33d58303e612698b6903f045e5d04b290c88ce46f3041d5121fae89ddb01",
+      "slide-01.jpg": "7e05fbbc3abc94fb489be987b0b357db7a84977d39b5c7eb236d4d1863ab5158",
+      "slide-02.jpg": "6f7000634a4c92f8c290e92d5d8476c99eebd5c48cb9b083ed9042e0bfbd290d",
+      "slide-03.jpg": "15e4f667a6f5309304cc941e6cde011bc71f9f861e12546d7e27c8690134bb30",
+      "slide-04.jpg": "05f16919916182b67d972858259565ed22f44d2aa3421c16978a41b10ace8b59",
+      "slide-05.jpg": "91c01e64d8c54e58b581f65e077cea1f07b43868aa7c7a3e4067777e0730f7a1"
     },
-    "qa": "Replaces 'Domingo, 23:40. Vendes una cena en pijama.' (owner, 24 December 2026: posts that give something). Every slide of the 4 January lists looked at twice at full width: words off faces, hands and the subject; no readable brand, sign or name.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: espresso, Naples with Vesuvius, the cup with the leaf, words readable, gift, profile, finger; sound -13.4 Takes the slot of the list '6 things that surprise you in a Spanish bar' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "afd6df37e0276eb99d4a1f1c09a600c6922bca9606446cd48c47800ca3446e34",
+      "reel.json": "03cbf433ad8b2464be340fbe672be774c79532ec97cacc2809093eec6d904e93",
+      "cover.jpg": "093ba1a0b2f679aac6205ce77fe38053774bc6a371e32e12a994fdee2158cdcb"
+    },
+    "reel_qa": "watched on the contact sheet: espresso, Naples with Vesuvius, the cup with the leaf, words readable, gift, profile, finger; sound -13.4 Takes the slot of the list '6 things that surprise you in a Spanish bar' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -15.7 dB, peak -1.8 dB."
   },
   {
     "id": "sp-2027-01-05-7",
     "brand": "sp",
     "date": "2027-01-05",
     "slot": 7,
-    "title": "Table for one? 6 ways to love it",
+    "title": "Happy hour was born on a warship.",
     "folder": "queue/sp/2027-01-05/carousel-7",
     "sha256": {
-      "carousel.json": "eee3f8aabb31657994faceb06d16b1dc638b8d43984f3d03753d9f16d4efa813",
-      "slide-01.jpg": "aa310f9f169a1a1221f6534cb36c5c460f444bd11901c390f2cc6bfbb20b92a7",
-      "slide-02.jpg": "19bea295c2a455f0f815d3e7724a1c4f1b86dcd0ec54faccb35afeab3107f04d",
-      "slide-03.jpg": "6ebf7448c4beec14d8b0a93f9a42e29f7acfc59f0dc9b48292454e10d04b549b",
-      "slide-04.jpg": "7fb3177bb1acc489411c7e7a0b0ef940cf0cbfc43fc3c2a0f4a3e29f7e3fb8c6",
-      "slide-05.jpg": "9b2a35efaf72f823a4d0fcdda5f4e70afa7f5b7d552b0c9888c70fa02d9bf8ef",
-      "slide-06.jpg": "ab7fa9ce5861e321f01dbf5463464a0b99a30b58792f5c00da1cd3433f53dc02",
-      "slide-07.jpg": "d1aa29ebf78caa623235ede8e91717a17f1d11ed4b1c94289362e21e5aaebad0",
-      "slide-08.jpg": "956fbe316188346bbc3e597cac69076ef100dc7cbd40e7cbb8bcdcb6e21aa94c"
+      "carousel.json": "d23a286f9502dc04d23e99b5a174580d228325729f2cb09d774d0bfdefe1c771",
+      "slide-01.jpg": "b80da37f0db1d92f9eb8682ab3ca9f883548435ddd8726a91d42f8e428f10298",
+      "slide-02.jpg": "1afab59866cba03ea4cbf4478b4f81385d458b357bfe25e2f0ccdb25617026a9",
+      "slide-03.jpg": "5efd009f12a517d081b3bae2eaa3703332084b55c366af2acd81d1522ee9a160",
+      "slide-04.jpg": "b7fc74be929cad86ad30120289410b56666e46216f70d76fa3f5d9bd89488382",
+      "slide-05.jpg": "473a0abb776c2c8cac8bb6483161dd3b66d3b4ab0c8d520e55fe1ceb2a85c226"
     },
-    "qa": "Replaces 'POV: son las ocho del 5 de enero.' (owner, 24 December 2026: posts that give something). all slides of the eight lists of 5 January looked at twice at 480x600, words off faces, hands and the thing shown, last corrections looked at again after the redraw",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: the carrier at sea, bottles at sunset, glass with ice, words over the haze, gift, profile, finger; sound -13.5 Takes the slot of the list 'Table for one? 6 ways to love it' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "033711c650ce4a62a7a17bc4faa81853c860ad9bcf972b48e083e0932e683e71",
+      "reel.json": "404b8f413e74bd1dfce1753efadbd9050adebad5f43eb1287a435429285dba46",
+      "cover.jpg": "57434ad441e3845960384a2414417a27b7ad832fed004820694929ece9082881"
+    },
+    "reel_qa": "watched on the contact sheet: the carrier at sea, bottles at sunset, glass with ice, words over the haze, gift, profile, finger; sound -13.5 Takes the slot of the list 'Table for one? 6 ways to love it' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -14.5 dB, peak -1.6 dB."
   },
   {
     "id": "gms-2026-12-26-5",
@@ -29450,20 +29473,26 @@
     "brand": "sp",
     "date": "2027-01-08",
     "slot": 2,
-    "title": "5 errores que arruinan tu tortilla de patatas",
+    "title": "The treadmill was made to punish prisoners.",
     "folder": "queue/sp/2027-01-08/carousel-2",
     "sha256": {
-      "carousel.json": "1981183f2c06719b80dafb6c92c2884c68b12da0a6c48af0ccbc75a8e36e3548",
-      "slide-01.jpg": "5af2dc58a179df322154680f9a4a95cf23bc1a579a52cf764fe26110cd4b19c1",
-      "slide-02.jpg": "aa9bc740bdd7827b57221715191f147cd088a8057fde773fd8a04b469a4a7547",
-      "slide-03.jpg": "7cde470d4db28c8938ecdc4f960a414e4320f6be81072551a22189b93fef7217",
-      "slide-04.jpg": "e57333deff972ce0eb32f599f29369e036eeaf100f936a7b37bd80cf2aecd7ef",
-      "slide-05.jpg": "378b0c442f6269dd50fe4badafa156d84924f2ba93efbd539608d7bc6561b1d3",
-      "slide-06.jpg": "aed41396dede232cdeb5e751d82ad56f07d49c543029bb90d566621a5b6b73b8",
-      "slide-07.jpg": "904d919a976fd2ed9d2d6cd96f4d63b6e9434894aad544b1fd40eae3da1f597e"
+      "carousel.json": "2785869bdf7561e93e3598e46e9b748a428b370f4af620cb91329fd2c6506c5f",
+      "slide-01.jpg": "5c341b576c2dff17bb833ffc9ab78d86536a0559b63a4decd2cb8b107e044afe",
+      "slide-02.jpg": "0f52698447223780f40ce739406bce791f74a045e3555d74e72be1787c2e03fe",
+      "slide-03.jpg": "cf43e3c06a01c3c3ce11cf26fffa052b031805e09c05bf118f1b5cf0e91c251b",
+      "slide-04.jpg": "ef81877e97557218c2f1c02edb71c04635e09780d8bbeacd6f387a6a2467318d",
+      "slide-05.jpg": "448b99bd33559f9a5c54c6d996939267b4d6f3cb75413cf2b9b10a1f25718893"
     },
-    "qa": "Every slide looked at twice on contact sheets, 26 December: words clear of faces and of the subject, facts checked at the source",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources Takes the slot of the list '5 errores que arruinan tu tortilla de patatas' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "6fad54e8cb7c784eb022226c78a7c1bc14e5b4f989fd8532d2c69e727e1c972b",
+      "reel.json": "a389b2410ae908245daa1dc5cabed8b7b62b0b77d995783c7ae12275fde45d14",
+      "cover.jpg": "cb3cfda6a4f82d2789f1bf0fc08f3e5aa62b6912f9e2166b8bc855fd06c2f058"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources Takes the slot of the list '5 errores que arruinan tu tortilla de patatas' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -16.7 dB, peak -4.8 dB."
   },
   {
     "id": "sp-2027-01-08-6",
@@ -40042,5 +40071,703 @@
       "cover.jpg": "53a8b22fd4dba3cab2e88b2948899e3e15a2306181c2e34e8ac67fd28dd4eb73"
     },
     "reel_qa": "Finished film looked at on 13 moments and the sheet of three pictures a shot: dancer free of words, no faces or brands, facts read on ncsu.edu and PLOS ONE 19.7 s 1080x1920 30 fps, mean -16.5 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-04-13",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 13,
+    "title": "He lent a guest money. It became Harry’s Bar.",
+    "folder": "queue/sp/2027-01-04/carousel-13",
+    "sha256": {
+      "carousel.json": "bda24cf22421161d5c12f77776a5fc9cf83918735d22cee32aa1191e08f1b22b",
+      "slide-01.jpg": "720c1bea7e4ac334252e5d98ab2eed07922e19e76c86556bbd3ce53c69a8a6fe",
+      "slide-02.jpg": "70882a258ac99d3eebe4ae5e8ed51f04893c714761c52688b75d86f5b7192b30",
+      "slide-03.jpg": "e84a35d7cc402e6a9166007fe3c08f3f9beaf0208a0479175ccb986faa898214",
+      "slide-04.jpg": "a2a8607355963284abf6e722e39523f8d9d9e3bdbf53bb1da6cb01647bc6c592",
+      "slide-05.jpg": "aaeb2e68a0131733c387cbb8226f27a74849c59394a7c06a420e063278267d1c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched closer at four moments: Venice at sunset with dark letters, canal, drink, Salute church, glass; gift, profile, finger; sound -14.5",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "40b5c397235d851f5b7916db71935f5c681c7d63822c8182c00a2ce1f150fe36",
+      "reel.json": "5c5d575113149bfbd90188090d7add9f676a10107b8f38b09f2b9f1f93a4e9e0",
+      "cover.jpg": "483e9555e21862f22867a3f19fb8f93f6d7972667a2ba17f1b978f6b364f6f84"
+    },
+    "reel_qa": "watched closer at four moments: Venice at sunset with dark letters, canal, drink, Salute church, glass; gift, profile, finger; sound -14.5 19.7 s 1080x1920 30 fps, mean -16.3 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sp-2027-01-04-14",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 14,
+    "title": "Her son came late, with hungry friends.",
+    "folder": "queue/sp/2027-01-04/carousel-14",
+    "sha256": {
+      "carousel.json": "cdf27e8f90056a139790e239926cacbeaca99cb4a9a9b5710c7d88bda4643f33",
+      "slide-01.jpg": "efe474d216e0b62f4c6d02c9baf7a594dfea06c84f0ff0de64c12641594d9cba",
+      "slide-02.jpg": "ae39c8b1d25588f8b4e40cc236975745e25578b91d1d1b25d5361bf9171595c3",
+      "slide-03.jpg": "8523cb4489e50a531d09f24bef62c8107a0901b38238240483a420ef6e0867a9",
+      "slide-04.jpg": "a4309a0774888336e7ec9c4e284558db16d88275bb8bcaf107252ad4a6a6af03",
+      "slide-05.jpg": "1ca0cd97a4c3c831fdd461443f923f6aecf37ac524a76ac88e9c9c4f85c284c1"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: wings in three pictures, words readable over the sauce, gift, profile and finger; sound -14.1",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "b8bbdafc70da1c3fba55ac684e8c6d46e42a2ae4c93e4e53e47af32a6da0ad21",
+      "reel.json": "c95c67518d1370bbc21f1a9afea7368f98aeb7bb140cf99f0367e77a357457c4",
+      "cover.jpg": "50baa30360419ba9f13839add0fe0b0fc560b3312abb044fb9ca64215706eb8f"
+    },
+    "reel_qa": "watched on the contact sheet: wings in three pictures, words readable over the sauce, gift, profile and finger; sound -14.1 19.7 s 1080x1920 30 fps, mean -15.3 dB, peak -4.4 dB."
+  },
+  {
+    "id": "sp-2027-01-05-8",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 8,
+    "title": "This salad was made from what was left.",
+    "folder": "queue/sp/2027-01-05/carousel-8",
+    "sha256": {
+      "carousel.json": "707ff4d7412350f1d4c48b7f2193a2f4233d4e529467e4da4639c43fa6bbe400",
+      "slide-01.jpg": "9a0d2116437dce925e2726a4e6035332161244316f39560a60cc1693e2e58cae",
+      "slide-02.jpg": "fa35bb46f600bf51f36e46327e95098fca4909ce8c90f08e0a085177f0e0ff18",
+      "slide-03.jpg": "b0d2c09576757832e7178d3365b5712eba471d85b9fff1dd519b08188c1c6e34",
+      "slide-04.jpg": "096beb9cb9e779d8637e7fd6e3ea231f3c0413bdd600ae90b03b1c5d8e9cb34b",
+      "slide-05.jpg": "46a0e6ed7c798351c4f9538b760af31afb1f47f1c3a4a22dbb70dd04c54bbd23"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: Caesar salad with dark letters, then from close, pizza at the end, gift, profile and finger; sound -13.8",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "180d4d3db9c3d5a77f37f8556f161daa04b78c17092e47d6817f35ce362ba653",
+      "reel.json": "01758b4babd9af935b7f8528d0ce902a3e384b5285fb107ce78d6ac425cb6d76",
+      "cover.jpg": "159c6060364d6d578c1417b1a718a88076cf9d05d461f901e4dde654029eafe4"
+    },
+    "reel_qa": "watched on the contact sheet: Caesar salad with dark letters, then from close, pizza at the end, gift, profile and finger; sound -13.8 19.7 s 1080x1920 30 fps, mean -14.6 dB, peak -1.4 dB."
+  },
+  {
+    "id": "gms-2027-01-03-9",
+    "brand": "gms",
+    "date": "2027-01-03",
+    "slot": 9,
+    "title": "They call it a flying lemur. It’s neither.",
+    "folder": "queue/gms/2027-01-03/carousel-9",
+    "sha256": {
+      "carousel.json": "af680cd14eee44022f61f323d494f7b21cd78500c5de696377206f0c89e57bb6",
+      "slide-01.jpg": "47db9bc8a9335276512cbd85766a9078524b549e1fc5bcd46215e1ab8988da7d",
+      "slide-02.jpg": "88aae22c7eaed10e002a3bad9a75796995ecf8141ea69b75578579d6117d684d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "28e5998167fdb236e6427bc2d2a7416920d8db73548e5a364a5549d944ec153c",
+      "reel.json": "a1b367fb0f28b01aec66fff4395687ab6539d46a3fd0c5c2bb1621d11bad04f0",
+      "reel.mp4": "b80f0414c3e85de1673a9891976e36c7f4440ba13f36d771c91eb8dfe0342843"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.0 dB, peak -1.9 dB."
+  },
+  {
+    "id": "gms-2027-01-04-11",
+    "brand": "gms",
+    "date": "2027-01-04",
+    "slot": 11,
+    "title": "In Hong Kong, buffaloes go to the beach.",
+    "folder": "queue/gms/2027-01-04/carousel-11",
+    "sha256": {
+      "carousel.json": "9e8496538708634cfb6b251c5a82d16a4d1b4ee47ef4aef2d494c648bafdb80a",
+      "slide-01.jpg": "120e3172f773d829f845c1e178cc957b366575defa92f7f0d0186bacb18e3e2b",
+      "slide-02.jpg": "64bb5b582948a64e8476f17604f250f1099c375888708a9ccff5599f14f2f13a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "cover.jpg": "91817fd824c2c7b80037ea5e636d686dfc1b6dd2e0ccc8dab2654e155fe6d67b",
+      "reel.json": "4e3bbfdd4f3b253b25eeb1af87f38d970fe8695da2f49c1ca10cc4bd1f64691f",
+      "reel.mp4": "6aa64ea544696cb0686abacdcfc7b7011e211896748d8d7d0e93811b9485e91b"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -15.7 dB, peak -3.3 dB."
+  },
+  {
+    "id": "gms-2027-01-03-10",
+    "brand": "gms",
+    "date": "2027-01-03",
+    "slot": 10,
+    "title": "For 1,600 years, this bird was “impossible”.",
+    "folder": "queue/gms/2027-01-03/carousel-10",
+    "sha256": {
+      "carousel.json": "898876585d991d7b4cca2e5e8be472682640cbb5e6ed0813df61767167671604",
+      "slide-01.jpg": "8602a1a502a427f5544d76974a17b09159e160bf2aab14518b53bef486b775a6",
+      "slide-02.jpg": "22c76843c4206b1f4cb374a91f485c0546097164469b4e07e309f10eee3f95b9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "ef6ff328c6f8963df83446a23ae4c3ee5f96368fdd858be03f1128500d95024f",
+      "reel.json": "8dc8b3184b94502b002410a7a7ef68f8fbd44bacbad29d2a41a03a8628f93e9e",
+      "reel.mp4": "678c67c6abf76e6ceb1383f7c9b45c8c7408ba53e2f1393fb22c214d1481ff0d"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -15.6 dB, peak -1.8 dB."
+  },
+  {
+    "id": "gms-2027-01-04-9",
+    "brand": "gms",
+    "date": "2027-01-04",
+    "slot": 9,
+    "title": "This sheep hid six years to skip a haircut.",
+    "folder": "queue/gms/2027-01-04/carousel-9",
+    "sha256": {
+      "carousel.json": "198628bec9e0aa98ee469b6fea377bdd80368bc499e7628175bdbdfd2798ce90",
+      "slide-01.jpg": "8120d8c7e1460d248ac0ccfaef7637e15bfd38d9d737ac72e93f043ac04a1161",
+      "slide-02.jpg": "b75e2af44965fa649aeedfe0ce24a147e990db7a28103f1a5f6d4f99a9157484"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "df0d5aff93773ddaabb732fe7d486eedf3635e27c7436f3c30467acc70165756",
+      "reel.json": "2327c0f1ad6da52546352d968abee356d60a33b31f2e743cfe113e7bceeaeffa",
+      "reel.mp4": "d87ef75b05613ab7ebb8f56d0cecbc0ac7e563deeb36ca897f6ba8c5267e48a6"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -17.8 dB, peak -1.3 dB."
+  },
+  {
+    "id": "gms-2027-01-04-10",
+    "brand": "gms",
+    "date": "2027-01-04",
+    "slot": 10,
+    "title": "A zoo had to prove this bear is real.",
+    "folder": "queue/gms/2027-01-04/carousel-10",
+    "sha256": {
+      "carousel.json": "a2b60f41c184ccdf3b735ac317e5b202fde58542462148a09cc4f6460edbf51a",
+      "slide-01.jpg": "fb5d85afe1aeff2befe95c0a8bcea1e227c26a520f27c23950ceaf022f159e4c",
+      "slide-02.jpg": "ea3b3ad1913d1777fcb59a11d772faaec6141ee7fb239312239362f4711af12d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 11,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "86246f8ba59477185e24a05d50147843414a2bfad484c4be5236f2c609fb185d",
+      "reel.json": "270625183ea970865f8a439cdad88455b411a095b6e6989e2a71d871fc1acdd4",
+      "reel.mp4": "9917e5ebde962314595017b21dce3b19622bbc1179a59d954b0abdad893e6692"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -17.2 dB, peak -2.7 dB."
+  },
+  {
+    "id": "gms-2027-01-05-9",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 9,
+    "title": "4,000 people said goodbye to an orangutan.",
+    "folder": "queue/gms/2027-01-05/carousel-9",
+    "sha256": {
+      "carousel.json": "92811b075107ab3639f65e58a71f1c7b683c9b88fd7110ff09fffe2f475dbaaf",
+      "slide-01.jpg": "8418b73e44063cf737123a53474fa4dc187ab7fb27ef8655e26558f65da694b6",
+      "slide-02.jpg": "7c79d953a220c3e24456deebb90da4f867703493c9653b856324b8251fb9c479"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "3d1a8ea3c7ef6bf717ad2af54f5632fa25dbb970ddb78ef4189bb63793cbf0a3",
+      "reel.json": "857fa3a1e32ba0d337b11b94a4d455ecf8f7ee319318b5e4a5d48166882be520",
+      "reel.mp4": "01421db925ec7fbbc690a5966798b316ec59ad5b2faf03554651a194ce3872d3"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.4 dB, peak -2.8 dB."
+  },
+  {
+    "id": "gms-2027-01-05-10",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 10,
+    "title": "Hong Kong’s dolphins are born grey. They turn pink.",
+    "folder": "queue/gms/2027-01-05/carousel-10",
+    "sha256": {
+      "carousel.json": "bd2f1930a3b35e8c4ec98dfb48df0b47d1a4097f2789283e99caee1adf7a960e",
+      "slide-01.jpg": "b3e7223248f9bbb480faf380bea2cdbb7649b8ad0042aa10f390a885f82281df",
+      "slide-02.jpg": "95cbeec6cb324d081258639acd955bfce5817709af1d8cf3ea5f14e975fe55ee"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "d36c3d13759bb08bb11af345b5bbc616b3ea1d92dd9d2f4e003e55d5da02524e",
+      "reel.json": "289d6a668d53682d89033415f18189a8783e8f0abf2aa143b8576abc69ab59ef",
+      "reel.mp4": "a9f411cad6a190fb4473192059d90991482cc0be8c76b7aa49dc7fd55d598617"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.7 dB, peak -1.6 dB."
+  },
+  {
+    "id": "gms-2027-01-06-7",
+    "brand": "gms",
+    "date": "2027-01-06",
+    "slot": 7,
+    "title": "The bigger his nose, the more they like him.",
+    "folder": "queue/gms/2027-01-06/carousel-7",
+    "sha256": {
+      "carousel.json": "ab242fa4aecddd8ac810222d74b6d90f7d00d93a2746dd89a3cbbd6c632c9f34",
+      "slide-01.jpg": "09392ecc669a8eec33e8dadfe9d4ccc5e75d96b13767c111b8ecc6842a85dd70",
+      "slide-02.jpg": "652d7796c0a89909e59fa2620f2dd96905dfe7e387786e278bb4e18a7ef4d3dc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "cover.jpg": "96bfe177616e244fdade5abe42def743d5111b090f0f93b750a8996be2063929",
+      "reel.json": "79fc813fa82c49765f6f83ff5e6fce0b75598b962d439b4ff021dd6a05e326af",
+      "reel.mp4": "8e60857da9ce956251dd9b784b136b5e867c6dc57c86b6e51df383a86eaa056e"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -17.2 dB, peak -1.5 dB."
+  },
+  {
+    "id": "gms-2027-01-07-6",
+    "brand": "gms",
+    "date": "2027-01-07",
+    "slot": 6,
+    "title": "The biggest flowers on Earth stink.",
+    "folder": "queue/gms/2027-01-07/carousel-6",
+    "sha256": {
+      "carousel.json": "f3088faf51db92239942214f4d7b36054046df1291c0ff17e8cd057216f79482",
+      "slide-01.jpg": "be90f63ee1f38649a88aa9cd73640189a70aceea81e2fd42b79b22937f718d5b",
+      "slide-02.jpg": "eb5029e8a4347f2ec93403ec615f5f30c57744f28ff1e71820dcd8ce6713b1d5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "362474ba387a1e71f02ede15df6428192655a21084ee431c9f4fc56782c41c9a",
+      "reel.json": "dbb415443ac6984b55e7a3c96914d42baf2ebd8b6a73774b5b8a4490cf7d0efd",
+      "reel.mp4": "cf12b0e72de7715cf9e460ef1a13c83b22fe6b1b508ede39a1776fc256f98eed"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.6 dB, peak -1.5 dB."
+  },
+  {
+    "id": "gms-2027-01-08-3",
+    "brand": "gms",
+    "date": "2027-01-08",
+    "slot": 3,
+    "title": "For 24 years, a dolphin met the ships.",
+    "folder": "queue/gms/2027-01-08/carousel-3",
+    "sha256": {
+      "carousel.json": "687059552edae55be3ef0f34a33d045e8af8c87c2c0bdb5060312c43d564b717",
+      "slide-01.jpg": "af16333ee07e7d56a203efc5a0710eb327ebdfb668eb0773f5610722fe912b7b",
+      "slide-02.jpg": "95222121aeb10faf31e69ccefc02535743e21267bbd261ed3caea8faad36f6ca"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 3,
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "cover.jpg": "d517514f39dc16a0e5a1aa42f8566ae1acee0a11b1c24f125e9bd90a581d6387",
+      "reel.json": "cf8a2b3d120aac2ed5a95d68678fa4457bddd926de34aca21bf3a68bd33bcd90",
+      "reel.mp4": "3854ddc5d9043c53481f3863ea50730ffff3553ba718a553265b37405928188e"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -19.6 dB, peak -1.2 dB."
+  },
+  {
+    "id": "gms-2027-01-08-4",
+    "brand": "gms",
+    "date": "2027-01-08",
+    "slot": 4,
+    "title": "Scientists thought this animal was a fake.",
+    "folder": "queue/gms/2027-01-08/carousel-4",
+    "sha256": {
+      "carousel.json": "89bb8ad3b954644e9afe52137356ce8f98fc89120b7776d82cf3d3a9b56d4c3b",
+      "slide-01.jpg": "fa67e800f3e96a006bebd2eda27e483c41764c030650de09ad4ec13e7d2a31f1",
+      "slide-02.jpg": "9eaf430b95086ae7497e6d26ee7c3315fc9f11940d5294343b1e1020af05ae44"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 4,
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "cover.jpg": "42201b7ffbcfb5c98b157a3bf1c1d65a990da2527bb0a128a41625b9a984c0e3",
+      "reel.json": "9f371f99acd4fd62cf2c281c4e6781df6a000aad53a70c23bf770b2fa08b1356",
+      "reel.mp4": "867355ce79cd0bc0dc9c6cecbedc7f95c49da3943230080a4dd4d5db3d9ce518"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -19.8 dB, peak -1.6 dB."
+  },
+  {
+    "id": "gms-2027-01-09-1",
+    "brand": "gms",
+    "date": "2027-01-09",
+    "slot": 1,
+    "title": "Australia went to war with these birds. They won.",
+    "folder": "queue/gms/2027-01-09/carousel-1",
+    "sha256": {
+      "carousel.json": "77ed53c48bf56144b976442be90ce81dca52434baea58bca895f638ac4a48861",
+      "slide-01.jpg": "dfc55bd98f4ca23919e20fbb2ef23159d521cf4cad57eb318426f3538cae6f2c",
+      "slide-02.jpg": "8df6e01b8b5829336f99c64d87b439683d951903a064fc22c73879b0a52e29ed"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "6c5b4a5e8efe3ff4e8791a377b5fb429d5765aac3c37f1774927274fb844d54c",
+      "reel.json": "6c90b6cc981db698f704507fbb2a3c93cf5144d17ac2e730eccc90adcc3b64bf",
+      "reel.mp4": "aa610796c5ffe0593b8c3cf18388208738dd83890c383b8a50bd6ccd0e8bb6f7"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.0 dB, peak -2.0 dB."
+  },
+  {
+    "id": "gms-2027-01-09-2",
+    "brand": "gms",
+    "date": "2027-01-09",
+    "slot": 2,
+    "title": "These penguins got their own underpass.",
+    "folder": "queue/gms/2027-01-09/carousel-2",
+    "sha256": {
+      "carousel.json": "40e0965f02dd46c305bef88a1da182c33771ec7a3982e03ed82c7c0bf3990dd7",
+      "slide-01.jpg": "9a7ac50a4c2fda9ffb25f00a32708da539622e5189eac98688313b414304834e",
+      "slide-02.jpg": "7a410437ba795f1d9b521d0f63c4972c96975b12804ebd16d4ea8c2fb0693463"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "b555f24726dfb8d626acef82e99e4054441d35ad5bdc248bbc2fc91ff7687858",
+      "reel.json": "5c33b1bb956ade7609d29e78d96822aab756c96d8d608b480c03f4c5eb97b632",
+      "reel.mp4": "522225956bf2fcec066e4479ccd13b65dcaa85b209f4902facea1eab6b48d7b1"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.2 dB, peak -2.6 dB."
+  },
+  {
+    "id": "gms-2027-01-10-1",
+    "brand": "gms",
+    "date": "2027-01-10",
+    "slot": 1,
+    "title": "This bird steals anything blue.",
+    "folder": "queue/gms/2027-01-10/carousel-1",
+    "sha256": {
+      "carousel.json": "e85cc9975e580c4560190bbc71ee653b5de65ee03507061be3f2b74da0451497",
+      "slide-01.jpg": "a0ea3730deefe3a31dba5e1492cd33d784800572521c98cd2d85fc91eb0d4641",
+      "slide-02.jpg": "8858e6ef99aa1efe127008655d1a9c34052d12f1fd87eac8ce0a6f6087c07372"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 1,
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "cover.jpg": "18707b8d3130032411f63053fb21a1d33f3898cd7b778fd47a2cb5a6460a9c92",
+      "reel.json": "50f39143ba2a57cf807042fa6c296d32d2c9c2f648a0655dae99fe0aa5ee6957",
+      "reel.mp4": "fe4690361272c9b902e168b5210bc7720c1900b8db355320be9316eee71a3309"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -17.8 dB, peak -1.9 dB."
+  },
+  {
+    "id": "gms-2027-01-10-2",
+    "brand": "gms",
+    "date": "2027-01-10",
+    "slot": 2,
+    "title": "This bird learned to cry like a baby.",
+    "folder": "queue/gms/2027-01-10/carousel-2",
+    "sha256": {
+      "carousel.json": "561fa5337f27a21b737cd37ce8f9a713b6aead6170845fcebe2124af9579fd9b",
+      "slide-01.jpg": "7c2a0fe94f8ce000b5505888ea64da18cc8e1a0074c22b36458c3c9bf1431184",
+      "slide-02.jpg": "82ffaf07112ab61321d664400c17b21f868fd0fef2594c438de60a1f8b3fc63e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 2,
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "cover.jpg": "c196f39866b012e12f7a156152d23fecf31b2cf28ac7d571d071b83f6ef015f0",
+      "reel.json": "792426228778fec34c0bde748db45f82db185bcc6ebef9c765c94814e316542d",
+      "reel.mp4": "dff1d23b38e1280d81b47588db5f4296a648fc13de73280375078cf2c7d43ed8"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -15.7 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-04-15",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 15,
+    "title": "Brunch was invented for the hungover.",
+    "folder": "queue/sp/2027-01-04/carousel-15",
+    "sha256": {
+      "carousel.json": "1f7c6d33c3ac10316d7fa50868617c5d9179bf0991ebb11c0fabef6a919511ba",
+      "slide-01.jpg": "bd6e3c49b6be2a24a1aa4574c24cc5b099ddb2847e052d9fda4020736837b6fa",
+      "slide-02.jpg": "2acfe554876cf1b794b86e0cd65466b9a3d817a83abe5438f7f10d7a0e62ca0e",
+      "slide-03.jpg": "5fd88b336c3e194352932d972f46ca13cdaff0807be38d7c942919a8a7c02668",
+      "slide-04.jpg": "d45a7e69a68202df58300b26a8454da6d011a6ca96b19c53176755b2134bd1c4",
+      "slide-05.jpg": "4f9a5a8075194c33edc9b1fb85b0bf66b0bb7cd0ca4d404ca641743ecca5aad0"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: pancakes and the sign of Las Vegas whole, words over the calm part, gift, profile and finger; moved because another session had claimed the first place; sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "2513aaed9fca94f31df16ce2702fb32fd82ae8a8ac3688ecb426c78dcbac3a9d",
+      "reel.json": "e305955f96949be49f7218885d6674504fded36c954489bb5f96b780177ae015",
+      "cover.jpg": "e71e493fbd2c110f930a7f131302852146ca963b34223c3e9de7a19e07790427"
+    },
+    "reel_qa": "watched on the contact sheet: pancakes and the sign of Las Vegas whole, words over the calm part, gift, profile and finger; moved because another session had claimed the first place; sound measured 19.7 s 1080x1920 30 fps, mean -17.3 dB, peak -1.4 dB."
+  },
+  {
+    "id": "sp-2027-01-06-5",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 5,
+    "title": "She gave this sign away for free.",
+    "folder": "queue/sp/2027-01-06/carousel-5",
+    "sha256": {
+      "carousel.json": "eb32b44ff560c64d54ebfb63178256820ee7c2116ab7cb581839eac412982adb",
+      "slide-01.jpg": "ea540e306a9be0c3cae7edd620773931bfa52b1ff1cba7884531b41f799920b3",
+      "slide-02.jpg": "5a686435dc583bd07d19a9222200d966da7704d976800e942a43760ffd93998f",
+      "slide-03.jpg": "a30de82b564616f04f4c47849cd5374e982422d4a6dff6e9d90db82a3e534b54",
+      "slide-04.jpg": "7509793ee9b5cdc004e0b2090f65e8a8bebb7224ba45436063ea6222f7375f32",
+      "slide-05.jpg": "372150e2b38d8ba51bb0f208217d77b4c23773d513751b33e34e9bccab3c7417"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: pancakes and the sign of Las Vegas whole, words over the calm part, gift, profile and finger; moved because another session had claimed the first place; sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "bafb4e7d0454066b87d68cebdc07a7f0b7ce064e6d009f63ea1fc4fdee0193b2",
+      "reel.json": "70747395d7eafa33e3e6612f70e9194d07122fdb9a17ce409fd0d9a98b38cbfb",
+      "cover.jpg": "133e72664879006ee301a9344924c1b0c5a57cdba8827882bc83fdd005b43007"
+    },
+    "reel_qa": "watched on the contact sheet: pancakes and the sign of Las Vegas whole, words over the calm part, gift, profile and finger; moved because another session had claimed the first place; sound measured 19.7 s 1080x1920 30 fps, mean -14.6 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-05-10",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 10,
+    "title": "A film star changed nail salons forever.",
+    "folder": "queue/sp/2027-01-05/carousel-10",
+    "sha256": {
+      "carousel.json": "be36448253d02bf980aad13c0cb26bcc510bc11d0ae7043e6e93f985cbaa2c55",
+      "slide-01.jpg": "69bbb3844d898e73dd52e35557c59699a343b4ddc9198b48c4c88cc38aaa6066",
+      "slide-02.jpg": "5a85b30e524e499cbd10dd91eb3a0e915755bff1240032657e327ba30f189525",
+      "slide-03.jpg": "822b0df1b2717c991ba040758003c995616d840765db85633ab1d5cec42bbefd",
+      "slide-04.jpg": "d0fcdb5ee3b920c63f8ae376ac2a6052f2bcbf11dcc2146a3ff0df0096ca39a9",
+      "slide-05.jpg": "2e081e135594110bea17dea6c00cc07cbb0cf6090b3ff1bb90773db4b555eb74"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "dcc8883960b9bb93a99eb4a210195700cc166f151b9b9e77598f6800a33dfa5b",
+      "reel.json": "8dd74fa634f91d374cfa62a874b48081ab5875048a5738e2f49c0b3b008f712c",
+      "cover.jpg": "2381ec00f940cccc240991564f08bec1134fa8fd8f6e15bde55bba46a95e74ec"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -15.5 dB, peak -1.4 dB."
+  },
+  {
+    "id": "sp-2027-01-05-11",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 11,
+    "title": "Edison’s pen became the tattoo machine.",
+    "folder": "queue/sp/2027-01-05/carousel-11",
+    "sha256": {
+      "carousel.json": "dbee76537e9d97cca96f22aa8916ce6dbff384b55637e75a1154aa995da6ea99",
+      "slide-01.jpg": "27b928ed70b8d7640f9d6fbceaf55a6178aa2ecc14ce67d26213ce2f3a8b0f74",
+      "slide-02.jpg": "baf7349c60eea4c78f2909a88685f17c7d2ce8e8cd58a2a2a7d37c842a9640ad",
+      "slide-03.jpg": "d869e7e1e2fff8d33db3edf09949b145f4c49a1615fd67d681b91865c96c1f6b",
+      "slide-04.jpg": "c5f7f0f79dd242484c97354b5a7295b6e3fda92488296ff76424e2e94a95370e",
+      "slide-05.jpg": "c9d2cbebf5959beae49285ba1c6786abb71817826d366485503d8d7cb7a0a44b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "d25d2c83f949d41c999be17fff79a700f2ca32243a8df7f4335b6d274278fee9",
+      "reel.json": "3a04f17fe7cfbd521f135dcb7e46f93e884323691a7251660d799bc939aef193",
+      "cover.jpg": "f92909c84be3ef0545df5ebdf4d764b765cc6bd8f7960440a5297303f389ae17"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -16.0 dB, peak -1.0 dB."
+  },
+  {
+    "id": "sp-2027-01-05-14",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 14,
+    "title": "His friends said: the same as Sandwich.",
+    "folder": "queue/sp/2027-01-05/carousel-14",
+    "sha256": {
+      "carousel.json": "6807f4d0e3ce81793e98d2e83da65ac3ba1e1c89f01a5a27d26ebd9cfd2d9ecb",
+      "slide-01.jpg": "edab1b124624dddb215a2283a916eeb3e62157bb01e495945fa8dcd3564a30ef",
+      "slide-02.jpg": "65b8c0dbee50d59fe79791b72b0bb337412e9b8985d6d24d6d1acd5600538e42",
+      "slide-03.jpg": "d7520911f50a4e7030eac4e0f6cc6943a83c05d6fc65a0e07e765b720845b5df",
+      "slide-04.jpg": "abf69451b4c567583d919b4f68c75f5daf7c582f3c42a2c4fb8639eba46c9830",
+      "slide-05.jpg": "6f54c92a2b0a7cd551c1b083e891659636d20be39a5b137d5d744b40cbfa0053"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "4f67597b9408e7ed738b48e10dbeed75b5030d25b9584a10303a52561e81ab10",
+      "reel.json": "529d30f3688ec2563c1aa3eea4d075364737c65af8c934cef4ab16e6e433e97e",
+      "cover.jpg": "0b3f7e9fe30c5c5ce7caf9b4047e63cfac1913c56d409a8272bb024af0eaab80"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -15.2 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sp-2027-01-05-15",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 15,
+    "title": "One guest ordered this. Now everybody does.",
+    "folder": "queue/sp/2027-01-05/carousel-15",
+    "sha256": {
+      "carousel.json": "243904eaa765c4fbfd5b935b0146e8ff634cb2d72e5c071a236d8d1f40903a6f",
+      "slide-01.jpg": "7aa40146afd0fe0a5f6848e95e1a6bc07f7f19b83cbe1982186c495e8c17620f",
+      "slide-02.jpg": "27101ef7db12ba0550c496c9ba9720c9b40c48cd601080c57e49c9ff32bae73a",
+      "slide-03.jpg": "542b18686d02202bc6b4d4e3165279d7fbf46ad285b41088b3da5eebf3a66e36",
+      "slide-04.jpg": "644383bb96e15fb6041a3fdf295ab5015c5ac057352908a304b5ce04d82ae772",
+      "slide-05.jpg": "3ceafc83682b77bc52fa72ca101bd2299d1199407f7de691735f9dbdb369a873"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "a5ced6667fd08d45eccc863f117ed3be1ad75d5675e2606634f9010c564afd84",
+      "reel.json": "056d7403a93a4d24189306fe5f208e4c69543af0cefbd482fdacd5200c82d224",
+      "cover.jpg": "e4e776689f7fd83ec7c50402488a69991e61a90cc961cf816eea6adf6b10b7e2"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -14.6 dB, peak -4.0 dB."
+  },
+  {
+    "id": "sp-2027-01-06-1",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 1,
+    "title": "The doggy bag really was for the dog.",
+    "folder": "queue/sp/2027-01-06/carousel-1",
+    "sha256": {
+      "carousel.json": "ea42183bfaad0478c9c894da7b6c4d6c603a3199546cf2c3a525f74866b80160",
+      "slide-01.jpg": "e9cba77faaeb56f8e84ffdaa8a15020bae913c72f4c7d1e33446efe4831676f2",
+      "slide-02.jpg": "2aa9e8371a5398dbdeedee315e0923499388dc2705d683e2c277c5abf419afac",
+      "slide-03.jpg": "0e8522e9bc0fb387bb66980d2a0dc9bc5f8691d0536085362ad038748b9e51db",
+      "slide-04.jpg": "5d9478c7e551a15b0bf96634f4bbc0f471bd53a937e4b25f2042b32d82cf5c1d",
+      "slide-05.jpg": "fa1052bbbbcb683dcc6f83f0d6cbe90575843c3fa4201c4d30ec0e3b34d2a28e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "1017495b73441bb0f6b39cdcf6801d941996b710af2f25e154dbc931ce0a1781",
+      "reel.json": "d9f00e4437c5ea04f86abf4b07825b2ee0b15f25d4a0b43db7e09fac5e9dec21",
+      "cover.jpg": "5877ed31e44bdaa348291bf4891db019a919849e7e20fc7cd04cb25eb37ca473"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -16.0 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sp-2027-01-12-1",
+    "brand": "sp",
+    "date": "2027-01-12",
+    "slot": 1,
+    "title": "Restaurant stars were invented to sell tyres.",
+    "folder": "queue/sp/2027-01-12/carousel-1",
+    "sha256": {
+      "carousel.json": "75eca8ee105d4f2fb0f83d1b6475beff07a1f6fd1a41ae40998331097f4b977e",
+      "slide-01.jpg": "7f18e839982dd5f5cb4f0215489ebbae4eaae09ba734170b336308070f8e3e60",
+      "slide-02.jpg": "767fa3e7d2ab877c65fda949d188f6aea8e2bad40f8506d66f02d5e2aca0352d",
+      "slide-03.jpg": "d73c96db97d1952d0d998829340b4591a2fa3c065a8578ca39253b219752242c",
+      "slide-04.jpg": "6d6955df932918290a6fb5d510833778229dfd128848f91c8101d28575581202",
+      "slide-05.jpg": "b7a4f8c907009dd28c9f07115930e1b0bf944ce4d2ab0197f45ae8b4aa8bef22"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "c5f45ebcecb6985e6fbf2b97b31169c6762368d3202d343bb97d8f875f5be21e",
+      "reel.json": "6d80850a6def2284de10849747dd48a4b2e4372b5b0c832ae5f40ca19be1aa96",
+      "cover.jpg": "cd2a494a999a7bc70650c06b25091e28f236b2a314eed621283c2cc07b7d2e31"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face to recognise, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -14.4 dB, peak -2.7 dB."
+  },
+  {
+    "id": "sp-2027-01-06-3",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 3,
+    "title": "If this restaurant closes, it’s serious.",
+    "folder": "queue/sp/2027-01-06/carousel-3",
+    "sha256": {
+      "carousel.json": "1a21641fda27c330838a277eed51f6d1550377adae7aef7d77c0eed6670715e9",
+      "slide-01.jpg": "d94c782732c8318e180bfeeaf12653cc300d65872149c4ffda30b01275729716",
+      "slide-02.jpg": "59dc1a4b2f0e37927faec13b9bc8ca5365098ad69d7ce2cc8fef1bd64d78a532",
+      "slide-03.jpg": "510fdc5b970723e00a4f1086ef2767526e592d3f3c043b34f766521560195a73",
+      "slide-04.jpg": "63b2207d4c84f5a3e44885d0a4ac0e19a6d6e59c1aa46f561ed1590540553663",
+      "slide-05.jpg": "5d2f3476f921759b7221a9670707f9d707a069eea364cb6c0e56457079cd0966"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "fc73b9e5fe51d2660f59cce4b23344386055be171063eda271b9a02efc2f11ae",
+      "reel.json": "0d3e42ed9534bba7506c974cf2dbdaf32be3e636e6360b8b77d2b44277f9430d",
+      "cover.jpg": "5429d6874699392aa2380b34d3d777ba4873d7c8014bdddbe5e852e691c49aad"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -17.0 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sp-2027-01-13-1",
+    "brand": "sp",
+    "date": "2027-01-13",
+    "slot": 1,
+    "title": "He ran out of dishes. His neighbour saved him.",
+    "folder": "queue/sp/2027-01-13/carousel-1",
+    "sha256": {
+      "carousel.json": "c5f05a67a4a9b8f94e525d5a38ba7cb4ed4046adfef4b4a287c06a1fdc092dc6",
+      "slide-01.jpg": "dc703421d6047760d7efa0cc93e1592a2aea2aa0c327b827b74108bdc9d8fcc2",
+      "slide-02.jpg": "0c2a1e84881a9918cc135980cd2ee225a5aae2a9a34f850c980b4ccc080b9b5f",
+      "slide-03.jpg": "e714e0a5c765ce6af6445d86d972882068b6f51c0304f669cead2693bd72ef52",
+      "slide-04.jpg": "0de33e3f9eaedae24b9989d92dd741d1249172b8131b601498a075051172e904",
+      "slide-05.jpg": "fe2fc0814dd8f859caa1ef6502957b7b09d9a380e4609a702435a6b2863fa3be"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face, the gift, the profile and the finger at the end; sound measured; facts on two sources",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "ac2bc2181c983218427cad0c2f4b0ee648012d3b4b0694568f9282ec413d2e97",
+      "reel.json": "a45aab4266a5750af7dd4249c893c5e4b70b613adb6755a215c24d18de298642",
+      "cover.jpg": "3391338e0e8434f0f8b87ee36e03f94e71f4e624c7370826eda4d190e8161cc1"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: words readable and off the subject, real photographs, no face, the gift, the profile and the finger at the end; sound measured; facts on two sources 19.7 s 1080x1920 30 fps, mean -17.0 dB, peak -6.0 dB."
   }
 ]

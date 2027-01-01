@@ -245,6 +245,24 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | the tree of Lake Wanaka in blue water | 1535463731090-e34f4b5098c5 | gms-fencepost, 5 January |
 | Hong Kong from the Peak at dusk | 1536599018102-9f803c140fc1 | gms-cityparrot, 7 January |
 | the Burj Khalifa and its lake | 1580674684081-7617fbf3d745 | sin-sweattower, 8 January |
+| hot chicken wings from close; a basket of wings from above; wings on a wooden plate | 1567620832903-9fc6debc209f, 1608039755401-742074f0548d, 1527477396000-e27163b481c2 | sp-latewings, 4 January |
+| pancakes with syrup; a table with coffee by a window; pancakes with blueberries | 1567620905732-2d1ec7ab7445, 1445116572660-236099ec97a0, 1528207776546-365bb710ee93 | sp-hangover, 4 January |
+| a drink being poured; friends with wine, from above | 1551538827-9c037cb4f32a, 1519671482749-fd09be7ccebf | sp-harrysloan, 4 January |
+| an espresso on a blue saucer; a coffee from above; Naples and Vesuvius; a coffee in a black cup; a coffee with a leaf of milk | 1485808191679-5f86510681a2, 1510591509098-f4fdc6d0ff04, 1609244283184-96db6d696573, 1510707577719-ae7c14805e3a, 1572442388796-11668a67e53d | sp-hangingcoffee, 4 January |
+| nachos from close; nachos on a white plate; tacos on a table | 1582169296194-e4d644c48063, 1513456852971-30c0b8199d4d, 1613514785940-daed07799d9b | sp-nachowaiter, 4 January |
+| a tattoo machine in a gloved hand; a fresh tattoo on an arm; a tattoo being made, without the face; an arm with tattooed flowers, without the face | 1573138754361-3c364c82bd76, 1753283463956-57f16faf217c, 1565058379802-bbe93b2f703a, 1598371839696-5c5bb00bdc28 | sp-edisonink, 5 January |
+| eggs Benedict on a white plate; an egg with hollandaise, cut open | 1477747219299-60f95c811fef, 1608039829572-78524f79c4c7 | sp-onebreakfast, 5 January |
+| a modern aircraft carrier at sea; two hands with bottles at sunset; a drink with ice and lime | 1661015951889-3cab32166ff8, 1436076863939-06870fe779c2, 1581636625402-29b2a704ef13 | sp-happyship, 5 January |
+| a big sandwich cut in two; a long sandwich on a board; a sandwich on white; a toasted sandwich on a plate | 1481070414801-51fd732d7184, 1509722747041-616f39b57569, 1553909489-cd47e0907980, 1528736235302-52922df5c122 | sp-samesandwich, 5 January |
+| a basket of chocolate chip cookies; broken cookies with chocolate; cookies in a box; three cookies one on the other | 1558961363-fa8fdf82db35, 1499636136210-6f4ee915583e, 1583743089695-4b816a340f82, 1679943366650-3cbab5ce5ff4 | sp-cookiedollar, 5 January |
+| the salad from close; the same kind of salad from the side; a pizza | 1550304943-4f24f54ddde9, 1512852939750-1305098529bf, 1574071318508-1cdbab80d002 | sp-leftsalad, 5 January |
+| a hand with painted nails on white wool; a hand with dark nails and a grey sleeve; a manicure, only the hands; two hands on white fur; a hand with pink nails | 1607779097040-26e80aa78e66, 1604654894610-df63bc536371, 1632345031435-8727f6897d53, 1610992015732-2449b76344bc, 1612887390768-fb02affea7a6 | sp-nailstar, 5 January |
+| waffles with butter and syrup; a palm tree in a strong wind; waffles on a white plate from above | 1647667050108-c2082398a078, 1647157825835-1e46a8238156, 1562376552-0d160a2f238d | sp-stormwaffle, 6 January |
+| a French bulldog in a field | 1643644323421-7e1cfbb2f26d | sp-doggybag, 6 January |
+| brownies from above; a stack of chocolate; a brownie with ice cream | 1564355808539-22fda35bed7e, 1606312619070-d48b4c652a52, 1624353365286-3f8d62daad51 | sp-hotelbrownie, 6 January |
+| the yard of a prison with a watchtower; somebody running on steps, without the face | 1544322230-93ed2cd0898a, 1538805060514-97d9cc17730c | sp-prisonmill, 8 January |
+| the outline of a car in the dark; a dish being finished, only the hands | 1485291571150-772bcfc10da5, 1681270543584-8e541a1bb056 | sp-tyrestars, 12 January |
+| scoops of ice cream in a dish; a cone fallen on a wall | 1570197788417-0e82375c9371, 1555861496-0666c8981751 | sp-conefriend, 13 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -305,3 +323,18 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | the mound of African termites, Namibia; a termite soldier from close; termites at work; another mound, Namibia; a termite in the soil of the mound | inat:760018142, inat:460393103, inat:15128503, inat:565716657, inat:459250116 | sin-blindtower, 5 January |
 | the mud nest of a hornero; a rufous hornero; a hornero with food beside its nest; a hornero on a fence | inat:331524592, inat:470347263, inat:760553716, inat:466642999 | sin-birdoven, 5 January |
 | Pluto seen by New Horizons, colours enhanced by NASA; more black sky above it | PIA19952 | gms-plutoheart, 2 January |
+| a colugo and its baby, Mandai, Singapore; a colugo on a trunk, Bukit Panjang, Singapore; the same colugo from close | inat:737480633, inat:746332068, inat:746332093 | gms-flyinglemur, 3 January |
+| a black swan cleaning its feathers, Australia; a black swan by the shore, Port Fairy, Australia; a family of black swans at sunset, Canberra | inat:310591138, inat:631186472, inat:217081860 | gms-blackswan, 3 January |
+| a water buffalo on a beach, Hong Kong; a herd resting on the sand, Hong Kong | inat:387320158, inat:387320182 | gms-beachbuffalo, 4 January |
+| a sun bear standing, Sandakan, Malaysia; a sun bear sitting on a log; a sun bear walking | inat:618612418, inat:347773701, inat:742034924 | gms-suitbear, 4 January |
+| a sheep with a long fleece, lying in the shade; sheep on a hill; a round woolly sheep | inat:203078293, inat:484878061, inat:494954976 | gms-woolsheep, 4 January |
+| an orangutan looking at us, Borneo; an orangutan with a hand on its mouth, Borneo; a mother orangutan with her baby, Borneo | inat:390616760, inat:651958433, inat:642933232 | gms-ahmeng, 5 January |
+| a pink dolphin at the surface; the sea off Lantau with a dolphin | inat:633489179, inat:36516947 | gms-pinkdolphin, 5 January |
+| a proboscis monkey on a branch, Borneo; a proboscis monkey in Sarawak, Malaysia; a proboscis monkey looking down, Borneo | inat:651315368, inat:472911056, inat:651329224 | gms-bignose, 6 January |
+| a rafflesia, Ranau, Sabah; a rafflesia, Tambunan, Sabah; a rafflesia, Ranau, Sabah; another flower | inat:641771737, inat:617487885, inat:228142009 | gms-stinkflower, 7 January |
+| a platypus swimming, Hamilton, Australia; a platypus in a creek, Queensland; the same platypus | inat:348644531, inat:24452347, inat:24452342 | gms-fakeanimal, 8 January |
+| a white old Risso’s dolphin at the surface; a Risso’s dolphin and its group; a Risso’s dolphin looking out of the water | inat:167787223, inat:596211296, inat:528902797 | gms-shipfriend, 8 January |
+| emus walking in a field, Australia; a group of emus crossing a road; the same emus from the side | inat:193459799, inat:123679825, inat:193460015 | gms-emuwar, 9 January |
+| two little penguins in a nest box; the mouth of a burrow among the plants; a little penguin at night | inat:248915714, inat:371655271, inat:668815799 | gms-penguinroad, 9 January |
+| a lyrebird looking for food, Dandenong Ranges, Australia; a lyrebird in the forest; the same lyrebird | inat:457182144, inat:616612220, inat:457182176 | gms-cryingbird, 10 January |
+| a male satin bowerbird on a stone bath, Australia | inat:79054730 | gms-bluehouse, 10 January |

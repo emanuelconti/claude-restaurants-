@@ -8,6 +8,8 @@
     $P editor-kit/film/photos.py wild OUT.jpg "Setonix brachyurus" ... animals and plants by their LATIN NAME (quokka, kea, wombat, otter, durian ...): photographs
                                                                        their authors gave to everybody (CC0: a shop may use them too) on iNaturalist, the
                                                                        most liked first, with id and size. Then: get name=inat:381349742
+    $P editor-kit/film/photos.py get name=pexels:5194487 ...           a photograph of pexels.com by the number at the end of its address (free for a shop too). The numbers come from a web
+                                                                       search limited to pexels.com ("shinkansen platform"); `ids OUT.jpg pexels:5194487 ...` shows them
     $P editor-kit/film/photos.py sky  name=NEW:.4:.06[:.45] ...        more empty sky ABOVE a photograph, saved as clips/NEW.jpg, so that the
                                                                        words stand over nothing: how much (part of its height), the strip that
                                                                        is mirrored, how soon it fades. For smooth skies, haze and walls
@@ -118,6 +120,17 @@ def given(photo):
     return picture(fetch(re.sub(r'/square\.', '/original.', one['url'])))
 
 
+def pexels(photo, width=3000):
+    """A photograph of pexels.com by its number (Pexels License: free for a shop too, no name to be written). Some exist only as .png."""
+    i, why = photo.removeprefix('pexels:'), None
+    for kind in ('jpeg', 'png'):
+        try:
+            return picture(fetch(f'https://images.pexels.com/photos/{i}/pexels-photo-{i}.{kind}?auto=compress&cs=tinysrgb&w={width}'))
+        except Exception as e:
+            why = why or e
+    raise why
+
+
 def save(im, name):
     if max(im.size) > MOST:
         im.thumbnail((MOST, MOST), Image.LANCZOS)
@@ -216,7 +229,8 @@ def uses(brand=None):
     for who, day, name, _, post in film.films():
         if day and (brand is None or who == brand):
             for line in post.get('footage') or []:
-                for i in {*re.findall(r'\d{10,13}-[0-9a-f]{12}', str(line)), *re.findall(r'NASA photo ([\w-]+)', str(line)), *('inat:' + x for x in re.findall(r'iNaturalist photo (\d+)', str(line)))}:
+                for i in {*re.findall(r'\d{10,13}-[0-9a-f]{12}', str(line)), *re.findall(r'NASA photo ([\w-]+)', str(line)), *('inat:' + x for x in re.findall(r'iNaturalist photo (\d+)', str(line))),
+                          *('pexels:' + x for x in re.findall(r'Pexels photo (\d+)', str(line)))}:
                     out.setdefault(i, []).append((who, day, name))
     return out
 
@@ -251,10 +265,13 @@ def rest(name, day):
     if hoodie:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import film
+        shop = json.loads((Path(__file__).resolve().parent / 'ours' / 'hoodies' / 'hoodies.json').read_text())
+        picture = lambda key: shop.get(key, {}).get('same', key)        # the same photograph sold with another letter, or in another colour
         for who, when, other, _, post in film.films():
-            if who == 'gms' and when and near(day, when, 2) and hoodie in (post.get('cards') or []) and other != name:
+            shown = [c for c in post.get('cards') or [] if c in shop and picture(c) == picture(hoodie)]
+            if who == 'gms' and when and near(day, when, 2) and shown and other != name:
                 bad += 1
-                print(f'{name}: CHANGE the hoodie {hoodie}, it is shown on {when} ({other}): two days of rest')
+                print(f'{name}: CHANGE the hoodie {hoodie}, {"it" if hoodie in shown else "the same photograph (" + shown[0] + ")"} is shown on {when} ({other}): two days of rest')
     if not bad:
         print(name, 'nothing repeated')
 
@@ -291,12 +308,13 @@ def write():
     import film
     known = LIBRARY.read_text()
     for who, day, name, _, post in sorted(film.films(), key=lambda x: x[1]):
-        for nasa, form in ((False, r'photo (\d{10,13}-[0-9a-f]{12}) \((.*)\)'), (True, r'NASA photo ([\w-]+) \((.*)\)'), (True, r'iNaturalist photo (\d+) \((.*)\), given')):
+        for nasa, form in ((False, r'photo (\d{10,13}-[0-9a-f]{12}) \((.*)\)'), (True, r'NASA photo ([\w-]+) \((.*)\)'), (True, r'iNaturalist photo (\d+) \((.*)\), given'),
+                           (False, r'Pexels photo (\d+) \((.*)\), Pexels License')):
             new = {m[1]: re.sub(r'[;,] more (sky|room) above it', '', m[2]) for line in post.get('footage') or [] for m in [re.search(form, str(line))] if m and m[1] not in known}
             if new and day >= '2026-12-31':
                 full = name if name.startswith(who + '-') else f'{who}-{name}'
                 when = datetime.date.fromisoformat(day)
-                row = f"| {'; '.join(new.values()).replace('|', '/')} | {', '.join(('inat:' if 'iNaturalist' in form else '') + i for i in new)} | {full}, {when.day} {when:%B} |"
+                row = f"| {'; '.join(new.values()).replace('|', '/')} | {', '.join(('inat:' if 'iNaturalist' in form else 'pexels:' if 'Pexels' in form else '') + i for i in new)} | {full}, {when.day} {when:%B} |"
                 add([row], nasa)
                 known += row
                 print(row[:200])
@@ -307,7 +325,7 @@ def found(what, *ids):
     new = [i for i in ids if i not in known]
     print(f'{what}: {len(new)} new, {len(ids) - len(new)} already there')
     if new:
-        add([f"| {what} | {', '.join(new)} | free |"], nasa=not re.fullmatch(r'\d{10,13}-[0-9a-f]{12}', new[0]))
+        add([f"| {what} | {', '.join(new)} | free |"], nasa=not re.fullmatch(r'\d{10,13}-[0-9a-f]{12}|pexels:\d+', new[0]))
 
 
 def places(out, *names):
@@ -371,10 +389,10 @@ def turn(photo, new, side='left', before=.5, after=.5):
 
 def main(what, *rest):
     if what == 'ids':
-        got = [x for x in tried(lambda i: (i, unsplash(i, 420, 70)), rest[1:])]
+        got = [x for x in tried(lambda i: (i, pexels(i, 420) if i.startswith('pexels:') else unsplash(i, 420, 70)), rest[1:])]
         print(*[x for x in got if isinstance(x, str)], sheet(rest[0], [x for x in got if not isinstance(x, str)], 8, 230, 250), sep='\n')
     elif what in ('get', 'nasa'):
-        job = (lambda i: given(i) if i.startswith('inat:') else unsplash(i, MOST, 90)) if what == 'get' else nasa
+        job = (lambda i: given(i) if i.startswith('inat:') else pexels(i) if i.startswith('pexels:') else unsplash(i, MOST, 90)) if what == 'get' else nasa
         done = tried(lambda a: save(job(a.split('=', 1)[1]), a.split('=', 1)[0]), rest)
         print(*done, sep='\n')
         note(**{a.split('=', 1)[0]: ('nasa:' if what == 'nasa' else '') + a.split('=', 1)[1] for a, d in zip(rest, done) if 'NOT FETCHED' not in d})

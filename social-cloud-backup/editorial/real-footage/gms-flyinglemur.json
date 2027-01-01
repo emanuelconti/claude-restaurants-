@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "They call it a flying lemur. It’s neither.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.72,
+  "size": 94,
+  "text": "They call it|*a flying lemur.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 2.65,
+   "text": "It can’t fly.|*It isn’t a lemur.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 5.25,
+   "text": "It lives in Singapore|*and doesn’t care.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Labels belong|*on clothes.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "co1.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "co3.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.44,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "co2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.48,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-imperfection-is-natural-4.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.55,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-imperfection-is-natural-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 671,
+  "from": 58.65,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

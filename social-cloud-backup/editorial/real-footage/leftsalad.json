@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "This salad was made from what was left.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This salad was made|*from what was left.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Tijuana, 4 July 1924.|*Too many guests.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Lettuce, bread, cheese,|*one egg.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Soon all Hollywood|*talked about it.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? Surprise|*one table. It talks.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "cs1T.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "cs2.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "cs1.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.56,
+     1.5
+    ],
+    [
+     2.7,
+     0.48,
+     0.56,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "cs2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.56,
+     1.4
+    ],
+    [
+     2.7,
+     0.44,
+     0.54,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "pz1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 799,
+  "from": 69.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

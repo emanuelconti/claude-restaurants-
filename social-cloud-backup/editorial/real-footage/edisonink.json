@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "Edison’s pen became the tattoo machine.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Edison’s pen became|*the tattoo machine.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "1876: an electric pen,|*to copy office papers.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "New York, 1891. Someone|*gave it ink.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "The papers are gone.|*These stay.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a studio? Friends ask:|*who did yours?*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ztt1.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.56,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "ztt4.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "ztt2.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "ztt3.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.56,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "ztt1.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.4,
+     1.6
+    ],
+    [
+     2.7,
+     0.56,
+     0.44,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-ta.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 115,
+  "from": 33.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
