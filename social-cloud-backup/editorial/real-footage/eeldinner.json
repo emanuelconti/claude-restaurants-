@@ -1,0 +1,195 @@
+{
+ "brand": "sp",
+ "title": "This fish invites an eel to hunt.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This fish invites|*an eel to hunt.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "It finds the eel|*and shakes its head.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Over half the time,|*the eel comes along.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "One hunts above, one below.|*Both catch more.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? Let friends|*do the inviting.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "grA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.1,
+   "grade": "bright"
+  },
+  {
+   "at": 2.65,
+   "clip": "grB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 0.1,
+   "grade": "bright"
+  },
+  {
+   "at": 5.25,
+   "clip": "grE.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.05,
+   "speed": 0.75
+  },
+  {
+   "at": 7.85,
+   "clip": "grF.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 10.45,
+   "clip": "m43962.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 3.6,
+   "grade": "bright"
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 61,
+  "from": 73.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

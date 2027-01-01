@@ -44849,5 +44849,57 @@
     },
     "reel_qa": "Finished film looked at on 12 moments and 27 in the preview: words readable and off the subject, real film of 1948 and photographs of 1949 of the very trains, no living person recognisable, sound measured 21.3 s 1080x1920 30 fps, mean -17.1 dB, peak -2.6 dB.",
     "publish_order": 12
+  },
+  {
+    "id": "sp-2027-01-05-16",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 16,
+    "title": "This fish invites an eel to hunt.",
+    "folder": "queue/sp/2027-01-05/carousel-16",
+    "sha256": {
+      "carousel.json": "d3c151f8525219fdd3b83d2a2ed0cc080f6e128261536d52bcc706b5f4f12d0f",
+      "slide-01.jpg": "c2094ecc06790381d9f1c8da75d44ce9867f3f3c1ffa5c29835012f756b3af1b",
+      "slide-02.jpg": "4990a2900606eed2a1eccf060be1537367dcfd7561bbaf5bb7566926e29a07da",
+      "slide-03.jpg": "825d391823517e7755a792b4342d91f39eefe457ee4ba4c99b90e9595c2a633f",
+      "slide-04.jpg": "4e9521f477de7a21242b2befba46c4c3ce84291aa22d15a8286de9a15467ddff",
+      "slide-05.jpg": "57906c40f8c06a1e497c21eb04ea70157c50ce433ab51fc2f61a9a0ab6e22c67"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: real Red Sea film, words readable above the fish, no faces, no brands, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "8cf0c2f75990a36fc82343f323720afa23c3fb36bab4c07ea19ec3de21d1ca45",
+      "reel.json": "db5b1e75272c3ce3d931ff6a052d976719d7aedd0ff9783c41936c855f9a236b",
+      "cover.jpg": "a97d3c8660d8f07b8e1b47c52403724cc1ef17cdcd3c6508b33cd562ea583bc3"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: real Red Sea film, words readable above the fish, no faces, no brands, sound measured 19.7 s 1080x1920 30 fps, mean -16.1 dB, peak -2.3 dB."
+  },
+  {
+    "id": "sp-2027-01-07-16",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 16,
+    "title": "A zoo used mirrors to fake a crowd.",
+    "folder": "queue/sp/2027-01-07/carousel-16",
+    "sha256": {
+      "carousel.json": "bb78f57f7066dac7a0fa48677628139317c35268e00bd647f445b6f8801140ce",
+      "slide-01.jpg": "bbb41c51a3cfe1e08071ebf77dd1c56933cc20f8c83527624644f2285f7a7377",
+      "slide-02.jpg": "eb91fb25d0758e2bf34597aae75685ecb2cd60af00536cc79f0c28febab5c387",
+      "slide-03.jpg": "f4ff38abebd04a94c5f6e5a246b7e4154de60b09c0100432804b04d8afdd7ed5",
+      "slide-04.jpg": "9a705d4c683d71c514c1dd1603eb19ccf82836ffc602e993d8ec3edf5fb8bfe0",
+      "slide-05.jpg": "9754924becace7169f98cfa4253c274ba4314965bfb42b847f84328e80730d2d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: real flamingos on film, words on dark ground off the birds, no faces, no brands, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "bb215aed6c73c332e6100320e3dee6b4a388bab04b3ccda878645c92e3160a2e",
+      "reel.json": "f91ac70355a44663eee7c0def05358de134553fdae13f7bbbce8cec44cfd7d11",
+      "cover.jpg": "ad59323d2ec78266c9f4c451156633a51e9eb3ba6e9d47085cf8bdfa60048a49"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: real flamingos on film, words on dark ground off the birds, no faces, no brands, sound measured 19.7 s 1080x1920 30 fps, mean -16.5 dB, peak -1.4 dB."
   }
 ]

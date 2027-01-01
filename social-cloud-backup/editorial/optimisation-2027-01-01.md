@@ -30,3 +30,12 @@ Likes from `performance/OPTIMISATION.md` of 16:01 UTC; views after 26 December a
 - **The one thing changed now: back to the test machine, in old film hardly anybody has shown.** Three made: "These airbags were built to bounce on Mars." (3 January, 17), "This wall was built to scream at spaceships." (4 January, 17), "This cage was built to tumble astronauts." (5 January, 17). Same first line, length and closing question. Compare their likes with the photographs of the same three days after 7 January.
 - **SocialPerks:** model "I only had a salad." (977 views, 12 likes); nothing above 2 likes since, 73 of 90 posts at zero. 2 to 8 January are full, nothing made in this run.
 - **Good Message Studio:** model "How long should a hug last?" (11 likes). Tomorrow has 14 Reels, but every hoodie free to be shown must rest (rows 159 and 164), so the holes stay open rather than repeat a photograph.
+
+### SocialPerks, 21 UTC (scheduled "Editor social")
+
+Likes from `performance/OPTIMISATION.md` of 20:47 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **SocialPerks, model today:** still "I only had a salad." (977 views read on the owner's screenshot, 12 likes). What its last variations did: nothing above 2 likes since; 80 of 97 posts of the last two weeks at zero. By views, the only other model is how Sowld films: the strange thing itself, moving, in the first frame.
+- **The one thing changed now: the subject does the invitation itself.** The queued animal films explain a habit and the last line draws the lesson. In "This fish invites an eel to hunt." (5 January, 16) the picture already is somebody inviting somebody; in "A zoo used mirrors to fake a crowd." (7 January, 16) it is a room that looks empty. Same five lines, length and ending. Compare their likes with the other films of the same two days after 9 January.
+- **Sowld:** model "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes). 2 to 10 January are full; nothing made in this run.
+- **Good Message Studio:** model "How long should a hug last?" (11 likes). The nearest holes stay open because every hoodie rests (rows 159, 164, 166).
