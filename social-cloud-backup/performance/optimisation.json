@@ -1,5 +1,5 @@
 {
- "written": "2027-01-01T20:17:43+00:00",
+ "written": "2027-01-01T20:47:51+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -1020,9 +1020,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 85,
-    "total": 175,
-    "median": 0,
+    "posts": 86,
+    "total": 176,
+    "median": 0.0,
     "at_zero": 51,
     "best": [
      {
@@ -1053,8 +1053,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 62,
-      "median": 1.0,
+      "posts": 63,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1082,18 +1082,18 @@
       "few_posts": true
      },
      {
+      "name": "12",
+      "posts": 47,
+      "median": 1,
+      "best": 55,
+      "few_posts": false
+     },
+     {
       "name": "6",
       "posts": 1,
       "median": 1,
       "best": 1,
       "few_posts": true
-     },
-     {
-      "name": "12",
-      "posts": 46,
-      "median": 0.5,
-      "best": 55,
-      "few_posts": false
      },
      {
       "name": "7",
@@ -1162,8 +1162,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 60,
-      "median": 1.0,
+      "posts": 61,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1283,8 +1283,8 @@
      },
      {
       "name": "21",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
