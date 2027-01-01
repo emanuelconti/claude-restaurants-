@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This bridge closed after two days.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bridge closed|*after two days.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "London, 2000. Day one:|*90,000 people.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "It swayed a little.|*They swayed with it.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "So every step|*pushed it further.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Now 91 dampers hold it.|*Would you cross?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "mb1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "mb4.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.58,
+     0.48,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "mb2.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.58,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "mb3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "mb5.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.44,
+     1.15
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 75,
+  "from": 59.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,63 +1,36 @@
 {
-  "title": "6 space accidents that became discoveries",
+  "title": "It walks on glass without any glue.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg",
-    "slide-08.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "6 space accidents that became discoveries\n\nSpirit 2007, Curiosity 2024, Voyager 1 1979, Kepler 2013, Opportunity and Genesis 2004.\n\nThe wreck on the cover is Perseverance's landing gear: that crash was planned. Io is seen by Voyager 2, four months later. The torn wing is the Space Station's, 2007; the cufflinks were homemade.\n\nWhat went wrong for you and turned out well?\n\nSources: NASA; JPL.\n\n#space #robotics #mars #nasa #science",
+  "caption": "It walks on glass without any glue.\n\nA gecko’s foot has no glue and no suction: nearly 500,000 hairs, each with hundreds of tips, so small that they are attracted by the surface itself. NASA built grippers with hairs like these and sent them to the Space Station.\n\nPhotos: Pexels, iNaturalist. Source: Nature, 2000.\n\nSources: Nature, 2000; NASA Jet Propulsion Laboratory.\n\n#gecko #biomimicry #robotics #nasa #space",
   "photo_sources": [
-    "https://images-assets.nasa.gov/image/PIA25217/PIA25217~orig.jpg#crop=0,0,0.745,1",
-    "https://images-assets.nasa.gov/image/PIA09491/PIA09491~orig.jpg#crop=0.1,0,0.9,1",
-    "https://images-assets.nasa.gov/image/PIA26309/PIA26309~orig.jpg#crop=0.13,0,0.845,1",
-    "https://images-assets.nasa.gov/image/ARC-1979-A79-7094/ARC-1979-A79-7094~orig.jpg#crop=0,0.085,1,0.915",
-    "https://images-assets.nasa.gov/image/PIA14446/PIA14446~large.jpg#crop=0,0,1,0.833",
-    "https://images-assets.nasa.gov/image/PIA05460/PIA05460~orig.jpg#crop=0.13,0.03,0.63,0.941",
-    "https://images-assets.nasa.gov/image/jsc2005e06106/jsc2005e06106~orig.jpg#crop=0.2,0.417,0.9,1",
-    "https://images-assets.nasa.gov/image/s120e008242/s120e008242~large.jpg#crop=0.25,0,0.783,1"
+    "editorial/sources/2027-01-06-glassfoot/glassfoot-1.jpg",
+    "editorial/sources/2027-01-06-glassfoot/glassfoot-2.jpg",
+    "editorial/sources/2027-01-06-glassfoot/glassfoot-3.jpg",
+    "editorial/sources/2027-01-06-glassfoot/glassfoot-4.jpg",
+    "editorial/sources/2027-01-06-glassfoot/glassfoot-5.jpg"
   ],
-  "photo_credits": "NASA, NASA/JPL-Caltech, NASA/JPL/Cornell (NASA media)",
+  "photo_credits": "Pexels, a gecko on a glass (Pexels License, free for commercial use); iNaturalist, a gecko on a glass (CC0 1.0, public domain dedication)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-06",
   "slot": 6,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "bare",
+  "box": "white",
   "points": [
-    [
-      "A wheel broke.",
-      "Spirit dragged it and dug up almost pure silica."
-    ],
-    [
-      "It broke a rock.",
-      "Curiosity found crystals of pure sulfur inside."
-    ],
-    [
-      "A boring photo.",
-      "Voyager 1 checked its route and found a volcano on Io."
-    ],
-    [
-      "It lost its aim.",
-      "Sunlight kept Kepler finding worlds."
-    ],
-    [
-      "A lucky bounce.",
-      "Opportunity rolled into a crater with proof of water."
-    ],
-    [
-      "No parachute.",
-      "Genesis crashed. Its broken pieces still read the Sun."
-    ]
+    "Half a million hairs on each foot.",
+    "So fine they cling to the surface.",
+    "NASA copied it for the Space Station."
   ],
-  "gives": "Six true stories to tell when something breaks in the lab.",
-  "model": "Ask one customer for honest feedback: best Sowld carousel on Instagram in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
+  "gives": "how to hold on to glass without glue",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
   "sources": [
-    "NASA",
-    "JPL"
+    "Nature, 2000",
+    "NASA Jet Propulsion Laboratory"
   ]
 }

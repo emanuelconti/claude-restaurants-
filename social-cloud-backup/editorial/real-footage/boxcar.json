@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "They built a car shaped like this fish.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "They built a car|*shaped like this.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "A box|*that slips through water.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Mercedes, 2005.|*20% less fuel.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It was never|*for sale.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*drive it?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "bx3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "bx1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "bx4.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "bx2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.38,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "bx3.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.5
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.25
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 45,
+  "from": 65.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

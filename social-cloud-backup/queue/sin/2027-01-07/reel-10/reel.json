@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-07",
+  "title": "They parked 96 engines on this bridge.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "They parked 96 engines on this bridge.\n\nBefore the Sydney Harbour Bridge opened, in March 1932, steam engines were parked on it end to end: 96 of them in the biggest test, more than it would ever have to carry. In the middle it came down by 9.5 centimetres.\n\nPhotos: Pexels, Unsplash. Source: National Museum of Australia.\n\nSources: National Museum of Australia; RailTram Australia.\n\n#sydney #sydneyharbourbridge #engineering #trains #australia",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 88",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "National Museum of Australia",
+    "RailTram Australia"
+  ],
+  "footage": [
+    "Pexels photo 39323346 (the Sydney Harbour Bridge, black and white), Pexels License",
+    "Pexels photo 5707605 (a pylon of the bridge), Pexels License",
+    "Pexels photo 2792299 (a steam engine in a cloud of steam), Pexels License",
+    "Pexels photo 15259391 (the arch of the bridge against a yellow sky), Pexels License",
+    "Unsplash, photo 1524562865630-b991c6c2f261 (the bridge at night), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Sydney Harbour Bridge, black and white",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, the Sydney Harbour Bridge, black and white",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

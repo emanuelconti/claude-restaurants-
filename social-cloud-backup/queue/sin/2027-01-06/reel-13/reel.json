@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-06",
+  "title": "This wheel was built lying on a river.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This wheel was built lying on a river.\n\nThe London Eye was put together flat on the Thames in 1999. Then cables pulled it up, two degrees an hour, with a stop of a week at 65 degrees. Its 32 cabins are numbered up to 33: one number is missing.\n\nPhotos: Pexels, Unsplash. Source: London Eye.\n\nSources: London Eye; Ingenia.\n\n#londoneye #london #engineering #thames #construction",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 92",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "London Eye",
+    "Ingenia"
+  ],
+  "footage": [
+    "Pexels photo 10283580 (the London Eye and the river), Pexels License",
+    "Pexels photo 17329205 (the London Eye with boats), Pexels License",
+    "Pexels photo 18112305 (the London Eye at night), Pexels License",
+    "Pexels photo 2934283 (a cabin of the London Eye), Pexels License",
+    "Unsplash, photo 1545853332-147d5073187e (the London Eye and a cloud), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the London Eye and the river",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, the London Eye and the river",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

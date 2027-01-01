@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-07",
+  "title": "A dog’s walk gave us Velcro.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "A dog’s walk gave us Velcro.\n\nGeorge de Mestral came back from a walk with burrs all over his dog and his trousers. He put one under a microscope and saw hundreds of little hooks. It took him years to make them in nylon. You know the sound.\n\nPhotos: Pexels, iNaturalist, Unsplash. Source: National Inventors Hall of Fame.\n\nSources: National Inventors Hall of Fame; Swissinfo.\n\n#velcro #dogs #invention #biomimicry #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 31",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "National Inventors Hall of Fame",
+    "Swissinfo"
+  ],
+  "footage": [
+    "Pexels photo 9243125 (a hunting dog on a path), Pexels License",
+    "iNaturalist photo 233042620 (burrs in the shade), given to everybody by its author (CC0)",
+    "iNaturalist photo 143187028 (the heads of a burdock), given to everybody by its author (CC0)",
+    "iNaturalist photo 301802738 (the hooks of a burr), given to everybody by its author (CC0)",
+    "Unsplash, photo 1588943211346-0908a1fb0b01 (a dog on its back in the grass), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a hunting dog on a path",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "iNaturalist, a hunting dog on a path",
+      "license": "CC0 1.0, public domain dedication"
+    },
+    {
+      "by": "Unsplash, a hunting dog on a path",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

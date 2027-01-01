@@ -1,0 +1,56 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 11,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-quietowl/quietowl-1.jpg",
+  "editorial/sources/2027-01-06-quietowl/quietowl-2.jpg",
+  "editorial/sources/2027-01-06-quietowl/quietowl-3.jpg",
+  "editorial/sources/2027-01-06-quietowl/quietowl-4.jpg",
+  "editorial/sources/2027-01-06-quietowl/quietowl-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "iNaturalist, a barn owl on a branch at night",
+   "license": "CC0 1.0, public domain dedication"
+  },
+  {
+   "by": "Pexels, a barn owl on a branch at night",
+   "license": "Pexels License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "iNaturalist photo 457690147 (a barn owl on a branch at night), given to everybody by its author (CC0)",
+  "iNaturalist photo 54597333 (the feather of a barn owl), given to everybody by its author (CC0)",
+  "iNaturalist photo 59908883 (a barn owl flying towards us), given to everybody by its author (CC0)",
+  "Pexels photo 770562 (a wind turbine among the clouds), Pexels License",
+  "iNaturalist photo 258284805 (a barn owl flying over the reeds), given to everybody by its author (CC0)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This bird flies without a sound.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "Its feathers|end in a comb.",
+  "A mouse never|hears it coming.",
+  "Engineers copy it|for quiet blades."
+ ],
+ "gives": "how to make a machine quiet",
+ "cta": {
+  "title": "Which noise would you delete?",
+  "line": "Tell us below."
+ },
+ "body": "The front of a barn owl’s wing is a comb, the back a soft fringe: they break the air into tiny, silent pieces. At Cambridge a coating made like that took 10 decibels off a turbine blade in the wind tunnel.\n\nPhotos: iNaturalist, Pexels. Source: University of Cambridge.",
+ "tags": "#barnowl #biomimicry #windturbine #engineering #drones",
+ "sources": [
+  "University of Cambridge",
+  "Smithsonian Magazine"
+ ],
+ "facts": [
+  "cam.ac.uk, Silent flights: how owls could help make wind turbines and planes quieter, 2015, read 1 January 2027: a 3D-printed coating, 10 dB less in the wind tunnel, no loss of lift",
+  "smithsonianmag.com, To silence wind turbines and airplanes, engineers are studying owl wings, 2020; pbs.org"
+ ],
+ "music": "Mixkit, free stock music, track 7"
+}

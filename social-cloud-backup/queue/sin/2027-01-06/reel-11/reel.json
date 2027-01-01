@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-06",
+  "title": "This bird flies without a sound.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This bird flies without a sound.\n\nThe front of a barn owl’s wing is a comb, the back a soft fringe: they break the air into tiny, silent pieces. At Cambridge a coating made like that took 10 decibels off a turbine blade in the wind tunnel.\n\nPhotos: iNaturalist, Pexels. Source: University of Cambridge.\n\nSources: University of Cambridge; Smithsonian Magazine.\n\n#barnowl #biomimicry #windturbine #engineering #drones",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 7",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "University of Cambridge",
+    "Smithsonian Magazine"
+  ],
+  "footage": [
+    "iNaturalist photo 457690147 (a barn owl on a branch at night), given to everybody by its author (CC0)",
+    "iNaturalist photo 54597333 (the feather of a barn owl), given to everybody by its author (CC0)",
+    "iNaturalist photo 59908883 (a barn owl flying towards us), given to everybody by its author (CC0)",
+    "Pexels photo 770562 (a wind turbine among the clouds), Pexels License",
+    "iNaturalist photo 258284805 (a barn owl flying over the reeds), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, a barn owl on a branch at night",
+      "license": "CC0 1.0, public domain dedication"
+    },
+    {
+      "by": "Pexels, a barn owl on a branch at night",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

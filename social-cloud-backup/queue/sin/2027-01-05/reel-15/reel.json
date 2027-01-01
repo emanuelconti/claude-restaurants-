@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-05",
+  "title": "This bear isn’t white.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This bear isn’t white.\n\nA polar bear’s hairs are hollow and have no colour: they look white the way snow does. In 2023 engineers in Massachusetts made a cloth that works like its fur and black skin: 30 per cent lighter than cotton, warm when there is light.\n\nPhotos: Pexels, iNaturalist. Source: University of Massachusetts Amherst.\n\nSources: University of Massachusetts Amherst; Ocean Conservancy.\n\n#polarbear #biomimicry #materials #engineering #arctic",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 120",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "University of Massachusetts Amherst",
+    "Ocean Conservancy"
+  ],
+  "footage": [
+    "Pexels photo 12194930 (a polar bear against black), Pexels License",
+    "Pexels photo 19160390 (the face and the fur of a polar bear), Pexels License",
+    "iNaturalist photo 312611132 (a polar bear walking towards us), given to everybody by its author (CC0)",
+    "iNaturalist photo 312611076 (the face of a polar bear), given to everybody by its author (CC0)",
+    "iNaturalist photo 308842906 (a polar bear on its back on the ice), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a polar bear against black",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "iNaturalist, a polar bear against black",
+      "license": "CC0 1.0, public domain dedication"
+    }
+  ]
+}

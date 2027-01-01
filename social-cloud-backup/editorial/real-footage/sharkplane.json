@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This skin now covers planes.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This skin|*now covers planes.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It is made|*of tiny ribs.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.25,
+   "text": "Water slides.|*So does air.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.82,
+   "size": 84,
+   "at": 7.9,
+   "text": "22 planes save fuel:|*19 tonnes a day.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you want it|*on your car?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "sh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "sh3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "sh2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.58,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "pl3.jpg",
+   "path": [
+    [
+     0.0,
+     0.64,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.66,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "pl4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.49,
+     0.42,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 149,
+  "from": 65.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

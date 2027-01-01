@@ -1,0 +1,57 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-glassfoot/glassfoot-1.jpg",
+  "editorial/sources/2027-01-06-glassfoot/glassfoot-2.jpg",
+  "editorial/sources/2027-01-06-glassfoot/glassfoot-3.jpg",
+  "editorial/sources/2027-01-06-glassfoot/glassfoot-4.jpg",
+  "editorial/sources/2027-01-06-glassfoot/glassfoot-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Pexels, a gecko on a glass",
+   "license": "Pexels License, free for commercial use"
+  },
+  {
+   "by": "iNaturalist, a gecko on a glass",
+   "license": "CC0 1.0, public domain dedication"
+  }
+ ],
+ "footage": [
+  "Pexels photo 1618659 (a gecko on a glass), Pexels License",
+  "iNaturalist photo 57225877 (a gecko climbing a glass), given to everybody by its author (CC0)",
+  "iNaturalist photo 238457414 (a gecko on a wooden ceiling), given to everybody by its author (CC0)",
+  "iNaturalist photo 381360091 (a gecko going down a wall), given to everybody by its author (CC0)",
+  "iNaturalist photo 238457395 (the eye of a gecko), given to everybody by its author (CC0)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "It walks on glass without any glue.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "Half a million hairs|on each foot.",
+  "So fine they cling|to the surface.",
+  "NASA copied it|for the Space Station."
+ ],
+ "gives": "how to hold on to glass without glue",
+ "cta": {
+  "title": "Friend or foe?",
+  "line": "Tell us below."
+ },
+ "body": "A gecko’s foot has no glue and no suction: nearly 500,000 hairs, each with hundreds of tips, so small that they are attracted by the surface itself. NASA built grippers with hairs like these and sent them to the Space Station.\n\nPhotos: Pexels, iNaturalist. Source: Nature, 2000.",
+ "tags": "#gecko #biomimicry #robotics #nasa #space",
+ "sources": [
+  "Nature, 2000",
+  "NASA Jet Propulsion Laboratory"
+ ],
+ "facts": [
+  "nature.com 35015073, Autumn and others, Adhesive force of a single gecko foot-hair, 2000, read 1 January 2027: nearly 500,000 setae on a foot, each with hundreds of tips",
+  "jpl.nasa.gov, Gecko grippers moving on up: five grippers sent to the Station in 2016; van der Waals forces"
+ ],
+ "music": "Mixkit, free stock music, track 104",
+ "instead_of": "6 space accidents that became discoveries"
+}

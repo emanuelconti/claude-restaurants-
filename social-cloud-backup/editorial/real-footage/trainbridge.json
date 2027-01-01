@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "They parked 96 engines on this bridge.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "They parked 96 engines|*on this bridge.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Before anyone crossed,|*they had to be sure.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Engine after engine,|*on four tracks.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It bent|*less than ten centimetres.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you have stood|*under it?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "sy2.jpg",
+   "path": [
+    [
+     0.0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.47,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "sy1.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.58,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "st3.jpg",
+   "path": [
+    [
+     0.0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.62,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "sy3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.58,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "sy5.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.54,
+     0.46,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 88,
+  "from": 55.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

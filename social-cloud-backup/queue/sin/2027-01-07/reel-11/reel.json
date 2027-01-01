@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "The kindest needle copies this insect.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "The kindest needle copies this insect.\n\nA mosquito goes in without being noticed: its mouth has tiny teeth and trembles, so it touches few nerves. At Kansai University they copied it with three silicon needles that vibrate 15 times a second. It works on a model of the skin; doctors don’t have it yet.\n\nPhotos: Pexels. Source: New Atlas.\n\nSources: New Atlas; Ohio State University.\n\n#mosquito #biomimicry #medicine #engineering #japan",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 145",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "New Atlas",
+    "Ohio State University"
+  ],
+  "footage": [
+    "Pexels photo 12972049 (a mosquito on the skin), Pexels License",
+    "Pexels photo 12972048 (a mosquito seen from the front), Pexels License",
+    "Pexels photo 9891863 (a mosquito on a white cloth), Pexels License",
+    "Pexels photo 5857415 (a hand with a syringe), Pexels License",
+    "Pexels photo 5113243 (a drop at the end of a needle), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a mosquito on the skin",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

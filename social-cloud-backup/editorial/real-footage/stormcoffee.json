@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "A storm sent them back. He added whiskey.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "A storm sent them back.|*He made this.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Ireland, 1943. Cold,|*tired passengers.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "“Brazilian coffee?”|*“No. Irish.”*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "A traveller told a friend|*with a bar.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? A warm gift|*travels far.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ico2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "sto1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "ico3.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.67,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "ico2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.62,
+     1.4
+    ],
+    [
+     2.7,
+     0.44,
+     0.62,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "ico3.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.44,
+     1.5
+    ],
+    [
+     2.7,
+     0.66,
+     0.48,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 271,
+  "from": 50.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

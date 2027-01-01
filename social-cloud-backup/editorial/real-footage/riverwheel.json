@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This wheel was built lying on a river.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This wheel was built|*lying on a river.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 2.65,
+   "text": "Too big for roads:|*it came by boat.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 5.25,
+   "text": "Cables pulled it up,|*two degrees an hour.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "32 cabins.|*None has number 13.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*go up?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "le1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.47,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "le4.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "le2.jpg",
+   "path": [
+    [
+     0.0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.27,
+     0.47,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "le3.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.47,
+     0.58,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "le5.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.46,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 92,
+  "from": 45.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

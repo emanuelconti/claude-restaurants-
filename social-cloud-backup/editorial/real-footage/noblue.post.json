@@ -1,0 +1,57 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-noblue/noblue-1.jpg",
+  "editorial/sources/2027-01-06-noblue/noblue-2.jpg",
+  "editorial/sources/2027-01-06-noblue/noblue-3.jpg",
+  "editorial/sources/2027-01-06-noblue/noblue-4.jpg",
+  "editorial/sources/2027-01-06-noblue/noblue-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "iNaturalist, a blue Morpho butterfly on dry leaves",
+   "license": "CC0 1.0, public domain dedication"
+  },
+  {
+   "by": "Pexels, a blue Morpho butterfly on dry leaves",
+   "license": "Pexels License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "iNaturalist photo 589464944 (a blue Morpho butterfly on dry leaves), given to everybody by its author (CC0)",
+  "iNaturalist photo 110525319 (the brown side of a Morpho butterfly), given to everybody by its author (CC0)",
+  "Pexels photo 32170947 (the wings of a Morpho butterfly on a stone), Pexels License",
+  "iNaturalist photo 12593068 (a Morpho butterfly with its wings open), given to everybody by its author (CC0)",
+  "iNaturalist photo 580038951 (the brown side of a wing with a blue edge), given to everybody by its author (CC0)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "There is no blue in this butterfly.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "Close its wings:|it’s brown.",
+  "Tiny ridges|bend light into blue.",
+  "Engineers copied it|against fake money."
+ ],
+ "gives": "how to make a colour without paint",
+ "cta": {
+  "title": "What colour do you see?",
+  "line": "Tell us below."
+ },
+ "body": "The blue of a Morpho is not a paint: tiny ridges on its scales send back only blue light. Close the wings and it is a brown butterfly. Engineers in Canada copied the trick to make banknotes that are hard to forge.\n\nPhotos: iNaturalist, Pexels. Source: IEEE Spectrum.",
+ "tags": "#morpho #butterfly #biomimicry #nanotechnology #science",
+ "sources": [
+  "IEEE Spectrum",
+  "American Institute of Physics"
+ ],
+ "facts": [
+  "spectrum.ieee.org, Nanostructures of butterfly wings lead to anticounterfeiting technique, and aip.org, Inside Science, Butterflies inspire anti-counterfeit technology, read 1 January 2027: colour from structure, not dyes; Simon Fraser University, Nanotech Security, Vancouver; banknotes the likely use",
+  "pmc.ncbi.nlm.nih.gov, PMC4649621: multilayer interference on the scales"
+ ],
+ "music": "Mixkit, free stock music, track 13",
+ "instead_of": "Meet 6 robots of the Space Station"
+}

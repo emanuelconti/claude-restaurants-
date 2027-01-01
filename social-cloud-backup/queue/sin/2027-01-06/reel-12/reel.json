@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-06",
+  "title": "The best hunter alive weighs under a gram.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "The best hunter alive weighs under a gram.\n\nA dragonfly catches up to 95 per cent of what it chases. It does not follow its prey: it flies to the point where they will meet. Engineers study it, because few robots can catch something in the air.\n\nPhotos: Pexels. Source: UC Davis.\n\nSources: UC Davis; National Wildlife Federation.\n\n#dragonfly #biomimicry #drones #robotics #insects",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 17",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "UC Davis",
+    "National Wildlife Federation"
+  ],
+  "footage": [
+    "Pexels photo 31064528 (a dragonfly seen from the front), Pexels License",
+    "Pexels photo 32341827 (the eyes of a dragonfly from very close), Pexels License",
+    "Pexels photo 31064545 (the head of a blue dragonfly), Pexels License",
+    "Pexels photo 762941 (a dragonfly covered with dew), Pexels License",
+    "Pexels photo 5895025 (the head of a brown dragonfly), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a dragonfly seen from the front",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

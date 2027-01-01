@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "He forgot his music. So he invented Zumba.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "He forgot his music.|*So Zumba was born.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Cali, Colombia.|*The class was waiting.*",
+   "to": 5.2
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "In his bag: salsa|*and merengue.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Nobody wanted|*the old class back.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a gym? Fun|*brings friends.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "tap5s.jpg",
+   "path": [
+    [
+     0.0,
+     0.505,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.505,
+     0.56,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "dan2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.8,
+     1.55
+    ],
+    [
+     2.7,
+     0.46,
+     0.78,
+     1.7
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "tap4.jpg",
+   "path": [
+    [
+     0.0,
+     0.76,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.77,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "dan1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.8,
+     1.6
+    ],
+    [
+     2.7,
+     0.5,
+     0.78,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "dan2.jpg",
+   "path": [
+    [
+     0.0,
+     0.38,
+     0.82,
+     1.9
+    ],
+    [
+     2.7,
+     0.54,
+     0.78,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 120,
+  "from": 14.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

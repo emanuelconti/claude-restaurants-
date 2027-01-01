@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-06",
+  "title": "It walks on glass without any glue.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "It walks on glass without any glue.\n\nA gecko’s foot has no glue and no suction: nearly 500,000 hairs, each with hundreds of tips, so small that they are attracted by the surface itself. NASA built grippers with hairs like these and sent them to the Space Station.\n\nPhotos: Pexels, iNaturalist. Source: Nature, 2000.\n\nSources: Nature, 2000; NASA Jet Propulsion Laboratory.\n\n#gecko #biomimicry #robotics #nasa #space",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 104",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "Nature, 2000",
+    "NASA Jet Propulsion Laboratory"
+  ],
+  "footage": [
+    "Pexels photo 1618659 (a gecko on a glass), Pexels License",
+    "iNaturalist photo 57225877 (a gecko climbing a glass), given to everybody by its author (CC0)",
+    "iNaturalist photo 238457414 (a gecko on a wooden ceiling), given to everybody by its author (CC0)",
+    "iNaturalist photo 381360091 (a gecko going down a wall), given to everybody by its author (CC0)",
+    "iNaturalist photo 238457395 (the eye of a gecko), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a gecko on a glass",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "iNaturalist, a gecko on a glass",
+      "license": "CC0 1.0, public domain dedication"
+    }
+  ]
+}

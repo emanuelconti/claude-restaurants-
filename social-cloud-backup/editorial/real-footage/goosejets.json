@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Two giant jets flew like geese.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Two giant jets|*flew like geese.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Geese ride the air|*of the one ahead.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "So one plane followed|*another to Canada.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 7.9,
+   "text": "The one behind burned|*5% less fuel.*",
+   "to": 10.3
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you fly|*in that one?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ge3.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.47,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ge1.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.54,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "pl2.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.48,
+     0.46,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "pl1.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.64,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ge2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.52,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 168,
+  "from": 3.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

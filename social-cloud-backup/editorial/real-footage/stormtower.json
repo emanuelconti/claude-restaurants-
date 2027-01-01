@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Lightning hits this tower 20 times a year.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Lightning hits this|*20 times a year.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Its mast is|*a giant lightning rod.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "The steel takes it|*down to the ground.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "Scientists went up|*to study the strikes.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you stay|*for the storm?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "es1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "es2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "es5.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.54,
+     0.44,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "es3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.4,
+     0.42,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "es4.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.6,
+     0.44,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 117,
+  "from": 33.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

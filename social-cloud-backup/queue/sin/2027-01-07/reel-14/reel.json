@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "Bees taught the Internet how to work.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "Bees taught the Internet how to work.\n\nIn a hive nobody gives orders: who finds the best flowers dances, and the others follow. Georgia Tech taught it to the computers behind websites: a busy one calls the others. Big web companies use it. In 2016 it won a prize.\n\nPhotos: Pexels. Source: American Association for the Advancement of Science.\n\nSources: American Association for the Advancement of Science; Cornell University.\n\n#bees #biomimicry #internet #computerscience #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 98",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "American Association for the Advancement of Science",
+    "Cornell University"
+  ],
+  "footage": [
+    "Pexels photo 12067407 (the face of a bee), Pexels License",
+    "Pexels photo 13016502 (a bee on an orange flower), Pexels License",
+    "Pexels photo 7176849 (bees on the comb), Pexels License",
+    "Pexels photo 1148820 (the computers of a data centre), Pexels License",
+    "Pexels photo 971356 (a hive full of bees), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the face of a bee",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

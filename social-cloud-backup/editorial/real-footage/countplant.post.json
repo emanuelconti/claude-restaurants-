@@ -1,0 +1,51 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-countplant/countplant-1.jpg",
+  "editorial/sources/2027-01-06-countplant/countplant-2.jpg",
+  "editorial/sources/2027-01-06-countplant/countplant-3.jpg",
+  "editorial/sources/2027-01-06-countplant/countplant-4.jpg",
+  "editorial/sources/2027-01-06-countplant/countplant-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "iNaturalist, the trap of a Venus flytrap from close",
+   "license": "CC0 1.0, public domain dedication"
+  }
+ ],
+ "footage": [
+  "iNaturalist photo 67856062 (the trap of a Venus flytrap from close), given to everybody by its author (CC0)",
+  "iNaturalist photo 67856116 (a Venus flytrap on the ground), given to everybody by its author (CC0)",
+  "iNaturalist photo 527131867 (many traps together), given to everybody by its author (CC0)",
+  "iNaturalist photo 707447228 (open traps in the grass), given to everybody by its author (CC0)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plant can count.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "One touch:|it waits.",
+  "Two touches:|it shuts.",
+  "Five touches:|it starts eating."
+ ],
+ "gives": "how something without a brain decides",
+ "cta": {
+  "title": "Who taught it maths?",
+  "line": "Tell us below."
+ },
+ "body": "A raindrop touches a Venus flytrap once: nothing. Two touches within about 20 seconds mean something alive, and the trap shuts. After five it begins to make the juices that digest. It saves energy by counting.\n\nPhotos: iNaturalist. Source: University of Würzburg.",
+ "tags": "#venusflytrap #biomimicry #science #plants #robotics",
+ "sources": [
+  "University of Würzburg",
+  "Scientific American"
+ ],
+ "facts": [
+  "uni-wuerzburg.de, How the Venus flytrap counts, and Plants can do maths (Böhm and others, Current Biology, 2016), read 1 January 2027: two signals within 20 to 30 seconds close the trap, five or more start the enzymes",
+  "scientificamerican.com, The Venus flytrap can count past 2"
+ ],
+ "music": "Mixkit, free stock music, track 615"
+}

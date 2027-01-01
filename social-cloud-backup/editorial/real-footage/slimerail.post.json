@@ -1,0 +1,56 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-slimerail/slimerail-1.jpg",
+  "editorial/sources/2027-01-06-slimerail/slimerail-2.jpg",
+  "editorial/sources/2027-01-06-slimerail/slimerail-3.jpg",
+  "editorial/sources/2027-01-06-slimerail/slimerail-4.jpg",
+  "editorial/sources/2027-01-06-slimerail/slimerail-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "iNaturalist, a yellow slime mould on wood, from close",
+   "license": "CC0 1.0, public domain dedication"
+  },
+  {
+   "by": "Pexels, a yellow slime mould on wood, from close",
+   "license": "Pexels License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "iNaturalist photo 9986808 (a yellow slime mould on wood, from close), given to everybody by its author (CC0)",
+  "iNaturalist photo 506981902 (the slime mould on a trunk), given to everybody by its author (CC0)",
+  "Pexels photo 18220693 (the tracks of Tokyo station at night), Pexels License",
+  "iNaturalist photo 506981710 (its network on a log), given to everybody by its author (CC0)",
+  "Pexels photo 16456835 (trains in Tokyo from above), Pexels License"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This slime drew the Tokyo railway.",
+ "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+ "points": [
+  "No brain,|no eyes.",
+  "Oats where|the cities are.",
+  "After 26 hours:|almost the real lines."
+ ],
+ "gives": "how a single cell plans better than a committee",
+ "cta": {
+  "title": "Would you let it plan your city?",
+  "line": "Tell us below."
+ },
+ "body": "In 2010 scientists in Japan put oat flakes where the cities around Tokyo are, and a yellow slime mould in the middle. It is one single cell. In a day it had joined them with a network like the real railway.\n\nPhotos: iNaturalist, Pexels. Source: National Geographic.",
+ "tags": "#slimemold #tokyo #biomimicry #engineering #science",
+ "sources": [
+  "National Geographic",
+  "Science, 2010"
+ ],
+ "facts": [
+  "nationalgeographic.com, Slime mould attacks, simulates Tokyo rail network, and Tero and others, Science 327, 439, 2010 (pubmed 20093467), read 1 January 2027: networks comparable in efficiency, fault tolerance and cost",
+  "scientificamerican.com: the network after 26 hours"
+ ],
+ "music": "Mixkit, free stock music, track 636"
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "Two giant jets flew like geese.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "Two giant jets flew like geese.\n\nOn 9 November 2021 two Airbus A350 went from Toulouse to Montreal. The second one stayed in the rising air left by the first, as geese do, and burned over 5 per cent less fuel. It was a test, without passengers.\n\nPhotos: Pexels. Source: Airbus.\n\nSources: Airbus; FlightGlobal.\n\n#airbus #a350 #biomimicry #aviation #geese",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 168",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "Airbus",
+    "FlightGlobal"
+  ],
+  "footage": [
+    "Pexels photo 29536693 (birds and an airliner in the same sky), Pexels License",
+    "Pexels photo 7651244 (geese flying in a V), Pexels License",
+    "Pexels photo 22819806 (the trail of a plane), Pexels License",
+    "Pexels photo 2091321 (an airliner with four trails), Pexels License",
+    "Pexels photo 3000260 (a line of birds on a white sky), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, birds and an airliner in the same sky",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

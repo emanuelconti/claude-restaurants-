@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-07",
+  "title": "Nothing can hold on to this plant.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "Nothing can hold on to this plant.\n\nThe rim of a pitcher plant keeps a film of water, and insects slide into the trap. In 2011 Harvard made a surface with the same trick. Oil, ice and even blood run off it. It could be used in pipes and hospitals.\n\nPhotos: iNaturalist. Source: Wyss Institute, Harvard.\n\nSources: Wyss Institute, Harvard; National Geographic.\n\n#pitcherplant #biomimicry #materials #harvard #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 52",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "Wyss Institute, Harvard",
+    "National Geographic"
+  ],
+  "footage": [
+    "iNaturalist photo 390605576 (the mouth of a pitcher plant), given to everybody by its author (CC0)",
+    "iNaturalist photo 357900931 (pitcher plants in the forest), given to everybody by its author (CC0)",
+    "iNaturalist photo 22873566 (a red pitcher plant), given to everybody by its author (CC0)",
+    "iNaturalist photo 416842048 (a long green pitcher plant), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, the mouth of a pitcher plant",
+      "license": "CC0 1.0, public domain dedication"
+    }
+  ]
+}

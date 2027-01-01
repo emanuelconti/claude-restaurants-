@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "They copied this bird for helmets. They were wrong.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "They copied this bird|*for helmets.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Everyone said its head|*must be padded.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Filmed in slow motion:|*no cushion at all.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "Its head|*is a hammer.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "What else do we|*all get wrong?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "wp1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.44,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "hh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.72,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "wp4.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.45,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "wp2.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.42,
+     0.4,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "wp3.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.54,
+     0.47,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 162,
+  "from": 42.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

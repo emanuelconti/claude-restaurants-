@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "This bridge closed after two days.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This bridge closed after two days.\n\nLondon’s Millennium Bridge opened on 10 June 2000 and closed two days later. It swayed a little, people began to walk in time with it, and every step pushed it further. It opened again in 2002. Londoners still call it the wobbly bridge.\n\nPhotos: Pexels. Source: Ingenia.\n\nSources: Ingenia; London Museum.\n\n#millenniumbridge #london #engineering #bridge #physics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 75",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "Ingenia",
+    "London Museum"
+  ],
+  "footage": [
+    "Pexels photo 35696211 (the Millennium Bridge and St Paul’s in the evening), Pexels License",
+    "Pexels photo 10331595 (the Millennium Bridge under dark clouds), Pexels License",
+    "Pexels photo 3622681 (the Millennium Bridge over the river at night), Pexels License",
+    "Pexels photo 220769 (the floor of the bridge at sunset), Pexels License",
+    "Pexels photo 28336820 (St Paul’s at night), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Millennium Bridge and St Paul’s in the evening",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This bird redesigned a train.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.74,
+  "size": 94,
+  "text": "This bird|*redesigned a train.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "At 300 km/h, tunnels|*went boom.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.25,
+   "text": "Its beak enters water|*without a splash.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "New nose, same shape.|*Silence.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "What would you|*copy next?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "kf1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.51,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "tr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "kf2.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.44,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "tr2.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.48,
+     0.54,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "kf3.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.54,
+     0.48,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 587,
+  "from": 26.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

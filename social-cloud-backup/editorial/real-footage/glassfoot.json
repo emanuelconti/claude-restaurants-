@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "It walks on glass without any glue.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "It walks on glass|*without any glue.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 2.65,
+   "text": "Each foot wears|*half a million hairs.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "So fine they cling|*to the surface itself.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "NASA copied it|*for the Space Station.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 10.45,
+   "text": "One on your ceiling:|*friend or foe?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "gk4.jpg",
+   "path": [
+    [
+     0.0,
+     0.345,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.37,
+     0.47,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "gk6.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.54,
+     0.4,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "gk2.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.48,
+     0.56,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "gk3.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.56,
+     0.58,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "gk1.jpg",
+   "path": [
+    [
+     0.0,
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.76,
+     0.56,
+     1.15
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 104,
+  "from": 51.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "Lightning hits this tower 20 times a year.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "Lightning hits this tower 20 times a year.\n\nThe Empire State Building is struck 20 to 25 times a year. Its mast takes the hit and the steel leads it down to the ground. Scientists once worked up there on purpose, to learn what a lightning bolt is made of.\n\nPhotos: Pexels. Source: City of New York.\n\nSources: City of New York; Live Science.\n\n#empirestatebuilding #newyork #lightning #engineering #science",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 117",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "City of New York",
+    "Live Science"
+  ],
+  "footage": [
+    "Pexels photo 30442300 (the Empire State Building under dark clouds), Pexels License",
+    "Pexels photo 3354419 (the Empire State Building in the clouds at night), Pexels License",
+    "Pexels photo 13937451 (the Empire State Building by day), Pexels License",
+    "Pexels photo 17119717 (the needle of the Empire State Building), Pexels License",
+    "Pexels photo 39449200 (the Empire State Building at dusk), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Empire State Building under dark clouds",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

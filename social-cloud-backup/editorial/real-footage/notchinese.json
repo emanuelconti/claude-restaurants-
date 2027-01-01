@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The fortune cookie isn’t Chinese.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "The fortune cookie|*isn’t Chinese.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Kyoto, 1870s: crackers|*with a note inside.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Japanese bakers took them|*to California.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "A tiny gift|*after dinner.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? End|*with a gift.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "foc1.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.6,
+     0.54,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "tor1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "foc2.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "foc1.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.6,
+     1.5
+    ],
+    [
+     2.7,
+     0.62,
+     0.6,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "foc2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.62,
+     1.4
+    ],
+    [
+     2.7,
+     0.6,
+     0.62,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 301,
+  "from": 14.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

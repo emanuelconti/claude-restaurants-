@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-07",
+  "title": "Each of these arms thinks for itself.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "Each of these arms thinks for itself.\n\nAn octopus has about 500 million neurons, two thirds of them in its arms: each arm feels, tastes and decides almost alone. Harvard and Beihang University built a soft robot arm with suckers that works the same way.\n\nPhotos: Pexels. Source: Harvard SEAS.\n\nSources: Harvard SEAS; University of Notre Dame.\n\n#octopus #biomimicry #softrobotics #robotics #ocean",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 32",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "Harvard SEAS",
+    "University of Notre Dame"
+  ],
+  "footage": [
+    "Pexels photo 3046629 (an octopus on the sea floor), Pexels License",
+    "Pexels photo 27583472 (the suckers of an octopus, black and white), Pexels License",
+    "Pexels photo 9652994 (an octopus on a rock), Pexels License",
+    "Pexels photo 36748821 (the arms of an octopus from close), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, an octopus on the sea floor",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

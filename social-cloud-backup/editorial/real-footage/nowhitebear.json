@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This bear isn’t white.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bear|*isn’t white.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Every hair|*is see-through.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.25,
+   "text": "Under the fur,|*its skin is black.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 7.9,
+   "text": "Engineers copied it:|*a jacket 30% lighter.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.82,
+   "size": 84,
+   "at": 10.45,
+   "text": "What else|*fooled you?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "bw1s.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "bw2.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.42,
+     0.5,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "pb5.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.4,
+     0.44,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "pb3.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.53,
+     0.46,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "pb4.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.48,
+     0.46,
+     1.15
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 120,
+  "from": 14.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

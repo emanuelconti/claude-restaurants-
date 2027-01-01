@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "They copied this bird for helmets. They were wrong.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "They copied this bird for helmets. They were wrong.\n\nFor years the skull of the woodpecker was a model for helmets: it had to soften the blows. In 2022 a team filmed three species in slow motion. Nothing is softened: the head stops like a hammer, and the brain is safe because it is small.\n\nPhotos: Pexels. Source: Smithsonian Magazine.\n\nSources: Smithsonian Magazine; Audubon.\n\n#woodpecker #science #helmets #engineering #birds",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 162",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "Smithsonian Magazine",
+    "Audubon"
+  ],
+  "footage": [
+    "Pexels photo 20787481 (a woodpecker with a red head on a trunk), Pexels License",
+    "Pexels photo 4161604 (three helmets one on the other), Pexels License",
+    "Pexels photo 12577519 (a woodpecker in a wood), Pexels License",
+    "Pexels photo 4997351 (a woodpecker looking up), Pexels License",
+    "Pexels photo 4256601 (a small woodpecker on a dead tree), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a woodpecker with a red head on a trunk",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

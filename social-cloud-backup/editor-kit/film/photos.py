@@ -393,7 +393,15 @@ def main(what, *rest):
         print(*[x for x in got if isinstance(x, str)], sheet(rest[0], [x for x in got if not isinstance(x, str)], 8, 230, 250), sep='\n')
     elif what in ('get', 'nasa'):
         job = (lambda i: given(i) if i.startswith('inat:') else pexels(i) if i.startswith('pexels:') else unsplash(i, MOST, 90)) if what == 'get' else nasa
-        done = tried(lambda a: save(job(a.split('=', 1)[1]), a.split('=', 1)[0]), rest)
+        known = book()
+
+        def one(a):
+            name, number = a.split('=', 1)
+            before = known.get(name)
+            if before and before != ('nasa:' if what == 'nasa' else '') + number and (clips() / f'{name}.jpg').exists():
+                return f'{name}: NOT FETCHED, that name is already the photograph {before} (a plan may still need it): take another name'
+            return save(job(number), name)
+        done = tried(one, rest)
         print(*done, sep='\n')
         note(**{a.split('=', 1)[0]: ('nasa:' if what == 'nasa' else '') + a.split('=', 1)[1] for a, d in zip(rest, done) if 'NOT FETCHED' not in d})
     elif what == 'find':

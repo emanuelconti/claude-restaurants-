@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-06",
+  "title": "This bird redesigned a train.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This bird redesigned a train.\n\nEvery time the fast train of Japan left a tunnel, houses 400 metres away heard a bang. Its engineer, Eiji Nakatsu, watched birds. He gave the 500 Series the beak of a kingfisher. The trains here are newer.\n\nPhotos: iNaturalist, Pexels. Source: Japan for Sustainability.\n\nSources: Japan for Sustainability; Trellis.\n\n#biomimicry #shinkansen #kingfisher #engineering #japan",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 587",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "Japan for Sustainability",
+    "Trellis"
+  ],
+  "footage": [
+    "iNaturalist photo 4172736 (a kingfisher with a fish in its beak), given to everybody by its author (CC0)",
+    "Pexels photo 20627936 (a white Japanese fast train in a station, black and white), Pexels License",
+    "iNaturalist photo 750395169 (a kingfisher on a branch), given to everybody by its author (CC0)",
+    "Pexels photo 5194487 (two Japanese fast trains side by side), Pexels License",
+    "iNaturalist photo 344216131 (a kingfisher seen from the front), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, a kingfisher with a fish in its beak",
+      "license": "CC0 1.0, public domain dedication"
+    },
+    {
+      "by": "Pexels, a kingfisher with a fish in its beak",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "This skin now covers planes.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This skin now covers planes.\n\nA shark is covered in tiny ribs, and the water slides along them. Engineers in Germany made a very thin film with the same ribs and put it on airliners. Twenty-two of them wear it, and together they burn 19 tonnes less fuel a day.\n\nPhotos: Pexels. Source: Lufthansa Group.\n\nSources: Lufthansa Group; Aviation Week.\n\n#shark #biomimicry #aviation #engineering #materials",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 149",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "Lufthansa Group",
+    "Aviation Week"
+  ],
+  "footage": [
+    "Pexels photo 8065516 (a shark against black), Pexels License",
+    "Pexels photo 5135212 (the gills of a shark), Pexels License",
+    "Pexels photo 4781934 (a blue shark under water), Pexels License",
+    "Pexels photo 11593192 (an airliner with its trails), Pexels License",
+    "Pexels photo 1431830 (an airliner in a golden sky), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a shark against black",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

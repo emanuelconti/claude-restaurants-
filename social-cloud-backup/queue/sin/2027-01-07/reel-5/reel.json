@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-07",
+  "title": "They built a car shaped like this fish.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "They built a car shaped like this fish.\n\nThe boxfish looks like a box, yet water slides around it. In 2005 Mercedes built one working car on that shape, with a drag of 0.19, lower than almost any car on the road. Its name was Bionic. It stayed a single car.\n\nPhotos: iNaturalist. Source: Popular Science.\n\nSources: Popular Science; Motor1.\n\n#boxfish #biomimicry #cars #engineering #aerodynamics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 45",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "Popular Science",
+    "Motor1"
+  ],
+  "footage": [
+    "iNaturalist photo 336280180 (a yellow boxfish), given to everybody by its author (CC0)",
+    "iNaturalist photo 205364299 (a boxfish over the sand), given to everybody by its author (CC0)",
+    "iNaturalist photo 77543226 (a boxfish against the light), given to everybody by its author (CC0)",
+    "iNaturalist photo 168474476 (the blue dots of a boxfish), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, a yellow boxfish",
+      "license": "CC0 1.0, public domain dedication"
+    }
+  ]
+}

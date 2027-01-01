@@ -148,6 +148,8 @@ def film(name, brand, title, lines, shots, seconds, track=None, start=0, gain=.7
     look = lambda x, z: dict(style=x.pop('style', 'clean'), y=x.pop('y', y), size=x.pop('size', z), **x)  # noqa: E731
     spec = dict(brand=brand, title=title, voice=voice, seconds=seconds, hook={k: v for k, v in look(lines[0], first).items() if k != 'at'}, texts=[look(x, size) for x in lines[1:]],
                 shots=shots, **k)
+    if not .12 <= spec['hook'].get('y', y) <= .76:
+        print(f"{name}: the first line stands at {spec['hook']['y']}: between .12 and .76, or the render refuses it (the grid of the profile cuts it)")
     if track:
         spec['music'] = dict(track=track, **{'from': start}, gain=gain, duck=duck, rise=rise, fade=fade)
         if hush:

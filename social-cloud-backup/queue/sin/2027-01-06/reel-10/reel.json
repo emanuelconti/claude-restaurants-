@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-06",
+  "title": "He thought this whale was a mistake.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "He thought this whale was a mistake.\n\nIn a shop in Boston the biologist Frank Fish saw a little whale with bumps on the front of its fins. Wrong, he thought. It was right: the bumps keep the water attached when it turns. Today there are fans with the same edge.\n\nPhotos: iNaturalist, Pexels. Source: The Christian Science Monitor.\n\nSources: The Christian Science Monitor; MIT Technology Review.\n\n#humpbackwhale #biomimicry #windturbine #engineering #ocean",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 3",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "The Christian Science Monitor",
+    "MIT Technology Review"
+  ],
+  "footage": [
+    "iNaturalist photo 722924314 (a humpback whale with a fin in the air), given to everybody by its author (CC0)",
+    "iNaturalist photo 447002666 (the head of a humpback whale with its bumps), given to everybody by its author (CC0)",
+    "iNaturalist photo 722924299 (a humpback whale jumping), given to everybody by its author (CC0)",
+    "Pexels photo 603764 (a wind turbine under a blue sky), Pexels License",
+    "iNaturalist photo 722924325 (a humpback whale jumping, from closer), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, a humpback whale with a fin in the air",
+      "license": "CC0 1.0, public domain dedication"
+    },
+    {
+      "by": "Pexels, a humpback whale with a fin in the air",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

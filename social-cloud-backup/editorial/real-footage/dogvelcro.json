@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "A dog’s walk gave us Velcro.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "A dog’s walk|*gave us Velcro.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Switzerland, 1941. He came|*home covered in burrs.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.25,
+   "text": "Under a microscope:|*hundreds of tiny hooks.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 7.9,
+   "text": "It took years|*to copy them.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 10.45,
+   "text": "What does your dog|*bring home?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "dg3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.41,
+     0.46,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "bd3.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.68,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "bd2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.48,
+     0.44,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "bd1.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.4,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "dg2.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.47,
+     0.44,
+     1.15
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 31,
+  "from": 70.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

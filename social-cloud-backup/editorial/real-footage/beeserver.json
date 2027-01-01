@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Bees taught the Internet how to work.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Bees taught the Internet|*how to work.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.65,
+   "text": "One finds flowers|*and dances the way.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The others go|*where the food is.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Now web servers|*do the same dance.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "No boss at all.|*Would you work there?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "hb4.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "hb3.jpg",
+   "path": [
+    [
+     0.0,
+     0.53,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "hb1.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.5,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "sv1.jpg",
+   "path": [
+    [
+     0.0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.42,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "hb2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.55,
+     0.44,
+     1.2
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 98,
+  "from": 67.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

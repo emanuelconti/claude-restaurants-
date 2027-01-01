@@ -1,54 +1,36 @@
 {
-  "title": "5 motors and what each one is for",
+  "title": "A dog’s walk gave us Velcro.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg",
-    "slide-06.jpg",
-    "slide-07.jpg"
+    "slide-05.jpg"
   ],
-  "caption": "5 motors and what each one is for\n\nWrong motor, and the robot shakes, gets hot or never moves. Right motor, and nobody notices it at all.\n\nSave this before you order. Then check two numbers on the page: torque and voltage.\n\nWhat are you trying to move?\n\n#robotics #motors #engineering #maker #electronics",
+  "caption": "A dog’s walk gave us Velcro.\n\nGeorge de Mestral came back from a walk with burrs all over his dog and his trousers. He put one under a microscope and saw hundreds of little hooks. It took him years to make them in nylon. You know the sound.\n\nPhotos: Pexels, iNaturalist, Unsplash. Source: National Inventors Hall of Fame.\n\nSources: National Inventors Hall of Fame; Swissinfo.\n\n#velcro #dogs #invention #biomimicry #engineering",
   "photo_sources": [
-    "https://images.pexels.com/photos/22491105/pexels-photo-22491105.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/13513543/pexels-photo-13513543.jpeg?auto=compress&w=1600#crop=0.2,0,0.73,1",
-    "https://images.pexels.com/photos/31853334/pexels-photo-31853334.jpeg?auto=compress&w=1600#crop=0.22,0,0.75,1",
-    "https://images.pexels.com/photos/6779859/pexels-photo-6779859.jpeg?auto=compress&w=1600#crop=0.25,0,0.85,1",
-    "https://images.pexels.com/photos/36564994/pexels-photo-36564994.jpeg?auto=compress&w=1600",
-    "https://images.pexels.com/photos/3912367/pexels-photo-3912367.jpeg?auto=compress&w=1600#crop=0.3,0,0.83,1",
-    "https://images.pexels.com/photos/9242816/pexels-photo-9242816.jpeg?auto=compress&w=1600"
+    "editorial/sources/2027-01-07-dogvelcro/dogvelcro-1.jpg",
+    "editorial/sources/2027-01-07-dogvelcro/dogvelcro-2.jpg",
+    "editorial/sources/2027-01-07-dogvelcro/dogvelcro-3.jpg",
+    "editorial/sources/2027-01-07-dogvelcro/dogvelcro-4.jpg",
+    "editorial/sources/2027-01-07-dogvelcro/dogvelcro-5.jpg"
   ],
-  "photo_credits": "Pexels (Pexels licence)",
+  "photo_credits": "Pexels, a hunting dog on a path (Pexels License, free for commercial use); iNaturalist, a hunting dog on a path (CC0 1.0, public domain dedication); Unsplash, a hunting dog on a path (Unsplash License, free for commercial use)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-07",
   "slot": 2,
-  "format": 15,
+  "format": 12,
   "layout": "native",
-  "box": "black",
+  "box": "white",
   "points": [
-    [
-      "Stepper: exact positions.",
-      "It moves in tiny steps. Look inside a 3D printer."
-    ],
-    [
-      "Brushless: fast and light.",
-      "It keeps drones in the air. It needs its own controller."
-    ],
-    [
-      "DC with gears: cheap and strong.",
-      "For wheels. Add a sensor to know how far it went."
-    ],
-    [
-      "Servo: go to this angle.",
-      "Small arms, steering. The easiest one to start with."
-    ],
-    [
-      "Vibration: just say hello.",
-      "A tiny off-centre weight. There is one in many phones."
-    ]
+    "Switzerland, 1941: home, full of burrs.",
+    "Under a microscope: tiny hooks.",
+    "It took years to copy them."
   ],
-  "gives": "Can pick the right kind of motor for a first robot before ordering.",
-  "model": "Ask one customer for honest feedback: best useful Sowld post in OPTIMISATION.md (1 like, a tiny sample); numbered list of 24 December",
-  "sources": []
+  "gives": "why a nuisance is worth a look under the microscope",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
+  "sources": [
+    "National Inventors Hall of Fame",
+    "Swissinfo"
+  ]
 }

@@ -27114,21 +27114,26 @@
     "brand": "sp",
     "date": "2027-01-06",
     "slot": 2,
-    "title": "6 frases para un regalo que no te gusta",
+    "title": "This shop gave you brandy for riding the escalator.",
     "folder": "queue/sp/2027-01-06/carousel-2",
     "sha256": {
-      "carousel.json": "2ee3897f3028458ab3595ac8c4739355052f711189f22c73cdb89be39c5e1895",
-      "slide-01.jpg": "4f6fcb009f271c492c8f7e9b93b5edbe850380cb74eeff85325953c424d95e44",
-      "slide-02.jpg": "6161ed6a076e872302046ece616bcbb9f109cd1ff115318261d4c87952b47fdf",
-      "slide-03.jpg": "1ac7725e44b8658cd08c71c5ca0fc369170b1d2bdec64e06e1a77c8936866b49",
-      "slide-04.jpg": "e908b6a3f458e5934612ef62a2e70c6057633fca57a410623486975ed9de1b6a",
-      "slide-05.jpg": "b905e00fda479a7f2273e634a4a7598ace616e393cd8951932c7d6bfe8c7c6c9",
-      "slide-06.jpg": "54c1b34705af5409d4775a7ce92746973ae9d23409e782f3bade6ea070221511",
-      "slide-07.jpg": "404c1b93eefe69d43f8782c17e24058574f291c79c4aa252b8aedd685126097b",
-      "slide-08.jpg": "2631a5b82f417d8451a0b1b16d360f546d411aa81ffc53112f31cb38a48c094e"
+      "carousel.json": "11eec97b279a20f7d48ee24f53ab47da42dde98ea1be55571fb7546aa83cb972",
+      "slide-01.jpg": "e1b7e29231ff18d7a5d6ea4b927458ade045f896e557f1ee36e8f54d2bc5f1cd",
+      "slide-02.jpg": "08ca88b5870f3723161b445c1ac4accb96c77d5cd058d3e18556d89d3002aa5a",
+      "slide-03.jpg": "8f26f70c824c2a9dfcafcc122d9b3f6a7a26d345dd8d7dcf9b12bb721f5bfe7d",
+      "slide-04.jpg": "550b022fe283a9e482cae8bcf17800421aef82b5f82b88fdf189b9ab84ee87ef",
+      "slide-05.jpg": "8d2196b4da310ec2eb6e84f1b2d9c30f65b3e411d7d20a266e4272b6974ec069"
     },
-    "qa": "Replaces 'Rebajas mañana: ¿centro comercial o tu calle?' (owner, 24 December 2026: posts that give something). 25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list '6 frases para un regalo que no te gusta' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "a73645e60c43aa76202c94023865bfba4f62b3c31789360c1db6c2467f0c511f",
+      "reel.json": "faa99837cc9043265edc19c64ca0aa3e0c585ec3c9e438d90151a7e081bee2e5",
+      "cover.jpg": "c556b2499db5b3c0897923f2d33ebfd38e5af35ccb346c85e2e5e028f5aaefb3"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list '6 frases para un regalo que no te gusta' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -15.6 dB, peak -1.4 dB."
   },
   {
     "id": "sp-2027-01-06-4",
@@ -27213,41 +27218,52 @@
     "brand": "sin",
     "date": "2027-01-06",
     "slot": 2,
-    "title": "Meet 6 robots of the Space Station",
+    "title": "There is no blue in this butterfly.",
     "folder": "queue/sin/2027-01-06/carousel-2",
     "sha256": {
-      "carousel.json": "9942fa2cc007b464b33c194297a92c9119316d6243600a3ee48c34c04a781446",
-      "slide-01.jpg": "c75c74300b51611be5d0d735ec41e6524ba72f7ccef155025b21b0037bc09e1f",
-      "slide-02.jpg": "d7aac1e60a5182ccc080925c412cdc62a5b02e464b862a1f165f0c4a01f538ec",
-      "slide-03.jpg": "28ed4ea109794ac95c8d183c73a446b705b38da1c421d0282ba9ed09af7a6758",
-      "slide-04.jpg": "2907a53e9b99ae843f2241759a1413eb648c52807a8983344051827e27423830",
-      "slide-05.jpg": "b6d16783f20746a97cc86682a85356a05d85d0b30036921522acfdd5d746dd2f",
-      "slide-06.jpg": "5c3a099b6f7b350eaf1412e6f3b802baedb554650bed5c1a6c57f2b33e9fc486",
-      "slide-07.jpg": "fd877f71e9d5598195b1679668f9f02cf3f39b1cc8ca871517effe1071f9fdac",
-      "slide-08.jpg": "5fd9302a6ef6bf173499467d8577a1e24241223d51e6c80dbb12aa22f39e067a"
+      "carousel.json": "8ffa4fdd387a7e7b1a6bbd17e41a774a603a66d58108152fe2e31b16de73804f",
+      "slide-01.jpg": "b764463d2d9f43ab94ce7af2ccdb19c517b37c274c6a2f36a45806260c7a2fd9",
+      "slide-02.jpg": "6172f1d1a2ac6f834fb704a21c4381a58188340372b50d9e55417c4969b65859",
+      "slide-03.jpg": "f42d5aebacf67480582f9d214104a656b198674e1ff3b973152826add2b4d5d3",
+      "slide-04.jpg": "7a955729798c5b2fa1e0fc3acda9f25ae9bfd32b6bf1472047538e7979117cc0",
+      "slide-05.jpg": "1e6a30e600f7661e72420dc7ba680bf81e1b6d30a95662c5b932bf6fcd0373fb"
     },
-    "qa": "Replaces \"The space station's handyman is a robot.\" (owner, 24 December 2026: posts that give something). 25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list 'Meet 6 robots of the Space Station' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "97ff11147b8041c2483c4a215e547c429ee347edb5e6145c6f463d42140eb39f",
+      "reel.json": "bb72a4cc114fba0064dc14d6293e6064a167085e7b946d2f43a2929ccbfa934a",
+      "cover.jpg": "2d0e5390b48ee9476e09d16c989b73f1af942674c004bb3a767d9b6f9925d111"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list 'Meet 6 robots of the Space Station' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -16.0 dB, peak -1.8 dB."
   },
   {
     "id": "sin-2027-01-06-3",
     "brand": "sin",
     "date": "2027-01-06",
     "slot": 3,
-    "title": "5 things robot startups can get free",
+    "title": "This bird redesigned a train.",
     "folder": "queue/sin/2027-01-06/carousel-3",
     "sha256": {
-      "carousel.json": "7690a12495b2d4c13082aa5c827c253e56dce2019df42525cfadbf15510db291",
-      "slide-01.jpg": "fb53bf5dae370683dea757cdd7f55f29d7f30c48de17013d94acc446c609c61b",
-      "slide-02.jpg": "c45752d567e5a307e95a90f491686e3701293a909e9e084c9d15e1fb99939773",
-      "slide-03.jpg": "3d0dbd44cf329ca26294e01ac213cae60a91eb13880a5157497fdd23b24d2d3e",
-      "slide-04.jpg": "34774eaac46eb334548d36c89af78f6469a7c02fd4e812506b6fb0db65ccf9fe",
-      "slide-05.jpg": "40a8545be5242f98d5231bf5418ad5eea77781a75702affbdd5ee0c6523bd53c",
-      "slide-06.jpg": "eac07cbbc8680841e0111869571d207be7e13c631a4f824a0a8a1839dbc9ae55",
-      "slide-07.jpg": "a810dfb3d709bd4b8790f13df3b98edadccb19fd90df55bc7a1e4f758e2f5a6b"
+      "carousel.json": "94e49d60ebb7cd0f0bcb1a4df38cf51da865891b61768d6adad4593fa237c2b2",
+      "slide-01.jpg": "cb6960f2cd690b1456c4372ad1bfb121e0fc0e98d615120092f8d4ac21e3f0f6",
+      "slide-02.jpg": "4c9bba07c32de068681cd130fecafc1991fb941d616743838f20d06e1dc8a94f",
+      "slide-03.jpg": "083c35971406b98e338700a9084c769061ee1de9b3d88023c8414a456301bdd4",
+      "slide-04.jpg": "dcca58cdb2fa4397f1625490a6d2c1938258d105200d7d9a7b39ae34c6cd456f",
+      "slide-05.jpg": "15e1b8c8c72a5d38e4efa62f6893505f57b47e530af0bb57d0ddfccf11d20913"
     },
-    "qa": "Replaces 'Red flag: “We just need money.”' (owner, 24 December 2026: posts that give something). 25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources Takes the slot of the list '5 things robot startups can get free' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "56bce3d795cce32794d8250b25bd0253f3d399d0d8fbf122a85e69476e88f651",
+      "reel.json": "64aad3daf0c63bf9b2eac2b2bc412a813e326a07b4225ced9f6c3f6e81b15ecc",
+      "cover.jpg": "31fbc1dcdb95b6af2c9171c31541ca3bfd4ed41f8293f1ff6edd93a3ad37243e"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources Takes the slot of the list '5 things robot startups can get free' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -14.9 dB, peak -1.8 dB."
   },
   {
     "id": "sin-2027-01-06-4",
@@ -27280,21 +27296,26 @@
     "brand": "sin",
     "date": "2027-01-06",
     "slot": 6,
-    "title": "6 space accidents that became discoveries",
+    "title": "It walks on glass without any glue.",
     "folder": "queue/sin/2027-01-06/carousel-6",
     "sha256": {
-      "carousel.json": "93846e0466c40871dcefa45cb86015e72b04ffd94c18e639cc28339825ae200f",
-      "slide-01.jpg": "fb5777994fd08d08fe409722d4e3d5361c5ad0210e444e74e3231f116d6b64c1",
-      "slide-02.jpg": "8eebfe05762c5a2cf9d741f298c1c7d06ac5e4e66fd8fb8f5971f75ef2850c8f",
-      "slide-03.jpg": "5ca92e2ea30f75b643480d658ecad5f6bfc9ab7f985943b98d5abeaf937622fb",
-      "slide-04.jpg": "df27a7719dbcdc09d2b6ef3f42bf87baf1d228504aca8ee639e1109636a41574",
-      "slide-05.jpg": "27f58d302cb33f8eb00e7ea6632db96423ca1af9dc28d15a58ef1c706ed7d8a3",
-      "slide-06.jpg": "7f4a10f1f2dc8e59e38b3d3bbc10a5d2595fdc749fbad22d3f62ac98121092fa",
-      "slide-07.jpg": "c25eacefe95b3c6f79dd697df352e26da9548767322ae1da24e6682c7e205f79",
-      "slide-08.jpg": "074ac965ea27f88f1ec681fb04a31de781e3ef0aaf07e7a0ed3ba4a56d926c1a"
+      "carousel.json": "ca634ab86c3813abfc9eb4f3cff1aa536fe084701081f2f5a1219b48f4b26b46",
+      "slide-01.jpg": "ae5b6e1f6237a397e56f43d0a1d74a07947e7ff28ebe9c2c3041539c0fcb93bd",
+      "slide-02.jpg": "1a8417771dd1fd1065aacb09eb943461a71a47298b42fd5ff1c8f35542015418",
+      "slide-03.jpg": "978f6cca7c5420fa1ba8929bcdb99a8cee1cb9a7bcd145ac6a12269cb150acf9",
+      "slide-04.jpg": "46d70ae2309531f009cf9fe71e09f62b52cebc3b298ae0cc624a913b9b9618e3",
+      "slide-05.jpg": "59e27fee46c20995d480eb9753ceae999731f2f2d3b587e805f8aca47985dbb0"
     },
-    "qa": "Replaces 'A broken wheel made this robot famous.' (owner, 24 December 2026: posts that give something). 25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '6 space accidents that became discoveries' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "bf95a50ceea9a6abe696fecc213ad1c3e3936824e608a5128f7359d3f6e23ea7",
+      "reel.json": "efe9e714cf9350b8ba94f6d5d2e90a66b55d9630f184797f3ef073b625095938",
+      "cover.jpg": "3239ba357db47d7dd13e7eca4ec788c98acfd6732a023519978c5b74bfac3fca"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '6 space accidents that became discoveries' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -16.0 dB, peak -3.6 dB."
   },
   {
     "id": "sp-2026-12-25-8",
@@ -27546,23 +27567,23 @@
     "title": "Happy hour was born on a warship.",
     "folder": "queue/sp/2027-01-05/carousel-7",
     "sha256": {
-      "carousel.json": "d23a286f9502dc04d23e99b5a174580d228325729f2cb09d774d0bfdefe1c771",
+      "carousel.json": "65aaea3b940b5523db9576b9f0c0a04d68c5dc29d5a60e39fb5eeafc6d9a4050",
       "slide-01.jpg": "b80da37f0db1d92f9eb8682ab3ca9f883548435ddd8726a91d42f8e428f10298",
       "slide-02.jpg": "1afab59866cba03ea4cbf4478b4f81385d458b357bfe25e2f0ccdb25617026a9",
       "slide-03.jpg": "5efd009f12a517d081b3bae2eaa3703332084b55c366af2acd81d1522ee9a160",
-      "slide-04.jpg": "b7fc74be929cad86ad30120289410b56666e46216f70d76fa3f5d9bd89488382",
+      "slide-04.jpg": "50e9fc1df607c4ee273b8ced4710fe20201e50e099af75f83846a1851175df3d",
       "slide-05.jpg": "473a0abb776c2c8cac8bb6483161dd3b66d3b4ab0c8d520e55fe1ceb2a85c226"
     },
-    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet: the carrier at sea, bottles at sunset, glass with ice, words over the haze, gift, profile, finger; sound -13.5 Takes the slot of the list 'Table for one? 6 ways to love it' (owner, 26 December 2026: Reels like the ones people watched).",
+    "qa": "Companion of the Reel, never posted on its own. Drawn again on 1 January 2027 because the label of a bottle could be read; drafts, photographs and finished film looked at on sheets; sound measured, not listened to by a person",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
-      "reel.mp4": "033711c650ce4a62a7a17bc4faa81853c860ad9bcf972b48e083e0932e683e71",
-      "reel.json": "404b8f413e74bd1dfce1753efadbd9050adebad5f43eb1287a435429285dba46",
+      "reel.mp4": "4ee08ba140c890cd9064bacfa67c8ae00450acc1f9996ba806ec65a11a0c122f",
+      "reel.json": "7227a4b9cbc976790d7e15c88e96277414e0684dd374aaeecd251e0d0937db89",
       "cover.jpg": "57434ad441e3845960384a2414417a27b7ad832fed004820694929ece9082881"
     },
-    "reel_qa": "watched on the contact sheet: the carrier at sea, bottles at sunset, glass with ice, words over the haze, gift, profile, finger; sound -13.5 Takes the slot of the list 'Table for one? 6 ways to love it' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -14.5 dB, peak -1.6 dB."
+    "reel_qa": "Drawn again on 1 January 2027 because the label of a bottle could be read; drafts, photographs and finished film looked at on sheets; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -14.5 dB, peak -1.6 dB."
   },
   {
     "id": "gms-2026-12-26-5",
@@ -29143,41 +29164,52 @@
     "brand": "sp",
     "date": "2027-01-07",
     "slot": 2,
-    "title": "5 cosas que mirar antes de comprar rebajado",
+    "title": "The fortune cookie isn’t Chinese.",
     "folder": "queue/sp/2027-01-07/carousel-2",
     "sha256": {
-      "carousel.json": "2e05fe5196877e70910fdd44e5061384ff93585b35a2169b752e09e5ec61dab7",
-      "slide-01.jpg": "d431a00d312a70b5d02733538bbc9a1ca7fbc4ac38d1333a23f38a3e49f6c67d",
-      "slide-02.jpg": "4c3d88c5cd9af8c5b41ed9a1383b5bd93ba5265beb385d5804070548e8750ba7",
-      "slide-03.jpg": "3518c70795a1a2552c190c7e4627b60cc423c5476097487fe048cab7f3d652d0",
-      "slide-04.jpg": "c531aaba07afa924dba5ceac4b7a946763dd49099df9e1337eb5883431368193",
-      "slide-05.jpg": "1a90c53e8462343c0042dd9dfaedb1ff82a9f202ca8bcec1bac84ff03ec9f33c",
-      "slide-06.jpg": "2d30b5acfa9b844099e0ba22174b80fd8478bc717f1871fb569a08a1682b1e9d",
-      "slide-07.jpg": "19810f46787c237567b5f1bc608f1b0f90c7f3134501d41f4b27414f7a7ec47f"
+      "carousel.json": "053d07c997cdd841f4816a83c7ea6aec0dc8fe8fc18630b42479875c0f0d2806",
+      "slide-01.jpg": "6ca68c758334e1fd037263aa8d6ff33ec62f4c1d3b3ab1dee68a42ea0fa87662",
+      "slide-02.jpg": "0cecd9a7b8b6b7cdaf9510a7c03488d535927209187ea9b7721202219f2b914b",
+      "slide-03.jpg": "2e78c35974903a816eee47882efa9656c5e8e5ec9d2ff90c893b5dcfbbe5384b",
+      "slide-04.jpg": "8af330d56f1255d390f3a90ae9eb4519449574b6e93b3518405f8cbbbdbe6446",
+      "slide-05.jpg": "2d2770d304141050bbfcd9d3cfec8987d367e65a8985a0e695481561dcaa3a8e"
     },
-    "qa": "Every slide looked at on a contact sheet on 25 December 2026: photo fits the line, words off the faces and the subject, facts checked against the sources.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list '5 cosas que mirar antes de comprar rebajado' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "ce97f6a608e129bc22d96888d3ac1a7188b6d6b50087bf1da6e59a4236bc73ba",
+      "reel.json": "75f33c8cb97f559ab049954be4f1895f4d67c026b45ca7ddb13791cba4147368",
+      "cover.jpg": "b2ad2204338222ae568daca58ddfd092fa8518ac089a7c1c0ef0b75b674a7e0c"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list '5 cosas que mirar antes de comprar rebajado' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -16.4 dB, peak -1.7 dB."
   },
   {
     "id": "sp-2027-01-07-4",
     "brand": "sp",
     "date": "2027-01-07",
     "slot": 4,
-    "title": "5 tapas to order on your first night",
+    "title": "He put guards on potatoes. So people stole them.",
     "folder": "queue/sp/2027-01-07/carousel-4",
     "sha256": {
-      "carousel.json": "1ddfd7da2e676d6665cbcb663c4d7b31a9f6ce34aacb7a11bbbaddd92cc798bb",
-      "slide-01.jpg": "0cb79e3b51ff9ef0e935a33a06cf39dbd9571edf7e3d4b4ca9a03aa8d3b343c2",
-      "slide-02.jpg": "3d9fa3139c8715ed586ef9ac69e18caaf2d532d6e210daeecfb0bf2e2f91845b",
-      "slide-03.jpg": "1c45166d34a3081be28f8e9b303eb886ea9ab9cb939213248a0ebd19d9826b6b",
-      "slide-04.jpg": "0ed96a054e8d1ba481393e99b80eb570cbb12f61a615d18f38808ef79645e975",
-      "slide-05.jpg": "8f89f652fd79930de2cfde8f0f47f2971e937c0adb05a58a230e638ea2cfd4b5",
-      "slide-06.jpg": "f59834c8dda771272e5d97153fdbd83daeb07391cea709049c0c3d4b3dbf700b",
-      "slide-07.jpg": "5a91ad62359dd59487cfc30bf19950579dfbb2c2dee7ab0ccb6277e2a857b6fe"
+      "carousel.json": "57f05b96312181f750d74d39c7310ce0b1963d9ae9273dc9ff76881f39ca4641",
+      "slide-01.jpg": "c0c99771190ccf0062f9eca03554652263cd0642a574a7d595d75e176eb550a9",
+      "slide-02.jpg": "8bc082a03257f533cfa778af844575e5a01bd85c8ffe517f2629ef92fa95b933",
+      "slide-03.jpg": "04b65fdbb78a9940e43b6756c7dd488b0f38756fa9b0e57b500cc3b2cc6807ab",
+      "slide-04.jpg": "322d16b43449be72db708f8195349855de307354e4c204d294140ecbc7d0b957",
+      "slide-05.jpg": "8de6409f0120b0340f431c5bf7eb512fd6e792038d88d4f88610c988917ccfe6"
     },
-    "qa": "Every slide looked at on a contact sheet on 25 December 2026: photo fits the line, words off the faces and the subject, facts checked against the sources.",
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list '5 tapas to order on your first night' (owner, 26 December 2026: Reels like the ones people watched).",
     "market_timezone": "Europe/Madrid",
-    "publish_order": 6
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "69dc751654e67c6ff6e5860ef654fc1fceb91b319904a1815fd4f5477cc26a9b",
+      "reel.json": "cda888329bd6e3ac5a1024ff14a40ca8ac79417518d88472d3f18f455b88de18",
+      "cover.jpg": "9cf2ce3bc853843c3c849d523f3088609816abf074426c139d4e3d5fb4b70e79"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list '5 tapas to order on your first night' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -17.5 dB, peak -2.0 dB."
   },
   {
     "id": "sp-2027-01-07-6",
@@ -29210,60 +29242,78 @@
     "brand": "sin",
     "date": "2027-01-07",
     "slot": 2,
-    "title": "5 motors and what each one is for",
+    "title": "A dog’s walk gave us Velcro.",
     "folder": "queue/sin/2027-01-07/carousel-2",
     "sha256": {
-      "carousel.json": "90bc35e8b94f59e8022bfc421e818274e7cb336482798a6fe5ed0ff5cab762ba",
-      "slide-01.jpg": "abd5867af5c48c7f2bbf930ce4406cdf02582a8426e4cd26d9c5dd00f5245bb8",
-      "slide-02.jpg": "de384c212bbfcebe77ff89442ea2be305daa9828a064dca335d6eada4c71028f",
-      "slide-03.jpg": "8d53cf1f28d446dd65423fde3cd661a7b01d83b9ca06b16c6b2a2f6b34fb2168",
-      "slide-04.jpg": "656f776db67b8b4fdfaf8bf16a6766b63359abd185af61ef3e7e0bc80651dcf3",
-      "slide-05.jpg": "19de399ba34eceac79258f99c5242c6d9ed415893b75df2bce18770aa94eadfe",
-      "slide-06.jpg": "87c8e34135692c1b03a15dcf3686bf8ac582bd8ebba58b3d58a8faab0006edd5",
-      "slide-07.jpg": "05e9498873c2d41956c408b8848fa7ed01103cd4b48766537764f5d7464de39e"
+      "carousel.json": "4d499caaafaf5107c5a759c539cd572201a972688bfa0c16072fae0c05d78adb",
+      "slide-01.jpg": "db959c05a5932f84db32de49de9ddb21c86307fc7c4513e9be7f4e1f55739e69",
+      "slide-02.jpg": "1e52bd1ff7ac762901cbb6e386a921505df4aa7ec5a9f7b59760c4c003ce9d30",
+      "slide-03.jpg": "a4c2b8cb1f5b5566c54290b2a4c1c9eeaaaffe6ba8eff76fd11e0b95e41236e9",
+      "slide-04.jpg": "f1f6baf87d3d46da3266000888053853238d7e4c42121e473c8a240838fc32cc",
+      "slide-05.jpg": "b3d430f5640938f41124eae390dfb6f0dbb8cf0083e96a343a71804e297aab52"
     },
-    "qa": "Every slide looked at on a contact sheet on 25 December 2026: photo fits the line, words off the faces and the subject, facts checked against the sources.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '5 motors and what each one is for' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "aaf19c541911aeb5b8c67db2ff5b0081a1880de2644d12b553853b060cacc9db",
+      "reel.json": "db695a2ad64331b86d8805cea16b28802b849bbb559d8144d9c0bdaaf8886a73",
+      "cover.jpg": "5dc8e387407f6fcf156e18b19397cfbe9fd6b4c0aa0cf4c02cd8cac6a4d0bbb1"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '5 motors and what each one is for' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -15.8 dB, peak -3.1 dB."
   },
   {
     "id": "sin-2027-01-07-3",
     "brand": "sin",
     "date": "2027-01-07",
     "slot": 3,
-    "title": "Order parts now: 5 checks before Chinese New Year",
+    "title": "Each of these arms thinks for itself.",
     "folder": "queue/sin/2027-01-07/carousel-3",
     "sha256": {
-      "carousel.json": "995260f8ddee59ad5fe017e4ec1b178c29934deff22b99c078c54057f3420979",
-      "slide-01.jpg": "a2e197702f005d8a8ba1693820e9615d588add83845045e1292ad2fe8aa2d05c",
-      "slide-02.jpg": "d5c76942c6157c004c032ee784aed238d30fbd4b301575ee683ddd894961b4e3",
-      "slide-03.jpg": "4ff91dafd415fb3ed840e7363fe56cb766842aae78ce28800abc202150868e86",
-      "slide-04.jpg": "eef002fee0ba13b6e04552858760bd16664dd7e5a9f008833fd96cf11f51686a",
-      "slide-05.jpg": "ae0f01b2de134f7f5cad602fcc73e2425867cd9f13a6e731414020ce2fc607bf",
-      "slide-06.jpg": "dcb03aa10374728b3387f34d27b099bf53e852e607fcf6b154526462ee920c78",
-      "slide-07.jpg": "9437ff994c2dccc7fa241d6dc752c35649849c26a82baa4b90bc73a1b79a6ac2"
+      "carousel.json": "268ee629a281cef75af81495dfba46781c2add9033de596e0626eb8756ce011d",
+      "slide-01.jpg": "b428eb0625839332249a53b342d8301018b7298ccddbf56c55a1775b3da51c31",
+      "slide-02.jpg": "a5558bfb265018e1cbc8788cf775ecca16f5049b18258d8ebcd2bdf3c7fc9c5b",
+      "slide-03.jpg": "0e6df35e8c392ecd93d8aad77da62f2673978037594c76da8f2c8e9263452e8a",
+      "slide-04.jpg": "6c426bdbcd67dcab721e337562e5a48b862aa9d6ccb83bac9c2625af229f02b1",
+      "slide-05.jpg": "15d835f667df4167595c349809f93303ed7e686988fe7fe50c48521557bd2d9b"
     },
-    "qa": "Every slide looked at on a contact sheet on 25 December 2026: photo fits the line, words off the faces and the subject, facts checked against the sources.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: octopuses whole and sharp in every picture, words above them and readable, last line a question; sound -14.0; facts on Harvard SEAS and Notre Dame Takes the slot of the list 'Order parts now: 5 checks before Chinese New Year' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "ccb13724354bd88db8f2904b94a30cbb126cbd4455b1df0333954b203e3e9659",
+      "reel.json": "5e594d04b764bf0adfaa9efe34d71a2b0e5ba6d03bdbd53bb4902ed4d59231af",
+      "cover.jpg": "91259f04e8720ec0c46cb360f122b68037409543bd2d5125ff043a0c33c4287e"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: octopuses whole and sharp in every picture, words above them and readable, last line a question; sound -14.0; facts on Harvard SEAS and Notre Dame Takes the slot of the list 'Order parts now: 5 checks before Chinese New Year' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -15.1 dB, peak -2.3 dB."
   },
   {
     "id": "sin-2027-01-07-6",
     "brand": "sin",
     "date": "2027-01-07",
     "slot": 6,
-    "title": "5 signs your prototype is ready to show",
+    "title": "Lightning hits this tower 20 times a year.",
     "folder": "queue/sin/2027-01-07/carousel-6",
     "sha256": {
-      "carousel.json": "d2b13f56ee63c9de141eebd5972ee7f3401cc960c32e7da64b32c97bed9f0e0f",
-      "slide-01.jpg": "3c3fba27db100d9d647e7de02d633e050f22938a4ab31266e12d7546c18b0cab",
-      "slide-02.jpg": "24b6d4b47e0d5c1abba46c88a6363006c48c4d7985506ad2cb1f8d6ae769db9e",
-      "slide-03.jpg": "b1a85541e0ce25c993f829c2ccc24627460344a06d1dab74dca116b3ce19a5d3",
-      "slide-04.jpg": "fc9ffc15e0aa0b1041596b19ca2b3d0ce293f04ef6526b201176025e8e41adee",
-      "slide-05.jpg": "ace1f4ef09d277de321fe2203223b7a3adb2ed1a6b14123accac877d8ba7e7f2",
-      "slide-06.jpg": "d3be5a01be1376776829b10b19163538d8dc51996d91a91dc4c6de97b4ff0837",
-      "slide-07.jpg": "e923758120326ab54d5ea26789bcf922f8f598b7d9dcfc992448f1c0dfb9fbdf"
+      "carousel.json": "8602a14f6a4e8bd287173ad6196c22b653b729a1d9579beb6905318c2718e0d1",
+      "slide-01.jpg": "4d4d43cf5683ac583079428e2cb357dcc19b0f3f6404c12e685f99d7d116dc1c",
+      "slide-02.jpg": "c3921a723278fd428a8f02f61f9a1be5840f013a47501f760527893fdb9279b0",
+      "slide-03.jpg": "c9ee8b7da94d933c3ec40dacc6b02b0e3a16778ed0441af04aecb76b047615d4",
+      "slide-04.jpg": "892d72dcb06e504026afc5c98e9841f26fcc3dc429f6813ce6fee056f9b9f2bc",
+      "slide-05.jpg": "aafff351c14861baf9ca3b678e5a96ed16f10c06301cfbbaf9ff6eff1f48c715"
     },
-    "qa": "Every slide looked at on a contact sheet on 25 December 2026: photo fits the line, words off the faces and the subject, facts checked against the sources.",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '5 signs your prototype is ready to show' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "311af8ccd1b046af87b7d8532077f32eb28bd7cf4e928a1b10d876f41e3352df",
+      "reel.json": "ea18e70cf81f4af1c5b097eeb4418f74478c9f394e7356f73fd0e85881266715",
+      "cover.jpg": "d0fe5a5fe8b2c727ad04781bbd77eb228643409ccca0b94a26dbccb66b9a9786"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '5 signs your prototype is ready to show' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -15.2 dB, peak -1.7 dB."
   },
   {
     "id": "sin-2027-01-07-1",
@@ -29322,21 +29372,26 @@
     "brand": "sp",
     "date": "2027-01-06",
     "slot": 8,
-    "title": "Mañana se vuelve: 6 cosas para esta noche",
+    "title": "A storm sent them back. He added whiskey.",
     "folder": "queue/sp/2027-01-06/carousel-8",
     "sha256": {
-      "carousel.json": "d4ea6940300a33ce1e947dd33b22e104cb8ae81cdde56ccb0a01c6dfe33b8463",
-      "slide-01.jpg": "420b7a6deb693df001ef7224e0b87967d5536331652422530069670d49626c38",
-      "slide-02.jpg": "462eb424834397ff41df897703e18ae31a273a7f160540e32c9570f11036a6cf",
-      "slide-03.jpg": "52667d2d36d7066323d33468cfd12cb9aa7f70fcc936caed475e9132935723a7",
-      "slide-04.jpg": "b27cf3bb1e03de3ae8feecec73caeb35737088fb6fa625fbb9943c4c4fe77c71",
-      "slide-05.jpg": "549a77425b88a8cd41502d93061933bd9fae0fdc599a7d5bddedbec4c5e37190",
-      "slide-06.jpg": "5e76f117657847f224e026217e9525ba62e2823a5c153c2cb8a7279f05d57dc9",
-      "slide-07.jpg": "d511b2a04ceee7dbe57d175b00c4bb707860ed205980776d751c2c4aca5149f0",
-      "slide-08.jpg": "3376b1d86b864a90e4c15d00e960c48940fd2e61cac4cc4be160a4059587424a"
+      "carousel.json": "897bddc372e74d3b6a718c3e76a13111c5231816d571012d8f7f9a2a487b8de4",
+      "slide-01.jpg": "eea5f1a7297c9484b687c2505dd2600eba3f67ae230b75982187b1e5f43c0b6c",
+      "slide-02.jpg": "f1f2d9072c6ae0f2a16540fcd7f70d12fbe251fe11ad06b158cd5a32beaba906",
+      "slide-03.jpg": "003547dd3bb0d13469adab28c07789ba2543612d1529685c6b8e1ca8030fce36",
+      "slide-04.jpg": "3a225a9d929c9ed4ead3a7e95be550e870e69c9a00d70064df35829c88997165",
+      "slide-05.jpg": "8c07d1af344c1f645b61aa4af294f794c5d5144ce4292a5493e52aa582646e69"
     },
-    "qa": "25 Dec 2026: every slide of the seven lists looked at on large sheets two or three times; words moved off faces and hands, one small brand on a tag hidden, facts read again on NASA, CSA, ESA, JAXA, Google and the five offer pages.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list 'Mañana se vuelve: 6 cosas para esta noche' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "e0d55f94f828aaac415f146af873df31ff26e61bb1a481c62b151aa19a9d1a93",
+      "reel.json": "1371e9a35d93715e0e8b910b40af92b7bbc5a4d8943292b25959d7f484254e0a",
+      "cover.jpg": "0db217b40c2129cd306e7ebd4f6197e11a3a23160562b7dd5816e550a2554752"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person Takes the slot of the list 'Mañana se vuelve: 6 cosas para esta noche' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -15.8 dB, peak -1.8 dB."
   },
   {
     "id": "sin-2026-12-25-2",
@@ -40752,23 +40807,23 @@
     "title": "Restaurant stars were invented to sell tyres.",
     "folder": "queue/sp/2027-01-13/carousel-2",
     "sha256": {
-      "carousel.json": "a98a9e7ef843175ecfda7d0ce628be24af2558ebaf24b75904e57a77e142b42d",
-      "slide-01.jpg": "7f18e839982dd5f5cb4f0215489ebbae4eaae09ba734170b336308070f8e3e60",
+      "carousel.json": "409c446c36d95959f907704d06ce8c57914352203f30cb73b0498a9b19a69f96",
+      "slide-01.jpg": "a2c3910ef93f0fe155132a87148755637016d4fcc5eefb556bd21bbe10d06ca9",
       "slide-02.jpg": "767fa3e7d2ab877c65fda949d188f6aea8e2bad40f8506d66f02d5e2aca0352d",
       "slide-03.jpg": "d73c96db97d1952d0d998829340b4591a2fa3c065a8578ca39253b219752242c",
       "slide-04.jpg": "6d6955df932918290a6fb5d510833778229dfd128848f91c8101d28575581202",
-      "slide-05.jpg": "b7a4f8c907009dd28c9f07115930e1b0bf944ce4d2ab0197f45ae8b4aa8bef22"
+      "slide-05.jpg": "39a44119e340358d5cacd72e4b79a7202bfeddf6753ffc363ef480ed86c6bac1"
     },
-    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the dish in the dark, the car, the kitchen, the hands; words readable, gift with a dessert, profile and finger; moved beside another post of that day",
+    "qa": "Companion of the Reel, never posted on its own. Drawn again on 1 January 2027 because the label of a bottle could be read; drafts, photographs and finished film looked at on sheets; sound measured, not listened to by a person",
     "market_timezone": "Europe/Madrid",
     "kind": "reel",
     "reel_dir": "reel-2",
     "reel_sha256": {
-      "reel.mp4": "c5f45ebcecb6985e6fbf2b97b31169c6762368d3202d343bb97d8f875f5be21e",
-      "reel.json": "0ba7a50954c6537d9a9833d052b14597e468f2e2cc9c734598a1eff469155526",
-      "cover.jpg": "cd2a494a999a7bc70650c06b25091e28f236b2a314eed621283c2cc07b7d2e31"
+      "reel.mp4": "42cae2294a781d9fbc20c265c7ff529face8681b49a0184462424ddce00db82f",
+      "reel.json": "5fab5f7ecdaab920bc779eac4b043e3ada993604046e925c58c5e6e3acd4a80b",
+      "cover.jpg": "7815195527fcd5e4d55a5aa471a360d43a2af69481877a90f74ff1f1bb7841a6"
     },
-    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the dish in the dark, the car, the kitchen, the hands; words readable, gift with a dessert, profile and finger; moved beside another post of that day 19.7 s 1080x1920 30 fps, mean -14.4 dB, peak -2.7 dB."
+    "reel_qa": "Drawn again on 1 January 2027 because the label of a bottle could be read; drafts, photographs and finished film looked at on sheets; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -14.4 dB, peak -2.7 dB."
   },
   {
     "id": "sp-2027-01-06-7",
@@ -40795,5 +40850,707 @@
       "cover.jpg": "ad9aea24004d06b58fffd282dffedc22fcfe4bf2ce475c6d953c2b2c26056bbb"
     },
     "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: croissants, the Eiffel Tower, dark words on the pale plate, a dessert as gift, profile and finger; sound -13.9; facts on Smithsonian and Europeana 19.7 s 1080x1920 30 fps, mean -13.8 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sin-2027-01-06-5",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 5,
+    "title": "This plant can count.",
+    "folder": "queue/sin/2027-01-06/carousel-5",
+    "sha256": {
+      "carousel.json": "d3741f73cc9299a0008de0c59cf546fdc71065168235ed5a5913747f57567bd4",
+      "slide-01.jpg": "328d64d6072d6185ac7719bd3f416297fdd19e17a2966fa2dda3985384e2274d",
+      "slide-02.jpg": "c2f72f4e8cf60d92ea32a9631f6bd1481d434eb8f34310ff86670768a527e015",
+      "slide-03.jpg": "381a19322d91bb9e295ae7bdb75996a1b3f4403acaa186ade22454eb6071462b",
+      "slide-04.jpg": "078bcffa44e0816fb993f5eddd57ff80b4bfea62d3a911e0d94d15b40578bdfd",
+      "slide-05.jpg": "394db43c5b641a8cc615a2f64279519284b6cc497cb6bfb1edc331ddfaf66abd"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "f80dea96609ba6a084b40aaaa35aa03b684b869f8f0e834c7dd7958269645a5b",
+      "reel.json": "233fab2bf7bcd75e3c762f3ca6842a6cf2f31e9b198418946791752c3f055949",
+      "cover.jpg": "b8f27d141b9670772e8114190afc06e32c6ca5f9da059f2ade4d23f7e73a208a"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -15.7 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sin-2027-01-06-7",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 7,
+    "title": "This slime drew the Tokyo railway.",
+    "folder": "queue/sin/2027-01-06/carousel-7",
+    "sha256": {
+      "carousel.json": "874161eb1f2771428b1740b225183fe8a43db028b43f2a77402f67818f2e917c",
+      "slide-01.jpg": "dd7f2ed0d2c7b5efe3acbcb7f7c5ea445b6eb6d03ff2127e137cdfca7b865981",
+      "slide-02.jpg": "9c37d30897a260e6b3ab210e1d05253bf85788b83c67d7637d6e764dc04d1994",
+      "slide-03.jpg": "74fa3694bc4d45e5f6f7015f529e3e038045f5adb631af55a4ebae9d1bc6b59a",
+      "slide-04.jpg": "5bbe410f5a20c3dd4a9415204095c5b99f0bc40b04f6e5fc33a311f5d7cb5525",
+      "slide-05.jpg": "77e53d05cc3f616f092732f85e86273b9b4778f45eef09c009c1732674993c53"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "27022e7a504ec2bf9b94b52a14d09aca685d3c6537b3459e862745271dc55744",
+      "reel.json": "6bef9dc2909ff60c62c11e7fce657f36334c519e51a0af744e73084d955ddee5",
+      "cover.jpg": "fa6e11cbfbac122572ff65588992ac50bf6d48aacc2a7193d6ca5772120ed80d"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -16.2 dB, peak -2.3 dB."
+  },
+  {
+    "id": "sin-2027-01-06-8",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 8,
+    "title": "This face taught robots to see distance.",
+    "folder": "queue/sin/2027-01-06/carousel-8",
+    "sha256": {
+      "carousel.json": "4d0a56dc7e1894a2cabd14607b92cab8c3adab600aac07e22417aeb38132e7c0",
+      "slide-01.jpg": "726c27575c20e2ef33dc64eaf1e331d0b83dda3ac855abd28fd554b156b5a3c9",
+      "slide-02.jpg": "51e16af9c98e28f37115bf59ea482d0db7f2549f54469c0753131af23af58e42",
+      "slide-03.jpg": "51a1a444c37df08afdef5e3b8e0a9d6381a7380c698922ded9bfecf061a3b0f2",
+      "slide-04.jpg": "e99648d5fc6ae0ef5255f2c4f143afe7e5c7427decd0c595614f480e93a33853",
+      "slide-05.jpg": "7510346acda12cfaf0a7498acf8dae72444526080b7512b3bac976582e8fdb45"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "a25f8dbcb0d031fad4b8d6816d9b31cbcb6f24dbead12d3a738bf3b1adeb1a3a",
+      "reel.json": "aa43a130843262b54413c7bc019eddcbdbcb57b99adbe6d664ac68950f173fce",
+      "cover.jpg": "54fd8ef09971e7369102a59be304fad7fbe9226e32d79d13106dd1498fb5a150"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -15.7 dB, peak -3.2 dB."
+  },
+  {
+    "id": "sin-2027-01-06-9",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 9,
+    "title": "This shrimp punches like a bullet.",
+    "folder": "queue/sin/2027-01-06/carousel-9",
+    "sha256": {
+      "carousel.json": "92c11da51f7d517b6a4db70a2180a8f9df641fac59bca690f4d358e8cdd6231d",
+      "slide-01.jpg": "0a0af94913429b9770cca66933d8eaa2bb584b95095bbff5ef704dba7e86f6db",
+      "slide-02.jpg": "dff965f28fec8f8b22966f5aca62dcec821b0aed27978a2264f49810bda0a4eb",
+      "slide-03.jpg": "05b57c12e600ddc6101671fb313d34abf7e9c3a099ce0ec9a34d18dde33c8bf9",
+      "slide-04.jpg": "8f7664b67e3dde40b654680f290a2c1c20f201fde4c4329d5b79f50ff8344b8d",
+      "slide-05.jpg": "eeed16b561f328dfc02283145f1b0153ff8449cd722a8a0e7c2ab7abfe417922"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "11a5d0f2965d01e2fb89f1b4ee403853471ebec54f51d6c4a91981eaaa6508fc",
+      "reel.json": "53dd04017f57c4215d5021becc82cbb8ea7e2afe39846edc538cf91eadf5c865",
+      "cover.jpg": "fec27100080f03e8f388b579e9147916bdfe5937022bfabf3b0c0aa72ed785f7"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -16.8 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sin-2027-01-06-10",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 10,
+    "title": "He thought this whale was a mistake.",
+    "folder": "queue/sin/2027-01-06/carousel-10",
+    "sha256": {
+      "carousel.json": "0be196f94821c6193c4dffd019e9ceb89da4bd89f2c5612c5b102928fadf1e4a",
+      "slide-01.jpg": "a071be27d764cf88d6945a18fbda31a0ecf5def0e2feaa647540da5e75a3d756",
+      "slide-02.jpg": "3bd7a0d79065f7b0538fd63641bb080c02ef985599cffcbd5941ae3b2c3d6d27",
+      "slide-03.jpg": "58158944bc414e323ac1df7301a98f6ccdc2068ab1c7a5a2f26c0ab11b968e43",
+      "slide-04.jpg": "fe9b2538a90cbf8bcdabb4743f79c3e16f1aecd3eae6678e037dedba36623aa8",
+      "slide-05.jpg": "d0c63231033ddaba54b454c48ff977c372f78164e06b81aff0624f156360307e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "2ab1b4847f1404bc59f944d120180ef1a7d55f45c0a95ff64b391b96a892cd64",
+      "reel.json": "02ca05f650d21de3d88cef6d1f52c6e803b39acbb419323c0b98c871db83cd1a",
+      "cover.jpg": "40f874a07252ddc0969f2cd94c3abce37c1f17214043c21dcd317779f419b256"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -19.4 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sin-2027-01-06-11",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 11,
+    "title": "This bird flies without a sound.",
+    "folder": "queue/sin/2027-01-06/carousel-11",
+    "sha256": {
+      "carousel.json": "c8fcdda9137a568a823582957c67f0eb28225796c8121c9afee5bd477b8f0fab",
+      "slide-01.jpg": "6bd1b3c8e1da77b60d1536b4e592bc54fb6c5cc8f161b32d7a12a46f9d8ec0d0",
+      "slide-02.jpg": "db32002fb491492368c5d899a8ea7708906bea791079698737e20e050652063d",
+      "slide-03.jpg": "f4d7f53e8de614e56b2ac515d3a2e6eb5c4988109a81e88912d917c32fd7e5d1",
+      "slide-04.jpg": "66bba868df2dab7d821f627642bd6b56841081c5e485fa0ecb1c7090f247acaa",
+      "slide-05.jpg": "692bc17e1d13ca7e7b1a5b813d763a2fbb9c4c5aee51b2289eb0611ab2a2389e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "37b0e89d746b254fe88a99476acb317defa52a5306b00bce8e678edbdc45f19f",
+      "reel.json": "3ebf40e949dbe450085d6599cdfcfd63d683daa0240db5de0b8468c1a80f4920",
+      "cover.jpg": "51e3d7d19d7763f6419fc604b611d6867d2bb756ba4bf5f90869e3211ad606a1"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -17.8 dB, peak -0.6 dB."
+  },
+  {
+    "id": "sin-2027-01-06-12",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 12,
+    "title": "The best hunter alive weighs under a gram.",
+    "folder": "queue/sin/2027-01-06/carousel-12",
+    "sha256": {
+      "carousel.json": "d38ab853386d45202817e3d26dca3746500fa1cd67062fd5789351b132b523ed",
+      "slide-01.jpg": "8829c51933f342d9895a98092b5a7e653e4407267cec3219a076a3a217df7dc4",
+      "slide-02.jpg": "339f0155233f720b90a614c8ae597546f3b1424db52a10be06caa02aa4d9e04f",
+      "slide-03.jpg": "b4b89582fbba17af2df1766218e51ca8f321ae2a9e297887cf2392f90ed454e1",
+      "slide-04.jpg": "67d6a5bf78c83a39ff76e71cbc477cc07b082f4205e7f1eba21c3e099acb515c",
+      "slide-05.jpg": "307225925e51ba4f27e91f45341d6eb43b98779afe108eead3fccc5bb28b861e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "eea45fb6fa61411c9c1aacd384430720603262ae6ba8cbd282217861fab0a2db",
+      "reel.json": "3707e11f7ac223a9b7dd955d48e0081b02803179a5d63c29490f9220e26f16cf",
+      "cover.jpg": "4ec708ae428dbfd80a0c4de6a6f08f603252d3ae417a75d60a142109292a4c38"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -16.5 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sin-2027-01-07-5",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 5,
+    "title": "They built a car shaped like this fish.",
+    "folder": "queue/sin/2027-01-07/carousel-5",
+    "sha256": {
+      "carousel.json": "39f0bcd26f9713ea3ee42360be149e3f6c8a66108c067bd4062258d147f0bc16",
+      "slide-01.jpg": "dc52a12aa288fe876c82b8ea85559b03328b1516bb0896bf5514034ca915ff92",
+      "slide-02.jpg": "8149f7e0bf3faa716964a681117ba9da59661d3fa6d025063b0c2339fc484d09",
+      "slide-03.jpg": "23f7a29a08c9681ab15b898f2a83f0b4aef6be3f7e68b25f49e9159c960e3055",
+      "slide-04.jpg": "c19ced3d04b8638f173a8d07d6a4d0d8f3c93d8e72c6baab159070824ce102e8",
+      "slide-05.jpg": "5d1261eecbb63b506ebcfb6069d904f6e057a003e5f57905a375f8827b3be0e9"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "e413a35c9d59db49f7e1d67516b30c43f9bf1fa0918364298ff6e172d35ac7f2",
+      "reel.json": "029d998c4691d7d5f72899e4e50db0aa6df41bf7c2520186031e1fb2fe4daa48",
+      "cover.jpg": "2e57c533bce0a4f451ce7653e04860a38b514d5b8d380233f92db7f771bc8c7d"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -18.6 dB, peak -0.6 dB."
+  },
+  {
+    "id": "sin-2027-01-07-7",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 7,
+    "title": "Nothing can hold on to this plant.",
+    "folder": "queue/sin/2027-01-07/carousel-7",
+    "sha256": {
+      "carousel.json": "7785354e2b4cc9d05a61e2eecbc80f49ededd0f634011f2d2257a158daf359ba",
+      "slide-01.jpg": "ecfb2bfd59bf7325956c4184756d9f9032dd03286d3c12a9486cf5234276292e",
+      "slide-02.jpg": "fc7fceb9ea11bf5fccd08c10e0cc4415bd03579b23a4899da8757befec014541",
+      "slide-03.jpg": "21b23eaf0aec62e712bcb8f912c943a03bc0ed1eae783fbfb7ad161f0e23126c",
+      "slide-04.jpg": "ce6755da0f365a81d44ea14598df1d162ee6c8cea2458dc701c7ab5484322b8d",
+      "slide-05.jpg": "aea12fb2ef9024e5589f0da87628514170b68430c2d9e9f02b3678496e963631"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "18ae2bd8bf0becf5e669a44c548adba9c19e64a47c2487368c58420f68d80f9e",
+      "reel.json": "8a43e47f576f78f9d3b8dee238d27570591c408b88cafea836cf7cbd197b5660",
+      "cover.jpg": "ed9d38a46eefa1ca0a10b3bd1e9a67de0617cd293207600bb64c1a601e321e2a"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -15.9 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sin-2027-01-07-8",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 8,
+    "title": "This leaf can’t get dirty.",
+    "folder": "queue/sin/2027-01-07/carousel-8",
+    "sha256": {
+      "carousel.json": "d6ecf8c4a693322036e822700f3c5733cbcea4ae09bff5de1fa684f1dbbfde1e",
+      "slide-01.jpg": "9ccb6802b8354a9d8041f07b9806f940576c72b44423375bc022e20b53808389",
+      "slide-02.jpg": "be338f7a604e4aa606a1aba5d9578ad362a56502352b2a52e405af0bb887f2ab",
+      "slide-03.jpg": "a26e8f2d42fa48c9a209786ddf4abe71bfb9c6b156e7a25c1717f513fe03d1d1",
+      "slide-04.jpg": "69316dbc5ba46bdd3200a8d9f894e4735aa7dc591ca9e142db9ee7652dfbd714",
+      "slide-05.jpg": "1e8677620da762160bcff09bc13fb850eb40b723f72314714cbb15dd9b022eec"
+    },
+    "qa": "Companion of the Reel, never posted on its own. watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "ff32372326f53bc701cd1aae4fe6be4c57b6afca1bcb05326d560651393e1862",
+      "reel.json": "016e77d9f13ebb36c029db8710d8fc99b741658249aefafb61beb8d780f1eb2f",
+      "cover.jpg": "069ce9c7a7fa439d551f28f98300e51d649da3dafbc88e51a5eaec2bd9af6f6b"
+    },
+    "reel_qa": "watched on the contact sheet of the finished film at thirteen moments: the very animal, plant or machine in every picture, words off the eyes and readable, last line a question; sound measured; facts on two sources 13.3 s 1080x1920 30 fps, mean -14.9 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-05-9",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 9,
+    "title": "There is a sauna for every two people here.",
+    "folder": "queue/sp/2027-01-05/carousel-9",
+    "sha256": {
+      "carousel.json": "120f1caed59d69037f7b166b7775a68264583ffcf736dcb6c49cee8d4f1677c1",
+      "slide-01.jpg": "2e2328e20686d1282ee20d9f5eb6da0dc74d34450d27e7b2d055f660f0e98405",
+      "slide-02.jpg": "b26b9694b5e3d71e2c4414755f29afbb252510f6be93ae47ff8c5e4ac629e3a0",
+      "slide-03.jpg": "96a6dd6a30e0476ea1b836edba19fb5d9f0d01222db5795ef5ba6347274ae26b",
+      "slide-04.jpg": "410120c07b0a66a6c6e3e8f84df90bdf7d0bcd00ceca5fcb987a9198bf285d0a",
+      "slide-05.jpg": "2cf3cfd1ea41ebc281e6f8dbfde1d78e185443173634b0b4391cec4ca23c8f4e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "d1fbf34972210f74d8cf6d137cce8f7711c1f94e3eadc013f8f52ba95fbc5fd2",
+      "reel.json": "7cfc4084dea1bc52a9937722a4cc5ae5145a5e80252cd5c6264828622d473026",
+      "cover.jpg": "f297237c6657610b078803474de1ecd6e25def9f4a076c9c4acddd1661dd0e86"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -16.0 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sp-2027-01-05-13",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 13,
+    "title": "He made this pasta for his wife.",
+    "folder": "queue/sp/2027-01-05/carousel-13",
+    "sha256": {
+      "carousel.json": "9e3e3557e163d7c02dab7d386af6c4f72340b2753506566c233e90821cfd0b51",
+      "slide-01.jpg": "0ea0713b2ce363d20f3a036dae668ed25b41758b5c03f8e429cf5ffdc30beb06",
+      "slide-02.jpg": "3493d8ff96424fa71a4eedc910672d9bc7872ed3c0ce40f2c8330e048224dfbd",
+      "slide-03.jpg": "8a18b559031c1905d222c8882db0fb92d17cf6bdee8a2db284332507ac1a1f94",
+      "slide-04.jpg": "765cfe3e962af726a34a684b0353c77651b7ed6aa52a016f9bc091a9782c1cb8",
+      "slide-05.jpg": "24524f1c34bb39cf170768c01936876d81fa0a716dd86ce8d7f1d1e9cd03d66e"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "c7d50f46c8fb5f5cd760ce29c8c06134a643030f2f60ac53be82bbb6ee8f2724",
+      "reel.json": "227d473167e0c78c1fc22c2add56aa30b1180f8ebbe7cbaacc613ed327d5309f",
+      "cover.jpg": "76508f413660268dd96ed9f2dae3974e319f33f6a795f49369e5fa4de7bed539"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-07-1",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 1,
+    "title": "One American in nine got this drink free.",
+    "folder": "queue/sp/2027-01-07/carousel-1",
+    "sha256": {
+      "carousel.json": "66b7292ea12b44dd63e43ee60b2b8b2bbe4dee320fc51680a7dc1e2c34281e4e",
+      "slide-01.jpg": "cdcac4192cfc47ce77ea78bdc0e441eb3cd0f54d85f187b1c759c368e053f359",
+      "slide-02.jpg": "0b8cbe80612e535b6cc0c4c8485401bedfc28217353e7db1b7203e5121552c27",
+      "slide-03.jpg": "5d325c2f4a50be0e05fd6d83f8c6615dbd884ec8ac797a246878ab6af9b36324",
+      "slide-04.jpg": "63b9ae865f2fdf20f8f070b6edcbaef1c8b396bc3c4f819a6f93c348ab63bcf1",
+      "slide-05.jpg": "81ba9fe9ef335e6640afa6bc4cc694e6199ef1b387c935993ce4d4c5a836c96f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "ccb1a5bfe3cd52187138dd792e9921e966fdf3479ded5bcf5cce35e513f99b78",
+      "reel.json": "aa891fbc91aab37aed1bc6da8242f0dd48b6aa225dc09fb51a411c80e0f40346",
+      "cover.jpg": "111a5def612dc4acccc68ce0733cd69ce2ee61e326cf683fc1a5ab1a887e79e5"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027: pictures, words, end card; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -15.7 dB, peak -2.0 dB."
+  },
+  {
+    "id": "sp-2027-01-05-12",
+    "brand": "sp",
+    "date": "2027-01-05",
+    "slot": 12,
+    "title": "He forgot his music. So he invented Zumba.",
+    "folder": "queue/sp/2027-01-05/carousel-12",
+    "sha256": {
+      "carousel.json": "b78eea2694f0a990030f68ad39d984ab1d1b6ca0b36f6864a7649f124a66a477",
+      "slide-01.jpg": "7ef7fbcf8644498e64d4cc857a051479d2cf08bb21ad6a90e44ad0647777a6d1",
+      "slide-02.jpg": "d37a17bec2f5bfe5c5f12ded251b73fa21db79822e1ed33c1c4ba2731dd09839",
+      "slide-03.jpg": "346707da13d162b3055652f380aca5ff8d7321532a0364b0bb245ae9cede4b5e",
+      "slide-04.jpg": "4e4bdb44db353c6237f08d1897221f5f8199a2a71956c40a79ba00882228e104",
+      "slide-05.jpg": "d1bc640b91374e9e273fffaecb173495c8486bbee6e5449761a477d1909a26f6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027, three photographs changed because a brand could be read; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "fd04827849e8fd7b3d7edd4f4a2c381d615aa0f1aae29952bfddad9002ed4a26",
+      "reel.json": "316a8afedcfa6f4cb514c153f256f256762baa4110e3f0061031a21b22c9244c",
+      "cover.jpg": "730653caa9d47a58a02cc860db734ddac9d7cb6b3965c38caa7d4f86d4b90f40"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027, three photographs changed because a brand could be read; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -14.4 dB, peak -1.4 dB."
+  },
+  {
+    "id": "sp-2027-01-07-3",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 3,
+    "title": "Nobody wanted the shopping trolley. So he hired fakes.",
+    "folder": "queue/sp/2027-01-07/carousel-3",
+    "sha256": {
+      "carousel.json": "9c63746ab5f9ee037d950b467c3149d8e39e22c2ba35e12962fa43e71e46ecc7",
+      "slide-01.jpg": "255571cfca6c91b141492f30627dcf6c1cf6b75fccbab4da34d9e080510f27e8",
+      "slide-02.jpg": "dcd01f7965dc68e18b08fae1a894b05e1fc366e1b6702654b57d42a0dd05971b",
+      "slide-03.jpg": "360d54e913c7c5d906b7f1d3af247c088f9fa025b43e632bb413ab7299720b5b",
+      "slide-04.jpg": "411f800ab63dd51f42f86f0fe7163782bc8a5f983804d019d21fd97fa122a7a6",
+      "slide-05.jpg": "24a8b522395c9b65fa3a8736e3b999acab0603e6d88b59403d392112b222fe5d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027, three photographs changed because a brand could be read; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "cbc0fe5930e2aaa0968d16e9d0f24ae49886e2146a61b277f8f1c07d9fc03a6d",
+      "reel.json": "e2cbca5e9d8943dceeb94d7a622f7d8a58713458dac28988fc18329f4eac839e",
+      "cover.jpg": "3e6bde8afa35f2644561c65d7fa7085452338645fa2df980513b9d795cc36d7a"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027, three photographs changed because a brand could be read; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -15.2 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sp-2027-01-07-5",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 5,
+    "title": "Shops couldn’t sell this box. Friends could.",
+    "folder": "queue/sp/2027-01-07/carousel-5",
+    "sha256": {
+      "carousel.json": "74815349c57eb55af452cc12e089b1b87456cb78beb98159b2539e893cc69e82",
+      "slide-01.jpg": "9b3f6be7e51c2161e831b8736b8846ad67109b2d52fa9ab6156a2935079562e8",
+      "slide-02.jpg": "01ee2b5df32ffa14a57823779ac16026703509dd9aa8d8fa10a0bdaabe41ae68",
+      "slide-03.jpg": "f164970b5ec38fb65110fecbd9528d5cc4d079c50b0ce98a06122070b7493aa8",
+      "slide-04.jpg": "19db08010b6f8133122036260affc952ede15c1d0b03cdef706a1cc0641193b3",
+      "slide-05.jpg": "3236363d403d8801df9819ebe086aa919dd5eeb590277e8ef551bf42ae4b1083"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts and finished film looked at on contact sheets on 1 January 2027, three photographs changed because a brand could be read; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "1efcf926142a25c06d1cfa5eef80fb4d61777fea877e7ae8b6ad31f35bd47178",
+      "reel.json": "9f3d7b9c77669d65f2a45944230b439e188bd18e61a1ad1cbe1bd42619bedb6f",
+      "cover.jpg": "1123a99ad374733f3c3d414069d6c5a4ede8799c9abcdb544dc031d24049cfd3"
+    },
+    "reel_qa": "Drafts and finished film looked at on contact sheets on 1 January 2027, three photographs changed because a brand could be read; sound measured, not listened to by a person 19.7 s 1080x1920 30 fps, mean -16.1 dB, peak -2.1 dB."
+  },
+  {
+    "id": "sin-2027-01-06-13",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 13,
+    "title": "This wheel was built lying on a river.",
+    "folder": "queue/sin/2027-01-06/carousel-13",
+    "sha256": {
+      "carousel.json": "c50ee55c1bec55e2cacbe848eff33170ec4c14ba579b75c04d95f1b25dc36b03",
+      "slide-01.jpg": "a8722fc3fc7ce0fc166dcd24884c895b57df394d307e17b6a034f4e8c52e39dc",
+      "slide-02.jpg": "33301da8ed7c9668c6354ade669940cbdf96fbd568cc5f1d80dd41d709f762f9",
+      "slide-03.jpg": "8d34b6a09e531d552d26e27deaddda2276a5401a8c4ef5ce82252d07abdfd1cb",
+      "slide-04.jpg": "0086b74c194f3150879ceee3dd561241cdd7dece032e55d7c8da982a1b835bc1",
+      "slide-05.jpg": "c4be0fedb7610cbe05fc02e77a920a40c518a66360d7c330d51fb5c3092aa7c7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "12070f0e7b82b67cb979c22e5f12409e5422e461d4b2cccefa96128eafceff3a",
+      "reel.json": "68d026960e4402c27e70be59d3bb11f0caad67f76a5322bf2f15d3add2db876f",
+      "cover.jpg": "5824ab08111f88aab3a18746e631d17217088ec3ac1e511106b1278fc6d7eab0"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.9 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sin-2027-01-06-14",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 14,
+    "title": "A cat made night roads safer.",
+    "folder": "queue/sin/2027-01-06/carousel-14",
+    "sha256": {
+      "carousel.json": "6b29053c93e5ad3f93279b0c61bc93c3cbba7ed2033dc6c8501b54139bf3aba7",
+      "slide-01.jpg": "64de90315afd9a91c48b9f7674c2991f0372b0bde78141333072164209b3d36a",
+      "slide-02.jpg": "50b832968768c9f954f6bba6cd0597fa2f8703ca7592efa74d035d0db8fb9ed5",
+      "slide-03.jpg": "babab18fdb2b1a733345812e04b2a7689ccbe9aba625e8e20db6057fdf81c283",
+      "slide-04.jpg": "d698cf3af1a45104388ade0c7cab037390a43d0a57aa3701e0d40d3890813802",
+      "slide-05.jpg": "5f4226d210dbc0384cafb8c3e7364c9bc98bc59868230d900e8c9e6db2c85fae"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "109f7c62760556e0f15d81d244b2df218a2e45505c6370f4ba9d60ee4df49a20",
+      "reel.json": "0b593be5b3986bf4620b2816a07ebb87f265e3e9a2823744ad4513f90103f86f",
+      "cover.jpg": "d5bde8ea41caf34f5ef9ca7bb7ffab42dda8a06c89c8ff276c89ff2ca460ab22"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.7 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sin-2027-01-06-15",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 15,
+    "title": "They hid the top inside this tower.",
+    "folder": "queue/sin/2027-01-06/carousel-15",
+    "sha256": {
+      "carousel.json": "2f47d6823c4797147e5670980397f1c7da692e5d26de48cdec578a47b14f80f0",
+      "slide-01.jpg": "db51ca328d9fe12857ff1d4882ab4d54bd41fa8879e5bd1e671f2ccd178f1688",
+      "slide-02.jpg": "7c4fe62744d66578a173440ea3a627c7cbbc6dbcd7d6983b8e3788947d845c4b",
+      "slide-03.jpg": "229ce50cf350b426ce68ee77a2616b0746b33559987b1dac691866c6bb119d7d",
+      "slide-04.jpg": "75df506e294398b6ddc32b41321b064b59f99901657c3b854bbbd9486367f55b",
+      "slide-05.jpg": "64de7246f642dd3f45763a14b88a82934bcf20a5d035c73e09db75d359eef26c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "12378892c35484d0f50c4517564275e9834ba575ec475d6dca070974d4d1d03b",
+      "reel.json": "5c5a8c9d48cb5364a1d89a196cc0c9fd3b2610a6f39b558b0145ffcecff4d54d",
+      "cover.jpg": "2b1707f1d35ce77289f6d1e3630b10f2c2e6aff4aa97beec45ec7932b7c44574"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -14.0 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sin-2027-01-07-9",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 9,
+    "title": "Two giant jets flew like geese.",
+    "folder": "queue/sin/2027-01-07/carousel-9",
+    "sha256": {
+      "carousel.json": "b1219b8622e190251d610d09c62d08d7f3a6979345118ef66d87b5fcfb24e9c7",
+      "slide-01.jpg": "a902d401bbb0f5542d1bee36df4b4ddc1212b516ffac908e7c982d199d72de35",
+      "slide-02.jpg": "27856e43a004afcb566acf65423b4964613432fb36de1de9e9632de60eb67200",
+      "slide-03.jpg": "e2b3d807da4680d6d171360c1abaf009ccd879a02b8589cc873c632e583e8311",
+      "slide-04.jpg": "3d8709a3386817443650342d6ee7402e6793d52864176ed6ca698c3788fbcb66",
+      "slide-05.jpg": "0efd29125ac326f44eee659ef522cf58a26914c2a4fe3258fd6c2a01aa34b0fd"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "6c431e1dfdce99fbb49c9bf4f6e124f707d9e806aaed760d7f278de1e0a86292",
+      "reel.json": "49dbc44bac5cc227dbf45de96d36c8ecffa286924636189143e179f14c92d397",
+      "cover.jpg": "30733a46181c87ae12ad4ce6e5b8285e93fa02086c0d68bb1d346402258023fb"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.8 dB, peak -2.4 dB."
+  },
+  {
+    "id": "sin-2027-01-05-15",
+    "brand": "sin",
+    "date": "2027-01-05",
+    "slot": 15,
+    "title": "This bear isn’t white.",
+    "folder": "queue/sin/2027-01-05/carousel-15",
+    "sha256": {
+      "carousel.json": "63dfe645f388fb5bc65add5a611f850fce65dbd5232b72b9ee0f781a13a026fd",
+      "slide-01.jpg": "9265057520c486092d47489bdca45b7934bb688968d1e2f1112bf7e052de500b",
+      "slide-02.jpg": "e49f0d356456e5ac0cfa294607e58a46dd1b660eebd27293493bdc8291438b55",
+      "slide-03.jpg": "6bb45bef67bd9dfead1497194f1339c0ba3e1c9d81cc53b0bd44c624b30e025b",
+      "slide-04.jpg": "1922aaaa5578ae2693ce933f2e8588a27126a1a59f5fbb4850c3738c353b6d87",
+      "slide-05.jpg": "258d9ba79cd33d20074fb8a5b24d19d2d9eb8398cb5d9228aeeb9f89b0348a4a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "db2de838fa03c88907a2bbb341608f01252e4fa02d606e7846994f3f77b4b739",
+      "reel.json": "b373ab4e983b00c2bfebd114d2e047c72312bf1fc5d448ae82ad0f9f30e05fc0",
+      "cover.jpg": "2be7666f4e58ee26909b2236bdb7a4f56fe0fa1cb3dfe89060662d7e86f7b231"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -14.5 dB, peak -2.7 dB."
+  },
+  {
+    "id": "sin-2027-01-07-12",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 12,
+    "title": "This bridge closed after two days.",
+    "folder": "queue/sin/2027-01-07/carousel-12",
+    "sha256": {
+      "carousel.json": "8292543543dfcb32395b6818d3f106311e943788a7fb310087dd502f92b2e6e9",
+      "slide-01.jpg": "49ee44397b618a4bd083f8ae64ca3b3013f6bdaad4a5cbc99d2a79859e2b0548",
+      "slide-02.jpg": "f3bce35295839bc3a0b077425c06229821a80b9188ecff27a3165635a7ce066a",
+      "slide-03.jpg": "ae1a4c7cff8476bd96bc4abcb25a7afdc88637aa35838d22f0401ff1d9dba974",
+      "slide-04.jpg": "f9de49c7a5cc2e5469bbf1bfc465fca0bf5a4ac2437c30a88300b064997844c7",
+      "slide-05.jpg": "30cc4ba0dc80162616881b8afe0e4add5f3476e75de659a7b51cfe66a5684548"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "8b04b1731e771993ce7fb36bfc3acf95c705b7dcadbcac614c35727cf4bfd403",
+      "reel.json": "25d069763aed726f9fee42c0fa4f5ef3fb07604f9457aa4e95c68a402a41e9fd",
+      "cover.jpg": "87b900ad7776eb3422e4c241bb9cc13b37282002e10ee0befb239a71f0e7e5fb"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.1 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sin-2027-01-07-10",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 10,
+    "title": "They parked 96 engines on this bridge.",
+    "folder": "queue/sin/2027-01-07/carousel-10",
+    "sha256": {
+      "carousel.json": "774050a9c4427901ccbbad63187fbd4cd581bdce70a43f82e8084c1f564dec70",
+      "slide-01.jpg": "4cf6902893ad9049e8f9681028ed1d1d8872c347aa57da7ca5f62139a097b9fa",
+      "slide-02.jpg": "23bc759987d762a507aff823d431a54e3d7d50ab9637f33e452730c697f93ee5",
+      "slide-03.jpg": "c4c813f7ecb85b7fb150972a71cd15a209737d4a5d5f84b1c9bc743757999c2a",
+      "slide-04.jpg": "91827a3d887d3096b350ad4fdde775b43c4c193e864fcd045721258c6773e999",
+      "slide-05.jpg": "ed4fb541ffe5466f4cf233cb51177ede5b1874c91e5ceea0fe06ae17540e7778"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "67c506061ec605143339d80352c86ea020c647d245c061e2470ebfd5f5a8c8f2",
+      "reel.json": "51479c4537cfbfba3c6038cb8545b3e9a1a96165d89a29ce7514d4b32eeed45a",
+      "cover.jpg": "ef89eabba6b820ef051e8dffe3844482879a3c5a848698fe95e04bed52d0bdbf"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.3 dB, peak -3.7 dB."
+  },
+  {
+    "id": "sin-2027-01-07-15",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 15,
+    "title": "They copied this bird for helmets. They were wrong.",
+    "folder": "queue/sin/2027-01-07/carousel-15",
+    "sha256": {
+      "carousel.json": "11bdfc1fd2c016d7eabaf85b4e3794a6f8b3ecc929acb39fc2102d4bd7bc5260",
+      "slide-01.jpg": "507df8c9cdf4228b44d96cb98eb4c6922aab422a775f19721623123f9b206242",
+      "slide-02.jpg": "eaa5fdaeb5e9c8c546e5dc79690c2f125492681d3eca22cc6ffecdd7912b5568",
+      "slide-03.jpg": "6329effe3f5b6277c4123494da3a389f65757aa83a6cfa12ea323ba878aba145",
+      "slide-04.jpg": "c615bc2d4428b19646474044f68aa902ad554d50ac7972c932d8795d1bc3ca31",
+      "slide-05.jpg": "05bfe06550d4268cf20ed8b67e08c2f04264c644c0eefedc6c1a0c1868caa1a6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "3cd3aee996a7e4544c7a41dc22355e7ae10e5d600dacd21c6e9ff6c6a7934705",
+      "reel.json": "921a659e20f126e8c3b9b7ce1cf5c794491f7c1aa7a5d21a5c851f22bb6d171d",
+      "cover.jpg": "a82530f7fd4981c7ed38ae237ad36fdb231bed24b66cb30d4ea0bba37746f8f7"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -14.7 dB, peak -4.5 dB."
+  },
+  {
+    "id": "sin-2027-01-07-11",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 11,
+    "title": "The kindest needle copies this insect.",
+    "folder": "queue/sin/2027-01-07/carousel-11",
+    "sha256": {
+      "carousel.json": "4da37489697841fd652c28788428b60b6d6c7102fec5aaeb71dacc61ac5c73d5",
+      "slide-01.jpg": "982d09528c263b066d6449ae7a7b8bb26a557c7e46e976fd6eb7f9a782840f00",
+      "slide-02.jpg": "fa3040bc2da5203507095723b821c2987dc0f46ba31e6fa46d4f09a7aa1ad1b4",
+      "slide-03.jpg": "9a582b1a75cc8c44ce0763f0274a1365031d765cd7fbf66024bc7ec932744a36",
+      "slide-04.jpg": "7c6a50e026620a2a9347f8ebb242fe38aa242d9cbcbf0b92b9d09287d1947593",
+      "slide-05.jpg": "65895934a8c41f970c4f73f78967b27e31076293265c41f95a95b3dbdf010e02"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "885f21ae21085ebba6f3298aba5fc5d8b1a504d4dcf9b8b348e0497d25fc71ac",
+      "reel.json": "c521cb1050a6c954131b4e9c7f0be0b9944066da491d73da8cbf485c876d3e61",
+      "cover.jpg": "80f5de046e53d2cfc8af682ef51847bcb3b24eede6b23cb66a8f14f2aad1dbea"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.3 dB, peak -1.3 dB."
+  },
+  {
+    "id": "sin-2027-01-07-13",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 13,
+    "title": "This skin now covers planes.",
+    "folder": "queue/sin/2027-01-07/carousel-13",
+    "sha256": {
+      "carousel.json": "a4ed4e363982bfb671acf5451ddcc6ca9720e07f1572352686d7ecf3308352cc",
+      "slide-01.jpg": "45df4e543d882a6153ddb1bcafc49c202e2e8941dbb47fabd913aade6f7fe63b",
+      "slide-02.jpg": "8090e9f079211b4dad028aefd8c3913e58b3644e4035fd05240ee1236637fd2a",
+      "slide-03.jpg": "6b17db7d2a6ba5614b53c7dae4248234a5cc7ee5f47e757711247308b4fa6cd7",
+      "slide-04.jpg": "18c5c08c2b64d8d4e0f8a27c9d074d97cf4556d9c1270b09a7f3144e620c91e1",
+      "slide-05.jpg": "fa177bc45a55a5eaf29061ec58ddc1431f9ec8d907dca1ac9abf0fa7b580e7c8"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "746a4b59d80332ac6c2f61ad6ac1d7185b349639a295c9d3915054cf2eabb257",
+      "reel.json": "8f1ae7114585871ae344733c6cb0006d9855ea6b21b61859c2bf766beb6a834e",
+      "cover.jpg": "f921fc317c5e2edf547bd05958d7e6007c5f7582040949df2e0899844f6b179b"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.5 dB, peak -2.7 dB."
+  },
+  {
+    "id": "sin-2027-01-07-14",
+    "brand": "sin",
+    "date": "2027-01-07",
+    "slot": 14,
+    "title": "Bees taught the Internet how to work.",
+    "folder": "queue/sin/2027-01-07/carousel-14",
+    "sha256": {
+      "carousel.json": "a6bfa55f90918625b855b288639c970b355919e48a81d1261e913a83dd1edccd",
+      "slide-01.jpg": "f2f3b09198baf7577f29a38000ceaae0ce0697d4fa61b6bd915bc6fd4d28a27c",
+      "slide-02.jpg": "4e8e19f69282b8266e690669d5708741825c7a1e4a79b22045a31973d653a7c7",
+      "slide-03.jpg": "3cff4f755dac90deaca3d177fff96f75b271cb8162e97fb7949123c4458ede94",
+      "slide-04.jpg": "2306ecc5a7ad438f30f7aac0dc97f4016d33f0c3a64c7bb8aa6d81162a766c9a",
+      "slide-05.jpg": "96e6f9fc3a005cb89e94b176a97759259fc2316ec1f8458977d1638d136d301b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "ad81ca76d70dd93c5f56559df8a30679a6f2b3f1c22198914dcab57588a15b5e",
+      "reel.json": "ccea0ecbb5e01c568fd1dd64d373caadd2bc84d590c1add2deeb695d2ff769d7",
+      "cover.jpg": "b58d31fd0b43ae82c589221d65671ca53e27a6985064b70a6ee839b34d4f9b1c"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.6 dB, peak -3.0 dB."
   }
 ]

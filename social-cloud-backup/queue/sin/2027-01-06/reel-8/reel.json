@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-06",
+  "title": "This face taught robots to see distance.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This face taught robots to see distance.\n\nA jumping spider knows how far a fly is by comparing a sharp image and a blurry one, in the same eye. In 2019 Harvard made a lens 3 millimetres wide that measures distance in the same way, for very small robots.\n\nPhotos: iNaturalist. Source: Harvard SEAS.\n\nSources: Harvard SEAS; PNAS.\n\n#jumpingspider #biomimicry #robotics #harvard #sensors",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 893",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "Harvard SEAS",
+    "PNAS"
+  ],
+  "footage": [
+    "iNaturalist photo 90623943 (the face of a jumping spider), given to everybody by its author (CC0)",
+    "iNaturalist photo 323750984 (a jumping spider on a leaf), given to everybody by its author (CC0)",
+    "iNaturalist photo 160411770 (a jumping spider seen from the side), given to everybody by its author (CC0)",
+    "iNaturalist photo 648814191 (a jumping spider looking at the camera), given to everybody by its author (CC0)"
+  ],
+  "credits": [
+    {
+      "by": "iNaturalist, the face of a jumping spider",
+      "license": "CC0 1.0, public domain dedication"
+    }
+  ]
+}

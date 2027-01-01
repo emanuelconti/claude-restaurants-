@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This shrimp punches like a bullet.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This shrimp punches|*like a bullet.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "So fast|*it tears the water.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Its fist|*never cracks.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Engineers copied it|*for planes and helmets.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Ever seen|*eyes like these?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ms1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.44,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ms3.jpg",
+   "path": [
+    [
+     0.0,
+     0.7,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ms4.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.58,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "ms3.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.2
+    ],
+    [
+     2.65,
+     0.62,
+     0.5,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ms2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.48,
+     1.2
+    ],
+    [
+     3.0,
+     0.56,
+     0.46,
+     1.45
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 899,
+  "from": 52.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "This leaf can’t get dirty.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This leaf can’t get dirty.\n\nThe lotus grows in mud and is always clean. Its leaf is covered with tiny waxy bumps: a drop stands on their tips, rolls and carries the dirt away. Since 1999 there is a paint for walls that does the same in the rain.\n\nPhotos: Pexels. Source: Cambridge University Press.\n\nSources: Cambridge University Press; Down To Earth.\n\n#lotus #biomimicry #materials #engineering #nature",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 63",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "Cambridge University Press",
+    "Down To Earth"
+  ],
+  "footage": [
+    "Pexels photo 31321173 (a drop of water on a lotus leaf), Pexels License",
+    "Pexels photo 589179 (many drops on the edge of a lotus leaf), Pexels License",
+    "Pexels photo 8299026 (lotus leaves with a drop in the middle), Pexels License",
+    "Pexels photo 27451408 (two drops in the heart of a lotus leaf), Pexels License",
+    "Pexels photo 31320893 (a lotus leaf on dark water), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a drop of water on a lotus leaf",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

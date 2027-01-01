@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "Each of these arms thinks for itself.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Each of these arms|*thinks for itself.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Most of its neurons|*are in its arms.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "No bones at all.|*It fits almost anywhere.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Engineers now build|*soft arms like these.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Which arm|*is in charge?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "oc6.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.54,
+     0.47,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "oc7.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "oc8.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.52,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "oc5.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.46,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "oc7.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.4,
+     1.35
+    ],
+    [
+     3.0,
+     0.5,
+     0.46,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 32,
+  "from": 34.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

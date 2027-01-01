@@ -264,6 +264,42 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | the outline of a car in the dark; a dish being finished, only the hands | 1485291571150-772bcfc10da5, 1681270543584-8e541a1bb056 | sp-tyrestars, 12 January |
 | scoops of ice cream in a dish; a cone fallen on a wall | 1570197788417-0e82375c9371, 1555861496-0666c8981751 | sp-conefriend, 13 January |
 | croissants under falling sugar; a croissant on a white plate; the Eiffel Tower under dark clouds | 1555507036-ab1f4038808a, 1681072368184-a5a906887cf2, 1509299349698-dd22323b5963 | sp-viennacrumbs, 6 January |
+| a polar bear against black; the face and the fur of a polar bear | pexels:12194930, pexels:19160390 | sin-nowhitebear, 5 January |
+| a clear cassette with its tape all over the table; the legs of two people dancing among lights; a tape and its reflection; the legs of two dancers in the dark | pexels:12341039, pexels:14699845, pexels:92083, pexels:19187057 | sp-forgottape, 5 January |
+| creamy pasta on a black plate; a balcony in Piazza Navona, Rome; the tables of a café in Rome, from far; creamy pasta in a pan on a blue plate | pexels:14930727, pexels:32560046, pexels:105066, pexels:4371848 | sp-goldfork, 5 January |
+| two hands with glasses at sunset | pexels:15613788 | sp-happyship, 5 January |
+| a round wooden sauna that looks on a lake; the stones of a sauna by a window; steam on hot stones; the benches of a sauna | pexels:13286770, pexels:31092898, pexels:34097625, pexels:25084818 | sp-saunatwo, 5 January |
+| the tracks of Tokyo station at night; trains in Tokyo from above | pexels:18220693, pexels:16456835 | sin-slimerail, 6 January |
+| a white Japanese fast train in a station, black and white; two Japanese fast trains side by side | pexels:20627936, pexels:5194487 | sin-beaktrain, 6 January |
+| the yellow eyes of a black cat; the lights of a car in the fog; a black cat in the dark; a dark road lit by a car; a black cat looking up | pexels:1715092, pexels:11914217, pexels:3974516, pexels:1253050, pexels:29408186 | sin-catroad, 6 January |
+| cream running into a dark coffee; a ship under a storm; a tall glass of coffee with foam | pexels:22882241, pexels:18039304, pexels:15800979 | sp-stormcoffee, 6 January |
+| the wings of a Morpho butterfly on a stone | pexels:32170947 | sin-noblue, 6 January |
+| a wind turbine under a blue sky | pexels:603764 | sin-wrongwhale, 6 January |
+| an old wooden escalator in Rotterdam; an escalator in black and white; the steps of an escalator; a glass of brandy in the dark | pexels:30478659, pexels:8407920, pexels:768562, pexels:7254905 | sp-brandystairs, 6 January |
+| a wind turbine among the clouds | pexels:770562 | sin-quietowl, 6 January |
+| the London Eye and a cloud | 1545853332-147d5073187e | sin-riverwheel, 6 January |
+| the London Eye and the river; the London Eye with boats; the London Eye at night; a cabin of the London Eye | pexels:10283580, pexels:17329205, pexels:18112305, pexels:2934283 | sin-riverwheel, 6 January |
+| a dragonfly seen from the front; the eyes of a dragonfly from very close; the head of a blue dragonfly; a dragonfly covered with dew; the head of a brown dragonfly | pexels:31064528, pexels:32341827, pexels:31064545, pexels:762941, pexels:5895025 | sin-perfecthunter, 6 January |
+| the Chrysler Building under a dark sky; the Chrysler Building among the clouds; the Chrysler Building between two towers; the needle of the Chrysler Building from above; the Chrysler Building behind a cornice | pexels:15530265, pexels:13937388, pexels:24589261, pexels:2360575, pexels:34683721 | sin-secretspire, 6 January |
+| a gecko on a glass | pexels:1618659 | sin-glassfoot, 6 January |
+| the Sydney Harbour Bridge, black and white; a pylon of the bridge; a steam engine in a cloud of steam; the arch of the bridge against a yellow sky | pexels:39323346, pexels:5707605, pexels:2792299, pexels:15259391 | sin-trainbridge, 7 January |
+| a mosquito on the skin; a mosquito seen from the front; a mosquito on a white cloth; a hand with a syringe; a drop at the end of a needle | pexels:12972049, pexels:12972048, pexels:9891863, pexels:5857415, pexels:5113243 | sin-kindneedle, 7 January |
+| a dark drink poured on ice; a glass with ice and bubbles; foam on a dark drink; ice in a dark drink, from above | pexels:8879626, pexels:8880742, pexels:8879621, pexels:33469209 | sp-freeglass, 7 January |
+| a drop of water on a lotus leaf; many drops on the edge of a lotus leaf; lotus leaves with a drop in the middle; two drops in the heart of a lotus leaf; a lotus leaf on dark water | pexels:31321173, pexels:589179, pexels:8299026, pexels:27451408, pexels:31320893 | sin-cleanleaf, 7 January |
+| a woodpecker with a red head on a trunk; three helmets one on the other; a woodpecker in a wood; a woodpecker looking up; a small woodpecker on a dead tree | pexels:20787481, pexels:4161604, pexels:12577519, pexels:4997351, pexels:4256601 | sin-wronghelmet, 7 January |
+| the Millennium Bridge and St Paul’s in the evening; the Millennium Bridge under dark clouds; the Millennium Bridge over the river at night; the floor of the bridge at sunset; St Paul’s at night | pexels:35696211, pexels:10331595, pexels:3622681, pexels:220769, pexels:28336820 | sin-wobblebridge, 7 January |
+| a bowl of fortune cookies; an open fortune cookie that says Happy New Year | pexels:6692112, pexels:6692053 | sp-notchinese, 7 January |
+| potatoes and potato flowers; potatoes on black earth; a heap of potatoes | pexels:5913196, pexels:5501436, pexels:17617617 | sp-guardedpotato, 7 January |
+| a shark against black; the gills of a shark; a blue shark under water; an airliner with its trails; an airliner in a golden sky | pexels:8065516, pexels:5135212, pexels:4781934, pexels:11593192, pexels:1431830 | sin-sharkplane, 7 January |
+| birds and an airliner in the same sky; geese flying in a V; the trail of a plane; an airliner with four trails; a line of birds on a white sky | pexels:29536693, pexels:7651244, pexels:22819806, pexels:2091321, pexels:3000260 | sin-goosejets, 7 January |
+| three plastic boxes held by two hands; lunch boxes from above; boxes and jars in a kitchen | pexels:8580745, pexels:5972009, pexels:8580794 | sp-homeparty, 7 January |
+| steel trolleys one inside the other; a blue trolley in a warehouse; the side of a trolley; rows of trolleys under a roof at night | pexels:264529, pexels:5498024, pexels:5498233, pexels:3129802 | sp-fakeshoppers, 7 January |
+| a dog on its back in the grass | 1588943211346-0908a1fb0b01 | sin-dogvelcro, 7 January |
+| a hunting dog on a path | pexels:9243125 | sin-dogvelcro, 7 January |
+| the Empire State Building under dark clouds; the Empire State Building in the clouds at night; the Empire State Building by day; the needle of the Empire State Building; the Empire State Building at dusk | pexels:30442300, pexels:3354419, pexels:13937451, pexels:17119717, pexels:39449200 | sin-stormtower, 7 January |
+| the face of a bee; a bee on an orange flower; bees on the comb; the computers of a data centre; a hive full of bees | pexels:12067407, pexels:13016502, pexels:7176849, pexels:1148820, pexels:971356 | sin-beeserver, 7 January |
+| an octopus on the sea floor; the suckers of an octopus, black and white; an octopus on a rock; the arms of an octopus from close | pexels:3046629, pexels:27583472, pexels:9652994, pexels:36748821 | sin-armbrains, 7 January |
+| a dish of scallops in the dark | pexels:8112891 | sp-tyrestars, 13 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -339,3 +375,17 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | two little penguins in a nest box; the mouth of a burrow among the plants; a little penguin at night | inat:248915714, inat:371655271, inat:668815799 | gms-penguinroad, 9 January |
 | a lyrebird looking for food, Dandenong Ranges, Australia; a lyrebird in the forest; the same lyrebird | inat:457182144, inat:616612220, inat:457182176 | gms-cryingbird, 10 January |
 | a male satin bowerbird on a stone bath, Australia | inat:79054730 | gms-bluehouse, 10 January |
+| a polar bear walking towards us; the face of a polar bear; a polar bear on its back on the ice | inat:312611132, inat:312611076, inat:308842906 | sin-nowhitebear, 5 January |
+| a yellow slime mould on wood, from close; the slime mould on a trunk; its network on a log | inat:9986808, inat:506981902, inat:506981710 | sin-slimerail, 6 January |
+| a kingfisher with a fish in its beak; a kingfisher on a branch; a kingfisher seen from the front | inat:4172736, inat:750395169, inat:344216131 | sin-beaktrain, 6 January |
+| a blue Morpho butterfly on dry leaves; the brown side of a Morpho butterfly; a Morpho butterfly with its wings open; the brown side of a wing with a blue edge | inat:589464944, inat:110525319, inat:12593068, inat:580038951 | sin-noblue, 6 January |
+| a humpback whale with a fin in the air; the head of a humpback whale with its bumps; a humpback whale jumping; a humpback whale jumping, from closer | inat:722924314, inat:447002666, inat:722924299, inat:722924325 | sin-wrongwhale, 6 January |
+| the trap of a Venus flytrap from close; a Venus flytrap on the ground; many traps together; open traps in the grass | inat:67856062, inat:67856116, inat:527131867, inat:707447228 | sin-countplant, 6 January |
+| a barn owl on a branch at night; the feather of a barn owl; a barn owl flying towards us; a barn owl flying over the reeds | inat:457690147, inat:54597333, inat:59908883, inat:258284805 | sin-quietowl, 6 January |
+| a mantis shrimp looking out of its hole; a mantis shrimp from the side; a mantis shrimp with all its colours; the eyes of a mantis shrimp | inat:451267494, inat:724415905, inat:724396837, inat:451267482 | sin-punchshrimp, 6 January |
+| the face of a jumping spider; a jumping spider on a leaf; a jumping spider seen from the side; a jumping spider looking at the camera | inat:90623943, inat:323750984, inat:160411770, inat:648814191 | sin-spiderlens, 6 January |
+| a gecko climbing a glass; a gecko on a wooden ceiling; a gecko going down a wall; the eye of a gecko | inat:57225877, inat:238457414, inat:381360091, inat:238457395 | sin-glassfoot, 6 January |
+| a potato plant | inat:81847797 | sp-guardedpotato, 7 January |
+| the mouth of a pitcher plant; pitcher plants in the forest; a red pitcher plant; a long green pitcher plant | inat:390605576, inat:357900931, inat:22873566, inat:416842048 | sin-slipplant, 7 January |
+| a yellow boxfish; a boxfish over the sand; a boxfish against the light; the blue dots of a boxfish | inat:336280180, inat:205364299, inat:77543226, inat:168474476 | sin-boxcar, 7 January |
+| burrs in the shade; the heads of a burdock; the hooks of a burr | inat:233042620, inat:143187028, inat:301802738 | sin-dogvelcro, 7 January |

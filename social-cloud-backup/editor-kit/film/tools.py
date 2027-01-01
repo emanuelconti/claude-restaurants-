@@ -11,11 +11,12 @@
     $T peek r/NAME/reel.mp4 w/p.jpg 8 170 0.05 1.8 3.6 ...     the finished film at these seconds, or 0:28:1.8 (from, to, every)
     $T previews NAME ...                      previews two at a time, any number, in the background: r/NAME/s.jpg, then "all previews done"
     $T drafts w/d.jpg NAME ...                the previews of several films on one sheet, one row each (the five pictures of the story, three moments of each)
+    $T brands w/b.jpg NAME NAME               the photographs of two films (three at most) as the film frames them, big enough to read a name on a box, a helmet or a cassette: BEFORE the render
     $T rows w/r.jpg NAME ...                  finished films, a row of 13 moments each: six films on a sheet, LOOK AT IT before they go in the queue
     $T thread w/t.jpg sp 2027-01-05 2027-01-08     every queued film of those days: first line, the turn, the line that ties it to who buys. A film is judged by these, never by its caption
     $T levels NAME ...                        loudness and peak of the finished films (ours: about -15 LUFS, peak under -1.3)
 $T hear FILM 76 100 [FILM 0 12 ...]       the words said in those seconds of a film: a narrator (then its sound is not used) or a countdown (then it is, with voice='recording')
-    $T softer NAME 1.2                        the finished film 1.2 dB lower: only the sound is written again. Then levels, once more
+    $T softer NAME 1.2                        the finished film 1.2 dB lower (-0.5: half a dB louder): only the sound is written again. Then levels, once more
     $T tracks sp 2027-01-05 [HOW_MANY]        music this account has not used for ten days, nor another for two, and the second where each piece opens
     $T opens 123 697 ...                      the same for pieces of mixkit.co/free-stock-music that are not in tracks.tsv yet: fetched, measured, added to it
 """
@@ -206,6 +207,31 @@ def drafts(out, *names):
     rows_of(lines, 130, out)
 
 
+def brands(out, *names):
+    """Every photograph of a plan in its own framing, 390 pixels wide. On 1 January 2027 four films out of twenty-five showed a name nobody had seen on the small sheets."""
+    from PIL import Image, ImageDraw
+    lines = []
+    for n in names[:3]:
+        cells, seen = [], set()
+        for shot in json.loads((WORK / 'r' / f'{n}.json').read_text())['shots']:
+            if not shot.get('photo') or shot['photo'] in seen:
+                continue
+            seen.add(shot['photo'])
+            im = Image.open(WORK / 'clips' / shot['photo']).convert('RGB')
+            x, y, near = shot['path'][0][1:4]
+            high = min(im.height, im.width * 16 / 9) / near
+            wide = high * 9 / 16
+            left = min(max(x * im.width - wide / 2, 0), im.width - wide)
+            top = min(max(y * im.height - high / 2, 0), im.height - high)
+            cells.append(im.crop((int(left), int(top), int(left + wide), int(top + high))).resize((390, 693)))
+        if cells:
+            d = ImageDraw.Draw(cells[0])
+            d.rectangle((0, 679, 389, 693), fill=(0, 0, 0))
+            d.text((3, 680), n, fill=(255, 255, 0))
+        lines.append(cells)
+    rows_of(lines, 390, out)
+
+
 def rows(out, *names):
     """Thirteen moments of each film: the first two in its first second, the others spread to its end."""
     from PIL import ImageDraw
@@ -257,7 +283,7 @@ def thread(out, brand, first, last, per='12'):
 def softer(name, less):
     f = WORK / 'r' / name / 'reel.mp4'
     part = f.with_suffix('.part.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-c:v', 'copy', '-af', f'volume=-{abs(float(less))}dB', '-c:a', 'aac', '-b:a', '192k', '-aac_tns', '0',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-c:v', 'copy', '-af', f'volume={-float(less):+}dB', '-c:a', 'aac', '-b:a', '192k', '-aac_tns', '0',
                     '-movflags', '+faststart', str(part)], check=True)
     part.replace(f)
     levels(name)
@@ -353,7 +379,7 @@ def lane():
 
 
 if __name__ == '__main__':
-    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, hear=hear, levels=levels, previews=previews, drafts=drafts, rows=rows, thread=thread,
+    todo = dict(free=free, served=served, sheet=sheet, ask=ask, when=when, light=light, lane=lane, peek=peek, hear=hear, levels=levels, previews=previews, drafts=drafts, brands=brands, rows=rows, thread=thread,
                 softer=softer, tracks=tracks, opens=opens)
     if len(sys.argv) < 2 or sys.argv[1] not in todo:
         sys.exit(__doc__)

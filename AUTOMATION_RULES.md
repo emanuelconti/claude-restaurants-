@@ -101,6 +101,8 @@ With "A new member. First month paid by someone else." in the picture (a stock c
    - **Good Message Studio tells stories of the five countries we ship to**, one at least every day, with a picture taken in that country when there is one.
    - **Two sessions may push together**: `publish.sh` merges the queue by itself. Before a film is rendered, its place is written in `VIDEO_FILM_TASKS.md` and pushed; who finds a place claimed by somebody else moves to another one.
    - Two render lanes at most: `tools.py lane` refuses a third, which only slowed the others.
+   - **Look for names before the render**: `$T brands OUT NAME NAME` shows the photographs of two or three films big enough to read a cassette, a box, a helmet, a bottle. Six films out of thirty-seven made on 1 January showed a brand that nobody had seen on the small sheets; all six were changed.
+   - **The name of a photograph is taken once**: `photos.py get` refuses a name that already is another photograph, so an old plan never shows the wrong picture.
 
 ### 0j. A curiosity for millions, and every Reel leads to the product; no synthetic voice at all (owner, 31 December 2026, 10:35 to 10:43 UTC; wins over 0 to 0i)
 
