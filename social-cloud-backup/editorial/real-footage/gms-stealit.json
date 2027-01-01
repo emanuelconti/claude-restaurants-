@@ -1,0 +1,198 @@
+{
+ "brand": "gms",
+ "title": "Why do you steal their hoodie?",
+ "voice": null,
+ "seconds": 20.25,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Why do you steal|*their hoodie?*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "It’s not the hoodie.|*It’s the smell.*",
+   "to": 5.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.45,
+   "text": "Smelling your partner|*lowers your stress.*",
+   "to": 8.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.25,
+   "text": "A stranger’s shirt?|*It goes up.*",
+   "to": 10.7
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.85,
+   "text": "Theirs on the pillow?|*155 people slept better.*",
+   "to": 13.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.75,
+   "text": "In it,|*you’re never alone.*",
+   "to": 16.65
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "stealHook.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.75,
+   "clip": "stealSmell.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 5.35,
+   "clip": "stealCalm.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 8.15,
+   "clip": "stealStranger.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 10.75,
+   "clip": "stealSleep.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 13.65,
+   "photo": "hoodie-reviewed-dec05-4.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 16.75,
+   "clip": "shop-reviewed-dec05-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 10,
+  "from": 56.3,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

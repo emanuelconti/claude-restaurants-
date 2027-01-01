@@ -40105,7 +40105,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 6,
+    "publish_order": 7,
     "kind": "reel",
     "reel_dir": "reel-6",
     "reel_sha256": {
@@ -40309,7 +40309,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
+    "publish_order": 9,
     "kind": "reel",
     "reel_dir": "reel-9",
     "reel_sha256": {
@@ -40357,7 +40357,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 9,
+    "publish_order": 10,
     "kind": "reel",
     "reel_dir": "reel-10",
     "reel_sha256": {
@@ -40477,7 +40477,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 7,
+    "publish_order": 8,
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
@@ -42264,5 +42264,80 @@
       "reel.mp4": "4f9f3f74e9c8d78f550d2bacf4029d675f58692780b1b8328e720d64661e7d52"
     },
     "reel_qa": "Finished film looked at on 13 moments and the preview on 3 pictures of every shot: words off the lander and the Earth, real film of 1969, no faces or brands 26.1 s 1080x1920 30 fps, mean -18.8 dB, peak -2.2 dB."
+  },
+  {
+    "id": "gms-2027-01-03-11",
+    "brand": "gms",
+    "date": "2027-01-03",
+    "slot": 11,
+    "title": "Why does your throat hurt before you cry?",
+    "folder": "queue/gms/2027-01-03/carousel-11",
+    "sha256": {
+      "carousel.json": "20f661a5c5c6f4ed3098e5ed916e3cf2841bca1fd55fc76b78808794b3e52e9e",
+      "slide-01.jpg": "879b3ea5736284236a3a514002fc54f23f1b01a02feeb027fdf77e2f0f763ce0",
+      "slide-02.jpg": "95cbeec6cb324d081258639acd955bfce5817709af1d8cf3ea5f14e975fe55ee"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 33 moments: her face stays below the words, every scene is our own drawing, the sweatshirt and its page are the shop's; loudness -14.2; the mechanism read in BBC Science Focus and Mental Floss",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "cover.jpg": "6fb146fae3b8afb5069ad19a6d2d581650686a7cc004082596d9fa8d78349254",
+      "reel.json": "9049eb09bbd0b8224ec92ea7b07e170c5d94ac9e6c19b844e3b8566984d236b7",
+      "reel.mp4": "b3bb87604ee82cf5fec89e29dec8f5467136d4219dd2388f475d1f476de314e5"
+    },
+    "reel_qa": "Finished film looked at on 33 moments: her face stays below the words, every scene is our own drawing, the sweatshirt and its page are the shop's; loudness -14.2; the mechanism read in BBC Science Focus and Mental Floss 29.2 s 1080x1920 30 fps, mean -16.3 dB, peak -2.4 dB."
+  },
+  {
+    "id": "gms-2027-01-06-9",
+    "brand": "gms",
+    "date": "2027-01-06",
+    "slot": 9,
+    "title": "Why do you steal their hoodie?",
+    "folder": "queue/gms/2027-01-06/carousel-9",
+    "sha256": {
+      "carousel.json": "60e8076a9cee8fbdf9f3567939b38016d36dd15b5013fa13241e98c73805b7d0",
+      "slide-01.jpg": "19cf3c4aa554ee56bc8624c3c76bc032753d786ad9b33ad7fea1eac4db729db2",
+      "slide-02.jpg": "61cef75654a9f7ee427a91acbafa36c44ec95d18c5eb496ae8322d0991a3757f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched frame by frame: eyes, hoodie, brain and bed are clear drawings, the smell ends under the nose, no word touches a face, the hoodie photo and its shop page are the real ones, -14.1 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "cab2205bab2b5030cba47e0886755d634813e3d12eff4c7b191069d4ddf8a2be",
+      "reel.json": "13e1500952eb4c4a6c05daefaf7eeede3e0a8aedafdf6308ba384b54eeabaaec",
+      "reel.mp4": "ddb24cc6d9274534174c277c43b4395e36d3849c39240684b649739ced36b948"
+    },
+    "reel_qa": "Watched frame by frame: eyes, hoodie, brain and bed are clear drawings, the smell ends under the nose, no word touches a face, the hoodie photo and its shop page are the real ones, -14.1 LUFS 20.3 s 1080x1920 30 fps, mean -16.0 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-04-16",
+    "brand": "sp",
+    "date": "2027-01-04",
+    "slot": 16,
+    "title": "Why do hair washes feel so good?",
+    "folder": "queue/sp/2027-01-04/carousel-16",
+    "sha256": {
+      "carousel.json": "3c6b4f5ff301eee2b5434ad48ff65d2bbe6db0ed19df66ed44a6f305f003f191",
+      "slide-01.jpg": "575390b2d0092769d7c5cd8b44c79b7209279dc55a99761e41203a2d12d2e19d",
+      "slide-02.jpg": "edc7017370e637beddd2fc16203d519db7ea2d70f3f8c9623ad66d2aca28e215",
+      "slide-03.jpg": "defa0cc77956c728ad3cbd93c9cda6aeef8c39396124e5b6139d19897c5d56fb",
+      "slide-04.jpg": "d0439f254f53e082503a8d34541be9cb2d1e805095a07bce8339617eb2776564",
+      "slide-05.jpg": "2eb0e6f28e19c5ddda8de806286975fb6bfff02f92f3f5a5979875f016ee518a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched frame by frame: foam, nerve, brain and salon are clear drawings, no word touches a face, no empty moment between shower and bottle, our page and the address close it, -14.4 LUFS",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "691d48f826e606f44751a204423d53dff288a1b1bf3738cab1304a046f1a91e8",
+      "reel.json": "7e86c5aae34b33c7905ed1c56299dccd6673b634a7e93c4f4caf623f17569512",
+      "cover.jpg": "eda2d185609f35cb224834e0eba1f7b8466106e2cddcceeffc6d64359409a5fb"
+    },
+    "reel_qa": "Watched frame by frame: foam, nerve, brain and salon are clear drawings, no word touches a face, no empty moment between shower and bottle, our page and the address close it, -14.4 LUFS 28.0 s 1080x1920 30 fps, mean -16.6 dB, peak -4.9 dB.",
+    "publish_order": 12
   }
 ]

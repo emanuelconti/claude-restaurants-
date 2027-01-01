@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-03",
+ "layout": "film",
+ "slot": 11,
+ "format": 18,
+ "points": [],
+ "voice": "none",
+ "footage": [
+  "No footage: every picture is our own drawing; then the shop’s own photograph of the hoodie and its page in the shop"
+ ],
+ "title": "Why does your throat hurt before you cry?",
+ "hook": "It feels closed. It’s wide open.",
+ "cta_title": "Everything will be okay.",
+ "body": "Your body opens your throat for more air. You swallow, and it has to close. Two muscles fight: that’s the lump.\n\nEverything Will Be Okay, the sweatshirt: https://goodmessagestudio.com/",
+ "ask": "Who stayed next to you?",
+ "close": "Any two: 10% off.",
+ "tags": "#GoodMessageStudio #DidYouKnow #GiftForHer #Singapore",
+ "cards": [
+  "everything-will-be-okay-2"
+ ],
+ "cta_card": "everything-will-be-okay-2",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "credits": [
+  {
+   "by": "Good Message Studio, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "sources": [
+  "BBC Science Focus",
+  "Mental Floss"
+ ],
+ "facts": [
+  "sciencefocus.com/the-human-body/lump-throat-cry: under stress the body wants more oxygen and keeps the glottis, the opening of the throat, wide open; swallowing closes it, and the strain of the muscles is felt as a lump",
+  "mentalfloss.com, Why Do We Get a Lump in Our Throats Before We Cry?: the same; the lump is not a thing, it is called the globus sensation",
+  "thehealthy.com and iol.co.za, 2025: the same"
+ ],
+ "music": "Mixkit, free stock music, track 595"
+}

@@ -1,0 +1,298 @@
+{
+ "brand": "gms",
+ "title": "Why does your throat hurt before you cry?",
+ "voice": null,
+ "seconds": 29.15,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Why does your throat hurt|*before you cry?*",
+  "to": 2.45
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "It feels closed.|*It’s wide open.*",
+   "to": 5.3
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 5.45,
+   "text": "Your body|*sees danger.*",
+   "to": 8.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.25,
+   "text": "So it opens up|*for more air.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Then you swallow.|*It has to close.*",
+   "to": 12.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 14.75,
+   "text": "No lump. Two muscles,|*fighting each other.*",
+   "to": 17.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 17.55,
+   "text": "If a friend|*goes quiet,*",
+   "to": 20.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 20.35,
+   "text": "*just stay.*",
+   "to": 22.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 22.65,
+   "text": "Don’t know what to say?|*Wear it.*",
+   "to": 25.55
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "throatHook.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.75,
+   "clip": "throatOpen.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 5.35,
+   "clip": "throatAlarm.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 8.15,
+   "clip": "throatAir.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 10.35,
+   "clip": "throatSwallow.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 12.55,
+   "clip": "throatFight.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.1,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 14.65,
+   "clip": "throatTwo.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 17.45,
+   "clip": "throatFriend.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 20.25,
+   "clip": "throatStay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.4,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 22.55,
+   "photo": "okayredT.jpg",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.48,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 25.65,
+   "clip": "shop-everything-will-be-okay-2.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 595,
+  "from": 9.4,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

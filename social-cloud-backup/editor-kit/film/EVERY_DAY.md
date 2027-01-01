@@ -14,7 +14,7 @@ Nobody watches you work: decide by yourself, never ask, push after every group o
 - Never open `performance/sp.md`, `performance/sin.md`, `performance/gms.md`, `performance/gms/PERFORMANCE.md` or `editor-kit/VIRAL_FORMATS.md`.
 - Never an invented fact, number, quote, client or result. Never a price, a percentage, a trial, a promise or "no card" of ours; no "bring a friend", "tag a friend", "luxury", "premium", "high-end"; no long dash.
 - Never a film under 13 seconds (`film.py` refuses it), never a film that begins with what we sell: first a thing worth telling, then the sentence that ties it to the place or to the hoodie (owner, 31 December 2026).
-- Never a synthetic voice, a picture made by an image generator, a drawn person, somebody cut out of their photo, a face that can be recognised, a shop sign or a brand in the middle of the frame, children, blood, gambling, cigarettes.
+- Never a synthetic voice, a picture made by an image generator, a drawn person (only the drawn curiosities of section 4e have them), somebody cut out of their photo, a face that can be recognised, a shop sign or a brand in the middle of the frame, children, blood, gambling, cigarettes.
 - Never the owner's name, never `git push --force`, never a failing test pushed: one red test stops every post on every account.
 
 ## 1. The workspace (one minute)
@@ -150,6 +150,33 @@ $PH get tr1=pexels:20627936 tr2=pexels:5194487          # whole, 3000 pixels; th
 - Look for people who can be recognised, names of firms and plates of cars: an edge of the frame is enough to leave them out. Small sheets hide them: `$T brands` (section 6).
 - Lightning on a famous tower, a moon as big as a bridge, a rainbow on a castle: often two photographs put together. If the story is about that very thing, do not use them.
 - Order of the sources for a new film: the very thing on NASA (machines), iNaturalist (animals of that country), Pexels, Unsplash by number.
+
+### 4e. Drawn curiosities about you, silent (SocialPerks and Good Message Studio; since 1 January 2027)
+
+The owner, 1 January 2027, on the films queued for SocialPerks: they are fine, but they must be exceptional and curious, things people do not know, for millions and not only for who owns a place; never just advice to buy, and each one leads to the product in the end; the same for Good Message Studio. The characters drawn by another session on 27 December are what they liked best ("cose fiche").
+
+**What it is:** a question everybody has felt in their own body or life, which no photograph can answer, told by full screen drawings with a face. "Why does your throat hurt before you cry?" "Why do you steal their hoodie?" "Why do hair washes feel so good?" "Why does an empty restaurant stay empty?" It stands beside the films made of photographs, one in six or so; it never replaces them.
+
+1. **Start from the moral, as always.** SocialPerks: the answer is that people follow people, or that one minute of a visit is what friends are told about. Good Message Studio: the answer is that somebody near you does you good, and the hoodie says it (`link=`).
+2. **The answer comes from a study**, read at least as an abstract on PubMed or on the page of its university. What is written is what was measured: "lowers your stress" when they measured stress, "155 people" when they were 155. In the caption: what was studied when it is not exactly what we show (a T-shirt, not a hoodie).
+3. **Drawing:** one file in `drawkit/scenes/` a film, one function a shot, t = seconds since the shot began. Ready to be borrowed (first line `// parts: ...`): `throat.js` (face, throat, lump with a face), `steal.js` (somebody inside a hoodie, a brain with arms and two moods, a bed at night), `wash.js` with `hairwash.js` (foam, hands, a nerve that sleeps and wakes, a salon, friends joined by lines), `empty.js` with `venue-street.js` (cook, two restaurants, a queue, people looking up), `mars-body.js`, `lump-room.js`.
+   ```bash
+   $P drawkit/clips.py look scenes/wash.js $FILM/w/l.jpg bathNot:0.6,1.1,1.6 bathTwo:0.1,1.8      # a sheet: OPEN IT. One at a time: two together write over each other
+   $P drawkit/clips.py film scenes/wash.js bathNot=2.5 bathTwo=2.3 > $FILM/w/draw.log 2>&1 &       # 20 to 30 seconds a clip, in the background
+   ```
+4. **Look at every drawing as somebody who does not know the story.** Mistakes found on the first four: a smell that looked like a scratch on a face (it now ends under the nose), strangers that looked like chairs, half a second with nothing between two objects (the second one enters while the first leaves), a hand like a mitten.
+5. **Words never on a face, drawn ones too.** At the top when the face is below; at `y=.74` only over clothes or a plain colour, and then the camera goes down by 200 (`cam(540, 960 + 200, ...)`) so that the chin is above them. White words need a cloth with a colour, never a white one.
+6. **Plan:** one `V(None, 'name', x, .5, .5, 1, 1, dur=seconds)` a drawing, `T(...)` with `style='deep'`, 38 to 48 words, 20 to 30 seconds, a playful piece of music (`$T opens 10 506 595 613`), then the usual ending of the account. No voice, so no label.
+7. **They go out at the best hour of the day** (`publish_order` in `queue.json`): SocialPerks about 20:00 in Madrid, Good Message Studio 20:17 in Singapore.
+
+| Film | Account, day | Idea that leads to the product |
+|---|---|---|
+| "Why does an empty restaurant stay empty?" | SocialPerks, 2 January | people follow people: 15 looking up made 86% look up |
+| "Why does your throat hurt before you cry?" | Good Message Studio, 3 January | the body asks for air and for somebody: "Everything Will Be Okay" |
+| "Why do hair washes feel so good?" | SocialPerks, 4 January | it takes someone else's hands, and friends hear about them |
+| "Why do you steal their hoodie?" | Good Message Studio, 6 January | the smell of a partner lowers stress: "You Are Not Alone" |
+
+Not told yet, to be checked at their source first: why one yawn makes another; why a song gets stuck; why food tastes better with company; why you cannot tickle yourself; why strangers' faces look familiar; why the last hour of a bar feels longer.
 
 ## 5. The plan
 

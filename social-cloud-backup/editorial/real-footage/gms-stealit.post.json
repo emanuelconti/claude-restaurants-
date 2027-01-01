@@ -1,0 +1,40 @@
+{
+ "date": "2027-01-06",
+ "layout": "film",
+ "slot": 9,
+ "format": 18,
+ "points": [],
+ "voice": "none",
+ "footage": [
+  "No footage: every picture is our own drawing; then the shop’s own photograph of the hoodie and its page in the shop"
+ ],
+ "title": "Why do you steal their hoodie?",
+ "hook": "It’s not the hoodie. It’s the smell.",
+ "cta_title": "You are not alone.",
+ "body": "In two studies, a partner’s worn T-shirt lowered stress, and people slept about 2% better with it.\n\nYou Are Not Alone, the hoodie: https://goodmessagestudio.com/",
+ "ask": "Whose hoodie is yours now?",
+ "close": "Any two: 10% off.",
+ "tags": "#GoodMessageStudio #DidYouKnow #GiftForHer #Malaysia",
+ "cards": [
+  "reviewed-dec05-4"
+ ],
+ "cta_card": "reviewed-dec05-4",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "credits": [
+  {
+   "by": "Good Message Studio, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "sources": [
+  "University of British Columbia, 2018 and 2020"
+ ],
+ "facts": [
+  "Hofer, Collins, Whillans and Chen, Journal of Personality and Social Psychology (2018), PubMed 29293018 and psych.ubc.ca: 96 women smelled the T-shirt of their partner, of a stranger or a clean one before a stressful task; with the partner’s they felt less stressed, with a stranger’s their cortisol was higher",
+  "Hofer and Chen, Psychological Science (2020), psych.ubc.ca and eurekalert.org 865862: 155 people slept two nights with each of two T-shirts; with the one worn by their partner sleep efficiency was on average more than 2 per cent higher, about the effect reported for melatonin",
+  "A partner’s T-shirt was studied, not a hoodie: the caption says so"
+ ],
+ "music": "Mixkit, free stock music, track 10"
+}
