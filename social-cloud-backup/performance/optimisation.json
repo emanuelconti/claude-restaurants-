@@ -1,13 +1,13 @@
 {
- "written": "2027-01-01T06:40:34+00:00",
+ "written": "2027-01-01T06:51:37+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 114,
-    "total": 75,
-    "median": 0.0,
+    "posts": 115,
+    "total": 77,
+    "median": 0,
     "at_zero": 79,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 78,
-      "median": 0.0,
+      "posts": 79,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 30,
-      "median": 1.0,
+      "posts": 31,
+      "median": 1,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 76,
-      "median": 0.0,
+      "posts": 77,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -303,8 +303,8 @@
      },
      {
       "name": "14",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -444,10 +444,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 62,
+    "posts": 63,
     "total": 120,
-    "median": 0.0,
-    "at_zero": 39,
+    "median": 0,
+    "at_zero": 40,
     "best": [
      {
       "title": "This baby eagle has never flown.",
@@ -477,8 +477,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 42,
-      "median": 0.0,
+      "posts": 43,
+      "median": 0,
       "best": 21,
       "few_posts": false
      },
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 21,
       "few_posts": false
      },
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 40,
-      "median": 0.0,
+      "posts": 41,
+      "median": 0,
       "best": 21,
       "few_posts": false
      },
@@ -686,8 +686,8 @@
      },
      {
       "name": "14",
-      "posts": 4,
-      "median": 0.0,
+      "posts": 5,
+      "median": 0,
       "best": 4,
       "few_posts": true
      },
