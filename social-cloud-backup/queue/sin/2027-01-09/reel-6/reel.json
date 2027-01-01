@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-09",
+  "title": "This bridge ends in the open sea.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This bridge ends in the open sea.\n\nThe Øresund link leaves Sweden as a bridge, lands on an island made for it, and goes on to Denmark as a tunnel. A bridge all the way would have stood in front of Copenhagen Airport, and of the ships.\n\nPhotos: Pexels. Source: Øresundsbron.\n\nSources: Øresundsbron; Institution of Civil Engineers.\n\n#oresundbridge #engineering #sweden #denmark #bridge",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 55",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "Øresundsbron",
+    "Institution of Civil Engineers"
+  ],
+  "footage": [
+    "Pexels photo 16576872 (the Øresund bridge going into the sea), Pexels License",
+    "Pexels photo 28287016 (the bridge at sunset), Pexels License",
+    "Pexels photo 31059536 (the two levels of the bridge), Pexels License",
+    "Pexels photo 31130242 (the bridge in the evening), Pexels License",
+    "Pexels photo 31055680 (the sun over the bridge), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Øresund bridge going into the sea",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

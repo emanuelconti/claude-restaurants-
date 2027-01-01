@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "For 35 years, this cat was illegal.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "For 35 years, this cat|*was illegal.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Singapore. No cats|*in these flats.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "September 2024:|*two per home.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Good news|*takes its time.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "sc1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.55,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "sc4.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.45,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "sc3.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.56,
+     0.55,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-reviewed-dec05-15.jpg",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.55,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-reviewed-dec05-15.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 115,
+  "from": 28.65,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

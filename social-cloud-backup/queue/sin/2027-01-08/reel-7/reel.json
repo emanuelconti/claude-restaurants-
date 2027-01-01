@@ -1,29 +1,34 @@
 {
   "date": "2027-01-08",
-  "title": "Most of this city was built underground.",
+  "title": "This lighthouse ran away from the sea.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
   "seconds": 13.3,
-  "caption": "Most of this city was built underground.\n\nMachu Picchu, Peru. Engineer Kenneth Wright found that more than half of the work lies under the grass: foundations, gravel and drains. Without them the rain would have washed the city away.\n\nPhotos: Unsplash. Source: PBS NOVA.\n\nSources: PBS NOVA; Discover.\n\n#machupicchu #peru #inca #engineering",
+  "caption": "This lighthouse ran away from the sea.\n\nThe waves were eating the beach of Cape Hatteras, North Carolina. In 1999 engineers cut the lighthouse from its base, lifted its 4,830 tons onto rollers and pushed it 884 metres inland. A year to prepare, 23 days to do.\n\nPhotos: Pexels, NASA. Source: National Park Service.\n\nSources: National Park Service; NCpedia.\n\n#lighthouse #capehatteras #engineering #northcarolina #ocean",
   "layout": "footage",
   "voiced": false,
   "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
-  "music": "Mixkit, free stock music, track 557",
+  "music": "Mixkit, free stock music, track 69",
   "format": 12,
   "slot": 7,
   "sources": [
-    "PBS NOVA",
-    "Discover"
+    "National Park Service",
+    "NCpedia"
   ],
   "footage": [
-    "Unsplash, photo 1587595431973-160d0d94add1 (Machu Picchu), Unsplash License",
-    "Unsplash, photo 1526392060635-9d6019884377 (Machu Picchu in the clouds), Unsplash License"
+    "Pexels photo 1077327 (the lighthouse of Cape Hatteras), Pexels License",
+    "NASA photo as09-20-3128 (Cape Hatteras seen from Apollo 9)",
+    "Pexels photo 1077323 (the stairs inside the lighthouse), Pexels License"
   ],
   "credits": [
     {
-      "by": "Unsplash, Machu Picchu",
-      "license": "Unsplash License, free for commercial use"
+      "by": "Pexels, the lighthouse of Cape Hatteras",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "NASA, the lighthouse of Cape Hatteras",
+      "license": "NASA media, public domain; no endorsement"
     }
   ]
 }

@@ -14,7 +14,9 @@ SPECS = sorted((KIT / 'scenes').glob('*.json'))
 
 
 def spoken_by_nobody(spec):
-    """The seconds of a script as if every word lasted a third of a second."""
+    """The seconds of a script as if every word lasted a third of a second. Without a voice (since 31 December 2026) it says its own seconds."""
+    if not spec.get('voice'):
+        return drawkit.beats(spec)
     t, lines = spec.get('lead', 0.12), {}
     for x in spec['say']:
         ws = [[w, round(t + i / 3, 3), round(t + (i + 1) / 3, 3)] for i, w in enumerate(x['text'].split())]
@@ -38,7 +40,11 @@ class Drawkit(unittest.TestCase):
                 spec = json.loads(f.read_text(encoding='utf-8'))
                 times = spoken_by_nobody(spec)
                 self.assertEqual(len(times['lines']), len(spec['say']), 'two sentences have the same id')
-                self.assertTrue(spec['voice'].startswith('en-'), 'a synthetic voice speaks English only')
+                if spec.get('voice'):
+                    self.assertTrue(spec['voice'].startswith('en-'), 'a synthetic voice speaks English only')
+                else:
+                    self.assertGreaterEqual(times['total'], 13, 'never under 13 seconds')
+                    self.assertNotIn('music', spec, 'the music is a real piece, chosen in the plan')
                 for js in [f.with_suffix('.js'), *(f.parent / p for p in spec.get('parts', []))]:
                     self.assertTrue(js.exists(), js)
                 for p in spec.get('pictures', {}).values():
@@ -49,10 +55,22 @@ class Drawkit(unittest.TestCase):
                     self.assertLess(a, times['total'])
                     if 'to' in x:
                         self.assertGreater(drawkit.moment(x['to'], times), a, x)
-                for at, style, chord in spec['music']['parts']:
+                for at, style, chord in spec.get('music', {}).get('parts', []):
                     drawkit.moment(at, times)
                     self.assertIn(style, soundtrack.STYLES)
                     self.assertEqual(len(soundtrack.chord(chord)), 3)
+
+    def test_a_script_without_a_voice(self):
+        """Rule 0j: nobody speaks. The lines last what they say, one after the other, and noises and drawings still hang on words."""
+        spec = dict(say=[dict(id='hook', text='Can you beat this robot?', d=2.0), dict(id='gone', text='Left out.', d=0), dict(id='go', text='Rock. Paper. Shoot!', d=3.0, on=[0.1, 0.7, 1.3]), dict(id='ask', text='Again?', d=4, said=1)],
+                    fx=[dict(s='thump', at='go/paper+0.1'), dict(s='rub', at='go', to='ask'), dict(s='chime', at='end+1')], lead=0)
+        times = drawkit.beats(spec)
+        self.assertEqual(times['total'], 9)
+        self.assertEqual([times['lines'][k]['a'] for k in ('hook', 'gone', 'go', 'ask')], [0, 2, 2, 5])
+        self.assertLess(times['lines']['hook']['b'], 2)
+        self.assertEqual([w[1] for w in times['lines']['go']['words']], [2.1, 2.7, 3.3])
+        self.assertLess(times['lines']['ask']['b'], 6)
+        self.assertEqual(drawkit.heard(spec, times), [dict(s='thump', at=2.8), dict(s='rub', at=2.0, to=5.0)])
 
     def test_the_words_on_the_screen_are_few(self):
         """Section 0b of AUTOMATION_RULES.md: a hook of at most seven words, no caption under every sentence."""

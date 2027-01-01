@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "There is a good message on the Moon.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "There is a good message|*on the Moon.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "73 countries wrote it.|*Small as a coin.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "They almost forgot it|*on the way out.*",
+   "to": 7.75
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Good messages|*travel far.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "mm3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.4,
+     0.56,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "my3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.49,
+     1.5
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.75
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "my1.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.44,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-peace.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-peace.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 573,
+  "from": 84.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

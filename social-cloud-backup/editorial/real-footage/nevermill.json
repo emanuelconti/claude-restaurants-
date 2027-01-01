@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These windmills don't make flour.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "These windmills|*don't make flour.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "They are pumps.|*They lift water.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The land here|*is lower than the river.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "19 mills, 1740.|*They still turn.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you live|*below the river?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "wm2.jpg",
+   "path": [
+    [
+     0.0,
+     0.76,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.76,
+     0.44,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "wm1.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.4,
+     0.45,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "wm3.jpg",
+   "path": [
+    [
+     0.0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.38,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "wm2.jpg",
+   "path": [
+    [
+     0.0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.3,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "wm1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.42,
+     1.25
+    ],
+    [
+     3.0,
+     0.44,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 8,
+  "from": 84.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

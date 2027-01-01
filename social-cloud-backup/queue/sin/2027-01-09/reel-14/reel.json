@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-09",
+  "title": "This tower was built to twist.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This tower was built to twist.\n\nSantiago Calatrava had made a small sculpture in marble: a body that turns. A man from Malmö saw it in a brochure and asked for it again, 190 metres high, with flats inside. From the street to the roof it turns a quarter.\n\nPhotos: Pexels. Source: The Skyscraper Center.\n\nSources: The Skyscraper Center; Calatrava.\n\n#turningtorso #malmo #sweden #architecture #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 25",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "The Skyscraper Center",
+    "Calatrava"
+  ],
+  "footage": [
+    "Pexels photo 30469067 (the Turning Torso from below), Pexels License",
+    "Pexels photo 30403025 (the tower among the houses), Pexels License",
+    "Pexels photo 17310201 (the tower in the fog), Pexels License",
+    "Pexels photo 2188870 (the tower in the evening), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Turning Torso from below",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

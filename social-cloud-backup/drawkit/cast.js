@@ -36,11 +36,11 @@ const brow = (x, y, o = {}) => { const { w = 58, up = 0, tilt = 0, side = 1, c =
 
 // A head from the front. puff 0 to 1 blows it up like a balloon, frost 0 to 1 covers it with ice.
 function head(t, o = {}) {
-  const { skin = SKINS.tan, puff = 0, frost = 0, open = 1, gx = 0, gy = 0, br = 0, tilt = 0, m = {}, hair = 'short', fly = 0, ink = '#2B1822', wet = 0, iris, sad = 0, pupil = 1, sweat = 0, blush = 0.35, ears = 1, pale = 0, neck = 1, lashes = 0, rings = 0, tongueOut = 0, turn = 0 } = o;
+  const { skin = SKINS.tan, puff = 0, frost = 0, open = 1, gx = 0, gy = 0, br = 0, tilt = 0, m = {}, hair = 'short', fly = 0, ink = '#2B1822', wet = 0, iris, sad = 0, pupil = 1, sweat = 0, blush = 0.35, ears = 1, pale = 0, neck = 1, lashes = 0, rings = 0, jaw = 0, tongueOut = 0, turn = 0 } = o;
   const k = { ...skin };
   if (pale || frost) for (const n of Object.keys(k)) k[n] = mix(mix(k[n], '#B9C4DA', pale * 0.55), { base: '#7CC4EE', lite: '#D6F1FF', deep: '#3F86C4', dark: '#23508F', lip: '#4C7FC0', blush: '#A9DDF7' }[n], frost * 0.86);
   const q = 1 + 0.78 * puff, q2 = 1 + 1.32 * puff, qy = 1 + 0.4 * puff;
-  const skull = S(sym([[0, -300 * qy], [134 * q, -284 * qy], [222 * q, -186 * qy], [240 * q, -36], [226 * q2, 88], [172 * q2, 204 * qy], [88 * q2, 272 * qy], [0, 290 * qy]]));
+  const skull = S(sym([[0, -300 * qy], [134 * q, -284 * qy], [222 * q, -186 * qy], [240 * q, -36], [226 * q2, 88 + 26 * jaw], [172 * q2 - 16 * jaw, 204 * qy + 84 * jaw], [88 * q2, 272 * qy + 112 * jaw], [0, 290 * qy + 116 * jaw]]));
   const ex = 104 * (1 + 0.34 * puff), ey = 6 - 24 * puff, er = 60 * (1 + 0.2 * puff);
   const ear = (s) => (ears ? solid(S([[s * 222 * q, -20], [s * 268 * q, -46], [s * 290 * q, 0], [s * 268 * q, 58], [s * 226 * q, 78]]), k.base, { sh: k.dark, sx: -8 * s, sy: -8, sw: 22, sb: 8, lo: 0 }) + L(`M${s * 246 * q} -16Q${s * 270 * q} 4 ${s * 246 * q} 44`, k.deep, 9, { opacity: 0.6 }) : '');
   const f = (x) => fly * x, sway = (i) => (fly ? wob(t, 5, i) * 16 * fly : wob(t, 0.8, i) * 4);
@@ -65,7 +65,7 @@ function head(t, o = {}) {
     + solid(skull, lg([k.lite, k.base, k.base, mix(k.base, k.deep, 0.35)], 0.2, 0, 0.75, 1), { sh: k.dark, so: 0.55, sx: -30, sy: -26, sw: 70, sb: 28, lo: 0.4, inner: cheeks + (crown ? soft(crown, k.dark, 16, 0.45, { transform: 'translate(0 26)' }) : '') })
     + eye(nx * 0.5 - ex, ey, { ...E2, side: -1 }) + eye(nx * 0.5 + ex, ey, { ...E2, side: 1 }) + nose
     + brow(nx * 0.5 - ex, ey - 92 - 16 * puff, { up: br * 34, tilt: tilt * 30, side: -1, c: bc, h: 22, w: 60 }) + brow(nx * 0.5 + ex, ey - 92 - 16 * puff, { up: br * 34, tilt: tilt * 30, side: 1, c: bc, h: 22, w: 60 })
-    + mouth(nx * 0.9, 176 + 18 * puff, { skin: k, ...m })
+    + mouth(nx * 0.9, 176 + 18 * puff + 26 * jaw, { skin: k, ...m })
     + (rings ? [-1, 1].map((s) => L(circ(s * 262, 108, 24), '#FFC93A', 10) + L(circ(s * 262 - 4, 104, 24), '#FFF3B8', 3)).join('') : '')
     + (tongueOut > 0.02 ? solid(S([[-44, 186], [-50, 186 + 60 * tongueOut], [-30, 186 + 122 * tongueOut], [0, 186 + 138 * tongueOut], [30, 186 + 122 * tongueOut], [50, 186 + 60 * tongueOut], [44, 186]]), lg(['#D9566A', '#F58A92', '#EE7A86']), { sh: '#8A1F3A', so: 0.4, sw: 26, sb: 9, lo: 0.7, lw: 14, lb: 5 }) + L(`M0 196V${186 + 92 * tongueOut}`, '#B93B55', 6, { opacity: 0.6 }) : '')
     + (crown ? solid(crown, hairInk, hairLook) : '')
@@ -75,8 +75,8 @@ function head(t, o = {}) {
 
 // The white suit from the neck down, and the ring the helmet locks on.
 function bust(o = {}) {
-  const { accent = '#FF7A2F', ring = 1, suit = ['#FFFFFF', '#E9EAF2', '#B9BCD2'] } = o;
-  const body = S(sym([[0, 330, 0.4], [170, 338], [300, 372], [452, 430], [560, 560], [610, 760], [640, 1100, 0]]));
+  const { accent = '#FF7A2F', ring = 1, down = 1100, suit = ['#FFFFFF', '#E9EAF2', '#B9BCD2'] } = o;
+  const body = S(sym([[0, 330, 0.4], [170, 338], [300, 372], [452, 430], [560, 560], [610, 760], [640, down, 0]]));
   const pack = P(box(-420, 250, 840, 700, 90), lg(['#8D93AE', '#4C5170'])) + P(box(-420, 250, 840, 700, 90), rg([[0, '#fff', 0.18], [1, '#fff', 0]], 0.3, 0.1, 0.6));
   const seams = L('M-330 470Q-306 640 -330 1000M330 470Q306 640 330 1000', '#8E93B0', 7, { opacity: 0.55 });
   const chest = P(box(-128, 600, 256, 190, 34), lg(['#D9DCE8', '#A7ACC6'])) + P(box(-128, 600, 256, 190, 34), 'none', { stroke: '#7F85A5', strokeWidth: 5 }) + P(circ(-66, 664, 24), accent) + P(circ(-66, 664, 24), rg([[0, '#fff', 0.6], [1, '#fff', 0]], 0.35, 0.3, 0.5)) + P(box(-14, 642, 110, 20, 10), '#5C6284') + P(box(-14, 680, 78, 20, 10), '#7E84A6') + P(box(-92, 724, 184, 30, 15), '#3B4060') + P(box(-92, 724, 118, 30, 15), '#57E0B5');

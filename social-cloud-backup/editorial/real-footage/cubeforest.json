@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These houses were built as a forest.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These houses were built|*as a forest.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 2.65,
+   "text": "Rotterdam. Every house|*is a tree.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 5.25,
+   "text": "Every cube stands|*on one corner.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "Inside, the walls lean.|*All of them.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Where would you|*put the wardrobe?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "cu3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "cu4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "cu3.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.56,
+     1.5
+    ],
+    [
+     2.75,
+     0.7,
+     0.56,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "cu1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.52,
+     0.47,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "cu2.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 114,
+  "from": 6.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

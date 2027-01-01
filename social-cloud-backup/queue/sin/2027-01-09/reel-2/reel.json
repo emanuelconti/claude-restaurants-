@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-09",
+  "title": "These houses were built as a forest.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "These houses were built as a forest.\n\nPiet Blom drew a house as a tree: the pillar is the trunk, the cube is the crown. 38 of them, side by side, make a wood in the middle of Rotterdam. Since 1984 people live in there, with leaning walls and a view of the street below.\n\nPhotos: Pexels. Source: ArchDaily.\n\nSources: ArchDaily; Atlas Obscura.\n\n#cubehouses #rotterdam #architecture #design #netherlands",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 114",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "ArchDaily",
+    "Atlas Obscura"
+  ],
+  "footage": [
+    "Pexels photo 17017618 (the cube houses of Rotterdam), Pexels License",
+    "Pexels photo 15371243 (the cube houses from the stairs), Pexels License",
+    "Pexels photo 30004412 (the sky between the cubes), Pexels License",
+    "Pexels photo 1152573 (the yellow cubes from below), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the cube houses of Rotterdam",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

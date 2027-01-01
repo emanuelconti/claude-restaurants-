@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "She was a servant. Then came 500 salons.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "She was a servant.|*Then came 500 salons.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Rochester, 1888.|*Her first shop opens.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.82,
+   "size": 84,
+   "at": 5.35,
+   "text": "Next door, music lessons.|*Mothers had to wait.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.95,
+   "text": "She gave them a chair|*in her shop.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a salon? Offer|*the first seat.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "mhh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.475,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.475,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "mhh4.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.74,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "mhh2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "mhh4.jpg",
+   "path": [
+    [
+     0.0,
+     0.84,
+     0.62,
+     1.5
+    ],
+    [
+     2.7,
+     0.66,
+     0.62,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "mhh3.jpg",
+   "path": [
+    [
+     0.0,
+     0.29,
+     0.5,
+     1.9
+    ],
+    [
+     2.7,
+     0.29,
+     0.47,
+     2.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-sa.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 128,
+  "from": 37.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,166 @@
+{
+ "brand": "sin",
+ "title": "This dam slowed the Earth down.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This dam slowed|*the Earth down.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.65,
+   "text": "16 million Olympic pools|*behind one wall.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "So much water, lifted:|*the spin slows.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "NASA’s maths: each day|*0.06 microseconds longer.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "What will you do|*with the extra time?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "tg1.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.52,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": 1.25,
+   "photo": "bme2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.52,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "tgn2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "bme1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "tg1.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.54,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "bme1.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.48,
+     1.15
+    ],
+    [
+     3.0,
+     0.52,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 551,
+  "from": 14.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This tower was built to wobble.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This tower was built|*to wobble.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Japan. In 1,400 years|*earthquakes took only two.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "Each floor slides|*on its own.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 7.9,
+   "text": "Tokyo Skytree copied|*the pillar inside.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you climb it|*in an earthquake?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "pd3.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.44,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "pdsa.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.46,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "pd2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.44,
+     1.35
+    ],
+    [
+     2.75,
+     0.5,
+     0.34,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "pd4.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.52,
+     1.25
+    ],
+    [
+     2.65,
+     0.52,
+     0.44,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "pd1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.52,
+     0.44,
+     1.14
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 121,
+  "from": 31.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

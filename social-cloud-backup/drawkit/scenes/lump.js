@@ -3,14 +3,14 @@
 const wd = (l, id, i) => l[id].words[i][1];
 
 function lumpHook(t, l) {                                                     // her face, the red ball in the throat
-  const end = l.feels.a - 0.06, z = kf(t, [0, 1.0], [end - 0.35, 1.08, 'sine'], [end, 2.6, 'in3']), cy = kf(t, [0, 970], [end - 0.35, 990, 'sine'], [end, 1450, 'in3']);
+  const end = l.feels.a - 0.06, z = kf(t, [0, 1.0], [end - 0.35, 1.08, 'sine'], [end, 2.6, 'in3']), cy = kf(t, [0, 890], [end - 0.35, 895, 'sine'], [end, 1450, 'in3']);
   const blink = t > 0.62 && t < 0.74 ? 0.1 : 0.86;
   return cam(540, cy, z, wob(t, 0.5) * 0.8, nightRoom(t) + G(herFace(t, { lump: 1, face: { open: blink, gx: 0.12 * wob(t, 0.9), gy: -0.1, m: { w: 44 + 3 * wob(t, 9), o: 0, smile: -0.7 } } }), T(540, 1010, 1.12))) + vignette(0.5, '#0A0524');
 }
 function lumpRoom1(t, l) {                                                    // it feels closed, it is open
   const a = l.feels.a - 0.06, op1 = wd(l, 'feels', 5) + 0.02, lever = kf(t, [a, 0.2], [wd(l, 'feels', 4) - 0.1, 1, 'io2'], [op1, 1], [op1 + 0.24, -1, 'back']);
   const done = t > op1 + 0.2;
-  return cam(540 + wob(t, 24) * 12 * pulse(t, op1 + 0.16, 0.4), 960, kf(t, [a, 1.5], [a + 0.4, 1.06, 'out3'], [op1, 1.0, 'sine'], [op1 + 0.3, 1.1, 'out3']), 0, throatRoom(t, { lever, air: done ? 1.6 : 0, blue: { mood: done ? 'proud' : 'strain' }, red: { mood: done ? 'panic' : 'strain' } }) + `<rect x="-600" y="-600" width="2300" height="3200" fill="#1A0420" opacity="${(0.45 * (1 - tw(t, op1, op1 + 0.25))).toFixed(3)}"/>` + burst(t - op1 - 0.12, 540, 700, { r0: 200, r1: 900, n: 20, w: 20, c: '#D9F8FF' })) + vignette(0.5, '#1A0420');
+  return cam(540 + wob(t, 24) * 12 * pulse(t, op1 + 0.16, 0.4), 900, kf(t, [a, 1.5], [a + 0.4, 1.06, 'out3'], [op1, 1.0, 'sine'], [op1 + 0.3, 1.1, 'out3']), 0, throatRoom(t, { lever, air: done ? 1.6 : 0, blue: { mood: done ? 'proud' : 'strain' }, red: { mood: done ? 'panic' : 'strain' } }) + `<rect x="-600" y="-600" width="2300" height="3200" fill="#1A0420" opacity="${(0.45 * (1 - tw(t, op1, op1 + 0.25))).toFixed(3)}"/>` + burst(t - op1 - 0.12, 540, 700, { r0: 200, r1: 900, n: 20, w: 20, c: '#D9F8FF' })) + vignette(0.5, '#1A0420');
 }
 function lumpAlarm(t, l) {                                                    // the alarm in the head, the heart that runs
   const a = l.alarm.a - 0.1, b = l.open.a - 0.06, on = 0.5 + 0.5 * Math.sin((t - a) * 17), z = kf(t, [a, 1.9], [wd(l, 'alarm', 3), 1.7, 'sine'], [b, 1.24, 'io3']), cy = kf(t, [a, 290], [wd(l, 'alarm', 3), 330, 'sine'], [b, 700, 'io3']);
@@ -30,13 +30,12 @@ function lumpSwallow(t, l) {                                                  //
   const a = l.swallow.a - 0.08, cut = wd(l, 'swallow', 3) - 0.1, g = tw(t, wd(l, 'swallow', 2) - 0.05, wd(l, 'swallow', 2) + 0.42, 'io2');
   if (t < cut) return cam(540, 1190, kf(t, [a, 1.5], [cut, 1.66, 'sine']), -1.5, nightRoom(t) + G(herFace(t, { gulp: Math.sin(g * Math.PI) * 0.9, face: { open: 0.8 - 0.75 * Math.sin(g * Math.PI), gy: 0.5, m: { w: 44, o: 0, smile: -0.9 } } }), T(540, 940, 1.12))) + vignette(0.5, '#0A0524');
   const shut = wd(l, 'swallow', 8) - 0.02, d = inv(cut + 0.1, shut + 0.42, t), lever = kf(t, [shut - 0.26, -1], [shut + 0.02, 1, 'back']);
-  return cam(540 + wob(t, 24) * 16 * pulse(t, shut + 0.22, 0.4), 960, kf(t, [cut, 1.0], [shut, 1.06, 'sine'], [shut + 0.2, 1.14, 'out3']), 0, throatRoom(t, { lever, drop: d, air: 1 - tw(t, shut - 0.2, shut), blue: { mood: t < shut - 0.2 ? 'proud' : 'panic' }, red: { mood: t < shut - 0.2 ? 'panic' : t > shut + 0.3 ? 'proud' : 'strain' } }) + burst(t - shut - 0.2, 540, 610, { r0: 120, r1: 520, n: 14, w: 18, c: '#BFF0FF' })) + vignette(0.5, '#1A0420');
+  return cam(540 + wob(t, 24) * 16 * pulse(t, shut + 0.22, 0.4), 875, kf(t, [cut, 1.0], [shut, 1.06, 'sine'], [shut + 0.2, 1.14, 'out3']), 0, throatRoom(t, { lever, drop: d, air: 1 - tw(t, shut - 0.2, shut), blue: { mood: t < shut - 0.2 ? 'proud' : 'panic' }, red: { mood: t < shut - 0.2 ? 'panic' : t > shut + 0.3 ? 'proud' : 'strain' } }) + burst(t - shut - 0.2, 540, 610, { r0: 120, r1: 520, n: 14, w: 18, c: '#BFF0FF' })) + vignette(0.5, '#1A0420');
 }
 function lumpFight(t, l) {                                                    // open, close, open, close
   const n = [0, 1, 2, 3].map((i) => wd(l, 'fight', i)), i = n.filter((x) => t >= x - 0.12).length - 1, want = i % 2 ? 1 : -1, from = i < 0 ? 1 : -want, u = tw(t, n[Math.max(0, i)] - 0.12, n[Math.max(0, i)] + 0.1, 'back');
   const lever = (i < 0 ? 1 : lerp(from, want, u)) + 0.07 * wob(t, 20), hit = i < 0 ? 0 : pulse(t, n[i] + 0.05, 0.35), who = want < 0;
-  const word = i < 0 ? '' : G(words(who ? 'OPEN' : 'CLOSE', 0, 0, 230, { w: 900, fill: who ? '#A9F0FF' : '#FFC2B0', ls: -0.02, sd: 0.6 }), T(540, 420, 0.8 + 0.2 * tw(t, n[i] - 0.06, n[i] + 0.12, 'back') + 0.1 * hit, who ? -3 : 3));
-  return cam(540 + wob(t, 26) * 18 * hit + (who ? -24 : 24) * u, 975 + wob(t, 26, 4) * 14 * hit, 1.04 + 0.04 * i + 0.05 * hit, (who ? -1.5 : 1.5) * u, throatRoom(t, { lever, air: who ? 1.4 : 0, blue: { mood: 'strain' }, red: { mood: 'strain' } })) + vignette(0.45, '#1A0420') + word;
+  return cam(540 + wob(t, 26) * 18 * hit + (who ? -24 : 24) * u, 885 + wob(t, 26, 4) * 14 * hit, 1.04 + 0.04 * i + 0.05 * hit, (who ? -1.5 : 1.5) * u, throatRoom(t, { lever, air: who ? 1.4 : 0, blue: { mood: 'strain' }, red: { mood: 'strain' } })) + vignette(0.45, '#1A0420');
 }
 function lumpNone(t, l) {                                                     // no ball at all: two muscles nose to nose
   const a = l.nolump.a - 0.08, gone = wd(l, 'nolump', 2) + 0.06, cut = wd(l, 'nolump', 4) - 0.1;
@@ -47,15 +46,16 @@ function lumpNone(t, l) {                                                     //
 }
 function lumpEye(t, l) {
   const a = l.tears.a - 0.1, b = l.cross.a - 0.1, go = wd(l, 'tears', 3) + 0.1;
-  return cam(540, kf(t, [a, 900], [go + 0.3, 960, 'sine'], [b, 1180, 'in2']), kf(t, [a, 1.22], [a + 0.4, 1.06, 'out3'], [b, 1.14, 'sine']), kf(t, [a, 2], [b, -1.5, 'sine']), bigEye(t, { fill: kf(t, [a, 0.15], [go, 1, 'io2'], [go + 0.3, 0.55]), fall: tw(t, go, go + 1.05, 'lin'), lid: 0.12 + 0.5 * pulse(t, go - 0.12, 0.3) })) + vignette(0.45, '#2A0A1C');
+  return cam(540, kf(t, [a, 800], [go + 0.3, 815, 'sine'], [b, 890, 'in2']), kf(t, [a, 1.16], [a + 0.4, 1.02, 'out3'], [b, 1.04, 'sine']), kf(t, [a, 2], [b, -1.5, 'sine']), bigEye(t, { brow: 0, fill: kf(t, [a, 0.15], [go, 1, 'io2'], [go + 0.3, 0.55]), fall: tw(t, go, go + 1.05, 'lin'), lid: 0.12 + 0.5 * pulse(t, go - 0.12, 0.3) })) + vignette(0.45, '#2A0A1C');
 }
 const FPS30 = (x) => Math.floor(x * 30) / 30;
 function lumpCross(t, l) {                                                    // two frames of a face with tears, and black again
   const f = FPS30(l.cross.b + 0.62), back = wd(l, 'study', 5) - 0.08, help = wd(l, 'study', 10) - 0.12;
-  const face = (z, x) => cam(540, 900, z, 0, bg(['#6C5FC0', '#40338F', '#1E1650']) + bokeh(t) + G(herFace(t, { lump: 0, tears: x, face: { open: 0.95, sad: 0.2, tilt: 0, br: 0, gy: 0, gx: 0, m: { w: 46, o: 0, smile: 0 }, blush: 0.4 } }), T(540, 900, 1.18)));
+  const face = (z, x) => cam(540, 900, z, 0, bg(['#6C5FC0', '#40338F', '#1E1650']) + bokeh(t) + G(herFace(t, { lump: 0, tears: x, face: { open: 0.95, sad: 0.2, tilt: 0, br: 0, gy: 0, gx: 0, m: { w: 46, o: 0, smile: 0 }, blush: 0.4 } }), T(540, 1005, 1.18)));
   if (t >= f && t < f + 2 / 30 - 0.001) return face(1.0, 0.8);
   const black = `<rect width="${W}" height="${H}" fill="${rg([[0, '#1B1830'], [1, '#07060E']])}"/>` + G(L('M-74 0H74M0 -74V74', '#fff', 20), T(540, 900, 1 + 0.06 * Math.sin(t * 6)));
-  if (t < back) return black;
+  // what stays in the eye after a flash: the face again, pale, that fades
+  if (t < back) return black + (t > f ? op(0.3 * Math.exp(-(t - f) * 0.9), `<g style="mix-blend-mode:screen">${face(1.0 + 0.04 * (t - f), 0.8)}</g>`) : '');
   const q = tw(t, back, back + 0.45, 'io2'), hand = (i) => tw(t, help + i * 0.09, help + 0.5 + i * 0.09, 'back');
   return op(1 - q, black) + op(q, face(kf(t, [back, 1.16], [l.friend.a, 1.0, 'sine']), 0.8 + 0.2 * q)) + [[-110, 1130, 8, SKINS.brown, '#FF8A5C', 1], [1190, 1010, 172, SKINS.tan, '#7FE0C8', -1], [-90, 1560, -24, SKINS.fair, '#FFD36A', 1], [1180, 1470, 204, SKINS.brown, '#FF7FB0', -1]].map(([x, y, r, k, sl, m], i) => { const h = hand(i), dx = Math.cos(r / 57.3), dy = Math.sin(r / 57.3); return G(reach({ k, sleeve: sl }), `translate(${f1(x + dx * (560 * h - 330))} ${f1(y + dy * (560 * h - 330))}) rotate(${r}) scale(0.8 ${m * 0.8})`); }).join('') + vignette(0.45, '#0A0524');
 }
@@ -63,25 +63,16 @@ function lumpFriend(t, l) {                                                   //
   const w = (i) => wd(l, 'friend', i), a = l.friend.a - 0.12, g = tw(t, w(7) - 0.08, w(7) + 0.42, 'io2'), ask = tw(t, w(9) + 0.05, w(9) + 0.3), hush = tw(t, w(12) - 0.05, w(12) + 0.25);
   const one = herFace(t, { lump: 0.0 + 0.55 * Math.sin(g * Math.PI), gulp: g, face: { open: 0.62 - 0.55 * Math.sin(g * Math.PI), gx: -0.35, gy: 0.75, wet: 1, m: { w: 42, o: 0, smile: -0.5 } } });
   const hc = hoodieFront(CREAM), two = hoodBehind(CREAM) + hc.body + solid(S([[-98, 170], [-104, 330], [-124, 470], [-186, 560], [-60, 650], [60, 650], [186, 560], [124, 470], [104, 330], [98, 170]]), SKINS.brown.base, { sh: SKINS.brown.dark, so: 0.5, sw: 40, sb: 16, lo: 0 }) + hc.front + head(t, { skin: SKINS.brown, ink: '#1E1218', hair: 'long', neck: 0, iris: '#3B2414', turn: -0.6, gx: kf(t, [a + 0.5, 0], [a + 0.7, -0.85]), gy: 0.1, br: 0.5, tilt: -0.5, m: ask * (1 - hush) > 0.05 ? { w: 50, o: 0.42 * ask * (1 - hush), smile: 0, round: 0.4 } : { w: 48, o: 0, smile: 0.15 }, open: t > w(5) && t < w(5) + 0.12 ? 0.1 : 1 });
-  return cam(kf(t, [a, 430], [w(6), 420, 'sine'], [w(9) - 0.1, 420], [w(9) + 0.3, 640, 'io3'], [l.stay.a, 650, 'sine']), kf(t, [a, 960], [w(9), 990, 'sine'], [l.stay.a, 960, 'sine']), kf(t, [a, 1.0], [w(6), 1.3, 'sine'], [w(9) - 0.1, 1.36], [w(9) + 0.3, 1.2, 'io3'], [l.stay.a, 1.26, 'sine']), 0, dusk(t) + G(two, T(782, 902, 0.8, 1.5 * Math.sin(t * 1.1))) + G(one, T(300, 960, 0.8, 1.2 * Math.sin(t * 0.9 + 1) - 3))) + vignette(0.4, '#2A1A4A');
+  return cam(kf(t, [a, 430], [w(6), 420, 'sine'], [w(9) - 0.1, 420], [w(9) + 0.3, 640, 'io3'], [l.stay.a, 650, 'sine']), kf(t, [a, 925], [w(9), 935, 'sine'], [l.stay.a, 920, 'sine']), kf(t, [a, 1.0], [w(6), 1.3, 'sine'], [w(9) - 0.1, 1.36], [w(9) + 0.3, 1.2, 'io3'], [l.stay.a, 1.26, 'sine']), 0, dusk(t) + G(two, T(782, 902, 0.8, 1.5 * Math.sin(t * 1.1))) + G(one, T(300, 960, 0.8, 1.2 * Math.sin(t * 0.9 + 1) - 3))) + vignette(0.4, '#2A1A4A');
 }
 function lumpStay(t, l) {                                                     // she stays; her back becomes the real hoodie
-  const a = l.stay.a - 0.1, b = l.print.a, say = wd(l, 'stay', 2) - 0.1, near = tw(t, a + 0.1, a + 0.9, 'io3'), go = tw(t, say, b, 'io3');
+  const a = l.stay.a - 0.1, b = window.TIMES.total, say = wd(l, 'stay', 2) - 0.1, near = tw(t, a + 0.1, a + 0.9, 'io3'), go = tw(t, say, b, 'io3');
   const x = lerp(1010, 826, near), z = lerp(0.98, 2.33, go), cx = lerp(540, 330, go), cy = lerp(960, 1226, go);      // ends where the hood of the photo is
   const arm = solid(tube(curve([[x - 180, 960], [x - 330, 940], [lerp(x - 290, 236, near), lerp(1090, 988, near)]], 20), [...Array(21)].map((_, i) => 66 - i * 0.7)), lg([CREAM[0], CREAM[1], CREAM[2]]), { sh: CREAM[3], so: 0.45, sw: 40, sb: 15, lo: 0.6 }) + G([0, 1, 2, 3].map((i) => solid(limb(20 - i * 4, -30 + i * 21, 15, -56 - i * 5, 6 + i * 25, 12), SKINS.brown.base, { sh: SKINS.brown.dark, so: 0.45, sw: 12, sb: 5, lo: 0.2, lw: 6, lb: 3 })).join('') + solid(S([[70, -44], [18, -46], [-6, -20], [-4, 34], [24, 56], [72, 42]]), SKINS.brown.base, { sh: SKINS.brown.dark, so: 0.4, sw: 20, sb: 8, lo: 0.2 }), T(lerp(x - 336, 192, near), lerp(1086, 986, near), 0.95));
   return cam(cx, cy, z, 0, dusk(t) + G(hoodieBack(t, { c: CREAM, ink: '#1E1218', hair: 'long', lean: -13 * near, skin: SKINS.brown }), T(x, 1010, 0.6)) + G(hoodieBack(t, { lean: 9 * near }), T(338, 1040, 0.6)) + op(near > 0.02 ? 1 - tw(t, b - 0.55, b - 0.2) : 0, arm)) + vignette(0.4, '#2A1A4A');
 }
-function lumpPhoto(t, l) {                                                    // the shop's own photo; the line that is read gets a marker
-  const a = l.print.a - 0.02, end = l.link.b + 1, s = kf(t, [a, 1.2], [a + 0.5, 1.26, 'out3'], [end, 1.42, 'sine']), w = 1142 * s, h = 1700 * s, x = 540 - 570 * s, y = 1090 - 1052 * s, r = (i) => wd(l, 'print', i);
-  const mark = (yy, x0, x1, t0, t1) => { const q = tw(t, t0, t1, 'lin'); return q <= 0 ? '' : `<path d="${box(x + (x0 - 14) * s, y + (yy - 6) * s, Math.max(4, (x1 - x0 + 28) * q * s), 66 * s, 10)}" fill="#FFE66B" opacity="0.8" style="mix-blend-mode:multiply"/>`; };
-  return `<rect width="${W}" height="${H}" fill="#A9E6E0"/>` + img('hoodie', x, y, w, h) + mark(960, 212, 864, r(0), r(5)) + mark(1024, 212, 652, r(6) - 0.02, r(8) + 0.32) + mark(1087, 212, 656, r(9) - 0.02, l.print.b) + vignette(0.28, '#1A2A4A');
-}
-
 window.SCENE = (t, T0) => {
-  const l = T0.lines, cuts = [[l.feels.a - 0.06, lumpHook], [l.alarm.a - 0.1, lumpRoom1], [l.open.a - 0.06, lumpAlarm], [l.swallow.a - 0.08, lumpOpen], [l.fight.a - 0.12, lumpSwallow], [l.nolump.a - 0.08, lumpFight], [l.tears.a - 0.1, lumpNone], [l.cross.a - 0.1, lumpEye], [l.friend.a - 0.12, lumpCross], [l.stay.a - 0.1, lumpFriend], [l.print.a + 0.14, lumpStay], [T0.total + 1, lumpPhoto]];
+  const l = T0.lines, cuts = [[l.feels.a - 0.06, lumpHook], [l.alarm.a - 0.1, lumpRoom1], [l.open.a - 0.06, lumpAlarm], [l.swallow.a - 0.08, lumpOpen], [l.fight.a - 0.12, lumpSwallow], [l.nolump.a - 0.08, lumpFight], [l.tears.a - 0.1, lumpNone], [l.cross.a - 0.1, lumpEye], [l.friend.a - 0.12, lumpCross], [l.stay.a - 0.1, lumpFriend], [T0.total + 1, lumpStay]];
   let s = cuts.find(([b]) => t < b)[1](t, l);
-  if (t > l.print.a - 0.08 && t < l.print.a + 0.14) s += op(inv(l.print.a - 0.08, l.print.a + 0.14, t), lumpPhoto(t, l));
-  const hook = 1 - tw(t, 1.7, 1.95, 'in2');
-  s += op(hook, words('Why does your throat', 540, 330, 92, { w: 620 }) + words('hurt before crying?', 540, 438, 110, { w: 860 }));
-  return s + grain('grain', t > l.print.a ? 0.03 : 0.08, 'overlay');
+  return s + grain('grain', 0.08, 'overlay');
 };

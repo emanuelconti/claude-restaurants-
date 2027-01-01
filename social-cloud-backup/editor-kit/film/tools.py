@@ -303,7 +303,8 @@ def tracks(brand, day, most='14'):
         t = (json.loads(f.read_text()).get('music') or {}).get('track')
         if t and not (film.REAL / f.name).exists() and not (film.REAL / f.name.split('-', 1)[-1]).exists():
             busy.setdefault(int(t), ('here', f.stem))
-    free = [x.split('\t') for x in TRACKS.read_text().splitlines()[1:] if x and int(x.split('\t')[0]) not in busy and x.split('\t')[2].strip()]
+    kept = {x.split('\t')[0]: x.split('\t') for x in TRACKS.read_text().splitlines()[1:] if x}                                    # two sessions may have measured the same piece: one row each
+    free = [x for n, x in kept.items() if int(n) not in busy and x[2].strip()]
     free = free[int(day.strftime('%j')) * 7 % max(1, len(free)):] + free[:int(day.strftime('%j')) * 7 % max(1, len(free))]      # not every day the same ones first
     for t, long, where in free[:int(most)]:
         print(f'{t}  {long} s, opens at {where}')

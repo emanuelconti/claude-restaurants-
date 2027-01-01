@@ -1,29 +1,30 @@
 {
   "date": "2027-01-08",
-  "title": "This flying taxi was built to be dropped.",
+  "title": "This roof was built with a hole.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 20.0,
-  "caption": "This flying taxi was built to be dropped.\n\nIn June 2025, NASA lifted this full-size air taxi body about 11 metres up, with weighted dummies inside, and let go.\n\nA first drop, in 2022, had taught them something: the seats and the floor softened the hit, then the roof came down.\n\nThe tests help designers build safer air taxis. Would you get in the first one?\n\nSource: NASA.\n\n#nasa #aviation #engineering #airtaxi #robotics",
+  "seconds": 13.3,
+  "caption": "This roof was built with a hole.\n\nThe Pantheon has no windows: only a round hole, over eight metres wide, never closed. When it rains, it rains inside. The floor bends slightly, and the water goes down small holes. Nobody has built a bigger dome of plain concrete.\n\nPhotos: Pexels. Source: MIT.\n\nSources: MIT; Smarthistory.\n\n#pantheon #rome #architecture #engineering #concrete",
   "layout": "footage",
-  "voiced": true,
-  "voice_source": "synthetic",
-  "voice": "en-US-AndrewMultilingualNeural",
+  "voiced": false,
+  "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
-  "music": "videokit3d/music3d.py, original track written in code",
+  "music": "Mixkit, free stock music, track 18",
   "format": 12,
   "slot": 4,
   "sources": [
-    "NASA"
+    "MIT",
+    "Smarthistory"
   ],
   "footage": [
-    "NASA: LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050 (seconds 18 to 72, 72 to 133)",
-    "NASA: 2022-H1_V_Lift&CruiseDropTest-5 (seconds 12 to 30, 44 to 108, 107 to 136)"
+    "Pexels photo 20422674 (the dome of the Pantheon and its hole), Pexels License",
+    "Pexels photo 34217961 (the front of the Pantheon), Pexels License",
+    "Pexels photo 17649413 (the dome and the columns inside), Pexels License"
   ],
   "credits": [
     {
-      "by": "NASA Langley Research Center, films of the drop tests of 2022 and 2025",
-      "license": "NASA media, public domain"
+      "by": "Pexels, the dome of the Pantheon and its hole",
+      "license": "Pexels License, free for commercial use"
     }
   ]
 }

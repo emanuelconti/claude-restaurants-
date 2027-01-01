@@ -1,5 +1,5 @@
-// parts: mars-body.js, lump-room.js, lump-girl.js, wash-salon.js, hairwash.js
-// "Why do hair washes feel so good?" (SocialPerks, January 2027): the drawings of hairwash.js as silent shots, each with its own clock (see throat.js).
+// parts: mars-body.js, lump-room.js, lump-girl.js, wash-salon.js, wash-shots.js
+// "Why do hair washes feel so good?" (SocialPerks, January 2027): the drawings of wash-shots.js as silent shots, each with its own clock (see throat.js).
 /* eslint-disable no-undef, no-unused-vars */
 const still = (a, b, at = {}) => ({ a, b, words: [...Array(18)].map((_, i) => ['', at[i] ?? a + (b - a) * i / 18, 0]) });
 const WASH = {

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-09",
+  "title": "This building was a student's homework.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This building was a student's homework.\n\nMoshe Safdie was studying in Montreal and wrote about flats that feel like houses, each with a garden. Six years later the city was building them for the world fair: Habitat 67. He was still in his twenties. People live there today.\n\nPhotos: Pexels. Source: McGill University.\n\nSources: McGill University; The Canadian Encyclopedia.\n\n#habitat67 #montreal #architecture #design #students",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 2",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "McGill University",
+    "The Canadian Encyclopedia"
+  ],
+  "footage": [
+    "Pexels photo 9113612 (Habitat 67 in Montreal), Pexels License",
+    "Pexels photo 12610487 (the boxes of Habitat 67), Pexels License",
+    "Pexels photo 12610487 (Habitat 67 among the trees), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, Habitat 67 in Montreal",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

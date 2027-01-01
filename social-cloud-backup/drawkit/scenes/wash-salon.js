@@ -72,16 +72,3 @@ function dresser(t, o = {}) {
 }
 // A small round face for the crowd of friends.
 const friend = (x, y, r, i, pop = 1, t = 0) => { const k = [SKINS.tan, SKINS.brown, SKINS.fair][i % 3], c = ['#3A1E16', '#7E3B2C', '#1E1218', '#D9A45A', '#5A2A6A', '#B2442E'][i % 6]; return pop <= 0.01 ? '' : G(P(circ(0, 0, 112), '#fff') + P(circ(0, 0, 104), ['#5FD3D8', '#FFB65C', '#FF8FBF', '#9A8CF0', '#7FD69A'][i % 5]) + clipTo(circ(0, 0, 104), G(head(t + i, { skin: k, ink: c, hair: ['short', 'long', 'bun'][(i * 7 + 1) % 3], blush: 0.5, open: ((t * 0.6 + h1(i, 3)) % 1) < 0.06 ? 0.1 : 1, br: 0.4, m: { w: 66, o: 0.3, smile: 1, tongue: 0 } }), T(0, 22, 0.29))), T(x, y, r / 112 * pop)); };
-// She tells one friend, then three, then everybody: every face pulls a golden line to the next.
-function crowd(t, l, a, b) {
-  const pts = [[540, 960, 210]], ring = (n, r, q, o) => { for (let i = 0; i < n; i++) { const g = (i + o) / n * TAU; pts.push([540 + Math.cos(g) * r, 960 + Math.sin(g) * r * 1.22, q]); } };
-  ring(5, 350, 108, 0.25); ring(10, 640, 100, 0.1); ring(15, 960, 96, 0.4); ring(20, 1290, 92, 0.2);
-  const at_ = (i) => a + (i === 0 ? -0.2 : 0.12 + 0.4 * ([0, 5, 15, 30, 50].findIndex((n) => i <= n) - 1) + 0.03 * ((i * 7) % 11)), grown = (i) => tw(t, at_(i), at_(i) + 0.34, 'back');
-  const parent = (i) => (i <= 5 ? 0 : i <= 15 ? 1 + Math.floor((i - 6) / 2) : i <= 30 ? 6 + Math.floor((i - 16) / 1.5) : 16 + Math.floor((i - 31) * 0.75));
-  const last = t > b ? tw(t, b, b + 1.2, 'sine') : 0, z = kf(t, [a, 1.55], [a + 0.5, 1.3, 'out3'], [b, 0.82, 'sine'], [b + 1.6, 0.62, 'sine']);
-  let s = `<rect x="-2600" y="-2600" width="6400" height="7200" fill="${rg([[0, '#FF7FB5'], [0.35, '#D61F78'], [1, '#5A0A4A']])}"/>` + [...Array(16)].map((_, i) => { const g = i / 16 * TAU + t * 0.08; return P(poly([[540, 960], [540 + Math.cos(g) * 3000, 960 + Math.sin(g) * 3000], [540 + Math.cos(g + 0.19) * 3000, 960 + Math.sin(g + 0.19) * 3000]]), '#fff', { opacity: 0.05 }); }).join('');
-  for (let i = 1; i < pts.length; i++) { const q = tw(t, at_(i) - 0.12, at_(i) + 0.12, 'out2'); if (q <= 0) continue; const [x0, y0] = pts[parent(i)], [x1, y1] = pts[i]; s += L(`M${f1(x0)} ${f1(y0)}L${f1(lerp(x0, x1, q))} ${f1(lerp(y0, y1, q))}`, '#FFE27A', 13, { opacity: 0.9 }); if (q >= 1) { const u = (t * 1.3 + i * 0.37) % 1; s += P(circ(lerp(x0, x1, u), lerp(y0, y1, u), 12), '#fff'); } }
-  for (let i = pts.length - 1; i > 0; i--) s += friend(pts[i][0], pts[i][1], pts[i][2], i, grown(i), t);
-  s += glow(540, 960, 420, '#FFF1B8', 0.8) + P(circ(540, 960, 222), '#fff') + P(circ(540, 960, 208), lg(['#FFE3C2', '#FFB6CE'])) + clipTo(circ(540, 960, 208), G(head(t, { skin: SKINS.tan, ink: '#5A2A1C', hair: 'long', blush: 0.6, br: 0.6, open: t % 1.7 < 0.1 ? 0.1 : 1, m: { w: 72, o: 0.42 + 0.2 * Math.sin(t * 13), smile: 1, tongue: 0.4 } }), T(540, 990, 0.56)));
-  return cam(540, 960, z, 3 * Math.sin(t * 0.5) * (1 - last), s) + vignette(0.4, '#3A0430');
-}

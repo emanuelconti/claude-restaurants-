@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-09",
+  "title": "This bridge was pushed across the sky.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This bridge was pushed across the sky.\n\nThe road of the Millau Viaduct was put together on the two hills. Then jacks on top of the pillars pushed it out, a little at a time, until the two halves met over the river Tarn. Highest point: 343 metres.\n\nPhotos: Pexels. Source: Institution of Civil Engineers.\n\nSources: Institution of Civil Engineers; Roads & Bridges.\n\n#millauviaduct #bridge #engineering #france #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 68",
+  "format": 12,
+  "slot": 1,
+  "sources": [
+    "Institution of Civil Engineers",
+    "Roads & Bridges"
+  ],
+  "footage": [
+    "Pexels photo 40103452 (the Millau Viaduct over its valley), Pexels License",
+    "Pexels photo 11750363 (the Millau Viaduct in the mist), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Millau Viaduct over its valley",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}
