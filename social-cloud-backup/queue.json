@@ -36307,6 +36307,33 @@
     "publish_order": 9
   },
   {
+    "id": "sp-2027-01-02-16",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 16,
+    "title": "Why does an empty restaurant stay empty?",
+    "folder": "queue/sp/2027-01-02/carousel-16",
+    "sha256": {
+      "carousel.json": "2d9d0416969233196707b78fc618d685ff7d4d8df8948e6a6b5db22e575d3986",
+      "slide-01.jpg": "57eddbe9f2bf44f0de6588d99e1ed9fd86e4243766f7360b84804133c79a7f90",
+      "slide-02.jpg": "ddba8624b5fad33e3cf4c2c8541e5dafde22f8208b30af7b3a204545bb8659c6",
+      "slide-03.jpg": "628d07b4a19e378e986bbae61c4aee9b49dc9f32c4533d8b12236b7acdedba7f",
+      "slide-04.jpg": "92e833d0002234210943fb70118cefa01b898e5837bfa6fdc235a441d75fdda9",
+      "slide-05.jpg": "c7c23bc505f7c8fe3ca2a1e19e65a7e84814d68d2ead052177aea5937ae9bdc6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 33 moments: the words never cover a face, every scene is our own drawing, no faces of real people, no brands; loudness -14.2 LUFS, peak -2.7; the study on the crowd read in the paper",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "718c53e0b937f61045d6674d6cdf2ba69116f45f03ebc5b7a92e6ab9375140ca",
+      "reel.json": "93713fc2fb574d37282a6292e4d26029c9ed540a241847df502ef4f095344c6f",
+      "cover.jpg": "0abdd6603171c9adae3f164315b972f59e5fa4f2f1503fb84c8b456282d4043f"
+    },
+    "reel_qa": "Finished film looked at on 33 moments: the words never cover a face, every scene is our own drawing, no faces of real people, no brands; loudness -14.2 LUFS, peak -2.7; the study on the crowd read in the paper 29.1 s 1080x1920 30 fps, mean -16.4 dB, peak -2.7 dB.",
+    "publish_order": 12
+  },
+  {
     "id": "sp-2027-01-02-8",
     "brand": "sp",
     "date": "2027-01-02",
@@ -36331,7 +36358,7 @@
       "cover.jpg": "e5b5b95b24a37f4e49536d39cb122b2acfc6cd39442a62085ec0c0dbe6ced298"
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 16.8 s 1080x1920 30 fps, mean -15.6 dB, peak -1.9 dB.",
-    "publish_order": 12
+    "publish_order": 13
   },
   {
     "id": "sp-2027-01-02-9",
@@ -36385,7 +36412,7 @@
       "cover.jpg": "c253b18d26ddeffe3f13d58f7a45c270af205af8a48fae8303a0b5c87fcb045c"
     },
     "reel_qa": "The last lines now say in plain words what the story has to do with a place of your own, then the name SocialPerks, the gift, what it costs and the link; looked at frame by frame. 17.0 s 1080x1920 30 fps, mean -15.1 dB, peak -1.9 dB.",
-    "publish_order": 13
+    "publish_order": 14
   },
   {
     "id": "sin-2027-01-01-2",
