@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-02",
+  "title": "This bee is giving directions.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.7,
+  "caption": "This bee is giving directions.\n\nA honeybee dances the way to food, and the others follow. Film: Su et al., PLOS ONE, CC BY, slowed down.\n\nHappy guests tell friends too.\n\nOwn a restaurant? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSources: NC State University; PLOS ONE.\n\n#honeybee #nature #restaurantowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 344",
+  "format": 19,
+  "slot": 14,
+  "sources": [
+    "NC State University",
+    "PLOS ONE"
+  ],
+  "footage": [
+    "Su, Cai, Si, Zhang, Tautz, Chen, PLOS ONE 2008, doi 10.1371/journal.pone.0002365, Movies S2 and S3, CC BY: real waggle dances, half speed",
+    "Mixkit 1879 (bee on a flower), 4777 (bees at the door of a hive), Stock Video Free License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Su S, Cai F, Si A, Zhang S, Tautz J, Chen S (2008), PLOS ONE 3(6): e2365, doi 10.1371/journal.pone.0002365, Movies S2 and S3; cropped, enlarged, slowed down",
+      "license": "CC BY"
+    },
+    {
+      "by": "Mixkit 1879, 4777",
+      "license": "Mixkit Stock Video Free License"
+    }
+  ]
+}

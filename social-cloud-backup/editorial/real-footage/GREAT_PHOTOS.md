@@ -304,3 +304,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | the bower of a satin bowerbird with its blue things; a male satin bowerbird; a green satin bowerbird, a female or a young one; a male at a bird bath | inat:622196565, inat:73320232, inat:53260943, inat:79054742 | sin-bluegallery, 5 January |
 | the mound of African termites, Namibia; a termite soldier from close; termites at work; another mound, Namibia; a termite in the soil of the mound | inat:760018142, inat:460393103, inat:15128503, inat:565716657, inat:459250116 | sin-blindtower, 5 January |
 | the mud nest of a hornero; a rufous hornero; a hornero with food beside its nest; a hornero on a fence | inat:331524592, inat:470347263, inat:760553716, inat:466642999 | sin-birdoven, 5 January |
+| Pluto seen by New Horizons, colours enhanced by NASA; more black sky above it | PIA19952 | gms-plutoheart, 2 January |

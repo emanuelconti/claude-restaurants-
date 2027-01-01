@@ -1,0 +1,4 @@
+# Tables where two sessions write at the same time: a merge keeps the rows of both
+VIDEO_FILM_TASKS.md merge=union
+editorial/real-footage/GREAT_PHOTOS.md merge=union
+editorial/real-footage/FOOTAGE.md merge=union

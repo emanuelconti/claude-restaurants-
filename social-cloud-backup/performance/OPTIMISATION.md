@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2026-12-31 22:47 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2027-01-01 04:11 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,25 +8,25 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 21 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 112 posts, 68 in all, median 0, 78 at zero.
+**instagram** (likes, comments, shares): 112 posts, 75 in all, median 0, 77 at zero.
 - best: 11 · How long should a hug last? (format 18)
+- best: 7 · The moment they lost Earth. (format 12)
 - best: 5 · “Text me when you're home.” It means love. (format 12)
-- best: 4 · You asked for a sign. Here are six. (format 20)
 - median by kind: Reel 0 (n=75, best 11), carousel 0 (n=37, best 1)
-- median by format: 18* 2 (n=3, best 11), 19* 1.5 (n=2, best 3), 12 1 (n=26, best 5), 20* 1 (n=6, best 4), 21* 0.5 (n=4, best 2), 3* 0.5 (n=2, best 1)
-- median by layout: footage 0 (n=72, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=8, best 0), voicepaper* 0 (n=3, best 0)
-- median by hour: 18* 1 (n=5, best 3), 21* 1 (n=9, best 2), 23* 1 (n=3, best 2), 13 0 (n=11, best 11), 16 0 (n=10, best 5), 19* 0 (n=5, best 4)
+- median by format: 18* 2 (n=3, best 11), 19* 1.5 (n=2, best 3), 12 1 (n=27, best 7), 20* 1 (n=6, best 4), 21* 0.5 (n=4, best 2), 3* 0.5 (n=2, best 1)
+- median by layout: footage 0 (n=73, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=8, best 0), voicepaper* 0 (n=2, best 0)
+- median by hour: 18* 1 (n=5, best 3), 21* 1 (n=9, best 2), 23* 1 (n=3, best 2), 13 0 (n=11, best 11), 09* 0 (n=6, best 7), 16 0 (n=10, best 5)
 
-**threads** (likes, comments, shares): 24 posts, 0 in all, median 0, 24 at zero.
+**threads** (likes, comments, shares): 23 posts, 0 in all, median 0, 23 at zero.
 
-**youtube** (views): 60 posts, 101 in all, median 0, 38 at zero.
+**youtube** (views): 60 posts, 106 in all, median 0, 38 at zero.
 - best: 12 · 5 thank-you texts she'll actually keep (format 15)
 - best: 10 · 3 questions to ask a friend before the year ends
-- best: 9 · Five texts for the friend who's quiet this December
-- median by kind: carousel 0 (n=21, best 12), Reel 0 (n=39, best 8)
-- median by format: 18* 5 (n=2, best 8), 7* 5 (n=1, best 5), 2* 4 (n=1, best 4), 3* 2.5 (n=2, best 5), 6* 2 (n=8, best 8), 15* 1.5 (n=4, best 12)
-- median by layout: bold* 5 (n=3, best 5), other* 0.5 (n=8, best 10), list 0 (n=10, best 12), footage 0 (n=36, best 8), voicepaper* 0 (n=3, best 0)
-- median by hour: 13 2.5 (n=12, best 9), 16* 2 (n=2, best 3), 10* 0 (n=8, best 12), 08* 0 (n=9, best 10), 09* 0 (n=7, best 8), 15* 0 (n=3, best 6)
+- best: 9 · How long should a hug last? (format 18)
+- median by kind: carousel 0 (n=21, best 12), Reel 0 (n=39, best 9)
+- median by format: 18* 5.5 (n=2, best 9), 7* 5 (n=1, best 5), 2* 4 (n=1, best 4), 6* 3 (n=8, best 8), 3* 2.5 (n=2, best 5), 15* 1.5 (n=4, best 12)
+- median by layout: bold* 5 (n=3, best 5), other* 0.5 (n=8, best 10), list 0 (n=10, best 12), footage 0 (n=37, best 9), voicepaper* 0 (n=2, best 0)
+- median by hour: 16* 3 (n=2, best 3), 13 2.5 (n=12, best 9), 10* 0 (n=8, best 12), 08* 0 (n=9, best 10), 09* 0 (n=7, best 8), 15* 0 (n=3, best 7)
 
 ## sp
 

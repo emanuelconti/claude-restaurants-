@@ -203,5 +203,28 @@ class FilmKit(unittest.TestCase):
         self.assertIn(gms.with_market('#Hug #GiftForHer', 'How long should a hug last?').split()[1], gms.MARKET_TAGS)
 
 
+class TwoQueues(unittest.TestCase):
+    """editor-kit/merge_queue.py: films queued by two sessions in the same minutes."""
+
+    def merged(self, *three):
+        spec = importlib.util.spec_from_file_location('merge_queue', KIT.parent / 'merge_queue.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        queue, clash = module.merged(*[{'version': 1, 'items': [dict(id=i, t=t) for i, t in side]} for side in three])
+        return [(i['id'], i['t']) for i in queue['items']], clash
+
+    def test_what_each_side_did_is_kept(self):
+        base = [('a', 1), ('b', 1), ('c', 1), ('d', 1)]
+        self.assertEqual(self.merged(base, [('a', 1), ('x', 1), ('b', 2), ('c', 1), ('d', 1)], [('a', 1), ('b', 1), ('c', 3), ('y', 1)]),
+                         ([('a', 1), ('x', 1), ('b', 2), ('c', 3), ('y', 1)], []))
+
+    def test_what_we_took_away_stays_away(self):
+        self.assertEqual(self.merged([('a', 1), ('b', 1)], [('b', 1)], [('a', 1), ('b', 1), ('n', 1)]), ([('b', 1), ('n', 1)], []))
+
+    def test_the_same_item_changed_twice_is_named(self):
+        self.assertEqual(self.merged([('a', 1)], [('a', 2)], [('a', 3)])[1], ['a'])
+        self.assertEqual(self.merged([('a', 1)], [('a', 2)], [('a', 2)])[1], [])
+
+
 if __name__ == '__main__':
     unittest.main()

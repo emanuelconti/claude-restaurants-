@@ -35654,30 +35654,6 @@
     "publish_order": 8
   },
   {
-    "id": "gms-2027-01-03-2",
-    "brand": "gms",
-    "date": "2027-01-03",
-    "slot": 2,
-    "title": "This penguin says it with a pebble.",
-    "folder": "queue/gms/2027-01-03/carousel-2",
-    "sha256": {
-      "carousel.json": "8448280fe5b181fd97b3f30048bfa517b11d60f5c70ef7f5deaa8babfb8c9c54",
-      "slide-01.jpg": "60147b4ca9634324fb3da0c067b3ba1a44e2ff3214a0a5559fe1741c0f875c9e",
-      "slide-02.jpg": "64bb5b582948a64e8476f17604f250f1099c375888708a9ccff5599f14f2f13a"
-    },
-    "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 2,
-    "kind": "reel",
-    "reel_dir": "reel-2",
-    "reel_sha256": {
-      "cover.jpg": "a265e09089f079e25638d3baac7625305bc63b079abe389ab8e902809f0390c1",
-      "reel.json": "7522e86b75c8fadcd77e52514d669b0a5629b5c2f3a20fbeb12f7d5e36078c0a",
-      "reel.mp4": "2097c4e3b1f5b8e9d60d6d132936423a89512a337c0f4fd6741b4bf29a971e5f"
-    },
-    "reel_qa": "Thirteen moments of each film looked at on a sheet: the story, the sentence over the hoodie that goes on from it, the shop's page with price and cart 14.5 s 1080x1920 30 fps, mean -19.7 dB, peak -2.9 dB."
-  },
-  {
     "id": "sin-2027-01-02-3",
     "brand": "sin",
     "date": "2027-01-02",
@@ -35991,7 +35967,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 3,
+    "publish_order": 2,
     "kind": "reel",
     "reel_dir": "reel-4",
     "reel_sha256": {
@@ -36015,7 +35991,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: words clear of the subject, the hoodie readable for four seconds, no synthetic voice, sound measured",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 4,
+    "publish_order": 3,
     "kind": "reel",
     "reel_dir": "reel-5",
     "reel_sha256": {
@@ -37049,7 +37025,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 5,
+    "publish_order": 4,
     "kind": "reel",
     "reel_dir": "reel-6",
     "reel_sha256": {
@@ -37411,7 +37387,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: honey and bees from close, words readable above them, the real hoodie Be kind for more than two seconds, link in bio",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 6,
+    "publish_order": 5,
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
@@ -38105,7 +38081,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: the story, the sentence over the hoodie that goes on from it, the shop's page with price and cart",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 7,
+    "publish_order": 6,
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
@@ -38153,7 +38129,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Thirteen moments of the finished film looked at: the story, the sentence over the hoodie that goes on from it, the shop's page with price and cart",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
+    "publish_order": 7,
     "kind": "reel",
     "reel_dir": "reel-3",
     "reel_sha256": {
@@ -39992,5 +39968,79 @@
       "cover.jpg": "30bec2c91fe2739af4abb30be7e28565f320f4887a6cea6c443fd278afc0ab84"
     },
     "reel_qa": "Finished film looked at on 13 moments: words readable and off the subject, real footage and photographs free to use of the very thing, facts read in two places, no faces that can be recognised, no brands in the middle 13.3 s 1080x1920 30 fps, mean -13.9 dB, peak -1.6 dB."
+  },
+  {
+    "id": "gms-2027-01-06-6",
+    "brand": "gms",
+    "date": "2027-01-06",
+    "slot": 6,
+    "title": "This penguin says it with a pebble.",
+    "folder": "queue/gms/2027-01-06/carousel-6",
+    "sha256": {
+      "carousel.json": "88a13e7ba6c898bffc27eb3810cdb618a55558e744d34aa0b6225433653c2530",
+      "slide-01.jpg": "60147b4ca9634324fb3da0c067b3ba1a44e2ff3214a0a5559fe1741c0f875c9e",
+      "slide-02.jpg": "64bb5b582948a64e8476f17604f250f1099c375888708a9ccff5599f14f2f13a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. read the previews twice, then 12 moments of the finished film, its first second at full size and its sound levels",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 6,
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "cover.jpg": "a265e09089f079e25638d3baac7625305bc63b079abe389ab8e902809f0390c1",
+      "reel.json": "9a94d18fd2a2983d08b66a35d225c67aeff0ae4fec6307f0e40a9e8bb4aaba40",
+      "reel.mp4": "2097c4e3b1f5b8e9d60d6d132936423a89512a337c0f4fd6741b4bf29a971e5f"
+    },
+    "reel_qa": "Thirteen moments of each film looked at on a sheet: the story, the sentence over the hoodie that goes on from it, the shop's page with price and cart 14.5 s 1080x1920 30 fps, mean -19.7 dB, peak -2.9 dB. Moved from gms-2027-01-03-2 (owner, 26 December 2026: videos only). The same hoodie closes the Pluto film of 2 January: it rests two days. Caption and words read: no date in them"
+  },
+  {
+    "id": "gms-2027-01-02-12",
+    "brand": "gms",
+    "date": "2027-01-02",
+    "slot": 12,
+    "title": "They told Pluto: you’re not a planet.",
+    "folder": "queue/gms/2027-01-02/carousel-12",
+    "sha256": {
+      "carousel.json": "49fb4fe0503eb654dd7033e8991198cc1a571fc5a9eee3b07948bc93c0528779",
+      "slide-01.jpg": "e2ce57b24773c1ee77f954531532b453f0cbf235a3b711f764e31f9a69971df7",
+      "slide-02.jpg": "432d15f2964e124e99eb9de1aa09c19584327ceaadd80d855044527c547eed6f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the heart, NASA pictures of Pluto and the real launch of New Horizons, no faces; levels measured",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "4db49d7ce745d4ac852e0d508ee1e119e1bc1d57473210c31ab124013024d24a",
+      "reel.json": "d7a8e30ff2b8337af21ab76f265bd141c9d110407658d569b892dfedf6ff7c3e",
+      "reel.mp4": "71eb3295383c8076aa159002cb640b7e91c1053cb867679d2b7eef4a7a35356e"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off the heart, NASA pictures of Pluto and the real launch of New Horizons, no faces; levels measured 14.4 s 1080x1920 30 fps, mean -16.2 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-02-14",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 14,
+    "title": "This bee is giving directions.",
+    "folder": "queue/sp/2027-01-02/carousel-14",
+    "sha256": {
+      "carousel.json": "c8647f01f546b107068870819dce8fa591d301df8efc88662cffc1c84485445f",
+      "slide-01.jpg": "7863e228a59979908e0b18e9732a28450bdac9e7c7833fa5f6553b14a8462786",
+      "slide-02.jpg": "2e32012603437548b8f963a3ba808f4280e1e447ac3c699453817a1c3e633338",
+      "slide-03.jpg": "e545d4696a4d375ae7d63ae6ddbfd23c40161d0fec3c12a841c98b0d16fd7df4",
+      "slide-04.jpg": "5851c4af4c4b34acbed50f30b0a7d6f4eb873a72720ac542f860a439deb91817",
+      "slide-05.jpg": "bb3c63a4ef0fb27716b05a61582af5e2e86173fb8f57404513e3fe699f79c41c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments and the sheet of three pictures a shot: dancer free of words, no faces or brands, facts read on ncsu.edu and PLOS ONE",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "f90997c07315760ea051d70d6e3e47ee3b72828ced541fe53723c75b8ee6c6ef",
+      "reel.json": "f0975571db74f7af49b81893f9a000f1006b6c297cd03935a57c3030db908882",
+      "cover.jpg": "53a8b22fd4dba3cab2e88b2948899e3e15a2306181c2e34e8ac67fd28dd4eb73"
+    },
+    "reel_qa": "Finished film looked at on 13 moments and the sheet of three pictures a shot: dancer free of words, no faces or brands, facts read on ncsu.edu and PLOS ONE 19.7 s 1080x1920 30 fps, mean -16.5 dB, peak -1.9 dB."
   }
 ]
