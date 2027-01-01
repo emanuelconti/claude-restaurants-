@@ -1,13 +1,18 @@
 {
   "schema_version": 3,
   "followers": 21,
-  "media_count": 434,
-  "insights_error": "GET 18126197224969406/insights: (#10) Application does not have permission for this action",
+  "media_count": 435,
+  "insights_error": "GET 18105124862653081/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "He paid for the car behind him.",
+          "stamp": "2027-01-01T15:09:26+0000",
+          "url": "https://www.facebook.com/reel/1205526202093497/"
+        },
         {
           "title": "Elephants call each other by name.",
           "stamp": "2027-01-01T12:50:56+0000",
@@ -127,11 +132,6 @@
           "title": "Do people like you more than you think?",
           "stamp": "2026-12-30T09:31:45+0000",
           "url": "https://www.facebook.com/reel/2737959613320842/"
-        },
-        {
-          "title": "\u201cI'm not a dog person.\u201d Every group has one.",
-          "stamp": "2026-12-30T08:33:41+0000",
-          "url": "https://www.facebook.com/reel/1031512859538737/"
         }
       ]
     },
@@ -232,7 +232,7 @@
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "29",
+          "views": "30",
           "likes": "1",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -286,7 +286,7 @@
           "title": "\u201cFrom January, I'm healthy.\u201d Every group has one. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-30T02:21:32Z",
           "visibility": "public",
-          "views": "0",
+          "views": "1",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/kxFN8fZnlRA"
@@ -641,6 +641,19 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "He paid for the car behind him.",
+      "stamp": "2027-01-01T23:08:45+08:00",
+      "local_hour": 23,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhqFqxbowiw/"
+    },
+    {
       "title": "Elephants call each other by name.",
       "stamp": "2027-01-01T20:49:42+08:00",
       "local_hour": 20,
@@ -688,7 +701,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 3,
+      "likes": 6,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhpFumYpxH8/"
     },
@@ -1276,24 +1289,11 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhfJuuozDqi/"
-    },
-    {
-      "title": "This is not the sea at sunset.",
-      "stamp": "2026-12-28T14:25:56+08:00",
-      "local_hour": 14,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhe2qIcBXcO/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
-  "market_date": "2027-01-01",
-  "taken_at": "2027-01-01T13:17:50+00:00",
+  "market_date": "2027-01-02",
+  "taken_at": "2027-01-01T16:01:48+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1322,8 +1322,8 @@
     },
     {
       "local_hour": 14,
-      "posts": 3,
-      "median_public_interactions": 2
+      "posts": 2,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 15,
@@ -1357,13 +1357,18 @@
     },
     {
       "local_hour": 21,
-      "posts": 2,
-      "median_public_interactions": 1.5
+      "posts": 3,
+      "median_public_interactions": 1
+    },
+    {
+      "local_hour": 22,
+      "posts": 1,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 23,
-      "posts": 1,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 0.5
     }
   ],
   "view_cohorts": [],
