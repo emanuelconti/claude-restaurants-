@@ -39,3 +39,7 @@ Likes from `performance/OPTIMISATION.md` of 20:47 UTC; views after 26 December a
 - **The one thing changed now: the subject does the invitation itself.** The queued animal films explain a habit and the last line draws the lesson. In "This fish invites an eel to hunt." (5 January, 16) the picture already is somebody inviting somebody; in "A zoo used mirrors to fake a crowd." (7 January, 16) it is a room that looks empty. Same five lines, length and ending. Compare their likes with the other films of the same two days after 9 January.
 - **Sowld:** model "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes). 2 to 10 January are full; nothing made in this run.
 - **Good Message Studio:** model "How long should a hug last?" (11 likes). The nearest holes stay open because every hoodie rests (rows 159, 164, 166).
+
+### GMS, 6 January slot 10
+
+“Can one arm grow a starfish?” is tenth in the queue, projected 23:17 Singapore at admission. Open on an uneven star and ask a question like the hug film (11 Instagram interactions). Return to the specimen in a hand so the viewer can pick out the long arm. The gift is for a friend healing at their own pace. The quiet friend had 225 views on the December grid. The eagle had 30 views on YouTube in the 1 January report. No measurement yet for this variation.
