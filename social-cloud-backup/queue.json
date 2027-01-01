@@ -39829,5 +39829,31 @@
       "reel.mp4": "71eb3295383c8076aa159002cb640b7e91c1053cb867679d2b7eef4a7a35356e"
     },
     "reel_qa": "Finished film looked at on 13 moments: words readable and off the heart, NASA pictures of Pluto and the real launch of New Horizons, no faces; levels measured 14.4 s 1080x1920 30 fps, mean -16.2 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-02-14",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 14,
+    "title": "This bee is giving directions.",
+    "folder": "queue/sp/2027-01-02/carousel-14",
+    "sha256": {
+      "carousel.json": "c8647f01f546b107068870819dce8fa591d301df8efc88662cffc1c84485445f",
+      "slide-01.jpg": "7863e228a59979908e0b18e9732a28450bdac9e7c7833fa5f6553b14a8462786",
+      "slide-02.jpg": "2e32012603437548b8f963a3ba808f4280e1e447ac3c699453817a1c3e633338",
+      "slide-03.jpg": "e545d4696a4d375ae7d63ae6ddbfd23c40161d0fec3c12a841c98b0d16fd7df4",
+      "slide-04.jpg": "5851c4af4c4b34acbed50f30b0a7d6f4eb873a72720ac542f860a439deb91817",
+      "slide-05.jpg": "bb3c63a4ef0fb27716b05a61582af5e2e86173fb8f57404513e3fe699f79c41c"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments and the sheet of three pictures a shot: dancer free of words, no faces or brands, facts read on ncsu.edu and PLOS ONE",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "f90997c07315760ea051d70d6e3e47ee3b72828ced541fe53723c75b8ee6c6ef",
+      "reel.json": "f0975571db74f7af49b81893f9a000f1006b6c297cd03935a57c3030db908882",
+      "cover.jpg": "53a8b22fd4dba3cab2e88b2948899e3e15a2306181c2e34e8ac67fd28dd4eb73"
+    },
+    "reel_qa": "Finished film looked at on 13 moments and the sheet of three pictures a shot: dancer free of words, no faces or brands, facts read on ncsu.edu and PLOS ONE 19.7 s 1080x1920 30 fps, mean -16.5 dB, peak -1.9 dB."
   }
 ]
