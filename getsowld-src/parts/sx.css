@@ -89,9 +89,9 @@ a.sp-press.rounded-full.bg-accent:hover,a.sp-press.rounded-full.bg-ink:hover{bac
 .sx-burger{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;background:none;color:#f2f0e8;cursor:pointer}
 .sx-burger i{position:relative;display:block;width:20px;height:1px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
 .sx-burger i:before,.sx-burger i:after{content:"";position:absolute;left:0;top:0;width:20px;height:1px;background:currentColor;opacity:0;transition:transform .3s var(--sx-ease),opacity .2s linear}
-.sx-seat .sx-burger i{background:transparent;box-shadow:none}
-.sx-seat .sx-burger i:before{opacity:1;transform:rotate(45deg)}
-.sx-seat .sx-burger i:after{opacity:1;transform:rotate(-45deg)}
+.sx-open .sx-burger i{background:transparent;box-shadow:none}
+.sx-open .sx-burger i:before{opacity:1;transform:rotate(45deg)}
+.sx-open .sx-burger i:after{opacity:1;transform:rotate(-45deg)}
 .sx-menu{position:fixed;inset:0;z-index:49;background:#04070d;padding:92px 28px calc(28px + env(safe-area-inset-bottom));box-sizing:border-box;display:flex;flex-direction:column;overflow:auto;opacity:0;transition:opacity .3s linear}
 .sx-menu[hidden]{display:none}
 .sx-menu.sx-in{opacity:1}
@@ -171,13 +171,13 @@ a.sp-press.rounded-full.bg-accent:hover,a.sp-press.rounded-full.bg-ink:hover{bac
 .sx-film-go small{font-size:inherit;letter-spacing:.08em;font-weight:400;color:#5b6366;font-variant-numeric:tabular-nums}
 .sx-film-row{display:flex;align-items:center;justify-content:space-between;gap:20px;width:min(100% - 48px,1360px,(var(--sp-vh) * 100 - 148px) * 16 / 9);min-height:44px;margin:38px auto 0}
 .sx-film-row p{margin:0;max-width:56em;font-size:13px;line-height:1.55;letter-spacing:.02em;color:rgba(188,196,196,.74);text-wrap:pretty}
-.sx-film-hold{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:1px solid rgba(242,240,232,.3);border-radius:50%;background:none;color:#f2f0e8;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s linear,border-color .25s linear}
-.sx-run .sx-film-hold{opacity:1;visibility:visible}
+.sx-hold{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:1px solid rgba(242,240,232,.3);border-radius:50%;background:none;color:#f2f0e8;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s linear,border-color .25s linear}
+.sx-run .sx-hold{opacity:1;visibility:visible}
 .sx-film.sx-loud .sx-film-go,.sx-film.sx-loud .sx-film-hold{opacity:0;visibility:hidden;transition:opacity .3s linear,visibility 0s .3s}
-.sx-film-hold:hover{border-color:rgba(242,240,232,.8)}
-.sx-film-hold:focus-visible,.sx-film-go:focus-visible{outline:2px solid #e5533d;outline-offset:3px}
-.sx-film-hold i{display:block;width:10px;height:12px;background:linear-gradient(90deg,currentColor 3px,transparent 3px 7px,currentColor 7px)}
-.sx-film-hold.sx-held i{width:11px;margin-left:3px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+.sx-hold:hover{border-color:rgba(242,240,232,.8)}
+.sx-hold:focus-visible,.sx-film-go:focus-visible{outline:2px solid #e5533d;outline-offset:3px}
+.sx-hold i{display:block;width:10px;height:12px;background:linear-gradient(90deg,currentColor 3px,transparent 3px 7px,currentColor 7px)}
+.sx-hold.sx-held i{width:11px;margin-left:3px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
 @media (max-width:899px){
   .sx-film-in{width:100%;margin-top:22px}
   .sx-film-box{border-radius:0;box-shadow:none}
@@ -271,6 +271,26 @@ html.sw-rm .sx-tri-shade,html.sw-rm .sx-tri-txt,html.sw-rm .sx-tri-cap{animation
 /* a line lights up by opacity: the browser does that without drawing its words again at every frame */
 html.sx-js:not(.sw-rm) .sx-hl{opacity:.5;transition:opacity .9s var(--sx-ease)}
 html.sx-js:not(.sw-rm) .sx-hl.sx-on{opacity:1}
+
+/* ---------- #models: the four behaviours. A still with the trace of its movement; over it the clip, which ends where the still is ---------- */
+.sx-moves{position:relative;background:#04070d;color:#f2f0e8;padding:clamp(88px,9vw,140px) 0 clamp(8px,2vw,32px)}
+.sx-mv-head{display:grid;gap:22px}
+.sx-mv-head .sx-h2{margin-top:20px}
+@media (min-width:900px){.sx-mv-head{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(48px,7vw,112px);align-items:end}.sx-mv-head .sx-p{padding-bottom:5px}}
+.sx-mv{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px;margin:clamp(30px,3.8vw,54px) 0 0;padding:0}
+@media (min-width:900px){.sx-mv{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}html.sx-js .sx-mv .sx-rv{transition-delay:calc(var(--i) * 90ms)}}
+.sx-mv-box{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:#070a10}
+.sx-mv-box img,.sx-mv-box video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+.sx-mv-box video{opacity:0;transition:opacity .45s linear;pointer-events:none}
+.sx-mv .sx-on video{opacity:1}
+.sx-mv-go{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;border-radius:14px;background:none;box-shadow:inset 0 0 0 1px rgba(242,240,232,.1);cursor:pointer}
+.sx-mv-go:focus-visible{outline:2px solid #e5533d;outline-offset:-2px}
+.sx-mv h3{margin:18px 0 0;font-family:var(--sx-serif);font-weight:400;font-size:clamp(20px,1.75vw,25px);line-height:1.25;letter-spacing:-.01em}
+.sx-mv p{margin:8px 0 0;font-size:15px;line-height:1.5;color:rgba(242,240,232,.74);text-wrap:pretty}
+.sx-mv p span{white-space:nowrap}
+.sx-mv .sx-mv-q{margin-top:6px;font-family:var(--sx-serif);font-style:italic;font-size:14px;line-height:1.5;color:#f2f0e8}
+.sx-mv-row{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px;margin-top:clamp(24px,2.6vw,34px)}
+.sx-mv-row .sx-note{margin:0}
 
 /* ---------- #learn: two ways to learn one object, live (parts/learn.js) ---------- */
 .sx-learn{position:relative;background:#04070d;color:#f2f0e8;padding:clamp(88px,9vw,140px) 0 clamp(72px,8vw,120px)}

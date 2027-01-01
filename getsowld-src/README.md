@@ -15,7 +15,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `orig.html` | The old exported page (Next.js and Tailwind). Two of its blocks are kept and restyled, the instrument rail (`B5`) and the chat (`B7`), with the contact dialog, its form and the chat's ready answers in six languages. Their text is changed here. |
 | `build.py` | Builds the page. It holds every section of the page and its words, remaps the old violet colours in the kept blocks, sets the order and inlines everything. Run it with no arguments to write `../getsowld-site/index.html`. |
 | `parts/sx.css` | The design system and every new style. It is not inside `@layer`, so it overrides the old Tailwind CSS. |
-| `parts/sx.js` | The live globe start, header and menu, the film, the investors' form, the pictures fetched ahead, and in-page links (`sxJump`). |
+| `parts/sx.js` | The live globe start, header and menu, the film, the four clips, the investors' form, the pictures fetched ahead, and in-page links (`sxJump`). |
 | `parts/rail.js` | The rail of instruments: one animation the browser runs by itself, that a finger or a mouse can take hold of. |
 | `earth.js` | The WebGL 1 Earth: day, night lights, clouds, the sun on the sea and atmosphere, all in one ray-traced sphere, and the cities' lights (`sxCities`) lying on its surface. |
 | `parts/learn.js` | `#learn`, the live experiment (see below). |
@@ -23,6 +23,7 @@ Read `docs/sowld/POSITIONING.md` before you change any wording.
 | `parts/lqip.txt` | 32 px Earth preview (lossless WebP, about 2.3 KB), inlined so the globe is there in the very first paint. Lossy WebP gives it a purple cast at this size. |
 | `parts/open.css`, `parts/fonts.js` | The opening: the poster fades in over the preview, and header and hero text wait for their fonts, so nothing jumps. |
 | `purge.py` | Drops the rules of the old Tailwind stylesheet that can never apply to this page (about 300 KB down to 67 KB). `build.py` runs it. |
+| `moves/` | The four clips of `#models` (see below): the movements (`scene.js`), their pictures (`render.cjs`), the clips and the stills (`encode.py`). |
 | `photos.py` | Cuts, grades and encodes the photographs: the three of the triptych (`img/tri-*`) and the founders' portraits (`img/face-*`). It also takes the makers' names off them. |
 | `topo.py` | Draws the contour lines behind the team. Writes `parts/topo.svg`. Needs numpy and contourpy. |
 | `poster.html`, `poster.js` | Render the still Earth used as the hero poster. |
@@ -41,16 +42,17 @@ Since 24 December 2026 the page speaks to angels and funds first (the owner's re
 3. The film (`#film`)
 4. The gap (`#thesis`), with three facts, each linked to its source
 5. Triptych (`#system`): three photographs, the two at the sides open onto the robot at the chess board
-6. The live experiment (`#learn`)
-7. Why it grows (manifesto)
-8. The first cell (`#cell`), its parts named on the picture, then the instrument rail (`#lab-rec`)
-9. On paper: the plan (`#plan`), what exists today and what does not, and how it earns
-10. On mist: the founders (`#team`): three people and the open seat
-11. Investor relations (`#invest`): the three steps (materials, call, technical session) and the request for access
-12. On night: the chat (`#agent`), questions (`#faq`). The chat gives its ready answers: its assistant (`sowld-agent/`) is not online. The address in `<meta name="sowld-agent">` (`orig.html`) is empty on purpose: a page that points to a free name on Render would hand its visitors' messages to whoever takes that name. Put the address there only once the service is running
-13. Footer
+6. What it learns (`#models`): slip, tip, deform, break, one clip each
+7. The live experiment (`#learn`)
+8. Why it grows (manifesto)
+9. The first cell (`#cell`), its parts named on the picture, then the instrument rail (`#lab-rec`)
+10. On paper: the plan (`#plan`), what exists today and what does not, and how it earns
+11. On mist: the founders (`#team`): three people and the open seat
+12. Investor relations (`#invest`): the three steps (materials, call, technical session) and the request for access
+13. On night: the chat (`#agent`), questions (`#faq`). The chat gives its ready answers: its assistant (`sowld-agent/`) is not online. The address in `<meta name="sowld-agent">` (`orig.html`) is empty on purpose: a page that points to a free name on Render would hand its visitors' messages to whoever takes that name. Put the address there only once the service is running
+14. Footer
 
-Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point`) land on the section that took their place (`.sx-at`).
+Old addresses (`#experiment`, `#plans`, `#places`, `#ambassador-point`) land on the section that took their place (`.sx-at`).
 
 ### What it may say to investors
 
@@ -59,6 +61,18 @@ Old addresses (`#experiment`, `#models`, `#plans`, `#places`, `#ambassador-point
 - A fact about the market only with a link to its source, checked before it is written (`FACTS` in `build.py`).
 - **People:** the three founders, with facts from their business plan and deck only: Kanishk (first name only, without the present employer), Ridwaan Joomun and Emanuel Conti, in this order: the owner does not want to come first (27 December 2026). A card opens with the strongest true thing, then the names (Nexans, Esade, Georgia Tech, MarsWorks), then what the person does here. All three are here because the owner asked (24 December 2026). If one of them or the owner says so, take the card away at once, and the answer `team:` of the chat with it. Only the three founders are on the page, nobody else, not even with their consent (the owner, 24 December 2026). SocialPerks belongs in Emanuel's profile and nowhere else on the page.
 - The form sends through `sowldSend` in `orig.html`, the same service as the contact dialog. Open the page with `?sowldtest` to send a message marked as a test.
+
+### The four behaviours (`#models`)
+
+Slip, tip, deform, break: what goes wrong, and the question Sowld asks about it. The section went away with the page for investors (24 December 2026) and the owner asked for it back (1 January 2027): keep it.
+
+- **Each card explains itself while it is still.** It rests on a picture (`img/move-*`) that keeps the trace of the whole movement. The clip over it (`moves/*.mp4`, 130 to 220 KB, no sound) ends on that picture's own last position, so when it fades out only the trace comes in. `encode.py` makes both: never change one without the other.
+- **One clip at a time**, in order, only while its card is on the screen, and nothing is fetched before the section is near. A tap plays one from the start, the mouse over one keeps it going, the round button (`.sx-hold`, the film's too) stops them all. With less motion asked for, data saving, a slow line or an iPhone saving battery they do not start by themselves: a tap still plays one.
+- The order is the plan's, slip first, and the line under the cards says that they are renders of planned experiments and that the other three come next. Keep it.
+- The movements are arithmetic, not drawn by hand: the box slides out because the pads hold a little less than its weight. To make them again, after a change in `moves/scene.js` (about ten minutes, in a folder of yours with three installed):
+
+      node getsowld-src/moves/render.cjs PRIVATE_REPO FOLDER_WITH_THREE OUT
+      python3 getsowld-src/moves/encode.py OUT && python3 getsowld-src/build.py
 
 ### The live experiment (`#learn`)
 

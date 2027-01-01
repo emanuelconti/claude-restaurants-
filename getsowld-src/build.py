@@ -1,4 +1,4 @@
-import re, json, colorsys, math, sys, os
+import re, json, colorsys, math, sys, os, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blocks import match_end
 B = os.path.dirname(os.path.abspath(__file__))
@@ -212,7 +212,7 @@ film = '''<section class="sx-film" id="film" aria-labelledby="sx-film-t">
 <div class="sx-film-box"><picture><source media="(max-width: 899px)" srcset="img/film-860.avif" type="image/avif"><source media="(max-width: 899px)" srcset="img/film-860.webp" type="image/webp"><source srcset="img/film-1600.avif" type="image/avif"><img src="img/film-1600.webp" alt="A robot arm hangs from strings like a puppet. On the picture: Robots learn by copying people." width="1600" height="900" loading="lazy" decoding="async"></picture><video width="1920" height="1080" preload="none" muted playsinline aria-label="The Sowld film" aria-describedby="sx-film-s"></video></div>
 <a class="sx-pill sx-pill-l sx-film-go" href="film/sowld-1080.mp4" data-small="film/sowld-720.mp4">%s<span>Play with sound</span><small>0:55</small></a>
 </div>
-<div class="sx-film-row"><p>A concept film: every image is a render and the data is illustrative. The first experiment cell is in development in Barcelona.</p><button class="sx-film-hold" type="button" aria-label="Pause the film"><i aria-hidden="true"></i></button></div>
+<div class="sx-film-row"><p>A concept film: every image is a render and the data is illustrative. The first experiment cell is in development in Barcelona.</p><button class="sx-hold sx-film-hold" type="button" aria-label="Pause the film"><i aria-hidden="true"></i></button></div>
 <p class="sx-vh" id="sx-film-s">%s</p>
 </section>''' % (PLAY, FILM_SAYS)
 
@@ -261,6 +261,28 @@ tri = """<section class="sx-tri" id="system" aria-labelledby="sx-tri-t">%s
 </section>""" % (at('ambassador-point'), pic('tri-chess', 'A robot arm and a man with a white beard at the same chess board', 2400, 1602, (1170, 2532), tag='p', upto=540),
   pic('tri-hands', 'Hands comparing samples on a table of light', 1080, 1800, (600, 2532), tag='p', upto=540), pic('tri-robot', 'A small white robot and its reflection', 1080, 1800, (600, 2532), tag='p', upto=540))
 
+# The four behaviours, one movement each. They were a section with this address before 24 December 2026, and the owner asked for
+# them back (1 January 2027). Each card rests on a still that keeps the trace of its movement, and its clip ends on the still's
+# own last position: parts/sx.js plays one at a time. moves/ has the clips, moves.py made them and the stills.
+# The words keep the order of the plan: slip is what the first cell starts with, the other three come next.
+MOVES = [('slip', 'Slip', 'Held too lightly, <span>it slides out.</span>', 'How light is too light?', 'A robot hand loses a red box: the trace runs from its fingers down to the table'),
+         ('tip', 'Tip', 'Pushed too far, <span>it falls over.</span>', 'How far is too far?', 'A robot hand pushes a tall cylinder: the trace shows it leaning, then lying on its side'),
+         ('deform', 'Deform', 'Squeezed too hard, <span>it stays bent.</span>', 'How hard is too hard?', 'Two robot fingers press a soft pouch: it gives in the middle, and the trace shows its first shape'),
+         ('break', 'Break', 'Dropped from too high, <span>it shatters.</span>', 'How high is too high?', 'A robot hand lets go of a tile: the trace follows it down to the table, where it lies in pieces')]
+def clip(name):   # the address changes with the file, so no browser shows an old clip under a new still
+    f = open(os.path.join(B, '..', 'getsowld-site', 'moves', name + '.mp4'), 'rb').read()
+    return 'moves/%s.mp4?v=%s' % (name, hashlib.md5(f).hexdigest()[:8])
+def move(i, name, title, what, ask, alt):
+    return """<li class="sx-rv" style="--i:%d" data-clip="%s"><div class="sx-mv-box">%s<video width="544" height="680" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video><button class="sx-mv-go" type="button" aria-label="Play the clip: %s"></button></div><h3>%s</h3><p>%s</p><p class="sx-mv-q">%s</p></li>""" % (
+        i, clip(name), pic('move-' + name, alt, 720, 900, (480, 600), upto=540), title.lower(), title, what, ask)
+moves = """<section class="sx-moves" id="models" aria-labelledby="sx-mv-t">
+<div class="sx-wrap">
+<div class="sx-mv-head sx-rv"><div><p class="sx-eyebrow">What it learns</p><h2 class="sx-h2" id="sx-mv-t">From a slip <em>to a break.</em></h2></div><p class="sx-p">Four things go wrong when robots handle objects. Each one has a limit. Sowld looks for it by trying, and keeps the number.</p></div>
+<ul class="sx-mv">%s</ul>
+<div class="sx-mv-row"><p class="sx-note">Renders of the experiments we plan. The first cell starts with slip. Tip, deform and break come next.</p><button class="sx-hold" type="button" aria-label="Pause the clips"><i aria-hidden="true"></i></button></div>
+</div>
+</section>""" % ''.join(move(i, *x) for i, x in enumerate(MOVES))
+
 def side(kind, title):
     return """<article class="sxl-side" data-side="%s">
 <div class="sxl-view">%s<canvas class="sxl-pic" aria-hidden="true"></canvas>
@@ -303,11 +325,11 @@ PINS = [('An arm you can buy', 'Version zero uses parts that exist', 47.2, 29.7,
         ('Fingertips that feel', 'Pressure, and the first hint of a slip', 36.7, 75.7, 38.2, 75.9, 'l'),
         ('Cameras that see depth', 'Four views of every try, on one clock', 76.6, 24.2, 28.2, 21.2, 'r'),
         ('Objects it has never met', 'It picks what to try next', 49.7, 87.3, 69.5, 87.4, 'r')]
-cell = """<section class="sx-cell" id="cell" aria-labelledby="sx-cell-t">%s
+cell = """<section class="sx-cell" id="cell" aria-labelledby="sx-cell-t">
 <div class="sx-wrap sx-cell-head sx-rv"><p class="sx-eyebrow">The first cell</p><h2 class="sx-h2" id="sx-cell-t">Built from parts <em>you can buy.</em></h2><p class="sx-p">An arm, a table and four senses: force, touch, sound and sight. It is designed. It is not built yet, and that is what the first money is for.</p></div>
 <figure class="sx-cell-fig"><div class="sx-cell-pic">%s<ol class="sx-pins">%s</ol></div>
 <figcaption>Render of the planned cell.</figcaption></figure>
-</section>""" % (at('models'), pic('cell', 'The planned experiment cell: a robot arm on a table between two posts with cameras, and three objects to test', 2160, 1010, (900, 1020)),
+</section>""" % (pic('cell', 'The planned experiment cell: a robot arm on a table between two posts with cameras, and three objects to test', 2160, 1010, (900, 1020)),
   ''.join('<li class="sx-pin sx-pin-%s" style="--x:%.1f%%;--y:%.1f%%;--xp:%.1f%%;--yp:%.1f"><i aria-hidden="true">%d</i><span><b>%s</b><small>%s</small></span></li>' % (sd, x, y, xp, yp, n, t, d) for n, (t, d, x, y, xp, yp, sd) in enumerate(PINS, 1)))
 records = """<div class="sx-night-sec sp-night sx-records"><div class="mx-auto w-full max-w-5xl">%s</div></div>""" % B5
 
@@ -413,7 +435,7 @@ footer = """<footer class="sx-ft">
 <div class="sx-ft-base"><p>© 2026 Sowld. All rights reserved.</p><p>Sowld is in development. Numbers on this site are design targets or illustrations, not results.</p></div>
 </footer>""" % (LOGO_A % mark('sx-mk-ft'))
 
-body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, film, gap, tri, learn, mani, cell, records, plan, team, invest, night2, '</main>', footer])
+body = '\n'.join(['<body class="min-h-full">', header, '<main id="main">', hero, film, gap, tri, moves, learn, mani, cell, records, plan, team, invest, night2, '</main>', footer])
 
 # ---------------------------------------------------------------- scripts
 main_js = '\n'.join(L[138:max(i for i, x in enumerate(L) if x.strip() == '</script>') + 1])     # from line 139 to the last script's end, however long the chat grows

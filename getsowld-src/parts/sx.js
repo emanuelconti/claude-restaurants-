@@ -176,6 +176,45 @@ document.addEventListener('click',function(e){
   onScrollRaf(upd);
 })();
 
+/* ---------- the four behaviours (#models): one clip at a time, silent, among those on the screen ----------
+   A card rests on a still that keeps the trace of its movement. The clip ends on the still's own last position, so at the
+   end only the trace comes in. A tap plays one from the start; the mouse over one keeps it going. Nothing is fetched before
+   they are near. No clip by itself with less motion, on a slow line or with data saving on, and an iPhone saving battery
+   refuses it: there the stills tell the four movements, and a tap still plays one. */
+(function(){
+  var list=document.querySelector('.sx-mv'); if(!list) return;
+  var sec=list.closest('.sx-moves'), it=[].slice.call(list.children), N=it.length, hold=sec.querySelector('.sx-hold'), net=navigator.connection||{};
+  var alone=!RM&&!net.saveData&&!/2g|3g/.test(net.effectiveType||'')&&'IntersectionObserver' in window;
+  var seen=it.map(function(){ return false; }), vid=it.map(function(li){ return li.querySelector('video'); }), now=-1, over=-1, held=false, wait=0;
+  function stop(){ clearTimeout(wait); wait=0; }
+  function later(f,ms){ stop(); wait=setTimeout(function(){ wait=0; f(); },ms); }
+  function load(i){ var v=vid[i]; if(!v.getAttribute('src')){ v.preload='auto'; v.src=it[i].getAttribute('data-clip'); } return v; }
+  function rest(i){ vid[i].pause(); it[i].classList.remove('sx-on'); }
+  function off(i){ alone=false; stop(); sec.classList.remove('sx-run'); rest(i); }
+  function run(i){ var p=load(i).play(); if(p&&p.catch) p.catch(function(e){ if(!e||e.name!=='AbortError') off(i); }); }
+  function start(i){ stop(); if(now>=0&&now!==i) rest(now); now=i; var v=load(i); if(v.readyState) v.currentTime=0; run(i); if(alone) load((i+1)%N); }
+  /* goes on with the clip that was cut short, or with the next one that can be seen */
+  function go(){ stop(); if(!alone||held||document.hidden) return;
+    if(now>=0&&seen[now]&&!vid[now].ended) return run(now);
+    for(var k=1;k<=N;k++){ var j=(now+k+N)%N; if(seen[j]) return start(j); } }
+  it.forEach(function(li,i){ var v=vid[i];
+    v.addEventListener('playing',function(){ if(now===i){ li.classList.add('sx-on'); if(alone) sec.classList.add('sx-run'); } });
+    v.addEventListener('ended',function(){ li.classList.remove('sx-on'); if(now===i) later(function(){ if(over===i&&alone&&!held) start(i); else go(); },over===i?1100:750); });
+    li.querySelector('button').addEventListener('click',function(){ start(i); });
+    li.addEventListener('pointerenter',function(e){ if(e.pointerType!=='mouse'||!alone||held) return; over=i; if(now!==i||v.ended) later(function(){ if(over===i) start(i); else go(); },140); });
+    li.addEventListener('pointerleave',function(){ if(over===i) over=-1; }); });
+  hold.addEventListener('click',function(){ held=!held; hold.classList.toggle('sx-held',held); hold.setAttribute('aria-label',held?'Play the clips':'Pause the clips');
+    if(held){ stop(); if(now>=0) vid[now].pause(); } else go(); });
+  if(!alone) return;
+  document.addEventListener('visibilitychange',function(){ if(document.hidden){ stop(); if(now>=0) vid[now].pause(); } else go(); });
+  new IntersectionObserver(function(es,o){ if(es[es.length-1].isIntersecting){ o.disconnect(); load(0); } },{rootMargin:'60% 0px'}).observe(list);
+  var eye=new IntersectionObserver(function(es){ var was=now>=0&&seen[now];
+    es.forEach(function(e){ seen[it.indexOf(e.target.parentNode)]=e.intersectionRatio>=.6; });
+    if(was&&!seen[now]) vid[now].pause();
+    if(now<0||!seen[now]||vid[now].paused&&!wait) go(); },{threshold:[0,.6]});
+  it.forEach(function(li){ eye.observe(li.firstElementChild); });
+})();
+
 /* ---------- triptych: the style sheet ties it to the scroll (a view timeline). Where the browser has none, the same moves by script ---------- */
 (function(){
   var sec=document.querySelector('.sx-tri'); if(!sec||RM||tied('exit-crossing 0% exit-crossing 50%')) return;
