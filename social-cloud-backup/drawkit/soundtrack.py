@@ -252,6 +252,50 @@ def slam(d=0.5):
     return (sweep(70 + 90 * np.exp(-t * 40)) * np.exp(-t * 12) + band(d, 1600, 500, 1.2)[:len(t)] * np.exp(-t * 30) * 0.6) * env(len(t), 0.001, 0.08) * 0.9
 
 
+def yawn(d=2.6, pitch=290):
+    """A breath in and a long 'aaah' that goes down. pitch: a woman 290, a man 150, a dog 620."""
+    t = T(d)
+    v = np.clip((t / d - 0.4) / 0.6, 0, 1)
+    f0 = pitch * (1.22 - 0.62 * v) * (1 + 0.012 * np.sin(2 * np.pi * 5.2 * t))
+    ph, y = 2 * np.pi * np.cumsum(f0) / SR, np.zeros(len(t))
+    grow = pitch / 290
+    for k in range(1, 16):
+        a = sum(g * np.exp(-((k * f0 - f * grow ** 0.35) / w) ** 2) for f, w, g in ((760, 190, 1.0), (1180, 230, 0.55), (2750, 420, 0.16)))
+        y += a * np.sin(k * ph)
+    shape = v ** 0.35 * (1 - v) ** 0.9 * 1.7
+    breath = band(d, 700, 1900, 0.8)[:len(t)] * np.sin(np.pi * np.clip(t / d / 0.44, 0, 1)) ** 1.4 * 0.34
+    return (y * shape * 0.5 + breath + band(d, 1300, 600, 0.9)[:len(t)] * shape * 0.12) * env(len(t), 0.05, 0.15) * 0.62
+
+
+def steps(d=2, rate=4, metal=0, flop=0):
+    """Feet on a track, `rate` a second: sneakers, metal, or flip-flops."""
+    y, t, k = np.zeros(int(d * SR) + SR), 0.0, 0
+    while t < d - 0.03:
+        q = T(0.12)
+        if flop:
+            g = band(0.12, 1300 if k % 2 else 1700, 700, 1.0)[:len(q)] * np.exp(-q * 75) * 0.8 + np.sin(2 * np.pi * 150 * q) * np.exp(-q * 60) * 0.4
+        elif metal:
+            g = (np.sin(2 * np.pi * (190 + 14 * (k % 2)) * q) * np.exp(-q * 42) + 0.35 * np.sin(2 * np.pi * 1130 * q) * np.exp(-q * 90)) * 0.5
+        else:
+            g = sweep(80 + 60 * np.exp(-q * 60)) * np.exp(-q * 38) * 0.6 + band(0.12, 900, 500, 1.0)[:len(q)] * np.exp(-q * 90) * 0.35
+        i = int(t * SR)
+        y[i:i + len(g)] += g * env(len(g), 0.001, 0.02) * (1 if k % 2 else 0.85)
+        t += 1 / rate
+        k += 1
+    return y[:int(d * SR)] * 0.6
+
+
+def crowd(d=3):
+    """Many people far away: no words, a wave that breathes."""
+    t = T(d)
+    slow = np.interp(t, np.linspace(0, d, max(3, int(d * 3))), rng.uniform(0.55, 1, max(3, int(d * 3))))
+    return (band(d, 760, 900, 0.75)[:len(t)] + 0.6 * band(d, 1500, 1700, 0.5)[:len(t)]) * slow * env(len(t), 0.25, 0.4) * 0.16
+
+
+def screech(d=0.5):
+    t = T(d)
+    f = 1050 - 260 * t / d + 24 * np.sin(2 * np.pi * 46 * t)
+    return (sweep(f) + 0.5 * sweep(1.51 * f)) * env(len(t), 0.02, 0.05) * 0.13 + band(d, 2600, 1600, 0.5)[:len(t)] * env(len(t), 0.02, 0.05) * 0.16
 def boing(d=0.7, f=150):
     """A spring that shoots out and trembles."""
     t = T(d)
