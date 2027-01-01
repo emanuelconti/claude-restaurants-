@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-03",
+  "title": "These airbags were built to bounce on Mars.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.8,
+  "caption": "These airbags were built to bounce on Mars.\n\nThe red line is the real path of Opportunity, rebuilt by NASA: about 26 bounces in January 2004, then a roll into a small crater. The film is a test on Earth, seen from between the rocks.\n\nPictures and source: NASA/JPL.\n\nSource: NASA/JPL.\n\n#mars #nasa #opportunityrover #engineering #space",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 65",
+  "format": 12,
+  "slot": 17,
+  "sources": [
+    "NASA/JPL"
+  ],
+  "footage": [
+    "NASA/JPL, \"MER Entry, Descent & Landing Testing Highlights\", AVC-2004-136-1",
+    "NASA photo KSC-03pd1577 (Mars Exploration Rover 1 with its airbags folded around it, 2003)",
+    "NASA photo PIA05227 (the path of the bounces)",
+    "NASA photo PIA05657 (the shadow of Opportunity on the plain it bounced across)"
+  ],
+  "credits": [
+    {
+      "by": "NASA/JPL, \"MER Entry, Descent & Landing Testing Highlights\", AVC-2004-136-1",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, Mars Exploration Rover 1 with its airbags folded around it, 2003",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

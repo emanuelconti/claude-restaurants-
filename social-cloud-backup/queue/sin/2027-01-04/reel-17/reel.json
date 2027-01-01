@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-04",
+  "title": "This wall was built to scream at spaceships.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This wall was built to scream at spaceships.\n\nNASA calls this room in Ohio the most powerful acoustic test chamber for spacecraft in the world. If something is going to shake loose, better here than on the way up.\n\nPictures and source: NASA.\n\nSource: NASA.\n\n#nasa #engineering #sound #spacecraft #testing",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 58",
+  "format": 12,
+  "slot": 17,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA Glenn, GRC-2019-CM-0115",
+    "NASA Goddard, \"Spacecraft Chamber of Horrors\", GMM-10239 (the launch)",
+    "NASA photo jsc2022e045294 (the wall of horns)",
+    "NASA photo jsc2022e045295 (the whole chamber)",
+    "NASA photo jsc2022e045292 (the cover of Orion in front of the horns)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Glenn, GRC-2019-CM-0115",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA Goddard, \"Spacecraft Chamber of Horrors\", GMM-10239 (the launch)",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, the wall of horns",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-05",
+  "title": "This cage was built to tumble astronauts.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This cage was built to tumble astronauts.\n\nOhio, 1960. All seven Mercury astronauts trained in this rig, inside an old wind tunnel. It rolled, pitched and turned together, and many trainees felt sick. Their job: stop the tumble with one hand controller.\n\nPictures and source: NASA.\n\nSource: NASA.\n\n#nasa #mercury7 #engineering #astronaut #spacehistory",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 64",
+  "format": 12,
+  "slot": 17,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA Glenn, John Glenn b-roll (MASTIF training, March 1960), GRC-2021-CM-0107-a",
+    "NASA photo GRC-1959-C-52235 (the rig in 1959, a man strapped in the middle)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Glenn, John Glenn b-roll (MASTIF training, March 1960), GRC-2021-CM-0107-a",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, the rig in 1959, a man strapped in the middle",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

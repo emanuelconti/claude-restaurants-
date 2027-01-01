@@ -1,0 +1,178 @@
+{
+ "brand": "sin",
+ "title": "These airbags were built to bounce on Mars.",
+ "voice": null,
+ "seconds": 15.8,
+ "hook": {
+  "style": "deep",
+  "y": 0.74,
+  "size": 94,
+  "text": "These airbags were built|*to bounce on Mars.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Folded in here:|*a six-wheeled rover.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 5.25,
+   "text": "NASA dropped them|*on rocks, on Earth.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "On Mars it bounced|*about 26 times.*",
+   "to": 10.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.75,
+   "text": "Then the rover worked|*for 14 years.*",
+   "to": 13.2
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 13.35,
+   "text": "Would you|*ride inside?*",
+   "to": 15.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "abA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.44,
+     1.1
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.15
+    ]
+   ],
+   "from": 1.35
+  },
+  {
+   "at": 2.55,
+   "photo": "ab4.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "clip": "abA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.46,
+     1.1
+    ],
+    [
+     2.8,
+     0.5,
+     0.46,
+     1.1
+    ]
+   ],
+   "from": 2.9,
+   "speed": 0.9
+  },
+  {
+   "at": 7.85,
+   "photo": "op3.jpg",
+   "path": [
+    [
+     0.0,
+     0.14,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.86,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.65,
+   "photo": "op2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 13.25,
+   "clip": "abA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.48,
+     1.1
+    ],
+    [
+     2.6,
+     0.5,
+     0.48,
+     1.18
+    ]
+   ],
+   "from": 5.1
+  }
+ ],
+ "music": {
+  "track": 65,
+  "from": 61.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

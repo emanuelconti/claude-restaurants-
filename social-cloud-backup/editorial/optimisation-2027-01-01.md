@@ -20,3 +20,13 @@ Likes from `performance/OPTIMISATION.md` of 14:18 UTC; views after 26 December a
 - **Model today:** by views still "I only had a salad." (977 views, 12 likes). Its kind (jokes over stock clips) is closed by rules 0h and 0i, so only its skeleton is kept: a first line that is a small scene with a character, the truth in short turns, an end that speaks to whoever watches. The way of filming is that of Sowld's gravity hole (almost 30,000 views told by the owner, 55 likes).
 - **What its last variations did:** the other jokes of the same kind stayed at 110 to 130 views where the owner read them; the queued places and dishes have 0 or 1 like (32 posts of format 19, median 0). The three animal films of 2 to 4 January are not out yet, so nothing is known.
 - **The one thing changed now: the hook.** Most queued first lines are facts about a place or a dish ("The tea bag was a mistake."). These two put an animal doing something human, in the present: "This shark is at the spa." (8 January, 6) and "This ape would rather eat with a stranger." (9 January, 2). Same five lines, length and ending. Compare their likes with the other films of the same two days after 11 January.
+
+### Sowld, 16 UTC (scheduled "Editor social")
+
+Likes from `performance/OPTIMISATION.md` of 16:01 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **Sowld, model today:** "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes). Why: a strange test machine filmed while it works. Next by likes: "This truck was built to be slower than you." 13, "This parachute was built for a cannon." 12: machines on real film again.
+- **What the last variations did:** Reels have a median of 1 like over 57 posts, lists 0 over 24. Most films queued for 3 to 10 January stand on photographs of towers, animals and bridges, so the winner's own kind, a test machine in motion, had become rare.
+- **The one thing changed now: back to the test machine, in old film hardly anybody has shown.** Three made: "These airbags were built to bounce on Mars." (3 January, 17), "This wall was built to scream at spaceships." (4 January, 17), "This cage was built to tumble astronauts." (5 January, 17). Same first line, length and closing question. Compare their likes with the photographs of the same three days after 7 January.
+- **SocialPerks:** model "I only had a salad." (977 views, 12 likes); nothing above 2 likes since, 73 of 90 posts at zero. 2 to 8 January are full, nothing made in this run.
+- **Good Message Studio:** model "How long should a hug last?" (11 likes). Tomorrow has 14 Reels, but every hoodie free to be shown must rest (rows 159 and 164), so the holes stay open rather than repeat a photograph.

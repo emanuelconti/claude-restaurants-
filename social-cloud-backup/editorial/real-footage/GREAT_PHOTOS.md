@@ -522,3 +522,6 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | Skylab without its shield, seen by the first crew (SL2-04-248); fixing the rods to the parasol, Houston, 23 May 1973 (S73-26380) | sl2-04-248, S73-26380 | sin-skyumbrella, 2 January |
 | a young bonobo at a door, not one of those of the study; a bonobo eating; two bonobos; a bonobo resting | inat:31057286, inat:31056901, inat:31057134, inat:31056644 | sp-bonobodoor, 9 January |
 | a pocket gopher at its hole, California, Thomomys bottae, a close relative; the same gopher; the same gopher, out of its hole; the northern pocket gopher, the species of the experiment, Ashford, Washington; Lupinus lepidus, the plant of the experiment, Oregon; Lupinus lepidus, close | inat:127071536, inat:127071968, inat:127072014, inat:587167558, inat:552579254, inat:552579241 | gms-gophers, 5 January |
+| Mars Exploration Rover 1 with its airbags folded around it, 2003; the path of the bounces; the shadow of Opportunity on the plain it bounced across | KSC-03pd1577, PIA05227, PIA05657 | sin-marsbounce, 3 January |
+| the wall of horns; the whole chamber; the cover of Orion in front of the horns | jsc2022e045294, jsc2022e045295, jsc2022e045292 | sin-screamwall, 4 January |
+| the rig in 1959, a man strapped in the middle | GRC-1959-C-52235 | sin-tumblecage, 5 January |

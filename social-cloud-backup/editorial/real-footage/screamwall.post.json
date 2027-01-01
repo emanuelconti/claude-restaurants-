@@ -1,0 +1,59 @@
+{
+ "brand": "sin",
+ "date": "2027-01-04",
+ "slot": 17,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-04-screamwall/screamwall-1.jpg",
+  "editorial/sources/2027-01-04-screamwall/screamwall-2.jpg",
+  "editorial/sources/2027-01-04-screamwall/screamwall-3.jpg",
+  "editorial/sources/2027-01-04-screamwall/screamwall-4.jpg",
+  "editorial/sources/2027-01-04-screamwall/screamwall-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Glenn, GRC-2019-CM-0115",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA Goddard, \"Spacecraft Chamber of Horrors\", GMM-10239 (the launch)",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, the wall of horns",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Glenn, GRC-2019-CM-0115",
+  "NASA Goddard, \"Spacecraft Chamber of Horrors\", GMM-10239 (the launch)",
+  "NASA photo jsc2022e045294 (the wall of horns)",
+  "NASA photo jsc2022e045295 (the whole chamber)",
+  "NASA photo jsc2022e045292 (the cover of Orion in front of the horns)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This wall was built to scream at spaceships.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "36 horns|in one room.",
+  "About 163 decibels,|all together.",
+  "Launch noise can|damage a spacecraft."
+ ],
+ "gives": "why a spacecraft has to survive a sound before it may fly",
+ "cta": {
+  "title": "Would you stay for one second?",
+  "line": "Be honest."
+ },
+ "body": "NASA calls this room in Ohio the most powerful acoustic test chamber for spacecraft in the world. If something is going to shake loose, better here than on the way up.\n\nPictures and source: NASA.",
+ "tags": "#nasa #engineering #sound #spacecraft #testing",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, Space Environments Complex: the Reverberant Acoustic Test Facility is the world’s most powerful spacecraft acoustic test chamber, 36 horns, 163 dB in the empty chamber",
+  "NASA lessons learned and KSC preferred practice 1407: acoustic loads of a launch can fatigue light structures; the test shows defects before the flight (read in search excerpts)"
+ ],
+ "music": "Mixkit, free stock music, track 58"
+}

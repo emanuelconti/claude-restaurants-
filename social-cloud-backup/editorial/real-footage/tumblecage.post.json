@@ -1,0 +1,52 @@
+{
+ "brand": "sin",
+ "date": "2027-01-05",
+ "slot": 17,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-05-tumblecage/tumblecage-1.jpg",
+  "editorial/sources/2027-01-05-tumblecage/tumblecage-2.jpg",
+  "editorial/sources/2027-01-05-tumblecage/tumblecage-3.jpg",
+  "editorial/sources/2027-01-05-tumblecage/tumblecage-4.jpg",
+  "editorial/sources/2027-01-05-tumblecage/tumblecage-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Glenn, John Glenn b-roll (MASTIF training, March 1960), GRC-2021-CM-0107-a",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, the rig in 1959, a man strapped in the middle",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Glenn, John Glenn b-roll (MASTIF training, March 1960), GRC-2021-CM-0107-a",
+  "NASA photo GRC-1959-C-52235 (the rig in 1959, a man strapped in the middle)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This cage was built to tumble astronauts.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Three cages,|three ways at once.",
+  "Up to 30 turns|a minute.",
+  "A stick and gas jets|to stop it."
+ ],
+ "gives": "what the first astronauts had to survive before they ever left the ground",
+ "cta": {
+  "title": "How long would you last?",
+  "line": "Answer in seconds."
+ },
+ "body": "Ohio, 1960. All seven Mercury astronauts trained in this rig, inside an old wind tunnel. It rolled, pitched and turned together, and many trainees felt sick. Their job: stop the tumble with one hand controller.\n\nPictures and source: NASA.",
+ "tags": "#nasa #mercury7 #engineering #astronaut #spacehistory",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, \"The Gimbal Rig Mercury Astronaut Trainer\": three tubular aluminum cages, roll, pitch and yaw, up to 30 revolutions per minute; nitrogen-gas jets worked by a hand control column; all seven astronauts, 15 February to 4 March 1960",
+  "nasa.gov, \"Altitude Wind Tunnel Enters the Space Age\": the tests left many of the trainees nauseous"
+ ],
+ "music": "Mixkit, free stock music, track 64"
+}
