@@ -406,6 +406,8 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | six friends with their arms around each other; friends at sunset with their arms up; six friends at sunset | pexels:7625042, pexels:853168, pexels:1250346 | gms-fivefriends, 12 January |
 | the paw of a dog in a hand; a dog giving its paw; the paw of a dog in a hand | pexels:20195994, pexels:5705624, pexels:20195978 | gms-dogheart, 12 January |
 | a diver by a reef; a diver going up; two divers in the deep | pexels:35206706, pexels:38069747, pexels:4816037 | gms-seapost, 12 January |
+| a massage room, nobody in it | pexels:11774389 | sp-sharkspa, 8 January |
+| a small restaurant, nobody in it | pexels:33846973 | sp-bonobodoor, 9 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -518,3 +520,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | the rover of Apollo 17 on the Moon, December 1972; an astronaut of Apollo 17 on the Moon; the valley where Apollo 17 landed | AS17-140-21493, as17-134-20382, as17-145-22162 | gms-moonletters, 12 January |
 | an Australian magpie; a young Australian magpie; two Australian magpies | inat:333650184, inat:359937895, inat:95888386 | gms-magpieface, 12 January |
 | Skylab without its shield, seen by the first crew (SL2-04-248); fixing the rods to the parasol, Houston, 23 May 1973 (S73-26380) | sl2-04-248, S73-26380 | sin-skyumbrella, 2 January |
+| a young bonobo at a door, not one of those of the study; a bonobo eating; two bonobos; a bonobo resting | inat:31057286, inat:31056901, inat:31057134, inat:31056644 | sp-bonobodoor, 9 January |

@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "This ape would rather eat with a stranger.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This ape would rather|*eat with a stranger.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Bonobos got a feast|*and two closed doors.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.76,
+   "size": 84,
+   "at": 5.35,
+   "text": "Behind them: a friend,|*and a stranger.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.76,
+   "size": 84,
+   "at": 7.95,
+   "text": "Nine of 14 chose|*the stranger first.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? Let guests|*invite someone new.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "bnA.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.45,
+     1.15
+    ],
+    [
+     2.8,
+     0.58,
+     0.42,
+     1.4
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "bnC.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.66,
+     0.48,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "bnB.jpg",
+   "path": [
+    [
+     0.0,
+     0.31,
+     0.47,
+     1.1
+    ],
+    [
+     2.7,
+     0.61,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "bnD.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.4,
+     1.25
+    ],
+    [
+     2.7,
+     0.38,
+     0.37,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "reLamp.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.58,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.62,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 148,
+  "from": 16.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

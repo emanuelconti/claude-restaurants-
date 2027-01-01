@@ -1,0 +1,191 @@
+{
+ "brand": "sp",
+ "title": "This shark is at the spa.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.72,
+  "size": 94,
+  "text": "This shark is|*at the spa.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.76,
+   "size": 84,
+   "at": 2.75,
+   "text": "It slows down. Small fish|*eat its parasites.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.6,
+   "size": 84,
+   "at": 5.35,
+   "text": "The longest visit|*lasted 23 minutes.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.7,
+   "size": 84,
+   "at": 7.95,
+   "text": "A giant manta came|*for the same thing.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a spa? One guest|*invites the next.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "sA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.5,
+   "speed": 0.6
+  },
+  {
+   "at": 2.65,
+   "clip": "sB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": 5.25,
+   "clip": "sC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.45,
+     1.1
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": 7.85,
+   "clip": "sD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.0
+  },
+  {
+   "at": 10.45,
+   "photo": "spaArch.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-we.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 151,
+  "from": 17.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
