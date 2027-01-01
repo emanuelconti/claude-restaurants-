@@ -1,0 +1,212 @@
+{
+ "brand": "sp",
+ "title": "These whales once wore fish as hats.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These whales once wore|*dead fish as hats.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Summer 1987.|*One orca started it.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.35,
+   "text": "Within weeks, two more|*families were doing it.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 7.95,
+   "text": "A year later,|*it was out of fashion.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? One friend|*starts the habit.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "oA.mp4",
+   "path": [
+    [
+     0,
+     0.64,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.68,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 1.6
+  },
+  {
+   "at": 2.65,
+   "clip": "oG.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.1
+    ],
+    [
+     2.6,
+     0.6,
+     0.5,
+     1.18
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 5.25,
+   "clip": "oE.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.54,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": 6.55,
+   "clip": "oF.mp4",
+   "path": [
+    [
+     0,
+     0.43,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.43,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 1.2
+  },
+  {
+   "at": 7.85,
+   "clip": "oC.mp4",
+   "path": [
+    [
+     0,
+     0.53,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.53,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.25,
+   "speed": 0.6
+  },
+  {
+   "at": 10.45,
+   "clip": "m4174.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.0,
+     0.55,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 6.0,
+   "grade": "bright"
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 66,
+  "from": 8.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

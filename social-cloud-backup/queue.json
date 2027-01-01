@@ -26462,21 +26462,26 @@
     "brand": "sp",
     "date": "2027-01-04",
     "slot": 2,
-    "title": "Cabalgata mañana: 6 trucos para verla bien",
+    "title": "These whales once wore fish as hats.",
     "folder": "queue/sp/2027-01-04/carousel-2",
     "sha256": {
-      "carousel.json": "520e9b3c9919396a2eef1e5e834b2c1ede71e971000caa300944effa962b00f5",
-      "slide-01.jpg": "c3225339ed3df9011800d05f8babc178ee393ad9937187951a6457b02eaf5225",
-      "slide-02.jpg": "2555a33ac7a75f884cfc402065a9d801edc6fa346113224f9b86ecfed60c6892",
-      "slide-03.jpg": "5d0b059bd6396265acb011bd2cca8de5e0d42d6c8d0c22ba0ba3fbdc4d8226dc",
-      "slide-04.jpg": "566e13b1b0c95b0a473585db2206b32dd603ea41c7a3486b7b4623606e4f01c8",
-      "slide-05.jpg": "6d82163d4e26d47eae933f92f54d74281730827b1d24a79b512a50e8dff761c9",
-      "slide-06.jpg": "1d379f6242d585ad2bf27a1bc47656c4aa5931ce090913398da704fee5cdd79d",
-      "slide-07.jpg": "9680e556cfd15cf7ddc6a2f794e39b4b4073866bf042a8b8c5f0bd64ea44b8e1",
-      "slide-08.jpg": "c342e6f72150cccf5f7e75426e8e0e6ea337821f0f685bddd8d8379aaf4e6598"
+      "carousel.json": "7a578f914d92dbafcf42c490745c89e86813f8f72e17ae79c35a504746e0f85a",
+      "slide-01.jpg": "0bf5d18165c9fe76610a9453601d4920c3c6c0c9becf542f332d0b850742e98e",
+      "slide-02.jpg": "7c9e8ab6279a122c9d16be7c73daaed37fc9dd3f35dd7564a09aa3dc586ee7b2",
+      "slide-03.jpg": "6a897b83f92e4f6e31699be2f10801e04fc0124391d5f2af40318b76639600fc",
+      "slide-04.jpg": "6ebd29070bb1a73f9bdd8a2b0a787e869011a14d17c56fcd0558ca82027c75d9",
+      "slide-05.jpg": "0d634254ca34bb04da135e543db459f4b5f86aeb366e2dcc965c476ad01a6b2f"
     },
-    "qa": "Replaces 'POV: eres el camello de los Reyes.' (owner, 24 December 2026: posts that give something). Every slide of the 4 January lists looked at twice at full width: words off faces, hands and the subject; no readable brand, sign or name.",
-    "market_timezone": "Europe/Madrid"
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments, twice: words readable and off the animal, real film, no faces or brands, sound levels measured Takes the slot of the list 'Cabalgata mañana: 6 trucos para verla bien' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "22057d7b35e7bcbb096dd9b1e937b4998eda9733c29343d7a8937efc36f19fce",
+      "reel.json": "3d9f2ede5a83d7cd4a8de375139bf8a339c0ac9b5232604af451825defe182ee",
+      "cover.jpg": "5295c2429882c97dc17a940d4fed84c72d4cb424e0953e74801dad886bb85850"
+    },
+    "reel_qa": "Finished film looked at on 13 moments, twice: words readable and off the animal, real film, no faces or brands, sound levels measured Takes the slot of the list 'Cabalgata mañana: 6 trucos para verla bien' (owner, 26 December 2026: Reels like the ones people watched). 19.7 s 1080x1920 30 fps, mean -15.0 dB, peak -1.6 dB."
   },
   {
     "id": "sp-2027-01-04-4",
@@ -40126,6 +40131,58 @@
       "cover.jpg": "53a8b22fd4dba3cab2e88b2948899e3e15a2306181c2e34e8ac67fd28dd4eb73"
     },
     "reel_qa": "Finished film looked at on 13 moments and the sheet of three pictures a shot: dancer free of words, no faces or brands, facts read on ncsu.edu and PLOS ONE 19.7 s 1080x1920 30 fps, mean -16.5 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-03-15",
+    "brand": "sp",
+    "date": "2027-01-03",
+    "slot": 15,
+    "title": "Nobody is leading these birds.",
+    "folder": "queue/sp/2027-01-03/carousel-15",
+    "sha256": {
+      "carousel.json": "d7d3d664f813e8984904d5aa5dcba33c0fe21beb1ee413cf0464a1ab60c3595f",
+      "slide-01.jpg": "43450b610c36332b45da1ec1b3d2d0138999c76219de3156fbdd82581b07ab05",
+      "slide-02.jpg": "7906c7cf33e4bdcbea3ab284f122e6cebc9be5f4314e5aa98117058b7cc70fb2",
+      "slide-03.jpg": "b1e3864df3a290dd26a42397b268c3860c050e984bb54faaa20977d54cfad4ce",
+      "slide-04.jpg": "38c1ae2ba1ba36639ad97e8d70c33b8bea36cbedfb90a8d9f3b5b653cd8f5886",
+      "slide-05.jpg": "b176868183e429820f0698b242f87a743ac0e843728e8bd929d7069a8d55638d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments and three big frames: words readable and below or above the flock, real film of starlings, no faces or brands, sound levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "ed56370aa92bb25b89db200a43363bd042a65d1942d3cc53b899047807e8ab91",
+      "reel.json": "8230277c2a353e32bf438c6f400d28c48dd2ccf49a0e4c5b1bde85f1bdac2647",
+      "cover.jpg": "0a353dfaaef08eef6c83be93f0b469f9109dccec02ec40417a368ea6fdc253a9"
+    },
+    "reel_qa": "Finished film looked at on 13 moments and three big frames: words readable and below or above the flock, real film of starlings, no faces or brands, sound levels measured 19.7 s 1080x1920 30 fps, mean -18.3 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-02-15",
+    "brand": "sp",
+    "date": "2027-01-02",
+    "slot": 15,
+    "title": "Humpback whales have hit songs.",
+    "folder": "queue/sp/2027-01-02/carousel-15",
+    "sha256": {
+      "carousel.json": "1816fe4314e66b206eaed1bc292984794f93511186f36cc07ca69a97a9f72c7c",
+      "slide-01.jpg": "3d88bceb8208cc03171e5ddcf451d2e4c6d2f2384150b49628f69e12901091f5",
+      "slide-02.jpg": "171280801235fb261cdd3f45746ebdc6ca2f137be41297d31d2836dceb0a6e10",
+      "slide-03.jpg": "f30164ab77f88243c333ed9e7368041396330a8b8d796bd8717e0215a04049b6",
+      "slide-04.jpg": "b4e65e4c4f3638a8c090c8d0974aeaea40d8ae4dda1b3dd58c40a1d4f83fe8b4",
+      "slide-05.jpg": "7bd8e73e85b0abc61100a85ec1de7a29ecb9dfa8ce27d1eaf260fb9cd12a28d3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments, twice: words readable and off the animal, real film, no faces or brands, sound levels measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "c33b3a392959a535f65ba67ff16a7403bb0810f71ff31a0bb4a8f54a3f29773b",
+      "reel.json": "bf85f5ac977201daf38099f0e974da2ff8e13e6dc628c01c0d7cea44593b98d0",
+      "cover.jpg": "e39ed43cb0a7bf7c43bc76c346089b5bcec34012ecd452d4665510a329ce00ad"
+    },
+    "reel_qa": "Finished film looked at on 13 moments, twice: words readable and off the animal, real film, no faces or brands, sound levels measured 19.7 s 1080x1920 30 fps, mean -13.5 dB, peak -1.4 dB."
   },
   {
     "id": "sp-2027-01-04-13",
