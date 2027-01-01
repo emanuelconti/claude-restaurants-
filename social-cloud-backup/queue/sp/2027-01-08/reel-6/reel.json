@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-08",
+  "title": "This shark is at the spa.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.7,
+  "caption": "This shark is at the spa.\n\nThresher sharks slow down and circle here while small fish clean them. Film: Oliver et al., PLOS ONE 2011, CC BY, cropped.\n\nA good place gets visits. An invitation brings the next guest.\n\nOwn a spa? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSource: PLOS ONE.\n\n#sharks #ocean #spaowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 151",
+  "format": 19,
+  "slot": 6,
+  "sources": [
+    "PLOS ONE"
+  ],
+  "footage": [
+    "Oliver, Hussey, Turner and Beckett, \"Oceanic Sharks Clean at Coastal Seamount\", PLOS ONE 2011, doi 10.1371/journal.pone.0014755, Videos S1 to S4, CC BY, cropped and enlarged",
+    "Pexels photo 11774389 (a massage room, nobody in it), Pexels License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a massage room, nobody in it",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}
