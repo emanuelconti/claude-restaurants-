@@ -238,7 +238,7 @@ One `post` after the other, never two at once (the queue is one file). At most 7
    export COMMIT_TRAILERS="<the trailer lines your session was given, nothing else; no name of an AI model in the text>"
    (nohup bash editor-kit/publish.sh "SocialPerks, 5 January: an empty Acropolis and four more" social-cloud-backup > $FILM/w/push.log 2>&1 &)      # one or two minutes: merges, runs every test, pushes
    ```
-   The log must say ALL GREEN and then a commit; `git status -sb | head -1` must not say "ahead". RED: read the name of the test, correct, publish again. Two people wrote on the same table: keep both rows.
+   The log must say ALL GREEN and then a commit; `git status -sb | head -1` must not say "ahead". RED: read the name of the test, correct, publish again. Somebody queued films in the same minutes: `publish.sh` merges the queue item by item by itself (`merge_queue.py`) and the tables keep the rows of both. It stops only if the same item was changed on both sides, and names it.
 4. The next run of the publisher must be green: `gh api "repos/emanuelconti/claude-restaurants-/actions/workflows/social-cloud-backup.yml/runs?per_page=3" --jq '.workflow_runs[]|[.status,.conclusion,.created_at]|@tsv'`. If it is red because of you, correct it at once.
 
 ## 9. The report
@@ -248,6 +248,8 @@ In Italian, five lines at most, plain words: which stories were made and when th
 ## 10. Stories ready to be told
 
 Read in at least two places. Take one, look at its links again, tell it, delete it from here. One told already is never told again: `$D said` knows.
+
+**Two series opened on 1 January, go on with them:** *SocialPerks, where a famous dish or bar comes from* (told: brunch, nachos, Naples' suspended coffee, Harry's Bar, Buffalo wings, happy hour, Caesar salad, the Las Vegas sign, Bruges' beer pipe): almost every one was born from a friend who came late, a small gift or an empty hour, which is exactly what we sell. Free photographs of food: `$PH places` with the name of the dish. Not told: tarte Tatin, the Margherita and the queen, the sandwich of the card table (no gambling: leave it), fondue as an advertisement, the ice cream cone of the fair of 1904, the doggy bag, the first menu. *Sowld, animals that build* and *Good Message Studio, one animal for each country*: section 4c.
 
 ### SocialPerks
 | Story | What is sure, and where | Photographs, page |
