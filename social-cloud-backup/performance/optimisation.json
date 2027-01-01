@@ -1,5 +1,5 @@
 {
- "written": "2027-01-01T05:00:30+00:00",
+ "written": "2027-01-01T05:50:53+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -38,15 +38,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 76,
-      "median": 0.0,
+      "posts": 77,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 37,
-      "median": 0,
+      "posts": 36,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      }
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 28,
-      "median": 1.0,
+      "posts": 29,
+      "median": 1,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 74,
-      "median": 0.0,
+      "posts": 75,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -217,8 +217,8 @@
      },
      {
       "name": "other",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -445,7 +445,7 @@
    "youtube": {
     "measure": "views",
     "posts": 61,
-    "total": 127,
+    "total": 120,
     "median": 0,
     "at_zero": 38,
     "best": [
@@ -477,15 +477,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 40,
-      "median": 0.0,
+      "posts": 41,
+      "median": 0,
       "best": 21,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 21,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      }
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 13,
-      "median": 0,
+      "posts": 14,
+      "median": 0.0,
       "best": 21,
       "few_posts": false
      },
@@ -599,16 +599,9 @@
       "few_posts": true
      },
      {
-      "name": "other",
-      "posts": 8,
-      "median": 0.5,
-      "best": 10,
-      "few_posts": true
-     },
-     {
       "name": "footage",
-      "posts": 38,
-      "median": 0.0,
+      "posts": 39,
+      "median": 0,
       "best": 21,
       "few_posts": false
      },
@@ -618,6 +611,13 @@
       "median": 0.0,
       "best": 12,
       "few_posts": false
+     },
+     {
+      "name": "other",
+      "posts": 7,
+      "median": 0,
+      "best": 10,
+      "few_posts": true
      },
      {
       "name": "voicepaper",
@@ -638,7 +638,7 @@
      {
       "name": "13",
       "posts": 12,
-      "median": 2.5,
+      "median": 2.0,
       "best": 9,
       "few_posts": false
      },
