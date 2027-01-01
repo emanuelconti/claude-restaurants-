@@ -1,14 +1,14 @@
 {
- "written": "2027-01-01T15:17:46+00:00",
+ "written": "2027-01-01T15:47:51+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 125,
+    "posts": 126,
     "total": 88,
-    "median": 0,
-    "at_zero": 81,
+    "median": 0.0,
+    "at_zero": 82,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 89,
-      "median": 0,
+      "posts": 90,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 41,
-      "median": 1,
+      "posts": 42,
+      "median": 1.0,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 87,
-      "median": 0,
+      "posts": 88,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -246,17 +246,17 @@
       "few_posts": false
      },
      {
-      "name": "23",
-      "posts": 3,
-      "median": 1,
-      "best": 2,
-      "few_posts": true
-     },
-     {
       "name": "17",
       "posts": 8,
       "median": 0.5,
       "best": 3,
+      "few_posts": true
+     },
+     {
+      "name": "23",
+      "posts": 4,
+      "median": 0.5,
+      "best": 2,
       "few_posts": true
      },
      {
@@ -704,10 +704,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 89,
+    "posts": 90,
     "total": 31,
-    "median": 0,
-    "at_zero": 72,
+    "median": 0.0,
+    "at_zero": 73,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -737,8 +737,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 65,
-      "median": 0,
+      "posts": 66,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -788,8 +788,8 @@
      },
      {
       "name": "19",
-      "posts": 33,
-      "median": 0,
+      "posts": 34,
+      "median": 0.0,
       "best": 1,
       "few_posts": false
      },
@@ -867,8 +867,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 63,
-      "median": 0,
+      "posts": 64,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -913,13 +913,6 @@
       "name": "20",
       "posts": 3,
       "median": 1,
-      "best": 1,
-      "few_posts": true
-     },
-     {
-      "name": "16",
-      "posts": 2,
-      "median": 0.5,
       "best": 1,
       "few_posts": true
      },
@@ -973,6 +966,13 @@
       "few_posts": true
      },
      {
+      "name": "16",
+      "posts": 3,
+      "median": 0,
+      "best": 1,
+      "few_posts": true
+     },
+     {
       "name": "17",
       "posts": 7,
       "median": 0,
@@ -1020,9 +1020,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 79,
-    "total": 150,
-    "median": 0,
+    "posts": 80,
+    "total": 156,
+    "median": 0.0,
     "at_zero": 48,
     "best": [
      {
@@ -1053,8 +1053,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 55,
-      "median": 1,
+      "posts": 56,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1090,8 +1090,8 @@
      },
      {
       "name": "12",
-      "posts": 39,
-      "median": 0,
+      "posts": 40,
+      "median": 0.5,
       "best": 55,
       "few_posts": false
      },
@@ -1162,8 +1162,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 53,
-      "median": 1,
+      "posts": 54,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1209,6 +1209,13 @@
       "posts": 3,
       "median": 3,
       "best": 13,
+      "few_posts": true
+     },
+     {
+      "name": "16",
+      "posts": 2,
+      "median": 3.0,
+      "best": 6,
       "few_posts": true
      },
      {
@@ -1291,13 +1298,6 @@
      {
       "name": "12",
       "posts": 7,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
-     },
-     {
-      "name": "16",
-      "posts": 1,
       "median": 0,
       "best": 0,
       "few_posts": true
