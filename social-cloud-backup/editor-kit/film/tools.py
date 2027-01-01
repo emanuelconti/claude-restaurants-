@@ -16,7 +16,7 @@
     $T thread w/t.jpg sp 2027-01-05 2027-01-08     every queued film of those days: first line, the turn, the line that ties it to who buys. A film is judged by these, never by its caption
     $T levels NAME ...                        loudness and peak of the finished films (ours: about -15 LUFS, peak under -1.3)
 $T hear FILM 76 100 [FILM 0 12 ...]       the words said in those seconds of a film: a narrator (then its sound is not used) or a countdown (then it is, with voice='recording')
-    $T softer NAME 1.2                        the finished film 1.2 dB lower (-0.5: half a dB louder): only the sound is written again. Then levels, once more
+    $T softer NAME 1.2                        the finished film 1.2 dB lower (-0.5: half a dB louder; 0: only its peaks are held under -1.3; "0 0.6" holds them harder, for a quiet piece with sudden strokes): only the sound is written again
     $T tracks sp 2027-01-05 [HOW_MANY]        music this account has not used for ten days, nor another for two, and the second where each piece opens
     $T opens 123 697 ...                      the same for pieces of mixkit.co/free-stock-music that are not in tracks.tsv yet: fetched, measured, added to it
 """
@@ -280,10 +280,10 @@ def thread(out, brand, first, last, per='12'):
         rows_of([[im for _, seen in page[k:k + 2] for im in seen] for k in range(0, len(page), 2)], 230, out.replace('.jpg', f'-{n // int(per) + 1}.jpg'))
 
 
-def softer(name, less):
+def softer(name, less, hold='0.76'):
     f = WORK / 'r' / name / 'reel.mp4'
     part = f.with_suffix('.part.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-c:v', 'copy', '-af', f'volume={-float(less):+}dB', '-c:a', 'aac', '-b:a', '192k', '-aac_tns', '0',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-c:v', 'copy', '-af', f'volume={-float(less):+}dB,alimiter=limit={hold}:attack=2:release=60:level=disabled', '-c:a', 'aac', '-b:a', '192k', '-aac_tns', '0',
                     '-movflags', '+faststart', str(part)], check=True)
     part.replace(f)
     levels(name)

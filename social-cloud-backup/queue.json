@@ -29631,20 +29631,26 @@
     "brand": "sin",
     "date": "2027-01-08",
     "slot": 6,
-    "title": "5 things at home that NASA helped create",
+    "title": "This hole was built to drink a lake.",
     "folder": "queue/sin/2027-01-08/carousel-6",
     "sha256": {
-      "carousel.json": "a1764523a87cfc6347c4baa184a27383aae4e616d2228227d9563a73fa9c6e74",
-      "slide-01.jpg": "3bbdaa0901402a479d90151379a39e77bfaf0e8972d02dfe246ee96f3c8b6314",
-      "slide-02.jpg": "8719551ccf94b5b1d058c429b294dbd6d200cab4a8f7e6bebd0c85c4ccae9259",
-      "slide-03.jpg": "5422167e72c0c3fc315cc86e57516156d183d2f1160f9f57711e63a99b926c93",
-      "slide-04.jpg": "d011e076e3a6a0724f8111cd828c43c2821ca9dceb3689b8fb98976fde2e6e67",
-      "slide-05.jpg": "bdd8164a87d5bbfc1585b04a064d2fc8af313c0db88bb6c92ffd7bf9ac837b01",
-      "slide-06.jpg": "847e8a0625bf05c3363b12714de1fb396334164c8a8f136b4f41d355051753a6",
-      "slide-07.jpg": "2d89f7204cd4bea0ec6b8ce852e622b5e2e49c45a19d11a80a04ccabda893573"
+      "carousel.json": "942e380f0fba6b08792aad909fc69e2f7a02a686bd8f720336ba795b495ad740",
+      "slide-01.jpg": "684839c9e3c8e8f4c9f086aefdd9532e98a94ff301fdbbfdcc7b6020a408ebac",
+      "slide-02.jpg": "0f50f50aeb711e9d7263a9c895c0331a530528f5c557fed36382f71d064c26de",
+      "slide-03.jpg": "7762e3e1446bfd254bd9300baedc86aa4508d13dae557242e48d75082df6f8f8",
+      "slide-04.jpg": "3edefbec3003433515b5be99f9f6cfff31e36ae511190b9a369cd8264d6ca991",
+      "slide-05.jpg": "af1e62339e492ab4b3d3e45429e6fcb47d0bb4782bec8835565f800b4bdf8f22"
     },
-    "qa": "Every slide looked at twice on contact sheets, 26 December: words clear of faces and of the subject, facts checked at the source",
-    "market_timezone": "Europe/Paris"
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '5 things at home that NASA helped create' (owner, 26 December 2026: Reels like the ones people watched).",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "a938f187b09a44a97ebca9b508b67cf1c98e9711b0489e4a289c62f765572df2",
+      "reel.json": "91f741e97a5230fcb5635fe1da34aa08416633c5441ef5e7ec1ec50e8e457d2a",
+      "cover.jpg": "080fc9ce3327ff27a2585b4a84c50919d20fb34f61d228ce8a480316a20070e5"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person Takes the slot of the list '5 things at home that NASA helped create' (owner, 26 December 2026: Reels like the ones people watched). 13.3 s 1080x1920 30 fps, mean -14.5 dB, peak -1.5 dB."
   },
   {
     "id": "sin-2027-01-08-3",
@@ -41609,5 +41615,603 @@
       "cover.jpg": "b58d31fd0b43ae82c589221d65671ca53e27a6985064b70a6ee839b34d4f9b1c"
     },
     "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.6 dB, peak -3.0 dB."
+  },
+  {
+    "id": "sin-2027-01-08-8",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 8,
+    "title": "Nobody built this bridge.",
+    "folder": "queue/sin/2027-01-08/carousel-8",
+    "sha256": {
+      "carousel.json": "90a1c8377b5b22413254c7f42effe830289cb42eaa2457244a0f01fb094ba78b",
+      "slide-01.jpg": "c07b54e2dc39d1138a13cef4b949793089e2e65b1be1ef50e3953dbc812d088c",
+      "slide-02.jpg": "b8ffe9c288fe794e0c80e7c32743b9f5f07f04719d0aad6d172e9d8145977a9c",
+      "slide-03.jpg": "d4c9769fff71b853011a2fb6aa05770836ff17a713c02dc4985a1e631fdbf812",
+      "slide-04.jpg": "6c8c0f06105402ad76285745a63bda281cf87e84aef521cda15877d0a650758c",
+      "slide-05.jpg": "8fefd747b23765e12f031e7b5599b7c0846916e2a44fcf3cfece830cef9b9ab8"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "5550867eaef60d2fe967c0d55f40fe3014f6a41322babdde7e96120c66bd1661",
+      "reel.json": "9614f2a0a69bfea388b17fbf1a7aabb982e1aa3f98b432746c21b96d0b3f3ee8",
+      "cover.jpg": "08992fce1f5c2d89eb9b6258f7a9cbd99a2add957844b86206c3fc13c8c2af8b"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.1 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sin-2027-01-08-9",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 9,
+    "title": "This tower was built upside down.",
+    "folder": "queue/sin/2027-01-08/carousel-9",
+    "sha256": {
+      "carousel.json": "b21ae535682b25e67c399003f51d638268c62126dcbb3cabc6a01dfb98f08381",
+      "slide-01.jpg": "bb73710ba6d820b502b6e15827e1571b38bb23ad46b0df41c7925730094a42ea",
+      "slide-02.jpg": "f819d1d7f31ec1286d3765184ca77af0ebf6d779a0a83834c2ad6462b279f933",
+      "slide-03.jpg": "c939091faba6d0fdbcd970c685138cf344c5a6314a1d2c7fe427b8b856081c58",
+      "slide-04.jpg": "358f4271dcc602ac91dbf9c1e86d7de0d42bf0b2be6700cfcf6d76dcde7be5ef",
+      "slide-05.jpg": "5d1044e4b6f3c2e5bfe766d6238d70948e59a5e0cee541eb09fdb3ab823eb87b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "fe7ee743ea7abf1c20116b68d9ccfe980dd9faecd4767f3f7d8bb4740e8e5be4",
+      "reel.json": "aa970378e622fb56509b0c2d7acdf202f5e6f0d5c8b07e3f92a1349d2b2f26fc",
+      "cover.jpg": "4e8b999a39c2484204e6cd672405e5c58ae6e57f35c5fc6881e023454c96d047"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.4 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sin-2027-01-08-10",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 10,
+    "title": "This building melted a car.",
+    "folder": "queue/sin/2027-01-08/carousel-10",
+    "sha256": {
+      "carousel.json": "fe01a7fa51b24e3e4b5734f1b06cca23ef21877b4401f8f05c361c95fc3e0b2a",
+      "slide-01.jpg": "1f8965d20d39883be9bd32cf83999d572dbed7510d9ec324e0eba34fc9191ff2",
+      "slide-02.jpg": "7ecafeeda260ba43aa85eb545ec071c0cc0738fa4006e9ed5495a884fa53ffce",
+      "slide-03.jpg": "72c5752b2072f95c2e63218da48b8136656b649e3a1b32a1a7e3136c9372d516",
+      "slide-04.jpg": "f2e90b779c7b4e8be128f7559f44bdeb82796f17d8e1f4286a74445328055244",
+      "slide-05.jpg": "1c16fa04ff8fb9f818b5715b565b05d307595663b4c90ee36f3370688598c5f3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "53e86d4a438af89f145033c28664379ca181b09171c1a151c22d6ae56b817fea",
+      "reel.json": "dbb79745aec9be0b62a7d28cdb8653f16c885cdbc160b3d5b0d40d8f625d2668",
+      "cover.jpg": "4a5e0847d666f7361c1c43814ed2486bff85bcc45f6e4428a36c42b4e96af2eb"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.4 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sin-2027-01-08-11",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 11,
+    "title": "These stairs were built to go under water.",
+    "folder": "queue/sin/2027-01-08/carousel-11",
+    "sha256": {
+      "carousel.json": "4af553f88716aa7dabcc4d181eb848dbb426f55317f44dac1e989cab6e4971ef",
+      "slide-01.jpg": "b845957aa3afbca610d68fcc35ddb03c417d3650ec652c367c2b7cc3f5e4f9a4",
+      "slide-02.jpg": "f85f01421c8bb31c4ba91f0bf40f08da91c76ae34c581e84c58d9936cf194517",
+      "slide-03.jpg": "f5c945cf4c4c778c583fd3a4df637241eecaa275392ca59a9c37ce4b497227fe",
+      "slide-04.jpg": "c38e9719f9b19c4ae562fa1942f69c7933ac5c41f4244e78dd03ed66fb4d12d6",
+      "slide-05.jpg": "daa251f5b0491f9701b3ec5aa2d59c289f69cab7098a1741936756b632f38f19"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "0b2f8fb33c2a5188dc51017a88bf868c580da7b0f8b2f40001a3419ff7949db7",
+      "reel.json": "7af879617ea72d5812e2c9721b227fa08e590dbac37260d9a61aec04f9166a1a",
+      "cover.jpg": "9237c45871c25fc2125f520496df8c589234a6cd656a7915b6561586fa5dae2c"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -15.8 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sin-2027-01-08-12",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 12,
+    "title": "This island was built of grass.",
+    "folder": "queue/sin/2027-01-08/carousel-12",
+    "sha256": {
+      "carousel.json": "5411008ac3e32b42e053523c4768988e806236880922dc6f442816e81e834f3b",
+      "slide-01.jpg": "176bbbdf2e515bbca0fe6f1384e9aa5f994b874d902191b1bdaa2d975bf01fcb",
+      "slide-02.jpg": "2084ce2449d775c99faa3253d661b3f285795a937b174fff5bdb3ba184d60a6d",
+      "slide-03.jpg": "a233c4a9c60ab780cce474121176cfe3f47c9c34154e0695da56d2421e52448d",
+      "slide-04.jpg": "03d610d94b845e74e589c6a0fe971282f9ae49c64df9edbab16187b2a2026af1",
+      "slide-05.jpg": "0bee5ba69ce5b21e2541a0242decc87e20f99e8824eb5db4f5a67ca2f2e0e93a"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "51e49478716a08c5a5e449a50c264cf6b566174671c0dce60f4f2d3ca3ad7a81",
+      "reel.json": "adc9d44e25adc72f00a6cff16cb85c6c2a15052f05426a28a23af4973b3bb360",
+      "cover.jpg": "b2aee253d96eecdd0ae77eddf37630975f12a9cef16e960c14cd7bf888d48b44"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.9 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sin-2027-01-08-13",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 13,
+    "title": "An elephant once jumped out of this train.",
+    "folder": "queue/sin/2027-01-08/carousel-13",
+    "sha256": {
+      "carousel.json": "8d7c8e6a56c19c7df3db4228bbbb6935f1ab98137fccde97bf1d347683637241",
+      "slide-01.jpg": "636bae1f38bb41fc6839162f3e7e3aa22ec62e9f6f31eb52b2fe841142e29ad2",
+      "slide-02.jpg": "703e427b1e2ee1c48063c5ede25bed41d3c422bf547191a35d49d651deb3cca4",
+      "slide-03.jpg": "eb351dfcfcab43831d066a23db718e7d8b6296bbe11bf40bec5439b46689d0da",
+      "slide-04.jpg": "8b26938aacb95850881927958e8be8f7d6dac49bc950792ff2d3d89ee8fc5338",
+      "slide-05.jpg": "2f577f0021464732acef7e64c8917efec01e312e419658748ec969299ce12112"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "8a6b34c06e7f364e271d5b58df6b3c219504ce1756135dd7ec0b284148ece69b",
+      "reel.json": "b48c12921b1ffd9a6e261a1fe6f30d88ff37f7f627a3eb3ee7be35452d8ff463",
+      "cover.jpg": "84169d75fa8d9c6eb4ae2f6b9f1ca39106c20b70fdc669551e1f475398df436c"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.7 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sin-2027-01-08-14",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 14,
+    "title": "This tower was built to be punched.",
+    "folder": "queue/sin/2027-01-08/carousel-14",
+    "sha256": {
+      "carousel.json": "c6b5e4ab0a273cdd512bddbc409fb51d1555235d421d5558437b6627a9eef246",
+      "slide-01.jpg": "8ec10c791fc371bc64c4224c418af6c3d165b366598f5260a4428de4c68fac6d",
+      "slide-02.jpg": "4d488e8c36cf3f25b1aa63e3b8fd4779fc4676231f6b1ff43d3a6d9e40c4dc68",
+      "slide-03.jpg": "a4ce110b947602c32596e554db3468fb0e2b4939be44155b17f49fa4370c14b5",
+      "slide-04.jpg": "f0422cfaae582f5879213d60145bd6b43dd057d0beb81cb773858082cbb910c2",
+      "slide-05.jpg": "5dc05231395c59fa32aa895874173a9c13d481def38630be0ebbcf69b8b3e19f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "1c1ba1fb0f959f1579f7f1b624fcc9ebd9e90a1021afc2b929d5bb3b22d082cf",
+      "reel.json": "20e75a76f6bcb1f75b320885de7d12b4a4042ded58feda1316e416477a8169e4",
+      "cover.jpg": "0a0fe337eabccc554336ee438a0af4cc989630c2b8b1322a29ec211513c0debf"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -14.3 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sin-2027-01-08-15",
+    "brand": "sin",
+    "date": "2027-01-08",
+    "slot": 15,
+    "title": "This church stands on a million trees.",
+    "folder": "queue/sin/2027-01-08/carousel-15",
+    "sha256": {
+      "carousel.json": "b6ab34bbc35c12acf031ee5e7be84b995ca6069ffa8947ca87448d6ffb57cd8e",
+      "slide-01.jpg": "3835b65ae1f4b292b556191bed60054327ee9ff7e67e8c99bd8298434381b8ad",
+      "slide-02.jpg": "b88fb498f22eb9ec01c05ada138f42b2b66a53b0136f461ec2b6d8935932998c",
+      "slide-03.jpg": "952dc5b2096fe2ade9269daf023f67bc25aaf972c7212baed9c0063a13b72f91",
+      "slide-04.jpg": "8d678cab8cf59c9e1529eadad1514c38cdf08af426393b044791ae92d45233f4",
+      "slide-05.jpg": "f4535b6cdbb595502eb2a5f62927787c14d177f9534fb122f44645eb540ba85b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "689a435b82e2ab95511641b248e2a648cb81738efacb22e5176bcad2aad9ac01",
+      "reel.json": "25194c1489c062e703fd19d566c04132bda365c73ea62033b6067cf1d05d2278",
+      "cover.jpg": "aada16c334c8e38dc4faf12885c7f22c0c3f5fefeb0419a8178274912f57c65a"
+    },
+    "reel_qa": "Drafts, every photograph big enough to read a name, and the finished film looked at on sheets on 1 January 2027; sound measured, not listened to by a person 13.3 s 1080x1920 30 fps, mean -16.3 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sp-2027-01-06-9",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 9,
+    "title": "The word “gym” means naked.",
+    "folder": "queue/sp/2027-01-06/carousel-9",
+    "sha256": {
+      "carousel.json": "eb7f2ca122dd2e21076f490419b2dda84e5d0240e26b15d8c618878a99a86f9b",
+      "slide-01.jpg": "a48e4e0e23471d8b1d9f1843ab280d0000eec181963acf607998d2dc428c3c17",
+      "slide-02.jpg": "23baa8063160caaa1b9894c5a23bd786d65276e5e0f7e406f2fcf889d1c2b931",
+      "slide-03.jpg": "ea4742e0d949fc547a2e1370f4a116c444ccb209b4699318472c04035dc708b8",
+      "slide-04.jpg": "0aff799ad7b7a148edfdac6eef97cdafd7160f2d2b325b6b558178f032a8c15a",
+      "slide-05.jpg": "a1bae46c0f4ade98fc5198cccc676fbe766ea41ec50229ee97a6dfd3cc09073f"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "8fcd15afca117f636fc5fa036cfb7f6307e6299c057f16f3149304f512d33b2c",
+      "reel.json": "25083bb4452d07db0bd4b639f59d1addcd4664f186b1fe10ed8c553bb34656ef",
+      "cover.jpg": "28924d7b8bcf74222348968984489f0135504f3537b868dc27af3b36f2bcbf55"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -14.5 dB, peak -2.9 dB."
+  },
+  {
+    "id": "sp-2027-01-06-10",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 10,
+    "title": "Nobody wanted their drinks. So they mixed them.",
+    "folder": "queue/sp/2027-01-06/carousel-10",
+    "sha256": {
+      "carousel.json": "7f4f99bf33f2c35bb40c2222db0e519cb89bca5305c83d452f10b7c64720c8b8",
+      "slide-01.jpg": "8009634ac5258a5fec2309847226fa6588fbade623de1c1011d0acc608ed2cc5",
+      "slide-02.jpg": "dcfe709c0ec55cbbdb0bb3a547583cc58d8e8e36dd91b30dadada314446f7185",
+      "slide-03.jpg": "81ef3eb6b2ce8d1a38c66fefa4338b02bbcc66869307c4d2578a4df8f84a9a1a",
+      "slide-04.jpg": "29ed1675a61a65830f2b5d72c9e1b74f88a8be49a14f428b7b9f66c500ad58c1",
+      "slide-05.jpg": "14570afb0b05cdd4ce8a9f3175476e7ccd9f8579f7b799f68bc72a70ab3d098d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "cf6a72a635c0bfeb3b280e4951d44b3e75e4b2a28098023d11f4f4529cf9cb71",
+      "reel.json": "5982185c212f1ad37a7c14c9379c261be101845e356586a70900910762f963ae",
+      "cover.jpg": "151389fe06cc936e3351a2e78eb6ab6dd37b3defb75fb9c3aecf327dec6e91ab"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -16.3 dB, peak -1.2 dB."
+  },
+  {
+    "id": "sp-2027-01-06-11",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 11,
+    "title": "Why hotels leave chocolate on your pillow.",
+    "folder": "queue/sp/2027-01-06/carousel-11",
+    "sha256": {
+      "carousel.json": "b88ad3bb0b3350900ede1a0efbbf96364b99b87f4ef807995e22f399e3e2f5ec",
+      "slide-01.jpg": "113fdc10d1ed08a2813138b3db29fcea2a102f9a74156736609429e65a70f631",
+      "slide-02.jpg": "f916f88d58506e9e1c20b5d79ed70302c6b423b347e64572a23ec627d9693da3",
+      "slide-03.jpg": "a6bc16a524756111f3c9ef17d6a5a79e0cce539622e0f7abf39f3b742f2b8c72",
+      "slide-04.jpg": "8d50f9c5de0dbb4319bef0249e87ed4f57a4e1d71b678c2bc53fc88a7f5eafec",
+      "slide-05.jpg": "3545bc52179a72e9a3b89c1c6ee64e121479aed82cc1c16a9acae86cc4c0cffe"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "9da294fe180d53144abfb4620acc981deff5a643955fc472600e3ad50b84f7a4",
+      "reel.json": "233785314e1c2f38664e32976da488305c4df7b6da2d6137611188edcdd5d070",
+      "cover.jpg": "f83d0035294c7963c398ceafeda8e30a942b7f26942e2ce5352f67883f28cd2b"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -16.1 dB, peak -1.9 dB."
+  },
+  {
+    "id": "sp-2027-01-06-13",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 13,
+    "title": "This pole is red because of blood.",
+    "folder": "queue/sp/2027-01-06/carousel-13",
+    "sha256": {
+      "carousel.json": "1a8db0c0f0e223b1a12e0447480d56f15fdefd52474666e4c5468dddb552e6ff",
+      "slide-01.jpg": "296cf2b2fd93442135e29b69ac4d3b4e6ea050661057cd5a6d319bde7fcf4ed6",
+      "slide-02.jpg": "7af00d286dcb3adfccf9c07a08015f42774c876c0babc71dfea988ac83723b08",
+      "slide-03.jpg": "bd707a393fd55ba362726bd510a746772c969a4bb984c239090e9f510421b84b",
+      "slide-04.jpg": "126af26ba3fea5b72b4f30f50f631d73592e579643bc092916a2ab0141aa1d0a",
+      "slide-05.jpg": "1a6cc6d8a4c7b2429fd71a78479851270c50ab6688f5eefc2489e8b656b4e412"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "5c6d75081d977659789031ac6f51f4607af49651234f964a11449b01a52ef791",
+      "reel.json": "9beea85638acb2e21fb12b8fe9dfd56fca018a38189d06ad15005fbef1b16ccf",
+      "cover.jpg": "2108b740041d8b12d6b8386b465087a9193e410524bcd321cd1bb83103552e41"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -15.2 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-06-14",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 14,
+    "title": "Iceland’s famous spa was an accident.",
+    "folder": "queue/sp/2027-01-06/carousel-14",
+    "sha256": {
+      "carousel.json": "2dc09a9c652a02de600d07f86d25986f5b71bb7f38515c686d721c8797aa7929",
+      "slide-01.jpg": "d7c325ad334aac5dd4d764541039d0d0bc1cd14f1d775c2a9ca8c0328e233a6c",
+      "slide-02.jpg": "879e589537bbf7fecd39384c4ce79ad2e33a858a54c855fb5a1d2ece5f446dfb",
+      "slide-03.jpg": "fcaa276bb27aa519055a1aed356029a6a797a49107cae24827835da5071c8116",
+      "slide-04.jpg": "13a347a084db2adb3821dc8d542f631cee62347734acc6567453c2c09ea0fdea",
+      "slide-05.jpg": "6c436c8cbe127441c9c2f56037e0108211c48a93bc1fe7338453145ffbd71e35"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "640691fafe1579820491aa4e7d8c72e9bd3038b7085b3032d865db16881be7a6",
+      "reel.json": "78a76807db04306d2658393307be244cf91c74f6f4cefd2a2622c38466bd6fae",
+      "cover.jpg": "c5011b23a961759ff58e96c7e596531a7a01754734a3f123f12a5a697736de2b"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -16.3 dB, peak -2.6 dB."
+  },
+  {
+    "id": "sp-2027-01-06-15",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 15,
+    "title": "Why perfume is always by the door.",
+    "folder": "queue/sp/2027-01-06/carousel-15",
+    "sha256": {
+      "carousel.json": "228ee4d86d2644c8ae62bccaf3b64d74c9c14e8dbcb9bc8a704de228b9264cfc",
+      "slide-01.jpg": "c39847e97dbe1eca227a9d650041c4148c17e0d0bbe4350e37435ce2e0f69ab1",
+      "slide-02.jpg": "b89c16b2ec16b224217a59e7d5c4df9cf3a4a3a0c3c17041d3f2f4e503d44376",
+      "slide-03.jpg": "382a08aa2a1d123a39292c424d53f66db6b733910289c395c07e0704778de1d2",
+      "slide-04.jpg": "c53fd062208d71e9af25343abb91af0088a2ded12aee567949dc8d19933243dc",
+      "slide-05.jpg": "1762469c17f202c6cb54a0c0fa0ffe0ff81a97414319ff14c35ffd1623f186ab"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "48364ad35fcdccdf3f3e2ad546967e259994a5baa12257d593c6c004c548504c",
+      "reel.json": "5b9024242f4c529894871d99b7392e42742ff22f855d9b2034516dd01f902f42",
+      "cover.jpg": "32f777dd4c3beeb9b5a9ab7860911f1f779d71e6230dc7bc4ea6742e5b6eed1e"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -15.2 dB, peak -1.8 dB."
+  },
+  {
+    "id": "sp-2027-01-07-7",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 7,
+    "title": "The tea bag was a mistake.",
+    "folder": "queue/sp/2027-01-07/carousel-7",
+    "sha256": {
+      "carousel.json": "a0697a76560ce5366ba78eda3ff7a68b1c9ace79c0f4b8b4400f6dbe09dddf61",
+      "slide-01.jpg": "b3846592477b88319bc3fa8e4e1f4c03445f9efacfb75e06512be7089145b28b",
+      "slide-02.jpg": "957c8a875989e3d1d41c921fb56256232dbbad33841c48d0cf7d3731d1f1acf7",
+      "slide-03.jpg": "23b3d98ac7513142b599f6e9862d5878f9a9e5f0d729a100766ca770b6fed282",
+      "slide-04.jpg": "6f4a9d923addf9932cb05aa949bfd305490b004d8866e4ef5d44f53c0f99ce74",
+      "slide-05.jpg": "6bc4b2a52cc9861c90e757891a2e1bc782bcb87b88846946436953ca4685158d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-7",
+    "reel_sha256": {
+      "reel.mp4": "93066350adbb12db06a6eaf382726a1229716c9b3a99b67726460b65ba088715",
+      "reel.json": "5a1eb1793d44d7272c7c2b1a8b80409344d109527d336e4198da19a59e363647",
+      "cover.jpg": "d51db2b25438af0e27bbafd8e37ed908a7d99c79a1f062e187f39d101e146d4a"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -16.2 dB, peak -2.1 dB."
+  },
+  {
+    "id": "sp-2027-01-07-8",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 8,
+    "title": "This “ancient” bread was born in 1982.",
+    "folder": "queue/sp/2027-01-07/carousel-8",
+    "sha256": {
+      "carousel.json": "7e29f95655bac8dc13a4abcbc3e60f57a22d4ce261b65ac36785fd88afe5d61d",
+      "slide-01.jpg": "3ed7ea58aa55a33ef5b5ba3c887b3d400001b60bae0f304de58f06f03113ce43",
+      "slide-02.jpg": "dbc062a660dfebac3aa782f70c153591e7b588bcf84e860512f63e768e532417",
+      "slide-03.jpg": "a5e93c8ecd886271e19aa13088eb091b33c9c214aef5786fc2ffbfc73294811a",
+      "slide-04.jpg": "c313c3f8ce7f13b85c430df5c2930ed32f57a3159caf57ded48203e2ae992f24",
+      "slide-05.jpg": "2a1cf3a2243ba66531d43275a909efaef4ce6490daead09c699f68cd7c99cf86"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "reel.mp4": "e1b94ffc9ca57f3643d575429c33cc97c49985de3d15ee703ea4a15851c52a50",
+      "reel.json": "4bd0bc72602cba19e5c0bdae77d26b62edfdc82a53d7e327ee91895aa332a7ff",
+      "cover.jpg": "bc2e2d26ebd485606a42de206e4be461b3972dbef3d7e04e3516205a38c9e15c"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -16.0 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sp-2027-01-07-9",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 9,
+    "title": "The burpee’s inventor asked for four.",
+    "folder": "queue/sp/2027-01-07/carousel-9",
+    "sha256": {
+      "carousel.json": "d12a1b71bc2449806a284870e91bc6bd13aa97b5af1b0d65618fa041ba806c38",
+      "slide-01.jpg": "e348386e58f4f89000e9c60521faaf24f77e606eee8b63adc344928aed660f8b",
+      "slide-02.jpg": "7f36a8cc1f8c6acd02f15ac14cdc7d657a32cbb8021707df6dac599ba577ef6f",
+      "slide-03.jpg": "48adba71796082d7ab700b2bed96384b0e656bd725cae72c830c1ae42f8ee7e2",
+      "slide-04.jpg": "c0a5d5836f08809a19746aca930a07d08c7e4ae5d4cb1fd74a845970ec6ae5d1",
+      "slide-05.jpg": "66baa8eb67bcff32bec294b6a9943a83feeb6b4e88932e7e23b27ecff84ce1cd"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "reel.mp4": "ddcbe64c9084eb9df38c007084857d378592b073333b77e32c1a75ed14698698",
+      "reel.json": "75818b4f352122bfa0f06717d6e735e18de6405ed51bb19875bce9be733b79d4",
+      "cover.jpg": "a2a6987d242660ed378d455e26cddbcad10268bfa33819858eac9567296bd9a6"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -14.7 dB, peak -3.0 dB."
+  },
+  {
+    "id": "sp-2027-01-07-10",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 10,
+    "title": "Nail polish began as car paint.",
+    "folder": "queue/sp/2027-01-07/carousel-10",
+    "sha256": {
+      "carousel.json": "7bf7de3f9d9e2b9f1c7857d0d7f6d21d3a4e18c42298d9b9191e92e56e287471",
+      "slide-01.jpg": "292edaaa0e6c229d0cd7e2a6bd53cb33d86c9e02d276bcc3f03206142575bc85",
+      "slide-02.jpg": "c08c8b9ecb46aeb88f152f33da15cac86d8abafd80cc5068e5e5546551d3b376",
+      "slide-03.jpg": "a52d07a398be2c3e3d0a4098b0e109668e25f1fc95af606bd834436830edee60",
+      "slide-04.jpg": "d5b70d83a1df59c71bf0962dc718f00d6dd82c2e6459676f1b05de2c1c67d2ee",
+      "slide-05.jpg": "ab8110b291ecab3f0e8764751bc3897eb04c7cf1a3be1ef83edca70dc23035be"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "reel.mp4": "ccf6e689c395565c85fe218cb4cacfc9bdf3dbf94d5b8017aab15d0fb7eef20f",
+      "reel.json": "e611d55d23332c609e80524a41644f5f4ecb107c080161dc61af4c9eed41c8ca",
+      "cover.jpg": "b9e0bfbd5ca943604aa5565ce598b29be2dd8a84c2a86ecca8133cf8869c0c5e"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -15.5 dB, peak -3.1 dB."
+  },
+  {
+    "id": "sp-2027-01-07-11",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 11,
+    "title": "“Restaurant” was the name of a soup.",
+    "folder": "queue/sp/2027-01-07/carousel-11",
+    "sha256": {
+      "carousel.json": "90358072622202c3f65c77cf5cabdc68a1c814f111c98f8bac1172ee19482829",
+      "slide-01.jpg": "11d82712841259b6bceb8206178ace617a2ab9820b9c7c206e762a4b431ec9d1",
+      "slide-02.jpg": "d48b27da27583af744f79b3441691aed943aa1b39de4ee0f50b2ed36e1ddb49c",
+      "slide-03.jpg": "b86b3f9dc91dbd8aa7e6ab959d855e9ef972d11ebfdbafe379fa22edb92b4a1b",
+      "slide-04.jpg": "7482d25382dd48f17ccb6d92a8a40f22a612cf33e34f5ec8fdbb3df085f36315",
+      "slide-05.jpg": "847b0886ca40296b10925bbfacbafad24ad25aa7cd74bc275e9ea6ebbdc36e73"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "reel.mp4": "23d16675f72951fed028c57cfe8f4988fffc5274395eb650e7686c01179b7df2",
+      "reel.json": "2f43ab4d80fbd0ea8d9df0f9f06adf3686d15eac0222f0493707d6d5867ecfca",
+      "cover.jpg": "7eddccdea319b03b953923e90b238a78af0209f108920960eaa0119015a24df9"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -16.4 dB, peak -1.6 dB."
+  },
+  {
+    "id": "sp-2027-01-07-12",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 12,
+    "title": "The oldest tattoos are 5,300 years old.",
+    "folder": "queue/sp/2027-01-07/carousel-12",
+    "sha256": {
+      "carousel.json": "4f5d1e9b97cbb9f36542cd8f11e1295235038036e8d31dd93dd764a4006bb85f",
+      "slide-01.jpg": "a272439f6c56e65e59c031cbc171df529127f0572dade923a0c100973047fc67",
+      "slide-02.jpg": "69ca4335b9320b375b6e61190fd60770b5c91c7f4fd918a63a835676bed5256f",
+      "slide-03.jpg": "084fc3ff7ed695f1e36f1e2f922a74551d5e6c2e269cc35da8246238a9901985",
+      "slide-04.jpg": "2110195c2b1a6b5ae9a0f6ba39338c6f80d2c9cd69b54decd273b76b6d65cf8a",
+      "slide-05.jpg": "bdbff071a55e8eda2e37528d3026da61e620336d1cb8ed344b08e66eda84b5bf"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "5aa164e54a60ad9f7054ecca5c8d59a88e6d546756f9796549d4107ac8b1c5d3",
+      "reel.json": "4da9e4b0b21d893538aad53829eec46d46dd155b3b086f3c817e6dfff4fac0f2",
+      "cover.jpg": "24c721e775935b2bb23a0069c90a7c4cc24a0f1704df19f13d517db287ece0d9"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -15.0 dB, peak -1.5 dB."
+  },
+  {
+    "id": "sp-2027-01-07-13",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 13,
+    "title": "He sold more by adding a handle.",
+    "folder": "queue/sp/2027-01-07/carousel-13",
+    "sha256": {
+      "carousel.json": "6ba6b15251d07e651a39d5fbf2e7f47871597489db06a4a3e897b4ba6040f65e",
+      "slide-01.jpg": "c117701290267e2eb16d4a2251dd6e3fe1a1877eac08d31ce6c90b156ee6659c",
+      "slide-02.jpg": "da4055a1444bbba8b86b940dba733b88df1aba276323cfd7ca47e69a6dcad100",
+      "slide-03.jpg": "acf15680be00f7a369f3eeabbed273ea2b6a23fa7762ed9f057d5bc7f58c7fd4",
+      "slide-04.jpg": "759d0ab87fd84236896c375f50df1a98515d69a83817d4fca960ff90e219492d",
+      "slide-05.jpg": "9bdc7fbe4bbf0ac7e8b8caf0b6e4deec356e1c6e473fa93932bddd292a9954fc"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-13",
+    "reel_sha256": {
+      "reel.mp4": "809cbf0127571d04b811c7018c8b0e69b84c06cecee5889b3d9185e313f04dcb",
+      "reel.json": "a39f34cc274320ac72762ad8c65f0de7679f310e9ad9617b998af0e1000fa7ab",
+      "cover.jpg": "1a8d73a59d737ebac4b0fa86587e7ffab7e483fc2f07b0d6059fa12bc22aa919"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -15.6 dB, peak -2.0 dB."
+  },
+  {
+    "id": "sp-2027-01-07-14",
+    "brand": "sp",
+    "date": "2027-01-07",
+    "slot": 14,
+    "title": "Pilates was born behind barbed wire.",
+    "folder": "queue/sp/2027-01-07/carousel-14",
+    "sha256": {
+      "carousel.json": "550d25a6f8bfb32a34b143375b67823343abfa438fa62a1e03f01308e0bb300e",
+      "slide-01.jpg": "a2ab8e20ed98e24ce8d98e598f63d1215a24d3ad301d59aae1f1ad592c026334",
+      "slide-02.jpg": "efecea034ac5078856901b724de68ed4884043a2a6ebfcf2d41c8f13184c2188",
+      "slide-03.jpg": "567843446f3d38d260d533d5b866276a2134bbf2290add17ca5e021a21bcaec1",
+      "slide-04.jpg": "a5de08ebea1c924f1a54e01239f66c97c409566c3ff93adc442a6e7bf1a87ccf",
+      "slide-05.jpg": "0a44ae7347e8ae3d7c13737bfa482525b3c60f854c5d1a8f5a8fffd7d4ecb131"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "4b7b39c9c16d1b4a6784e3510b6e3a9a1618b6fdd5e2c754f548707ad7ffe298",
+      "reel.json": "eb9e1041b0fb05cf6c31bcb846d80301255d41d59021576999d17bac2b526633",
+      "cover.jpg": "6321c043e34b4a5f2f278f0d0483b93ddc76be40d9f4d207e62e609b6b6ab41e"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -18.2 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-06-12",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 12,
+    "title": "This dessert was made for one voice.",
+    "folder": "queue/sp/2027-01-06/carousel-12",
+    "sha256": {
+      "carousel.json": "ddc10a6291d81844e815d3cd32825205b38e6d56ea13f1cec21062a34d39e932",
+      "slide-01.jpg": "2e43ebb2b3e363bc804e43162046637fcbd72d2c29e43c84022fab50a9fac09b",
+      "slide-02.jpg": "878d9d56692e20fb135bf2b9defd63a7df693f0e2002d7e1af1e882cbbae966f",
+      "slide-03.jpg": "e44b25455ea76d2beefbf8151402ac1cae8c89f9d80be08417f0b06dcb6d6783",
+      "slide-04.jpg": "233e806e12b4fb0807e07b4fa4622cb4a8d22890edd617c946d3f14d188ede5a",
+      "slide-05.jpg": "90865ecc311aa1f08e21532f091bfe3d250607482f4a43aff0b6f44b9fced289"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "reel.mp4": "564a5f090db7408eb0b60cb3b5ac1437a70f15f980e57fe895cd63d510f970b6",
+      "reel.json": "6f4274f78de50410695d3061e21e81c7087858ae00b71318fb08f5609d7ed48f",
+      "cover.jpg": "5d5476a76716454b8bd1d97aa832a27d1458f1fb62326ff3ff98b5cbcc78f0ba"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the real thing of each line in the picture, every line readable and off the subject, no brand, no face to recognise, our page and the price at the end; facts read in two places 19.7 s 1080x1920 30 fps, mean -17.9 dB, peak -3.2 dB."
   }
 ]

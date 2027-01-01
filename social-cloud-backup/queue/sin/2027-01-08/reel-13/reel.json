@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-08",
+  "title": "An elephant once jumped out of this train.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "An elephant once jumped out of this train.\n\nThe trains of Wuppertal hang under their rails since 1901. On 21 July 1950 a circus put a young elephant on one, to be talked about. Tuffi broke through the side and fell into the river. She lived until 1989. There is no photo of the jump.\n\nPhotos: Pexels. Source: Smithsonian Magazine.\n\nSources: Smithsonian Magazine; Wuppertal Schwebebahn.\n\n#wuppertal #schwebebahn #elephant #trains #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 245",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "Smithsonian Magazine",
+    "Wuppertal Schwebebahn"
+  ],
+  "footage": [
+    "Pexels photo 31833634 (the hanging train of Wuppertal), Pexels License",
+    "Pexels photo 16907738 (a young elephant on the grass), Pexels License",
+    "Pexels photo 31838108 (a train hanging over the river), Pexels License",
+    "Pexels photo 7836299 (an elephant under water), Pexels License",
+    "Pexels photo 5373904 (an elephant spraying water), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the hanging train of Wuppertal",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

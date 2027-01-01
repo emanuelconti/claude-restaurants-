@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-08",
+  "title": "This island was built of grass.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This island was built of grass.\n\nThe Uros cut blocks of reed roots, tie them together and cover them with layers of reeds: an island. Below it slowly rots, so they keep adding on top. If it is looked after, it lasts about 30 years. Then they make another.\n\nPhotos: Pexels. Source: Smithsonian Magazine.\n\nSources: Smithsonian Magazine; National Geographic.\n\n#titicaca #peru #engineering #uros #floatingisland",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 241",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "Smithsonian Magazine",
+    "National Geographic"
+  ],
+  "footage": [
+    "Pexels photo 7777886 (a reed boat beside a floating island), Pexels License",
+    "Pexels photo 19032103 (the floating islands from the lake), Pexels License",
+    "Pexels photo 6447983 (a house of reeds on reeds), Pexels License",
+    "Pexels photo 7473162 (a round hut of reeds), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a reed boat beside a floating island",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

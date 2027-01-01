@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The oldest tattoos are 5,300 years old.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These mountains kept|*the oldest tattoos.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Two hikers found him|*in the ice.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "5,300 years old.|*61 tattoos.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Only lines and crosses,|*where it hurt.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a studio? Every line|*gets told.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "gla1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.52,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "gla2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.46,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "gla1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.3,
+     1.6
+    ],
+    [
+     2.7,
+     0.52,
+     0.36,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "lin1.jpg",
+   "path": [
+    [
+     0.0,
+     0.53,
+     0.46,
+     1.15
+    ],
+    [
+     2.7,
+     0.54,
+     0.42,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "lin2.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.46,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-ta.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 109,
+  "from": 24.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

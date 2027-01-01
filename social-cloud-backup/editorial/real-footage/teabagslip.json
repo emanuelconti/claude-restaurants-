@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The tea bag was a mistake.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "The tea bag|*was a mistake.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.75,
+   "text": "New York, 1908: free samples|*in silk bags.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Nobody opened them.|*In they went.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Then they asked|*for more.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? Let people|*try for free.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "tea1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.48,
+     0.56,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "tea2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "tea3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.47,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "tea4.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "tea1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.68,
+     1.5
+    ],
+    [
+     2.7,
+     0.48,
+     0.58,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 60,
+  "from": 14.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

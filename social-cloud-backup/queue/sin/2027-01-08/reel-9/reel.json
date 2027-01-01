@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "title": "This tower was built upside down.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This tower was built upside down.\n\nAt Quinta da Regaleira, in Sintra, a rich man had a tower built into the ground. The stairs turn for 27 metres and end in tunnels. It was never a well. People speak of secret ceremonies, but nobody has found a proof.\n\nPhotos: Pexels. Source: Country Life.\n\nSources: Country Life; Sintra-Portugal.com.\n\n#sintra #portugal #architecture #quintadaregaleira #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 281",
+  "format": 12,
+  "slot": 9,
+  "sources": [
+    "Country Life",
+    "Sintra-Portugal.com"
+  ],
+  "footage": [
+    "Pexels photo 4514109 (the spiral of the Initiation Well from below), Pexels License",
+    "Pexels photo 11822515 (the stairs and the arches of the well), Pexels License",
+    "Pexels photo 4330132 (the light falling into the well), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the spiral of the Initiation Well from below",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

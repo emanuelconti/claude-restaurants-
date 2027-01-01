@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "An elephant once jumped out of this train.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "An elephant jumped|*out of this train.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.65,
+   "text": "Germany, 1950. A circus|*took her aboard.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.82,
+   "size": 84,
+   "at": 5.25,
+   "text": "She panicked.|*Twelve metres down.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 7.9,
+   "text": "She fell in the river.|*Hardly a scratch.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you have|*sat next to her?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "wz2.jpg",
+   "path": [
+    [
+     0.0,
+     0.24,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.3,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "el3.jpg",
+   "path": [
+    [
+     0.0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.27,
+     0.47,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "wz1.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.7,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "eph2.jpg",
+   "path": [
+    [
+     0.0,
+     0.27,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.3,
+     0.47,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "eph1.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.64,
+     0.47,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 245,
+  "from": 17.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

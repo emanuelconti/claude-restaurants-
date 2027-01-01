@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This church stands on a million trees.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This church stands|*on a million trees.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 2.65,
+   "text": "Venice, 1631. Only mud|*and water here.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.25,
+   "text": "So they drove in trunks,|*one by one.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Under water, wood|*lasts for centuries.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you trust it|*with your house?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ven2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ven5.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ven4.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.53,
+     0.47,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "ven3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.55,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ven1.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.62,
+     0.47,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 286,
+  "from": 6.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

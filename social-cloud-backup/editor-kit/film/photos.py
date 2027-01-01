@@ -37,6 +37,7 @@ upper edge its tip comes back mirrored as a dark stain: choose another picture, 
 import collections
 import datetime
 import io
+import fcntl
 import json
 import os
 import re
@@ -46,6 +47,7 @@ import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
 from pathlib import Path
 
 import numpy as np
@@ -59,6 +61,14 @@ def clips():
     folder = Path(os.environ.get('FILM', '/tmp/film')) / 'clips'
     folder.mkdir(parents=True, exist_ok=True)
     return folder
+
+
+@contextmanager
+def alone():
+    """Several `wild` and `get` may run at the same time: each one waits for its turn to write photos.txt and w/wild.json, and adds to what the others wrote."""
+    with open(clips().parent / 'photos.lock', 'w') as turn:
+        fcntl.flock(turn, fcntl.LOCK_EX)
+        yield
 
 
 def fetch(url, seconds=60):
@@ -86,7 +96,7 @@ def wild(out, *animals):
     may fetch is only what was found here, with its licence read in the answer."""
     memo = clips().parent / 'w' / 'wild.json'
     memo.parent.mkdir(parents=True, exist_ok=True)
-    known, tiles = json.loads(memo.read_text()) if memo.exists() else {}, []
+    known, tiles = {}, []
     for animal in animals:
         ask = dict(taxon_name=animal, photo_license='cc0', photos='true', order_by='votes', per_page=40)
         for wait in (0, 20, 40):                                        # the address of a cloud machine is shared: a "slow down" is waited for, never pushed through
@@ -106,7 +116,8 @@ def wild(out, *animals):
                     tiles.append((f"{shot['id']} {size['width']}x{size['height']}", shot['url']))
                     print(shot['id'], f"{size['width']}x{size['height']}", animal, '|', (one.get('place_guess') or '')[:60])
         tiles += [('', None)] * (-len(tiles) % 8)
-    memo.write_text(json.dumps(known))
+    with alone():
+        memo.write_text(json.dumps({**(json.loads(memo.read_text()) if memo.exists() else {}), **known}))
     got = tried(lambda x: (x[0], picture(fetch(re.sub(r'/square\.', '/medium.', x[1]), 25)) if x[1] else Image.new('RGB', (8, 8))), tiles)
     return sheet(out, [x for x in got if not isinstance(x, str)], 8, 240, 220)
 
@@ -218,7 +229,8 @@ def book():
 
 def note(**names):
     f = clips().parent / 'photos.txt'
-    f.write_text('\n'.join(f'{a} {b}' for a, b in {**book(), **{a: b for a, b in names.items() if b}}.items()) + '\n')
+    with alone():
+        f.write_text('\n'.join(f'{a} {b}' for a, b in {**book(), **{a: b for a, b in names.items() if b}}.items()) + '\n')
 
 
 def uses(brand=None):

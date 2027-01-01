@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "Pilates was born behind barbed wire.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Pilates was born|*behind barbed wire.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "The Isle of Man,|*the First World War.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Men stuck in bed.|*He used the springs.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.95,
+   "text": "Look at the machines:|*still springs.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a studio? Start|*with one friend.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "wire1.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.56,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "wire2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.54,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "pil1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.56,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "pil2.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.4,
+     0.46,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "pil1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.66,
+     1.5
+    ],
+    [
+     2.7,
+     0.5,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 527,
+  "from": 53.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

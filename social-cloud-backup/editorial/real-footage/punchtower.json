@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This tower was built to be punched.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tower was built|*to be punched.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Porto, 1886.|*Ten metres of granite.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.86,
+   "size": 84,
+   "at": 5.25,
+   "text": "Some waves|*are twice its height.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Wave after wave,|*140 winters.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you|*knock?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "lh2.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "lh3.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.44,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "lh2.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.6,
+     1.35
+    ],
+    [
+     2.75,
+     0.5,
+     0.58,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "lh4.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.48,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "lh3.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.53,
+     1.9
+    ],
+    [
+     3.0,
+     0.45,
+     0.5,
+     1.4
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 304,
+  "from": 31.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

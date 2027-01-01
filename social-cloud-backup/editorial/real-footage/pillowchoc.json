@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "Why hotels leave chocolate on your pillow.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Why hotels leave chocolate|*on your pillow.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "They say: 1950s,|*a film star checks in.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "He lays a trail|*for a lady.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "The manager copied it.|*Then every hotel did.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a hotel? Small gifts|*get told.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "cho1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "rsv1.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "cho2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.58,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "mk1.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.52,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "cho1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.66,
+     1.6
+    ],
+    [
+     2.7,
+     0.5,
+     0.58,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 505,
+  "from": 37.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The burpee’s inventor asked for four.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "The burpee’s inventor|*asked for four.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "New York, 1939. A test|*for normal people.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Then came the army:|*as many as possible.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.95,
+   "text": "He said it was|*too much.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a gym? Four|*with a friend.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "pu1.jpg",
+   "path": [
+    [
+     0.0,
+     0.27,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.31,
+     0.47,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "pu2.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.53,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "dmb1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.55,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "pu1.jpg",
+   "path": [
+    [
+     0.0,
+     0.24,
+     0.32,
+     1.55
+    ],
+    [
+     2.7,
+     0.28,
+     0.4,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "pu2.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.56,
+     1.5
+    ],
+    [
+     2.7,
+     0.6,
+     0.52,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 366,
+  "from": 21.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

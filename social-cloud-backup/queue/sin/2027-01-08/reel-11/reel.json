@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-08",
+  "title": "These stairs were built to go under water.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "These stairs were built to go under water.\n\nChand Baori, in Rajasthan, is a well you walk into: 13 floors of stairs. In the rains the water climbs and covers the steps, in the dry months it goes down and people follow it. At the bottom it is 5 or 6 degrees cooler.\n\nPhotos: Pexels. Source: Atlas Obscura.\n\nSources: Atlas Obscura; History Hit.\n\n#chandbaori #stepwell #india #architecture #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 335",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "Atlas Obscura",
+    "History Hit"
+  ],
+  "footage": [
+    "Pexels photo 16386149 (the walls of stairs of Chand Baori), Pexels License",
+    "Pexels photo 19195966 (the steps of the well from close), Pexels License",
+    "Pexels photo 38068359 (the well and its green water), Pexels License",
+    "Pexels photo 38068358 (the palace at the bottom of the well), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the walls of stairs of Chand Baori",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

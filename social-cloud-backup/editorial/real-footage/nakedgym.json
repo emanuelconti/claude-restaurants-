@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The word “gym” means naked.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "The word “gym”|*means naked.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "In Greece they trained|*without clothes.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "It was the place|*to meet everybody.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.95,
+   "text": "Oil, sweat,|*and long talks.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a gym? Friends|*still fill it.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "stat1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.58,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "stat2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.46,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "gr3.jpg",
+   "path": [
+    [
+     0.0,
+     0.55,
+     0.37,
+     1.35
+    ],
+    [
+     2.7,
+     0.55,
+     0.35,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "stat1.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.34,
+     1.9
+    ],
+    [
+     2.7,
+     0.5,
+     0.44,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "pu3.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.52,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 841,
+  "from": 19.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

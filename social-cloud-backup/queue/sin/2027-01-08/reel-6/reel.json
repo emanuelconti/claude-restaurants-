@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "title": "This hole was built to drink a lake.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This hole was built to drink a lake.\n\nA dam that overflows is in danger. So some lakes have a plughole: when the water rises over the rim it falls down a shaft and comes out below the dam. At Ladybower, in England, there are two. Most of the year they stay dry.\n\nPhotos: Pexels. Source: Geograph.\n\nSources: Geograph; US Bureau of Reclamation.\n\n#dam #engineering #ladybower #water #infrastructure",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 410",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "Geograph",
+    "US Bureau of Reclamation"
+  ],
+  "footage": [
+    "Pexels photo 31904263 (the round spillway of a lake from above), Pexels License",
+    "Pexels photo 27582561 (the spillway of an English reservoir), Pexels License",
+    "Pexels photo 28951460 (Ladybower Reservoir from above), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the round spillway of a lake from above",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

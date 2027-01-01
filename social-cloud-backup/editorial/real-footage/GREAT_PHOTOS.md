@@ -300,6 +300,30 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | the face of a bee; a bee on an orange flower; bees on the comb; the computers of a data centre; a hive full of bees | pexels:12067407, pexels:13016502, pexels:7176849, pexels:1148820, pexels:971356 | sin-beeserver, 7 January |
 | an octopus on the sea floor; the suckers of an octopus, black and white; an octopus on a rock; the arms of an octopus from close | pexels:3046629, pexels:27583472, pexels:9652994, pexels:36748821 | sin-armbrains, 7 January |
 | a dish of scallops in the dark | pexels:8112891 | sp-tyrestars, 13 January |
+| chocolates under a rain of cocoa; a waiter setting a table in a hotel room; chocolates on cocoa, from above; gloved hands placing a pillow | pexels:10167723, pexels:6466289, pexels:11178478, pexels:6466496 | sp-pillowchoc, 6 January |
+| two wrestlers of marble; a torso of stone; the face of a statue; an arm doing a push-up | pexels:6708332, pexels:5018195, pexels:2167395, pexels:4162487 | sp-nakedgym, 6 January |
+| two little bottles of perfume; two horses in harness; two bottles on a white block | pexels:12402360, pexels:16263659, pexels:12402368 | sp-perfumedoor, 6 January |
+| vanilla ice cream in a glass; a red curtain and a microphone; a white swan; peaches in a basket; ice cream with raspberries | pexels:38500278, pexels:29858812, pexels:7313750, pexels:8673606, pexels:8104733 | sp-melbaswan, 6 January |
+| a barber pole at night; a razor with a wooden handle; a barber pole lit up; scissors and a razor on black | pexels:30807437, pexels:9456810, pexels:16474397, pexels:4730937 | sp-bloodpole, 6 January |
+| a copper mug with lime; glasses on a bar; ginger on a red plate; a cold mug among the lights | pexels:10779231, pexels:4667035, pexels:5202091, pexels:4762721 | sp-mixedmule, 6 January |
+| the Blue Lagoon and the steam of the power plant; people bathing in the Blue Lagoon | pexels:346972, pexels:20955080 | sp-lagoonslip, 6 January |
+| a glacier in the Alps; a snowy peak in Tyrol; a tattoo of a line on a wrist; a tattoo on an arm | pexels:12989967, pexels:31434927, pexels:1993189, pexels:8349189 | sp-iceink, 7 January |
+| ciabatta cut open; baguettes in a basket; loaves on flour; a ciabatta just baked; a basket of bread | pexels:7568493, pexels:36096927, pexels:1387070, pexels:15388879, pexels:30666785 | sp-youngciabatta, 7 January |
+| the red body of an old car; the side of a red car; a hand with red nails; two hands with red nails | pexels:24293878, pexels:17356336, pexels:17010952, pexels:3997386 | sp-paintnails, 7 January |
+| soup poured from a ladle; a steaming bowl | pexels:40595795, pexels:15403396 | sp-soupword, 7 January |
+| a man on the floor of a gym; a push-up in the dark; weights on the floor | pexels:209969, pexels:4162491, pexels:16513597 | sp-burpeefour, 7 January |
+| barbed wire; a field in the fog; a studio with Pilates machines; a Pilates machine with its springs | pexels:583347, pexels:20562590, pexels:11036673, pexels:25599824 | sp-campilates, 7 January |
+| a tea bag in a steaming cup; tea poured into a glass; a bag in a glass cup; a tea bag from close | pexels:41856000, pexels:4563760, pexels:34938953, pexels:824200 | sp-teabagslip, 7 January |
+| a brown paper bag in two hands; a paper bag full of fruit; a hand in a paper bag; a bag of potatoes and garlic | pexels:29914090, pexels:9228124, pexels:1992913, pexels:31031852 | sp-handlebag, 7 January |
+| the church of Santa Maria della Salute; boats on the Grand Canal; the church from the lagoon; a boat on the Grand Canal in the evening; the domes of the church at sunset | pexels:15596168, pexels:623843, pexels:18849366, pexels:11279691, pexels:2748019 | sin-milliontrees, 8 January |
+| a wave breaking over the lighthouse of Felgueiras; the lighthouse at sunset; the pier and the lighthouse | pexels:2683365, pexels:17663824, pexels:2124894 | sin-punchtower, 8 January |
+| the round spillway of a lake from above; the spillway of an English reservoir; Ladybower Reservoir from above | pexels:31904263, pexels:27582561, pexels:28951460 | sin-holelake, 8 January |
+| a bridge of living roots over a river; the path of a bridge of roots; a bridge of roots under the trees | pexels:18464136, pexels:34182421, pexels:30123385 | sin-grownbridge, 8 January |
+| the spiral of the Initiation Well from below; the stairs and the arches of the well; the light falling into the well | pexels:4514109, pexels:11822515, pexels:4330132 | sin-upsidetower, 8 January |
+| the hanging train of Wuppertal; a young elephant on the grass; a train hanging over the river; an elephant under water; an elephant spraying water | pexels:31833634, pexels:16907738, pexels:31838108, pexels:7836299, pexels:5373904 | sin-jumpelephant, 8 January |
+| a reed boat beside a floating island; the floating islands from the lake; a house of reeds on reeds; a round hut of reeds | pexels:7777886, pexels:19032103, pexels:6447983, pexels:7473162 | sin-grassisland, 8 January |
+| 20 Fenchurch Street by day; the building at the end of a street; its curved glass front; the building and the river at sunset; the building at night | pexels:18729235, pexels:20348002, pexels:17854945, pexels:18729266, pexels:15882103 | sin-meltcar, 8 January |
+| the walls of stairs of Chand Baori; the steps of the well from close; the well and its green water; the palace at the bottom of the well | pexels:16386149, pexels:19195966, pexels:38068359, pexels:38068358 | sin-waterstairs, 8 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

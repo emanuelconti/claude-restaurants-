@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "title": "Nobody built this bridge.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "Nobody built this bridge.\n\nIn the wet hills of Meghalaya, in India, wood rots and steel rusts. So the Khasi guide the roots of a rubber fig across the river, and wait 20 years. People walk on them every day. One study counted 76, from 15 to 700 years old.\n\nPhotos: Pexels. Source: UNESCO.\n\nSources: UNESCO; Scientific Reports.\n\n#livingrootbridge #meghalaya #india #engineering #nature",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 375",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "UNESCO",
+    "Scientific Reports"
+  ],
+  "footage": [
+    "Pexels photo 18464136 (a bridge of living roots over a river), Pexels License",
+    "Pexels photo 34182421 (the path of a bridge of roots), Pexels License",
+    "Pexels photo 30123385 (a bridge of roots under the trees), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a bridge of living roots over a river",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

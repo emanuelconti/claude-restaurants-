@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-08",
+  "title": "This building melted a car.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This building melted a car.\n\nThe front of 20 Fenchurch Street is curved and made of glass. On a few sunny days in 2013 it sent all its light to one spot of the street. A parked Jaguar lost its shape: mirror, panels, badge. They paid, and covered the glass with fins.\n\nPhotos: Pexels. Source: National Geographic.\n\nSources: National Geographic; City A.M..\n\n#london #architecture #engineering #physics #skyscraper",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 203",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "National Geographic",
+    "City A.M."
+  ],
+  "footage": [
+    "Pexels photo 18729235 (20 Fenchurch Street by day), Pexels License",
+    "Pexels photo 20348002 (the building at the end of a street), Pexels License",
+    "Pexels photo 17854945 (its curved glass front), Pexels License",
+    "Pexels photo 18729266 (the building and the river at sunset), Pexels License",
+    "Pexels photo 15882103 (the building at night), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, 20 Fenchurch Street by day",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

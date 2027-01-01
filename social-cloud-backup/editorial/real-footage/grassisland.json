@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "This island was built of grass.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This island was built|*of grass.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 2.65,
+   "text": "Lake Titicaca, Peru.|*It floats.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The reeds rot below.|*They add more above.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Houses, boats, beds:|*the same grass.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.82,
+   "size": 84,
+   "at": 10.45,
+   "text": "Would you sleep|*on it?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ur2.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ur1.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.48,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ur4.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.48,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "ur3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.65,
+     0.5,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ur2.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.45,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 241,
+  "from": 11.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

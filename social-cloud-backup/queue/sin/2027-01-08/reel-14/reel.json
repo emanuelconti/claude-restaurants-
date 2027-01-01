@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "title": "This tower was built to be punched.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This tower was built to be punched.\n\nThe little lighthouse of Felgueiras stands where the river of Porto meets the Atlantic. It is only ten metres tall, six sides of granite. In the big winter storms the waves go over it, and the next morning it is still there.\n\nPhotos: Pexels. Source: Visit Porto.\n\nSources: Visit Porto; Kessel.\n\n#porto #lighthouse #waves #engineering #portugal",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 304",
+  "format": 12,
+  "slot": 14,
+  "sources": [
+    "Visit Porto",
+    "Kessel"
+  ],
+  "footage": [
+    "Pexels photo 2683365 (a wave breaking over the lighthouse of Felgueiras), Pexels License",
+    "Pexels photo 17663824 (the lighthouse at sunset), Pexels License",
+    "Pexels photo 2124894 (the pier and the lighthouse), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a wave breaking over the lighthouse of Felgueiras",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}
