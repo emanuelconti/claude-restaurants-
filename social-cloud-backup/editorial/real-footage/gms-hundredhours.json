@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "How many hours make a best friend?",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "How many hours|*make a best friend?*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "50: you hang out.|*90: you’re friends.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The best ones|*take 200.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Two hundred hours.|*Two hoodies.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "hr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.58,
+     0.51,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "hr2.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.62,
+     0.5,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "hr4.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.52,
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-you-are-not-alone-3.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-you-are-not-alone-3.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 599,
+  "from": 14.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

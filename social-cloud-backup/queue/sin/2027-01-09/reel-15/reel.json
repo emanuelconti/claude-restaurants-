@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-09",
+  "title": "This train goes through a house.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This train goes through a house.\n\nChongqing, in China, is all hills: there was no room for the railway and the flats. So at Liziba they were drawn together, the train in the middle of a building of 19 floors. It rolls on rubber tyres, and the people above hear little.\n\nPhotos: Pexels. Source: CGTN.\n\nSources: CGTN; Asia Times.\n\n#chongqing #china #train #engineering #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 56",
+  "format": 12,
+  "slot": 15,
+  "sources": [
+    "CGTN",
+    "Asia Times"
+  ],
+  "footage": [
+    "Pexels photo 29775115 (the train leaving the building at Liziba), Pexels License",
+    "Pexels photo 31757560 (the station inside the building), Pexels License",
+    "Pexels photo 32660210 (the train and the houses of Chongqing), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the train leaving the building at Liziba",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

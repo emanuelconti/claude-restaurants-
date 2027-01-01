@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-09",
+  "title": "This street was built to slow you down.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This street was built to slow you down.\n\nThis block of Lombard Street went straight down, at 27 per cent: too much for the cars of 1922. So it got eight sharp turns, and the slope fell to 16. People plant flowers in the bends, and everybody has time to see them.\n\nPhotos: Pexels, Unsplash. Source: Guinness World Records.\n\nSources: Guinness World Records; San Francisco Chronicle.\n\n#lombardstreet #sanfrancisco #engineering #design #roads",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 90",
+  "format": 12,
+  "slot": 5,
+  "sources": [
+    "Guinness World Records",
+    "San Francisco Chronicle"
+  ],
+  "footage": [
+    "Pexels photo 12503478 (Lombard Street and its flowers), Pexels License",
+    "Pexels photo 6655184 (Lombard Street from above), Pexels License",
+    "Pexels photo 4331155 (the lights of cars in a bend), Pexels License",
+    "Unsplash, photo 1520877403958-75405a29d620 (the street at night), Unsplash License",
+    "Unsplash, photo 1547190994-0dfe4ab1bdae (the red bricks of the street), Unsplash License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, Lombard Street and its flowers",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, Lombard Street and its flowers",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}

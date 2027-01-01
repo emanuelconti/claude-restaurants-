@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "These are not stars.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These are|*not stars.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "New Zealand. Tiny larvae|*in a cave.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The hungrier they are,|*the brighter they shine.*",
+   "to": 7.75
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Small things|*light the dark.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "gw1.jpg",
+   "path": [
+    [
+     0.0,
+     0.64,
+     0.4,
+     1.7
+    ],
+    [
+     2.7,
+     0.66,
+     0.38,
+     2.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "gw2.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.45,
+     0.47,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "gw3.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.45,
+     1.3
+    ],
+    [
+     2.75,
+     0.45,
+     0.45,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-etlt-flat.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-etlt-flat.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 614,
+  "from": 34.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

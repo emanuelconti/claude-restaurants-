@@ -1,0 +1,159 @@
+{
+ "brand": "gms",
+ "title": "You laugh 30 times more with someone.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "You laugh 30 times more|*with someone.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 2.65,
+   "text": "Alone, almost nothing|*is funny.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "It was never|*the joke.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "It was|*the friend.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "lg1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.47,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "lg5.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.48,
+     0.47,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 3.85,
+   "photo": "lg2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.52,
+     0.47,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "lg3t.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.6,
+     0.54,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-you-are-not-alone-4.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-you-are-not-alone-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 389,
+  "from": 13.15,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

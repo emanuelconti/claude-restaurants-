@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-07",
+  "title": "Fondue was an advertising campaign.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.72,
+  "caption": "Fondue was an advertising campaign.\n\nFew Swiss ate it, until the Cheese Union had a mountain of cheese to sell. The best part is the pot: it needs two.\n\nFood to share brings a friend.\n\nOwn a restaurant? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSources: SWI swissinfo; Swiss National Museum.\n\n#fondue #swissfood #restaurantowner #foodhistory #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 103",
+  "format": 19,
+  "slot": 15,
+  "sources": [
+    "SWI swissinfo",
+    "Swiss National Museum"
+  ],
+  "footage": [
+    "Pexels photo 7491876 (a red pot of fondue), Pexels License",
+    "Pexels photo 40689501 (wheels of cheese on shelves), Pexels License",
+    "Pexels photo 19196908 (cheese in a cellar), Pexels License",
+    "Pexels photo 6388888 (a fork over the pot), Pexels License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a red pot of fondue",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

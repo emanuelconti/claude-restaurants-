@@ -324,6 +324,41 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | a reed boat beside a floating island; the floating islands from the lake; a house of reeds on reeds; a round hut of reeds | pexels:7777886, pexels:19032103, pexels:6447983, pexels:7473162 | sin-grassisland, 8 January |
 | 20 Fenchurch Street by day; the building at the end of a street; its curved glass front; the building and the river at sunset; the building at night | pexels:18729235, pexels:20348002, pexels:17854945, pexels:18729266, pexels:15882103 | sin-meltcar, 8 January |
 | the walls of stairs of Chand Baori; the steps of the well from close; the well and its green water; the palace at the bottom of the well | pexels:16386149, pexels:19195966, pexels:38068359, pexels:38068358 | sin-waterstairs, 8 January |
+| the Brooklyn Bridge in the mist; a group of elephants walking; a tower of the Brooklyn Bridge; elephants in a line; the cables of the Brooklyn Bridge; an elephant from behind | pexels:11605745, pexels:39464982, pexels:12168546, pexels:257578, pexels:1402775, pexels:30000095 | sin-elebridge, 4 January |
+| a swallow in flight; a tall ship at sea; a swallow over the water; a tattooed arm; a tattooed hand | pexels:17818822, pexels:19709693, pexels:31195551, pexels:9649370, pexels:7203739 | sp-swallowmiles, 5 January |
+| a hand holding a CD; the colours of a CD; many CDs; CDs from above | pexels:9002522, pexels:18100557, pexels:4734714, pexels:4734715 | sp-firstcard, 5 January |
+| very long hair from behind; a hair salon with chairs that lean back; hands on an old piano; hair being washed | pexels:10224831, pexels:7195805, pexels:37303811, pexels:3993449 | sp-harpersalon, 6 January |
+| a cat yawning; a tiger yawning; a hippopotamus with its mouth open; a lion yawning; a small dog yawning | pexels:1576193, pexels:30326798, pexels:3184848, pexels:28192881, pexels:8938623 | gms-trynot, 6 January |
+| old keys on a dark table; a hand on a reception bell; a bell on a hotel desk; the desk of a hotel | pexels:33388008, pexels:7820697, pexels:7821339, pexels:5371683 | sp-goldkeys, 7 January |
+| a red pot of fondue; wheels of cheese on shelves; cheese in a cellar; a fork over the pot | pexels:7491876, pexels:40689501, pexels:19196908, pexels:6388888 | sp-fondueads, 7 January |
+| a cat on a window sill; public housing blocks, Singapore; a cat looking out of a window | pexels:30110133, pexels:3114350, pexels:1754887 | gms-illegalcat, 7 January |
+| a cocktail with pineapple; an old hotel of Singapore in the evening; a glass of fruit juice; a pink cocktail; a hand with a pink drink | pexels:30794936, pexels:23354460, pexels:8228297, pexels:9882306, pexels:17942035 | sp-slingdisguise, 7 January |
+| two friends on a rock at sunset; two people sitting on a cliff; two people by a lake with their arms up | pexels:28462804, pexels:27670636, pexels:16155346 | gms-hundredhours, 8 January |
+| the dome of the Pantheon and its hole; the front of the Pantheon; the dome and the columns inside | pexels:20422674, pexels:34217961, pexels:17649413 | sin-roofhole, 8 January |
+| a windmill of Kinderdijk at sunset; the mills in the water; a mill and a canal in winter | pexels:12694568, pexels:11822804, pexels:20267557 | sin-nevermill, 8 January |
+| the lighthouse of Cape Hatteras; the stairs inside the lighthouse | pexels:1077327, pexels:1077323 | sin-walklight, 8 January |
+| the Three Gorges Dam | pexels:37381166 | sin-slowearth, 9 January |
+| the sails of the Sydney Opera House; the shells of the roof; the tiles of the roof from close | pexels:26834714, pexels:4253744, pexels:28074197 | sin-oneball, 9 January |
+| the Dancing House at night; the towers of the Dancing House; the Dancing House on its corner | pexels:18357391, pexels:16922750, pexels:18484573 | sin-dancehouse, 9 January |
+| a sheep looking at the camera; a sheep in a meadow; a sheep with a black face | pexels:15712595, pexels:13957322, pexels:18265422 | gms-sheepfaces, 9 January |
+| the top of the Gateway Arch; the steel of the arch; the arch among the trees | pexels:673357, pexels:12534885, pexels:16827724 | sin-firehose, 9 January |
+| the Turning Torso from below; the tower among the houses; the tower in the fog; the tower in the evening | pexels:30469067, pexels:30403025, pexels:17310201, pexels:2188870 | sin-twisttower, 9 January |
+| the street at night; the red bricks of the street | 1520877403958-75405a29d620, 1547190994-0dfe4ab1bdae | sin-slowstreet, 9 January |
+| Lombard Street and its flowers; Lombard Street from above; the lights of cars in a bend | pexels:12503478, pexels:6655184, pexels:4331155 | sin-slowstreet, 9 January |
+| tetrapods on a coast; a breakwater of tetrapods; waves and a line of tetrapods | pexels:26939651, pexels:26806442, pexels:32471563 | sin-holdhands, 9 January |
+| the Millau Viaduct over its valley; the Millau Viaduct in the mist | pexels:40103452, pexels:11750363 | sin-pushbridge, 9 January |
+| Habitat 67 in Montreal; Habitat 67 among the trees | pexels:9113612, pexels:12610487 | sin-homework, 9 January |
+| the Gateshead Millennium Bridge at night; the bridge over the river Tyne; the lights of the bridge in the river | pexels:12918219, pexels:2893285, pexels:164459 | sin-winkbridge, 9 January |
+| the Øresund bridge going into the sea; the bridge at sunset; the two levels of the bridge; the bridge in the evening; the sun over the bridge | pexels:16576872, pexels:28287016, pexels:31059536, pexels:31130242, pexels:31055680 | sin-midsea, 9 January |
+| the Gherkin above old houses; the glass of the Gherkin; the top of the Gherkin; the Gherkin at the end of a street | pexels:18188267, pexels:310480, pexels:30624886, pexels:259219 | sin-onecurve, 9 January |
+| a kangaroo standing, Queensland, Australia; a red kangaroo sitting up; the face of a kangaroo, Sunshine Coast, Australia | pexels:2573494, pexels:18685045, pexels:21579891 | gms-leftkanga, 9 January |
+| the train leaving the building at Liziba; the station inside the building; the train and the houses of Chongqing | pexels:29775115, pexels:31757560, pexels:32660210 | sin-trainhouse, 9 January |
+| a red pagoda of five floors; the street of the pagoda in Kyoto; the floors of a pagoda from below; the pagoda of Kyoto in the evening | pexels:34924711, pexels:7526805, pexels:22856167, pexels:31638813 | sin-wobble, 9 January |
+| the cube houses of Rotterdam; the cube houses from the stairs; the sky between the cubes; the yellow cubes from below | pexels:17017618, pexels:15371243, pexels:30004412, pexels:1152573 | sin-cubeforest, 9 January |
+| a slice of pizza with pineapple and ham; a pineapple beside a pizza; a pizza with slices of pineapple | pexels:14334060, pexels:11710527, pexels:5175607 | gms-hawaiipizza, 10 January |
+| a helicopter dropping water, Abruzzo, Italy | pexels:17413083 | gms-secretforest, 10 January |
+| glow-worms in a cave, New Zealand; the silk threads of glow-worms, New Zealand | pexels:4090101, pexels:4090094 | gms-notstars, 10 January |
+| an alpaca showing its teeth; another alpaca with a funny face; a donkey looking over a fence; a camel with its mouth open, Bikaner, India | pexels:1300358, pexels:9946104, pexels:12131412, pexels:8244260 | gms-laughalone, 10 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -413,3 +448,17 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | the mouth of a pitcher plant; pitcher plants in the forest; a red pitcher plant; a long green pitcher plant | inat:390605576, inat:357900931, inat:22873566, inat:416842048 | sin-slipplant, 7 January |
 | a yellow boxfish; a boxfish over the sand; a boxfish against the light; the blue dots of a boxfish | inat:336280180, inat:205364299, inat:77543226, inat:168474476 | sin-boxcar, 7 January |
 | burrs in the shade; the heads of a burdock; the hooks of a burr | inat:233042620, inat:143187028, inat:301802738 | sin-dogvelcro, 7 January |
+| the print of a boot on the Moon, 1969; the Earth seen from Apollo 11; an astronaut on the ladder of Apollo 11 | 6901250, as11-36-5355, as11-40-5868 | gms-moonmessage, 7 January |
+| a tawny frogmouth, Ringwood, Australia; the face of a tawny frogmouth, Heathmont, Australia; two tawny frogmouths, Ringwood East, Australia | inat:270977433, inat:344713698, inat:351915544 | gms-grumpybird, 8 January |
+| Cape Hatteras seen from Apollo 9 | as09-20-3128 | sin-walklight, 8 January |
+| a tuatara, New Zealand; the same tuatara from above; a tuatara out of its burrow, New Zealand | inat:574143910, inat:574143917, inat:574141206 | gms-oldfather, 8 January |
+| an orangutan with her young one, Borneo; an orangutan in a tree, Sumatra; an old orangutan resting | inat:651399938, inat:627966489, inat:771744255 | gms-newbed, 8 January |
+| the Earth seen from space; the lake of the dam seen from space; the Earth between day and night | PIA18033, PIA15655, GSFC_20171208_Archive_e002131 | sin-slowearth, 9 January |
+| black-faced spoonbills by the water, Taiwan; a black-faced spoonbill, Taiwan; a black-faced spoonbill looking for food, Taiwan | inat:462897148, inat:363315409, inat:669962775 | gms-spoonbill, 9 January |
+| a female superb fairy-wren, Scoresby, Australia; a male superb fairy-wren, The Basin, Australia; a female superb fairy-wren, Ringwood, Australia | inat:259933335, inat:439619513, inat:677007571 | gms-eggpassword, 9 January |
+| a ball of water floating over a hand, Space Station; the visor of an astronaut outside the Space Station; the edge of the Earth at night from the Space Station | iss072e069743, iss073e0008235, iss073e0920829 | gms-spacetears, 9 January |
+| a kererū on a branch, Auckland, New Zealand; a kererū flying, Tiritiri Matangi, New Zealand; the same kererū, Auckland | inat:29416891, inat:465746678, inat:29416886 | gms-drunkpigeon, 9 January |
+| an emu in the shallow water, Coorong, Australia; an emu with its young ones | inat:243576849, inat:123679809 | gms-emudad, 10 January |
+| Wollemi pines in a garden, Scotland; the leaves of a Wollemi pine; the cone of a Wollemi pine, Utrecht | inat:162625681, inat:30403943, inat:474573178 | gms-secretforest, 10 January |
+| the face of a flounder on the sand, Mexico; the two eyes of a flounder, Red Sea; a flounder on the sea bed, Hawaii | inat:622573238, inat:149912924, inat:343721190 | gms-flatface, 10 January |
+| glow-worms at night, Omori, New Zealand | inat:321042371 | gms-notstars, 10 January |

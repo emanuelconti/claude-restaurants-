@@ -1,5 +1,5 @@
 {
-  "title": "This flying taxi was built to be dropped.",
+  "title": "This roof was built with a hole.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
@@ -7,15 +7,15 @@
     "slide-04.jpg",
     "slide-05.jpg"
   ],
-  "caption": "This flying taxi was built to be dropped.\n\nIn June 2025, NASA lifted this full-size air taxi body about 11 metres up, with weighted dummies inside, and let go.\n\nA first drop, in 2022, had taught them something: the seats and the floor softened the hit, then the roof came down.\n\nThe tests help designers build safer air taxis. Would you get in the first one?\n\nSource: NASA.\n\n#nasa #aviation #engineering #airtaxi #robotics",
+  "caption": "This roof was built with a hole.\n\nThe Pantheon has no windows: only a round hole, over eight metres wide, never closed. When it rains, it rains inside. The floor bends slightly, and the water goes down small holes. Nobody has built a bigger dome of plain concrete.\n\nPhotos: Pexels. Source: MIT.\n\nSources: MIT; Smarthistory.\n\n#pantheon #rome #architecture #engineering #concrete",
   "photo_sources": [
-    "editorial/sources/2027-01-08-droptaxi/droptaxi-1.jpg",
-    "editorial/sources/2027-01-08-droptaxi/droptaxi-2.jpg",
-    "editorial/sources/2027-01-08-droptaxi/droptaxi-3.jpg",
-    "editorial/sources/2027-01-08-droptaxi/droptaxi-4.jpg",
-    "editorial/sources/2027-01-08-droptaxi/droptaxi-5.jpg"
+    "editorial/sources/2027-01-08-roofhole/roofhole-1.jpg",
+    "editorial/sources/2027-01-08-roofhole/roofhole-2.jpg",
+    "editorial/sources/2027-01-08-roofhole/roofhole-3.jpg",
+    "editorial/sources/2027-01-08-roofhole/roofhole-4.jpg",
+    "editorial/sources/2027-01-08-roofhole/roofhole-5.jpg"
   ],
-  "photo_credits": "NASA Langley Research Center, films of the drop tests of 2022 and 2025 (NASA media, public domain)",
+  "photo_credits": "Pexels, the dome of the Pantheon and its hole (Pexels License, free for commercial use)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-08",
   "slot": 4,
@@ -23,13 +23,14 @@
   "layout": "native",
   "box": "white",
   "points": [
-    "These are the passengers.",
-    "The seats did their job. The roof didn't.",
-    "Before you get in, somebody has already crashed it."
+    "Rome. 1,900 years old. Its only window.",
+    "Yes, it rains inside. The floor drinks it.",
+    "Still the biggest dome with no steel inside."
   ],
-  "gives": "how NASA finds out what a crash does to the people in a flying taxi before anybody gets in",
-  "model": "Sowld Reel \"This snake was built to look for alien life.\" (1,550 views, the best of all three accounts: performance/VIEWS.md)",
+  "gives": "what to do with rain in the middle of a room",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
   "sources": [
-    "NASA"
+    "MIT",
+    "Smarthistory"
   ]
 }

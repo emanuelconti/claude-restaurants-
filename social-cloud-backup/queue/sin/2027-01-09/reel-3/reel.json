@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-09",
+  "title": "This tower was built to wobble.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.31,
+  "caption": "This tower was built to wobble.\n\nThe floors of a Japanese pagoda are not nailed to each other. When the ground moves, one slides left and the next one right, like a snake. A tall pillar in the middle calms them. Records tell of only two lost to an earthquake.\n\nPhotos: Pexels. Source: Web Japan.\n\nSources: Web Japan; The Economist.\n\n#japan #pagoda #earthquake #engineering #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 121",
+  "format": 12,
+  "slot": 3,
+  "sources": [
+    "Web Japan",
+    "The Economist"
+  ],
+  "footage": [
+    "Pexels photo 34924711 (a red pagoda of five floors), Pexels License",
+    "Pexels photo 7526805 (the Yasaka pagoda in Kyoto), Pexels License",
+    "Pexels photo 22856167 (the floors of a pagoda from below), Pexels License",
+    "Pexels photo 31638813 (the pagoda of Kyoto in the evening), Pexels License",
+    "Pexels photo 7526805 (the street of the pagoda in Kyoto), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a red pagoda of five floors",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

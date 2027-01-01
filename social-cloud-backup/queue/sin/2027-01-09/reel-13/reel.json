@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-09",
+  "title": "This bridge was built to wink.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This bridge was built to wink.\n\nAt Gateshead, in England, people walk on one curve and another holds it up. When a boat comes, both turn together until the boat fits below. Whatever people dropped rolls down into traps: the bridge cleans itself every time it winks.\n\nPhotos: Pexels. Source: Gateshead Council.\n\nSources: Gateshead Council; Institution of Civil Engineers.\n\n#gateshead #newcastle #bridge #engineering #design",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 67",
+  "format": 12,
+  "slot": 13,
+  "sources": [
+    "Gateshead Council",
+    "Institution of Civil Engineers"
+  ],
+  "footage": [
+    "Pexels photo 12918219 (the Gateshead Millennium Bridge at night), Pexels License",
+    "Pexels photo 2893285 (the bridge over the river Tyne), Pexels License",
+    "Pexels photo 164459 (the lights of the bridge in the river), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Gateshead Millennium Bridge at night",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

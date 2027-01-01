@@ -1,0 +1,141 @@
+{
+ "brand": "gms",
+ "title": "This father doesn’t eat for eight weeks.",
+ "voice": null,
+ "seconds": 14.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "This father doesn’t eat|*for eight weeks.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "He sits on the eggs|*and waits.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Then he walks them|*for 18 months.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.9,
+   "text": "Somebody waited|*for you too.*",
+   "to": 10.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ed2.jpg",
+   "path": [
+    [
+     0.0,
+     0.485,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.47,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ed1.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.36,
+     1.7
+    ],
+    [
+     2.7,
+     0.56,
+     0.36,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ed1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.48,
+     0.48,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "hoodie-reviewed-dec05-4.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 10.9,
+   "clip": "shop-reviewed-dec05-4.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 566,
+  "from": 49.65,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

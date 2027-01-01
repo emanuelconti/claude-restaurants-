@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-09",
+  "title": "This dam slowed the Earth down.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This dam slowed the Earth down.\n\nA skater who opens the arms turns more slowly. When the Three Gorges Dam is full, it holds 40 cubic kilometres of water far above the sea. A NASA scientist did the sums: the day gets longer, by 0.06 millionths of a second.\n\nPhotos: Pexels, NASA. Source: NASA.\n\nSources: NASA; Science Focus.\n\n#threegorgesdam #nasa #earth #physics #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 551",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "NASA",
+    "Science Focus"
+  ],
+  "footage": [
+    "Pexels photo 37381166 (the Three Gorges Dam), Pexels License",
+    "NASA photo PIA18033 (the Earth seen from space)",
+    "NASA photo PIA15655 (the lake of the dam seen from space)",
+    "NASA photo GSFC_20171208_Archive_e002131 (the Earth between day and night)"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Three Gorges Dam",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "NASA, the Three Gorges Dam",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

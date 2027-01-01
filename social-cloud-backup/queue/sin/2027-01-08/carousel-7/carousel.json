@@ -1,5 +1,5 @@
 {
-  "title": "Most of this city was built underground.",
+  "title": "This lighthouse ran away from the sea.",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg",
@@ -7,15 +7,15 @@
     "slide-04.jpg",
     "slide-05.jpg"
   ],
-  "caption": "Most of this city was built underground.\n\nMachu Picchu, Peru. Engineer Kenneth Wright found that more than half of the work lies under the grass: foundations, gravel and drains. Without them the rain would have washed the city away.\n\nPhotos: Unsplash. Source: PBS NOVA.\n\nSources: PBS NOVA; Discover.\n\n#machupicchu #peru #inca #engineering",
+  "caption": "This lighthouse ran away from the sea.\n\nThe waves were eating the beach of Cape Hatteras, North Carolina. In 1999 engineers cut the lighthouse from its base, lifted its 4,830 tons onto rollers and pushed it 884 metres inland. A year to prepare, 23 days to do.\n\nPhotos: Pexels, NASA. Source: National Park Service.\n\nSources: National Park Service; NCpedia.\n\n#lighthouse #capehatteras #engineering #northcarolina #ocean",
   "photo_sources": [
-    "editorial/sources/2027-01-09-raincity/raincity-1.jpg",
-    "editorial/sources/2027-01-09-raincity/raincity-2.jpg",
-    "editorial/sources/2027-01-09-raincity/raincity-3.jpg",
-    "editorial/sources/2027-01-09-raincity/raincity-4.jpg",
-    "editorial/sources/2027-01-09-raincity/raincity-5.jpg"
+    "editorial/sources/2027-01-08-walklight/walklight-1.jpg",
+    "editorial/sources/2027-01-08-walklight/walklight-2.jpg",
+    "editorial/sources/2027-01-08-walklight/walklight-3.jpg",
+    "editorial/sources/2027-01-08-walklight/walklight-4.jpg",
+    "editorial/sources/2027-01-08-walklight/walklight-5.jpg"
   ],
-  "photo_credits": "Unsplash, Machu Picchu (Unsplash License, free for commercial use)",
+  "photo_credits": "Pexels, the lighthouse of Cape Hatteras (Pexels License, free for commercial use); NASA, the lighthouse of Cape Hatteras (NASA media, public domain; no endorsement)",
   "look": "native (owner 21 December 2026)",
   "date": "2027-01-08",
   "slot": 7,
@@ -23,14 +23,14 @@
   "layout": "native",
   "box": "white",
   "points": [
-    "About 60% of the work, one engineer says.",
-    "Two metres of rain a year vanish below.",
-    "500 years later, it still drains."
+    "In 1870 the sea was 450 metres away.",
+    "A century later: 37 metres.",
+    "So they rolled it inland. Standing. 23 days."
   ],
-  "gives": "the part of the wonder you never see",
-  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real machine filmed very close, filling the picture, its real sound, few words. The way of telling only: every picture is ours or in the public domain",
+  "gives": "what to do when the sea comes for a tower",
+  "model": "@gatewaytomarz on Instagram, the page the owner showed on 30 December 2026 (14.2, 4.4 and 3.1 million views): the real thing filmed very close, filling the picture, few words. The way of telling only: every picture is free to use and named below",
   "sources": [
-    "PBS NOVA",
-    "Discover"
+    "National Park Service",
+    "NCpedia"
   ]
 }

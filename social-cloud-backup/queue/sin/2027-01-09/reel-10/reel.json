@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-09",
+  "title": "This arch was finished with fire hoses.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This arch was finished with fire hoses.\n\nThe two legs of the Gateway Arch, in St Louis, grew until only one piece was missing at the top. But steel in the sun gets longer. Firemen sprayed the warm leg with water, it shrank, and the last piece went in.\n\nPhotos: Pexels. Source: National Park Service.\n\nSources: National Park Service; St. Louis Public Radio.\n\n#gatewayarch #stlouis #engineering #physics #architecture",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 19",
+  "format": 12,
+  "slot": 10,
+  "sources": [
+    "National Park Service",
+    "St. Louis Public Radio"
+  ],
+  "footage": [
+    "Pexels photo 673357 (the top of the Gateway Arch), Pexels License",
+    "Pexels photo 12534885 (the steel of the arch), Pexels License",
+    "Pexels photo 16827724 (the arch among the trees), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the top of the Gateway Arch",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

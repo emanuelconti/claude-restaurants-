@@ -1,0 +1,148 @@
+{
+ "brand": "sin",
+ "title": "These giants were built to hold hands.",
+ "voice": null,
+ "seconds": 13.3,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These giants were built|*to hold hands.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "Four legs each.|*They lock together.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "A wall fights waves.|*These let them through.*",
+   "to": 7.75
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 7.9,
+   "text": "France, 1950. Invented|*in the mountains.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Did you know|*what they were for?*",
+   "to": 13.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ttr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.55,
+   "photo": "ttr2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.58,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "ttr3.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.0
+    ],
+    [
+     2.75,
+     0.68,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.8,
+   "photo": "ttr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.6,
+     1.55
+    ],
+    [
+     2.65,
+     0.6,
+     0.6,
+     1.55
+    ]
+   ]
+  },
+  {
+   "at": 10.35,
+   "photo": "ttr2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.58,
+     1.18
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 73,
+  "from": 54.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

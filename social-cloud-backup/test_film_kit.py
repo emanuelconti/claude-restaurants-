@@ -193,6 +193,27 @@ class FilmKit(unittest.TestCase):
         self.assertEqual(lines[3], 'Pexels photo 20627936 (a train), Pexels License')
         self.assertIn('iNaturalist', words)
 
+    def test_a_story_told_already_is_refused(self):
+        film = load('film')
+        day = lambda n: (datetime.date.today() + datetime.timedelta(n)).isoformat()
+        out = [dict(id=f'sin-{day(-6)}-3', brand='sin', date=day(-6), title='This church stands on a million tree trunks.'), dict(id=f'sin-{day(-7)}-12', brand='sin', date=day(-7), title='This statue was built to walk.'),
+               dict(id=f'sp-{day(-5)}-6', brand='sp', date=day(-5), title='This machine was built for paperwork.'), dict(id=f'sp-{day(330)}-2', brand='sp', date=day(330), title='A tower of stars for tyres.')]
+        usual = 'photographs of this story, read in January'
+        kept = [(f'sp-{day(-5)}-6', 'This machine was built for paperwork.', film.story_words(dict(title='This machine was built for paperwork.', body='Edison, his electric pen; Samuel Reilly and tattooing. ' + usual)))]
+        kept += [(f'sp-{day(-20 - n)}-1', f'Old story {n}', film.story_words(dict(title='Old', body=usual))) for n in range(6)]
+
+        def told(ident, title, body=''):
+            return film.told_already(dict(title=title, body=body), ident, out, kept)
+        self.assertEqual(told(f'sin-{day(7)}-15', 'This church stands on a million trees.')[0], f'sin-{day(-6)}-3')
+        self.assertIn('edison', told(f'sp-{day(4)}-11', 'This pen became a needle.', 'Edison sold an electric pen. Reilly used it for tattooing. ' + usual)[2])
+        self.assertIsNone(told(f'sp-{day(4)}-11', 'A prison gave us the treadmill.', usual))                            # the usual words are in every caption
+        self.assertIsNone(told(f'gms-{day(7)}-5', 'This church stands on a million trees.'))                               # another account may
+        self.assertIsNone(told(f'sin-{day(-6)}-3', 'This church stands on a million tree trunks.'))                        # itself, queued again with a better picture
+        self.assertIsNone(told(f'sin-{day(2)}-2', 'This truck was built to walk.'))                                         # the form that wins is not the story
+        self.assertIsNone(told(f'sin-{day(2)}-2', 'This statue walks in the open sea.'))                                    # "this" is no word of a story ("This bridge ends in the open sea", 1 January 2027)
+        self.assertEqual(told(f'sin-{day(2)}-2', 'This statue walks.')[2], 'the same first line')
+        self.assertIsNone(told(f'sp-{day(9)}-2', 'A tower of stars for tyres.'))                                            # what was set aside was never told
+
     def test_the_market_is_the_country_of_the_story(self):
         sys.path.insert(0, str(KIT.parent))
         try:

@@ -29,6 +29,7 @@
 The workspace is $FILM (/tmp/film if not set); a relative name of a picture lands there.
 """
 import asyncio
+import collections
 import datetime
 import hashlib
 import io
@@ -712,6 +713,56 @@ def all_posts():
     return out
 
 
+SMALL = set('a an the this that these those it its he she they his her their i we our you your me my us and or but so then than as if of in on at to from for with by up out into over under is are was were be been '
+            'am do does did has have had can will would could not no one every everybody nobody all just very more most only once how what who when why where built'.split())
+
+
+def bare(title):
+    """The words that carry a story: "This church stands on a million trees." -> church, stand, million, tree."""
+    words = re.findall(r'[a-z0-9]+', re.sub(r"[\u2019'](s|t|re|m|ve|ll|d)\b", '', title.lower()))
+    return {w[:-1] if len(w) > 3 and w.endswith('s') and not w.endswith('ss') else w for w in words if w not in SMALL} - SMALL
+
+
+def story_words(post):
+    """Every word of four letters or more in a caption and in the facts kept with it."""
+    text = ' '.join(str(x) for x in [post.get('title') or '', post.get('hook') or '', post.get('body') or '', post.get('ask') or '', *(post.get('facts') or [])])
+    return {w[:-1] if w.endswith('s') and not w.endswith('ss') else w for w in re.findall(r'[a-z\u00e0-\u00ff]{4,}', re.sub(r"[\u2019'](s|t|re|m|ve|ll|d)\b", '', text.lower()))} - SMALL
+
+
+def kept_stories():
+    """(id, title, words) of every post whose caption is kept in editorial/."""
+    out = []
+    for f in [*REAL.glob('*.post.json'), *(BACKUP / 'editorial').glob('gms-photo-items-*/gms-*.json')]:
+        try:
+            p = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if isinstance(p, dict) and p.get('date') and p.get('title'):
+            out.append((f"{p.get('brand') or 'gms'}-{p['date']}-{p.get('slot')}", p['title'], story_words(p)))
+    return out
+
+
+def told_already(post, ident, items, kept):
+    """What the same account has already told, or has in the queue: (id, title, why) or None. Two ways of finding it: a first line with the same words (`items`, the whole queue), and four words
+    in common that hardly any other caption has (`kept`): "Edison, pen, Reilly, tattooing". On 1 January 2027 six stories of the last ten days were found a second time in the queue under
+    another title: one reads hundreds of titles and misses one. What was set aside (dates of next December) does not count."""
+    brand, far = ident.split('-')[0], (datetime.date.today() + datetime.timedelta(200)).isoformat()
+    others = [i for i in items if i.get('brand') == brand and i['id'] != ident and i.get('date', '') < far]
+    mine = bare(post['title'])
+    for i in others:
+        both, least = mine & bare(i.get('title', '')), min(len(mine), len(bare(i.get('title', ''))))
+        if (len(both) >= 3 and len(both) >= .75 * least) or (len(both) >= 2 and len(both) == max(len(mine), len(bare(i.get('title', ''))))):
+            return i['id'], i['title'], 'the same first line'
+    alive = {i['title']: i['id'] for i in others}
+    often = collections.Counter(w for _, _, words in kept for w in words)
+    words, best = story_words(post), None
+    for _, title, theirs in kept:
+        rare = sorted(w for w in words & theirs if often[w] <= 4)
+        if title in alive and len(rare) >= 4 and (best is None or len(rare) > len(best[2])):
+            best = alive[title], title, rare
+    return best and (best[0], best[1], 'both speak of ' + ', '.join(best[2][:8]))
+
+
 def clean_frame(shot):
     """The shot as it was filmed, no captions, 4:5 around the same centre."""
     from PIL import Image
@@ -779,7 +830,11 @@ def post(name, day, slot, *words):
             else:
                 path.write_bytes(data)
     mixkit_line = 'Mixkit clips ' + ', '.join(c for c in clips_of(film) if c.isdigit())
-    now = next((i for i in json.loads((BACKUP / 'queue.json').read_text()) if i['id'] == f"{film['brand']}-{day}-{slot}"), None)
+    queue, ident = json.loads((BACKUP / 'queue.json').read_text()), f"{film['brand']}-{day}-{slot}"
+    now = next((i for i in queue if i['id'] == ident), None)
+    twin = told_already(entry, ident, queue, kept_stories())
+    if twin and os.environ.get('NOT_THE_SAME') != '1':
+        sys.exit(f'{name}: told already, {twin[0]}: "{twin[1]}" ({twin[2]}). Take another story; if it is really another one, NOT_THE_SAME=1 before the command')
     if now and now.get('kind') != 'reel':
         entry['instead_of'] = now['title']
     today = datetime.datetime.now(datetime.timezone.utc).strftime('%-d %B %Y')

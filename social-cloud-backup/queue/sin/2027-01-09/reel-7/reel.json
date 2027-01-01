@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-09",
+  "title": "This building was built to dance.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This building was built to dance.\n\nThe house on this corner was destroyed by an air raid in February 1945. The place stayed empty for years. Then two architects put a couple in it: a tower of glass that leans on a tower of stone. People called them Ginger and Fred.\n\nPhotos: Pexels. Source: Prague City Tourism.\n\nSources: Prague City Tourism; MasterClass.\n\n#dancinghouse #prague #architecture #design #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 107",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "Prague City Tourism",
+    "MasterClass"
+  ],
+  "footage": [
+    "Pexels photo 18357391 (the Dancing House at night), Pexels License",
+    "Pexels photo 16922750 (the towers of the Dancing House), Pexels License",
+    "Pexels photo 18484573 (the Dancing House on its corner), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Dancing House at night",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

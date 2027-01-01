@@ -1,31 +1,29 @@
 {
   "date": "2027-01-08",
-  "title": "This church stands on a million trees.",
+  "title": "These windmills don't make flour.",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "seconds": 13.31,
-  "caption": "This church stands on a million trees.\n\nVenice has no rock to stand on. Under Santa Maria della Salute, they say, there are 1,106,657 wooden piles, driven into the mud by hand. Always under water, they have lasted almost 400 years. Trees grew for it: now they carry a dome.\n\nPhotos: Pexels. Source: TU Delft.\n\nSources: TU Delft; Ancient Origins.\n\n#venice #italy #architecture #engineering #history",
+  "seconds": 13.3,
+  "caption": "These windmills don't make flour.\n\nAt Kinderdijk, in the Netherlands, the fields lie below the river. Water always wants to come in. So the wind was put to work: 19 mills turned wheels that lifted it, one step at a time. Today electric pumps do the job. The mills are kept ready.\n\nPhotos: Pexels. Source: National Geographic.\n\nSources: National Geographic; UNESCO.\n\n#kinderdijk #netherlands #windmill #engineering #water",
   "layout": "footage",
   "voiced": false,
   "voice": "none",
   "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
-  "music": "Mixkit, free stock music, track 286",
+  "music": "Mixkit, free stock music, track 8",
   "format": 12,
   "slot": 15,
   "sources": [
-    "TU Delft",
-    "Ancient Origins"
+    "National Geographic",
+    "UNESCO"
   ],
   "footage": [
-    "Pexels photo 15596168 (the church of Santa Maria della Salute), Pexels License",
-    "Pexels photo 623843 (boats on the Grand Canal), Pexels License",
-    "Pexels photo 18849366 (the church from the lagoon), Pexels License",
-    "Pexels photo 11279691 (a boat on the Grand Canal in the evening), Pexels License",
-    "Pexels photo 2748019 (the domes of the church at sunset), Pexels License"
+    "Pexels photo 12694568 (a windmill of Kinderdijk at sunset), Pexels License",
+    "Pexels photo 11822804 (the mills in the water), Pexels License",
+    "Pexels photo 20267557 (a mill and a canal in winter), Pexels License"
   ],
   "credits": [
     {
-      "by": "Pexels, the church of Santa Maria della Salute",
+      "by": "Pexels, a windmill of Kinderdijk at sunset",
       "license": "Pexels License, free for commercial use"
     }
   ]

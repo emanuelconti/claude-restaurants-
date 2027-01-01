@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "Fondue was an advertising campaign.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.745,
+  "size": 94,
+  "text": "Fondue was|*an advertising campaign.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.82,
+   "size": 84,
+   "at": 2.75,
+   "text": "1930s. Switzerland had|*too much cheese.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 5.35,
+   "text": "The cheese union called it|*the national dish.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "One pot. Nobody|*eats it alone.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.84,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? Serve|*one thing for two.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "fdu1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.42,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "fdu3.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.56,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "fdu4.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.76,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "fdu2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.46,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "fdu1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.72,
+     1.5
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 103,
+  "from": 50.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

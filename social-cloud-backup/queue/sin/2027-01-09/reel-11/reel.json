@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-09",
+  "title": "This round building has one curved window.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 13.3,
+  "caption": "This round building has one curved window.\n\nCurved glass costs a lot. So the Gherkin is covered with flat panels, each one turned a little more than the last, and your eyes do the rest. Only the lens at the very top is really curved.\n\nPhotos: Pexels. Source: City of London.\n\nSources: City of London; ESA.\n\n#london #thegherkin #architecture #engineering #geometry",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 24",
+  "format": 12,
+  "slot": 11,
+  "sources": [
+    "City of London",
+    "ESA"
+  ],
+  "footage": [
+    "Pexels photo 18188267 (the Gherkin above old houses), Pexels License",
+    "Pexels photo 310480 (the glass of the Gherkin), Pexels License",
+    "Pexels photo 30624886 (the top of the Gherkin), Pexels License",
+    "Pexels photo 259219 (the Gherkin at the end of a street), Pexels License"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, the Gherkin above old houses",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

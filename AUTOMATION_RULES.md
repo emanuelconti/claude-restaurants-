@@ -103,6 +103,7 @@ With "A new member. First month paid by someone else." in the picture (a stock c
    - Two render lanes at most: `tools.py lane` refuses a third, which only slowed the others.
    - **Look for names before the render**: `$T brands OUT NAME NAME` shows the photographs of two or three films big enough to read a cassette, a box, a helmet, a bottle. Six films out of thirty-seven made on 1 January showed a brand that nobody had seen on the small sheets; all six were changed.
    - **The name of a photograph is taken once**: `photos.py get` refuses a name that already is another photograph, so an old plan never shows the wrong picture.
+   - **A story is told once by an account**: `film.py post` refuses a first line or a story the same account already told or has in the queue, and names it. Nine repeated stories of 4 to 8 January were found this way and replaced. Section 10 of `EVERY_DAY.md` keeps what was told and some sixty ideas to read next: take from there, write there.
 
 ### 0j. A curiosity for millions, and every Reel leads to the product; no synthetic voice at all (owner, 31 December 2026, 10:35 to 10:43 UTC; wins over 0 to 0i)
 
