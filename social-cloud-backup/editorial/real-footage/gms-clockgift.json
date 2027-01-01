@@ -1,0 +1,198 @@
+{
+ "brand": "gms",
+ "title": "Never give this gift for Chinese New Year.",
+ "voice": null,
+ "seconds": 19.25,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Never give this gift|*for Chinese New Year.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "In Chinese, “giving a clock”|*sounds like a funeral.*",
+   "to": 5.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.75,
+   "text": "Scissors?|*They cut the friendship.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Pears?|*They sound like goodbye.*",
+   "to": 10.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.25,
+   "text": "Give something new to wear.|*In red.*",
+   "to": 12.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.75,
+   "text": "Red is for luck.|*The words are for them.*",
+   "to": 15.65
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "giftHook.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.75,
+   "clip": "giftSound.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.95,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 5.65,
+   "clip": "giftSnip.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.25,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 7.85,
+   "clip": "giftPear.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.35,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 10.15,
+   "clip": "giftRed.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.55,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 12.65,
+   "photo": "okayredT.jpg",
+   "path": [
+    [
+     0,
+     0.48,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.48,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 15.75,
+   "clip": "shop-everything-will-be-okay-2.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 6,
+  "from": 55.8,
+  "gain": 0.85,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 1.6
+}

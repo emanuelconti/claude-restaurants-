@@ -1,0 +1,43 @@
+{
+ "date": "2027-01-05",
+ "layout": "film",
+ "slot": 12,
+ "format": 18,
+ "points": [],
+ "voice": "none",
+ "footage": [
+  "No footage: every picture is our own drawing; then the shop’s own photograph of the hoodie and its page in the shop"
+ ],
+ "title": "Never give this gift for Chinese New Year.",
+ "hook": "In Chinese, it sounds like a funeral.",
+ "cta_title": "Everything will be okay.",
+ "body": "New and red is the safe choice. In busy weeks a parcel can take 21 days: order by 15 January for 6 February.\n\nEverything Will Be Okay, in red: https://goodmessagestudio.com/",
+ "ask": "What is bad luck in your family?",
+ "close": "Any two: 10% off.",
+ "tags": "#GoodMessageStudio #ChineseNewYear #GiftIdeas #Singapore",
+ "cards": [
+  "everything-will-be-okay-2"
+ ],
+ "cta_card": "everything-will-be-okay-2",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "credits": [
+  {
+   "by": "Good Message Studio, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "sources": [
+  "HSBC Singapore, guide to Chinese New Year",
+  "South China Morning Post",
+  "National Heritage Board, Singapore"
+ ],
+ "facts": [
+  "hsbc.com.sg, The dos and don’ts of Chinese New Year, read: never give a clock, the act of giving a clock means to attend a funeral ritual in Mandarin; knives and scissors stand for the end of a relationship",
+  "scmp.com 2038030 and 3316324, search excerpts: in Cantonese and Mandarin giving a clock sounds like seeing off somebody who dies; the word for pear sounds like to leave, to separate",
+  "roots.gov.sg (National Heritage Board), read: many Chinese families buy new clothes to wear on the day; red is the lucky colour (nlb.gov.sg, search excerpt)",
+  "The shop’s shipping policy, read on 1 January 2027: Singapore 5 to 11 days, up to 21 in busy periods; 15 January and 21 days make 5 February, the festival is on 6 February (mom.gov.sg)"
+ ],
+ "music": "Mixkit, free stock music, track 6"
+}

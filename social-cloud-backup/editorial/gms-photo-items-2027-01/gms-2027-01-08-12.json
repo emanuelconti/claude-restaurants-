@@ -1,0 +1,40 @@
+{
+ "date": "2027-01-08",
+ "layout": "film",
+ "slot": 12,
+ "format": 18,
+ "points": [],
+ "voice": "none",
+ "footage": [
+  "No footage: every picture is our own drawing; then the shop’s own photograph of the hoodie and its page in the shop"
+ ],
+ "title": "Why do you look weird in photos?",
+ "hook": "You only know your mirror face.",
+ "cta_title": "Imperfection is natural.",
+ "body": "In two studies, people liked their mirror photo best. Their friends liked the real one.\n\nImperfection Is Natural, the hoodie: https://goodmessagestudio.com/",
+ "ask": "Which friend hates every photo?",
+ "close": "Any two: 10% off.",
+ "tags": "#GoodMessageStudio #DidYouKnow #BestFriendGift #Australia",
+ "cards": [
+  "reviewed-dec05-8"
+ ],
+ "cta_card": "reviewed-dec05-8",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "credits": [
+  {
+   "by": "Good Message Studio, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "sources": [
+  "Mita, Dermer and Knight, 1977",
+  "Frontiers in Psychology, 2010"
+ ],
+ "facts": [
+  "Mita, Dermer and Knight, Reversed facial images and the mere-exposure hypothesis, Journal of Personality and Social Psychology 35(8): 597-601 (1977): people preferred the mirror image of their own face, their friends preferred the true one",
+  "Frontiers in Psychology (2010), 10.3389/fpsyg.2010.00039, read: of 38 adults 71% chose their own mirror image and 84% chose their friend’s standard image; the film says 7 in 10 and 8 in 10"
+ ],
+ "music": "Mixkit, free stock music, track 526"
+}

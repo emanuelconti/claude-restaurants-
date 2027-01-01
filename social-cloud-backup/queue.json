@@ -39629,7 +39629,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off the subject, photographs free to use of the very place or animal, nobody recognisable, no brands, the hoodie says the next sentence of the story",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
+    "publish_order": 9,
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
@@ -40429,7 +40429,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 9,
+    "publish_order": 10,
     "kind": "reel",
     "reel_dir": "reel-9",
     "reel_sha256": {
@@ -40438,30 +40438,6 @@
       "reel.mp4": "01421db925ec7fbbc690a5966798b316ec59ad5b2faf03554651a194ce3872d3"
     },
     "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.4 dB, peak -2.8 dB."
-  },
-  {
-    "id": "gms-2027-01-05-10",
-    "brand": "gms",
-    "date": "2027-01-05",
-    "slot": 10,
-    "title": "Hong Kong’s dolphins are born grey. They turn pink.",
-    "folder": "queue/gms/2027-01-05/carousel-10",
-    "sha256": {
-      "carousel.json": "bd2f1930a3b35e8c4ec98dfb48df0b47d1a4097f2789283e99caee1adf7a960e",
-      "slide-01.jpg": "b3e7223248f9bbb480faf380bea2cdbb7649b8ad0042aa10f390a885f82281df",
-      "slide-02.jpg": "95cbeec6cb324d081258639acd955bfce5817709af1d8cf3ea5f14e975fe55ee"
-    },
-    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
-    "market_timezone": "Asia/Singapore",
-    "publish_order": 10,
-    "kind": "reel",
-    "reel_dir": "reel-10",
-    "reel_sha256": {
-      "cover.jpg": "d36c3d13759bb08bb11af345b5bbc616b3ea1d92dd9d2f4e003e55d5da02524e",
-      "reel.json": "289d6a668d53682d89033415f18189a8783e8f0abf2aa143b8576abc69ab59ef",
-      "reel.mp4": "a9f411cad6a190fb4473192059d90991482cc0be8c76b7aa49dc7fd55d598617"
-    },
-    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.7 dB, peak -1.6 dB."
   },
   {
     "id": "gms-2027-01-06-7",
@@ -42351,7 +42327,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal or the thing itself whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise, no brand; facts read in two places",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 7,
+    "publish_order": 8,
     "kind": "reel",
     "reel_dir": "reel-7",
     "reel_sha256": {
@@ -42375,7 +42351,7 @@
     },
     "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal or the thing itself whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise, no brand; facts read in two places",
     "market_timezone": "Asia/Singapore",
-    "publish_order": 8,
+    "publish_order": 9,
     "kind": "reel",
     "reel_dir": "reel-8",
     "reel_sha256": {
@@ -44583,5 +44559,104 @@
       "reel.mp4": "7e05507499fb296f119bbcb29dce5cb5d75a2e8335cdb59b8632a03efda27873"
     },
     "reel_qa": "looked at on the contact sheet of the finished film: the animal or the thing itself whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise, no brand; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.6 dB, peak -3.5 dB. Moved from gms-2027-01-07-8 (owner, 26 December 2026: videos only). Empty place of 2 January; its sweatshirt rests there (1 to 3 January read one by one) and its photographs too. Words and caption read: no date, no weekday of the day it leaves."
+  },
+  {
+    "id": "gms-2027-01-07-8",
+    "brand": "gms",
+    "date": "2027-01-07",
+    "slot": 8,
+    "title": "Hong Kong’s dolphins are born grey. They turn pink.",
+    "folder": "queue/gms/2027-01-07/carousel-8",
+    "sha256": {
+      "carousel.json": "8d2c327323e9f4e3a0b001138f797970f0ad8fbf2e65f90bbe5d9f874422fe97",
+      "slide-01.jpg": "b3e7223248f9bbb480faf380bea2cdbb7649b8ad0042aa10f390a885f82281df",
+      "slide-02.jpg": "95cbeec6cb324d081258639acd955bfce5817709af1d8cf3ea5f14e975fe55ee"
+    },
+    "qa": "Companion of the Reel, never posted on its own. looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-8",
+    "reel_sha256": {
+      "cover.jpg": "d36c3d13759bb08bb11af345b5bbc616b3ea1d92dd9d2f4e003e55d5da02524e",
+      "reel.json": "86ee0f10caa3f53904300f716bb59887892550039d16c9efaf8bebcf59110a1d",
+      "reel.mp4": "a9f411cad6a190fb4473192059d90991482cc0be8c76b7aa49dc7fd55d598617"
+    },
+    "reel_qa": "looked at on the contact sheet of the finished film: the animal whole and in focus, words off its face and readable, hoodie with its letter, shop page with the finger, no people to recognise; facts read in two places 14.4 s 1080x1920 30 fps, mean -16.7 dB, peak -1.6 dB. Moved from gms-2027-01-05-10 (owner, 26 December 2026: videos only). its red sweatshirt is shown on 5 January by the Chinese New Year film, that must go out before the last safe day to order (15 January); caption read, no date and no weekday"
+  },
+  {
+    "id": "sp-2027-01-06-16",
+    "brand": "sp",
+    "date": "2027-01-06",
+    "slot": 16,
+    "title": "Why does food taste better with a friend?",
+    "folder": "queue/sp/2027-01-06/carousel-16",
+    "sha256": {
+      "carousel.json": "9d54594119367d7087a2a380abd92f450d944a403a79f1faad8efb9ea7ebf357",
+      "slide-01.jpg": "90bb755e6241412b51e5b34c17e932060ca498c93c7c728a2e3a81277e9ede6f",
+      "slide-02.jpg": "3cd570d2a5d894a3842840ecc66b5ec189faa50d4c900db12b9e328d835ffbf9",
+      "slide-03.jpg": "98faf74ad141c75912b9583c533799353b73ac9fe1972e83f9f6ad0f36853444",
+      "slide-04.jpg": "f436826e8629e37ec08321d423c3e721bcba2efdf934c7053586abc9743cefe8",
+      "slide-05.jpg": "a8b616bcfbf220ab1a95a39d881b6c9cfd61db27dfd8905a8564f5b03ea611c6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched frame by frame: two friends, a square of chocolate, a dial that reads 5.5 and 7.0 as in the study, a knob and a table; no word on a face, our page and the address close it, -14.2 LUFS",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "0b01d1a4013a82ad37095e09425fbec61d96f7783579b17ecd47ed3ceca71528",
+      "reel.json": "81ba7b9fdc716770fc9364c29e689171341bb3a39c455423db6161dc5eec9f69",
+      "cover.jpg": "4cd72b8725c73640f9379a26d424fb7893da6d28d7c5a9e673af0726b02edbe5"
+    },
+    "reel_qa": "Watched frame by frame: two friends, a square of chocolate, a dial that reads 5.5 and 7.0 as in the study, a knob and a table; no word on a face, our page and the address close it, -14.2 LUFS 26.1 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB.",
+    "publish_order": 12
+  },
+  {
+    "id": "gms-2027-01-05-12",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 12,
+    "title": "Never give this gift for Chinese New Year.",
+    "folder": "queue/gms/2027-01-05/carousel-12",
+    "sha256": {
+      "carousel.json": "a2b3bc92eee79ae4da257bc3efac214d71cf91dd572b3bf29ebe06a9356b7f58",
+      "slide-01.jpg": "1110acabd1d148593af55dcf0058aaf01f699e668d3914f796803c310beb7f32",
+      "slide-02.jpg": "95cbeec6cb324d081258639acd955bfce5817709af1d8cf3ea5f14e975fe55ee"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched frame by frame: the clock, the scissors, the pears and the red sweatshirt are clear drawings, respectful of the custom; the real photo and its shop page close it, no word on a face, -14.2 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 8,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "cbe37017ca79a760550f4d9e88abfa84e776337565aef7ac1e164f7863c5af17",
+      "reel.json": "76c99534c5c785573ce5acda7448a46885314ebe9ed38348ae95490eeb3e356d",
+      "reel.mp4": "4e8dd7759c991970cf7e4d3d132aa73f2079194c3eef8919a99a30b273a88081"
+    },
+    "reel_qa": "Watched frame by frame: the clock, the scissors, the pears and the red sweatshirt are clear drawings, respectful of the custom; the real photo and its shop page close it, no word on a face, -14.2 LUFS 19.3 s 1080x1920 30 fps, mean -17.9 dB, peak -2.3 dB."
+  },
+  {
+    "id": "gms-2027-01-08-12",
+    "brand": "gms",
+    "date": "2027-01-08",
+    "slot": 12,
+    "title": "Why do you look weird in photos?",
+    "folder": "queue/gms/2027-01-08/carousel-12",
+    "sha256": {
+      "carousel.json": "ab1f88d71c5ea93d2a72a339c869c2e3434349d328f081d364e05f5e5f567595",
+      "slide-01.jpg": "d2e472960ddb0783442f459e0071c1dbeaa022f10524a737337e63f64736374b",
+      "slide-02.jpg": "b75e2af44965fa649aeedfe0ce24a147e990db7a28103f1a5f6d4f99a9157484"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Watched frame by frame: she and her photo have the daisy on the same side and the mirror on the other, seven and eight friends of ten are really seven and eight, no word on a face, the real hoodie and its shop page close it, -14.3 LUFS",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 7,
+    "kind": "reel",
+    "reel_dir": "reel-12",
+    "reel_sha256": {
+      "cover.jpg": "5f385a9db791aa155d0facf428b023869f891e90957349fc87003f68703f3c67",
+      "reel.json": "f317724a58539e9bd4da23d5d43e4b44e14f763a78025759a9e5536923656f35",
+      "reel.mp4": "6aa3f70f29ba8d897dff8dbd269b8b7f2270f1096c75e0c14d1c2dab142ba8ef"
+    },
+    "reel_qa": "Watched frame by frame: she and her photo have the daisy on the same side and the mirror on the other, seven and eight friends of ten are really seven and eight, no word on a face, the real hoodie and its shop page close it, -14.3 LUFS 22.4 s 1080x1920 30 fps, mean -15.6 dB, peak -4.3 dB."
   }
 ]

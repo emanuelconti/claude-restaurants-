@@ -1,0 +1,50 @@
+{
+ "brand": "sp",
+ "date": "2027-01-06",
+ "slot": 16,
+ "format": 18,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-sharetaste/sharetaste-1.jpg",
+  "editorial/sources/2027-01-06-sharetaste/sharetaste-2.jpg",
+  "editorial/sources/2027-01-06-sharetaste/sharetaste-3.jpg",
+  "editorial/sources/2027-01-06-sharetaste/sharetaste-4.jpg",
+  "editorial/sources/2027-01-06-sharetaste/sharetaste-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "SocialPerks, drawn and animated in code (drawkit)",
+   "license": "Our own work"
+  }
+ ],
+ "footage": [
+  "No footage: every picture is our own drawing, and the site at work at the end"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "Why does food taste better with a friend?",
+ "model": "@curiosita.lab on Instagram (110K followers), the page the owner showed on 29 December 2026: a question about you, one big drawing, almost no words. The way of telling only: every picture, word and noise is ours",
+ "points": [
+  "The same chocolate:|nicer together.",
+  "They never even spoke.|It still worked.",
+  "Bitter chocolate?|Together, it got worse."
+ ],
+ "gives": "why the same dish tastes better when somebody eats it beside you, and what an empty chair costs a table",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "At Yale, people liked the same chocolate more when somebody beside them ate it too.\n\nAn invited friend does that to your tables.\n\nOwn a restaurant? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.",
+ "tags": "#foodie #didyouknow #restaurantowner #hospitality #socialperks",
+ "sources": [
+  "Boothby, Clark and Bargh, Yale, Psychological Science, 2014"
+ ],
+ "facts": [
+  "Boothby, Clark and Bargh, Shared Experiences Are Amplified, Psychological Science (2014), the paper read at acmelab.yale.edu: squares of the same bar of 70% dark chocolate, 23 women; liking on a scale of 0 to 10 was 7.00 when the person beside them tasted it at the same time and 5.46 when that person was looking at paintings; they did not talk",
+  "The same paper, second study: unpleasantly bitter chocolate was liked less together (2.45) than while the other person did something else (3.16)",
+  "In the study the other person was a stranger in the room, not a friend: the title asks the question everybody asks, the caption says \"somebody beside them\""
+ ],
+ "scene": "drawn",
+ "engine": "drawkit/clips.py (drawn and animated in code) with videokit3d/clipreel.py",
+ "music": "Mixkit, free stock music, track 9"
+}
