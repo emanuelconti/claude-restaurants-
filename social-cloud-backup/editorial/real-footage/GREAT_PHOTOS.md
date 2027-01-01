@@ -263,6 +263,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | the yard of a prison with a watchtower; somebody running on steps, without the face | 1544322230-93ed2cd0898a, 1538805060514-97d9cc17730c | sp-prisonmill, 8 January |
 | the outline of a car in the dark; a dish being finished, only the hands | 1485291571150-772bcfc10da5, 1681270543584-8e541a1bb056 | sp-tyrestars, 12 January |
 | scoops of ice cream in a dish; a cone fallen on a wall | 1570197788417-0e82375c9371, 1555861496-0666c8981751 | sp-conefriend, 13 January |
+| croissants under falling sugar; a croissant on a white plate; the Eiffel Tower under dark clouds | 1555507036-ab1f4038808a, 1681072368184-a5a906887cf2, 1509299349698-dd22323b5963 | sp-viennacrumbs, 6 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 

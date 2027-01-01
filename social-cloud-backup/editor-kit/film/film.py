@@ -823,6 +823,8 @@ def post(name, day, slot, *words):
             sys.exit(r.returncode)
     (REAL / f'{short}.json').write_text(json.dumps(film, indent=1, ensure_ascii=False) + '\n')
     (REAL / f'{short}.post.json').write_text(text)
+    if sum(i['brand'] == film['brand'] and i['date'] == day for i in json.loads((BACKUP / 'queue.json').read_text())) < 2:
+        print(f'{day} has only this post: put a second one there before pushing, or the tests stop every post of every account')
 
 
 COMMANDS = dict(setup=setup, nasa=nasa, tv=tv, fetch=fetch, look=look, cut=cut, taller=taller, scan=scan, series=series, strip=strip, marks=marks, paper=paper, plans=plans, used=used,
