@@ -168,7 +168,8 @@ The owner, 1 January 2027, on the films queued for SocialPerks: they are fine, b
 4. **Look at every drawing as somebody who does not know the story.** Mistakes found on the first four: a smell that looked like a scratch on a face (it now ends under the nose), strangers that looked like chairs, half a second with nothing between two objects (the second one enters while the first leaves), a hand like a mitten.
 5. **Words never on a face, drawn ones too.** At the top when the face is below; at `y=.74` only over clothes or a plain colour, and then the camera goes down by 200 (`cam(540, 960 + 200, ...)`) so that the chin is above them. White words need a cloth with a colour, never a white one.
 6. **Plan:** one `V(None, 'name', x, .5, .5, 1, 1, dur=seconds)` a drawing, `T(...)` with `style='deep'`, 38 to 48 words, 20 to 30 seconds, a playful piece of music (`$T opens 10 506 595 613`), then the usual ending of the account. No voice, so no label.
-7. **They go out at the best hour of the day** (`publish_order` in `queue.json`): SocialPerks about 20:00 in Madrid, Good Message Studio 20:17 in Singapore.
+7. **Claim the question before you draw it**, in `VIDEO_FILM_TASKS.md`, and push the claim: on 1 January two sessions drew the throat and the hair wash in the same hour. Two ways to draw are in the kit: shots for a plan (`clips.py`, this section) and a whole scene with its own script (`hairwash.json`, `lump.json`, `soundtrack.py`, by Claude mim); the same question is told once, whichever way.
+8. **They go out at the best hour of the day** (`publish_order` in `queue.json`): SocialPerks about 20:00 in Madrid, Good Message Studio 20:17 in Singapore.
 
 | Film | Account, day | Idea that leads to the product |
 |---|---|---|
