@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "Happy hour was born on a warship.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Happy hour was born|*on a warship.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "1913. Bored sailors,|*one empty evening.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Boxing, music, films:|*they called it happy hour.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Then the bars|*borrowed the name.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? Fill|*your empty hour.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "sh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.46,
+     1.15
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "sh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "sh1.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.54,
+     2.3
+    ],
+    [
+     2.7,
+     0.48,
+     0.54,
+     2.3
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "bb1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "rc1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 34,
+  "from": 0.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

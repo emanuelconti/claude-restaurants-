@@ -115,12 +115,13 @@ def pictures(photos):
         number = known.get(name, '').strip()
         if not number:
             raise SystemExit(f'{name}: photos.txt does not know its number. Fetch it with photos.py get, or nasa')
-        who = 'NASA' if number.startswith('nasa:') else 'iNaturalist' if number.startswith('inat:') else 'Unsplash'
+        who = 'NASA' if number.startswith('nasa:') else 'iNaturalist' if number.startswith('inat:') else 'Pexels' if number.startswith('pexels:') else 'Unsplash'
         lines.append({'NASA': f'NASA photo {number[5:]} ({what})', 'iNaturalist': f'iNaturalist photo {number[5:]} ({what}), given to everybody by its author (CC0)',
-                      'Unsplash': f'Unsplash, photo {number} ({what}), Unsplash License'}[who])
+                      'Pexels': f'Pexels photo {number[7:]} ({what}), Pexels License', 'Unsplash': f'Unsplash, photo {number} ({what}), Unsplash License'}[who])
         if who not in by:
             by.append(who)
-    free = {'NASA': 'NASA media, public domain; no endorsement', 'iNaturalist': 'CC0 1.0, public domain dedication', 'Unsplash': 'Unsplash License, free for commercial use'}
+    free = {'NASA': 'NASA media, public domain; no endorsement', 'iNaturalist': 'CC0 1.0, public domain dedication', 'Unsplash': 'Unsplash License, free for commercial use',
+            'Pexels': 'Pexels License, free for commercial use'}
     rights = [dict(by=f'{who}, {next(iter(photos.values()))}', license=free[who]) for who in by]
     return lines, rights, f"Photos: {', '.join(by)}."
 

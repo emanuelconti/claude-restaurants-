@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "A film star changed nail salons forever.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "A film star changed|*nail salons forever.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "California, 1975. Refugees|*loved her nails.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Her manicurist taught|*20 of them.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Friends taught friends.|*Now: half of US salons.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a salon? One friend|*tells the next.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "znl2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.54,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "znl1.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.56,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "znl3.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "znl5.jpg",
+   "path": [
+    [
+     0.0,
+     0.34,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "znl4.jpg",
+   "path": [
+    [
+     0.0,
+     0.44,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.46,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-sa.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 95,
+  "from": 47.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

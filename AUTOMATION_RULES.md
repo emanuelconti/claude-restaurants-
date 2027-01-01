@@ -95,6 +95,12 @@ With "A new member. First month paid by someone else." in the picture (a stock c
    - `social-cloud-backup/editor-kit/film/film.py`: `tv` searches 5,400 films of NASA TV; `cut` takes any film (library, archive, link, file), removes black bars, enlarges old films; `taller` gives more sky above a subject. `photos.py turn` turns a photograph until who lies down stands up. `tools.py hear` says if a narrator speaks; `tools.py thread` prints story and ending of every queued film side by side.
    - `plan.py` and `captions.py` refuse by themselves a SocialPerks film without its moral (`moral=`), a hoodie without the sentence that ties it (`link=`), a caption that jumps from the story to the offer; Good Message Studio gets a hashtag of one of its five countries in turn.
    - What was filmed and where it comes from: `editorial/real-footage/FOOTAGE.md` and `GREAT_PHOTOS.md`. Who makes what: `VIDEO_FILM_TASKS.md`.
+8. **Improvements of 1 January 2027** (all in `EVERY_DAY.md`, tools already in the kit):
+   - **Any subject has its photograph now**: Pexels by number (section 4d) and animals by their Latin name (4c). Show the very thing, never something near it.
+   - **Seven more hoodies to show** (section 5): 27 photographs instead of 20, and two that are the same picture with another letter count as one. The three hoodies excluded by the owner on 4 December stay excluded.
+   - **Good Message Studio tells stories of the five countries we ship to**, one at least every day, with a picture taken in that country when there is one.
+   - **Two sessions may push together**: `publish.sh` merges the queue by itself. Before a film is rendered, its place is written in `VIDEO_FILM_TASKS.md` and pushed; who finds a place claimed by somebody else moves to another one.
+   - Two render lanes at most: `tools.py lane` refuses a third, which only slowed the others.
 
 ### 0j. A curiosity for millions, and every Reel leads to the product; no synthetic voice at all (owner, 31 December 2026, 10:35 to 10:43 UTC; wins over 0 to 0i)
 

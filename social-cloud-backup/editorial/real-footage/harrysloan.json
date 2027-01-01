@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "He lent a guest money. It became Harry’s Bar.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "He lent a guest|*10,000 lire.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Venice. A barman,|*a guest with nothing.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 5.35,
+   "text": "Two years later he was back|*with 50,000.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "He said: open a bar.|*Call it Harry’s.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? One guest|*brings the others.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ve3T.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.58,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "ve2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "ct3.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.48,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "ve4.jpg",
+   "path": [
+    [
+     0.0,
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "fr1.jpg",
+   "path": [
+    [
+     0.0,
+     0.48,
+     0.54,
+     1.2
+    ],
+    [
+     2.7,
+     0.52,
+     0.54,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 722,
+  "from": 13.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

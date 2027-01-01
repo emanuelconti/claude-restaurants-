@@ -327,6 +327,15 @@ def hear(*what):
 def lane():
     waiting, idle = WORK / 'w' / 'rq.txt', 0
     waiting.parent.mkdir(parents=True, exist_ok=True)
+    for n in (1, 2):                                          # the same two places for everybody: a third lane only slows the other two (four of them, 1 January 2027: 2.9 minutes a film instead of 1.5)
+        place = open(WORK / 'w' / f'lane.{n}.lock', 'w')
+        try:
+            fcntl.flock(place, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            break
+        except OSError:
+            place.close()
+    else:
+        return print('two lanes are already at work: they take the names of w/rq.txt by themselves', flush=True)
     while idle < 300:                                         # 25 minutes with nothing to do, then it ends by itself
         with open(WORK / 'w' / 'rq.lock', 'w') as lock:
             fcntl.flock(lock, fcntl.LOCK_EX)

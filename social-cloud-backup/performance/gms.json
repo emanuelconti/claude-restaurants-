@@ -1,13 +1,23 @@
 {
   "schema_version": 3,
   "followers": 21,
-  "media_count": 428,
-  "insights_error": "GET 18592851058077785/insights: (#10) Application does not have permission for this action",
+  "media_count": 430,
+  "insights_error": "GET 18187833685430810/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "This robot was built to last 90 days.",
+          "stamp": "2027-01-01T04:11:06+0000",
+          "url": "https://www.facebook.com/reel/1801163030955752/"
+        },
+        {
+          "title": "Give this bee a ball. It will play.",
+          "stamp": "2027-01-01T01:20:33+0000",
+          "url": "https://www.facebook.com/reel/1540252004750611/"
+        },
         {
           "title": "This rose is a crash.",
           "stamp": "2026-12-31T15:31:46+0000",
@@ -122,22 +132,30 @@
           "title": "\u201cFrom January, I'm healthy.\u201d Every group has one.",
           "stamp": "2026-12-30T02:21:36+0000",
           "url": "https://www.facebook.com/reel/2747473155670405/"
-        },
-        {
-          "title": "\u201cI'm outside!\u201d He was not.",
-          "stamp": "2026-12-30T00:54:08+0000",
-          "url": "https://www.facebook.com/reel/1945619483274262/"
-        },
-        {
-          "title": "Everything is on fire. Now read her back.",
-          "stamp": "2026-12-29T15:53:35+0000",
-          "url": "https://www.facebook.com/reel/1170645345573628/"
         }
       ]
     },
     "youtube": {
       "availability": "available",
       "posts": [
+        {
+          "title": "This robot was built to last 90 days. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-01T04:11:04Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/h8ELiXw_FXQ"
+        },
+        {
+          "title": "Give this bee a ball. It will play. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-01T01:20:16Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/K4t37YIYDzU"
+        },
         {
           "title": "This record was made for aliens. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T07:10:14Z",
@@ -178,7 +196,7 @@
           "title": "This baby eagle has never flown. | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-31T04:51:22Z",
           "visibility": "public",
-          "views": "12",
+          "views": "21",
           "likes": "1",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4"
@@ -389,24 +407,6 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/d6sr0BRxZ40"
-        },
-        {
-          "title": "How to spot a friend for life, part two | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-27T01:45:38Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/ezbb4dqXs-U"
-        },
-        {
-          "title": "POV: it's the 27th. What day is it? | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-27T00:54:12Z",
-          "visibility": "public",
-          "views": "1",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/o3zgKf-MWDo"
         }
       ]
     },
@@ -640,6 +640,32 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "This robot was built to last 90 days.",
+      "stamp": "2027-01-01T12:09:48+08:00",
+      "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dho6QqrO5Ge/"
+    },
+    {
+      "title": "Give this bee a ball. It will play.",
+      "stamp": "2027-01-01T09:19:09+08:00",
+      "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhomudXsU7E/"
+    },
     {
       "title": "Big Ben is cracked.",
       "stamp": "2026-12-31T23:30:31+08:00",
@@ -1263,37 +1289,11 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DheTRahpJAn/"
-    },
-    {
-      "title": "Your New Year's resolution, in one bubble.",
-      "stamp": "2026-12-27T22:00:39+08:00",
-      "local_hour": 22,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhdF6czv2J7/"
-    },
-    {
-      "title": "\u201cI won't tell anyone.\u201d Every group has one.",
-      "stamp": "2026-12-27T21:15:07+08:00",
-      "local_hour": 21,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhdAr6_B4K_/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2027-01-01",
-  "taken_at": "2027-01-01T00:28:47+00:00",
+  "taken_at": "2027-01-01T05:00:30+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1302,8 +1302,8 @@
     },
     {
       "local_hour": 9,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 3.5
     },
     {
       "local_hour": 10,
@@ -1317,8 +1317,8 @@
     },
     {
       "local_hour": 12,
-      "posts": 2,
-      "median_public_interactions": 1.0
+      "posts": 3,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 13,
@@ -1362,13 +1362,8 @@
     },
     {
       "local_hour": 21,
-      "posts": 3,
-      "median_public_interactions": 1
-    },
-    {
-      "local_hour": 22,
-      "posts": 1,
-      "median_public_interactions": 0
+      "posts": 2,
+      "median_public_interactions": 1.5
     },
     {
       "local_hour": 23,

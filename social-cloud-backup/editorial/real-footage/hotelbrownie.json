@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "A hotel invented the brownie.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "A hotel|*invented the brownie.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "Chicago, 1893: a cake|*for a lunch box.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 5.35,
+   "text": "Small, rich,|*no knife needed.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "They still serve it|*today.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.8,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a hotel? One gift|*becomes the story.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "zbn1.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.52,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "zbn3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.54,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "zbn2.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.52,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "zbn1.jpg",
+   "path": [
+    [
+     0.0,
+     0.3,
+     0.5,
+     1.3
+    ],
+    [
+     2.7,
+     0.56,
+     0.5,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "zbn2.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.4,
+     1.5
+    ],
+    [
+     2.7,
+     0.52,
+     0.46,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-ho.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 203,
+  "from": 61.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

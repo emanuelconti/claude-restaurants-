@@ -121,7 +121,8 @@
   "style": "ink",
   "size": "1024x1024",
   "page": "imperfection-is-natural-hoodie",
-  "colour": "Brown"
+  "colour": "Brown",
+  "same": "reviewed-dec05-4"
  },
  "reviewed-dec05-11": {
   "message": "Imperfection is natural.",
@@ -130,7 +131,8 @@
   "style": "clean",
   "size": "1024x1024",
   "page": "imperfection-is-natural-hoodie",
-  "colour": "Rose Red"
+  "colour": "Rose Red",
+  "same": "you-are-not-alone-3"
  },
  "dwmyh-blue": {
   "message": "Do what makes you happy.",
@@ -205,5 +207,71 @@
   "page": "peace-starts-with-us-hoodie",
   "colour": "White",
   "words": "ink"
+ },
+ "everything-will-be-okay-1": {
+  "message": "Everything will be okay.",
+  "x": 0.5,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1340x1785",
+  "page": "everything-will-be-okay-sweatshirt",
+  "colour": "Blue"
+ },
+ "everything-will-be-okay-2": {
+  "message": "Everything will be okay.",
+  "x": 0.48,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1340x1785",
+  "page": "everything-will-be-okay-sweatshirt",
+  "colour": "Red"
+ },
+ "everything-will-be-okay-5": {
+  "message": "Everything will be okay.",
+  "x": 0.48,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1340x1785",
+  "page": "everything-will-be-okay-sweatshirt",
+  "colour": "Navy Blue",
+  "same": "everything-will-be-okay-2"
+ },
+ "reviewed-dec05-15": {
+  "message": "Everything will be okay.",
+  "x": 0.55,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1340x1785",
+  "page": "everything-will-be-okay-sweatshirt",
+  "colour": "Grey",
+  "soft": "the first letters of two lines are hidden by the fold: only when no other one is free"
+ },
+ "imperfection-is-natural-4": {
+  "message": "Imperfection is natural.",
+  "x": 0.55,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1500x1493",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Purple"
+ },
+ "imperfection-is-natural-5": {
+  "message": "Imperfection is natural.",
+  "x": 0.54,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1495x1500",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "Pink"
+ },
+ "reviewed-dec05-10": {
+  "message": "Imperfection is natural.",
+  "x": 0.5,
+  "link_y": 0.885,
+  "style": "clean",
+  "size": "1024x1024",
+  "page": "imperfection-is-natural-hoodie",
+  "colour": "White",
+  "same": "reviewed-dec05-1"
  }
 }

@@ -1,0 +1,186 @@
+{
+ "brand": "sp",
+ "title": "The treadmill was made to punish prisoners.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "The treadmill was made|*to punish prisoners.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "England, 1818. Six hours|*of stairs to nowhere.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Oscar Wilde|*had to climb it too.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Now people pay|*to get on.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a gym? Friends|*make it fun.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "ztm1.jpg",
+   "path": [
+    [
+     0.0,
+     0.2,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.28,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "zpri.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.52,
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "photo": "zpri.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.4,
+     1.7
+    ],
+    [
+     2.7,
+     0.52,
+     0.44,
+     1.45
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "photo": "ztm1.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.44,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "ztm3.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.54,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-gy.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 71,
+  "from": 49.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

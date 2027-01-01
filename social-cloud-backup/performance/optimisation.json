@@ -1,14 +1,14 @@
 {
- "written": "2027-01-01T04:11:13+00:00",
+ "written": "2027-01-01T05:00:30+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 112,
+    "posts": 113,
     "total": 75,
-    "median": 0.0,
-    "at_zero": 77,
+    "median": 0,
+    "at_zero": 78,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 75,
-      "median": 0,
+      "posts": 76,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 27,
-      "median": 1,
+      "posts": 28,
+      "median": 1.0,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 73,
-      "median": 0,
+      "posts": 74,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -296,8 +296,8 @@
      },
      {
       "name": "12",
-      "posts": 7,
-      "median": 0,
+      "posts": 8,
+      "median": 0.0,
       "best": 2,
       "few_posts": true
      },
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 23,
+    "posts": 24,
     "total": 0,
-    "median": 0,
-    "at_zero": 23,
+    "median": 0.0,
+    "at_zero": 24,
     "best": [],
     "kind": [],
     "format": [],
@@ -381,6 +381,13 @@
       "name": "11",
       "posts": 2,
       "median": 0.0,
+      "best": 0,
+      "few_posts": true
+     },
+     {
+      "name": "12",
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -437,11 +444,19 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 60,
-    "total": 106,
-    "median": 0.0,
+    "posts": 61,
+    "total": 127,
+    "median": 0,
     "at_zero": 38,
     "best": [
+     {
+      "title": "This baby eagle has never flown.",
+      "score": 21,
+      "url": "https://www.youtube.com/shorts/Qr7Srb1wqp4",
+      "id": "gms-2026-12-31-2",
+      "format": 12,
+      "layout": "footage"
+     },
      {
       "title": "5 thank-you texts she'll actually keep",
       "score": 12,
@@ -457,29 +472,21 @@
       "id": "gms-2026-12-21-2",
       "format": null,
       "layout": "other"
-     },
-     {
-      "title": "How long should a hug last?",
-      "score": 9,
-      "url": "https://www.youtube.com/shorts/4Er1xMykf_E",
-      "id": "gms-2026-12-29-4",
-      "format": 18,
-      "layout": "footage"
      }
     ],
     "kind": [
+     {
+      "name": "Reel",
+      "posts": 40,
+      "median": 0.0,
+      "best": 21,
+      "few_posts": false
+     },
      {
       "name": "carousel",
       "posts": 21,
       "median": 0,
       "best": 12,
-      "few_posts": false
-     },
-     {
-      "name": "Reel",
-      "posts": 39,
-      "median": 0,
-      "best": 9,
       "few_posts": false
      }
     ],
@@ -535,9 +542,9 @@
      },
      {
       "name": "12",
-      "posts": 12,
-      "median": 0.0,
-      "best": 7,
+      "posts": 13,
+      "median": 0,
+      "best": 21,
       "few_posts": false
      },
      {
@@ -599,17 +606,17 @@
       "few_posts": true
      },
      {
+      "name": "footage",
+      "posts": 38,
+      "median": 0.0,
+      "best": 21,
+      "few_posts": false
+     },
+     {
       "name": "list",
       "posts": 10,
       "median": 0.0,
       "best": 12,
-      "few_posts": false
-     },
-     {
-      "name": "footage",
-      "posts": 37,
-      "median": 0,
-      "best": 9,
       "few_posts": false
      },
      {
@@ -634,6 +641,13 @@
       "median": 2.5,
       "best": 9,
       "few_posts": false
+     },
+     {
+      "name": "12",
+      "posts": 8,
+      "median": 0.0,
+      "best": 21,
+      "few_posts": true
      },
      {
       "name": "10",
@@ -661,13 +675,6 @@
       "posts": 3,
       "median": 0,
       "best": 7,
-      "few_posts": true
-     },
-     {
-      "name": "12",
-      "posts": 7,
-      "median": 0,
-      "best": 5,
       "few_posts": true
      },
      {
