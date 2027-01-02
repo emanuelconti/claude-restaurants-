@@ -188,3 +188,9 @@ OTTIMIZZAZIONE sp 2027-01-01 04 UTC: best “I only had a salad.” (977 views r
 OTTIMIZZAZIONE sp 2027-01-01 20:40 UTC: best “I only had a salad.” (12 likes) / worst: 79 of 96 posts at zero likes, median 0 (views not readable) / change: one true story with real film of 1948 and 1949 whose moral is the gift itself, “This train car was a thank-you note.” (3 January, 16)
 
 OTTIMIZZAZIONE sp 2027-01-02 12 UTC: best "“I only had a salad.” Every group has one." (12 likes, views not read) / worst: 86 of 103 Instagram posts at zero likes / change: a trick with people in it, told with the film and the press photographs of the real place, and a rainy Monday that is full as the last picture.
+
+### SocialPerks, 2 January 2027, Córdoba
+
+9 January, slot 15, 23:47 Madrid at admission. “Would you let strangers through this door?” opens on a blue door, then reveals a citywide invitation and asks whom a regular would invite to a quiet bar. The 1,023,924 visits in May 2025 are the festival total reported by EFE and Cordópolis.
+
+The owner reported almost 30,000 views for Sowld’s gravity film on 26 December. The SocialPerks salad had 977 views in the owner’s screenshot. The 14:25 UTC report counts 12 interactions for the salad and a median of zero across 106 Instagram posts. Here the opening tests a question over a real Spanish courtyard. The original instrumental replaces narration. No results for this film yet. Private retention, reach and conversions are unavailable.

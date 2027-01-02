@@ -1,0 +1,247 @@
+{
+ "brand": "sp",
+ "title": "Would you let strangers through this door?",
+ "voice": null,
+ "seconds": 20.35,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Would you let strangers|*through this door?*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "Each May, Córdoba|*opens its courtyards.*",
+   "to": 5.05
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.2,
+   "text": "Gardens climb|*straight up the walls.*",
+   "to": 7.65
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8,
+   "text": "The 2025 festival drew|*1,023,924 visits.*",
+   "to": 10.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.65,
+   "text": "Quiet night at your bar?|*Who would regulars invite?*",
+   "to": 13.65
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "corblue.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.55,
+     1.32
+    ],
+    [
+     2.6,
+     0.5,
+     0.5,
+     1.01
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "coriron.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.54,
+     1.12
+    ],
+    [
+     1.43,
+     0.46,
+     0.51,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": 3.78,
+   "photo": "corlane.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.01
+    ],
+    [
+     1.43,
+     0.51,
+     0.55,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 5.1,
+   "photo": "cormay.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.61,
+     1.32
+    ],
+    [
+     1.4,
+     0.52,
+     0.51,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 6.4,
+   "photo": "corwall.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.54,
+     1.17
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.01
+    ]
+   ]
+  },
+  {
+   "at": 7.7,
+   "photo": "corblue.jpg",
+   "path": [
+    [
+     0.0,
+     0.36,
+     0.45,
+     1.65
+    ],
+    [
+     1.52,
+     0.4,
+     0.46,
+     1.43
+    ]
+   ]
+  },
+  {
+   "at": 9.12,
+   "photo": "corwall.jpg",
+   "path": [
+    [
+     0.0,
+     0.555,
+     0.665,
+     1.62
+    ],
+    [
+     1.52,
+     0.57,
+     0.57,
+     1.43
+    ]
+   ]
+  },
+  {
+   "at": 10.55,
+   "photo": "corbar.jpg",
+   "path": [
+    [
+     0.0,
+     0.41,
+     0.575,
+     1.24
+    ],
+    [
+     3.25,
+     0.5,
+     0.5,
+     1.01
+    ]
+   ]
+  },
+  {
+   "at": 13.75,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 17.15,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "cover": 0.8,
+ "format": 19,
+ "moral": "Córdoba neighbours invite strangers into private courtyards. A bar can open its quiet hour to friends invited by its regulars.",
+ "gives": "A reason to plan a May visit to Córdoba, and a question for a bar owner about who could introduce a friend on a quiet night.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md) A startling real place first, then a precise reveal. Spain reference: I only had a salad, 977 views in the owner screenshot of 26 December. Test a question at a Spanish front door.",
+ "music": {
+  "brand": "sp",
+  "seed": 720915,
+  "beat": 0.445,
+  "gain": 0.61
+ },
+ "sources": [
+  "https://www.turismodecordoba.org/the-patios-of-cordoba/",
+  "https://efe.com/andalucia/2025-05-19/el-festival-de-los-patios-de-cordoba-concluye-con-record-en-visitas-que-superan-el-millon/",
+  "https://cordopolis.eldiario.es/cordoba-hoy/sociedad/patios-cordoba-marcan-hito-historico-superan-millon-visitas_1_12309442.html"
+ ]
+}

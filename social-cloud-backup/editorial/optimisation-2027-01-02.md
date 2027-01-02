@@ -60,3 +60,9 @@ Likes from `performance/OPTIMISATION.md` of 12:30 UTC; views after 26 December a
 - **The one thing changed now: something familiar with an impossible job.** A cup ("This cup was built to work without gravity.", 11 January, 7), a merry-go-round ("This merry-go-round was built for spaceships.", 8), passengers ("These passengers were built to crash.", 9), instead of a machine nobody can name. Same form, length and closing question. Compare with slots 1 to 6 of the same day after 13 January.
 - **SocialPerks:** model "I only had a salad." (977 views on the owner's screenshot, 12 likes); nothing above 2 likes since, 87 of 104 posts at zero. 2 to 8 January are full: nothing made in this run.
 - **Good Message Studio:** model "How long should a hug last?" (11 likes). Its holes stay open because no clear hoodie has rested (row 180).
+
+### SocialPerks, 2 January 2027, Córdoba
+
+9 January, slot 15, 23:47 Madrid at admission. “Would you let strangers through this door?” opens on a blue door, then reveals a citywide invitation and asks whom a regular would invite to a quiet bar. The 1,023,924 visits in May 2025 are the festival total reported by EFE and Cordópolis.
+
+The owner reported almost 30,000 views for Sowld’s gravity film on 26 December. The SocialPerks salad had 977 views in the owner’s screenshot. The 14:25 UTC report counts 12 interactions for the salad and a median of zero across 106 Instagram posts. Here the opening tests a question over a real Spanish courtyard. The original instrumental replaces narration. No results for this film yet. Private retention, reach and conversions are unavailable.

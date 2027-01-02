@@ -45461,5 +45461,31 @@
       "cover.jpg": "0b3e19e692778698f518f9cfde9a3b04aef6e15d37f7829cf08857205df718ca"
     },
     "reel_qa": "Finished film looked at on 18 to 28 moments and on both edges of every cut: words readable and off the subject, real NASA film in every shot, no recognisable face, no name; sound measured, not listened to 14.1 s 1080x1920 30 fps, mean -17.5 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sp-2027-01-09-15",
+    "brand": "sp",
+    "date": "2027-01-09",
+    "slot": 15,
+    "title": "Would you let strangers through this door?",
+    "folder": "queue/sp/2027-01-09/carousel-15",
+    "sha256": {
+      "carousel.json": "a3639b9484c8a48245eba8c082650007e15f06667c5259563c8a06fb158f7a08",
+      "slide-01.jpg": "758715c4cd49516421249075e735a724bf67560c1b867f9d9da9fc61bbc1c2f4",
+      "slide-02.jpg": "0c754c343d7aff699c3851862b7499165cd1c991a97cac6768e6a03af5321654",
+      "slide-03.jpg": "860a2b18783e68c9d521b935c3822f63a49ef964a8b4754230cfccfda203c16b",
+      "slide-04.jpg": "15c1caba99edd34ba1fe72171b5b3674994e2e4a97d10e70cdb3be4ccecdfa93",
+      "slide-05.jpg": "da9f6b9474cee197a854400c016769d5c2b7db8fdfbf98ec0ab601400757c6d3"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Córdoba patio festival. Confirmed the citywide visit count with EFE and Cordópolis and checked the invitation against Córdoba tourism. Inspected all six Pexels images, replaced a hotel sign before rendering, checked the cover and two sets of three frames per shot for all ten shots including the bar invitation and bio. Original instrumental, full decode and listening, no voice. -13.89 LUFS, -3.55 dBTP. Inspected five source crops and all five companion slides.",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-15",
+    "reel_sha256": {
+      "reel.mp4": "d7632a4bb3e3fe9b5f5121bf0c8cc0f2382ab8882453e2cc39c5c44d2ff11285",
+      "reel.json": "1758ad0121156fb77e6cb72a4c52eaa3cfc7ab1a271cb379d1395476456c675b",
+      "cover.jpg": "0aae1f54a000140ca405d89ad96115f9afef004aa8a4f3da4a1cd3752d6c088e"
+    },
+    "reel_qa": "Córdoba patio festival. Confirmed the citywide visit count with EFE and Cordópolis and checked the invitation against Córdoba tourism. Inspected all six Pexels images, replaced a hotel sign before rendering, checked the cover and two sets of three frames per shot for all ten shots including the bar invitation and bio. Original instrumental, full decode and listening, no voice. -13.89 LUFS, -3.55 dBTP. Inspected five source crops and all five companion slides. 20.4 s 1080x1920 30 fps, mean -15.2 dB, peak -3.5 dB."
   }
 ]

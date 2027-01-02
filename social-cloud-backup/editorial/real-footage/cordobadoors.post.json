@@ -1,0 +1,57 @@
+{
+ "brand": "sp",
+ "date": "2027-01-09",
+ "slot": 15,
+ "format": 19,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-09-cordobadoors/cordobadoors-1.jpg",
+  "editorial/sources/2027-01-09-cordobadoors/cordobadoors-2.jpg",
+  "editorial/sources/2027-01-09-cordobadoors/cordobadoors-3.jpg",
+  "editorial/sources/2027-01-09-cordobadoors/cordobadoors-4.jpg",
+  "editorial/sources/2027-01-09-cordobadoors/cordobadoors-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "Pexels, Blue door of a Córdoba patio",
+   "license": "Pexels License, free for commercial use"
+  }
+ ],
+ "footage": [
+  "Pexels photo 22798478 (Blue door of a Córdoba patio), Pexels License",
+  "Pexels photo 13159189 (Courtyard gate in Córdoba), Pexels License",
+  "Pexels photo 36767353 (Córdoba street with blue pots), Pexels License",
+  "Pexels photo 2431829 (Flower pots up a Córdoba wall), Pexels License",
+  "Pexels photo 8253695 (Córdoba windows with flowers), Pexels License",
+  "Pexels photo 29626516 (Empty tables on a terrace in Spain), Pexels License",
+  "Our own page at work, filmed on our site"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "Would you let strangers through this door?",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md) A startling real place first, then a precise reveal. Spain reference: I only had a salad, 977 views in the owner screenshot of 26 December. Test a question at a Spanish front door.",
+ "points": [
+  "In Córdoba, neighbours|open their courtyards.",
+  "Gardens grow|up the walls.",
+  "Festival visits in 2025?|1,023,924."
+ ],
+ "gives": "A reason to plan a May visit to Córdoba, and a question for a bar owner about who could introduce a friend on a quiet night.",
+ "cta": {
+  "title": "When are you empty?",
+  "line": "Write the hour on the site. You get the plan."
+ },
+ "body": "Each May, Córdoba neighbours invite strangers into their courtyards. In 2025 the festival counted 1,023,924 visits.\n\nWho would your regulars invite on a quiet night?\n\nOwn a bar? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.",
+ "tags": "#Córdoba #PatiosDeCórdoba #barowner #hospitality #socialperks",
+ "sources": [
+  "Turismo de Córdoba, EFE and Cordópolis"
+ ],
+ "facts": [
+  "Córdoba tourism: owners open participating courtyards to the public each May.",
+  "EFE and Cordópolis, May 2025: the city counted 1,023,924 courtyard visits across the festival. Not unique people and not one home. Different Córdoba patios illustrate the tradition.",
+  "The last terrace is an illustration of the question for bar owners, not a festival participant.",
+  "https://www.turismodecordoba.org/the-patios-of-cordoba/",
+  "https://efe.com/andalucia/2025-05-19/el-festival-de-los-patios-de-cordoba-concluye-con-record-en-visitas-que-superan-el-millon/",
+  "https://cordopolis.eldiario.es/cordoba-hoy/sociedad/patios-cordoba-marcan-hito-historico-superan-millon-visitas_1_12309442.html"
+ ],
+ "music": "Original SocialPerks score from music3d.py, seed 720915. No voice."
+}

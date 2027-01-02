@@ -409,6 +409,7 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | a massage room, nobody in it | pexels:11774389 | sp-sharkspa, 8 January |
 | a small restaurant, nobody in it | pexels:33846973 | sp-bonobodoor, 9 January |
 | a gift shop | pexels:29989998 | sp-thankyoutrain, 3 January |
+| Blue door of a Córdoba patio; Courtyard gate in Córdoba; Córdoba street with blue pots; Flower pots up a Córdoba wall; Córdoba windows with flowers; Empty tables on a terrace in Spain | pexels:22798478, pexels:13159189, pexels:36767353, pexels:2431829, pexels:8253695, pexels:29626516 | sp-cordobadoors, 9 January |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
