@@ -1,5 +1,5 @@
 {
- "written": "2027-01-02T09:53:54+00:00",
+ "written": "2027-01-02T10:17:50+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -704,10 +704,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 102,
+    "posts": 103,
     "total": 31,
-    "median": 0.0,
-    "at_zero": 85,
+    "median": 0,
+    "at_zero": 86,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -737,8 +737,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 78,
-      "median": 0.0,
+      "posts": 79,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -788,8 +788,8 @@
      },
      {
       "name": "19",
-      "posts": 46,
-      "median": 0.0,
+      "posts": 47,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -867,8 +867,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 76,
-      "median": 0.0,
+      "posts": 77,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -918,8 +918,8 @@
      },
      {
       "name": "11",
-      "posts": 15,
-      "median": 0,
+      "posts": 16,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -1027,9 +1027,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 91,
-    "total": 179,
-    "median": 0,
+    "posts": 92,
+    "total": 181,
+    "median": 0.0,
     "at_zero": 55,
     "best": [
      {
@@ -1060,8 +1060,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 68,
-      "median": 1.0,
+      "posts": 69,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1097,8 +1097,8 @@
      },
      {
       "name": "12",
-      "posts": 52,
-      "median": 0.0,
+      "posts": 53,
+      "median": 0,
       "best": 55,
       "few_posts": false
      },
@@ -1169,8 +1169,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 66,
-      "median": 1.0,
+      "posts": 67,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1289,17 +1289,17 @@
       "few_posts": false
      },
      {
-      "name": "21",
-      "posts": 9,
+      "name": "11",
+      "posts": 7,
       "median": 0,
       "best": 2,
       "few_posts": true
      },
      {
-      "name": "11",
-      "posts": 6,
-      "median": 0.0,
-      "best": 1,
+      "name": "21",
+      "posts": 9,
+      "median": 0,
+      "best": 2,
       "few_posts": true
      },
      {
