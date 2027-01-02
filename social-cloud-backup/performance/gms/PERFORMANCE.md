@@ -37,3 +37,5 @@ OTTIMIZZAZIONE GMS 27 December 2026, 08:45 UTC: best "'I'm fine.' She's not fine
 OTTIMIZZAZIONE GMS 1 January 2027, 08:30 UTC: best "How long should a hug last?" (11 likes) and "The moment they lost Earth." (7 likes; views not read) / worst: 79 of 117 Instagram posts at zero / change: another story of the space series, with film shot on the spot: "Every human is in this photo. Except one." (4 January, 12), tied to You Are Not Alone.
 
 OTTIMIZZAZIONE GMS 1 January 2027, 16:30 UTC: best "How long should a hug last?" (11 likes) and "The moment they lost Earth." (7 likes; views not read) / worst: 82 of 126 Instagram posts at zero / change: a real eruption in the first frame and an animal nobody expects as the answer, two pictures for every line instead of one (5 January, 10: the gophers of Mount St. Helens).
+
+OTTIMIZZAZIONE gms 2027-01-02 04 UTC: best "How long should a hug last?" (11 likes, views not read) / worst: 81 of 126 Instagram posts at zero likes / change: a true fact about the whole planet, one funny line that goes on into the hoodie ("If the Earth has a belly, so can you."), five short lines instead of three.
