@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-11",
+  "title": "This wing began as a kitchen curtain.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 16.5,
+  "caption": "This wing began as a kitchen curtain.\n\nGertrude Rogallo sewed the first one from kitchen curtains. Francis was an engineer. NASA tested their wing for the Gemini capsules, then stayed with parachutes. Hang gliders grew out of it.\n\nPictures and source: NASA Langley.\n\nSources: NASA Langley; Smithsonian Magazine.\n\n#engineering #nasa #hangglider #aviation",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 160",
+  "format": 12,
+  "slot": 2,
+  "sources": [
+    "NASA Langley",
+    "Smithsonian Magazine"
+  ],
+  "footage": [
+    "NASA Destination Tomorrow, episode 4, \"Flexible Wing\" (archive.org, public domain)",
+    "NASA photo LRC-1961-B701_P-04369 (a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Destination Tomorrow, episode 4, \"Flexible Wing\" (archive.org, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

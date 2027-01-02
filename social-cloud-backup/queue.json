@@ -45101,5 +45101,83 @@
       "reel.mp4": "80187604780af6eb036ed0dbcf21550085c7e8af40134c048feea00fa392b88d"
     },
     "reel_qa": "Finished film looked at on 16 moments: words readable and off the subject, Earth, Chimborazo and Greenland are the real places, no faces; sound measured, not listened to 20.8 s 1080x1920 30 fps, mean -16.8 dB, peak -1.4 dB."
+  },
+  {
+    "id": "sin-2027-01-11-2",
+    "brand": "sin",
+    "date": "2027-01-11",
+    "slot": 2,
+    "title": "This wing began as a kitchen curtain.",
+    "folder": "queue/sin/2027-01-11/carousel-2",
+    "sha256": {
+      "carousel.json": "65a5bdd340107bddb924cdca890654c4b77f18834e2fa67742a4e7e0b83b02ae",
+      "slide-01.jpg": "493fba5cfc304c9f3369bf6c0728ef95040acce9a84c1574a2b9c9491f95e410",
+      "slide-02.jpg": "56aeebbd10b725c1d64cf53932df9f624be43d5592a3140c59e36e4343370eda",
+      "slide-03.jpg": "607cf3c1ba28be690f7e2e87f5478bdd5db2d457abf8e700ff1618be0afed082",
+      "slide-04.jpg": "4f3573da10f8a8735b7d481fff0990dfd7715ede480b1eaf2de96fe6c14f3c82",
+      "slide-05.jpg": "b316ae8e58db3f467fe614ca6a4f60129e4a45c4314465163f147ca0ffe9c621"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-2",
+    "reel_sha256": {
+      "reel.mp4": "70ad533e73be563fb912fc2bfc76e742f25515f7142f3c388d71b21bee89b0c7",
+      "reel.json": "08b01f724bdf697f1dc55f531bb631e63f17f46b2d55bf19d241876e04128c1a",
+      "cover.jpg": "b75d576e6936361b1111e1fa4594ee6cc2a041f9bcb5a08b431b3d56067ba581"
+    },
+    "reel_qa": "Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face 16.5 s 1080x1920 30 fps, mean -15.7 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sin-2027-01-11-3",
+    "brand": "sin",
+    "date": "2027-01-11",
+    "slot": 3,
+    "title": "These scratches were cut to save your life.",
+    "folder": "queue/sin/2027-01-11/carousel-3",
+    "sha256": {
+      "carousel.json": "ab617362ca20dc023b6bd4fddfe9f39c1b535a31c6a9c1f4998f3239052ef7e5",
+      "slide-01.jpg": "edd4046cde7c8bfcad87df374e024e5c21531f4bae2064e90754222c0b02dcfe",
+      "slide-02.jpg": "89c6ac1f7682aa81d8e2646040caa8060f2196e21c67836a3eca623940aae25e",
+      "slide-03.jpg": "bb12b0188b96bf07b41695b370e4e6db5feefe1809f504c2086be8905c2842c8",
+      "slide-04.jpg": "4ffe2f4924eff09e14ce992a5da7fb652776632e24f21e567585052444bf9420",
+      "slide-05.jpg": "8d481b73f572da62461456091adbe1f9bb14957c640116c8e1f6a25c85578529"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "d49dbf255a3a9a02cc28e1ebcb5e6df0499b9ab4af1619f8fdceb61e001157f3",
+      "reel.json": "af80b116f22190b2fea2268bfaa7f0ff3ea5a61baddcc94bb63d690da4d30c8e",
+      "cover.jpg": "4c5f8ba6412f7c65efa35a5954aed46b11b39d599630bf37d98e9ada1f372cfb"
+    },
+    "reel_qa": "Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face 15.9 s 1080x1920 30 fps, mean -16.6 dB, peak -1.7 dB."
+  },
+  {
+    "id": "sin-2027-01-11-1",
+    "brand": "sin",
+    "date": "2027-01-11",
+    "slot": 1,
+    "title": "This water gun was built to launch 54 tons.",
+    "folder": "queue/sin/2027-01-11/carousel-1",
+    "sha256": {
+      "carousel.json": "8fbfd1234d3e2e2f9519162bb8e8d8457a5d1dc761b2a38774dddeedf684affa",
+      "slide-01.jpg": "71d1439cdb8ae52685ddbee6dfc204e297d559443c23957a4a74077e64abae05",
+      "slide-02.jpg": "e16551af7521e24b8e3ce765916c0fe496b2e4a6f5574fb8af8d56bf354e24f0",
+      "slide-03.jpg": "9b657c3a69a78b7e70f64ae20c5b04ce556a0174423ce72f1090882fea517332",
+      "slide-04.jpg": "70134837c2a0c2e3299da85b40f9e057b99bf8ebf806b4ba8d2b1f3a6da1850c",
+      "slide-05.jpg": "6d594022f3e39ae557193876d1b67b2d747f01550890a10c900e368bac3fe0ce"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-1",
+    "reel_sha256": {
+      "reel.mp4": "3ebfa54f6958e23ce16c96b2484c8c1cda6bd9ab4a04a7a295be593e1710e10c",
+      "reel.json": "5ee5f95f789852387743744ee53143faffb70eee0adf79185c463554c8fc04b5",
+      "cover.jpg": "9693315d3138067ef6a6239fc8f0fd79b811b11214b113ad34928993859ca5e4"
+    },
+    "reel_qa": "Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face 15.9 s 1080x1920 30 fps, mean -15.0 dB, peak -2.1 dB."
   }
 ]

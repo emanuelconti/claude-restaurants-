@@ -1,0 +1,240 @@
+{
+ "brand": "sin",
+ "title": "This wing began as a kitchen curtain.",
+ "voice": null,
+ "seconds": 16.5,
+ "hook": {
+  "style": "deep",
+  "y": 0.755,
+  "size": 94,
+  "text": "This wing began as|*a kitchen curtain.*",
+  "to": 2.71
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.7,
+   "size": 84,
+   "at": 2.75,
+   "text": "A couple sewed it|*at home, in 1948.*",
+   "to": 5.41
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.45,
+   "text": "NASA tried it for|*landing spaceships.*",
+   "to": 8.11
+  },
+  {
+   "style": "deep",
+   "y": 0.78,
+   "size": 84,
+   "at": 8.15,
+   "text": "It flew. But parachutes|*got the job.*",
+   "to": 10.75
+  },
+  {
+   "style": "deep",
+   "y": 0.13,
+   "size": 84,
+   "at": 12.05,
+   "text": "So people took it|*to the beach.*",
+   "to": 14.36
+  },
+  {
+   "style": "deep",
+   "y": 0.13,
+   "size": 84,
+   "at": 14.4,
+   "text": "Would you|*fly a curtain?*",
+   "to": 16.5
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "cuB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.45,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 1.45,
+   "clip": "cuA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.25,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ],
+   "from": 0.05
+  },
+  {
+   "at": 2.7,
+   "clip": "cuC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0,
+   "speed": 0.95
+  },
+  {
+   "at": 5.4,
+   "photo": "parew.jpg",
+   "path": [
+    [
+     0,
+     0.37,
+     0.5,
+     1.0
+    ],
+    [
+     1.35,
+     0.37,
+     0.46,
+     1.3
+    ]
+   ]
+  },
+  {
+   "at": 6.75,
+   "clip": "cuD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.35,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 8.1,
+   "clip": "cuE.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.87
+  },
+  {
+   "at": 10.8,
+   "clip": "cuH.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.25,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.15
+  },
+  {
+   "at": 12.05,
+   "clip": "cuG.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.3,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.1,
+   "speed": 0.85
+  },
+  {
+   "at": 14.35,
+   "clip": "cuG.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    [
+     2.2,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 2.05,
+   "speed": 0.78
+  }
+ ],
+ "music": {
+  "track": 160,
+  "from": 27.35,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

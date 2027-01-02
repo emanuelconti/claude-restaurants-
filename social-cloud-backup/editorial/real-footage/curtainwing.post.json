@@ -1,0 +1,53 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 2,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-curtainwing/curtainwing-1.jpg",
+  "editorial/sources/2027-01-11-curtainwing/curtainwing-2.jpg",
+  "editorial/sources/2027-01-11-curtainwing/curtainwing-3.jpg",
+  "editorial/sources/2027-01-11-curtainwing/curtainwing-4.jpg",
+  "editorial/sources/2027-01-11-curtainwing/curtainwing-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Destination Tomorrow, episode 4, \"Flexible Wing\" (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Destination Tomorrow, episode 4, \"Flexible Wing\" (archive.org, public domain)",
+  "NASA photo LRC-1961-B701_P-04369 (a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This wing began as a kitchen curtain.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "A couple sewed it|at home, in 1948.",
+  "NASA tried it|for landing spaceships.",
+  "It became|the hang glider."
+ ],
+ "gives": "how an idea nobody wanted for space became a way for everybody to fly",
+ "cta": {
+  "title": "Would you fly a curtain?",
+  "line": "Tell us yes or no."
+ },
+ "body": "Gertrude Rogallo sewed the first one from kitchen curtains. Francis was an engineer. NASA tested their wing for the Gemini capsules, then stayed with parachutes. Hang gliders grew out of it.\n\nPictures and source: NASA Langley.",
+ "tags": "#engineering #nasa #hangglider #aviation",
+ "sources": [
+  "NASA Langley",
+  "Smithsonian Magazine"
+ ],
+ "facts": [
+  "smithsonianmag.com, \"The Paraglider That NASA Could Have Used, but Didn't\": first flying prototype by 1948, sewn by Gertrude from repurposed kitchen curtains, a wind tunnel built at home, patent 1951, tested for Gemini, NASA stayed with parachutes",
+  "images.nasa.gov, LRC-1959-B701_P-04345: conceived to land manned spacecraft softly, embraced by later generations of hang-gliding enthusiasts"
+ ],
+ "music": "Mixkit, free stock music, track 160"
+}

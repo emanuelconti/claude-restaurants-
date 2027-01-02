@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 3,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-scratches/scratches-1.jpg",
+  "editorial/sources/2027-01-11-scratches/scratches-2.jpg",
+  "editorial/sources/2027-01-11-scratches/scratches-3.jpg",
+  "editorial/sources/2027-01-11-scratches/scratches-4.jpg",
+  "editorial/sources/2027-01-11-scratches/scratches-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Destination Tomorrow, episode 4, \"ALDF\" (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Destination Tomorrow, episode 4, \"ALDF\" (archive.org, public domain)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "These scratches were cut to save your life.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "In heavy rain,|tyres can float.",
+  "The brakes|do nothing.",
+  "The grooves|let the water out."
+ ],
+ "gives": "why runways and some roads are full of thin lines, and what to think of in the rain",
+ "cta": {
+  "title": "Ever wondered what they were for?",
+  "line": "Send this to someone who drives."
+ },
+ "body": "It is called hydroplaning: a film of water lifts the tyre off the ground. NASA tested thin grooves that drain it. Washington National had its runway cut in 1967, then highways followed.\n\nPictures and source: NASA Langley.",
+ "tags": "#engineering #nasa #driving #aviation",
+ "sources": [
+  "NASA Langley"
+ ],
+ "facts": [
+  "nasa.gov, NASA Langley 100, From Innovation to Benefit: Langley research of the early 1960s led to grooves cut into runways against skids caused by hydroplaning, at most US airports by 1967, later on main highways across the country",
+  "ntrs.nasa.gov 19680012594: runway 18/36 of Washington National Airport completely grooved in April 1967",
+  "airandspace.si.edu, Grooved Concrete Runway Section: the technique was then applied to highways"
+ ],
+ "music": "Mixkit, free stock music, track 177"
+}

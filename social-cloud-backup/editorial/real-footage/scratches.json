@@ -1,0 +1,256 @@
+{
+ "brand": "sin",
+ "title": "These scratches were cut to save your life.",
+ "voice": null,
+ "seconds": 15.9,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "These scratches were cut|*to save your life.*",
+  "to": 2.71
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.7,
+   "size": 84,
+   "at": 2.75,
+   "text": "In heavy rain, tyres|*can float on water.*",
+   "to": 5.41
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.45,
+   "text": "Then you can brake,|*and nothing happens.*",
+   "to": 8.11
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.15,
+   "text": "So NASA tested grooves.|*The water runs away.*",
+   "to": 10.81
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.85,
+   "text": "First on runways.|*Then on your motorway.*",
+   "to": 13.46
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.5,
+   "text": "Ever wondered|*what they were for?*",
+   "to": 15.9
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "clip": "grA.mp4",
+   "path": [
+    [
+     0,
+     0.54,
+     0.6,
+     1.25
+    ],
+    [
+     2.65,
+     0.54,
+     0.6,
+     1.36
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.65,
+   "clip": "grB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1.03
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 4.65,
+   "clip": "grC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     0.75,
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 5.4,
+   "clip": "grC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.05,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 7.45,
+   "clip": "grC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     0.65,
+     0.5,
+     0.6,
+     1.55
+    ]
+   ],
+   "from": 1.3
+  },
+  {
+   "at": 8.1,
+   "clip": "grF.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 9.5,
+   "clip": "grI.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.25
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.35
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 10.8,
+   "clip": "grE.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.3,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 12.1,
+   "clip": "grH.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     1.35,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 13.45,
+   "clip": "grI.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.45,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 177,
+  "from": 77.35,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

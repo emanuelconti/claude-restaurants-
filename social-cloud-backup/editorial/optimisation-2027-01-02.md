@@ -18,3 +18,13 @@ The owner reported nearly 30,000 views for the gravity hole on 26 December. Keep
 - 8 January slot 9, order 10. A charred trunk gives way to a tower of flowers for someone starting over. White Everything Will Be Okay Sweatshirt.
 
 Both project to 23:17 Singapore under pacing at admission. That time can shift. The sea star in slot 10 on 6 January now projects to 21:17. Compare shares and product visits separately when available. No results yet.
+
+### Sowld, 05 UTC (scheduled "Editor social")
+
+Likes from `performance/OPTIMISATION.md` of 04:34 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **Sowld, model today:** still "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes). Why: a huge test machine nobody has seen, already working in the first frame, with a number the body can feel.
+- **What the last variations did:** the test machines of 1 and 2 January go out from 3 to 9 January, so nothing is known yet. Reels have a median of 1 like over 66 posts, lists 0 over 23.
+- **The one thing changed now: the machine ends in something the viewer has touched.** "This water gun was built to launch 54 tons." (11 January, 1) ends on a tyre, "This wing began as a kitchen curtain." (11 January, 2) on a curtain, "These scratches were cut to save your life." (11 January, 3) on the road they drive on. The first keeps the exact first line of the model; the other two change it. Compare the likes of the three with each other after 13 January.
+- **SocialPerks:** model "I only had a salad." (977 views read on the owner's screenshot, 12 likes); nothing above 2 likes since, 83 of 100 posts at zero. 2 to 8 January are full; nothing made in this run.
+- **Good Message Studio:** model "How long should a hug last?" (11 likes). Its holes stay open because every hoodie rests (rows 159 to 173).

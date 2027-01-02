@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 1,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-watergun/watergun-1.jpg",
+  "editorial/sources/2027-01-11-watergun/watergun-2.jpg",
+  "editorial/sources/2027-01-11-watergun/watergun-3.jpg",
+  "editorial/sources/2027-01-11-watergun/watergun-4.jpg",
+  "editorial/sources/2027-01-11-watergun/watergun-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Destination Tomorrow, episode 4, \"ALDF\" (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Destination Tomorrow, episode 4, \"ALDF\" (archive.org, public domain)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This water gun was built to launch 54 tons.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Zero to 400 km/h|in 120 metres.",
+  "All to test|a plane’s tyre.",
+  "Giant straps|catch it at the end."
+ ],
+ "gives": "how engineers find out if a tyre survives a landing, without risking a plane",
+ "cta": {
+  "title": "Would you ride on it?",
+  "line": "Tell us yes or no."
+ },
+ "body": "A jet of water 46 cm wide hits a steel carriage of 54 tons. Up to 20 g later, a real aircraft tyre touches a real runway surface. NASA used it in Virginia for planes and the Space Shuttle.\n\nPictures and source: NASA Langley.",
+ "tags": "#engineering #nasa #aviation #physics",
+ "sources": [
+  "NASA Langley"
+ ],
+ "facts": [
+  "NASA, Aircraft Landing Dynamics Facility Demonstration (nasa.gov): 54-ton (49-tonne) steel carriage, 18-inch (46 cm) water jet, more than 2,000,000 pounds of thrust, five pairs of arresting tapes of woven nylon; Space Shuttle tyres tested there",
+  "ntrs.nasa.gov 19940022181, Langley technology showcase: maximum carriage speed 220 knots (407 km/h) within a 400 foot (122 m) catapult distance, peak acceleration about 20 g"
+ ],
+ "music": "Mixkit, free stock music, track 165"
+}
