@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-08",
+  "title": "This tunnel was built to freeze planes.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.6,
+  "caption": "This tunnel was built to freeze planes.\n\nIce changes the shape of a wing and steals its lift. In Cleveland, Ohio, a fan, a giant freezer and a spray of tiny drops make that ice on purpose, safely on the ground.\n\nPictures and source: NASA Glenn.\n\nSource: NASA Glenn.\n\n#aviation #engineering #nasa #planes",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 116",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "NASA Glenn"
+  ],
+  "footage": [
+    "NASA Destination Tomorrow, episode 2, \"Icing Research Tunnel\" (archive.org, public domain)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Destination Tomorrow, episode 2, \"Icing Research Tunnel\" (archive.org, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

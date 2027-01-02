@@ -1,0 +1,35 @@
+{
+  "title": "This plane was dropped to call for help.",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "caption": "This plane was dropped to call for help.\n\nSmall planes carry a beacon that should call rescuers through a satellite after a crash. In 2015 NASA dropped three old Cessnas in Virginia to learn when it fails. Nobody was on board.\n\nPictures and source: NASA Langley.\n\nSource: NASA Langley.\n\n#aviation #engineering #nasa #cessna",
+  "photo_sources": [
+    "editorial/sources/2027-01-09-cryforhelp/cryforhelp-1.jpg",
+    "editorial/sources/2027-01-09-cryforhelp/cryforhelp-2.jpg",
+    "editorial/sources/2027-01-09-cryforhelp/cryforhelp-3.jpg",
+    "editorial/sources/2027-01-09-cryforhelp/cryforhelp-4.jpg",
+    "editorial/sources/2027-01-09-cryforhelp/cryforhelp-5.jpg"
+  ],
+  "photo_credits": "NASA TV, \"NASA Crashes Plane to Test Emergency Devices\", 2015 (NASA media, public domain; no endorsement)",
+  "look": "native (owner 21 December 2026)",
+  "date": "2027-01-09",
+  "slot": 16,
+  "format": 12,
+  "layout": "native",
+  "box": "white",
+  "points": [
+    "Two dummies, five rescue beacons.",
+    "Most beacons worked. A few stayed silent.",
+    "NASA dropped three planes to find out why."
+  ],
+  "gives": "that a small plane carries a beacon that calls rescuers by itself, and that somebody checks it the hard way",
+  "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+  "sources": [
+    "NASA Langley"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+ "brand": "sin",
+ "date": "2027-01-08",
+ "slot": 16,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-08-freezetunnel/freezetunnel-1.jpg",
+  "editorial/sources/2027-01-08-freezetunnel/freezetunnel-2.jpg",
+  "editorial/sources/2027-01-08-freezetunnel/freezetunnel-3.jpg",
+  "editorial/sources/2027-01-08-freezetunnel/freezetunnel-4.jpg",
+  "editorial/sources/2027-01-08-freezetunnel/freezetunnel-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Destination Tomorrow, episode 2, \"Icing Research Tunnel\" (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Destination Tomorrow, episode 2, \"Icing Research Tunnel\" (archive.org, public domain)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This tunnel was built to freeze planes.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "It makes|its own icy cloud.",
+  "Tiny drops turn|into ice on the wing.",
+  "They have done it|since 1944."
+ ],
+ "gives": "why a plane is sprayed before it takes off in winter, and who found out",
+ "cta": {
+  "title": "Would you take the window seat?",
+  "line": "Or the aisle?"
+ },
+ "body": "Ice changes the shape of a wing and steals its lift. In Cleveland, Ohio, a fan, a giant freezer and a spray of tiny drops make that ice on purpose, safely on the ground.\n\nPictures and source: NASA Glenn.",
+ "tags": "#aviation #engineering #nasa #planes",
+ "sources": [
+  "NASA Glenn"
+ ],
+ "facts": [
+  "nasa.gov, \"Tunnel Generates Decades of Aircraft Icing Safety Data\": first test 13 September 1944, air down to about -30 F (-34 C), spray nozzles make the cloud, ice reduces lift and increases drag",
+  "asme.org, landmark 117, Icing Research Tunnel: refrigerated tunnel of 1944, spray of 1950"
+ ],
+ "music": "Mixkit, free stock music, track 116"
+}

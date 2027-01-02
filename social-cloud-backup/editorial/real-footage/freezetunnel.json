@@ -1,0 +1,221 @@
+{
+ "brand": "sin",
+ "title": "This tunnel was built to freeze planes.",
+ "voice": null,
+ "seconds": 15.6,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tunnel was built|to *freeze planes.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "It makes its own cloud,|*down to −34°C.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Tiny drops hit the wing|*and freeze.*",
+   "to": 7.7
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.85,
+   "text": "Ice like this|*steals a wing’s lift.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "They have done it here|*since 1944.*",
+   "to": 13.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.25,
+   "text": "Would you take|*the window seat?*",
+   "to": 15.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "icA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 2.55,
+   "clip": "icB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 1.15,
+   "speed": 0.88
+  },
+  {
+   "at": 5.15,
+   "clip": "icC1.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 6.45,
+   "clip": "icC2.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 7.75,
+   "clip": "icD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 9.05,
+   "clip": "icF.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 10.35,
+   "clip": "icG.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.8
+  },
+  {
+   "at": 13.15,
+   "clip": "icZ.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.55
+  }
+ ],
+ "music": {
+  "track": 116,
+  "from": 38.9,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

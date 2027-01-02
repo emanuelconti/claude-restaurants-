@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-09",
+  "title": "This plane was dropped to call for help.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.6,
+  "caption": "This plane was dropped to call for help.\n\nSmall planes carry a beacon that should call rescuers through a satellite after a crash. In 2015 NASA dropped three old Cessnas in Virginia to learn when it fails. Nobody was on board.\n\nPictures and source: NASA Langley.\n\nSource: NASA Langley.\n\n#aviation #engineering #nasa #cessna",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 118",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "NASA Langley"
+  ],
+  "footage": [
+    "NASA TV, \"NASA Crashes Plane to Test Emergency Devices\", 2015"
+  ],
+  "credits": [
+    {
+      "by": "NASA TV, \"NASA Crashes Plane to Test Emergency Devices\", 2015",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+ "brand": "sin",
+ "title": "This tunnel was built to keep planes falling.",
+ "voice": null,
+ "seconds": 15.6,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tunnel was built|to *keep planes falling.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.65,
+   "text": "The wind blows up.|*In goes a plane.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.64,
+   "size": 84,
+   "at": 5.25,
+   "text": "It spins and spins,|*and never lands.*",
+   "to": 7.7
+  },
+  {
+   "style": "deep",
+   "y": 0.66,
+   "size": 84,
+   "at": 7.85,
+   "text": "A tiny parachute|*stops the spin.*",
+   "to": 10.3
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.45,
+   "text": "Almost every US warplane|*since WWII was tested here.*",
+   "to": 13.1
+  },
+  {
+   "style": "deep",
+   "y": 0.66,
+   "size": 84,
+   "at": 13.25,
+   "text": "Would you *jump in?*",
+   "to": 15.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "spA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.55,
+   "clip": "spE.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 3.85,
+   "clip": "spB.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.5,
+   "speed": 0.85
+  },
+  {
+   "at": 5.15,
+   "clip": "spC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.72
+  },
+  {
+   "at": 7.75,
+   "clip": "spD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 10.35,
+   "clip": "spH.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.57
+  },
+  {
+   "at": 11.75,
+   "clip": "spI.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0,
+   "speed": 0.95
+  },
+  {
+   "at": 13.15,
+   "clip": "spD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     2.5,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.4
+  }
+ ],
+ "music": {
+  "track": 110,
+  "from": 0.4,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

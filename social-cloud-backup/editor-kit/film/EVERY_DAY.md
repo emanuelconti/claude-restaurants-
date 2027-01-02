@@ -335,11 +335,11 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 **Facts read in two places on 1 January, photographs still to find** (none on Pexels that shows the very thing): the Falkirk Wheel (24 m, half a turn with about the power of eight kettles, five and a half minutes), Akashi Kaikyo (a metre longer after the earthquake of 1995), the Verrazzano (towers 41 mm farther apart at the top than at the foot), the Lærdal tunnel (24.5 km, three blue caves against sleep), the Buddha of Leshan (713 to 803, to calm the rivers), the escalators of Hong Kong (800 m, they change direction at ten), Jantar Mantar (27 m high, it tells the time to two seconds).
 **Ideas, nothing read yet:** the glass bridge hit with hammers (Zhangjiajie), the museum drawn with software for fighter jets (Bilbao), the pool made of bubbles (Beijing), the temple that hangs on a cliff (Datong), the building with a door for the dragon (Hong Kong), the iron that does not rust (Delhi), the machine left under the sea (Channel Tunnel), the power station with a ski slope (Copenhagen: one photograph, Pexels 18947202), the barrier that lies on the river bed (Thames: Pexels 12635016), the lift for ships, the river on a bridge, the town under its own ground.
 
-Told on 6 January, slot 16: the wing of Skylab opened with a rope (1973).
+Told on 6 January, slot 16: the wing of Skylab opened with a rope (1973). 7, 8 and 9 January, slot 16: the spin tunnel, the icing tunnel, the Cessna dropped to test its rescue beacon.
 
 Machines of NASA, found on 31 December and not told yet (the facts are to be read again in two places): the plane with its wings on backwards (X-29); the space water system that gives back 98% of what the crew sweats and breathes out; the tile one can hold
-by its corners while its heart glows (shuttle tile); the solid that is almost only air (aerogel); the robot that jumps because it has no wheels (Hedgehog, PIA18536, one photograph); the robot that folds like paper (A-PUFFER, PIA23793, PIA23794); the wind
-tunnel that makes ice since 1944 (Glenn, Ohio); the rocket that saves the crew from the rocket (Orion pad abort). To avoid: the space treadmill (the face of a living person is on it).
+by its corners while its heart glows (shuttle tile); the solid that is almost only air (aerogel); the robot that jumps because it has no wheels (Hedgehog, PIA18536, one photograph); the robot that folds like paper (A-PUFFER, PIA23793, PIA23794); 
+the rocket that saves the crew from the rocket (Orion pad abort). To avoid: the space treadmill (the face of a living person is on it).
 
 ### Good Message Studio
 

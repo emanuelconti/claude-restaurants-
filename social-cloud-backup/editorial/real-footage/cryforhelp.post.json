@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-09",
+ "slot": 16,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-09-cryforhelp/cryforhelp-1.jpg",
+  "editorial/sources/2027-01-09-cryforhelp/cryforhelp-2.jpg",
+  "editorial/sources/2027-01-09-cryforhelp/cryforhelp-3.jpg",
+  "editorial/sources/2027-01-09-cryforhelp/cryforhelp-4.jpg",
+  "editorial/sources/2027-01-09-cryforhelp/cryforhelp-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA TV, \"NASA Crashes Plane to Test Emergency Devices\", 2015",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA TV, \"NASA Crashes Plane to Test Emergency Devices\", 2015"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plane was dropped to call for help.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Two dummies,|five rescue beacons.",
+  "Most beacons worked.|A few stayed silent.",
+  "NASA dropped three planes|to find out why."
+ ],
+ "gives": "that a small plane carries a beacon that calls rescuers by itself, and that somebody checks it the hard way",
+ "cta": {
+  "title": "Would you fly a small plane?",
+  "line": "Tell us below."
+ },
+ "body": "Small planes carry a beacon that should call rescuers through a satellite after a crash. In 2015 NASA dropped three old Cessnas in Virginia to learn when it fails. Nobody was on board.\n\nPictures and source: NASA Langley.",
+ "tags": "#aviation #engineering #nasa #cessna",
+ "sources": [
+  "NASA Langley"
+ ],
+ "facts": [
+  "space.com 30381, August 2015: dropped from 100 feet (30 metres), last of three Cessna 172",
+  "avweb.com, \"NASA Completes ELT Crash Tests\": five beacons, two dummies, cameras and sensors",
+  "ntrs.nasa.gov 20160009372: most beacon systems worked, some did not activate, for some no cause was found"
+ ],
+ "music": "Mixkit, free stock music, track 118"
+}

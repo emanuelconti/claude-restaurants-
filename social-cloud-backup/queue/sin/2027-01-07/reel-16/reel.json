@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-07",
+  "title": "This tunnel was built to keep planes falling.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.61,
+  "caption": "This tunnel was built to keep planes falling.\n\nA spin can kill a pilot. So since 1941, engineers in Virginia have thrown scale models into a wind that blows upwards, and watched how each one spins and how it recovers.\n\nPictures and source: NASA Langley.\n\nSource: NASA Langley.\n\n#aviation #engineering #nasa #windtunnel",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 110",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "NASA Langley"
+  ],
+  "footage": [
+    "NASA Destination Tomorrow, episode 11, \"Spin Tunnel\" (archive.org, public domain)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Destination Tomorrow, episode 11, \"Spin Tunnel\" (archive.org, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

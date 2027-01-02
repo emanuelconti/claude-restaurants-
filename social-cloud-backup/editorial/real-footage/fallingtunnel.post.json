@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-07",
+ "slot": 16,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-07-fallingtunnel/fallingtunnel-1.jpg",
+  "editorial/sources/2027-01-07-fallingtunnel/fallingtunnel-2.jpg",
+  "editorial/sources/2027-01-07-fallingtunnel/fallingtunnel-3.jpg",
+  "editorial/sources/2027-01-07-fallingtunnel/fallingtunnel-4.jpg",
+  "editorial/sources/2027-01-07-fallingtunnel/fallingtunnel-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Destination Tomorrow, episode 11, \"Spin Tunnel\" (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Destination Tomorrow, episode 11, \"Spin Tunnel\" (archive.org, public domain)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This tunnel was built to keep planes falling.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "The wind blows|straight up.",
+  "The plane spins|and never lands.",
+  "A tiny parachute|stops the spin."
+ ],
+ "gives": "how engineers learn to save a plane that spins out of control, without a pilot inside",
+ "cta": {
+  "title": "Would you jump in?",
+  "line": "Tell us yes or no."
+ },
+ "body": "A spin can kill a pilot. So since 1941, engineers in Virginia have thrown scale models into a wind that blows upwards, and watched how each one spins and how it recovers.\n\nPictures and source: NASA Langley.",
+ "tags": "#aviation #engineering #nasa #windtunnel",
+ "sources": [
+  "NASA Langley"
+ ],
+ "facts": [
+  "nasa.gov, 2021, \"Vertical Spin Tunnel Celebrates 80 Years of Research\": first tests 1941, models launched by hand into a rising airstream, more than 600 projects, nearly every US military aircraft designed since World War II",
+  "nasa.gov, 20-Foot Vertical Spin Tunnel: free-flying scaled models, air up to 85 feet a second",
+  "ntrs.nasa.gov 20050019257 and 20050029457: the parachute that stops a spin, its size measured on models in this tunnel"
+ ],
+ "music": "Mixkit, free stock music, track 110"
+}
