@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-11",
+  "title": "This merry-go-round was built for spaceships.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.1,
+  "caption": "This merry-go-round was built for spaceships.\n\nThis centrifuge at NASA Goddard swings up to 2.5 tons, with two motors of 1,250 horsepower each. Hubble’s new parts rode it before the last repair mission, more gently than its limit of 30 g.\n\nPictures and source: NASA.\n\nSource: NASA.\n\n#nasa #hubble #engineering #space #physics",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 185",
+  "format": 12,
+  "slot": 8,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA Goddard, \"Spacecraft Chamber of Horrors\", 2008 (GSFC_20080617_HST_m10239)"
+  ],
+  "credits": [
+    {
+      "by": "NASA Goddard, \"Spacecraft Chamber of Horrors\", 2008 (GSFC_20080617_HST_m10239)",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

@@ -50,3 +50,13 @@ Likes from `performance/OPTIMISATION.md` of 08:17 UTC; views after 26 December a
 ### GMS, 7 January slot 9
 
 “Why do these birds move in sync?” opens on two pūteketeke in New Zealand. Keep the question about closeness from “How long should a hug last?” (11 Instagram interactions) and change the gesture to a courtship display. “Hold a hand. It hurts less.” had eight interactions in the 07:01 UTC report. The common theme is a hypothesis. Test whether “For the one who knows your rhythm” leads to shares and visits to the black You Are Not Alone Hoodie. Projected 23:17 Singapore at admission, ninth of nine. No results yet.
+
+### Sowld, 13 UTC (scheduled "Editor social")
+
+Likes from `performance/OPTIMISATION.md` of 12:30 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **Sowld, model today:** still "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes), then "This plane was built to leak." 17 and "This truck was built to be slower than you." 13. Why: a real thing does something strange in the first frame.
+- **What the last variations did:** the films made on 1 and 2 January go out from 3 to 11 January, so nothing is known yet. Reels have a median of 1 like over 70 posts, lists 0 over 23.
+- **The one thing changed now: something familiar with an impossible job.** A cup ("This cup was built to work without gravity.", 11 January, 7), a merry-go-round ("This merry-go-round was built for spaceships.", 8), passengers ("These passengers were built to crash.", 9), instead of a machine nobody can name. Same form, length and closing question. Compare with slots 1 to 6 of the same day after 13 January.
+- **SocialPerks:** model "I only had a salad." (977 views on the owner's screenshot, 12 likes); nothing above 2 likes since, 87 of 104 posts at zero. 2 to 8 January are full: nothing made in this run.
+- **Good Message Studio:** model "How long should a hug last?" (11 likes). Its holes stay open because no clear hoodie has rested (row 180).

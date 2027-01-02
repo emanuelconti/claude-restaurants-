@@ -1,0 +1,50 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 7,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-spacecup/spacecup-1.jpg",
+  "editorial/sources/2027-01-11-spacecup/spacecup-2.jpg",
+  "editorial/sources/2027-01-11-spacecup/spacecup-3.jpg",
+  "editorial/sources/2027-01-11-spacecup/spacecup-4.jpg",
+  "editorial/sources/2027-01-11-spacecup/spacecup-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA TV, \"Open Science: Space Coffee Cup\", 2016",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA TV, \"Open Science: Space Coffee Cup\", 2016"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This cup was built to work without gravity.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "In orbit,|a drink floats away.",
+  "One sharp corner|leads it to your lips.",
+  "The first one:|plastic and tape."
+ ],
+ "gives": "how you drink from an open cup in space, and who made the first one",
+ "cta": {
+  "title": "Would you take a sip?",
+  "line": "Tell us what you would drink first."
+ },
+ "body": "The liquid climbs along a sharp corner of the cup, because in orbit surface tension wins. An astronaut made the first one on board in 2008, from plastic sheet and tape. The filling is shown four times faster.\n\nPictures and source: NASA.",
+ "tags": "#space #nasa #physics #coffee #engineering",
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "facts": [
+  "airandspace.si.edu, \"Cup, Coffee, STS-126\" (A20231164000): the first prototype made by an astronaut on the International Space Station in November 2008 from Mylar sheeting and Kapton tape",
+  "earthsky.org, video zero gravity coffee cup: a sharp interior corner; capillary forces send the fluid along the channel to the lips",
+  "patent US8074827, 2011: beverage cup for weightless environments",
+  "the mark \"4 X\" of the original stands beside the filling cup: it is speeded up, the caption says so"
+ ],
+ "music": "Mixkit, free stock music, track 167"
+}

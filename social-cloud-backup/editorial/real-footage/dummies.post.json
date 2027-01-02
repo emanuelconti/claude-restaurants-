@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 9,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-dummies/dummies-1.jpg",
+  "editorial/sources/2027-01-11-dummies/dummies-2.jpg",
+  "editorial/sources/2027-01-11-dummies/dummies-3.jpg",
+  "editorial/sources/2027-01-11-dummies/dummies-4.jpg",
+  "editorial/sources/2027-01-11-dummies/dummies-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Langley, \"Life at the Lab: Dummies Crash Planes!\", 2018 (LRC_2018_B701_V_LATL_Ep02)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Langley, \"Life at the Lab: Dummies Crash Planes!\", 2018 (LRC_2018_B701_V_LATL_Ep02)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "These passengers were built to crash.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Ten of them fell|in a slice of a plane.",
+  "Sensors inside feel|what a body would.",
+  "The dangerous part:|under half a second."
+ ],
+ "gives": "what crash test dummies do so that people can walk away from a plane",
+ "cta": {
+  "title": "Would you sit next to one?",
+  "line": "Tell us: window or aisle?"
+ },
+ "body": "In 2017 NASA dropped ten dummies from 14 feet (4.3 metres) in a slice of a real plane. The seats held, and the loads pointed to a low risk of severe injury.\n\nPictures and source: NASA.",
+ "tags": "#nasa #aviation #engineering #planes #science",
+ "sources": [
+  "NASA",
+  "Digital Trends"
+ ],
+ "facts": [
+  "nasa.gov, 24 March 2017, \"NASA and FAA put dummies and baggage to the test for airplane safety\": ten dummies, 14 feet, 30 feet per second, the seats held up, low likelihood of severe injury",
+  "digitaltrends.com, NASA crash test dummies: packed with sensors, injury happens within one to four tenths of a second"
+ ],
+ "music": "Mixkit, free stock music, track 178"
+}

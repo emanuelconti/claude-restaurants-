@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-11",
+  "title": "This cup was built to work without gravity.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.12,
+  "caption": "This cup was built to work without gravity.\n\nThe liquid climbs along a sharp corner of the cup, because in orbit surface tension wins. An astronaut made the first one on board in 2008, from plastic sheet and tape. The filling is shown four times faster.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#space #nasa #physics #coffee #engineering",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 167",
+  "format": 12,
+  "slot": 7,
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ],
+  "footage": [
+    "NASA TV, \"Open Science: Space Coffee Cup\", 2016"
+  ],
+  "credits": [
+    {
+      "by": "NASA TV, \"Open Science: Space Coffee Cup\", 2016",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

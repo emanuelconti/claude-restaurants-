@@ -1,0 +1,174 @@
+{
+ "brand": "sin",
+ "title": "This cup was built to work without gravity.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "ink",
+  "y": 0.145,
+  "size": 94,
+  "text": "This cup was built|*to work without gravity.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "In orbit, a drink|*floats away in a ball.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 5.55,
+   "text": "So one sharp corner|*leads it to your lips.*",
+   "to": 8.2
+  },
+  {
+   "style": "ink",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "An astronaut made the first|*from plastic and tape.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.74,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you|*take a sip?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "cpA.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.25,
+   "speed": 0.62
+  },
+  {
+   "at": 2.7,
+   "clip": "cpC.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.34,
+     1.48
+    ],
+    [
+     1.6,
+     0.48,
+     0.34,
+     1.5
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 4.08,
+   "clip": "cpC.mp4",
+   "path": [
+    [
+     0,
+     0.48,
+     0.4,
+     1.3
+    ],
+    [
+     1.4,
+     0.48,
+     0.4,
+     1.34
+    ]
+   ],
+   "from": 2.95
+  },
+  {
+   "at": 5.45,
+   "clip": "cpB.mp4",
+   "path": [
+    [
+     0,
+     0.32,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.34,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.9
+  },
+  {
+   "at": 8.25,
+   "clip": "cpA.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.1
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 1.9,
+   "speed": 0.4
+  },
+  {
+   "at": 11.05,
+   "clip": "cpB.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.05
+    ],
+    [
+     3.0,
+     0.32,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 4.4
+  }
+ ],
+ "music": {
+  "track": 167,
+  "from": 71.25,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

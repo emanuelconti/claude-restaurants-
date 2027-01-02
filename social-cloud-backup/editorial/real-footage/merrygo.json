@@ -1,0 +1,162 @@
+{
+ "brand": "sin",
+ "title": "This merry-go-round was built for spaceships.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This merry-go-round|*was built for spaceships.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "It’s 36 metres wide.|*Spaceship parts ride it.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "At full speed, things weigh|*up to 30 times more.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Hubble’s new parts rode it|*before their launch.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you|*take one turn?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "cgA.mp4",
+   "path": [
+    [
+     0,
+     0.3,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.42,
+   "speed": 0.48,
+   "grade": "bright"
+  },
+  {
+   "at": 2.7,
+   "clip": "cgB.mp4",
+   "path": [
+    [
+     0,
+     0.66,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.72,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.3,
+   "speed": 0.75,
+   "grade": "bright"
+  },
+  {
+   "at": 5.45,
+   "clip": "cgC.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.03,
+   "speed": 0.66,
+   "grade": "bright"
+  },
+  {
+   "at": 8.25,
+   "clip": "cgD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.75,
+   "speed": 0.55
+  },
+  {
+   "at": 11.05,
+   "clip": "cgC.mp4",
+   "path": [
+    [
+     0,
+     0.28,
+     0.5,
+     1.0
+    ],
+    [
+     3.1,
+     0.72,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.65,
+   "speed": 0.42,
+   "grade": "bright"
+  }
+ ],
+ "music": {
+  "track": 185,
+  "from": 60.25,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
