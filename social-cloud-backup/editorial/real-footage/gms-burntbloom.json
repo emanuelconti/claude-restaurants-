@@ -1,0 +1,254 @@
+{
+ "brand": "gms",
+ "title": "This blackened trunk can bloom again.",
+ "voice": null,
+ "seconds": 19.5,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This blackened trunk|can *bloom again.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "Australian grass trees|can *survive fire.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "Fresh leaves|*grow back.*",
+   "to": 7.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.25,
+   "text": "Then a spike|of *tiny flowers.*",
+   "to": 9.95
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.1,
+   "text": "It can stand over|*two metres tall.*",
+   "to": 12.85
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.0,
+   "text": "For a friend|*starting over.*",
+   "to": 15.9
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "grasstrunks.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.58,
+     1.35
+    ],
+    [
+     1.35,
+     0.54,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 1.2,
+   "photo": "grassfire.jpg",
+   "path": [
+    [
+     0.0,
+     0.41,
+     0.59,
+     1.25
+    ],
+    [
+     1.35,
+     0.49,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "grassblack.jpg",
+   "path": [
+    [
+     0.0,
+     0.335,
+     0.56,
+     1.14
+    ],
+    [
+     1.45,
+     0.44,
+     0.51,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 3.8,
+   "photo": "grasstrunks.jpg",
+   "path": [
+    [
+     0.0,
+     0.61,
+     0.49,
+     1.04
+    ],
+    [
+     1.45,
+     0.62,
+     0.41,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 5.15,
+   "photo": "grassbud.jpg",
+   "path": [
+    [
+     0.0,
+     0.54,
+     0.66,
+     1.5
+    ],
+    [
+     2.1,
+     0.48,
+     0.52,
+     1.04
+    ]
+   ]
+  },
+  {
+   "at": 7.15,
+   "photo": "grassbees.jpg",
+   "path": [
+    [
+     0.0,
+     0.56,
+     0.5,
+     1.12
+    ],
+    [
+     1.53,
+     0.68,
+     0.48,
+     1.24
+    ]
+   ]
+  },
+  {
+   "at": 8.57,
+   "photo": "grassbloom.jpg",
+   "path": [
+    [
+     0.0,
+     0.51,
+     0.45,
+     1.22
+    ],
+    [
+     1.53,
+     0.49,
+     0.51,
+     1.01
+    ]
+   ]
+  },
+  {
+   "at": 10.0,
+   "photo": "grassshaft.jpg",
+   "path": [
+    [
+     0.0,
+     0.505,
+     0.49,
+     1.03
+    ],
+    [
+     3.0,
+     0.493,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 12.9,
+   "photo": "hoodie-reviewed-dec05-17.jpg",
+   "path": [
+    [
+     0,
+     0.465,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.473,
+     0.51,
+     1.027
+    ]
+   ]
+  },
+  {
+   "at": 16.0,
+   "clip": "shop-reviewed-dec05-17.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "cover": 0.8,
+ "gives": "Show how Australian grass trees can flower after fire. Remind somebody that a hard season can be followed by new growth.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md) “If your friend has been quiet lately” (225 views, the best of Good Message Studio): one small thing to do for a friend, no pressure. Local Australian subject. Compare the animal close-up with This baby eagle has never flown (30 YouTube views, 1 January) and the personal turn with How long should a hug last? (11 Instagram interactions).",
+ "link": "For a friend|*starting over.*",
+ "format": 12,
+ "music": {
+  "brand": "gms",
+  "seed": 7453,
+  "beat": 0.545,
+  "gain": 0.6
+ },
+ "sources": [
+  "https://anpsa.org.au/plant_profiles/xanthorrhoea-australis/",
+  "https://resources.austplants.com.au/plant/xanthorrhoea-australis/",
+  "https://goodmessagestudio.com/products/everything-will-be-okay-sweatshirt"
+ ]
+}

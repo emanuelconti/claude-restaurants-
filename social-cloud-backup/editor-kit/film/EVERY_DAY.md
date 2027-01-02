@@ -343,6 +343,8 @@ the rocket that saves the crew from the rocket (Orion pad abort). To avoid: the 
 
 ### Good Message Studio
 
+**Queued for 6 January, slot 11 and 8 January, slot 9.** The Australian fiddler crab’s courtship wave and the grass tree that flowers after fire.
+
 **Told on 6 January, slot 10.** A Linckia arm regenerates a new sea star, the comet stage.
 
 **Two dates that sell, and until when they may be named** (the shop says 5 to 11 days to Singapore, up to 21 in busy weeks; its parcels leave from China, where the same holiday is coming): **Chinese New Year, 6 February 2027**, for who orders by 15 January; **Valentine’s Day, 14 February**, for who orders by about 22 January. After those days no film and no caption ties a hoodie to that day, and nobody ever promises an arrival date. For Chinese New Year only red, pink and bright colours, never black, white or navy. The article of 1 January on the shop’s blog has the customs and their sources.

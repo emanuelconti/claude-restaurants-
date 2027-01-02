@@ -9,3 +9,12 @@ Likes from `performance/OPTIMISATION.md` of 00:37 UTC; views after 26 December a
 - **The one thing changed now: planes.** Two of the three posts with most likes have something to do with flying, so the three test machines of this run test planes, which everybody has sat in: "This tunnel was built to keep planes falling." (7 January, 16), "This tunnel was built to freeze planes." (8 January, 16), "This plane was dropped to call for help." (9 January, 16). Same first line and closing question. Compare their likes with the animals and buildings of the same three days after 11 January.
 - **SocialPerks:** model "I only had a salad." (977 views read on the owner's screenshot, 12 likes); nothing above 2 likes since, 83 of 100 posts at zero. 2 to 8 January are full, so nothing was made in this run.
 - **Good Message Studio:** model "How long should a hug last?" (11 likes). The holes of 2 and 3 January stay open because every hoodie rests (rows 159 to 171).
+
+### GMS, 2 January, two Australian stories
+
+The owner reported nearly 30,000 views for the gravity hole on 26 December. Keep the surprising close-up, then turn to a particular friend as in the quiet friend film (225 views on the December grid). The 1 January report puts the hug question at 11 Instagram interactions against a median of zero. The baby eagle reached 30 YouTube views. These measures come from different audiences.
+
+- 6 January slot 11, order 11. A giant claw next to a tiny one becomes a reason to love a quirk. Black Imperfection Is Natural Hoodie.
+- 8 January slot 9, order 10. A charred trunk gives way to a tower of flowers for someone starting over. White Everything Will Be Okay Sweatshirt.
+
+Both project to 23:17 Singapore under pacing at admission. That time can shift. The sea star in slot 10 on 6 January now projects to 21:17. Compare shares and product visits separately when available. No results yet.

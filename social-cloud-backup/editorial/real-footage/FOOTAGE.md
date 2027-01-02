@@ -690,3 +690,20 @@ Mixkit clips with the 1080p file of the free licence (the 1080p test, clip pages
   - `NasaDestinationTomorrow-Dt2-IcingResearchTunnel`, `NASADT2-IcingResearchTunnel.mpg`, used by sin-freezetunnel (8 January, 16): the giant red fan 110.1 to 113, spray filling the tunnel 135 to 138.6 and 160.2 to 163.2, a wing clean 121 to 122.4 and white 130.2 to 132.2, feathers of ice 275 to 277.4, a wing iced in flight 164 to 166.6, an airliner against the sun 368.5 to 370.9. Free: drops on a blue surface 152 to 158. Faces in between.
 - **A Cessna 172 dropped from 30 metres, August 2015** (`nasa_tv-NASA_Crashes_Plane_to_Test_Emergency_Devices`, HD.mov, 720 lines, 60 pictures a second), used by sin-cryforhelp (9 January, 16): hanging 0.2 to 2.6, the fall and the impact 3.6 to 6.4 (x .57 to .45), the nose in the ground 5.2 to 7.6 (x .43, closer .7), the wreck from 9 on.
 - Looked at on 2 January and left out: Goddard's centrifuge (`GMM-10239`, 41 to 58): dark, the arm hardly seems to move, a man explains it in front.
+
+### Good Message Studio, Australian wildlife, 2 January 2027
+
+**This crab flirts with one giant claw.** 6 January, slot 11. Austruca perplexa. CC0 iNaturalist photo IDs in shot order are 363617044, 449313475, 614721877, 358739481, 614722084, 705187312, 705187420, 363617044. Different specimens illustrate the sequence. GMS owns the final product photograph and matching shop capture. Original instrumental music from the kit, seed 7375.
+
+- https://researchportalplus.anu.edu.au/en/publications/a-conspicuous-courtship-signal-in-the-fiddler-crab-uca-perplexa-f/
+- https://openresearch-repository.anu.edu.au/bitstreams/a32ac20d-42c9-448a-9558-b6dcc0115943/download
+- https://www.sciencedirect.com/science/article/pii/S0003347205002691
+- https://goodmessagestudio.com/products/imperfection-is-natural-hoodie
+
+**This blackened trunk can bloom again.** 8 January, slot 9. Xanthorrhoea australis. CC0 iNaturalist photo IDs in shot order are 81289814, 713013381, 419198203, 81289814, 419198174, 444174276, 588700054, 444174234. Different specimens illustrate the sequence. GMS owns the final product photograph and matching shop capture. Original instrumental music from the kit, seed 7453.
+
+- https://anpsa.org.au/plant_profiles/xanthorrhoea-australis/
+- https://resources.austplants.com.au/plant/xanthorrhoea-australis/
+- https://goodmessagestudio.com/products/everything-will-be-okay-sweatshirt
+
+For both films I checked two sets of three frames per encoded shot, the profile crop, print, shop page and companion images. I decoded the full stereo audio and reviewed a mono playback of both tracks. Loudness was -13.97 and -14.02 LUFS respectively.

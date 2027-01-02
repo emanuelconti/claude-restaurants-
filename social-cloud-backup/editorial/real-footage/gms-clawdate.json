@@ -1,0 +1,255 @@
+{
+ "brand": "gms",
+ "title": "This crab flirts with one giant claw.",
+ "voice": null,
+ "seconds": 19.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This crab flirts with|*one giant claw.*",
+  "to": 2.4
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.55,
+   "text": "Look closely.|The other is *tiny.*",
+   "to": 5.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.15,
+   "text": "He lifts the big one|*slowly.*",
+   "to": 7.7
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.85,
+   "text": "Then drops it *fast.*",
+   "to": 9.75
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.9,
+   "text": "That’s an invitation|*to his burrow.*",
+   "to": 12.45
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.6,
+   "text": "For the one who loves|*your quirks.*",
+   "to": 15.5
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "fidup.jpg",
+   "path": [
+    [
+     0.0,
+     0.43,
+     0.49,
+     1.32
+    ],
+    [
+     1.35,
+     0.47,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 1.2,
+   "photo": "fidface.jpg",
+   "path": [
+    [
+     0.0,
+     0.43,
+     0.5,
+     1.0
+    ],
+    [
+     1.35,
+     0.48,
+     0.5,
+     1.09
+    ]
+   ]
+  },
+  {
+   "at": 2.45,
+   "photo": "fidlow.jpg",
+   "path": [
+    [
+     0.0,
+     0.49,
+     0.55,
+     1.52
+    ],
+    [
+     1.4,
+     0.49,
+     0.5,
+     1.34
+    ]
+   ]
+  },
+  {
+   "at": 3.75,
+   "photo": "fidtwo.jpg",
+   "path": [
+    [
+     0.0,
+     0.535,
+     0.51,
+     1.24
+    ],
+    [
+     1.4,
+     0.54,
+     0.5,
+     1.03
+    ]
+   ]
+  },
+  {
+   "at": 5.05,
+   "photo": "fidhigh.jpg",
+   "path": [
+    [
+     0.0,
+     0.57,
+     0.45,
+     1.34
+    ],
+    [
+     1.45,
+     0.54,
+     0.49,
+     1.56
+    ]
+   ]
+  },
+  {
+   "at": 6.4,
+   "photo": "fidwave.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.41,
+     1.15
+    ],
+    [
+     1.45,
+     0.48,
+     0.36,
+     1.31
+    ]
+   ]
+  },
+  {
+   "at": 7.75,
+   "photo": "fidend.jpg",
+   "path": [
+    [
+     0.0,
+     0.455,
+     0.37,
+     1.28
+    ],
+    [
+     2.15,
+     0.465,
+     0.4,
+     1.17
+    ]
+   ]
+  },
+  {
+   "at": 9.8,
+   "photo": "fidup.jpg",
+   "path": [
+    [
+     0.0,
+     0.49,
+     0.46,
+     1.02
+    ],
+    [
+     2.8,
+     0.51,
+     0.53,
+     1.09
+    ]
+   ]
+  },
+  {
+   "at": 12.5,
+   "photo": "hoodie-reviewed-dec05-8.jpg",
+   "path": [
+    [
+     0,
+     0.555,
+     0.515,
+     1.06
+    ],
+    [
+     3.2,
+     0.543,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 15.6,
+   "clip": "shop-reviewed-dec05-8.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "cover": 0.8,
+ "gives": "Spot the mismatch that lets a fiddler crab wave to a mate. Give a friend a reason to like the feature that makes them different.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md) “If your friend has been quiet lately” (225 views, the best of Good Message Studio): one small thing to do for a friend, no pressure. Local Australian subject. Compare the animal close-up with This baby eagle has never flown (30 YouTube views, 1 January) and the personal turn with How long should a hug last? (11 Instagram interactions).",
+ "link": "For the one who loves|*your quirks.*",
+ "format": 12,
+ "music": {
+  "brand": "gms",
+  "seed": 7375,
+  "beat": 0.466,
+  "gain": 0.6
+ },
+ "sources": [
+  "https://researchportalplus.anu.edu.au/en/publications/a-conspicuous-courtship-signal-in-the-fiddler-crab-uca-perplexa-f/",
+  "https://openresearch-repository.anu.edu.au/bitstreams/a32ac20d-42c9-448a-9558-b6dcc0115943/download",
+  "https://www.sciencedirect.com/science/article/pii/S0003347205002691",
+  "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie"
+ ]
+}
