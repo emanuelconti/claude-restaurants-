@@ -150,6 +150,25 @@ class FilmKit(unittest.TestCase):
         self.assertEqual(spec['shots'][1]['speed'], .5)
         self.assertEqual(load('film').clips_of(spec), ['4151', '52109', '7', 'egC'])
 
+    def test_hoodie_rest_follows_the_filmed_replacement_and_drawn_shop_ending(self):
+        photos = load('photos')
+        post = dict(cards=['old'])
+        plan = dict(shots=[dict(photo='hoodie-new.jpg'), dict(clip='shop-new.mp4')])
+        self.assertEqual(photos.hoodie_keys(plan, post), {'new'})
+        drawn = dict(shots=[dict(photo='drawing.jpg'), dict(clip='shop-new.mp4')])
+        self.assertEqual(photos.hoodie_keys(drawn), {'new'})
+        legacy = dict(shots=[dict(photo='hoodie-one.jpg')])
+        self.assertEqual(photos.hoodie_keys(legacy, dict(cards=['one', 'two'])), {'one', 'two'})
+
+    def test_hoodie_rest_counts_equivalent_images_on_both_sides_of_the_day(self):
+        photos = load('photos')
+        shop = {'new': {}, 'alias': {'same': 'new'}, 'old': {}}
+        def entry(day, name='other', brand='gms'):
+            return (brand, f'2027-01-{day:02}', name, dict(shots=[dict(clip='shop-alias.mp4')]), dict(cards=['old']))
+        films = [entry(d) for d in range(1, 6)] + [entry(3, 'self'), entry(3, brand='sp')]
+        hits = list(photos.hoodie_conflicts('self', '2027-01-03', {'new', 'old'}, shop, films))
+        self.assertEqual(hits, [('new', 'alias', f'2027-01-{d:02}', 'other') for d in (2, 3, 4)])
+
     def test_a_clip_rests_on_its_own_account_only(self):
         film, day = load('film'), datetime.date(2026, 12, 26)
         uses = [('sp', '2026-12-20', 'salad'), ('gms', '2026-12-25', 'gms-dog'), ('sp', 'rest until 2027-01-20', 'FOOTAGE.md'), ('sp', '2026-11-20', 'old'), ('sp', '', 'no date')]

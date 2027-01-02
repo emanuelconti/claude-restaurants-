@@ -262,6 +262,37 @@ def free(brand, day):
             print(f"{cells[0]} | {', '.join(yes)} | {'last on this account ' + last if last else 'never on this account'}")
 
 
+def hoodie_keys(plan, post=None):
+    """Use the filmed ending. A replacement by resell.py can leave the old cards in .post.json."""
+    keys = set()
+    shop_ending = False
+    for shot in plan.get('shots') or []:
+        for field, prefix, suffix in [('photo', 'hoodie-', '.jpg'), ('clip', 'shop-', '.mp4')]:
+            value = shot.get(field) or ''
+            if isinstance(value, str) and value.startswith(prefix) and value.endswith(suffix):
+                keys.add(value[len(prefix):-len(suffix)])
+                if field == 'clip':
+                    shop_ending = True
+    # Older films can have several cards but only one named hoodie shot.
+    if not shop_ending and post:
+        keys.update(post.get('cards') or [])
+    return keys
+
+
+def hoodie_conflicts(name, day, keys, shop, films):
+    def picture(key):
+        return shop.get(key, {}).get('same', key)
+
+    for who, when, other, plan, post in films:
+        if who != 'gms' or not when or other == name or not near(day, when, 2):
+            continue
+        shown = hoodie_keys(plan, post)
+        for key in sorted(keys):
+            matches = sorted(c for c in shown if c in shop and picture(c) == picture(key))
+            if matches:
+                yield key, key if key in matches else matches[0], when, other
+
+
 def rest(name, day):
     spec = json.loads((clips().parent / 'r' / f'{name}.json').read_text())
     known, seen, bad = book(), uses(spec['brand']), 0
@@ -273,17 +304,15 @@ def rest(name, day):
             if near(day, when) and other not in (name, name.split('-', 1)[-1]):
                 bad += 1
                 print(f'{name}: CHANGE {photo}, this account shows it on {when} ({other})')
-    hoodie = next((s['photo'][7:-4] for s in spec['shots'] if s.get('photo', '').startswith('hoodie-')), None)
-    if hoodie:
+    keys = hoodie_keys(spec) if spec['brand'] == 'gms' else set()
+    if keys:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import film
         shop = json.loads((Path(__file__).resolve().parent / 'ours' / 'hoodies' / 'hoodies.json').read_text())
-        picture = lambda key: shop.get(key, {}).get('same', key)        # the same photograph sold with another letter, or in another colour
-        for who, when, other, _, post in film.films():
-            shown = [c for c in post.get('cards') or [] if c in shop and picture(c) == picture(hoodie)]
-            if who == 'gms' and when and near(day, when, 2) and shown and other != name:
-                bad += 1
-                print(f'{name}: CHANGE the hoodie {hoodie}, {"it" if hoodie in shown else "the same photograph (" + shown[0] + ")"} is shown on {when} ({other}): two days of rest')
+        for hoodie, shown, when, other in hoodie_conflicts(name, day, keys, shop, film.films()):
+            bad += 1
+            what = 'it' if hoodie == shown else f'the same photograph ({shown})'
+            print(f'{name}: CHANGE the hoodie {hoodie}, {what} is shown on {when} ({other}): two days of rest')
     if not bad:
         print(name, 'nothing repeated')
 
