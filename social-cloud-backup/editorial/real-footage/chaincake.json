@@ -1,0 +1,189 @@
+{
+ "brand": "sp",
+ "title": "This cake is a chain letter.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This cake is|*a chain letter.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.76,
+   "size": 84,
+   "at": 2.75,
+   "text": "You stir the batter|*for ten days.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "Some becomes your cake.|*Some goes to friends.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "Each friend stirs, bakes|*and passes it on.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant?|*Small gifts travel too.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "bkP.mp4",
+   "path": [
+    [
+     0,
+     0.56,
+     0.46,
+     1.1
+    ],
+    [
+     2.8,
+     0.56,
+     0.46,
+     1.16
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 2.65,
+   "clip": "bkW.mp4",
+   "path": [
+    [
+     0,
+     0.53,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.53,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 5.25,
+   "photo": "ckS.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.47,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 7.85,
+   "clip": "bkD.mp4",
+   "path": [
+    [
+     0,
+     0.58,
+     0.5,
+     1.1
+    ],
+    [
+     2.7,
+     0.58,
+     0.5,
+     1.18
+    ]
+   ],
+   "from": 0.3
+  },
+  {
+   "at": 10.45,
+   "photo": "tab9.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.53,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 182,
+  "from": 17.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

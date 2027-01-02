@@ -1,0 +1,209 @@
+{
+ "brand": "sp",
+ "title": "This raven found a feast. It didn’t eat.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This raven found a feast.|*It didn’t eat.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "At dusk it joined|*the others to sleep.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "At dawn, 30 ravens|*flew straight to it.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "The hungry had followed|*the one who knew.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a bar? One guest|*can lead the rest.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "rvH.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 2.65,
+   "clip": "rvD.mp4",
+   "path": [
+    [
+     0,
+     0.32,
+     0.5,
+     1.0
+    ],
+    [
+     1.4,
+     0.32,
+     0.5,
+     1.05
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 3.95,
+   "clip": "rvP.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     1.5,
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "from": 0.8
+  },
+  {
+   "at": 5.25,
+   "clip": "rvK.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0,
+   "speed": 0.6
+  },
+  {
+   "at": 7.85,
+   "photo": "rvYT.jpg",
+   "path": [
+    [
+     0.0,
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.53,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "bar9.jpg",
+   "path": [
+    [
+     0.0,
+     0.38,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-cb.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 152,
+  "from": 32.3,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

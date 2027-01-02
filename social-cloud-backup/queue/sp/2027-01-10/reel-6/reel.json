@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-10",
+  "title": "This cake is a chain letter.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 19.7,
+  "caption": "This cake is a chain letter.\n\nFriendship bread: bake with some of the starter, keep some, give cups to friends. NPR calls it the chain letter of baking.\n\nA small gift brings the next friend.\n\nOwn a restaurant? With SocialPerks your best clients invite a friend. You only pay after a new client has come and paid you: trysocialperks.com, link in bio.\n\nSource: NPR.\n\n#friendshipbread #baking #restaurantowner #hospitality #socialperks",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 182",
+  "format": 19,
+  "slot": 6,
+  "sources": [
+    "NPR"
+  ],
+  "footage": [
+    "Pexels videos 8477856 (batter poured into a tin), 8064823 (batter whisked by hand) and 6139590 (stirring in a bowl), Pexels License: baking in general, not one filmed friendship bread",
+    "Pexels photo 8447291 (a cake being cut), Pexels License",
+    "Unsplash, photo 1537047902294-62a40c20a6ae (an empty restaurant), Unsplash License",
+    "Our own page at work, filmed on our site"
+  ],
+  "credits": [
+    {
+      "by": "Pexels, a cake being cut",
+      "license": "Pexels License, free for commercial use"
+    },
+    {
+      "by": "Unsplash, a cake being cut",
+      "license": "Unsplash License, free for commercial use"
+    }
+  ]
+}
