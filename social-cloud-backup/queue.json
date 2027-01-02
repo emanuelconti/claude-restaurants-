@@ -45231,5 +45231,29 @@
       "cover.jpg": "3cab46d9df10d23f46139d5834384d6f12c178a40cdb78b704e8e011d3215cdc"
     },
     "reel_qa": "Finished film looked at on 13 moments and first frame: the real bird, bees in motion, words off the subject, no faces or brands, sound measured 19.7 s 1080x1920 30 fps, mean -18.2 dB, peak -2.0 dB."
+  },
+  {
+    "id": "gms-2027-01-09-9",
+    "brand": "gms",
+    "date": "2027-01-09",
+    "slot": 9,
+    "title": "This spider learned to spin in space.",
+    "folder": "queue/gms/2027-01-09/carousel-9",
+    "sha256": {
+      "carousel.json": "0228d8d169cd19b1501714032f6977bab552132cd43bbafd32300b5f6d8002a5",
+      "slide-01.jpg": "4a077d51665b9c1cf0c81cad23ff7f4dd2ce1f9d291675dc902c3b55355024b1",
+      "slide-02.jpg": "eb5029e8a4347f2ec93403ec615f5f30c57744f28ff1e71820dcd8ce6713b1d5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 25 moments and at every cut: words readable and off the spider, real NASA film and photographs of Arabella, no faces or brands; sound measured, not listened to",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "0251b367f0ea9f47d4298194e4b3cff300999dc36e5a3049e581b495494e3819",
+      "reel.json": "964e4a9c83c0d223cfa0a6e028d322d04d3f628176bed9fbf9228510c195646f",
+      "reel.mp4": "3241cfd848142ffc5dcb09b6cfd5403326e669a9e5100c305cf2f6d295c71905"
+    },
+    "reel_qa": "Finished film looked at on 25 moments and at every cut: words readable and off the spider, real NASA film and photographs of Arabella, no faces or brands; sound measured, not listened to 19.9 s 1080x1920 30 fps, mean -16.8 dB, peak -1.7 dB."
   }
 ]

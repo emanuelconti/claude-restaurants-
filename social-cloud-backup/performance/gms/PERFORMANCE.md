@@ -39,3 +39,5 @@ OTTIMIZZAZIONE GMS 1 January 2027, 08:30 UTC: best "How long should a hug last?"
 OTTIMIZZAZIONE GMS 1 January 2027, 16:30 UTC: best "How long should a hug last?" (11 likes) and "The moment they lost Earth." (7 likes; views not read) / worst: 82 of 126 Instagram posts at zero / change: a real eruption in the first frame and an animal nobody expects as the answer, two pictures for every line instead of one (5 January, 10: the gophers of Mount St. Helens).
 
 OTTIMIZZAZIONE gms 2027-01-02 04 UTC: best "How long should a hug last?" (11 likes, views not read) / worst: 81 of 126 Instagram posts at zero likes / change: a true fact about the whole planet, one funny line that goes on into the hoodie ("If the Earth has a belly, so can you."), five short lines instead of three.
+
+OTTIMIZZAZIONE gms 2027-01-02 08 UTC: best "How long should a hug last?" (11 likes, views not read) / worst: 80 of 127 Instagram posts at zero likes / change: one animal with a name of its own fails, tries again and succeeds, in real film of 1973, and the hoodie says the moral (9 January, 9: the spider of Skylab).

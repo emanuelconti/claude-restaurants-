@@ -533,3 +533,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | the Earth, Africa at the centre, EPIC camera | GSFC_20171208_Archive_e000676 | gms-earthbelly, 5 January |
 | a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961 | LRC-1961-B701_P-04369 | sin-curtainwing, 11 January |
 | a greater honeyguide, Tanzania; a greater honeyguide, Mozambique | inat:443515134, inat:541592635 | sp-honeyguide, 10 January |
+| Arabella, NASA S73-34206; more black above her; her web, NASA 9513727; Arabella on her web, NASA SL3-108-1307 | s73-34206, 9513727, sl3-108-1307 | gms-spacespider, 9 January |
