@@ -1,5 +1,5 @@
 {
- "written": "2027-01-02T01:40:04+00:00",
+ "written": "2027-01-02T02:31:16+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 23,
+    "posts": 22,
     "total": 0,
-    "median": 0,
-    "at_zero": 23,
+    "median": 0.0,
+    "at_zero": 22,
     "best": [],
     "kind": [],
     "format": [],
@@ -365,8 +365,8 @@
      },
      {
       "name": "09",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -444,10 +444,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 65,
+    "posts": 64,
     "total": 134,
-    "median": 0,
-    "at_zero": 41,
+    "median": 0.0,
+    "at_zero": 40,
     "best": [
      {
       "title": "This baby eagle has never flown.",
@@ -477,8 +477,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 45,
-      "median": 0,
+      "posts": 44,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -621,8 +621,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -665,8 +665,8 @@
      },
      {
       "name": "09",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 8,
       "few_posts": true
      },
