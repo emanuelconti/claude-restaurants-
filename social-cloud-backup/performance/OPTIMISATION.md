@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2027-01-02 15:59 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2027-01-02 16:54 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -32,24 +32,24 @@ Followers: 21 (was 20 on 2026-12-22).
 
 Followers: 1056 (was 1055 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 108 posts, 31 in all, median 0, 91 at zero.
+**instagram** (likes, comments, shares): 109 posts, 31 in all, median 0, 92 at zero.
 - best: 12 · “I only had a salad.” Every group has one. (format 6)
 - best: 2 · Nadie te cuenta esto de la cena de Navidad (format 7)
 - best: 2 · In Spain, “now” never means now. (format 7)
-- median by kind: Reel 0 (n=85, best 12), carousel 0 (n=23, best 2)
-- median by format: 6 1 (n=13, best 12), 7* 0.5 (n=6, best 2), 1* 0 (n=3, best 1), 12* 0 (n=6, best 1), 14* 0 (n=5, best 1), 19 0 (n=54, best 1)
-- median by layout: footage 0 (n=84, best 12), punch 0 (n=13, best 2), drawn* 0 (n=1, best 0), native* 0 (n=8, best 0), other* 0 (n=2, best 0)
+- median by kind: Reel 0 (n=86, best 12), carousel 0 (n=23, best 2)
+- median by format: 6 1 (n=13, best 12), 7* 0.5 (n=6, best 2), 1* 0 (n=3, best 1), 12* 0 (n=6, best 1), 14* 0 (n=5, best 1), 19 0 (n=55, best 1)
+- median by layout: footage 0 (n=85, best 12), punch 0 (n=13, best 2), drawn* 0 (n=1, best 0), native* 0 (n=8, best 0), other* 0 (n=2, best 0)
 - median by hour: 20* 1 (n=4, best 1), 11 0 (n=16, best 12), 09 0 (n=11, best 2), 21* 0 (n=9, best 2), 10 0 (n=10, best 1), 13* 0 (n=9, best 1)
 
 ## sin
 
 Followers: 26 (was 13 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 96 posts, 184 in all, median 0, 57 at zero.
+**instagram** (likes, comments, shares): 97 posts, 191 in all, median 0, 56 at zero.
 - best: 55 · This hole was built to switch off gravity. (format 12)
 - best: 17 · This plane was built to leak. (format 12)
 - best: 13 · This truck was built to be slower than you. (format 12)
-- median by kind: Reel 1 (n=73, best 55), carousel 0 (n=23, best 0)
-- median by format: 18* 2 (n=3, best 3), 19* 1.5 (n=6, best 12), 6* 1 (n=1, best 1), 12 0 (n=58, best 55), 7* 0 (n=8, best 7), 11* 0 (n=4, best 1)
-- median by layout: footage 1 (n=72, best 55), drawn* 1 (n=1, best 1), native* 0 (n=8, best 0), other* 0 (n=2, best 0), punch 0 (n=13, best 0)
-- median by hour: 14* 3 (n=3, best 13), 10* 1.5 (n=8, best 5), 16* 1 (n=4, best 6), 15* 0.5 (n=8, best 55), 18* 0.5 (n=6, best 7), 08* 0.5 (n=2, best 1)
+- median by kind: Reel 1 (n=75, best 55), carousel 0 (n=22, best 0)
+- median by format: 18* 2 (n=3, best 3), 19* 1.5 (n=6, best 12), 6* 1 (n=1, best 1), 12 0.5 (n=60, best 55), 7* 0 (n=8, best 7), 11* 0 (n=4, best 1)
+- median by layout: footage 1 (n=74, best 55), drawn* 1 (n=1, best 1), native* 0 (n=8, best 0), other* 0 (n=1, best 0), punch 0 (n=13, best 0)
+- median by hour: 14* 3 (n=3, best 13), 10* 1.5 (n=8, best 5), 17* 1 (n=9, best 8), 16* 1 (n=4, best 6), 15* 0.5 (n=8, best 55), 18* 0.5 (n=6, best 7)
