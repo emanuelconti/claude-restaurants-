@@ -1,5 +1,5 @@
 {
- "written": "2027-01-02T11:37:13+00:00",
+ "written": "2027-01-02T12:30:51+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -711,10 +711,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 103,
+    "posts": 104,
     "total": 31,
-    "median": 0,
-    "at_zero": 86,
+    "median": 0.0,
+    "at_zero": 87,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -744,8 +744,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 79,
-      "median": 0,
+      "posts": 80,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -795,8 +795,8 @@
      },
      {
       "name": "19",
-      "posts": 48,
-      "median": 0.0,
+      "posts": 49,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -874,8 +874,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 78,
-      "median": 0.0,
+      "posts": 79,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -988,8 +988,8 @@
      },
      {
       "name": "12",
-      "posts": 1,
-      "median": 0,
+      "posts": 2,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -1027,9 +1027,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 92,
-    "total": 181,
-    "median": 0.0,
+    "posts": 93,
+    "total": 182,
+    "median": 0,
     "at_zero": 55,
     "best": [
      {
@@ -1060,8 +1060,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 69,
-      "median": 1,
+      "posts": 70,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1097,7 +1097,7 @@
      },
      {
       "name": "12",
-      "posts": 53,
+      "posts": 55,
       "median": 0,
       "best": 55,
       "few_posts": false
@@ -1169,7 +1169,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 67,
+      "posts": 69,
       "median": 1,
       "best": 55,
       "few_posts": false
@@ -1201,13 +1201,6 @@
       "median": 0,
       "best": 0,
       "few_posts": false
-     },
-     {
-      "name": "voicepaper",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
-      "few_posts": true
      }
     ],
     "hour": [
@@ -1303,17 +1296,17 @@
       "few_posts": true
      },
      {
-      "name": "22",
-      "posts": 4,
+      "name": "12",
+      "posts": 8,
       "median": 0.0,
       "best": 1,
       "few_posts": true
      },
      {
-      "name": "12",
-      "posts": 7,
-      "median": 0,
-      "best": 0,
+      "name": "22",
+      "posts": 4,
+      "median": 0.0,
+      "best": 1,
       "few_posts": true
      },
      {
