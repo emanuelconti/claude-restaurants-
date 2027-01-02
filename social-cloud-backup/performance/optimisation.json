@@ -1,14 +1,14 @@
 {
- "written": "2027-01-02T00:37:40+00:00",
+ "written": "2027-01-02T02:49:54+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 126,
-    "total": 88,
+    "total": 89,
     "median": 0.0,
-    "at_zero": 82,
+    "at_zero": 81,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 42,
-      "median": 1.0,
+      "posts": 43,
+      "median": 1,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 88,
-      "median": 0.0,
+      "posts": 89,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -224,8 +224,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 23,
+    "posts": 22,
     "total": 0,
-    "median": 0,
-    "at_zero": 23,
+    "median": 0.0,
+    "at_zero": 22,
     "best": [],
     "kind": [],
     "format": [],
@@ -365,8 +365,8 @@
      },
      {
       "name": "09",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 17,
-      "median": 0,
+      "posts": 18,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 42,
-      "median": 0.0,
+      "posts": 43,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -621,8 +621,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
