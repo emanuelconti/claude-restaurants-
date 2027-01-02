@@ -1,5 +1,5 @@
 {
- "written": "2027-01-02T07:01:33+00:00",
+ "written": "2027-01-02T08:54:07+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -347,10 +347,10 @@
    },
    "threads": {
     "measure": "likes, comments, shares",
-    "posts": 22,
+    "posts": 21,
     "total": 0,
-    "median": 0.0,
-    "at_zero": 22,
+    "median": 0,
+    "at_zero": 21,
     "best": [],
     "kind": [],
     "format": [],
@@ -400,8 +400,8 @@
      },
      {
       "name": "15",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -704,10 +704,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 100,
+    "posts": 101,
     "total": 31,
-    "median": 0.0,
-    "at_zero": 83,
+    "median": 0,
+    "at_zero": 84,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -737,8 +737,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 76,
-      "median": 0.0,
+      "posts": 77,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -788,8 +788,8 @@
      },
      {
       "name": "19",
-      "posts": 44,
-      "median": 0.0,
+      "posts": 45,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -867,8 +867,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 74,
-      "median": 0.0,
+      "posts": 75,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -925,8 +925,8 @@
      },
      {
       "name": "09",
-      "posts": 10,
-      "median": 0.0,
+      "posts": 11,
+      "median": 0,
       "best": 2,
       "few_posts": false
      },
@@ -1027,10 +1027,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 89,
+    "posts": 90,
     "total": 176,
-    "median": 0,
-    "at_zero": 54,
+    "median": 0.0,
+    "at_zero": 55,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1060,8 +1060,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 66,
-      "median": 1.0,
+      "posts": 67,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1097,8 +1097,8 @@
      },
      {
       "name": "12",
-      "posts": 50,
-      "median": 0.0,
+      "posts": 51,
+      "median": 0,
       "best": 55,
       "few_posts": false
      },
@@ -1169,8 +1169,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 64,
-      "median": 1.0,
+      "posts": 65,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1240,17 +1240,17 @@
       "few_posts": true
      },
      {
-      "name": "08",
-      "posts": 1,
-      "median": 1,
-      "best": 1,
-      "few_posts": true
-     },
-     {
       "name": "18",
       "posts": 6,
       "median": 0.5,
       "best": 7,
+      "few_posts": true
+     },
+     {
+      "name": "08",
+      "posts": 2,
+      "median": 0.5,
+      "best": 1,
       "few_posts": true
      },
      {

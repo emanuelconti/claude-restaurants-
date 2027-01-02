@@ -45255,5 +45255,29 @@
       "reel.mp4": "056466f17dbcc7a2989c09c3f24452a7e457cf7b6282fe2264152ec89c2680b6"
     },
     "reel_qa": "Five CC0 grebe photos. Extended water above the opening pair for grid visibility. Checked cover crop and all ten final shots twice at three frames each per pass. The small black hoodie photograph keeps the full lettering visible with new framing and a matching shop capture. Decoded complete stereo audio, -13.84 LUFS and peak -3.30 dB. Reviewed full mono playback, instrumental only. 19.5 s 1080x1920 30 fps, mean -15.2 dB, peak -3.3 dB."
+  },
+  {
+    "id": "gms-2027-01-09-9",
+    "brand": "gms",
+    "date": "2027-01-09",
+    "slot": 9,
+    "title": "This spider learned to spin in space.",
+    "folder": "queue/gms/2027-01-09/carousel-9",
+    "sha256": {
+      "carousel.json": "0228d8d169cd19b1501714032f6977bab552132cd43bbafd32300b5f6d8002a5",
+      "slide-01.jpg": "4a077d51665b9c1cf0c81cad23ff7f4dd2ce1f9d291675dc902c3b55355024b1",
+      "slide-02.jpg": "eb5029e8a4347f2ec93403ec615f5f30c57744f28ff1e71820dcd8ce6713b1d5"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 25 moments and at every cut: words readable and off the spider, real NASA film and photographs of Arabella, no faces or brands; sound measured, not listened to",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "0251b367f0ea9f47d4298194e4b3cff300999dc36e5a3049e581b495494e3819",
+      "reel.json": "964e4a9c83c0d223cfa0a6e028d322d04d3f628176bed9fbf9228510c195646f",
+      "reel.mp4": "3241cfd848142ffc5dcb09b6cfd5403326e669a9e5100c305cf2f6d295c71905"
+    },
+    "reel_qa": "Finished film looked at on 25 moments and at every cut: words readable and off the spider, real NASA film and photographs of Arabella, no faces or brands; sound measured, not listened to 19.9 s 1080x1920 30 fps, mean -16.8 dB, peak -1.7 dB."
   }
 ]
