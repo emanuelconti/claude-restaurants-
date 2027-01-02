@@ -1,14 +1,14 @@
 {
- "written": "2027-01-02T01:28:58+00:00",
+ "written": "2027-01-02T01:40:04+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 127,
+    "posts": 126,
     "total": 89,
-    "median": 0,
-    "at_zero": 82,
+    "median": 0.0,
+    "at_zero": 81,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 91,
-      "median": 0,
+      "posts": 90,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -224,8 +224,8 @@
      },
      {
       "name": "voicepaper",
-      "posts": 2,
-      "median": 0.0,
+      "posts": 1,
+      "median": 0,
       "best": 0,
       "few_posts": true
      }
@@ -268,8 +268,8 @@
      },
      {
       "name": "09",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 7,
       "few_posts": true
      },

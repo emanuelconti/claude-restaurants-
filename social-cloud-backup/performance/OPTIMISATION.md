@@ -1,6 +1,6 @@
 # What works now
 
-Written by optimise.py, 2027-01-02 01:28 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
+Written by optimise.py, 2027-01-02 01:40 UTC. Posts from 24 hours to 14 days old. Groups marked * have fewer than 10 posts: a direction to try, not a proof.
 
 Before making new posts: two variations of the best ones, nothing like the groups at the bottom.
 
@@ -8,14 +8,14 @@ Before making new posts: two variations of the best ones, nothing like the group
 
 Followers: 21 (was 20 on 2026-12-22).
 
-**instagram** (likes, comments, shares): 127 posts, 89 in all, median 0, 82 at zero.
+**instagram** (likes, comments, shares): 126 posts, 89 in all, median 0, 81 at zero.
 - best: 11 · How long should a hug last? (format 18)
 - best: 7 · The moment they lost Earth. (format 12)
 - best: 5 · “Text me when you're home.” It means love. (format 12)
-- median by kind: Reel 0 (n=91, best 11), carousel 0 (n=36, best 1)
+- median by kind: Reel 0 (n=90, best 11), carousel 0 (n=36, best 1)
 - median by format: 18* 2 (n=3, best 11), 19* 1.5 (n=2, best 3), 12 1 (n=43, best 7), 20* 1 (n=6, best 4), 21* 0.5 (n=4, best 2), 3* 0.5 (n=2, best 1)
-- median by layout: footage 0 (n=89, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=7, best 0), voicepaper* 0 (n=2, best 0)
-- median by hour: 18* 1 (n=6, best 3), 21 1 (n=10, best 2), 17* 0.5 (n=8, best 3), 23* 0.5 (n=4, best 2), 13 0 (n=11, best 11), 09* 0 (n=7, best 7)
+- median by layout: footage 0 (n=89, best 11), list 0 (n=22, best 1), bold* 0 (n=3, best 0), film* 0 (n=4, best 0), other* 0 (n=7, best 0), voicepaper* 0 (n=1, best 0)
+- median by hour: 18* 1 (n=6, best 3), 21 1 (n=10, best 2), 17* 0.5 (n=8, best 3), 23* 0.5 (n=4, best 2), 13 0 (n=11, best 11), 09* 0 (n=6, best 7)
 
 **threads** (likes, comments, shares): 23 posts, 0 in all, median 0, 23 at zero.
 
