@@ -1,5 +1,5 @@
 {
- "written": "2027-01-02T17:53:08+00:00",
+ "written": "2027-01-02T18:43:02+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -718,10 +718,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 109,
+    "posts": 111,
     "total": 31,
     "median": 0,
-    "at_zero": 92,
+    "at_zero": 94,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -751,7 +751,7 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 86,
+      "posts": 88,
       "median": 0.0,
       "best": 12,
       "few_posts": false
@@ -802,7 +802,7 @@
      },
      {
       "name": "19",
-      "posts": 55,
+      "posts": 57,
       "median": 0,
       "best": 1,
       "few_posts": false
@@ -881,7 +881,7 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 85,
+      "posts": 87,
       "median": 0,
       "best": 12,
       "few_posts": false
@@ -1009,15 +1009,15 @@
      },
      {
       "name": "18",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
      {
       "name": "19",
-      "posts": 6,
-      "median": 0.0,
+      "posts": 7,
+      "median": 0,
       "best": 0,
       "few_posts": true
      },
@@ -1034,10 +1034,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 97,
+    "posts": 98,
     "total": 191,
-    "median": 0,
-    "at_zero": 56,
+    "median": 0.0,
+    "at_zero": 57,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1067,8 +1067,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 75,
-      "median": 1,
+      "posts": 76,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1104,8 +1104,8 @@
      },
      {
       "name": "12",
-      "posts": 60,
-      "median": 0.5,
+      "posts": 61,
+      "median": 0,
       "best": 55,
       "few_posts": false
      },
@@ -1176,8 +1176,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 74,
-      "median": 1.0,
+      "posts": 75,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1247,13 +1247,6 @@
       "few_posts": true
      },
      {
-      "name": "18",
-      "posts": 6,
-      "median": 0.5,
-      "best": 7,
-      "few_posts": true
-     },
-     {
       "name": "08",
       "posts": 2,
       "median": 0.5,
@@ -1272,6 +1265,13 @@
       "posts": 6,
       "median": 0.0,
       "best": 12,
+      "few_posts": true
+     },
+     {
+      "name": "18",
+      "posts": 7,
+      "median": 0,
+      "best": 7,
       "few_posts": true
      },
      {
