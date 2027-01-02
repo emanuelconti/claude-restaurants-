@@ -45077,5 +45077,29 @@
       "cover.jpg": "a922b57dbde9e50fd081756d27ebaea9ab61f1e323d61d4c61550c49e4a225bb"
     },
     "reel_qa": "Finished film looked at on 13 moments: real NASA film of the 2015 drop test, words low on the empty ground, no faces or brands, sound level measured 15.6 s 1080x1920 30 fps, mean -14.7 dB, peak -1.8 dB."
+  },
+  {
+    "id": "gms-2027-01-05-11",
+    "brand": "gms",
+    "date": "2027-01-05",
+    "slot": 11,
+    "title": "The Earth has a belly.",
+    "folder": "queue/gms/2027-01-05/carousel-11",
+    "sha256": {
+      "carousel.json": "dd965d4ea51104186fa9aa5b147f523dd684cb38e812fd97a87024f5054d6a1c",
+      "slide-01.jpg": "06fd5bdb53206ed66852c74801cb0225a804bdac8501f6146b5786d82b365db3",
+      "slide-02.jpg": "88aae22c7eaed10e002a3bad9a75796995ecf8141ea69b75578579d6117d684d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 16 moments: words readable and off the subject, Earth, Chimborazo and Greenland are the real places, no faces; sound measured, not listened to",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 12,
+    "kind": "reel",
+    "reel_dir": "reel-11",
+    "reel_sha256": {
+      "cover.jpg": "d8a75fc60697168519f00b219817544e87a105a8aa2326a41cf0c1d16605f952",
+      "reel.json": "5c88107061079c6ba23b783da0bb7dcb24a83bf45366bdf4ccd91eb115bff0e2",
+      "reel.mp4": "80187604780af6eb036ed0dbcf21550085c7e8af40134c048feea00fa392b88d"
+    },
+    "reel_qa": "Finished film looked at on 16 moments: words readable and off the subject, Earth, Chimborazo and Greenland are the real places, no faces; sound measured, not listened to 20.8 s 1080x1920 30 fps, mean -16.8 dB, peak -1.4 dB."
   }
 ]
