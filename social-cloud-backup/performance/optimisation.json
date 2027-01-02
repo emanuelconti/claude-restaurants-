@@ -1,13 +1,13 @@
 {
- "written": "2027-01-02T03:40:25+00:00",
+ "written": "2027-01-02T04:34:27+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 126,
-    "total": 89,
-    "median": 0.0,
+    "posts": 127,
+    "total": 93,
+    "median": 0,
     "at_zero": 81,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 90,
-      "median": 0.0,
+      "posts": 91,
+      "median": 0,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 43,
-      "median": 1,
+      "posts": 44,
+      "median": 1.0,
       "best": 7,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 89,
-      "median": 0,
+      "posts": 90,
+      "median": 0.5,
       "best": 11,
       "few_posts": false
      },
@@ -281,6 +281,13 @@
       "few_posts": false
      },
      {
+      "name": "12",
+      "posts": 9,
+      "median": 0,
+      "best": 4,
+      "few_posts": true
+     },
+     {
       "name": "19",
       "posts": 5,
       "median": 0,
@@ -299,13 +306,6 @@
       "posts": 9,
       "median": 0,
       "best": 3,
-      "few_posts": true
-     },
-     {
-      "name": "12",
-      "posts": 8,
-      "median": 0.0,
-      "best": 2,
       "few_posts": true
      },
      {
@@ -444,10 +444,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 64,
+    "posts": 65,
     "total": 134,
-    "median": 0.0,
-    "at_zero": 40,
+    "median": 0,
+    "at_zero": 41,
     "best": [
      {
       "title": "This baby eagle has never flown.",
@@ -477,8 +477,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 44,
-      "median": 0.0,
+      "posts": 45,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 18,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 43,
-      "median": 0,
+      "posts": 44,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -651,8 +651,8 @@
      },
      {
       "name": "12",
-      "posts": 8,
-      "median": 0.0,
+      "posts": 9,
+      "median": 0,
       "best": 30,
       "few_posts": true
      },

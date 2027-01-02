@@ -1,13 +1,33 @@
 {
   "schema_version": 3,
   "followers": 21,
-  "media_count": 436,
-  "insights_error": "GET 17924312895550100/insights: (#10) Application does not have permission for this action",
+  "media_count": 439,
+  "insights_error": "GET 18121450082149482/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "A perfect snowflake is rare.",
+          "stamp": "2027-01-02T04:34:15+0000",
+          "url": "https://www.facebook.com/reel/1152849147575247/"
+        },
+        {
+          "title": "This puppy loses on purpose.",
+          "stamp": "2027-01-02T02:31:07+0000",
+          "url": "https://www.facebook.com/reel/1248207471204217/"
+        },
+        {
+          "title": "Juliet still gets 6,000 letters a year.",
+          "stamp": "2027-01-02T01:28:48+0000",
+          "url": "https://www.facebook.com/reel/1207327648350983/"
+        },
+        {
+          "title": "404 people were given a cold virus. On purpose.",
+          "stamp": "2027-01-02T00:37:52+0000",
+          "url": "https://www.facebook.com/reel/2725403664568322/"
+        },
         {
           "title": "He paid for the car behind him.",
           "stamp": "2027-01-01T15:09:26+0000",
@@ -112,26 +132,6 @@
           "title": "This rat had to choose: chocolate or a friend.",
           "stamp": "2026-12-30T14:28:43+0000",
           "url": "https://www.facebook.com/reel/2086799858670504/"
-        },
-        {
-          "title": "She packed her sister in a hoodie.",
-          "stamp": "2026-12-30T12:33:01+0000",
-          "url": "https://www.facebook.com/reel/29763862853295038/"
-        },
-        {
-          "title": "The world wants copies. This hoodie refuses.",
-          "stamp": "2026-12-30T11:41:12+0000",
-          "url": "https://www.facebook.com/reel/30018959801031844/"
-        },
-        {
-          "title": "This hoodie was built to ignore advice.",
-          "stamp": "2026-12-30T10:24:38+0000",
-          "url": "https://www.facebook.com/reel/1409696257769887/"
-        },
-        {
-          "title": "Do people like you more than you think?",
-          "stamp": "2026-12-30T09:31:45+0000",
-          "url": "https://www.facebook.com/reel/2737959613320842/"
         }
       ]
     },
@@ -139,8 +139,35 @@
       "availability": "available",
       "posts": [
         {
+          "title": "A perfect snowflake is rare. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-02T04:34:13Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/8tzhMgOrN8g"
+        },
+        {
+          "title": "This puppy loses on purpose. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-02T02:31:19Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/fP8R-qhHObo"
+        },
+        {
+          "title": "Juliet still gets 6,000 letters a year. | goodmessagestudio.com #Shorts",
+          "stamp": "2027-01-02T01:28:37Z",
+          "visibility": "public",
+          "views": "0",
+          "likes": "0",
+          "comments": "0",
+          "url": "https://www.youtube.com/shorts/esN167UsdtE"
+        },
+        {
           "title": "404 people were given a cold virus. On purpose. | goodmessagestudio.com #Shorts",
-          "stamp": "2027-01-02T00:37:25Z",
+          "stamp": "2027-01-02T00:37:50Z",
           "visibility": "public",
           "views": "0",
           "likes": "0",
@@ -169,7 +196,7 @@
           "title": "One whale sings a note nobody else sings. | goodmessagestudio.com #Shorts",
           "stamp": "2027-01-01T09:10:06Z",
           "visibility": "public",
-          "views": "8",
+          "views": "9",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/02VctD8ZzAY"
@@ -380,50 +407,12 @@
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/RsNNsrj5GcM"
-        },
-        {
-          "title": "This plane bombed Berlin. With chocolate. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-28T05:57:22Z",
-          "visibility": "public",
-          "views": "2",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/yDh5g8xHh68"
-        },
-        {
-          "title": "Red flag: \u2018just one bite.\u2019 It wasn\u2019t. | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-28T03:20:55Z",
-          "visibility": "public",
-          "views": "0",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/m-joG160JLQ"
-        },
-        {
-          "title": "Is it weird to text an old friend? | goodmessagestudio.com #Shorts",
-          "stamp": "2026-12-28T03:02:55Z",
-          "visibility": "public",
-          "views": "2",
-          "likes": "0",
-          "comments": "0",
-          "url": "https://www.youtube.com/shorts/dq3pQJgofPk"
         }
       ]
     },
     "threads": {
       "availability": "available",
       "posts": [
-        {
-          "title": "First, scientists counted their hugs.",
-          "stamp": "2027-01-02T00:37:16+0000",
-          "url": "https://www.threads.com/@goodmessage_studio/post/DhrGuwwBeRN",
-          "public_interactions": {
-            "likes": 0,
-            "replies": 0,
-            "reposts": 0,
-            "quotes": 0
-          }
-        },
         {
           "title": "They expected to hate it.",
           "stamp": "2027-01-01T12:50:19+0000",
@@ -632,6 +621,17 @@
             "reposts": 0,
             "quotes": 0
           }
+        },
+        {
+          "title": "Skip the open offer. Send something she can say yes to. Skip 'let me know if you need anything'. Name the day. Take the pressure off. Send something she can keep.",
+          "stamp": "2026-12-15T08:18:09+0000",
+          "url": "https://www.threads.com/@goodmessage_studio/post/Dg9lKl3RR2X",
+          "public_interactions": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
         }
       ]
     }
@@ -640,6 +640,45 @@
   "account": "goodmessage_studio",
   "timezone": "Asia/Singapore",
   "posts": [
+    {
+      "title": "A perfect snowflake is rare.",
+      "stamp": "2027-01-02T12:33:32+08:00",
+      "local_hour": 12,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dhrhw3bTzVF/"
+    },
+    {
+      "title": "This puppy loses on purpose.",
+      "stamp": "2027-01-02T10:30:26+08:00",
+      "local_hour": 10,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhrTrooB4dY/"
+    },
+    {
+      "title": "Juliet still gets 6,000 letters a year.",
+      "stamp": "2027-01-02T09:28:04+08:00",
+      "local_hour": 9,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhrMiwZMjQh/"
+    },
     {
       "title": "404 people were given a cold virus. On purpose.",
       "stamp": "2027-01-02T08:36:37+08:00",
@@ -675,7 +714,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhp1whPBB1z/"
     },
@@ -688,7 +727,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhpk8cONkGM/"
     },
@@ -701,7 +740,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhpcj1dtiNg/"
     },
@@ -1250,50 +1289,11 @@
       "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhfm8GyisT8/"
-    },
-    {
-      "title": "\u2018Not one to gossip, but\u2026\u2019 Two hours later.",
-      "stamp": "2026-12-28T20:27:34+08:00",
-      "local_hour": 20,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhfgDRkBh-_/"
-    },
-    {
-      "title": "You asked for a sign. Here are six.",
-      "stamp": "2026-12-28T19:32:25+08:00",
-      "local_hour": 19,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhfZu6ST93F/"
-    },
-    {
-      "title": "'I'll cook tonight!' He knows one recipe.",
-      "stamp": "2026-12-28T18:37:49+08:00",
-      "local_hour": 18,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhfTe3Th2YO/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2027-01-02",
-  "taken_at": "2027-01-02T00:37:40+00:00",
+  "taken_at": "2027-01-02T04:34:27+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1302,8 +1302,8 @@
     },
     {
       "local_hour": 9,
-      "posts": 1,
-      "median_public_interactions": 7
+      "posts": 2,
+      "median_public_interactions": 4.0
     },
     {
       "local_hour": 10,
@@ -1312,8 +1312,8 @@
     },
     {
       "local_hour": 12,
-      "posts": 3,
-      "median_public_interactions": 0
+      "posts": 4,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 13,
@@ -1342,18 +1342,13 @@
     },
     {
       "local_hour": 18,
-      "posts": 3,
-      "median_public_interactions": 1
-    },
-    {
-      "local_hour": 19,
-      "posts": 1,
-      "median_public_interactions": 4
+      "posts": 2,
+      "median_public_interactions": 1.5
     },
     {
       "local_hour": 20,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 2,
+      "median_public_interactions": 2.0
     },
     {
       "local_hour": 21,
