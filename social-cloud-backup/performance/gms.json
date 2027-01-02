@@ -1,13 +1,38 @@
 {
   "schema_version": 3,
   "followers": 21,
-  "media_count": 443,
-  "insights_error": "GET 18045298850853097/insights: (#10) Application does not have permission for this action",
+  "media_count": 447,
+  "insights_error": "GET 18095491463718985/insights: (#10) Application does not have permission for this action",
   "channels": {
     "facebook": {
       "availability": "history available; engagement not available with current grant",
       "reason": "RuntimeError",
       "posts": [
+        {
+          "title": "They told Pluto: you\u2019re not a planet.",
+          "stamp": "2027-01-02T13:22:57+0000",
+          "url": "https://www.facebook.com/reel/4840295702960298/"
+        },
+        {
+          "title": "This building was ten years late.",
+          "stamp": "2027-01-02T12:30:40+0000",
+          "url": "https://www.facebook.com/reel/1704632458025594/"
+        },
+        {
+          "title": "Canada and Denmark had a war. With bottles.",
+          "stamp": "2027-01-02T11:15:02+0000",
+          "url": "https://www.facebook.com/reel/1852495175983981/"
+        },
+        {
+          "title": "Melbourne gave its trees an email address.",
+          "stamp": "2027-01-02T09:59:22+0000",
+          "url": "https://www.facebook.com/reel/2510157966145003/"
+        },
+        {
+          "title": "They fixed this plate with gold.",
+          "stamp": "2027-01-02T08:59:13+0000",
+          "url": "https://www.facebook.com/reel/1187426947087105/"
+        },
         {
           "title": "This box of tape saved three lives.",
           "stamp": "2027-01-02T07:53:34+0000",
@@ -107,31 +132,6 @@
           "title": "There is a golf ball on the Moon.",
           "stamp": "2026-12-31T09:51:11+0000",
           "url": "https://www.facebook.com/reel/1699820741586964/"
-        },
-        {
-          "title": "This record was made for aliens.",
-          "stamp": "2026-12-31T08:52:19+0000",
-          "url": "https://www.facebook.com/reel/1197728462834591/"
-        },
-        {
-          "title": "A mirror wrong by one fiftieth of a hair.",
-          "stamp": "2026-12-31T07:58:17+0000",
-          "url": "https://www.facebook.com/reel/1221589190547269/"
-        },
-        {
-          "title": "This year, the Sun went out.",
-          "stamp": "2026-12-31T06:46:33+0000",
-          "url": "https://www.facebook.com/reel/1452533563330799/"
-        },
-        {
-          "title": "37 turtles took a plane to the beach.",
-          "stamp": "2026-12-31T05:43:28+0000",
-          "url": "https://www.facebook.com/reel/1205836212385950/"
-        },
-        {
-          "title": "This baby eagle has never flown.",
-          "stamp": "2026-12-31T04:51:26+0000",
-          "url": "https://www.facebook.com/reel/1650934176785817/"
         }
       ]
     },
@@ -214,7 +214,7 @@
           "title": "One whale sings a note nobody else sings. | goodmessagestudio.com #Shorts",
           "stamp": "2027-01-01T09:10:06Z",
           "visibility": "public",
-          "views": "11",
+          "views": "12",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/02VctD8ZzAY"
@@ -376,7 +376,7 @@
           "title": "How long should a hug last? | goodmessagestudio.com #Shorts",
           "stamp": "2026-12-29T05:54:34Z",
           "visibility": "public",
-          "views": "11",
+          "views": "12",
           "likes": "0",
           "comments": "0",
           "url": "https://www.youtube.com/shorts/4Er1xMykf_E"
@@ -641,6 +641,58 @@
   "timezone": "Asia/Singapore",
   "posts": [
     {
+      "title": "They told Pluto: you\u2019re not a planet.",
+      "stamp": "2027-01-02T21:22:23+08:00",
+      "local_hour": 21,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhseSeIh1Se/"
+    },
+    {
+      "title": "This building was ten years late.",
+      "stamp": "2027-01-02T20:29:32+08:00",
+      "local_hour": 20,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhsYPQwCD8Y/"
+    },
+    {
+      "title": "Canada and Denmark had a war. With bottles.",
+      "stamp": "2027-01-02T19:14:14+08:00",
+      "local_hour": 19,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhsPoA5heeB/"
+    },
+    {
+      "title": "Melbourne gave its trees an email address.",
+      "stamp": "2027-01-02T17:26:01+08:00",
+      "local_hour": 17,
+      "format": "REELS",
+      "views": null,
+      "reach": null,
+      "saves": null,
+      "shares": null,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DhsDP2pqNqq/"
+    },
+    {
       "title": "They fixed this plate with gold.",
       "stamp": "2027-01-02T16:31:33+08:00",
       "local_hour": 16,
@@ -649,7 +701,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhr9AgzvSxD/"
     },
@@ -662,7 +714,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhr4lkRSE22/"
     },
@@ -675,7 +727,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhryi8HyX0K/"
     },
@@ -688,7 +740,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhrns3eOj60/"
     },
@@ -714,7 +766,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhrTrooB4dY/"
     },
@@ -727,7 +779,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhrMiwZMjQh/"
     },
@@ -766,7 +818,7 @@
       "reach": null,
       "saves": null,
       "shares": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhp1whPBB1z/"
     },
@@ -1237,63 +1289,11 @@
       "likes": 3,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhiE9Tdh2_C/"
-    },
-    {
-      "title": "\u201cI'll be quick.\u201d He was not quick.",
-      "stamp": "2026-12-29T18:42:37+08:00",
-      "local_hour": 18,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/Dhh41GJMiAB/"
-    },
-    {
-      "title": "\u201cText me when you're home.\u201d It means love.",
-      "stamp": "2026-12-29T16:54:47+08:00",
-      "local_hour": 16,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 5,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhhsfVEBQtG/"
-    },
-    {
-      "title": "\u201cI'm staying in on New Year's Eve.\u201d",
-      "stamp": "2026-12-29T15:58:35+08:00",
-      "local_hour": 15,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhhmDWAKS_C/"
-    },
-    {
-      "title": "How long should a hug last?",
-      "stamp": "2026-12-29T13:53:47+08:00",
-      "local_hour": 13,
-      "format": "REELS",
-      "views": null,
-      "reach": null,
-      "saves": null,
-      "shares": null,
-      "likes": 11,
-      "comments": 0,
-      "url": "https://www.instagram.com/reel/DhhXxavJ1Wd/"
     }
   ],
   "limits": "Likes, comments and followers are public counters. Views, reach, saves and shares only when the token may read them; null means unavailable, never zero. No demographics, sales or conversion claimed.",
   "market_date": "2027-01-02",
-  "taken_at": "2027-01-02T08:54:07+00:00",
+  "taken_at": "2027-01-02T13:24:34+00:00",
   "mature_hour_summary": [
     {
       "local_hour": 8,
@@ -1317,8 +1317,8 @@
     },
     {
       "local_hour": 13,
-      "posts": 4,
-      "median_public_interactions": 5.0
+      "posts": 3,
+      "median_public_interactions": 2
     },
     {
       "local_hour": 14,
@@ -1327,28 +1327,28 @@
     },
     {
       "local_hour": 15,
-      "posts": 5,
-      "median_public_interactions": 1
+      "posts": 4,
+      "median_public_interactions": 1.0
     },
     {
       "local_hour": 16,
-      "posts": 8,
-      "median_public_interactions": 0.5
+      "posts": 7,
+      "median_public_interactions": 0
     },
     {
       "local_hour": 17,
-      "posts": 3,
-      "median_public_interactions": 1
+      "posts": 4,
+      "median_public_interactions": 1.5
     },
     {
       "local_hour": 18,
       "posts": 2,
-      "median_public_interactions": 1.5
+      "median_public_interactions": 2.0
     },
     {
       "local_hour": 20,
-      "posts": 2,
-      "median_public_interactions": 2.0
+      "posts": 3,
+      "median_public_interactions": 2
     },
     {
       "local_hour": 21,
