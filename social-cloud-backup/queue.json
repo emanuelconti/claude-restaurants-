@@ -45641,5 +45641,29 @@
       "cover.jpg": "b80fe4dbb36cfaf3d62020c75ec99f22b12b8fafa99819988e6f37d1e19dde19"
     },
     "reel_qa": "Finished film looked at: first frame full size, 13 moments, the first picture of every cut; words clear of the machine, no faces or brands; sound measured, not listened to 14.1 s 1080x1920 30 fps, mean -18.8 dB, peak -3.3 dB."
+  },
+  {
+    "id": "gms-2027-01-10-10",
+    "brand": "gms",
+    "date": "2027-01-10",
+    "slot": 10,
+    "title": "Which end bites?",
+    "folder": "queue/gms/2027-01-10/carousel-10",
+    "sha256": {
+      "carousel.json": "5401b80c07d4347749ea46ed53e3a9e20d50bd419fe00405c09a1ea06e001faa",
+      "slide-01.jpg": "52553eb5ad4b06da878e5df3a0d2cba80e4cba04f9c4db3a9045eb8b7beb1d18",
+      "slide-02.jpg": "102acc99e08cd100264fe744a00720bc7171f7133be2681571b62742b9e07525"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Reviewed the cover and two independent sets of three frames per shot across all ten shots. Blue tongue, tail, full print and black shop selection checked. Entire audio decoded with finite samples and nonzero RMS in all 60 windows, -14.01 LUFS, peak -3.44 dB. No listening claimed.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 10,
+    "kind": "reel",
+    "reel_dir": "reel-10",
+    "reel_sha256": {
+      "cover.jpg": "58f0a779f633bcd516ba3b847cbfbfdf76e4842f33012ec4a27d9b975601ef0b",
+      "reel.json": "d4a72b6541b54e4e325e200d71ccda742e6d76a42953dbd2ba04d1605d867e5b",
+      "reel.mp4": "2da35f57fa4d318a0b368edc8c08a022576637f4a78b8e921c9f369da313943e"
+    },
+    "reel_qa": "Reviewed the cover and two independent sets of three frames per shot across all ten shots. Blue tongue, tail, full print and black shop selection checked. Entire audio decoded with finite samples and nonzero RMS in all 60 windows, -14.01 LUFS, peak -3.44 dB. No listening claimed. 19.5 s 1080x1920 30 fps, mean -15.4 dB, peak -3.4 dB."
   }
 ]

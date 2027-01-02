@@ -389,3 +389,5 @@ The two stories with most likes of each account and why, nothing older than ten 
 - Rosa's Fresh Pizza, Too Good To Go: people film the place by themselves because it gives them something to tell. Films that show a habit nobody expects travel further than films that explain an app.
 - Restaurants (Owner.com, Resy): short films every week, one real thing in each, the same way of telling every time.
 - What we take from them: the first second is a fact, never the product; one idea; the product is the last word of the story, and it is shown at work with one thing to touch.
+
+**Good Message Studio, told on 10 January, slot 10.** The Australian shingleback lizard whose tail resembles a second head. The wrybill idea is still open, but the sixteen CC0 photographs checked on 2 January did not show the bend of the beak clearly enough.

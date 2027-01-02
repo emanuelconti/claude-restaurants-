@@ -304,3 +304,7 @@ The 1 January hug leader had 11 Instagram interactions. The quiet friend had 225
 ### 2 January, gms-2027-01-07-9
 
 The gravity film had nearly 30,000 views according to the owner on 26 December. The GMS quiet friend had 225 views in the December screenshots. The hug question and hand gesture led with 11 and 8 Instagram interactions in the 2 January report. Try a close-up and a question about a pair of birds moving together. Slot 9 projects to 23:17 Singapore on 7 January. Verified that the generated Facebook link points to the You Are Not Alone Hoodie and carries this campaign ID. Delivery, shares, private insights, shop visits, carts and orders for the film are unmeasured.
+
+### 2 January, gms-2027-01-10-10
+
+“Which end bites?” opens on both ends of a curled Australian shingleback. The owner reported nearly 30,000 views for the gravity film on 26 December and 225 for the quiet friend. Keep the surprising close view and let viewers guess before the reveal. The two leading GMS posts in the 17:53 Instagram report had 11 and 8 interactions, not view counts. Slot 10 projects to 23:17 Singapore at admission. Checked the black Imperfection Is Natural Hoodie on the shop and the generated Facebook product link with the item ID. No delivery, retention, shop traffic, cart or order results yet.

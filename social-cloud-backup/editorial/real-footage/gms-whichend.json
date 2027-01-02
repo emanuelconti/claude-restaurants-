@@ -1,0 +1,254 @@
+{
+ "brand": "gms",
+ "title": "Which end bites?",
+ "voice": null,
+ "seconds": 19.5,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "Which end *bites?*",
+  "to": 2.2
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.35,
+   "text": "Look for the|*blue tongue.*",
+   "to": 4.95
+  },
+  {
+   "style": "deep",
+   "y": 0.745,
+   "size": 84,
+   "at": 5.1,
+   "text": "That other head?|It’s the *tail.*",
+   "to": 7.65
+  },
+  {
+   "style": "deep",
+   "y": 0.73,
+   "size": 84,
+   "at": 7.8,
+   "text": "Even a predator|can *get it wrong.*",
+   "to": 10.45
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.6,
+   "text": "That odd tail can|*protect its head.*",
+   "to": 12.85
+  },
+  {
+   "style": "deep",
+   "y": 0.735,
+   "size": 84,
+   "at": 13.0,
+   "text": "Keep the quirks|*that make you, you.*",
+   "to": 15.9
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "shing2.jpg",
+   "path": [
+    [
+     0.0,
+     0.546,
+     0.482,
+     1.32
+    ],
+    [
+     2.4,
+     0.553,
+     0.455,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": 2.25,
+   "photo": "shing13.jpg",
+   "path": [
+    [
+     0.0,
+     0.528,
+     0.51,
+     1.02
+    ],
+    [
+     1.48,
+     0.52,
+     0.51,
+     1.125
+    ]
+   ]
+  },
+  {
+   "at": 3.62,
+   "photo": "shing12.jpg",
+   "path": [
+    [
+     0.0,
+     0.389,
+     0.5,
+     1.6
+    ],
+    [
+     1.48,
+     0.389,
+     0.5,
+     1.31
+    ]
+   ]
+  },
+  {
+   "at": 5.0,
+   "photo": "shing14.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.525,
+     1.93
+    ],
+    [
+     1.45,
+     0.43,
+     0.555,
+     1.51
+    ]
+   ]
+  },
+  {
+   "at": 6.35,
+   "photo": "shing15.jpg",
+   "path": [
+    [
+     0.0,
+     0.457,
+     0.588,
+     1.21
+    ],
+    [
+     1.45,
+     0.467,
+     0.586,
+     1.23
+    ]
+   ]
+  },
+  {
+   "at": 7.7,
+   "photo": "shing2.jpg",
+   "path": [
+    [
+     0.0,
+     0.53,
+     0.626,
+     1.94
+    ],
+    [
+     1.5,
+     0.53,
+     0.628,
+     1.77
+    ]
+   ]
+  },
+  {
+   "at": 9.1,
+   "photo": "shing7.jpg",
+   "path": [
+    [
+     0.0,
+     0.445,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.491,
+     0.5,
+     1.025
+    ]
+   ]
+  },
+  {
+   "at": 10.5,
+   "photo": "shing1sky.jpg",
+   "path": [
+    [
+     0.0,
+     0.598,
+     0.51,
+     1.13
+    ],
+    [
+     2.5,
+     0.605,
+     0.506,
+     1.01
+    ]
+   ]
+  },
+  {
+   "at": 12.9,
+   "photo": "hoodie-reviewed-dec05-8.jpg",
+   "path": [
+    [
+     0,
+     0.535,
+     0.495,
+     1.0
+    ],
+    [
+     3.2,
+     0.537,
+     0.5,
+     1.022
+    ]
+   ]
+  },
+  {
+   "at": 16.0,
+   "clip": "shop-reviewed-dec05-8.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "cover": 0.8,
+ "gives": "Spot the blue tongue and see how a tail shaped like a head can fool a predator. Tell a friend to keep their quirks.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md) “If your friend has been quiet lately” (225 views, the best of Good Message Studio): one small thing to do for a friend, no pressure. GMS hug question, 11 Instagram interactions in the 2 January report. Ask viewers to solve a visual puzzle about a real Australian animal before revealing the answer.",
+ "link": "Keep the quirks|*that make you, you.*",
+ "format": 12,
+ "music": {
+  "brand": "gms",
+  "seed": 8917,
+  "beat": 0.46,
+  "gain": 0.6
+ },
+ "sources": [
+  "https://australian.museum/learn/animals/reptiles/shingleback-lizard/",
+  "https://www.taronga.org.au/about/newsroom/posts/its-april-fools-day-everyday-in-the-animal-kingdom",
+  "https://goodmessagestudio.com/products/imperfection-is-natural-hoodie"
+ ]
+}
