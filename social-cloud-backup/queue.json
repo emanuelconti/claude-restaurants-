@@ -45179,5 +45179,57 @@
       "cover.jpg": "9693315d3138067ef6a6239fc8f0fd79b811b11214b113ad34928993859ca5e4"
     },
     "reel_qa": "Finished film looked at on 13 moments, at both edges of every cut and the first frame full size: words readable and clear of the subject, real NASA film, no recognisable face 15.9 s 1080x1920 30 fps, mean -15.0 dB, peak -2.1 dB."
+  },
+  {
+    "id": "sp-2027-01-09-14",
+    "brand": "sp",
+    "date": "2027-01-09",
+    "slot": 14,
+    "title": "This bee was taught to pull strings.",
+    "folder": "queue/sp/2027-01-09/carousel-14",
+    "sha256": {
+      "carousel.json": "9d6c653bc13f5c7a3fb052f4a94e483faae25e3bd67c2f6d12624e27ac7688c7",
+      "slide-01.jpg": "5cba6ca1bce9c9b86b87511f8e2c0497ab37abed7d1023c0029fe2edfc43c533",
+      "slide-02.jpg": "2db2510333d9d5ef2d2514df9f45d80bc96b2aaf41a528a7f96f934dee2e5a7d",
+      "slide-03.jpg": "313b9e19d2f3bfff7dd4e02483a04cbcb2f985fa013836115876b90aef7df487",
+      "slide-04.jpg": "1f231f1c91b03e22e9273226aee49b116f989718446a47dd8c91e3ce4989ccec",
+      "slide-05.jpg": "e93900575ea1639c31d3023d6057119c1de76a124e74e2e9fa3003babb1aaad7"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments and first frame: real lab film of the bee, words off the subject, no faces or brands, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-14",
+    "reel_sha256": {
+      "reel.mp4": "8d8cf47829fdda2dd1779504731b5b8586c4bcb3f12161a6d4bb145c5ffacf84",
+      "reel.json": "d0839bdb0611afc1134327343a30873a3d234fcb5198a7e2942944945c117637",
+      "cover.jpg": "c6b4cea8569ce1e19c135e3db061794754e80f5a403cfa28173a199b30be98c0"
+    },
+    "reel_qa": "Finished film looked at on 13 moments and first frame: real lab film of the bee, words off the subject, no faces or brands, sound measured 19.7 s 1080x1920 30 fps, mean -15.7 dB, peak -2.2 dB."
+  },
+  {
+    "id": "sp-2027-01-10-3",
+    "brand": "sp",
+    "date": "2027-01-10",
+    "slot": 3,
+    "title": "This bird invites people to a honey hunt.",
+    "folder": "queue/sp/2027-01-10/carousel-3",
+    "sha256": {
+      "carousel.json": "cf60071c46d7fb9a2c397a5f553d00d66c9827e61c8442116f9337944a888f80",
+      "slide-01.jpg": "669bb023f608c16dc58d10677e3483686acfe05fe89969f45f63fd4f0a075f51",
+      "slide-02.jpg": "3fb0b72a5396a51a5ebeb005a2ac99ca7f01be1fd25830d0d936d3740c91fd42",
+      "slide-03.jpg": "38d8b8aa8b7b49d51e063b2be4866c25baeda24f4dcee93bbdc58f2f0efada7f",
+      "slide-04.jpg": "f2f1d055a9d1f3432d2c55267652001e7d944b295b82aacca95223b145c67010",
+      "slide-05.jpg": "7a5ef7dd6715d52b7601013c1d4ed42d27cc9ec456baefd9d3c3af13b0b8244b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments and first frame: the real bird, bees in motion, words off the subject, no faces or brands, sound measured",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-3",
+    "reel_sha256": {
+      "reel.mp4": "235c31f372637fab309a2c68bbe793c791303da40858c848974fb8387f1718f5",
+      "reel.json": "7a82efd729e7ad3071c3bd9888d01fc01d4860323c576c85a9e11d3158b4e22d",
+      "cover.jpg": "3cab46d9df10d23f46139d5834384d6f12c178a40cdb78b704e8e011d3215cdc"
+    },
+    "reel_qa": "Finished film looked at on 13 moments and first frame: the real bird, bees in motion, words off the subject, no faces or brands, sound measured 19.7 s 1080x1920 30 fps, mean -18.2 dB, peak -2.0 dB."
   }
 ]

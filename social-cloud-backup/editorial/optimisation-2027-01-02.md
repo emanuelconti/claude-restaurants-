@@ -28,3 +28,11 @@ Likes from `performance/OPTIMISATION.md` of 04:34 UTC; views after 26 December a
 - **The one thing changed now: the machine ends in something the viewer has touched.** "This water gun was built to launch 54 tons." (11 January, 1) ends on a tyre, "This wing began as a kitchen curtain." (11 January, 2) on a curtain, "These scratches were cut to save your life." (11 January, 3) on the road they drive on. The first keeps the exact first line of the model; the other two change it. Compare the likes of the three with each other after 13 January.
 - **SocialPerks:** model "I only had a salad." (977 views read on the owner's screenshot, 12 likes); nothing above 2 likes since, 83 of 100 posts at zero. 2 to 8 January are full; nothing made in this run.
 - **Good Message Studio:** model "How long should a hug last?" (11 likes). Its holes stay open because every hoodie rests (rows 159 to 173).
+
+### SocialPerks, 07 UTC (scheduled "Reel SocialPerks")
+
+Likes from `performance/OPTIMISATION.md` of 06:10 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **SocialPerks, model today:** by views still "I only had a salad." (977 on the owner's screenshot, 12 likes), but its form, friends at a table and a synthetic voice, is closed by rules 0i, 0j and 0k. What is kept from it: one sentence that sounds like something people say, movement in the first frame, a short turn at every line.
+- **What the last variations did:** nothing above 2 likes since, 83 of 100 posts at zero. The films of animals that invite (5, 7, 8 and 9 January) are not out yet, so nothing is known.
+- **The one thing changed now: the first line.** "This bee was taught to pull strings." (9 January, 14) is a saying that is also literally what the picture shows; "This bird invites people to a honey hunt." (10 January, 3) is the plain form, with an animal that looks into the camera. Compare the likes of the two after 12 January.
