@@ -1,0 +1,188 @@
+{
+ "brand": "sp",
+ "title": "This bird invites people to a honey hunt.",
+ "voice": null,
+ "seconds": 19.7,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This bird invites people|*to a honey hunt.*",
+  "to": 2.6
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.75,
+   "text": "It calls, then flies|*from tree to tree.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.35,
+   "text": "It stops where|*the wild bees live.*",
+   "to": 7.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.95,
+   "text": "People get the honey.|*The bird gets wax.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "Own a restaurant? Thank|*both friends, too.*",
+   "to": 13.0
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "hgA.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.48,
+     0.47,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 2.65,
+   "photo": "hgC.jpg",
+   "path": [
+    [
+     0.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.55,
+     0.55,
+     1.25
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "clip": "hoC.mp4",
+   "path": [
+    [
+     0,
+     0.46,
+     0.62,
+     1.45
+    ],
+    [
+     2.7,
+     0.46,
+     0.62,
+     1.6
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 7.85,
+   "clip": "hoW.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.36,
+     0.5,
+     1.25
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 10.45,
+   "photo": "rs3.jpg",
+   "path": [
+    [
+     0.0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.55,
+     0.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 16.5,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 147,
+  "from": 79.8,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

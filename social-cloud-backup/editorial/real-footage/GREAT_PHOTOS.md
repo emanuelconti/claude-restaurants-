@@ -532,3 +532,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | Xanthorrhoea australis in Australia; Xanthorrhoea australis in Australia; Xanthorrhoea australis in Australia; Xanthorrhoea australis in Australia; Xanthorrhoea australis in Australia; Xanthorrhoea australis in Australia; Xanthorrhoea australis in Australia | inat:81289814, inat:713013381, inat:419198203, inat:419198174, inat:444174276, inat:588700054, inat:444174234 | gms-burntbloom, 8 January |
 | the Earth, Africa at the centre, EPIC camera | GSFC_20171208_Archive_e000676 | gms-earthbelly, 5 January |
 | a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961 | LRC-1961-B701_P-04369 | sin-curtainwing, 11 January |
+| a greater honeyguide, Tanzania; a greater honeyguide, Mozambique | inat:443515134, inat:541592635 | sp-honeyguide, 10 January |
