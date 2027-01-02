@@ -717,3 +717,11 @@ For both films I checked two sets of three frames per encoded shot, the profile 
 
 **SocialPerks, 9 and 10 January 2027, not before 30 January.** `beestrings`: PLOS Biology 10.1371/journal.pbio.1002564 (CC BY), Video S4 (4.6 to 8, the bee pulls; 9.6 to 13, she drinks) and S12 (from 4.4, two bees; cut the black sides: crop 148:318:166:1). Its frames are 4:3 or anamorphic: set square pixels before `cut`. S7 is too small. Pexels video 7409559 (0 to 3, a bumblebee on a flower, sharp). `honeyguide`: Pexels videos 12965676 (bees on a comb, upright 4K, `TALL=2160`) and 34593380 (bees on wax).
 - Free and not used: Pexels videos 4967412 (ants around a drop of nectar, bright), 9118974 (red ants in their nest), 8190877 and 40436777 (combs full of bees), 31343045 (upright, a stadium full of people), 31472390 (a full stadium from above).
+
+### 2 January, GMS, 7 January slot 9
+
+Why do these birds move in sync? Five iNaturalist photographs released under CC0. The opening and closing pair are in New Zealand (28673497). The kit extended only the water above the first frame to keep both crests inside the grid. The side-by-side pair are in the Netherlands (37588706), the facing pair in Romania (627037774) and the portraits in Australia (320748906) and the Netherlands (106754887). The photographs illustrate the behaviour across different pairs.
+
+[New Zealand Birds Online](https://www.nzbirdsonline.org.nz/species/australasian-crested-grebe) describes the head shakes. The RSPB describes [the sequence](https://members.rspb.org.uk/putting-on-a-show/) and [how it reinforces a pair bond](https://www.rspb.org.uk/birds-and-wildlife/great-crested-grebe).
+
+GMS black You Are Not Alone Hoodie and matching shop recording. The print fits the frame for 3.1 seconds. The closer crop pulls back with the bridge above the lettering. Original instrumental music from the kit, seed 8263. Checked both sets of three frames per encoded shot, profile crop, shop recording, two companion slides and full stereo decode. The mono playback is instrumental throughout. Loudness −13.84 LUFS, peak −3.30 dB.
