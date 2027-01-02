@@ -1,0 +1,215 @@
+{
+ "brand": "sp",
+ "title": "He hired fake doctors to eat his hot dogs.",
+ "voice": null,
+ "seconds": 23.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "He hired fake doctors|*to eat his hot dogs.*",
+  "to": 2.8
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.95,
+   "text": "Half the usual price?|*People feared the meat.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "So students ate there|*in white coats.*",
+   "to": 8.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.15,
+   "text": "“If doctors eat here,|*it must be good.”*",
+   "to": 10.6
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.75,
+   "text": "Then even a rainy Monday|*looked like this.*",
+   "to": 13.5
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.65,
+   "text": "Own a restaurant? A friend’s|*word needs no costume.*",
+   "to": 16.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "hdgrill.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.8,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.85,
+   "clip": "hdbun.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.5,
+     0.5,
+     1.06
+    ]
+   ],
+   "from": 0.5,
+   "speed": 0.8
+  },
+  {
+   "at": 5.45,
+   "photo": "hdcoatbw.jpg",
+   "path": [
+    [
+     0.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     2.7,
+     0.57,
+     0.47,
+     1.15
+    ]
+   ]
+  },
+  {
+   "at": 8.05,
+   "photo": "hdcrowd.jpg",
+   "path": [
+    [
+     0.0,
+     0.66,
+     0.66,
+     1.45
+    ],
+    [
+     2.7,
+     0.6,
+     0.66,
+     1.5
+    ]
+   ]
+  },
+  {
+   "at": 10.65,
+   "photo": "hdmonday2.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.44,
+     0.54,
+     1.1
+    ]
+   ]
+  },
+  {
+   "at": 13.55,
+   "photo": "hdgrid.jpg",
+   "path": [
+    [
+     0.0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.62,
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  {
+   "at": 16.5,
+   "clip": "offer-re.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 19.9,
+   "clip": "bioPay.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 808,
+  "from": 89.1,
+  "gain": 0.8,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

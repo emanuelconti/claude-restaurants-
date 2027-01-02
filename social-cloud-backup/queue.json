@@ -45357,5 +45357,31 @@
       "cover.jpg": "9674fc18f75b4767bf2378982544a6bf37b06dc4cff9cc3f341da37dd3a4c7f3"
     },
     "reel_qa": "Finished film looked at on both sides of every cut, the first frame full size and 13 moments: words readable and off the subject, no recognisable faces or outside brands; sound measured, not listened to 15.4 s 1080x1920 30 fps, mean -17.2 dB, peak -2.7 dB."
+  },
+  {
+    "id": "sp-2027-01-10-4",
+    "brand": "sp",
+    "date": "2027-01-10",
+    "slot": 4,
+    "title": "He hired fake doctors to eat his hot dogs.",
+    "folder": "queue/sp/2027-01-10/carousel-4",
+    "sha256": {
+      "carousel.json": "497d3d806950d081573fdd107ddf651c914fc8b54c07bb2dfbc8d3e6928c5075",
+      "slide-01.jpg": "5ea6866d0dd72a1f9a6287c4e466df667c26c57490bd080f4b67466540bbb7d7",
+      "slide-02.jpg": "9713416908a163bd78e724be1a4a22208c1b27a64fa45fa633156d6638001ffa",
+      "slide-03.jpg": "c2a4ce6d37a5c64491d9a64cc66a6ab9e48dd5f7a92eaad67476366ee27f4a6d",
+      "slide-04.jpg": "6ae1e146c86d9a56c0eb783d506bc9b5a0ac1b5d3eed72a920ddde3193d587ca",
+      "slide-05.jpg": "dcdb8f9eba3da4dea7a0185545f323ef826cc4dc8196fd9d1e138972f741bb67"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 31 moments and its first frame full size: words readable and off the subject, real film of Coney Island 1940 and press photographs of 1947 and 1954, no face close up, no children",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-4",
+    "reel_sha256": {
+      "reel.mp4": "a759783998a449615e8e0d03faaa6dff28bc8982454740f9cefe13347d251128",
+      "reel.json": "80d641e63eecc33f8e31e093f8e82e89c2406d881fb2f14059aa9205208c661d",
+      "cover.jpg": "0e70392867f1060961fe9f0848032699bdfb19dfb6e3ec15166cea2f4abbd136"
+    },
+    "reel_qa": "Finished film looked at on 31 moments and its first frame full size: words readable and off the subject, real film of Coney Island 1940 and press photographs of 1947 and 1954, no face close up, no children 23.1 s 1080x1920 30 fps, mean -15.7 dB, peak -1.9 dB."
   }
 ]
