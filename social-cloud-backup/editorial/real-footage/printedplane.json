@@ -1,0 +1,174 @@
+{
+ "brand": "sin",
+ "title": "This plane was built by a 3D printer.",
+ "voice": null,
+ "seconds": 15.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This plane was built|*by a 3D printer.*",
+  "to": 2.9
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 3.05,
+   "text": "About 80 percent of it|*is printed plastic.*",
+   "to": 5.9
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 6.05,
+   "text": "Its wings point up,|*so it lifts straight up.*",
+   "to": 8.9
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 9.05,
+   "text": "Then the wings tilt,|*and it flies like a plane.*",
+   "to": 12.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 12.25,
+   "text": "Would you trust it|*with your parcel?*",
+   "to": 15.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "laA.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.47,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.8
+  },
+  {
+   "at": 2.95,
+   "clip": "laF.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "from": 0.6
+  },
+  {
+   "at": 4.45,
+   "clip": "laG.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1.5,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 3.2
+  },
+  {
+   "at": 5.95,
+   "clip": "laB.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     3.0,
+     0.48,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.0,
+   "speed": 0.9
+  },
+  {
+   "at": 8.95,
+   "clip": "laC.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.42,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": 12.15,
+   "clip": "laD.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 0.84,
+   "speed": 0.88
+  }
+ ],
+ "music": {
+  "track": 155,
+  "from": 6.0,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

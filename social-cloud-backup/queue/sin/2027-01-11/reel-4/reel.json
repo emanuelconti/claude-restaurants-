@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-11",
+  "title": "This plate was built to throw off Moon dust.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.4,
+  "caption": "This plate was built to throw off Moon dust.\n\nMoon dust is sharp and electrically charged, so it clings to suits, lenses and solar panels. This plate lifts it off with an electric field. The black and white pictures were taken on the Moon.\n\nPictures and source: NASA.\n\nSources: NASA; Space.com.\n\n#moon #nasa #engineering #space #technology",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 166",
+  "format": 12,
+  "slot": 4,
+  "sources": [
+    "NASA",
+    "Space.com"
+  ],
+  "footage": [
+    "NASA, \"Electrodynamic Dust Shield: Heading to the Moon\", 2024 (KSC-20250108-VP-CDC01-001), with Apollo film and photographs",
+    "NASA, the dust shield on the Moon before and after, Blue Ghost Mission 1, March 2025"
+  ],
+  "credits": [
+    {
+      "by": "NASA, \"Electrodynamic Dust Shield: Heading to the Moon\", 2024 (KSC-20250108-VP-CDC01-001), with Apollo film and photographs",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, the dust shield on the Moon before and after, Blue Ghost Mission 1, March 2025",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

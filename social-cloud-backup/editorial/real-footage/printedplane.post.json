@@ -1,0 +1,49 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 5,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-printedplane/printedplane-1.jpg",
+  "editorial/sources/2027-01-11-printedplane/printedplane-2.jpg",
+  "editorial/sources/2027-01-11-printedplane/printedplane-3.jpg",
+  "editorial/sources/2027-01-11-printedplane/printedplane-4.jpg",
+  "editorial/sources/2027-01-11-printedplane/printedplane-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Langley, \"LA-8 Flight Test\", 2021 (LA8FlightTest_Documentation)",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Langley, \"LA-8 Flight Test\", 2021 (LA8FlightTest_Documentation)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plane was built by a 3D printer.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "About 80 percent of it|is printed plastic.",
+  "Wings up:|it lifts straight up.",
+  "Wings forward:|it flies like a plane."
+ ],
+ "gives": "how a plane can take off like a helicopter and fly like a plane",
+ "cta": {
+  "title": "Would you trust it with your parcel?",
+  "line": "Yes or no?"
+ },
+ "body": "LA-8 is a NASA test plane with nobody on board: 29 kilos, eight propellers and two pairs of wings that tilt. Its printed parts can be swapped to try new shapes.\n\nPictures and source: NASA.",
+ "tags": "#aviation #3dprinting #nasa #engineering #drone",
+ "sources": [
+  "NASA",
+  "eVTOL News"
+ ],
+ "facts": [
+  "nasa.gov, image article \"3D-Printed Model Getting Wings\": about 80 percent of the model built with 3D printers, nylon and polycarbonate",
+  "ntrs.nasa.gov 20205010035 and 20200000698: tandem tilt-wing, eight motors, modular, approximately 80% printed",
+  "evtol.news, NASA LA-8: uncrewed, remote control, 65 lb (29.5 kg)"
+ ],
+ "music": "Mixkit, free stock music, track 155"
+}

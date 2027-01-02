@@ -336,6 +336,7 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 **Ideas, nothing read yet:** the glass bridge hit with hammers (Zhangjiajie), the museum drawn with software for fighter jets (Bilbao), the pool made of bubbles (Beijing), the temple that hangs on a cliff (Datong), the building with a door for the dragon (Hong Kong), the iron that does not rust (Delhi), the machine left under the sea (Channel Tunnel), the power station with a ski slope (Copenhagen: one photograph, Pexels 18947202), the barrier that lies on the river bed (Thames: Pexels 12635016), the lift for ships, the river on a bridge, the town under its own ground.
 
 Told on 11 January, slots 1 to 3: the water cannon that throws 54 tons to test a tyre, the wing that began as a kitchen curtain, the grooves of runways and roads.
+Slots 4 to 6: the plate that throws off Moon dust, the plane made by a 3D printer (LA-8), the sail pushed by sunlight (Solar Cruiser).
 
 **After `past.py cut`, open the very first frame of each clip** (`$T peek r/NAME/reel.mp4 w/p.jpg 4 400 0 .05 .1 .2`): a cut that starts a tenth of a second too early leaves three frames of the shot before, and the sheets of the preview do not show them. On 2 January a man at a desk was the first frame of a film about a water cannon.
 

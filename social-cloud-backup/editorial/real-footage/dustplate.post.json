@@ -1,0 +1,54 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 4,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-dustplate/dustplate-1.jpg",
+  "editorial/sources/2027-01-11-dustplate/dustplate-2.jpg",
+  "editorial/sources/2027-01-11-dustplate/dustplate-3.jpg",
+  "editorial/sources/2027-01-11-dustplate/dustplate-4.jpg",
+  "editorial/sources/2027-01-11-dustplate/dustplate-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, \"Electrodynamic Dust Shield: Heading to the Moon\", 2024 (KSC-20250108-VP-CDC01-001), with Apollo film and photographs",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, the dust shield on the Moon before and after, Blue Ghost Mission 1, March 2025",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA, \"Electrodynamic Dust Shield: Heading to the Moon\", 2024 (KSC-20250108-VP-CDC01-001), with Apollo film and photographs",
+  "NASA, the dust shield on the Moon before and after, Blue Ghost Mission 1, March 2025"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This plate was built to throw off Moon dust.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "Sharp dust|that sticks to everything.",
+  "No brush, no air.|An electric field.",
+  "March 2025:|it worked on the Moon."
+ ],
+ "gives": "how NASA cleans dust on the Moon without touching it",
+ "cta": {
+  "title": "Would you want one on your phone?",
+  "line": "Tell us what you would clean first."
+ },
+ "body": "Moon dust is sharp and electrically charged, so it clings to suits, lenses and solar panels. This plate lifts it off with an electric field. The black and white pictures were taken on the Moon.\n\nPictures and source: NASA.",
+ "tags": "#moon #nasa #engineering #space #technology",
+ "sources": [
+  "NASA",
+  "Space.com"
+ ],
+ "facts": [
+  "nasa.gov, 27 March 2025, image article \"NASA's Dust Shield Successfully Repels Lunar Regolith on Moon\": dust removed from glass and radiator during Blue Ghost Mission 1, which ended on 16 March; dust abrasive and electrostatic",
+  "science.nasa.gov, \"What hazards are caused by lunar regolith\": sharp particles like tiny pieces of glass, charged, they stick to surfaces",
+  "space.com, 2025: the electric dust shield works on the lunar surface"
+ ],
+ "music": "Mixkit, free stock music, track 166"
+}

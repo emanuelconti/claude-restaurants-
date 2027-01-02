@@ -1,0 +1,48 @@
+{
+ "brand": "sin",
+ "date": "2027-01-11",
+ "slot": 6,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-11-lightsail/lightsail-1.jpg",
+  "editorial/sources/2027-01-11-lightsail/lightsail-2.jpg",
+  "editorial/sources/2027-01-11-lightsail/lightsail-3.jpg",
+  "editorial/sources/2027-01-11-lightsail/lightsail-4.jpg",
+  "editorial/sources/2027-01-11-lightsail/lightsail-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA Marshall, \"Solar Cruiser Demo\", 2022",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA Marshall, \"Solar Cruiser Demo\", 2022"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This sail was built to be pushed by light.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "No engine, no fuel.|Sunlight is the wind.",
+  "Plastic and metal,|thinner than a hair.",
+  "One quarter of it:|400 square metres."
+ ],
+ "gives": "how a spaceship can travel without fuel",
+ "cta": {
+  "title": "Would you sail on sunlight?",
+  "line": "Tell us where to."
+ },
+ "body": "Light pushes, very gently, on whatever it touches. In space almost nothing slows the sail down, so the push adds up. These are ground tests of sails NASA made for Solar Cruiser and earlier projects.\n\nPictures and source: NASA.",
+ "tags": "#space #nasa #solarsail #engineering #sun",
+ "sources": [
+  "NASA"
+ ],
+ "facts": [
+  "nasa.gov, 2024, \"NASA Solar Sail Technology Passes Crucial Deployment Test\": constant push from photons, no fuel, polymer coated with aluminium, 2.5 microns, thinner than a hair; quadrant test of October 2022, 4,300 square feet (400 square metres)",
+  "ISSS 2023, Maddox, Solar Cruiser quadrant: 413 square metres",
+  "nasa.gov, ACS3: pressure of sunlight for propulsion"
+ ],
+ "music": "Mixkit, free stock music, track 179"
+}

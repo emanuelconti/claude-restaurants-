@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-11",
+  "title": "This sail was built to be pushed by light.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 15.42,
+  "caption": "This sail was built to be pushed by light.\n\nLight pushes, very gently, on whatever it touches. In space almost nothing slows the sail down, so the push adds up. These are ground tests of sails NASA made for Solar Cruiser and earlier projects.\n\nPictures and source: NASA.\n\nSource: NASA.\n\n#space #nasa #solarsail #engineering #sun",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 179",
+  "format": 12,
+  "slot": 6,
+  "sources": [
+    "NASA"
+  ],
+  "footage": [
+    "NASA Marshall, \"Solar Cruiser Demo\", 2022"
+  ],
+  "credits": [
+    {
+      "by": "NASA Marshall, \"Solar Cruiser Demo\", 2022",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}

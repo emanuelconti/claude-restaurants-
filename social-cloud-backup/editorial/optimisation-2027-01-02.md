@@ -36,3 +36,13 @@ Likes from `performance/OPTIMISATION.md` of 06:10 UTC; views after 26 December a
 - **SocialPerks, model today:** by views still "I only had a salad." (977 on the owner's screenshot, 12 likes), but its form, friends at a table and a synthetic voice, is closed by rules 0i, 0j and 0k. What is kept from it: one sentence that sounds like something people say, movement in the first frame, a short turn at every line.
 - **What the last variations did:** nothing above 2 likes since, 83 of 100 posts at zero. The films of animals that invite (5, 7, 8 and 9 January) are not out yet, so nothing is known.
 - **The one thing changed now: the first line.** "This bee was taught to pull strings." (9 January, 14) is a saying that is also literally what the picture shows; "This bird invites people to a honey hunt." (10 January, 3) is the plain form, with an animal that looks into the camera. Compare the likes of the two after 12 January.
+
+### Sowld, 09 UTC (scheduled "Editor social")
+
+Likes from `performance/OPTIMISATION.md` of 08:17 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **Sowld, model today:** still "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes), then "This plane was built to leak." 17 and "This truck was built to be slower than you." 13. Why: the machine is doing the strange thing in the first frame.
+- **What the last variations did:** the test machines made on 1 and 2 January go out from 3 to 11 January, so nothing is known yet. Reels have a median of 1 like over 67 posts, lists 0 over 23.
+- **The one thing changed now: the whole surprise happens inside the first three seconds.** "This plate was built to throw off Moon dust." (11 January, 4): the dust leaves the plate under the first line. "This sail was built to be pushed by light." (11 January, 6): the sail opens under the first line. "This plane was built by a 3D printer." (11 January, 5) is the control: a beautiful first picture, and the turn comes later, when it lifts. Compare the three after 13 January.
+- **SocialPerks:** model "I only had a salad." (977 views on the owner's screenshot, 12 likes); nothing above 2 likes since, 84 of 101 posts at zero. Its next days are full: nothing made in this run.
+- **Good Message Studio:** model "How long should a hug last?" (11 likes). Its holes of 3 to 5 January stay open because every hoodie rests (rows 173 and 178).
