@@ -74,3 +74,13 @@ Likes from `performance/OPTIMISATION.md` of 14:25 UTC; views after 26 December a
 - **SocialPerks, model today:** by views still "I only had a salad." (977 on the owner's screenshot, 12 likes). Its table of friends and its synthetic voice are closed by rules 0i to 0k; what is kept is the skeleton: a short line with a turn inside it, movement in the first frame, one more turn at every line, an end about friends.
 - **What the last variations did:** nothing above 2 likes since, 89 of 106 posts at zero. The animals and the old stories queued from 5 to 10 January are not out yet, so nothing is known.
 - **The one thing changed now: the contradiction is inside the first line.** "This raven found a feast. It didn't eat." (10 January, 5) and "This cake is a chain letter." (10 January, 6) say two things that do not go together, instead of a fact that is only strange. Same length, same ending as the films beside them. Compare their likes with slots 1 to 4 of the same day after 12 January.
+
+### Sowld, 17 UTC (scheduled "Editor social")
+
+Likes from `performance/OPTIMISATION.md` of 15:59 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **Sowld, model today:** still "This hole was built to switch off gravity." (almost 30,000 views told by the owner, 55 likes), then "This plane was built to leak." 17 and "This truck was built to be slower than you." 13. Why: one huge real machine, and five plain words that seem impossible.
+- **What the last variations did:** the films made on 1 and 2 January go out from 3 to 11 January, so nothing is known yet. Reels have a median of 1 like over 73 posts, lists 0 over 23.
+- **The one thing changed now: where the film comes from.** Not NASA but 4K drone film of machines almost nobody has seen: "This ship was built to fly." (11 January, 10), "This wheel was built to eat hills." (11), "This tower was built to be blinded." (12). Same form, length and closing question. Compare with slots 1 to 9 of the same day, all NASA film, after 13 January.
+- **SocialPerks:** model "I only had a salad." (977 views on the owner's screenshot, 12 likes); median 0 over 108 posts. 2 to 9 January are full: nothing made in this run.
+- **Good Message Studio:** model "How long should a hug last?" (11 likes). Its holes stay open because no clear hoodie has rested (rows 180, 183 and 187).

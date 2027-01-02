@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-11",
+  "title": "This tower was built to be blinded.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 14.12,
+  "caption": "This tower was built to be blinded.\n\nThis is Ivanpah, in the Mojave Desert, opened in 2014. Computers turn its mirrors, each about as big as a garage door. The steam drives a turbine, as in any old power station.\n\nFilm: Pexels. Source: CNN.\n\nSource: CNN.\n\n#solarpower #engineering #mojavedesert #energy #mirrors",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 191",
+  "format": 12,
+  "slot": 12,
+  "sources": [
+    "CNN"
+  ],
+  "footage": [
+    "Pexels video 31886876: the Ivanpah solar plant in the Mojave Desert"
+  ],
+  "credits": [
+    {
+      "by": "Pexels video 31886876: the Ivanpah solar plant in the Mojave Desert",
+      "license": "Pexels License, free for commercial use"
+    }
+  ]
+}

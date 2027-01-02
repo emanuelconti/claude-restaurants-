@@ -338,6 +338,7 @@ Read in at least two places. Take one, look at its links again, tell it, delete 
 Told on 11 January, slots 1 to 3: the water cannon that throws 54 tons to test a tyre, the wing that began as a kitchen curtain, the grooves of runways and roads.
 Slots 4 to 6: the plate that throws off Moon dust, the plane made by a 3D printer (LA-8), the sail pushed by sunlight (Solar Cruiser).
 Slots 7 to 9: the cup for drinking without gravity, the centrifuge of Goddard, the crash test dummies.
+Slots 10 to 12: the ekranoplan on its beach, the bucket wheel and Bagger 288 on the motorway, the mirrors of Ivanpah. All three are 4K drone videos of Pexels (`FOOTAGE.md`, last lines): a web search limited to pexels.com with "video" and the name of the machine finds them.
 
 **After `past.py cut`, open the very first frame of each clip** (`$T peek r/NAME/reel.mp4 w/p.jpg 4 400 0 .05 .1 .2`): a cut that starts a tenth of a second too early leaves three frames of the shot before, and the sheets of the preview do not show them. On 2 January a man at a desk was the first frame of a film about a water cannon.
 

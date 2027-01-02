@@ -1,0 +1,172 @@
+{
+ "brand": "sin",
+ "title": "This tower was built to be blinded.",
+ "voice": null,
+ "seconds": 14.1,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This tower was built|*to be blinded.*",
+  "to": 2.65
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.8,
+   "text": "350,000 mirrors turn|*to follow the Sun.*",
+   "to": 5.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.55,
+   "text": "They throw its light|*at three towers.*",
+   "to": 8.2
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 8.35,
+   "text": "Up there, 140 metres high,|*the light boils water.*",
+   "to": 11.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 11.15,
+   "text": "Would you|*look straight at it?*",
+   "to": 14.1
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "slA.mp4",
+   "path": [
+    [
+     0,
+     0.385,
+     0.415,
+     1.5
+    ],
+    [
+     2.7,
+     0.385,
+     0.373,
+     2.1
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 2.7,
+   "clip": "slB.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.62,
+     1.35
+    ],
+    [
+     2.8,
+     0.45,
+     0.62,
+     1.2
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 5.45,
+   "clip": "slB.mp4",
+   "path": [
+    [
+     0,
+     0.47,
+     0.5,
+     2.0
+    ],
+    [
+     1.5,
+     0.47,
+     0.5,
+     1.7
+    ]
+   ],
+   "from": 2.6
+  },
+  {
+   "at": 6.85,
+   "clip": "slA.mp4",
+   "path": [
+    [
+     0,
+     0.38,
+     0.476,
+     1.05
+    ],
+    [
+     1.5,
+     0.38,
+     0.456,
+     1.15
+    ]
+   ],
+   "from": 2.5
+  },
+  {
+   "at": 8.25,
+   "clip": "slC.mp4",
+   "path": [
+    [
+     0,
+     0.42,
+     0.432,
+     2.0
+    ],
+    [
+     2.8,
+     0.43,
+     0.445,
+     1.8
+    ]
+   ],
+   "from": 0
+  },
+  {
+   "at": 11.05,
+   "clip": "slC.mp4",
+   "path": [
+    [
+     0,
+     0.43,
+     0.5,
+     1.3
+    ],
+    [
+     3.0,
+     0.45,
+     0.5,
+     1.0
+    ]
+   ],
+   "from": 1.8
+  }
+ ],
+ "music": {
+  "track": 191,
+  "from": 5.25,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}
