@@ -1,14 +1,14 @@
 {
- "written": "2027-01-02T04:34:27+00:00",
+ "written": "2027-01-02T05:26:01+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 127,
+    "posts": 126,
     "total": 93,
-    "median": 0,
-    "at_zero": 81,
+    "median": 0.0,
+    "at_zero": 80,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -45,8 +45,8 @@
      },
      {
       "name": "carousel",
-      "posts": 36,
-      "median": 0.0,
+      "posts": 35,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -217,8 +217,8 @@
      },
      {
       "name": "other",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -261,8 +261,8 @@
      },
      {
       "name": "13",
-      "posts": 11,
-      "median": 0,
+      "posts": 10,
+      "median": 0.0,
       "best": 11,
       "few_posts": false
      },
@@ -444,9 +444,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 65,
-    "total": 134,
-    "median": 0,
+    "posts": 64,
+    "total": 133,
+    "median": 0.0,
     "at_zero": 41,
     "best": [
      {
@@ -484,8 +484,8 @@
      },
      {
       "name": "carousel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 12,
       "few_posts": false
      }
@@ -614,8 +614,8 @@
      },
      {
       "name": "other",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 10,
       "few_posts": true
      },
@@ -629,18 +629,18 @@
     ],
     "hour": [
      {
+      "name": "13",
+      "posts": 11,
+      "median": 3,
+      "best": 11,
+      "few_posts": false
+     },
+     {
       "name": "16",
       "posts": 2,
       "median": 3.0,
       "best": 3,
       "few_posts": true
-     },
-     {
-      "name": "13",
-      "posts": 12,
-      "median": 2.5,
-      "best": 11,
-      "few_posts": false
      },
      {
       "name": "10",
