@@ -44925,5 +44925,31 @@
       "reel.mp4": "050e36d93826618bf19b8ce6503d0f2b83ba938808cb4aba67922aeac105e28d"
     },
     "reel_qa": "Six CC0 photographs, shop capture and navy print checked, no faces or third-party brands. Inspected the preview, cover crop and all 10 final shots twice at three instants each. Full stereo decode 19.45 s, original music -13.99 LUFS, peak -3.80 dBTP. No voice or listening claim. 19.5 s 1080x1920 30 fps, mean -15.3 dB, peak -3.8 dB."
+  },
+  {
+    "id": "sin-2027-01-06-16",
+    "brand": "sin",
+    "date": "2027-01-06",
+    "slot": 16,
+    "title": "This space station’s wing was opened with a rope.",
+    "folder": "queue/sin/2027-01-06/carousel-16",
+    "sha256": {
+      "carousel.json": "0898fae94c3d0a404d124235f55a4e86a47bb8aa94e4cae2c52c730408a28185",
+      "slide-01.jpg": "039cba305a07f5270254e117bde090a77c7b9996492727c191ff847844d2724d",
+      "slide-02.jpg": "11865e0696d7fa2a310c93afd06816c38ff5a38d3f52b9ccafa1fabff6241576",
+      "slide-03.jpg": "d76ad801d09f1f9a4df5a5e0e3d6e0b9866b29373633bbf022bccd62af9b3957",
+      "slide-04.jpg": "90630f15cecb0d66e7c02f28f32b6cad4a6a68195972848bfd90689098651aeb",
+      "slide-05.jpg": "ead4481108351c07e54be2f47cd98fa7b4b342cd78b7d83d12226809ed3bdfd6"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on 13 moments: words readable and off faces and hands, real NASA film and photographs of 1973 and 1974, one NASA painting named in the caption, no brands",
+    "market_timezone": "Europe/Paris",
+    "kind": "reel",
+    "reel_dir": "reel-16",
+    "reel_sha256": {
+      "reel.mp4": "9941b7f36b7f3ba5eec7d7b6cf2168f44c3a842420a47466235d00d53a3b85b0",
+      "reel.json": "f95e7c140a592cdb8c41ed2bc0b21f125e4b3b21aa7528dd9654ddcf95933a09",
+      "cover.jpg": "5e7b9d270c07ca301bbf35c78274cdfd45a80c76a4ab70328d8da6154b1c8a08"
+    },
+    "reel_qa": "Finished film looked at on 13 moments: words readable and off faces and hands, real NASA film and photographs of 1973 and 1974, one NASA painting named in the caption, no brands 18.4 s 1080x1920 30 fps, mean -15.6 dB, peak -1.6 dB."
   }
 ]

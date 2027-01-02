@@ -1,0 +1,237 @@
+{
+ "brand": "sin",
+ "title": "This space station’s wing was opened with a rope.",
+ "voice": null,
+ "seconds": 18.4,
+ "hook": {
+  "style": "deep",
+  "y": 0.145,
+  "size": 94,
+  "text": "This space station’s wing|*was opened with a rope.*",
+  "to": 2.7
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 2.85,
+   "text": "A half-inch metal strip|*had jammed it.*",
+   "to": 5.2
+  },
+  {
+   "style": "deep",
+   "y": 0.78,
+   "size": 84,
+   "at": 5.35,
+   "text": "The fix was tested|*in a pool.*",
+   "to": 7.65
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.8,
+   "text": "In orbit, they cut it.|*Still stuck.*",
+   "to": 10.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 10.55,
+   "text": "So they pulled a rope.|*It threw both off.*",
+   "to": 13.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 13.55,
+   "text": "Their tethers held.|*The wing opened.*",
+   "to": 15.8
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 15.95,
+   "text": "Would you|*pull that rope?*",
+   "to": 18.4
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "photo": "skopen.jpg",
+   "path": [
+    [
+     0.0,
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     2.9,
+     0.5,
+     0.6,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 2.75,
+   "photo": "skjam.jpg",
+   "path": [
+    [
+     0.0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     2.6,
+     0.43,
+     0.56,
+     1.18
+    ]
+   ]
+  },
+  {
+   "at": 5.25,
+   "clip": "skpool.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.04
+    ],
+    [
+     2.6,
+     0.45,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 7.7,
+   "photo": "skeva.jpg",
+   "path": [
+    [
+     0.0,
+     0.58,
+     0.5,
+     1.0
+    ],
+    [
+     1.48,
+     0.62,
+     0.5,
+     1.08
+    ]
+   ]
+  },
+  {
+   "at": 9.07,
+   "photo": "skeva.jpg",
+   "path": [
+    [
+     0.0,
+     0.68,
+     0.66,
+     1.5
+    ],
+    [
+     1.48,
+     0.69,
+     0.64,
+     1.38
+    ]
+   ]
+  },
+  {
+   "at": 10.45,
+   "photo": "skart.jpg",
+   "path": [
+    [
+     0.0,
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     1.6,
+     0.66,
+     0.45,
+     1.2
+    ]
+   ]
+  },
+  {
+   "at": 11.95,
+   "photo": "skart.jpg",
+   "path": [
+    [
+     0.0,
+     0.695,
+     0.33,
+     2.2
+    ],
+    [
+     1.6,
+     0.68,
+     0.36,
+     1.9
+    ]
+   ]
+  },
+  {
+   "at": 13.45,
+   "photo": "skfree.jpg",
+   "path": [
+    [
+     0.0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     2.5,
+     0.38,
+     0.62,
+     1.35
+    ]
+   ]
+  },
+  {
+   "at": 15.85,
+   "photo": "skbye.jpg",
+   "path": [
+    [
+     0.0,
+     0.455,
+     0.56,
+     1.9
+    ],
+    [
+     2.6,
+     0.47,
+     0.53,
+     1.35
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "track": 122,
+  "from": 3.7,
+  "gain": 0.75,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

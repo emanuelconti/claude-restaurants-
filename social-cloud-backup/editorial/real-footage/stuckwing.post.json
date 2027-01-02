@@ -1,0 +1,59 @@
+{
+ "brand": "sin",
+ "date": "2027-01-06",
+ "slot": 16,
+ "format": 12,
+ "layout": "native",
+ "photos": [
+  "editorial/sources/2027-01-06-stuckwing/stuckwing-1.jpg",
+  "editorial/sources/2027-01-06-stuckwing/stuckwing-2.jpg",
+  "editorial/sources/2027-01-06-stuckwing/stuckwing-3.jpg",
+  "editorial/sources/2027-01-06-stuckwing/stuckwing-4.jpg",
+  "editorial/sources/2027-01-06-stuckwing/stuckwing-5.jpg"
+ ],
+ "credits": [
+  {
+   "by": "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+   "license": "NASA media, public domain; no endorsement"
+  },
+  {
+   "by": "NASA, Skylab with its one big wing open, February 1974",
+   "license": "NASA media, public domain; no endorsement"
+  }
+ ],
+ "footage": [
+  "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+  "NASA photo sl4-143-4706 (Skylab with its one big wing open, February 1974)",
+  "NASA photo sl2-001-120 (the jammed wing before the spacewalk, 1973)",
+  "NASA photo sl2-100-799 (Conrad and Kerwin on the spacewalk of 7 June 1973)",
+  "NASA photo S73-27508 (NASA artist’s concept of the spacewalk, June 1973)",
+  "NASA photo 7045828 (Skylab over the Amazon, July 1973)",
+  "NASA photo sl2-07-651 (Skylab seen by its first crew as they left, June 1973)"
+ ],
+ "voice": "none",
+ "text_y": 0.66,
+ "title": "This space station’s wing was opened with a rope.",
+ "model": "Sowld Reel \"This hole was built to switch off gravity.\" (26 December 2026, almost 30,000 views in a day as the owner read them: performance/VIEWS.md)",
+ "points": [
+  "A half-inch strip of metal|jammed the solar wing.",
+  "They cut it in orbit.|The hinge was frozen.",
+  "They pulled a rope.|It threw them both off."
+ ],
+ "gives": "the most expensive machine in the sky can still need somebody to pull hard",
+ "cta": {
+  "title": "Would you pull that rope?",
+  "line": "Tell us who would hold your tether."
+ },
+ "body": "Skylab, 7 June 1973: Pete Conrad and Joe Kerwin cut the strip, then heaved on a rope until the frozen hinge gave way. Both went tumbling; their tethers held. Power almost doubled.\n\nThe astronaut with the rope is a NASA painting of 1973.\n\nPictures and source: NASA.",
+ "tags": "#skylab #nasa #space #engineering #spacehistory",
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "facts": [
+  "nasa.gov, \"50 Years Ago: Skylab 2 Astronauts Deploy Jammed Solar Array During Spacewalk\": half-inch strap, cut with a cutter on a 25-foot pole, frozen hinge, rope, hinge gave way, both tumbling, tethers, 3 h 25 min; the cut was practised in the Marshall water tank by Schweickart",
+  "airandspace.si.edu, \"Saving Skylab\", 12 May 2023: the panel refused to budge, both pulled with the tether, it popped open and sent both cartwheeling; the power doubled within days",
+  "nasa.gov, SP-400 chapter 4: power capability from 4,000 to 7,000 watts"
+ ],
+ "music": "Mixkit, free stock music, track 122"
+}

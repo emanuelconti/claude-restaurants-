@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-06",
+  "title": "This space station’s wing was opened with a rope.",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "seconds": 18.4,
+  "caption": "This space station’s wing was opened with a rope.\n\nSkylab, 7 June 1973: Pete Conrad and Joe Kerwin cut the strip, then heaved on a rope until the frozen hinge gave way. Both went tumbling; their tethers held. Power almost doubled.\n\nThe astronaut with the rope is a NASA painting of 1973.\n\nPictures and source: NASA.\n\nSources: NASA; Smithsonian National Air and Space Museum.\n\n#skylab #nasa #space #engineering #spacehistory",
+  "layout": "footage",
+  "voiced": false,
+  "voice": "none",
+  "engine": "videokit3d/clipreel.py (real footage and photos full screen)",
+  "music": "Mixkit, free stock music, track 122",
+  "format": 12,
+  "slot": 16,
+  "sources": [
+    "NASA",
+    "Smithsonian National Air and Space Museum"
+  ],
+  "footage": [
+    "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+    "NASA photo sl4-143-4706 (Skylab with its one big wing open, February 1974)",
+    "NASA photo sl2-001-120 (the jammed wing before the spacewalk, 1973)",
+    "NASA photo sl2-100-799 (Conrad and Kerwin on the spacewalk of 7 June 1973)",
+    "NASA photo S73-27508 (NASA artist’s concept of the spacewalk, June 1973)",
+    "NASA photo 7045828 (Skylab over the Amazon, July 1973)",
+    "NASA photo sl2-07-651 (Skylab seen by its first crew as they left, June 1973)"
+  ],
+  "credits": [
+    {
+      "by": "NASA, \"Skylab: The First 40 Days\", 1973 (archive.org, public domain)",
+      "license": "NASA media, public domain; no endorsement"
+    },
+    {
+      "by": "NASA, Skylab with its one big wing open, February 1974",
+      "license": "NASA media, public domain; no endorsement"
+    }
+  ]
+}
