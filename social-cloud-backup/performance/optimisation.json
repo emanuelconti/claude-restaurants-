@@ -1,5 +1,5 @@
 {
- "written": "2027-01-02T05:50:16+00:00",
+ "written": "2027-01-02T06:10:03+00:00",
  "days": 14,
  "brands": {
   "gms": {
@@ -444,10 +444,10 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 64,
+    "posts": 65,
     "total": 133,
-    "median": 0.0,
-    "at_zero": 41,
+    "median": 0,
+    "at_zero": 42,
     "best": [
      {
       "title": "This baby eagle has never flown.",
@@ -477,8 +477,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 45,
-      "median": 0,
+      "posts": 46,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 19,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 44,
-      "median": 0.0,
+      "posts": 45,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -629,18 +629,18 @@
     ],
     "hour": [
      {
-      "name": "13",
-      "posts": 11,
-      "median": 3,
-      "best": 11,
-      "few_posts": false
-     },
-     {
       "name": "16",
       "posts": 2,
       "median": 3.0,
       "best": 3,
       "few_posts": true
+     },
+     {
+      "name": "13",
+      "posts": 12,
+      "median": 2.5,
+      "best": 11,
+      "few_posts": false
      },
      {
       "name": "10",
