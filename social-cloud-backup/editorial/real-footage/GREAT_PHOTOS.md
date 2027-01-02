@@ -410,6 +410,10 @@ Rules that come with them (0i of `AUTOMATION_RULES.md`):
 | a small restaurant, nobody in it | pexels:33846973 | sp-bonobodoor, 9 January |
 | a gift shop | pexels:29989998 | sp-thankyoutrain, 3 January |
 | Blue door of a Córdoba patio; Courtyard gate in Córdoba; Córdoba street with blue pots; Flower pots up a Córdoba wall; Córdoba windows with flowers; Empty tables on a terrace in Spain | pexels:22798478, pexels:13159189, pexels:36767353, pexels:2431829, pexels:8253695, pexels:29626516 | sp-cordobadoors, 9 January |
+| a white coat and a stethoscope, made black and white | pexels:20100296 | sp-fakedoctors, 10 January |
+| a raven on yellow; more of the plain background above it | pexels:33812123 | sp-ravenfeast, 10 January |
+| a cake being cut | pexels:8447291 | sp-chaincake, 10 January |
+| Ravens, very close: black and white; looking up; two on gold | pexels:20457651, pexels:16680291, pexels:13475623 | free |
 
 Not to be used: the "Lite dataset" of the same site. Its terms allow only the training of models inside a company and forbid publishing any part of it.
 
@@ -535,3 +539,4 @@ SocialPerks and Good Message Studio. The library's own description of a picture 
 | a model capsule under the cloth wing in a Langley wind tunnel, 30 June 1961 | LRC-1961-B701_P-04369 | sin-curtainwing, 11 January |
 | a greater honeyguide, Tanzania; a greater honeyguide, Mozambique | inat:443515134, inat:541592635 | sp-honeyguide, 10 January |
 | Arabella, NASA S73-34206; more black above her; her web, NASA 9513727; Arabella on her web, NASA SL3-108-1307 | s73-34206, 9513727, sl3-108-1307 | gms-spacespider, 9 January |
+| Crested grebes in New Zealand; Crested grebe in Australia; Great crested grebes in the Netherlands; Great crested grebes in Romania; Great crested grebe in the Netherlands | inat:28673497, inat:320748906, inat:37588706, inat:627037774, inat:106754887 | gms-twohearts, 7 January |

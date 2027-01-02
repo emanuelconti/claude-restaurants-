@@ -45487,5 +45487,57 @@
       "cover.jpg": "0aae1f54a000140ca405d89ad96115f9afef004aa8a4f3da4a1cd3752d6c088e"
     },
     "reel_qa": "Córdoba patio festival. Confirmed the citywide visit count with EFE and Cordópolis and checked the invitation against Córdoba tourism. Inspected all six Pexels images, replaced a hotel sign before rendering, checked the cover and two sets of three frames per shot for all ten shots including the bar invitation and bio. Original instrumental, full decode and listening, no voice. -13.89 LUFS, -3.55 dBTP. Inspected five source crops and all five companion slides. 20.4 s 1080x1920 30 fps, mean -15.2 dB, peak -3.5 dB."
+  },
+  {
+    "id": "sp-2027-01-10-5",
+    "brand": "sp",
+    "date": "2027-01-10",
+    "slot": 5,
+    "title": "This raven found a feast. It didn’t eat.",
+    "folder": "queue/sp/2027-01-10/carousel-5",
+    "sha256": {
+      "carousel.json": "bbc8c63806983f8858b356c7310b86966cf55c42ffa81e7a8e161c4c6d67403d",
+      "slide-01.jpg": "8f4cf2db04e099f41b3bdcd6604009aeee4ac748868462016bd1485a49f2e5b3",
+      "slide-02.jpg": "aa7021ffa9cf714967fac96d7cae14264fef43e99344995b3925e443747a563f",
+      "slide-03.jpg": "69d44c1a65e5502592053df364bc02253c08054769656be26d207f10190c5fec",
+      "slide-04.jpg": "1ad49726a1a9fd44b20b2d3f6df46c634093b3ca6f00ba86d153cb66d21bffd8",
+      "slide-05.jpg": "a82e8c8614bd084ae6e2121c21a1e3da2f9a31d29075c1d852a0e1eaa91ced67"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Previews, first frame, both sides of every cut and 13 moments of the finished film looked at: words readable and off the subject, no faces or brands; sound decoded and measured, not listened to",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-5",
+    "reel_sha256": {
+      "reel.mp4": "a8529563b589a596b2e6650531b505d2577db9c313325881d54397d99375cd6e",
+      "reel.json": "f8ec200f89cb08f93074bc98e07b3c29bc1fbfba495ec8b01ed195efc92326d8",
+      "cover.jpg": "cc5ef1e51dd6b212ddd8d6fb253bdc7514807ff91e4771961c685438364723af"
+    },
+    "reel_qa": "Previews, first frame, both sides of every cut and 13 moments of the finished film looked at: words readable and off the subject, no faces or brands; sound decoded and measured, not listened to 19.7 s 1080x1920 30 fps, mean -15.1 dB, peak -2.6 dB."
+  },
+  {
+    "id": "sp-2027-01-10-6",
+    "brand": "sp",
+    "date": "2027-01-10",
+    "slot": 6,
+    "title": "This cake is a chain letter.",
+    "folder": "queue/sp/2027-01-10/carousel-6",
+    "sha256": {
+      "carousel.json": "f25298baae6f4446e6af4881f63a1efd8f3e80f7b59abee0334126dee8fb5395",
+      "slide-01.jpg": "c2d1ed8c3f133ed568a92197cc58c22d1e22113c7b9d397e302d5ff50c12411c",
+      "slide-02.jpg": "6f9ff7efc7dba43e31a1f54463e095c4325a7a9153fe29254045d11d3f4e0c6b",
+      "slide-03.jpg": "8171aaed7842128b827a54a9fb7310c7b4800db1cd988f6f7303937dedde114d",
+      "slide-04.jpg": "bd7e1d8f39bc22e34836edb272312b03d3584699b7ddaefcfaa9d10aef905985",
+      "slide-05.jpg": "3ba850c9d350094c6017e7cd1aa6e93eb3d43a09e763da7e1ae90dab11f5a03d"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Previews, first frame, both sides of every cut and 13 moments of the finished film looked at: words readable and off the subject, no faces or brands; sound decoded and measured, not listened to",
+    "market_timezone": "Europe/Madrid",
+    "kind": "reel",
+    "reel_dir": "reel-6",
+    "reel_sha256": {
+      "reel.mp4": "73573d007377e233a400bb78a27da82f9f877fb8e3eb3f515732cef3066975ae",
+      "reel.json": "d04180e73fdc9d0afeda15e041e7f571eae7f175db52fa2a90be855e2266c374",
+      "cover.jpg": "e632348f2ce3ee3483c584287056a0676daaa8c48e63acb88b69577a37447136"
+    },
+    "reel_qa": "Previews, first frame, both sides of every cut and 13 moments of the finished film looked at: words readable and off the subject, no faces or brands; sound decoded and measured, not listened to 19.7 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB."
   }
 ]

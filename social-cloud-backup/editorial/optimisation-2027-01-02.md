@@ -66,3 +66,11 @@ Likes from `performance/OPTIMISATION.md` of 12:30 UTC; views after 26 December a
 9 January, slot 15, 23:47 Madrid at admission. “Would you let strangers through this door?” opens on a blue door, then reveals a citywide invitation and asks whom a regular would invite to a quiet bar. The 1,023,924 visits in May 2025 are the festival total reported by EFE and Cordópolis.
 
 The owner reported almost 30,000 views for Sowld’s gravity film on 26 December. The SocialPerks salad had 977 views in the owner’s screenshot. The 14:25 UTC report counts 12 interactions for the salad and a median of zero across 106 Instagram posts. Here the opening tests a question over a real Spanish courtyard. The original instrumental replaces narration. No results for this film yet. Private retention, reach and conversions are unavailable.
+
+### SocialPerks, 15 UTC (scheduled "Reel SocialPerks")
+
+Likes from `performance/OPTIMISATION.md` of 14:25 UTC; views after 26 December are unknown, not zero. Tiny samples.
+
+- **SocialPerks, model today:** by views still "I only had a salad." (977 on the owner's screenshot, 12 likes). Its table of friends and its synthetic voice are closed by rules 0i to 0k; what is kept is the skeleton: a short line with a turn inside it, movement in the first frame, one more turn at every line, an end about friends.
+- **What the last variations did:** nothing above 2 likes since, 89 of 106 posts at zero. The animals and the old stories queued from 5 to 10 January are not out yet, so nothing is known.
+- **The one thing changed now: the contradiction is inside the first line.** "This raven found a feast. It didn't eat." (10 January, 5) and "This cake is a chain letter." (10 January, 6) say two things that do not go together, instead of a fact that is only strange. Same length, same ending as the films beside them. Compare their likes with slots 1 to 4 of the same day after 12 January.
