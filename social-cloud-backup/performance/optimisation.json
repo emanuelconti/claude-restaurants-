@@ -1,14 +1,14 @@
 {
- "written": "2027-01-02T04:34:27+00:00",
+ "written": "2027-01-02T06:10:03+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
     "posts": 127,
-    "total": 93,
+    "total": 101,
     "median": 0,
-    "at_zero": 81,
+    "at_zero": 80,
     "best": [
      {
       "title": "How long should a hug last?",
@@ -19,18 +19,18 @@
       "layout": "footage"
      },
      {
-      "title": "The moment they lost Earth.",
-      "score": 7,
-      "url": "https://www.instagram.com/reel/DhmEqJ5uOIc/",
-      "id": "gms-2026-12-31-1",
+      "title": "Hold a hand. It hurts less.",
+      "score": 8,
+      "url": "https://www.instagram.com/reel/DhpFumYpxH8/",
+      "id": "gms-2027-01-01-7",
       "format": 12,
       "layout": "footage"
      },
      {
-      "title": "“Text me when you're home.” It means love.",
-      "score": 5,
-      "url": "https://www.instagram.com/reel/DhhsfVEBQtG/",
-      "id": "gms-2026-12-29-14",
+      "title": "The moment they lost Earth.",
+      "score": 7,
+      "url": "https://www.instagram.com/reel/DhmEqJ5uOIc/",
+      "id": "gms-2026-12-31-1",
       "format": 12,
       "layout": "footage"
      }
@@ -38,15 +38,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 91,
-      "median": 0,
+      "posts": 92,
+      "median": 0.5,
       "best": 11,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 36,
-      "median": 0.0,
+      "posts": 35,
+      "median": 0,
       "best": 1,
       "few_posts": false
      }
@@ -68,9 +68,9 @@
      },
      {
       "name": "12",
-      "posts": 44,
-      "median": 1.0,
-      "best": 7,
+      "posts": 45,
+      "median": 1,
+      "best": 8,
       "few_posts": false
      },
      {
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 90,
-      "median": 0.5,
+      "posts": 91,
+      "median": 1,
       "best": 11,
       "few_posts": false
      },
@@ -217,8 +217,8 @@
      },
      {
       "name": "other",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 0,
       "few_posts": true
      },
@@ -445,9 +445,9 @@
    "youtube": {
     "measure": "views",
     "posts": 65,
-    "total": 134,
+    "total": 133,
     "median": 0,
-    "at_zero": 41,
+    "at_zero": 42,
     "best": [
      {
       "title": "This baby eagle has never flown.",
@@ -477,15 +477,15 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 45,
-      "median": 0,
+      "posts": 46,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
      {
       "name": "carousel",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 19,
+      "median": 0,
       "best": 12,
       "few_posts": false
      }
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 19,
-      "median": 0,
+      "posts": 20,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 44,
-      "median": 0.0,
+      "posts": 45,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -614,8 +614,8 @@
      },
      {
       "name": "other",
-      "posts": 7,
-      "median": 0,
+      "posts": 6,
+      "median": 0.0,
       "best": 10,
       "few_posts": true
      },
