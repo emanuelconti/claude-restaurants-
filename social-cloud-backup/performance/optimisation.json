@@ -1,13 +1,13 @@
 {
- "written": "2027-01-02T08:54:07+00:00",
+ "written": "2027-01-02T09:17:59+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 127,
-    "total": 101,
-    "median": 0,
+    "posts": 128,
+    "total": 103,
+    "median": 0.0,
     "at_zero": 80,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 92,
-      "median": 0.5,
+      "posts": 93,
+      "median": 1,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 45,
-      "median": 1,
+      "posts": 46,
+      "median": 1.0,
       "best": 8,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 91,
-      "median": 1,
+      "posts": 92,
+      "median": 1.0,
       "best": 11,
       "few_posts": false
      },
@@ -232,6 +232,13 @@
     ],
     "hour": [
      {
+      "name": "17",
+      "posts": 9,
+      "median": 1,
+      "best": 3,
+      "few_posts": true
+     },
+     {
       "name": "18",
       "posts": 6,
       "median": 1.0,
@@ -244,13 +251,6 @@
       "median": 1.0,
       "best": 2,
       "few_posts": false
-     },
-     {
-      "name": "17",
-      "posts": 8,
-      "median": 0.5,
-      "best": 3,
-      "few_posts": true
      },
      {
       "name": "23",
@@ -444,9 +444,9 @@
    },
    "youtube": {
     "measure": "views",
-    "posts": 65,
-    "total": 133,
-    "median": 0,
+    "posts": 66,
+    "total": 144,
+    "median": 0.0,
     "at_zero": 42,
     "best": [
      {
@@ -466,19 +466,19 @@
       "layout": "list"
      },
      {
-      "title": "How long should a hug last?",
+      "title": "One whale sings a note nobody else sings.",
       "score": 11,
-      "url": "https://www.youtube.com/shorts/4Er1xMykf_E",
-      "id": "gms-2026-12-29-4",
-      "format": 18,
+      "url": "https://www.youtube.com/shorts/02VctD8ZzAY",
+      "id": "gms-2027-01-01-2",
+      "format": 12,
       "layout": "footage"
      }
     ],
     "kind": [
      {
       "name": "Reel",
-      "posts": 46,
-      "median": 0.0,
+      "posts": 47,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -542,8 +542,8 @@
      },
      {
       "name": "12",
-      "posts": 20,
-      "median": 0.0,
+      "posts": 21,
+      "median": 0,
       "best": 30,
       "few_posts": false
      },
@@ -600,8 +600,8 @@
      },
      {
       "name": "footage",
-      "posts": 45,
-      "median": 0,
+      "posts": 46,
+      "median": 0.0,
       "best": 30,
       "few_posts": false
      },
@@ -628,6 +628,13 @@
      }
     ],
     "hour": [
+     {
+      "name": "17",
+      "posts": 2,
+      "median": 5.5,
+      "best": 11,
+      "few_posts": true
+     },
      {
       "name": "16",
       "posts": 2,
@@ -689,13 +696,6 @@
       "posts": 5,
       "median": 0,
       "best": 4,
-      "few_posts": true
-     },
-     {
-      "name": "17",
-      "posts": 1,
-      "median": 0,
-      "best": 0,
       "few_posts": true
      }
     ]
@@ -1027,9 +1027,9 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 90,
-    "total": 176,
-    "median": 0.0,
+    "posts": 91,
+    "total": 179,
+    "median": 0,
     "at_zero": 55,
     "best": [
      {
@@ -1060,8 +1060,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 67,
-      "median": 1,
+      "posts": 68,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1097,8 +1097,8 @@
      },
      {
       "name": "12",
-      "posts": 51,
-      "median": 0,
+      "posts": 52,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1169,8 +1169,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 65,
-      "median": 1,
+      "posts": 66,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1226,17 +1226,17 @@
       "few_posts": true
      },
      {
+      "name": "10",
+      "posts": 8,
+      "median": 1.5,
+      "best": 5,
+      "few_posts": true
+     },
+     {
       "name": "15",
       "posts": 7,
       "median": 1,
       "best": 55,
-      "few_posts": true
-     },
-     {
-      "name": "10",
-      "posts": 7,
-      "median": 1,
-      "best": 5,
       "few_posts": true
      },
      {
