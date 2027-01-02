@@ -1,13 +1,13 @@
 {
- "written": "2027-01-02T14:52:19+00:00",
+ "written": "2027-01-02T15:24:37+00:00",
  "days": 14,
  "brands": {
   "gms": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 130,
-    "total": 107,
-    "median": 0.0,
+    "posts": 131,
+    "total": 108,
+    "median": 0,
     "at_zero": 80,
     "best": [
      {
@@ -38,8 +38,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 95,
-      "median": 1,
+      "posts": 96,
+      "median": 1.0,
       "best": 11,
       "few_posts": false
      },
@@ -68,8 +68,8 @@
      },
      {
       "name": "12",
-      "posts": 48,
-      "median": 1.0,
+      "posts": 49,
+      "median": 1,
       "best": 8,
       "few_posts": false
      },
@@ -189,8 +189,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 94,
-      "median": 1.0,
+      "posts": 95,
+      "median": 1,
       "best": 11,
       "few_posts": false
      },
@@ -254,8 +254,8 @@
      },
      {
       "name": "23",
-      "posts": 4,
-      "median": 0.5,
+      "posts": 5,
+      "median": 1,
       "best": 2,
       "few_posts": true
      },
@@ -718,10 +718,10 @@
   "sp": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 106,
+    "posts": 107,
     "total": 31,
-    "median": 0.0,
-    "at_zero": 89,
+    "median": 0,
+    "at_zero": 90,
     "best": [
      {
       "title": "“I only had a salad.” Every group has one.",
@@ -751,8 +751,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 83,
-      "median": 0,
+      "posts": 84,
+      "median": 0.0,
       "best": 12,
       "few_posts": false
      },
@@ -802,8 +802,8 @@
      },
      {
       "name": "19",
-      "posts": 52,
-      "median": 0.0,
+      "posts": 53,
+      "median": 0,
       "best": 1,
       "few_posts": false
      },
@@ -881,8 +881,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 82,
-      "median": 0.0,
+      "posts": 83,
+      "median": 0,
       "best": 12,
       "few_posts": false
      },
@@ -967,8 +967,8 @@
      },
      {
       "name": "16",
-      "posts": 3,
-      "median": 0,
+      "posts": 4,
+      "median": 0.0,
       "best": 1,
       "few_posts": true
      },
@@ -1034,10 +1034,10 @@
   "sin": {
    "instagram": {
     "measure": "likes, comments, shares",
-    "posts": 95,
+    "posts": 96,
     "total": 184,
-    "median": 0,
-    "at_zero": 56,
+    "median": 0.0,
+    "at_zero": 57,
     "best": [
      {
       "title": "This hole was built to switch off gravity.",
@@ -1067,8 +1067,8 @@
     "kind": [
      {
       "name": "Reel",
-      "posts": 72,
-      "median": 1.0,
+      "posts": 73,
+      "median": 1,
       "best": 55,
       "few_posts": false
      },
@@ -1104,8 +1104,8 @@
      },
      {
       "name": "12",
-      "posts": 57,
-      "median": 0,
+      "posts": 58,
+      "median": 0.0,
       "best": 55,
       "few_posts": false
      },
@@ -1176,8 +1176,8 @@
     "layout": [
      {
       "name": "footage",
-      "posts": 71,
-      "median": 1,
+      "posts": 72,
+      "median": 1.0,
       "best": 55,
       "few_posts": false
      },
@@ -1219,17 +1219,17 @@
       "few_posts": true
      },
      {
-      "name": "16",
-      "posts": 3,
-      "median": 2,
-      "best": 6,
-      "few_posts": true
-     },
-     {
       "name": "10",
       "posts": 8,
       "median": 1.5,
       "best": 5,
+      "few_posts": true
+     },
+     {
+      "name": "16",
+      "posts": 4,
+      "median": 1.0,
+      "best": 6,
       "few_posts": true
      },
      {
