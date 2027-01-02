@@ -1,0 +1,409 @@
+{
+ "brand": "gms",
+ "title": "Lightning hit this rocket. Twice.",
+ "voice": null,
+ "seconds": 24.65,
+ "hook": {
+  "style": "deep",
+  "y": 0.46,
+  "size": 94,
+  "text": "Lightning hit this rocket.|*Twice.*",
+  "to": 2.5
+ },
+ "texts": [
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 2.65,
+   "text": "The power cut out,|*with three men inside.*",
+   "to": 5.1
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 5.25,
+   "text": "The screens on Earth|*made no sense.*",
+   "to": 7.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 7.55,
+   "text": "One young engineer|*knew that pattern.*",
+   "to": 9.7
+  },
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 9.85,
+   "text": "“Try SCE to auxiliary.”|*“What the hell is that?”*",
+   "to": 12.7
+  },
+  {
+   "style": "deep",
+   "y": 0.72,
+   "size": 84,
+   "at": 12.85,
+   "text": "One astronaut knew.|*Click. The data came back.*",
+   "to": 15.4
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 15.55,
+   "text": "Five days later,|*they walked on the Moon.*",
+   "to": 18.0
+  },
+  {
+   "style": "deep",
+   "y": 0.145,
+   "size": 84,
+   "at": 18.15,
+   "text": "Be someone’s|*calm voice.*",
+   "to": 21.05
+  }
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "boltA.mp4",
+   "path": [
+    [
+     0,
+     0.36,
+     0.5,
+     1.04
+    ],
+    [
+     1.0,
+     0.36,
+     0.5,
+     1.14
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": 0.82,
+   "clip": "rise.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     1.0,
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "from": 1.5
+  },
+  {
+   "at": 1.68,
+   "clip": "boltB.mp4",
+   "path": [
+    [
+     0,
+     0.695,
+     0.5,
+     1.04
+    ],
+    [
+     1.0,
+     0.695,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 0.3,
+   "grade": "bright"
+  },
+  {
+   "at": 2.55,
+   "clip": "up.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.55,
+     0.5,
+     1.09
+    ]
+   ],
+   "from": 0.2
+  },
+  {
+   "at": 3.85,
+   "clip": "cab.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.45,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": 5.15,
+   "clip": "room.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.55,
+     0.5,
+     1.09
+    ]
+   ],
+   "from": 1.4
+  },
+  {
+   "at": 6.3,
+   "clip": "scrB.mp4",
+   "path": [
+    [
+     0,
+     0.6,
+     0.5,
+     1.04
+    ],
+    [
+     1.3,
+     0.6,
+     0.5,
+     1.09
+    ]
+   ],
+   "from": 0.1
+  },
+  {
+   "at": 7.45,
+   "clip": "hand.mp4",
+   "path": [
+    [
+     0,
+     0.68,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.68,
+     0.5,
+     1.09
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 8.6,
+   "clip": "map.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.09
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 9.75,
+   "clip": "room.mp4",
+   "path": [
+    [
+     0,
+     0.35,
+     0.5,
+     1.14
+    ],
+    [
+     1.4,
+     0.35,
+     0.5,
+     1.19
+    ]
+   ],
+   "from": 2.4
+  },
+  {
+   "at": 11.25,
+   "clip": "cab.mp4",
+   "path": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.14
+    ],
+    [
+     1.4,
+     0.45,
+     0.5,
+     1.24
+    ]
+   ],
+   "from": 4.0,
+   "grade": "bright"
+  },
+  {
+   "at": 12.75,
+   "clip": "cabB.mp4",
+   "path": [
+    [
+     0,
+     0.4,
+     0.5,
+     1.04
+    ],
+    [
+     1.5,
+     0.4,
+     0.5,
+     1.14
+    ]
+   ],
+   "from": 1.0,
+   "grade": "bright"
+  },
+  {
+   "at": 14.1,
+   "clip": "rise.mp4",
+   "path": [
+    [
+     0,
+     0.55,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.55,
+     0.5,
+     1.09
+    ]
+   ],
+   "from": 3.9
+  },
+  {
+   "at": 15.45,
+   "clip": "walk.mp4",
+   "path": [
+    [
+     0,
+     0.7,
+     0.5,
+     1.04
+    ],
+    [
+     1.5,
+     0.7,
+     0.5,
+     1.19
+    ]
+   ],
+   "from": 0.5
+  },
+  {
+   "at": 16.75,
+   "clip": "visor.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.04
+    ],
+    [
+     1.4,
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "from": 2.0
+  },
+  {
+   "at": 18.05,
+   "photo": "hoodie-reviewed-dec05-17.jpg",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     3.2,
+     0.5,
+     0.5,
+     1.035
+    ]
+   ]
+  },
+  {
+   "at": 21.15,
+   "clip": "shop-reviewed-dec05-17.mp4",
+   "path": [
+    [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    [
+     2.0,
+     0.5,
+     0.5,
+     1
+    ]
+   ],
+   "from": 0
+  }
+ ],
+ "music": {
+  "track": 102,
+  "from": 1.9,
+  "gain": 0.9,
+  "duck": 0.55,
+  "rise": 0.02,
+  "fade": 1.4
+ },
+ "cover": 0.8
+}

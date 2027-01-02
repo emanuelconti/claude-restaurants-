@@ -45539,5 +45539,29 @@
       "cover.jpg": "e632348f2ce3ee3483c584287056a0676daaa8c48e63acb88b69577a37447136"
     },
     "reel_qa": "Previews, first frame, both sides of every cut and 13 moments of the finished film looked at: words readable and off the subject, no faces or brands; sound decoded and measured, not listened to 19.7 s 1080x1920 30 fps, mean -16.3 dB, peak -1.9 dB."
+  },
+  {
+    "id": "gms-2027-01-10-9",
+    "brand": "gms",
+    "date": "2027-01-10",
+    "slot": 9,
+    "title": "Lightning hit this rocket. Twice.",
+    "folder": "queue/gms/2027-01-10/carousel-9",
+    "sha256": {
+      "carousel.json": "1c45d19ea13cdf7c32fc30168a3035621fb3def87383329b9b9bc04daef56de1",
+      "slide-01.jpg": "6578e00a94b85f968535809abf2ef831aa684c3c2a11ade83ca9c789081f18b9",
+      "slide-02.jpg": "626c275df6afc8ad4673eb2c681108ff0508220528daa04f9e602f6afdbbc50b"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Finished film looked at on every cut, the first frame full size and five pictures a second: words readable and off faces, hands and lightning; real NASA film of Apollo 12; no recognisable face, no brand; sound measured, not listened to",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "d5838ac66b102f9178c6a64540e99797e73d7729bf68143356104800b3490963",
+      "reel.json": "dda7fe586f3b48bf5da2ef6e69029d6652c6b3c0461217631d60278729116102",
+      "reel.mp4": "90a867ddec1be5473b1d0b4808b5894b191fb1764d824465ad22d18ecc09115b"
+    },
+    "reel_qa": "Finished film looked at on every cut, the first frame full size and five pictures a second: words readable and off faces, hands and lightning; real NASA film of Apollo 12; no recognisable face, no brand; sound measured, not listened to 24.7 s 1080x1920 30 fps, mean -15.3 dB, peak -1.4 dB."
   }
 ]
