@@ -348,6 +348,8 @@ the rocket that saves the crew from the rocket (Orion pad abort). To avoid: the 
 
 ### Good Message Studio
 
+**Queued for 7 January, slot 9.** The synchronised courtship display of crested grebes, opening with a pair of pūteketeke in New Zealand.
+
 **Queued for 6 January, slot 11 and 8 January, slot 9.** The Australian fiddler crab’s courtship wave and the grass tree that flowers after fire.
 
 **Told on 6 January, slot 10.** A Linckia arm regenerates a new sea star, the comet stage.

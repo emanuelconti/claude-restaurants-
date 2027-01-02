@@ -45233,6 +45233,30 @@
     "reel_qa": "Finished film looked at on 13 moments and first frame: the real bird, bees in motion, words off the subject, no faces or brands, sound measured 19.7 s 1080x1920 30 fps, mean -18.2 dB, peak -2.0 dB."
   },
   {
+    "id": "gms-2027-01-07-9",
+    "brand": "gms",
+    "date": "2027-01-07",
+    "slot": 9,
+    "title": "Why do these birds move in sync?",
+    "folder": "queue/gms/2027-01-07/carousel-9",
+    "sha256": {
+      "carousel.json": "00e27116eb3f727d7ce49511cc42deaaeefab0b48bd17821b6e7dc50e22cd555",
+      "slide-01.jpg": "348617c0576b6a36e57823a71e613afa8d30140c2800f7d6b79cd80938e1796c",
+      "slide-02.jpg": "c208b573fc726be06f7c25c8a6771fb61dfbb893152e35ad3c1f67c3f078b4b2"
+    },
+    "qa": "Companion of the Reel, never posted on its own. Five CC0 grebe photos. Extended water above the opening pair for grid visibility. Checked cover crop and all ten final shots twice at three frames each per pass. The small black hoodie photograph keeps the full lettering visible with new framing and a matching shop capture. Decoded complete stereo audio, -13.84 LUFS and peak -3.30 dB. Reviewed full mono playback, instrumental only.",
+    "market_timezone": "Asia/Singapore",
+    "publish_order": 9,
+    "kind": "reel",
+    "reel_dir": "reel-9",
+    "reel_sha256": {
+      "cover.jpg": "3085db4e2ebfebcd35104daa5633b257bf3c021416203677d04aad154fa4b291",
+      "reel.json": "37b8f9259dab33f4abfccb7fdcbbece015a86faf6bae8c47e042e9c11ec167d2",
+      "reel.mp4": "056466f17dbcc7a2989c09c3f24452a7e457cf7b6282fe2264152ec89c2680b6"
+    },
+    "reel_qa": "Five CC0 grebe photos. Extended water above the opening pair for grid visibility. Checked cover crop and all ten final shots twice at three frames each per pass. The small black hoodie photograph keeps the full lettering visible with new framing and a matching shop capture. Decoded complete stereo audio, -13.84 LUFS and peak -3.30 dB. Reviewed full mono playback, instrumental only. 19.5 s 1080x1920 30 fps, mean -15.2 dB, peak -3.3 dB."
+  },
+  {
     "id": "gms-2027-01-09-9",
     "brand": "gms",
     "date": "2027-01-09",
